@@ -1,0 +1,760 @@
+{
+  "word_order": {
+    "mean_enoch_to_gloss_unit_ratio": 1.0311,
+    "sd_ratio": 0.0389,
+    "mean_kendall_tau": 0.964,
+    "perm_null_tau": "-0.0046 +- 0.0562",
+    "z_word_order_isomorphism": 17.23,
+    "strict_inversion_rate_pct": 2.51,
+    "total_anchor_pairs": 1436,
+    "per_call": [
+      {
+        "call_id": 1,
+        "n_enoch": 87,
+        "n_dee_gloss_units": 92,
+        "ratio": 0.946,
+        "n_unique_anchors": 13,
+        "kendall_tau": 1.0
+      },
+      {
+        "call_id": 2,
+        "n_enoch": 56,
+        "n_dee_gloss_units": 53,
+        "ratio": 1.057,
+        "n_unique_anchors": 10,
+        "kendall_tau": 1.0
+      },
+      {
+        "call_id": 3,
+        "n_enoch": 93,
+        "n_dee_gloss_units": 86,
+        "ratio": 1.081,
+        "n_unique_anchors": 19,
+        "kendall_tau": 0.8713
+      },
+      {
+        "call_id": 4,
+        "n_enoch": 65,
+        "n_dee_gloss_units": 62,
+        "ratio": 1.048,
+        "n_unique_anchors": 17,
+        "kendall_tau": 0.8676
+      },
+      {
+        "call_id": 5,
+        "n_enoch": 64,
+        "n_dee_gloss_units": 64,
+        "ratio": 1.0,
+        "n_unique_anchors": 11,
+        "kendall_tau": 0.7455
+      },
+      {
+        "call_id": 6,
+        "n_enoch": 52,
+        "n_dee_gloss_units": 51,
+        "ratio": 1.02,
+        "n_unique_anchors": 10,
+        "kendall_tau": 1.0
+      },
+      {
+        "call_id": 7,
+        "n_enoch": 64,
+        "n_dee_gloss_units": 59,
+        "ratio": 1.085,
+        "n_unique_anchors": 10,
+        "kendall_tau": 0.9556
+      },
+      {
+        "call_id": 8,
+        "n_enoch": 73,
+        "n_dee_gloss_units": 68,
+        "ratio": 1.074,
+        "n_unique_anchors": 11,
+        "kendall_tau": 1.0
+      },
+      {
+        "call_id": 9,
+        "n_enoch": 85,
+        "n_dee_gloss_units": 80,
+        "ratio": 1.062,
+        "n_unique_anchors": 18,
+        "kendall_tau": 1.0
+      },
+      {
+        "call_id": 10,
+        "n_enoch": 86,
+        "n_dee_gloss_units": 84,
+        "ratio": 1.024,
+        "n_unique_anchors": 24,
+        "kendall_tau": 0.9565
+      },
+      {
+        "call_id": 11,
+        "n_enoch": 47,
+        "n_dee_gloss_units": 48,
+        "ratio": 0.979,
+        "n_unique_anchors": 6,
+        "kendall_tau": 1.0
+      },
+      {
+        "call_id": 12,
+        "n_enoch": 38,
+        "n_dee_gloss_units": 38,
+        "ratio": 1.0,
+        "n_unique_anchors": 10,
+        "kendall_tau": 1.0
+      },
+      {
+        "call_id": 13,
+        "n_enoch": 39,
+        "n_dee_gloss_units": 37,
+        "ratio": 1.054,
+        "n_unique_anchors": 12,
+        "kendall_tau": 1.0
+      },
+      {
+        "call_id": 14,
+        "n_enoch": 42,
+        "n_dee_gloss_units": 40,
+        "ratio": 1.05,
+        "n_unique_anchors": 14,
+        "kendall_tau": 0.956
+      },
+      {
+        "call_id": 15,
+        "n_enoch": 32,
+        "n_dee_gloss_units": 32,
+        "ratio": 1.0,
+        "n_unique_anchors": 10,
+        "kendall_tau": 1.0
+      },
+      {
+        "call_id": 16,
+        "n_enoch": 38,
+        "n_dee_gloss_units": 39,
+        "ratio": 0.974,
+        "n_unique_anchors": 10,
+        "kendall_tau": 1.0
+      },
+      {
+        "call_id": 17,
+        "n_enoch": 38,
+        "n_dee_gloss_units": 36,
+        "ratio": 1.056,
+        "n_unique_anchors": 11,
+        "kendall_tau": 1.0
+      },
+      {
+        "call_id": 18,
+        "n_enoch": 42,
+        "n_dee_gloss_units": 40,
+        "ratio": 1.05,
+        "n_unique_anchors": 6,
+        "kendall_tau": 1.0
+      }
+    ]
+  },
+  "morphology": {
+    "top_25_tokens": [
+      [
+        "od",
+        97
+      ],
+      [
+        "ds",
+        35
+      ],
+      [
+        "chis",
+        32
+      ],
+      [
+        "ta",
+        23
+      ],
+      [
+        "i",
+        19
+      ],
+      [
+        "zamran",
+        14
+      ],
+      [
+        "mad",
+        14
+      ],
+      [
+        "soba",
+        12
+      ],
+      [
+        "zacar",
+        12
+      ],
+      [
+        "qaa",
+        11
+      ],
+      [
+        "odo",
+        11
+      ],
+      [
+        "lap",
+        11
+      ],
+      [
+        "l",
+        11
+      ],
+      [
+        "bagle",
+        11
+      ],
+      [
+        "cicle",
+        10
+      ],
+      [
+        "iaida",
+        10
+      ],
+      [
+        "zorge",
+        9
+      ],
+      [
+        "zirdo",
+        9
+      ],
+      [
+        "noco",
+        9
+      ],
+      [
+        "hoath",
+        9
+      ],
+      [
+        "a",
+        9
+      ],
+      [
+        "ohio",
+        7
+      ],
+      [
+        "g",
+        6
+      ],
+      [
+        "iad",
+        6
+      ],
+      [
+        "aai",
+        6
+      ]
+    ],
+    "top_10_coverage_pct": 21.92,
+    "grammatical_families": {
+      "conjunction_and": {
+        "total": 97,
+        "forms": {
+          "od": 97
+        }
+      },
+      "relativizer_which_that": {
+        "total": 35,
+        "forms": {
+          "ds": 35
+        }
+      },
+      "copula_are_is": {
+        "total": 61,
+        "forms": {
+          "chis": 32,
+          "i": 19,
+          "ge": 4,
+          "g": 6
+        }
+      },
+      "comparative_as": {
+        "total": 26,
+        "forms": {
+          "ta": 23,
+          "t": 3
+        }
+      },
+      "pronoun_1sg_I": {
+        "total": 12,
+        "forms": {
+          "ol": 4,
+          "o": 1,
+          "z": 3,
+          "zir": 3,
+          "zirom": 1
+        }
+      },
+      "pronoun_2pl_you": {
+        "total": 17,
+        "forms": {
+          "g": 6,
+          "ga": 1,
+          "ils": 5,
+          "nonci": 1,
+          "nonca": 1,
+          "noncf": 2,
+          "noncp": 1
+        }
+      },
+      "relative_whose": {
+        "total": 19,
+        "forms": {
+          "soba": 12,
+          "sobam": 4,
+          "sobra": 1,
+          "sobca": 1,
+          "sobha": 1
+        }
+      },
+      "relative_whom": {
+        "total": 11,
+        "forms": {
+          "casarm": 2,
+          "casarma": 1,
+          "casarman": 2,
+          "casarmg": 5,
+          "casarmi": 1
+        }
+      },
+      "verb_say": {
+        "total": 9,
+        "forms": {
+          "goho": 3,
+          "gohol": 2,
+          "gohus": 2,
+          "gohulim": 1,
+          "gohon": 1
+        }
+      },
+      "noun_god": {
+        "total": 37,
+        "forms": {
+          "iad": 6,
+          "iadpil": 1,
+          "piad": 1,
+          "oiad": 3,
+          "mad": 14,
+          "iaida": 10,
+          "iadnah": 1,
+          "iadnamad": 1
+        }
+      },
+      "noun_earth": {
+        "total": 18,
+        "forms": {
+          "caosg": 3,
+          "caosgi": 6,
+          "caosgo": 6,
+          "caosgon": 1,
+          "caosga": 2
+        }
+      },
+      "adj_mighty": {
+        "total": 9,
+        "forms": {
+          "micaolz": 4,
+          "micalzo": 3,
+          "micalz": 1,
+          "micalp": 1
+        }
+      },
+      "verb_reign": {
+        "total": 3,
+        "forms": {
+          "sonf": 3
+        }
+      },
+      "negation_not": {
+        "total": 10,
+        "forms": {
+          "ip": 4,
+          "ipam": 1,
+          "ipamis": 1,
+          "ag": 3,
+          "larag": 1
+        }
+      },
+      "imperative_move_come": {
+        "total": 34,
+        "forms": {
+          "niis": 2,
+          "niiso": 5,
+          "zacar": 12,
+          "zacam": 1,
+          "zamran": 14
+        }
+      }
+    },
+    "top_suffixes_2char": [
+      [
+        "an",
+        24
+      ],
+      [
+        "ar",
+        16
+      ],
+      [
+        "al",
+        16
+      ],
+      [
+        "on",
+        13
+      ],
+      [
+        "ah",
+        12
+      ],
+      [
+        "is",
+        12
+      ],
+      [
+        "in",
+        11
+      ],
+      [
+        "as",
+        10
+      ],
+      [
+        "am",
+        9
+      ],
+      [
+        "or",
+        9
+      ],
+      [
+        "ax",
+        9
+      ],
+      [
+        "im",
+        8
+      ],
+      [
+        "rg",
+        8
+      ],
+      [
+        "ad",
+        8
+      ],
+      [
+        "ir",
+        7
+      ]
+    ],
+    "plural_vs_singular_final_letter_test": {
+      "chi2": 28.3,
+      "p_val": 0.05767,
+      "n_pl": 156,
+      "n_sg": 1090
+    },
+    "enclitic_g_audit": {
+      "total_g_final_lemmas": 51,
+      "gloss_contains_2nd_person_you": 3,
+      "gloss_contains_1st_person_I": 1,
+      "gloss_neither": 47,
+      "samples": [
+        [
+          "abaramig",
+          "PREPARE"
+        ],
+        [
+          "abramg",
+          "prepared, i have prepared"
+        ],
+        [
+          "abramig",
+          "prepared, are prepared"
+        ],
+        [
+          "arfaolg",
+          "Zodiacal King TAURUS"
+        ],
+        [
+          "axziarg",
+          "PART IN PAZ"
+        ],
+        [
+          "balzarg",
+          "stewards | stewards"
+        ],
+        [
+          "bbanifg",
+          "4TH MINISTER OF JUPITER"
+        ],
+        [
+          "bransg",
+          "guard"
+        ],
+        [
+          "brisfog",
+          "with the eclipse"
+        ],
+        [
+          "cacarg",
+          "until"
+        ],
+        [
+          "cacrg",
+          "until"
+        ],
+        [
+          "calzirg",
+          "PART IN LIN"
+        ]
+      ]
+    }
+  },
+  "chronological_decay": {
+    "total_unique_lemmas": 653,
+    "hapax_legomena_count": 513,
+    "hapax_legomena_pct_of_vocab": 78.56,
+    "spearman_calls4to19": {
+      "novelty_rate": {
+        "rho": -0.381,
+        "p": 0.1449
+      },
+      "reuse_of_calls1to3": {
+        "rho": 0.338,
+        "p": 0.2001
+      },
+      "core_func_density": {
+        "rho": -0.533,
+        "p": 0.0335
+      },
+      "mean_word_len": {
+        "rho": 0.454,
+        "p": 0.0776
+      }
+    },
+    "timeline": [
+      {
+        "call_id": 1,
+        "date": "1584-04-13",
+        "n_tokens": 87,
+        "n_unique": 74,
+        "new_lemmas": 74,
+        "novelty_rate": 1.0,
+        "reuse_of_calls1to3": 1.0,
+        "core_func_density": 0.241,
+        "mean_word_len": 4.02
+      },
+      {
+        "call_id": 2,
+        "date": "1584-04-14",
+        "n_tokens": 56,
+        "n_unique": 50,
+        "new_lemmas": 45,
+        "novelty_rate": 0.9,
+        "reuse_of_calls1to3": 1.0,
+        "core_func_density": 0.125,
+        "mean_word_len": 4.16
+      },
+      {
+        "call_id": 3,
+        "date": "1584-04-17",
+        "n_tokens": 93,
+        "n_unique": 81,
+        "new_lemmas": 62,
+        "novelty_rate": 0.765,
+        "reuse_of_calls1to3": 1.0,
+        "core_func_density": 0.183,
+        "mean_word_len": 4.47
+      },
+      {
+        "call_id": 4,
+        "date": "1584-04-18",
+        "n_tokens": 65,
+        "n_unique": 54,
+        "new_lemmas": 35,
+        "novelty_rate": 0.648,
+        "reuse_of_calls1to3": 0.446,
+        "core_func_density": 0.246,
+        "mean_word_len": 3.98
+      },
+      {
+        "call_id": 5,
+        "date": "1584-04-19",
+        "n_tokens": 64,
+        "n_unique": 52,
+        "new_lemmas": 35,
+        "novelty_rate": 0.673,
+        "reuse_of_calls1to3": 0.406,
+        "core_func_density": 0.312,
+        "mean_word_len": 3.98
+      },
+      {
+        "call_id": 6,
+        "date": "1584-04-20",
+        "n_tokens": 52,
+        "n_unique": 44,
+        "new_lemmas": 28,
+        "novelty_rate": 0.636,
+        "reuse_of_calls1to3": 0.327,
+        "core_func_density": 0.231,
+        "mean_word_len": 3.96
+      },
+      {
+        "call_id": 7,
+        "date": "1584-04-21",
+        "n_tokens": 64,
+        "n_unique": 51,
+        "new_lemmas": 31,
+        "novelty_rate": 0.608,
+        "reuse_of_calls1to3": 0.391,
+        "core_func_density": 0.234,
+        "mean_word_len": 4.27
+      },
+      {
+        "call_id": 8,
+        "date": "1584-04-23",
+        "n_tokens": 73,
+        "n_unique": 56,
+        "new_lemmas": 38,
+        "novelty_rate": 0.679,
+        "reuse_of_calls1to3": 0.342,
+        "core_func_density": 0.315,
+        "mean_word_len": 4.25
+      },
+      {
+        "call_id": 9,
+        "date": "1584-04-25",
+        "n_tokens": 85,
+        "n_unique": 73,
+        "new_lemmas": 47,
+        "novelty_rate": 0.644,
+        "reuse_of_calls1to3": 0.341,
+        "core_func_density": 0.2,
+        "mean_word_len": 4.38
+      },
+      {
+        "call_id": 10,
+        "date": "1584-04-26",
+        "n_tokens": 86,
+        "n_unique": 67,
+        "new_lemmas": 49,
+        "novelty_rate": 0.731,
+        "reuse_of_calls1to3": 0.209,
+        "core_func_density": 0.186,
+        "mean_word_len": 4.5
+      },
+      {
+        "call_id": 11,
+        "date": "1584-04-27",
+        "n_tokens": 47,
+        "n_unique": 42,
+        "new_lemmas": 14,
+        "novelty_rate": 0.333,
+        "reuse_of_calls1to3": 0.596,
+        "core_func_density": 0.255,
+        "mean_word_len": 4.06
+      },
+      {
+        "call_id": 12,
+        "date": "1584-04-28",
+        "n_tokens": 38,
+        "n_unique": 36,
+        "new_lemmas": 10,
+        "novelty_rate": 0.278,
+        "reuse_of_calls1to3": 0.632,
+        "core_func_density": 0.211,
+        "mean_word_len": 4.03
+      },
+      {
+        "call_id": 13,
+        "date": "1584-04-30",
+        "n_tokens": 39,
+        "n_unique": 35,
+        "new_lemmas": 14,
+        "novelty_rate": 0.4,
+        "reuse_of_calls1to3": 0.564,
+        "core_func_density": 0.231,
+        "mean_word_len": 4.08
+      },
+      {
+        "call_id": 14,
+        "date": "1584-05-01",
+        "n_tokens": 42,
+        "n_unique": 39,
+        "new_lemmas": 13,
+        "novelty_rate": 0.333,
+        "reuse_of_calls1to3": 0.524,
+        "core_func_density": 0.19,
+        "mean_word_len": 3.86
+      },
+      {
+        "call_id": 15,
+        "date": "1584-05-02",
+        "n_tokens": 32,
+        "n_unique": 30,
+        "new_lemmas": 12,
+        "novelty_rate": 0.4,
+        "reuse_of_calls1to3": 0.562,
+        "core_func_density": 0.219,
+        "mean_word_len": 4.56
+      },
+      {
+        "call_id": 16,
+        "date": "1584-05-03",
+        "n_tokens": 38,
+        "n_unique": 32,
+        "new_lemmas": 9,
+        "novelty_rate": 0.281,
+        "reuse_of_calls1to3": 0.605,
+        "core_func_density": 0.237,
+        "mean_word_len": 4.18
+      },
+      {
+        "call_id": 17,
+        "date": "1584-05-04",
+        "n_tokens": 38,
+        "n_unique": 35,
+        "new_lemmas": 13,
+        "novelty_rate": 0.371,
+        "reuse_of_calls1to3": 0.553,
+        "core_func_density": 0.237,
+        "mean_word_len": 4.11
+      },
+      {
+        "call_id": 18,
+        "date": "1584-05-05",
+        "n_tokens": 42,
+        "n_unique": 39,
+        "new_lemmas": 14,
+        "novelty_rate": 0.359,
+        "reuse_of_calls1to3": 0.548,
+        "core_func_density": 0.167,
+        "mean_word_len": 4.38
+      },
+      {
+        "call_id": 19,
+        "date": "1584-05-22",
+        "n_tokens": 186,
+        "n_unique": 149,
+        "new_lemmas": 110,
+        "novelty_rate": 0.738,
+        "reuse_of_calls1to3": 0.263,
+        "core_func_density": 0.156,
+        "mean_word_len": 4.81
+      }
+    ]
+  }
+}

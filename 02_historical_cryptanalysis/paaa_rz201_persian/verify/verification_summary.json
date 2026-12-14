@@ -1,0 +1,190 @@
+{
+  "generated_at_utc": "2026-12-14T17:47:39.970885+00:00",
+  "seed": 20261214,
+  "num_shuffles": 200,
+  "corpus_manifest_path": "C:\\Users\\kabel\\.gemini\\antigravity-cli\\brain\\8baf158a-d354-4d99-bb10-fea78354f859\\scratch\\overnight_ciphers\\sweet_spot_cracks\\cache\\corpora\\corpora_manifest.json",
+  "repo_root": "C:\\Users\\kabel\\projects\\test",
+  "repo_git_status_sha256": "d475ec1b2585feb563c46747e82a21b17edcdd0b0af65178f58cfc7083dfc115",
+  "repo_untouched": true,
+  "target_count": 3,
+  "all_passed": true,
+  "targets": {
+    "paaa_rz201_19162_img208": {
+      "target_id": "paaa_rz201_19162_img208",
+      "source_id": "PAAA_RZ201_19162_img208",
+      "language": "fa_rom",
+      "cipher_family": "monoalphabetic",
+      "num_tokens": 177,
+      "vocab_size": 21,
+      "damaged_count": 0,
+      "normalized_stream_sha256": "d6c3d153dc770fba60103134dfa0dc34680a07f892e01c34f28851ea27fd85b5",
+      "r2_exclusion_and_genuineness": {
+        "passed": true,
+        "r2_excluded": false,
+        "triage_shortlisted": true,
+        "metadata_verified": true
+      },
+      "check_a": {
+        "passed": true,
+        "reparse_exact_match": true,
+        "sha256_match": true,
+        "in_order_subsequence": true
+      },
+      "check_b": {
+        "passed": true,
+        "aligned_tokens_exact_match": true,
+        "non_damaged_coverage_pct": 100.0,
+        "norm_prose_exact_match": true,
+        "norm_stream_len": 177
+      },
+      "check_c": {
+        "passed": true,
+        "non_circular_reencode_exact_match": true
+      },
+      "check_a_passed": true,
+      "check_b_passed": true,
+      "check_c_passed": true,
+      "permutation_control": {
+        "num_shuffles": 200,
+        "seed": 20261214,
+        "s_obs": -5.349532,
+        "mu_0": -6.91628,
+        "sigma_0": 0.22399,
+        "z_score": 6.9947,
+        "p_value": 0.004975,
+        "corpus_source": "C:\\Users\\kabel\\.gemini\\antigravity-cli\\brain\\8baf158a-d354-4d99-bb10-fea78354f859\\scratch\\overnight_ciphers\\sweet_spot_cracks\\cache\\corpora\\wordlists\\fa_rom_words.txt",
+        "passed": true
+      },
+      "weighted_4gram_control": {
+        "num_shuffles": 200,
+        "seed": 20261214,
+        "s_obs": -6.028451,
+        "mu_0": -7.898906,
+        "sigma_0": 0.179984,
+        "z_score": 10.3924,
+        "p_value": 0.004975,
+        "corpus_source": "C:\\Users\\kabel\\.gemini\\antigravity-cli\\brain\\8baf158a-d354-4d99-bb10-fea78354f859\\scratch\\overnight_ciphers\\sweet_spot_cracks\\cache\\corpora\\ngrams\\fa_rom_4gram.json",
+        "passed": true
+      },
+      "all_passed": true
+    },
+    "paaa_rz201_19163_img082": {
+      "target_id": "paaa_rz201_19163_img082",
+      "source_id": "PAAA_RZ201_19163_img082",
+      "language": "fa_rom",
+      "cipher_family": "monoalphabetic",
+      "num_tokens": 247,
+      "vocab_size": 23,
+      "damaged_count": 0,
+      "normalized_stream_sha256": "f7a3e063f3a982d4bfbdd5c439b3c1456054abc5e08c28c2bd7adf80434604c4",
+      "r2_exclusion_and_genuineness": {
+        "passed": true,
+        "r2_excluded": false,
+        "triage_shortlisted": true,
+        "metadata_verified": true
+      },
+      "check_a": {
+        "passed": true,
+        "reparse_exact_match": true,
+        "sha256_match": true,
+        "in_order_subsequence": true
+      },
+      "check_b": {
+        "passed": true,
+        "aligned_tokens_exact_match": true,
+        "non_damaged_coverage_pct": 100.0,
+        "norm_prose_exact_match": true,
+        "norm_stream_len": 247
+      },
+      "check_c": {
+        "passed": true,
+        "non_circular_reencode_exact_match": true
+      },
+      "check_a_passed": true,
+      "check_b_passed": true,
+      "check_c_passed": true,
+      "permutation_control": {
+        "num_shuffles": 200,
+        "seed": 20261214,
+        "s_obs": -5.790355,
+        "mu_0": -7.041457,
+        "sigma_0": 0.206525,
+        "z_score": 6.0579,
+        "p_value": 0.004975,
+        "corpus_source": "C:\\Users\\kabel\\.gemini\\antigravity-cli\\brain\\8baf158a-d354-4d99-bb10-fea78354f859\\scratch\\overnight_ciphers\\sweet_spot_cracks\\cache\\corpora\\wordlists\\fa_rom_words.txt",
+        "passed": true
+      },
+      "weighted_4gram_control": {
+        "num_shuffles": 200,
+        "seed": 20261214,
+        "s_obs": -6.473732,
+        "mu_0": -7.976425,
+        "sigma_0": 0.161188,
+        "z_score": 9.3226,
+        "p_value": 0.004975,
+        "corpus_source": "C:\\Users\\kabel\\.gemini\\antigravity-cli\\brain\\8baf158a-d354-4d99-bb10-fea78354f859\\scratch\\overnight_ciphers\\sweet_spot_cracks\\cache\\corpora\\ngrams\\fa_rom_4gram.json",
+        "passed": true
+      },
+      "all_passed": true
+    },
+    "paaa_rz201_19164_img055": {
+      "target_id": "paaa_rz201_19164_img055",
+      "source_id": "PAAA_RZ201_19164_img055",
+      "language": "fa_rom",
+      "cipher_family": "monoalphabetic",
+      "num_tokens": 193,
+      "vocab_size": 21,
+      "damaged_count": 0,
+      "normalized_stream_sha256": "155b9c65f1114342f9e61076bc8d75b3d212334cebe498f0c2543a7dbd30676d",
+      "r2_exclusion_and_genuineness": {
+        "passed": true,
+        "r2_excluded": false,
+        "triage_shortlisted": true,
+        "metadata_verified": true
+      },
+      "check_a": {
+        "passed": true,
+        "reparse_exact_match": true,
+        "sha256_match": true,
+        "in_order_subsequence": true
+      },
+      "check_b": {
+        "passed": true,
+        "aligned_tokens_exact_match": true,
+        "non_damaged_coverage_pct": 100.0,
+        "norm_prose_exact_match": true,
+        "norm_stream_len": 193
+      },
+      "check_c": {
+        "passed": true,
+        "non_circular_reencode_exact_match": true
+      },
+      "check_a_passed": true,
+      "check_b_passed": true,
+      "check_c_passed": true,
+      "permutation_control": {
+        "num_shuffles": 200,
+        "seed": 20261214,
+        "s_obs": -5.710414,
+        "mu_0": -6.940985,
+        "sigma_0": 0.204589,
+        "z_score": 6.0148,
+        "p_value": 0.004975,
+        "corpus_source": "C:\\Users\\kabel\\.gemini\\antigravity-cli\\brain\\8baf158a-d354-4d99-bb10-fea78354f859\\scratch\\overnight_ciphers\\sweet_spot_cracks\\cache\\corpora\\wordlists\\fa_rom_words.txt",
+        "passed": true
+      },
+      "weighted_4gram_control": {
+        "num_shuffles": 200,
+        "seed": 20261214,
+        "s_obs": -6.346043,
+        "mu_0": -7.895434,
+        "sigma_0": 0.16499,
+        "z_score": 9.3908,
+        "p_value": 0.004975,
+        "corpus_source": "C:\\Users\\kabel\\.gemini\\antigravity-cli\\brain\\8baf158a-d354-4d99-bb10-fea78354f859\\scratch\\overnight_ciphers\\sweet_spot_cracks\\cache\\corpora\\ngrams\\fa_rom_4gram.json",
+        "passed": true
+      },
+      "all_passed": true
+    }
+  }
+}

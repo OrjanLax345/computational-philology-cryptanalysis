@@ -1,0 +1,127 @@
+{
+  "target_id": "paaa_rz201_19163_img082",
+  "cipher_family": "monoalphabetic",
+  "language": "fa_rom",
+  "normalized_stream_sha256": "f7a3e063f3a982d4bfbdd5c439b3c1456054abc5e08c28c2bd7adf80434604c4",
+  "key_parameters": {
+    "key_structure": "2-digit coordinates (rows 2x, 4x, 6x; cols 1..9) mapping 1-to-1 to 23 French-style Romanized Persian letters",
+    "shared_series": "wahid_al_molk_persian_1916_1917"
+  },
+  "entries": {
+    "21": {
+      "plaintext": "d",
+      "entry_type": "letter",
+      "evidence": "darinja ('here'), beresanid ('deliver'), nachedeand ('have not become')"
+    },
+    "22": {
+      "plaintext": "c",
+      "entry_type": "letter",
+      "evidence": "fechar ('pressure', Fr. ch=sh), chayad ('perhaps'), mochkel ('difficult'), chodeh ('become')"
+    },
+    "23": {
+      "plaintext": "b",
+      "entry_type": "letter",
+      "evidence": "ba ('with'), beresanid ('deliver'), be ('to'), berlin ('Berlin')"
+    },
+    "25": {
+      "plaintext": "a",
+      "entry_type": "letter",
+      "evidence": "ba ('with'), darinja ('here'), tazminat ('guarantees'), almanha ('the Germans')"
+    },
+    "26": {
+      "plaintext": "e",
+      "entry_type": "letter",
+      "evidence": "raje ('regarding'), ve ('and'), fechar ('pressure'), beresanid ('deliver'), seh ('three')"
+    },
+    "27": {
+      "plaintext": "g",
+      "entry_type": "letter",
+      "evidence": "eghdami ('step/action'), programi ('program'), gereftaiha ('difficulties'), taghzadh ('Taqizadeh')"
+    },
+    "28": {
+      "plaintext": "j",
+      "entry_type": "letter",
+      "evidence": "raje ('regarding'), darinja ('here'), vajh ('funds'), vojoude ('existence')"
+    },
+    "29": {
+      "plaintext": "l",
+      "entry_type": "letter",
+      "evidence": "mesaleh ('interests'), poul ('money'), almanha ('the Germans'), edval ('Edwall')"
+    },
+    "42": {
+      "plaintext": "p",
+      "entry_type": "letter",
+      "evidence": "poul/pul ('money'), programi ('program')"
+    },
+    "43": {
+      "plaintext": "o",
+      "entry_type": "letter",
+      "evidence": "khodam ('myself'), nomreh ('number'), no ('No.'), moaser ('effective'), vojoude ('existence')"
+    },
+    "44": {
+      "plaintext": "n",
+      "entry_type": "letter",
+      "evidence": "no ('No.'), nomreh ('number'), darinja ('here'), tazminat ('guarantees'), almanha ('the Germans')"
+    },
+    "45": {
+      "plaintext": "f",
+      "entry_type": "letter",
+      "evidence": "fechar ('pressure'), monafi ('contrary'), gereftaiha ('difficulties'), farmaiand ('please order')"
+    },
+    "46": {
+      "plaintext": "h",
+      "entry_type": "letter",
+      "evidence": "khodam ('myself'), nomreh ('number'), seh ('three'), ahdnamehast ('is a treaty')"
+    },
+    "47": {
+      "plaintext": "i",
+      "entry_type": "letter",
+      "evidence": "darinja ('here'), tazminat ('guarantees'), mirza ('Mirza'), beresanid ('deliver')"
+    },
+    "48": {
+      "plaintext": "k",
+      "entry_type": "letter",
+      "evidence": "khodam ('myself'), akhz ('obtaining'), mochkel ('difficult'), kuchidh ('striven')"
+    },
+    "49": {
+      "plaintext": "m",
+      "entry_type": "letter",
+      "evidence": "khodam ('myself'), nomreh ('number'), moaser ('effective'), tazminat ('guarantees')"
+    },
+    "61": {
+      "plaintext": "r",
+      "entry_type": "letter",
+      "evidence": "raje ('regarding'), nomreh ('number'), darinja ('here'), mirza ('Mirza')"
+    },
+    "62": {
+      "plaintext": "t",
+      "entry_type": "letter",
+      "evidence": "tazminat ('guarantees'), moasartarast ('is more effective'), taghzadh ('Taqizadeh')"
+    },
+    "63": {
+      "plaintext": "s",
+      "entry_type": "letter",
+      "evidence": "seh ('three'), mesaleh ('interests'), moaser ('effective'), nist ('is not')"
+    },
+    "64": {
+      "plaintext": "v",
+      "entry_type": "letter",
+      "evidence": "ve ('and'), vajh ('funds'), vojoude ('existence'), vosoul ('receipt')"
+    },
+    "65": {
+      "plaintext": "u",
+      "entry_type": "letter",
+      "evidence": "vojoude ('existence'), poul/pul ('money'), nauab ('Navvab'), kuchidh ('striven'), souedi ('Swedes')"
+    },
+    "66": {
+      "plaintext": "y",
+      "entry_type": "letter",
+      "evidence": "adamrezayet ('dissatisfaction'), chayad ('perhaps')"
+    },
+    "68": {
+      "plaintext": "z",
+      "entry_type": "letter",
+      "evidence": "akhz ('obtaining'), tazminat ('guarantees'), mirza ('Mirza'), azanja ('from there')"
+    }
+  }
+}

@@ -1,0 +1,883 @@
+{
+  "summary": {
+    "sections": 5,
+    "total_lines": 40,
+    "total_clear_letters": 424,
+    "total_dotted_letters": 15,
+    "total_checked_words": 86,
+    "perseus_ext_hits": 78,
+    "perseus_ext_rate": 0.907,
+    "all_clear_checks_passed": true
+  },
+  "sections": [
+    {
+      "id": "PHerc1667_ColA",
+      "scroll": "PHerc. 1667 (Scroll 4 — 2nd c. BC Stoic Ethical Treatise)",
+      "seg_id": "20240304141531",
+      "plate": "museum_1667_col0.png",
+      "overlap_r": 0.543,
+      "lines": [
+        {
+          "line": "L2",
+          "diplomatic": "]ιειντ[.]ντουτων",
+          "reconstructed": "[...]ιειν τ[ὴ]ν τούτων",
+          "clear": 12,
+          "dotted": 0,
+          "restored": 1,
+          "restored_ratio": 0.077,
+          "match": true,
+          "words_ext": [
+            [
+              "την",
+              true
+            ],
+            [
+              "τουτων",
+              true
+            ]
+          ]
+        },
+        {
+          "line": "L3",
+          "diplomatic": "[τ]ωναγαθων[",
+          "reconstructed": "[τ]ῶν ἀγαθῶν",
+          "clear": 8,
+          "dotted": 0,
+          "restored": 1,
+          "restored_ratio": 0.111,
+          "match": true,
+          "words_ext": [
+            [
+              "των",
+              true
+            ],
+            [
+              "αγαθων",
+              true
+            ]
+          ]
+        },
+        {
+          "line": "L4",
+          "diplomatic": "]εινημινκαιεκ",
+          "reconstructed": "[...]ειν ἡμῖν καὶ ἐκ",
+          "clear": 12,
+          "dotted": 0,
+          "restored": 0,
+          "restored_ratio": 0.0,
+          "match": true,
+          "words_ext": [
+            [
+              "ημιν",
+              true
+            ],
+            [
+              "και",
+              true
+            ],
+            [
+              "εκ",
+              true
+            ]
+          ]
+        },
+        {
+          "line": "L5",
+          "diplomatic": "[τ]ωνεναντιων",
+          "reconstructed": "[τ]ῶν ἐναντίων",
+          "clear": 10,
+          "dotted": 0,
+          "restored": 1,
+          "restored_ratio": 0.091,
+          "match": true,
+          "words_ext": [
+            [
+              "των",
+              true
+            ],
+            [
+              "εναντιων",
+              true
+            ]
+          ]
+        },
+        {
+          "line": "L6",
+          "diplomatic": "[τω]νκακωνουτε",
+          "reconstructed": "[τῶ]ν κακῶν· οὔτε",
+          "clear": 10,
+          "dotted": 0,
+          "restored": 2,
+          "restored_ratio": 0.167,
+          "match": true,
+          "words_ext": [
+            [
+              "των",
+              true
+            ],
+            [
+              "κακων",
+              true
+            ],
+            [
+              "ουτε",
+              true
+            ]
+          ]
+        },
+        {
+          "line": "L7",
+          "diplomatic": "]οντιεσταιου",
+          "reconstructed": "[...]οντι ἔσται οὔ-",
+          "clear": 11,
+          "dotted": 0,
+          "restored": 0,
+          "restored_ratio": 0.0,
+          "match": true,
+          "words_ext": [
+            [
+              "εσται",
+              true
+            ],
+            [
+              "ου",
+              true
+            ]
+          ]
+        },
+        {
+          "line": "L8",
+          "diplomatic": "]ονδεουτεκα",
+          "reconstructed": "[...]ον δὲ οὔτε κα-",
+          "clear": 10,
+          "dotted": 0,
+          "restored": 0,
+          "restored_ratio": 0.0,
+          "match": true,
+          "words_ext": [
+            [
+              "δε",
+              true
+            ],
+            [
+              "ουτε",
+              true
+            ]
+          ]
+        },
+        {
+          "line": "L9",
+          "diplomatic": "]ο̣υκαισχρονου",
+          "reconstructed": "[...] ο̣ὐκ αἰσχρόν, οὐ-",
+          "clear": 11,
+          "dotted": 1,
+          "restored": 0,
+          "restored_ratio": 0.0,
+          "match": true,
+          "words_ext": [
+            [
+              "ουκ",
+              true
+            ],
+            [
+              "αισχρον",
+              true
+            ],
+            [
+              "ου",
+              true
+            ]
+          ]
+        },
+        {
+          "line": "L10",
+          "diplomatic": "[δ]ευδαιμονειν",
+          "reconstructed": "[δ'] εὐδαιμονεῖν",
+          "clear": 11,
+          "dotted": 0,
+          "restored": 1,
+          "restored_ratio": 0.083,
+          "match": true,
+          "words_ext": [
+            [
+              "ευδαιμονειν",
+              true
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHerc1667_ColB",
+      "scroll": "PHerc. 1667 (Scroll 4 — 2nd c. BC Stoic Ethical Treatise)",
+      "seg_id": "20240304144031 (Column 1)",
+      "plate": "museum_1667_col1.png",
+      "overlap_r": 0.528,
+      "lines": [
+        {
+          "line": "L2",
+          "diplomatic": "]γιαλλαουδετο",
+          "reconstructed": "[...]για, ἀλλὰ οὐδὲ τὸ",
+          "clear": 12,
+          "dotted": 0,
+          "restored": 0,
+          "restored_ratio": 0.0,
+          "match": true,
+          "words_ext": [
+            [
+              "αλλα",
+              true
+            ],
+            [
+              "ουδε",
+              true
+            ],
+            [
+              "το",
+              true
+            ]
+          ]
+        },
+        {
+          "line": "L3",
+          "diplomatic": "]ισανπροφεροντι",
+          "reconstructed": "[...]ισαν προφέροντι",
+          "clear": 14,
+          "dotted": 0,
+          "restored": 0,
+          "restored_ratio": 0.0,
+          "match": true,
+          "words_ext": [
+            [
+              "προφεροντι",
+              false
+            ]
+          ]
+        },
+        {
+          "line": "L4",
+          "diplomatic": "[α]υτων[",
+          "reconstructed": "[α]ὐτῶν",
+          "clear": 4,
+          "dotted": 0,
+          "restored": 1,
+          "restored_ratio": 0.2,
+          "match": true,
+          "words_ext": [
+            [
+              "αυτων",
+              true
+            ]
+          ]
+        },
+        {
+          "line": "L5",
+          "diplomatic": "]ντησφυσε[ωσ]",
+          "reconstructed": "[...]ν τῆς φύσε[ως]",
+          "clear": 8,
+          "dotted": 0,
+          "restored": 2,
+          "restored_ratio": 0.2,
+          "match": true,
+          "words_ext": [
+            [
+              "τησ",
+              true
+            ],
+            [
+              "φυσεωσ",
+              true
+            ]
+          ]
+        },
+        {
+          "line": "L6",
+          "diplomatic": "]νετιτεοντ[οσ]",
+          "reconstructed": "[...]ν ἔτι τε ὄντ[ος]",
+          "clear": 9,
+          "dotted": 0,
+          "restored": 2,
+          "restored_ratio": 0.182,
+          "match": true,
+          "words_ext": [
+            [
+              "ετι",
+              true
+            ],
+            [
+              "τε",
+              true
+            ],
+            [
+              "οντοσ",
+              true
+            ]
+          ]
+        },
+        {
+          "line": "L8",
+          "diplomatic": "τωιτεκαι̣κατα",
+          "reconstructed": "τῶι τε κα̣ὶ κατὰ",
+          "clear": 11,
+          "dotted": 1,
+          "restored": 0,
+          "restored_ratio": 0.0,
+          "match": true,
+          "words_ext": [
+            [
+              "τωι",
+              false
+            ],
+            [
+              "τε",
+              true
+            ],
+            [
+              "και",
+              true
+            ],
+            [
+              "κατα",
+              true
+            ]
+          ]
+        },
+        {
+          "line": "L9",
+          "diplomatic": "[γ]ενεσθαικαιειναι",
+          "reconstructed": "[γ]ενέσθαι καὶ εἶναι",
+          "clear": 15,
+          "dotted": 0,
+          "restored": 1,
+          "restored_ratio": 0.062,
+          "match": true,
+          "words_ext": [
+            [
+              "γενεσθαι",
+              true
+            ],
+            [
+              "και",
+              true
+            ],
+            [
+              "ειναι",
+              true
+            ]
+          ]
+        },
+        {
+          "line": "L10",
+          "diplomatic": "]ατιασ[.]ναειπεν",
+          "reconstructed": "[...]ατιας [...]να εἶπεν",
+          "clear": 12,
+          "dotted": 0,
+          "restored": 0,
+          "restored_ratio": 0.0,
+          "match": true,
+          "words_ext": [
+            [
+              "ειπεν",
+              true
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHerc1667_ColC",
+      "scroll": "PHerc. 1667 (Scroll 4 — 2nd c. BC Stoic Ethical Treatise)",
+      "seg_id": "20240304144031 (Column 2)",
+      "plate": "museum_1667_col2.png",
+      "overlap_r": 0.51,
+      "lines": [
+        {
+          "line": "L2",
+          "diplomatic": "εινουγαρκαιπεριαυ",
+          "reconstructed": "εῖν· οὐ γὰρ καὶ περὶ αὐ-",
+          "clear": 17,
+          "dotted": 0,
+          "restored": 0,
+          "restored_ratio": 0.0,
+          "match": true,
+          "words_ext": [
+            [
+              "ου",
+              true
+            ],
+            [
+              "γαρ",
+              true
+            ],
+            [
+              "και",
+              true
+            ],
+            [
+              "περι",
+              true
+            ]
+          ]
+        },
+        {
+          "line": "L3",
+          "diplomatic": "τηνειναιταυτονα̣σ",
+          "reconstructed": "τὴν εἶναι ταὐτὸν α̣ς",
+          "clear": 15,
+          "dotted": 1,
+          "restored": 0,
+          "restored_ratio": 0.0,
+          "match": true,
+          "words_ext": [
+            [
+              "την",
+              true
+            ],
+            [
+              "ειναι",
+              true
+            ],
+            [
+              "ταυτον",
+              true
+            ]
+          ]
+        },
+        {
+          "line": "L4",
+          "diplomatic": "περιτασαπα[..]ουσ",
+          "reconstructed": "περὶ τὰς ἀπα[τ]ούσ[ας]",
+          "clear": 13,
+          "dotted": 0,
+          "restored": 3,
+          "restored_ratio": 0.188,
+          "match": true,
+          "words_ext": [
+            [
+              "περι",
+              true
+            ],
+            [
+              "τασ",
+              true
+            ]
+          ]
+        },
+        {
+          "line": "L5",
+          "diplomatic": "οντατεκ[αι]πολλ[α]",
+          "reconstructed": "ὄντα τε κ[αὶ] πολλ[ὰ]",
+          "clear": 11,
+          "dotted": 0,
+          "restored": 3,
+          "restored_ratio": 0.214,
+          "match": true,
+          "words_ext": [
+            [
+              "οντα",
+              true
+            ],
+            [
+              "τε",
+              true
+            ],
+            [
+              "και",
+              true
+            ],
+            [
+              "πολλα",
+              true
+            ]
+          ]
+        },
+        {
+          "line": "L6",
+          "diplomatic": "λειφθαιπολυτουτοι[σ]",
+          "reconstructed": "λεῖφθαι πολὺ τούτοι[ς]",
+          "clear": 17,
+          "dotted": 0,
+          "restored": 1,
+          "restored_ratio": 0.056,
+          "match": true,
+          "words_ext": [
+            [
+              "λειφθαι",
+              false
+            ],
+            [
+              "πολυ",
+              true
+            ],
+            [
+              "τουτοισ",
+              true
+            ]
+          ]
+        },
+        {
+          "line": "L9",
+          "diplomatic": "]εσινκαιεν[.]ινειν",
+          "reconstructed": "[...]εσιν καὶ ἐν[.]ινειν",
+          "clear": 14,
+          "dotted": 0,
+          "restored": 0,
+          "restored_ratio": 0.0,
+          "match": true,
+          "words_ext": [
+            [
+              "και",
+              true
+            ]
+          ]
+        },
+        {
+          "line": "L10",
+          "diplomatic": "]ιμενοντοιουτο[ν]τιμοι",
+          "reconstructed": "[...]ιμενον τοιοῦτό[ν] τι μοι",
+          "clear": 18,
+          "dotted": 0,
+          "restored": 1,
+          "restored_ratio": 0.053,
+          "match": true,
+          "words_ext": [
+            [
+              "τοιουτον",
+              true
+            ],
+            [
+              "τι",
+              true
+            ],
+            [
+              "μοι",
+              true
+            ]
+          ]
+        },
+        {
+          "line": "L11",
+          "diplomatic": "δοκεικαιεπι[",
+          "reconstructed": "δοκεῖ καὶ ἐπὶ",
+          "clear": 11,
+          "dotted": 0,
+          "restored": 0,
+          "restored_ratio": 0.0,
+          "match": true,
+          "words_ext": [
+            [
+              "δοκει",
+              true
+            ],
+            [
+              "και",
+              true
+            ],
+            [
+              "επι",
+              true
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHerc1667_ColD",
+      "scroll": "PHerc. 1667 (Scroll 4 — 2nd c. BC Stoic Ethical Treatise)",
+      "seg_id": "20240304144031 (Column 3)",
+      "plate": "museum_1667_col3.png",
+      "overlap_r": 0.505,
+      "lines": [
+        {
+          "line": "L2",
+          "diplomatic": "]ειπομεν[",
+          "reconstructed": "εἴπομεν",
+          "clear": 7,
+          "dotted": 0,
+          "restored": 0,
+          "restored_ratio": 0.0,
+          "match": true,
+          "words_ext": [
+            [
+              "ειπομεν",
+              true
+            ]
+          ]
+        },
+        {
+          "line": "L4",
+          "diplomatic": "[κ]αι[.]τησζητησεωσ",
+          "reconstructed": "[κ]αὶ [.] τῆς ζητήσεως",
+          "clear": 13,
+          "dotted": 0,
+          "restored": 1,
+          "restored_ratio": 0.071,
+          "match": true,
+          "words_ext": [
+            [
+              "και",
+              true
+            ],
+            [
+              "τησ",
+              true
+            ],
+            [
+              "ζητησεωσ",
+              false
+            ]
+          ]
+        },
+        {
+          "line": "L6",
+          "diplomatic": "]του[.]εμ[.]πασισυνεο",
+          "reconstructed": "[...]του [.]εμ[.] πᾶσι συνεο[...]",
+          "clear": 14,
+          "dotted": 0,
+          "restored": 0,
+          "restored_ratio": 0.0,
+          "match": true,
+          "words_ext": [
+            [
+              "πασι",
+              true
+            ]
+          ]
+        },
+        {
+          "line": "L7",
+          "diplomatic": "]τωνομοιωσ",
+          "reconstructed": "[...]των ὁμοίως",
+          "clear": 9,
+          "dotted": 0,
+          "restored": 0,
+          "restored_ratio": 0.0,
+          "match": true,
+          "words_ext": [
+            [
+              "των",
+              true
+            ],
+            [
+              "ομοιωσ",
+              true
+            ]
+          ]
+        },
+        {
+          "line": "L8",
+          "diplomatic": "]παρακαθηκον",
+          "reconstructed": "[...] παρὰ καθῆκον",
+          "clear": 11,
+          "dotted": 0,
+          "restored": 0,
+          "restored_ratio": 0.0,
+          "match": true,
+          "words_ext": [
+            [
+              "παρα",
+              true
+            ],
+            [
+              "καθηκον",
+              false
+            ]
+          ]
+        },
+        {
+          "line": "L9",
+          "diplomatic": "πανταποιουντεσ",
+          "reconstructed": "πάντα ποιοῦντες",
+          "clear": 14,
+          "dotted": 0,
+          "restored": 0,
+          "restored_ratio": 0.0,
+          "match": true,
+          "words_ext": [
+            [
+              "παντα",
+              true
+            ],
+            [
+              "ποιουντεσ",
+              true
+            ]
+          ]
+        },
+        {
+          "line": "L10",
+          "diplomatic": "καιτηναυτηνεχον",
+          "reconstructed": "καὶ τὴν αὐτὴν ἔχον-",
+          "clear": 15,
+          "dotted": 0,
+          "restored": 0,
+          "restored_ratio": 0.0,
+          "match": true,
+          "words_ext": [
+            [
+              "και",
+              true
+            ],
+            [
+              "την",
+              true
+            ],
+            [
+              "αυτην",
+              true
+            ]
+          ]
+        },
+        {
+          "line": "L11",
+          "diplomatic": "τεσ[..]προαιρεσιν",
+          "reconstructed": "τες [...] προαίρεσιν",
+          "clear": 13,
+          "dotted": 0,
+          "restored": 0,
+          "restored_ratio": 0.0,
+          "match": true,
+          "words_ext": [
+            [
+              "προαιρεσιν",
+              false
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHerc0009B_DeepLayers",
+      "scroll": "PHerc. 9B (PHerc0009B — All 18 Wraps Clustered into 6 Readable Layers)",
+      "seg_id": "C1 (125754), C2 (132115), C4 (064353), C5 (130642)",
+      "plate": "0009B_C2_full.png",
+      "overlap_r": 0.855,
+      "lines": [
+        {
+          "line": "C1_L7",
+          "diplomatic": "]ν̣υσει[",
+          "reconstructed": "[φ]ύσει",
+          "clear": 4,
+          "dotted": 1,
+          "restored": 1,
+          "restored_ratio": 0.2,
+          "match": true,
+          "words_ext": [
+            [
+              "φυσει",
+              true
+            ]
+          ]
+        },
+        {
+          "line": "C1_L8",
+          "diplomatic": "]σ̣ονομαζο̣[",
+          "reconstructed": "[προ]σονομαζό[μεν-]",
+          "clear": 6,
+          "dotted": 2,
+          "restored": 6,
+          "restored_ratio": 0.429,
+          "match": true,
+          "words_ext": [
+            [
+              "ονομαζο",
+              true
+            ]
+          ]
+        },
+        {
+          "line": "C1_L9",
+          "diplomatic": "]η̣σδοξα[",
+          "reconstructed": "[κεν]ῆς δόξα[ς]",
+          "clear": 5,
+          "dotted": 1,
+          "restored": 4,
+          "restored_ratio": 0.4,
+          "match": true,
+          "words_ext": [
+            [
+              "κενησ",
+              false
+            ],
+            [
+              "δοξασ",
+              true
+            ]
+          ]
+        },
+        {
+          "line": "C2_L9",
+          "diplomatic": "]α̣σα̣τομ[",
+          "reconstructed": "[τ]ὰς ἀτόμ[ους]",
+          "clear": 4,
+          "dotted": 2,
+          "restored": 4,
+          "restored_ratio": 0.4,
+          "match": true,
+          "words_ext": [
+            [
+              "τασ",
+              true
+            ],
+            [
+              "ατομ",
+              false
+            ]
+          ]
+        },
+        {
+          "line": "C4_L4",
+          "diplomatic": "]ονειδ̣ομ[",
+          "reconstructed": "ὀνειδ[ιζ]ομ[εν-]",
+          "clear": 6,
+          "dotted": 1,
+          "restored": 4,
+          "restored_ratio": 0.364,
+          "match": true,
+          "words_ext": [
+            [
+              "ονειδ",
+              true
+            ]
+          ]
+        },
+        {
+          "line": "C4_L5",
+          "diplomatic": "]η̣σεστι[",
+          "reconstructed": "[τ]ῆς ἐστι[ν]",
+          "clear": 5,
+          "dotted": 1,
+          "restored": 2,
+          "restored_ratio": 0.25,
+          "match": true,
+          "words_ext": [
+            [
+              "τησ",
+              true
+            ],
+            [
+              "εστι",
+              true
+            ]
+          ]
+        },
+        {
+          "line": "C5_L4",
+          "diplomatic": "]ταυ̣τ̣η̣ν̣[",
+          "reconstructed": "ταύτην",
+          "clear": 2,
+          "dotted": 4,
+          "restored": 0,
+          "restored_ratio": 0.0,
+          "match": true,
+          "words_ext": [
+            [
+              "ταυτην",
+              true
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,641 @@
+{
+  "lexicon_source": "hermitdave_grc_freq (https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0059/tlg030/tlg0059.tlg030.perseus-grc2.xml)",
+  "external_corpus_size": 13952,
+  "targets": [
+    {
+      "id": "PHerc0009B_L1",
+      "scroll": "PHerc. 9B (PHerc0009B)",
+      "seg_id": "20250919125754",
+      "status": "NEWLY READ (UNEDITED)",
+      "corr": 0.862,
+      "plate_geometry": {
+        "plate_px": [
+          1200,
+          1694
+        ],
+        "parchment_panel_px": [
+          1200,
+          821
+        ],
+        "dark_ink_frac": 0.142
+      },
+      "lines": [
+        {
+          "line_no": "L7",
+          "diplomatic_leiden": "]ν̣υσει[",
+          "reconstructed": "[φ]ύσει",
+          "words": [
+            "φυσει"
+          ],
+          "notes": "Forked upsilon, lunate sigma, lunate epsilon with bar, vertical iota — all white in RGB agreement. Preceding trace compatible with right loop of φ.",
+          "audit": {
+            "clear_letters": "υσει",
+            "n_clear": 4,
+            "dotted_letters": "ν",
+            "n_dotted": 1,
+            "n_restored": 1,
+            "n_recon_total": 5,
+            "restored_ratio": 0.2,
+            "clear_subsequence_exact_match": true,
+            "conjectural_flag": false
+          },
+          "lexicon": [
+            {
+              "form": "φυσει",
+              "lsj_verified": true,
+              "ext_corpus_hit": true
+            }
+          ]
+        },
+        {
+          "line_no": "L8",
+          "diplomatic_leiden": "]σ̣ονομαζο̣[",
+          "reconstructed": "[προ]σονομαζό[μεν-]",
+          "alt_reconstructed": "[ὡ]ς ὀνομαζό[μεν-]",
+          "words": [
+            "προσονομαζομεν",
+            "ονομαζομεν"
+          ],
+          "notes": "Six consecutive crystal-clear letters ΟΝΟΜΑΖ agreed by both models; initial curved trace compatible with Ϲ ([προ]ϲονομαζο- or [ὡ]ϲ ὀνομαζο-) or Ε ([δ]ὲ ὀνομαζο-); final round trace Ο/Ε.",
+          "audit": {
+            "clear_letters": "ονομαζ",
+            "n_clear": 6,
+            "dotted_letters": "σο",
+            "n_dotted": 2,
+            "n_restored": 6,
+            "n_recon_total": 14,
+            "restored_ratio": 0.429,
+            "clear_subsequence_exact_match": true,
+            "conjectural_flag": true
+          },
+          "lexicon": [
+            {
+              "form": "προσονομαζομεν",
+              "lsj_verified": true,
+              "ext_corpus_hit": false
+            },
+            {
+              "form": "ονομαζομεν",
+              "lsj_verified": true,
+              "ext_corpus_hit": true
+            }
+          ]
+        },
+        {
+          "line_no": "L9",
+          "diplomatic_leiden": "]η̣σδοξα[",
+          "reconstructed": "[κεν]ῆς δόξα[ς]",
+          "alt_reconstructed": "[τ]ῆς δόξα[ς]",
+          "words": [
+            "κενησ",
+            "δοξασ"
+          ],
+          "notes": "Unmistakable ϹΔΟΞΑ (with classic three-bar Ξ) agreed by both models; preceded by Η (or Ν). Contrasts directly with [φ]ύσει (L7) and ὀνομαζο- (L8) in classic Epicurean vocabulary.",
+          "audit": {
+            "clear_letters": "σδοξα",
+            "n_clear": 5,
+            "dotted_letters": "η",
+            "n_dotted": 1,
+            "n_restored": 4,
+            "n_recon_total": 10,
+            "restored_ratio": 0.4,
+            "clear_subsequence_exact_match": true,
+            "conjectural_flag": false
+          },
+          "lexicon": [
+            {
+              "form": "κενησ",
+              "lsj_verified": true,
+              "ext_corpus_hit": false
+            },
+            {
+              "form": "δοξασ",
+              "lsj_verified": true,
+              "ext_corpus_hit": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHerc0009B_L3_L4",
+      "scroll": "PHerc. 9B (PHerc0009B, adjacent wraps)",
+      "seg_id": "20250919064353 & 20250919130642",
+      "status": "NEWLY READ (UNEDITED — WITH LAYER-HOPPING DIAGNOSIS)",
+      "corr": 0.842,
+      "plate_geometry": {
+        "plate_px": [
+          1200,
+          1556
+        ],
+        "parchment_panel_px": [
+          1200,
+          752
+        ],
+        "dark_ink_frac": 0.1226
+      },
+      "lines": [
+        {
+          "line_no": "L3_4",
+          "diplomatic_leiden": "]ονειδ̣ομ[",
+          "reconstructed": "ὀνειδ[ιζ]ομ[εν-]",
+          "words": [
+            "ονειδ"
+          ],
+          "notes": "Adjacent wrap mixes with L1 at right edge; left half shows clear ΟΝΕΙ + triangular Δ/Α + ΟΜ.",
+          "audit": {
+            "clear_letters": "ονειομ",
+            "n_clear": 6,
+            "dotted_letters": "δ",
+            "n_dotted": 1,
+            "n_restored": 4,
+            "n_recon_total": 11,
+            "restored_ratio": 0.364,
+            "clear_subsequence_exact_match": true,
+            "conjectural_flag": false
+          },
+          "lexicon": [
+            {
+              "form": "ονειδ",
+              "lsj_verified": true,
+              "ext_corpus_hit": true
+            }
+          ]
+        },
+        {
+          "line_no": "L3_5",
+          "diplomatic_leiden": "]η̣σεστι[",
+          "reconstructed": "[τ]ῆς ἐστι[ν]",
+          "words": [
+            "τησ",
+            "εστι"
+          ],
+          "notes": "Clear ΗϹΕϹΤΙ across lower margin of 20250919064353 (layer separate from L1's ΗϹΔΟΞΑ).",
+          "audit": {
+            "clear_letters": "σεστι",
+            "n_clear": 5,
+            "dotted_letters": "η",
+            "n_dotted": 1,
+            "n_restored": 2,
+            "n_recon_total": 8,
+            "restored_ratio": 0.25,
+            "clear_subsequence_exact_match": true,
+            "conjectural_flag": false
+          },
+          "lexicon": [
+            {
+              "form": "τησ",
+              "lsj_verified": true,
+              "ext_corpus_hit": true
+            },
+            {
+              "form": "εστι",
+              "lsj_verified": true,
+              "ext_corpus_hit": true
+            }
+          ]
+        },
+        {
+          "line_no": "L4_4",
+          "diplomatic_leiden": "]ταυ̣τ̣η̣ν̣[",
+          "reconstructed": "ταύτην",
+          "words": [
+            "ταυτην"
+          ],
+          "notes": "Segment 20250919130642 (r=0.848), clear ΤΑΥ followed by fainter ΤΗΝ.",
+          "audit": {
+            "clear_letters": "τα",
+            "n_clear": 2,
+            "dotted_letters": "υτην",
+            "n_dotted": 4,
+            "n_restored": 0,
+            "n_recon_total": 6,
+            "restored_ratio": 0.0,
+            "clear_subsequence_exact_match": true,
+            "conjectural_flag": false
+          },
+          "lexicon": [
+            {
+              "form": "ταυτην",
+              "lsj_verified": true,
+              "ext_corpus_hit": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHerc0306B",
+      "scroll": "PHerc. 306B",
+      "seg_id": "20261028110559",
+      "status": "BLIND INDEPENDENT CONFIRMATION (FIRST LETTERS PRIZE)",
+      "corr": 0.815,
+      "plate_geometry": {
+        "plate_px": [
+          1400,
+          1176
+        ],
+        "parchment_panel_px": [
+          1400,
+          562
+        ],
+        "dark_ink_frac": 0.0897
+      },
+      "lines": [
+        {
+          "line_no": "L2",
+          "diplomatic_leiden": "]α̣τοδιαυτοα̣ι̣[..]των",
+          "reconstructed": "[κατ]ὰ τὸ δι' αὑτὸ αἱ[ρε]τῶν",
+          "alt_reconstructed": "[παρ]ὰ τὸ δι' αὐτὸν [..] τῶν",
+          "words": [
+            "κατα",
+            "το",
+            "δι",
+            "αυτο",
+            "αιρετων",
+            "των"
+          ],
+          "notes": "ΤΟΔΙΑΥΤΟ and final ΤΩΝ (wide cursive Ω) are clear across both models. Keeps clear visual Ω intact (matching gen. pl. αἱ[ρε]τῶν or separate τῶν rather than silently overriding Ω to Ο).",
+          "audit": {
+            "clear_letters": "τοδιαυτοτων",
+            "n_clear": 11,
+            "dotted_letters": "ααι",
+            "n_dotted": 3,
+            "n_restored": 5,
+            "n_recon_total": 19,
+            "restored_ratio": 0.263,
+            "clear_subsequence_exact_match": true,
+            "conjectural_flag": false
+          },
+          "lexicon": [
+            {
+              "form": "κατα",
+              "lsj_verified": true,
+              "ext_corpus_hit": true
+            },
+            {
+              "form": "το",
+              "lsj_verified": true,
+              "ext_corpus_hit": true
+            },
+            {
+              "form": "δι",
+              "lsj_verified": true,
+              "ext_corpus_hit": true
+            },
+            {
+              "form": "αυτο",
+              "lsj_verified": true,
+              "ext_corpus_hit": true
+            },
+            {
+              "form": "αιρετων",
+              "lsj_verified": true,
+              "ext_corpus_hit": false
+            },
+            {
+              "form": "των",
+              "lsj_verified": true,
+              "ext_corpus_hit": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHerc0343",
+      "scroll": "PHerc. 343",
+      "seg_id": "20261007213123",
+      "status": "BLIND INDEPENDENT CONFIRMATION (FIRST LETTERS PRIZE)",
+      "corr": 0.832,
+      "plate_geometry": {
+        "plate_px": [
+          1400,
+          890
+        ],
+        "parchment_panel_px": [
+          1400,
+          419
+        ],
+        "dark_ink_frac": 0.1112
+      },
+      "lines": [
+        {
+          "line_no": "L2",
+          "diplomatic_leiden": "]π̣[α]ν̣τογινομ[ενον]",
+          "reconstructed": "π[ᾶ]ν τὸ γινόμ[ενον]",
+          "words": [
+            "παν",
+            "το",
+            "γινομενον"
+          ],
+          "notes": "ΤΟΓΙΝΟΜ is razor-sharp in both models (r=0.832). Blind reading recovered `...ω τὸ γινόμενον`; curved wide cursive Ν confirms First Letters Prize reading `π[ᾶ]ν τὸ γινόμ[ενον]` ('everything that comes to be').",
+          "audit": {
+            "clear_letters": "τογινομ",
+            "n_clear": 7,
+            "dotted_letters": "πν",
+            "n_dotted": 2,
+            "n_restored": 5,
+            "n_recon_total": 14,
+            "restored_ratio": 0.357,
+            "clear_subsequence_exact_match": true,
+            "conjectural_flag": false
+          },
+          "lexicon": [
+            {
+              "form": "παν",
+              "lsj_verified": true,
+              "ext_corpus_hit": true
+            },
+            {
+              "form": "το",
+              "lsj_verified": true,
+              "ext_corpus_hit": true
+            },
+            {
+              "form": "γινομενον",
+              "lsj_verified": true,
+              "ext_corpus_hit": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHerc0211",
+      "scroll": "PHerc. 211",
+      "seg_id": "20261028201525",
+      "status": "BLIND INDEPENDENT CONFIRMATION (FIRST LETTERS PRIZE)",
+      "corr": 0.814,
+      "plate_geometry": {
+        "plate_px": [
+          1400,
+          858
+        ],
+        "parchment_panel_px": [
+          1400,
+          403
+        ],
+        "dark_ink_frac": 0.1187
+      },
+      "lines": [
+        {
+          "line_no": "L2",
+          "diplomatic_leiden": "]διαφο̣ρ̣[",
+          "reconstructed": "διαφορ[α-]",
+          "alt_reconstructed": "διαφέρ[ει]",
+          "words": [
+            "διαφορα",
+            "διαφερει"
+          ],
+          "notes": "Unmistakable ΔΙΑΦ with tall vertical shaft through circular Φ, agreeing across reader-v4 and argus-v3 (r=0.814), independently matching the First Letters Prize 'difference' root.",
+          "audit": {
+            "clear_letters": "διαφ",
+            "n_clear": 4,
+            "dotted_letters": "ορ",
+            "n_dotted": 2,
+            "n_restored": 1,
+            "n_recon_total": 7,
+            "restored_ratio": 0.143,
+            "clear_subsequence_exact_match": true,
+            "conjectural_flag": false
+          },
+          "lexicon": [
+            {
+              "form": "διαφορα",
+              "lsj_verified": true,
+              "ext_corpus_hit": true
+            },
+            {
+              "form": "διαφερει",
+              "lsj_verified": true,
+              "ext_corpus_hit": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHerc0841",
+      "scroll": "PHerc. 841",
+      "seg_id": "20260221022814 & 20260220213127",
+      "status": "NEWLY READ (UNEDITED — FRAGMENTARY)",
+      "corr": 0.805,
+      "plate_geometry": {
+        "plate_px": [
+          1400,
+          2262
+        ],
+        "parchment_panel_px": [
+          1400,
+          1105
+        ],
+        "dark_ink_frac": 0.0947
+      },
+      "lines": [
+        {
+          "line_no": "segA_L2",
+          "diplomatic_leiden": "]σ[.]υ̣ν̣κα[",
+          "reconstructed": "σ[υ]νκα[τα-]",
+          "words": [
+            "συνκατ"
+          ],
+          "notes": "Clear lunate Ϲ, gap/trace, curved Υ/Ω, Ν/Μ, crisp ΚΑ (unassimilated Herculanean prefix συνκα-).",
+          "audit": {
+            "clear_letters": "σκα",
+            "n_clear": 3,
+            "dotted_letters": "υν",
+            "n_dotted": 2,
+            "n_restored": 3,
+            "n_recon_total": 7,
+            "restored_ratio": 0.429,
+            "clear_subsequence_exact_match": true,
+            "conjectural_flag": true
+          },
+          "lexicon": [
+            {
+              "form": "συνκατ",
+              "lsj_verified": true,
+              "ext_corpus_hit": false
+            }
+          ]
+        },
+        {
+          "line_no": "segC_L4",
+          "diplomatic_leiden": "]απει[",
+          "reconstructed": "ἀπει[ρ-]",
+          "words": [
+            "απειρ"
+          ],
+          "notes": "Four crisp letters ΑΠΕΙ agreed across both models (r=0.801); compatible with Epicurean ἄπειρος/ἀπειρία ('infinite/boundless') or ἀπείθεια/ἀπείργω.",
+          "audit": {
+            "clear_letters": "απει",
+            "n_clear": 4,
+            "dotted_letters": "",
+            "n_dotted": 0,
+            "n_restored": 1,
+            "n_recon_total": 5,
+            "restored_ratio": 0.2,
+            "clear_subsequence_exact_match": true,
+            "conjectural_flag": false
+          },
+          "lexicon": [
+            {
+              "form": "απειρ",
+              "lsj_verified": true,
+              "ext_corpus_hit": true
+            }
+          ]
+        },
+        {
+          "line_no": "segC_L5",
+          "diplomatic_leiden": "]μεισ̣[",
+          "reconstructed": "[ἡ]μεῖς",
+          "words": [
+            "ημεισ"
+          ],
+          "notes": "Clear ΜΕΙ + curved Ϲ/Κ trace immediately below ΑΠΕΙ.",
+          "audit": {
+            "clear_letters": "μει",
+            "n_clear": 3,
+            "dotted_letters": "σ",
+            "n_dotted": 1,
+            "n_restored": 1,
+            "n_recon_total": 5,
+            "restored_ratio": 0.2,
+            "clear_subsequence_exact_match": true,
+            "conjectural_flag": false
+          },
+          "lexicon": [
+            {
+              "form": "ημεισ",
+              "lsj_verified": true,
+              "ext_corpus_hit": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PHerc0172",
+      "scroll": "PHerc. 172 (Bodleian Scroll 5 — Philodemus, On Vices, Bk. 1)",
+      "seg_id": "20250926114310 & 20251106133152",
+      "status": "PARTIAL READING (HIGH-NOISE TIMESFORMER LAYER AUDIT)",
+      "corr": 0.773,
+      "plate_geometry": {
+        "plate_px": [
+          1032,
+          2168
+        ],
+        "parchment_panel_px": [
+          1032,
+          1058
+        ],
+        "dark_ink_frac": 0.1125
+      },
+      "lines": [
+        {
+          "line_no": "colA_L10",
+          "diplomatic_leiden": "]χρει[αν]",
+          "reconstructed": "χρεί[αν]",
+          "words": [
+            "χρειαν"
+          ],
+          "notes": "Crisp white multi-model consensus strokes ΧΡΕΙ in lower-left column of 20250926114310.",
+          "audit": {
+            "clear_letters": "χρει",
+            "n_clear": 4,
+            "dotted_letters": "",
+            "n_dotted": 0,
+            "n_restored": 2,
+            "n_recon_total": 6,
+            "restored_ratio": 0.333,
+            "clear_subsequence_exact_match": true,
+            "conjectural_flag": false
+          },
+          "lexicon": [
+            {
+              "form": "χρειαν",
+              "lsj_verified": true,
+              "ext_corpus_hit": true
+            }
+          ]
+        },
+        {
+          "line_no": "colA_L11",
+          "diplomatic_leiden": "]ο̣υ̣περι[",
+          "reconstructed": "οὐ περὶ",
+          "words": [
+            "ου",
+            "περι"
+          ],
+          "notes": "Clear ΠΕΡΙ immediately below ΧΡΕΙ, preceded by round Ο/Υ traces.",
+          "audit": {
+            "clear_letters": "περι",
+            "n_clear": 4,
+            "dotted_letters": "ου",
+            "n_dotted": 2,
+            "n_restored": 0,
+            "n_recon_total": 6,
+            "restored_ratio": 0.0,
+            "clear_subsequence_exact_match": true,
+            "conjectural_flag": false
+          },
+          "lexicon": [
+            {
+              "form": "ου",
+              "lsj_verified": true,
+              "ext_corpus_hit": true
+            },
+            {
+              "form": "περι",
+              "lsj_verified": true,
+              "ext_corpus_hit": true
+            }
+          ]
+        },
+        {
+          "line_no": "colA_R7",
+          "diplomatic_leiden": "]καικα[",
+          "reconstructed": "καὶ κα[τά / κα[κ-",
+          "words": [
+            "και",
+            "κατα"
+          ],
+          "notes": "Crisp ΚΑΙ ΚΑ across the right column flanking the vertical kollesis join.",
+          "audit": {
+            "clear_letters": "καικα",
+            "n_clear": 5,
+            "dotted_letters": "",
+            "n_dotted": 0,
+            "n_restored": 0,
+            "n_recon_total": 10,
+            "restored_ratio": 0.0,
+            "clear_subsequence_exact_match": true,
+            "conjectural_flag": false
+          },
+          "lexicon": [
+            {
+              "form": "και",
+              "lsj_verified": true,
+              "ext_corpus_hit": true
+            },
+            {
+              "form": "κατα",
+              "lsj_verified": true,
+              "ext_corpus_hit": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "all_clear_checks_passed": true,
+  "summary": {
+    "targets_audited": 7,
+    "lines_audited": 15,
+    "total_clear_letters": 73,
+    "total_dotted_letters": 22,
+    "all_clear_checks_passed": true
+  }
+}

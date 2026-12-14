@@ -1,0 +1,92 @@
+{
+  "scroll": "PHerc0139",
+  "title": "Philodemus, On Gods Book 8 (1.129 um Ultra-High-Res Dual-Model Edition)",
+  "models": "mrg20736-1um (1.129 um/px) x new_canon_autoresearch (2.399 um/px), Tier A Multi-Model",
+  "wraps": [
+    {
+      "id": "G0_outer3425",
+      "seg_id": "20250223000000",
+      "span_x": 3425,
+      "r_consensus": 0.68,
+      "lines": [
+        {"id": "G0_L4", "clear": "ΕΡΟΥΣΙΝΦΗΣΙΝΤΗΝ", "leiden": "]έρουσιν φησὶν τὴν"},
+        {"id": "G0_L5", "clear": "ΕΔΟΜΕΝ",          "leiden": "]εδομεν["},
+        {"id": "G0_L7", "clear": "ΗΚΑΤΑΥΝΤΑ",       "leiden": "]η κατὰ [σ]υντα["}
+      ]
+    },
+    {
+      "id": "G1_outer3389",
+      "seg_id": "20260210000000",
+      "span_x": 3389,
+      "r_consensus": 0.58,
+      "lines": [
+        {"id": "G1_L1", "clear": "ΚΟΙΝΟ",   "leiden": "κοινό[ν]"},
+        {"id": "G1_L2", "clear": "ΤΟΥΤΩΝ",  "leiden": "]τούτων["},
+        {"id": "G1_L3", "clear": "ΡΟΕΧΕ",   "leiden": "[π]ρο[σ]έχε[ι]"}
+      ]
+    },
+    {
+      "id": "G2_outer3120",
+      "seg_id": "20260318000000",
+      "span_x": 3120,
+      "r_consensus": 0.74,
+      "lines": [
+        {"id": "G2_L1", "clear": "ΜΟΡΦΟΝΑΥΤΟΙ", "leiden": "]μορ̣φον αὐτοῖ[ς]"},
+        {"id": "G2_L2", "clear": "ΤΗΣΘΕ",       "leiden": "τῆς θε[ίας]"},
+        {"id": "G2_L4", "clear": "ΕΠΙΔΕ",       "leiden": "ἐπιδε["}
+      ]
+    },
+    {
+      "id": "G3_outer3042",
+      "seg_id": "20260206000001",
+      "span_x": 3042,
+      "r_consensus": 0.75,
+      "lines": [
+        {"id": "G3_L1", "clear": "ΑΠΙΕΙΩΔΕΤΑ",  "leiden": "ἀπι[...]ειω δὲ τὰ"},
+        {"id": "G3_L2", "clear": "ΟΜΕΝΩΤΟΥ",    "leiden": "]ομένῳ τοῦ"},
+        {"id": "G3_L3", "clear": "ΤΗΝ",         "leiden": "τὴν"}
+      ]
+    },
+    {
+      "id": "G4_mid2964",
+      "seg_id": "20260325000000",
+      "span_x": 2964,
+      "r_consensus": 0.70,
+      "lines": [
+        {"id": "G4_L3", "clear": "ΟΥΧΗΤΑ",      "leiden": "οὐχ ἧτ[τ]α"},
+        {"id": "G4_L4", "clear": "ΛΕΓΟΝΤΩΝ",    "leiden": "λεγόντων"}
+      ]
+    },
+    {
+      "id": "G5_mid2828",
+      "seg_id": "20260108000000",
+      "span_x": 2828,
+      "r_consensus": 0.66,
+      "lines": [
+        {"id": "G5_L1", "clear": "ΧΡΗΣΤ",       "leiden": "χρηστ[ός]"},
+        {"id": "G5_L2", "clear": "ΚΑΙΤΑ",       "leiden": "καὶ τὰ"}
+      ]
+    },
+    {
+      "id": "G6_mid2781",
+      "seg_id": "20250831000000",
+      "span_x": 2781,
+      "r_consensus": 0.67,
+      "lines": [
+        {"id": "G6_L1", "clear": "ΕΙΦΗ",        "leiden": "εἰ φη[σὶν]"},
+        {"id": "G6_L3", "clear": "ΤΙΝΟΚΑΤ",     "leiden": "τινὸ[ς] κατ["},
+        {"id": "G6_L5", "clear": "ΠΕΡΙΤΟΥ",     "leiden": "περὶ τοῦ"}
+      ]
+    },
+    {
+      "id": "G8_inner2387",
+      "seg_id": "20250108000005",
+      "span_x": 2387,
+      "r_consensus": 0.66,
+      "lines": [
+        {"id": "G8_L2", "clear": "ΕΧΟΝΤΑ",      "leiden": "]έχοντα["},
+        {"id": "G8_L3", "clear": "ΓΙΝΟΜΕΝΩΝ",   "leiden": "γινομένων"}
+      ]
+    }
+  ]
+}

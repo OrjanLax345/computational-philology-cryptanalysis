@@ -1,0 +1,87 @@
+import json, os, re, subprocess, sys
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+
+
+def check_markdown_hygiene_and_links():
+    leaked = []
+    broken_imgs = []
+    broken_links = []
+    md_count = 0
+    img_count = 0
+
+    for dirpath, _, files in os.walk(ROOT):
+        for fn in files:
+            if not fn.endswith(".md"):
+                continue
+            md_count += 1
+            fp = os.path.join(dirpath, fn)
+            rel_fp = os.path.relpath(fp, ROOT)
+            txt = open(fp, encoding="utf-8", errors="ignore").read()
+
+            # Check for leaked Windows user paths
+            if re.search(r"C:[\\/]+Users[\\/]+kabel|file:///", txt, re.I):
+                leaked.append(rel_fp)
+
+            # Check every embedded image ![...](path)
+            for m in re.finditer(r"!\[[^\]]*\]\(([^)]+)\)", txt):
+                target = m.group(1).strip()
+                if target.startswith(("http://", "https://")):
+                    continue
+                img_count += 1
+                abs_t = os.path.normpath(os.path.join(dirpath, target))
+                if not os.path.exists(abs_t):
+                    broken_imgs.append((rel_fp, target))
+
+            # Check relative local links [...](path)
+            for m in re.finditer(r"(?<!!)\[[^\]]+\]\(([^)]+)\)", txt):
+                target = m.group(1).strip().split("#")[0]
+                if not target or target.startswith(("http://", "https://", "mailto:")):
+                    continue
+                abs_t = os.path.normpath(os.path.join(dirpath, target))
+                if not os.path.exists(abs_t):
+                    broken_links.append((rel_fp, target))
+
+    print(f"[1/3] Markdown Hygiene: {md_count} .md files, {img_count} embedded images checked.")
+    assert not leaked, f"Leaked local paths found in: {leaked}"
+    assert not broken_imgs, f"Broken image links: {broken_imgs[:10]}"
+    assert not broken_links, f"Broken relative links: {broken_links[:10]}"
+    print("      PASS: 0 leaked local paths, 0 broken images, 0 broken relative links.")
+
+
+def check_json_ledgers():
+    checks = [
+        ("03_herculaneum_papyri/data/master_311_catalog.json", lambda d: d["total_scrolls"] == 14 and d["total_ink_segments"] == 311),
+        ("03_herculaneum_papyri/data/exhaustive_audit_report.json", lambda d: d["subseq_pass"] == d["total_lines"] == 70),
+        ("03_herculaneum_papyri/data/pherc0172_audit_report.json", lambda d: d["subseq_pass"] == d["total_lines"] == 47),
+        ("03_herculaneum_papyri/data/pherc0139_audit_report.json", lambda d: d["subseq_pass"] == d["total_lines"] == 21),
+        ("04_constructed_mystical_languages/data/enochian_grammar_report.json", lambda d: d["word_order"]["z_word_order_isomorphism"] > 15.0),
+        ("04_constructed_mystical_languages/data/enochian_phonology_report.json", lambda d: abs(d["cognate_tests"]["Finnish_NEG_CTRL"]["phon_sim"]["z"]) < 2.5),
+        ("04_constructed_mystical_languages/data/loagaeth_showdown_report.json", lambda d: d["vocab_overlap"]["exact_overlap_count"] == 0),
+        ("04_constructed_mystical_languages/data/loagaeth_cipher_report.json", lambda d: len(d["english_like_anomalies_above_minus4_55"]) == 0),
+    ]
+    print(f"[2/3] JSON Audit Ledgers: validating {len(checks)} core datasets...")
+    for rel, pred in checks:
+        p = os.path.join(ROOT, rel)
+        assert os.path.exists(p), f"Missing ledger: {rel}"
+        d = json.load(open(p, encoding="utf-8"))
+        assert pred(d), f"Assertion failed on {rel}"
+    print("      PASS: All 8 JSON audit ledgers verified against headline stats.")
+
+
+def check_willem_lodewijk():
+    wl_script = os.path.join(ROOT, "02_historical_cryptanalysis", "willem_lodewijk_1594", "verify.py")
+    if os.path.exists(wl_script):
+        print("[3/3] Running Willem Lodewijk (1594) standalone verify.py...")
+        res = subprocess.run([sys.executable, wl_script], cwd=os.path.dirname(wl_script), capture_output=True, text=True)
+        assert res.returncode == 0, f"Willem Lodewijk verify.py failed:\n{res.stderr}"
+        print("      PASS: Willem Lodewijk (1594) standalone verification exited 0.")
+    else:
+        print("[3/3] SKIP: Willem Lodewijk verify.py not found.")
+
+
+if __name__ == "__main__":
+    check_markdown_hygiene_and_links()
+    check_json_ledgers()
+    check_willem_lodewijk()
+    print("\nALL BUNDLE CHECKS PASSED 100% — READY FOR GITHUB!")

@@ -1,0 +1,142 @@
+{
+  "reference_quadgrams": {
+    "dee_1584_english": -3.932,
+    "random_uniform": -7.294
+  },
+  "ioc_summary": {
+    "loagaeth_mean_ioc": 0.08241,
+    "dee_1584_english_ioc": 0.06603,
+    "uniform_random_ioc": 0.03846,
+    "top_period_2to25": 18,
+    "top_period_mean_ioc": 0.08282,
+    "z_period_spike": 2.23,
+    "mean_periodic_ioc_1to15": {
+      "1": 0.08241,
+      "2": 0.08249,
+      "3": 0.08255,
+      "4": 0.0826,
+      "5": 0.08251,
+      "6": 0.08267,
+      "7": 0.08269,
+      "8": 0.08273,
+      "9": 0.08263,
+      "10": 0.08251,
+      "11": 0.0825,
+      "12": 0.08273,
+      "13": 0.08251,
+      "14": 0.08271,
+      "15": 0.08248
+    }
+  },
+  "best_path_hits": {
+    "row_fwd": {
+      "table": "LEAF 11a",
+      "raw_quad": -6.175,
+      "best_quad": -6.144,
+      "shift": 0,
+      "z_raw": 33.35,
+      "z_best": 34.61,
+      "sample": "chilmapheladnochanzaalderoganzachaxvolgranzachahonopharnachoadrochadoxvarno"
+    },
+    "row_rev": {
+      "table": "LEAF 14b",
+      "raw_quad": -6.532,
+      "best_quad": -6.545,
+      "shift": 0,
+      "z_raw": 18.87,
+      "z_best": 18.33,
+      "sample": "zloxadondirpaxandaxonarglaxateglaxadosnegalotnalpxotabrondalondaxarpondahca"
+    },
+    "col_down": {
+      "table": "LEAF 10b",
+      "raw_quad": -6.992,
+      "best_quad": -6.873,
+      "shift": 22,
+      "z_raw": -0.66,
+      "z_best": 3.91,
+      "sample": "eehpezdzeeereeereszdzzgzzezetkreerseexegzhhkshzregtsspsespbpipgpsvvhipvlspw"
+    },
+    "col_up": {
+      "table": "LEAF 13a",
+      "raw_quad": -6.987,
+      "best_quad": -6.837,
+      "shift": 22,
+      "z_raw": -1.42,
+      "z_best": 2.64,
+      "sample": "pegewwehshzseeelglssklihesrsfhlhesexdelseebseelgwfwslrrregebrbrkeeivrpxksev"
+    },
+    "boustro": {
+      "table": "LEAF 5a",
+      "raw_quad": -6.304,
+      "best_quad": -6.304,
+      "shift": 0,
+      "z_raw": 25.71,
+      "z_best": 25.71,
+      "sample": "canzanchrvaglascodoxodambvrachaoldangephouchaldanaznoandahoemaglodegladargl"
+    },
+    "diagonals": {
+      "table": "PreBlock_60",
+      "raw_quad": -7.311,
+      "best_quad": -7.193,
+      "shift": 12,
+      "z_raw": -1.82,
+      "z_best": 3.72,
+      "sample": "wmtodmuulrcnnwgvmduuwhzvueguwodrlhotspypfzwluccednhbfziuvpmpwvblszpwwyfyefn"
+    },
+    "anti_diagonals": {
+      "table": "PreBlock_57",
+      "raw_quad": -7.173,
+      "best_quad": -7.173,
+      "shift": 0,
+      "z_raw": 3.27,
+      "z_best": 3.27,
+      "sample": "xrddxlcibeblyitsorlqodycnrdcboharitbraygektkmrxrxntqexuslczoblimxqgunepblhc"
+    },
+    "perimeter": {
+      "table": "PreBlock_62",
+      "raw_quad": -7.168,
+      "best_quad": -6.568,
+      "shift": 6,
+      "z_raw": -0.0,
+      "z_best": 7.14,
+      "sample": "isisisisisisisisisisisisisisisisisishynvlsiknagwksxzczcfvxcjishekukginvagbv"
+    },
+    "trithemius_init_row": {
+      "table": "LEAF 4a",
+      "raw_quad": -6.218,
+      "best_quad": -6.218,
+      "shift": 0,
+      "z_raw": 32.08,
+      "z_best": 32.08,
+      "sample": "vargepaxarvanchansablahochadmachlozanglahvordongalozangladvortongraphohhyma"
+    },
+    "trithemius_init_col": {
+      "table": "LEAF 27a",
+      "raw_quad": -6.809,
+      "best_quad": -6.809,
+      "shift": 0,
+      "z_raw": 4.06,
+      "z_best": 4.06,
+      "sample": "aoaaconhaoaacanhvepradcaphvrvapozaaaagcdclonnpvoaoalnlnozxncahaeviyhnpnhzho"
+    },
+    "col0_acrostic": {
+      "table": "LEAF 21a",
+      "raw_quad": -7.45,
+      "best_quad": -6.269,
+      "shift": 7,
+      "z_raw": 0.25,
+      "z_best": 20.36,
+      "sample": "osoggvgwtosngvntnonvosovogovtostogovennofonoiwosg"
+    },
+    "col_last_telestic": {
+      "table": "PreBlock_57",
+      "raw_quad": -7.412,
+      "best_quad": -6.707,
+      "shift": 12,
+      "z_raw": -0.35,
+      "z_best": 6.0,
+      "sample": "rhlzqgqcmcegoelipspyuwoumodumceirtw"
+    }
+  },
+  "english_like_anomalies_above_minus4_55": []
+}

@@ -1,0 +1,1001 @@
+{
+  "cognate_tests": {
+    "ALL_Direct_English": {
+      "n_pairs": 1771,
+      "init_match": {
+        "obs": 0.1299,
+        "null_mu": 0.141,
+        "null_sd": 0.0079,
+        "z": -1.4
+      },
+      "phon_sim": {
+        "obs": 0.3009,
+        "null_mu": 0.2884,
+        "null_sd": 0.0028,
+        "z": 4.53
+      },
+      "cons_sim": {
+        "obs": 0.1132,
+        "null_mu": 0.0992,
+        "null_sd": 0.003,
+        "z": 4.62
+      },
+      "top_hits": [
+        [
+          "veh",
+          "veh",
+          1.5
+        ],
+        [
+          "sangef",
+          "sangef",
+          1.5
+        ],
+        [
+          "gal",
+          "gal",
+          1.5
+        ],
+        [
+          "babalun",
+          "babalon",
+          1.5
+        ],
+        [
+          "alla",
+          "alla",
+          1.5
+        ],
+        [
+          "pres",
+          "praise",
+          1.3
+        ],
+        [
+          "saiinou",
+          "senior",
+          1.133
+        ],
+        [
+          "omaoas",
+          "names",
+          1.133
+        ],
+        [
+          "carma",
+          "come",
+          1.133
+        ],
+        [
+          "iads",
+          "gods",
+          1.083
+        ],
+        [
+          "varo",
+          "aro",
+          1.0
+        ],
+        [
+          "iao",
+          "iao",
+          1.0
+        ]
+      ]
+    },
+    "English_concept": {
+      "n_pairs": 1202,
+      "init_match": {
+        "obs": 0.2055,
+        "null_mu": 0.2067,
+        "null_sd": 0.0095,
+        "z": -0.13
+      },
+      "phon_sim": {
+        "obs": 0.2865,
+        "null_mu": 0.279,
+        "null_sd": 0.0036,
+        "z": 2.09
+      },
+      "cons_sim": {
+        "obs": 0.0869,
+        "null_mu": 0.0841,
+        "null_sd": 0.0038,
+        "z": 0.74
+      },
+      "top_hits": [
+        [
+          "pres",
+          "praise",
+          1.3
+        ],
+        [
+          "carma",
+          "come",
+          1.133
+        ],
+        [
+          "zirdo",
+          "lord",
+          0.933
+        ],
+        [
+          "manin",
+          "mind",
+          0.933
+        ],
+        [
+          "tol",
+          "all",
+          0.917
+        ],
+        [
+          "qaaon",
+          "in",
+          0.917
+        ],
+        [
+          "oiad",
+          "god",
+          0.917
+        ],
+        [
+          "oaid",
+          "god",
+          0.917
+        ],
+        [
+          "mad",
+          "god",
+          0.917
+        ],
+        [
+          "ioiad",
+          "god",
+          0.917
+        ],
+        [
+          "iad",
+          "god",
+          0.917
+        ],
+        [
+          "gaph",
+          "give",
+          0.917
+        ]
+      ]
+    },
+    "Latin": {
+      "n_pairs": 1202,
+      "init_match": {
+        "obs": 0.178,
+        "null_mu": 0.1784,
+        "null_sd": 0.0097,
+        "z": -0.03
+      },
+      "phon_sim": {
+        "obs": 0.2828,
+        "null_mu": 0.2873,
+        "null_sd": 0.0035,
+        "z": -1.3
+      },
+      "cons_sim": {
+        "obs": 0.0918,
+        "null_mu": 0.097,
+        "null_sd": 0.0041,
+        "z": -1.28
+      },
+      "top_hits": [
+        [
+          "iaida",
+          "de",
+          1.167
+        ],
+        [
+          "palme",
+          "filia",
+          0.967
+        ],
+        [
+          "tabaori",
+          "guberno",
+          0.964
+        ],
+        [
+          "raas",
+          "oriens",
+          0.933
+        ],
+        [
+          "manin",
+          "mens",
+          0.933
+        ],
+        [
+          "qaaon",
+          "in",
+          0.917
+        ],
+        [
+          "dial",
+          "deus",
+          0.917
+        ],
+        [
+          "dex",
+          "de",
+          0.917
+        ],
+        [
+          "dan",
+          "in",
+          0.917
+        ],
+        [
+          "barman",
+          "nomen",
+          0.917
+        ],
+        [
+          "pandas",
+          "sanctus",
+          0.914
+        ],
+        [
+          "pasdaes",
+          "veritas",
+          0.839
+        ]
+      ]
+    },
+    "Hebrew": {
+      "n_pairs": 1202,
+      "init_match": {
+        "obs": 0.1331,
+        "null_mu": 0.1339,
+        "null_sd": 0.0093,
+        "z": -0.08
+      },
+      "phon_sim": {
+        "obs": 0.2656,
+        "null_mu": 0.2699,
+        "null_sd": 0.0033,
+        "z": -1.32
+      },
+      "cons_sim": {
+        "obs": 0.0739,
+        "null_mu": 0.0855,
+        "null_sd": 0.0038,
+        "z": -3.1
+      },
+      "top_hits": [
+        [
+          "ooaona",
+          "eynayim",
+          1.0
+        ],
+        [
+          "ooanoan",
+          "eynayim",
+          1.0
+        ],
+        [
+          "gohed",
+          "echad",
+          0.933
+        ],
+        [
+          "tol",
+          "kol",
+          0.917
+        ],
+        [
+          "rlu",
+          "lo",
+          0.917
+        ],
+        [
+          "malgm",
+          "malakh",
+          0.917
+        ],
+        [
+          "iehusoz",
+          "chesed",
+          0.917
+        ],
+        [
+          "iaaasd",
+          "esh",
+          0.917
+        ],
+        [
+          "erm",
+          "im",
+          0.917
+        ],
+        [
+          "bial",
+          "qol",
+          0.917
+        ],
+        [
+          "slgaiol",
+          "shel",
+          0.85
+        ],
+        [
+          "geno",
+          "adonai",
+          0.85
+        ]
+      ]
+    },
+    "Greek": {
+      "n_pairs": 1202,
+      "init_match": {
+        "obs": 0.2163,
+        "null_mu": 0.211,
+        "null_sd": 0.0092,
+        "z": 0.58
+      },
+      "phon_sim": {
+        "obs": 0.2739,
+        "null_mu": 0.2815,
+        "null_sd": 0.0033,
+        "z": -2.32
+      },
+      "cons_sim": {
+        "obs": 0.0806,
+        "null_mu": 0.0832,
+        "null_sd": 0.0038,
+        "z": -0.68
+      },
+      "top_hits": [
+        [
+          "tabaori",
+          "kybernao",
+          0.964
+        ],
+        [
+          "qaaon",
+          "en",
+          0.917
+        ],
+        [
+          "puim",
+          "pyr",
+          0.917
+        ],
+        [
+          "pan",
+          "pyr",
+          0.917
+        ],
+        [
+          "heeoa",
+          "huios",
+          0.917
+        ],
+        [
+          "dan",
+          "en",
+          0.917
+        ],
+        [
+          "iana",
+          "onoma",
+          0.85
+        ],
+        [
+          "htdim",
+          "hydor",
+          0.85
+        ],
+        [
+          "paradiz",
+          "parthenos",
+          0.833
+        ],
+        [
+          "tabaord",
+          "kybernao",
+          0.821
+        ],
+        [
+          "dramah",
+          "tritos",
+          0.792
+        ],
+        [
+          "carnat",
+          "kyrios",
+          0.792
+        ]
+      ]
+    },
+    "Welsh": {
+      "n_pairs": 1202,
+      "init_match": {
+        "obs": 0.1963,
+        "null_mu": 0.2001,
+        "null_sd": 0.0093,
+        "z": -0.4
+      },
+      "phon_sim": {
+        "obs": 0.2642,
+        "null_mu": 0.2667,
+        "null_sd": 0.0034,
+        "z": -0.76
+      },
+      "cons_sim": {
+        "obs": 0.0828,
+        "null_mu": 0.0824,
+        "null_sd": 0.0038,
+        "z": 0.09
+      },
+      "top_hits": [
+        [
+          "handa",
+          "had",
+          0.933
+        ],
+        [
+          "qaaon",
+          "yn",
+          0.917
+        ],
+        [
+          "pan",
+          "tan",
+          0.917
+        ],
+        [
+          "oali",
+          "lle",
+          0.917
+        ],
+        [
+          "necra",
+          "dechrau",
+          0.917
+        ],
+        [
+          "iana",
+          "enw",
+          0.917
+        ],
+        [
+          "ged",
+          "nid",
+          0.917
+        ],
+        [
+          "dial",
+          "duw",
+          0.917
+        ],
+        [
+          "dan",
+          "yn",
+          0.917
+        ],
+        [
+          "ala",
+          "lle",
+          0.917
+        ],
+        [
+          "rndil",
+          "angel",
+          0.85
+        ],
+        [
+          "orri",
+          "carreg",
+          0.85
+        ]
+      ]
+    },
+    "Finnish_NEG_CTRL": {
+      "n_pairs": 1202,
+      "init_match": {
+        "obs": 0.1431,
+        "null_mu": 0.1528,
+        "null_sd": 0.0098,
+        "z": -0.99
+      },
+      "phon_sim": {
+        "obs": 0.2896,
+        "null_mu": 0.2931,
+        "null_sd": 0.0033,
+        "z": -1.03
+      },
+      "cons_sim": {
+        "obs": 0.0689,
+        "null_mu": 0.0773,
+        "null_sd": 0.0037,
+        "z": -2.22
+      },
+      "top_hits": [
+        [
+          "beigia",
+          "poika",
+          1.0
+        ],
+        [
+          "aloai",
+          "tuli",
+          1.0
+        ],
+        [
+          "donla",
+          "tuli",
+          0.967
+        ],
+        [
+          "vonpho",
+          "viha",
+          0.917
+        ],
+        [
+          "noalmr",
+          "ilma",
+          0.85
+        ],
+        [
+          "atapa",
+          "tuli",
+          0.85
+        ],
+        [
+          "hononol",
+          "kuningas",
+          0.825
+        ],
+        [
+          "restel",
+          "ylistys",
+          0.821
+        ],
+        [
+          "pasdaes",
+          "totuus",
+          0.792
+        ],
+        [
+          "branglo",
+          "enkeli",
+          0.771
+        ],
+        [
+          "zirdo",
+          "herra",
+          0.767
+        ],
+        [
+          "palse",
+          "tuli",
+          0.767
+        ]
+      ]
+    }
+  },
+  "entropies": {
+    "enochian_calls": {
+      "H1": 3.999,
+      "H2_cond": 3.431,
+      "H3_cond": 2.453
+    },
+    "dee_1584_english": {
+      "H1": 4.099,
+      "H2_cond": 3.286,
+      "H3_cond": 2.566
+    },
+    "hildegard": null
+  },
+  "phonotactics": {
+    "enochian_calls": {
+      "vowel_pct": 42.36,
+      "cluster3_pct": 7.01,
+      "vowelless_pct": 6.52
+    },
+    "dee_1584_english": {
+      "vowel_pct": 40.01,
+      "cluster3_pct": 6.15,
+      "vowelless_pct": 0.26
+    },
+    "hildegard": null
+  },
+  "letter_ratios_vs_dee_english": [
+    [
+      "z",
+      2.74,
+      0.02,
+      110.53
+    ],
+    [
+      "q",
+      0.72,
+      0.17,
+      4.17
+    ],
+    [
+      "x",
+      0.65,
+      0.21,
+      3.1
+    ],
+    [
+      "a",
+      15.75,
+      7.67,
+      2.05
+    ],
+    [
+      "g",
+      3.06,
+      1.61,
+      1.9
+    ],
+    [
+      "b",
+      3.17,
+      1.87,
+      1.7
+    ],
+    [
+      "c",
+      4.62,
+      2.75,
+      1.68
+    ],
+    [
+      "l",
+      5.83,
+      3.51,
+      1.66
+    ],
+    [
+      "o",
+      12.38,
+      7.77,
+      1.59
+    ],
+    [
+      "d",
+      5.93,
+      3.79,
+      1.56
+    ],
+    [
+      "p",
+      3.04,
+      1.97,
+      1.55
+    ],
+    [
+      "i",
+      9.59,
+      7.0,
+      1.37
+    ],
+    [
+      "m",
+      4.1,
+      3.06,
+      1.34
+    ],
+    [
+      "r",
+      5.68,
+      5.7,
+      1.0
+    ],
+    [
+      "s",
+      5.39,
+      6.88,
+      0.78
+    ],
+    [
+      "v",
+      0.87,
+      1.14,
+      0.77
+    ],
+    [
+      "n",
+      4.63,
+      6.97,
+      0.67
+    ],
+    [
+      "u",
+      1.69,
+      2.99,
+      0.57
+    ],
+    [
+      "h",
+      3.19,
+      5.94,
+      0.54
+    ],
+    [
+      "f",
+      0.93,
+      2.05,
+      0.45
+    ],
+    [
+      "t",
+      3.1,
+      9.71,
+      0.32
+    ],
+    [
+      "y",
+      0.42,
+      1.91,
+      0.22
+    ],
+    [
+      "e",
+      2.53,
+      12.68,
+      0.2
+    ],
+    [
+      "j",
+      0.0,
+      0.16,
+      0.0
+    ],
+    [
+      "k",
+      0.0,
+      0.6,
+      0.0
+    ],
+    [
+      "w",
+      0.0,
+      1.87,
+      0.0
+    ]
+  ],
+  "directional_asymmetry": {
+    "dee_fwd": {
+      "H_fwd": 3.3046,
+      "H_bwd": 3.3046,
+      "delta_H_fwd_minus_bwd": 0.0,
+      "mean_onset_cluster": 1.052,
+      "mean_coda_cluster": 0.993,
+      "coda_minus_onset": -0.059
+    },
+    "dee_rev": {
+      "H_fwd": 3.3046,
+      "H_bwd": 3.3046,
+      "delta_H_fwd_minus_bwd": 0.0,
+      "mean_onset_cluster": 0.993,
+      "mean_coda_cluster": 1.052,
+      "coda_minus_onset": 0.059
+    },
+    "enochian_calls": {
+      "H_fwd": 3.4862,
+      "H_bwd": 3.4862,
+      "delta_H_fwd_minus_bwd": 0.0,
+      "mean_onset_cluster": 0.885,
+      "mean_coda_cluster": 0.938,
+      "coda_minus_onset": 0.053
+    },
+    "enochian_unique": {
+      "H_fwd": 3.5702,
+      "H_bwd": 3.5702,
+      "delta_H_fwd_minus_bwd": 0.0,
+      "mean_onset_cluster": 0.847,
+      "mean_coda_cluster": 1.01,
+      "coda_minus_onset": 0.163
+    },
+    "hildegard": null
+  },
+  "alphabet_21": {
+    "n_letters": 21,
+    "acrophonic_count": 3,
+    "acrophonic_pct": 14.3,
+    "strong_hebrew_name_echoes": 10,
+    "letters": [
+      {
+        "letter": "A",
+        "title": "Un",
+        "english": "A",
+        "gematria": 6,
+        "acrophonic": false,
+        "closest_hebrew": "nun(0.667)",
+        "closest_greek": "upsilon(0.286)"
+      },
+      {
+        "letter": "B",
+        "title": "Pe",
+        "english": "B",
+        "gematria": 5,
+        "acrophonic": false,
+        "closest_hebrew": "pe(1.0)",
+        "closest_greek": "pi(0.5)"
+      },
+      {
+        "letter": "C",
+        "title": "Veh",
+        "english": "C,K",
+        "gematria": 300,
+        "acrophonic": false,
+        "closest_hebrew": "beth(0.5)",
+        "closest_greek": "beta(0.25)"
+      },
+      {
+        "letter": "D",
+        "title": "Gal",
+        "english": "D",
+        "gematria": 4,
+        "acrophonic": false,
+        "closest_hebrew": "gimel(0.4)",
+        "closest_greek": "gamma(0.4)"
+      },
+      {
+        "letter": "E",
+        "title": "Graph",
+        "english": "E",
+        "gematria": 10,
+        "acrophonic": false,
+        "closest_hebrew": "kaph(0.6)",
+        "closest_greek": "alpha(0.2)"
+      },
+      {
+        "letter": "F",
+        "title": "Orth",
+        "english": "F",
+        "gematria": 3,
+        "acrophonic": false,
+        "closest_hebrew": "beth(0.5)",
+        "closest_greek": "omicron(0.286)"
+      },
+      {
+        "letter": "G",
+        "title": "Ged",
+        "english": "G",
+        "gematria": 8,
+        "acrophonic": true,
+        "closest_hebrew": "gimel(0.4)",
+        "closest_greek": "beta(0.25)"
+      },
+      {
+        "letter": "H",
+        "title": "Na-hath",
+        "english": "H",
+        "gematria": 1,
+        "acrophonic": false,
+        "closest_hebrew": "daleth(0.429)",
+        "closest_greek": "alpha(0.286)"
+      },
+      {
+        "letter": "I",
+        "title": "Gon",
+        "english": "I,Y,J",
+        "gematria": 60,
+        "acrophonic": true,
+        "closest_hebrew": "yod(0.333)",
+        "closest_greek": "epsilon(0.286)"
+      },
+      {
+        "letter": "L",
+        "title": "Ur",
+        "english": "L",
+        "gematria": 8,
+        "acrophonic": false,
+        "closest_hebrew": "nun(0.333)",
+        "closest_greek": "omicron(0.143)"
+      },
+      {
+        "letter": "M",
+        "title": "Tal",
+        "english": "M",
+        "gematria": 90,
+        "acrophonic": false,
+        "closest_hebrew": "tav(0.667)",
+        "closest_greek": "tau(0.667)"
+      },
+      {
+        "letter": "N",
+        "title": "Drun",
+        "english": "N",
+        "gematria": 50,
+        "acrophonic": false,
+        "closest_hebrew": "nun(0.5)",
+        "closest_greek": "omicron(0.286)"
+      },
+      {
+        "letter": "O",
+        "title": "Med",
+        "english": "O",
+        "gematria": 30,
+        "acrophonic": false,
+        "closest_hebrew": "mem(0.667)",
+        "closest_greek": "omega(0.4)"
+      },
+      {
+        "letter": "P",
+        "title": "Mals",
+        "english": "P",
+        "gematria": 9,
+        "acrophonic": false,
+        "closest_hebrew": "daleth(0.333)",
+        "closest_greek": "mu(0.25)"
+      },
+      {
+        "letter": "Q",
+        "title": "Ger",
+        "english": "Q",
+        "gematria": 40,
+        "acrophonic": false,
+        "closest_hebrew": "gimel(0.4)",
+        "closest_greek": "beta(0.25)"
+      },
+      {
+        "letter": "R",
+        "title": "Don",
+        "english": "R",
+        "gematria": 100,
+        "acrophonic": false,
+        "closest_hebrew": "yod(0.333)",
+        "closest_greek": "epsilon(0.286)"
+      },
+      {
+        "letter": "S",
+        "title": "Fam",
+        "english": "S",
+        "gematria": 7,
+        "acrophonic": false,
+        "closest_hebrew": "lamed(0.4)",
+        "closest_greek": "gamma(0.4)"
+      },
+      {
+        "letter": "T",
+        "title": "Gisa",
+        "english": "T",
+        "gematria": 9,
+        "acrophonic": false,
+        "closest_hebrew": "gimel(0.4)",
+        "closest_greek": "gamma(0.4)"
+      },
+      {
+        "letter": "V",
+        "title": "Vau",
+        "english": "U,V,W",
+        "gematria": 70,
+        "acrophonic": true,
+        "closest_hebrew": "vav(0.667)",
+        "closest_greek": "tau(0.667)"
+      },
+      {
+        "letter": "X",
+        "title": "Pal",
+        "english": "X",
+        "gematria": 400,
+        "acrophonic": false,
+        "closest_hebrew": "daleth(0.333)",
+        "closest_greek": "pi(0.333)"
+      },
+      {
+        "letter": "Z",
+        "title": "Ceph",
+        "english": "Z",
+        "gematria": 9,
+        "acrophonic": false,
+        "closest_hebrew": "aleph(0.6)",
+        "closest_greek": "alpha(0.4)"
+      }
+    ]
+  }
+}

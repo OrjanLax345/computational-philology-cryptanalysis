@@ -1,0 +1,1538 @@
+{
+  "total_scrolls": 8,
+  "total_columns": 13,
+  "total_lines": 70,
+  "subseq_pass": 70,
+  "stich_pass": 70,
+  "tier_a_lines": 63,
+  "tier_b_lines": 7,
+  "total_clear_letters": 738,
+  "lexicon_exact_hits": 157,
+  "lexicon_stem_hits": 168,
+  "lexicon_total_words": 169,
+  "columns": [
+    {
+      "id": "PHerc0009B_W12",
+      "scroll": "PHerc0009B",
+      "seg_id": "20250919131352",
+      "tier": "TierA_MultiModel",
+      "r_consensus": 0.68,
+      "n_models": 3,
+      "n_lines": 8,
+      "subseq_pass": 8,
+      "stich_pass": 8,
+      "concordance": [
+        {
+          "query": "επινοησεισ",
+          "n_hits": 0,
+          "samples": []
+        },
+        {
+          "query": "νοησεισ",
+          "n_hits": 3,
+          "samples": [
+            "DCLP:P.Herc. 152 :: ...συγ γ εν ι κ ασ ε λαβ εν νοησεισ καθαρειοι γαρ π ρ οπιπ τ...",
+            "DCLP:P.Herc. 240, 421, 431 (?), 436 (?), 455, 462  :: ...ιτικον οτι δ εχ ει ν δια νοησεισ πε ρι θεων κ τουσπασλ ο ...",
+            "DCLP:P.Herc. 1003 :: ...χουσιν ουτε τασ τησ αμ μ νοησεισ απασασ αλλα τασ τ ων αισ..."
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "id": "W12_L1",
+          "clear_len": 3,
+          "leiden_len": 3,
+          "subseq_ok": true,
+          "words": [
+            "ατα"
+          ],
+          "exact_hits": [
+            "ατα"
+          ],
+          "misses": [],
+          "stich_ok": true
+        },
+        {
+          "id": "W12_L2",
+          "clear_len": 3,
+          "leiden_len": 3,
+          "subseq_ok": true,
+          "words": [
+            "ον"
+          ],
+          "exact_hits": [
+            "ον"
+          ],
+          "misses": [],
+          "stich_ok": true
+        },
+        {
+          "id": "W12_L3",
+          "clear_len": 5,
+          "leiden_len": 6,
+          "subseq_ok": true,
+          "words": [
+            "ομ",
+            "ωμα"
+          ],
+          "exact_hits": [
+            "ομ",
+            "ωμα"
+          ],
+          "misses": [],
+          "stich_ok": true
+        },
+        {
+          "id": "W12_L4",
+          "clear_len": 5,
+          "leiden_len": 5,
+          "subseq_ok": true,
+          "words": [
+            "ταο",
+            "θα"
+          ],
+          "exact_hits": [
+            "ταο",
+            "θα"
+          ],
+          "misses": [],
+          "stich_ok": true
+        },
+        {
+          "id": "W12_L5",
+          "clear_len": 4,
+          "leiden_len": 4,
+          "subseq_ok": true,
+          "words": [
+            "τε",
+            "τη"
+          ],
+          "exact_hits": [
+            "τε",
+            "τη"
+          ],
+          "misses": [],
+          "stich_ok": true
+        },
+        {
+          "id": "W12_L6",
+          "clear_len": 6,
+          "leiden_len": 6,
+          "subseq_ok": true,
+          "words": [
+            "ισω",
+            "τασ"
+          ],
+          "exact_hits": [
+            "ισω",
+            "τασ"
+          ],
+          "misses": [],
+          "stich_ok": true
+        },
+        {
+          "id": "W12_L7",
+          "clear_len": 10,
+          "leiden_len": 12,
+          "subseq_ok": true,
+          "words": [
+            "ον",
+            "πι",
+            "νοησεισ"
+          ],
+          "exact_hits": [
+            "ον",
+            "πι",
+            "νοησεισ"
+          ],
+          "misses": [],
+          "stich_ok": true
+        },
+        {
+          "id": "W12_L8",
+          "clear_len": 4,
+          "leiden_len": 4,
+          "subseq_ok": true,
+          "words": [
+            "ολομ"
+          ],
+          "exact_hits": [
+            "ολομ"
+          ],
+          "misses": [],
+          "stich_ok": true
+        }
+      ]
+    },
+    {
+      "id": "PHercParis4_Col3",
+      "scroll": "PHercParis4",
+      "seg_id": "20260623142658",
+      "tier": "TierA_MultiModel",
+      "r_consensus": 0.81,
+      "n_models": 2,
+      "n_lines": 9,
+      "subseq_pass": 9,
+      "stich_pass": 9,
+      "concordance": [
+        {
+          "query": "θεωρηθησεται",
+          "n_hits": 1,
+          "samples": [
+            "DCLP:P.Herc. Paris. 4 :: ...ωσ ε χ ει παρα τα δαψιλη θεωρηθησεται δε τα τοιαυθ ουτω ι πο λ..."
+          ]
+        },
+        {
+          "query": "διδωσιν την ηδονην",
+          "n_hits": 0,
+          "samples": []
+        },
+        {
+          "query": "ου μην θατερον",
+          "n_hits": 0,
+          "samples": []
+        }
+      ],
+      "lines": [
+        {
+          "id": "P4_C3_L2",
+          "clear_len": 16,
+          "leiden_len": 16,
+          "subseq_ok": true,
+          "words": [
+            "θεωρηθησεται",
+            "δε",
+            "τα"
+          ],
+          "exact_hits": [
+            "θεωρηθησεται",
+            "δε",
+            "τα"
+          ],
+          "misses": [],
+          "stich_ok": true
+        },
+        {
+          "id": "P4_C3_L4",
+          "clear_len": 15,
+          "leiden_len": 15,
+          "subseq_ok": true,
+          "words": [
+            "ωσ",
+            "ποτερον",
+            "οταν",
+            "πα"
+          ],
+          "exact_hits": [
+            "ωσ",
+            "ποτερον",
+            "οταν",
+            "πα"
+          ],
+          "misses": [],
+          "stich_ok": true
+        },
+        {
+          "id": "P4_C3_L5",
+          "clear_len": 16,
+          "leiden_len": 19,
+          "subseq_ok": true,
+          "words": [
+            "ρη",
+            "πολλα",
+            "κα",
+            "δευτερον"
+          ],
+          "exact_hits": [
+            "ρη",
+            "πολλα",
+            "κα",
+            "δευτερον"
+          ],
+          "misses": [],
+          "stich_ok": true
+        },
+        {
+          "id": "P4_C3_L6",
+          "clear_len": 11,
+          "leiden_len": 12,
+          "subseq_ok": true,
+          "words": [
+            "φυσισ",
+            "ηδονα"
+          ],
+          "exact_hits": [
+            "φυσισ",
+            "ηδονα"
+          ],
+          "misses": [],
+          "stich_ok": true
+        },
+        {
+          "id": "P4_C3_L8",
+          "clear_len": 15,
+          "leiden_len": 16,
+          "subseq_ok": true,
+          "words": [
+            "οι",
+            "τουτω",
+            "πολλακισ"
+          ],
+          "exact_hits": [
+            "οι",
+            "τουτω",
+            "πολλακισ"
+          ],
+          "misses": [],
+          "stich_ok": true
+        },
+        {
+          "id": "P4_C3_L10",
+          "clear_len": 16,
+          "leiden_len": 16,
+          "subseq_ok": true,
+          "words": [
+            "διδωσιν",
+            "την",
+            "ηδονην"
+          ],
+          "exact_hits": [
+            "διδωσιν",
+            "την",
+            "ηδονην"
+          ],
+          "misses": [],
+          "stich_ok": true
+        },
+        {
+          "id": "P4_C3_L11",
+          "clear_len": 17,
+          "leiden_len": 17,
+          "subseq_ok": true,
+          "words": [
+            "ου",
+            "μην",
+            "θατερον",
+            "ωσπερ"
+          ],
+          "exact_hits": [
+            "ου",
+            "μην",
+            "θατερον",
+            "ωσπερ"
+          ],
+          "misses": [],
+          "stich_ok": true
+        },
+        {
+          "id": "P4_C3_L14",
+          "clear_len": 14,
+          "leiden_len": 14,
+          "subseq_ok": true,
+          "words": [
+            "τοσουθ",
+            "εν",
+            "ελαττω"
+          ],
+          "exact_hits": [
+            "εν",
+            "ελαττω"
+          ],
+          "misses": [
+            "τοσουθ"
+          ],
+          "stich_ok": true
+        },
+        {
+          "id": "P4_C3_L15",
+          "clear_len": 12,
+          "leiden_len": 14,
+          "subseq_ok": true,
+          "words": [
+            "τερψιν",
+            "αι",
+            "αυτον"
+          ],
+          "exact_hits": [
+            "τερψιν",
+            "αι",
+            "αυτον"
+          ],
+          "misses": [],
+          "stich_ok": true
+        }
+      ]
+    },
+    {
+      "id": "PHercParis4_Col4",
+      "scroll": "PHercParis4",
+      "seg_id": "20260623142658",
+      "tier": "TierA_MultiModel",
+      "r_consensus": 0.81,
+      "n_models": 2,
+      "n_lines": 13,
+      "subseq_pass": 13,
+      "stich_pass": 13,
+      "concordance": [
+        {
+          "query": "παραλογισθησομεθα",
+          "n_hits": 0,
+          "samples": []
+        },
+        {
+          "query": "σπανιον",
+          "n_hits": 3,
+          "samples": [
+            "DCLP:P.Herc. 221, 245, 463 (olim 462), 1423 :: ...ασ αν εχοιμεν ε ι μη και σπανιον ουτωσ το ν καλον λογον α...",
+            "DCLP:P.Herc. 228, 403, 407, 1425, 1581 :: ...η των προτε ρων υπερ τησ σπανιον λητεων ει ρημε ν η προσ ...",
+            "DCLP:P.Herc. 1008 :: ...υ χαλεπον γαρ αν ειη και σπανιον υπολαμβα νεσθαι του με τ..."
+          ]
+        },
+        {
+          "query": "υπεροχην",
+          "n_hits": 3,
+          "samples": [
+            "DCLP:P.Herc. 163 :: ...ιαν μεν οτ ι μι κραν την υπεροχην εχει πλου τοσ ωσ προσ πε...",
+            "DCLP:P.Herc. 229, 242, 243, 247, 248, 433, 437, 44 :: ...θα ρωτα τα την α φραστον υπεροχην τησ ισχ υ ι οσ του θε ι ...",
+            "DCLP:P.Herc. 1008 :: ...που βραχειασ απο κρισεωσ υπεροχην ιδιαν εμ φαινουσησ αλλου..."
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "id": "P4_C4_L1",
+          "clear_len": 19,
+          "leiden_len": 19,
+          "subseq_ok": true,
+          "words": [
+            "παραλογισθησομεθα",
+            "ωσ"
+          ],
+          "exact_hits": [
+            "ωσ"
+          ],
+          "misses": [
+            "παραλογισθησομεθα"
+          ],
+          "stich_ok": true
+        },
+        {
+          "id": "P4_C4_L2",
+          "clear_len": 14,
+          "leiden_len": 16,
+          "subseq_ok": true,
+          "words": [
+            "υπεροχην",
+            "ου",
+            "σα",
+            "του"
+          ],
+          "exact_hits": [
+            "υπεροχην",
+            "ου",
+            "σα",
+            "του"
+          ],
+          "misses": [],
+          "stich_ok": true
+        },
+        {
+          "id": "P4_C4_L3",
+          "clear_len": 15,
+          "leiden_len": 19,
+          "subseq_ok": true,
+          "words": [
+            "ωσπερ",
+            "ουτω",
+            "και",
+            "ευλ",
+            "ογωσ"
+          ],
+          "exact_hits": [
+            "ωσπερ",
+            "ουτω",
+            "και",
+            "ευλ",
+            "ογωσ"
+          ],
+          "misses": [],
+          "stich_ok": true
+        },
+        {
+          "id": "P4_C4_L4",
+          "clear_len": 20,
+          "leiden_len": 20,
+          "subseq_ok": true,
+          "words": [
+            "βαινει",
+            "γαρ",
+            "ενιοτε",
+            "εκ",
+            "του"
+          ],
+          "exact_hits": [
+            "βαινει",
+            "γαρ",
+            "ενιοτε",
+            "εκ",
+            "του"
+          ],
+          "misses": [],
+          "stich_ok": true
+        },
+        {
+          "id": "P4_C4_L5",
+          "clear_len": 17,
+          "leiden_len": 17,
+          "subseq_ok": true,
+          "words": [
+            "κινηθηναι",
+            "δι",
+            "αυτο",
+            "το"
+          ],
+          "exact_hits": [
+            "κινηθηναι",
+            "δι",
+            "αυτο",
+            "το"
+          ],
+          "misses": [],
+          "stich_ok": true
+        },
+        {
+          "id": "P4_C4_L6",
+          "clear_len": 8,
+          "leiden_len": 8,
+          "subseq_ok": true,
+          "words": [
+            "σπανιον"
+          ],
+          "exact_hits": [
+            "σπανιον"
+          ],
+          "misses": [],
+          "stich_ok": true
+        },
+        {
+          "id": "P4_C4_L8",
+          "clear_len": 14,
+          "leiden_len": 14,
+          "subseq_ok": true,
+          "words": [
+            "πραγμα",
+            "υπεροχην"
+          ],
+          "exact_hits": [
+            "πραγμα",
+            "υπεροχην"
+          ],
+          "misses": [],
+          "stich_ok": true
+        },
+        {
+          "id": "P4_C4_L9",
+          "clear_len": 14,
+          "leiden_len": 14,
+          "subseq_ok": true,
+          "words": [
+            "εχειν",
+            "και",
+            "ηδονην"
+          ],
+          "exact_hits": [
+            "εχειν",
+            "και",
+            "ηδονην"
+          ],
+          "misses": [],
+          "stich_ok": true
+        },
+        {
+          "id": "P4_C4_L10",
+          "clear_len": 11,
+          "leiden_len": 11,
+          "subseq_ok": true,
+          "words": [
+            "νομιζειν",
+            "επι"
+          ],
+          "exact_hits": [
+            "νομιζειν",
+            "επι"
+          ],
+          "misses": [],
+          "stich_ok": true
+        },
+        {
+          "id": "P4_C4_L11",
+          "clear_len": 15,
+          "leiden_len": 15,
+          "subseq_ok": true,
+          "words": [
+            "ωσ",
+            "προσ",
+            "αυτο",
+            "εστιν"
+          ],
+          "exact_hits": [
+            "ωσ",
+            "προσ",
+            "αυτο",
+            "εστιν"
+          ],
+          "misses": [],
+          "stich_ok": true
+        },
+        {
+          "id": "P4_C4_L12",
+          "clear_len": 16,
+          "leiden_len": 16,
+          "subseq_ok": true,
+          "words": [
+            "γαρ",
+            "οτε",
+            "τισ",
+            "σπανιον"
+          ],
+          "exact_hits": [
+            "γαρ",
+            "οτε",
+            "τισ",
+            "σπανιον"
+          ],
+          "misses": [],
+          "stich_ok": true
+        },
+        {
+          "id": "P4_C4_L13",
+          "clear_len": 14,
+          "leiden_len": 14,
+          "subseq_ok": true,
+          "words": [
+            "μεν",
+            "του",
+            "μενοντοσ"
+          ],
+          "exact_hits": [
+            "μεν",
+            "του",
+            "μενοντοσ"
+          ],
+          "misses": [],
+          "stich_ok": true
+        },
+        {
+          "id": "P4_C4_L14",
+          "clear_len": 16,
+          "leiden_len": 18,
+          "subseq_ok": true,
+          "words": [
+            "σπανιοι",
+            "και",
+            "ευτελε",
+            "ισ"
+          ],
+          "exact_hits": [
+            "σπανιοι",
+            "και",
+            "ισ"
+          ],
+          "misses": [
+            "ευτελε"
+          ],
+          "stich_ok": true
+        }
+      ]
+    },
+    {
+      "id": "PHercParis4_Col5",
+      "scroll": "PHercParis4",
+      "seg_id": "20260623142658",
+      "tier": "TierA_MultiModel",
+      "r_consensus": 0.81,
+      "n_models": 2,
+      "n_lines": 8,
+      "subseq_pass": 8,
+      "stich_pass": 8,
+      "concordance": [
+        {
+          "query": "προσκαρτερ",
+          "n_hits": 1,
+          "samples": [
+            "DCLP:Philodemus, On Frank Criticism :: ... των αλλων και αυτων τηι προσκαρτερη σει συνειδησαντων ελατ ..."
+          ]
+        },
+        {
+          "query": "προεθεμεθα",
+          "n_hits": 1,
+          "samples": [
+            "DCLP:P.Herc. 1056, 1420 :: ...ιολογικοσ ω ν εξ αρχ η σ προεθεμεθα κα τ εχ ετα ι γαρ η δη τ..."
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "id": "P4_C5_L1",
+          "clear_len": 15,
+          "leiden_len": 15,
+          "subseq_ok": true,
+          "words": [
+            "χρονον",
+            "προσκαρτε"
+          ],
+          "exact_hits": [
+            "χρονον",
+            "προσκαρτε"
+          ],
+          "misses": [],
+          "stich_ok": true
+        },
+        {
+          "id": "P4_C5_L2",
+          "clear_len": 15,
+          "leiden_len": 15,
+          "subseq_ok": true,
+          "words": [
+            "ρουμεν",
+            "τουτω",
+            "μαλ"
+          ],
+          "exact_hits": [
+            "ρουμεν",
+            "τουτω",
+            "μαλ"
+          ],
+          "misses": [],
+          "stich_ok": true
+        },
+        {
+          "id": "P4_C5_L3",
+          "clear_len": 11,
+          "leiden_len": 11,
+          "subseq_ok": true,
+          "words": [
+            "λον",
+            "θατερω"
+          ],
+          "exact_hits": [
+            "λον",
+            "θατερω"
+          ],
+          "misses": [],
+          "stich_ok": true
+        },
+        {
+          "id": "P4_C5_L6",
+          "clear_len": 17,
+          "leiden_len": 17,
+          "subseq_ok": true,
+          "words": [
+            "τω",
+            "ποιειν",
+            "υπεροχην"
+          ],
+          "exact_hits": [
+            "τω",
+            "ποιειν",
+            "υπεροχην"
+          ],
+          "misses": [],
+          "stich_ok": true
+        },
+        {
+          "id": "P4_C5_L11",
+          "clear_len": 15,
+          "leiden_len": 15,
+          "subseq_ok": true,
+          "words": [
+            "προσεχομεν",
+            "ταυτα"
+          ],
+          "exact_hits": [
+            "προσεχομεν",
+            "ταυτα"
+          ],
+          "misses": [],
+          "stich_ok": true
+        },
+        {
+          "id": "P4_C5_L13",
+          "clear_len": 15,
+          "leiden_len": 15,
+          "subseq_ok": true,
+          "words": [
+            "πολλακισ",
+            "εν",
+            "τω",
+            "πο"
+          ],
+          "exact_hits": [
+            "πολλακισ",
+            "εν",
+            "τω",
+            "πο"
+          ],
+          "misses": [],
+          "stich_ok": true
+        },
+        {
+          "id": "P4_C5_L14",
+          "clear_len": 14,
+          "leiden_len": 14,
+          "subseq_ok": true,
+          "words": [
+            "ταν",
+            "ανομοια",
+            "ημασ"
+          ],
+          "exact_hits": [
+            "ταν",
+            "ανομοια",
+            "ημασ"
+          ],
+          "misses": [],
+          "stich_ok": true
+        },
+        {
+          "id": "P4_C5_L15",
+          "clear_len": 16,
+          "leiden_len": 16,
+          "subseq_ok": true,
+          "words": [
+            "του",
+            "προεθεμεθα",
+            "και"
+          ],
+          "exact_hits": [
+            "του",
+            "προεθεμεθα",
+            "και"
+          ],
+          "misses": [],
+          "stich_ok": true
+        }
+      ]
+    },
+    {
+      "id": "PHerc0172_OnVices_B",
+      "scroll": "PHerc0172",
+      "seg_id": "20250926153406",
+      "tier": "TierA_MultiModel",
+      "r_consensus": 0.72,
+      "n_models": 2,
+      "n_lines": 7,
+      "subseq_pass": 7,
+      "stich_pass": 7,
+      "concordance": [
+        {
+          "query": "δυσανασχετ",
+          "n_hits": 2,
+          "samples": [
+            "PERSEUS:Plutarch, Non posse suaviter vivi (Epicurus) :: ...ουκ εστι ταρασσονται και δυσανασχετουσι τουτων λεγομενων ωσ ...",
+            "PERSEUS:Plutarch, An recte dictum sit latenter esse v :: ...α την μεν αγνοιαν η ψυχη δυσανασχετει και παν το αφεγγεσ εξα..."
+          ]
+        },
+        {
+          "query": "διαμαρταν",
+          "n_hits": 3,
+          "samples": [
+            "DCLP:P.Herc. 224, 241, 244, 249, 259, 418, 1077A,  :: ...ν ειναι τισ λεγων ουκ αν διαμαρτανοι ρητο ρι μεγ γαρ η τοια...",
+            "PERSEUS:Diogenes Laertius, Lives of Eminent Philosoph :: ...ι των βελτιστων χρωμενοι διαμαρτανουσιν ελεγε τε οτι οι θεο...",
+            "PERSEUS:Plato, Republic :: ...οντασ ποιειν αττα ενιοτε διαμαρτανειν του εαυτοισ βελτιστου..."
+          ]
+        },
+        {
+          "query": "δεινοτητα",
+          "n_hits": 3,
+          "samples": [
+            "DCLP:P.Herc. 1506 :: ... ολιτικον την του λο γου δεινοτητα τη ν δ ενπει ρ ιαν παντω...",
+            "PERSEUS:Aristotle, Nicomachean Ethics :: ...τι δη δυναμισ ην καλουσι δεινοτητα αυτη δ εστι τοιαυτη ωστε...",
+            "PERSEUS:Plutarch, De Stoicorum repugnantiis :: ... αυτοι δηπου λεγουσι την δεινοτητα θαυμαζοντεσ τανδροσ και ..."
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "id": "0172B_R_L8",
+          "clear_len": 8,
+          "leiden_len": 8,
+          "subseq_ok": true,
+          "words": [
+            "μην",
+            "εστιν"
+          ],
+          "exact_hits": [
+            "μην",
+            "εστιν"
+          ],
+          "misses": [],
+          "stich_ok": true
+        },
+        {
+          "id": "0172B_R_L9",
+          "clear_len": 9,
+          "leiden_len": 9,
+          "subseq_ok": true,
+          "words": [
+            "δεινοτητα"
+          ],
+          "exact_hits": [
+            "δεινοτητα"
+          ],
+          "misses": [],
+          "stich_ok": true
+        },
+        {
+          "id": "0172B_R_L10",
+          "clear_len": 8,
+          "leiden_len": 8,
+          "subseq_ok": true,
+          "words": [
+            "προσεισε"
+          ],
+          "exact_hits": [],
+          "misses": [
+            "προσεισε"
+          ],
+          "stich_ok": true
+        },
+        {
+          "id": "0172B_R_L11",
+          "clear_len": 7,
+          "leiden_len": 9,
+          "subseq_ok": true,
+          "words": [
+            "διαμαρτ",
+            "αν"
+          ],
+          "exact_hits": [
+            "αν"
+          ],
+          "misses": [
+            "διαμαρτ"
+          ],
+          "stich_ok": true
+        },
+        {
+          "id": "0172B_R_L12",
+          "clear_len": 10,
+          "leiden_len": 14,
+          "subseq_ok": true,
+          "words": [
+            "δυσανασχετ",
+            "ουντ"
+          ],
+          "exact_hits": [
+            "ουντ"
+          ],
+          "misses": [
+            "δυσανασχετ"
+          ],
+          "stich_ok": true
+        },
+        {
+          "id": "0172B_L_L9",
+          "clear_len": 7,
+          "leiden_len": 9,
+          "subseq_ok": true,
+          "words": [
+            "τη",
+            "αιτιαν"
+          ],
+          "exact_hits": [
+            "τη",
+            "αιτιαν"
+          ],
+          "misses": [],
+          "stich_ok": true
+        },
+        {
+          "id": "0172B_L_L11",
+          "clear_len": 10,
+          "leiden_len": 13,
+          "subseq_ok": true,
+          "words": [
+            "και",
+            "τησ",
+            "αναγ",
+            "κησ"
+          ],
+          "exact_hits": [
+            "και",
+            "τησ",
+            "αναγ",
+            "κησ"
+          ],
+          "misses": [],
+          "stich_ok": true
+        }
+      ]
+    },
+    {
+      "id": "PHerc0172_OnVices_A",
+      "scroll": "PHerc0172",
+      "seg_id": "20251107110950",
+      "tier": "TierA_MultiModel",
+      "r_consensus": 0.68,
+      "n_models": 2,
+      "n_lines": 6,
+      "subseq_pass": 6,
+      "stich_pass": 6,
+      "concordance": [
+        {
+          "query": "αγριοτητ",
+          "n_hits": 2,
+          "samples": [
+            "DCLP:P.Herc. 225, 411, 424, 1094, 1497, 1572, 1575 :: ... ν μαλαττομε νων και τησ αγριοτητοσ α φαιρουμ ε νησ υπερευ...",
+            "PERSEUS:Plato, Republic :: ...οσ δε η δ οσ περι λεγεισ αγριοτητοσ τε και σκληροτητοσ και..."
+          ]
+        },
+        {
+          "query": "εκ μακρου",
+          "n_hits": 1,
+          "samples": [
+            "PERSEUS:Aristotle, Metaphysics :: ...του μικρου ποιουσιν οιον εκ μακρου μεν και βραχεοσ τα μηκη ..."
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "id": "0172A_L6",
+          "clear_len": 10,
+          "leiden_len": 10,
+          "subseq_ok": true,
+          "words": [
+            "θεντοσ",
+            "ευσυ"
+          ],
+          "exact_hits": [
+            "θεντοσ"
+          ],
+          "misses": [
+            "ευσυ"
+          ],
+          "stich_ok": true
+        },
+        {
+          "id": "0172A_L7",
+          "clear_len": 11,
+          "leiden_len": 11,
+          "subseq_ok": true,
+          "words": [
+            "παντωσ",
+            "δεινο"
+          ],
+          "exact_hits": [
+            "παντωσ",
+            "δεινο"
+          ],
+          "misses": [],
+          "stich_ok": true
+        },
+        {
+          "id": "0172A_L8",
+          "clear_len": 7,
+          "leiden_len": 9,
+          "subseq_ok": true,
+          "words": [
+            "αλ",
+            "λοτριωτ"
+          ],
+          "exact_hits": [
+            "αλ"
+          ],
+          "misses": [
+            "λοτριωτ"
+          ],
+          "stich_ok": true
+        },
+        {
+          "id": "0172A_L9",
+          "clear_len": 8,
+          "leiden_len": 8,
+          "subseq_ok": true,
+          "words": [
+            "εκ",
+            "μακρου"
+          ],
+          "exact_hits": [
+            "εκ",
+            "μακρου"
+          ],
+          "misses": [],
+          "stich_ok": true
+        },
+        {
+          "id": "0172A_L11",
+          "clear_len": 11,
+          "leiden_len": 12,
+          "subseq_ok": true,
+          "words": [
+            "αγριοτητ",
+            "παν"
+          ],
+          "exact_hits": [
+            "παν"
+          ],
+          "misses": [
+            "αγριοτητ"
+          ],
+          "stich_ok": true
+        },
+        {
+          "id": "0172A_L12",
+          "clear_len": 13,
+          "leiden_len": 13,
+          "subseq_ok": true,
+          "words": [
+            "πωσ",
+            "δικαιασ",
+            "ανε"
+          ],
+          "exact_hits": [
+            "πωσ",
+            "δικαιασ",
+            "ανε"
+          ],
+          "misses": [],
+          "stich_ok": true
+        }
+      ]
+    },
+    {
+      "id": "PHerc0139_OnGods_A",
+      "scroll": "PHerc0139",
+      "seg_id": "20250223000000",
+      "tier": "TierA_MultiModel",
+      "r_consensus": 0.68,
+      "n_models": 2,
+      "n_lines": 3,
+      "subseq_pass": 3,
+      "stich_pass": 3,
+      "concordance": [
+        {
+          "query": "φησιν την",
+          "n_hits": 2,
+          "samples": [
+            "DCLP:P.Herc. 229, 242, 243, 247, 248, 433, 437, 44 :: ... στησιμ βρο τοσ τεκουσαν φησιν την γ ην αρτε μιν εκβαλειν ε...",
+            "PERSEUS:Aristotle, Rhetoric :: ...αλφεσιβοιασ πωσ υπολαβων φησιν την μεν θανειν εκριναν εμε δ..."
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "id": "0139A_L4",
+          "clear_len": 15,
+          "leiden_len": 15,
+          "subseq_ok": true,
+          "words": [
+            "ερουσιν",
+            "φησιν",
+            "την"
+          ],
+          "exact_hits": [
+            "ερουσιν",
+            "φησιν",
+            "την"
+          ],
+          "misses": [],
+          "stich_ok": true
+        },
+        {
+          "id": "0139A_L5",
+          "clear_len": 6,
+          "leiden_len": 6,
+          "subseq_ok": true,
+          "words": [
+            "εδομεν"
+          ],
+          "exact_hits": [],
+          "misses": [
+            "εδομεν"
+          ],
+          "stich_ok": true
+        },
+        {
+          "id": "0139A_L7",
+          "clear_len": 9,
+          "leiden_len": 10,
+          "subseq_ok": true,
+          "words": [
+            "κατα",
+            "υντα"
+          ],
+          "exact_hits": [
+            "κατα",
+            "υντα"
+          ],
+          "misses": [],
+          "stich_ok": true
+        }
+      ]
+    },
+    {
+      "id": "PHerc0139_OnGods_B",
+      "scroll": "PHerc0139",
+      "seg_id": "20260206000001",
+      "tier": "TierA_MultiModel",
+      "r_consensus": 0.75,
+      "n_models": 2,
+      "n_lines": 2,
+      "subseq_pass": 2,
+      "stich_pass": 2,
+      "concordance": [],
+      "lines": [
+        {
+          "id": "0139B_L2",
+          "clear_len": 10,
+          "leiden_len": 10,
+          "subseq_ok": true,
+          "words": [
+            "απι",
+            "ειω",
+            "δε",
+            "τα"
+          ],
+          "exact_hits": [
+            "απι",
+            "ειω",
+            "δε",
+            "τα"
+          ],
+          "misses": [],
+          "stich_ok": true
+        },
+        {
+          "id": "0139B_L3",
+          "clear_len": 12,
+          "leiden_len": 12,
+          "subseq_ok": true,
+          "words": [
+            "ομενουσ",
+            "αυτου"
+          ],
+          "exact_hits": [
+            "ομενουσ",
+            "αυτου"
+          ],
+          "misses": [],
+          "stich_ok": true
+        }
+      ]
+    },
+    {
+      "id": "PHerc1447_WrapsAB",
+      "scroll": "PHerc1447",
+      "seg_id": "20250702235910+20260928183143",
+      "tier": "TierA_MultiModel",
+      "r_consensus": 0.8,
+      "n_models": 3,
+      "n_lines": 3,
+      "subseq_pass": 3,
+      "stich_pass": 3,
+      "concordance": [],
+      "lines": [
+        {
+          "id": "1447A_L2",
+          "clear_len": 4,
+          "leiden_len": 4,
+          "subseq_ok": true,
+          "words": [
+            "τει"
+          ],
+          "exact_hits": [
+            "τει"
+          ],
+          "misses": [],
+          "stich_ok": true
+        },
+        {
+          "id": "1447B_L2",
+          "clear_len": 4,
+          "leiden_len": 4,
+          "subseq_ok": true,
+          "words": [
+            "παρι"
+          ],
+          "exact_hits": [
+            "παρι"
+          ],
+          "misses": [],
+          "stich_ok": true
+        },
+        {
+          "id": "1447B_L4",
+          "clear_len": 6,
+          "leiden_len": 6,
+          "subseq_ok": true,
+          "words": [
+            "υλαχα"
+          ],
+          "exact_hits": [],
+          "misses": [
+            "υλαχα"
+          ],
+          "stich_ok": true
+        }
+      ]
+    },
+    {
+      "id": "PHerc0343P_WrapA",
+      "scroll": "PHerc0343P",
+      "seg_id": "20250511003658",
+      "tier": "TierA_MultiModel",
+      "r_consensus": 0.59,
+      "n_models": 3,
+      "n_lines": 2,
+      "subseq_pass": 2,
+      "stich_pass": 2,
+      "concordance": [],
+      "lines": [
+        {
+          "id": "0343P_L1",
+          "clear_len": 3,
+          "leiden_len": 3,
+          "subseq_ok": true,
+          "words": [
+            "λεπ"
+          ],
+          "exact_hits": [
+            "λεπ"
+          ],
+          "misses": [],
+          "stich_ok": true
+        },
+        {
+          "id": "0343P_L2",
+          "clear_len": 4,
+          "leiden_len": 4,
+          "subseq_ok": true,
+          "words": [
+            "σι"
+          ],
+          "exact_hits": [
+            "σι"
+          ],
+          "misses": [],
+          "stich_ok": true
+        }
+      ]
+    },
+    {
+      "id": "PHerc0500P2_TierA",
+      "scroll": "PHerc0500P2",
+      "seg_id": "20250628074500",
+      "tier": "TierA_MultiModel",
+      "r_consensus": 0.66,
+      "n_models": 2,
+      "n_lines": 2,
+      "subseq_pass": 2,
+      "stich_pass": 2,
+      "concordance": [
+        {
+          "query": "ετι τησ",
+          "n_hits": 2,
+          "samples": [
+            "DCLP:P.Herc. 1021 :: ...ι συ νειπειν χαλεπ οσ χαλετι τησαι και πικροσ η ν τ ο σκω...",
+            "PERSEUS:Diogenes Laertius, Lives of Eminent Philosoph :: ...εν οταν δε μη αλγωμεν ουκετι τησ ηδονησ δεομεθα και δια τ..."
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "id": "0500P2_L2",
+          "clear_len": 6,
+          "leiden_len": 6,
+          "subseq_ok": true,
+          "words": [
+            "ετι",
+            "τησ"
+          ],
+          "exact_hits": [
+            "ετι",
+            "τησ"
+          ],
+          "misses": [],
+          "stich_ok": true
+        },
+        {
+          "id": "0500P2_L3",
+          "clear_len": 3,
+          "leiden_len": 3,
+          "subseq_ok": true,
+          "words": [
+            "τη"
+          ],
+          "exact_hits": [
+            "τη"
+          ],
+          "misses": [],
+          "stich_ok": true
+        }
+      ]
+    },
+    {
+      "id": "PHerc1667_InnerA",
+      "scroll": "PHerc1667",
+      "seg_id": "20251212185248",
+      "tier": "TierB_Preliminary",
+      "r_consensus": 0.42,
+      "n_models": 2,
+      "n_lines": 4,
+      "subseq_pass": 4,
+      "stich_pass": 4,
+      "concordance": [
+        {
+          "query": "ου προσδε",
+          "n_hits": 3,
+          "samples": [
+            "DCLP:P.Herc. 1065 :: ...ανθρω πον ουχ ενεκεν τουτου προσδε ξομεθ οτι κα ρφην α νθρω...",
+            "DCLP:P.Herc. 220, 451, 1078/1080, 1669, 1693 :: ...αι τα πολλα τ ο υ τοιου του προσδειτ α ι χαρα κτηροσ α λλ ο...",
+            "DCLP:P.Herc. 225, 411, 424, 1094, 1497, 1572, 1575 :: ...ιεψευσμενον εδει ξα μ εν ου προσδεξομεθα ο τοισ ε π ιφ τη ν..."
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "id": "1667IA_L1",
+          "clear_len": 5,
+          "leiden_len": 5,
+          "subseq_ok": true,
+          "words": [
+            "ουδεν"
+          ],
+          "exact_hits": [
+            "ουδεν"
+          ],
+          "misses": [],
+          "stich_ok": true
+        },
+        {
+          "id": "1667IA_L2",
+          "clear_len": 5,
+          "leiden_len": 6,
+          "subseq_ok": true,
+          "words": [
+            "ηδονη"
+          ],
+          "exact_hits": [
+            "ηδονη"
+          ],
+          "misses": [],
+          "stich_ok": true
+        },
+        {
+          "id": "1667IA_L3",
+          "clear_len": 8,
+          "leiden_len": 13,
+          "subseq_ok": true,
+          "words": [
+            "ου",
+            "προσδε",
+            "χεται"
+          ],
+          "exact_hits": [
+            "ου",
+            "προσδε",
+            "χεται"
+          ],
+          "misses": [],
+          "stich_ok": true
+        },
+        {
+          "id": "1667IA_L4",
+          "clear_len": 5,
+          "leiden_len": 6,
+          "subseq_ok": true,
+          "words": [
+            "υτελε"
+          ],
+          "exact_hits": [],
+          "misses": [
+            "υτελε"
+          ],
+          "stich_ok": true
+        }
+      ]
+    },
+    {
+      "id": "PHerc1667_InnerB",
+      "scroll": "PHerc1667",
+      "seg_id": "20251223230000",
+      "tier": "TierB_Preliminary",
+      "r_consensus": 0.39,
+      "n_models": 2,
+      "n_lines": 3,
+      "subseq_pass": 3,
+      "stich_pass": 3,
+      "concordance": [
+        {
+          "query": "τα ποιειν",
+          "n_hits": 3,
+          "samples": [
+            "DCLP:P.Herc. 229, 242, 243, 247, 248, 433, 437, 44 :: ...ν αλλα τ τ α μικρα τ ενοντα ποιειν τ ο εξ αφροσ υνησ τη σ κ...",
+            "DCLP:P.Herc. 1424 :: ... ικανοσ α υ τωι τα τοι αυτα ποιειν μεχρι τη σ α ρ κουσησ χρ...",
+            "DCLP:P.Herc. 425, 1079, 1086, 1580, 1674 :: ...ωσπερ ορω ν διακουουσιν ντα ποιειν ισωστε και του σω τεωσ ε..."
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "id": "1667IB_L1",
+          "clear_len": 7,
+          "leiden_len": 7,
+          "subseq_ok": true,
+          "words": [
+            "κατα",
+            "των"
+          ],
+          "exact_hits": [
+            "κατα",
+            "των"
+          ],
+          "misses": [],
+          "stich_ok": true
+        },
+        {
+          "id": "1667IB_L7",
+          "clear_len": 10,
+          "leiden_len": 10,
+          "subseq_ok": true,
+          "words": [
+            "μεν",
+            "εισ",
+            "προσ"
+          ],
+          "exact_hits": [
+            "μεν",
+            "εισ",
+            "προσ"
+          ],
+          "misses": [],
+          "stich_ok": true
+        },
+        {
+          "id": "1667IB_L8",
+          "clear_len": 14,
+          "leiden_len": 14,
+          "subseq_ok": true,
+          "words": [
+            "τα",
+            "ποιειν",
+            "μειναν"
+          ],
+          "exact_hits": [
+            "τα",
+            "ποιειν",
+            "μειναν"
+          ],
+          "misses": [],
+          "stich_ok": true
+        }
+      ]
+    }
+  ],
+  "lexicon_exact_pct": 92.9,
+  "lexicon_stem_pct": 99.4
+}

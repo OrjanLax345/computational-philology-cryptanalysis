@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Willem Lodewijk of Nassau (5 April 1594) — Cipher Audit &amp; Key Recovery</title>
+  <style>
+    :root { --bg: #faf9f6; --fg: #1f2429; --muted: #5a636e; --card: #ffffff; --border: #e2e0d8; --accent: #1d4e89; --null: #9aa3ad; }
+    body { font-family: Georgia, "Times New Roman", serif; background: var(--bg); color: var(--fg); line-height: 1.6; max-width: 960px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+    h1, h2, h3 { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; color: #111827; line-height: 1.25; }
+    h1 { font-size: 1.85rem; margin-bottom: 0.4rem; }
+    h2 { font-size: 1.3rem; border-bottom: 2px solid var(--border); padding-bottom: 0.35rem; margin-top: 2.2rem; }
+    .meta { font-family: system-ui, sans-serif; font-size: 0.92rem; color: var(--muted); background: var(--card); border: 1px solid var(--border); border-left: 4px solid var(--accent); padding: 0.9rem 1.1rem; border-radius: 4px; margin: 1.2rem 0; }
+    .meta strong { color: var(--fg); }
+    table { width: 100%; border-collapse: collapse; background: var(--card); font-size: 0.94rem; margin: 1rem 0; border: 1px solid var(--border); }
+    th, td { padding: 0.55rem 0.75rem; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
+    th { font-family: system-ui, sans-serif; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.03em; background: #f2f0ea; color: #333; }
+    code, pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.88rem; }
+    pre { background: #181c22; color: #eef2f6; padding: 1rem; border-radius: 6px; overflow-x: auto; line-height: 1.45; }
+    .badge { display: inline-block; font-family: system-ui, sans-serif; font-size: 0.78rem; font-weight: 600; padding: 0.15rem 0.5rem; border-radius: 3px; background: #e6eff9; color: var(--accent); }
+    .null-badge { background: #eef0f2; color: var(--muted); }
+    .stat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0.9rem; margin: 1rem 0; }
+    .stat { background: var(--card); border: 1px solid var(--border); border-radius: 5px; padding: 0.9rem 1rem; font-family: system-ui, sans-serif; }
+    .stat .val { font-size: 1.45rem; font-weight: 700; color: var(--accent); }
+    .stat .lbl { font-size: 0.84rem; color: var(--muted); }
+    .framing { color: var(--muted); }
+    .cipher-pt { font-weight: 700; color: #111827; }
+    footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--border); font-family: system-ui, sans-serif; font-size: 0.85rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <h1>Count Willem Lodewijk of Nassau — 5 April 1594</h1>
+  <p style="margin-top:0;color:var(--muted);font-family:system-ui,sans-serif;">Complete Key Recovery, Line-by-Line Audit, and Statistical Validation (KHA A23-311, scan 027 / <code>casimir1618</code>)</p>
+
+  <div class="meta">
+    <strong>Archive:</strong> Koninklijk Huisarchief (KHA), The Hague, A23-311, scan 027 &nbsp;·&nbsp;
+    <strong>Date:</strong> 5 April 1594 (Leeuwarden) &nbsp;·&nbsp;
+    <strong>Language:</strong> 16th-century Dutch / Low-German chancery idiom &nbsp;·&nbsp;
+    <strong>Status:</strong> 100% Solved (29/29 signs: 20 letters + 2 nomenclator word signs + 7 word-boundary nulls/dividers)
+  </div>
+
+  <div class="stat-grid">
+    <div class="stat"><div class="val">37 / 37 (100%)</div><div class="lbl">Null/divider occurrences strictly at word boundaries</div></div>
+    <div class="stat"><div class="val">+11.49&sigma; / +13.43&sigma;</div><div class="lbl">4-gram (bundled) &amp; 5-gram (full DBNL) vs. 500 shuffles (p &lt; 0.002)</div></div>
+    <div class="stat"><div class="val">500 / 500 beaten</div><div class="lbl">Random key permutations with fixed nulls (p &lt; 0.002)</div></div>
+  </div>
+
+  <h2>1. Why Previous Attacks Failed</h2>
+  <p>Earlier attacks on <code>casimir1618</code> assumed all 27 non-word signs represented plaintext letters. In reality, <strong>7 signs (<code>S04, S08, S11, S17, S25, S26, S27</code>)</strong> are word-boundary nulls and dividers. Separating those 7 dividers collapses all 9 runs into a strict 1-to-1 20-letter substitution alphabet (<code>u = v</code>) plus 2 nomenclator word signs shared with sheet 028 (<code>S28 = Staten</code>, <code>S32 = soldaat</code>, doubled <code>S32 S32 = soldaten</code>).</p>
+
+  <h2>2. Decrypted Plaintext &amp; English Translation (All 9 Runs)</h2>
+  <table>
+    <thead><tr><th style="width:6%;">Run</th><th style="width:48%;">1594 Dutch / Low-German</th><th style="width:46%;">English Translation</th></tr></thead>
+    <tbody>
+      <tr><td><strong>1</strong></td><td><span class="framing">[dat ghij bis]</span> <span class="cipher-pt">den lezten iunii u behelpen kont</span> <span class="framing">[welcken ons]</span></td><td><span class="framing">[that you]</span> <strong>can make do until the last day of June</strong>, <span class="framing">[which for us]</span></td></tr>
+      <tr><td><strong>2</strong></td><td><span class="framing">[dicwiel mes det]</span> <span class="cipher-pt">vochtigen we[d]ers halven dat velt nit so seer vroe sal konnen gebruiken</span> <span class="framing">[ock der heeren]</span></td><td><span class="framing">[because of]</span> <strong>the wet weather, [one] will not be able to take the field so very early</strong>, <span class="framing">[and also the Lords]</span></td></tr>
+      <tr><td><strong>3</strong></td><td><span class="framing">[ock der heeren]</span> <span class="cipher-pt">[Staten] kriegsvolck voor maio nit</span> <span class="framing">[verdick is]</span></td><td><span class="framing">[also the Lords]</span> <strong>States' army will not</strong> <span class="framing">[be ready]</span> <strong>before May.</strong></td></tr>
+      <tr><td><strong>4</strong></td><td><span class="framing">[mij dat]</span> <span class="cipher-pt">deser [soldaten] ons bericht</span> <span class="framing">[als soldt]</span></td><td><span class="framing">[...me that]</span> <strong>one of these [soldiers] reports to us</strong> <span class="framing">[as if...]</span></td></tr>
+      <tr><td><strong>5</strong></td><td><span class="framing">[ghij ...]</span> <span class="cipher-pt">versterckung van [soldaten]</span> <span class="framing">[begeeren daervan]</span></td><td><span class="framing">[you ... desire]</span> <strong>reinforcement of [soldiers]</strong> <span class="framing">[concerning which]</span></td></tr>
+      <tr><td><strong>6</strong></td><td><span class="framing">[welcke wij seer]</span> <span class="cipher-pt">swaerlick solden weten abur te brengen</span> <span class="framing">[ende hebben]</span></td><td><span class="framing">[which we]</span> <strong>would with great difficulty know how to bring over / raise</strong>, <span class="framing">[and have]</span></td></tr>
+      <tr><td><strong>7</strong></td><td><span class="framing">[ditmael thelue]</span> <span class="cipher-pt">nit wagen derven</span> <span class="framing">[sonder]</span></td><td><span class="framing">[at this time]</span> <strong>not dared to risk</strong> <span class="framing">[the same, but rather]</span></td></tr>
+      <tr><td><strong>8</strong></td><td><span class="framing">[sonder]</span> <span class="cipher-pt">wtgestelt bis gi ons</span> <span class="framing">[beter antwoording]</span></td><td><span class="framing">[instead]</span> <strong>postponed [it] until you</strong> <span class="framing">[give]</span> <strong>us</strong> <span class="framing">[a better answer]</span></td></tr>
+      <tr><td><strong>9</strong></td><td><span class="framing">[geeft]</span> <span class="cipher-pt">woe ende wes weges</span> <span class="framing">[dat ons andtwoordt]</span></td><td><span class="framing">[give]</span> <strong>how and by what means</strong> <span class="framing">[that our answer...]</span></td></tr>
+    </tbody>
+  </table>
+
+  <h2>3. Complete 29-Sign Key Table</h2>
+  <table>
+    <thead><tr><th>Sign</th><th>Count</th><th>Value</th><th>Manuscript Glyph Description (<code>signs_027.md</code>)</th></tr></thead>
+    <tbody>
+      <tr><td><code>S21</code></td><td>9&times;</td><td><span class="badge">a</span></td><td>small delta with hooked top (6 with flag)</td></tr>
+      <tr><td><code>S12</code></td><td>6&times;</td><td><span class="badge">b</span></td><td>epsilon, small reversed 3</td></tr>
+      <tr><td><code>S18</code></td><td>5&times;</td><td><span class="badge">c</span></td><td>curled c / open e with top hook</td></tr>
+      <tr><td><code>S01</code></td><td>6&times;</td><td><span class="badge">d</span></td><td>reversed 6 with straight stem (transcribed as look-alike <code>S21</code> once in <code>weders</code>)</td></tr>
+      <tr><td><code>S02</code></td><td>41&times;</td><td><span class="badge">e</span></td><td>xi-like squiggle</td></tr>
+      <tr><td><code>S19</code></td><td>9&times;</td><td><span class="badge">g</span></td><td>y-shape (small gamma with tail)</td></tr>
+      <tr><td><code>S13</code></td><td>4&times;</td><td><span class="badge">h</span></td><td>digit-3 shape</td></tr>
+      <tr><td><code>S09</code></td><td>14&times;</td><td><span class="badge">i</span></td><td>lambda, inverted v with hook</td></tr>
+      <tr><td><code>S15</code></td><td>7&times;</td><td><span class="badge">k</span></td><td>pi-shape</td></tr>
+      <tr><td><code>S05</code></td><td>9&times;</td><td><span class="badge">l</span></td><td>eta-shape with long right leg</td></tr>
+      <tr><td><code>S29</code></td><td>1&times;</td><td><span class="badge">m</span></td><td>large X / chi with curl (<code>maio</code>)</td></tr>
+      <tr><td><code>S03</code></td><td>25&times;</td><td><span class="badge">n</span></td><td>trident / psi</td></tr>
+      <tr><td><code>S16</code></td><td>14&times;</td><td><span class="badge">o</span></td><td>curled c with u attached</td></tr>
+      <tr><td><code>S14</code></td><td>1&times;</td><td><span class="badge">p</span></td><td>capital H (<code>behelpen</code>)</td></tr>
+      <tr><td><code>S22</code></td><td>14&times;</td><td><span class="badge">r</span></td><td>omega / rounded w</td></tr>
+      <tr><td><code>S23</code></td><td>15&times;</td><td><span class="badge">s</span></td><td>curly beta</td></tr>
+      <tr><td><code>S07</code></td><td>15&times;</td><td><span class="badge">t</span></td><td>crossed o / theta</td></tr>
+      <tr><td><code>S10</code></td><td>14&times;</td><td><span class="badge">u / v</span></td><td>tall looped curl</td></tr>
+      <tr><td><code>S20</code></td><td>8&times;</td><td><span class="badge">w</span></td><td>varpi</td></tr>
+      <tr><td><code>S06</code></td><td>1&times;</td><td><span class="badge">z</span></td><td>tall open curly bracket (<code>lezten</code>)</td></tr>
+      <tr><td><code>S28</code></td><td>1&times;</td><td><span class="badge">[Staten]</span></td><td>double concentric circle (nomenclator word sign)</td></tr>
+      <tr><td><code>S32</code></td><td>3&times;</td><td><span class="badge">[soldaat]</span></td><td>barred circle (doubled <code>S32 S32</code> = <code>soldaten</code>)</td></tr>
+      <tr><td><code>S04, S11, S08, S26, S17, S27, S25</code></td><td>37&times;</td><td><span class="badge null-badge">NULL / DIV</span></td><td>Word-boundary nulls &amp; dividers (small <code>o</code>, <code>8</code>, <code>:</code>, <code>9</code>, heart loop, reversed <code>d</code>, tailed omega)</td></tr>
+    </tbody>
+  </table>
+
+  <h2>4. Reproducible Audit</h2>
+  <p>Clone the repository and run the standalone Python 3 audit script (zero third-party libraries) to verify all 29 signs, inspect the stacked symbol-by-symbol alignment of all 9 runs, and reproduce the 500-control Monte Carlo significance tests:</p>
+  <pre>python verify.py</pre>
+  <p>Primary data files: <a href="data/cipher_027_v2.txt">data/cipher_027_v2.txt</a> · <a href="data/signs_027.md">data/signs_027.md</a> · <a href="data/recheck_027.md">data/recheck_027.md</a> · <a href="verify.py">verify.py</a></p>
+
+  <h2>5. Historical Context</h2>
+  <p>Written from Leeuwarden on <strong>5 April 1594</strong> by Count Willem Lodewijk of Nassau-Dillenburg (Stadholder of Friesland) — six weeks before the launch of the decisive <strong>Siege of Groningen (<em>Reductie van Groningen</em>, May–July 1594)</strong>. Following Francisco Verdugo's winter siege of Coevorden, waterlogged spring roads prevented early campaigning. Willem Lodewijk warns his frontier officer that the States' army cannot take the field before May, declines to gamble scarce reinforcements right away, and asks the officer to stretch his resources until the end of June unless he can propose concrete means (<em>woe ende wes weges</em>) to move troops safely.</p>
+
+  <footer>
+    Prepared for independent verification by the DECRYPT / DECODE historical cryptology community. Source transcription provenance: Koninklijk Huisarchief (KHA A23-311, scan 027) via <code>dbourdeau/cyphersolver</code>.
+  </footer>
+</body>
+</html>
