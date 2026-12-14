@@ -23,8 +23,8 @@ def check_markdown_hygiene_and_links():
             if re.search(r"C:[\\/]+Users[\\/]+kabel|file:///", txt, re.I):
                 leaked.append(rel_fp)
 
-            # Check every embedded image ![...](path)
-            for m in re.finditer(r"!\[[^\]]*\]\(([^)]+)\)", txt):
+            # Check every embedded image ![...](path) (even if alt text had brackets)
+            for m in re.finditer(r"!\[[^\n]+\]\(([^)\n]+)\)", txt):
                 target = m.group(1).strip()
                 if target.startswith(("http://", "https://")):
                     continue
