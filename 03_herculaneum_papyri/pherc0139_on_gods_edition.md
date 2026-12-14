@@ -25,19 +25,18 @@
 
 ## 2. Multi-Model `1.129 µm` Exhibition Plates (2× Zoomed)
 
-````carousel
-![G0 (20250223000000, span=3425, r=0.68) — ]έρουσιν φησὶν τὴν](./herculaneum_plates/exh_0139_OnGods_A.png)
-<!-- slide -->
-![G2 (20260318000000, span=3120, r=0.74, 2x zoom) — ]μορ̣φον αὐτοῖ[ς] / τῆς θε[ίας]](./herculaneum_plates/0139_Z_G2_morphon.png)
-<!-- slide -->
-![G3 (20260206000001, span=3042, r=0.75, 2x zoom) — ἀπι[...]ειω δὲ τὰ / ]ομένῳ τοῦ](./herculaneum_plates/0139_Z_G3_autou.png)
-<!-- slide -->
-![G4 (20260325000000, span=2964, r=0.70, 2x zoom) — οὐχ ἧτ[τ]α / λεγόντων](./herculaneum_plates/0139_Z_G4_mid.png)
-<!-- slide -->
+![G0 (20250223000000, span=3425, r=0.68) — )έρουσιν φησὶν τὴν](plates/exh_0139_OnGods_A.png)
+
+![G2 (20260318000000, span=3120, r=0.74, 2x zoom) — )μορ̣φον αὐτοῖ(ς) / τῆς θε(ίας)](plates/0139_Z_G2_morphon.png)
+
+![G3 (20260206000001, span=3042, r=0.75, 2x zoom) — ἀπι(...)ειω δὲ τὰ / )ομένῳ τοῦ](plates/0139_Z_G3_autou.png)
+
+![G4 (20260325000000, span=2964, r=0.70, 2x zoom) — οὐχ ἧτ(τ)α / λεγόντων](plates/0139_Z_G4_mid.png)
+
 ![G6 (20250831000000, span=2781, r=0.67, 2x zoom) — εἰ φη[σὶν] / τινὸ[ς] κατ` / περὶ τοῦ`
-<!-- slide -->
+
 ![G8 (20250108000005, span=2387, r=0.66) — ]έχοντα` / γινομένων`
-````
+
 
 ---
 

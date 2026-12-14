@@ -38,11 +38,10 @@ Fusing all 13 previously uninspected wraps of `PHerc. 9B` across **3 independent
 - **Remaining 12 Wraps (`W01–W03, W05–W09, W15–W18`):** Confirmed via visual atlas to contain only fragmented traces or papyrus noise — **zero hidden readable columns remain in the current 18-segment release of `PHerc. 9B`**.
 - **Opisthograph (Recto vs. Verso) Verdict:** Although `P.Herc. 9` is one of only ~8 cataloged Herculaneum *opisthographs* (rolls carrying text on both recto and verso), side-by-side normal vs. horizontally-mirrored inspection of `W12` and uniform interline pitch across all legible inner wraps (`5.81–6.32 mm`, median **`6.01 mm`**) prove that **all 6 readable inner-core wraps of `PHerc. 9B` are normal, single-scribe recto text**. The documented *verso* text must sit outside the currently segmented inner core (on the unrolled *cornici* in Naples or unsegmented outer wraps).
 
-````carousel
-![PHerc. 9B W12 (20250919131352) Recto vs Mirrored Verso Check — crystal-clear ]ον ἐ[πι]νοήσεις on L7](./herculaneum_plates/exh_9B_W12_recto_verso.png)
-<!-- slide -->
+![PHerc. 9B W12 (20250919131352) Recto vs Mirrored Verso Check — crystal-clear )ον ἐ(πι)νοήσεις on L7](plates/exh_9B_W12_recto_verso.png)
+
 ![PHerc. 9B All 13 Remaining Wraps 3-Model UHD Atlas — confirming W12 as the sole additional readable wrap](plates/exh_9B_remaining13_atlas.png)
-````
+
 
 **Audited Diplomatic & Leiden Edition — `PHerc. 9B` `W12` (`20250919131352`, Tier A, `r = 0.68`):**
 | Line | Diplomatic Clear | Leiden Text | Notes / Parallels |
@@ -72,13 +71,12 @@ We indexed **256 Herculaneum/Epicurean DCLP TEI-XML papyri** (`github.com/papyri
 ### 3.1 `PHercParis4` — June 2026 `1.129 µm` 7-Column Wrap (`20260623142658`, Tier A, `r = 0.81`)
 Fused from `mrg-1um` × `new_canon` (and cross-verified on `20231012184424`, `r = 0.85`), serving as our gold-standard **30-line calibration benchmark** on Philodemus's treatise *On Pleasure & Scarcity*:
 
-````carousel
 ![PHercParis4 Col 3 — θεωρηθήσεται / δίδωσιν τὴν ἡδονήν / οὐ μὴν θάτερον ὥσπερ](plates/exh_Paris4_Col3.png)
-<!-- slide -->
+
 ![PHercParis4 Col 4 — παραλογισθησόμεθα / κινηθῆναι δι᾽ αὐτὸ τὸ σπάνιον / πρᾶγμα ὑπεροχήν](plates/exh_Paris4_Col4.png)
-<!-- slide -->
+
 ![PHercParis4 Col 5 — χρόνον προσκαρτεροῦμεν τούτῳ μᾶλλον ἢ θατέρῳ / τῷ ποιεῖν ὑπεροχήν](plates/exh_Paris4_Col5.png)
-````
+
 
 - **Col 3 Highlights (`9/9` audited):** `θεωρηθήσεται δὲ τὰ` ... `]ως πότερον ὅταν παρῇ πολλὰ [κα]ὶ δεύτερον ἡ φύσις ἡδονὰ[ς]` ... `οἱ τούτῳ πολλάκις ... δίδωσιν τὴν ἡδονήν· οὐ μὴν θάτερον ὥσπερ` ... `τοσοῦθ᾽ ἐν ἐλάττω τέρψιν κ[αὶ] αὐτὸν` (*"...it will be observed ... whether when many things are present, and secondly nature [provides] pleasures ... gives pleasure; not indeed the other, just as ... so much less delight..."*).
 - **Col 4 Highlights (`13/13` audited):** `παραλογισθησόμεθα ὡς ὑπεροχὴν οὖ[σα]ν τοῦ ... ὥσπερ οὕτω καὶ εὐλ[όγως]· βαίνει γὰρ ἐνίοτε ἐκ τοῦ κινηθῆναι δι᾽ αὐτὸ τὸ σπάνιον ἢ ... πρᾶγμα ὑπεροχὴν ἔχειν καὶ ἡδονὴν νομίζειν ἐπὶ ... ὡς πρὸς αὐτό ἐστιν· γὰρ ὅτε τις σπάνιον ... μὲν τοῦ μένοντος ... σπάνιοι καὶ εὐτελε[ῖς]` (*"...we will be led astray by false reasoning [into supposing] there is a superiority ... for it happens sometimes from being moved simply by the rare/scarce thing itself to suppose that the thing possesses superiority and pleasure ... scarce and simple/inexpensive..."*).
@@ -89,11 +87,10 @@ Fused from `mrg-1um` × `new_canon` (and cross-verified on `20231012184424`, `r 
 ### 3.2 `PHerc0172` — Untouched Multi-Column Pages of *Philodemus, On Vices Book 1* (Tier A, `r = 0.68–0.72`)
 Fused from `timesformer-nov19` × `july_retreat` on two previously unread multi-column pages (`20250926153406` & `20251107110950`, `13/13` lines audited):
 
-````carousel
-![PHerc0172 On Vices B (20250926153406, r=0.72) — δεινότητα, διαμαρτ[άν-], δυσανασχετ[οῦντ-]](./herculaneum_plates/exh_0172_OnVices_B.png)
-<!-- slide -->
-![PHerc0172 On Vices A (20251107110950, r=0.68) — ἐκ μακροῦ, ἀγριότητ[α], πῶς δικαίας](./herculaneum_plates/exh_0172_OnVices_A.png)
-````
+![PHerc0172 On Vices B (20250926153406, r=0.72) — δεινότητα, διαμαρτ(άν-), δυσανασχετ(οῦντ-)](plates/exh_0172_OnVices_B.png)
+
+![PHerc0172 On Vices A (20251107110950, r=0.68) — ἐκ μακροῦ, ἀγριότητ(α), πῶς δικαίας](plates/exh_0172_OnVices_A.png)
+
 
 - **`0172_OnVices_B` (`20250926153406`, `r = 0.72`, `7/7` audited):**
   - Right Col: `]μὴν ἐστίν` / **`δεινότητα`** (*"cleverness/vehemence"*) / `προσεισε[` / **`διαμαρτ[άν-]`** (*"to err grievously"*) / **`δυσανασχετ[οῦντ-]`** (*"deeply vexed / intolerant"* — rare 11-letter moral-psychology compound, 2 concordance hits!).
@@ -105,17 +102,16 @@ Fused from `timesformer-nov19` × `july_retreat` on two previously unread multi-
 
 ### 3.3 Newly Unlocked Wraps Across 5 Additional Scrolls (`PHerc0139`, `PHerc1447`, `PHerc0343P`, `PHerc0500P2`, `PHerc1667`)
 
-````carousel
-![PHerc0139 On Gods Bk 8 (20250223000000, 1.129um, r=0.68) — ]έρουσιν φησὶν τὴν](./herculaneum_plates/exh_0139_OnGods_A.png)
-<!-- slide -->
-![PHerc1447 Untouched Scroll Wrap B (20260928183143, 3-model r=0.80-0.92) — ]παρι[ / ]υλαχα̣ι[](./herculaneum_plates/exh_1447_WrapB.png)
-<!-- slide -->
-![PHerc0343P Untouched Scroll Wrap A (20250511003658, 3-model 2.215um r=0.59-0.75) — ]λεπ[ / ]α̣κ̣σι[](./herculaneum_plates/exh_0343P_WrapA.png)
-<!-- slide -->
-![PHerc0500P2 Sole Tier-A Multi-Model Wrap (20250628074500, 2.215um r=0.66) — ]ἔτι τῆς[ / ]ν τη[](./herculaneum_plates/exh_0500P2_TierA.png)
-<!-- slide -->
-![PHerc1667 Stoic Ethics Unread Inner Wrap A (20251212185248, 1.129um) — οὐδὲν / ἡδονή[ν] / οὐ προσδέ[χεται]](./herculaneum_plates/exh_1667_InnerA.png)
-````
+![PHerc0139 On Gods Bk 8 (20250223000000, 1.129um, r=0.68) — )έρουσιν φησὶν τὴν](plates/exh_0139_OnGods_A.png)
+
+![PHerc1447 Untouched Scroll Wrap B (20260928183143, 3-model r=0.80-0.92) — )παρι( / )υλαχα̣ι(](plates/exh_1447_WrapB.png)
+
+![PHerc0343P Untouched Scroll Wrap A (20250511003658, 3-model 2.215um r=0.59-0.75) — )λεπ( / )α̣κ̣σι(](plates/exh_0343P_WrapA.png)
+
+![PHerc0500P2 Sole Tier-A Multi-Model Wrap (20250628074500, 2.215um r=0.66) — )ἔτι τῆς( / )ν τη(](plates/exh_0500P2_TierA.png)
+
+![PHerc1667 Stoic Ethics Unread Inner Wrap A (20251212185248, 1.129um) — οὐδὲν / ἡδονή(ν) / οὐ προσδέ(χεται)](plates/exh_1667_InnerA.png)
+
 
 | Scroll / Target | Segment & Models | Tier & `r` | Audited Lines & Key Readings |
 |---|---|---|---|

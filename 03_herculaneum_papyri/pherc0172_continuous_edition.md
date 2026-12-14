@@ -27,21 +27,20 @@ Concentric spiral wraps in a carbonized Herculaneum roll share nearly the same 3
 
 ## 2. Multi-Model Exhibition Plates (2× Zoomed & Background-Subtracted)
 
-````carousel
-![W00 (20250926153406, span=6967, r=0.72) — δεινότητα, διαμαρτ[άν-], δυσανασχετ[οῦντ-]](./herculaneum_plates/exh_0172_OnVices_B.png)
-<!-- slide -->
-![W01 (20250926122938, span=6751, r=0.71, 2x zoom) — ἡδύτερ[ον], παρόντ[α]](./herculaneum_plates/0172_Z_W01_right.png)
-<!-- slide -->
-![W03 (20251109232817, span=6398, r=0.69, 2x zoom) — διατρεπτικόν, τοιαῦτ[α], ὑπάρχ[ειν]](./herculaneum_plates/0172_Z_W03_right.png)
-<!-- slide -->
-![W04 (20251113152136, span=6046, r=0.67, 2x zoom) — ἀνάγκην ὅλως, δικαίως, δεινά, δὲ τολμ[ᾷ], μηδέ[ν]α](./herculaneum_plates/0172_Z_W04_main.png)
-<!-- slide -->
-![W05 (20251111210734, span=5940, r=0.65, 2x zoom) — ἀδύνατ[ο]ι, [δ]έοντος, ὑπομ[ένειν], μηδὲ[ν], φύσιν](./herculaneum_plates/0172_Z_W05_main.png)
-<!-- slide -->
-![W07 (20251110110112, span=5863, r=0.68, 2x zoom) — πάντως, διαβολῆς, ἐπιτραπ[, δόσιν περί](plates/0172_Z_W07_center.png)
-<!-- slide -->
-![W08 (20251107110950, span=5855, r=0.68) — ἐκ μακροῦ, ἀγριότητ[α], πῶς δικαίας](./herculaneum_plates/exh_0172_OnVices_A.png)
-````
+![W00 (20250926153406, span=6967, r=0.72) — δεινότητα, διαμαρτ(άν-), δυσανασχετ(οῦντ-)](plates/exh_0172_OnVices_B.png)
+
+![W01 (20250926122938, span=6751, r=0.71, 2x zoom) — ἡδύτερ(ον), παρόντ(α)](plates/0172_Z_W01_right.png)
+
+![W03 (20251109232817, span=6398, r=0.69, 2x zoom) — διατρεπτικόν, τοιαῦτ(α), ὑπάρχ(ειν)](plates/0172_Z_W03_right.png)
+
+![W04 (20251113152136, span=6046, r=0.67, 2x zoom) — ἀνάγκην ὅλως, δικαίως, δεινά, δὲ τολμ(ᾷ), μηδέ(ν)α](plates/0172_Z_W04_main.png)
+
+![W05 (20251111210734, span=5940, r=0.65, 2x zoom) — ἀδύνατ(ο)ι, (δ)έοντος, ὑπομ(ένειν), μηδὲ(ν), φύσιν](plates/0172_Z_W05_main.png)
+
+![W07 (20251110110112, span=5863, r=0.68, 2x zoom) — πάντως, διαβολῆς, ἐπιτραπ(, δόσιν περί](plates/0172_Z_W07_center.png)
+
+![W08 (20251107110950, span=5855, r=0.68) — ἐκ μακροῦ, ἀγριότητ(α), πῶς δικαίας](plates/exh_0172_OnVices_A.png)
+
 
 ---
 
