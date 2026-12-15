@@ -1,0 +1,1124 @@
+{
+  "n_ritual_objects": 108,
+  "n_formula_inscriptions_aligned": 39,
+  "slot_summary": {
+    "S1_OPENER_ATAI": {
+      "total_attestations": 14,
+      "unique_variants": 4,
+      "variant_entropy_bits": 1.089,
+      "variants": [
+        [
+          "A-TA-I-*301-WA-JA",
+          11
+        ],
+        [
+          "TA-NA-I-*301-U-TI-NU",
+          1
+        ],
+        [
+          "A-TA-I-*301-WA-E",
+          1
+        ],
+        [
+          "TA-NA-I-*301-TI",
+          1
+        ]
+      ]
+    },
+    "S2_SANCTUARY_LOC": {
+      "total_attestations": 20,
+      "unique_variants": 17,
+      "variant_entropy_bits": 3.984,
+      "variants": [
+        [
+          "I-DA",
+          3
+        ],
+        [
+          "I-DA-MA-TE",
+          2
+        ],
+        [
+          "JA-DI-KI-TU",
+          1
+        ],
+        [
+          "I-NA-I-DA",
+          1
+        ],
+        [
+          "TU-RU-SA",
+          1
+        ],
+        [
+          "I-DA-A",
+          1
+        ],
+        [
+          "JA-DI-KI-TE-TE-*307-PU\u2082-RE",
+          1
+        ],
+        [
+          "JA-U-PA-MA-I-DA",
+          1
+        ],
+        [
+          "A-DI-KI-TE-TE",
+          1
+        ],
+        [
+          "A-DI-KI-TE-SI",
+          1
+        ],
+        [
+          "JA-DI-KI-TE-TE-DU-PU\u2082-RE",
+          1
+        ],
+        [
+          "SE-TO-I-JA",
+          1
+        ],
+        [
+          "I-DA-MI",
+          1
+        ],
+        [
+          "MI-DA-MA-RA\u2082",
+          1
+        ],
+        [
+          "I-DA-DA",
+          1
+        ]
+      ]
+    },
+    "S3_THEONYM_ASASARA": {
+      "total_attestations": 11,
+      "unique_variants": 4,
+      "variant_entropy_bits": 1.278,
+      "variants": [
+        [
+          "JA-SA-SA-RA-ME",
+          8
+        ],
+        [
+          "JA-SA-SA-RA-MA-NA",
+          1
+        ],
+        [
+          "A-SA-SA-RA",
+          1
+        ],
+        [
+          "A-SA-SA-RA-ME",
+          1
+        ]
+      ]
+    },
+    "S4_CLAUSE_UNAKANA": {
+      "total_attestations": 8,
+      "unique_variants": 5,
+      "variant_entropy_bits": 2.0,
+      "variants": [
+        [
+          "U-NA-KA-NA-SI",
+          4
+        ],
+        [
+          "U-NA-RU-KA-NA-SI",
+          1
+        ],
+        [
+          "U-NA-RU-KA-NA-TI",
+          1
+        ],
+        [
+          "U-NA-KA-NA-SI-OLE",
+          1
+        ],
+        [
+          "U-NA-KA-NA",
+          1
+        ]
+      ]
+    },
+    "S5_CLAUSE_IPINAMA": {
+      "total_attestations": 8,
+      "unique_variants": 2,
+      "variant_entropy_bits": 0.811,
+      "variants": [
+        [
+          "I-PI-NA-MA",
+          6
+        ],
+        [
+          "I-PI-NA-MI-NA",
+          2
+        ]
+      ]
+    },
+    "S6_CLOSER_SIRUTE": {
+      "total_attestations": 8,
+      "unique_variants": 2,
+      "variant_entropy_bits": 0.544,
+      "variants": [
+        [
+          "SI-RU-TE",
+          7
+        ],
+        [
+          "SI-RU",
+          1
+        ]
+      ]
+    }
+  },
+  "morphological_alternations": {
+    "A_vs_JA_prefix": [
+      "JA-SA-SA-RA-ME",
+      "JA-SA-SA-RA-MA-NA",
+      "A-SA-SA-RA",
+      "A-SA-SA-RA-ME",
+      "JA-DI-KI-TU",
+      "JA-DI-KI-TE-TE-*307-PU\u2082-RE",
+      "A-DI-KI-TE-TE",
+      "A-DI-KI-TE-SI",
+      "JA-DI-KI-TE-TE-DU-PU\u2082-RE"
+    ],
+    "SI_vs_TI_suffix": [
+      "U-NA-KA-NA-SI",
+      "U-NA-RU-KA-NA-SI",
+      "U-NA-RU-KA-NA-TI",
+      "U-NA-KA-NA-SI-OLE",
+      "U-NA-KA-NA"
+    ],
+    "MA_vs_MINA_suffix": [
+      "I-PI-NA-MA",
+      "I-PI-NA-MI-NA"
+    ],
+    "JA_vs_E_suffix": [
+      "A-TA-I-*301-WA-JA",
+      "TA-NA-I-*301-U-TI-NU",
+      "A-TA-I-*301-WA-E",
+      "TA-NA-I-*301-TI"
+    ],
+    "TE_enclitic_drop": [
+      "SI-RU-TE",
+      "SI-RU"
+    ]
+  },
+  "aligned_inscriptions": [
+    {
+      "id": "IOZa2",
+      "site": "Iouktas",
+      "support": "Stone vessel",
+      "n_matched_slots": 6,
+      "slots": {
+        "S1_OPENER_ATAI": "A-TA-I-*301-WA-JA",
+        "S2_SANCTUARY_LOC": "JA-DI-KI-TU",
+        "S3_THEONYM_ASASARA": "JA-SA-SA-RA-ME",
+        "S4_CLAUSE_UNAKANA": "U-NA-KA-NA-SI",
+        "S5_CLAUSE_IPINAMA": "I-PI-NA-MA",
+        "S6_CLOSER_SIRUTE": "SI-RU-TE"
+      },
+      "other_words": [
+        "TA-NA-RA-TE-U-TI-NU"
+      ],
+      "all_words": [
+        "A-TA-I-*301-WA-JA",
+        "JA-DI-KI-TU",
+        "JA-SA-SA-RA-ME",
+        "U-NA-KA-NA-SI",
+        "I-PI-NA-MA",
+        "SI-RU-TE",
+        "TA-NA-RA-TE-U-TI-NU"
+      ]
+    },
+    {
+      "id": "PKZa11",
+      "site": "Palaikastro",
+      "support": "Stone vessel",
+      "n_matched_slots": 6,
+      "slots": {
+        "S1_OPENER_ATAI": "A-TA-I-*301-WA-E",
+        "S2_SANCTUARY_LOC": "A-DI-KI-TE-TE",
+        "S3_THEONYM_ASASARA": "A-SA-SA-RA-ME",
+        "S4_CLAUSE_UNAKANA": "U-NA-RU-KA-NA-TI",
+        "S5_CLAUSE_IPINAMA": "I-PI-NA-MI-NA",
+        "S6_CLOSER_SIRUTE": "SI-RU"
+      },
+      "other_words": [
+        "PI-TE-RI",
+        "A-KO-A-NE",
+        "I-NA-JA-PA-QA"
+      ],
+      "all_words": [
+        "A-TA-I-*301-WA-E",
+        "A-DI-KI-TE-TE",
+        "PI-TE-RI",
+        "A-KO-A-NE",
+        "A-SA-SA-RA-ME",
+        "U-NA-RU-KA-NA-TI",
+        "I-PI-NA-MI-NA",
+        "SI-RU",
+        "I-NA-JA-PA-QA"
+      ]
+    },
+    {
+      "id": "KOZa1",
+      "site": "Kophinas",
+      "support": "Stone vessel",
+      "n_matched_slots": 5,
+      "slots": {
+        "S1_OPENER_ATAI": "A-TA-I-*301-WA-JA",
+        "S2_SANCTUARY_LOC": [
+          "TU-RU-SA",
+          "I-DA-A"
+        ],
+        "S4_CLAUSE_UNAKANA": "U-NA-KA-NA-SI",
+        "S5_CLAUSE_IPINAMA": "I-PI-NA-MA",
+        "S6_CLOSER_SIRUTE": "SI-RU-TE"
+      },
+      "other_words": [
+        "DU-*314-RE"
+      ],
+      "all_words": [
+        "A-TA-I-*301-WA-JA",
+        "TU-RU-SA",
+        "DU-*314-RE",
+        "I-DA-A",
+        "U-NA-KA-NA-SI",
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ]
+    },
+    {
+      "id": "TLZa1",
+      "site": "Troullos",
+      "support": "Stone vessel",
+      "n_matched_slots": 5,
+      "slots": {
+        "S1_OPENER_ATAI": "A-TA-I-*301-WA-JA",
+        "S3_THEONYM_ASASARA": "JA-SA-SA-RA-ME",
+        "S4_CLAUSE_UNAKANA": "U-NA-KA-NA",
+        "S5_CLAUSE_IPINAMA": "I-PI-NA-MA",
+        "S6_CLOSER_SIRUTE": "SI-RU-TE"
+      },
+      "other_words": [
+        "O-SU-QA-RE"
+      ],
+      "all_words": [
+        "A-TA-I-*301-WA-JA",
+        "O-SU-QA-RE",
+        "JA-SA-SA-RA-ME",
+        "U-NA-KA-NA",
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ]
+    },
+    {
+      "id": "IOZa15",
+      "site": "Iouktas",
+      "support": "Stone vessel",
+      "n_matched_slots": 2,
+      "slots": {
+        "S5_CLAUSE_IPINAMA": "I-PI-NA-MA",
+        "S6_CLOSER_SIRUTE": "SI-RU-TE"
+      },
+      "other_words": [],
+      "all_words": [
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ]
+    },
+    {
+      "id": "IOZa16",
+      "site": "Iouktas",
+      "support": "Stone vessel",
+      "n_matched_slots": 2,
+      "slots": {
+        "S3_THEONYM_ASASARA": "JA-SA-SA-RA-ME",
+        "S4_CLAUSE_UNAKANA": "U-NA-RU-KA-NA-SI"
+      },
+      "other_words": [],
+      "all_words": [
+        "JA-SA-SA-RA-ME",
+        "U-NA-RU-KA-NA-SI"
+      ]
+    },
+    {
+      "id": "IOZa6",
+      "site": "Iouktas",
+      "support": "Stone vessel",
+      "n_matched_slots": 2,
+      "slots": {
+        "S1_OPENER_ATAI": "TA-NA-I-*301-U-TI-NU",
+        "S3_THEONYM_ASASARA": "JA-SA-SA-RA-ME"
+      },
+      "other_words": [
+        "I-NA-TA-I-ZU-DI-SI-KA"
+      ],
+      "all_words": [
+        "TA-NA-I-*301-U-TI-NU",
+        "I-NA-TA-I-ZU-DI-SI-KA",
+        "JA-SA-SA-RA-ME"
+      ]
+    },
+    {
+      "id": "IOZa9",
+      "site": "Iouktas",
+      "support": "Stone vessel",
+      "n_matched_slots": 2,
+      "slots": {
+        "S3_THEONYM_ASASARA": "JA-SA-SA-RA-ME",
+        "S4_CLAUSE_UNAKANA": "U-NA-KA-NA-SI"
+      },
+      "other_words": [],
+      "all_words": [
+        "JA-SA-SA-RA-ME",
+        "U-NA-KA-NA-SI"
+      ]
+    },
+    {
+      "id": "PKZa12",
+      "site": "Palaikastro",
+      "support": "Stone vessel",
+      "n_matched_slots": 2,
+      "slots": {
+        "S1_OPENER_ATAI": "A-TA-I-*301-WA-JA",
+        "S2_SANCTUARY_LOC": "A-DI-KI-TE-SI"
+      },
+      "other_words": [
+        "RA-ME",
+        "A-NE",
+        "U-NA-RU-KA-JA-SI",
+        "A-PA-DU-PA-JA",
+        "JA-PA-QA"
+      ],
+      "all_words": [
+        "A-TA-I-*301-WA-JA",
+        "A-DI-KI-TE-SI",
+        "RA-ME",
+        "A-NE",
+        "U-NA-RU-KA-JA-SI",
+        "A-PA-DU-PA-JA",
+        "JA-PA-QA"
+      ]
+    },
+    {
+      "id": "PKZa27",
+      "site": "Palaikastro",
+      "support": "Stone vessel",
+      "n_matched_slots": 2,
+      "slots": {
+        "S3_THEONYM_ASASARA": "JA-SA-SA-RA-ME",
+        "S4_CLAUSE_UNAKANA": "U-NA-KA-NA-SI"
+      },
+      "other_words": [],
+      "all_words": [
+        "JA-SA-SA-RA-ME",
+        "U-NA-KA-NA-SI"
+      ]
+    },
+    {
+      "id": "PSZa2",
+      "site": "Psykhro",
+      "support": "Stone vessel",
+      "n_matched_slots": 2,
+      "slots": {
+        "S1_OPENER_ATAI": "TA-NA-I-*301-TI",
+        "S3_THEONYM_ASASARA": "JA-SA-SA-RA-ME"
+      },
+      "other_words": [
+        "RE-I-KE"
+      ],
+      "all_words": [
+        "RE-I-KE",
+        "TA-NA-I-*301-TI",
+        "JA-SA-SA-RA-ME"
+      ]
+    },
+    {
+      "id": "SYZa1",
+      "site": "Syme",
+      "support": "Stone vessel",
+      "n_matched_slots": 2,
+      "slots": {
+        "S1_OPENER_ATAI": "A-TA-I-*301-WA-JA",
+        "S2_SANCTUARY_LOC": "I-DA-MI"
+      },
+      "other_words": [],
+      "all_words": [
+        "A-TA-I-*301-WA-JA",
+        "I-DA-MI"
+      ]
+    },
+    {
+      "id": "SYZa2",
+      "site": "Syme",
+      "support": "Stone vessel",
+      "n_matched_slots": 2,
+      "slots": {
+        "S1_OPENER_ATAI": "A-TA-I-*301-WA-JA",
+        "S4_CLAUSE_UNAKANA": "U-NA-KA-NA-SI-OLE"
+      },
+      "other_words": [
+        "JA-SU-MA-TU-OLIV",
+        "A-JA"
+      ],
+      "all_words": [
+        "A-TA-I-*301-WA-JA",
+        "JA-SU-MA-TU-OLIV",
+        "U-NA-KA-NA-SI-OLE",
+        "A-JA"
+      ]
+    },
+    {
+      "id": "SYZa3",
+      "site": "Syme",
+      "support": "Stone vessel",
+      "n_matched_slots": 2,
+      "slots": {
+        "S1_OPENER_ATAI": "A-TA-I-*301-WA-JA",
+        "S6_CLOSER_SIRUTE": "SI-RU-TE"
+      },
+      "other_words": [
+        "SE-KA-NA-SI"
+      ],
+      "all_words": [
+        "A-TA-I-*301-WA-JA",
+        "SE-KA-NA-SI",
+        "SI-RU-TE"
+      ]
+    },
+    {
+      "id": "VRYZa1",
+      "site": "Vrysinas",
+      "support": "Stone vessel",
+      "n_matched_slots": 2,
+      "slots": {
+        "S5_CLAUSE_IPINAMA": "I-PI-NA-MA",
+        "S6_CLOSER_SIRUTE": "SI-RU-TE"
+      },
+      "other_words": [],
+      "all_words": [
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ]
+    },
+    {
+      "id": "APZa2",
+      "site": "Apodoulou",
+      "support": "Stone vessel",
+      "n_matched_slots": 1,
+      "slots": {
+        "S5_CLAUSE_IPINAMA": "I-PI-NA-MA"
+      },
+      "other_words": [
+        "NA-SI",
+        "I-KU-PA\u2083-NA-TU-NA-TE",
+        "PI-MI-NA-TE",
+        "I-NA-JA-RE-TA"
+      ],
+      "all_words": [
+        "NA-SI",
+        "I-PI-NA-MA",
+        "I-KU-PA\u2083-NA-TU-NA-TE",
+        "PI-MI-NA-TE",
+        "I-NA-JA-RE-TA"
+      ]
+    },
+    {
+      "id": "ARKHZf9",
+      "site": "Arkhalkhori",
+      "support": "Metal object",
+      "n_matched_slots": 1,
+      "slots": {
+        "S2_SANCTUARY_LOC": "MI-DA-MA-RA\u2082"
+      },
+      "other_words": [
+        "JA-KI-SI-KI-NU"
+      ],
+      "all_words": [
+        "JA-KI-SI-KI-NU",
+        "MI-DA-MA-RA\u2082"
+      ]
+    },
+    {
+      "id": "ARZf1",
+      "site": "Arkhalkhori",
+      "support": "Metal object",
+      "n_matched_slots": 1,
+      "slots": {
+        "S2_SANCTUARY_LOC": "I-DA-MA-TE"
+      },
+      "other_words": [],
+      "all_words": [
+        "I-DA-MA-TE"
+      ]
+    },
+    {
+      "id": "ARZf2",
+      "site": "Arkhalkhori",
+      "support": "Metal object",
+      "n_matched_slots": 1,
+      "slots": {
+        "S2_SANCTUARY_LOC": "I-DA-MA-TE"
+      },
+      "other_words": [],
+      "all_words": [
+        "I-DA-MA-TE"
+      ]
+    },
+    {
+      "id": "CRZg4",
+      "site": "Crete",
+      "support": "Stone object",
+      "n_matched_slots": 1,
+      "slots": {
+        "S2_SANCTUARY_LOC": "I-DA-DA"
+      },
+      "other_words": [
+        "A-RO-TE"
+      ],
+      "all_words": [
+        "I-DA-DA",
+        "A-RO-TE"
+      ]
+    },
+    {
+      "id": "IOZa11",
+      "site": "Iouktas",
+      "support": "Stone vessel",
+      "n_matched_slots": 1,
+      "slots": {
+        "S2_SANCTUARY_LOC": "I-NA-I-DA"
+      },
+      "other_words": [
+        "DA-DA",
+        "U-TI-NU"
+      ],
+      "all_words": [
+        "DA-DA",
+        "U-TI-NU",
+        "I-NA-I-DA"
+      ]
+    },
+    {
+      "id": "IOZa14",
+      "site": "Iouktas",
+      "support": "Stone vessel",
+      "n_matched_slots": 1,
+      "slots": {
+        "S6_CLOSER_SIRUTE": "SI-RU-TE"
+      },
+      "other_words": [
+        "I-DI"
+      ],
+      "all_words": [
+        "SI-RU-TE",
+        "I-DI"
+      ]
+    },
+    {
+      "id": "IOZa3",
+      "site": "Iouktas",
+      "support": "Stone vessel",
+      "n_matched_slots": 1,
+      "slots": {
+        "S1_OPENER_ATAI": "A-TA-I-*301-WA-JA"
+      },
+      "other_words": [],
+      "all_words": [
+        "A-TA-I-*301-WA-JA"
+      ]
+    },
+    {
+      "id": "IOZa7",
+      "site": "Iouktas",
+      "support": "Stone vessel",
+      "n_matched_slots": 1,
+      "slots": {
+        "S1_OPENER_ATAI": "A-TA-I-*301-WA-JA"
+      },
+      "other_words": [
+        "JA-TI-*321"
+      ],
+      "all_words": [
+        "A-TA-I-*301-WA-JA",
+        "JA-TI-*321"
+      ]
+    },
+    {
+      "id": "KNZa10",
+      "site": "Knossos",
+      "support": "Stone vessel",
+      "n_matched_slots": 1,
+      "slots": {
+        "S3_THEONYM_ASASARA": "JA-SA-SA-RA-MA-NA"
+      },
+      "other_words": [
+        "TA-NU-MU-TI",
+        "DA-WA",
+        "DU-WA-TO",
+        "I-JA"
+      ],
+      "all_words": [
+        "TA-NU-MU-TI",
+        "JA-SA-SA-RA-MA-NA",
+        "DA-WA",
+        "DU-WA-TO",
+        "I-JA"
+      ]
+    },
+    {
+      "id": "LACHZa1",
+      "site": "Larani",
+      "support": "Stone vessel",
+      "n_matched_slots": 1,
+      "slots": {
+        "S2_SANCTUARY_LOC": "RI-DA-U"
+      },
+      "other_words": [
+        "SE-JE"
+      ],
+      "all_words": [
+        "RI-DA-U",
+        "SE-JE"
+      ]
+    },
+    {
+      "id": "NEZa1",
+      "site": "Nerokurou",
+      "support": "Stone vessel",
+      "n_matched_slots": 1,
+      "slots": {
+        "S2_SANCTUARY_LOC": "I-DA"
+      },
+      "other_words": [],
+      "all_words": [
+        "I-DA"
+      ]
+    },
+    {
+      "id": "PKZa10",
+      "site": "Palaikastro",
+      "support": "Stone vessel",
+      "n_matched_slots": 1,
+      "slots": {
+        "S5_CLAUSE_IPINAMA": "I-PI-NA-MI-NA"
+      },
+      "other_words": [],
+      "all_words": [
+        "I-PI-NA-MI-NA"
+      ]
+    },
+    {
+      "id": "PKZa15",
+      "site": "Palaikastro",
+      "support": "Stone vessel",
+      "n_matched_slots": 1,
+      "slots": {
+        "S2_SANCTUARY_LOC": "JA-DI-KI-TE-TE-DU-PU\u2082-RE"
+      },
+      "other_words": [],
+      "all_words": [
+        "JA-DI-KI-TE-TE-DU-PU\u2082-RE"
+      ]
+    },
+    {
+      "id": "PKZa17",
+      "site": "Palaikastro",
+      "support": "Stone vessel",
+      "n_matched_slots": 1,
+      "slots": {
+        "S2_SANCTUARY_LOC": "I-DA"
+      },
+      "other_words": [],
+      "all_words": [
+        "I-DA"
+      ]
+    },
+    {
+      "id": "PKZa18",
+      "site": "Palaikastro",
+      "support": "Stone vessel",
+      "n_matched_slots": 1,
+      "slots": {
+        "S2_SANCTUARY_LOC": "I-DA"
+      },
+      "other_words": [
+        "JA-JA"
+      ],
+      "all_words": [
+        "I-DA",
+        "JA-JA"
+      ]
+    },
+    {
+      "id": "PKZa4",
+      "site": "Palaikastro",
+      "support": "Stone vessel",
+      "n_matched_slots": 1,
+      "slots": {
+        "S3_THEONYM_ASASARA": "A-SA-SA-RA"
+      },
+      "other_words": [],
+      "all_words": [
+        "A-SA-SA-RA"
+      ]
+    },
+    {
+      "id": "PKZa8",
+      "site": "Palaikastro",
+      "support": "Stone vessel",
+      "n_matched_slots": 1,
+      "slots": {
+        "S2_SANCTUARY_LOC": "JA-DI-KI-TE-TE-*307-PU\u2082-RE"
+      },
+      "other_words": [
+        "PA\u2083-E",
+        "TU-ME-I",
+        "JA-SA-U-NA-KA-NA-SI",
+        "I-PI"
+      ],
+      "all_words": [
+        "PA\u2083-E",
+        "JA-DI-KI-TE-TE-*307-PU\u2082-RE",
+        "TU-ME-I",
+        "JA-SA-U-NA-KA-NA-SI",
+        "I-PI"
+      ]
+    },
+    {
+      "id": "PKZa9",
+      "site": "Palaikastro",
+      "support": "Stone vessel",
+      "n_matched_slots": 1,
+      "slots": {
+        "S2_SANCTUARY_LOC": "JA-U-PA-MA-I-DA"
+      },
+      "other_words": [],
+      "all_words": [
+        "JA-U-PA-MA-I-DA"
+      ]
+    },
+    {
+      "id": "PLZf1",
+      "site": "Platanos",
+      "support": "Metal object",
+      "n_matched_slots": 1,
+      "slots": {
+        "S3_THEONYM_ASASARA": "JA-SA-SA-RA-ME"
+      },
+      "other_words": [
+        "WI-TE-JA-MU",
+        "U-QE-TI",
+        "TA-NU-NI-KI-NA",
+        "NI-NU-NI"
+      ],
+      "all_words": [
+        "WI-TE-JA-MU",
+        "U-QE-TI",
+        "JA-SA-SA-RA-ME",
+        "TA-NU-NI-KI-NA",
+        "NI-NU-NI"
+      ]
+    },
+    {
+      "id": "PRZa1",
+      "site": "Prassa",
+      "support": "Stone vessel",
+      "n_matched_slots": 1,
+      "slots": {
+        "S2_SANCTUARY_LOC": "SE-TO-I-JA"
+      },
+      "other_words": [
+        "TA-NA-SU-TE-KE",
+        "A-SA-SA-*802-ME"
+      ],
+      "all_words": [
+        "TA-NA-SU-TE-KE",
+        "SE-TO-I-JA",
+        "A-SA-SA-*802-ME"
+      ]
+    },
+    {
+      "id": "SYZa4",
+      "site": "Syme",
+      "support": "Stone vessel",
+      "n_matched_slots": 1,
+      "slots": {
+        "S1_OPENER_ATAI": "A-TA-I-*301-WA-JA"
+      },
+      "other_words": [
+        "JA-I-NWA-ZA",
+        "PA\u2083-NI-WI"
+      ],
+      "all_words": [
+        "A-TA-I-*301-WA-JA",
+        "JA-I-NWA-ZA",
+        "PA\u2083-NI-WI"
+      ]
+    },
+    {
+      "id": "SYZa8",
+      "site": "Syme",
+      "support": "Stone vessel",
+      "n_matched_slots": 1,
+      "slots": {
+        "S1_OPENER_ATAI": "A-TA-I-*301-WA-JA"
+      },
+      "other_words": [
+        "JA-JA"
+      ],
+      "all_words": [
+        "A-TA-I-*301-WA-JA",
+        "JA-JA"
+      ]
+    },
+    {
+      "id": "THEZg15",
+      "site": "Thera",
+      "support": "Loom weight",
+      "n_matched_slots": 1,
+      "slots": {
+        "S2_SANCTUARY_LOC": "*164-RI-DA"
+      },
+      "other_words": [],
+      "all_words": [
+        "*164-RI-DA"
+      ]
+    }
+  ],
+  "sacred_vs_secular_bridge": {
+    "n_ritual_unique_words": 141,
+    "n_tablet_unique_words": 760,
+    "exact_shared_count": 5,
+    "exact_shared_words": [
+      "A-JA",
+      "A-MA",
+      "I-TI",
+      "OLE-*307",
+      "SI-RU"
+    ],
+    "null_random_partition_mean": 53.27,
+    "null_random_partition_sd": 6.69,
+    "z_vocab_isolation": -7.21,
+    "formula_words_on_tablets": [
+      "SI-RU"
+    ],
+    "n_shared_2syl_stems": 113,
+    "sample_shared_stems": [
+      {
+        "stem": "*118-MI",
+        "ritual": [
+          "*118-MI-NA"
+        ],
+        "tablet": [
+          "A-*118-MI"
+        ]
+      },
+      {
+        "stem": "*188-DU",
+        "ritual": [
+          "*188-DU-SE"
+        ],
+        "tablet": [
+          "*188-DU"
+        ]
+      },
+      {
+        "stem": "*301-U",
+        "ritual": [
+          "JA-TA-I-*301-U-JA",
+          "TA-NA-I-*301-U-TI-NU"
+        ],
+        "tablet": [
+          "*301-U-RA"
+        ]
+      },
+      {
+        "stem": "A-DA",
+        "ritual": [
+          "A-DA-RA"
+        ],
+        "tablet": [
+          "A-DA",
+          "A-DA-*21F-RI",
+          "A-DA-KI-SI-KA"
+        ]
+      },
+      {
+        "stem": "A-DI",
+        "ritual": [
+          "A-DI-KI-TE-SI",
+          "A-DI-KI-TE-TE"
+        ],
+        "tablet": [
+          "A-DI-NE"
+        ]
+      },
+      {
+        "stem": "A-JA",
+        "ritual": [
+          "A-JA",
+          "A-RE-NE-SI-DI-*301-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU"
+        ],
+        "tablet": [
+          "A-JA",
+          "A-JA-RE",
+          "RE-A-JA-NA"
+        ]
+      },
+      {
+        "stem": "A-MA",
+        "ritual": [
+          "A-MA",
+          "A-MA-WA-SI"
+        ],
+        "tablet": [
+          "A-MA",
+          "A-MA-JA"
+        ]
+      },
+      {
+        "stem": "A-NA",
+        "ritual": [
+          "A-NA-TI-*301-WA-JA"
+        ],
+        "tablet": [
+          "A-NA"
+        ]
+      },
+      {
+        "stem": "A-PA",
+        "ritual": [
+          "A-PA-DU-PA-JA"
+        ],
+        "tablet": [
+          "A-PA",
+          "A-PA-RA-NE"
+        ]
+      },
+      {
+        "stem": "A-RA",
+        "ritual": [
+          "A-RA-KO-KU-ZU-WA-SA-TO-MA-RO-AU-TA-DE-PO-NI-ZA"
+        ],
+        "tablet": [
+          "A-RA",
+          "A-RA-JU",
+          "A-RA-JU-U-DE-ZA"
+        ]
+      },
+      {
+        "stem": "A-RE",
+        "ritual": [
+          "A-RE-NE-SI-DI-*301-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU"
+        ],
+        "tablet": [
+          "*306-TI-KA-A-RE",
+          "A-RE-DA-I",
+          "A-RE-TU-MI"
+        ]
+      },
+      {
+        "stem": "A-SA",
+        "ritual": [
+          "A-SA-SA-*802-ME",
+          "A-SA-SA-RA",
+          "A-SA-SA-RA-ME"
+        ],
+        "tablet": [
+          "A-SA-RA\u2082"
+        ]
+      },
+      {
+        "stem": "A-TA",
+        "ritual": [
+          "A-TA-DE",
+          "A-TA-I-*301-WA-E",
+          "A-TA-I-*301-WA-JA"
+        ],
+        "tablet": [
+          "A-TA",
+          "A-TA-*350-*301",
+          "A-TA-NA"
+        ]
+      },
+      {
+        "stem": "DA-DU",
+        "ritual": [
+          "DA-DU-*301",
+          "DA-DU-MI-NE"
+        ],
+        "tablet": [
+          "DA-DU-MA-TA"
+        ]
+      },
+      {
+        "stem": "DA-KU",
+        "ritual": [
+          "DA-KU"
+        ],
+        "tablet": [
+          "DA-KU-NA",
+          "DA-KU-SE-NE",
+          "DA-KU-SE-NE-TI"
+        ]
+      },
+      {
+        "stem": "DA-MA",
+        "ritual": [
+          "DA-MA-TE",
+          "I-DA-MA-TE",
+          "MI-DA-MA-RA\u2082"
+        ],
+        "tablet": [
+          "DU-DA-MA"
+        ]
+      },
+      {
+        "stem": "DA-MI",
+        "ritual": [
+          "I-DA-MI"
+        ],
+        "tablet": [
+          "DA-MI-NU"
+        ]
+      },
+      {
+        "stem": "DA-RA",
+        "ritual": [
+          "A-DA-RA"
+        ],
+        "tablet": [
+          "A-RU-DA-RA-GRA",
+          "JA-SI-DA-RA",
+          "KU-KU-DA-RA"
+        ]
+      },
+      {
+        "stem": "DA-U",
+        "ritual": [
+          "RI-DA-U"
+        ],
+        "tablet": [
+          "A-MI-DA-U",
+          "DA-U-*49"
+        ]
+      },
+      {
+        "stem": "DI-JA",
+        "ritual": [
+          "I-JA-RE-DI-JA"
+        ],
+        "tablet": [
+          "DI-JA-I",
+          "SI-DI-JA"
+        ]
+      }
+    ]
+  }
+}

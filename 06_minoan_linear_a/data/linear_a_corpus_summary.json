@@ -1,0 +1,81 @@
+{
+  "linear_a": {
+    "n_inscriptions": 1722,
+    "token_kind_counts": {
+      "SYLLABIC": 2464,
+      "PUNCT": 469,
+      "INT": 1302,
+      "IDEOGRAM": 1272,
+      "LACUNA": 2257,
+      "FRAC": 493
+    },
+    "n_syllabic_all": 2464,
+    "n_syllabic_multi": 1289,
+    "n_unique_multi": 945,
+    "top_sites": {
+      "Haghia Triada": 1110,
+      "Khania": 227,
+      "Phaistos": 66,
+      "Knossos": 59,
+      "Zakros": 53,
+      "Palaikastro": 25,
+      "Malia": 22,
+      "Thera": 18,
+      "Iouktas": 16,
+      "Arkhalkhori": 15,
+      "Petras": 12,
+      "Syme": 12,
+      "Kea": 8,
+      "Tylissos": 6,
+      "Gournia": 5
+    },
+    "supports": {
+      "Nodule": 890,
+      "Tablet": 436,
+      "Roundel": 151,
+      "Clay vessel": 77,
+      "Stone vessel": 60,
+      "Metal object": 23,
+      "Stone object": 19,
+      "Lames (short thin tablet)": 18,
+      "Sealing": 12,
+      "Inked inscription": 9,
+      "Architecture": 6,
+      "3-sided bar": 5,
+      "4-sided bar": 5,
+      "Graffito": 3,
+      "ivory object": 3
+    },
+    "blind_raw_fractions": {
+      "A707_J": 137,
+      "A704_E": 77,
+      "A703_D": 42,
+      "A702_B": 41,
+      "A708_K": 35,
+      "A732_JE": 32,
+      "A709_2_L2": 30,
+      "A705_F": 19,
+      "A701_A": 18,
+      "A706_H": 16,
+      "A709_L": 10,
+      "A717_DD": 6,
+      "A710_W": 6,
+      "A709_4_L4": 4,
+      "A711_X": 4,
+      "U10765": 4,
+      "A712_Y": 4,
+      "A709_6_L6": 2,
+      "A709_3_L3": 2,
+      "U10762": 1,
+      "U10766": 1,
+      "U10760": 1,
+      "U10761": 1
+    }
+  },
+  "linear_b_calibration": {
+    "n_dict_entries": 2327,
+    "n_tablets": 7370,
+    "n_running_tokens": 30003,
+    "n_running_unique": 4913
+  }
+}

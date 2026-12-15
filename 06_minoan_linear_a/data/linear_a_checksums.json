@@ -1,0 +1,801 @@
+{
+  "n_kuro_equations_total": 34,
+  "n_whole_clean": 13,
+  "n_whole_clean_exact_balance": 9,
+  "whole_number_clean_audit": [
+    {
+      "tablet": "HT9b",
+      "kind": "KU-RO",
+      "sum_entries": 24,
+      "kuro_total": 24,
+      "diff": 0
+    },
+    {
+      "tablet": "HT11b",
+      "kind": "KU-RO",
+      "sum_entries": 180,
+      "kuro_total": 180,
+      "diff": 0
+    },
+    {
+      "tablet": "HT25b",
+      "kind": "KU-RO",
+      "sum_entries": 52,
+      "kuro_total": 52,
+      "diff": 0
+    },
+    {
+      "tablet": "HT88",
+      "kind": "KI-RO_KU-RO",
+      "sum_entries": 6,
+      "kuro_total": 6,
+      "diff": 0
+    },
+    {
+      "tablet": "HT89",
+      "kind": "KU-RO",
+      "sum_entries": 87,
+      "kuro_total": 87,
+      "diff": 0
+    },
+    {
+      "tablet": "HT94a",
+      "kind": "KU-RO",
+      "sum_entries": 111,
+      "kuro_total": 110,
+      "diff": -1
+    },
+    {
+      "tablet": "HT94b",
+      "kind": "KI-RO_KU-RO",
+      "sum_entries": 5,
+      "kuro_total": 5,
+      "diff": 0
+    },
+    {
+      "tablet": "HT117a",
+      "kind": "KI-RO_KU-RO",
+      "sum_entries": 10,
+      "kuro_total": 10,
+      "diff": 0
+    },
+    {
+      "tablet": "HT118",
+      "kind": "KU-RO",
+      "sum_entries": 50,
+      "kuro_total": 30,
+      "diff": -20
+    },
+    {
+      "tablet": "HT119",
+      "kind": "KU-RO",
+      "sum_entries": 159,
+      "kuro_total": 160,
+      "diff": 1
+    },
+    {
+      "tablet": "ZA15b",
+      "kind": "KU-RO",
+      "sum_entries": 3,
+      "kuro_total": 78,
+      "diff": 75
+    },
+    {
+      "tablet": "ZA15a+b_VIN_SUB1",
+      "kind": "RECTO_VERSO",
+      "sum_entries": 78,
+      "kuro_total": 78,
+      "diff": 0
+    },
+    {
+      "tablet": "ZA15a+b_VIN+RA_SUB2",
+      "kind": "RECTO_VERSO",
+      "sum_entries": 17,
+      "kuro_total": 17,
+      "diff": 0
+    }
+  ],
+  "n_compound_fraction_types": 31,
+  "top_compound_fractions": [
+    [
+      "A703_D+A703_D",
+      8
+    ],
+    [
+      "A704_E+A705_F",
+      5
+    ],
+    [
+      "A708_K+A709_2_L2",
+      5
+    ],
+    [
+      "A707_J+A702_B",
+      4
+    ],
+    [
+      "A702_B+A702_B",
+      4
+    ],
+    [
+      "A704_E+A709_2_L2",
+      3
+    ],
+    [
+      "A732_JE+A709_2_L2",
+      3
+    ],
+    [
+      "A704_E+A704_E",
+      3
+    ],
+    [
+      "A707_J+A709_2_L2",
+      2
+    ],
+    [
+      "A707_J+A707_J",
+      2
+    ],
+    [
+      "A709_L+A709_L",
+      2
+    ],
+    [
+      "A732_JE+A702_B",
+      1
+    ],
+    [
+      "A707_J+A708_K",
+      1
+    ],
+    [
+      "A709_2_L2+A709_4_L4",
+      1
+    ],
+    [
+      "A706_H+A708_K",
+      1
+    ]
+  ],
+  "top_ordered_pairs": [
+    [
+      "A704_E>A705_F",
+      5
+    ],
+    [
+      "A708_K>A709_2_L2",
+      5
+    ],
+    [
+      "A707_J>A702_B",
+      4
+    ],
+    [
+      "A704_E>A709_2_L2",
+      3
+    ],
+    [
+      "A732_JE>A709_2_L2",
+      3
+    ],
+    [
+      "A707_J>A709_2_L2",
+      2
+    ],
+    [
+      "A732_JE>A702_B",
+      1
+    ],
+    [
+      "A707_J>A708_K",
+      1
+    ],
+    [
+      "A709_2_L2>A709_4_L4",
+      1
+    ],
+    [
+      "A706_H>A708_K",
+      1
+    ],
+    [
+      "A707_J>A705_F",
+      1
+    ],
+    [
+      "A707_J>A706_H",
+      1
+    ]
+  ],
+  "blind_solved_fractions": {
+    "A707_J": {
+      "corpus_freq": 137,
+      "blind_solved": "1/2",
+      "blind_float": 0.5,
+      "published_corazza2020": "1/2",
+      "exact_match_published": true
+    },
+    "A704_E": {
+      "corpus_freq": 77,
+      "blind_solved": "1/6",
+      "blind_float": 0.1667,
+      "published_corazza2020": "1/4",
+      "exact_match_published": false
+    },
+    "A703_D": {
+      "corpus_freq": 42,
+      "blind_solved": "1/8",
+      "blind_float": 0.125,
+      "published_corazza2020": "1/6",
+      "exact_match_published": false
+    },
+    "A702_B": {
+      "corpus_freq": 41,
+      "blind_solved": "1/12",
+      "blind_float": 0.0833,
+      "published_corazza2020": "1/5",
+      "exact_match_published": false
+    },
+    "A708_K": {
+      "corpus_freq": 35,
+      "blind_solved": "1/3",
+      "blind_float": 0.3333,
+      "published_corazza2020": "1/16",
+      "exact_match_published": false
+    },
+    "A732_JE": {
+      "corpus_freq": 32,
+      "blind_solved": "5/6",
+      "blind_float": 0.8333,
+      "published_corazza2020": "3/4",
+      "exact_match_published": false
+    },
+    "A709_2_L2": {
+      "corpus_freq": 30,
+      "blind_solved": "1/10",
+      "blind_float": 0.1,
+      "published_corazza2020": "1/20",
+      "exact_match_published": false
+    },
+    "A705_F": {
+      "corpus_freq": 19,
+      "blind_solved": "1/16",
+      "blind_float": 0.0625,
+      "published_corazza2020": "1/8",
+      "exact_match_published": false
+    },
+    "A701_A": {
+      "corpus_freq": 18,
+      "blind_solved": "1/30",
+      "blind_float": 0.0333,
+      "published_corazza2020": "1/3",
+      "exact_match_published": false
+    },
+    "A706_H": {
+      "corpus_freq": 16,
+      "blind_solved": "1/5",
+      "blind_float": 0.2,
+      "published_corazza2020": "1/10",
+      "exact_match_published": false
+    },
+    "A709_L": {
+      "corpus_freq": 10,
+      "blind_solved": "1/40",
+      "blind_float": 0.025,
+      "published_corazza2020": "disputed/rare",
+      "exact_match_published": null
+    }
+  },
+  "fraction_equation_audit": [
+    {
+      "tablet": "HT9a",
+      "kind": "KU-RO",
+      "is_clean": true,
+      "delta_int": 2,
+      "net_frac_coeff": {
+        "A707_J": 2,
+        "A704_E": 1
+      },
+      "solved_lhs": "7/6",
+      "residual": "-5/6",
+      "residual_float": -0.8333,
+      "exact_balance": false
+    },
+    {
+      "tablet": "HT13",
+      "kind": "KU-RO",
+      "is_clean": false,
+      "delta_int": 0,
+      "net_frac_coeff": {
+        "A707_J": 1
+      },
+      "solved_lhs": "1/2",
+      "residual": "1/2",
+      "residual_float": 0.5,
+      "exact_balance": false
+    },
+    {
+      "tablet": "HT46a",
+      "kind": "KU-RO",
+      "is_clean": false,
+      "delta_int": 42,
+      "net_frac_coeff": {
+        "A707_J": -1
+      },
+      "solved_lhs": "-1/2",
+      "residual": "-85/2",
+      "residual_float": -42.5,
+      "exact_balance": false
+    },
+    {
+      "tablet": "HT104",
+      "kind": "KU-RO",
+      "is_clean": true,
+      "delta_int": 1,
+      "net_frac_coeff": {
+        "A707_J": 2
+      },
+      "solved_lhs": "1",
+      "residual": "0",
+      "residual_float": 0.0,
+      "exact_balance": true
+    },
+    {
+      "tablet": "HT123+124a_*308",
+      "kind": "KU-RO_COL",
+      "is_clean": false,
+      "delta_int": 1,
+      "net_frac_coeff": {
+        "A704_E": 2,
+        "A732_JE": 1,
+        "A701_A": 1,
+        "A706_H": -1
+      },
+      "solved_lhs": "1",
+      "residual": "0",
+      "residual_float": 0.0,
+      "exact_balance": true
+    },
+    {
+      "tablet": "HT123+124a_DATU_3to1",
+      "kind": "RATIO_3to1",
+      "is_clean": true,
+      "delta_int": 1,
+      "net_frac_coeff": {
+        "A704_E": 1,
+        "A732_JE": 1
+      },
+      "solved_lhs": "1",
+      "residual": "0",
+      "residual_float": 0.0,
+      "exact_balance": true
+    },
+    {
+      "tablet": "HT123+124b",
+      "kind": "KU-RO",
+      "is_clean": false,
+      "delta_int": -7,
+      "net_frac_coeff": {
+        "A732_JE": 1,
+        "A707_J": 1,
+        "A709_2_L2": 1,
+        "A701_A": 1,
+        "A704_E": 1,
+        "A705_F": 1
+      },
+      "solved_lhs": "407/240",
+      "residual": "2087/240",
+      "residual_float": 8.6958,
+      "exact_balance": false
+    },
+    {
+      "tablet": "HT131b",
+      "kind": "PO-TO-KU-RO",
+      "is_clean": false,
+      "delta_int": 420,
+      "net_frac_coeff": {
+        "A707_J": -1
+      },
+      "solved_lhs": "-1/2",
+      "residual": "-841/2",
+      "residual_float": -420.5,
+      "exact_balance": false
+    }
+  ],
+  "ht123_tax_audit": {
+    "column1_OLIV_sum": "31 + 31.5 + 16 + 15 = 93.5 (EXACT match to KU-RO OLIV 93 + A707_J)",
+    "row_DATU_3to1": "OLIV=15 -> 15/3 = 5; delivered *308 = 4 + A704_E (4 1/4) + deficit KI-RO = A732_JE (3/4) -> 4 1/4 + 3/4 = 5 (EXACT 3:1 ratio!)",
+    "totals_3to1": "OLIV total = 93.5 -> 93.5/3 = 31 1/6; delivered *308 KU-RO = 25 + A706_H + KI-RO = 6 + [lac] = 31 + frac (~31 1/6)"
+  },
+  "broken_edge_reconstructions": [
+    {
+      "tablet": "HT11a",
+      "site": "Haghia Triada",
+      "n_entry_lacs": 1,
+      "known_sum": "6",
+      "kuro_total": "10",
+      "reconstructed_missing_qty": "4"
+    },
+    {
+      "tablet": "HT27a",
+      "site": "Haghia Triada",
+      "n_entry_lacs": 6,
+      "known_sum": "322",
+      "kuro_total": "335",
+      "reconstructed_missing_qty": "13"
+    },
+    {
+      "tablet": "HT39",
+      "site": "Haghia Triada",
+      "n_entry_lacs": 5,
+      "known_sum": "28",
+      "kuro_total": "100",
+      "reconstructed_missing_qty": "72"
+    },
+    {
+      "tablet": "HT46a",
+      "site": "Haghia Triada",
+      "n_entry_lacs": 1,
+      "known_sum": "1",
+      "kuro_total": "87/2",
+      "reconstructed_missing_qty": "85/2"
+    },
+    {
+      "tablet": "HT100",
+      "site": "Haghia Triada",
+      "n_entry_lacs": 1,
+      "known_sum": "93",
+      "kuro_total": "97",
+      "reconstructed_missing_qty": "4"
+    },
+    {
+      "tablet": "HT109",
+      "site": "Haghia Triada",
+      "n_entry_lacs": 2,
+      "known_sum": "8",
+      "kuro_total": "129",
+      "reconstructed_missing_qty": "121"
+    },
+    {
+      "tablet": "HT122a",
+      "site": "Haghia Triada",
+      "n_entry_lacs": 5,
+      "known_sum": "22",
+      "kuro_total": "31",
+      "reconstructed_missing_qty": "9"
+    },
+    {
+      "tablet": "HT122b",
+      "site": "Haghia Triada",
+      "n_entry_lacs": 2,
+      "known_sum": "15",
+      "kuro_total": "65",
+      "reconstructed_missing_qty": "50"
+    }
+  ],
+  "semantic_role_taxonomy": [
+    {
+      "word": "KU-RO",
+      "count": 36,
+      "n_tablets": 34,
+      "n_sites": 3,
+      "n_scribes": 14,
+      "line1_pct": 2.8,
+      "end_block_pct": 58.3,
+      "adj_ideogram_pct": 13.9,
+      "no_tally_pct": 5.6,
+      "median_tally": 72.0,
+      "mean_tally": 118.3,
+      "inferred_role": "AGGREGATOR_TOTAL"
+    },
+    {
+      "word": "SA-RA\u2082",
+      "count": 20,
+      "n_tablets": 20,
+      "n_sites": 1,
+      "n_scribes": 10,
+      "line1_pct": 10.0,
+      "end_block_pct": 20.0,
+      "adj_ideogram_pct": 90.0,
+      "no_tally_pct": 30.0,
+      "median_tally": 10.0,
+      "mean_tally": 96.7,
+      "inferred_role": "COMMODITY_ALLOCATION_KEYWORD"
+    },
+    {
+      "word": "KI-RO",
+      "count": 16,
+      "n_tablets": 12,
+      "n_sites": 1,
+      "n_scribes": 7,
+      "line1_pct": 18.8,
+      "end_block_pct": 25.0,
+      "adj_ideogram_pct": 6.2,
+      "no_tally_pct": 56.2,
+      "median_tally": 8.0,
+      "mean_tally": 93.4,
+      "inferred_role": "PERSONAL_NAME_OR_RECIPIENT"
+    },
+    {
+      "word": "A-DU",
+      "count": 10,
+      "n_tablets": 10,
+      "n_sites": 3,
+      "n_scribes": 7,
+      "line1_pct": 70.0,
+      "end_block_pct": 20.0,
+      "adj_ideogram_pct": 40.0,
+      "no_tally_pct": 60.0,
+      "median_tally": 53.0,
+      "mean_tally": 201.5,
+      "inferred_role": "HEADER_RUBRIC_OR_TRANSACTION"
+    },
+    {
+      "word": "KU-PA\u2083-NU",
+      "count": 7,
+      "n_tablets": 6,
+      "n_sites": 1,
+      "n_scribes": 4,
+      "line1_pct": 0.0,
+      "end_block_pct": 14.3,
+      "adj_ideogram_pct": 0.0,
+      "no_tally_pct": 0.0,
+      "median_tally": 1.0,
+      "mean_tally": 16.7,
+      "inferred_role": "PERSONAL_NAME_OR_RECIPIENT"
+    },
+    {
+      "word": "KA-PA",
+      "count": 6,
+      "n_tablets": 6,
+      "n_sites": 1,
+      "n_scribes": 5,
+      "line1_pct": 66.7,
+      "end_block_pct": 16.7,
+      "adj_ideogram_pct": 16.7,
+      "no_tally_pct": 83.3,
+      "median_tally": 62.0,
+      "mean_tally": 62.0,
+      "inferred_role": "HEADER_RUBRIC_OR_TRANSACTION"
+    },
+    {
+      "word": "DA-RE",
+      "count": 6,
+      "n_tablets": 6,
+      "n_sites": 2,
+      "n_scribes": 3,
+      "line1_pct": 0.0,
+      "end_block_pct": 50.0,
+      "adj_ideogram_pct": 16.7,
+      "no_tally_pct": 16.7,
+      "median_tally": 2.0,
+      "mean_tally": 5.0,
+      "inferred_role": "PERSONAL_NAME_OR_RECIPIENT"
+    },
+    {
+      "word": "SA-RU",
+      "count": 6,
+      "n_tablets": 6,
+      "n_sites": 1,
+      "n_scribes": 3,
+      "line1_pct": 0.0,
+      "end_block_pct": 16.7,
+      "adj_ideogram_pct": 16.7,
+      "no_tally_pct": 0.0,
+      "median_tally": 18.0,
+      "mean_tally": 14.5,
+      "inferred_role": "MACRO_HUB_OR_CATEGORY"
+    },
+    {
+      "word": "MA-DI",
+      "count": 5,
+      "n_tablets": 5,
+      "n_sites": 1,
+      "n_scribes": 4,
+      "line1_pct": 0.0,
+      "end_block_pct": 40.0,
+      "adj_ideogram_pct": 0.0,
+      "no_tally_pct": 0.0,
+      "median_tally": 4.0,
+      "mean_tally": 5.4,
+      "inferred_role": "PERSONAL_NAME_OR_RECIPIENT"
+    },
+    {
+      "word": "DI-NA-U",
+      "count": 5,
+      "n_tablets": 4,
+      "n_sites": 1,
+      "n_scribes": 2,
+      "line1_pct": 0.0,
+      "end_block_pct": 20.0,
+      "adj_ideogram_pct": 0.0,
+      "no_tally_pct": 40.0,
+      "median_tally": 4.0,
+      "mean_tally": 3.0,
+      "inferred_role": "PERSONAL_NAME_OR_RECIPIENT"
+    },
+    {
+      "word": "KU-NI-SU",
+      "count": 5,
+      "n_tablets": 5,
+      "n_sites": 1,
+      "n_scribes": 2,
+      "line1_pct": 20.0,
+      "end_block_pct": 0.0,
+      "adj_ideogram_pct": 40.0,
+      "no_tally_pct": 20.0,
+      "median_tally": 15.0,
+      "mean_tally": 15.0,
+      "inferred_role": "MACRO_HUB_OR_CATEGORY"
+    },
+    {
+      "word": "KI-RE-TA-NA",
+      "count": 4,
+      "n_tablets": 4,
+      "n_sites": 1,
+      "n_scribes": 3,
+      "line1_pct": 25.0,
+      "end_block_pct": 25.0,
+      "adj_ideogram_pct": 75.0,
+      "no_tally_pct": 25.0,
+      "median_tally": 54.0,
+      "mean_tally": 38.3,
+      "inferred_role": "COMMODITY_ALLOCATION_KEYWORD"
+    },
+    {
+      "word": "SA-MA",
+      "count": 4,
+      "n_tablets": 4,
+      "n_sites": 2,
+      "n_scribes": 3,
+      "line1_pct": 25.0,
+      "end_block_pct": 25.0,
+      "adj_ideogram_pct": 0.0,
+      "no_tally_pct": 25.0,
+      "median_tally": 5.0,
+      "mean_tally": 14.7,
+      "inferred_role": "PERSONAL_NAME_OR_RECIPIENT"
+    },
+    {
+      "word": "TA-NA-TI",
+      "count": 4,
+      "n_tablets": 4,
+      "n_sites": 1,
+      "n_scribes": 2,
+      "line1_pct": 0.0,
+      "end_block_pct": 25.0,
+      "adj_ideogram_pct": 0.0,
+      "no_tally_pct": 25.0,
+      "median_tally": 1.0,
+      "mean_tally": 3.7,
+      "inferred_role": "PERSONAL_NAME_OR_RECIPIENT"
+    },
+    {
+      "word": "JE-DI",
+      "count": 4,
+      "n_tablets": 4,
+      "n_sites": 1,
+      "n_scribes": 4,
+      "line1_pct": 75.0,
+      "end_block_pct": 0.0,
+      "adj_ideogram_pct": 100.0,
+      "no_tally_pct": 25.0,
+      "median_tally": 10.0,
+      "mean_tally": 25.0,
+      "inferred_role": "HEADER_RUBRIC_OR_TRANSACTION"
+    },
+    {
+      "word": "QA-*310-I",
+      "count": 4,
+      "n_tablets": 4,
+      "n_sites": 1,
+      "n_scribes": 2,
+      "line1_pct": 0.0,
+      "end_block_pct": 25.0,
+      "adj_ideogram_pct": 0.0,
+      "no_tally_pct": 25.0,
+      "median_tally": 1.0,
+      "mean_tally": 1.7,
+      "inferred_role": "PERSONAL_NAME_OR_RECIPIENT"
+    },
+    {
+      "word": "PA-JA-RE",
+      "count": 4,
+      "n_tablets": 4,
+      "n_sites": 2,
+      "n_scribes": 4,
+      "line1_pct": 0.0,
+      "end_block_pct": 0.0,
+      "adj_ideogram_pct": 0.0,
+      "no_tally_pct": 0.0,
+      "median_tally": 1.0,
+      "mean_tally": 1.2,
+      "inferred_role": "PERSONAL_NAME_OR_RECIPIENT"
+    },
+    {
+      "word": "SA-RO",
+      "count": 4,
+      "n_tablets": 4,
+      "n_sites": 1,
+      "n_scribes": 2,
+      "line1_pct": 25.0,
+      "end_block_pct": 50.0,
+      "adj_ideogram_pct": 25.0,
+      "no_tally_pct": 25.0,
+      "median_tally": 8.0,
+      "mean_tally": 7.7,
+      "inferred_role": "PERSONAL_NAME_OR_RECIPIENT"
+    },
+    {
+      "word": "*306-TU",
+      "count": 4,
+      "n_tablets": 4,
+      "n_sites": 1,
+      "n_scribes": 2,
+      "line1_pct": 0.0,
+      "end_block_pct": 0.0,
+      "adj_ideogram_pct": 0.0,
+      "no_tally_pct": 0.0,
+      "median_tally": 5.0,
+      "mean_tally": 5.2,
+      "inferred_role": "PERSONAL_NAME_OR_RECIPIENT"
+    },
+    {
+      "word": "DA-SI-*118",
+      "count": 4,
+      "n_tablets": 4,
+      "n_sites": 1,
+      "n_scribes": 3,
+      "line1_pct": 0.0,
+      "end_block_pct": 0.0,
+      "adj_ideogram_pct": 0.0,
+      "no_tally_pct": 0.0,
+      "median_tally": 10.5,
+      "mean_tally": 11.8,
+      "inferred_role": "MACRO_HUB_OR_CATEGORY"
+    },
+    {
+      "word": "DA-ME",
+      "count": 4,
+      "n_tablets": 4,
+      "n_sites": 1,
+      "n_scribes": 2,
+      "line1_pct": 0.0,
+      "end_block_pct": 25.0,
+      "adj_ideogram_pct": 50.0,
+      "no_tally_pct": 0.0,
+      "median_tally": 15.0,
+      "mean_tally": 28.5,
+      "inferred_role": "MACRO_HUB_OR_CATEGORY"
+    },
+    {
+      "word": "MI-NU-TE",
+      "count": 4,
+      "n_tablets": 4,
+      "n_sites": 1,
+      "n_scribes": 3,
+      "line1_pct": 25.0,
+      "end_block_pct": 25.0,
+      "adj_ideogram_pct": 25.0,
+      "no_tally_pct": 0.0,
+      "median_tally": 10.0,
+      "mean_tally": 11.5,
+      "inferred_role": "PERSONAL_NAME_OR_RECIPIENT"
+    },
+    {
+      "word": "KU-PA",
+      "count": 4,
+      "n_tablets": 4,
+      "n_sites": 3,
+      "n_scribes": 3,
+      "line1_pct": 0.0,
+      "end_block_pct": 25.0,
+      "adj_ideogram_pct": 50.0,
+      "no_tally_pct": 25.0,
+      "median_tally": 1.0,
+      "mean_tally": 1.7,
+      "inferred_role": "PERSONAL_NAME_OR_RECIPIENT"
+    }
+  ]
+}

@@ -1,0 +1,3935 @@
+{
+  "Linear_A_Full": {
+    "n_unique_types": 966,
+    "n_suffix_families": 118,
+    "n_prefix_families": 101,
+    "n_suffix_triplets_ge3": 25,
+    "n_prefix_triplets_ge3": 18,
+    "prefix_share_pct": 46.12,
+    "H_initial_syl": 5.306,
+    "H_medial_syl": 5.539,
+    "H_final_syl": 5.511,
+    "top_suffixes": [
+      [
+        "-JA",
+        11
+      ],
+      [
+        "-RA",
+        9
+      ],
+      [
+        "-TE",
+        9
+      ],
+      [
+        "-RE",
+        9
+      ],
+      [
+        "-NA",
+        8
+      ],
+      [
+        "-TA",
+        8
+      ],
+      [
+        "-TI",
+        8
+      ],
+      [
+        "-SE",
+        7
+      ],
+      [
+        "-RO",
+        7
+      ],
+      [
+        "-ME",
+        6
+      ],
+      [
+        "-NE",
+        5
+      ],
+      [
+        "-RU",
+        5
+      ],
+      [
+        "-SI",
+        5
+      ],
+      [
+        "-JU",
+        4
+      ],
+      [
+        "-MI",
+        4
+      ]
+    ],
+    "top_prefixes": [
+      [
+        "A-",
+        20
+      ],
+      [
+        "I-",
+        9
+      ],
+      [
+        "DA-",
+        8
+      ],
+      [
+        "SI-",
+        7
+      ],
+      [
+        "KI-",
+        7
+      ],
+      [
+        "PA-",
+        7
+      ],
+      [
+        "KU-",
+        7
+      ],
+      [
+        "KA-",
+        6
+      ],
+      [
+        "QE-",
+        4
+      ],
+      [
+        "JA-",
+        4
+      ],
+      [
+        "MI-",
+        4
+      ],
+      [
+        "PI-",
+        4
+      ],
+      [
+        "SA-",
+        4
+      ],
+      [
+        "TU-",
+        4
+      ],
+      [
+        "RI-",
+        3
+      ]
+    ],
+    "suffix_families_sample": [
+      {
+        "stem": "A-TA",
+        "forms": [
+          "-*350",
+          "-DE",
+          "-NA",
+          "-RE",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "A-RI",
+        "forms": [
+          "-JA",
+          "-PA",
+          "-SU",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "I-DA",
+        "forms": [
+          "-A",
+          "-DA",
+          "-MI",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "JA-SA",
+        "forms": [
+          "-JA",
+          "-MU",
+          "-SA",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "KU-PA",
+        "forms": [
+          "-JA",
+          "-RI",
+          "-ZU",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "SA-RA",
+        "forms": [
+          "-DI",
+          "-ME",
+          "-RA",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "A-DA",
+        "forms": [
+          "-RA",
+          "-RO",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "A-DU",
+        "forms": [
+          "-RE",
+          "-ZA",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "A-RA",
+        "forms": [
+          "-JU",
+          "-TU",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "A-TA-NA",
+        "forms": [
+          "-JE",
+          "-TE",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "DI-NA",
+        "forms": [
+          "-RO",
+          "-U",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "I-JA",
+        "forms": [
+          "-PA",
+          "-TE",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "JA-SA-SA-RA",
+        "forms": [
+          "-MA",
+          "-ME",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "JA-WA",
+        "forms": [
+          "-PA\u2083",
+          "-PI",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "KI-DA",
+        "forms": [
+          "-RO",
+          "-TA",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "KU-NI",
+        "forms": [
+          "-SU",
+          "-TE",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "KU-PA\u2083",
+        "forms": [
+          "-NU",
+          "-PA\u2083",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "MA-RU",
+        "forms": [
+          "-A",
+          "-ME",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "MI-DA",
+        "forms": [
+          "-NI",
+          "-RA",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "PA-TA",
+        "forms": [
+          "-DA",
+          "-NE",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "PA\u2083-NI",
+        "forms": [
+          "-NA",
+          "-WI",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "SA-MA",
+        "forms": [
+          "-RO",
+          "-TI",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "SI-DA",
+        "forms": [
+          "-RE",
+          "-RO",
+          "-TE"
+        ]
+      },
+      {
+        "stem": "TU-ME",
+        "forms": [
+          "-I",
+          "-SE",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "U-NA",
+        "forms": [
+          "-A",
+          "-KA",
+          "-NA"
+        ]
+      },
+      {
+        "stem": "*118-MI",
+        "forms": [
+          "-NA",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "*188-DU",
+        "forms": [
+          "-SE",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "*21F-TU",
+        "forms": [
+          "-NE",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "*306-TU",
+        "forms": [
+          "-JA",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "A-DI-KI-TE",
+        "forms": [
+          "-TE",
+          "\u00d8"
+        ]
+      }
+    ],
+    "prefix_families_sample": [
+      {
+        "stem": "TA-RE",
+        "forms": [
+          "A-",
+          "DA-",
+          "KA-",
+          "TA\u2082-"
+        ]
+      },
+      {
+        "stem": "DA-RA",
+        "forms": [
+          "A-",
+          "MI-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "DA-RE",
+        "forms": [
+          "NA-",
+          "SI-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "DA-RO",
+        "forms": [
+          "A-",
+          "KI-",
+          "SI-"
+        ]
+      },
+      {
+        "stem": "JA-RE",
+        "forms": [
+          "PA-",
+          "TE-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "KI-RA",
+        "forms": [
+          "I-",
+          "SI-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "KU-RE",
+        "forms": [
+          "QA-",
+          "QE-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "MI-NA",
+        "forms": [
+          "*118-",
+          "NE-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "MI-TA",
+        "forms": [
+          "A-",
+          "SI-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "NA-SI",
+        "forms": [
+          "DA-",
+          "E-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "PA-JA",
+        "forms": [
+          "DI-",
+          "KU-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "RE-ZA",
+        "forms": [
+          "DU-",
+          "KI-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "RI-JA",
+        "forms": [
+          "A-",
+          "NU-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "RU-MA",
+        "forms": [
+          "KU-",
+          "RI-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "SA-SA-RA-ME",
+        "forms": [
+          "A-",
+          "JA-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "SI-TE",
+        "forms": [
+          "KE-",
+          "QE-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "TA-JA",
+        "forms": [
+          "I-",
+          "PI-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "TA-RA",
+        "forms": [
+          "DA-",
+          "PI-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "*325-ZA",
+        "forms": [
+          "A-",
+          "U-"
+        ]
+      },
+      {
+        "stem": "*805-MI",
+        "forms": [
+          "SI-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "A-JA",
+        "forms": [
+          "RE-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "A-PA\u2083",
+        "forms": [
+          "NA-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "DA-DA",
+        "forms": [
+          "I-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "DA-MA-TE",
+        "forms": [
+          "I-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "DA-NI",
+        "forms": [
+          "MI-",
+          "PA-"
+        ]
+      },
+      {
+        "stem": "DA-TA",
+        "forms": [
+          "KI-",
+          "TI-"
+        ]
+      },
+      {
+        "stem": "DI-NA",
+        "forms": [
+          "WI-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "DI-NI",
+        "forms": [
+          "KI-",
+          "WA-"
+        ]
+      },
+      {
+        "stem": "DI-RA",
+        "forms": [
+          "*324-",
+          "ZU-"
+        ]
+      },
+      {
+        "stem": "I-KA",
+        "forms": [
+          "KA-",
+          "\u00d8"
+        ]
+      }
+    ],
+    "perm_suffix_families": {
+      "obs": 118,
+      "null_mean": 70.53,
+      "null_sd": 5.77,
+      "z": 8.23,
+      "p": 0.002
+    },
+    "perm_prefix_families": {
+      "obs": 101,
+      "null_mean": 63.84,
+      "null_sd": 5.54,
+      "z": 6.7,
+      "p": 0.002
+    },
+    "perm_prefix_share_pct": {
+      "obs": 46.12,
+      "null_mean": 47.51,
+      "null_sd": 2.87,
+      "z": -0.48,
+      "p": 0.6866
+    },
+    "suffix_z_table": [
+      {
+        "affix": "-JA",
+        "obs": 11,
+        "null_mean": 6.48,
+        "null_sd": 2.26,
+        "z": 1.99,
+        "p": 0.0519
+      },
+      {
+        "affix": "-RA",
+        "obs": 9,
+        "null_mean": 4.38,
+        "null_sd": 2.03,
+        "z": 2.27,
+        "p": 0.018
+      },
+      {
+        "affix": "-TE",
+        "obs": 9,
+        "null_mean": 5.34,
+        "null_sd": 2.14,
+        "z": 1.71,
+        "p": 0.0599
+      },
+      {
+        "affix": "-RE",
+        "obs": 9,
+        "null_mean": 5.85,
+        "null_sd": 2.21,
+        "z": 1.43,
+        "p": 0.1178
+      },
+      {
+        "affix": "-NA",
+        "obs": 8,
+        "null_mean": 4.99,
+        "null_sd": 2.32,
+        "z": 1.3,
+        "p": 0.1218
+      },
+      {
+        "affix": "-TA",
+        "obs": 8,
+        "null_mean": 3.88,
+        "null_sd": 2.25,
+        "z": 1.83,
+        "p": 0.0299
+      },
+      {
+        "affix": "-TI",
+        "obs": 8,
+        "null_mean": 3.38,
+        "null_sd": 2.2,
+        "z": 2.1,
+        "p": 0.022
+      },
+      {
+        "affix": "-SE",
+        "obs": 7,
+        "null_mean": 0.96,
+        "null_sd": 1.56,
+        "z": 3.87,
+        "p": 0.002
+      },
+      {
+        "affix": "-RO",
+        "obs": 7,
+        "null_mean": 2.74,
+        "null_sd": 2.18,
+        "z": 1.96,
+        "p": 0.02
+      },
+      {
+        "affix": "-ME",
+        "obs": 6,
+        "null_mean": 0.14,
+        "null_sd": 0.61,
+        "z": 9.54,
+        "p": 0.002
+      },
+      {
+        "affix": "-NE",
+        "obs": 5,
+        "null_mean": 1.72,
+        "null_sd": 1.92,
+        "z": 1.71,
+        "p": 0.0778
+      },
+      {
+        "affix": "-RU",
+        "obs": 5,
+        "null_mean": 2.26,
+        "null_sd": 2.11,
+        "z": 1.29,
+        "p": 0.1457
+      },
+      {
+        "affix": "-SI",
+        "obs": 5,
+        "null_mean": 1.72,
+        "null_sd": 1.92,
+        "z": 1.71,
+        "p": 0.0679
+      },
+      {
+        "affix": "-JU",
+        "obs": 4,
+        "null_mean": 1.57,
+        "null_sd": 1.9,
+        "z": 1.28,
+        "p": 0.2036
+      },
+      {
+        "affix": "-MI",
+        "obs": 4,
+        "null_mean": 2.92,
+        "null_sd": 2.12,
+        "z": 0.51,
+        "p": 0.4591
+      }
+    ],
+    "prefix_z_table": [
+      {
+        "affix": "A-",
+        "obs": 20,
+        "null_mean": 9.23,
+        "null_sd": 2.54,
+        "z": 4.24,
+        "p": 0.002
+      },
+      {
+        "affix": "I-",
+        "obs": 9,
+        "null_mean": 3.49,
+        "null_sd": 2.06,
+        "z": 2.67,
+        "p": 0.006
+      },
+      {
+        "affix": "DA-",
+        "obs": 8,
+        "null_mean": 4.35,
+        "null_sd": 2.02,
+        "z": 1.81,
+        "p": 0.0499
+      },
+      {
+        "affix": "SI-",
+        "obs": 7,
+        "null_mean": 2.76,
+        "null_sd": 2.05,
+        "z": 2.06,
+        "p": 0.0299
+      },
+      {
+        "affix": "KI-",
+        "obs": 7,
+        "null_mean": 3.59,
+        "null_sd": 1.99,
+        "z": 1.71,
+        "p": 0.0479
+      },
+      {
+        "affix": "PA-",
+        "obs": 7,
+        "null_mean": 3.63,
+        "null_sd": 2.01,
+        "z": 1.67,
+        "p": 0.0599
+      },
+      {
+        "affix": "KU-",
+        "obs": 7,
+        "null_mean": 4.15,
+        "null_sd": 1.97,
+        "z": 1.45,
+        "p": 0.0938
+      },
+      {
+        "affix": "KA-",
+        "obs": 6,
+        "null_mean": 2.71,
+        "null_sd": 2.04,
+        "z": 1.61,
+        "p": 0.0758
+      },
+      {
+        "affix": "QE-",
+        "obs": 4,
+        "null_mean": 1.22,
+        "null_sd": 1.65,
+        "z": 1.69,
+        "p": 0.1238
+      },
+      {
+        "affix": "JA-",
+        "obs": 4,
+        "null_mean": 3.72,
+        "null_sd": 2.14,
+        "z": 0.13,
+        "p": 0.6108
+      },
+      {
+        "affix": "MI-",
+        "obs": 4,
+        "null_mean": 0.49,
+        "null_sd": 1.1,
+        "z": 3.2,
+        "p": 0.02
+      },
+      {
+        "affix": "PI-",
+        "obs": 4,
+        "null_mean": 0.72,
+        "null_sd": 1.33,
+        "z": 2.46,
+        "p": 0.0579
+      },
+      {
+        "affix": "SA-",
+        "obs": 4,
+        "null_mean": 2.91,
+        "null_sd": 1.99,
+        "z": 0.55,
+        "p": 0.4331
+      },
+      {
+        "affix": "TU-",
+        "obs": 4,
+        "null_mean": 1.45,
+        "null_sd": 1.77,
+        "z": 1.44,
+        "p": 0.1657
+      },
+      {
+        "affix": "RI-",
+        "obs": 3,
+        "null_mean": 0.75,
+        "null_sd": 1.33,
+        "z": 1.69,
+        "p": 0.1836
+      }
+    ]
+  },
+  "Linear_A_Tablets": {
+    "n_unique_types": 692,
+    "n_suffix_families": 78,
+    "n_prefix_families": 67,
+    "n_suffix_triplets_ge3": 13,
+    "n_prefix_triplets_ge3": 10,
+    "prefix_share_pct": 46.21,
+    "H_initial_syl": 5.281,
+    "H_medial_syl": 5.526,
+    "H_final_syl": 5.439,
+    "top_suffixes": [
+      [
+        "-JA",
+        8
+      ],
+      [
+        "-TA",
+        7
+      ],
+      [
+        "-RO",
+        6
+      ],
+      [
+        "-RE",
+        6
+      ],
+      [
+        "-RA",
+        6
+      ],
+      [
+        "-TE",
+        6
+      ],
+      [
+        "-NE",
+        5
+      ],
+      [
+        "-RU",
+        5
+      ],
+      [
+        "-SE",
+        5
+      ],
+      [
+        "-JU",
+        4
+      ],
+      [
+        "-TI",
+        4
+      ],
+      [
+        "-U",
+        3
+      ],
+      [
+        "-TU",
+        3
+      ],
+      [
+        "-NA",
+        3
+      ],
+      [
+        "-SI",
+        3
+      ]
+    ],
+    "top_prefixes": [
+      [
+        "A-",
+        15
+      ],
+      [
+        "DA-",
+        7
+      ],
+      [
+        "PA-",
+        7
+      ],
+      [
+        "KU-",
+        7
+      ],
+      [
+        "KI-",
+        6
+      ],
+      [
+        "SI-",
+        6
+      ],
+      [
+        "I-",
+        5
+      ],
+      [
+        "KA-",
+        4
+      ],
+      [
+        "DI-",
+        3
+      ],
+      [
+        "MI-",
+        3
+      ],
+      [
+        "QE-",
+        2
+      ],
+      [
+        "RI-",
+        2
+      ],
+      [
+        "PI-",
+        2
+      ],
+      [
+        "TA-",
+        2
+      ],
+      [
+        "TI-",
+        2
+      ]
+    ],
+    "suffix_families_sample": [
+      {
+        "stem": "A-RI",
+        "forms": [
+          "-JA",
+          "-PA",
+          "-SU",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "A-TA",
+        "forms": [
+          "-*350",
+          "-NA",
+          "-RE",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "KU-PA",
+        "forms": [
+          "-JA",
+          "-RI",
+          "-ZU",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "A-DU",
+        "forms": [
+          "-RE",
+          "-ZA",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "A-RA",
+        "forms": [
+          "-JU",
+          "-TU",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "DI-NA",
+        "forms": [
+          "-RO",
+          "-U",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "KI-DA",
+        "forms": [
+          "-RO",
+          "-TA",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "KU-NI",
+        "forms": [
+          "-SU",
+          "-TE",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "KU-PA\u2083",
+        "forms": [
+          "-NU",
+          "-PA\u2083",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "PA-TA",
+        "forms": [
+          "-DA",
+          "-NE",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "SA-MA",
+        "forms": [
+          "-RO",
+          "-TI",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "SA-RA",
+        "forms": [
+          "-DI",
+          "-RA",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "SI-DA",
+        "forms": [
+          "-RE",
+          "-RO",
+          "-TE"
+        ]
+      },
+      {
+        "stem": "*21F-TU",
+        "forms": [
+          "-NE",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "*306-TU",
+        "forms": [
+          "-JA",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "A-DA",
+        "forms": [
+          "-RO",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "A-KA",
+        "forms": [
+          "-RU",
+          "-TA"
+        ]
+      },
+      {
+        "stem": "A-MA",
+        "forms": [
+          "-JA",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "A-MI",
+        "forms": [
+          "-TA",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "A-MI-DA",
+        "forms": [
+          "-O",
+          "-U"
+        ]
+      },
+      {
+        "stem": "A-RU",
+        "forms": [
+          "-RA",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "A-SE",
+        "forms": [
+          "-JA",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "A-SI",
+        "forms": [
+          "-*118",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "A-TA-NA",
+        "forms": [
+          "-TE",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "DA-KU-SE-NE",
+        "forms": [
+          "-TI",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "DA-NA",
+        "forms": [
+          "-SI",
+          "-TU"
+        ]
+      },
+      {
+        "stem": "DA-RE",
+        "forms": [
+          "-KU",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "DA-TA",
+        "forms": [
+          "-RA",
+          "-RE"
+        ]
+      },
+      {
+        "stem": "DI-DE",
+        "forms": [
+          "-RU",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "DI-KI",
+        "forms": [
+          "-SE",
+          "\u00d8"
+        ]
+      }
+    ],
+    "prefix_families_sample": [
+      {
+        "stem": "TA-RE",
+        "forms": [
+          "A-",
+          "DA-",
+          "KA-",
+          "TA\u2082-"
+        ]
+      },
+      {
+        "stem": "DA-RE",
+        "forms": [
+          "NA-",
+          "SI-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "DA-RO",
+        "forms": [
+          "A-",
+          "KI-",
+          "SI-"
+        ]
+      },
+      {
+        "stem": "JA-RE",
+        "forms": [
+          "PA-",
+          "TE-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "KI-RA",
+        "forms": [
+          "I-",
+          "SI-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "MI-TA",
+        "forms": [
+          "A-",
+          "SI-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "PA-JA",
+        "forms": [
+          "DI-",
+          "KU-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "RE-ZA",
+        "forms": [
+          "DU-",
+          "KI-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "RU-MA",
+        "forms": [
+          "KU-",
+          "RI-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "TA-RA",
+        "forms": [
+          "DA-",
+          "PI-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "*325-ZA",
+        "forms": [
+          "A-",
+          "U-"
+        ]
+      },
+      {
+        "stem": "A-JA",
+        "forms": [
+          "RE-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "DA-NI",
+        "forms": [
+          "MI-",
+          "PA-"
+        ]
+      },
+      {
+        "stem": "DA-TA",
+        "forms": [
+          "KI-",
+          "TI-"
+        ]
+      },
+      {
+        "stem": "DI-NA",
+        "forms": [
+          "WI-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "I-KI",
+        "forms": [
+          "PA-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "I-SI",
+        "forms": [
+          "SI-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "JA-PI",
+        "forms": [
+          "WA-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "KA-KI",
+        "forms": [
+          "DI-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "KA-RU",
+        "forms": [
+          "A-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "KA-TA",
+        "forms": [
+          "A-",
+          "RI-"
+        ]
+      },
+      {
+        "stem": "KI-RO",
+        "forms": [
+          "A-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "KI-SA-NE",
+        "forms": [
+          "MI-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "KU-NA",
+        "forms": [
+          "*47-",
+          "DA-"
+        ]
+      },
+      {
+        "stem": "KU-PA",
+        "forms": [
+          "KA-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "KU-PI",
+        "forms": [
+          "I-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "KU-RE",
+        "forms": [
+          "QE-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "KU-TA",
+        "forms": [
+          "I-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "MA-JU",
+        "forms": [
+          "KU-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "MA-RO",
+        "forms": [
+          "KU-",
+          "SA-"
+        ]
+      }
+    ],
+    "perm_suffix_families": {
+      "obs": 78,
+      "null_mean": 47.3,
+      "null_sd": 4.55,
+      "z": 6.74,
+      "p": 0.0025
+    },
+    "perm_prefix_families": {
+      "obs": 67,
+      "null_mean": 40.86,
+      "null_sd": 4.85,
+      "z": 5.39,
+      "p": 0.0025
+    },
+    "perm_prefix_share_pct": {
+      "obs": 46.21,
+      "null_mean": 46.31,
+      "null_sd": 3.85,
+      "z": -0.03,
+      "p": 0.5212
+    },
+    "suffix_z_table": [
+      {
+        "affix": "-JA",
+        "obs": 8,
+        "null_mean": 4.12,
+        "null_sd": 1.93,
+        "z": 2.01,
+        "p": 0.0274
+      },
+      {
+        "affix": "-TA",
+        "obs": 7,
+        "null_mean": 2.58,
+        "null_sd": 1.86,
+        "z": 2.38,
+        "p": 0.015
+      },
+      {
+        "affix": "-RO",
+        "obs": 6,
+        "null_mean": 2.34,
+        "null_sd": 1.73,
+        "z": 2.12,
+        "p": 0.0249
+      },
+      {
+        "affix": "-RE",
+        "obs": 6,
+        "null_mean": 4.06,
+        "null_sd": 2.06,
+        "z": 0.94,
+        "p": 0.2494
+      },
+      {
+        "affix": "-RA",
+        "obs": 6,
+        "null_mean": 2.36,
+        "null_sd": 1.8,
+        "z": 2.02,
+        "p": 0.0349
+      },
+      {
+        "affix": "-TE",
+        "obs": 6,
+        "null_mean": 2.98,
+        "null_sd": 1.83,
+        "z": 1.65,
+        "p": 0.0748
+      },
+      {
+        "affix": "-NE",
+        "obs": 5,
+        "null_mean": 1.64,
+        "null_sd": 1.62,
+        "z": 2.07,
+        "p": 0.0424
+      },
+      {
+        "affix": "-RU",
+        "obs": 5,
+        "null_mean": 2.43,
+        "null_sd": 1.8,
+        "z": 1.43,
+        "p": 0.1172
+      },
+      {
+        "affix": "-SE",
+        "obs": 5,
+        "null_mean": 0.72,
+        "null_sd": 1.17,
+        "z": 3.65,
+        "p": 0.005
+      },
+      {
+        "affix": "-JU",
+        "obs": 4,
+        "null_mean": 1.67,
+        "null_sd": 1.64,
+        "z": 1.42,
+        "p": 0.1347
+      },
+      {
+        "affix": "-TI",
+        "obs": 4,
+        "null_mean": 2.04,
+        "null_sd": 1.66,
+        "z": 1.18,
+        "p": 0.1945
+      },
+      {
+        "affix": "-U",
+        "obs": 3,
+        "null_mean": 0.08,
+        "null_sd": 0.39,
+        "z": 7.44,
+        "p": 0.0025
+      },
+      {
+        "affix": "-TU",
+        "obs": 3,
+        "null_mean": 0.6,
+        "null_sd": 1.07,
+        "z": 2.23,
+        "p": 0.0873
+      },
+      {
+        "affix": "-NA",
+        "obs": 3,
+        "null_mean": 3.5,
+        "null_sd": 1.92,
+        "z": -0.26,
+        "p": 0.7357
+      },
+      {
+        "affix": "-SI",
+        "obs": 3,
+        "null_mean": 1.47,
+        "null_sd": 1.55,
+        "z": 0.99,
+        "p": 0.3192
+      }
+    ],
+    "prefix_z_table": [
+      {
+        "affix": "A-",
+        "obs": 15,
+        "null_mean": 5.6,
+        "null_sd": 2.04,
+        "z": 4.61,
+        "p": 0.0025
+      },
+      {
+        "affix": "DA-",
+        "obs": 7,
+        "null_mean": 3.21,
+        "null_sd": 1.74,
+        "z": 2.17,
+        "p": 0.0249
+      },
+      {
+        "affix": "PA-",
+        "obs": 7,
+        "null_mean": 2.94,
+        "null_sd": 1.88,
+        "z": 2.16,
+        "p": 0.0374
+      },
+      {
+        "affix": "KU-",
+        "obs": 7,
+        "null_mean": 3.46,
+        "null_sd": 1.83,
+        "z": 1.94,
+        "p": 0.0449
+      },
+      {
+        "affix": "KI-",
+        "obs": 6,
+        "null_mean": 3.05,
+        "null_sd": 1.78,
+        "z": 1.66,
+        "p": 0.0923
+      },
+      {
+        "affix": "SI-",
+        "obs": 6,
+        "null_mean": 2.28,
+        "null_sd": 1.7,
+        "z": 2.19,
+        "p": 0.0249
+      },
+      {
+        "affix": "I-",
+        "obs": 5,
+        "null_mean": 1.62,
+        "null_sd": 1.48,
+        "z": 2.29,
+        "p": 0.0349
+      },
+      {
+        "affix": "KA-",
+        "obs": 4,
+        "null_mean": 1.61,
+        "null_sd": 1.49,
+        "z": 1.61,
+        "p": 0.0923
+      },
+      {
+        "affix": "DI-",
+        "obs": 3,
+        "null_mean": 1.6,
+        "null_sd": 1.45,
+        "z": 0.97,
+        "p": 0.2918
+      },
+      {
+        "affix": "MI-",
+        "obs": 3,
+        "null_mean": 0.48,
+        "null_sd": 0.92,
+        "z": 2.73,
+        "p": 0.0499
+      },
+      {
+        "affix": "QE-",
+        "obs": 2,
+        "null_mean": 0.94,
+        "null_sd": 1.27,
+        "z": 0.84,
+        "p": 0.3791
+      },
+      {
+        "affix": "RI-",
+        "obs": 2,
+        "null_mean": 0.66,
+        "null_sd": 1.07,
+        "z": 1.26,
+        "p": 0.2868
+      },
+      {
+        "affix": "PI-",
+        "obs": 2,
+        "null_mean": 0.69,
+        "null_sd": 1.11,
+        "z": 1.19,
+        "p": 0.2818
+      },
+      {
+        "affix": "TA-",
+        "obs": 2,
+        "null_mean": 0.66,
+        "null_sd": 1.08,
+        "z": 1.24,
+        "p": 0.2818
+      },
+      {
+        "affix": "TI-",
+        "obs": 2,
+        "null_mean": 0.8,
+        "null_sd": 1.2,
+        "z": 1.01,
+        "p": 0.3217
+      }
+    ]
+  },
+  "Linear_B_Full": {
+    "n_unique_types": 4758,
+    "n_suffix_families": 1199,
+    "n_prefix_families": 841,
+    "n_suffix_triplets_ge3": 378,
+    "n_prefix_triplets_ge3": 299,
+    "prefix_share_pct": 41.23,
+    "H_initial_syl": 5.281,
+    "H_medial_syl": 5.643,
+    "H_final_syl": 4.925,
+    "top_suffixes": [
+      [
+        "-JO",
+        251
+      ],
+      [
+        "-JA",
+        140
+      ],
+      [
+        "-TA",
+        130
+      ],
+      [
+        "-RO",
+        124
+      ],
+      [
+        "-TO",
+        116
+      ],
+      [
+        "-WE",
+        90
+      ],
+      [
+        "-O",
+        86
+      ],
+      [
+        "-WO",
+        84
+      ],
+      [
+        "-NO",
+        83
+      ],
+      [
+        "-U",
+        82
+      ],
+      [
+        "-QE",
+        73
+      ],
+      [
+        "-DE",
+        57
+      ],
+      [
+        "-I",
+        57
+      ],
+      [
+        "-TE",
+        55
+      ],
+      [
+        "-KO",
+        54
+      ]
+    ],
+    "top_prefixes": [
+      [
+        "A-",
+        167
+      ],
+      [
+        "E-",
+        94
+      ],
+      [
+        "O-",
+        77
+      ],
+      [
+        "KA-",
+        66
+      ],
+      [
+        "KE-",
+        58
+      ],
+      [
+        "KO-",
+        57
+      ],
+      [
+        "PA-",
+        56
+      ],
+      [
+        "MA-",
+        50
+      ],
+      [
+        "RA-",
+        47
+      ],
+      [
+        "PO-",
+        46
+      ],
+      [
+        "KU-",
+        45
+      ],
+      [
+        "TE-",
+        42
+      ],
+      [
+        "TO-",
+        41
+      ],
+      [
+        "TA-",
+        41
+      ],
+      [
+        "I-",
+        40
+      ]
+    ],
+    "suffix_families_sample": [
+      {
+        "stem": "A-KE",
+        "forms": [
+          "-A2",
+          "-E",
+          "-I",
+          "-NE",
+          "-O",
+          "-RE",
+          "-RO",
+          "-SI",
+          "-TA",
+          "-TE",
+          "-U",
+          "-WO",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "A-RO",
+        "forms": [
+          "-JA",
+          "-KA",
+          "-PA",
+          "-PO",
+          "-TA",
+          "-TE",
+          "-WE",
+          "-WO",
+          "-ZA",
+          "-ZO",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "E-KE",
+        "forms": [
+          "-A",
+          "-E",
+          "-JA",
+          "-NE",
+          "-PI",
+          "-QE",
+          "-RO",
+          "-SE",
+          "-SI",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "E-RA",
+        "forms": [
+          "-DE",
+          "-JA",
+          "-JO",
+          "-NE",
+          "-PO",
+          "-SE",
+          "-TO",
+          "-WA",
+          "-WO",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "PA-RA",
+        "forms": [
+          "-JA",
+          "-JO",
+          "-KO",
+          "-KU",
+          "-NE",
+          "-TO",
+          "-WA",
+          "-WE",
+          "-WO",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "E-RE",
+        "forms": [
+          "-DE",
+          "-E",
+          "-KA",
+          "-KE",
+          "-MO",
+          "-PA",
+          "-TA",
+          "-U",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "KE-RE",
+        "forms": [
+          "-A2",
+          "-NA",
+          "-NO",
+          "-TE",
+          "-TO",
+          "-U",
+          "-WA",
+          "-ZA",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "PE-RI",
+        "forms": [
+          "-KE",
+          "-MO",
+          "-NO",
+          "-QO",
+          "-TA",
+          "-TE",
+          "-TO",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "TA-RA",
+        "forms": [
+          "-I",
+          "-JO",
+          "-NU",
+          "-PI",
+          "-QO",
+          "-SI",
+          "-TO",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "TE-RE",
+        "forms": [
+          "-DO",
+          "-JA",
+          "-NO",
+          "-RO",
+          "-TA",
+          "-U",
+          "-WA",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "TO-SO",
+        "forms": [
+          "-DE",
+          "-JO",
+          "-KU",
+          "-NE",
+          "-O",
+          "-PA",
+          "-WO",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "A-PI",
+        "forms": [
+          "-DO",
+          "-JE",
+          "-JO",
+          "-NO",
+          "-QO",
+          "-TE",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "A-RE",
+        "forms": [
+          "-I",
+          "-JO",
+          "-RO",
+          "-SE",
+          "-TA",
+          "-WO",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "KI-TI",
+        "forms": [
+          "-JO",
+          "-ME",
+          "-SA",
+          "-SE",
+          "-TA",
+          "-TO",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "O-PE",
+        "forms": [
+          "-KO",
+          "-QA",
+          "-RE",
+          "-RO",
+          "-TA",
+          "-TO",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "PI-RI",
+        "forms": [
+          "-JA",
+          "-JE",
+          "-JO",
+          "-NO",
+          "-TA",
+          "-TE",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "PO-RO",
+        "forms": [
+          "-DU",
+          "-I",
+          "-KO",
+          "-TO",
+          "-U",
+          "-WE",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "A-KA",
+        "forms": [
+          "-DE",
+          "-MU",
+          "-TA",
+          "-TO",
+          "-WO",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "A-KE-RE",
+        "forms": [
+          "-MO",
+          "-SE",
+          "-U",
+          "-WA",
+          "-WE",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "A-KO",
+        "forms": [
+          "-RA",
+          "-RO",
+          "-SO",
+          "-TO",
+          "-WO",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "A-ME",
+        "forms": [
+          "-A",
+          "-JA",
+          "-NO",
+          "-RO",
+          "-TO",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "A-NU",
+        "forms": [
+          "-KO",
+          "-MO",
+          "-TO",
+          "-WA",
+          "-WI",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "A-PA",
+        "forms": [
+          "-RE",
+          "-SA",
+          "-TA",
+          "-TE",
+          "-TO",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "A-PU",
+        "forms": [
+          "-DO",
+          "-KA",
+          "-KE",
+          "-KI",
+          "-WA",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "A-RI",
+        "forms": [
+          "-KO",
+          "-QA",
+          "-QO",
+          "-TO",
+          "-WO",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "A-TA",
+        "forms": [
+          "-NO",
+          "-O",
+          "-QE",
+          "-RO",
+          "-WO",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "E-PI",
+        "forms": [
+          "-DO",
+          "-KA",
+          "-QE",
+          "-QO",
+          "-TA",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "E-RI",
+        "forms": [
+          "-KA",
+          "-KO",
+          "-NU",
+          "-QI",
+          "-TA",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "KA-TA",
+        "forms": [
+          "-NO",
+          "-RA",
+          "-RO",
+          "-WA",
+          "-WO",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "KO-RO",
+        "forms": [
+          "-KA",
+          "-KU",
+          "-QE",
+          "-TA",
+          "-TO",
+          "\u00d8"
+        ]
+      }
+    ],
+    "prefix_families_sample": [
+      {
+        "stem": "WI-JO",
+        "forms": [
+          "A3-",
+          "DA-",
+          "DE-",
+          "DI-",
+          "KA-",
+          "MA-",
+          "ME-",
+          "NA-",
+          "NO-",
+          "NU-",
+          "RI-",
+          "SE-",
+          "TO-",
+          "TU-",
+          "ZO-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "RI-JO",
+        "forms": [
+          "AU-",
+          "KI-",
+          "KO-",
+          "MA-",
+          "NE-",
+          "O-",
+          "PI-",
+          "QE-",
+          "RE-",
+          "SI-",
+          "SU-",
+          "TI-",
+          "TO-",
+          "TU-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "TI-JO",
+        "forms": [
+          "A-",
+          "DO-",
+          "KA-",
+          "KI-",
+          "MA-",
+          "PO-",
+          "RA-",
+          "RI-",
+          "RO-",
+          "SU-",
+          "WA-",
+          "WO-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "KO-RO",
+        "forms": [
+          "A-",
+          "DA-",
+          "MA-",
+          "MO-",
+          "PO-",
+          "PU-",
+          "RU-",
+          "TA-",
+          "TI-",
+          "TO-",
+          "U-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "NI-JO",
+        "forms": [
+          "A3-",
+          "DU-",
+          "KO-",
+          "ME-",
+          "MI-",
+          "RI-",
+          "SA-",
+          "TA-",
+          "TO-",
+          "TU-",
+          "WO-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "RE-U",
+        "forms": [
+          "DU-",
+          "E-",
+          "JE-",
+          "KA-",
+          "KE-",
+          "ME-",
+          "MO-",
+          "SI-",
+          "TA-",
+          "TE-",
+          "U-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "NI-JA",
+        "forms": [
+          "A-",
+          "DO-",
+          "DU-",
+          "I-",
+          "JO-",
+          "KO-",
+          "SI-",
+          "TI-",
+          "TO-",
+          "TU-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "SI-JA",
+        "forms": [
+          "DO-",
+          "JA-",
+          "KI-",
+          "KO-",
+          "NO-",
+          "PA-",
+          "PU-",
+          "QE-",
+          "RI-",
+          "RO-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "SI-JO",
+        "forms": [
+          "KE-",
+          "KU-",
+          "MA-",
+          "NA-",
+          "PU-",
+          "QO-",
+          "RA-",
+          "TU-",
+          "WA-",
+          "WE-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "KE-U",
+        "forms": [
+          "A-",
+          "DO-",
+          "I-",
+          "KA-",
+          "O-",
+          "PA-",
+          "PE-",
+          "RA-",
+          "TO-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "KI-JO",
+        "forms": [
+          "KA-",
+          "KE-",
+          "KI-",
+          "KO-",
+          "NI-",
+          "RU-",
+          "TA-",
+          "TI-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "KO-TO",
+        "forms": [
+          "A-",
+          "DE-",
+          "DI-",
+          "E-",
+          "NA-",
+          "PA-",
+          "PE-",
+          "PU-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "RE-WA",
+        "forms": [
+          "KE-",
+          "PTE-",
+          "PU-",
+          "PU2-",
+          "QE-",
+          "SI-",
+          "TA-",
+          "TE-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "TA-RO",
+        "forms": [
+          "A-",
+          "A3-",
+          "KA-",
+          "MA-",
+          "PE-",
+          "QI-",
+          "SI-",
+          "TA-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "TA-WO",
+        "forms": [
+          "A-",
+          "E-",
+          "KA-",
+          "KO-",
+          "MA-",
+          "MU-",
+          "QE-",
+          "QO-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "TE-U",
+        "forms": [
+          "I-",
+          "KA-",
+          "KO-",
+          "PE-",
+          "PO-",
+          "PU-",
+          "RE-",
+          "TE-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "TI-JA",
+        "forms": [
+          "A-",
+          "DO-",
+          "MU-",
+          "PU-",
+          "PU2-",
+          "QA-",
+          "QE-",
+          "TO-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "TO-RO",
+        "forms": [
+          "DA-",
+          "KA-",
+          "KE-",
+          "O-",
+          "PA-",
+          "PU-",
+          "SU-",
+          "WE-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "ME-NO",
+        "forms": [
+          "A-",
+          "KE-",
+          "KO-",
+          "O-",
+          "PO-",
+          "TE-",
+          "TI-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "RA-JO",
+        "forms": [
+          "E-",
+          "PA-",
+          "PI-",
+          "QA-",
+          "QE-",
+          "TA-",
+          "U-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "RE-WE",
+        "forms": [
+          "DO-",
+          "I-",
+          "KU-",
+          "NE-",
+          "SI-",
+          "U-",
+          "WE-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "RI-TA",
+        "forms": [
+          "E-",
+          "KI-",
+          "MA-",
+          "PE-",
+          "PI-",
+          "QE-",
+          "TU-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "TA-NO",
+        "forms": [
+          "A-",
+          "I-",
+          "KA-",
+          "KI-",
+          "ME-",
+          "SU-",
+          "U-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "TE-WE",
+        "forms": [
+          "A-",
+          "A2-",
+          "E-",
+          "I-",
+          "MA-",
+          "ME-",
+          "PO-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "WI-JA",
+        "forms": [
+          "DA-",
+          "DI-",
+          "DU-",
+          "KA-",
+          "RA-",
+          "TE-",
+          "WO-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "DO-RO",
+        "forms": [
+          "JA-",
+          "KE-",
+          "KI-",
+          "KO-",
+          "U-",
+          "WA-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "I-JO",
+        "forms": [
+          "KA-",
+          "KE-",
+          "RA-",
+          "TE-",
+          "WA-",
+          "WI-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "JA-RO",
+        "forms": [
+          "DA-",
+          "KU-",
+          "MA-",
+          "MI-",
+          "PA-",
+          "TE-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "KA-TA",
+        "forms": [
+          "A-",
+          "MA-",
+          "MI-",
+          "RE-",
+          "WA-",
+          "WE-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "MI-JO",
+        "forms": [
+          "DA-",
+          "PO-",
+          "QA-",
+          "RA-",
+          "RI-",
+          "ZA-",
+          "\u00d8"
+        ]
+      }
+    ],
+    "perm_suffix_families": {
+      "obs": 1199,
+      "null_mean": 595.95,
+      "null_sd": 15.97,
+      "z": 37.76,
+      "p": 0.005
+    },
+    "perm_prefix_families": {
+      "obs": 841,
+      "null_mean": 583.88,
+      "null_sd": 12.73,
+      "z": 20.2,
+      "p": 0.005
+    },
+    "perm_prefix_share_pct": {
+      "obs": 41.23,
+      "null_mean": 49.49,
+      "null_sd": 0.86,
+      "z": -9.58,
+      "p": 1.0
+    },
+    "suffix_z_table": [
+      {
+        "affix": "-JO",
+        "obs": 251,
+        "null_mean": 108.73,
+        "null_sd": 6.67,
+        "z": 21.32,
+        "p": 0.005
+      },
+      {
+        "affix": "-JA",
+        "obs": 140,
+        "null_mean": 64.13,
+        "null_sd": 5.6,
+        "z": 13.55,
+        "p": 0.005
+      },
+      {
+        "affix": "-TA",
+        "obs": 130,
+        "null_mean": 73.11,
+        "null_sd": 5.49,
+        "z": 10.36,
+        "p": 0.005
+      },
+      {
+        "affix": "-RO",
+        "obs": 124,
+        "null_mean": 87.05,
+        "null_sd": 6.05,
+        "z": 6.11,
+        "p": 0.005
+      },
+      {
+        "affix": "-TO",
+        "obs": 116,
+        "null_mean": 68.44,
+        "null_sd": 4.96,
+        "z": 9.6,
+        "p": 0.005
+      },
+      {
+        "affix": "-WE",
+        "obs": 90,
+        "null_mean": 38.42,
+        "null_sd": 4.16,
+        "z": 12.4,
+        "p": 0.005
+      },
+      {
+        "affix": "-O",
+        "obs": 86,
+        "null_mean": 12.04,
+        "null_sd": 13.69,
+        "z": 5.4,
+        "p": 0.005
+      },
+      {
+        "affix": "-WO",
+        "obs": 84,
+        "null_mean": 44.13,
+        "null_sd": 4.1,
+        "z": 9.72,
+        "p": 0.005
+      },
+      {
+        "affix": "-NO",
+        "obs": 83,
+        "null_mean": 48.49,
+        "null_sd": 4.77,
+        "z": 7.23,
+        "p": 0.005
+      },
+      {
+        "affix": "-U",
+        "obs": 82,
+        "null_mean": 37.44,
+        "null_sd": 5.0,
+        "z": 8.91,
+        "p": 0.005
+      },
+      {
+        "affix": "-QE",
+        "obs": 73,
+        "null_mean": 21.07,
+        "null_sd": 12.23,
+        "z": 4.25,
+        "p": 0.005
+      },
+      {
+        "affix": "-DE",
+        "obs": 57,
+        "null_mean": 3.82,
+        "null_sd": 9.33,
+        "z": 5.7,
+        "p": 0.005
+      },
+      {
+        "affix": "-I",
+        "obs": 57,
+        "null_mean": 0.65,
+        "null_sd": 4.07,
+        "z": 13.83,
+        "p": 0.005
+      },
+      {
+        "affix": "-TE",
+        "obs": 55,
+        "null_mean": 24.5,
+        "null_sd": 11.06,
+        "z": 2.76,
+        "p": 0.005
+      },
+      {
+        "affix": "-KO",
+        "obs": 54,
+        "null_mean": 34.45,
+        "null_sd": 3.78,
+        "z": 5.17,
+        "p": 0.005
+      }
+    ],
+    "prefix_z_table": [
+      {
+        "affix": "A-",
+        "obs": 167,
+        "null_mean": 108.19,
+        "null_sd": 6.26,
+        "z": 9.4,
+        "p": 0.005
+      },
+      {
+        "affix": "E-",
+        "obs": 94,
+        "null_mean": 69.63,
+        "null_sd": 5.26,
+        "z": 4.63,
+        "p": 0.005
+      },
+      {
+        "affix": "O-",
+        "obs": 77,
+        "null_mean": 49.12,
+        "null_sd": 4.26,
+        "z": 6.54,
+        "p": 0.005
+      },
+      {
+        "affix": "KA-",
+        "obs": 66,
+        "null_mean": 46.26,
+        "null_sd": 4.31,
+        "z": 4.58,
+        "p": 0.005
+      },
+      {
+        "affix": "KE-",
+        "obs": 58,
+        "null_mean": 37.67,
+        "null_sd": 3.57,
+        "z": 5.69,
+        "p": 0.005
+      },
+      {
+        "affix": "KO-",
+        "obs": 57,
+        "null_mean": 41.09,
+        "null_sd": 4.08,
+        "z": 3.89,
+        "p": 0.005
+      },
+      {
+        "affix": "PA-",
+        "obs": 56,
+        "null_mean": 41.05,
+        "null_sd": 3.74,
+        "z": 3.99,
+        "p": 0.005
+      },
+      {
+        "affix": "MA-",
+        "obs": 50,
+        "null_mean": 30.77,
+        "null_sd": 10.12,
+        "z": 1.9,
+        "p": 0.005
+      },
+      {
+        "affix": "RA-",
+        "obs": 47,
+        "null_mean": 29.65,
+        "null_sd": 11.07,
+        "z": 1.57,
+        "p": 0.005
+      },
+      {
+        "affix": "PO-",
+        "obs": 46,
+        "null_mean": 21.18,
+        "null_sd": 15.38,
+        "z": 1.61,
+        "p": 0.005
+      },
+      {
+        "affix": "KU-",
+        "obs": 45,
+        "null_mean": 28.32,
+        "null_sd": 12.0,
+        "z": 1.39,
+        "p": 0.005
+      },
+      {
+        "affix": "TE-",
+        "obs": 42,
+        "null_mean": 25.84,
+        "null_sd": 13.42,
+        "z": 1.2,
+        "p": 0.01
+      },
+      {
+        "affix": "TO-",
+        "obs": 41,
+        "null_mean": 32.95,
+        "null_sd": 8.16,
+        "z": 0.99,
+        "p": 0.0398
+      },
+      {
+        "affix": "TA-",
+        "obs": 41,
+        "null_mean": 23.36,
+        "null_sd": 14.96,
+        "z": 1.18,
+        "p": 0.005
+      },
+      {
+        "affix": "I-",
+        "obs": 40,
+        "null_mean": 31.04,
+        "null_sd": 11.33,
+        "z": 0.79,
+        "p": 0.0697
+      }
+    ]
+  },
+  "Linear_B_SizeMatched": {
+    "n_unique_types": 966,
+    "n_suffix_families": 84,
+    "n_prefix_families": 83,
+    "n_suffix_triplets_ge3": 12,
+    "n_prefix_triplets_ge3": 14,
+    "prefix_share_pct": 49.7,
+    "H_initial_syl": 5.28,
+    "H_medial_syl": 5.616,
+    "H_final_syl": 4.916,
+    "top_suffixes": [
+      [
+        "-JA",
+        11
+      ],
+      [
+        "-I",
+        10
+      ],
+      [
+        "-TO",
+        10
+      ],
+      [
+        "-JO",
+        8
+      ],
+      [
+        "-TA",
+        7
+      ],
+      [
+        "-NO",
+        7
+      ],
+      [
+        "-SO",
+        7
+      ],
+      [
+        "-RO",
+        6
+      ],
+      [
+        "-KO",
+        5
+      ],
+      [
+        "-E",
+        5
+      ],
+      [
+        "-KA",
+        4
+      ],
+      [
+        "-MO",
+        4
+      ],
+      [
+        "-WE",
+        3
+      ],
+      [
+        "-QE",
+        3
+      ],
+      [
+        "-WA",
+        3
+      ]
+    ],
+    "top_prefixes": [
+      [
+        "A-",
+        11
+      ],
+      [
+        "KO-",
+        8
+      ],
+      [
+        "WA-",
+        6
+      ],
+      [
+        "RA-",
+        6
+      ],
+      [
+        "PA-",
+        6
+      ],
+      [
+        "O-",
+        5
+      ],
+      [
+        "SI-",
+        5
+      ],
+      [
+        "KA-",
+        5
+      ],
+      [
+        "MA-",
+        5
+      ],
+      [
+        "E-",
+        5
+      ],
+      [
+        "KI-",
+        5
+      ],
+      [
+        "TU-",
+        5
+      ],
+      [
+        "RE-",
+        4
+      ],
+      [
+        "TA-",
+        4
+      ],
+      [
+        "TO-",
+        4
+      ]
+    ],
+    "suffix_families_sample": [
+      {
+        "stem": "KO-RO",
+        "forms": [
+          "-KA",
+          "-TA",
+          "-TO",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "RU-KI",
+        "forms": [
+          "-JA",
+          "-SO",
+          "-TO",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "A-KE",
+        "forms": [
+          "-E",
+          "-I",
+          "-RE"
+        ]
+      },
+      {
+        "stem": "A-ME",
+        "forms": [
+          "-A",
+          "-JA",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "A-NU",
+        "forms": [
+          "-KO",
+          "-MO",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "A-RO",
+        "forms": [
+          "-JA",
+          "-PO",
+          "-WE"
+        ]
+      },
+      {
+        "stem": "DA-MI-NI",
+        "forms": [
+          "-JA",
+          "-JO",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "E-PE",
+        "forms": [
+          "-KE",
+          "-TO",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "KE-RE",
+        "forms": [
+          "-NA",
+          "-TE",
+          "-ZA"
+        ]
+      },
+      {
+        "stem": "KO-TO",
+        "forms": [
+          "-I",
+          "-NO",
+          "-WA"
+        ]
+      },
+      {
+        "stem": "ME-NA",
+        "forms": [
+          "-O",
+          "-QE",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "TA-NA",
+        "forms": [
+          "-DU",
+          "-TI",
+          "-TO"
+        ]
+      },
+      {
+        "stem": "A-DA-RA",
+        "forms": [
+          "-KO",
+          "-RO"
+        ]
+      },
+      {
+        "stem": "A-KE-RE",
+        "forms": [
+          "-SE",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "A-NA",
+        "forms": [
+          "-KA",
+          "-TA"
+        ]
+      },
+      {
+        "stem": "A-PU",
+        "forms": [
+          "-KA",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "A-TE",
+        "forms": [
+          "-MO",
+          "-WE"
+        ]
+      },
+      {
+        "stem": "A3-KI-A2-RI",
+        "forms": [
+          "-JA",
+          "-JO"
+        ]
+      },
+      {
+        "stem": "AU-TA",
+        "forms": [
+          "-MO",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "DI-KA-TA",
+        "forms": [
+          "-DE",
+          "-RO"
+        ]
+      },
+      {
+        "stem": "DO-QO",
+        "forms": [
+          "-NO",
+          "-SO"
+        ]
+      },
+      {
+        "stem": "DO-WE",
+        "forms": [
+          "-I",
+          "-NA"
+        ]
+      },
+      {
+        "stem": "E-KE",
+        "forms": [
+          "-JA",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "E-PI-QO",
+        "forms": [
+          "-I",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "E-QE-TA",
+        "forms": [
+          "-E",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "E-TE-WA-JO",
+        "forms": [
+          "-JO",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "E-TI-WA-JA",
+        "forms": [
+          "-QE",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "I-MA-DI",
+        "forms": [
+          "-JA",
+          "-JO"
+        ]
+      },
+      {
+        "stem": "KA-RA",
+        "forms": [
+          "-I",
+          "-SO"
+        ]
+      },
+      {
+        "stem": "KA-RA-U",
+        "forms": [
+          "-JA",
+          "-RO"
+        ]
+      }
+    ],
+    "prefix_families_sample": [
+      {
+        "stem": "WI-JO",
+        "forms": [
+          "MA-",
+          "ME-",
+          "NU-",
+          "RI-",
+          "SE-",
+          "TU-"
+        ]
+      },
+      {
+        "stem": "TE-RO",
+        "forms": [
+          "A2-",
+          "KA-",
+          "KO-",
+          "QO-",
+          "U-"
+        ]
+      },
+      {
+        "stem": "I-JO",
+        "forms": [
+          "KA-",
+          "RA-",
+          "WI-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "NI-JO",
+        "forms": [
+          "DU-",
+          "SA-",
+          "TO-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "SI-JA",
+        "forms": [
+          "JA-",
+          "KO-",
+          "RI-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "KE-TA",
+        "forms": [
+          "A3-",
+          "WA-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "KI-JA",
+        "forms": [
+          "NI-",
+          "PA-",
+          "RU-"
+        ]
+      },
+      {
+        "stem": "NA-KO",
+        "forms": [
+          "DA-",
+          "KA-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "PA-I",
+        "forms": [
+          "RA-",
+          "TE-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "RA-KO",
+        "forms": [
+          "PA-",
+          "PU-",
+          "SI-"
+        ]
+      },
+      {
+        "stem": "RO-JO",
+        "forms": [
+          "O-",
+          "PU-",
+          "U-"
+        ]
+      },
+      {
+        "stem": "TA-NO",
+        "forms": [
+          "KA-",
+          "KI-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "TE-U",
+        "forms": [
+          "KO-",
+          "PU-",
+          "TE-"
+        ]
+      },
+      {
+        "stem": "TE-WE",
+        "forms": [
+          "A-",
+          "I-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "A-KE-RE-SE",
+        "forms": [
+          "O-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "A2-RO",
+        "forms": [
+          "SI-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "DA-RO",
+        "forms": [
+          "KI-",
+          "NO-"
+        ]
+      },
+      {
+        "stem": "DO-RO",
+        "forms": [
+          "KI-",
+          "WA-"
+        ]
+      },
+      {
+        "stem": "E-SI",
+        "forms": [
+          "E-",
+          "TI-"
+        ]
+      },
+      {
+        "stem": "JA-SO",
+        "forms": [
+          "NI-",
+          "PA-"
+        ]
+      },
+      {
+        "stem": "JA-WO-NE",
+        "forms": [
+          "I-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "JO-DE",
+        "forms": [
+          "RE-",
+          "WI-"
+        ]
+      },
+      {
+        "stem": "KA-NA",
+        "forms": [
+          "PA-",
+          "TU-"
+        ]
+      },
+      {
+        "stem": "KA-RE-U",
+        "forms": [
+          "A-",
+          "SA-"
+        ]
+      },
+      {
+        "stem": "KA-RI-JO",
+        "forms": [
+          "MI-",
+          "SA-"
+        ]
+      },
+      {
+        "stem": "KA-RO",
+        "forms": [
+          "KO-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "KE-U",
+        "forms": [
+          "PE-",
+          "RA-"
+        ]
+      },
+      {
+        "stem": "KE-WA-TO",
+        "forms": [
+          "A-",
+          "A3-"
+        ]
+      },
+      {
+        "stem": "KI-JO",
+        "forms": [
+          "KI-",
+          "\u00d8"
+        ]
+      },
+      {
+        "stem": "KO-RO",
+        "forms": [
+          "TA-",
+          "\u00d8"
+        ]
+      }
+    ],
+    "perm_suffix_families": {
+      "obs": 84,
+      "null_mean": 50.96,
+      "null_sd": 5.36,
+      "z": 6.17,
+      "p": 0.0025
+    },
+    "perm_prefix_families": {
+      "obs": 83,
+      "null_mean": 57.4,
+      "null_sd": 5.37,
+      "z": 4.77,
+      "p": 0.0025
+    },
+    "perm_prefix_share_pct": {
+      "obs": 49.7,
+      "null_mean": 52.98,
+      "null_sd": 3.46,
+      "z": -0.95,
+      "p": 0.8254
+    },
+    "suffix_z_table": [
+      {
+        "affix": "-JA",
+        "obs": 11,
+        "null_mean": 4.18,
+        "null_sd": 2.03,
+        "z": 3.35,
+        "p": 0.0025
+      },
+      {
+        "affix": "-I",
+        "obs": 10,
+        "null_mean": 2.62,
+        "null_sd": 1.91,
+        "z": 3.86,
+        "p": 0.0025
+      },
+      {
+        "affix": "-TO",
+        "obs": 10,
+        "null_mean": 4.68,
+        "null_sd": 2.22,
+        "z": 2.4,
+        "p": 0.02
+      },
+      {
+        "affix": "-JO",
+        "obs": 8,
+        "null_mean": 6.87,
+        "null_sd": 2.43,
+        "z": 0.47,
+        "p": 0.394
+      },
+      {
+        "affix": "-TA",
+        "obs": 7,
+        "null_mean": 2.35,
+        "null_sd": 1.97,
+        "z": 2.36,
+        "p": 0.02
+      },
+      {
+        "affix": "-NO",
+        "obs": 7,
+        "null_mean": 3.2,
+        "null_sd": 2.18,
+        "z": 1.75,
+        "p": 0.0623
+      },
+      {
+        "affix": "-SO",
+        "obs": 7,
+        "null_mean": 4.77,
+        "null_sd": 2.25,
+        "z": 0.99,
+        "p": 0.217
+      },
+      {
+        "affix": "-RO",
+        "obs": 6,
+        "null_mean": 6.03,
+        "null_sd": 2.25,
+        "z": -0.01,
+        "p": 0.5711
+      },
+      {
+        "affix": "-KO",
+        "obs": 5,
+        "null_mean": 3.52,
+        "null_sd": 2.2,
+        "z": 0.67,
+        "p": 0.3292
+      },
+      {
+        "affix": "-E",
+        "obs": 5,
+        "null_mean": 0.02,
+        "null_sd": 0.2,
+        "z": 24.99,
+        "p": 0.0025
+      },
+      {
+        "affix": "-KA",
+        "obs": 4,
+        "null_mean": 0.51,
+        "null_sd": 1.05,
+        "z": 3.34,
+        "p": 0.015
+      },
+      {
+        "affix": "-MO",
+        "obs": 4,
+        "null_mean": 2.02,
+        "null_sd": 1.88,
+        "z": 1.05,
+        "p": 0.2494
+      },
+      {
+        "affix": "-WE",
+        "obs": 3,
+        "null_mean": 2.85,
+        "null_sd": 2.0,
+        "z": 0.08,
+        "p": 0.6484
+      },
+      {
+        "affix": "-QE",
+        "obs": 3,
+        "null_mean": 1.7,
+        "null_sd": 1.74,
+        "z": 0.75,
+        "p": 0.409
+      },
+      {
+        "affix": "-WA",
+        "obs": 3,
+        "null_mean": 0.38,
+        "null_sd": 0.97,
+        "z": 2.69,
+        "p": 0.0698
+      }
+    ],
+    "prefix_z_table": [
+      {
+        "affix": "A-",
+        "obs": 11,
+        "null_mean": 8.2,
+        "null_sd": 2.52,
+        "z": 1.11,
+        "p": 0.182
+      },
+      {
+        "affix": "KO-",
+        "obs": 8,
+        "null_mean": 4.73,
+        "null_sd": 2.33,
+        "z": 1.41,
+        "p": 0.1097
+      },
+      {
+        "affix": "WA-",
+        "obs": 6,
+        "null_mean": 1.83,
+        "null_sd": 1.93,
+        "z": 2.16,
+        "p": 0.0224
+      },
+      {
+        "affix": "RA-",
+        "obs": 6,
+        "null_mean": 3.23,
+        "null_sd": 2.15,
+        "z": 1.29,
+        "p": 0.1172
+      },
+      {
+        "affix": "PA-",
+        "obs": 6,
+        "null_mean": 2.75,
+        "null_sd": 2.25,
+        "z": 1.44,
+        "p": 0.0948
+      },
+      {
+        "affix": "O-",
+        "obs": 5,
+        "null_mean": 3.3,
+        "null_sd": 2.15,
+        "z": 0.79,
+        "p": 0.3042
+      },
+      {
+        "affix": "SI-",
+        "obs": 5,
+        "null_mean": 1.34,
+        "null_sd": 1.73,
+        "z": 2.11,
+        "p": 0.0349
+      },
+      {
+        "affix": "KA-",
+        "obs": 5,
+        "null_mean": 2.29,
+        "null_sd": 2.04,
+        "z": 1.32,
+        "p": 0.1421
+      },
+      {
+        "affix": "MA-",
+        "obs": 5,
+        "null_mean": 2.78,
+        "null_sd": 2.13,
+        "z": 1.04,
+        "p": 0.212
+      },
+      {
+        "affix": "E-",
+        "obs": 5,
+        "null_mean": 5.16,
+        "null_sd": 2.04,
+        "z": -0.08,
+        "p": 0.6409
+      },
+      {
+        "affix": "KI-",
+        "obs": 5,
+        "null_mean": 1.99,
+        "null_sd": 2.0,
+        "z": 1.51,
+        "p": 0.1097
+      },
+      {
+        "affix": "TU-",
+        "obs": 5,
+        "null_mean": 0.7,
+        "null_sd": 1.34,
+        "z": 3.22,
+        "p": 0.01
+      },
+      {
+        "affix": "RE-",
+        "obs": 4,
+        "null_mean": 1.39,
+        "null_sd": 1.82,
+        "z": 1.44,
+        "p": 0.1796
+      },
+      {
+        "affix": "TA-",
+        "obs": 4,
+        "null_mean": 1.82,
+        "null_sd": 1.89,
+        "z": 1.15,
+        "p": 0.2344
+      },
+      {
+        "affix": "TO-",
+        "obs": 4,
+        "null_mean": 1.34,
+        "null_sd": 1.71,
+        "z": 1.56,
+        "p": 0.1247
+      }
+    ]
+  },
+  "reduplication_and_por": {
+    "Linear_A_Full": {
+      "n_unique": 966,
+      "adj_syllable_redup_pct": 4.04,
+      "any_syllable_repeat_pct": 7.76,
+      "syllable_POR": 0.5532,
+      "adj_redup_examples": [
+        "*301-*301",
+        "*312-TE-TE",
+        "A-DI-KI-TE-TE",
+        "A-SA-SA-*802-ME",
+        "A-SA-SA-RA",
+        "A-SA-SA-RA-ME",
+        "DA-DA",
+        "DI-DI",
+        "DI-DI-KA-SE",
+        "DI-DI-KO-RA-ME-TA\u2082",
+        "DI-DI-ZA-KE",
+        "I-DA-DA",
+        "I-TI-TI-KU-NI",
+        "JA-DI-KI-TE-TE-*307-PU\u2082-RE",
+        "JA-DI-KI-TE-TE-DU-PU\u2082-RE",
+        "JA-JA",
+        "JA-SA-SA",
+        "JA-SA-SA-RA",
+        "JA-SA-SA-RA-MA",
+        "JA-SA-SA-RA-ME"
+      ]
+    },
+    "Linear_A_Tablets": {
+      "n_unique": 692,
+      "adj_syllable_redup_pct": 2.46,
+      "any_syllable_repeat_pct": 4.19,
+      "syllable_POR": 0.607,
+      "adj_redup_examples": [
+        "*312-TE-TE",
+        "DI-DI",
+        "DI-DI-KO-RA-ME-TA\u2082",
+        "DI-DI-ZA-KE",
+        "I-TI-TI-KU-NI",
+        "KI-KI-NA",
+        "KI-KI-RA-JA",
+        "KU-KU-DA-RA",
+        "KU-PA\u2083-PA\u2083",
+        "QA-QA-DA",
+        "QA-QA-RU",
+        "SA-RA-RA",
+        "SA-SA-ME",
+        "TA-TA",
+        "TE-TE",
+        "TI-TI-KU",
+        "WI-SA-SA-NE"
+      ]
+    },
+    "Linear_A_Ritual": {
+      "n_unique": 135,
+      "adj_syllable_redup_pct": 10.37,
+      "any_syllable_repeat_pct": 24.44,
+      "syllable_POR": 0.7279,
+      "adj_redup_examples": [
+        "A-DI-KI-TE-TE",
+        "A-SA-SA-*802-ME",
+        "A-SA-SA-RA",
+        "DA-DA",
+        "I-DA-DA",
+        "JA-DI-KI-TE-TE-*307-PU\u2082-RE",
+        "JA-DI-KI-TE-TE-DU-PU\u2082-RE",
+        "JA-JA",
+        "JA-SA-SA",
+        "JA-SA-SA-RA",
+        "JA-SA-SA-RA-MA",
+        "JA-SA-SA-RA-ME",
+        "SA-SA-RA-ME",
+        "SI-SI-ZA-NE-*310"
+      ]
+    },
+    "Linear_B_Full": {
+      "n_unique": 4758,
+      "adj_syllable_redup_pct": 2.19,
+      "any_syllable_repeat_pct": 5.19,
+      "syllable_POR": 0.5628,
+      "adj_redup_examples": [
+        "A-KA-TA-JO-JO",
+        "A-NO-NO",
+        "A-PA-SI-JO-JO",
+        "A-RE-TO-TO",
+        "A-RI-WE-WE",
+        "DA-DA-RE",
+        "DA-DA-RE-JO-DE",
+        "DA-I-WO-WO",
+        "DE-DE",
+        "DE-DE-ME",
+        "DE-DE-ME-NA",
+        "DE-DE-ME-NO",
+        "DE-U-KI-JO-JO",
+        "DI-WI-JO-JO",
+        "DO-RO-JO-JO",
+        "DU-NI-JO-JO",
+        "DU-WO-JO-JO",
+        "E-E-SI",
+        "E-E-TO",
+        "E-KE-I-JO-JO"
+      ]
+    },
+    "Linear_B_SizeMatched": {
+      "n_unique": 966,
+      "adj_syllable_redup_pct": 2.28,
+      "any_syllable_repeat_pct": 5.9,
+      "syllable_POR": 0.6232,
+      "adj_redup_examples": [
+        "DE-DE-ME-NA",
+        "DO-RO-JO-JO",
+        "E-E-SI",
+        "E-ME-SI-JO-JO",
+        "E-TE-WA-JO-JO",
+        "I-PO-PO-QO-I-QE",
+        "JO-JO",
+        "KE-KE",
+        "KI-KI-JO",
+        "KO-TO-NA-NO-NO",
+        "KU-KU-MO",
+        "ME-SI-JO-JO",
+        "PA-PA-RO",
+        "PO-NI-JA-JA",
+        "PO-PO",
+        "QA-QA-RO",
+        "QE-RI-JO-JO",
+        "TE-TE-U",
+        "TU-RI-SI-JO-JO",
+        "U-TA-JO-JO"
+      ]
+    }
+  }
+}

@@ -1,0 +1,825 @@
+{
+  "linear_a_profiles": {
+    "tokens": {
+      "n_syls": 3582,
+      "vowels": {
+        "A": 0.4174,
+        "E": 0.1326,
+        "I": 0.2384,
+        "O": 0.0385,
+        "U": 0.1731
+      },
+      "aiu_3vowel_pct": 82.89,
+      "consonants": {
+        "V_ZERO": 0.1163,
+        "P": 0.0601,
+        "T": 0.2074,
+        "K": 0.1062,
+        "Q": 0.0226,
+        "R": 0.1442,
+        "M": 0.0693,
+        "N": 0.0852,
+        "S": 0.0998,
+        "Z": 0.0165,
+        "W": 0.0173,
+        "J": 0.0551
+      }
+    },
+    "types": {
+      "n_syls": 2688,
+      "vowels": {
+        "A": 0.4103,
+        "E": 0.1414,
+        "I": 0.2496,
+        "O": 0.0275,
+        "U": 0.1711
+      },
+      "aiu_3vowel_pct": 83.11,
+      "consonants": {
+        "V_ZERO": 0.1169,
+        "P": 0.0611,
+        "T": 0.2209,
+        "K": 0.0961,
+        "Q": 0.0235,
+        "R": 0.1285,
+        "M": 0.073,
+        "N": 0.0883,
+        "S": 0.0961,
+        "Z": 0.0179,
+        "W": 0.0186,
+        "J": 0.0592
+      }
+    },
+    "tablets": {
+      "n_syls": 2417,
+      "vowels": {
+        "A": 0.3864,
+        "E": 0.1328,
+        "I": 0.2342,
+        "O": 0.0476,
+        "U": 0.199
+      },
+      "aiu_3vowel_pct": 81.96,
+      "consonants": {
+        "V_ZERO": 0.1011,
+        "P": 0.0659,
+        "T": 0.2121,
+        "K": 0.121,
+        "Q": 0.0249,
+        "R": 0.1665,
+        "M": 0.0688,
+        "N": 0.0787,
+        "S": 0.0924,
+        "Z": 0.0199,
+        "W": 0.0108,
+        "J": 0.0381
+      }
+    },
+    "ritual": {
+      "n_syls": 646,
+      "vowels": {
+        "A": 0.5108,
+        "E": 0.1269,
+        "I": 0.2368,
+        "O": 0.0108,
+        "U": 0.1146
+      },
+      "aiu_3vowel_pct": 86.22,
+      "consonants": {
+        "V_ZERO": 0.1659,
+        "P": 0.0434,
+        "T": 0.1984,
+        "K": 0.0512,
+        "Q": 0.0171,
+        "R": 0.0822,
+        "M": 0.0791,
+        "N": 0.1039,
+        "S": 0.1116,
+        "Z": 0.0078,
+        "W": 0.0372,
+        "J": 0.1023
+      }
+    }
+  },
+  "linear_b_positive_control": {
+    "profile": {
+      "n_syls": 94644,
+      "vowels": {
+        "A": 0.2815,
+        "E": 0.2151,
+        "I": 0.1222,
+        "O": 0.3157,
+        "U": 0.0655
+      },
+      "aiu_3vowel_pct": 46.93,
+      "consonants": {
+        "V_ZERO": 0.1553,
+        "P": 0.0838,
+        "T": 0.1549,
+        "K": 0.1086,
+        "Q": 0.0227,
+        "R": 0.1422,
+        "M": 0.0509,
+        "N": 0.0629,
+        "S": 0.0475,
+        "Z": 0.0069,
+        "W": 0.0902,
+        "J": 0.0741
+      }
+    },
+    "family_scores": {
+      "Ancient_Greek_IE": {
+        "vowel_jsd": 0.00577,
+        "cons_jsd": 0.09337,
+        "combined_jsd": 0.04957
+      },
+      "Luwian_Hittite_Anatolian": {
+        "vowel_jsd": 0.27927,
+        "cons_jsd": 0.03749,
+        "combined_jsd": 0.15838
+      },
+      "NW_Semitic_Ugaritic_Akkadian": {
+        "vowel_jsd": 0.38645,
+        "cons_jsd": 0.07013,
+        "combined_jsd": 0.22829
+      },
+      "Hurrian_HurroUrartian": {
+        "vowel_jsd": 0.21109,
+        "cons_jsd": 0.06401,
+        "combined_jsd": 0.13755
+      },
+      "Etruscan_Tyrsenian": {
+        "vowel_jsd": 0.20354,
+        "cons_jsd": 0.06629,
+        "combined_jsd": 0.13491
+      },
+      "Basque_Outgroup": {
+        "vowel_jsd": 0.06209,
+        "cons_jsd": 0.16851,
+        "combined_jsd": 0.1153
+      }
+    }
+  },
+  "family_cv_profiles": {
+    "Ancient_Greek_IE": {
+      "n_syls": 392,
+      "vowels": {
+        "A": 0.2219,
+        "E": 0.1964,
+        "I": 0.1633,
+        "O": 0.3393,
+        "U": 0.0791
+      },
+      "aiu_3vowel_pct": 46.43,
+      "consonants": {
+        "V_ZERO": 0.2781,
+        "P": 0.0816,
+        "T": 0.1709,
+        "K": 0.1301,
+        "Q": 0.0,
+        "R": 0.1531,
+        "M": 0.0663,
+        "N": 0.0587,
+        "S": 0.0408,
+        "Z": 0.0128,
+        "W": 0.0077,
+        "J": 0.0
+      }
+    },
+    "Luwian_Hittite_Anatolian": {
+      "n_syls": 296,
+      "vowels": {
+        "A": 0.6081,
+        "E": 0.0304,
+        "I": 0.2162,
+        "O": 0.0,
+        "U": 0.1453
+      },
+      "aiu_3vowel_pct": 96.96,
+      "consonants": {
+        "V_ZERO": 0.1791,
+        "P": 0.0845,
+        "T": 0.1486,
+        "K": 0.0541,
+        "Q": 0.0,
+        "R": 0.1115,
+        "M": 0.0743,
+        "N": 0.0878,
+        "S": 0.0709,
+        "Z": 0.0372,
+        "W": 0.1115,
+        "J": 0.0405
+      }
+    },
+    "NW_Semitic_Ugaritic_Akkadian": {
+      "n_syls": 331,
+      "vowels": {
+        "A": 0.4441,
+        "E": 0.0,
+        "I": 0.1269,
+        "O": 0.0,
+        "U": 0.429
+      },
+      "aiu_3vowel_pct": 100.0,
+      "consonants": {
+        "V_ZERO": 0.1964,
+        "P": 0.1057,
+        "T": 0.1541,
+        "K": 0.0604,
+        "Q": 0.0151,
+        "R": 0.142,
+        "M": 0.0846,
+        "N": 0.0755,
+        "S": 0.1118,
+        "Z": 0.0121,
+        "W": 0.0,
+        "J": 0.0423
+      }
+    },
+    "Hurrian_HurroUrartian": {
+      "n_syls": 230,
+      "vowels": {
+        "A": 0.2696,
+        "E": 0.1435,
+        "I": 0.4652,
+        "O": 0.013,
+        "U": 0.1087
+      },
+      "aiu_3vowel_pct": 84.35,
+      "consonants": {
+        "V_ZERO": 0.2478,
+        "P": 0.0783,
+        "T": 0.1348,
+        "K": 0.1,
+        "Q": 0.0,
+        "R": 0.1348,
+        "M": 0.0478,
+        "N": 0.1,
+        "S": 0.1043,
+        "Z": 0.013,
+        "W": 0.0304,
+        "J": 0.0087
+      }
+    },
+    "Etruscan_Tyrsenian": {
+      "n_syls": 213,
+      "vowels": {
+        "A": 0.4038,
+        "E": 0.1925,
+        "I": 0.1784,
+        "O": 0.0,
+        "U": 0.2254
+      },
+      "aiu_3vowel_pct": 80.75,
+      "consonants": {
+        "V_ZERO": 0.1972,
+        "P": 0.0704,
+        "T": 0.1643,
+        "K": 0.1127,
+        "Q": 0.0,
+        "R": 0.1737,
+        "M": 0.0657,
+        "N": 0.1127,
+        "S": 0.0423,
+        "Z": 0.0188,
+        "W": 0.0423,
+        "J": 0.0
+      }
+    },
+    "Basque_Outgroup": {
+      "n_syls": 202,
+      "vowels": {
+        "A": 0.2772,
+        "E": 0.203,
+        "I": 0.2673,
+        "O": 0.1188,
+        "U": 0.1337
+      },
+      "aiu_3vowel_pct": 67.82,
+      "consonants": {
+        "V_ZERO": 0.3911,
+        "P": 0.0693,
+        "T": 0.0842,
+        "K": 0.1089,
+        "Q": 0.0,
+        "R": 0.1386,
+        "M": 0.0446,
+        "N": 0.0099,
+        "S": 0.0545,
+        "Z": 0.0891,
+        "W": 0.0,
+        "J": 0.0099
+      }
+    }
+  },
+  "linear_a_6family_sieve": {
+    "Ancient_Greek_IE": {
+      "vowel_jsd_tok": 0.14361,
+      "cons_jsd_tok": 0.07947,
+      "combined_jsd_tok": 0.11154,
+      "vowel_jsd_typ": 0.1558,
+      "cons_jsd_typ": 0.08433,
+      "combined_jsd_typ": 0.12007,
+      "aiu_3vowel_pct": 46.43,
+      "vowels": {
+        "A": 0.2219,
+        "E": 0.1964,
+        "I": 0.1633,
+        "O": 0.3393,
+        "U": 0.0791
+      },
+      "morph_typology": "Strongly suffixing (nominal/verbal inflection; verbal augment e- + preverbs)"
+    },
+    "Luwian_Hittite_Anatolian": {
+      "vowel_jsd_tok": 0.05831,
+      "cons_jsd_tok": 0.06225,
+      "combined_jsd_tok": 0.06028,
+      "vowel_jsd_typ": 0.05738,
+      "cons_jsd_typ": 0.05941,
+      "combined_jsd_typ": 0.05839,
+      "aiu_3vowel_pct": 96.96,
+      "vowels": {
+        "A": 0.6081,
+        "E": 0.0304,
+        "I": 0.2162,
+        "O": 0.0,
+        "U": 0.1453
+      },
+      "morph_typology": "Overwhelmingly suffixing (clitic chains + preverbs; virtually zero nominal prefixing)"
+    },
+    "NW_Semitic_Ugaritic_Akkadian": {
+      "vowel_jsd_tok": 0.13882,
+      "cons_jsd_tok": 0.03057,
+      "combined_jsd_tok": 0.0847,
+      "vowel_jsd_typ": 0.14093,
+      "cons_jsd_typ": 0.03172,
+      "combined_jsd_typ": 0.08633,
+      "aiu_3vowel_pct": 100.0,
+      "vowels": {
+        "A": 0.4441,
+        "E": 0.0,
+        "I": 0.1269,
+        "O": 0.0,
+        "U": 0.429
+      },
+      "morph_typology": "Mixed prefixing + suffixing + templatic root-and-pattern (ya-/ta-/na-/a-/m- prefixes!)"
+    },
+    "Hurrian_HurroUrartian": {
+      "vowel_jsd_tok": 0.04867,
+      "cons_jsd_tok": 0.0524,
+      "combined_jsd_tok": 0.05054,
+      "vowel_jsd_typ": 0.04139,
+      "cons_jsd_typ": 0.05633,
+      "combined_jsd_typ": 0.04886,
+      "aiu_3vowel_pct": 84.35,
+      "vowels": {
+        "A": 0.2696,
+        "E": 0.1435,
+        "I": 0.4652,
+        "O": 0.013,
+        "U": 0.1087
+      },
+      "morph_typology": "Strictly agglutinative suffixing (ZERO prefixes in Hurrian!)"
+    },
+    "Etruscan_Tyrsenian": {
+      "vowel_jsd_tok": 0.02894,
+      "cons_jsd_tok": 0.06363,
+      "combined_jsd_tok": 0.04629,
+      "vowel_jsd_typ": 0.02358,
+      "cons_jsd_typ": 0.06738,
+      "combined_jsd_typ": 0.04548,
+      "aiu_3vowel_pct": 80.75,
+      "vowels": {
+        "A": 0.4038,
+        "E": 0.1925,
+        "I": 0.1784,
+        "O": 0.0,
+        "U": 0.2254
+      },
+      "morph_typology": "Strictly agglutinative suffixing (ZERO prefixes in Etruscan!)"
+    },
+    "Basque_Outgroup": {
+      "vowel_jsd_tok": 0.03357,
+      "cons_jsd_tok": 0.16001,
+      "combined_jsd_tok": 0.09679,
+      "vowel_jsd_typ": 0.03738,
+      "cons_jsd_typ": 0.16624,
+      "combined_jsd_typ": 0.10181,
+      "aiu_3vowel_pct": 67.82,
+      "vowels": {
+        "A": 0.2772,
+        "E": 0.203,
+        "I": 0.2673,
+        "O": 0.1188,
+        "U": 0.1337
+      },
+      "morph_typology": "Suffixing nouns; prefixing + suffixing finite verbs"
+    }
+  },
+  "linear_a_b_shared_lexicon": {
+    "la_unique_clean": 778,
+    "lb_unique_clean": 4709,
+    "shared_all": {
+      "obs": 106,
+      "null_mean": 77.7,
+      "z": 4.45
+    },
+    "shared_ge3_syl": {
+      "obs": 14,
+      "null_mean": 5.49,
+      "z": 3.73
+    },
+    "shared_3syl_words": [
+      "A-KA-TA",
+      "A-RO-TE",
+      "DA-I-PI-TA",
+      "DA-MA-TE",
+      "I-JA-TE",
+      "I-TA-JA",
+      "KI-DA-RO",
+      "KI-RI-TA",
+      "MA-TE-RE",
+      "PA-I-TO",
+      "PA-RA-NE",
+      "SE-TO-I-JA",
+      "SU-KI-RI-TA",
+      "TA-NA-TI"
+    ],
+    "shared_2syl_sample": [
+      "A-DU",
+      "A-MA",
+      "A-MI",
+      "A-NA",
+      "A-NE",
+      "A-NU",
+      "A-PA",
+      "A-PI",
+      "A-RA",
+      "A-RE",
+      "A-RI",
+      "A-RU",
+      "A-SE",
+      "A-SI",
+      "A-TA",
+      "DA-I",
+      "DA-KA",
+      "DI-DE",
+      "DI-KI",
+      "DU-RI",
+      "E-KA",
+      "E-MI",
+      "I-JA",
+      "I-KA",
+      "I-NA",
+      "I-PI",
+      "JA-PI",
+      "JA-SA",
+      "KA-NA",
+      "KA-NE"
+    ]
+  },
+  "grounded_semantic_anchors": {
+    "Ancient_Greek_IE": {
+      "obs_mean_sim": 0.3229,
+      "null_mean_sim": 0.2464,
+      "null_sd": 0.0544,
+      "z_score": 1.41,
+      "p_empirical": 0.0849,
+      "details": [
+        {
+          "minoan": "KU-RO",
+          "concept": "total_all",
+          "best_cand": "holos",
+          "sim": 0.5
+        },
+        {
+          "minoan": "KI-RO",
+          "concept": "deficit_owed",
+          "best_cand": "ophelo",
+          "sim": 0.333
+        },
+        {
+          "minoan": "KA-RO-PA3",
+          "concept": "vessel_cup_bowl",
+          "best_cand": "krater",
+          "sim": 0.5
+        },
+        {
+          "minoan": "SU-PU",
+          "concept": "vessel_jar_bowl",
+          "best_cand": "depas",
+          "sim": 0.25
+        },
+        {
+          "minoan": "QA-PA3",
+          "concept": "vessel_bowl",
+          "best_cand": "kupellon",
+          "sim": 0.167
+        },
+        {
+          "minoan": "KU-NI-SU",
+          "concept": "grain_emmer_wheat",
+          "best_cand": "sitos",
+          "sim": 0.167
+        },
+        {
+          "minoan": "PA-TA-QE",
+          "concept": "vessel_jug",
+          "best_cand": "pithos",
+          "sim": 0.333
+        },
+        {
+          "minoan": "SU-PA3-RA",
+          "concept": "vessel_dish",
+          "best_cand": "phiale",
+          "sim": 0.333
+        }
+      ]
+    },
+    "Luwian_Hittite_Anatolian": {
+      "obs_mean_sim": 0.2917,
+      "null_mean_sim": 0.1762,
+      "null_sd": 0.0545,
+      "z_score": 2.12,
+      "p_empirical": 0.024,
+      "details": [
+        {
+          "minoan": "KU-RO",
+          "concept": "total_all",
+          "best_cand": "",
+          "sim": 0.0
+        },
+        {
+          "minoan": "KI-RO",
+          "concept": "deficit_owed",
+          "best_cand": "manku",
+          "sim": 0.25
+        },
+        {
+          "minoan": "KA-RO-PA3",
+          "concept": "vessel_cup_bowl",
+          "best_cand": "galuri",
+          "sim": 0.5
+        },
+        {
+          "minoan": "SU-PU",
+          "concept": "vessel_jar_bowl",
+          "best_cand": "huppar",
+          "sim": 0.25
+        },
+        {
+          "minoan": "QA-PA3",
+          "concept": "vessel_bowl",
+          "best_cand": "huppar",
+          "sim": 0.5
+        },
+        {
+          "minoan": "KU-NI-SU",
+          "concept": "grain_emmer_wheat",
+          "best_cand": "halki",
+          "sim": 0.167
+        },
+        {
+          "minoan": "PA-TA-QE",
+          "concept": "vessel_jug",
+          "best_cand": "huppar",
+          "sim": 0.333
+        },
+        {
+          "minoan": "SU-PA3-RA",
+          "concept": "vessel_dish",
+          "best_cand": "huppar",
+          "sim": 0.333
+        }
+      ]
+    },
+    "NW_Semitic_Ugaritic_Akkadian": {
+      "obs_mean_sim": 0.7083,
+      "null_mean_sim": 0.2509,
+      "null_sd": 0.0493,
+      "z_score": 9.27,
+      "p_empirical": 0.001,
+      "details": [
+        {
+          "minoan": "KU-RO",
+          "concept": "total_all",
+          "best_cand": "kullu",
+          "sim": 0.75
+        },
+        {
+          "minoan": "KI-RO",
+          "concept": "deficit_owed",
+          "best_cand": "gira",
+          "sim": 0.75
+        },
+        {
+          "minoan": "KA-RO-PA3",
+          "concept": "vessel_cup_bowl",
+          "best_cand": "karpatu",
+          "sim": 0.667
+        },
+        {
+          "minoan": "SU-PU",
+          "concept": "vessel_jar_bowl",
+          "best_cand": "saphu",
+          "sim": 0.75
+        },
+        {
+          "minoan": "QA-PA3",
+          "concept": "vessel_bowl",
+          "best_cand": "qabu",
+          "sim": 0.75
+        },
+        {
+          "minoan": "KU-NI-SU",
+          "concept": "grain_emmer_wheat",
+          "best_cand": "kunassu",
+          "sim": 0.833
+        },
+        {
+          "minoan": "PA-TA-QE",
+          "concept": "vessel_jug",
+          "best_cand": "pataku",
+          "sim": 0.667
+        },
+        {
+          "minoan": "SU-PA3-RA",
+          "concept": "vessel_dish",
+          "best_cand": "siplu",
+          "sim": 0.5
+        }
+      ]
+    },
+    "Hurrian_HurroUrartian": {
+      "obs_mean_sim": 0.349,
+      "null_mean_sim": 0.1786,
+      "null_sd": 0.0525,
+      "z_score": 3.24,
+      "p_empirical": 0.003,
+      "details": [
+        {
+          "minoan": "KU-RO",
+          "concept": "total_all",
+          "best_cand": "hejarunna",
+          "sim": 0.125
+        },
+        {
+          "minoan": "KI-RO",
+          "concept": "deficit_owed",
+          "best_cand": "kiri",
+          "sim": 0.75
+        },
+        {
+          "minoan": "KA-RO-PA3",
+          "concept": "vessel_cup_bowl",
+          "best_cand": "kubi",
+          "sim": 0.333
+        },
+        {
+          "minoan": "SU-PU",
+          "concept": "vessel_jar_bowl",
+          "best_cand": "suri",
+          "sim": 0.5
+        },
+        {
+          "minoan": "QA-PA3",
+          "concept": "vessel_bowl",
+          "best_cand": "kubi",
+          "sim": 0.25
+        },
+        {
+          "minoan": "KU-NI-SU",
+          "concept": "grain_emmer_wheat",
+          "best_cand": "kade",
+          "sim": 0.167
+        },
+        {
+          "minoan": "PA-TA-QE",
+          "concept": "vessel_jug",
+          "best_cand": "kubi",
+          "sim": 0.167
+        },
+        {
+          "minoan": "SU-PA3-RA",
+          "concept": "vessel_dish",
+          "best_cand": "suri",
+          "sim": 0.5
+        }
+      ]
+    },
+    "Etruscan_Tyrsenian": {
+      "obs_mean_sim": 0.3073,
+      "null_mean_sim": 0.1808,
+      "null_sd": 0.0503,
+      "z_score": 2.52,
+      "p_empirical": 0.01,
+      "details": [
+        {
+          "minoan": "KU-RO",
+          "concept": "total_all",
+          "best_cand": "sren",
+          "sim": 0.25
+        },
+        {
+          "minoan": "KI-RO",
+          "concept": "deficit_owed",
+          "best_cand": "acazr",
+          "sim": 0.25
+        },
+        {
+          "minoan": "KA-RO-PA3",
+          "concept": "vessel_cup_bowl",
+          "best_cand": "culichna",
+          "sim": 0.375
+        },
+        {
+          "minoan": "SU-PU",
+          "concept": "vessel_jar_bowl",
+          "best_cand": "spanti",
+          "sim": 0.25
+        },
+        {
+          "minoan": "QA-PA3",
+          "concept": "vessel_bowl",
+          "best_cand": "capra",
+          "sim": 0.333
+        },
+        {
+          "minoan": "KU-NI-SU",
+          "concept": "grain_emmer_wheat",
+          "best_cand": "",
+          "sim": 0.0
+        },
+        {
+          "minoan": "PA-TA-QE",
+          "concept": "vessel_jug",
+          "best_cand": "patna",
+          "sim": 0.667
+        },
+        {
+          "minoan": "SU-PA3-RA",
+          "concept": "vessel_dish",
+          "best_cand": "spanti",
+          "sim": 0.333
+        }
+      ]
+    },
+    "Basque_Outgroup": {
+      "obs_mean_sim": 0.3438,
+      "null_mean_sim": 0.1592,
+      "null_sd": 0.0504,
+      "z_score": 3.66,
+      "p_empirical": 0.002,
+      "details": [
+        {
+          "minoan": "KU-RO",
+          "concept": "total_all",
+          "best_cand": "guzti",
+          "sim": 0.5
+        },
+        {
+          "minoan": "KI-RO",
+          "concept": "deficit_owed",
+          "best_cand": "",
+          "sim": 0.0
+        },
+        {
+          "minoan": "KA-RO-PA3",
+          "concept": "vessel_cup_bowl",
+          "best_cand": "katilu",
+          "sim": 0.5
+        },
+        {
+          "minoan": "SU-PU",
+          "concept": "vessel_jar_bowl",
+          "best_cand": "pitxer",
+          "sim": 0.25
+        },
+        {
+          "minoan": "QA-PA3",
+          "concept": "vessel_bowl",
+          "best_cand": "kopa",
+          "sim": 0.5
+        },
+        {
+          "minoan": "KU-NI-SU",
+          "concept": "grain_emmer_wheat",
+          "best_cand": "gari",
+          "sim": 0.167
+        },
+        {
+          "minoan": "PA-TA-QE",
+          "concept": "vessel_jug",
+          "best_cand": "pegar",
+          "sim": 0.167
+        },
+        {
+          "minoan": "SU-PA3-RA",
+          "concept": "vessel_dish",
+          "best_cand": "plater",
+          "sim": 0.667
+        }
+      ]
+    }
+  }
+}

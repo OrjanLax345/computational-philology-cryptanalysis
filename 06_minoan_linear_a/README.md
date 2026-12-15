@@ -1,0 +1,16 @@
+# Track 6: Minoan Linear A (~1800–1450 BCE) — Accounting Algebra, Morphological Paradigms & 6-Family Typological Sieve
+
+A permutation-controlled computational epigraphy and structural decipherment campaign on **`1,722` Linear A inscriptions** (`436` accounting tablets, `108` ritual/votive objects, `493` blind raw Unicode fraction glyphs) from public-domain GORILA / Younger data (`mwenge/lineara.xyz`), calibrated on positive controls against **`30,003` running tokens of Linear B (Mycenaean Greek)** (`InsiderPhD/Linear-B-Dataset`).
+
+## Main Report
+- **[linear_a_forensics_report.md](linear_a_forensics_report.md)** — Full `KU-RO` checksum audit, `HT 123+124a` `3:1` olive-to-`*308` taxation proof, blind rational fraction identifiability analysis, automated behavioral semantic role tagging, Linear-B-calibrated Kober-triplet morphology, Peak Sanctuary Libation Formula Multiple Sequence Alignment (`MSA`), and the 6-family Aegean CV-projected typological sieve.
+
+## Headline Findings
+- **Accounting Algebra:** `9/13` intact whole-number and recto+verso `KU-RO` totals balance to exact `0`, exposing genuine Bronze Age scribal mistakes (`HT 94a` `−1`, `HT 119` `+1`, `HT 9a` `+3/4`), reconstructing missing entries on `8` broken clay tablets, proving **`A707_J = 1/2`** algebraically and **`A704_E = 1/4, A732_JE = 3/4`** with the visual `J+E` ligature, and showing smaller fractions remain algebraically underdetermined without paleographic priors.
+- **Mixed Prefixing + Suffixing Grammar:** Unlike Linear B (`H_init = 5.28 → H_fin = 4.92`), Linear A runs opposite (`H_init = 5.31 → H_fin = 5.51`) with statistically verified **prefixes (`A- +4.24σ, I- +2.67σ, SI- +2.06σ`; `101` families `z = +6.70σ`)** and **suffixes (`-ME +9.54σ, -SE +3.87σ`; `118` families `z = +8.23σ`)**.
+- **Peak Sanctuary Diglossia (`z = −7.21σ`):** `39` aligned stone libation tables isolate a rigid liturgical frame (`H = 0.54–1.28`) around variable **Slot 2 sanctuary/toponym entries (`H = 3.98`: `I-DA`, `JA-DI-KI-TU`, `A-DI-KI-TE-TE`, `TU-RU-SA`)** with `4.7×` Greek reduplication (`10.37%`).
+- **6-Family Sieve (Positive Control: Greek `#1` on Linear B `JSD = 0.0496`):** Minoan is **definitively non-Greek** (Greek dead last `#6`; Minoan `83% AIU + 14% E + 1.1–3.8% O` vs. Greek `31.6% O`), matching Etruscan/Hurrian phonotactically while clashing with their strictly suffixing grammars, and carrying a statistically real **`+9.27σ` Levantine/Semitic commercial *Wanderwörter* layer** (`KU-RO`, `KI-RO`, `KU-NI-SU`, `HT 31` trade vessels) alongside `14` exact `≥3`-syllable substrate loans into Linear B (`z = +3.73σ`).
+
+## Contents
+- `scripts/` — [linear_a_corpus.py](scripts/linear_a_corpus.py), [linear_a_checksums.py](scripts/linear_a_checksums.py), [linear_a_morphology.py](scripts/linear_a_morphology.py), [linear_a_libation.py](scripts/linear_a_libation.py), [linear_a_typology.py](scripts/linear_a_typology.py)
+- `data/` — [linear_a_corpus_summary.json](data/linear_a_corpus_summary.json), [linear_a_checksums.json](data/linear_a_checksums.json), [linear_a_morphology.json](data/linear_a_morphology.json), [linear_a_libation.json](data/linear_a_libation.json), [linear_a_typology.json](data/linear_a_typology.json)

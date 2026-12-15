@@ -65,6 +65,11 @@ def check_json_ledgers():
         ("05_voynich_manuscript/data/voynich_topics_scribes.json", lambda d: d["topic_MI_tests"]["Within_Scribe_1_H_P_T"]["z_score"] > 25.0 and d["topic_MI_tests"]["Within_Scribe_2_B_H_C"]["z_score"] > 15.0),
         ("05_voynich_manuscript/data/voynich_codicology_check.json", lambda d: d["stratum_quire_tests"]["Herbal_Scribe1"]["welch_z"]["conj_bifolio_vs_same_quire"] > 3.0),
         ("05_voynich_manuscript/data/voynich_simulators.json", lambda d: d["Sim2A_Greshko_Naibbe_Stream"]["topic_MI"]["z_score"] < 5.0 and d["Control_Medieval_Latin_Aix"]["topic_MI"]["z_score"] > 18.0),
+        ("06_minoan_linear_a/data/linear_a_corpus_summary.json", lambda d: d["linear_a"]["n_inscriptions"] == 1722 and d["linear_b_calibration"]["n_running_tokens"] == 30003),
+        ("06_minoan_linear_a/data/linear_a_checksums.json", lambda d: d["n_whole_clean_exact_balance"] == 9 and d["blind_solved_fractions"]["A707_J"]["blind_solved"] == "1/2"),
+        ("06_minoan_linear_a/data/linear_a_morphology.json", lambda d: d["Linear_B_Full"]["perm_suffix_families"]["z"] > 30.0 and d["Linear_A_Full"]["perm_prefix_families"]["z"] > 5.0),
+        ("06_minoan_linear_a/data/linear_a_libation.json", lambda d: d["n_formula_inscriptions_aligned"] == 39 and d["sacred_vs_secular_bridge"]["z_vocab_isolation"] < -5.0),
+        ("06_minoan_linear_a/data/linear_a_typology.json", lambda d: d["linear_a_profiles"]["tokens"]["aiu_3vowel_pct"] > 80.0 and d["grounded_semantic_anchors"]["NW_Semitic_Ugaritic_Akkadian"]["z_score"] > 8.0),
     ]
     print(f"[2/3] JSON Audit Ledgers: validating {len(checks)} core datasets...")
     for rel, pred in checks:
