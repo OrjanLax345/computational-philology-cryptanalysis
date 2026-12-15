@@ -75,6 +75,11 @@ def check_json_ledgers():
         ("02_historical_cryptanalysis/wwi_ciphers_blitz/data/results_abc.json", lambda d: isinstance(d, dict) and len(d) > 0),
         ("02_historical_cryptanalysis/wwi_ciphers_blitz/data/results_adfgx.json", lambda d: isinstance(d, dict) and len(d) > 0),
         ("02_historical_cryptanalysis/wwi_ciphers_blitz/data/results_diplomatic.json", lambda d: isinstance(d, dict) and len(d) > 0),
+        ("02_historical_cryptanalysis/wwi_ciphers_wave2/data/independent_wave2_verification.json", lambda d: d["n_full_cracks_verified"] == 38 and d["georgian_1918_verified_count"] == 36 and d["all_checks_passed"] is True),
+        ("02_historical_cryptanalysis/wwi_ciphers_wave2/data/results_diplomatic_wave2.json", lambda d: len(d["georgian_1918"]["messages"]) == 36),
+        ("02_historical_cryptanalysis/wwi_ciphers_wave2/data/results_ura_1914.json", lambda d: isinstance(d, dict) and len(d) > 0),
+        ("02_historical_cryptanalysis/wwi_ciphers_wave2/data/results_east_africa_vb.json", lambda d: isinstance(d, dict) and len(d) > 0),
+        ("02_historical_cryptanalysis/wwi_ciphers_wave2/data/results_chapultepec_vdt.json", lambda d: isinstance(d, dict) and len(d) > 0),
     ]
     print(f"[2/3] JSON Audit Ledgers: validating {len(checks)} core datasets...")
     for rel, pred in checks:

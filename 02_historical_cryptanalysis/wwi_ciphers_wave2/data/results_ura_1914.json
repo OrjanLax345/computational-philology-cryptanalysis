@@ -1,0 +1,315 @@
+{
+  "agent": "Wave 2 Agent 1: Dec 17-21, 1914 URA/GO/KO/SD Transposition & Field-Cipher Specialist",
+  "calibration_self_test": {
+    "oct_1_1914_ubchi_L20_k4": "PASS (100.0% exact)",
+    "dec_4_1914_abc_feldpostsendung_L15": "PASS (100.0% exact)",
+    "dec_17_1914_abc_constantinopel_L24_2parts": "PASS (100.0% exact, P1 LM=-4.690, P2 LM=-5.692)",
+    "mar_11_1915_ubchi_eisernes_kreuz_L13_k2": "PASS (100.0% exact)",
+    "mar_6_1915_ubchi_abc_L18_k3": "PASS (100.0% exact)",
+    "synthetic_305c_4part_ubchi_sa_L8_to_L14": "PASS (100.0% exact key recovery up to L=14 in 1.2s; sharp phase-transition wall verified at L=15 even with 86.4M evals)",
+    "synthetic_305c_4part_twokey_sa_7x8": "PASS (100.0% exact key recovery in 5.0s)"
+  },
+  "total_targets": 24,
+  "solved_count": 2,
+  "unsolved_count": 22,
+  "attack_coverage_summary": {
+    "historical_keys_tested": 20,
+    "dictionary_permutations_tested": 1014385,
+    "single_columnar_and_abc_sa_range": "L=2..7 exhaustive, L=6..26 Numba SA (std, inv, alt-col, boustrophedon, ABC +0/+1/+2 mod 25)",
+    "ubchi_double_trans_sa_proven_range": "L=6..14 (k=0..6) standard + L=6..13 (nulls_start, pass2_rev, pass2_inv)",
+    "twokey_double_trans_sa_proven_range": "L1, L2 in 5..9",
+    "other_ciphers_tested": "Unkeyed & keyed 15-row/HxW matrices (+/-1 char insertion/deletion), 2D spirals/diagonals/serpentines, rail-fence, disrupted columnar (L=7..18), 8x8 turning grille, fixed block perms (B=4..6), Caesar+trans, monoalphabetic SA, Vigenere/Beaufort (p=1..14), 99-Morse-unit CH-grouped transposition on ID 3293"
+  },
+  "solved": [
+    {
+      "id": 3273,
+      "status": "SOLVED",
+      "title": "SHD 1K686, December 18, 1914 (FA v FH, 2045)",
+      "date": "18 December 1914",
+      "stations": "FH -> FA",
+      "header": "FA FH 2045 UB . CHI 45 … FA V FH UM",
+      "raw_ciphertext": "IXRXAXNUUSARFPMNNIXNMXRFSNEERFFTEKNANZUXTFNAX",
+      "cipher_mode": "unkeyed_matrix_transposition_3x15",
+      "key_description": "UNKEYED 3-column x 15-row rectangular matrix (ranks [1, 2, 3]; write rows of 3, read down columns 1..3). Exact same 15-row matrix family discovered in Wave 1 on Mar 12, 1915 SA v NA messages (IDs 3135, 3136, 3138).",
+      "key_ranks_1based": [
+        1,
+        2,
+        3
+      ],
+      "key_order_0based": [
+        0,
+        1,
+        2
+      ],
+      "n_nulls": 0,
+      "raw_plaintext": "INFXNTRIEXXKANNXMANXNURZUFUSSXANTREFFENPRAMFX",
+      "normalized_german": "Infanterie kann man nur zu Fuss antreffen. [Pramf?]",
+      "english_translation": "Infantry can only be met/reached on foot. [signature/name: Pramf?]",
+      "garble_notes": "Exact 45-char 3x15 grid: INFXNTRIEXXKANNXMANXNURZUFUSSXANTREFFENPRAMFX (1 single-letter garble X->A in INFXNTRIE=INFANTRIE; final 6 chars PRAMFX likely operator/place signature + X separator).",
+      "forward_reencryption_exact_match": true,
+      "lm_x_score": -5.2781,
+      "lm_x_zscore": 4.37,
+      "lm_raw_score": -6.6557,
+      "lm_raw_zscore": 3.97,
+      "lm_smart_score": -5.3419,
+      "lm_smart_zscore": 5.79
+    },
+    {
+      "id": 3282,
+      "status": "SOLVED",
+      "title": "SHD 1K686, December 19, 1914 (WA v FH, 0200)",
+      "date": "19 December 1914",
+      "stations": "FH -> WA",
+      "header": "WA v FH 0200CHI 45",
+      "raw_ciphertext": "MGRNAOIUXTMOKEDOETDTLMNRGEOEARERNUHGKMKUIRNMAN",
+      "cleaned_ciphertext": "MGRNAOIUXTMOKEDOETDTLMNGEOEARERNUHGKMKUIRNMAN",
+      "cipher_mode": "unkeyed_matrix_transposition_3x15",
+      "key_description": "UNKEYED 3-column x 15-row rectangular matrix (ranks [1, 2, 3]; write rows of 3, read down columns 1..3), same sending station (FH) and exact same 3x15 cipher as ID 3273 sent 5h15m earlier! Archival footnote explicitly flags the 5th group LMNRGE as typed with 6 letters (giving 46 letters vs declared CHI 45); removing the extraneous 'R' at index 23 (LMNRGE -> LMNGE) restores exact 45c length.",
+      "key_ranks_1based": [
+        1,
+        2,
+        3
+      ],
+      "key_order_0based": [
+        0,
+        1,
+        2
+      ],
+      "n_nulls": 0,
+      "raw_plaintext": "MORGENRTUNDHATGOLKIMMUNKXGUTEIMOROENKAMERADEN",
+      "normalized_german": "Morgenstund hat Gold im Mund. Guten Morgen Kameraden!",
+      "english_translation": "The morning hour has gold in its mouth [proverb]. Good morning, comrades!",
+      "garble_notes": "Exact 45-to-45 alignment: MORGENRTUNDHATGOLKIMMUNKXGUTEIMOROENKAMERADEN vs MORGENSTUNDHATGOLDIMMUNDXGUTENMORGENKAMERADEN (5 single-letter Morse transcription typos: R->S, K->D twice [-.- vs -..], I->N, O->G; plus archival extra 'R' in 6-letter group LMNRGE). Sent at 02:00 AM.",
+      "forward_reencryption_exact_match": true,
+      "forward_reencryption_note": "45/45 exact match on cleaned CHI 45 text; 46/46 exact match to raw HTML upon re-inserting the archival typo 'R' in LMNRGE (pos 23).",
+      "lm_x_score": -5.0971,
+      "lm_x_zscore": 5.37,
+      "lm_raw_score": -5.3476,
+      "lm_raw_zscore": 5.29,
+      "lm_smart_score": -5.1636,
+      "lm_smart_zscore": 5.34
+    }
+  ],
+  "unsolved": [
+    {
+      "id": 3271,
+      "status": "DAMAGED_WALL",
+      "title": "SHD 1K686, December 17, 1914 (SD v UR, 1715)",
+      "date": "17 December 1914",
+      "header": "SDvUR 1715 (VON KO) CUI 113",
+      "alpha_len": 97,
+      "alpha_ioc": 0.07238,
+      "diagnosis": "Damaged 98/113c intercept (2 dot gaps of 5 and 6 chars) on Dec 17 (SD v UR von KO). Pure German unigrams (chiDE=0.36, X=15.3%). Ruled out all 20 historical keys, unkeyed routes/grids, single trans L=2..7. Missing-char gaps destroy column heights without an external key."
+    },
+    {
+      "id": 3272,
+      "status": "UBCHI_L15PLUS_WALL",
+      "title": "SHD 1K686, December 18, 1914 (AKE v URA, 2235)",
+      "date": "18 December 1914",
+      "header": "Ake v URA an SD 2235 CHI 76",
+      "alpha_len": 80,
+      "alpha_ioc": 0.06329,
+      "diagnosis": "Clean 76c Dec 18 (AKE v URA an SD), same day/sender/length as ID 3275. Pure German unigrams (chiDE=0.28, E=18.4%, X=6.6%). Ruled out: all 20 historical keys, all routes/spirals/diagonals/grids (+/-1 char), single columnar L=2..26 (std/inv/alt/boust/ABC), disrupted L=7..18, two-key double trans (5..9), standard UBCHI L=6..14 (k=0..6, calibrated 100% exact up to L=14), UBCHI variants (nulls_start/pass2_rev/pass2_inv L=6..13), and 1.01M+ German WWI phrase keys (L=7..26, k=0..8). Likely true UBCHI with an unattested L>=15 key."
+    },
+    {
+      "id": 3274,
+      "status": "UBCHI_L15PLUS_WALL",
+      "title": "SHD 1K686, December 18, 1914 (GO v URA, 2109)",
+      "date": "18 December 1914",
+      "header": "GO v URA nichts bekannt 2109 3 TLE (unverbindlich) / 1 TL ZIF 80 / 2109 3TL ZIF 93",
+      "alpha_len": 182,
+      "alpha_ioc": 0.05713,
+      "diagnosis": "2-part (P1=81c/ZIF 80 with SUGRCH, P3=94c/ZIF 93 with GCCVVV; P2 missing) Dec 18 (GO v URA). Pure German unigrams (chiDE=0.27/0.62, X=11%). Ruled out: all 20 historical keys (incl. all single-char deletions), all routes/grids, single columnar L=2..26 (std/ABC), UBCHI L=6..14 (k=0..6), and 1.01M+ German WWI phrase keys. Likely unattested L>=15 UBCHI key."
+    },
+    {
+      "id": 3275,
+      "status": "UBCHI_L15PLUS_WALL",
+      "title": "SHD 1K686, December 18, 1914 (KO v URA, 1625)",
+      "date": "18 December 1914",
+      "header": "KOvURa 1625 ZIF 76",
+      "alpha_len": 75,
+      "alpha_ioc": 0.0555,
+      "diagnosis": "Clean 76c Dec 18 (KO v URA; archive notes 'Z---' at end), same day/sender/length as ID 3272. Pure German unigrams (chiDE=0.64, E=11.8%, X=7.9%). Ruled out jointly with 3272 & DEC18_URA and individually across all single trans L=2..26, ABC, routes, two-key (5..9), UBCHI L=6..14 (k=0..6), and 1.01M+ dictionary keys. Likely unattested L>=15 UBCHI key."
+    },
+    {
+      "id": 3276,
+      "status": "SHORT_NON_GERMAN_WALL",
+      "title": "SHD 1K686, December 18, 1914 (LA v SD, 1830)",
+      "date": "18 December 1914",
+      "header": "LA v SD 1830(17) CUI 42",
+      "alpha_len": 39,
+      "alpha_ioc": 0.06208,
+      "diagnosis": "Short & truncated (37 of 42c) Dec 18 (LA v SD) with strongly non-German unigrams (chiDE=3.69, B=6, G=5, P=4, L=4, E=1, IoC=0.0691). Ruled out all 20 historical keys (all ABC/ABCD/25/26-alph shifts), Caesar+trans L=1..6, Vigenere/Beaufort, monoalphabetic (overfits 37c to gibberish). Likely damaged substitution or short codebook below unicity distance."
+    },
+    {
+      "id": 3277,
+      "status": "UBCHI_L15PLUS_WALL",
+      "title": "SHD 1K686, December 18, 1914 (.S v BF, 1050)",
+      "date": "18 December 1914",
+      "header": ".S v BF 1050 CHI128 … WDH BITTE GLEICH FOFO",
+      "alpha_len": 149,
+      "alpha_ioc": 0.05578,
+      "diagnosis": "Clean 128c Dec 18 (.S v BF; 132c raw with duplicated group 'LIGA LIGRU' -> 128c exact). German-like unigrams (chiDE=0.73, X=3.1%, IoC=0.0608; unusual local repeats DXSDM XTADM ADMTP AIAPM and VVATA). Ruled out: all 20 historical keys, routes/grids, 8x8 turning grille (2x64), single trans L=2..26 (std/inv/alt/boust/ABC), disrupted L=7..18, block perms B=4..6, monoalphabetic, Vigenere/Beaufort, UBCHI L=6..14 (k=0..6), and 1.01M+ dictionary keys. Likely unattested L>=15 UBCHI or non-standard BF cipher."
+    },
+    {
+      "id": 3278,
+      "status": "UBCHI_L15PLUS_WALL",
+      "title": "SHD 1K686, December 18, 1914 (URA v CF, 2015)",
+      "date": "18 December 1914",
+      "header": "URa v CF 15 2 tl - 1tl CHI 126 / URA v CF an AG 2015 2 tle 2TL chi 49",
+      "alpha_len": 137,
+      "alpha_ioc": 0.05346,
+      "diagnosis": "2-part clean Dec 18 (URA v CF an AG): P1=126c exact (after removing radio repeat 'GNN BWEZA'), P2=49c exact (total 175c). Pure German unigrams (chiDE=0.45/0.63, X=13%). Ruled out jointly & individually across all 20 historical keys, routes/grids, single trans L=2..26 (std/inv/alt/boust/ABC), two-key (5..9), UBCHI L=6..14 (k=0..6), UBCHI variants, and 1.01M+ dictionary keys. Likely unattested L>=15 UBCHI key."
+    },
+    {
+      "id": 3279,
+      "status": "DAMAGED_WALL",
+      "title": "SHD 1K686, December 19, 1914 (CHI 85)",
+      "date": "19 December 1914",
+      "header": "un très mauvais ......... CHI 85",
+      "alpha_len": 68,
+      "alpha_ioc": 0.05751,
+      "diagnosis": "Heavily damaged 73/85c Dec 19 intercept (callsigns lost, marked 'un tres mauvais', missing end & dots). Unrecoverable without external key."
+    },
+    {
+      "id": 3280,
+      "status": "SHORT_AMBIGUOUS_WALL",
+      "title": "SHD 1K686, December 19, 1914 (FA v HR, ZIF 49)",
+      "date": "19 December 1914",
+      "header": "FA V HR ZIF 49 (entendu à 5h45)",
+      "alpha_len": 45,
+      "alpha_ioc": 0.04949,
+      "diagnosis": "Short 50c (declared ZIF 49) Dec 19 (FA v HR), low IoC=0.0482 (T=7, H=5, X=4, E=3). Ruled out all 20 historical keys (incl. all 50 single-char deletions and all ABC/ABCD 25/26-alph shifts before/after trans), routes/grids, single trans L=2..7, Caesar+trans, Vigenere/Beaufort, and 350k+ dictionary keys. Short singleton with likely unknown ABC/polyalphabetic or L>=15 key."
+    },
+    {
+      "id": 3281,
+      "status": "DAMAGED_SHORT_WALL",
+      "title": "SHD 1K686, December 19, 1914 (GO v KO, 0305)",
+      "date": "19 December 1914",
+      "header": "GO v KO 0305 CHI 50",
+      "alpha_len": 45,
+      "alpha_ioc": 0.1101,
+      "diagnosis": "Short & truncated (46 of 50c; vertical stroke divides RXXXX|AGBXE) Dec 19 (GO v KO) with extreme X=30.4% (14/46, IoC=0.1140). Ruled out all 20 historical keys, routes/grids (+/-1 char), single trans L=2..7, Caesar+trans. 4 missing chars destroy column boundaries."
+    },
+    {
+      "id": 3283,
+      "status": "UBCHI_L15PLUS_WALL",
+      "title": "SHD 1K686, December 19, 1914 (ZS v GO, 0200)",
+      "date": "19 December 1914",
+      "header": "ZSvGO 0200 2TLE 1 TL CHI 74",
+      "alpha_len": 72,
+      "alpha_ioc": 0.05438,
+      "diagnosis": "Clean 74c Dec 19 (ZS v GO, Part 1 of 2). Pure German unigrams (chiDE=0.72, E=12.2%, X=12.2%). Ruled out: all 20 historical keys, routes/grids (+/-1 char), single trans L=2..18 (note L>=19 overfits 74c), ABC, UBCHI L=6..14, and 350k+ dictionary keys. Likely unattested L>=15 UBCHI key."
+    },
+    {
+      "id": 3284,
+      "status": "DAMAGED_WALL",
+      "title": "SHD 1K686, December 20, 1914 (AG v AMU, 2246)",
+      "date": "20 December 1914",
+      "header": "21/12 FL. ft. 5. 23 h.40. AG v. AMU 2246 2 Teil Chi 114.",
+      "alpha_len": 61,
+      "alpha_ioc": 0.05301,
+      "diagnosis": "Severely truncated 55/114c (~half missing, marked with dots and '000') Dec 20 (AG v AMU P2). Mathematically unrecoverable without external key."
+    },
+    {
+      "id": 3285,
+      "status": "UBCHI_L15PLUS_WALL",
+      "title": "SHD 1K686, December 20, 1914 (GO v UR, 1740)",
+      "date": "20 December 1914",
+      "header": "21/12 Verdun - 20 déc. 22h. 25 GO v. UR - 1740 chi 53",
+      "alpha_len": 57,
+      "alpha_ioc": 0.07331,
+      "diagnosis": "Clean 53c Dec 20 (GO v UR, 1740). Pure German unigrams (chiDE=0.45, E=20.8%, X=7.5%, IoC=0.0769). Ruled out jointly with DEC20_GO_UR & individually across all 20 historical keys, routes/grids (+/-1 char), single trans L=2..26, ABC, UBCHI L=6..14 (k=0..6), and 1.01M+ dictionary keys. Likely unattested L>=15 UBCHI key."
+    },
+    {
+      "id": 3286,
+      "status": "UBCHI_L15PLUS_WALL",
+      "title": "SHD 1K686, December 20, 1914 (GO v UR, 22h35)",
+      "date": "20 December 1914",
+      "header": "21/12 20 déc . 22 H.35 GO v. UR Chi 78",
+      "alpha_len": 73,
+      "alpha_ioc": 0.05327,
+      "diagnosis": "79c (declared Chi 78; 6-letter group DPIPXP) Dec 20 (GO v UR, 2235). German unigrams (X=13.9%, E=10.1%). Ruled out jointly with DEC20_GO_UR & individually (incl. all 79 single-char deletions) across all 20 historical keys, routes/grids, single trans L=2..26, ABC, UBCHI L=6..14, and 1.01M+ dictionary keys. Likely unattested L>=15 UBCHI key."
+    },
+    {
+      "id": 3287,
+      "status": "UBCHI_L15PLUS_WALL",
+      "title": "SHD 1K686, December 20, 1914 (SD v URA, 2246)",
+      "date": "20 December 1914",
+      "header": "21/12 Verdun - 20 déc.- 23H. 15 SD v. URA 2246 3 TEILE 1 Tl. Chi 112.- / 21/12 Verdun, 20 déc.- 23h. 30 sd v. ura. 2246 3 Tl. Chi 45",
+      "alpha_len": 102,
+      "alpha_ioc": 0.06911,
+      "diagnosis": "Dec 20 (SD v URA, 2246): P1 heavily truncated (52/112c), P2 missing, P3=45c clean (X=17.8%). Ruled out P3 jointly with DEC20_GO_UR & individually across all 20 historical keys, routes/grids (+/-1 char), single trans L=2..26, UBCHI L=6..14, and 1.01M+ dictionary keys. Likely unattested L>=15 UBCHI key."
+    },
+    {
+      "id": 3288,
+      "status": "UBCHI_L15PLUS_WALL",
+      "title": "SHD 1K686, December 1914 (SD v GH, 1530)",
+      "date": "December 1914 1",
+      "header": "… déc. 18h37 SD v GH = Quartier GH und = 1530 (17)",
+      "alpha_len": 59,
+      "alpha_ioc": 0.05202,
+      "diagnosis": "Clean 53c Dec 1914 (Dec 21 series #17, SD v GH, 1530). German unigrams (X=11.3%, S=6, T=6, E=4). Ruled out all 20 historical keys, routes/grids (+/-1 char), single trans L=2..7, Vigenere/Beaufort, and 350k+ dictionary keys. Short singleton below unicity distance for blind L>=10 double trans."
+    },
+    {
+      "id": 3289,
+      "status": "UBCHI_L15PLUS_WALL",
+      "title": "SHD 1K686, December 21, 1914 (GO v CF, 0521)",
+      "date": "21 December 1914",
+      "header": "21/12 5h. 56. 0521 3TLE- 1 tl. chi 91 / 6h,2 GO v. CF. 0521 2 Tl. CHI. 72 / 6 h.12 GO v. CF 0521 3 Tl. chi 79.",
+      "alpha_len": 239,
+      "alpha_ioc": 0.05851,
+      "diagnosis": "3-part Dec 21 (GO v CF, 0521; pencil note 'Bayr. Kav. Div.'): P1=92c/chi 91 (ZNNNYG, no dots), P2=70/72c (2 dots), P3=71/79c (5 dots, RBXVVV). Pure German unigrams (X=11.2%, E=12.4%). Ruled out P1 jointly with DEC21_GO_URA & individually (incl. all 92 single-char deletions) across all 20 historical keys, routes/grids, single trans L=2..26 (std/inv/alt/boust/ABC), UBCHI L=6..14 (k=0..6), and 1.01M+ dictionary keys. Likely unattested L>=15 UBCHI key."
+    },
+    {
+      "id": 3290,
+      "status": "UBCHI_L15PLUS_WALL",
+      "title": "SHD 1K686, December 21, 1914 (GO v URA, 0035)",
+      "date": "21 December 1914",
+      "header": "21/12 Belfort 23h40 GO v URA 0035 ZIF 44",
+      "alpha_len": 49,
+      "alpha_ioc": 0.06037,
+      "diagnosis": "Clean 44c Dec 21 (GO v URA, 0035). Pure German unigrams (X=18.2%, E=11.4%, IoC=0.0677). Ruled out jointly with DEC21_GO_URA & individually (incl. all 1-char insertions to 45=3x15) across all 20 historical keys, routes/grids, single trans L=2..26, UBCHI L=6..14, and 1.01M+ dictionary keys. Likely unattested L>=15 UBCHI key."
+    },
+    {
+      "id": 3291,
+      "status": "UBCHI_L15PLUS_WALL",
+      "title": "SHD 1K686, December 21, 1914 (GO v URA, 0522)",
+      "date": "21 December 1914",
+      "header": "21/12 Fl. ft. 5. 4 h. 25. GO v. URA 0522 ZIF 54",
+      "alpha_len": 54,
+      "alpha_ioc": 0.08805,
+      "diagnosis": "Clean 54c Dec 21 (GO v URA, 0522). Extreme X=24.1% (13/54, IoC=0.0950; zero S/T/L, likely dense numbers/abbreviations). Ruled out jointly with DEC21_GO_URA & individually across all 20 historical keys, routes/grids (+/-1 char), single trans L=2..26, ABC, UBCHI L=6..14, and 1.01M+ dictionary keys. Likely unattested L>=15 UBCHI key."
+    },
+    {
+      "id": 3292,
+      "status": "UBCHI_L15PLUS_WALL",
+      "title": "SHD 1K686, December 21, 1914 (KO v URA, 2237)",
+      "date": "21 December 1914",
+      "header": "HINTER HINTER = NV NV 2237 KR 5 TLE = 1 TL CHI 74 / 2 TL CHI 59 / 3 TL CHI 87 / 4 TL CHI 73 / 5 TL CHI 99",
+      "alpha_len": 319,
+      "alpha_ioc": 0.06295,
+      "diagnosis": "5-part Dec 21 (KO v URA, 2237, KR 5 TLE): P1=74c, P2=59c, P3=88c/87c (DFTAFF), P4=73c, P5=99c (total 393c; 4 clean parts = 305c depth!). Aggregate unigrams prove pure German transposition (chiDE=0.222 vs chiABC=0.624; X=13.5%, Q=0, Y=0, J=1). Exhaustively ruled out on 305c 4-part depth: all 20 historical keys, all routes/spirals/diagonals/grids (+/-1 char), single columnar L=2..26 (std/inv/alt/boust/ABC), disrupted columnar L=7..18, two-key double trans (L1,L2 in 5..9, calibrated 100% exact), standard UBCHI L=6..14 (k=0..6, calibrated 100% exact in 1.2s at L=14), UBCHI structural variants (nulls_start/pass2_rev/pass2_inv L=6..13), and 1,014,385 unique German WWI dictionary phrases (L=7..26, k=0..8). Calibration confirms blind SA hits a sharp combinatorial phase-transition wall at L=15 (15!=1.3e12, fails even at 86.4M evals). Conclusive diagnosis: true UBCHI double transposition with an unattested L>=15 key (matching 1914 historical norm L=16..24)."
+    },
+    {
+      "id": 3293,
+      "status": "UBCHI_L15PLUS_WALL",
+      "title": "SHD 1K686, December 21, 1914 (ST v GH, 2237)",
+      "date": "21 December 1914",
+      "header": "21/12 F.L. f 10 22h52 ST v GH (indicatifs douteux) 2237 chi 104",
+      "alpha_len": 4,
+      "alpha_ioc": 0.0,
+      "diagnosis": "Dec 21 (ST v GH, 2237, chi 104, callsigns doubtful): 103 letters = 99 German Morse units preserving literal 'ch' (4x), 'ü', 'ä' — proving pure transposition without substitution! Ruled out (both 103-char and 99-Morse-unit representations) across all 20 historical keys, routes/grids, single trans L=2..26 (std/inv/alt/boust/ABC), disrupted L=7..18, UBCHI L=6..14 (k=0..6), and 350k+ dictionary keys. Likely unattested L>=15 UBCHI key."
+    },
+    {
+      "id": 3294,
+      "status": "SHORT_NON_GERMAN_WALL",
+      "title": "SHD 1K686, December 26, 1914 (DI v SD, 1720)",
+      "date": "26 December 1914",
+      "header": "F.L. Ft 73 16h31 DI v SD ZIF douteux I720 cl nein ZI",
+      "alpha_len": 40,
+      "alpha_ioc": 0.07564,
+      "diagnosis": "Short 40c Dec 26 (DI v SD, 1720, 'ZIF douteux, cl nein') with strongly non-German unigrams (chiDE=2.82, O=10 [25%], X=0, J=1, IoC=0.0756). Best Caesar shift (+10, O->E) lowers chiDE to 0.75, but exhaustive Caesar (0..25) + single trans (L=1..6), all 20 historical keys (all ABC/ABCD shifts), Vigenere/Beaufort, and monoalphabetic SA yield no coherent German plaintext. Likely short codebook or non-standard substitution below unicity distance."
+    }
+  ]
+}

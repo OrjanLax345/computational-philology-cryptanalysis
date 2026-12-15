@@ -1,0 +1,440 @@
+{
+  "agent": "Wave 2 Agent 2: East Africa 1914-1915, Berlin-Genoa 10-Letter, Naval VB & Boy-Ed Specialist",
+  "total_targets_analyzed": 26,
+  "calibration_self_tests": {
+    "vb_default_slider_strips": {
+      "strip_1": [
+        0,
+        9,
+        2,
+        6,
+        3,
+        5,
+        8,
+        1,
+        4,
+        7
+      ],
+      "strip_2": [
+        0,
+        8,
+        1,
+        9,
+        4,
+        6,
+        2,
+        7,
+        3,
+        5
+      ],
+      "strip_3": [
+        0,
+        8,
+        3,
+        4,
+        6,
+        5,
+        2,
+        7,
+        1,
+        9
+      ],
+      "verified_100pct_on": [
+        "genoa-vb-w013 (x469x)",
+        "nara-rg242-t1022-r0447-0718-vb (1x3x5)",
+        "nara-rg242-t1022-r1113-0611-vb (x237x)",
+        "nara-rg242-t1022-r1248-0139-vb (x376x)",
+        "nara-rg242-t1022-r686-0399 & r721-0089 (Boy-Ed acrostic + x718x)"
+      ]
+    },
+    "hvb_key_173": {
+      "plain_24": "abcdefghiklmnoprstuvwxyz",
+      "cipher_24": "ildsamxzobncvugtwfypkreh",
+      "verified_100pct_on": [
+        "nara-rg65-m1085-r276-0382-hvb (SS Sacramento, Nov 4 1914)"
+      ]
+    },
+    "harvested_local_resources": {
+      "vb_5digit_entries": 960,
+      "vb_old_stems_5ltr": 186,
+      "vb_old_ends_5ltr": 146,
+      "commercial_codebooks_tested": [
+        "Western Union 1901 (169,208 words)",
+        "A.B.C. 5th Edition 1901 (95,774 words)",
+        "Lieber's Standard Telegraphic Code 1896 (76,201 words)",
+        "Lieber's Five-Letter Telegraphic Code 1915 (60,287 5-ltr words)",
+        "Bentley's Complete Phrase Code 1906 - UofT & Rich editions (~27,650 5-ltr words)",
+        "Broomhall's Imperial Combination Code 1913 (23,259 5-ltr words)"
+      ]
+    }
+  },
+  "summary_counts": {
+    "full_cracks_new": 0,
+    "partial_structural_or_group_recoveries": 5,
+    "honest_wall_diagnoses": 26
+  },
+  "new_verified_discoveries": [
+    {
+      "target_id": 3144,
+      "url": "https://www.ww1ciphers.com/message/genoa-vb-p043",
+      "type": "exact_reverse_slider_recovery",
+      "finding": "Reversed Genoa's documented slider-direction error ('fixed figures substituted for slider figures instead of the reverse') on quoted receipt word EDULCAKKEN (Old Stamm/End 300 15 = 30015). Applying calibrated Default Slider x469x in the forward/encoding direction maps 30015 -> 34605 (100% forward/inverse verified; falls in VB 3rd ed. numeric section between 33617=401 and 34843=500, corresponding to copy number ~481; exact integer requires digitized VB p. 346)."
+    },
+    {
+      "target_id": 3150,
+      "url": "https://www.ww1ciphers.com/message/tna-adm223-757-19141203-26242-vb",
+      "type": "preamble_indicator_identification",
+      "finding": "Cross-checking Madrid->Norddeich sibling tna-adm223-757-19150220-nr6-vb (20 Feb 1915) proves 4 shared 4-figure preamble groups (0390, 5991, 8606, 2706) in groups 1-8, with 2706 standing immediately before the first VB codegroup in BOTH messages — identifying 2706 as the Madrid-Norddeich VB code indicator."
+    },
+    {
+      "target_ids": [
+        3263,
+        3267,
+        3268
+      ],
+      "group": "east_africa_1914",
+      "type": "mathematical_impossibility_proof_and_new_coverwords",
+      "finding": "Proved mathematically that East Africa 1914-1915 CANNOT be plain or monoalphabetically substituted 1913 HVB: plain HVB 1913 stems end at TEMUX (p. 325), using <=14 of 18 HVB consonants as stem initials, whereas East Africa's 34 unique strictly CVCVC-VCVCV words span 16 distinct initial consonants (B,C,D,F,G,H,K,L,M,P,R,S,T,W,X,Z, with 0 J/Q and Y as vowel). Dates begin 6 Dec 1914 — 11 days after Berlin's 13/22/25 Nov 1914 HVB compromise warnings to colonial stations. Identified 3 new local 10-letter cover words beyond the 3 British ship notes: ASTRAEABET (ID 3267) = HMS Astraea, ZENZABARES/ZENXABARES (IDs 3263, 3267) = Zanzibar, HAFENBOTAS (IDs 3263, 3267) = Hafenboot; plus closing token BOMEF/BONEF (11/13 msgs) and recurring naval report syntax (CITUNARIFE x4, SLAINEBALE OXOSOGALLA x2, WOXFICODOS...TINOLEMAPI x2)."
+    },
+    {
+      "target_id": 3151,
+      "url": "https://www.ww1ciphers.com/message/tna-adm223-766-19160505-21893-vb",
+      "type": "code_family_diagnosis",
+      "finding": "Confirmed 'Schlüssel X' (74 groups following VB x718x heading) is a pure 4-figure codebook (0081-9588, zero 5-figure groups in 74 groups) sharing opening groups 9588, 5014, 8718 with Luxburg No. 58 (22 Jun 1916), ruling out 5-figure Code 13040."
+    },
+    {
+      "target_ids": [
+        3142,
+        3143,
+        3144
+      ],
+      "group": "genoa_vb",
+      "type": "cross_message_formula_alignment",
+      "finding": "Confirmed pre-Sep-1909 Genoa 10-letter messages are NOT VB 3rd ed. (stems reach 747 UMETT, 766 VERAN, 767 VOLUM > VB max page 712; exhaustive 1000-key x???x sweep on sibling p049's 17 known meanings yields 0 true hits). Historically matches Depeschenbuch 2. Auflage (abolished 1 Sep 1909 by ID 3143). Confirmed SEDUCAIGNE UMETTACADA SCORDABRAC (ID 3142) is the exact closing 3-word phrase of the 8-word VB-introductory formula in IDs 3143 & 3144 (QUARTEREAU=Verkehrsbuch, SEDUCAIGNE=neue)."
+    }
+  ],
+  "targets": [
+    {
+      "cat_id": 3154,
+      "group": "boyed_1915",
+      "date": "21 August 1915",
+      "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r686-0607",
+      "status": "WALL_UNDIGITIZED_OPEN_CODEBOOK",
+      "tests_run": [
+        "Cross-checked all 20 cover words + Isadore Newton against all 30 known Boy-Ed Privat-Code cover words from siblings r686-0402, r686-0403, r686-0636, r721-0027 (0 overlap).",
+        "Tested NY 5-word acrostic VB method (calibrated 100% on r686-0399 & r721-0089) on Shift 0 (ONBWC GECUP LSHSD ERPHD) and Shift 1 skipping 'Order' as date-letter (NBWCG ECUPL SHSDE RPHDI) across x718x and all 10,000 3-strip Default Slider masks/keys."
+      ],
+      "diagnosis": "Smooth commercial English open-code telegram in Boy-Ed Privat-Code (matching r686-0636 nine days later in the same roll 686). Acrostic VB hypothesis mathematically rejected under the active June-Nov 1915 NY letter-to-digit table (E=9 lands in pos-1 on both shifts). Full Boy-Ed Privat-Code codebook lives offline on NARA RG 242 T1022 rolls 686 & 721."
+    },
+    {
+      "cat_id": 3141,
+      "group": "genoa_vb",
+      "date": "12 September 1908",
+      "url": "https://www.ww1ciphers.com/message/genoa-vb-p045",
+      "status": "WALL_UNDIGITIZED_PRE1909_CODEBOOK",
+      "tests_run": [
+        "Commercial codebook sweep (6 books, 0 match)",
+        "Old Stamm/End analysis & cross-message alignment with p049/p051/p046",
+        "1000-key VB Default Slider sweep on sibling p049 (0 true hits)"
+      ],
+      "diagnosis": "Older pre-1909 10-letter system (Depeschenbuch 2. Auflage / Wortschlüssel Land; stems reach 767 VOLUM > VB 3rd ed. max 712). Shares SQUALEDELD ULTIMIMALS (Taschenbücher [?]) and stems INSTR, MUNER, OBVAG, OPROB, RIURT, SQUAL, VOLUM with p049, but undigitized pre-1909 codebook blocks word-level decryption."
+    },
+    {
+      "cat_id": 3142,
+      "group": "genoa_vb",
+      "date": "19 November 1908",
+      "url": "https://www.ww1ciphers.com/message/genoa-vb-p051",
+      "status": "WALL_UNDIGITIZED_PRE1909_CODEBOOK",
+      "tests_run": [
+        "Commercial codebook sweep (6 books, 0 match)",
+        "Cross-message alignment with IDs 3143, 3144, p049"
+      ],
+      "diagnosis": "4-word telegram in pre-1909 system: OBVAGAJEMB + SEDUCAIGNE (neue) UMETTACADA SCORDABRAC (exact 3-word phrase closing the 8-word VB-introductory formula in IDs 3143 & 3144). Undigitized Depeschenbuch 2. Auflage wall."
+    },
+    {
+      "cat_id": 3143,
+      "group": "genoa_vb",
+      "date": "30 June 1909",
+      "url": "https://www.ww1ciphers.com/message/genoa-vb-p046",
+      "status": "ALREADY_84PCT_SOLVED_8WORD_PRE1909_INTRO_WALL",
+      "tests_run": [
+        "Verified x469x body calibration",
+        "Aligned 8-word intro with p049 & ID 3142"
+      ],
+      "diagnosis": "Body (42/50 groups) already solved in VB 3rd ed. x469x. Unread 8-word intro (UMETTELZUG QUARTEREAU[Verkehrsbuch] VERANIBIAS REHOYAPFEL OPUGNADIZO SEDUCAIGNE[neue] UMETTACADA SCORDABRAC) is in the undigitized pre-1909 Depeschenbuch 2. Auflage (stems 747 UMETT, 766 VERAN > VB max 712)."
+    },
+    {
+      "cat_id": 3144,
+      "group": "genoa_vb",
+      "date": "28 July 1909",
+      "url": "https://www.ww1ciphers.com/message/genoa-vb-p043",
+      "status": "PARTIAL_RECOVERY_EDULCAKKEN_AND_8WORD_INTRO_WALL",
+      "tests_run": [
+        "Reversed Default Slider x469x on EDULCAKKEN (30015 -> 34605)",
+        "Aligned 8-word intro with ID 3143"
+      ],
+      "diagnosis": "Body (14/23) already solved in VB 3rd ed. x469x. Reversing Genoa's stated slider-direction error on EDULCAKKEN (30015) yields VB codegroup 34605 (copy number ~481 in VB numeric range 283xx-385xx; exact integer requires digitized VB p. 346). Same 8-word pre-1909 intro wall as ID 3143."
+    },
+    {
+      "cat_id": 3145,
+      "group": "genoa_vb",
+      "date": "12 April 1913",
+      "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r1126-0041-vb",
+      "status": "WALL_MISSING_KEY_AND_FULL_VB_BOOK",
+      "tests_run": [
+        "Converted 6/8 words to exact/bounded Old Stamm/End 5-digit numbers (OREPTACUSE=62006, BYCYGEGLIP=21555, AFTATADEAS=11807, LIXIVASQUE=54533, AFTATISTRY=11808, PERIMAGEUX=63412)",
+        "Swept all 10,000 3-strip Default Slider masks/keys against 960-entry VB sample"
+      ],
+      "diagnosis": "Only 8 VB 10-letter words with April 1913 key missing. Complete 61,200-entry VB 3rd ed. codebook is undigitized (our 960-entry harvested sample = 1.57% coverage cannot uniquely lock an 8-word unknown-key message)."
+    },
+    {
+      "cat_id": 3147,
+      "group": "genoa_vb",
+      "date": "27 November 1914",
+      "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r1248-0513-vb",
+      "status": "WALL_MISSING_KEY_AND_FULL_VB_BOOK",
+      "tests_run": [
+        "Corrected typo vbvagiform -> obvagiform (59294)",
+        "Bounded stems/ends and tested x376x (active Nov 23 & Dec 15 1914) plus 6 other known 1914-1916 VB keys"
+      ],
+      "diagnosis": "Only 8 VB 10-letter words; missing key (and several stems/ends absent from our 186-stem / 146-end harvested tables) plus undigitized full VB codebook."
+    },
+    {
+      "cat_id": 3148,
+      "group": "genoa_vb",
+      "date": "29 December 1914",
+      "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r1248-0616-vb",
+      "status": "WALL_MISSING_KEY_TORN_AND_FULL_VB_BOOK",
+      "tests_run": [
+        "Bounded intact stems/ends (FEITRICEPS/FEITRICHON consecutive entries 87/88) and tested x376x + 5 known 1914-1916 VB keys"
+      ],
+      "diagnosis": "13 VB 10-letter words (4 partially torn/illegible), missing key, and undigitized full 61,200-entry VB codebook."
+    },
+    {
+      "cat_id": 3149,
+      "group": "genoa_vb",
+      "date": "13 September 1915",
+      "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r1109-0444-vb",
+      "status": "WALL_MISSING_KEY_AND_FULL_VB_BOOK",
+      "tests_run": [
+        "Pos-1 digit proof: {0,2,3,4,5,7,9} present, {1,6,8} absent (non-consecutive -> rules out mod-10 linear additive on pos-1).",
+        "Exhaustive sweeps: 120 digit transpositions, 20,000 3-strip Default Sliders, 14,000 11076-style 5-digit sliders, 100,000 carrying mod-100000 additives, 100,000 non-carrying 5-digit additives, 30,240 valid-pos1 + 272,160 extended 10! monoalphabetic digit substitutions (first4/all5/first3), cyclic+slider, and run re-blocking."
+      ],
+      "diagnosis": "27 VB 5-digit Eisenkreuz groups (25 unique) with 13 Sep 1915 key missing. Heavy 0xxxx clustering (13/27 groups) and adjacent pairs (07713/07714, 01532/01536, 53320/53326) are consistent with a monoalphabetic 4-digit figure substitution (as used in June/Sep 1916 Eisenkreuz messages) or custom 1915 key, but with only 960/61,200 (1.57%) VB entries digitized, true key cannot rise above random 4-5 hit noise across 30,240+ substitutions."
+    },
+    {
+      "cat_id": 3150,
+      "group": "genoa_vb",
+      "date": "3 December 1914",
+      "url": "https://www.ww1ciphers.com/message/tna-adm223-757-19141203-26242-vb",
+      "status": "ALREADY_78PCT_SOLVED_PREAMBLE_INDICATOR_IDENTIFIED",
+      "tests_run": [
+        "Cross-checked preamble groups 1-8 against Madrid-Norddeich sibling tna-adm223-757-19150220-nr6-vb and wave2_corpus.json"
+      ],
+      "diagnosis": "VB body (31/40 groups, key x624x) already decoded. Identified 4 shared 4-figure preamble groups (0390, 5991, 8606, 2706) with nr6-vb; proved 2706 is the VB code indicator immediately preceding the VB text in both messages. Remaining preamble code is undigitized."
+    },
+    {
+      "cat_id": 3151,
+      "group": "genoa_vb",
+      "date": "5 May 1916",
+      "url": "https://www.ww1ciphers.com/message/tna-adm223-766-19160505-21893-vb",
+      "status": "ALREADY_HEADING_SOLVED_4FIG_CODEBOOK_WALL",
+      "tests_run": [
+        "Analyzed 74 relayed groups ('Schlüssel X') and cross-checked against Luxburg No. 58 (tna-adm223-779-19160622-no58) and wave2_corpus.json"
+      ],
+      "diagnosis": "VB x718x heading (7/7) already solved. Relayed 74-group body is 100% 4-figure (0081-9588, 0 five-digit groups) sharing opening groups 9588, 5014, 8718 with Luxburg No. 58 — proving it is an undigitized pure 4-figure codebook ('Schlüssel X'), not 5-figure Code 13040."
+    },
+    {
+      "cat_id": 3152,
+      "group": "genoa_vb",
+      "date": "28 June 1916",
+      "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r1109-0916-vb",
+      "status": "WALL_UNDERDETERMINED_4_GROUPS",
+      "tests_run": [
+        "Tested Bülow's 19 June 1916 key (r1240-0609-1-vb: rejected, 71797->06017 out of VB range)",
+        "Exhaustive sweeps of sliders, transpositions, carrying & non-carrying additives"
+      ],
+      "diagnosis": "Only 4 unique 5-digit groups (97223, 71797, 87036, 53537) with 28 June 1916 key missing. Mathematically underdetermined for any 10-digit substitution or key search without the contemporary key sheet."
+    },
+    {
+      "cat_id": 3153,
+      "group": "genoa_vb",
+      "date": "12 August 1918",
+      "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r0708-0287-vb",
+      "status": "WALL_1918_SUPERENCIPHERMENT_AND_FULL_VB_BOOK",
+      "tests_run": [
+        "Exhaustive sweeps: 120 digit transpositions, 20,000 3-strip sliders, 14,000 11076-style 5-digit sliders, cyclic+slider, cyclic+10-digit substitution (explicitly verified and rejected top sh=3/all5 6-hit candidate 9234786150 as false positive: E=1.63, 2 out-of-range groups 02351 & 77230, incoherent context), run re-blocking, and 200,000 carrying/non-carrying 5-digit additives."
+      ],
+      "diagnosis": "32 unique VB groups (0 repeats across all 32 groups; pos-1 spans 9 digits 1..9, pos-4 spans 8 digits missing 0 & 5). Consistent with a 1918 polyalphabetic/additive-table/Nordo-era superencipherment without recovered key or full 61,200-entry VB codebook."
+    },
+    {
+      "cat_id": 3258,
+      "group": "east_africa_1914",
+      "date": "6 December 1914",
+      "url": "https://www.ww1ciphers.com/message/tna-adm223-765-19141206-kansiramas-unidentified",
+      "status": "WALL_UNDIGITIZED_LOCAL_EAST_AFRICA_CODEBOOK",
+      "tests_run": [
+        "Tested all 167 5-letter halves & 10-letter words (+25 Caesar shifts) against 6 digitized 1896-1915 commercial codebooks (WU 1901, ABC 5th 1901, Lieber 1896, Lieber 5-ltr 1915, Bentley 1906 x2, Broomhall 1913): 0 match.",
+        "Tested plain HVB 1913 and calibrated HVB Key 173 (forward & inverse): rejected.",
+        "Proved across the 13-message series that 34 unique CVCVC-VCVCV words span 16 initial consonants (B..Z, 0 J/Q), mathematically impossible in plain or monoalphabetically substituted 1913 HVB (max 14 initials B..T)."
+      ],
+      "diagnosis": "First night of East Africa series (11 days after Berlin's 25 Nov 1914 HVB compromise warning). Ends with BOMEF; BRUNTECADI shares -ECADI ending with ID 3259 RIBANECADI."
+    },
+    {
+      "cat_id": 3259,
+      "group": "east_africa_1914",
+      "date": "6 December 1914",
+      "url": "https://www.ww1ciphers.com/message/tna-adm223-765-19141206-santagworou-unidentified",
+      "status": "WALL_UNDIGITIZED_LOCAL_EAST_AFRICA_CODEBOOK",
+      "tests_run": [
+        "Tested all 167 5-letter halves & 10-letter words (+25 Caesar shifts) against 6 digitized 1896-1915 commercial codebooks (WU 1901, ABC 5th 1901, Lieber 1896, Lieber 5-ltr 1915, Bentley 1906 x2, Broomhall 1913): 0 match.",
+        "Tested plain HVB 1913 and calibrated HVB Key 173 (forward & inverse): rejected.",
+        "Proved across the 13-message series that 34 unique CVCVC-VCVCV words span 16 initial consonants (B..Z, 0 J/Q), mathematically impossible in plain or monoalphabetically substituted 1913 HVB (max 14 initials B..T)."
+      ],
+      "diagnosis": "Ends with BOMEF; RIBANECADI (CVCVC-VCVCV) shares -ECADI with ID 3258 BRUNTECADI."
+    },
+    {
+      "cat_id": 3260,
+      "group": "east_africa_1914",
+      "date": "6 December 1914",
+      "url": "https://www.ww1ciphers.com/message/tna-adm223-765-19141206-trosatimog-unidentified",
+      "status": "WALL_UNDIGITIZED_LOCAL_EAST_AFRICA_CODEBOOK",
+      "tests_run": [
+        "Tested all 167 5-letter halves & 10-letter words (+25 Caesar shifts) against 6 digitized 1896-1915 commercial codebooks (WU 1901, ABC 5th 1901, Lieber 1896, Lieber 5-ltr 1915, Bentley 1906 x2, Broomhall 1913): 0 match.",
+        "Tested plain HVB 1913 and calibrated HVB Key 173 (forward & inverse): rejected.",
+        "Proved across the 13-message series that 34 unique CVCVC-VCVCV words span 16 initial consonants (B..Z, 0 J/Q), mathematically impossible in plain or monoalphabetically substituted 1913 HVB (max 14 initials B..T)."
+      ],
+      "diagnosis": "Ends with BOMEF; HIRAMONEZU is CVCVC-VCVCV."
+    },
+    {
+      "cat_id": 3261,
+      "group": "east_africa_1914",
+      "date": "20 December 1914",
+      "url": "https://www.ww1ciphers.com/message/tna-adm223-765-19141220-halizoraca-unidentified",
+      "status": "WALL_UNDIGITIZED_LOCAL_EAST_AFRICA_CODEBOOK",
+      "tests_run": [
+        "Tested all 167 5-letter halves & 10-letter words (+25 Caesar shifts) against 6 digitized 1896-1915 commercial codebooks (WU 1901, ABC 5th 1901, Lieber 1896, Lieber 5-ltr 1915, Bentley 1906 x2, Broomhall 1913): 0 match.",
+        "Tested plain HVB 1913 and calibrated HVB Key 173 (forward & inverse): rejected.",
+        "Proved across the 13-message series that 34 unique CVCVC-VCVCV words span 16 initial consonants (B..Z, 0 J/Q), mathematically impossible in plain or monoalphabetically substituted 1913 HVB (max 14 initials B..T)."
+      ],
+      "diagnosis": "Clear CHATHAM + HALIZORACA SEGOBULECA IREBUARIFE + BOMEF; -ARIFE recurs 6x across series."
+    },
+    {
+      "cat_id": 3262,
+      "group": "east_africa_1914",
+      "date": "21 December 1914",
+      "url": "https://www.ww1ciphers.com/message/tna-adm223-765-19141221-kellerarba-unidentified",
+      "status": "WALL_UNDIGITIZED_LOCAL_EAST_AFRICA_CODEBOOK",
+      "tests_run": [
+        "Tested all 167 5-letter halves & 10-letter words (+25 Caesar shifts) against 6 digitized 1896-1915 commercial codebooks (WU 1901, ABC 5th 1901, Lieber 1896, Lieber 5-ltr 1915, Bentley 1906 x2, Broomhall 1913): 0 match.",
+        "Tested plain HVB 1913 and calibrated HVB Key 173 (forward & inverse): rejected.",
+        "Proved across the 13-message series that 34 unique CVCVC-VCVCV words span 16 initial consonants (B..Z, 0 J/Q), mathematically impossible in plain or monoalphabetically substituted 1913 HVB (max 14 initials B..T)."
+      ],
+      "diagnosis": "17 groups mixing CVCVC-VCVCV (CISERALOGE, SIGOTADAFI) with German-like 10-ltr words (LEBENFALLS, ZOLLERHALS, KELLERARBA) ending BOMEF NIX."
+    },
+    {
+      "cat_id": 3263,
+      "group": "east_africa_1914",
+      "date": "28 December 1914",
+      "url": "https://www.ww1ciphers.com/message/tna-adm223-765-19141228-schettemby-unidentified",
+      "status": "WALL_UNDIGITIZED_LOCAL_EAST_AFRICA_CODEBOOK",
+      "tests_run": [
+        "Tested all 167 5-letter halves & 10-letter words (+25 Caesar shifts) against 6 digitized 1896-1915 commercial codebooks (WU 1901, ABC 5th 1901, Lieber 1896, Lieber 5-ltr 1915, Bentley 1906 x2, Broomhall 1913): 0 match.",
+        "Tested plain HVB 1913 and calibrated HVB Key 173 (forward & inverse): rejected.",
+        "Proved across the 13-message series that 34 unique CVCVC-VCVCV words span 16 initial consonants (B..Z, 0 J/Q), mathematically impossible in plain or monoalphabetically substituted 1913 HVB (max 14 initials B..T)."
+      ],
+      "diagnosis": "30 groups: SCHETTEMBY (Chatham), WOXFICODOS (Fox), KILERCASTL (Kinfauns Castle), NEW IDs ZENZABARES (Zanzibar) & HAFENBOTAS (Hafenboot), alongside ZIMOLADAMI (Z-initial) & LINOGEPECE (plain HVB stem LINOG) in the same message."
+    },
+    {
+      "cat_id": 3264,
+      "group": "east_africa_1914",
+      "date": "29 December 1914",
+      "url": "https://www.ww1ciphers.com/message/tna-adm223-765-19141229-kilercastel-unidentified",
+      "status": "WALL_UNDIGITIZED_LOCAL_EAST_AFRICA_CODEBOOK",
+      "tests_run": [
+        "Tested all 167 5-letter halves & 10-letter words (+25 Caesar shifts) against 6 digitized 1896-1915 commercial codebooks (WU 1901, ABC 5th 1901, Lieber 1896, Lieber 5-ltr 1915, Bentley 1906 x2, Broomhall 1913): 0 match.",
+        "Tested plain HVB 1913 and calibrated HVB Key 173 (forward & inverse): rejected.",
+        "Proved across the 13-message series that 34 unique CVCVC-VCVCV words span 16 initial consonants (B..Z, 0 J/Q), mathematically impossible in plain or monoalphabetically substituted 1913 HVB (max 14 initials B..T)."
+      ],
+      "diagnosis": "16 groups: 9 CVCVC-VCVCV words (incl. W-initial WETOXEMALO & Z-initial ZILOMUTAFE) framing KILERCASTEL, WOXFICODOS, SCHETTEMBY, ending BOMEF."
+    },
+    {
+      "cat_id": 3265,
+      "group": "east_africa_1914",
+      "date": "30 December 1914",
+      "url": "https://www.ww1ciphers.com/message/tna-adm223-765-19141230-salefihebo-unidentified",
+      "status": "WALL_UNDIGITIZED_LOCAL_EAST_AFRICA_CODEBOOK",
+      "tests_run": [
+        "Tested all 167 5-letter halves & 10-letter words (+25 Caesar shifts) against 6 digitized 1896-1915 commercial codebooks (WU 1901, ABC 5th 1901, Lieber 1896, Lieber 5-ltr 1915, Bentley 1906 x2, Broomhall 1913): 0 match.",
+        "Tested plain HVB 1913 and calibrated HVB Key 173 (forward & inverse): rejected.",
+        "Proved across the 13-message series that 34 unique CVCVC-VCVCV words span 16 initial consonants (B..Z, 0 J/Q), mathematically impossible in plain or monoalphabetically substituted 1913 HVB (max 14 initials B..T)."
+      ],
+      "diagnosis": "6 groups + BOMEF: RYFONETAMI (HVB stem RYFON), GYGITOVUNU (dist-1 from HVB p.121 GYGITOZUNU), TEMOXIFATU (stem ~TEMUX p.325) alongside WOXFICODOS (Fox)."
+    },
+    {
+      "cat_id": 3266,
+      "group": "east_africa_1914",
+      "date": "1 January 1915",
+      "url": "https://www.ww1ciphers.com/message/tna-adm223-765-19150101-halifokulo-unidentified",
+      "status": "WALL_UNDIGITIZED_LOCAL_EAST_AFRICA_CODEBOOK",
+      "tests_run": [
+        "Tested all 167 5-letter halves & 10-letter words (+25 Caesar shifts) against 6 digitized 1896-1915 commercial codebooks (WU 1901, ABC 5th 1901, Lieber 1896, Lieber 5-ltr 1915, Bentley 1906 x2, Broomhall 1913): 0 match.",
+        "Tested plain HVB 1913 and calibrated HVB Key 173 (forward & inverse): rejected.",
+        "Proved across the 13-message series that 34 unique CVCVC-VCVCV words span 16 initial consonants (B..Z, 0 J/Q), mathematically impossible in plain or monoalphabetically substituted 1913 HVB (max 14 initials B..T)."
+      ],
+      "diagnosis": "HALIFOKULO + SCHETTEMBY + XYLEROKALE (X-initial CVCVC-VCVCV) + grid/code refs Ko7 K36 K38 K25."
+    },
+    {
+      "cat_id": 3267,
+      "group": "east_africa_1914",
+      "date": "18 January 1915",
+      "url": "https://www.ww1ciphers.com/message/tna-adm223-765-19150118-citunarife-unidentified",
+      "status": "WALL_UNDIGITIZED_LOCAL_EAST_AFRICA_CODEBOOK",
+      "tests_run": [
+        "Tested all 167 5-letter halves & 10-letter words (+25 Caesar shifts) against 6 digitized 1896-1915 commercial codebooks (WU 1901, ABC 5th 1901, Lieber 1896, Lieber 5-ltr 1915, Bentley 1906 x2, Broomhall 1913): 0 match.",
+        "Tested plain HVB 1913 and calibrated HVB Key 173 (forward & inverse): rejected.",
+        "Proved across the 13-message series that 34 unique CVCVC-VCVCV words span 16 initial consonants (B..Z, 0 J/Q), mathematically impossible in plain or monoalphabetically substituted 1913 HVB (max 14 initials B..T)."
+      ],
+      "diagnosis": "14 groups: NEW IDs ASTRAEABET (HMS Astraea), ZENZABARES (Zanzibar), HAFENBOTAS (Hafenboot) alongside SCHETTEMBY, WOXFICODOS, CITUNARIFE, LINOGEPECE, SLAINEBALE OXOSOGALLA, TINOLEMAPI, BONEF."
+    },
+    {
+      "cat_id": 3268,
+      "group": "east_africa_1914",
+      "date": "20 January 1915",
+      "url": "https://www.ww1ciphers.com/message/tna-adm223-765-19150120-citunarife-zanzibar-unidentified",
+      "status": "WALL_UNDIGITIZED_LOCAL_EAST_AFRICA_CODEBOOK",
+      "tests_run": [
+        "Tested all 167 5-letter halves & 10-letter words (+25 Caesar shifts) against 6 digitized 1896-1915 commercial codebooks (WU 1901, ABC 5th 1901, Lieber 1896, Lieber 5-ltr 1915, Bentley 1906 x2, Broomhall 1913): 0 match.",
+        "Tested plain HVB 1913 and calibrated HVB Key 173 (forward & inverse): rejected.",
+        "Proved across the 13-message series that 34 unique CVCVC-VCVCV words span 16 initial consonants (B..Z, 0 J/Q), mathematically impossible in plain or monoalphabetically substituted 1913 HVB (max 14 initials B..T)."
+      ],
+      "diagnosis": "9 groups: CITUNARIFE WOXFICODOS + ZELEMECAIA (Z-initial) + PIBURADAFI (-ADAFI shared with ID 3262) + LINOGLARDE + BOMEF."
+    },
+    {
+      "cat_id": 3269,
+      "group": "east_africa_1914",
+      "date": "19 December (1914)",
+      "url": "https://www.ww1ciphers.com/message/tna-adm223-765-undated-asasbidor-unidentified",
+      "status": "WALL_UNDIGITIZED_LOCAL_EAST_AFRICA_CODEBOOK",
+      "tests_run": [
+        "Tested all 167 5-letter halves & 10-letter words (+25 Caesar shifts) against 6 digitized 1896-1915 commercial codebooks (WU 1901, ABC 5th 1901, Lieber 1896, Lieber 5-ltr 1915, Bentley 1906 x2, Broomhall 1913): 0 match.",
+        "Tested plain HVB 1913 and calibrated HVB Key 173 (forward & inverse): rejected.",
+        "Proved across the 13-message series that 34 unique CVCVC-VCVCV words span 16 initial consonants (B..Z, 0 J/Q), mathematically impossible in plain or monoalphabetically substituted 1913 HVB (max 14 initials B..T)."
+      ],
+      "diagnosis": "Clear Fox + 4 groups (SIVOLENAXE CVCVC-VCVCV); confirmed British pencil note 'Not A B C.'"
+    },
+    {
+      "cat_id": 3270,
+      "group": "east_africa_1914",
+      "date": "19 December (1914)",
+      "url": "https://www.ww1ciphers.com/message/tna-adm223-765-undated-eceghielas-unidentified",
+      "status": "WALL_UNDIGITIZED_LOCAL_EAST_AFRICA_CODEBOOK",
+      "tests_run": [
+        "Tested all 167 5-letter halves & 10-letter words (+25 Caesar shifts) against 6 digitized 1896-1915 commercial codebooks (WU 1901, ABC 5th 1901, Lieber 1896, Lieber 5-ltr 1915, Bentley 1906 x2, Broomhall 1913): 0 match.",
+        "Tested plain HVB 1913 and calibrated HVB Key 173 (forward & inverse): rejected.",
+        "Proved across the 13-message series that 34 unique CVCVC-VCVCV words span 16 initial consonants (B..Z, 0 J/Q), mathematically impossible in plain or monoalphabetically substituted 1913 HVB (max 14 initials B..T)."
+      ],
+      "diagnosis": "11 groups: BYCHETTEM (Chatham), GEKORAPFEL/BCKORAPGEL (resembling VB BEKORAPFEL 19424), LIBOMENAXI (CVCVC-VCVCV), ending BOMEF."
+    }
+  ]
+}

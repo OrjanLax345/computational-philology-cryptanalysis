@@ -1,0 +1,207 @@
+{
+  "agent": "Wave 2 Agent 4 — Chapultepec Mexico City 1918 & SMS Von der Tann (Scarborough Raid) Specialist",
+  "targets_analyzed": 80,
+  "verified_cracks": [],
+  "series_analyses": {
+    "chapultepec_1918": {
+      "n_intercepts_archived": 65,
+      "date_range": "25 July 1918 – 20 October 1918 (NARA RG 59, M336, roll 59)",
+      "status": "STRUCTURALLY_DIAGNOSED_UNBREAKABLE_WITHOUT_KEYBOOK",
+      "major_structural_discoveries": [
+        "EXACT MONTHLY CYCLE: All 65 intercepts collapse to 27 distinct day-of-the-month standing broadcasts (Days 1–3, 5–20, 22–23, 25–30) repeated verbatim on the same calendar day across July, August, September, and October 1918 with identical 3-letter callsign, identical multilingual indicator word (RIEL, MUELLE, AUDION, ARRIBADA, ARRECIFE, BOOK, GIORNO, OTOMI, GUAYU/GUAYULE, NAHOA, EVENING, MINUIT, EAU, ESQUIFE, CALADO, AGUADA, FINCA, COURTE, MONTANA, LOMA, BODEGA, SWITCH, CONTRA, LOUER, TEXTE, MICA), and identical 2–3 ciphertext sub-blocks (modulo wireless Morse garbles, occasional sub-block reordering on Days 9/12/14, and two cross-night spillover blocks: Day 25->26 Aug and Day 10->11 Oct).",
+        "VARIABLE-LENGTH LETTER STREAM (NOT A 5-LETTER CODEBOOK): The 54 deduplicated sub-blocks total 986 letters with lengths 6–37 (exact uniform distribution mod 5: counts 9,12,10,12,11; 26 even / 28 odd). Positional IoC inside the 175 full 5-letter groups is flat (0.0394–0.0424) with flat vowel rates (13.7%–23.4%), ruling out commercial 5-letter codebooks (Bentley, ABC, Western Union, HVB, 13040). Zero 5-letter groups or 5-grams repeat across different days (only 1 cross-day 4-gram 'OQCP', matching random expectation).",
+        "PROVEN NON-UNIFORM GLOBAL DISTRIBUTION (NOT FLAT OTP): Deduplicated global IoC = 0.04118 (uniform = 0.03846), H1 = 4.6291 bits/char, unigram chi2(25) = 94.66 (z = +9.85 sigma, p = 3.5e-10). This non-uniformity is temporally stable across the entire month: Days 1–14 vs Days 15–30 letter frequencies correlate at r = +0.5615 (p = 0.0028), with S (6.80%), N (6.29%), X (5.07%), C (4.77%) elevated and A (1.52%), B (1.62%), T (2.23%), R (2.33%) depressed.",
+        "NO WITHIN-BLOCK EXCESS OVER GLOBAL DISTRIBUTION: Permutation null (1,000 shuffles preserving exact global unigrams) yields within-block pooled IoC = 0.04230 vs null 0.04110 +/- 0.00197 (z = +0.61); within-day IoC = 0.03908 vs null 0.04110 +/- 0.00142 (z = -1.43); max long-block IoC (Day 29b1, L=34, 0.06239) vs null 0.05963 +/- 0.00941 (z = +0.29). Vowel-consonant transitions are strictly independent (VV=2.79% vs 3.08%, VC=14.59% vs 14.47%); bigram IoC is only marginally above unigram-preserving null (0.001830 vs 0.001695, z = +2.08).",
+        "SPANISH 'Ñ' TELEGRAPHY ARTIFACT: Rare 'Ñ' occurrences (Oct 11 ÑNFXC/IZÑJX, Sept 15 QPIÑE) correspond to plain 'N' in parallel monthly intercepts of the identical message (Sept 11 NNFXC/IZNJX, Aug 15 QPINE), confirming a 26-letter A–Z cipher alphabet."
+      ],
+      "eliminated_cipher_classes": {
+        "monoalphabetic_or_transposition": "Ruled out: IoC=0.04118 vs natural 0.066–0.077; max letter freq 6.80% vs 12.7–17.4%; min freq 1.52% vs <0.1%.",
+        "indicator_or_callsign_keyed_periodic_polyalphabetic": "Ruled out (Vigenere, Beaufort, Variant Beaufort, Autokey, Porta, Quagmire I–IV across all 26 shifts): standard decryptions collapse IoC to 0.03846, max lang dot=0.04188 (natural ~0.070), best de_q4=-7.575; pooled periodic IoC at p=len(indicator) is 0.04576 (only z=+1.47 vs uniform, +0.9 vs global baseline).",
+        "shared_fixed_period_or_depth_key": "Ruled out: fixed-period depth IoC across p=2..20 stays flat at 0.0402–0.0431; column-wise depth IoC pos 0..24 = 0.04213 vs global baseline 0.04118; within-day block0-vs-block1 aligned match rate = 0.03364 (z=-0.45).",
+        "5x5_polybius_digraph_or_fractionation": "Ruled out (Playfair, Two-Square, Four-Square, Bifid): all 26 letters present (J=3.75%, Q=3.85%, W=4.56%, X=5.07%, Z=4.26%), 28/54 blocks odd-length, 13 even-offset double letters.",
+        "standard_alphabet_running_key_convolution": "Ruled out: max correlation of observed 26-letter profile with (L1 +/- L2 + shift) for L1,L2 in {DE,ES,EN,FR} is r=+0.391 (p>0.04 before multiple testing).",
+        "keyboard_or_morse_artifact": "Ruled out: corr(freq, Morse elements)=+0.032, QWERTY row shares (36.7%, 34.8%, 28.5%) match uniform (38.5%, 34.6%, 26.9%)."
+      },
+      "most_probable_cipher_classification": "Long-key / book / running-key polyalphabetic cipher with a FIXED MIXED CIPHER ALPHABET (where the multilingual indicator word indexes an unknown keybook — note exact match of sorted frequency profile to Conv(ES+ES) IoC=0.04095 and Conv(DE+DE) IoC=0.04065, explaining both the persistent global r=+0.5615 across all 27 days and the absence of periodic or depth coincidences) OR a fixed-table non-periodic homophonic/fractionated substitution on very short (6–37 char) scheduled test broadcasts.",
+      "honest_wall_reason": "After deduplicating the 3x monthly verbatim repetitions, only 986 unique ciphertext characters remain across 54 independent short blocks (6–37 chars) with zero cross-day depth, zero periodic signal, and no available keybook for the 26 multilingual indicators.",
+      "key_metrics": {
+        "distinct_days": 27,
+        "distinct_subblocks": 54,
+        "deduplicated_chars": 986,
+        "global_ioc": 0.04118,
+        "within_block_ioc": 0.0423,
+        "within_day_ioc": 0.03908,
+        "between_day_ioc": 0.04126,
+        "unigram_chi2_df25": 94.66,
+        "unigram_chi2_z": 9.85,
+        "unigram_chi2_p": 3.5e-10,
+        "half_month_freq_corr_r": 0.5615,
+        "half_month_freq_corr_p": 0.0028,
+        "shannon_H1_bits": 4.6291,
+        "vowel_pct": 17.55
+      }
+    },
+    "von_der_tann_1914": {
+      "n_intercepts_archived": 15,
+      "date_range": "16 December 1914, 02:44 – 20:08 MEZ (Raid on Scarborough, Hartlepool & Whitby; NARA RG 242, T1022, roll 371, frames 0752–0759)",
+      "status": "STRUCTURALLY_DIAGNOSED_DUAL_ROYAL_NAVY_CODEBOOKS_UNBREAKABLE_WITHOUT_PHYSICAL_CODEBOOKS",
+      "html_parsing_correction": "Phase 0 skipped all 10 letter-group intercepts because ciphertexts are lowercase ('oxa tpg alab...') and raw text stripping had concatenated HTML <sup> footnote markers onto final tokens (e.g. 'tpg2'->'tpg', '018331'->'01833', '857343'->'85734'). Clean HTML parsing recovered all 15 exact transcripts.",
+      "traffic_network_discovery": {
+        "dual_code_split": "10 three-/four-letter tactical intercepts (02:44–19:35 MEZ) and 5 five-digit naval-code intercepts (16:35–20:08 MEZ).",
+        "flagship_code_switching": "The exact same Royal Navy callsigns 'al' (Flagship/Senior Officer communicating with 9 ships: am, ao, aq, ar, bm, bq, bu, bv, ca) and 'ao' (communicating with al, ar, ag) dynamically switched between 3-/4-letter tactical signals for multi-ship fleet broadcasts (al -> am,aq,ar,bv; al -> ao,ar,aq; al -> aq,ao,bu,bq,bm) and 5-digit code for 1-to-1 signals (al -> am, al -> ca, ao -> ag)."
+      },
+      "part_a_three_four_letter_tactical_code": {
+        "n_messages": 10,
+        "n_3letter_occurrences": 115,
+        "n_3letter_unique": 94,
+        "n_4letter_clean": 10,
+        "cross_message_3letter_repeats": {
+          "distinct_groups": 8,
+          "groups_and_msg_ids": {
+            "vsl": [
+              3,
+              4
+            ],
+            "qrv": [
+              3,
+              4
+            ],
+            "sro": [
+              4,
+              6
+            ],
+            "dgc": [
+              4,
+              11
+            ],
+            "mpx": [
+              4,
+              8
+            ],
+            "glk": [
+              8,
+              9
+            ],
+            "luc": [
+              8,
+              11,
+              14
+            ],
+            "pbd": [
+              11,
+              14
+            ]
+          },
+          "observed_msg_pairs": 10,
+          "expected_random_pairs_over_17576": 0.257,
+          "poisson_p": 2.78e-13,
+          "proof": "Mathematically rules out time-varying or message-keyed polyalphabetic superencipherment over the 8-hour span (11:52–19:35 MEZ)."
+        },
+        "positional_book_structure": {
+          "pos0_all": {
+            "ioc": 0.05858,
+            "vowel_pct": 10.4,
+            "chi2_df25": 84.63,
+            "z": 8.43,
+            "top": [
+              "q:15",
+              "l:13",
+              "g:11",
+              "i:8",
+              "k:6",
+              "p:6"
+            ]
+          },
+          "pos0_unique": {
+            "vowel_pct": 11.7,
+            "chi2_df25": 58.13,
+            "z": 4.69
+          },
+          "pos1_unique": {
+            "vowel_pct": 20.2,
+            "chi2_df25": 32.13,
+            "z": 1.01
+          },
+          "pos2_unique": {
+            "vowel_pct": 20.2,
+            "chi2_df25": 20.51,
+            "z": -0.63
+          },
+          "diagnosis": "Textbook monotonic Pos 0 >> Pos 1 > Pos 2 (uniform) gradient of a sectional/topical 3-letter Royal Navy Fleet Signal Book (plain or under a single fixed daily monoalphabetic substitution), where Pos 0 indexes tactical chapter and Pos 2 indexes line."
+        },
+        "four_letter_group_structure": {
+          "clean_groups": [
+            "alab",
+            "omab",
+            "owob",
+            "xqbo",
+            "yjbo",
+            "uwjb",
+            "tbnv",
+            "qmei",
+            "pdrz",
+            "zazu"
+          ],
+          "b_in_pos23_count": "6/10 (alab, omab, owob, xqbo, yjbo, uwjb)",
+          "exact_binomial_p": 2.97e-05,
+          "diagnosis": "Highly structured suffix markers ('-ab', '-bo', '-ob'; note VdT #8 '... xqbo glk yjbo ...'), consistent with Royal Navy 1914 squared-chart North Sea grid coordinates / bearings / tactical call-markers."
+        },
+        "in_message_repetitions_aligned": [
+          "VdT #02 (09:47 ao): 'hrc qfn gxw meq...' repeated as 'hrc qfn gxp me...'",
+          "VdT #03 (11:52 ao): 'lsm nvp iov ... qrv qkg gux kfg lmv zazu' repeated as 'lsm nevp ivt ... qru qkg pqg kfg lmv zuzu'",
+          "VdT #09 (17:40 al): 'glk iwg nbr' repeated verbatim",
+          "VdT #11 (18:48 al): 'y qnn bge pbd...' repeated as 'y qnn bg pbd [u.s.w.]'"
+        ]
+      },
+      "part_b_five_digit_naval_code": {
+        "n_messages": 5,
+        "n_5digit_tokens": 56,
+        "n_5digit_unique": 54,
+        "within_vdt_repeats": {
+          "06105": [
+            10,
+            15
+          ],
+          "14284": [
+            12,
+            13
+          ]
+        },
+        "cross_theater_pontos_overlap": {
+          "cached_2_pontos_siblings_overlap": [
+            "14284",
+            "39109",
+            "56635",
+            "76110",
+            "85734"
+          ],
+          "cached_expected": 0.0751,
+          "cached_poisson_p": 1.87e-08,
+          "full_pontos_archive_overlap": [
+            "14284",
+            "39109",
+            "56635",
+            "64137",
+            "76110",
+            "85734",
+            "87590"
+          ],
+          "full_expected": 0.1847,
+          "full_poisson_p": 1.24e-09,
+          "syntactic_frame_repeat": "'56635 [X] 85734' occurs in VdT #07 (16:35, X=36618) AND twice in Pontos frame 0733 (Sept 1914, X=74324 & 93100).",
+          "proof": "Proves ZERO additive superencipherment: the exact same plain 5-digit Royal Navy codebook was used identically in the South Atlantic (Sept 1914) and the North Sea Scarborough Raid (Dec 16, 1914)."
+        },
+        "one_part_page_ordered_clusters": {
+          "vdt_07_triple_cluster": "36618, 36629, 36630 (span 12 in 11 groups, p = 7.13e-6)",
+          "vdt_12_close_pair": "08800, 08805 (diff 5 in 15 groups, p = 1.05e-2)",
+          "vdt_13_adjacent_pair": "77443, 77456 (diff 13 in 9 groups, p = 9.36e-3)",
+          "pontos_close_pairs_le20": 11,
+          "vdt_pos0_skew": "36/56 (64.3%) in 00000–39999 (uniform=40.0%), chi2(9)=19.71 (p=0.020)",
+          "pontos_pos0_skew": "chi2(9)=29.97 (p=4.4e-4)",
+          "checksum_test": "None detected (flat mod 2, 3, 5, 7, 9, 10, 11)"
+        }
+      },
+      "honest_wall_reason": "Both Royal Navy systems are unsuperenciphered (or fixed-table) multi-thousand-entry naval codebooks (3-/4-letter Fleet Signal Book + 1-part 5-digit Naval Code) with only 94 unique 3-letter groups and 54 unique 5-digit groups logged during the single battle day of Dec 16, 1914. Without the physical 1914 Royal Navy codebooks or aligned decrypted Admiralty signal logs for 16 Dec 1914 (note GMT timestamps 14:10 and 15:02 preserved in VdT #04 and #07!), group-to-word inversion is mathematically underdetermined."
+    }
+  }
+}
