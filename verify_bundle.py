@@ -59,6 +59,12 @@ def check_json_ledgers():
         ("04_constructed_mystical_languages/data/enochian_phonology_report.json", lambda d: abs(d["cognate_tests"]["Finnish_NEG_CTRL"]["phon_sim"]["z"]) < 2.5),
         ("04_constructed_mystical_languages/data/loagaeth_showdown_report.json", lambda d: d["vocab_overlap"]["exact_overlap_count"] == 0),
         ("04_constructed_mystical_languages/data/loagaeth_cipher_report.json", lambda d: len(d["english_like_anomalies_above_minus4_55"]) == 0),
+        ("05_voynich_manuscript/data/voynich_corpus_summary.json", lambda d: d["n_tokens"] == 37900 and d["n_folios"] == 225),
+        ("05_voynich_manuscript/data/voynich_benchmark.json", lambda d: d["full"]["Voynich_Currier_B_EVA"]["stream_with_spaces"]["H2_cond"] < 2.1),
+        ("05_voynich_manuscript/data/voynich_lines_slots.json", lambda d: d["line_boundary_continuity"]["Voynich_Full_Prose"]["char_boundary_MI_cross_to_within_ratio"] < 0.25 and d["char_positional_rigidity"]["Voynich_Full_EVA"]["pairwise_order_rigidity"] > 0.70),
+        ("05_voynich_manuscript/data/voynich_topics_scribes.json", lambda d: d["topic_MI_tests"]["Within_Scribe_1_H_P_T"]["z_score"] > 25.0 and d["topic_MI_tests"]["Within_Scribe_2_B_H_C"]["z_score"] > 15.0),
+        ("05_voynich_manuscript/data/voynich_codicology_check.json", lambda d: d["stratum_quire_tests"]["Herbal_Scribe1"]["welch_z"]["conj_bifolio_vs_same_quire"] > 3.0),
+        ("05_voynich_manuscript/data/voynich_simulators.json", lambda d: d["Sim2A_Greshko_Naibbe_Stream"]["topic_MI"]["z_score"] < 5.0 and d["Control_Medieval_Latin_Aix"]["topic_MI"]["z_score"] > 18.0),
     ]
     print(f"[2/3] JSON Audit Ledgers: validating {len(checks)} core datasets...")
     for rel, pred in checks:
@@ -66,7 +72,7 @@ def check_json_ledgers():
         assert os.path.exists(p), f"Missing ledger: {rel}"
         d = json.load(open(p, encoding="utf-8"))
         assert pred(d), f"Assertion failed on {rel}"
-    print("      PASS: All 8 JSON audit ledgers verified against headline stats.")
+    print(f"      PASS: All {len(checks)} JSON audit ledgers verified against headline stats.")
 
 
 def check_willem_lodewijk():

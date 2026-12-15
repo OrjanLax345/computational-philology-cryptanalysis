@@ -1,0 +1,646 @@
+{
+  "topic_MI_tests": {
+    "Global_All_8_Sections": {
+      "label": "Global_All_8_Sections",
+      "n_folios": 225,
+      "n_tokens": 37900,
+      "sections_folios": {
+        "P": 16,
+        "S": 23,
+        "H": 129,
+        "T": 5,
+        "C": 12,
+        "A": 8,
+        "Z": 12,
+        "B": 20
+      },
+      "obs_MI_bits": 0.55768,
+      "null_mean_bits": 0.22402,
+      "null_sd_bits": 0.00842,
+      "excess_MI_bits": 0.33366,
+      "z_score": 39.64,
+      "p_empirical": 0.002,
+      "top_section_keywords": [
+        {
+          "word": "shedy",
+          "section": "B",
+          "freq": 427,
+          "mi_bits": 0.00915
+        },
+        {
+          "word": "qokeedy",
+          "section": "B",
+          "freq": 306,
+          "mi_bits": 0.00859
+        },
+        {
+          "word": "daiin",
+          "section": "H",
+          "freq": 864,
+          "mi_bits": 0.00845
+        },
+        {
+          "word": "qokain",
+          "section": "B",
+          "freq": 279,
+          "mi_bits": 0.00827
+        },
+        {
+          "word": "qol",
+          "section": "B",
+          "freq": 151,
+          "mi_bits": 0.00655
+        },
+        {
+          "word": "chedy",
+          "section": "B",
+          "freq": 501,
+          "mi_bits": 0.00631
+        },
+        {
+          "word": "chor",
+          "section": "H",
+          "freq": 220,
+          "mi_bits": 0.00624
+        },
+        {
+          "word": "qokedy",
+          "section": "B",
+          "freq": 272,
+          "mi_bits": 0.00622
+        },
+        {
+          "word": "chol",
+          "section": "H",
+          "freq": 397,
+          "mi_bits": 0.00578
+        },
+        {
+          "word": "s",
+          "section": "H",
+          "freq": 245,
+          "mi_bits": 0.00495
+        }
+      ]
+    },
+    "Currier_A_Only": {
+      "label": "Currier_A_Only",
+      "n_folios": 114,
+      "n_tokens": 11405,
+      "sections_folios": {
+        "P": 16,
+        "H": 95,
+        "T": 3
+      },
+      "obs_MI_bits": 0.25064,
+      "null_mean_bits": 0.08444,
+      "null_sd_bits": 0.00897,
+      "excess_MI_bits": 0.16619,
+      "z_score": 18.54,
+      "p_empirical": 0.002,
+      "top_section_keywords": [
+        {
+          "word": "okeol",
+          "section": "P",
+          "freq": 38,
+          "mi_bits": 0.00624
+        },
+        {
+          "word": "ar",
+          "section": "T",
+          "freq": 41,
+          "mi_bits": 0.00536
+        },
+        {
+          "word": "qokeol",
+          "section": "P",
+          "freq": 34,
+          "mi_bits": 0.00425
+        },
+        {
+          "word": "okeey",
+          "section": "P",
+          "freq": 32,
+          "mi_bits": 0.00409
+        },
+        {
+          "word": "cheol",
+          "section": "P",
+          "freq": 71,
+          "mi_bits": 0.00398
+        },
+        {
+          "word": "qokal",
+          "section": "T",
+          "freq": 15,
+          "mi_bits": 0.00377
+        },
+        {
+          "word": "qokeody",
+          "section": "P",
+          "freq": 15,
+          "mi_bits": 0.00357
+        },
+        {
+          "word": "cthy",
+          "section": "H",
+          "freq": 101,
+          "mi_bits": 0.00345
+        },
+        {
+          "word": "qokaly",
+          "section": "T",
+          "freq": 6,
+          "mi_bits": 0.00317
+        },
+        {
+          "word": "chal",
+          "section": "T",
+          "freq": 15,
+          "mi_bits": 0.00316
+        }
+      ]
+    },
+    "Currier_B_Only": {
+      "label": "Currier_B_Only",
+      "n_folios": 82,
+      "n_tokens": 23223,
+      "sections_folios": {
+        "S": 23,
+        "H": 32,
+        "T": 2,
+        "B": 20,
+        "C": 5
+      },
+      "obs_MI_bits": 0.32047,
+      "null_mean_bits": 0.14201,
+      "null_sd_bits": 0.00941,
+      "excess_MI_bits": 0.17847,
+      "z_score": 18.97,
+      "p_empirical": 0.002,
+      "top_section_keywords": [
+        {
+          "word": "qol",
+          "section": "B",
+          "freq": 145,
+          "mi_bits": 0.00637
+        },
+        {
+          "word": "aiin",
+          "section": "C",
+          "freq": 352,
+          "mi_bits": 0.00508
+        },
+        {
+          "word": "shedy",
+          "section": "B",
+          "freq": 418,
+          "mi_bits": 0.00499
+        },
+        {
+          "word": "qokain",
+          "section": "B",
+          "freq": 275,
+          "mi_bits": 0.00479
+        },
+        {
+          "word": "qokedy",
+          "section": "B",
+          "freq": 271,
+          "mi_bits": 0.00447
+        },
+        {
+          "word": "ol",
+          "section": "B",
+          "freq": 421,
+          "mi_bits": 0.00421
+        },
+        {
+          "word": "ar",
+          "section": "C",
+          "freq": 249,
+          "mi_bits": 0.00386
+        },
+        {
+          "word": "or",
+          "section": "C",
+          "freq": 250,
+          "mi_bits": 0.00376
+        },
+        {
+          "word": "qokeedy",
+          "section": "B",
+          "freq": 306,
+          "mi_bits": 0.00367
+        },
+        {
+          "word": "al",
+          "section": "S",
+          "freq": 186,
+          "mi_bits": 0.00301
+        }
+      ]
+    },
+    "Within_Scribe_1_H_P_T": {
+      "label": "Within_Scribe_1_H_P_T",
+      "n_folios": 111,
+      "n_tokens": 10463,
+      "sections_folios": {
+        "P": 16,
+        "H": 95
+      },
+      "obs_MI_bits": 0.17652,
+      "null_mean_bits": 0.04802,
+      "null_sd_bits": 0.00423,
+      "excess_MI_bits": 0.1285,
+      "z_score": 30.41,
+      "p_empirical": 0.002,
+      "top_section_keywords": [
+        {
+          "word": "okeol",
+          "section": "P",
+          "freq": 38,
+          "mi_bits": 0.00623
+        },
+        {
+          "word": "qokeol",
+          "section": "P",
+          "freq": 32,
+          "mi_bits": 0.00464
+        },
+        {
+          "word": "okeey",
+          "section": "P",
+          "freq": 31,
+          "mi_bits": 0.00438
+        },
+        {
+          "word": "cheol",
+          "section": "P",
+          "freq": 68,
+          "mi_bits": 0.00426
+        },
+        {
+          "word": "qokeody",
+          "section": "P",
+          "freq": 15,
+          "mi_bits": 0.00366
+        },
+        {
+          "word": "cthy",
+          "section": "H",
+          "freq": 98,
+          "mi_bits": 0.00341
+        },
+        {
+          "word": "cheody",
+          "section": "P",
+          "freq": 26,
+          "mi_bits": 0.00266
+        },
+        {
+          "word": "qokeey",
+          "section": "P",
+          "freq": 33,
+          "mi_bits": 0.00263
+        },
+        {
+          "word": "olaiin",
+          "section": "P",
+          "freq": 11,
+          "mi_bits": 0.00248
+        },
+        {
+          "word": "chy",
+          "section": "H",
+          "freq": 100,
+          "mi_bits": 0.00231
+        }
+      ]
+    },
+    "Within_Scribe_2_B_H_C": {
+      "label": "Within_Scribe_2_B_H_C",
+      "n_folios": 45,
+      "n_tokens": 10737,
+      "sections_folios": {
+        "H": 20,
+        "B": 20,
+        "C": 5
+      },
+      "obs_MI_bits": 0.27348,
+      "null_mean_bits": 0.09728,
+      "null_sd_bits": 0.00989,
+      "excess_MI_bits": 0.1762,
+      "z_score": 17.82,
+      "p_empirical": 0.002,
+      "top_section_keywords": [
+        {
+          "word": "aiin",
+          "section": "C",
+          "freq": 134,
+          "mi_bits": 0.0107
+        },
+        {
+          "word": "ar",
+          "section": "C",
+          "freq": 97,
+          "mi_bits": 0.00851
+        },
+        {
+          "word": "qol",
+          "section": "B",
+          "freq": 117,
+          "mi_bits": 0.00715
+        },
+        {
+          "word": "qokain",
+          "section": "B",
+          "freq": 167,
+          "mi_bits": 0.00706
+        },
+        {
+          "word": "qokeedy",
+          "section": "B",
+          "freq": 162,
+          "mi_bits": 0.00636
+        },
+        {
+          "word": "or",
+          "section": "C",
+          "freq": 163,
+          "mi_bits": 0.00549
+        },
+        {
+          "word": "ytaiin",
+          "section": "C",
+          "freq": 20,
+          "mi_bits": 0.00464
+        },
+        {
+          "word": "ykaiin",
+          "section": "C",
+          "freq": 22,
+          "mi_bits": 0.00421
+        },
+        {
+          "word": "shedy",
+          "section": "B",
+          "freq": 289,
+          "mi_bits": 0.00391
+        },
+        {
+          "word": "qokedy",
+          "section": "B",
+          "freq": 196,
+          "mi_bits": 0.00371
+        }
+      ]
+    },
+    "Within_Scribe_3_S_H_P_C": {
+      "label": "Within_Scribe_3_S_H_P_C",
+      "n_folios": 34,
+      "n_tokens": 11754,
+      "sections_folios": {
+        "S": 22,
+        "T": 2,
+        "H": 8,
+        "Z": 2
+      },
+      "obs_MI_bits": 0.15722,
+      "null_mean_bits": 0.15388,
+      "null_sd_bits": 0.01547,
+      "excess_MI_bits": 0.00334,
+      "z_score": 0.22,
+      "p_empirical": 0.4271,
+      "top_section_keywords": [
+        {
+          "word": "chdy",
+          "section": "H",
+          "freq": 59,
+          "mi_bits": 0.004
+        },
+        {
+          "word": "dal",
+          "section": "T",
+          "freq": 41,
+          "mi_bits": 0.0025
+        },
+        {
+          "word": "qokeedy",
+          "section": "S",
+          "freq": 134,
+          "mi_bits": 0.00242
+        },
+        {
+          "word": "dy",
+          "section": "T",
+          "freq": 22,
+          "mi_bits": 0.00238
+        },
+        {
+          "word": "chedy",
+          "section": "S",
+          "freq": 190,
+          "mi_bits": 0.00224
+        },
+        {
+          "word": "qokaly",
+          "section": "T",
+          "freq": 10,
+          "mi_bits": 0.00222
+        },
+        {
+          "word": "daly",
+          "section": "T",
+          "freq": 6,
+          "mi_bits": 0.00216
+        },
+        {
+          "word": "oteody",
+          "section": "Z",
+          "freq": 12,
+          "mi_bits": 0.00215
+        },
+        {
+          "word": "ar",
+          "section": "Z",
+          "freq": 161,
+          "mi_bits": 0.00195
+        },
+        {
+          "word": "opaiin",
+          "section": "Z",
+          "freq": 10,
+          "mi_bits": 0.00186
+        }
+      ]
+    },
+    "Within_Scribe_4_A_Z_C": {
+      "label": "Within_Scribe_4_A_Z_C",
+      "n_folios": 24,
+      "n_tokens": 2863,
+      "sections_folios": {
+        "A": 8,
+        "C": 6,
+        "Z": 10
+      },
+      "obs_MI_bits": 0.232,
+      "null_mean_bits": 0.17042,
+      "null_sd_bits": 0.01604,
+      "excess_MI_bits": 0.06158,
+      "z_score": 3.84,
+      "p_empirical": 0.002,
+      "top_section_keywords": [
+        {
+          "word": "otaiin",
+          "section": "Z",
+          "freq": 13,
+          "mi_bits": 0.01088
+        },
+        {
+          "word": "qokal",
+          "section": "C",
+          "freq": 7,
+          "mi_bits": 0.00965
+        },
+        {
+          "word": "aiin",
+          "section": "Z",
+          "freq": 43,
+          "mi_bits": 0.00929
+        },
+        {
+          "word": "daiir",
+          "section": "A",
+          "freq": 9,
+          "mi_bits": 0.0082
+        },
+        {
+          "word": "otal",
+          "section": "Z",
+          "freq": 14,
+          "mi_bits": 0.00742
+        },
+        {
+          "word": "okaly",
+          "section": "Z",
+          "freq": 6,
+          "mi_bits": 0.00712
+        },
+        {
+          "word": "cheo",
+          "section": "A",
+          "freq": 7,
+          "mi_bits": 0.00706
+        },
+        {
+          "word": "al",
+          "section": "Z",
+          "freq": 48,
+          "mi_bits": 0.00704
+        },
+        {
+          "word": "oteody",
+          "section": "Z",
+          "freq": 16,
+          "mi_bits": 0.00659
+        },
+        {
+          "word": "dam",
+          "section": "C",
+          "freq": 8,
+          "mi_bits": 0.0062
+        }
+      ]
+    }
+  },
+  "label_vs_prose": {
+    "n_paired_folios_total": 25,
+    "n_eval_folios_within_section": 24,
+    "sections_included": {
+      "P": 9,
+      "A": 5,
+      "C": 5,
+      "B": 5
+    },
+    "obs_label_in_own_prose_pct": 13.34,
+    "null_same_section_pct": 11.91,
+    "z_hit_rate": 1.23,
+    "obs_tfidf_cosine": 0.0543,
+    "null_tfidf_cosine": 0.0437,
+    "z_tfidf_cosine": 1.96,
+    "p_empirical_cosine": 0.024
+  },
+  "quire_bifolio_continuity": {
+    "all_pairs": {
+      "1_same_leaf_recto_verso": {
+        "n_pairs": 163,
+        "mean_cosine": 0.1576,
+        "sd": 0.1306,
+        "se": 0.0102
+      },
+      "2_adjacent_opening_same_quire": {
+        "n_pairs": 82,
+        "mean_cosine": 0.161,
+        "sd": 0.1355,
+        "se": 0.015
+      },
+      "3_conjugate_bifolio_sheet": {
+        "n_pairs": 229,
+        "mean_cosine": 0.1641,
+        "sd": 0.1312,
+        "se": 0.0087
+      },
+      "4_same_quire_non_adj_non_conj": {
+        "n_pairs": 1045,
+        "mean_cosine": 0.1732,
+        "sd": 0.1458,
+        "se": 0.0045
+      },
+      "5_cross_quire": {
+        "n_pairs": 23457,
+        "mean_cosine": 0.073,
+        "sd": 0.0549,
+        "se": 0.0004
+      }
+    },
+    "controlled_same_section_same_scribe": {
+      "1_same_leaf_recto_verso": {
+        "n_pairs": 146,
+        "mean_cosine": 0.1656,
+        "sd": 0.1338,
+        "se": 0.0111
+      },
+      "2_adjacent_opening_same_quire": {
+        "n_pairs": 57,
+        "mean_cosine": 0.2084,
+        "sd": 0.1349,
+        "se": 0.0179
+      },
+      "3_conjugate_bifolio_sheet": {
+        "n_pairs": 206,
+        "mean_cosine": 0.168,
+        "sd": 0.1334,
+        "se": 0.0093
+      },
+      "4_same_quire_non_adj_non_conj": {
+        "n_pairs": 725,
+        "mean_cosine": 0.2191,
+        "sd": 0.1496,
+        "se": 0.0056
+      },
+      "5_cross_quire": {
+        "n_pairs": 4198,
+        "mean_cosine": 0.0894,
+        "sd": 0.0461,
+        "se": 0.0007
+      }
+    },
+    "controlled_welch_z": {
+      "same_leaf_vs_same_quire_z": -4.32,
+      "adjacent_vs_same_quire_z": -0.57,
+      "conjugate_bifolio_vs_same_quire_z": -4.72,
+      "same_quire_vs_cross_quire_z": 23.17
+    }
+  }
+}

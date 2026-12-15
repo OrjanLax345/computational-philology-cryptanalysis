@@ -1,0 +1,47 @@
+{
+  "header_cols": [
+    "word",
+    "complex_word",
+    "folio",
+    "section",
+    "quire",
+    "panel",
+    "language",
+    "hand",
+    "misc",
+    "d.hand",
+    "placement",
+    "line_number",
+    "transcriber",
+    "line_initial",
+    "line_final",
+    "par_initial",
+    "par_final"
+  ],
+  "n_tokens": 37900,
+  "n_unique": 8074,
+  "n_folios": 225,
+  "langs": {
+    "A": 11405,
+    "B": 23223,
+    "NA": 3272
+  },
+  "scribes": {
+    "1": 10841,
+    "2": 11070,
+    "5": 928,
+    "3": 11754,
+    "4": 2863,
+    "2, 3": 444
+  },
+  "sections": {
+    "T": 1622,
+    "H": 11385,
+    "C": 2534,
+    "A": 846,
+    "Z": 1329,
+    "B": 6938,
+    "P": 2567,
+    "S": 10679
+  }
+}

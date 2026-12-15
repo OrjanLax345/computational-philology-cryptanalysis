@@ -1,0 +1,926 @@
+{
+  "full": {
+    "Voynich_Full_EVA": {
+      "name": "Voynich_Full_EVA",
+      "is_running_text": true,
+      "stream_with_spaces": {
+        "n_chars": 229566,
+        "alphabet": 21,
+        "H1": 3.8692,
+        "H2_cond": 2.1509,
+        "H2_bwd": 2.1509,
+        "H2_asym_fwd_minus_bwd": -0.0,
+        "H3_cond": 1.8839,
+        "IoC": 0.08101
+      },
+      "within_word": {
+        "n_letters": 191667,
+        "letter_alphabet": 20,
+        "H1_letters": 3.8601,
+        "IoC_letters": 0.07711,
+        "H2_internal_fwd": 2.1234,
+        "H2_internal_bwd": 1.987,
+        "H2_internal_asym": 0.1364,
+        "H3_internal": 1.8985,
+        "H2_bounded_fwd": 2.1509,
+        "H2_bounded_bwd": 2.1509
+      },
+      "lexical": {
+        "n_tokens": 37900,
+        "n_types": 8074,
+        "ttr": 0.213,
+        "hapax_ratio_types": 0.6889,
+        "zipf_alpha": 0.9614,
+        "zipf_r2": 0.9853,
+        "heaps_beta": 0.7578,
+        "word_len": {
+          "mean": 5.057,
+          "sd": 1.741,
+          "var_to_mean": 0.6,
+          "skewness": 0.094,
+          "excess_kurtosis": 0.275,
+          "max": 15
+        },
+        "consec_exact_per_1k": 8.417,
+        "consec_ed1_per_1k": 34.961,
+        "consec_exact_or_ed1_per_1k": 43.378
+      }
+    },
+    "Voynich_Currier_A_EVA": {
+      "name": "Voynich_Currier_A_EVA",
+      "is_running_text": true,
+      "stream_with_spaces": {
+        "n_chars": 67107,
+        "alphabet": 20,
+        "H1": 3.8337,
+        "H2_cond": 2.1589,
+        "H2_bwd": 2.159,
+        "H2_asym_fwd_minus_bwd": -0.0001,
+        "H3_cond": 1.892,
+        "IoC": 0.08517
+      },
+      "within_word": {
+        "n_letters": 55703,
+        "letter_alphabet": 19,
+        "H1_letters": 3.8263,
+        "IoC_letters": 0.08171,
+        "H2_internal_fwd": 2.145,
+        "H2_internal_bwd": 1.9782,
+        "H2_internal_asym": 0.1668,
+        "H3_internal": 1.8751,
+        "H2_bounded_fwd": 2.159,
+        "H2_bounded_bwd": 2.159
+      },
+      "lexical": {
+        "n_tokens": 11405,
+        "n_types": 3413,
+        "ttr": 0.2993,
+        "hapax_ratio_types": 0.7038,
+        "zipf_alpha": 0.9422,
+        "zipf_r2": 0.9814,
+        "heaps_beta": 0.7508,
+        "word_len": {
+          "mean": 4.884,
+          "sd": 1.741,
+          "var_to_mean": 0.62,
+          "skewness": 0.18,
+          "excess_kurtosis": 0.382,
+          "max": 15
+        },
+        "consec_exact_per_1k": 9.295,
+        "consec_ed1_per_1k": 37.092,
+        "consec_exact_or_ed1_per_1k": 46.387
+      }
+    },
+    "Voynich_Currier_B_EVA": {
+      "name": "Voynich_Currier_B_EVA",
+      "is_running_text": true,
+      "stream_with_spaces": {
+        "n_chars": 142836,
+        "alphabet": 21,
+        "H1": 3.873,
+        "H2_cond": 2.0124,
+        "H2_bwd": 2.0124,
+        "H2_asym_fwd_minus_bwd": -0.0,
+        "H3_cond": 1.7374,
+        "IoC": 0.08022
+      },
+      "within_word": {
+        "n_letters": 119614,
+        "letter_alphabet": 20,
+        "H1_letters": 3.8601,
+        "IoC_letters": 0.0767,
+        "H2_internal_fwd": 1.955,
+        "H2_internal_bwd": 1.8486,
+        "H2_internal_asym": 0.1065,
+        "H3_internal": 1.7299,
+        "H2_bounded_fwd": 2.0124,
+        "H2_bounded_bwd": 2.0124
+      },
+      "lexical": {
+        "n_tokens": 23223,
+        "n_types": 4925,
+        "ttr": 0.2121,
+        "hapax_ratio_types": 0.6731,
+        "zipf_alpha": 1.0244,
+        "zipf_r2": 0.9833,
+        "heaps_beta": 0.715,
+        "word_len": {
+          "mean": 5.151,
+          "sd": 1.692,
+          "var_to_mean": 0.556,
+          "skewness": 0.041,
+          "excess_kurtosis": 0.224,
+          "max": 14
+        },
+        "consec_exact_per_1k": 8.397,
+        "consec_ed1_per_1k": 31.694,
+        "consec_exact_or_ed1_per_1k": 40.091
+      }
+    },
+    "Voynich_Full_LigMerged": {
+      "name": "Voynich_Full_LigMerged",
+      "is_running_text": true,
+      "stream_with_spaces": {
+        "n_chars": 170131,
+        "alphabet": 32,
+        "H1": 4.2653,
+        "H2_cond": 2.7465,
+        "H2_bwd": 2.7465,
+        "H2_asym_fwd_minus_bwd": -0.0,
+        "H3_cond": 2.4665,
+        "IoC": 0.08071
+      },
+      "within_word": {
+        "n_letters": 132232,
+        "letter_alphabet": 31,
+        "H1_letters": 4.5033,
+        "IoC_letters": 0.05146,
+        "H2_internal_fwd": 2.9182,
+        "H2_internal_bwd": 2.7216,
+        "H2_internal_asym": 0.1966,
+        "H3_internal": 2.5283,
+        "H2_bounded_fwd": 2.7465,
+        "H2_bounded_bwd": 2.7465
+      },
+      "lexical": {
+        "n_tokens": 37900,
+        "n_types": 8062,
+        "ttr": 0.2127,
+        "hapax_ratio_types": 0.6885,
+        "zipf_alpha": 0.9613,
+        "zipf_r2": 0.9853,
+        "heaps_beta": 0.7577,
+        "word_len": {
+          "mean": 3.489,
+          "sd": 1.413,
+          "var_to_mean": 0.572,
+          "skewness": 0.419,
+          "excess_kurtosis": 0.343,
+          "max": 13
+        },
+        "consec_exact_per_1k": 8.417,
+        "consec_ed1_per_1k": 51.057,
+        "consec_exact_or_ed1_per_1k": 59.474
+      }
+    },
+    "Voynich_A_LigMerged": {
+      "name": "Voynich_A_LigMerged",
+      "is_running_text": true,
+      "stream_with_spaces": {
+        "n_chars": 50075,
+        "alphabet": 31,
+        "H1": 4.2045,
+        "H2_cond": 2.7456,
+        "H2_bwd": 2.7456,
+        "H2_asym_fwd_minus_bwd": -0.0001,
+        "H3_cond": 2.4364,
+        "IoC": 0.08505
+      },
+      "within_word": {
+        "n_letters": 38671,
+        "letter_alphabet": 30,
+        "H1_letters": 4.4421,
+        "IoC_letters": 0.05565,
+        "H2_internal_fwd": 2.9261,
+        "H2_internal_bwd": 2.7103,
+        "H2_internal_asym": 0.2159,
+        "H3_internal": 2.4513,
+        "H2_bounded_fwd": 2.7456,
+        "H2_bounded_bwd": 2.7456
+      },
+      "lexical": {
+        "n_tokens": 11405,
+        "n_types": 3408,
+        "ttr": 0.2988,
+        "hapax_ratio_types": 0.7036,
+        "zipf_alpha": 0.9433,
+        "zipf_r2": 0.9813,
+        "heaps_beta": 0.7504,
+        "word_len": {
+          "mean": 3.391,
+          "sd": 1.447,
+          "var_to_mean": 0.617,
+          "skewness": 0.572,
+          "excess_kurtosis": 0.403,
+          "max": 11
+        },
+        "consec_exact_per_1k": 9.295,
+        "consec_ed1_per_1k": 57.261,
+        "consec_exact_or_ed1_per_1k": 66.556
+      }
+    },
+    "Voynich_B_LigMerged": {
+      "name": "Voynich_B_LigMerged",
+      "is_running_text": true,
+      "stream_with_spaces": {
+        "n_chars": 104181,
+        "alphabet": 32,
+        "H1": 4.2465,
+        "H2_cond": 2.593,
+        "H2_bwd": 2.5931,
+        "H2_asym_fwd_minus_bwd": -0.0,
+        "H3_cond": 2.3027,
+        "IoC": 0.08117
+      },
+      "within_word": {
+        "n_letters": 80959,
+        "letter_alphabet": 31,
+        "H1_letters": 4.4795,
+        "IoC_letters": 0.05213,
+        "H2_internal_fwd": 2.7229,
+        "H2_internal_bwd": 2.5672,
+        "H2_internal_asym": 0.1557,
+        "H3_internal": 2.3038,
+        "H2_bounded_fwd": 2.5931,
+        "H2_bounded_bwd": 2.5931
+      },
+      "lexical": {
+        "n_tokens": 23223,
+        "n_types": 4920,
+        "ttr": 0.2119,
+        "hapax_ratio_types": 0.673,
+        "zipf_alpha": 1.0241,
+        "zipf_r2": 0.9833,
+        "heaps_beta": 0.7148,
+        "word_len": {
+          "mean": 3.486,
+          "sd": 1.346,
+          "var_to_mean": 0.52,
+          "skewness": 0.298,
+          "excess_kurtosis": 0.183,
+          "max": 11
+        },
+        "consec_exact_per_1k": 8.397,
+        "consec_ed1_per_1k": 46.637,
+        "consec_exact_or_ed1_per_1k": 55.034
+      }
+    },
+    "Medieval_Latin_Aix_37.9k": {
+      "name": "Medieval_Latin_Aix_37.9k",
+      "is_running_text": true,
+      "stream_with_spaces": {
+        "n_chars": 272110,
+        "alphabet": 27,
+        "H1": 4.0474,
+        "H2_cond": 3.3577,
+        "H2_bwd": 3.3577,
+        "H2_asym_fwd_minus_bwd": -0.0,
+        "H3_cond": 2.7347,
+        "IoC": 0.07291
+      },
+      "within_word": {
+        "n_letters": 234211,
+        "letter_alphabet": 26,
+        "H1_letters": 4.0258,
+        "IoC_letters": 0.07224,
+        "H2_internal_fwd": 3.2097,
+        "H2_internal_bwd": 3.3271,
+        "H2_internal_asym": -0.1174,
+        "H3_internal": 2.5941,
+        "H2_bounded_fwd": 3.3577,
+        "H2_bounded_bwd": 3.3577
+      },
+      "lexical": {
+        "n_tokens": 37900,
+        "n_types": 9925,
+        "ttr": 0.2619,
+        "hapax_ratio_types": 0.6005,
+        "zipf_alpha": 0.7269,
+        "zipf_r2": 0.9935,
+        "heaps_beta": 0.7746,
+        "word_len": {
+          "mean": 6.18,
+          "sd": 3.019,
+          "var_to_mean": 1.475,
+          "skewness": 0.35,
+          "excess_kurtosis": -0.415,
+          "max": 23
+        },
+        "consec_exact_per_1k": 0.0,
+        "consec_ed1_per_1k": 1.636,
+        "consec_exact_or_ed1_per_1k": 1.636
+      }
+    },
+    "Medieval_Italian_Rettorica_31.6k": {
+      "name": "Medieval_Italian_Rettorica_31.6k",
+      "is_running_text": true,
+      "stream_with_spaces": {
+        "n_chars": 193235,
+        "alphabet": 23,
+        "H1": 3.9518,
+        "H2_cond": 3.1115,
+        "H2_bwd": 3.1115,
+        "H2_asym_fwd_minus_bwd": -0.0,
+        "H3_cond": 2.5329,
+        "IoC": 0.08054
+      },
+      "within_word": {
+        "n_letters": 161632,
+        "letter_alphabet": 22,
+        "H1_letters": 3.9561,
+        "IoC_letters": 0.07688,
+        "H2_internal_fwd": 2.9534,
+        "H2_internal_bwd": 3.23,
+        "H2_internal_asym": -0.2766,
+        "H3_internal": 2.2986,
+        "H2_bounded_fwd": 3.1115,
+        "H2_bounded_bwd": 3.1115
+      },
+      "lexical": {
+        "n_tokens": 31604,
+        "n_types": 6482,
+        "ttr": 0.2051,
+        "hapax_ratio_types": 0.7158,
+        "zipf_alpha": 1.0891,
+        "zipf_r2": 0.9879,
+        "heaps_beta": 0.7729,
+        "word_len": {
+          "mean": 5.114,
+          "sd": 3.36,
+          "var_to_mean": 2.207,
+          "skewness": 1.114,
+          "excess_kurtosis": 1.274,
+          "max": 20
+        },
+        "consec_exact_per_1k": 0.158,
+        "consec_ed1_per_1k": 9.493,
+        "consec_exact_or_ed1_per_1k": 9.651
+      }
+    },
+    "Middle_English_Cirurgie_37.9k": {
+      "name": "Middle_English_Cirurgie_37.9k",
+      "is_running_text": true,
+      "stream_with_spaces": {
+        "n_chars": 180933,
+        "alphabet": 26,
+        "H1": 3.9799,
+        "H2_cond": 3.2028,
+        "H2_bwd": 3.2028,
+        "H2_asym_fwd_minus_bwd": -0.0,
+        "H3_cond": 2.5456,
+        "IoC": 0.08996
+      },
+      "within_word": {
+        "n_letters": 143034,
+        "letter_alphabet": 25,
+        "H1_letters": 4.0978,
+        "IoC_letters": 0.07375,
+        "H2_internal_fwd": 3.1157,
+        "H2_internal_bwd": 3.3382,
+        "H2_internal_asym": -0.2224,
+        "H3_internal": 2.1847,
+        "H2_bounded_fwd": 3.2028,
+        "H2_bounded_bwd": 3.2028
+      },
+      "lexical": {
+        "n_tokens": 37900,
+        "n_types": 3709,
+        "ttr": 0.0979,
+        "hapax_ratio_types": 0.526,
+        "zipf_alpha": 1.0601,
+        "zipf_r2": 0.9894,
+        "heaps_beta": 0.6538,
+        "word_len": {
+          "mean": 3.774,
+          "sd": 2.388,
+          "var_to_mean": 1.511,
+          "skewness": 1.038,
+          "excess_kurtosis": 0.82,
+          "max": 16
+        },
+        "consec_exact_per_1k": 1.821,
+        "consec_ed1_per_1k": 24.222,
+        "consec_exact_or_ed1_per_1k": 26.043
+      }
+    },
+    "Medieval_Spanish_Picatrix_37.9k": {
+      "name": "Medieval_Spanish_Picatrix_37.9k",
+      "is_running_text": true,
+      "stream_with_spaces": {
+        "n_chars": 201201,
+        "alphabet": 26,
+        "H1": 3.9537,
+        "H2_cond": 3.1564,
+        "H2_bwd": 3.1563,
+        "H2_asym_fwd_minus_bwd": 0.0,
+        "H3_cond": 2.5916,
+        "IoC": 0.08542
+      },
+      "within_word": {
+        "n_letters": 163302,
+        "letter_alphabet": 25,
+        "H1_letters": 4.0112,
+        "IoC_letters": 0.07581,
+        "H2_internal_fwd": 2.981,
+        "H2_internal_bwd": 3.1839,
+        "H2_internal_asym": -0.203,
+        "H3_internal": 2.4554,
+        "H2_bounded_fwd": 3.1563,
+        "H2_bounded_bwd": 3.1563
+      },
+      "lexical": {
+        "n_tokens": 37900,
+        "n_types": 6861,
+        "ttr": 0.181,
+        "hapax_ratio_types": 0.7065,
+        "zipf_alpha": 1.1007,
+        "zipf_r2": 0.9917,
+        "heaps_beta": 0.7681,
+        "word_len": {
+          "mean": 4.309,
+          "sd": 3.14,
+          "var_to_mean": 2.288,
+          "skewness": 1.336,
+          "excess_kurtosis": 1.739,
+          "max": 20
+        },
+        "consec_exact_per_1k": 0.211,
+        "consec_ed1_per_1k": 33.009,
+        "consec_exact_or_ed1_per_1k": 33.22
+      }
+    },
+    "Hildegard_LinguaIgnota_Lexicon": {
+      "name": "Hildegard_LinguaIgnota_Lexicon",
+      "is_running_text": false,
+      "stream_with_spaces": {
+        "n_chars": 5959,
+        "alphabet": 26,
+        "H1": 3.9762,
+        "H2_cond": 2.9658,
+        "H2_bwd": 2.9659,
+        "H2_asym_fwd_minus_bwd": -0.0001,
+        "H3_cond": 2.3875,
+        "IoC": 0.08126
+      },
+      "within_word": {
+        "n_letters": 5247,
+        "letter_alphabet": 25,
+        "H1_letters": 3.9163,
+        "IoC_letters": 0.08642,
+        "H2_internal_fwd": 2.7872,
+        "H2_internal_bwd": 3.0311,
+        "H2_internal_asym": -0.2439,
+        "H3_internal": 2.1626,
+        "H2_bounded_fwd": 2.9658,
+        "H2_bounded_bwd": 2.9658
+      },
+      "lexical": {
+        "n_tokens": 713,
+        "n_types": 700,
+        "ttr": 0.9818,
+        "hapax_ratio_types": 0.9829,
+        "zipf_alpha": null,
+        "zipf_r2": null,
+        "heaps_beta": null,
+        "word_len": {
+          "mean": 7.359,
+          "sd": 1.692,
+          "var_to_mean": 0.389,
+          "skewness": 0.569,
+          "excess_kurtosis": 0.817,
+          "max": 15
+        },
+        "consec_exact_per_1k": null,
+        "consec_ed1_per_1k": null,
+        "consec_exact_or_ed1_per_1k": null
+      }
+    },
+    "Enochian_48Calls_1584": {
+      "name": "Enochian_48Calls_1584",
+      "is_running_text": true,
+      "stream_with_spaces": {
+        "n_chars": 6491,
+        "alphabet": 24,
+        "H1": 3.9986,
+        "H2_cond": 3.4313,
+        "H2_bwd": 3.4311,
+        "H2_asym_fwd_minus_bwd": 0.0002,
+        "H3_cond": 2.453,
+        "IoC": 0.08496
+      },
+      "within_word": {
+        "n_letters": 5265,
+        "letter_alphabet": 23,
+        "H1_letters": 4.0678,
+        "IoC_letters": 0.07495,
+        "H2_internal_fwd": 3.3283,
+        "H2_internal_bwd": 3.3802,
+        "H2_internal_asym": -0.052,
+        "H3_internal": 2.1263,
+        "H2_bounded_fwd": 3.4308,
+        "H2_bounded_bwd": 3.4308
+      },
+      "lexical": {
+        "n_tokens": 1227,
+        "n_types": 653,
+        "ttr": 0.5322,
+        "hapax_ratio_types": 0.7856,
+        "zipf_alpha": 0.768,
+        "zipf_r2": 0.9379,
+        "heaps_beta": 0.7735,
+        "word_len": {
+          "mean": 4.291,
+          "sd": 1.833,
+          "var_to_mean": 0.783,
+          "skewness": 0.01,
+          "excess_kurtosis": -0.724,
+          "max": 10
+        },
+        "consec_exact_per_1k": 4.078,
+        "consec_ed1_per_1k": 8.157,
+        "consec_exact_or_ed1_per_1k": 12.235
+      }
+    },
+    "Liber_Loagaeth_RowStream_1583": {
+      "name": "Liber_Loagaeth_RowStream_1583",
+      "is_running_text": true,
+      "stream_with_spaces": {
+        "n_chars": 130048,
+        "alphabet": 26,
+        "H1": 4.1258,
+        "H2_cond": 3.4944,
+        "H2_bwd": 3.4943,
+        "H2_asym_fwd_minus_bwd": 0.0,
+        "H3_cond": 3.0469,
+        "IoC": 0.076
+      },
+      "within_word": {
+        "n_letters": 127346,
+        "letter_alphabet": 25,
+        "H1_letters": 4.0645,
+        "IoC_letters": 0.07881,
+        "H2_internal_fwd": 3.4152,
+        "H2_internal_bwd": 3.4191,
+        "H2_internal_asym": -0.0039,
+        "H3_internal": 2.9642,
+        "H2_bounded_fwd": 3.4944,
+        "H2_bounded_bwd": 3.4944
+      },
+      "lexical": {
+        "n_tokens": 2703,
+        "n_types": 2701,
+        "ttr": 0.9993,
+        "hapax_ratio_types": 0.9993,
+        "zipf_alpha": -0.0,
+        "zipf_r2": 0.0,
+        "heaps_beta": 0.9999,
+        "word_len": {
+          "mean": 47.113,
+          "sd": 4.333,
+          "var_to_mean": 0.399,
+          "skewness": -2.46,
+          "excess_kurtosis": 6.618,
+          "max": 52
+        },
+        "consec_exact_per_1k": 0.0,
+        "consec_ed1_per_1k": 0.0,
+        "consec_exact_or_ed1_per_1k": 0.0
+      }
+    },
+    "Liber_Loagaeth_Cells_1583": {
+      "name": "Liber_Loagaeth_Cells_1583",
+      "is_running_text": true,
+      "stream_with_spaces": {
+        "n_chars": 250966,
+        "alphabet": 26,
+        "H1": 3.0622,
+        "H2_cond": 2.1536,
+        "H2_bwd": 2.1536,
+        "H2_asym_fwd_minus_bwd": 0.0,
+        "H3_cond": 1.8274,
+        "IoC": 0.26292
+      },
+      "within_word": {
+        "n_letters": 127346,
+        "letter_alphabet": 25,
+        "H1_letters": 4.0645,
+        "IoC_letters": 0.07881,
+        "H2_internal_fwd": 3.7453,
+        "H2_internal_bwd": 3.6806,
+        "H2_internal_asym": 0.0647,
+        "H3_internal": 0.2,
+        "H2_bounded_fwd": 2.1536,
+        "H2_bounded_bwd": 2.1536
+      },
+      "lexical": {
+        "n_tokens": 123621,
+        "n_types": 404,
+        "ttr": 0.0033,
+        "hapax_ratio_types": 0.1733,
+        "zipf_alpha": 2.0638,
+        "zipf_r2": 0.9132,
+        "heaps_beta": 0.3032,
+        "word_len": {
+          "mean": 1.03,
+          "sd": 0.171,
+          "var_to_mean": 0.029,
+          "skewness": 5.56,
+          "excess_kurtosis": 29.538,
+          "max": 4
+        },
+        "consec_exact_per_1k": 9.165,
+        "consec_ed1_per_1k": 954.376,
+        "consec_exact_or_ed1_per_1k": 963.541
+      }
+    }
+  },
+  "matched_11400": {
+    "Voynich_A_11.4k": {
+      "name": "Voynich_A_11.4k",
+      "is_running_text": true,
+      "stream_with_spaces": {
+        "n_chars": 67075,
+        "alphabet": 20,
+        "H1": 3.8337,
+        "H2_cond": 2.1589,
+        "H2_bwd": 2.1589,
+        "H2_asym_fwd_minus_bwd": -0.0001,
+        "H3_cond": 1.8921,
+        "IoC": 0.08517
+      },
+      "within_word": {
+        "n_letters": 55676,
+        "letter_alphabet": 19,
+        "H1_letters": 3.8264,
+        "IoC_letters": 0.0817,
+        "H2_internal_fwd": 2.145,
+        "H2_internal_bwd": 1.9782,
+        "H2_internal_asym": 0.1668,
+        "H3_internal": 1.8752,
+        "H2_bounded_fwd": 2.1589,
+        "H2_bounded_bwd": 2.1589
+      },
+      "lexical": {
+        "n_tokens": 11400,
+        "n_types": 3412,
+        "ttr": 0.2993,
+        "hapax_ratio_types": 0.7037,
+        "zipf_alpha": 0.9422,
+        "zipf_r2": 0.9813,
+        "heaps_beta": 0.7508,
+        "word_len": {
+          "mean": 4.884,
+          "sd": 1.741,
+          "var_to_mean": 0.621,
+          "skewness": 0.18,
+          "excess_kurtosis": 0.381,
+          "max": 15
+        },
+        "consec_exact_per_1k": 9.299,
+        "consec_ed1_per_1k": 37.109,
+        "consec_exact_or_ed1_per_1k": 46.408
+      }
+    },
+    "Voynich_B_11.4k": {
+      "name": "Voynich_B_11.4k",
+      "is_running_text": true,
+      "stream_with_spaces": {
+        "n_chars": 68366,
+        "alphabet": 21,
+        "H1": 3.855,
+        "H2_cond": 1.9817,
+        "H2_bwd": 1.9817,
+        "H2_asym_fwd_minus_bwd": -0.0,
+        "H3_cond": 1.6953,
+        "IoC": 0.08171
+      },
+      "within_word": {
+        "n_letters": 56967,
+        "letter_alphabet": 20,
+        "H1_letters": 3.8461,
+        "IoC_letters": 0.07765,
+        "H2_internal_fwd": 1.9256,
+        "H2_internal_bwd": 1.8411,
+        "H2_internal_asym": 0.0845,
+        "H3_internal": 1.6615,
+        "H2_bounded_fwd": 1.9817,
+        "H2_bounded_bwd": 1.9817
+      },
+      "lexical": {
+        "n_tokens": 11400,
+        "n_types": 2722,
+        "ttr": 0.2388,
+        "hapax_ratio_types": 0.6815,
+        "zipf_alpha": 1.0646,
+        "zipf_r2": 0.9828,
+        "heaps_beta": 0.7201,
+        "word_len": {
+          "mean": 4.997,
+          "sd": 1.671,
+          "var_to_mean": 0.559,
+          "skewness": -0.037,
+          "excess_kurtosis": -0.009,
+          "max": 13
+        },
+        "consec_exact_per_1k": 9.387,
+        "consec_ed1_per_1k": 33.599,
+        "consec_exact_or_ed1_per_1k": 42.986
+      }
+    },
+    "Latin_Aix_11.4k": {
+      "name": "Latin_Aix_11.4k",
+      "is_running_text": true,
+      "stream_with_spaces": {
+        "n_chars": 81713,
+        "alphabet": 27,
+        "H1": 4.0385,
+        "H2_cond": 3.3383,
+        "H2_bwd": 3.3383,
+        "H2_asym_fwd_minus_bwd": 0.0,
+        "H3_cond": 2.6881,
+        "IoC": 0.07325
+      },
+      "within_word": {
+        "n_letters": 70314,
+        "letter_alphabet": 26,
+        "H1_letters": 4.0158,
+        "IoC_letters": 0.07265,
+        "H2_internal_fwd": 3.1864,
+        "H2_internal_bwd": 3.3015,
+        "H2_internal_asym": -0.1152,
+        "H3_internal": 2.5323,
+        "H2_bounded_fwd": 3.3383,
+        "H2_bounded_bwd": 3.3383
+      },
+      "lexical": {
+        "n_tokens": 11400,
+        "n_types": 4155,
+        "ttr": 0.3645,
+        "hapax_ratio_types": 0.6604,
+        "zipf_alpha": 0.7311,
+        "zipf_r2": 0.992,
+        "heaps_beta": 0.7989,
+        "word_len": {
+          "mean": 6.168,
+          "sd": 3.047,
+          "var_to_mean": 1.505,
+          "skewness": 0.417,
+          "excess_kurtosis": -0.204,
+          "max": 23
+        },
+        "consec_exact_per_1k": 0.0,
+        "consec_ed1_per_1k": 1.755,
+        "consec_exact_or_ed1_per_1k": 1.755
+      }
+    },
+    "Italian_Rettorica_11.4k": {
+      "name": "Italian_Rettorica_11.4k",
+      "is_running_text": true,
+      "stream_with_spaces": {
+        "n_chars": 69028,
+        "alphabet": 23,
+        "H1": 3.9521,
+        "H2_cond": 3.0858,
+        "H2_bwd": 3.0858,
+        "H2_asym_fwd_minus_bwd": -0.0001,
+        "H3_cond": 2.5047,
+        "IoC": 0.08092
+      },
+      "within_word": {
+        "n_letters": 57629,
+        "letter_alphabet": 22,
+        "H1_letters": 3.9596,
+        "IoC_letters": 0.07697,
+        "H2_internal_fwd": 2.9227,
+        "H2_internal_bwd": 3.2091,
+        "H2_internal_asym": -0.2864,
+        "H3_internal": 2.2516,
+        "H2_bounded_fwd": 3.0858,
+        "H2_bounded_bwd": 3.0858
+      },
+      "lexical": {
+        "n_tokens": 11400,
+        "n_types": 2970,
+        "ttr": 0.2605,
+        "hapax_ratio_types": 0.7118,
+        "zipf_alpha": 1.0431,
+        "zipf_r2": 0.9879,
+        "heaps_beta": 0.7774,
+        "word_len": {
+          "mean": 5.055,
+          "sd": 3.279,
+          "var_to_mean": 2.127,
+          "skewness": 1.113,
+          "excess_kurtosis": 1.333,
+          "max": 20
+        },
+        "consec_exact_per_1k": 0.439,
+        "consec_ed1_per_1k": 8.071,
+        "consec_exact_or_ed1_per_1k": 8.51
+      }
+    },
+    "MidEng_Cirurgie_11.4k": {
+      "name": "MidEng_Cirurgie_11.4k",
+      "is_running_text": true,
+      "stream_with_spaces": {
+        "n_chars": 54647,
+        "alphabet": 26,
+        "H1": 3.9871,
+        "H2_cond": 3.1781,
+        "H2_bwd": 3.1781,
+        "H2_asym_fwd_minus_bwd": -0.0,
+        "H3_cond": 2.4622,
+        "IoC": 0.08917
+      },
+      "within_word": {
+        "n_letters": 43248,
+        "letter_alphabet": 25,
+        "H1_letters": 4.1044,
+        "IoC_letters": 0.07291,
+        "H2_internal_fwd": 3.0651,
+        "H2_internal_bwd": 3.2966,
+        "H2_internal_asym": -0.2316,
+        "H3_internal": 2.0357,
+        "H2_bounded_fwd": 3.1781,
+        "H2_bounded_bwd": 3.1781
+      },
+      "lexical": {
+        "n_tokens": 11400,
+        "n_types": 1674,
+        "ttr": 0.1468,
+        "hapax_ratio_types": 0.5137,
+        "zipf_alpha": 1.0303,
+        "zipf_r2": 0.9888,
+        "heaps_beta": 0.6595,
+        "word_len": {
+          "mean": 3.794,
+          "sd": 2.418,
+          "var_to_mean": 1.541,
+          "skewness": 1.039,
+          "excess_kurtosis": 0.754,
+          "max": 14
+        },
+        "consec_exact_per_1k": 2.72,
+        "consec_ed1_per_1k": 25.353,
+        "consec_exact_or_ed1_per_1k": 28.073
+      }
+    },
+    "Spanish_Picatrix_11.4k": {
+      "name": "Spanish_Picatrix_11.4k",
+      "is_running_text": true,
+      "stream_with_spaces": {
+        "n_chars": 61388,
+        "alphabet": 26,
+        "H1": 3.9497,
+        "H2_cond": 3.1573,
+        "H2_bwd": 3.1573,
+        "H2_asym_fwd_minus_bwd": 0.0,
+        "H3_cond": 2.5523,
+        "IoC": 0.08494
+      },
+      "within_word": {
+        "n_letters": 49989,
+        "letter_alphabet": 25,
+        "H1_letters": 4.0001,
+        "IoC_letters": 0.07611,
+        "H2_internal_fwd": 2.9711,
+        "H2_internal_bwd": 3.1701,
+        "H2_internal_asym": -0.1991,
+        "H3_internal": 2.3829,
+        "H2_bounded_fwd": 3.1573,
+        "H2_bounded_bwd": 3.1573
+      },
+      "lexical": {
+        "n_tokens": 11400,
+        "n_types": 2783,
+        "ttr": 0.2441,
+        "hapax_ratio_types": 0.7089,
+        "zipf_alpha": 1.015,
+        "zipf_r2": 0.9742,
+        "heaps_beta": 0.771,
+        "word_len": {
+          "mean": 4.385,
+          "sd": 3.208,
+          "var_to_mean": 2.347,
+          "skewness": 1.337,
+          "excess_kurtosis": 1.751,
+          "max": 20
+        },
+        "consec_exact_per_1k": 0.263,
+        "consec_ed1_per_1k": 28.424,
+        "consec_exact_or_ed1_per_1k": 28.687
+      }
+    }
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "stratum_quire_tests": {
+    "Herbal_Scribe1": {
+      "n_folios": 95,
+      "quires": [
+        "1",
+        "15",
+        "17",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "cats": {
+        "1_same_leaf": {
+          "n": 51,
+          "mean": 0.1222,
+          "se": 0.0077
+        },
+        "2_conj_bifolio": {
+          "n": 94,
+          "mean": 0.1181,
+          "se": 0.0055
+        },
+        "3_same_quire": {
+          "n": 380,
+          "mean": 0.0999,
+          "se": 0.002
+        },
+        "4_cross_quire": {
+          "n": 3940,
+          "mean": 0.0892,
+          "se": 0.0007
+        }
+      },
+      "welch_z": {
+        "same_leaf_vs_cross_quire": 4.26,
+        "conj_bifolio_vs_same_quire": 3.12,
+        "same_quire_vs_cross_quire": 4.99
+      }
+    },
+    "Herbal_Scribe2": {
+      "n_folios": 20,
+      "quires": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "cats": {
+        "1_same_leaf": {
+          "n": 10,
+          "mean": 0.1705,
+          "se": 0.0152
+        },
+        "2_conj_bifolio": {
+          "n": 20,
+          "mean": 0.1631,
+          "se": 0.0075
+        },
+        "3_same_quire": {
+          "n": 16,
+          "mean": 0.1841,
+          "se": 0.0133
+        },
+        "4_cross_quire": {
+          "n": 144,
+          "mean": 0.1339,
+          "se": 0.0039
+        }
+      },
+      "welch_z": {
+        "same_leaf_vs_cross_quire": 2.33,
+        "conj_bifolio_vs_same_quire": -1.38,
+        "same_quire_vs_cross_quire": 3.63
+      }
+    },
+    "Pharma_Scribe1": {
+      "n_folios": 16,
+      "quires": [
+        "15",
+        "19",
+        "S"
+      ],
+      "cats": {
+        "1_same_leaf": {
+          "n": 16,
+          "mean": 0.2008,
+          "se": 0.0175
+        },
+        "2_conj_bifolio": {
+          "n": 16,
+          "mean": 0.1702,
+          "se": 0.0085
+        },
+        "3_same_quire": {
+          "n": 12,
+          "mean": 0.1022,
+          "se": 0.0051
+        },
+        "4_cross_quire": {
+          "n": 76,
+          "mean": 0.1609,
+          "se": 0.007
+        }
+      },
+      "welch_z": {
+        "same_leaf_vs_cross_quire": 2.12,
+        "conj_bifolio_vs_same_quire": 6.84,
+        "same_quire_vs_cross_quire": -6.8
+      }
+    }
+  },
+  "scribe3_breakdown": {
+    "H_B": [
+      "f94r",
+      "f94v",
+      "f95r1",
+      "f95r2",
+      "f95v1",
+      "f95v2"
+    ],
+    "H_NA": [
+      "f65r",
+      "f65v"
+    ],
+    "S_B": [
+      "f103r",
+      "f103v",
+      "f104r",
+      "f104v",
+      "f105r",
+      "f105v",
+      "f106r",
+      "f106v",
+      "f107r",
+      "f107v",
+      "f108r",
+      "f108v",
+      "f111r",
+      "f111v",
+      "f112r",
+      "f112v",
+      "f113r",
+      "f113v",
+      "f114r",
+      "f114v",
+      "f115v",
+      "f116r"
+    ],
+    "T_A": [
+      "f58r",
+      "f58v"
+    ],
+    "Z_NA": [
+      "f73r",
+      "f73v"
+    ]
+  },
+  "section_quire_map": {
+    "A": [
+      "9"
+    ],
+    "B": [
+      "13"
+    ],
+    "C": [
+      "10",
+      "14",
+      "8",
+      "9"
+    ],
+    "H": [
+      "1",
+      "15",
+      "17",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "P": [
+      "15",
+      "19",
+      "S"
+    ],
+    "S": [
+      "20"
+    ],
+    "T": [
+      "1",
+      "14",
+      "8"
+    ],
+    "Z": [
+      "10",
+      "11",
+      "12"
+    ]
+  }
+}
