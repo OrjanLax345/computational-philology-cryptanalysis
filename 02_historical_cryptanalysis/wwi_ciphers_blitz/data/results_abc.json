@@ -1,0 +1,253 @@
+{
+  "agent": "Agent 3 — WWI German Army ABC Field Cipher Specialist",
+  "calibration_self_test": {
+    "passed": true,
+    "exact_match_pct": 100.0,
+    "verified_siblings": [
+      {
+        "name": "Dec 4, 1914 (FELDPOSTSENDUNG, K=15)",
+        "len": 56,
+        "lm_score": -4.971,
+        "re_enc_exact": true
+      },
+      {
+        "name": "Jan 9, 1915 (SD v DF 1100, BESTE FUNKERWUENSCHE, K=19)",
+        "len": 98,
+        "lm_score": -4.736,
+        "re_enc_exact": true
+      },
+      {
+        "name": "Jan 15, 1915 (GA v RI 2315, KRAFTQUELLE, K=11)",
+        "len": 58,
+        "lm_score": -4.598,
+        "re_enc_exact": true
+      },
+      {
+        "name": "Mar 4, 1915 (DO v BF 1615, K=18)",
+        "len": 134,
+        "lm_score": -4.631,
+        "re_enc_exact": true
+      },
+      {
+        "name": "Mar 6, 1915 (BF v DO 0941, UBCHI + ABC + 3 nulls XYZ, K=18)",
+        "len": 64,
+        "lm_score": -4.72,
+        "re_enc_exact": true
+      }
+    ],
+    "cipher_spec": {
+      "alphabet": "25-letter alphabet without J (ABCDEFGHIKLMNOPQRSTUVWXYZ)",
+      "encryption": "1) Periodic Gronsfeld shift (+0, +1, +2 mod 25) applied to plaintext stream; 2) Incomplete single columnar transposition read top-to-bottom in ascending key-rank order (1..K). Variant attested Mar 6, 1915: double transposition (UBCHI) + 3 nulls + ABC.",
+      "harvested_historical_keys_count": 16
+    }
+  },
+  "targets": {
+    "3339": {
+      "slug": "tna-adm223-781-191705-newyork-strong-abc",
+      "title": "TNA ADM 223/781, May 1917 (SUFFERN, New York -> Strong, Rio de Janeiro)",
+      "status": "SOLVED",
+      "cipher_family": "Western Union Telegraphic Code (Universal Edition, 1901) — unenciphered commercial codebook + plain proper names",
+      "why_mislabeled_and_unsolved_in_1917": "Listed as 'Code not identified' (URL tagged 'abc' only because the NEXT cable on the archival sheet bore the note 'abc'). The 1917 British reader mistakenly tried Clauson-Thue's A.B.C. 5th Edition (1901), which shares several Berne Official Vocabulary words with unrelated meanings (11323 Chelure='If you are legally compelled', 20624 Hardrad, 56974 Botsen='Horse hides', 93999 Polybore='76,000 rupees') but lacks COMMOTED (where the reader penciled '?' and stopped).",
+      "key_or_codebook": "Western Union Telegraphic Code (Universal Edition, 1901), Archive.org ID WesternUnionTelegraphicCode",
+      "plaintext_english": "Co-operate with Hard, Rand [& Co.]. Unless we can do better, try to deliver 1,000 tons [to/of] Fontes. Deliver to [S.S.] Hallfrid 500 tons Wigg [manganese ore], 4,000 tons Fontes [manganese ore]. Do not leave until further advised.",
+      "word_by_word_decoding": [
+        {
+          "pos": 1,
+          "cipher": "CHELURE",
+          "type": "WU_1901_codeword",
+          "wu_code": "12784",
+          "wu_word": "Chelure",
+          "meaning": "Co-operate with.",
+          "re_enc": "CHELURE",
+          "abc5_false_gloss": "11323 Chelure = 'If you are legally compelled'"
+        },
+        {
+          "pos": 2,
+          "cipher": "HARDRAND",
+          "type": "plain_proper_name",
+          "wu_code": null,
+          "wu_word": null,
+          "meaning": "Hard, Rand [& Co.] (prominent NY/Rio trading firm)",
+          "re_enc": "HARDRAND",
+          "abc5_false_gloss": "British censor misread as ABC 5th Ed 20624 Hardrad"
+        },
+        {
+          "pos": 3,
+          "cipher": "BOTSEN",
+          "type": "WU_1901_codeword",
+          "wu_code": "05097",
+          "wu_word": "Botsen",
+          "meaning": "Unless we can do better.",
+          "re_enc": "BOTSEN",
+          "abc5_false_gloss": "56974 Botsen = 'Horse hides'"
+        },
+        {
+          "pos": 4,
+          "cipher": "COMMOTED",
+          "type": "WU_1901_codeword",
+          "wu_code": "16881",
+          "wu_word": "Commoted",
+          "meaning": "Try to deliver.",
+          "re_enc": "COMMOTED",
+          "abc5_false_gloss": "Absent from ABC 5th Ed (British censor penciled '?')"
+        },
+        {
+          "pos": 5,
+          "cipher": "POLYBORE",
+          "type": "WU_1901_codeword",
+          "wu_code": "118731",
+          "wu_word": "Polybore",
+          "meaning": "1,000 tons (p. 683, Tons or Rolls, row 62)",
+          "re_enc": "POLYBORE",
+          "abc5_false_gloss": "93999 Polybore = '76,000 [Rupees]'"
+        },
+        {
+          "pos": 6,
+          "cipher": "FONTIS",
+          "type": "plain_proper_name",
+          "wu_code": null,
+          "wu_word": null,
+          "meaning": "Fontes (E. G. Fontes & Co., Rio de Janeiro manganese exporter; transcribed 'Fontis')",
+          "re_enc": "FONTIS"
+        },
+        {
+          "pos": 7,
+          "cipher": "COMMINGLE",
+          "type": "WU_1901_codeword",
+          "wu_code": "16821",
+          "wu_word": "Commingle",
+          "meaning": "Deliver to.",
+          "re_enc": "COMMINGLE"
+        },
+        {
+          "pos": 8,
+          "cipher": "HALLFRID",
+          "type": "plain_proper_name",
+          "wu_code": null,
+          "wu_word": null,
+          "meaning": "[S.S.] Hallfrid (Norwegian cargo steamer carrying Brazilian manganese ore to the U.S.)",
+          "re_enc": "HALLFRID"
+        },
+        {
+          "pos": 9,
+          "cipher": "POLYARCHUS",
+          "type": "WU_1901_codeword",
+          "wu_code": "118721",
+          "wu_word": "Polyarchus",
+          "meaning": "500 tons (p. 683, Tons or Rolls, row 52)",
+          "re_enc": "POLYARCHUS"
+        },
+        {
+          "pos": 10,
+          "cipher": "WIGG",
+          "type": "plain_proper_name",
+          "wu_code": null,
+          "wu_word": null,
+          "meaning": "Wigg (Carlos Wigg / Usina Wigg, Minas Gerais & Rio de Janeiro manganese ore producer)",
+          "re_enc": "WIGG"
+        },
+        {
+          "pos": 11,
+          "cipher": "POLYFOIL",
+          "type": "WU_1901_codeword",
+          "wu_code": "118745",
+          "wu_word": "Polyfoil",
+          "meaning": "4,000 tons (p. 683, Tons or Rolls, row 76)",
+          "re_enc": "POLYFOIL"
+        },
+        {
+          "pos": 12,
+          "cipher": "FONTIS",
+          "type": "plain_proper_name",
+          "wu_code": null,
+          "wu_word": null,
+          "meaning": "Fontes (E. G. Fontes & Co., transcribed 'Fontis')",
+          "re_enc": "FONTIS"
+        },
+        {
+          "pos": 13,
+          "cipher": "EXEDURATION",
+          "type": "WU_1901_codeword_garble",
+          "wu_code": "43277",
+          "wu_word": "Exeduratum",
+          "meaning": "Do not leave until further advised.",
+          "re_enc": "EXEDURATUM",
+          "garble_note": "Handwritten 'Exeduratum' transcribed as 'EXEDURATION' (-um -> -ion)"
+        }
+      ],
+      "re_encryption_proof": {
+        "archived_cable": "CHELURE HARDRAND BOTSEN COMMOTED POLYBORE FONTIS COMMINGLE HALLFRID POLYARCHUS WIGG POLYFOIL FONTIS EXEDURATION",
+        "re_encoded_cable": "CHELURE HARDRAND BOTSEN COMMOTED POLYBORE FONTIS COMMINGLE HALLFRID POLYARCHUS WIGG POLYFOIL FONTIS EXEDURATUM",
+        "exact_token_match": "12/13 exact + 1/13 explicit manuscript garble (EXEDURATUM -> EXEDURATION, -um misread as -ion)",
+        "historical_verification": "E. S. Suffern & Co. (NY) was a major WWI importer of Brazilian manganese ore from Rio de Janeiro; Hard, Rand & Co. was a prominent NY/Rio merchant house; Carlos Wigg (Usina Wigg) and E. G. Fontes & Co. were leading Rio/Minas Gerais manganese ore suppliers; S.S. Hallfrid was a Norwegian cargo steamer carrying ~4,500 tons (500 + 4,000 tons) of manganese ore."
+      }
+    },
+    "3096": {
+      "slug": "shd-1k686-134-19150113-df-v-ud-0807-abc",
+      "title": "SHD 1K686, January 13, 1915 (DF v UD, 0807)",
+      "status": "UNSOLVED_WALL_DIAGNOSED",
+      "ciphertext": "VPCLODEWFKECFMOIWHFONDKVXTMVYGZUOLQKCEEYMFF",
+      "length": 43,
+      "statistics": {
+        "ioc": 0.0421,
+        "ll_abc_per_char": -3.2089,
+        "solved_abc_mean_ll": -3.1243,
+        "solved_abc_std_ll": 0.06,
+        "missing_letters_25": "ABRS",
+        "s_plus_t_count": 1
+      },
+      "attacks_eliminated": [
+        "All 16 harvested 1914-1915 ABC & UBCHI keys (including Jan 5-9 BESTE FUNKERWUENSCHE K=19 and Jan 15-27 KRAFTQUELLE K=11) under exact single trans, double trans (0..12 nulls), cross-key pairs, all 15,625 period-3 Vigenere/Beaufort shifts, 10+ operator errors (inv/rev/comp/bot-up/right-align/rank-align/wcol-rrow/row-restart/by-row/by-rank/ABC-after-trans), and exhaustive +/-1 & +/-2 char garbles: 0 hits > -5.55/char.",
+        "Numba dual-space SA unknown-key single columnar transposition + ABC for K=5..17: 0 genuine German plaintexts (best noise -4.873).",
+        "Pure Vigenere (p=1..12), monoalphabetic substitution, and ABC-after-transposition: ruled out."
+      ],
+      "wall_diagnosis": "Statistical profile (no J, IoC=0.0421, LL_abc=-3.209 within 1.4 sigma) is consistent with standard ABC, but the message is only 43 letters with NO same-day depth sibling. For K=5..17 it does not solve under single-transposition ABC; for K>=18 (<=2.4 rows), a 43-char singleton hits the unicity/overfitting ceiling (SA overfits 2-letter column anagrams to -4.30 gibberish). Likely either an unknown single-transposition key of width K>=18 without depth, UBCHI+ABC double transposition with an unknown key, or multi-letter reception corruption."
+    },
+    "3097": {
+      "slug": "shd-1k686-134-19150304-hu-v-hr-1040-abc",
+      "title": "SHD 1K686, March 4, 1915 (HU v HR, 1040)",
+      "status": "UNSOLVED_WALL_DIAGNOSED",
+      "ciphertext": "RLABXFOELEKZPAUFUAMRLMAFFUMXAZMWUCEKWN",
+      "length": 38,
+      "statistics": {
+        "ioc": 0.0555,
+        "ll_abc_per_char": -3.3093,
+        "z_score_vs_abc_ll": -3.08,
+        "missing_letters_25": "DGHIQSTVY",
+        "s_plus_t_count": 0
+      },
+      "paired_with": "3098",
+      "wall_diagnosis": "See joint 3097+3098 diagnosis: 4.3-sigma statistical anomaly (ZERO S and ZERO T across 81 combined letters, p = 5.1e-5 under standard ABC) proves standard (0,1,2) ABC substitution is almost certainly NOT the substitution layer of this March 4 HR->HU pair."
+    },
+    "3098": {
+      "slug": "shd-1k686-134-19150304-hu-v-hr-1045-abc",
+      "title": "SHD 1K686, March 4, 1915 (HU v HR, 1045)",
+      "status": "UNSOLVED_WALL_DIAGNOSED",
+      "ciphertext": "AXNNBGLOLNXXLNUEGYHNIRKANVZYZDQENEWOILLRPPU",
+      "length": 43,
+      "statistics": {
+        "ioc": 0.0509,
+        "ll_abc_per_char": -3.3015,
+        "z_score_vs_abc_ll": -2.95,
+        "missing_letters_25": "CFMST",
+        "s_plus_t_count": 0
+      },
+      "paired_with": "3097",
+      "joint_3097_3098_analysis": {
+        "combined_length": 81,
+        "combined_ioc": 0.0485,
+        "combined_s_plus_t": 0,
+        "expected_s_plus_t_under_abc": 9.3,
+        "p_value_zero_s_t": 5.1e-05,
+        "historical_net_clue": "Solved Feb 21, 1915 ABC messages ask 'WAS IST HU HU HU FUER EINE STATION?' and 'WER IST HU HU?', confirming HU was a distinct/newly active station; on Mar 6, 1915, HR v HU (t_3132) used UBCHI.",
+        "benchmark_validation": "Our Numba joint dual-space SA recovered 100.0% exact K=19 key and plaintext on a real 34+60-char solved 1915 ABC pair in 0.56s (LM=-4.669) and recovered near-exact K=18 on a real 44+53-char pair in 0.52s (LM=-4.528).",
+        "attacks_eliminated": [
+          "All 16 harvested 1914-1915 ABC & UBCHI keys (including same-day Mar 4 K=18 ABC key and K=10 UBCHI key) under single trans, double trans (0..12 nulls), cross-pairs, all 15,625 period-3 Vigenere/Beaufort shifts, 10+ operator errors, and +/-1 & +/-2 char garbles.",
+          "Joint Numba SA on 3097+3098 (81 chars): standard ABC (0,1,2) K=5..25 (max -5.157); ALL 24 Caesar-shifted ABC (s,s+1,s+2) K=7..21; NONE, ABCD, ACB, CBA, AZY, BCA, CAB K=7..21; ABC-undone-first K=5..22; Joint double transposition UBCHI+ABC K=7..15 (nulls 0..3).",
+          "Individual 3097 & 3098 SA (K=5..17), pure Vigenere (p=1..12), monoalphabetic substitution, and Playfair (3097)."
+        ],
+        "wall_diagnosis": "Because transposition preserves letter frequencies, the 0-out-of-81 absence of both S and T (p=5.1e-5, >4.3 sigma from solved ABC) combined with complete elimination of all 25 shifted-ABC single transpositions (K=5..25) and K=7..15 UBCHI+ABC strongly indicates that the HR->HU pair either used a non-ABC polyalphabetic/keyed-alphabet substitution + transposition, or a different 25-letter net cipher / high-width double transposition (K>=16) that exceeds 81-char recovery without additional depth."
+      }
+    }
+  }
+}

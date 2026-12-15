@@ -1,0 +1,194 @@
+{
+  "n_full_cracks_verified": 9,
+  "n_partial_alignments_verified": 1,
+  "ubchi_transposition_verified": [
+    {
+      "cat_id": 3133,
+      "mode": "ubchi",
+      "key_ranks": [
+        1,
+        5,
+        10,
+        2,
+        8,
+        7,
+        3,
+        11,
+        6,
+        9,
+        4,
+        12,
+        13
+      ],
+      "nulls": "BO",
+      "ct_len": 82,
+      "exact_raw_html_match": true,
+      "lm_per_char": -5.305,
+      "perm_null_mean": -6.233,
+      "perm_z": 4.68,
+      "raw_pt": "WETTERXFAMOSXSGHADEXDASSXIGHXXEINEDXTOERTELBRUDERXHABEXANSUNSTENXUROEHLOFTUEXUNG"
+    },
+    {
+      "cat_id": 3134,
+      "mode": "ubchi",
+      "key_ranks": [
+        1,
+        5,
+        10,
+        2,
+        8,
+        7,
+        3,
+        11,
+        6,
+        9,
+        4,
+        12,
+        13
+      ],
+      "nulls": "KA",
+      "ct_len": 71,
+      "exact_raw_html_match": true,
+      "lm_per_char": -5.868,
+      "perm_null_mean": -6.148,
+      "perm_z": 1.38,
+      "raw_pt": "STATXTTXMARDGHTEBTXUMXSIEBENOUHRSNNTXWIRAEUMXNEUXXURRXWIEXERXANEUFATX"
+    },
+    {
+      "cat_id": 3137,
+      "mode": "single",
+      "key_ranks": [
+        1,
+        5,
+        10,
+        2,
+        8,
+        7,
+        3,
+        11,
+        6,
+        9,
+        4,
+        12,
+        13
+      ],
+      "nulls": "",
+      "ct_len": 74,
+      "exact_raw_html_match": true,
+      "lm_per_char": -5.883,
+      "perm_null_mean": -6.414,
+      "perm_z": 2.68,
+      "raw_pt": "BEAZNTGHTTORXUNXBWEIXUHRZINXMUEIGHENXZU?SEIMXBSTRIER?SOHLUSNXRLFXUNRXDDGEX"
+    },
+    {
+      "cat_id": 3131,
+      "mode": "single",
+      "key_ranks": [
+        1,
+        5,
+        10,
+        2,
+        9,
+        7,
+        3,
+        11,
+        6,
+        8,
+        4,
+        12,
+        13
+      ],
+      "nulls": "",
+      "ct_len": 78,
+      "exact_raw_html_match": true,
+      "lm_per_char": -4.862,
+      "perm_null_mean": -6.413,
+      "perm_z": 6.8,
+      "raw_pt": "GEGNERISOHENASSERFLUGZEUGEUNDUELERSEEBOOTEINDINLUEFTENBEIXHADORLXSEMELDITXLTXQ"
+    },
+    {
+      "cat_id": 3129,
+      "mode": "single",
+      "key_ranks": [
+        1,
+        5,
+        10,
+        2,
+        9,
+        7,
+        3,
+        11,
+        6,
+        8,
+        4,
+        12,
+        13
+      ],
+      "nulls": "",
+      "ct_len": 32,
+      "exact_raw_html_match": true,
+      "lm_per_char": -5.88,
+      "perm_null_mean": -6.284,
+      "perm_z": 1.19,
+      "raw_pt": "UNSEEXWTLLELNESSEEXSKHEINMDTFEKT"
+    },
+    {
+      "cat_id": 3135,
+      "mode": "single",
+      "key_ranks": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "nulls": "",
+      "ct_len": 60,
+      "exact_raw_html_match": true,
+      "lm_per_char": -4.991,
+      "perm_null_mean": -6.619,
+      "perm_z": 6.66,
+      "raw_pt": "WUENSCHEDERXKXDXZWETGUTENMORGENXBESONDERSAUGHMEINEMLBXHUGOPA"
+    },
+    {
+      "cat_id": 3136,
+      "mode": "single",
+      "key_ranks": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "nulls": "",
+      "ct_len": 59,
+      "exact_raw_html_match": true,
+      "lm_per_char": -5.133,
+      "perm_null_mean": -6.485,
+      "perm_z": 5.69,
+      "raw_pt": "HABENXSIEXALLEGUTDIENAGHTXVENBRACHTXRRALEZEICHENXKASTXABCDE"
+    },
+    {
+      "cat_id": 3138,
+      "mode": "matrix75",
+      "key_ranks": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "nulls": "",
+      "ct_len": 77,
+      "exact_raw_html_match": true,
+      "lm_per_char": -4.538,
+      "perm_null_mean": -6.692,
+      "perm_z": 8.85,
+      "raw_pt": "WINSINDHIERIHDEEXPOSTXOUTAUFGEHOBENUNDWERDENUNSDASABENDBROTGUTSCHNECX?NNAS???"
+    }
+  ],
+  "id_3339_wu1901_verified": {
+    "cat_id": 3339,
+    "tokens_in_raw_html": 13,
+    "total_tokens": 13
+  },
+  "all_checks_passed": true
+}

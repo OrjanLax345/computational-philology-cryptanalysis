@@ -1,0 +1,115 @@
+[
+  {
+    "source": "sib_abc_shd-1k686-134-19150109-sd-v-df-1100-abc.html",
+    "date": "9 January 1915",
+    "ranks1": [
+      1,
+      3,
+      14,
+      16,
+      4,
+      8,
+      17,
+      11,
+      10,
+      5,
+      13,
+      19,
+      18,
+      6,
+      12,
+      15,
+      2,
+      9,
+      7
+    ],
+    "info": "ABC field cipher, transposition key 1 3 14 16 4 8 17 11 10 5 13 19 18 6 12 15 2 9 7 (19 columns)"
+  },
+  {
+    "source": "sib_abc_shd-1k686-134-19150115-ga-v-ri-2315-abc.html",
+    "date": "15 January 1915",
+    "ranks1": [
+      5,
+      9,
+      1,
+      4,
+      10,
+      8,
+      11,
+      2,
+      6,
+      7,
+      3
+    ],
+    "info": "ABC field cipher, transposition key 5 9 1 4 10 8 11 2 6 7 3 (11 columns)"
+  },
+  {
+    "source": "sib_abc_shd-1k686-134-19150304-do-v-bf-1615-abc.html",
+    "date": "4 March 1915",
+    "ranks1": [
+      3,
+      8,
+      2,
+      4,
+      9,
+      14,
+      13,
+      7,
+      10,
+      6,
+      15,
+      1,
+      16,
+      17,
+      11,
+      5,
+      18,
+      12
+    ],
+    "info": "ABC field cipher, transposition key 3 8 2 4 9 14 13 7 10 6 15 1 16 17 11 5 18 12 (18 columns)"
+  },
+  {
+    "source": "sib_transposition_shd-1k686-134-19141001-ud-v-sd-1140-double-transposition.html",
+    "date": "1 October 1914",
+    "ranks1": [
+      20,
+      17,
+      8,
+      13,
+      15,
+      18,
+      10,
+      9,
+      5,
+      2,
+      19,
+      3,
+      6,
+      11,
+      12,
+      4,
+      1,
+      7,
+      16,
+      14
+    ],
+    "info": "\u00dcbchi, key ZUM STURM GEWEHR RECHTS (20 17 8 13 15 18 10 9 5 2 19 3 6 11 12 4 1 7 16 14), 20 columns; 4 null letters (KRUG)"
+  },
+  {
+    "source": "sib_transposition_shd-1k686-134-19150304-zb-v-bf-1745-double-transposition.html",
+    "date": "4 March 1915",
+    "ranks1": [
+      10,
+      1,
+      7,
+      4,
+      6,
+      5,
+      2,
+      9,
+      3,
+      8
+    ],
+    "info": "\u00dcbchi, key 10 1 7 4 6 5 2 9 3 8 (10 columns); three nulls"
+  }
+]

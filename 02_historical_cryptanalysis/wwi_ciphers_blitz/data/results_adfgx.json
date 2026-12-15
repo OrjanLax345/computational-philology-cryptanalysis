@@ -1,0 +1,305 @@
+{
+  "agent": "Agent 1: WWI ADFGX & ADFGVX Specialist",
+  "calibration_self_test": {
+    "status": "PASSED_100_PERCENT",
+    "verified_siblings": [
+      {
+        "id": "sib_adfgx_19180329_no5",
+        "key": "1918-03-29 (ADFGX, 19 cols)",
+        "ct_len": 78,
+        "plaintext": "ARMEEBEFEHLUEBERBRINGTOFFIZIERDESAXOXKX",
+        "lm_4g": -4.704,
+        "perm_z": 5.8,
+        "reencrypt_exact": true
+      },
+      {
+        "id": "sib_adfgx_19180329_no10",
+        "key": "1918-03-29 (ADFGX, 19 cols, 2 parts: 110+60)",
+        "ct_len": 170,
+        "plaintext": "HALBSECHSNACHMANGRIFFAUFXXCONCHYBOULOGNEXXABGESCHLAGENX | EIGKNELINIEDICKTNOERDLYXROYEXX",
+        "lm_4g": -5.374,
+        "perm_z": 7.96,
+        "reencrypt_exact": true
+      },
+      {
+        "id": "sib_adfgx_19180401_ag_lu",
+        "key": "1918-04-01 (ADFGX, 20 cols)",
+        "ct_len": 128,
+        "plaintext": "FUENFXBOMBENWERFHAMRUECKFLUGABFANGENRICHTUNGXNOYONXKOFLXACETZEHN",
+        "lm_4g": -5.344,
+        "reencrypt_exact": true
+      },
+      {
+        "id": "sib_adfgx_19180405_no1",
+        "key": "1918-04-05 (ADFGX, 19 cols)",
+        "ct_len": 82,
+        "plaintext": "STATXGEHTSECHSVORMFGEF?EHTSSTANHXTRANSAOY",
+        "lm_4g": -5.38,
+        "reencrypt_exact": true
+      },
+      {
+        "id": "sib_adfgvx_19181005_p67c",
+        "key": "1918-10-04 (ADFGVX, 22 cols)",
+        "ct_len": 60,
+        "plaintext": "TELXREISENOX1AVOM20X9XERHALTEN",
+        "lm_4g": -4.938,
+        "perm_z": 3.49,
+        "reencrypt_exact": true
+      }
+    ]
+  },
+  "summary_counts": {
+    "total_targets": 23,
+    "full_cracks": 0,
+    "verified_partial_alignments": 1,
+    "proven_key_misclassifications": 5,
+    "honest_wall_diagnoses": 17
+  },
+  "verified_partial_cracks": [
+    {
+      "id": 3117,
+      "title": "PAAA S 8, April 5, 1918 (No. 15, VI v DI)",
+      "status": "VERIFIED_PARTIAL_ALIGNMENT",
+      "cipher": "ADFGX",
+      "key_name": "1918-04-05",
+      "transposition_key": [
+        18,
+        3,
+        10,
+        6,
+        16,
+        14,
+        4,
+        5,
+        17,
+        8,
+        15,
+        11,
+        2,
+        13,
+        7,
+        1,
+        12,
+        9,
+        19
+      ],
+      "polybius_square": [
+        "DMQYH",
+        "PBZLT",
+        "WGNAR",
+        "KXFSI",
+        "UCVOE"
+      ],
+      "declared_len": 116,
+      "observed_len": 74,
+      "garbles_and_gaps_fixed": "Exact alignment at N=116 with (g0=0, g1=36 at '(couvert)', g2=0); 6 '?' in segment 1 preserved.",
+      "exact_partial_plaintext": "D?QX???T?S?CHE?????X?KS??E??E?WEL?????T?UN??R??N??XS?????S",
+      "constrained_fragments": [
+        "pos 0-3: D[HTRIE]QX (likely DIVX with 1-char Morse garble AF->Q for XF->V)",
+        "pos 9-14: S[UCVOE]CHE[HTRIE] (e.g. SUCHE[R/N] / ...TSCHE...)",
+        "pos 19-26: X[HTRIE]KS[UCVOE][PBZLT]E[QZNFV]",
+        "pos 28-33: E[KXFSI]WEL[YLASO] (e.g. WELLE)",
+        "pos 38-44: T?UN[DMQYH][UCVOE]R (e.g. ...T UND [E/O/U]R)",
+        "pos 50-57: XS[DPWKU][MBGXC][UCVOE][KXFSI][QZNFV]S"
+      ],
+      "metrics": {
+        "freq_chi2_vs_apr5": 1.4,
+        "row_col_parity_diff": 0.0285,
+        "hmm_loglik": -105.55,
+        "hmm_random_baseline": "-121.38 +/- 3.37",
+        "hmm_z_score": 4.7,
+        "likelihood_ratio_over_second_best_split": 388.0,
+        "forward_reencrypt_match": "74/74 (100.0%)"
+      },
+      "reason_not_full": "42 of 116 ciphertext letters (36.2%, including 6 consecutive transposition columns ranks 7-12) are missing, leaving 34 of 58 plaintext characters underdetermined."
+    }
+  ],
+  "major_historical_finding": {
+    "title": "Five 'corrupt' March 29, 1918 intercepts (IDs 3109, 3110, 3111, 3112, 3114) actually use a DIFFERENT, unrecovered ADFGX key",
+    "target_ids": [
+      3109,
+      3110,
+      3111,
+      3112,
+      3114
+    ],
+    "total_letters": 472,
+    "pooled_freqs": {
+      "A": 0.231,
+      "D": 0.144,
+      "F": 0.161,
+      "G": 0.201,
+      "X": 0.263
+    },
+    "solved_mar29_freqs_n2303": {
+      "A": 0.134,
+      "D": 0.267,
+      "F": 0.266,
+      "G": 0.147,
+      "X": 0.186
+    },
+    "chi2_vs_mar29_square": 143.4,
+    "p_value_vs_mar29_square": 5.4e-30,
+    "chi2_vs_uniform": 22.5,
+    "internal_homogeneity_chi2": 11.8,
+    "internal_homogeneity_df": 16,
+    "internal_homogeneity_p": 0.76,
+    "interpretation": "All five messages share a single statistically homogeneous Polybius distribution (p=0.76) that rejects the known 29 March 1918 key at p < 10^-27 (and rejects uniform codebook at p=0.00016). Early-morning timestamps (00:42 for 3109, 02:35-03:50 for 3110) and distinct station nets (DR/XD, FR/DK) indicate carryover of the unrecovered 28 March 1918 key and/or a neighboring German Army's 29 March key."
+  },
+  "diagnoses": [
+    {
+      "id": 3099,
+      "title": "Childs, October 6, 1918 (COS, POT, ASO v NKJ, p. 70 B)",
+      "cipher": "ADFGVX",
+      "status": "WALL_SEVERE_JAMMING",
+      "evidence": "Uses Oct 4-6 Polybius square (pos 0..50 = 54% F+V pure ROW; pos 52..110 = 62% A+X pure COL; seg1 optimal R/C offset=5, seg4 optimal offset=131-132). However, middle jammed stretch pos 52..130 (seg2+seg3) has pure COL distribution (R-C down to -7.91, 31 consecutive chars with 0 G's, p=0.00075) where key-1918-10-04 requires 6 ROW columns (ranks 6-11). Exhaustive hyphen-length sweeps, cyclic rotations, all 22 published keys, segment-pair offset sweeps, and RC-guided SA confirm severe middle-section jamming/corruption."
+    },
+    {
+      "id": 3100,
+      "title": "Childs, October 26, 1918 (POT v NKJ, p. 73 A)",
+      "cipher": "ADFGVX",
+      "status": "WALL_UNESTABLISHED_KEY",
+      "evidence": "Single 178-char ADFGVX intercept from unestablished key period (between Oct 4-6 and Oct 28-31). Tested against all 16 published Eastern Front ADFGVX keys with gap sweeps (0..6); zero hits."
+    },
+    {
+      "id": 3101,
+      "title": "Childs, November 6, 1918 (HVC, p. 145 A)",
+      "cipher": "ADFGVX",
+      "status": "WALL_MISSING_FIRST_PART_AND_KEY",
+      "evidence": "First part missing ('missed first part'). Although tail frequency matches key-1918-11-04 (chi2=2.1), exhaustive prefix-gap sweep g0=0..260 (plus g1=0..7) under 11-04, 11-07, 11-08, 11-01 yielded zero readable German."
+    },
+    {
+      "id": 3102,
+      "title": "Childs, November 9, 1918 (p. 170 A)",
+      "cipher": "ADFGVX",
+      "status": "WALL_UNESTABLISHED_KEY",
+      "evidence": "Single 106-char ADFGVX intercept. Swept against all 16 Eastern Front ADFGVX keys (including 11-07, 11-08, 11-10) with gap sweeps (0..6); zero hits and high chi2 >= 14.7 against all published keys."
+    },
+    {
+      "id": 3103,
+      "title": "Childs, November 15, 1918 (LP v WAU, p. 194 D)",
+      "cipher": "ADFGVX",
+      "status": "WALL_TRUNCATED_45_OF_214",
+      "evidence": "Only 45 of 214 letters intercepted (first ~2-3 columns of a 16-20 column rectangle); unsolvable without remaining ~169 letters or exact key."
+    },
+    {
+      "id": 3104,
+      "title": "Childs, November 15, 1918 (PZU v CM, p. 198 D)",
+      "cipher": "ADFGVX",
+      "status": "WALL_UNESTABLISHED_KEY",
+      "evidence": "165 of 170 letters (5 missing). Exhaustive 1/3/5/7-char gap sweeps across all Nov 13-15/16 keys (11-13a, 11-13b, 11-13c, 11-16, 11-10, 11-28) yielded zero hits; chi2 >= 12.4 against all published squares."
+    },
+    {
+      "id": 3105,
+      "title": "Childs, March 13, 1918 (C7 v UI, CHI 184)",
+      "cipher": "ADFGX",
+      "status": "WALL_UNKNOWN_KEY_INSUFFICIENT_DEPTH",
+      "evidence": "Part of 4-message March 13 cluster (3105-3108: 184+66+50+82 = 382 clean letters, homogeneous chi2=19.9 df=12). Exact DP stereotyped-header check across all 6 pairs & K=10..25 found no identical openings (max LCS=6). Calibrated multi-message 25-pair IoC SA on identical-length synthetic controls proved false keys overfit IoC to 0.0627-0.0672 (0/10 true pairs recovered) at only 4 messages (191 pairs), preventing unique transposition decoupling without more traffic."
+    },
+    {
+      "id": 3106,
+      "title": "Childs, March 13, 1918 (HM v PI, CHI 66)",
+      "cipher": "ADFGX",
+      "status": "WALL_UNKNOWN_KEY_INSUFFICIENT_DEPTH",
+      "evidence": "See ID 3105 (March 13 4-message cluster)."
+    },
+    {
+      "id": 3107,
+      "title": "Childs, March 13, 1918 (IR v DO, CHI 50)",
+      "cipher": "ADFGX",
+      "status": "WALL_UNKNOWN_KEY_INSUFFICIENT_DEPTH",
+      "evidence": "See ID 3105 (March 13 4-message cluster)."
+    },
+    {
+      "id": 3108,
+      "title": "Childs, March 13, 1918 (KR v ZS, CHI 82)",
+      "cipher": "ADFGX",
+      "status": "WALL_UNKNOWN_KEY_INSUFFICIENT_DEPTH",
+      "evidence": "See ID 3105 (March 13 4-message cluster)."
+    },
+    {
+      "id": 3109,
+      "title": "PAAA S 8, March 29, 1918 (No. 1)",
+      "cipher": "ADFGX",
+      "status": "PROVEN_DIFFERENT_UNKNOWN_KEY",
+      "evidence": "0h42 intercept, 69/74 letters. Rejects Mar 29 square (chi2=30.5); member of homogeneous Mar 29-B cluster (3109,3110,3111,3112,3114: pooled chi2=143.4 vs Mar 29, p<10^-27). Likely unrecovered 28 March 1918 key."
+    },
+    {
+      "id": 3110,
+      "title": "PAAA S 8, March 29, 1918 (No. 7, WO v NM + Nos. 6, 8)",
+      "cipher": "ADFGX",
+      "status": "PROVEN_DIFFERENT_UNKNOWN_KEY",
+      "evidence": "2h35-3h50 intercept. Rejects Mar 29 square (chi2=42.5); member of homogeneous Mar 29-B cluster (chi2_vs_pool=3.1). Likely unrecovered 28 March 1918 key."
+    },
+    {
+      "id": 3111,
+      "title": "PAAA S 8, March 29, 1918 (No. 12, DR v XD + No. 25)",
+      "cipher": "ADFGX",
+      "status": "PROVEN_DIFFERENT_UNKNOWN_KEY",
+      "evidence": "4 unique blocks of No. 25 sum to exact 84 letters of No. 12, yet all 24 block permutations (both No. 25 and No. 12 spellings) plus all 120 {ADFGX} symbol permutations fail under Mar 29 key. Rejects Mar 29 square (chi2=18.7); member of homogeneous Mar 29-B cluster (chi2_vs_pool=1.8)."
+    },
+    {
+      "id": 3112,
+      "title": "PAAA S 8, March 29, 1918 (No. 14)",
+      "cipher": "ADFGX",
+      "status": "PROVEN_DIFFERENT_UNKNOWN_KEY",
+      "evidence": "78 letters. Exhaustive 0/1/2-edit, 1-gap (k=1..30), 2-part, operator-variant, and 120-symbol-perm scans fail under Mar 29 key. Rejects Mar 29 square (chi2=17.8); member of homogeneous Mar 29-B cluster (chi2_vs_pool=0.8)."
+    },
+    {
+      "id": 3113,
+      "title": "PAAA S 8, March 29, 1918 (No. 69, WO v MU)",
+      "cipher": "ADFGX",
+      "status": "WALL_CORRUPT_SEGMENTS_AND_31PCT_MISSING",
+      "evidence": "Matches Mar 29 square (chi2=4.1), 142/206 letters across 3 segments (7 / 89 / 46). Calibrating identical 7/89/46 mask on solved Mar 29 No. 2 p1 yields z_HMM=+5.26, whereas exhaustive HMM sweep of all 2,145 (g1,g2,g3) splits across N=202..210 + g0=1..20 + hidden 5-char drops in s2 peaked at z_HMM=+3.72 (multiple-testing noise). Proves undetected internal insertions/deletions inside surviving segments on top of 31% missing text."
+    },
+    {
+      "id": 3114,
+      "title": "PAAA S 8, March 29, 1918 (No. 74, FR v DK)",
+      "cipher": "ADFGX",
+      "status": "PROVEN_DIFFERENT_UNKNOWN_KEY",
+      "evidence": "100 letters with 5 '?'. Exhaustive 4^5=1,024 gap sweeps at the 5 '?' marks, 1-gap sweeps, and operator variants fail under Mar 29 key. Strongly rejects Mar 29 square (chi2=43.5); member of homogeneous Mar 29-B cluster (chi2_vs_pool=4.8)."
+    },
+    {
+      "id": 3115,
+      "title": "PAAA S 8, March 29, 1918 (No. 78, FD v M4)",
+      "cipher": "ADFGX",
+      "status": "WALL_SHORT_CORRUPT",
+      "evidence": "35 chars (GR 7, odd length, 1 '.'). Exhaustive 1-edit, 2-edit, wide 1-gap (k=1..30), and operator-variant scans under Mar 29 key fail; too short (<=17 plaintext chars) with multiple corruptions."
+    },
+    {
+      "id": 3116,
+      "title": "PAAA S 8, April 1, 1918 (No. 1, BF v B8)",
+      "cipher": "ADFGX",
+      "status": "WALL_LIKELY_PREVIOUS_DAY_KEY",
+      "evidence": "Intercepted 0h25 on April 1 with filing time 8h21 (20:21 on March 31!), 46 letters. Only 2 F's (4.3% vs Apr 1 expected 14.6%, chi2=8.0), negative row/col parity diff (-0.0174). Exhaustive 0/1/2-edit, 1-gap (k=1..30), operator-variant, and all-22-keys scans fail. Almost certainly enciphered under unrecovered 31 March 1918 key."
+    },
+    {
+      "id": 3118,
+      "title": "PAAA S 8, April 5, 1918 (No. 16, 7I v TC)",
+      "cipher": "ADFGX",
+      "status": "WALL_CORRUPT_OR_ALT_KEY",
+      "evidence": "33 letters (odd). Negative row/col parity diff (-0.0331) against Apr 5. Exhaustive 1-edit, 2-edit, 1-gap (k=1..30), 120-perm, operator-variant, and all-22-keys scans fail. Pooled 3118-3121 diverges from Apr 5 square (chi2=13.6, p=0.0087)."
+    },
+    {
+      "id": 3119,
+      "title": "PAAA S 8, April 5, 1918 (No. 27, VR v NF)",
+      "cipher": "ADFGX",
+      "status": "WALL_SHORT_CORRUPT_OR_ALT_KEY",
+      "evidence": "Only 22 letters (11 plaintext chars), group 1 truncated ('AGD'), negative row/col parity diff (-0.0456). Exhaustive 0/1/2-edit, 1-gap, and operator-variant scans fail."
+    },
+    {
+      "id": 3120,
+      "title": "PAAA S 8, April 5, 1918 (No. 28)",
+      "cipher": "ADFGX",
+      "status": "WALL_CORRUPT_OR_ALT_KEY",
+      "evidence": "75 letters (odd) with 5 '?'. Negative row/col parity diff (-0.0412). Exhaustive 1-edit, wide 1-gap (k=1..30), all 4^5=1,024 gap sweeps at the 5 '?' marks, 120-perm, and all-22-keys scans fail."
+    },
+    {
+      "id": 3121,
+      "title": "PAAA S 8, April 5, 1918 (No. 33, IK v BW)",
+      "cipher": "ADFGX",
+      "status": "WALL_LIKELY_PREVIOUS_DAY_KEY",
+      "evidence": "56 letters, intercepted 8h22 with filing time 2110 (21:10 on April 4!). Strongest negative row/col parity diff (-0.0748) against Apr 5. Exhaustive 0/1/2-edit, 1-gap (k=1..30), 120-perm, operator-variant, and all-22-keys scans fail. Likely unrecovered 4 April 1918 key."
+    }
+  ]
+}

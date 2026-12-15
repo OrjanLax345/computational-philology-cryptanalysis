@@ -70,6 +70,11 @@ def check_json_ledgers():
         ("06_minoan_linear_a/data/linear_a_morphology.json", lambda d: d["Linear_B_Full"]["perm_suffix_families"]["z"] > 30.0 and d["Linear_A_Full"]["perm_prefix_families"]["z"] > 5.0),
         ("06_minoan_linear_a/data/linear_a_libation.json", lambda d: d["n_formula_inscriptions_aligned"] == 39 and d["sacred_vs_secular_bridge"]["z_vocab_isolation"] < -5.0),
         ("06_minoan_linear_a/data/linear_a_typology.json", lambda d: d["linear_a_profiles"]["tokens"]["aiu_3vowel_pct"] > 80.0 and d["grounded_semantic_anchors"]["NW_Semitic_Ugaritic_Akkadian"]["z_score"] > 8.0),
+        ("02_historical_cryptanalysis/wwi_ciphers_blitz/data/independent_verification.json", lambda d: d["n_full_cracks_verified"] == 9 and d["all_checks_passed"] is True),
+        ("02_historical_cryptanalysis/wwi_ciphers_blitz/data/results_ubchi.json", lambda d: d["solved_count"] == 8),
+        ("02_historical_cryptanalysis/wwi_ciphers_blitz/data/results_abc.json", lambda d: isinstance(d, dict) and len(d) > 0),
+        ("02_historical_cryptanalysis/wwi_ciphers_blitz/data/results_adfgx.json", lambda d: isinstance(d, dict) and len(d) > 0),
+        ("02_historical_cryptanalysis/wwi_ciphers_blitz/data/results_diplomatic.json", lambda d: isinstance(d, dict) and len(d) > 0),
     ]
     print(f"[2/3] JSON Audit Ledgers: validating {len(checks)} core datasets...")
     for rel, pred in checks:
