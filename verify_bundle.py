@@ -80,6 +80,12 @@ def check_json_ledgers():
         ("02_historical_cryptanalysis/wwi_ciphers_wave2/data/results_ura_1914.json", lambda d: isinstance(d, dict) and len(d) > 0),
         ("02_historical_cryptanalysis/wwi_ciphers_wave2/data/results_east_africa_vb.json", lambda d: isinstance(d, dict) and len(d) > 0),
         ("02_historical_cryptanalysis/wwi_ciphers_wave2/data/results_chapultepec_vdt.json", lambda d: isinstance(d, dict) and len(d) > 0),
+        ("02_historical_cryptanalysis/wwi_ciphers_wave3/data/independent_wave3_verification.json", lambda d: d["OVERALL_VERIFICATION_PASS"] is True and d["1_kuk_superencipherment"]["total_tables_recovered"] == 24 and d["1_kuk_superencipherment"]["zero_fixed_point_contradictions_across_240_constraints"] is True),
+        ("02_historical_cryptanalysis/wwi_ciphers_wave3/data/kuk_1915_unmasked.json", lambda d: len(d["unmasked_1915"]) == 7 and len(d["tables_true_to_cipher"]) >= 19),
+        ("02_historical_cryptanalysis/wwi_ciphers_wave3/data/results_bulgarian_kuk_soviet.json", lambda d: isinstance(d, dict) and len(d) > 0),
+        ("02_historical_cryptanalysis/wwi_ciphers_wave3/data/results_afb_stockholm.json", lambda d: isinstance(d, dict) and len(d) > 0),
+        ("02_historical_cryptanalysis/wwi_ciphers_wave3/data/results_ottoman.json", lambda d: isinstance(d, dict) and len(d) > 0),
+        ("02_historical_cryptanalysis/wwi_ciphers_wave3/data/results_shanghai_alachi.json", lambda d: isinstance(d, dict) and len(d) > 0),
     ]
     print(f"[2/3] JSON Audit Ledgers: validating {len(checks)} core datasets...")
     for rel, pred in checks:

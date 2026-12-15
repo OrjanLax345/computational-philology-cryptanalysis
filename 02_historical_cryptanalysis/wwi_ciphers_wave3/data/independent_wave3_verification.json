@@ -1,0 +1,804 @@
+{
+  "campaign": "WWI Wave 3 Independent Coordinator Verification Gate",
+  "1_kuk_superencipherment": {
+    "total_tables_recovered": 24,
+    "all_24_tables_strict_derangements": true,
+    "zero_fixed_point_contradictions_across_240_constraints": true,
+    "missing_digit_per_column_across_24_tables": {
+      "0": [
+        0
+      ],
+      "1": [
+        1
+      ],
+      "2": [
+        2
+      ],
+      "3": [
+        3
+      ],
+      "4": [
+        4,
+        8
+      ],
+      "5": [
+        5
+      ],
+      "6": [
+        6
+      ],
+      "7": [
+        7
+      ],
+      "8": [
+        8
+      ],
+      "9": [
+        9
+      ]
+    },
+    "forward_reencryption_1915": {
+      "7284": {
+        "raw_html": "t_7284_paaa-rz201-20021-a30996-kuk.html",
+        "n_groups": 109,
+        "raw_toks_total": 111,
+        "match_offset": 2,
+        "exact_matches": 109,
+        "pct": 100.0,
+        "pass": true
+      },
+      "7285": {
+        "raw_html": "t_7285_paaa-rz201-20023-a31870-kuk.html",
+        "n_groups": 155,
+        "raw_toks_total": 158,
+        "match_offset": 3,
+        "exact_matches": 155,
+        "pct": 100.0,
+        "pass": true
+      },
+      "7286": {
+        "raw_html": "t_7286_paaa-rz201-20025-a32487-kuk.html",
+        "n_groups": 120,
+        "raw_toks_total": 123,
+        "match_offset": 3,
+        "exact_matches": 120,
+        "pct": 100.0,
+        "pass": true
+      },
+      "7287": {
+        "raw_html": "t_7287_paaa-rz201-20026-a33213-kuk.html",
+        "n_groups": 145,
+        "raw_toks_total": 147,
+        "match_offset": 2,
+        "exact_matches": 145,
+        "pct": 100.0,
+        "pass": true
+      },
+      "7288": {
+        "raw_html": "t_7288_paaa-rz201-20028-a33973-kuk.html",
+        "n_groups": 185,
+        "raw_toks_total": 188,
+        "match_offset": 3,
+        "exact_matches": 185,
+        "pct": 100.0,
+        "pass": true
+      },
+      "3622": {
+        "raw_html": "t_3622_barch-rm5-2409-f481-kuk.html",
+        "n_groups": 101,
+        "raw_toks_total": 102,
+        "match_offset": 1,
+        "exact_matches": 101,
+        "pct": 100.0,
+        "pass": true
+      },
+      "3623": {
+        "raw_html": "t_3623_barch-rm5-2410-f41-kuk.html",
+        "n_groups": 150,
+        "raw_toks_total": 151,
+        "match_offset": 1,
+        "exact_matches": 150,
+        "pct": 100.0,
+        "pass": true
+      }
+    },
+    "total_groups_verified_100pct": "1352/1352",
+    "lomo_1915_segments": [
+      {
+        "mid": "7284",
+        "seg": [
+          0,
+          109
+        ],
+        "table": "K08",
+        "hits": 46,
+        "n": 109,
+        "exp": 3.08,
+        "z": 24.79
+      },
+      {
+        "mid": "7285",
+        "seg": [
+          0,
+          31
+        ],
+        "table": "K09",
+        "hits": 23,
+        "n": 31,
+        "exp": 0.85,
+        "z": 24.42
+      },
+      {
+        "mid": "7285",
+        "seg": [
+          31,
+          54
+        ],
+        "table": "K10",
+        "hits": 14,
+        "n": 23,
+        "exp": 0.63,
+        "z": 17.11
+      },
+      {
+        "mid": "7285",
+        "seg": [
+          54,
+          97
+        ],
+        "table": "K11",
+        "hits": 18,
+        "n": 43,
+        "exp": 1.17,
+        "z": 15.75
+      },
+      {
+        "mid": "7285",
+        "seg": [
+          97,
+          155
+        ],
+        "table": "K12",
+        "hits": 15,
+        "n": 58,
+        "exp": 1.58,
+        "z": 10.81
+      },
+      {
+        "mid": "7286",
+        "seg": [
+          0,
+          120
+        ],
+        "table": "K13",
+        "hits": 62,
+        "n": 120,
+        "exp": 3.43,
+        "z": 32.08
+      },
+      {
+        "mid": "7287",
+        "seg": [
+          0,
+          28
+        ],
+        "table": "K14",
+        "hits": 17,
+        "n": 28,
+        "exp": 0.79,
+        "z": 18.51
+      },
+      {
+        "mid": "7287",
+        "seg": [
+          28,
+          61
+        ],
+        "table": "K01",
+        "hits": 21,
+        "n": 33,
+        "exp": 0.93,
+        "z": 21.1
+      },
+      {
+        "mid": "7287",
+        "seg": [
+          61,
+          115
+        ],
+        "table": "K15",
+        "hits": 28,
+        "n": 54,
+        "exp": 1.52,
+        "z": 21.77
+      },
+      {
+        "mid": "7287",
+        "seg": [
+          115,
+          145
+        ],
+        "table": "K16",
+        "hits": 13,
+        "n": 30,
+        "exp": 0.85,
+        "z": 13.4
+      },
+      {
+        "mid": "7288",
+        "seg": [
+          0,
+          18
+        ],
+        "table": "K16",
+        "hits": 8,
+        "n": 18,
+        "exp": 0.48,
+        "z": 10.95
+      },
+      {
+        "mid": "7288",
+        "seg": [
+          18,
+          49
+        ],
+        "table": "K17",
+        "hits": 17,
+        "n": 31,
+        "exp": 0.83,
+        "z": 17.95
+      },
+      {
+        "mid": "7288",
+        "seg": [
+          49,
+          81
+        ],
+        "table": "K18",
+        "hits": 20,
+        "n": 32,
+        "exp": 0.86,
+        "z": 20.91
+      },
+      {
+        "mid": "7288",
+        "seg": [
+          81,
+          129
+        ],
+        "table": "K19",
+        "hits": 22,
+        "n": 48,
+        "exp": 1.29,
+        "z": 18.47
+      },
+      {
+        "mid": "7288",
+        "seg": [
+          129,
+          185
+        ],
+        "table": "K20",
+        "hits": 26,
+        "n": 56,
+        "exp": 1.51,
+        "z": 20.23
+      },
+      {
+        "mid": "3622",
+        "seg": [
+          0,
+          40
+        ],
+        "table": "K01",
+        "hits": 25,
+        "n": 40,
+        "exp": 1.17,
+        "z": 22.38
+      },
+      {
+        "mid": "3622",
+        "seg": [
+          40,
+          101
+        ],
+        "table": "K02",
+        "hits": 30,
+        "n": 61,
+        "exp": 1.78,
+        "z": 21.46
+      },
+      {
+        "mid": "3623",
+        "seg": [
+          0,
+          62
+        ],
+        "table": "K03",
+        "hits": 34,
+        "n": 62,
+        "exp": 1.72,
+        "z": 24.96
+      },
+      {
+        "mid": "3623",
+        "seg": [
+          62,
+          117
+        ],
+        "table": "K04",
+        "hits": 24,
+        "n": 55,
+        "exp": 1.53,
+        "z": 18.45
+      },
+      {
+        "mid": "3623",
+        "seg": [
+          117,
+          150
+        ],
+        "table": "K05",
+        "hits": 16,
+        "n": 33,
+        "exp": 0.92,
+        "z": 15.99
+      }
+    ],
+    "lomo_min_z": 10.81,
+    "lomo_max_z": 32.08,
+    "change_key_boundary_hits": {
+      "11238": 10,
+      "18756": 2,
+      "2751": 1,
+      "other": []
+    },
+    "vocab_1915_unique": 629,
+    "oos_1918_verification": {
+      "4043": {
+        "raw_html": "t_4043_paaa-rz201-20279-a52613-kiew-kuk.html",
+        "n_groups": 54,
+        "table": "K07",
+        "true_to_cipher": [
+          1,
+          5,
+          3,
+          9,
+          7,
+          4,
+          0,
+          8,
+          2,
+          6
+        ],
+        "convention": "given_was_true_to_cipher",
+        "oos_hits_vs_1915": 18,
+        "expected": 1.7,
+        "z_score": 12.71,
+        "exact_forward_reenc": true,
+        "pass": true
+      },
+      "4042": {
+        "raw_html": "t_4042_paaa-rz201-20274-a29652-moskau-kuk.html",
+        "n_groups": 135,
+        "table": "K06",
+        "true_to_cipher": [
+          1,
+          0,
+          8,
+          5,
+          7,
+          6,
+          9,
+          4,
+          2,
+          3
+        ],
+        "convention": "given_was_true_to_cipher",
+        "oos_hits_vs_1915": 28,
+        "expected": 4.25,
+        "z_score": 11.71,
+        "exact_forward_reenc": true,
+        "pass": true,
+        "hits_0_70_under_K06": 8,
+        "hits_70_end_under_K06": "20/65",
+        "z_70_end": 12.76,
+        "best_alt_derangement_0_70": {
+          "hits": 14,
+          "z": 8.08,
+          "cipher_to_true": [
+            8,
+            4,
+            7,
+            9,
+            5,
+            2,
+            0,
+            3,
+            1,
+            6
+          ]
+        }
+      }
+    },
+    "id_4041_x4_layer": {
+      "raw_html": "t_4041_paaa-rz201-20262-stockholm320-322-kuk.html",
+      "mult4_count": 65,
+      "total_5dig": 65,
+      "non_mult4": [],
+      "div4_range": [
+        257,
+        19389
+      ],
+      "exact_forward_reenc": true
+    },
+    "bonus_crack_id_3209_unidentified": {
+      "raw_html": "t_3209_nara-rg59-m336-r73-0453-unidentified.html",
+      "n_groups_total": 321,
+      "n_groups_unmasked_4_segments": 198,
+      "exact_forward_reenc_4_segments": "198/198",
+      "segments": [
+        {
+          "table": "K21",
+          "range": [
+            49,
+            84
+          ],
+          "n_groups": 35,
+          "true_to_cipher": [
+            9,
+            4,
+            7,
+            2,
+            5,
+            0,
+            1,
+            8,
+            3,
+            6
+          ],
+          "is_strict_derangement": true,
+          "oos_hits_vs_1915": 15,
+          "expected": 1.1,
+          "z_score": 13.46,
+          "ends_on_11238": true,
+          "exact_forward_reenc": true
+        },
+        {
+          "table": "K22",
+          "range": [
+            84,
+            126
+          ],
+          "n_groups": 42,
+          "true_to_cipher": [
+            7,
+            0,
+            6,
+            1,
+            3,
+            8,
+            4,
+            5,
+            9,
+            2
+          ],
+          "is_strict_derangement": true,
+          "oos_hits_vs_1915": 15,
+          "expected": 1.32,
+          "z_score": 12.09,
+          "ends_on_11238": true,
+          "exact_forward_reenc": true
+        },
+        {
+          "table": "K23",
+          "range": [
+            126,
+            182
+          ],
+          "n_groups": 56,
+          "true_to_cipher": [
+            3,
+            5,
+            1,
+            9,
+            2,
+            6,
+            7,
+            8,
+            4,
+            0
+          ],
+          "is_strict_derangement": true,
+          "oos_hits_vs_1915": 17,
+          "expected": 1.76,
+          "z_score": 11.67,
+          "ends_on_11238": true,
+          "exact_forward_reenc": true
+        },
+        {
+          "table": "K24",
+          "range": [
+            211,
+            276
+          ],
+          "n_groups": 65,
+          "true_to_cipher": [
+            8,
+            2,
+            9,
+            7,
+            0,
+            4,
+            5,
+            3,
+            6,
+            1
+          ],
+          "is_strict_derangement": true,
+          "oos_hits_vs_1915": 22,
+          "expected": 2.04,
+          "z_score": 14.18,
+          "ends_on_11238": true,
+          "exact_forward_reenc": true
+        }
+      ],
+      "split_half_oos_K24_211_276": {
+        "L_to_R": "10/33 (match=True, z=+8.32sigma)",
+        "R_to_L": "12/33 (match=True, z=+9.11sigma)"
+      },
+      "split_half_oos_K22_84_126": {
+        "R_to_L": "7/21 (match=True, z=+7.91sigma)"
+      }
+    },
+    "PASS": true
+  },
+  "2_bulgarian_transposition_and_313xx": {
+    "oct1918_total_5dig": 128,
+    "oct1918_pos1_in_0_4": 128,
+    "p_pos1": 2.938735877055719e-39,
+    "exact_forward_reenc": true,
+    "unpermuted_range": [
+      "01552",
+      "48868"
+    ],
+    "unp_483_unique": [
+      "48314",
+      "48336",
+      "48342",
+      "48355",
+      "48364",
+      "48367",
+      "48376",
+      "48383",
+      "48390"
+    ],
+    "bern_483_unique": [
+      "48314",
+      "48336",
+      "48342",
+      "48390"
+    ],
+    "shared_483": [
+      "48314",
+      "48336",
+      "48342",
+      "48390"
+    ],
+    "may_jul_1918_313xx_total": 91,
+    "may_jul_1918_313xx_odd": 91,
+    "p_odd": 4.0389678347315804e-28,
+    "PASS": true
+  },
+  "3_aug4_1918_bogus_forgery": {
+    "ids": [
+      "3394",
+      "3395",
+      "3396",
+      "3397",
+      "3398",
+      "3399",
+      "2978"
+    ],
+    "per_message": {
+      "3394": {
+        "n_groups": 18,
+        "n_digits": 76,
+        "count_2": 6
+      },
+      "3395": {
+        "n_groups": 30,
+        "n_digits": 131,
+        "count_2": 1
+      },
+      "3396": {
+        "n_groups": 8,
+        "n_digits": 35,
+        "count_2": 0
+      },
+      "3397": {
+        "n_groups": 25,
+        "n_digits": 120,
+        "count_2": 4
+      },
+      "3398": {
+        "n_groups": 13,
+        "n_digits": 58,
+        "count_2": 0
+      },
+      "3399": {
+        "n_groups": 45,
+        "n_digits": 211,
+        "count_2": 3
+      },
+      "2978": {
+        "n_groups": 12,
+        "n_digits": 55,
+        "count_2": 3
+      }
+    },
+    "total_digits": 686,
+    "digit_counts": {
+      "0": 43,
+      "1": 101,
+      "2": 17,
+      "3": 91,
+      "4": 70,
+      "5": 63,
+      "6": 81,
+      "7": 90,
+      "8": 55,
+      "9": 75
+    },
+    "chi2_df9": 83.68,
+    "chi2_mc_z": 17.45,
+    "digit_2_count": 17,
+    "digit_2_pct": 2.48,
+    "digit_2_mc_z": -6.56,
+    "asc_rolls_45_to_89": 72,
+    "asc_rolls_mc_z": 6.43,
+    "adj_equal_count": 50,
+    "adj_equal_mc_z": -2.38,
+    "PASS": true
+  },
+  "4_christiania_relay_coupling": {
+    "n_all_4_5_tokens": 622,
+    "n_5dig": 581,
+    "leading_zeros": 0,
+    "p0_equals_5": 200,
+    "p0_minus_p2_eq_1": {
+      "count": 234,
+      "col_shuf_exp": 95.12,
+      "col_shuf_z": 16.63
+    },
+    "ab_minus_cd_eq_11": {
+      "count": 71,
+      "col_shuf_exp": 12.94,
+      "col_shuf_z": 16.47
+    },
+    "all_5_distinct": {
+      "count": 355,
+      "col_shuf_exp": 181.72,
+      "col_shuf_z": 16.03
+    },
+    "shared_3384_3385": 19,
+    "shared_3384_3387": 15,
+    "PASS": true
+  },
+  "5_ottoman_forensics": {
+    "id_4092": {
+      "n_5dig": 555,
+      "unique_5dig": 176,
+      "ioc5": 0.022337,
+      "zeros_in_pos_0_to_3": "0/2220",
+      "de34_occurrences": 259,
+      "de34_pct": 46.7,
+      "full_stop_44937_count": 13,
+      "6xxxx_odd_d4": "30/30",
+      "77_79xxx_even_d4": "24/24",
+      "77_89xxx_even_d4": "52/53 (sole odd is 82939, de=39)"
+    },
+    "bahriye_3636_3641": {
+      "shared_4dig_count": 12,
+      "shared_4dig": [
+        "0628",
+        "0642",
+        "0756",
+        "1077",
+        "1093",
+        "1273",
+        "1885",
+        "2750",
+        "5894",
+        "7352",
+        "7635",
+        "8087"
+      ],
+      "identical_4group_opening": true,
+      "opening": [
+        "1885",
+        "1273",
+        "8087",
+        "0756"
+      ]
+    },
+    "madrid_4057_switch": {
+      "grp10": "4995",
+      "grp11": "8931",
+      "verified_switch_pair": true
+    },
+    "PASS": true
+  },
+  "6_luxburg_shanghai_hintze_finnish_afb_soviet": {
+    "luxburg_3368": {
+      "total_digits": 710,
+      "prefix": "23",
+      "top4_phase_counts": {
+        "2": 18
+      },
+      "p_phase2_exact": 1.4551915228366852e-11,
+      "pass": true
+    },
+    "luxburg_3369_3370": {
+      "d0_3369": [
+        "1",
+        "4"
+      ],
+      "d0_3369_minus_10000": [
+        "0",
+        "3"
+      ],
+      "d0_3370": [
+        "0",
+        "3",
+        "5"
+      ],
+      "pass": true
+    },
+    "shanghai_dab": {
+      "dab_3351": true,
+      "bank_3347": true,
+      "pass": true
+    },
+    "hintze_new_glosses": {
+      "dollar_6279_0986_msgs": [
+        "2986",
+        "3002",
+        "3003"
+      ],
+      "waggon_8397_msgs": [
+        "2988",
+        "2993"
+      ],
+      "pass": true
+    },
+    "finnish_4095": {
+      "n_5dig": 173,
+      "unique_5dig": 138,
+      "unique_3dig_prefixes": 73,
+      "prefix_ioc": 0.01227,
+      "mc_z": 34.6,
+      "pass": true
+    },
+    "afb_3155_3174": {
+      "n_4char_tokens": 380,
+      "unique_4char_tokens": 340,
+      "greek_chars": 131,
+      "total_chars": 1520,
+      "greek_pct": 8.62
+    },
+    "soviet_3585_3586": {
+      "shared_12dig_tail": true,
+      "shared_8dig_tail": true,
+      "pass": true
+    },
+    "wiedenfeld_00951": {
+      "n_body_groups": 79,
+      "pos1_equals_5": 30,
+      "pct": 38.0,
+      "pass": true
+    },
+    "PASS": true
+  },
+  "OVERALL_VERIFICATION_PASS": true
+}

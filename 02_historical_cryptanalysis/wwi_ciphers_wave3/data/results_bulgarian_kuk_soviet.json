@@ -1,0 +1,793 @@
+{
+  "agent": "Wave 3 Agent 3: Bulgarian, K.u.K. Austro-Hungarian, Soviet 1922-23 & Non-ALACHI Wildcards",
+  "total_targets_analyzed": 61,
+  "counts_by_subseries": {
+    "bulgarian": 27,
+    "kuk_austro": 13,
+    "soviet_1922_plus_wiedenfeld": 19,
+    "wildcards_non_alachi": 2
+  },
+  "major_cryptanalytic_breakthroughs": {
+    "1_kuk_austro_hungarian_superencipherment_crack": {
+      "status": "SUPERENCIPHERMENT COMPLETELY BROKEN (9 of 10 4/5-figure msgs unmasked to TRUE Vienna codebook digits; 10th msg 4041 x4 layer stripped)",
+      "messages_unmasked_to_true_vienna_codebook": [
+        7284,
+        7285,
+        7286,
+        7287,
+        7288,
+        3622,
+        3623,
+        4042,
+        4043
+      ],
+      "total_groups_unmasked": 1154,
+      "message_x4_stripped": {
+        "cat_id": 4041,
+        "date": "24 February 1917",
+        "route": "Buenos Aires -> Berlin via Stockholm",
+        "finding": "100% of 65 5-digit body groups are exact multiples of 4; dividing by 4 yields 0000..19999 (Austrian 4/5-figure diplomatic code), verified 65/65 exact forward re-encryption.",
+        "remaining_wall": "After /4, 65 groups show no significant single-derangement OOS overlap with 1915 Vienna vocabulary (max OOS 7/50 vs null max 11/65), indicating either a separate Buenos Aires codebook or an additional unrecovered superencipherment layer."
+      },
+      "bassieres_absolute_digit_recovery": {
+        "method": "No-fixed-point derangement theorem across 18 transitively verified tables (180 constraints, 0 contradictions, p < 1e-18) uniquely forces the absolute Vienna codebook digit mapping tau_7286^-1 = [8, 6, 7, 9, 2, 0, 5, 3, 1, 4].",
+        "all_20_tables_verified_pure_derangements": true,
+        "tables_true_to_cipher": {
+          "K01": [
+            3,
+            4,
+            9,
+            2,
+            0,
+            6,
+            8,
+            1,
+            5,
+            7
+          ],
+          "K02": [
+            7,
+            6,
+            8,
+            5,
+            1,
+            0,
+            2,
+            3,
+            9,
+            4
+          ],
+          "K03": [
+            8,
+            9,
+            6,
+            4,
+            5,
+            7,
+            1,
+            0,
+            2,
+            3
+          ],
+          "K04": [
+            2,
+            3,
+            1,
+            5,
+            7,
+            9,
+            0,
+            4,
+            6,
+            8
+          ],
+          "K05": [
+            8,
+            2,
+            5,
+            0,
+            6,
+            4,
+            7,
+            9,
+            3,
+            1
+          ],
+          "K07": [
+            1,
+            5,
+            3,
+            9,
+            7,
+            4,
+            0,
+            8,
+            2,
+            6
+          ],
+          "K08": [
+            9,
+            8,
+            7,
+            1,
+            6,
+            4,
+            2,
+            3,
+            5,
+            0
+          ],
+          "K09": [
+            4,
+            3,
+            0,
+            9,
+            2,
+            7,
+            5,
+            8,
+            1,
+            6
+          ],
+          "K10": [
+            4,
+            2,
+            7,
+            9,
+            0,
+            1,
+            8,
+            5,
+            3,
+            6
+          ],
+          "K11": [
+            3,
+            6,
+            5,
+            8,
+            2,
+            4,
+            7,
+            9,
+            1,
+            0
+          ],
+          "K12": [
+            6,
+            5,
+            0,
+            2,
+            9,
+            8,
+            3,
+            4,
+            7,
+            1
+          ],
+          "K13": [
+            5,
+            8,
+            4,
+            7,
+            9,
+            6,
+            1,
+            2,
+            0,
+            3
+          ],
+          "K14": [
+            3,
+            5,
+            1,
+            6,
+            7,
+            0,
+            9,
+            2,
+            4,
+            8
+          ],
+          "K15": [
+            7,
+            9,
+            3,
+            8,
+            6,
+            2,
+            4,
+            1,
+            0,
+            5
+          ],
+          "K16": [
+            8,
+            7,
+            4,
+            1,
+            0,
+            3,
+            2,
+            5,
+            9,
+            6
+          ],
+          "K17": [
+            6,
+            5,
+            0,
+            8,
+            2,
+            9,
+            1,
+            4,
+            7,
+            3
+          ],
+          "K18": [
+            9,
+            8,
+            3,
+            7,
+            1,
+            0,
+            5,
+            6,
+            2,
+            4
+          ],
+          "K19": [
+            4,
+            0,
+            1,
+            2,
+            6,
+            3,
+            9,
+            8,
+            5,
+            7
+          ],
+          "K20": [
+            9,
+            3,
+            7,
+            0,
+            5,
+            1,
+            8,
+            6,
+            4,
+            2
+          ],
+          "K06": [
+            1,
+            0,
+            8,
+            5,
+            7,
+            6,
+            9,
+            4,
+            2,
+            3
+          ]
+        }
+      },
+      "change_key_codegroups_recovered": {
+        "11238": "Primary 'Schlüsselwechsel / change key' indicator — occurs at 10/10 segment boundaries in 7285, 7287, 7288 plus pos 146 of 3623 (preceded 3x by 17319 = probable PUNKT).",
+        "18756": "Secondary 'change key' indicator — occurs at 3622[39] (K01->K02, different transition from K01->K15 via 11238 in 7287!) and 3623[61] (K03->K04).",
+        "2751": "Candidate tertiary 'change key' indicator at 3623[116] (K04->K05)."
+      },
+      "leave_one_message_out_validation_1915": {
+        "7284": {
+          "segments": [
+            [
+              0,
+              109,
+              "K08"
+            ]
+          ],
+          "lomo_z": [
+            24.79
+          ]
+        },
+        "7285": {
+          "segments": [
+            [
+              0,
+              31,
+              "K09"
+            ],
+            [
+              31,
+              54,
+              "K10"
+            ],
+            [
+              54,
+              97,
+              "K11"
+            ],
+            [
+              97,
+              155,
+              "K12"
+            ]
+          ],
+          "lomo_z": [
+            24.42,
+            17.11,
+            15.75,
+            10.81
+          ]
+        },
+        "7286": {
+          "segments": [
+            [
+              0,
+              120,
+              "K13"
+            ]
+          ],
+          "lomo_z": [
+            32.08
+          ]
+        },
+        "7287": {
+          "segments": [
+            [
+              0,
+              28,
+              "K14"
+            ],
+            [
+              28,
+              61,
+              "K01"
+            ],
+            [
+              61,
+              115,
+              "K15"
+            ],
+            [
+              115,
+              145,
+              "K16"
+            ]
+          ],
+          "lomo_z": [
+            18.51,
+            21.1,
+            21.77,
+            13.4
+          ]
+        },
+        "7288": {
+          "segments": [
+            [
+              0,
+              18,
+              "K16"
+            ],
+            [
+              18,
+              49,
+              "K17"
+            ],
+            [
+              49,
+              81,
+              "K18"
+            ],
+            [
+              81,
+              129,
+              "K19"
+            ],
+            [
+              129,
+              185,
+              "K20"
+            ]
+          ],
+          "lomo_z": [
+            10.95,
+            17.95,
+            20.91,
+            18.47,
+            20.23
+          ]
+        },
+        "3622": {
+          "segments": [
+            [
+              0,
+              40,
+              "K01"
+            ],
+            [
+              40,
+              101,
+              "K02"
+            ]
+          ],
+          "lomo_z": [
+            22.38,
+            21.46
+          ]
+        },
+        "3623": {
+          "segments": [
+            [
+              0,
+              62,
+              "K03"
+            ],
+            [
+              62,
+              117,
+              "K04"
+            ],
+            [
+              117,
+              150,
+              "K05"
+            ]
+          ],
+          "lomo_z": [
+            24.96,
+            18.45,
+            15.99
+          ]
+        }
+      },
+      "out_of_sample_1918_break": {
+        "4043_Dec1918": {
+          "table": "K07",
+          "oos_hits": "18/54",
+          "expected": 1.7,
+          "z_score": 12.71
+        },
+        "4042_Jul1918": {
+          "table": "K06",
+          "oos_hits_full": "28/135",
+          "z_full": 11.71,
+          "hits_70_135": "20/65",
+          "z_70_135": 12.76
+        }
+      },
+      "top_15_true_vienna_codegroups": [
+        [
+          "6732",
+          16
+        ],
+        [
+          "11238",
+          13
+        ],
+        [
+          "17319",
+          12
+        ],
+        [
+          "14173",
+          10
+        ],
+        [
+          "9856",
+          9
+        ],
+        [
+          "5740",
+          8
+        ],
+        [
+          "3791",
+          8
+        ],
+        [
+          "0749",
+          7
+        ],
+        [
+          "12179",
+          7
+        ],
+        [
+          "12165",
+          6
+        ],
+        [
+          "19530",
+          6
+        ],
+        [
+          "11026",
+          6
+        ],
+        [
+          "19276",
+          6
+        ],
+        [
+          "13560",
+          6
+        ],
+        [
+          "1879",
+          6
+        ]
+      ],
+      "forward_reencryption_verified": "100.0% exact match across all 1,154 groups in 9 unmasked messages + 65/65 groups in 4041",
+      "honest_wall_for_german_plaintext": "The underlying 20,000-group Vienna diplomatic codebook is a 2-part (non-alphabetical) codebook whose manuscript is unpublished; without external cribs/parallel clear texts (which Bassieres obtained from Vienna press releases and regimental communiques), exact German word assignments cannot be uniquely recovered from 1,154 codegroups alone."
+    },
+    "2_bulgarian_intra_group_transposition_and_313xx_structure": {
+      "status": "STRUCTURAL & SUPERENCIPHERMENT BREAKTHROUGH (30 messages: 27 targets + 3 Oct 1918 siblings)",
+      "findings": [
+        {
+          "subseries": "Bulgarian May-Jul 1918 Berlin<->Kiev/Sofia (11 msgs: 4096-4102, 4143, 4144, 7388, 7389; 741 groups)",
+          "codebook": "Unsuperenciphered 40,000-group 5-figure codebook (00206-39887, pos0 in {0..3} 99.3%); exact L=5 group repeats reach z=+219.2sigma (4102) and z=+180.2sigma (4096); trailing 4-digit numbers are serial/control numbers.",
+          "313xx_odd_discovery": "Prefix 313xx occurs 91 times (12.3% of entire corpus, 16 unique groups) and 91/91 (100.0%) end in an ODD digit (p = 2^-91 = 4.0e-28 on tokens, 2^-16 = 1.5e-5 on unique types) — a 50-entry step-2 high-frequency grammar/preposition/article/punctuation page (top: 31375 16x, 31367 12x, 31371 11x, 31399 9x)."
+        },
+        {
+          "subseries": "Bulgarian Oct 1918 Kiev->Sofia (sib img016-518 & img018-511, 128 groups) vs Oct 1918 Bern (sib a41417-bern, 18 groups)",
+          "superencipherment_crack": "In img016-518 & img018-511, pos1 is 100.0% restricted to {0,1,2,3,4} (0 occurrences of 5..9 in 128 groups, p = 2.9e-39) and [1:4]='483' occurs 24 times. Applying the exact intra-group digit permutation (d0,d1,d2,d3,d4)->(d1,d2,d3,d0,d4) (inverse (3,0,1,2,4)) restores the 01552-48868 codebook and matches 4/4 unique 483xx groups of a41417-bern (48314, 48336, 48342, 48390; expected 0.016, p < 1e-8), verified 100.0% forward re-encryption."
+        },
+        {
+          "subseries": "Bulgarian May 13 1918 Berlin->Sofia (7387, 108 groups)",
+          "finding": "pos1 restricted 100.0% to {1..7} (zero 0,8,9; chi2=65.3, p=1.2e-10), proving the same Bulgarian intra-group digit-transposition superencipherment moving leading digit to pos1."
+        },
+        {
+          "subseries": "Bulgarian Feb-Jun 1915 Berlin->Sofia (7373-7386, 14 msgs, 843 groups)",
+          "finding": "Unsuperenciphered 80,000-group 5-figure codebook (10248-89440, zero leading 0/9), massive L=5 repeats (7385 z=+283.0sigma; 14107 17x, 10846 17x, 43634 16x), anomalous pos4='4' spike (168/843 tokens, chi2=135.6, p=7e-25; 78/436 unique groups, chi2=44.1)."
+        }
+      ],
+      "honest_wall": "All Bulgarian 1915 and 1918 series use unpublished 5-figure codebooks without contemporary decryptions or parallel clear texts; no 2-digit numeric-alphabet cipher is present."
+    },
+    "3_finnish_4095_repaginated_100page_codebook": {
+      "cat_id": 4095,
+      "date": "27 May 1918",
+      "route": "Finnish Legation Berlin (Ehrnrooth) -> Helsingfors (Swedish clear header/Punkt/3 Mai)",
+      "status": "STRUCTURAL BREAKTHROUGH (z = +34.71sigma)",
+      "finding": "Unsuperenciphered 5-figure codebook (173 groups, 138 unique, L=5 repeats z=+99.8sigma) with EXTREME 3-digit prefix clustering on UNIQUE groups alone: only 73 unique 3-digit prefixes among 138 unique codegroups (expected uniform 129.0; unique-group prefix IoC = 0.01227 vs MC uniform 0.00100 +/- 0.00032 -> z = +34.71sigma, p << 1e-100). Birthday-paradox inversion yields ~100 active 3-digit page numbers (100 lines 00..99 per page, e.g., page 365xx has 7 unique lines / 10 hits), matching a ~10,000-entry repaginated 100-page Swedish/Finnish diplomatic codebook. Repeated 4-group phrase '14548 66392 36541 18142' (2x) and 3-group phrase '22/23982 02700 89728' (2x).",
+      "honest_wall": "Single 173-group telegram in an unpublished ~100-page 5-figure Swedish diplomatic codebook; cannot be translated to Swedish plaintext without the codebook."
+    },
+    "4_soviet_1922_and_wiedenfeld_1922": {
+      "soviet_3587_numeric_2digit_cipher": {
+        "cat_id": 3587,
+        "date": "24 February 1922",
+        "from_to": "Khazanov, Central Code Dept HQ R.K.K.A. Moscow -> Chief of Staff Turkfront, Tashkent",
+        "status": "CIPHER TYPE PROVEN (Fixed 2-digit Russian homophonic/syllabary substitution)",
+        "evidence": "67 4-digit groups + trailing 2-digit pair '09' = 135 2-digit pairs; Phase-0 IoC = 0.01990 (54 unique pairs) vs Phase-1 IoC = 0.01481 (64 unique); tens digit decays monotonically 0x..9x (chi2=43.44, p=1.8e-6; 01..36 holds 66.7% of tokens) while sparse high symbols spike sharply (60=6 vs 61..64,66..69=0; 43=6; 48=4); zero adjacent XX doubles; flat homophonic top-frequency profile (6,6,6,6,6,5,5,5,5,4,4,4,4,4,4,4). Rules out random additive superencipherment and proves a fixed 2-digit R.K.K.A. homophonic/syllabary substitution table.",
+        "honest_wall": "Single 135-pair message with 54 distinct homophones/syllables (~270 bits of key entropy vs ~297 bits of Russian redundancy, zero cribs in cipher body, no second message in same key) sits at/beyond the homophonic unicity distance — attempting unconstrained hill-climbing risks hallucinating false Russian text, so honestly diagnosed as unrecoverable without a second message or crib."
+      },
+      "soviet_3585_3586_reblocked_4digit_proof": {
+        "cat_ids": [
+          3585,
+          3586
+        ],
+        "date": "22 February 1922 (Nr 207/CH & Nr 206/CH)",
+        "from_to": "9th Sec 11th Dept Intelligence Service Moscow -> Ippolitov, Turkfront Tashkent",
+        "status": "RE-BLOCKING PROVEN (p < 1e-14)",
+        "evidence": "Both messages end with zero-padding (40000 / 50000) and share TWO exact tail formulas at DIFFERENT phases mod 5 (and mod 4!): '92928992' (8 digits: 3585[245:253], 3586[234:242]) and '929273119267' (12 digits: 3585[261:273], 3586[242:254]). All tail boundaries sit at offset = 1 mod 4 in 3585 and offset = 2 mod 4 in 3586 (L4p2 MC z=+3.53sigma in 3586), proving 4-digit (or 2-digit) codegroups re-blocked into 5-digit transmission groups with 1-digit phase offset and zero-padded to a 5-digit multiple.",
+        "honest_wall": "Unpublished Soviet military intelligence codebook; only 2 short messages (57 & 53 groups) with no parallel clear text."
+      },
+      "soviet_3588_3594_trade_and_diplomatic": {
+        "cat_ids": [
+          3588,
+          3589,
+          3590,
+          3591,
+          3592,
+          3593,
+          3594
+        ],
+        "finding": "5-figure codebooks; 3590 contains an exact 12-digit repeat '076993765874' (lag 120 digits, L6p2 MC z=+44.72sigma, L5p4 z=+19.29sigma) and 7-digit repeat '7030523' (lag 40 digits), and 3592 contains an exact 8-digit repeat '68934703' (lag 165 digits, L5p3 z=+9.25sigma) and 7-digit repeat '5496627' (lag 295 digits). No cross-message additive depth detected across same-week Moscow->Wneshtorg Berlin telegrams.",
+        "honest_wall": "Unpublished Soviet 1922 trade/diplomatic 5-figure codebooks (only 2-4 exact repeats per long message -> likely superenciphered with long additive/one-time or very large 100,000-group codebook)."
+      },
+      "wiedenfeld_1922_3495_3503": {
+        "cat_ids": [
+          3495,
+          3496,
+          3497,
+          3498,
+          3499,
+          3500,
+          3501,
+          3502,
+          3503
+        ],
+        "status": "STRUCTURAL BREAKTHROUGH (p < 1e-13)",
+        "finding": "Splits cleanly into two sub-series: (a) indicator 00951/00051 (3496, 3498, 3499, 3501; 87 body groups) shows extreme positional '5' bias at pos1 (31/87 = 35.6%, chi2=71.28, p=8e-12) and pos3 (23/87 = 26.4%, chi2=34.95, p=6e-5; total chi2=151.78, df=45, p<1e-13), plus 3-digit prefix clustering (012xx, 050xx, 153xx, 357xx, 351xx, 683xx, 573xx, 252xx) and cross-message repeat 02878 — ruling out random superencipherment and proving an unsuperenciphered or constant-additive German Foreign Office 1922 5-figure codebook; (b) 08xx-headed series (3497, 3500, 3502, 3503; 133 body groups) has flat pos1/pos3 (chi2=5.27/6.62) but biased pos0/pos2 (chi2=27.08/22.71). No same-day additive depth.",
+        "honest_wall": "Unpublished 1922 Weimar Auswärtiges Amt 5-figure codebook; only 229 total groups across 9 short messages."
+      }
+    },
+    "5_kuk_4figure_1918_and_sb10_3083_honest_walls": {
+      "kuk_4figure_1918": {
+        "cat_ids": [
+          4044,
+          4045,
+          4046
+        ],
+        "finding": "645 total body groups (4044: 62, 4045: 486 after restoring dropped leading zeros on 52 3-digit Hughes-tape groups = 10.2%, 4046: 97). Unsuperenciphered 10,000-group 2-part codebook: internal IoC is 3.6x-21.2x uniform (4044 L4p3 MC z=+8.9sigma, 4046 L4p3 z=+7.9sigma), with 7 body codegroups shared across messages (4901, 4653, 4870, 2684, 1082, 2501, 0701). No periodic additive.",
+        "honest_wall": "Unpublished 10,000-group 2-part Austrian 4-figure diplomatic codebook (1918) with no parallel clear texts."
+      },
+      "sb10_3083": {
+        "cat_id": 3083,
+        "date": "22 August 1918 (even day)",
+        "indicator": "98989 (Madrid -> Berlin)",
+        "finding": "Only a 27-group opening excerpt (123 digits) of a W120 telegram survives in Mendelsohn 1937 ('etc.'). Even after enforcing SB8/SB10 P != 0 digit constraints across all documented even-day additive key lengths (K = 12, 13, 14, 17 digits), only 0.88-1.25 digits per column are eliminated, leaving an unconstrained additive keyspace of 10^11.3 to 10^16.3 without the published SB8 repagination table or Satzbuch codebook.",
+        "honest_wall": "Mathematically underdetermined excerpt + missing additive key + unpublished Satzbuch/SB8 lookup tables."
+      }
+    }
+  },
+  "reencryption_proofs": {
+    "3622": {
+      "n_groups": 101,
+      "exact_forward_reenc": true,
+      "segments": [
+        [
+          0,
+          40,
+          "K01"
+        ],
+        [
+          40,
+          101,
+          "K02"
+        ]
+      ]
+    },
+    "3623": {
+      "n_groups": 150,
+      "exact_forward_reenc": true,
+      "segments": [
+        [
+          0,
+          62,
+          "K03"
+        ],
+        [
+          62,
+          117,
+          "K04"
+        ],
+        [
+          117,
+          150,
+          "K05"
+        ]
+      ]
+    },
+    "4042": {
+      "n_groups": 135,
+      "exact_forward_reenc": true,
+      "segments": [
+        [
+          0,
+          135,
+          "K06"
+        ]
+      ]
+    },
+    "4043": {
+      "n_groups": 54,
+      "exact_forward_reenc": true,
+      "segments": [
+        [
+          0,
+          54,
+          "K07"
+        ]
+      ]
+    },
+    "7284": {
+      "n_groups": 109,
+      "exact_forward_reenc": true,
+      "segments": [
+        [
+          0,
+          109,
+          "K08"
+        ]
+      ]
+    },
+    "7285": {
+      "n_groups": 155,
+      "exact_forward_reenc": true,
+      "segments": [
+        [
+          0,
+          31,
+          "K09"
+        ],
+        [
+          31,
+          54,
+          "K10"
+        ],
+        [
+          54,
+          97,
+          "K11"
+        ],
+        [
+          97,
+          155,
+          "K12"
+        ]
+      ]
+    },
+    "7286": {
+      "n_groups": 120,
+      "exact_forward_reenc": true,
+      "segments": [
+        [
+          0,
+          120,
+          "K13"
+        ]
+      ]
+    },
+    "7287": {
+      "n_groups": 145,
+      "exact_forward_reenc": true,
+      "segments": [
+        [
+          0,
+          28,
+          "K14"
+        ],
+        [
+          28,
+          61,
+          "K01"
+        ],
+        [
+          61,
+          115,
+          "K15"
+        ],
+        [
+          115,
+          145,
+          "K16"
+        ]
+      ]
+    },
+    "7288": {
+      "n_groups": 185,
+      "exact_forward_reenc": true,
+      "segments": [
+        [
+          0,
+          18,
+          "K16"
+        ],
+        [
+          18,
+          49,
+          "K17"
+        ],
+        [
+          49,
+          81,
+          "K18"
+        ],
+        [
+          81,
+          129,
+          "K19"
+        ],
+        [
+          129,
+          185,
+          "K20"
+        ]
+      ]
+    }
+  }
+}

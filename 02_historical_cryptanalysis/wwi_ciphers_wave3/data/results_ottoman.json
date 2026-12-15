@@ -1,0 +1,3577 @@
+{
+  "agent": "Wave 3 Agent 2 — Ottoman / Turkish Diplomatic Forensics Specialist",
+  "corpus_size": 62,
+  "cracked_plaintexts_count": 0,
+  "verdict": "ALL_62_MESSAGES_ARE_UNDIGITIZED_CODEBOOKS_OR_TABLES_ZERO_MONOLPHABETIC_ALPHA_CIPHERS",
+  "calibration_sources": [
+    "ov_ottoman_code_turkish-diplomatic.html (Room 40 ADM 223/764,765,773 & Givierge Etude vol. I pp. 575-580)",
+    "sib_ottoman_paaa-rz201-19956-img177-turkish.html (18 Feb 1915 Berlin-Washington 4-in-5 phase=0 verified: 3801 6757 2953 8570 ... 8453 0012)",
+    "sib_ottoman_paaa-rz201-20082-img212-turkish.html (5 Jul 1916 Berlin-Athens)",
+    "sib_otto_1904_paaa-rz201-14166-img040-turkish.html & img043 (1904 Ahmed Tevfik contemporary decipherments showing French diplomatic vs Ottoman Turkish mixed clear-word style)"
+  ],
+  "code_families_summary": {
+    "OTTOMAN_DIP_4IN5_H1_JAN_JUN": {
+      "count": 24,
+      "cat_ids": [
+        4058,
+        4059,
+        4060,
+        4061,
+        4062,
+        4063,
+        4064,
+        4065,
+        4066,
+        4067,
+        4068,
+        4069,
+        4070,
+        4071,
+        4072,
+        4073,
+        4082,
+        4083,
+        4123,
+        4124,
+        4125,
+        4126,
+        4127,
+        4128
+      ],
+      "mechanics": "Unenciphered 4-figure French diplomatic codebook written in 5-figure blocks (phase=0 mod 4); Half-Year 1 (Jan-Jun) line numbering. Leave-one-out hit rates 53%-85% (z=+9.3 to +31.4 sigma). Peak internal MC z4=+191.29 sigma (ID 4124).",
+      "language": "French (per Room 40 TNA ADM 223/773)",
+      "top_codegroups": [
+        [
+          "8027",
+          42
+        ],
+        [
+          "3728",
+          41
+        ],
+        [
+          "9595",
+          41
+        ],
+        [
+          "3763",
+          25
+        ],
+        [
+          "9261",
+          24
+        ],
+        [
+          "6332",
+          24
+        ],
+        [
+          "6757",
+          20
+        ],
+        [
+          "4995",
+          18
+        ],
+        [
+          "3203",
+          18
+        ],
+        [
+          "3801",
+          17
+        ],
+        [
+          "7492",
+          17
+        ],
+        [
+          "2953",
+          15
+        ],
+        [
+          "6738",
+          15
+        ],
+        [
+          "4897",
+          15
+        ],
+        [
+          "8570",
+          14
+        ],
+        [
+          "7208",
+          14
+        ],
+        [
+          "2239",
+          13
+        ],
+        [
+          "8633",
+          11
+        ],
+        [
+          "3161",
+          10
+        ],
+        [
+          "2731",
+          10
+        ]
+      ],
+      "recurring_headers": [
+        "3801 6757 2953 9261 [XXXX] 2239 4995/8570 (14 of 25 H1 messages)",
+        "3801 6796 ... (IDs 4059, 4072; matches Room 40 June 1915 Madrid opening 6796)"
+      ],
+      "recurring_closings_and_padding": [
+        "8453 (closing/signature token in IDs 4059, 4060, 4065, and Feb 1915 Washington sibling 19956)",
+        "0001 / 0100 / 2000 (trailing block padding to complete final 5-digit group in IDs 4059, 4060, 4061, 4068)"
+      ],
+      "wall_diagnosis": "Undigitized 10,000-group two-part/renumbered diplomatic codebook (~827 unique H1 groups observed across 1,862 tokens); no superencipherment additive present; cannot be inverted to verified plaintext without physical codebook or parallel cribs."
+    },
+    "OTTOMAN_DIP_4IN5_H2_JUL_DEC": {
+      "count": 24,
+      "cat_ids": [
+        4047,
+        4048,
+        4049,
+        4050,
+        4051,
+        4052,
+        4053,
+        4054,
+        4055,
+        4056,
+        4074,
+        4075,
+        4076,
+        4077,
+        4078,
+        4079,
+        4080,
+        4081,
+        4084,
+        4085,
+        4086,
+        4087,
+        4088,
+        4122
+      ],
+      "mechanics": "Unenciphered 4-figure French diplomatic codebook written in 5-figure blocks (phase=0 mod 4); Half-Year 2 (Jul-Dec) line numbering. Leave-one-out hit rates 37.8%-100.0% (ID 4052 = 25/25 = 100.0%; z=+8.5 to +41.6 sigma). Peak internal MC z4=+112.38 sigma (ID 4074).",
+      "language": "French",
+      "top_codegroups": [
+        [
+          "9309",
+          34
+        ],
+        [
+          "1439",
+          24
+        ],
+        [
+          "1191",
+          23
+        ],
+        [
+          "8012",
+          23
+        ],
+        [
+          "1026",
+          19
+        ],
+        [
+          "3339",
+          17
+        ],
+        [
+          "6114",
+          17
+        ],
+        [
+          "1736",
+          16
+        ],
+        [
+          "4004",
+          15
+        ],
+        [
+          "9948",
+          15
+        ],
+        [
+          "8931",
+          14
+        ],
+        [
+          "6460",
+          13
+        ],
+        [
+          "9261",
+          13
+        ],
+        [
+          "4086",
+          13
+        ],
+        [
+          "2014",
+          13
+        ],
+        [
+          "0378",
+          12
+        ],
+        [
+          "2820",
+          11
+        ],
+        [
+          "5880",
+          11
+        ],
+        [
+          "9071",
+          11
+        ],
+        [
+          "0668",
+          10
+        ]
+      ],
+      "recurring_headers": [
+        "6460 1026 1191 9116 4791 3144 8129 4004 9071 (5-9 group identical forwarding header across IDs 4051, 4052, 4053, 4054, 4055, 4056; variant 6460 1026 1191 4429 8355 8134 4791 3144 in 4048 & 4049)",
+        "6460 1026 [7862] 6114 ... 6890 (IDs 4077, 4079, 4081)",
+        "2985 3289 14... (IDs 4074, 4078, 4080, 4084)"
+      ],
+      "recurring_closings_and_padding": [
+        "9828 9539 [1191/9309] 7415 (closing formula in IDs 4076, 4078, 4080, 4122)",
+        "2696 7053 2063 3435 5500 (shared 5-group clause in IDs 4078, 4080, 4122)",
+        "0002 (trailing padding in ID 4079)"
+      ],
+      "special_forensic_find_ID_4054": "Exact 1-digit transmission/transcription drop discovered in ID 4054 (29 Nov 1916) inside 5-digit group #100 ('69852', digit index 500..503): digits 0..499 align strictly at ph=0 (ending with 1439, H2 freq=23), while digits 503..754 align strictly at ph=3 (opening with 5263, H2 freq=9, and 1736, H2 freq=13), lifting H2 hit rate from 37.8% (71/188) to 50.0% (94/188).",
+      "cross_half_year_invariant_codes": [
+        {
+          "code": "9261",
+          "h1_count": 24,
+          "h2_count": 13,
+          "note": "Statistically extreme cross-half-year invariant (p < 1e-10); also flagged by Room 40 linking Feb 1915 & Nov 1915 traffic"
+        },
+        {
+          "code": "3060",
+          "h1_count": 10,
+          "h2_count": 5
+        },
+        {
+          "code": "3993",
+          "h1_count": 6,
+          "h2_count": 6,
+          "note": "Opens messages in BOTH H1 (ID 4125) and H2 (IDs 4047, 4122) — likely service/priority/reference indicator"
+        },
+        {
+          "code": "0361",
+          "h1_count": 4,
+          "h2_count": 5
+        },
+        {
+          "code": "5826",
+          "h1_count": 3,
+          "h2_count": 3
+        }
+      ],
+      "givierge_page_shift_signal": "Cyclic 2-digit first-half (page) correlation between H1 and H2 peaks at shift=34 (r=+0.339, z=+3.54 sigma vs r=+0.011 at shift=0), consistent with Givierge's report of shifted page starts + per-page line shifts between half-years.",
+      "wall_diagnosis": "Undigitized 10,000-group codebook (~696 unique H2 groups observed across 1,540 tokens); unenciphered; unbreakable without codebook or parallel plaintext."
+    },
+    "OTTOMAN_DIP_4IN5_H1_TO_H2_TRANSITION": {
+      "count": 1,
+      "cat_ids": [
+        4057
+      ],
+      "mechanics": "ID 4057 (13 Jan 1917, Berlin -> Madrid): exact mid-message codebook switch pinpointed between 4-group [10] '4995' (last H1 group, H1=18/H2=0) and 4-group [11] '8931' (first H2 group, H1=0/H2=14). Groups 0..10 are pure H1 (opening 3801 6757 2953 8570 ... 4995); groups 11..37 are pure H2 (24/27 in H2, 0 exclusive to H1).",
+      "wall_diagnosis": "Same undigitized H1/H2 diplomatic codebook."
+    },
+    "OTTOMAN_GENSTAFF_5DIG_ENVER": {
+      "count": 1,
+      "cat_ids": [
+        4092
+      ],
+      "mechanics": "EXTREME ANOMALY SOLVED STRUCTURALLY: ID 4092 (24 Jul 1918, Berlin -> Moscow, 556 groups on Militar-Telegrafenabteilung Heim forms with 'enver' in clear) is NOT 4-in-5 and NOT a simple 2-digit alphabet cipher. It is a NATIVE 5-DIGIT Ottoman General Staff (Enver Pasha) military codebook: native 5-digit IoC = 0.022337 vs MC 0.000038 +- 0.000016 (z = +1404.49 sigma!!; stream L5:ph4 z=+627.34 sigma due to a single 4-digit typo '7844' at pos 210 shifting phase mod 5). Only 176 unique 5-digit groups out of 555! Digit '0' is STRICTLY FORBIDDEN in positions 0, 1, 2, 3 across ALL 555 groups (0/2220 zeros, p < 1e-90; pos 4 has 12 zeros). Exact 7-part architecture: (1) de=33 (116..183, 4 codes): clause/number brackets '18333 [ITEM] 17933' opening 10 numbered articles/clauses + '11633','12133'; (2) de=34 (117..382, 28 codes, 258 occ = 46.5%): Ottoman spelling/syllabary/suffix table (28634=53x, 29934=38x, 14534=17x, 28234=16x, 22434=16x, 28934=15x); (3) de=35 (371..491, 8 codes) & de=36 (512..564, 6 codes): monotonic continuation of spelling/suffix table; (4) de=37 (398..478, 11 codes, 70 occ): punctuation & particles ('44937' = sentence full stop closing 13 clauses including the final group); (5) abc=617..764 (52 unique codes): STRICTLY ODD last digit d4 (6xxxx is 30/30 odd, 71..74xxx is 13/13 odd); (6) abc=757..911 (57 unique codes): STRICTLY EVEN last digit d4 (77..79xxx is 24/24 even, 8xxxx is 28/28 even, 91158 even); (7) 10-group handwritten covering header uses the same zero-avoiding 5-digit system ('79132 14534' recurs in typed body).",
+      "proven_typos_in_4092": [
+        "pos 210: '7844' (4 digits) = missing '1' for '78144' (identical context '29934 78144 41137' at pos 152)",
+        "pos 288: '49134' = suffix-perseveration typo for '49135' (identical 6-group phrase '85120 25934 18134 11734 22534 49135' at pos 265)",
+        "pos 526: '29935' = suffix-perseveration typo for '29934' (identical context '32134 41235 29934')"
+      ],
+      "major_repeated_phrases": [
+        "22434 28634 28634 29934 14534 65469 29934 (7-8x, immediately after clause openers 18333 [X] 17933)",
+        "28234 28634 19334 28634 51336 22434 26834 (7x)",
+        "32234 [28934/43837] 33234 44937 (8x, Ottoman verb+copula+period sentence ending)"
+      ],
+      "wall_diagnosis": "Single-message undigitized Ottoman General Staff 5-digit military codebook (0 overlap with all other 61 messages). Even with the 28-42 code spelling/suffix front pages (de=33..37) isolated, 109 opaque 6xxxx-9xxxx content-word codebook entries and extreme repetition of just 2-3 spelled entities prevent any verified plaintext recovery."
+    },
+    "OTTOMAN_HARICIYE_4IN5_CONST_1918": {
+      "count": 2,
+      "cat_ids": [
+        4093,
+        4094
+      ],
+      "mechanics": "Berlin (Ambassador Rifaat) -> Hariciye Constantinople (Oct & Nov 1918). Both are PROVEN unenciphered 4-in-5 codebooks at phase=0 (ID 4093: z4=+81.77 sigma, top groups 7027(9x), 4240(6x), 1389(5x); ID 4094: z4=+11.94 sigma, top groups 3879(3x), 9059(3x)). ZERO overlap with Madrid H1/H2 (even across all 10,000 carrying & 10,000 non-carrying constant additives) AND only 1 chance overlap ('4095') between 4093 and 4094 (no constant additive links them either, max 8/65). Distinct Hariciye (likely Ottoman-Turkish language) 4-in-5 code(s) or renumbered page/line editions.",
+      "wall_diagnosis": "Undigitized 4-in-5 codebook(s), unenciphered, 1 message per edition."
+    },
+    "OTTOMAN_MOSCOW_4IN5_1918": {
+      "count": 3,
+      "cat_ids": [
+        4089,
+        4090,
+        4091
+      ],
+      "mechanics": "Moscow ('chalil kemal' / 'chalil') -> Ottoman Embassy Berlin (May-Jul 1918). ID 4090 (z4=+19.10 sigma at ph=0, top 1799(4x)) and ID 4089 (z4=+4.72 sigma at ph=0) are PROVEN 4-in-5 codebooks at phase=0 (ID 4091 is too short at 17 five-digit = 21 four-digit groups). Zero overlap with Madrid H1/H2, 4092, 4093/4094, or with each other, and no constant 4-digit additive links them.",
+      "wall_diagnosis": "Undigitized 4-in-5 codebook(s) with insufficient depth (21-66 four-digit groups each)."
+    },
+    "OTTOMAN_NAVAL_4IN5_BAHRIYE": {
+      "count": 2,
+      "cat_ids": [
+        3636,
+        3641
+      ],
+      "mechanics": "Djemal Pasha (Minister of Marine) & Seryaver Nousret, Berlin -> Abdurrahim Bey, Bahriye Nezareti (Ministry of Marine), Constantinople (8 & 10 Sep 1917). PROVEN distinct Ottoman Naval 4-in-5 codebook at phase=0 (ID 3636: z4=+14.42 sigma; ID 3641: z4=+22.13 sigma, z5:ph1=+44.70 sigma driven by exact 40-digit-apart repeat '09407 67061 310__'). Both messages share 12 identical 4-digit groups at ph=0 (z=+34.3 sigma vs chance!), including identical opening '1885 1273 8087 0756' and identical closing '1077 7352 0628 0642 1093', with '0756', '1093', '7635', '5894' recurring at ph=0 mod 4 across different 5-digit block boundaries. Zero overlap with Madrid H1/H2.",
+      "wall_diagnosis": "Undigitized Ottoman Naval (Bahriye Nezareti) 4-in-5 codebook; only 2 short messages (40-43 five-digit groups) with 24-25 hidden binding digits each."
+    },
+    "OTTOMAN_ARMY4_4DIG_31COORD_TABLE": {
+      "count": 2,
+      "cat_ids": [
+        3637,
+        3640
+      ],
+      "mechanics": "EXTREME p2_IoC ANOMALY SOLVED STRUCTURALLY: ID 3640 (p2_IoC=0.0585, 16 unique 2-digit halves) & ID 3637 (p2_IoC=0.0198, 28 unique 2-digit halves), both Seryaver Nousret -> ...fi Bey, Fourth Army HQ, Damascus (8 & 10 Sep 1917), with clear Turkish words ('bou gun', 'tarihli', 'lutfen', 'idiniz'). Both use the EXACT SAME 31 two-digit coordinate set (13/16 of 3640's halves appear in 3637; ZERO '0' digits in all 308 digits; 85.1% of pairs end in 5..9). HOWEVER, rigorous Monte Carlo testing REFUTES a simple 2-digit-per-letter monoalphabetic cipher: (1) Bigram IoC across 154 symbols is pure noise (obs=0.00311 vs MC 0.00295 +- 0.00057, z=+0.28 sigma); (2) Sukhotin VC rate is indistinguishable from random (0.635 vs MC 0.595 +- 0.027, z=+1.48 sigma); (3) h1 vs h2 homogeneity is strongly rejected (chi2=52.19, p=0.00060; h2 has only 19 unique values with IoC=0.0834 vs h1's 28 unique values with IoC=0.0434; '38' is h1=4/h2=16, '19' is h1=0/h2=8, '99' is h1=5/h2=0); (4) within-group (h1->h2) bigram IoC (0.00649) is 2x across-group (h2->h1, 0.00339), with whole 4-digit word groups repeating ('9738', '5638', '3538', '9725 9527 8211', '9935', '9919', '8759'); (5) h1==h2 occurs 0/77 times. This proves a 31x31 (or ~32x32) square two-coordinate Fourth Army field codebook/syllabary table (same 31 zero-free 2-digit labels on rows and columns, with column '38' and '19' holding high-frequency words/syllables).",
+      "wall_diagnosis": "Undigitized ~32x32 square two-coordinate Ottoman Fourth Army field codebook/syllabary; only 77 intact 4-digit groups across 2 short messages with 40 missing binding digits."
+    },
+    "OTTOMAN_ARMY4_4DIG_PAGELINE": {
+      "count": 1,
+      "cat_ids": [
+        3638
+      ],
+      "mechanics": "ID 3638 (K.Z. 51180, 8 Sep 1917, Seryaver Nousret -> Fourth Army HQ Damascus, 1 minute after 3637; clear 've'). Native 4-digit codebook (z4=+34.10 sigma at ph=0, ioc=0.01742, pos_chi2=[77.0, 11.8, 84.7, 57.5]). Extreme second-half (page) clustering: h2='19' (15/42 groups: 4019, 4219, 4319, 4419, 4519, 4719, 2819), h2='22' (7/42: 2622, 3122, 4022, 4322, 8122), h2='21' (4/42: 5421, 5621, 6021), h2='96' (3/42). Disjoint h1 vs h2 (unlike 3637+3640) and contains '0' digits (4019, 4022, 8096, 6021). Proves a distinct 4-digit line+page codebook with heavy clustering on pages 19, 21, 22.",
+      "wall_diagnosis": "Single short 46-group message in an undigitized Ottoman Fourth Army 4-digit codebook."
+    },
+    "OTTOMAN_VIZIER_4DIG_DJEMAL": {
+      "count": 1,
+      "cat_ids": [
+        3639
+      ],
+      "mechanics": "ID 3639 (9 Sep 1917, Djemal Pasha -> Grand Vizier's office Constantinople, 105 four-digit groups with clear Turkish words 'Numéro deurt', 've', 'vé', 'naziri', 'idédjek', 'édilédjekdir'). Native 4-digit codebook (z4=+5.22 sigma at ph=0; pos_chi2=[55.9, 32.2, 8.5, 55.6]). Digit '0' absent from positions 0, 1, 3 (present 11x in pos 2); last digit heavily peaks at '9' (27/87 = 31%).",
+      "wall_diagnosis": "Single 105-group message (40 missing binding digits) in an undigitized Ottoman Cabinet/Grand Vizier 4-digit codebook."
+    },
+    "OTTOMAN_ZONGULDAK_2DIG_EASTERN_ARABIC": {
+      "count": 1,
+      "cat_ids": [
+        3634
+      ],
+      "mechanics": "ID 3634 (30 Nov 1915, Zonguldak, 50 two-digit groups written in Eastern Arabic numerals, read right-to-left). Zero '0' digits in all 48 legible pairs (range 12..93; 37/48 start with 1..4). However, 31 unique pairs out of 48 gives IoC=0.02128 (MC z2=+0.72 sigma, z4=-0.25 sigma) — far too flat for a 48-letter monoalphabetic cipher (Turkish/Arabic ~0.065), indicating either a homophonic/polyalphabetic 2-digit cipher or a 2-digit syllabary/code with only 48 tokens.",
+      "wall_diagnosis": "Single 48-token 2-digit message with flat IoC=0.0213 (z=+0.72 sigma) — mathematically below unicity distance for any homophonic/polyalphabetic or syllabic recovery."
+    }
+  },
+  "additive_and_differencing_tests": {
+    "exhaustive_10k_constant_additive_scan": "Tested all 10,000 carrying (mod 10000) and all 10,000 non-carrying (digitwise mod 10) additives on all non-Madrid 4-in-5 messages (4089, 4090, 4091, 4093, 4094, 3636, 3641) against H1, H2, and each other. ZERO real constant-additive links exist (all best hits are extreme-value noise z=4.2-8.7 at ~15-25% hit rate, vs true unenciphered k=0000 hits at z=20-34 sigma / 65-100%).",
+    "same_day_differencing": [
+      {
+        "pair": [
+          4127,
+          4128
+        ],
+        "date": "22 Mar 1917",
+        "route": "Berlin->Madrid",
+        "exact_4grp_pos_matches": 6,
+        "diff0_z": 6.7,
+        "cause": "Shared unenciphered H1 opening '3801 6757 2953 9261 4637 2239' (no additive)"
+      },
+      {
+        "pair": [
+          4048,
+          4049
+        ],
+        "date": "21/26 Oct 1916",
+        "route": "Berlin->Madrid",
+        "exact_4grp_pos_matches": 10,
+        "diff0_z": 11.9,
+        "cause": "Shared unenciphered H2 10-group opening '6460 1026 1191 4429 8355 8134 4791 3144 4662 8498'"
+      },
+      {
+        "pair": [
+          4052,
+          4053
+        ],
+        "date": "14/16 Nov 1916",
+        "route": "Berlin->Madrid",
+        "exact_4grp_pos_matches": 7,
+        "diff0_z": 8.0,
+        "cause": "Shared unenciphered H2 7-group opening '6460 1026 1191 9116 4791 3144 8129'"
+      },
+      {
+        "pair": [
+          3636,
+          3641
+        ],
+        "date": "8/10 Sep 1917",
+        "route": "Berlin->Bahriye Constantinople",
+        "exact_4grp_pos_matches": 4,
+        "diff0_z": 5.3,
+        "cause": "Shared unenciphered Naval 4-in-5 opening '1885 1273 8087 0756' & closing '1077 7352 0628 0642 1093'"
+      },
+      {
+        "pair": [
+          4123,
+          4124
+        ],
+        "date": "26 Feb 1917",
+        "route": "Berlin->Madrid",
+        "exact_4grp_pos_matches": 1,
+        "diff0_z": 2.2,
+        "cause": "Both unenciphered H1, different openings"
+      },
+      {
+        "pair": [
+          4125,
+          4126
+        ],
+        "date": "9 Mar 1917",
+        "route": "Berlin->Madrid",
+        "exact_4grp_pos_matches": 0,
+        "diff0_z": 0.5,
+        "cause": "Both unenciphered H1, different openings"
+      },
+      {
+        "pair": [
+          4093,
+          4094
+        ],
+        "date": "4 Oct / 16 Nov 1918",
+        "route": "Berlin->Constantinople",
+        "exact_4grp_pos_matches": 0,
+        "diff0_z": 1.4,
+        "cause": "Distinct unenciphered 4-in-5 codebooks/editions"
+      }
+    ]
+  },
+  "per_message_matrix": [
+    {
+      "cat_id": 3634,
+      "title": "NARA, RG 242, T1022, roll 1268, frame 0454, November 30, 1915",
+      "date": "30 November 1915",
+      "where_route": "",
+      "from_to": "Zonguldak [?] → Address in Ottoman script",
+      "n_groups": 50,
+      "dom_group_len": 2,
+      "n_stream_chars": 100,
+      "n_missing_digits": 3,
+      "clear_words": [],
+      "code_family": "OTTOMAN_ZONGULDAK_2DIG_EASTERN_ARABIC",
+      "mc_n_trials": 1000,
+      "mc_best_L": 3,
+      "mc_best_phase": 0,
+      "mc_best_z": 0.83,
+      "mc_best_ioc": 0.004301,
+      "mc_z_by_L": {
+        "2": 0.72,
+        "3": 0.83,
+        "4": -0.25,
+        "5": -0.04
+      },
+      "mc_phase_by_L": {
+        "2": 0,
+        "3": 0,
+        "4": 1,
+        "5": 2
+      },
+      "pos_chi2": [
+        37.8,
+        22.0
+      ],
+      "madrid_h1_loo": {
+        "hits": 4,
+        "n": 22,
+        "phase": 3,
+        "z": 1.69
+      },
+      "madrid_h2_loo": {
+        "hits": 4,
+        "n": 22,
+        "phase": 3,
+        "z": 2.07
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 3636,
+      "title": "NARA, RG 242, T1022, roll 669, frame 0502, September 8, 1917",
+      "date": "8 September 1917",
+      "where_route": "",
+      "from_to": "Seryaver (chief aide-de-camp) Nousret → Abdurrahim Bey, Bahriye Nezareti (Ministry of Marine), Constantinople",
+      "n_groups": 43,
+      "dom_group_len": 5,
+      "n_stream_chars": 215,
+      "n_missing_digits": 25,
+      "clear_words": [],
+      "code_family": "OTTOMAN_NAVAL_4IN5_BAHRIYE",
+      "mc_n_trials": 1000,
+      "mc_best_L": 4,
+      "mc_best_phase": 0,
+      "mc_best_z": 14.42,
+      "mc_best_ioc": 0.005128,
+      "mc_z_by_L": {
+        "2": 7.42,
+        "3": 2.83,
+        "4": 14.42,
+        "5": -0.04
+      },
+      "mc_phase_by_L": {
+        "2": 0,
+        "3": 2,
+        "4": 0,
+        "5": 0
+      },
+      "pos_chi2": [
+        3.3,
+        5.3,
+        8.0,
+        4.0,
+        8.7
+      ],
+      "madrid_h1_loo": {
+        "hits": 8,
+        "n": 37,
+        "phase": 1,
+        "z": 2.95
+      },
+      "madrid_h2_loo": {
+        "hits": 4,
+        "n": 37,
+        "phase": 3,
+        "z": 0.92
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 3637,
+      "title": "NARA, RG 242, T1022, roll 669, frame 0503, September 8, 1917",
+      "date": "8 September 1917",
+      "where_route": "",
+      "from_to": "Seryaver (chief aide-de-camp), on a form of the Fourth Ottoman Army Command → ...fi Bey, ...dji Ordu Karargâhı (army headquarters), Damascus",
+      "n_groups": 71,
+      "dom_group_len": 4,
+      "n_stream_chars": 274,
+      "n_missing_digits": 30,
+      "clear_words": [
+        "[..nga]",
+        "bou",
+        "gun"
+      ],
+      "code_family": "OTTOMAN_ARMY4_4DIG_31COORD_TABLE",
+      "mc_n_trials": 1000,
+      "mc_best_L": 5,
+      "mc_best_phase": 1,
+      "mc_best_z": 8.39,
+      "mc_best_ioc": 0.00135,
+      "mc_z_by_L": {
+        "2": 5.42,
+        "3": 5.75,
+        "4": 3.2,
+        "5": 8.39
+      },
+      "mc_phase_by_L": {
+        "2": 0,
+        "3": 0,
+        "4": 3,
+        "5": 1
+      },
+      "pos_chi2": [
+        22.4,
+        33.6,
+        43.1,
+        53.3
+      ],
+      "madrid_h1_loo": {
+        "hits": 6,
+        "n": 53,
+        "phase": 0,
+        "z": 0.81
+      },
+      "madrid_h2_loo": {
+        "hits": 2,
+        "n": 53,
+        "phase": 3,
+        "z": -0.91
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 3638,
+      "title": "NARA, RG 242, T1022, roll 669, frame 0504, September 8, 1917",
+      "date": "8 September 1917",
+      "where_route": "",
+      "from_to": "Seryaver (chief aide-de-camp) Nousret, on a form of the Fourth Ottoman Army Command → ...Bey, ...dji Ordu Karargâhı (army headquarters), Damascus",
+      "n_groups": 46,
+      "dom_group_len": 4,
+      "n_stream_chars": 184,
+      "n_missing_digits": 9,
+      "clear_words": [
+        "ve"
+      ],
+      "code_family": "OTTOMAN_ARMY4_4DIG_PAGELINE",
+      "mc_n_trials": 1000,
+      "mc_best_L": 4,
+      "mc_best_phase": 0,
+      "mc_best_z": 34.1,
+      "mc_best_ioc": 0.017422,
+      "mc_z_by_L": {
+        "2": 16.67,
+        "3": 6.42,
+        "4": 34.1,
+        "5": -0.11
+      },
+      "mc_phase_by_L": {
+        "2": 0,
+        "3": 2,
+        "4": 0,
+        "5": 0
+      },
+      "pos_chi2": [
+        77.0,
+        11.8,
+        84.7,
+        57.5
+      ],
+      "madrid_h1_loo": {
+        "hits": 6,
+        "n": 41,
+        "phase": 1,
+        "z": 1.48
+      },
+      "madrid_h2_loo": {
+        "hits": 4,
+        "n": 41,
+        "phase": 1,
+        "z": 0.7
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 3639,
+      "title": "NARA, RG 242, T1022, roll 669, frame 0513, September 9, 1917",
+      "date": "9 September 1917",
+      "where_route": "",
+      "from_to": "A. Djemal (Djemal Pascha), Ottoman Minister of Marine, Berlin → Makam-ı Sadaret-penahi (the Grand Vizier's office), Constantinople",
+      "n_groups": 105,
+      "dom_group_len": 4,
+      "n_stream_chars": 415,
+      "n_missing_digits": 40,
+      "clear_words": [
+        "ve",
+        "vé",
+        "ve",
+        "naziri",
+        "idédjek",
+        "vé",
+        "édilédjekdir"
+      ],
+      "code_family": "OTTOMAN_VIZIER_4DIG_DJEMAL",
+      "mc_n_trials": 1000,
+      "mc_best_L": 5,
+      "mc_best_phase": 3,
+      "mc_best_z": 6.37,
+      "mc_best_ioc": 0.000584,
+      "mc_z_by_L": {
+        "2": 1.53,
+        "3": 2.2,
+        "4": 5.22,
+        "5": 6.37
+      },
+      "mc_phase_by_L": {
+        "2": 1,
+        "3": 1,
+        "4": 0,
+        "5": 3
+      },
+      "pos_chi2": [
+        55.9,
+        32.2,
+        8.5,
+        55.6
+      ],
+      "madrid_h1_loo": {
+        "hits": 9,
+        "n": 79,
+        "phase": 2,
+        "z": 1.01
+      },
+      "madrid_h2_loo": {
+        "hits": 7,
+        "n": 80,
+        "phase": 3,
+        "z": 0.63
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 3640,
+      "title": "NARA, RG 242, T1022, roll 669, frame 0516, September 10, 1917",
+      "date": "10 September 1917",
+      "where_route": "",
+      "from_to": "Seryaver (chief aide-de-camp), Hotel Adlon, Berlin → ...fi Bey, Dördüncü Ordu Karargâhı (Fourth Army headquarters), Damascus",
+      "n_groups": 21,
+      "dom_group_len": 4,
+      "n_stream_chars": 83,
+      "n_missing_digits": 10,
+      "clear_words": [
+        "tarihli",
+        "lutfen",
+        "idiniz"
+      ],
+      "code_family": "OTTOMAN_ARMY4_4DIG_31COORD_TABLE",
+      "mc_n_trials": 1000,
+      "mc_best_L": 4,
+      "mc_best_phase": 0,
+      "mc_best_z": 5.78,
+      "mc_best_ioc": 0.009524,
+      "mc_z_by_L": {
+        "2": 3.85,
+        "3": 2.89,
+        "4": 5.78,
+        "5": 0.0
+      },
+      "mc_phase_by_L": {
+        "2": 0,
+        "3": 1,
+        "4": 0,
+        "5": 0
+      },
+      "pos_chi2": [
+        9.0,
+        14.0,
+        19.0,
+        27.8
+      ],
+      "madrid_h1_loo": {
+        "hits": 4,
+        "n": 15,
+        "phase": 2,
+        "z": 2.59
+      },
+      "madrid_h2_loo": {
+        "hits": 3,
+        "n": 15,
+        "phase": 1,
+        "z": 1.98
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 3641,
+      "title": "NARA, RG 242, T1022, roll 669, frame 0518, September 10, 1917",
+      "date": "10 September 1917",
+      "where_route": "",
+      "from_to": "A. Djémal (Djemal Pascha), Ottoman Minister of Marine, Hotel Adlon, Berlin → Abdurrahim Bey, Bahriye Nezareti (Ministry of Marine), Constantinople",
+      "n_groups": 40,
+      "dom_group_len": 5,
+      "n_stream_chars": 200,
+      "n_missing_digits": 24,
+      "clear_words": [],
+      "code_family": "OTTOMAN_NAVAL_4IN5_BAHRIYE",
+      "mc_n_trials": 1000,
+      "mc_best_L": 5,
+      "mc_best_phase": 1,
+      "mc_best_z": 44.7,
+      "mc_best_ioc": 0.005698,
+      "mc_z_by_L": {
+        "2": 9.12,
+        "3": 1.83,
+        "4": 22.13,
+        "5": 44.7
+      },
+      "mc_phase_by_L": {
+        "2": 0,
+        "3": 2,
+        "4": 0,
+        "5": 1
+      },
+      "pos_chi2": [
+        10.5,
+        9.2,
+        25.5,
+        10.5,
+        24.9
+      ],
+      "madrid_h1_loo": {
+        "hits": 5,
+        "n": 37,
+        "phase": 1,
+        "z": 1.16
+      },
+      "madrid_h2_loo": {
+        "hits": 4,
+        "n": 37,
+        "phase": 1,
+        "z": 0.92
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 4047,
+      "title": "PAAA RZ 201/20259, image 36, October 16, 1916",
+      "date": "16 October 1916",
+      "where_route": "Berlin → Madrid",
+      "from_to": "Hakki Pasha, Ottoman Ambassador, Berlin → Ottoman Legation, Madrid, through the Foreign Office and the German Embassy in Madrid",
+      "n_groups": 19,
+      "dom_group_len": 5,
+      "n_stream_chars": 95,
+      "n_missing_digits": 0,
+      "clear_words": [],
+      "code_family": "OTTOMAN_DIP_4IN5_H2_JUL_DEC",
+      "mc_n_trials": 1000,
+      "mc_best_L": 4,
+      "mc_best_phase": 0,
+      "mc_best_z": 6.12,
+      "mc_best_ioc": 0.003953,
+      "mc_z_by_L": {
+        "2": 0.09,
+        "3": 0.82,
+        "4": 6.12,
+        "5": 0.0
+      },
+      "mc_phase_by_L": {
+        "2": 1,
+        "3": 2,
+        "4": 0,
+        "5": 4
+      },
+      "pos_chi2": [
+        12.1,
+        12.1,
+        14.2,
+        6.8,
+        8.9
+      ],
+      "madrid_h1_loo": {
+        "hits": 7,
+        "n": 23,
+        "phase": 0,
+        "z": 3.86
+      },
+      "madrid_h2_loo": {
+        "hits": 20,
+        "n": 23,
+        "phase": 0,
+        "z": 15.11
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 4048,
+      "title": "PAAA RZ 201/20259, image 48, October 21, 1916",
+      "date": "21 October 1916",
+      "where_route": "Berlin → Madrid",
+      "from_to": "Hakki Pasha, Ottoman Ambassador, Berlin → Ottoman Legation, Madrid, through the Foreign Office and the German Embassy in Madrid",
+      "n_groups": 22,
+      "dom_group_len": 5,
+      "n_stream_chars": 108,
+      "n_missing_digits": 0,
+      "clear_words": [],
+      "code_family": "OTTOMAN_DIP_4IN5_H2_JUL_DEC",
+      "mc_n_trials": 1000,
+      "mc_best_L": 4,
+      "mc_best_phase": 0,
+      "mc_best_z": 4.96,
+      "mc_best_ioc": 0.002849,
+      "mc_z_by_L": {
+        "2": -0.04,
+        "3": 1.85,
+        "4": 4.96,
+        "5": -0.03
+      },
+      "mc_phase_by_L": {
+        "2": 1,
+        "3": 2,
+        "4": 0,
+        "5": 0
+      },
+      "pos_chi2": [
+        10.9,
+        7.1,
+        9.0,
+        12.8,
+        9.0
+      ],
+      "madrid_h1_loo": {
+        "hits": 4,
+        "n": 26,
+        "phase": 2,
+        "z": 1.32
+      },
+      "madrid_h2_loo": {
+        "hits": 22,
+        "n": 27,
+        "phase": 0,
+        "z": 15.28
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 4049,
+      "title": "PAAA RZ 201/20259, image 68, October 26, 1916",
+      "date": "26 October 1916",
+      "where_route": "Berlin → Madrid",
+      "from_to": "Hakki Pasha, Ottoman Ambassador, Berlin → Ottoman Legation, Madrid, through the Foreign Office and the German Embassy in Madrid",
+      "n_groups": 32,
+      "dom_group_len": 5,
+      "n_stream_chars": 160,
+      "n_missing_digits": 0,
+      "clear_words": [],
+      "code_family": "OTTOMAN_DIP_4IN5_H2_JUL_DEC",
+      "mc_n_trials": 1000,
+      "mc_best_L": 4,
+      "mc_best_phase": 0,
+      "mc_best_z": 7.19,
+      "mc_best_ioc": 0.002564,
+      "mc_z_by_L": {
+        "2": -0.28,
+        "3": -0.18,
+        "4": 7.19,
+        "5": -0.03
+      },
+      "mc_phase_by_L": {
+        "2": 0,
+        "3": 2,
+        "4": 0,
+        "5": 4
+      },
+      "pos_chi2": [
+        5.5,
+        9.9,
+        4.2,
+        8.0,
+        3.6
+      ],
+      "madrid_h1_loo": {
+        "hits": 8,
+        "n": 40,
+        "phase": 0,
+        "z": 2.69
+      },
+      "madrid_h2_loo": {
+        "hits": 31,
+        "n": 40,
+        "phase": 0,
+        "z": 17.66
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 4050,
+      "title": "PAAA RZ 201/20259, image 86, October 31, 1916",
+      "date": "31 October 1916",
+      "where_route": "Berlin → Madrid",
+      "from_to": "Hakki Pasha, Ottoman Ambassador, Berlin → Ottoman Legation, Madrid, through the Foreign Office and the German Embassy in Madrid",
+      "n_groups": 35,
+      "dom_group_len": 5,
+      "n_stream_chars": 172,
+      "n_missing_digits": 0,
+      "clear_words": [],
+      "code_family": "OTTOMAN_DIP_4IN5_H2_JUL_DEC",
+      "mc_n_trials": 1000,
+      "mc_best_L": 4,
+      "mc_best_phase": 0,
+      "mc_best_z": 10.51,
+      "mc_best_ioc": 0.003322,
+      "mc_z_by_L": {
+        "2": 1.88,
+        "3": 2.7,
+        "4": 10.51,
+        "5": -0.05
+      },
+      "mc_phase_by_L": {
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 3
+      },
+      "pos_chi2": [
+        8.9,
+        10.7,
+        5.4,
+        10.1,
+        1.9
+      ],
+      "madrid_h1_loo": {
+        "hits": 5,
+        "n": 42,
+        "phase": 2,
+        "z": 0.86
+      },
+      "madrid_h2_loo": {
+        "hits": 28,
+        "n": 43,
+        "phase": 0,
+        "z": 15.16
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 4051,
+      "title": "PAAA RZ 201/20259, image 105, November 3, 1916",
+      "date": "3 November 1916",
+      "where_route": "Berlin → Madrid",
+      "from_to": "Hakki Pasha, Ottoman Ambassador, Berlin → Ottoman Legation, Madrid, through the Foreign Office and the German Embassy in Madrid",
+      "n_groups": 23,
+      "dom_group_len": 5,
+      "n_stream_chars": 115,
+      "n_missing_digits": 0,
+      "clear_words": [],
+      "code_family": "OTTOMAN_DIP_4IN5_H2_JUL_DEC",
+      "mc_n_trials": 1000,
+      "mc_best_L": 4,
+      "mc_best_phase": 0,
+      "mc_best_z": 5.53,
+      "mc_best_ioc": 0.005291,
+      "mc_z_by_L": {
+        "2": 0.88,
+        "3": 0.49,
+        "4": 5.53,
+        "5": -0.06
+      },
+      "mc_phase_by_L": {
+        "2": 0,
+        "3": 1,
+        "4": 0,
+        "5": 2
+      },
+      "pos_chi2": [
+        13.1,
+        17.4,
+        17.4,
+        7.9,
+        25.3
+      ],
+      "madrid_h1_loo": {
+        "hits": 4,
+        "n": 28,
+        "phase": 0,
+        "z": 1.16
+      },
+      "madrid_h2_loo": {
+        "hits": 25,
+        "n": 28,
+        "phase": 0,
+        "z": 17.16
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 4052,
+      "title": "PAAA RZ 201/20259, image 153, November 14, 1916",
+      "date": "14 November 1916",
+      "where_route": "Berlin → Madrid",
+      "from_to": "Hakki Pasha, Ottoman Ambassador, Berlin → Ottoman Legation, Madrid, through the Foreign Office and the German Embassy in Madrid",
+      "n_groups": 20,
+      "dom_group_len": 5,
+      "n_stream_chars": 100,
+      "n_missing_digits": 0,
+      "clear_words": [],
+      "code_family": "OTTOMAN_DIP_4IN5_H2_JUL_DEC",
+      "mc_n_trials": 1000,
+      "mc_best_L": 4,
+      "mc_best_phase": 0,
+      "mc_best_z": 9.31,
+      "mc_best_ioc": 0.01,
+      "mc_z_by_L": {
+        "2": 0.98,
+        "3": 2.55,
+        "4": 9.31,
+        "5": -0.06
+      },
+      "mc_phase_by_L": {
+        "2": 0,
+        "3": 1,
+        "4": 0,
+        "5": 0
+      },
+      "pos_chi2": [
+        12.0,
+        18.0,
+        14.0,
+        13.0,
+        22.0
+      ],
+      "madrid_h1_loo": {
+        "hits": 5,
+        "n": 25,
+        "phase": 0,
+        "z": 2.13
+      },
+      "madrid_h2_loo": {
+        "hits": 25,
+        "n": 25,
+        "phase": 0,
+        "z": 18.28
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 4053,
+      "title": "PAAA RZ 201/20259, image 158, November 16, 1916",
+      "date": "16 November 1916",
+      "where_route": "Berlin → Madrid",
+      "from_to": "Hakki Pasha, Ottoman Ambassador, Berlin → Ottoman Legation, Madrid, through the Foreign Office and the German Embassy in Madrid",
+      "n_groups": 56,
+      "dom_group_len": 5,
+      "n_stream_chars": 280,
+      "n_missing_digits": 0,
+      "clear_words": [],
+      "code_family": "OTTOMAN_DIP_4IN5_H2_JUL_DEC",
+      "mc_n_trials": 1000,
+      "mc_best_L": 4,
+      "mc_best_phase": 0,
+      "mc_best_z": 23.23,
+      "mc_best_ioc": 0.005797,
+      "mc_z_by_L": {
+        "2": 0.99,
+        "3": 2.14,
+        "4": 23.23,
+        "5": -0.12
+      },
+      "mc_phase_by_L": {
+        "2": 1,
+        "3": 1,
+        "4": 0,
+        "5": 4
+      },
+      "pos_chi2": [
+        11.9,
+        16.5,
+        13.6,
+        12.9,
+        12.9
+      ],
+      "madrid_h1_loo": {
+        "hits": 9,
+        "n": 69,
+        "phase": 3,
+        "z": 1.44
+      },
+      "madrid_h2_loo": {
+        "hits": 48,
+        "n": 70,
+        "phase": 0,
+        "z": 20.62
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 4054,
+      "title": "PAAA RZ 201/20259, image 359, November 29, 1916",
+      "date": "29 November 1916",
+      "where_route": "Berlin → Madrid",
+      "from_to": "Hakki Pasha, Ottoman Ambassador, Berlin → Ottoman Legation, Madrid, through the Foreign Office",
+      "n_groups": 151,
+      "dom_group_len": 5,
+      "n_stream_chars": 755,
+      "n_missing_digits": 0,
+      "clear_words": [],
+      "code_family": "OTTOMAN_DIP_4IN5_H2_JUL_DEC",
+      "mc_n_trials": 1000,
+      "mc_best_L": 4,
+      "mc_best_phase": 0,
+      "mc_best_z": 12.69,
+      "mc_best_ioc": 0.001081,
+      "mc_z_by_L": {
+        "2": 1.02,
+        "3": 2.56,
+        "4": 12.69,
+        "5": 2.46
+      },
+      "mc_phase_by_L": {
+        "2": 1,
+        "3": 1,
+        "4": 0,
+        "5": 3
+      },
+      "pos_chi2": [
+        6.3,
+        11.7,
+        15.3,
+        20.5,
+        16.1
+      ],
+      "madrid_h1_loo": {
+        "hits": 21,
+        "n": 188,
+        "phase": 2,
+        "z": 1.44
+      },
+      "madrid_h2_loo": {
+        "hits": 71,
+        "n": 188,
+        "phase": 0,
+        "z": 18.73
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 4055,
+      "title": "PAAA RZ 201/20260, image 45, December 9, 1916",
+      "date": "9 December 1916",
+      "where_route": "Berlin → Madrid",
+      "from_to": "Hakki Pasha, Ottoman Ambassador, Berlin → Ottoman Legation, Madrid, through the Foreign Office and the German Embassy in Madrid",
+      "n_groups": 43,
+      "dom_group_len": 5,
+      "n_stream_chars": 215,
+      "n_missing_digits": 0,
+      "clear_words": [],
+      "code_family": "OTTOMAN_DIP_4IN5_H2_JUL_DEC",
+      "mc_n_trials": 1000,
+      "mc_best_L": 4,
+      "mc_best_phase": 0,
+      "mc_best_z": 8.2,
+      "mc_best_ioc": 0.002177,
+      "mc_z_by_L": {
+        "2": -0.03,
+        "3": -0.4,
+        "4": 8.2,
+        "5": -0.08
+      },
+      "mc_phase_by_L": {
+        "2": 1,
+        "3": 1,
+        "4": 0,
+        "5": 0
+      },
+      "pos_chi2": [
+        7.5,
+        10.3,
+        5.6,
+        10.3,
+        11.2
+      ],
+      "madrid_h1_loo": {
+        "hits": 7,
+        "n": 53,
+        "phase": 3,
+        "z": 1.31
+      },
+      "madrid_h2_loo": {
+        "hits": 39,
+        "n": 53,
+        "phase": 0,
+        "z": 19.28
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 4056,
+      "title": "PAAA RZ 201/20260, image 142, December 28, 1916",
+      "date": "28 December 1916",
+      "where_route": "Berlin → Madrid",
+      "from_to": "Hakki Pasha, Ottoman Ambassador, Berlin → Ottoman Legation, Madrid, through the Foreign Office and the German Embassy in Madrid",
+      "n_groups": 85,
+      "dom_group_len": 5,
+      "n_stream_chars": 425,
+      "n_missing_digits": 0,
+      "clear_words": [],
+      "code_family": "OTTOMAN_DIP_4IN5_H2_JUL_DEC",
+      "mc_n_trials": 1000,
+      "mc_best_L": 4,
+      "mc_best_phase": 0,
+      "mc_best_z": 27.59,
+      "mc_best_ioc": 0.003774,
+      "mc_z_by_L": {
+        "2": 2.59,
+        "3": 4.19,
+        "4": 27.59,
+        "5": 6.0
+      },
+      "mc_phase_by_L": {
+        "2": 0,
+        "3": 2,
+        "4": 0,
+        "5": 3
+      },
+      "pos_chi2": [
+        8.1,
+        13.0,
+        4.3,
+        6.9,
+        13.2
+      ],
+      "madrid_h1_loo": {
+        "hits": 10,
+        "n": 106,
+        "phase": 0,
+        "z": 0.44
+      },
+      "madrid_h2_loo": {
+        "hits": 71,
+        "n": 106,
+        "phase": 0,
+        "z": 25.0
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 4057,
+      "title": "PAAA RZ 201/20261, image 28, January 13, 1917",
+      "date": "13 January 1917",
+      "where_route": "Berlin → Madrid",
+      "from_to": "Hakki Pasha, Ottoman Ambassador, Berlin → Ottoman Legation, Madrid, through the Foreign Office and the German Embassy in Madrid",
+      "n_groups": 31,
+      "dom_group_len": 5,
+      "n_stream_chars": 152,
+      "n_missing_digits": 0,
+      "clear_words": [],
+      "code_family": "OTTOMAN_DIP_4IN5_H1_TO_H2_TRANSITION",
+      "mc_n_trials": 1000,
+      "mc_best_L": 4,
+      "mc_best_phase": 0,
+      "mc_best_z": 3.18,
+      "mc_best_ioc": 0.001422,
+      "mc_z_by_L": {
+        "2": 1.47,
+        "3": 1.6,
+        "4": 3.18,
+        "5": -0.05
+      },
+      "mc_phase_by_L": {
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 3
+      },
+      "pos_chi2": [
+        4.0,
+        5.3,
+        17.3,
+        6.0,
+        6.7
+      ],
+      "madrid_h1_loo": {
+        "hits": 12,
+        "n": 38,
+        "phase": 0,
+        "z": 5.22
+      },
+      "madrid_h2_loo": {
+        "hits": 26,
+        "n": 38,
+        "phase": 0,
+        "z": 14.89
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 4058,
+      "title": "PAAA RZ 201/20261, image 53, January 16, 1917",
+      "date": "16 January 1917",
+      "where_route": "Berlin → Madrid",
+      "from_to": "Hakki Pasha, Ottoman Ambassador, Berlin → Ottoman Legation, Madrid, through the Foreign Office and the German Embassy in Madrid",
+      "n_groups": 30,
+      "dom_group_len": 5,
+      "n_stream_chars": 150,
+      "n_missing_digits": 0,
+      "clear_words": [
+        "2"
+      ],
+      "code_family": "OTTOMAN_DIP_4IN5_H1_JAN_JUN",
+      "mc_n_trials": 1000,
+      "mc_best_L": 5,
+      "mc_best_phase": 3,
+      "mc_best_z": 31.61,
+      "mc_best_ioc": 0.004926,
+      "mc_z_by_L": {
+        "2": 4.02,
+        "3": 3.45,
+        "4": 21.5,
+        "5": 31.61
+      },
+      "mc_phase_by_L": {
+        "2": 0,
+        "3": 1,
+        "4": 0,
+        "5": 3
+      },
+      "pos_chi2": [
+        10.7,
+        10.7,
+        2.7,
+        8.0,
+        15.3
+      ],
+      "madrid_h1_loo": {
+        "hits": 27,
+        "n": 37,
+        "phase": 0,
+        "z": 14.38
+      },
+      "madrid_h2_loo": {
+        "hits": 4,
+        "n": 37,
+        "phase": 0,
+        "z": 0.92
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 4059,
+      "title": "PAAA RZ 201/20261, image 137, January 25, 1917",
+      "date": "25 January 1917",
+      "where_route": "Berlin → Madrid",
+      "from_to": "Hakki Pasha, Ottoman Ambassador, Berlin → Ottoman Legation, Madrid, through the Foreign Office and the German Embassy in Madrid",
+      "n_groups": 28,
+      "dom_group_len": 5,
+      "n_stream_chars": 140,
+      "n_missing_digits": 0,
+      "clear_words": [],
+      "code_family": "OTTOMAN_DIP_4IN5_H1_JAN_JUN",
+      "mc_n_trials": 1000,
+      "mc_best_L": 4,
+      "mc_best_phase": 0,
+      "mc_best_z": 7.95,
+      "mc_best_ioc": 0.003361,
+      "mc_z_by_L": {
+        "2": 0.59,
+        "3": 0.8,
+        "4": 7.95,
+        "5": -0.03
+      },
+      "mc_phase_by_L": {
+        "2": 0,
+        "3": 1,
+        "4": 0,
+        "5": 2
+      },
+      "pos_chi2": [
+        5.6,
+        15.6,
+        5.6,
+        7.7,
+        13.4
+      ],
+      "madrid_h1_loo": {
+        "hits": 21,
+        "n": 35,
+        "phase": 0,
+        "z": 11.23
+      },
+      "madrid_h2_loo": {
+        "hits": 4,
+        "n": 35,
+        "phase": 0,
+        "z": 1.04
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 4060,
+      "title": "PAAA RZ 201/20262, image 67, February 14, 1917",
+      "date": "14 February 1917",
+      "where_route": "Berlin → Madrid",
+      "from_to": "Hakki Pasha, Ottoman Ambassador, Berlin → Ottoman Legation, Madrid, through the Foreign Office and the German Embassy in Madrid",
+      "n_groups": 16,
+      "dom_group_len": 5,
+      "n_stream_chars": 80,
+      "n_missing_digits": 0,
+      "clear_words": [],
+      "code_family": "OTTOMAN_DIP_4IN5_H1_JAN_JUN",
+      "mc_n_trials": 1000,
+      "mc_best_L": 3,
+      "mc_best_phase": 1,
+      "mc_best_z": 1.29,
+      "mc_best_ioc": 0.003077,
+      "mc_z_by_L": {
+        "2": -0.61,
+        "3": 1.29,
+        "4": -0.11,
+        "5": 0.0
+      },
+      "mc_phase_by_L": {
+        "2": 0,
+        "3": 1,
+        "4": 0,
+        "5": 0
+      },
+      "pos_chi2": [
+        7.8,
+        9.0,
+        11.5,
+        10.2,
+        6.5
+      ],
+      "madrid_h1_loo": {
+        "hits": 13,
+        "n": 20,
+        "phase": 0,
+        "z": 9.26
+      },
+      "madrid_h2_loo": {
+        "hits": 2,
+        "n": 19,
+        "phase": 1,
+        "z": 0.61
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 4061,
+      "title": "PAAA RZ 201/20262, image 79, February 16, 1917",
+      "date": "16 February 1917",
+      "where_route": "Berlin → Madrid",
+      "from_to": "Hakki Pasha, Ottoman Ambassador, Berlin → Ottoman Legation, Madrid, through the Foreign Office and the German Embassy in Madrid",
+      "n_groups": 53,
+      "dom_group_len": 5,
+      "n_stream_chars": 265,
+      "n_missing_digits": 0,
+      "clear_words": [],
+      "code_family": "OTTOMAN_DIP_4IN5_H1_JAN_JUN",
+      "mc_n_trials": 1000,
+      "mc_best_L": 5,
+      "mc_best_phase": 0,
+      "mc_best_z": 23.89,
+      "mc_best_ioc": 0.001451,
+      "mc_z_by_L": {
+        "2": 2.95,
+        "3": 0.53,
+        "4": 15.41,
+        "5": 23.89
+      },
+      "mc_phase_by_L": {
+        "2": 1,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "pos_chi2": [
+        4.2,
+        11.7,
+        6.8,
+        14.4,
+        9.1
+      ],
+      "madrid_h1_loo": {
+        "hits": 45,
+        "n": 66,
+        "phase": 0,
+        "z": 17.94
+      },
+      "madrid_h2_loo": {
+        "hits": 8,
+        "n": 66,
+        "phase": 1,
+        "z": 1.65
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 4062,
+      "title": "PAAA RZ 201/20262, image 101, February 20, 1917",
+      "date": "20 February 1917",
+      "where_route": "Berlin → Madrid",
+      "from_to": "Hakki Pasha, Ottoman Ambassador, Berlin → Ottoman Legation, Madrid, through the Foreign Office and the German Embassy in Madrid",
+      "n_groups": 124,
+      "dom_group_len": 5,
+      "n_stream_chars": 620,
+      "n_missing_digits": 15,
+      "clear_words": [],
+      "code_family": "OTTOMAN_DIP_4IN5_H1_JAN_JUN",
+      "mc_n_trials": 1000,
+      "mc_best_L": 4,
+      "mc_best_phase": 0,
+      "mc_best_z": 80.72,
+      "mc_best_ioc": 0.00925,
+      "mc_z_by_L": {
+        "2": 14.19,
+        "3": 10.67,
+        "4": 80.72,
+        "5": 3.99
+      },
+      "mc_phase_by_L": {
+        "2": 0,
+        "3": 2,
+        "4": 0,
+        "5": 1
+      },
+      "pos_chi2": [
+        17.0,
+        14.4,
+        21.7,
+        14.0,
+        10.4
+      ],
+      "madrid_h1_loo": {
+        "hits": 112,
+        "n": 140,
+        "phase": 0,
+        "z": 31.4
+      },
+      "madrid_h2_loo": {
+        "hits": 11,
+        "n": 140,
+        "phase": 0,
+        "z": 0.42
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 4063,
+      "title": "PAAA RZ 201/20263, image 7, March 15, 1917",
+      "date": "15 March 1917",
+      "where_route": "Berlin → Madrid",
+      "from_to": "Hakki Pasha, Ottoman Ambassador, Berlin → Ottoman Legation, Madrid, through the Foreign Office and the German Embassy in Madrid",
+      "n_groups": 144,
+      "dom_group_len": 5,
+      "n_stream_chars": 720,
+      "n_missing_digits": 0,
+      "clear_words": [],
+      "code_family": "OTTOMAN_DIP_4IN5_H1_JAN_JUN",
+      "mc_n_trials": 1000,
+      "mc_best_L": 4,
+      "mc_best_phase": 0,
+      "mc_best_z": 49.32,
+      "mc_best_ioc": 0.004097,
+      "mc_z_by_L": {
+        "2": 4.5,
+        "3": 3.82,
+        "4": 49.32,
+        "5": 8.43
+      },
+      "mc_phase_by_L": {
+        "2": 0,
+        "3": 1,
+        "4": 0,
+        "5": 2
+      },
+      "pos_chi2": [
+        18.5,
+        10.3,
+        7.0,
+        7.7,
+        10.2
+      ],
+      "madrid_h1_loo": {
+        "hits": 110,
+        "n": 180,
+        "phase": 0,
+        "z": 27.03
+      },
+      "madrid_h2_loo": {
+        "hits": 21,
+        "n": 179,
+        "phase": 1,
+        "z": 2.51
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 4064,
+      "title": "PAAA RZ 201/20263, image 30, March 19, 1917",
+      "date": "19 March 1917",
+      "where_route": "Berlin → Madrid",
+      "from_to": "Hakki Pasha, Ottoman Ambassador, Berlin → Ottoman Legation, Madrid, through the Foreign Office and the German Embassy in Madrid",
+      "n_groups": 118,
+      "dom_group_len": 5,
+      "n_stream_chars": 590,
+      "n_missing_digits": 0,
+      "clear_words": [],
+      "code_family": "OTTOMAN_DIP_4IN5_H1_JAN_JUN",
+      "mc_n_trials": 1000,
+      "mc_best_L": 4,
+      "mc_best_phase": 0,
+      "mc_best_z": 31.94,
+      "mc_best_ioc": 0.003168,
+      "mc_z_by_L": {
+        "2": 2.64,
+        "3": 2.34,
+        "4": 31.94,
+        "5": 3.56
+      },
+      "mc_phase_by_L": {
+        "2": 0,
+        "3": 2,
+        "4": 0,
+        "5": 2
+      },
+      "pos_chi2": [
+        7.3,
+        3.9,
+        10.0,
+        25.1,
+        6.4
+      ],
+      "madrid_h1_loo": {
+        "hits": 86,
+        "n": 147,
+        "phase": 0,
+        "z": 23.14
+      },
+      "madrid_h2_loo": {
+        "hits": 18,
+        "n": 147,
+        "phase": 0,
+        "z": 2.52
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 4065,
+      "title": "PAAA RZ 201/20263, image 102, March 31, 1917",
+      "date": "31 March 1917",
+      "where_route": "Berlin → Madrid",
+      "from_to": "Hakki Pasha, Ottoman Ambassador, Berlin → Ottoman Legation, Madrid, through the Foreign Office and the German Embassy in Madrid",
+      "n_groups": 26,
+      "dom_group_len": 5,
+      "n_stream_chars": 130,
+      "n_missing_digits": 0,
+      "clear_words": [],
+      "code_family": "OTTOMAN_DIP_4IN5_H1_JAN_JUN",
+      "mc_n_trials": 1000,
+      "mc_best_L": 4,
+      "mc_best_phase": 0,
+      "mc_best_z": 14.23,
+      "mc_best_ioc": 0.006048,
+      "mc_z_by_L": {
+        "2": 3.92,
+        "3": 4.69,
+        "4": 14.23,
+        "5": -0.03
+      },
+      "mc_phase_by_L": {
+        "2": 0,
+        "3": 2,
+        "4": 0,
+        "5": 1
+      },
+      "pos_chi2": [
+        7.8,
+        7.8,
+        13.2,
+        17.8,
+        10.2
+      ],
+      "madrid_h1_loo": {
+        "hits": 25,
+        "n": 32,
+        "phase": 0,
+        "z": 14.42
+      },
+      "madrid_h2_loo": {
+        "hits": 4,
+        "n": 32,
+        "phase": 0,
+        "z": 1.23
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 4066,
+      "title": "PAAA RZ 201/20263, image 141, April 7, 1917",
+      "date": "7 April 1917",
+      "where_route": "Berlin → Madrid",
+      "from_to": "Hakki Pasha, Ottoman Ambassador, Berlin → Ottoman Legation, Madrid, through the Foreign Office and the German Embassy in Madrid",
+      "n_groups": 46,
+      "dom_group_len": 5,
+      "n_stream_chars": 230,
+      "n_missing_digits": 0,
+      "clear_words": [],
+      "code_family": "OTTOMAN_DIP_4IN5_H1_JAN_JUN",
+      "mc_n_trials": 1000,
+      "mc_best_L": 4,
+      "mc_best_phase": 0,
+      "mc_best_z": 14.46,
+      "mc_best_ioc": 0.003759,
+      "mc_z_by_L": {
+        "2": 2.52,
+        "3": 2.85,
+        "4": 14.46,
+        "5": -0.06
+      },
+      "mc_phase_by_L": {
+        "2": 1,
+        "3": 2,
+        "4": 0,
+        "5": 1
+      },
+      "pos_chi2": [
+        11.0,
+        10.5,
+        9.2,
+        5.3,
+        3.1
+      ],
+      "madrid_h1_loo": {
+        "hits": 44,
+        "n": 57,
+        "phase": 0,
+        "z": 19.07
+      },
+      "madrid_h2_loo": {
+        "hits": 9,
+        "n": 57,
+        "phase": 0,
+        "z": 2.62
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 4067,
+      "title": "PAAA RZ 201/20264, image 36, April 23, 1917",
+      "date": "23 April 1917",
+      "where_route": "Berlin → Madrid",
+      "from_to": "Hakki Pasha, Ottoman Ambassador, Berlin → Ottoman Legation, Madrid, through the Foreign Office and the German Embassy in Madrid",
+      "n_groups": 61,
+      "dom_group_len": 5,
+      "n_stream_chars": 305,
+      "n_missing_digits": 0,
+      "clear_words": [],
+      "code_family": "OTTOMAN_DIP_4IN5_H1_JAN_JUN",
+      "mc_n_trials": 1000,
+      "mc_best_L": 4,
+      "mc_best_phase": 0,
+      "mc_best_z": 10.58,
+      "mc_best_ioc": 0.002105,
+      "mc_z_by_L": {
+        "2": 0.54,
+        "3": 2.47,
+        "4": 10.58,
+        "5": -0.11
+      },
+      "mc_phase_by_L": {
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 2
+      },
+      "pos_chi2": [
+        8.3,
+        11.6,
+        5.1,
+        6.4,
+        8.0
+      ],
+      "madrid_h1_loo": {
+        "hits": 52,
+        "n": 76,
+        "phase": 0,
+        "z": 19.37
+      },
+      "madrid_h2_loo": {
+        "hits": 12,
+        "n": 75,
+        "phase": 2,
+        "z": 3.08
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 4068,
+      "title": "PAAA RZ 201/20264, image 79, May 1, 1917",
+      "date": "1 May 1917",
+      "where_route": "Berlin → Madrid",
+      "from_to": "Hakki Pasha, Ottoman Ambassador, Berlin → Ottoman Legation, Madrid, through the Foreign Office and the German Embassy in Madrid",
+      "n_groups": 32,
+      "dom_group_len": 5,
+      "n_stream_chars": 160,
+      "n_missing_digits": 0,
+      "clear_words": [],
+      "code_family": "OTTOMAN_DIP_4IN5_H1_JAN_JUN",
+      "mc_n_trials": 1000,
+      "mc_best_L": 4,
+      "mc_best_phase": 0,
+      "mc_best_z": 8.02,
+      "mc_best_ioc": 0.002564,
+      "mc_z_by_L": {
+        "2": 2.14,
+        "3": 2.39,
+        "4": 8.02,
+        "5": 0.0
+      },
+      "mc_phase_by_L": {
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 3
+      },
+      "pos_chi2": [
+        5.5,
+        9.9,
+        6.1,
+        5.5,
+        8.0
+      ],
+      "madrid_h1_loo": {
+        "hits": 24,
+        "n": 40,
+        "phase": 0,
+        "z": 12.02
+      },
+      "madrid_h2_loo": {
+        "hits": 3,
+        "n": 40,
+        "phase": 0,
+        "z": 0.13
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 4069,
+      "title": "PAAA RZ 201/20264, image 95, May 3, 1917",
+      "date": "3 May 1917",
+      "where_route": "Berlin → Madrid",
+      "from_to": "Hakki Pasha, Ottoman Ambassador, Berlin → Ottoman Legation, Madrid, through the Foreign Office and the German Embassy in Madrid",
+      "n_groups": 73,
+      "dom_group_len": 5,
+      "n_stream_chars": 365,
+      "n_missing_digits": 0,
+      "clear_words": [],
+      "code_family": "OTTOMAN_DIP_4IN5_H1_JAN_JUN",
+      "mc_n_trials": 1000,
+      "mc_best_L": 4,
+      "mc_best_phase": 0,
+      "mc_best_z": 41.98,
+      "mc_best_ioc": 0.006593,
+      "mc_z_by_L": {
+        "2": 6.83,
+        "3": 5.12,
+        "4": 41.98,
+        "5": -0.15
+      },
+      "mc_phase_by_L": {
+        "2": 0,
+        "3": 1,
+        "4": 0,
+        "5": 2
+      },
+      "pos_chi2": [
+        5.2,
+        10.7,
+        14.5,
+        6.6,
+        11.5
+      ],
+      "madrid_h1_loo": {
+        "hits": 53,
+        "n": 91,
+        "phase": 0,
+        "z": 17.79
+      },
+      "madrid_h2_loo": {
+        "hits": 9,
+        "n": 91,
+        "phase": 1,
+        "z": 1.1
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 4070,
+      "title": "PAAA RZ 201/20264, image 184, May 25, 1917",
+      "date": "25 May 1917",
+      "where_route": "Berlin → Madrid",
+      "from_to": "Hakki Pasha, Ottoman Ambassador, Berlin → Ottoman Legation, Madrid, through the Foreign Office and the German Embassy in Madrid",
+      "n_groups": 159,
+      "dom_group_len": 5,
+      "n_stream_chars": 795,
+      "n_missing_digits": 0,
+      "clear_words": [],
+      "code_family": "OTTOMAN_DIP_4IN5_H1_JAN_JUN",
+      "mc_n_trials": 1000,
+      "mc_best_L": 4,
+      "mc_best_phase": 0,
+      "mc_best_z": 67.66,
+      "mc_best_ioc": 0.00523,
+      "mc_z_by_L": {
+        "2": 8.96,
+        "3": 6.41,
+        "4": 67.66,
+        "5": 7.48
+      },
+      "mc_phase_by_L": {
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 4
+      },
+      "pos_chi2": [
+        13.5,
+        19.3,
+        9.1,
+        15.4,
+        6.3
+      ],
+      "madrid_h1_loo": {
+        "hits": 105,
+        "n": 198,
+        "phase": 0,
+        "z": 24.28
+      },
+      "madrid_h2_loo": {
+        "hits": 20,
+        "n": 198,
+        "phase": 0,
+        "z": 1.74
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 4071,
+      "title": "PAAA RZ 201/20265, image 50, June 12, 1917",
+      "date": "12 June 1917",
+      "where_route": "Berlin → Madrid",
+      "from_to": "Hakki Pasha, Ottoman Ambassador, Berlin → Ottoman Legation, Madrid, through the Foreign Office and the German Embassy in Madrid",
+      "n_groups": 29,
+      "dom_group_len": 5,
+      "n_stream_chars": 145,
+      "n_missing_digits": 0,
+      "clear_words": [],
+      "code_family": "OTTOMAN_DIP_4IN5_H1_JAN_JUN",
+      "mc_n_trials": 1000,
+      "mc_best_L": 3,
+      "mc_best_phase": 2,
+      "mc_best_z": 0.95,
+      "mc_best_ioc": 0.00185,
+      "mc_z_by_L": {
+        "2": -0.5,
+        "3": 0.95,
+        "4": -0.23,
+        "5": -0.05
+      },
+      "mc_phase_by_L": {
+        "2": 0,
+        "3": 2,
+        "4": 2,
+        "5": 1
+      },
+      "pos_chi2": [
+        10.0,
+        10.0,
+        5.1,
+        13.4,
+        7.2
+      ],
+      "madrid_h1_loo": {
+        "hits": 30,
+        "n": 36,
+        "phase": 0,
+        "z": 16.42
+      },
+      "madrid_h2_loo": {
+        "hits": 4,
+        "n": 36,
+        "phase": 0,
+        "z": 0.98
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 4072,
+      "title": "PAAA RZ 201/20265, image 93, June 25, 1917",
+      "date": "25 June 1917",
+      "where_route": "Berlin → Madrid",
+      "from_to": "Hakki Pasha, Ottoman Ambassador, Berlin → Ottoman Legation, Madrid, through the Foreign Office and the German Embassy in Madrid",
+      "n_groups": 57,
+      "dom_group_len": 5,
+      "n_stream_chars": 285,
+      "n_missing_digits": 0,
+      "clear_words": [],
+      "code_family": "OTTOMAN_DIP_4IN5_H1_JAN_JUN",
+      "mc_n_trials": 1000,
+      "mc_best_L": 4,
+      "mc_best_phase": 0,
+      "mc_best_z": 23.99,
+      "mc_best_ioc": 0.004829,
+      "mc_z_by_L": {
+        "2": 3.98,
+        "3": 1.31,
+        "4": 23.99,
+        "5": 9.07
+      },
+      "mc_phase_by_L": {
+        "2": 1,
+        "3": 2,
+        "4": 0,
+        "5": 2
+      },
+      "pos_chi2": [
+        6.3,
+        5.3,
+        14.4,
+        5.3,
+        10.5
+      ],
+      "madrid_h1_loo": {
+        "hits": 47,
+        "n": 71,
+        "phase": 0,
+        "z": 18.02
+      },
+      "madrid_h2_loo": {
+        "hits": 13,
+        "n": 71,
+        "phase": 0,
+        "z": 3.76
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 4073,
+      "title": "PAAA RZ 201/20265, image 125, June 28, 1917",
+      "date": "28 June 1917",
+      "where_route": "Berlin → Madrid",
+      "from_to": "Hakki Pasha, Ottoman Ambassador, Berlin → Ottoman Legation, Madrid, through the Foreign Office and the German Embassy in Madrid",
+      "n_groups": 28,
+      "dom_group_len": 5,
+      "n_stream_chars": 140,
+      "n_missing_digits": 0,
+      "clear_words": [],
+      "code_family": "OTTOMAN_DIP_4IN5_H1_JAN_JUN",
+      "mc_n_trials": 1000,
+      "mc_best_L": 4,
+      "mc_best_phase": 0,
+      "mc_best_z": 4.31,
+      "mc_best_ioc": 0.001681,
+      "mc_z_by_L": {
+        "2": -0.52,
+        "3": -0.03,
+        "4": 4.31,
+        "5": -0.05
+      },
+      "mc_phase_by_L": {
+        "2": 1,
+        "3": 1,
+        "4": 0,
+        "5": 4
+      },
+      "pos_chi2": [
+        17.7,
+        6.3,
+        3.4,
+        11.3,
+        4.1
+      ],
+      "madrid_h1_loo": {
+        "hits": 26,
+        "n": 35,
+        "phase": 0,
+        "z": 14.27
+      },
+      "madrid_h2_loo": {
+        "hits": 6,
+        "n": 34,
+        "phase": 3,
+        "z": 2.45
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 4074,
+      "title": "PAAA RZ 201/20265, image 168, July 9, 1917",
+      "date": "9 July 1917",
+      "where_route": "Berlin → Madrid",
+      "from_to": "Hakki Pasha, Ottoman Ambassador, Berlin → Ottoman Legation, Madrid, through the Foreign Office and the German Embassy in Madrid",
+      "n_groups": 221,
+      "dom_group_len": 5,
+      "n_stream_chars": 1105,
+      "n_missing_digits": 0,
+      "clear_words": [],
+      "code_family": "OTTOMAN_DIP_4IN5_H2_JUL_DEC",
+      "mc_n_trials": 1000,
+      "mc_best_L": 4,
+      "mc_best_phase": 0,
+      "mc_best_z": 112.38,
+      "mc_best_ioc": 0.005692,
+      "mc_z_by_L": {
+        "2": 10.89,
+        "3": 7.55,
+        "4": 112.38,
+        "5": 9.42
+      },
+      "mc_phase_by_L": {
+        "2": 0,
+        "3": 2,
+        "4": 0,
+        "5": 2
+      },
+      "pos_chi2": [
+        8.2,
+        14.2,
+        5.7,
+        9.5,
+        6.6
+      ],
+      "madrid_h1_loo": {
+        "hits": 33,
+        "n": 276,
+        "phase": 0,
+        "z": 2.22
+      },
+      "madrid_h2_loo": {
+        "hits": 185,
+        "n": 276,
+        "phase": 0,
+        "z": 41.56
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 4075,
+      "title": "PAAA RZ 201/20265, image 210, July 21, 1917",
+      "date": "21 July 1917",
+      "where_route": "Berlin → Madrid",
+      "from_to": "Hakki Pasha, Ottoman Ambassador, Berlin → Ottoman Legation, Madrid, through the Foreign Office and the German Embassy in Madrid",
+      "n_groups": 42,
+      "dom_group_len": 5,
+      "n_stream_chars": 208,
+      "n_missing_digits": 2,
+      "clear_words": [],
+      "code_family": "OTTOMAN_DIP_4IN5_H2_JUL_DEC",
+      "mc_n_trials": 1000,
+      "mc_best_L": 4,
+      "mc_best_phase": 0,
+      "mc_best_z": 16.04,
+      "mc_best_ioc": 0.004898,
+      "mc_z_by_L": {
+        "2": 2.88,
+        "3": 2.34,
+        "4": 16.04,
+        "5": -0.08
+      },
+      "mc_phase_by_L": {
+        "2": 1,
+        "3": 0,
+        "4": 0,
+        "5": 2
+      },
+      "pos_chi2": [
+        7.9,
+        12.0,
+        8.9,
+        7.4,
+        7.9
+      ],
+      "madrid_h1_loo": {
+        "hits": 9,
+        "n": 49,
+        "phase": 3,
+        "z": 2.57
+      },
+      "madrid_h2_loo": {
+        "hits": 36,
+        "n": 50,
+        "phase": 0,
+        "z": 18.28
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 4076,
+      "title": "PAAA RZ 201/20265, image 235, July 26, 1917",
+      "date": "26 July 1917",
+      "where_route": "Berlin → Madrid",
+      "from_to": "Hakki Pasha, Ottoman Ambassador, Berlin → Ottoman Legation, Madrid, through the Foreign Office and the German Embassy in Madrid",
+      "n_groups": 34,
+      "dom_group_len": 5,
+      "n_stream_chars": 168,
+      "n_missing_digits": 0,
+      "clear_words": [],
+      "code_family": "OTTOMAN_DIP_4IN5_H2_JUL_DEC",
+      "mc_n_trials": 1000,
+      "mc_best_L": 4,
+      "mc_best_phase": 0,
+      "mc_best_z": 16.02,
+      "mc_best_ioc": 0.005807,
+      "mc_z_by_L": {
+        "2": 3.02,
+        "3": 1.2,
+        "4": 16.02,
+        "5": -0.05
+      },
+      "mc_phase_by_L": {
+        "2": 1,
+        "3": 1,
+        "4": 0,
+        "5": 2
+      },
+      "pos_chi2": [
+        14.0,
+        4.9,
+        10.9,
+        13.4,
+        9.7
+      ],
+      "madrid_h1_loo": {
+        "hits": 5,
+        "n": 41,
+        "phase": 3,
+        "z": 0.91
+      },
+      "madrid_h2_loo": {
+        "hits": 34,
+        "n": 42,
+        "phase": 0,
+        "z": 18.97
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 4077,
+      "title": "PAAA RZ 201/20265, image 250, July 30, 1917",
+      "date": "30 July 1917",
+      "where_route": "Berlin → Madrid",
+      "from_to": "Hakki Pasha, Ottoman Ambassador, Berlin → Ottoman Legation, Madrid, through the Foreign Office and the German Embassy in Madrid",
+      "n_groups": 44,
+      "dom_group_len": 5,
+      "n_stream_chars": 220,
+      "n_missing_digits": 0,
+      "clear_words": [],
+      "code_family": "OTTOMAN_DIP_4IN5_H2_JUL_DEC",
+      "mc_n_trials": 1000,
+      "mc_best_L": 4,
+      "mc_best_phase": 0,
+      "mc_best_z": 18.05,
+      "mc_best_ioc": 0.004714,
+      "mc_z_by_L": {
+        "2": 1.8,
+        "3": 0.98,
+        "4": 18.05,
+        "5": -0.05
+      },
+      "mc_phase_by_L": {
+        "2": 1,
+        "3": 1,
+        "4": 0,
+        "5": 0
+      },
+      "pos_chi2": [
+        8.3,
+        11.0,
+        9.2,
+        19.6,
+        5.1
+      ],
+      "madrid_h1_loo": {
+        "hits": 6,
+        "n": 55,
+        "phase": 0,
+        "z": 0.71
+      },
+      "madrid_h2_loo": {
+        "hits": 37,
+        "n": 55,
+        "phase": 0,
+        "z": 17.83
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 4078,
+      "title": "PAAA RZ 201/20267, image 87, October 1, 1917",
+      "date": "1 October 1917",
+      "where_route": "Berlin → Madrid",
+      "from_to": "Hakki Pasha, Ottoman Ambassador, Berlin → Ottoman Legation, Madrid, through the Foreign Office and the German Embassy in Madrid",
+      "n_groups": 35,
+      "dom_group_len": 5,
+      "n_stream_chars": 175,
+      "n_missing_digits": 0,
+      "clear_words": [],
+      "code_family": "OTTOMAN_DIP_4IN5_H2_JUL_DEC",
+      "mc_n_trials": 1000,
+      "mc_best_L": 4,
+      "mc_best_phase": 0,
+      "mc_best_z": 7.49,
+      "mc_best_ioc": 0.002215,
+      "mc_z_by_L": {
+        "2": 2.34,
+        "3": 1.11,
+        "4": 7.49,
+        "5": -0.04
+      },
+      "mc_phase_by_L": {
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 1
+      },
+      "pos_chi2": [
+        11.0,
+        8.7,
+        5.9,
+        2.4,
+        8.7
+      ],
+      "madrid_h1_loo": {
+        "hits": 9,
+        "n": 43,
+        "phase": 1,
+        "z": 3.01
+      },
+      "madrid_h2_loo": {
+        "hits": 39,
+        "n": 43,
+        "phase": 0,
+        "z": 21.65
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 4079,
+      "title": "PAAA RZ 201/20267, image 239, October 25, 1917",
+      "date": "25 October 1917",
+      "where_route": "Berlin → Madrid",
+      "from_to": "Ottoman Embassy, Berlin (signed Edhem) → Ottoman Legation, Madrid, through the Foreign Office and the German Embassy in Madrid",
+      "n_groups": 64,
+      "dom_group_len": 5,
+      "n_stream_chars": 320,
+      "n_missing_digits": 0,
+      "clear_words": [],
+      "code_family": "OTTOMAN_DIP_4IN5_H2_JUL_DEC",
+      "mc_n_trials": 1000,
+      "mc_best_L": 5,
+      "mc_best_phase": 3,
+      "mc_best_z": 25.97,
+      "mc_best_ioc": 0.002048,
+      "mc_z_by_L": {
+        "2": 2.18,
+        "3": 2.12,
+        "4": 25.59,
+        "5": 25.97
+      },
+      "mc_phase_by_L": {
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 3
+      },
+      "pos_chi2": [
+        7.6,
+        7.2,
+        12.9,
+        7.6,
+        10.4
+      ],
+      "madrid_h1_loo": {
+        "hits": 15,
+        "n": 80,
+        "phase": 0,
+        "z": 3.4
+      },
+      "madrid_h2_loo": {
+        "hits": 52,
+        "n": 80,
+        "phase": 0,
+        "z": 20.86
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 4080,
+      "title": "PAAA RZ 201/20268, image 148, November 23, 1917",
+      "date": "23 November 1917",
+      "where_route": "Berlin → Madrid",
+      "from_to": "Hakki Pasha, Ottoman Ambassador, Berlin → Ottoman Legation, Madrid, through the Foreign Office and the German Embassy in Madrid",
+      "n_groups": 48,
+      "dom_group_len": 5,
+      "n_stream_chars": 240,
+      "n_missing_digits": 0,
+      "clear_words": [],
+      "code_family": "OTTOMAN_DIP_4IN5_H2_JUL_DEC",
+      "mc_n_trials": 1000,
+      "mc_best_L": 4,
+      "mc_best_phase": 0,
+      "mc_best_z": 16.1,
+      "mc_best_ioc": 0.003955,
+      "mc_z_by_L": {
+        "2": 3.76,
+        "3": 1.75,
+        "4": 16.1,
+        "5": -0.09
+      },
+      "mc_phase_by_L": {
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "pos_chi2": [
+        6.6,
+        5.3,
+        4.1,
+        19.5,
+        6.2
+      ],
+      "madrid_h1_loo": {
+        "hits": 8,
+        "n": 59,
+        "phase": 3,
+        "z": 1.48
+      },
+      "madrid_h2_loo": {
+        "hits": 55,
+        "n": 60,
+        "phase": 0,
+        "z": 25.87
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 4081,
+      "title": "PAAA RZ 201/20269, image 26, December 13, 1917",
+      "date": "13 December 1917",
+      "where_route": "Berlin → Madrid",
+      "from_to": "Hakki Pasha, Ottoman Ambassador, Berlin → Ottoman Legation, Madrid, through the Foreign Office and the German Embassy in Madrid",
+      "n_groups": 41,
+      "dom_group_len": 5,
+      "n_stream_chars": 205,
+      "n_missing_digits": 0,
+      "clear_words": [],
+      "code_family": "OTTOMAN_DIP_4IN5_H2_JUL_DEC",
+      "mc_n_trials": 1000,
+      "mc_best_L": 4,
+      "mc_best_phase": 0,
+      "mc_best_z": 9.38,
+      "mc_best_ioc": 0.003137,
+      "mc_z_by_L": {
+        "2": 1.63,
+        "3": -0.06,
+        "4": 9.38,
+        "5": 9.07
+      },
+      "mc_phase_by_L": {
+        "2": 1,
+        "3": 0,
+        "4": 0,
+        "5": 2
+      },
+      "pos_chi2": [
+        16.8,
+        10.5,
+        8.0,
+        22.2,
+        12.4
+      ],
+      "madrid_h1_loo": {
+        "hits": 8,
+        "n": 50,
+        "phase": 2,
+        "z": 1.98
+      },
+      "madrid_h2_loo": {
+        "hits": 33,
+        "n": 51,
+        "phase": 0,
+        "z": 16.45
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 4082,
+      "title": "PAAA RZ 201/20269, image 118, January 7, 1918",
+      "date": "7 January 1918",
+      "where_route": "Berlin → Madrid",
+      "from_to": "Ottoman Embassy, Berlin (signed Edhem) → Ottoman Legation, Madrid, through the Foreign Office and the German Embassy in Madrid",
+      "n_groups": 16,
+      "dom_group_len": 5,
+      "n_stream_chars": 80,
+      "n_missing_digits": 0,
+      "clear_words": [],
+      "code_family": "OTTOMAN_DIP_4IN5_H1_JAN_JUN",
+      "mc_n_trials": 1000,
+      "mc_best_L": 3,
+      "mc_best_phase": 2,
+      "mc_best_z": 2.89,
+      "mc_best_ioc": 0.006154,
+      "mc_z_by_L": {
+        "2": 1.2,
+        "3": 2.89,
+        "4": -0.12,
+        "5": 0.0
+      },
+      "mc_phase_by_L": {
+        "2": 1,
+        "3": 2,
+        "4": 2,
+        "5": 2
+      },
+      "pos_chi2": [
+        9.0,
+        15.2,
+        14.0,
+        5.2,
+        9.0
+      ],
+      "madrid_h1_loo": {
+        "hits": 17,
+        "n": 20,
+        "phase": 0,
+        "z": 12.48
+      },
+      "madrid_h2_loo": {
+        "hits": 3,
+        "n": 19,
+        "phase": 3,
+        "z": 1.51
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 4083,
+      "title": "PAAA RZ 201/20271, image 203, April 3, 1918",
+      "date": "3 April 1918",
+      "where_route": "Berlin → Madrid",
+      "from_to": "Hakki Pasha, Ottoman Ambassador, Berlin → Ottoman Legation, Madrid, through the Foreign Office and the German Embassy in Madrid",
+      "n_groups": 17,
+      "dom_group_len": 5,
+      "n_stream_chars": 85,
+      "n_missing_digits": 0,
+      "clear_words": [],
+      "code_family": "OTTOMAN_DIP_4IN5_H1_JAN_JUN",
+      "mc_n_trials": 1000,
+      "mc_best_L": 3,
+      "mc_best_phase": 2,
+      "mc_best_z": 5.74,
+      "mc_best_ioc": 0.011396,
+      "mc_z_by_L": {
+        "2": 0.13,
+        "3": 5.74,
+        "4": -0.11,
+        "5": 0.0
+      },
+      "mc_phase_by_L": {
+        "2": 1,
+        "3": 2,
+        "4": 3,
+        "5": 0
+      },
+      "pos_chi2": [
+        4.8,
+        13.0,
+        13.0,
+        8.3,
+        9.5
+      ],
+      "madrid_h1_loo": {
+        "hits": 17,
+        "n": 21,
+        "phase": 0,
+        "z": 12.13
+      },
+      "madrid_h2_loo": {
+        "hits": 4,
+        "n": 21,
+        "phase": 1,
+        "z": 2.18
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 4084,
+      "title": "PAAA RZ 201/20277, image 5, September 21, 1918",
+      "date": "21 September 1918",
+      "where_route": "Berlin → Madrid",
+      "from_to": "Ottoman Ambassador, Berlin (signed Rifaat) → Ottoman Legation, Madrid, through the Foreign Office and the German Embassy in Madrid",
+      "n_groups": 48,
+      "dom_group_len": 5,
+      "n_stream_chars": 240,
+      "n_missing_digits": 0,
+      "clear_words": [],
+      "code_family": "OTTOMAN_DIP_4IN5_H2_JUL_DEC",
+      "mc_n_trials": 1000,
+      "mc_best_L": 4,
+      "mc_best_phase": 0,
+      "mc_best_z": 22.5,
+      "mc_best_ioc": 0.00565,
+      "mc_z_by_L": {
+        "2": 0.94,
+        "3": 3.58,
+        "4": 22.5,
+        "5": 8.39
+      },
+      "mc_phase_by_L": {
+        "2": 0,
+        "3": 1,
+        "4": 0,
+        "5": 1
+      },
+      "pos_chi2": [
+        3.7,
+        7.4,
+        7.0,
+        15.8,
+        11.6
+      ],
+      "madrid_h1_loo": {
+        "hits": 7,
+        "n": 60,
+        "phase": 0,
+        "z": 0.96
+      },
+      "madrid_h2_loo": {
+        "hits": 38,
+        "n": 60,
+        "phase": 0,
+        "z": 17.47
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 4085,
+      "title": "PAAA RZ 201/20277, image 208, October 18, 1918",
+      "date": "18 October 1918",
+      "where_route": "Berlin → Madrid",
+      "from_to": "Ottoman Ambassador, Berlin (signed Rifaat) → Ottoman Legation, Madrid, through the Foreign Office and the German Embassy in Madrid",
+      "n_groups": 25,
+      "dom_group_len": 5,
+      "n_stream_chars": 125,
+      "n_missing_digits": 0,
+      "clear_words": [],
+      "code_family": "OTTOMAN_DIP_4IN5_H2_JUL_DEC",
+      "mc_n_trials": 1000,
+      "mc_best_L": 2,
+      "mc_best_phase": 1,
+      "mc_best_z": 2.17,
+      "mc_best_ioc": 0.014807,
+      "mc_z_by_L": {
+        "2": 2.17,
+        "3": 0.23,
+        "4": -0.18,
+        "5": -0.03
+      },
+      "mc_phase_by_L": {
+        "2": 1,
+        "3": 2,
+        "4": 2,
+        "5": 1
+      },
+      "pos_chi2": [
+        8.2,
+        6.6,
+        5.0,
+        7.4,
+        8.2
+      ],
+      "madrid_h1_loo": {
+        "hits": 3,
+        "n": 30,
+        "phase": 3,
+        "z": 0.34
+      },
+      "madrid_h2_loo": {
+        "hits": 14,
+        "n": 31,
+        "phase": 0,
+        "z": 8.49
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 4086,
+      "title": "PAAA RZ 201/20278, image 3, October 21, 1918",
+      "date": "21 October 1918",
+      "where_route": "Berlin → Madrid",
+      "from_to": "Ottoman Ambassador, Berlin (signed Rifaat) → Ottoman Legation, Madrid, through the Foreign Office and the German Embassy in Madrid",
+      "n_groups": 33,
+      "dom_group_len": 5,
+      "n_stream_chars": 165,
+      "n_missing_digits": 0,
+      "clear_words": [],
+      "code_family": "OTTOMAN_DIP_4IN5_H2_JUL_DEC",
+      "mc_n_trials": 1000,
+      "mc_best_L": 4,
+      "mc_best_phase": 0,
+      "mc_best_z": 31.04,
+      "mc_best_ioc": 0.012195,
+      "mc_z_by_L": {
+        "2": 1.16,
+        "3": 1.09,
+        "4": 31.04,
+        "5": -0.05
+      },
+      "mc_phase_by_L": {
+        "2": 0,
+        "3": 1,
+        "4": 0,
+        "5": 0
+      },
+      "pos_chi2": [
+        4.3,
+        6.7,
+        23.7,
+        7.3,
+        4.9
+      ],
+      "madrid_h1_loo": {
+        "hits": 5,
+        "n": 41,
+        "phase": 0,
+        "z": 0.91
+      },
+      "madrid_h2_loo": {
+        "hits": 27,
+        "n": 41,
+        "phase": 0,
+        "z": 14.99
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 4087,
+      "title": "PAAA RZ 201/20279, image 98, November 28, 1918",
+      "date": "28 November 1918",
+      "where_route": "Berlin → Madrid",
+      "from_to": "Ottoman Ambassador, Berlin (signed Rifaat) → Ottoman Legation, Madrid, through the Foreign Office and the German Embassy in Madrid",
+      "n_groups": 48,
+      "dom_group_len": 5,
+      "n_stream_chars": 240,
+      "n_missing_digits": 0,
+      "clear_words": [],
+      "code_family": "OTTOMAN_DIP_4IN5_H2_JUL_DEC",
+      "mc_n_trials": 1000,
+      "mc_best_L": 4,
+      "mc_best_phase": 0,
+      "mc_best_z": 30.7,
+      "mc_best_ioc": 0.007345,
+      "mc_z_by_L": {
+        "2": 5.08,
+        "3": 4.33,
+        "4": 30.7,
+        "5": -0.1
+      },
+      "mc_phase_by_L": {
+        "2": 0,
+        "3": 1,
+        "4": 0,
+        "5": 2
+      },
+      "pos_chi2": [
+        12.0,
+        10.8,
+        4.5,
+        8.2,
+        9.5
+      ],
+      "madrid_h1_loo": {
+        "hits": 9,
+        "n": 60,
+        "phase": 0,
+        "z": 1.89
+      },
+      "madrid_h2_loo": {
+        "hits": 38,
+        "n": 60,
+        "phase": 0,
+        "z": 17.47
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 4088,
+      "title": "PAAA RZ 201/20279, image 135, December 10, 1918",
+      "date": "10 December 1918",
+      "where_route": "Berlin → Madrid",
+      "from_to": "Ottoman Ambassador, Berlin (signed Rifaat) → Ottoman Legation, Madrid, through the Foreign Office and the German Embassy in Madrid",
+      "n_groups": 26,
+      "dom_group_len": 5,
+      "n_stream_chars": 130,
+      "n_missing_digits": 0,
+      "clear_words": [],
+      "code_family": "OTTOMAN_DIP_4IN5_H2_JUL_DEC",
+      "mc_n_trials": 1000,
+      "mc_best_L": 4,
+      "mc_best_phase": 0,
+      "mc_best_z": 8.76,
+      "mc_best_ioc": 0.004032,
+      "mc_z_by_L": {
+        "2": 0.26,
+        "3": 0.18,
+        "4": 8.76,
+        "5": 0.0
+      },
+      "mc_phase_by_L": {
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 2
+      },
+      "pos_chi2": [
+        8.6,
+        7.8,
+        17.1,
+        11.7,
+        13.2
+      ],
+      "madrid_h1_loo": {
+        "hits": 4,
+        "n": 32,
+        "phase": 2,
+        "z": 0.87
+      },
+      "madrid_h2_loo": {
+        "hits": 22,
+        "n": 32,
+        "phase": 0,
+        "z": 13.85
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 4089,
+      "title": "PAAA RZ 201/20272, image 172, May 4, 1918",
+      "date": "4 May 1918",
+      "where_route": "Moscow → Berlin",
+      "from_to": "Moscow (signed “chalil kemal”) → Ottoman Embassy, Berlin",
+      "n_groups": 24,
+      "dom_group_len": 5,
+      "n_stream_chars": 120,
+      "n_missing_digits": 0,
+      "clear_words": [],
+      "code_family": "OTTOMAN_MOSCOW_4IN5_1918",
+      "mc_n_trials": 1000,
+      "mc_best_L": 4,
+      "mc_best_phase": 0,
+      "mc_best_z": 4.72,
+      "mc_best_ioc": 0.002299,
+      "mc_z_by_L": {
+        "2": 0.45,
+        "3": 0.24,
+        "4": 4.72,
+        "5": 0.0
+      },
+      "mc_phase_by_L": {
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 3
+      },
+      "pos_chi2": [
+        7.7,
+        9.3,
+        6.0,
+        9.3,
+        9.3
+      ],
+      "madrid_h1_loo": {
+        "hits": 2,
+        "n": 29,
+        "phase": 3,
+        "z": -0.27
+      },
+      "madrid_h2_loo": {
+        "hits": 6,
+        "n": 30,
+        "phase": 0,
+        "z": 2.81
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 4090,
+      "title": "PAAA RZ 201/20274, K.Z. 41894, June 11, 1918",
+      "date": "11 June 1918",
+      "where_route": "Moscow → Berlin",
+      "from_to": "Moscow (signed “chalilkemal”) → Ottoman Embassy, Berlin",
+      "n_groups": 55,
+      "dom_group_len": 5,
+      "n_stream_chars": 275,
+      "n_missing_digits": 2,
+      "clear_words": [],
+      "code_family": "OTTOMAN_MOSCOW_4IN5_1918",
+      "mc_n_trials": 1000,
+      "mc_best_L": 4,
+      "mc_best_phase": 0,
+      "mc_best_z": 19.1,
+      "mc_best_ioc": 0.004196,
+      "mc_z_by_L": {
+        "2": 1.93,
+        "3": 2.13,
+        "4": 19.1,
+        "5": -0.09
+      },
+      "mc_phase_by_L": {
+        "2": 0,
+        "3": 1,
+        "4": 0,
+        "5": 1
+      },
+      "pos_chi2": [
+        10.6,
+        7.2,
+        8.3,
+        2.7,
+        8.7
+      ],
+      "madrid_h1_loo": {
+        "hits": 4,
+        "n": 66,
+        "phase": 2,
+        "z": -0.65
+      },
+      "madrid_h2_loo": {
+        "hits": 6,
+        "n": 66,
+        "phase": 1,
+        "z": 0.68
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 4091,
+      "title": "PAAA RZ 201/20274, Moscow No. 511, July 11, 1918",
+      "date": "11 July 1918",
+      "where_route": "Moscow → Berlin",
+      "from_to": "Moscow (signed “chalil”) → Ottoman Embassy, Berlin",
+      "n_groups": 17,
+      "dom_group_len": 5,
+      "n_stream_chars": 85,
+      "n_missing_digits": 0,
+      "clear_words": [],
+      "code_family": "OTTOMAN_MOSCOW_4IN5_1918",
+      "mc_n_trials": 1000,
+      "mc_best_L": 2,
+      "mc_best_phase": 0,
+      "mc_best_z": 1.94,
+      "mc_best_ioc": 0.015099,
+      "mc_z_by_L": {
+        "2": 1.94,
+        "3": -0.52,
+        "4": -0.13,
+        "5": 0.0
+      },
+      "mc_phase_by_L": {
+        "2": 0,
+        "3": 2,
+        "4": 0,
+        "5": 0
+      },
+      "pos_chi2": [
+        7.1,
+        11.8,
+        8.3,
+        9.5,
+        7.1
+      ],
+      "madrid_h1_loo": {
+        "hits": 2,
+        "n": 21,
+        "phase": 0,
+        "z": 0.21
+      },
+      "madrid_h2_loo": {
+        "hits": 3,
+        "n": 20,
+        "phase": 2,
+        "z": 1.41
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 4092,
+      "title": "PAAA RZ 201/20275, image 103, July 24, 1918",
+      "date": "24 July 1918",
+      "where_route": "Berlin → Moscow",
+      "from_to": "Hakki Pasha, Ottoman Ambassador, Berlin → Ottoman representative, Moscow, through the Foreign Office and the German diplomatic representation in Moscow",
+      "n_groups": 556,
+      "dom_group_len": 5,
+      "n_stream_chars": 2779,
+      "n_missing_digits": 0,
+      "clear_words": [
+        "enver"
+      ],
+      "code_family": "OTTOMAN_GENSTAFF_5DIG_ENVER",
+      "mc_n_trials": 1000,
+      "mc_best_L": 5,
+      "mc_best_phase": 4,
+      "mc_best_z": 627.34,
+      "mc_best_ioc": 0.010004,
+      "mc_z_by_L": {
+        "2": 39.07,
+        "3": 56.12,
+        "4": 94.58,
+        "5": 627.34
+      },
+      "mc_phase_by_L": {
+        "2": 0,
+        "3": 1,
+        "4": 2,
+        "5": 4
+      },
+      "pos_chi2": [
+        403.1,
+        238.8,
+        135.8,
+        2306.6,
+        1096.3
+      ],
+      "madrid_h1_loo": {
+        "hits": 65,
+        "n": 694,
+        "phase": 0,
+        "z": 1.05
+      },
+      "madrid_h2_loo": {
+        "hits": 73,
+        "n": 694,
+        "phase": 1,
+        "z": 3.68
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 4093,
+      "title": "PAAA RZ 201/20277, image 82, October 4, 1918",
+      "date": "4 October 1918",
+      "where_route": "Berlin → Constantinople",
+      "from_to": "Ottoman Ambassador, Berlin (signed Rifaat) → Ottoman Ministry of Foreign Affairs (Hariciye), Constantinople, through the Foreign Office and the German Embassy in Constantinople",
+      "n_groups": 155,
+      "dom_group_len": 5,
+      "n_stream_chars": 775,
+      "n_missing_digits": 0,
+      "clear_words": [],
+      "code_family": "OTTOMAN_HARICIYE_4IN5_CONST_1918",
+      "mc_n_trials": 1000,
+      "mc_best_L": 4,
+      "mc_best_phase": 0,
+      "mc_best_z": 81.77,
+      "mc_best_ioc": 0.006369,
+      "mc_z_by_L": {
+        "2": 7.36,
+        "3": 5.39,
+        "4": 81.77,
+        "5": 5.27
+      },
+      "mc_phase_by_L": {
+        "2": 0,
+        "3": 2,
+        "4": 0,
+        "5": 0
+      },
+      "pos_chi2": [
+        14.4,
+        7.4,
+        9.2,
+        9.8,
+        19.9
+      ],
+      "madrid_h1_loo": {
+        "hits": 19,
+        "n": 193,
+        "phase": 1,
+        "z": 0.79
+      },
+      "madrid_h2_loo": {
+        "hits": 15,
+        "n": 193,
+        "phase": 2,
+        "z": 0.44
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 4094,
+      "title": "PAAA RZ 201/20278, image 248, November 16, 1918",
+      "date": "16 November 1918",
+      "where_route": "Berlin → Constantinople",
+      "from_to": "Ottoman Ambassador, Berlin (signed Rifaat) → Ottoman Ministry of Foreign Affairs (Hariciye), Constantinople, through the Foreign Office and the German Embassy in Constantinople",
+      "n_groups": 52,
+      "dom_group_len": 5,
+      "n_stream_chars": 260,
+      "n_missing_digits": 0,
+      "clear_words": [],
+      "code_family": "OTTOMAN_HARICIYE_4IN5_CONST_1918",
+      "mc_n_trials": 1000,
+      "mc_best_L": 4,
+      "mc_best_phase": 0,
+      "mc_best_z": 11.94,
+      "mc_best_ioc": 0.002885,
+      "mc_z_by_L": {
+        "2": 1.07,
+        "3": 1.04,
+        "4": 11.94,
+        "5": -0.08
+      },
+      "mc_phase_by_L": {
+        "2": 0,
+        "3": 1,
+        "4": 0,
+        "5": 0
+      },
+      "pos_chi2": [
+        16.5,
+        16.5,
+        14.9,
+        15.7,
+        3.8
+      ],
+      "madrid_h1_loo": {
+        "hits": 10,
+        "n": 65,
+        "phase": 0,
+        "z": 2.08
+      },
+      "madrid_h2_loo": {
+        "hits": 7,
+        "n": 64,
+        "phase": 1,
+        "z": 1.25
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 4122,
+      "title": "Hakkı Pasha to the Ottoman Legation in Madrid, 10 July 1917, telegram 2",
+      "date": "10 July 1917",
+      "where_route": "Berlin → Madrid",
+      "from_to": "Hakki Pasha, Ottoman Ambassador, Berlin → Ottoman Legation, Madrid, through the Foreign Office and the German Embassy in Madrid",
+      "n_groups": 45,
+      "dom_group_len": 5,
+      "n_stream_chars": 225,
+      "n_missing_digits": 0,
+      "clear_words": [],
+      "code_family": "OTTOMAN_DIP_4IN5_H2_JUL_DEC",
+      "mc_n_trials": 1000,
+      "mc_best_L": 4,
+      "mc_best_phase": 0,
+      "mc_best_z": 15.41,
+      "mc_best_ioc": 0.005195,
+      "mc_z_by_L": {
+        "2": 1.87,
+        "3": 2.7,
+        "4": 15.41,
+        "5": 15.33
+      },
+      "mc_phase_by_L": {
+        "2": 0,
+        "3": 1,
+        "4": 0,
+        "5": 0
+      },
+      "pos_chi2": [
+        15.2,
+        21.0,
+        21.4,
+        9.0,
+        17.4
+      ],
+      "madrid_h1_loo": {
+        "hits": 11,
+        "n": 55,
+        "phase": 3,
+        "z": 3.16
+      },
+      "madrid_h2_loo": {
+        "hits": 52,
+        "n": 56,
+        "phase": 0,
+        "z": 25.34
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 4123,
+      "title": "Ottoman Embassy Berlin → Ottoman Legation Madrid, 26 February 1917 (PAAA frame 135)",
+      "date": "26 February 1917",
+      "where_route": "Berlin → Madrid",
+      "from_to": "Hakki Pasha, Ottoman Ambassador, Berlin → Ottoman Legation, Madrid, through the Foreign Office and the German Embassy in Madrid",
+      "n_groups": 92,
+      "dom_group_len": 5,
+      "n_stream_chars": 460,
+      "n_missing_digits": 0,
+      "clear_words": [],
+      "code_family": "OTTOMAN_DIP_4IN5_H1_JAN_JUN",
+      "mc_n_trials": 1000,
+      "mc_best_L": 4,
+      "mc_best_phase": 0,
+      "mc_best_z": 34.25,
+      "mc_best_ioc": 0.004424,
+      "mc_z_by_L": {
+        "2": 6.92,
+        "3": 3.13,
+        "4": 34.25,
+        "5": 4.9
+      },
+      "mc_phase_by_L": {
+        "2": 0,
+        "3": 2,
+        "4": 0,
+        "5": 2
+      },
+      "pos_chi2": [
+        14.1,
+        9.1,
+        12.1,
+        10.0,
+        10.0
+      ],
+      "madrid_h1_loo": {
+        "hits": 68,
+        "n": 115,
+        "phase": 0,
+        "z": 20.4
+      },
+      "madrid_h2_loo": {
+        "hits": 15,
+        "n": 115,
+        "phase": 0,
+        "z": 2.56
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 4124,
+      "title": "Ottoman Embassy Berlin → Ottoman Legation Madrid, 26 February 1917 (PAAA frame 139)",
+      "date": "26 February 1917",
+      "where_route": "Berlin → Madrid",
+      "from_to": "Hakki Pasha, Ottoman Ambassador, Berlin → Ottoman Legation, Madrid, through the Foreign Office and the German Embassy in Madrid",
+      "n_groups": 240,
+      "dom_group_len": 5,
+      "n_stream_chars": 1200,
+      "n_missing_digits": 0,
+      "clear_words": [],
+      "code_family": "OTTOMAN_DIP_4IN5_H1_JAN_JUN",
+      "mc_n_trials": 1000,
+      "mc_best_L": 4,
+      "mc_best_phase": 0,
+      "mc_best_z": 191.29,
+      "mc_best_ioc": 0.009365,
+      "mc_z_by_L": {
+        "2": 24.91,
+        "3": 14.27,
+        "4": 191.29,
+        "5": 17.04
+      },
+      "mc_phase_by_L": {
+        "2": 0,
+        "3": 2,
+        "4": 0,
+        "5": 4
+      },
+      "pos_chi2": [
+        13.2,
+        12.2,
+        9.5,
+        12.0,
+        11.2
+      ],
+      "madrid_h1_loo": {
+        "hits": 197,
+        "n": 300,
+        "phase": 0,
+        "z": 38.1
+      },
+      "madrid_h2_loo": {
+        "hits": 25,
+        "n": 299,
+        "phase": 3,
+        "z": 0.95
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 4125,
+      "title": "Hakkı Pasha → Ottoman Legation Madrid, 9 March 1917 (PAAA frame 196)",
+      "date": "9 March 1917",
+      "where_route": "Berlin → Madrid",
+      "from_to": "Hakki Pasha, Ottoman Ambassador, Berlin → Ottoman Legation, Madrid, through the Foreign Office and the German Embassy in Madrid",
+      "n_groups": 30,
+      "dom_group_len": 5,
+      "n_stream_chars": 150,
+      "n_missing_digits": 0,
+      "clear_words": [],
+      "code_family": "OTTOMAN_DIP_4IN5_H1_JAN_JUN",
+      "mc_n_trials": 1000,
+      "mc_best_L": 4,
+      "mc_best_phase": 0,
+      "mc_best_z": 10.79,
+      "mc_best_ioc": 0.004505,
+      "mc_z_by_L": {
+        "2": -0.0,
+        "3": 0.69,
+        "4": 10.79,
+        "5": -0.04
+      },
+      "mc_phase_by_L": {
+        "2": 0,
+        "3": 2,
+        "4": 0,
+        "5": 3
+      },
+      "pos_chi2": [
+        3.3,
+        14.7,
+        10.7,
+        4.0,
+        9.3
+      ],
+      "madrid_h1_loo": {
+        "hits": 25,
+        "n": 37,
+        "phase": 0,
+        "z": 13.21
+      },
+      "madrid_h2_loo": {
+        "hits": 4,
+        "n": 37,
+        "phase": 0,
+        "z": 0.92
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 4126,
+      "title": "Hakkı Pasha → Ottoman Legation Madrid, 9 March 1917 (PAAA frame 198)",
+      "date": "9 March 1917",
+      "where_route": "Berlin → Madrid",
+      "from_to": "Hakki Pasha, Ottoman Ambassador, Berlin → Ottoman Legation, Madrid, through the Foreign Office and the German Embassy in Madrid",
+      "n_groups": 32,
+      "dom_group_len": 5,
+      "n_stream_chars": 160,
+      "n_missing_digits": 0,
+      "clear_words": [],
+      "code_family": "OTTOMAN_DIP_4IN5_H1_JAN_JUN",
+      "mc_n_trials": 1000,
+      "mc_best_L": 4,
+      "mc_best_phase": 0,
+      "mc_best_z": 6.97,
+      "mc_best_ioc": 0.002564,
+      "mc_z_by_L": {
+        "2": 0.3,
+        "3": 1.5,
+        "4": 6.97,
+        "5": -0.03
+      },
+      "mc_phase_by_L": {
+        "2": 0,
+        "3": 2,
+        "4": 0,
+        "5": 1
+      },
+      "pos_chi2": [
+        4.2,
+        4.9,
+        11.8,
+        6.1,
+        8.6
+      ],
+      "madrid_h1_loo": {
+        "hits": 31,
+        "n": 40,
+        "phase": 0,
+        "z": 16.0
+      },
+      "madrid_h2_loo": {
+        "hits": 6,
+        "n": 39,
+        "phase": 3,
+        "z": 2.07
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 4127,
+      "title": "Hakkı Pasha → Ottoman Legation Madrid, 22 March 1917 (PAAA frame 47)",
+      "date": "22 March 1917",
+      "where_route": "Berlin → Madrid",
+      "from_to": "Hakki Pasha, Ottoman Ambassador, Berlin → Ottoman Legation, Madrid, through the Foreign Office and the German Embassy in Madrid",
+      "n_groups": 22,
+      "dom_group_len": 5,
+      "n_stream_chars": 110,
+      "n_missing_digits": 0,
+      "clear_words": [],
+      "code_family": "OTTOMAN_DIP_4IN5_H1_JAN_JUN",
+      "mc_n_trials": 1000,
+      "mc_best_L": 4,
+      "mc_best_phase": 0,
+      "mc_best_z": 24.03,
+      "mc_best_ioc": 0.011396,
+      "mc_z_by_L": {
+        "2": 2.33,
+        "3": 2.17,
+        "4": 24.03,
+        "5": -0.03
+      },
+      "mc_phase_by_L": {
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "pos_chi2": [
+        7.1,
+        3.5,
+        3.5,
+        3.5,
+        9.8
+      ],
+      "madrid_h1_loo": {
+        "hits": 25,
+        "n": 27,
+        "phase": 0,
+        "z": 15.93
+      },
+      "madrid_h2_loo": {
+        "hits": 4,
+        "n": 27,
+        "phase": 0,
+        "z": 1.6
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    },
+    {
+      "cat_id": 4128,
+      "title": "Hakkı Pasha → Ottoman Legation Madrid, 22 March 1917 (PAAA frame 48)",
+      "date": "22 March 1917",
+      "where_route": "Berlin → Madrid",
+      "from_to": "Hakki Pasha, Ottoman Ambassador, Berlin → Ottoman Legation, Madrid, through the Foreign Office and the German Embassy in Madrid",
+      "n_groups": 33,
+      "dom_group_len": 5,
+      "n_stream_chars": 165,
+      "n_missing_digits": 0,
+      "clear_words": [],
+      "code_family": "OTTOMAN_DIP_4IN5_H1_JAN_JUN",
+      "mc_n_trials": 1000,
+      "mc_best_L": 4,
+      "mc_best_phase": 0,
+      "mc_best_z": 3.49,
+      "mc_best_ioc": 0.00122,
+      "mc_z_by_L": {
+        "2": 1.84,
+        "3": 0.57,
+        "4": 3.49,
+        "5": -0.05
+      },
+      "mc_phase_by_L": {
+        "2": 0,
+        "3": 2,
+        "4": 0,
+        "5": 1
+      },
+      "pos_chi2": [
+        13.4,
+        9.1,
+        5.5,
+        7.9,
+        7.9
+      ],
+      "madrid_h1_loo": {
+        "hits": 30,
+        "n": 41,
+        "phase": 0,
+        "z": 15.21
+      },
+      "madrid_h2_loo": {
+        "hits": 6,
+        "n": 41,
+        "phase": 0,
+        "z": 1.93
+      },
+      "status": "UNBREAKABLE_CODEBOOK_WALL"
+    }
+  ]
+}

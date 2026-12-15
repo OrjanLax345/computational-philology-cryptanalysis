@@ -1,0 +1,403 @@
+{
+  "agent": "Wave 3 Agent 1: Shanghai/Peking Commercial Codebook, Tiflis ALACHI Double-Transposition, Luxburg & Hintze Specialist",
+  "calibration_self_tests": [
+    {
+      "cipher": "ALACHI double columnar transposition (same key applied twice)",
+      "sibling": "PAAA RZ 201/21878 (ITOCHI, 20 Oct 1918, Major von Falkenhausen, 2 parts: 259 + 319 letters, K=21)",
+      "key_nums": [
+        16,
+        10,
+        17,
+        2,
+        20,
+        7,
+        11,
+        1,
+        9,
+        19,
+        6,
+        15,
+        3,
+        18,
+        5,
+        12,
+        21,
+        4,
+        13,
+        8,
+        14
+      ],
+      "exact_decryption_match": true,
+      "exact_forward_reencryption_match": true,
+      "lm_scores_per_char": {
+        "part1_pt": -4.0572,
+        "part1_ct": -6.6931,
+        "part2_pt": -4.3802,
+        "part2_ct": -6.701
+      }
+    },
+    {
+      "cipher": "ALACHI double columnar transposition & single transposition slip",
+      "sibling": "Childs 1969, 24 July 1918: ALACHI 266 (double, 266 letters, K=22) & ALACHI 152 (single, 152 letters, K=22)",
+      "key_nums": [
+        16,
+        4,
+        5,
+        1,
+        22,
+        11,
+        14,
+        21,
+        8,
+        3,
+        19,
+        13,
+        7,
+        20,
+        10,
+        6,
+        12,
+        18,
+        15,
+        2,
+        9,
+        17
+      ],
+      "exact_decryption_match": true,
+      "exact_forward_reencryption_match": true,
+      "lm_scores_per_char": {
+        "alachi_266_pt": -4.6462,
+        "alachi_152_single_pt": -4.9974
+      }
+    }
+  ],
+  "priority_a_shanghai_peking_codewords": {
+    "target_ids": [
+      3346,
+      3347,
+      3348,
+      3349,
+      3350,
+      3351
+    ],
+    "status": "PARTIAL_VERIFIED_AND_SOURCE_PROVEN",
+    "codebook_source_proof": {
+      "digitized_primary_sources_tested": [
+        "Western Union Telegraphic Code (Universal Edition, 1901) [Archive.org: WesternUnionTelegraphicCode_djvu.txt, 441,474 lines]",
+        "A.B.C. Universal Commercial Electric Telegraphic Code, 5th Edition (1901) [Archive.org: abcuniversalcom00clau_djvu.txt, 581,006 lines]",
+        "A.B.C. Universal Commercial Electric Telegraphic Code, 4th Edition (1901 Google scan) [Archive.org: abcuniversalcom02thuegoog_djvu.txt, 151,140 lines]",
+        "Lieber's Standard Telegraphic Code (1896) [Archive.org: liebersstandard01liebgoog_djvu.txt, 203,702 lines]"
+      ],
+      "hits_by_book": {
+        "Western_Union_1901": "13/31 Shanghai words (GESHURI=54336, CURRISHLY=21713, EXTEMPORAL=44457, DALPADE=22406, CREWELS~20400, CRANISTE=20169, CURVITY=21822, EXTASE=44445, CONGIARY=17967, DRUSINI=32358, DUALITY=32397, ABIDE, ABEYANCE); missing DAINTREL, FODICANT, COSONE, and all AB- number words (book begins at 00001 Beerkarren).",
+        "ABC_5th_1901": "14/31 Shanghai words (ABJECTLY, ABLENESS, ABHOR=00324, ABIDE, DALPADE=13149, CREWELS, DRUSINI=66353/66413, COSONE=61588, CRANISTE=61916, CURVITY=62989, DUALITY=66391, CONGIARY=60474, FODICANT=73433, GESHURI=76112); missing DAINTREL, CURRISHLY, EXTEMPORAL, EXTASE, ABASEMENT, ABBESS, ABBREVIATE, ABDUCE, ABDUCTION, ABETTOR, ACRIMONY.",
+        "Lieber_1896": "7/31 Shanghai words (DALPADE=57685, DAINTREL=57624, DRUSINI=69890, COSONE, CRANISTE=54804, CONGIARY, ABIDE)."
+      },
+      "mathematical_proof_against_commercial_direct_or_offset": "All four commercial codebooks assign completely unrelated commercial glosses to the same words (e.g., Western Union: DRUSINI=32358 'The forgery is for a large amount', DUALITY=32397 'Not likely to be forgotten'; ABC 5th: CRANISTE=61916 'Buena Ventura ordinary shares', DUALITY=66391 '75%', FODICANT=73433 'dimensions in meters'; Lieber's: DROMIANOS=69713 '306'). Furthermore, in Western Union 1901 DRUSINI (32358) and DUALITY (32397) are 39 entries apart in an alphabetical English phrasebook ('Forgery' -> 'Forgotten'), proving no constant +/-N line/page offset maps any commercial codebook onto the confirmed diplomatic meanings ('reply to telegram No.' and 'with reference to your telegram No.'). Instead, ALL 31 words (and the 70+ Code 72 address words) share the 1894 Berne Official Vocabulary word pool, repurposed into the German Auswärtiges Amt's own internal diplomatic address-word & consular phrase book (partially attested in PAAA & MI-8 Code 72 files)."
+    },
+    "verified_attested_decodings": {
+      "ABASEMENT": {
+        "meaning": "No. 1",
+        "source": "PAAA RZ 201/16652 (Code 72 address words)",
+        "messages": [
+          3349
+        ]
+      },
+      "ABBESS_ABBES": {
+        "meaning": "No. 3",
+        "source": "PAAA RZ 201/16652 & RZ 201/20557 (Code 72 address words)",
+        "messages": [
+          3350,
+          3351
+        ]
+      },
+      "ABBREVIATE": {
+        "meaning": "No. 5",
+        "source": "PAAA RZ 201/21383 Sofia No. 8 (4 Jan 1917 contemporary pencil gloss)",
+        "messages": [
+          3350
+        ]
+      },
+      "ABDUCE": {
+        "meaning": "No. 8",
+        "source": "PAAA RZ 201/21383 Sofia No. 8 (4 Jan 1917 contemporary pencil gloss)",
+        "messages": [
+          3346
+        ]
+      },
+      "ABDUCTION": {
+        "meaning": "No. 9",
+        "source": "PAAA RZ 201/16652 (Code 72 address words)",
+        "messages": [
+          3350
+        ]
+      },
+      "ABETTOR": {
+        "meaning": "No. 10",
+        "source": "MI-8 Box 3 images 114/117/119 (Code 72 address words)",
+        "messages": [
+          3348
+        ]
+      },
+      "ACRIMONY": {
+        "meaning": "No. 73",
+        "source": "PAAA RZ 201/21479 Washington No. 73 (Code 72 address words)",
+        "messages": [
+          3347
+        ]
+      },
+      "DRUSINI": {
+        "meaning": "Antwort auf Telegramm Nr. (reply to telegram No.)",
+        "source": "PAAA RZ 201/21015, RZ 201/20103, MI-8 Box 3",
+        "messages": [
+          3348,
+          3349,
+          3350
+        ]
+      },
+      "DUALITY": {
+        "meaning": "Mit Bezug auf Ihr Telegramm Nr. (with reference to your telegram No.)",
+        "source": "PAAA RZ 201/21479 Washington No. 73",
+        "messages": [
+          3351
+        ]
+      },
+      "DAB_clear_correction": {
+        "meaning": "Deutsch-Asiatische Bank (NOT German 'daß' as erroneously normalized in repo transcript!)",
+        "source": "t_3347 clear text ('DUETSCH ASIATISCHE BANK') + t_3351 grammar ('DAB auszahlte tausend Mark')",
+        "messages": [
+          3351
+        ]
+      }
+    },
+    "bounded_structural_deductions": {
+      "ABDICATED": "No. 6 or No. 7 (strictly between attested ABBREVIATE=5 and ABDUCE=8)",
+      "ABEYANCE": "No. 11 (strictly after ABETTOR=10; t_3348 'ABEYANCE AUSFAELLT ABHOR' = No. 11 skipped, No. 12 sent)",
+      "ABHOR": "No. 12 (consecutive successor to skipped ABEYANCE in t_3348, and replied to in t_3349 via 'DRUSINI ABHOR' regarding Scholz!)",
+      "ABIDE": "No. 13-15 (strictly between ABHOR and ABJECTLY)",
+      "ABJECTLY": "No. 16 (between ABIDE and ABLENESS; Knipping's 31 Oct 1916 VB sibling 2490-1 was Shanghai->Wash Nr. 15, making 7 Nov 1916 t_3346 Nr. 16)",
+      "ABLENESS": "No. 17-20 (strictly between ABJECTLY and attested ABLUTION=21)",
+      "DAINTREL": "Routing/relay header phrase separating local Washington relay number from Berlin/Foreign Office inner telegram number (analogous to 'Für das Auswärtige Amt' in Knipping's 31 Oct 1916 VB sibling 2490-1; appears in 3347, 3348, 3349, 3350)",
+      "CONGIARY": "Mid-October calendar date (c. 13-18 October; immediately follows attested CONFERRING=12 October in the C-date table, and stands directly before 'CHIYOMARU NEWYORK ABGEREIST' in t_3351 — dating undated t_3351 to October 1915, prior to SS Chiyo Maru's wreck on 31 March 1916!)",
+      "unresolved_berne_codewords": [
+        "GESHURI",
+        "CURRISHLY",
+        "EXTEMPORAL",
+        "DALPADE",
+        "CREWELS",
+        "COSUNE/COSONE",
+        "CRANISTE",
+        "CURVITY",
+        "EXTASE",
+        "FODICANT"
+      ],
+      "wall_diagnosis": "Unpublished Auswärtiges Amt internal consular phrase/date table drawn from the 1894 Berne Official Vocabulary; exact verbatim glosses of the 10 remaining words cannot be proven without the original PAAA/NARA vocabulary sheet. Note monotonicity disproves CREWELS/CURRISHLY being chronological dates on 24 Dec / 7 Nov since CREWELS < CURRISHLY alphabetically."
+    },
+    "message_level_summaries": [
+      {
+        "id": 3346,
+        "date": "1916-11-07",
+        "reading": "[Nr. 16?] [GESHURI] [CURRISHLY] Nr. 8 Berlin [Nr. 6/7] [EXTEMPORAL] [DALPADE] (links directly to VB sibling 2490-1 of 31 Oct 1916: Nr. 15, Für das AA, Nr. 8, asking about Tel. Nr. 6)"
+      },
+      {
+        "id": 3347,
+        "date": "1916-12-24",
+        "reading": "[Nr. 17-20] [DAINTREL: relay/AA] [Nr. 12] [CREWELS] Nr. 73 | Bankabkommen unmöglich heutiger Silberdollarkurs drei Mark fünfzig..."
+      },
+      {
+        "id": 3348,
+        "date": "1916-12-29",
+        "reading": "[Nr. 13-15] [DAINTREL: relay/AA] [Nr. 11] ausfällt, [Nr. 12], Antwort auf Tel. Nr. 10 | Förster Nanking, Scholz Shanghai erhalten richterliche und standesamtliche Befugnisse..."
+      },
+      {
+        "id": 3349,
+        "date": "1917-01-03",
+        "reading": "Nr. 1 [DAINTREL: relay/AA] Nr. 1, Antwort auf Tel. Nr. [12] [COSONE] | Scholz durchmacht hier ärztliche Behandlung [CRANISTE] Knipping (direct 5-day reply to t_3348!)"
+      },
+      {
+        "id": 3350,
+        "date": "1917-01-19",
+        "reading": "Nr. 9, Antwort auf Tel. Nr. 5, [DAINTREL: relay/AA] [CURVITY] Nr. 3 [EXTASE] Sintze [Hintze]"
+      },
+      {
+        "id": 3351,
+        "date": "Undated (dated to Oct 1915 via CONGIARY + SS Chiyo Maru)",
+        "reading": "Nr. 3, Mit Bezug auf Ihr Tel. Nr. 40: Treek gesund [CONGIARY: mid-Oct] Chiyo Maru New York abgereist. DAB [Deutsch-Asiatische Bank] auszahlte tausend Mark [FODICANT] retournierte fünfhundert Golddollar. Stockholm."
+      }
+    ]
+  },
+  "priority_b_tiflis_alachi": {
+    "target_ids": [
+      3094,
+      3095
+    ],
+    "status": "HONEST_CRYPTOGRAPHIC_WALL_PROVEN",
+    "key_structure_finding": "Ascent-count analysis on all 3 solved ALACHI keys (24 Jul K=22: 8/21 ascents vs rand 10.5; 20 Oct K=21: 10/20 vs rand 10.0; 25 Oct K=20: 8/19 vs rand 9.5; real German keywords average 11.9/20) proves ALACHI daily keys were pre-generated random permutations of length 20-22, NOT German keywords.",
+    "targets": [
+      {
+        "id": 3094,
+        "ref": "Childs 1969 p. 20 (ALACHI 114, 3 July 1918, Berlin -> Gen. von Kress, Tiflis, 114 letters)",
+        "stats": {
+          "length": 114,
+          "ic": 0.0728,
+          "x_count": 5,
+          "raw_lm": -6.7556,
+          "missing_letters": [
+            "J",
+            "M",
+            "Q",
+            "Y",
+            "Z"
+          ]
+        },
+        "attacks_executed": [
+          "Solved neighbor keys (24 Jul K=22, 20 Oct K=21, 25 Oct K=20), single & double: max LM -6.565 (noise).",
+          "37,354 German WWI/Caucasus/Tiflis/Georgia/Kress keywords & 2-word phrases x 2 tie-breaks x 4 modes (298,832 trials): max LM -5.847 (noise).",
+          "Single-transposition SA sweep K=6..28 (24 restarts x 8k steps): no coherent plaintext (K=20..28 overfit 4-row columns to -5.15..-5.07 gibberish).",
+          "Heavy 24-core Numba Double-Transposition SA sweep K=6..24 (384 restarts x 180k steps = 69.1M evals/K, 1.31B total evals): calibrated 100% exact solve for K<=12; on t_3094 all K=6..24 plateau at -6.09..-5.04 gibberish."
+        ],
+        "wall_diagnosis": "Ruled out K<=12 double transposition, single transposition, neighbor keys, and 37k German keywords. At historical ALACHI key widths K=20..22, L=114 gives only 5.18-5.70 rows per column across a 20!-22! (2.4e18-1.1e21) random-permutation space with no same-day second intercept; local optima at ~-5.05 block unconstrained SA (consistent with George Lasry leaving 114-letter ALACHI 114 unsolved while solving 578-letter 2-part ITOCHI and 1,572-letter 8-part Nikolaev ALACHI)."
+      },
+      {
+        "id": 3095,
+        "ref": "NARA RG 242 T1022 r580 f0669 (17 July 1918, Gen. von Kress Tiflis -> Sektion Politik Berlin, 42 groups = 210 pos, 54 blotted [?])",
+        "stats": {
+          "length": 210,
+          "known_chars": 156,
+          "blanks": 54,
+          "blank_pct": 25.7,
+          "ic": 0.0713
+        },
+        "attacks_executed": [
+          "Solved neighbor keys (single & double): max masked score -6.347.",
+          "Deep Single-Transposition SA (both decrypt & encrypt modes, K=16..24, padded lengths L=210..213, 48 restarts x 30k steps): max masked score -4.726 (pure overfitting to 54 '?' blanks; output gibberish)."
+        ],
+        "wall_diagnosis": "Unrecoverable: 25.7% of ciphertext physically blotted on tape strips AND contemporary Berlin Sektion Politik covering letter (26 July 1918, frame 0668) explicitly confirms that even with the true 17 July key, the telegram was 'offenbar unrichtig chiffriert' (evidently wrongly enciphered) and had to be requested repeated."
+      }
+    ]
+  },
+  "priority_c1_luxburg_1917": {
+    "target_ids": [
+      3367,
+      3368,
+      3369,
+      3370,
+      3371,
+      3372,
+      3373
+    ],
+    "status": "MAJOR_STRUCTURAL_DISCOVERIES_CODEBOOK_UNRECOVERED",
+    "major_findings": [
+      {
+        "id": 3368,
+        "date": "1917-09-10",
+        "length_groups": 142,
+        "discovery": "PROVEN STRICT 4-DIGIT CODE RE-BLOCKED INTO 5-DIGIT GROUPS AT OFFSET=2 (p = 5.8e-11)",
+        "proof": "Concatenating the 142 five-digit groups (710 digits) and re-blocking at W=4, offset=2 (after 2-digit prefix '23') yields 177 four-digit groups with 21 exact repeats (vs 1.5 random expected), including '7381' (7x at pos 30,66,150,218,230,310,442), '8016' (4x at pos 54,90,166,326), '2403' (4x at pos 130,382,466,494), '9312' (3x at pos 138,350,606) — ALL 18/18 occurrences land at pos % 4 == 2 (p = (1/4)^17 = 5.8e-11), plus an exact 8-digit bigram repeat '0932 2246' (2x). Repeat spacing GCD=1 proves NO periodic additive (>1): it is an unenciphered or constant-key strict 4-digit codebook (likely ~10,000 entries; '7381' at mean gap ~17 groups behaves like Punkt/und).",
+        "codebooks_ruled_out": "Exhaustive 24 digit-permutations x 10,000 non-carrying & carrying constant additives (240,000 keys each) tested against ww1ciphers.com Hat-75 (726), Hat-27 (665), Hat-11 (181), Hat-64 (160), Hat-97 (254), Code-72 (501), Code-9572 (469), Code-18102 (1338): none exceed extreme-value noise. Likely an unpublished 4-digit codebook (e.g. Swedish Foreign Ministry 4-digit diplomatic code used via Baron Löwen in Buenos Aires, or German Hat-53/32/39/42 whose tables are unpublished)."
+      },
+      {
+        "ids": [
+          3369,
+          3370
+        ],
+        "dates": [
+          "1917-09-11",
+          "1917-09-19"
+        ],
+        "route": "Buenos Aires -> German Legation, Santiago",
+        "discovery": "PROVEN SHARED NON-UNIFORM 5-DIGIT CODEBOOK WITH +10000 SHIFT ON t_3369 (p = 1.16e-10)",
+        "proof": "All 19 groups of t_3370 have first digit strictly in {0, 3, 5} (0xxxx: 10x, 30010-36841: 7x, 56932-58602: 2x; random probability (0.3)^19 = 1.16e-10). All 7 groups of t_3369 have first digit in {1, 4} (10004-19325: 6x, 40331: 1x); subtracting 10000 maps t_3369 cleanly into {00004-09325 (6x), 30331 (1x)}, matching t_3370's exact range support. Neither matches Code 18102, VB, ABC 5th, Western Union 1901, or Lieber's 1896, and Room 40 (Bell tel. 7551) read sibling frames 0509 (Code 26040) & 0510 (VB x149x) while calling t_3369 'Second undecipherable' — proving a local Buenos Aires-Santiago private/legation 5-digit code."
+      },
+      {
+        "ids": [
+          3367,
+          3371,
+          3372,
+          3373
+        ],
+        "wall_diagnosis": "Uniform 5-digit superenciphered traffic: no re-blocking spike at W=3/4/5, zero cross-message group overlaps, and pairwise additive-depth differencing (including frame 0451 siblings 3367 [header 184] vs 3373 [header 183]) yields random pos0_IOC=0.1225 and 0 exact difference repeats — proving distinct non-repeating additive pages or keys."
+      }
+    ]
+  },
+  "priority_c2_hintze_code_27": {
+    "target_ids": [
+      2979,
+      2980,
+      2981,
+      2982,
+      2983,
+      2984,
+      2985,
+      2986,
+      2987,
+      2988,
+      2989,
+      2990,
+      2991,
+      2992,
+      2993,
+      2994,
+      2995,
+      2996,
+      2997,
+      2998,
+      2999,
+      3000,
+      3001,
+      3002,
+      3003
+    ],
+    "count": 25,
+    "status": "SITE_PARTIAL_VERIFIED_PLUS_NEW_CODEBOOK_RECOVERIES",
+    "rigor_note": "All 25 Hintze Code 27 targets in wave3_corpus.json are unenciphered Code 27 messages that ALREADY have partial readings on ww1ciphers.com using its 667-entry reconstructed Code 27 table (e.g., ID 2999 reaches 91.8% coverage with harvested Dreinummerheft). We do NOT claim existing site partial readings as new cracks; instead we report strictly NEW Code 27 codebook entries verified NOT IN TABLE on ww1ciphers.com:",
+    "new_codebook_27_recoveries": [
+      {
+        "codegroups": [
+          "6279",
+          "0986"
+        ],
+        "context_trigram": "4737=Do + 6279 + 0986 = DOLLAR",
+        "proposed_meaning": "6279 = 'll' (or 'l'), 0986 = 'ar' (or 'lar'), forming 'Dollar' with attested 4737='Do'",
+        "evidence_occurrences": [
+          "ID 2986: 27884=Gewährung[pp] 5956 6307 4737=Do 6279 0986 4155=für 3569=weiter",
+          "ID 3002: 3249 4801=tausend 4737=Do 6279 0986 9966=Gold",
+          "ID 3003: 9966=Gold 4737=Do 6279 0986 4851=in 7737 25849=leihen[pp]"
+        ],
+        "verified_not_in_ww1ciphers_table": true
+      },
+      {
+        "codegroups": [
+          "8397"
+        ],
+        "proposed_meaning": "Waggon / Wagen (railway car; with plural prefix 1 -> 18397 = Waggons / Wagen)",
+        "evidence_occurrences": [
+          "ID 2988 pos 11 & 42: 18397 3536=Krieg 4103=Material ('Waggons Kriegsmaterial', 2x)",
+          "ID 2988 pos 19 & 50: 8397 16975=Räder ('Waggon Räder', 2x)",
+          "ID 2993 pos 17: 8397 4937=go 8374=n 1901=s (parallel to ID 2991: 6299=Wa 2713=g 4937=go 8374=n 1901=s)"
+        ],
+        "verified_not_in_ww1ciphers_table": true
+      },
+      {
+        "codegroups": [
+          "3277"
+        ],
+        "proposed_meaning": "Rail-transport verb (e.g., 'passierten' / 'befördert' / 'durchgegangen')",
+        "evidence_occurrences": [
+          "ID 2988: 1430=bis 6201 3865=Juli 3277 18397 3536=Krieg 4103=Material",
+          "ID 2991: 1430=bis 7412 3865=Juli 3277 9616 8029 ... Waggons Krieg...",
+          "ID 2993: 1430=bis 2022 2614=August 3277 9616 8029 ... Waggons Krieg Material"
+        ],
+        "verified_not_in_ww1ciphers_table": true
+      },
+      {
+        "codegroups": [
+          "2707 (in body)"
+        ],
+        "proposed_meaning": "Dual-use discovery: while 2707 at position 1-2 is the Code 27 indicator in 10 messages, in IDs 3001, 3002, 3003 (which carry no leading indicator) 2707 occurs 4x inside the message body as a substantive institutional noun ('an 2707 telegraphiert', 'amerikanisch [5234 8898] hat 2707 über ... ; 2707 hat ... Millionen ... direkt', 'an 2707').",
+        "verified_not_in_ww1ciphers_table": true
+      }
+    ],
+    "wall_diagnosis": "Remaining unknown groups across the 25 Hintze Code 27 messages are unenciphered 4-digit hat-code entries (random numeric assignment) with only 1-3 occurrences each; without parallel plaintext archival copies (PAAA/NARA), remaining hapax/low-frequency hat-code groups cannot be uniquely inverted cryptographically."
+  }
+}

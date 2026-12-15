@@ -1,0 +1,444 @@
+{
+  "agent": "Wave 3 Agent 4: Admiralstab AFB Fernschreiben & Berlin-Stockholm / Vasa 1918 Specialist",
+  "total_targets_audited": 85,
+  "breakdown": {
+    "afb_naval": 20,
+    "stockholm_vasa": 65
+  },
+  "calibration_self_tests": [
+    {
+      "name": "AFB + Allgemeine Tauschtafel (CHIF)",
+      "sibling": "TNA ADM 223/762, 12 December 1917 (LF -> KG)",
+      "file": "raw_html/sib_afb_naval_tna-adm223-762-19171212-p104-afb.html",
+      "status": "PASS",
+      "exact_decrypt": "5/5 codegroups (100.0%)",
+      "forward_reencryption": "5/5 transmitted groups (100.0%)",
+      "verified_mapping": [
+        {
+          "tx": "GŪBE",
+          "afb": "YMÖÄ",
+          "meaning": "Schwarz"
+        },
+        {
+          "tx": "B̄BTX",
+          "afb": "ZÖÜN",
+          "meaning": "1 pm"
+        },
+        {
+          "tx": "P̄ŪON",
+          "afb": "WMOA",
+          "meaning": "angekommen"
+        },
+        {
+          "tx": "B̄HGK",
+          "afb": "ZC̄Y%",
+          "meaning": "4 pm"
+        },
+        {
+          "tx": "HVZ̄J",
+          "afb": "C̄=KF",
+          "meaning": "weitergefahren"
+        }
+      ]
+    },
+    {
+      "name": "Code 11 + 1416 Additive",
+      "sibling": "ID 2975 (NARA RG 59 M336 r73 f0500, 19 March 1918)",
+      "additive": "47809562378",
+      "status": "PASS",
+      "exact_decrypt": "121/121 codegroups (100.0%)",
+      "forward_reencryption": "121/121 transmitted groups (100.0%)"
+    },
+    {
+      "name": "Code 97 + 1219 Additive (Direct + Hold-out Blind Recovery)",
+      "sibling": "ID 2965 (NARA RG 59 M336 r73 f0603, 2 April 1918)",
+      "additive": "05424687613",
+      "status": "PASS",
+      "exact_decrypt": "72/72 pre-slip codegroups (100.0%; exact 1-digit slip located at group 72); 80/80 forward re-encrypts (100.0%)",
+      "holdout_blind_recovery": "Recovered exact 11-digit key 05424687613 in 5.03s from first 39 groups alone (score=431.06, 22/39 dict hits, 10 internal repeats) when ID 2965 was held out from dictionary"
+    }
+  ],
+  "major_findings_and_breakthroughs": [
+    {
+      "id": "FORENSIC_PROOF_AUG4_BOGUS_BUNDLE",
+      "title": "Mathematical Forensic Proof that Aug 4, 1918 Bundle (Nos. 60-66: IDs 3394-3399 + ID 2978) Consists of Human-Forged Bogus Digits",
+      "target_ids": [
+        3394,
+        3395,
+        3396,
+        3397,
+        3398,
+        3399,
+        2978
+      ],
+      "classification": "FORENSIC_BREAKTHROUGH_BOGUS_CIPHER",
+      "summary": "Vindicates the 1918 British pencil note on No. 60 ('the sender of the bundle had some ground for thinking it bogus') and proves ID 2978 (labeled Code 11 variant 1416, p2_IoC=0.0313) is part of the same forgery. Across 714 digits in all 7 telegrams, digit frequencies are catastrophically non-uniform with extreme '2' avoidance (0 occurrences in 3396 & 3398, 1 in 3395, 3 in 3399, 3 in 2978), human avoidance of double digits, and strong ascending +1 finger-rolling runs (45, 56, 67, 78, 89).",
+      "monte_carlo_proof": {
+        "N_trials": 5000,
+        "N_digits": 714,
+        "digit_counts": {
+          "0": 43,
+          "1": 115,
+          "2": 17,
+          "3": 91,
+          "4": 70,
+          "5": 63,
+          "6": 81,
+          "7": 90,
+          "8": 62,
+          "9": 82
+        },
+        "chi2_df9": {
+          "obs": 94.71,
+          "mc_mean": 8.95,
+          "mc_std": 4.23,
+          "z_sigma": 20.26,
+          "p_value": 1.9e-16
+        },
+        "digit_2_deficit": {
+          "obs": 17,
+          "mc_mean": 71.16,
+          "mc_std": 7.98,
+          "z_sigma": -6.79
+        },
+        "ascending_plus1_runs": {
+          "obs": 100,
+          "rate_pct": 14.03,
+          "mc_mean": 64.03,
+          "mc_std": 7.64,
+          "z_sigma": 4.71
+        },
+        "adjacent_equal_avoidance": {
+          "obs": 49,
+          "rate_pct": 6.87,
+          "mc_mean": 71.43,
+          "mc_std": 8.08,
+          "z_sigma": -2.77
+        }
+      }
+    },
+    {
+      "id": "STRUCTURAL_DISCOVERY_CHRISTIANIA_3379_3387",
+      "title": "Hidden Algebraic Coupling & Static Codebook Proof in Stockholm-Berlin Jan-Mar 1918 Christiania Series (IDs 3379-3387)",
+      "target_ids": [
+        3379,
+        3380,
+        3381,
+        3382,
+        3383,
+        3384,
+        3385,
+        3386,
+        3387
+      ],
+      "classification": "STRUCTURAL_BREAKTHROUGH_UNIDENTIFIED_CODEBOOK_WALL",
+      "summary": "All 9 messages (682 tokens: 581 five-digit, 58 six-digit, 41 four-digit, 2 seven-digit) use ONE static codebook across Jan 10 - Mar 22, 1918 (up to 20 shared groups between 3384 & 3385, 17 between 3384 & 3387, 11 between Jan 10 ID 3379 & Mar 22 ID 3382; period-5 alignment within 5-digit groups: ID 3386 k5 z=+40.45sigma, ID 3383 k2 z=+16.91sigma). Discovered 4 extreme algebraic invariants that survive even after controlling for independent positional marginals (N_MC=2000): (1) zero leading zeros (0/682) and extreme digit '5' concentration in p0 (200/581, z=+19.41sigma) vs p1..p4 (42/2324, z=-13.49sigma); (2) all-5-distinct-digits excess (355/581 = 61.1%, column-controlled z=+16.46sigma); (3) conditional p0 - p2 == +1 coupling (234/581 = 40.3%, column-controlled z=+17.34sigma, holding across p0=1,3,4,5,8); (4) joint AB - CD == 11 (p0-p2==1 & p1-p3==1: 37268, 48379, 48370, 47368, 53421, 58478, 84736, 91807, 83726) in 71/581 groups (uniform z=+28.93sigma, column-controlled z=+16.78sigma). Rules out hat codes, standard 1-part codebooks, and periodic additives; requires archival codebook or cribs for German plaintext.",
+      "monte_carlo_proof": {
+        "N_trials": 2000,
+        "N_5dig_groups": 581,
+        "p0_eq_5_vs_uniform": {
+          "obs": 200,
+          "mc_mean": 58.05,
+          "mc_std": 7.31,
+          "z_sigma": 19.41
+        },
+        "p14_eq_5_vs_uniform": {
+          "obs": 42,
+          "mc_mean": 231.76,
+          "mc_std": 14.07,
+          "z_sigma": -13.49
+        },
+        "all_distinct_vs_ind_cols": {
+          "obs": 355,
+          "mc_mean": 181.55,
+          "mc_std": 10.54,
+          "z_sigma": 16.46
+        },
+        "p0_minus_p2_eq_1_vs_ind_cols": {
+          "obs": 234,
+          "mc_mean": 94.68,
+          "mc_std": 8.04,
+          "z_sigma": 17.34
+        },
+        "p1_minus_p3_eq_1_vs_ind_cols": {
+          "obs": 160,
+          "mc_mean": 79.18,
+          "mc_std": 7.75,
+          "z_sigma": 10.43
+        },
+        "AB_minus_CD_eq_11_vs_uniform": {
+          "obs": 71,
+          "mc_mean": 5.17,
+          "mc_std": 2.28,
+          "z_sigma": 28.93
+        },
+        "AB_minus_CD_eq_11_vs_ind_cols": {
+          "obs": 71,
+          "mc_mean": 12.97,
+          "mc_std": 3.46,
+          "z_sigma": 16.78
+        }
+      }
+    },
+    {
+      "id": "STRUCTURAL_DISCOVERY_AFB_GAMMA_GUSTAV",
+      "title": "Non-Uniformity & Greek-Letter Deficit + Information-Theoretic Wall Proof on Admiralstab AFB Fernschreiben (IDs 3155-3174)",
+      "target_ids": [
+        3155,
+        3156,
+        3157,
+        3158,
+        3159,
+        3160,
+        3161,
+        3162,
+        3163,
+        3164,
+        3165,
+        3166,
+        3167,
+        3168,
+        3169,
+        3170,
+        3171,
+        3172,
+        3173,
+        3174
+      ],
+      "classification": "HONEST_WALL_WITH_STRUCTURAL_DIAGNOSIS",
+      "summary": "Extracted exact cipher bodies of all 20 Fernschreiben (19 four-letter AFB gamma gustav/otto + 1 three-letter FFB ID 3161 of 14 July 1917). Across 313 complete 4-letter AFB groups (1,252 chars, 38 symbols), proved strong non-uniformity (Chi2_36 = 178.88, MC z=+17.43sigma) and systematic Greek-letter deficit (131/1247 = 10.46% vs 18.92% uniform, z=-7.95sigma; cross-month cosine up to 0.9045 between Jun 26 and Aug 29), proving the daily Geheimschluesselungsverfahren did not uniformly scramble the 36-letter AFB alphabet. However, 313/313 four-letter groups are strictly unique (0 exact repeats, 0 three-letter prefix/suffix repeats), keys changed daily (max 35 groups on any single date, 0 shared groups in same-day pairs Jul 14, Sep 29, Oct 14), and AFB assigns 2-48 homophones per word across 646 pages — an airtight information-theoretic wall without the AFB/FFB codebooks and daily keys.",
+      "monte_carlo_proof": {
+        "N_trials": 2000,
+        "complete_4letter_groups": 313,
+        "unique_4letter_groups": 313,
+        "chi2_36sym": {
+          "obs": 178.88,
+          "mc_mean": 35.16,
+          "mc_std": 8.25,
+          "z_sigma": 17.43
+        },
+        "greek_letter_count": {
+          "obs": 131,
+          "total_36sym": 1247,
+          "mc_mean": 242.1,
+          "mc_std": 14.0,
+          "z_sigma": -7.95
+        }
+      }
+    },
+    {
+      "id": "STRUCTURAL_DIAGNOSIS_ID_3299_SPIKE",
+      "title": "Complete Diagnosis of ID 3299 (Jan 6, 1915, p2_IoC=0.0355, k5 z=+52.57sigma)",
+      "target_ids": [
+        3299
+      ],
+      "classification": "PARTIAL_GLOSS_DIAGNOSED_PRIVATE_SUPPLEMENT",
+      "summary": "Mixed German cleartext + 5-digit codebook telegram from Marine-Attache Fischer (Stockholm) to Admiralstab Berlin concerning a Swedish newspaper buyout. The extreme p2_IoC=0.0355 (and k5 z=+52.57sigma) is caused by 21/31 codegroups falling inside a dedicated private supplement 17075-17202 (e.g. 17082=Zeitung, 17095=Kredit, 17138=Regierung, 17152=deutsch, 17153=schwedisch, 17159=Gesandter, 17197=Sohlman, 17202=Enskilda Bank), combined with standard 5-digit commercial/naval codebook groups (03471=Bank, 12372=als Sicherheit hinterlegt, 28760=80%, 37309=Aktien) corroborated by contemporary interlinear glosses on NARA T1022 r578 f0550-0551."
+    },
+    {
+      "id": "UNICITY_PROOF_CODE97_ID_2967",
+      "title": "Exhaustive Attack & Unicity-Distance Wall Proof on Code 97 ID 2967 (No. 925 of 2 July 1918)",
+      "target_ids": [
+        2967
+      ],
+      "classification": "HONEST_WALL_BELOW_UNICITY_DISTANCE",
+      "summary": "After verifying 100.0% blind recovery of the 11-digit Code 97 additive 05424687613 on a 39-group hold-out of ID 2965 (score 431.06, 22/39 hits, 10 repeats in 5.03s), we ran exhaustive tests on ID 2967 (39 groups after 1219): (a) all 7 known 1918 additives at all shifts (max 5/38 hits = noise); (b) SA + 4-digit block-jump search across L=7..19 (max L=11 score 197.8, L=17 score 242.6 = overfitting ceiling); (c) 1-digit slip scans at 769? (idx 9, delta=-1/+1), at all four 5-digit groups, and at midpoint; (d) skip-leading-5th-digit variant. Crucially, a 39-group hold-out calibration on July 27 ID 2962 (true L=17 key 04960823457091720) proved that the true 17-digit key scores only 159.37 (10/39 hits) vs 225.64 (12/39 hits) for a bogus 17-digit key — mathematically demonstrating why a standalone 39-group July message with a 17-digit (56.5-bit) additive lies strictly below unicity distance given only 453/10,000 known Code 97 groups."
+    }
+  ],
+  "subseries_status_summary": {
+    "afb_naval_gamma_gustav_otto": {
+      "ids": [
+        3155,
+        3156,
+        3157,
+        3158,
+        3159,
+        3160,
+        3161,
+        3162,
+        3163,
+        3164,
+        3165,
+        3166,
+        3167,
+        3168,
+        3169,
+        3170,
+        3171,
+        3172,
+        3173,
+        3174
+      ],
+      "count": 20,
+      "status": "HONEST_WALL (daily key + 313/313 unique 4-letter AFB groups + 13 FFB groups in ID 3161 + missing AFB/FFB books; Greek deficit z=-7.95sigma & Chi2 z=+17.43sigma proved)"
+    },
+    "code_97_1219": {
+      "ids": [
+        2960,
+        2961,
+        2962,
+        2963,
+        2964,
+        2965,
+        2966,
+        2967
+      ],
+      "count": 8,
+      "already_solved_in_archive": [
+        2962,
+        2963,
+        2964,
+        2965
+      ],
+      "known_additive_partial_dict_decode": {
+        "2960": "33/101 (32.7%) decoded via 453-group Code 97 dict",
+        "2961": "3/20 (15.0%) decoded via 453-group Code 97 dict",
+        "2966": "13/50 (26.0%) decoded via 453-group Code 97 dict"
+      },
+      "unrecovered_additive": {
+        "2967": "HONEST_WALL (below unicity distance for standalone 39-group July L=17 additive; exhaustive L=7..19 + slip + skip-lead5 negative)"
+      }
+    },
+    "code_11_genuine": {
+      "ids": [
+        2968,
+        2969,
+        2970,
+        2971,
+        2972,
+        2973,
+        2974,
+        2975,
+        2976,
+        2977
+      ],
+      "count": 10,
+      "already_solved_in_archive": [
+        2968,
+        2969,
+        2971,
+        2974,
+        2975,
+        2977
+      ],
+      "unsolved_partial_dict_decode": {
+        "2970": "12/44 (27.3%) decoded via 182-entry Code 11 book (unsuperenciphered 0101)",
+        "2972": "13/50 (26.0%) decoded via 182-entry Code 11 book (unsuperenciphered 0101)",
+        "2973": "2/24 (8.3%) decoded via 182-entry Code 11 book (unsuperenciphered 1100)",
+        "2976": "10/75 (13.3%) decoded via 182-entry Code 11 book (known 1416 additive 83202465491)"
+      },
+      "status": "PARTIAL_DICT_DECODE_REMAINDER_CODEBOOK_WALL"
+    },
+    "aug4_1918_bogus_bundle_nos60_66": {
+      "ids": [
+        3394,
+        3395,
+        3396,
+        3397,
+        3398,
+        3399,
+        2978
+      ],
+      "count": 7,
+      "status": "PROVEN_BOGUS_HUMAN_FORGERY (Chi2 z=+20.26sigma, digit-2 z=-6.79sigma, asc+1 z=+4.71sigma, adj-eq z=-2.77sigma)"
+    },
+    "christiania_relay_jan_mar_1918_5fig": {
+      "ids": [
+        3379,
+        3380,
+        3381,
+        3382,
+        3383,
+        3384,
+        3385,
+        3386,
+        3387
+      ],
+      "count": 9,
+      "status": "STRUCTURAL_BREAKTHROUGH_STATIC_COUPLED_CODEBOOK_WALL (AB-CD==11 z=+28.93sigma / col-ctrl +16.78sigma; p0-p2==1 col-ctrl +17.34sigma; all-distinct +16.46sigma)"
+    },
+    "satzbuch_5letter_sb1918_subito": {
+      "ids": [
+        3084,
+        3085,
+        3086,
+        3087,
+        3088,
+        3089,
+        3090,
+        3091,
+        3092,
+        3093
+      ],
+      "count": 10,
+      "status": "HONEST_WALL (repaginated 190-page Subito letter codebook; verified 144 VCVCV + 144 CVCVC, 111 unique 3-letter pages, 142 unique 2-letter lines, 313 total / 244 unique groups)"
+    },
+    "berlin_stockholm_1918_5fig_unidentified": {
+      "ids": [
+        3401,
+        3402,
+        3403,
+        3404,
+        3405,
+        3406,
+        3407,
+        3408,
+        3409
+      ],
+      "count": 9,
+      "status": "HONEST_WALL (strong within-message 5-dig repeats: 3401 k5 z=+14.41, 3403 +53.37, 3406 +63.44 with consecutive 1-part pairs 01918/01919 & 70792/70793; 0 cross-message overlaps; 0 constant-additive spikes mod-10 or mod-100000 across all pairs)"
+    },
+    "vasa_1918_4fig": {
+      "ids": [
+        3392,
+        3393,
+        3400
+      ],
+      "count": 3,
+      "already_solved_in_archive": [
+        3393,
+        3400
+      ],
+      "unsolved": {
+        "3392": "HONEST_WALL (14 groups, Bussche->Brueck Vasa Mar 28 1918; tested all 10 Code 97 gauge shifts on last 6 groups per Hunstanton note -> max 1 hit in last 6, too short for unique recovery)"
+      }
+    },
+    "sbg_sbh_generalstab": {
+      "ids": [
+        3388,
+        3389,
+        3390,
+        3391
+      ],
+      "count": 4,
+      "status": "ALL_4_ALREADY_SOLVED_IN_ARCHIVE"
+    },
+    "stockholm_admiralstab_1915_5fig": {
+      "ids": [
+        3299
+      ],
+      "count": 1,
+      "status": "PARTIAL_GLOSS_DIAGNOSED (mixed German cleartext + 17075-17202 private supplement explaining p2_IoC=0.0355 & k5 z=+52.57sigma)"
+    },
+    "code_53_5030": {
+      "ids": [
+        3077,
+        3078
+      ],
+      "count": 2,
+      "status": "HONEST_WALL (unkeyed hat code 53, 54 & 77 groups, 6 shared 4-digit bases, no Code 53 book)"
+    },
+    "austro_hungarian_diplomatic": {
+      "ids": [
+        3208,
+        3209
+      ],
+      "count": 2,
+      "status": "HONEST_WALL (3208 too short [8 grps]; 3209 [321 grps] confirmed Austrian 4/5-figure Bassieres system with 140/140 5-dig starting with '1' and sliding-window missing digits, unbreakable without 20,000-group book + 26 tables)"
+    }
+  },
+  "target_inventory_count_check": {
+    "sum_of_subseries": 85,
+    "exact_match_85": true
+  }
+}
