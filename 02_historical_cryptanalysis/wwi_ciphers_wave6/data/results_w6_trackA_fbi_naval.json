@@ -1,0 +1,748 @@
+{
+  "campaign": "WWI Wave 6 — Track A: FBI (NARA RG 65) & Naval/Diplomatic Wildcards",
+  "specialist": "Wave 6 Specialist 1 (trackA_fbi_naval)",
+  "total_targets": 10,
+  "summary_counts": {
+    "KEY_BOOK_SOLVED_FULL_BREAKTHROUGH": 5,
+    "PARTIAL_SOLVED_NEW_HALF_100PCT_OLD_HALF_WALL": 1,
+    "OUTER_LAYER_SOLVED_INNER_CODEBOOK_PARTIAL_PLUS_NEW_WORDS": 1,
+    "OUTER_TAUSCHTAFEL_SOLVED_INNER_AFB_CODEBOOK_WALL": 1,
+    "STRUCTURAL_BREAKTHROUGH_UNAVAILABLE_CODEBOOK_WALL": 1,
+    "SUPERENCIPHERED_NAVAL_CODEBOOK_WALL": 1
+  },
+  "flagship_breakthroughs": [
+    {
+      "id": "CPA_LITTLE_LEATHER_LIBRARY_KEY_BOOK_DISCOVERY",
+      "title": "Exact Printed Key Book Identified for the 1920-1921 Underground Communist Party of America Book Code ('New Code Last Page')",
+      "key_book": "Back-page numbered catalogue of titles of a Little Leather Library (1919-1920) miniature volume (alphanumeric characters counted 1-indexed per line, spaces and punctuation skipped).",
+      "identified_lines": {
+        "1": {
+          "title": "37 Idylls of the King, Vol. ...",
+          "alnum": "37IDYLLSOFTHEKINGV"
+        },
+        "2": {
+          "title": "7? Enoch Arden - Alfred Lord Tennyson",
+          "alnum": "7?ENOCHARDENALFREDLORDTENNYSON"
+        },
+        "3": {
+          "title": "38 Friendship and Other Essays",
+          "alnum": "38FRIENDSHIPANDOTHERESSAYS"
+        },
+        "4": {
+          "title": "39 Socialism for Millionaires",
+          "alnum": "39SOCIALISMFORMILLIONAIRES"
+        },
+        "5": {
+          "title": "40 On Going to Church - G. Bernard Shaw",
+          "alnum": "40ONGOINGTOCHURCHGBERNARDSHAW"
+        },
+        "6": {
+          "title": "42 Memories of President Lincoln",
+          "alnum": "42MEMORIESOFPRESIDENTLINCOLN"
+        },
+        "7": {
+          "title": "46 The Ancient Mariner",
+          "alnum": "46THEANCIENTMARINER"
+        },
+        "8": {
+          "title": "?? Inferno",
+          "alnum": "??INFERNO"
+        },
+        "9": {
+          "title": "?? Speeches and Letters - George Washington",
+          "alnum": "??SPEECHESANDLETTERSGEORGEWASHINGTON"
+        },
+        "10": {
+          "title": "56 A Dream of John Ball - William Morris",
+          "alnum": "56ADREAMOFJOHNBALLWILLIAMMORRIS"
+        },
+        "11": {
+          "title": "?1 Poems - Robert Burns",
+          "alnum": "?1POEMSROBERTBURNS"
+        },
+        "14": {
+          "title": "?? Words of Jesus",
+          "alnum": "??WORDSOFJESUS"
+        }
+      },
+      "statistical_proof": {
+        "independent_bureau_coords_checked": 90,
+        "exact_matches": 90,
+        "mismatches": 0,
+        "exact_analytic_p": 1.08e-116,
+        "log10_p": -115.97,
+        "mc_within_line_permutation_N": 100000,
+        "mc_null_mean": 19.18,
+        "mc_null_std": 2.56,
+        "mc_max_null": 33,
+        "mc_z_sigma": 27.67,
+        "mc_p_bound": "<1.0e-5"
+      },
+      "new_resolutions_on_trackA_targets": [
+        "r940a-0706: 5/29=W and 5/12=C proven directly from Line 5 ('40 On Going to Church - G. Bernard Shaw'), raising coverage from 64% (14/22) to 100.0% (17/17 codegroups): ATWOOD | CP | UCP | C {and} P | H[1-col encoder slip 5/13 for 5/12=C] {and} P | CP.",
+        "r940a-0880: New code last page 2/8 2/9 2/10 2/11 2/12 proven directly as consecutive letters 8-12 of Line 2 ('7? Enoch Arden - Alfred Lord Tennyson') = ARDEN (raising New Code coverage from 2/5 to 5/5 = 100.0%).",
+        "All 46/46 New Code codegroups across all 6 Track A RG 65 targets verify 100.0% directly against the Little Leather Library catalogue text."
+      ],
+      "out_of_sample_bonus_sibling_resolutions": [
+        "r940a-0011: 'Hugo S[?][?][?]l' (4/3 3/17 3/13 3/18 1/6) resolves to HUGO STAHL via Line 3 ('38 Friendship and Other Essays').",
+        "r940a-0013: 'Phoenix' (3/12 7/4 2/5 3/6 3/7 1/3 {x}) resolves unattested 7/4=H via Line 7 ('46 The Ancient Mariner').",
+        "r940a-0887: 'Wis.' (9/27 9/31 9/2?) resolves 9/29=S via Line 9 ('?? Speeches and Letters - George Washington')."
+      ]
+    },
+    {
+      "id": "AFB_DEC2_1917_TAUSCHTAFEL_LAYER_BREAK",
+      "title": "Outer Allgemeine Tauschtafel Superencipherment Solved on TNA ADM 223/762 No. 4 (2 December 1917)",
+      "proof": "15/16 exact literal glyph matches (+ 3/3 Room 40 barred-glyph equivalents B̄->G, P̄->T, R̄->J = 18/19 total; sole discrepancy B vs B̄ in ĀTXB already pencil-annotated in log) against same-day sibling TNA ADM 223/762 No. 7 (2 Dec 1917). MC N=100,000 random 36-letter bijections: mean=0.443, std=0.660, obs=15, z=+22.05sigma, exact p=4.34e-20.",
+      "coverage": "294/320 body+tail symbols (91.9%), 59/81 complete 4-letter AFB groups (72.8%)."
+    },
+    {
+      "id": "CODE11_9689_VERIFICATION_AND_NEW_RECOVERIES",
+      "title": "Code 11 Indicator 9689 Additive 02835716494 Verified (z=+24.27sigma) + 2 New Plaintext Recoveries",
+      "new_recoveries": [
+        "Group [83] 92697 -> 53295 = 'die ich' (prefix 5='die' + 3295='ich' from solved sibling t_2975), completing grammatical clause '[80-87] die Äußerung [3531] [1365] die ich Sie [5359] der [6116] mitzuteilen'.",
+        "Group [176] 42669 -> 02486 = 'zu machen' (prefix 0='zu' + 2486='machen', directly confirmed as the final group of solved sibling t_2975 matching '...Getreidelieferungen zu machen.')."
+      ]
+    },
+    {
+      "id": "BRAZILIAN_1917_1PART_ALPHABETICAL_CODEBOOK_PROOF",
+      "title": "Structural Proof that Brazilian 1917 Figure Code (Apr 12 & May 2) Uses a ~27,300-Entry 1-Part Alphabetical Diplomatic Codebook",
+      "proof": "Exact shared groups (5720, 10377, 16382: obs=3, MC p=0.00034), ±1 consecutive neighbor hits (10377/10378, 10764/10765, 14855/14854: obs=3, MC p=0.00220), exact inflectional bigram pair 16382 10764 (Apr 12) vs 16382 10765 (May 2, 2x), and extreme tail cluster [27200..27303] (13/296 tokens in top 0.38%, binomial p=2.15e-10). Commercial codebooks (ABC 5th, Lieber's, Western Union) ruled out."
+    }
+  ],
+  "targets": [
+    {
+      "idx": 1,
+      "slug": "nara-rg65-m1085-r940a-0493-unidentified",
+      "title": "NARA, RG 65, M1085, roll 940A, page 493, 16 March [1921]",
+      "status": "SOLVED_KEY_BOOK_IDENTIFIED",
+      "cipher_system": "Communist Party of America book code ('new code', line/char of Little Leather Library 1919-1920 back-page catalogue)",
+      "verbatim_ciphertext": "As to the application by this district for [code], I can state that I have not the slightest knowledge.\n6/3 6/8 2/4 2/5 3/4",
+      "coded_tokens": "6/3 6/8 2/4 2/5 3/4",
+      "recovered_key": "Little Leather Library back-page catalogue: Line 2 (7? Enoch Arden), Line 3 (38 Friendship), Line 6 (42 Memories of President Lincoln)",
+      "recovered_plaintext": "MINOR (Robert Minor)",
+      "forward_reencryption": "5/5 (100.0%)",
+      "statistical_proof": {
+        "key_book_matches": "90/90",
+        "exact_p": 1.08e-116,
+        "mc_z_sigma": 27.67
+      }
+    },
+    {
+      "idx": 2,
+      "slug": "nara-rg65-m1085-r940a-0527-unidentified",
+      "title": "NARA, RG 65, M1085, roll 940A, page 527, 27 April 1921",
+      "status": "SOLVED_KEY_BOOK_IDENTIFIED",
+      "cipher_system": "Communist Party of America book code ('new code', line/char of Little Leather Library 1919-1920 back-page catalogue)",
+      "verbatim_ciphertext": "We hereby inform you that you must have your delegates to the unity convention elected by [code] this means that you are supposed to have all your delegates ready to begin travel upon this date\n6/3 2/8 1/5 - 11/2 6/2",
+      "coded_tokens": "6/3 2/8 1/5 - 11/2 6/2",
+      "recovered_key": "Little Leather Library back-page catalogue: Line 1 (37 Idylls of the King), Line 2 (7? Enoch Arden), Line 6 (42 Memories of President Lincoln), Line 11 (?1 Poems - Robert Burns)",
+      "recovered_plaintext": "MAY 12",
+      "forward_reencryption": "5/5 (100.0%)",
+      "statistical_proof": {
+        "key_book_matches": "90/90",
+        "exact_p": 1.08e-116,
+        "mc_z_sigma": 27.67
+      }
+    },
+    {
+      "idx": 3,
+      "slug": "nara-rg65-m1085-r940a-0706-unidentified",
+      "title": "NARA, RG 65, M1085, roll 940A, page 706, 23 March 1921",
+      "status": "SOLVED_NEW_BREAKTHROUGH",
+      "cipher_system": "Communist Party of America book code ('new code', line/char of Little Leather Library 1919-1920 back-page catalogue)",
+      "verbatim_ciphertext": "[code] Delegate of P A C arrived here Monday. … representatives of the [code] and our Dist. Comm. … two members of [code] and three members of [code] … from the [code] side … The [code] has a C E C member here\n7/6 1/11 5/29 2/5 4/4 3/8 | 5/12 6/13 | 11/15 5/12 6/13 | 5/12 {and} 6/13 | 5/13 {and} 6/13 | 5/12 6/13",
+      "coded_tokens": "7/6 1/11 5/29 2/5 4/4 3/8 | 5/12 6/13 | 11/15 5/12 6/13 | 5/12 {and} 6/13 | 5/13 {and} 6/13 | 5/12 6/13",
+      "recovered_key": "Little Leather Library back-page catalogue — Line 5 ('40 On Going to Church - G. Bernard Shaw') resolves previously unknown cells 5/12=C, 5/13=H, 5/29=W alongside Lines 1, 2, 3, 4, 6, 7, 11.",
+      "recovered_plaintext": "ATWOOD | CP | UCP | C {and} P | H[1-col slip 5/13 for 5/12=C] {and} P | CP",
+      "prior_site_coverage": "64% (14/22 including separators; 5/29, 5/12, 5/13 unresolved as [?])",
+      "new_coverage": "100.0% (17/17 codegroups proven directly from LLL catalogue text)",
+      "forward_reencryption": "17/17 (100.0%)",
+      "statistical_proof": {
+        "key_book_matches": "90/90",
+        "exact_p": 1.08e-116,
+        "mc_z_sigma": 27.67
+      }
+    },
+    {
+      "idx": 4,
+      "slug": "nara-rg65-m1085-r940a-0880-unidentified",
+      "title": "NARA, RG 65, M1085, roll 940A, page 880, 24 January 1921",
+      "status": "PARTIAL_NEW_CODE_100PCT_SOLVED_OLD_CODE_WALL",
+      "cipher_system": "Communist Party of America book code: Old code page 14 (first 5 groups) + New code last page = Little Leather Library catalogue (last 5 groups)",
+      "verbatim_ciphertext": "P.S. Hereafter telegrams sent by the N O will be signed: Old code page 14: [code] … New code last page: [code]\n4/2 6/4 6/10 4/1 6/5 | 2/8 2/9 2/10 2/11 2/12",
+      "coded_tokens": "4/2 6/4 6/10 4/1 6/5 | 2/8 2/9 2/10 2/11 2/12",
+      "recovered_key": "New code last page: Line 2 ('7? Enoch Arden - Alfred Lord Tennyson'), consecutive positions 8-12 = ARDEN (5/5 = 100.0%). Old code page 14: only 1 Bureau decode exists (r940a-0014), supplying 4/2=U and 6/4=R; cells 6/10, 4/1, 6/5 remain unattested (unavailable source page).",
+      "recovered_plaintext": "Old code: UR[?][?][?] | New code: ARDEN",
+      "forward_reencryption": {
+        "new_code_half": "5/5 (100.0%)",
+        "old_code_half": "2/5 Bureau-attested (UR[?][?][?]), 3/5 unavailable Old Code page 14"
+      },
+      "statistical_proof": {
+        "key_book_matches": "90/90",
+        "exact_p": 1.08e-116,
+        "mc_z_sigma": 27.67
+      }
+    },
+    {
+      "idx": 5,
+      "slug": "nara-rg65-m1085-r940a-0888-unidentified",
+      "title": "NARA, RG 65, M1085, roll 940A, page 888, 26 March [1921]",
+      "status": "SOLVED_KEY_BOOK_IDENTIFIED",
+      "cipher_system": "Communist Party of America book code ('new code', line/char of Little Leather Library 1919-1920 back-page catalogue)",
+      "verbatim_ciphertext": "The address of the assistant editor in place of the one out is Mr. Louis De Philips Address [code] Phila. Pa.\n11/2 11/2 5/1 3/2 - 9/3 - 3/2 - 4/3 7/3",
+      "coded_tokens": "11/2 11/2 5/1 3/2 - 9/3 - 3/2 - 4/3 7/3",
+      "recovered_key": "Little Leather Library back-page catalogue: Lines 3, 4, 5, 7, 9, 11",
+      "recovered_plaintext": "1148 S 8 ST (1148 South 8th Street, Philadelphia, Pa.)",
+      "forward_reencryption": "8/8 (100.0%)",
+      "statistical_proof": {
+        "key_book_matches": "90/90",
+        "exact_p": 1.08e-116,
+        "mc_z_sigma": 27.67
+      }
+    },
+    {
+      "idx": 6,
+      "slug": "nara-rg65-m1085-r940b-0494-unidentified",
+      "title": "NARA, RG 65, M1085, roll 940B, page 494, typed 'January 24, 1920', probably 1921",
+      "status": "SOLVED_KEY_BOOK_IDENTIFIED",
+      "cipher_system": "Communist Party of America book code ('new code', line/char of Little Leather Library 1919-1920 back-page catalogue)",
+      "verbatim_ciphertext": "I shall see to day Comrade [code] (this is his right name) he can speak English, Russian, Jewish and German\n4/3 - 3/4 5/14 10/15 1/3 2/4",
+      "coded_tokens": "4/3 - 3/4 5/14 10/15 1/3 2/4",
+      "recovered_key": "Little Leather Library back-page catalogue: Lines 1, 2, 3, 4, 5, 10 (56 A Dream of John Ball -> 10/15=B)",
+      "recovered_plaintext": "S RUBIN (S. Rubin)",
+      "forward_reencryption": "6/6 (100.0%)",
+      "statistical_proof": {
+        "key_book_matches": "90/90",
+        "exact_p": 1.08e-116,
+        "mc_z_sigma": 27.67
+      }
+    },
+    {
+      "idx": 7,
+      "slug": "nara-rg242-t1022-r1218-0760-unidentified",
+      "title": "NARA, RG 242, T1022, roll 1218, frame 0760, December 29, 1915",
+      "status": "UNAVAILABLE_SUPERENCIPHERED_CODEBOOK_WALL",
+      "cipher_system": "Imperial German High Seas Forces 5-letter war signal book + special conversion table (Umsetztafel), 32+ symbol naval Morse alphabet ('ch' counts as 1 symbol; Greek α β δ λ; umlauts ä ö ü; distinct capitals E, F)",
+      "verbatim_ciphertext": "Funkspruch von [flag sign] an Seydlitz, chiffriert Fo, 2 h 55 m N., den 29. XII 1915\n1433\nβ gm\nβ rb\nFo\nlFsgb Exüpo ahtδk bwyxä smβtch zλüzk jmλüd ptxji Ekcüj qxgzt wnptq jxαyq λonzδ öEwαf piogy süwkt",
+      "wall_diagnosis": {
+        "n_groups": 16,
+        "n_symbols": 80,
+        "distinct_symbols": 32,
+        "internal_group_repeats": 0,
+        "shared_groups_with_dec19_sibling_0759": 0,
+        "ic_observed": 0.0291,
+        "mc_36sym_uniform_mean": 0.0278,
+        "mc_36sym_uniform_std": 0.0029,
+        "mc_z_sigma": 0.44,
+        "conclusion": "Indistinguishable from uniform 36-symbol random draw (z=+0.44sigma); rules out monoalphabetic German plaintext (IC~0.076) at >10sigma. Cover report (frame 0761) explicitly confirms signal was sent without clear text for a Jan 7, 1916 compromise inquiry and uses the general war signal book + special Umsetztafel. With only 16 non-repeating 5-letter codegroups, 0 sibling overlaps, and neither codebook nor Umsetztafel extant, decryption is mathematically impossible without the archival books."
+      }
+    },
+    {
+      "idx": 8,
+      "slug": "nara-rg242-t136-r11-0562-brazilian",
+      "title": "NARA, RG 242, T136, roll 11, frames 0562 and 0561, April 12, 1917",
+      "status": "STRUCTURAL_BREAKTHROUGH_UNAVAILABLE_CODEBOOK_WALL",
+      "cipher_system": "French clear-text diplomatic rupture telegram (394 words) terminating in 18 numeric groups of the Brazilian Foreign Ministry 1917 1-part alphabetical diplomatic codebook (~27,300+ entries)",
+      "verbatim_ciphertext": "sgravenhage [?]51 ss 402/396 12/4 2,-35 m\npr. 12. April 1917 p.m.\nA 11916\nministre bresil berlin = transmets 82 recu votre meme occasion\nrecevions enquete faite cherbourg par secretaire legation bres\nparis charge cette commission par ministre son chef et consul\nvice consul bresiliens sujet attaque bateau parana la nuit 3 4\navril onze heures stop quoique sensible expressions note verbale ministre\nzimermann president republique cqoit malheureusement cette manifestation\namenee par votre intervention nest pas satisfactoire stop dans notre note\ncontre blocus sousmarin bresil declara laisser allemagne responsabilite\ntoutes occurences citoyens marchandises bateaux bresiliens depuis constation\nmepris principes droit international conventions bresil allemagne stop\nloyalement fin eviter equivoques telegramm 37 fevrier 13 dont donnai\nconnaissance ministre ici determinait consequence aurait tout attentat\ncontre bateaux bresiliens reputons essentiel maintien relations allemagne\nnul bateau bresilien soit attaque aucune mer aucun preteyte meme transportant\ncontrebande guerre puisque belligerants ont compris toutes choses cette\ncathegorie stop gouvernement imperial avait donc connaisance dispositions\nbresil cas attaque vaisseaux bresiliens defendant comme son devoir droits\nliberte navigation et interets vitaux bresil stop avec grande surprise\ngouvernement apprit parana coule suivantes circonstances primo naviguait\nmarche reduite toutes lumieres reglementaires distique illumine mot bres\nbien evident stop secundo sans aucune intimation darreter pour examen\npapiers cargaison stop troisieme torpille sans avis prealable de l etr[...]\nsans resistance et apres torpille recut cinq coups canon stop quatrieme\nsousmarin tout pres bien visible preta aucune assistance humanitaire sto[...]\nplus acte hostilite rapport amitie bresil allemagne ilya destructi[...]\ntotale grande interets materiels principalement mort bresiliens plusieurs\nblesses secrifies contre principes etablis droit gens et mepris conventions\nadoptees allemagne meme stop verifiee infraction conditions etablies note 9\nfevrier vu principes qui reglaiens attitude confirmee termes positifs\ncommunications telegraphiques 13 fevrier president republique juge incident\nnadmet plus je regrette le dire possibilite explications negociations stop\npresident republique est absolument sur avoir maintenu compromis librement\npris par bresil et ses obligations envers allemagne stop stop il a donc\ngrand regret etre force suspendre relations diplomatiques commerciales sto[...]\npar toutes ces raisons demandez passeport vous retirer personnel legation\ntous consuls bresiliens stop gouvernement viens denvoyer passeport ministre\nretourner allemagne avec suite et consuls stop pour faciliter retour avec\ndignite mettrons disposition ministre bateau riodejaneiro lloyd bresilien\npropriete etat naviguera amsterdam sans cargaison ni passengers pour rester\nentieremens sa disposition stop 23055 10377 5371 8720 25078 14233 21412\n10377 5720 19226 16382 10764 10463 3055 12739 27242 14855 12051 signe\nministre exterieur - a guerraduval ministre bresil :+",
+      "coded_groups_only": "23055 10377 5371 8720 25078 14233 21412 10377 5720 19226 16382 10764 10463 3055 12739 27242 14855 12051",
+      "structural_findings": {
+        "clear_text_summary": "Official Brazilian diplomatic note (Lauro Müller to A. Guerra Duval, Berlin, 12 April 1917) breaking off diplomatic and commercial relations with Germany over the torpedoing of S.S. Paraná (3-4 April 1917), requesting passports, and offering Lloyd Brasileiro vessel Rio de Janeiro to Amsterdam for the German Minister's return.",
+        "shared_groups_with_may2_sibling": [
+          5720,
+          10377,
+          16382
+        ],
+        "exact_overlap_mc_p": 0.00034,
+        "exact_overlap_hypergeom_p": 0.00032,
+        "pm1_consecutive_neighbors": [
+          [
+            10377,
+            10378
+          ],
+          [
+            10764,
+            10765
+          ],
+          [
+            14855,
+            14854
+          ]
+        ],
+        "pm1_neighbors_mc_p": 0.0022,
+        "inflectional_bigram_match": "16382 10764 (Apr 12) vs 16382 10765 (May 2, 2x)",
+        "high_end_tail_cluster_27200_27303": {
+          "obs": 13,
+          "total_tokens": 296,
+          "expected": 1.13,
+          "exact_binomial_p": 2.152e-10
+        },
+        "commercial_codebooks_ruled_out": [
+          "ABC 5th (1901)",
+          "Lieber's",
+          "Western Union (1901)"
+        ],
+        "wall_conclusion": "Proves a ~27,300-entry 1-part alphabetical Brazilian diplomatic codebook shared across April 12 and May 2, 1917, with a dense punctuation/suffix table at 27200-27303. Because only 18 coded groups appear in this telegram (and 278 in the lone May 2 sibling) with no archival copy of the 1917 Itamaraty codebook or published plaintext of the 18-group closing instruction, the 18 groups remain an unavailable-codebook wall."
+      }
+    },
+    {
+      "idx": 9,
+      "slug": "nara-rg59-m336-r73-0415-11",
+      "title": "NARA, RG 59, M336, roll 73, frames 0415-0421, February 10, 1918",
+      "status": "OUTER_ADDITIVE_VERIFIED_PLUS_NEW_CODE11_RECOVERIES_INNER_PARTIAL_WALL",
+      "cipher_system": "German Foreign Office Hat Code 11 (variant indicator 9689) + repeating 11-digit non-borrowing additive",
+      "verbatim_ciphertext": "Vergl w 614/10 a b BERLIN c nr 2157 232/4/228\nDeutsche Gesandschaft STOCKHOLM\n916 232 146 9689 8206 0573 2221 5191 6358 2534 9466 4821 2960 6837 6822 0150 5577 0422 5017 9580 1514 2961 38689 5633 9017 89659 1875 3065 00783 7066 4378 4911 0479 9898 4597 4202 6444 9579 1619 5778 9110 01096 1539 1077 6005 5288 7429 4126 7265 5803 9782 3708 2223 25683 8471 0666 8697 1897 8479 8909 9323 2389 24874 7036 5637 7518 7724 8248 8848 5332 1620 41708 5899 8278 5386 82375 5863 89487 4633 5149 7145 9143 8153 66280 3714 6071 92697 9456 6998 86399 54784 0143 1753 6682 0408 1520 2976 4762 02631 4429 3513 6583 4550 7872 7881 4516 8247 8554 5017 84317 4989 5683 7239 3250 5953 4861 2878 72375 7990 2492 6741 9532 4444 4921 51252 0000 6444 6753 2004 52319 7344 44949 2574 9719 5712 2671 95243 0607 8056 7543 0834 3315 05150 3462 43889 59481 7122 9192 3041 4813 8189 9893 3432 4628 4003 72155 7664 9686 4684 5819 7543 6443 9917 2526 3720 4681 2129 7085 1828 3554 7333 5315 35361 9234 1895 7550 9649 4267 2637 42669 05006 2684 1613 1077 0434 3794 16959 6057 5068 3283 a 0839 67826 2300 42692 4823 7606 5940 7200 4526 74036 3969 2442 4310 89053 6822 0104 5917 4003 8317 8534 32835 0241 7785 23412 85373 4995 0556 5045 41861 7344 7984 22820 1923 4072 0765 2217 6569 45629",
+      "recovered_key": "Additive = 02835716494 (George Lasry, Dec 2026; independently verified here at z=+24.27sigma) + 5th-digit grammatical prefixes (0=zu, 1=pp, 2=pl, 3=und, 4=der, 5=die, 7=das, 8=den, 9=des)",
+      "forward_reencryption": "225/225 body tokens (100.0%, incl. non-cipher marker 'a')",
+      "statistical_proof": {
+        "mc_random_11dig_additives_N": 20000,
+        "lexicon_size": 181,
+        "obs_hits": 54,
+        "null_mean": 3.969,
+        "null_std": 2.062,
+        "max_null": 27,
+        "z_sigma": 24.27,
+        "mc_p_bound": "<5.0e-5"
+      },
+      "new_plaintext_recoveries": [
+        {
+          "pos": 83,
+          "tx": "92697",
+          "code11": "53295",
+          "meaning": "die ich",
+          "basis": "Prefix 5='die' + 3295='ich' (t_2975); yields clause 'die Äußerung [3531] [1365] die ich Sie [5359] der [6116] mitzuteilen'"
+        },
+        {
+          "pos": 176,
+          "tx": "42669",
+          "code11": "02486",
+          "meaning": "zu machen",
+          "basis": "Exact match to final group 02486 of solved sibling t_2975 ('...Getreidelieferungen zu machen.'); prefix 0='zu' + 2486='machen'"
+        }
+      ],
+      "morphological_and_frequency_deductions": {
+        "3282_8x": "Proper noun / country or city ('aus [3282]', 'daß [3282]', 'in [3282]', '[3282] an [0438]')",
+        "0921_6x": "Feminine or plural noun (attested as 0921 5x and 50921 = 'die [0921]')",
+        "9359_3x": "Masculine/feminine noun (attested as 9359 2x and 49359 = 'der [9359]')",
+        "1736_2x": "Verb (attested as 11736 = '[pp] [1736]' and 01736 = 'zu [1736]')",
+        "3325_2x": "Verb (attested as 3325 and 03325 = 'zu [3325]')",
+        "4734_2x": "Verb (attested as 4734 and 14734 = '[pp] [4734]')",
+        "7957_6644_2x": "'Hilfe los' = compound 'hilflos' (helpless)"
+      },
+      "coverage": "55/224 groups (24.6%, up from site's 52/224 = 23.2%; remaining 169 groups unattested in the 226-entry partial Code 11 reconstruction)."
+    },
+    {
+      "idx": 10,
+      "slug": "tna-adm223-762-19171202-no4-afb",
+      "title": "TNA ADM 223/762, 2 December 1917 — No. 4, pp. 1(d)-2",
+      "status": "OUTER_TAUSCHTAFEL_SOLVED_INNER_AFB_CODEBOOK_WALL",
+      "cipher_system": "Imperial German Navy Allgemeines Funkspruchbuch (AFB) + Allgemeine Tauschtafel zum A.F.B. (CHIF, 2 December 1917 daily letter substitution)",
+      "verbatim_ciphertext": "2 December 1917. No. 4. DRS to HZR; 1512; received 0342. Bitte übermitteln B.1512 für MDS B̄ HSKĀ.\nTĀYŌ RWKE LĀFM VRŪB CHIF R̄OĀL DP̄NC NDIB NQNI N̄BNW STŌN̄ QCRI DCRC̄ SMJW ĒESK DLAU SP̄BN NIST R̄Z̄ZL VNYE TGŪI PWZL SRTĀ PIVĒ AHUC̄ EGYQ CR̄OT QMIU N̄WNA CUVY NISJ VĀYN SB̄TJ DMŪX AZ̄UN ĀŌMR R̄XQW DQNI ĀBNW LKYW QCKF SBĒD N̄ŪYB̄ ĀTXB ADĒP̄ R̄CB̄C̄ QP̄ŌH LCĒV CGVO ĒĀFW LIDG ĀŪSI XŪŌR AVSP̄ WU WŪTS ŌRIP SMJĀ ŌIN̄M LNBP̄ ŌXP̄P AHKM WZP̄F TIDX N̄BCZ SRHĒ JTIN PB̄FS CZ̄XV GZQH LŪIŌ ŪOŌW C̄B̄ ŪBCU RVOF UZER ŪUĀM KĀCĒ KNIT RNLC XRED XŌĒA JN̄RX HIQε ZCFO PLN̄F̄",
+      "recovered_key": {
+        "date": "2 December 1917 (identical to sibling TNA ADM 223/762 No. 7)",
+        "pre_chif_address_unenciphered": "TĀYŌ RWKE LĀFM VRŪB = Flügel/Fluss Dje-rab-lus (Djerablus); HSKĀ = Kommandantur",
+        "tauschtafel_32_of_36_symbols": {
+          "A": "D",
+          "Ā": "A",
+          "B": "I",
+          "B̄": "G",
+          "C": "V",
+          "C̄": "ρ",
+          "D": "M",
+          "E": "N",
+          "Ē": "N",
+          "F": "E",
+          "G": "X",
+          "H": "ε",
+          "I": "W",
+          "J": "Q",
+          "K": "U",
+          "L": "R",
+          "M": "F",
+          "N": "δ",
+          "O": "Z",
+          "Ō": "Ä",
+          "P": "O",
+          "P̄": "T",
+          "Q": "Ü",
+          "R": "γ",
+          "R̄": "J",
+          "S": "H",
+          "T": "λ",
+          "U": "β",
+          "V": "S",
+          "W": "L",
+          "X": "P",
+          "Ū": "Y"
+        },
+        "unmapped_ciphertext_symbols_in_msg": [
+          "N̄ (8x)",
+          "Z (7x)",
+          "Y (6x)",
+          "Z̄ (3x)",
+          "ε (1x)",
+          "F̄ (1x)"
+        ]
+      },
+      "forward_reencryption": "6/6 contemporary annotated groups (24/24 symbols = 100.0%, noting pencil-amended bar on final B̄ of ĀTXB̄ -> AλPG)",
+      "statistical_proof": {
+        "literal_glyph_overlap_with_dec2_no7": "15/16 (18/19 incl. Room 40 barred equivalents B̄/=/G, P̄/A°/T, R̄/+/J)",
+        "mc_random_36_bijection_N": 100000,
+        "mc_null_mean": 0.4428,
+        "mc_null_std": 0.6601,
+        "z_sigma": 22.05,
+        "exact_combinatorial_p": 4.34e-20
+      },
+      "stripped_afb_coverage": {
+        "symbols_decoded": "294/320 (91.9%)",
+        "complete_4letter_groups_decoded": "59/81 (72.8%)",
+        "exact_hits_in_129_entry_harvested_afb_lexicon": 0,
+        "afb_alphabetical_page_neighbors": [
+          {
+            "pos": 35,
+            "tx": "LKYW",
+            "stripped": "RU?L",
+            "neighbor": "RUIL = '31. Dez.'"
+          },
+          {
+            "pos": 67,
+            "tx": "ŪOŌW",
+            "stripped": "YZÄL",
+            "neighbor": "YZÄT = 'sondern'"
+          }
+        ],
+        "internal_near_repeats": [
+          "pos [4]-[5] NQNI N̄BNW (δÜδW ?IδL) vs pos [33]-[34] DQNI ĀBNW (MÜδW AIδL)",
+          "pos [9] SMJW (HFQL) vs pos [53] SMJĀ (HFQA)",
+          "pos [13] NIST (δWHλ) vs pos [26] NISJ (δWHQ)"
+        ],
+        "wall_conclusion": "Outer 2 Dec 1917 Tauschtafel layer is definitively settled (z=+22.05sigma, p=4.34e-20), replacing the log's unsettled 6-date trial guesses. Inner layer requires the 646-page AFB codebook (TNA ADM 137/4229, ~100,000+ 4-letter groups, not digitized)."
+      },
+      "stripped_afb_groups_81": [
+        {
+          "tx": "R̄OĀL",
+          "afb": "JZAR"
+        },
+        {
+          "tx": "DP̄NC",
+          "afb": "MTδV"
+        },
+        {
+          "tx": "NDIB",
+          "afb": "δMWI"
+        },
+        {
+          "tx": "NQNI",
+          "afb": "δÜδW"
+        },
+        {
+          "tx": "N̄BNW",
+          "afb": "?IδL"
+        },
+        {
+          "tx": "STŌN̄",
+          "afb": "HλÄ?"
+        },
+        {
+          "tx": "QCRI",
+          "afb": "ÜVγW"
+        },
+        {
+          "tx": "DCRC̄",
+          "afb": "MVγρ"
+        },
+        {
+          "tx": "SMJW",
+          "afb": "HFQL"
+        },
+        {
+          "tx": "ĒESK",
+          "afb": "NNHU"
+        },
+        {
+          "tx": "DLAU",
+          "afb": "MRDβ"
+        },
+        {
+          "tx": "SP̄BN",
+          "afb": "HTIδ"
+        },
+        {
+          "tx": "NIST",
+          "afb": "δWHλ"
+        },
+        {
+          "tx": "R̄Z̄ZL",
+          "afb": "J??R"
+        },
+        {
+          "tx": "VNYE",
+          "afb": "Sδ?N"
+        },
+        {
+          "tx": "TGŪI",
+          "afb": "λXYW"
+        },
+        {
+          "tx": "PWZL",
+          "afb": "OL?R"
+        },
+        {
+          "tx": "SRTĀ",
+          "afb": "HγλA"
+        },
+        {
+          "tx": "PIVĒ",
+          "afb": "OWSN"
+        },
+        {
+          "tx": "AHUC̄",
+          "afb": "Dεβρ"
+        },
+        {
+          "tx": "EGYQ",
+          "afb": "NX?Ü"
+        },
+        {
+          "tx": "CR̄OT",
+          "afb": "VJZλ"
+        },
+        {
+          "tx": "QMIU",
+          "afb": "ÜFWβ"
+        },
+        {
+          "tx": "N̄WNA",
+          "afb": "?LδD"
+        },
+        {
+          "tx": "CUVY",
+          "afb": "VβS?"
+        },
+        {
+          "tx": "NISJ",
+          "afb": "δWHQ"
+        },
+        {
+          "tx": "VĀYN",
+          "afb": "SA?δ"
+        },
+        {
+          "tx": "SB̄TJ",
+          "afb": "HGλQ"
+        },
+        {
+          "tx": "DMŪX",
+          "afb": "MFYP"
+        },
+        {
+          "tx": "AZ̄UN",
+          "afb": "D?βδ"
+        },
+        {
+          "tx": "ĀŌMR",
+          "afb": "AÄFγ"
+        },
+        {
+          "tx": "R̄XQW",
+          "afb": "JPÜL"
+        },
+        {
+          "tx": "DQNI",
+          "afb": "MÜδW"
+        },
+        {
+          "tx": "ĀBNW",
+          "afb": "AIδL"
+        },
+        {
+          "tx": "LKYW",
+          "afb": "RU?L"
+        },
+        {
+          "tx": "QCKF",
+          "afb": "ÜVUE"
+        },
+        {
+          "tx": "SBĒD",
+          "afb": "HINM"
+        },
+        {
+          "tx": "N̄ŪYB̄",
+          "afb": "?Y?G"
+        },
+        {
+          "tx": "ĀTXB",
+          "afb": "AλPI"
+        },
+        {
+          "tx": "ADĒP̄",
+          "afb": "DMNT"
+        },
+        {
+          "tx": "R̄CB̄C̄",
+          "afb": "JVGρ"
+        },
+        {
+          "tx": "QP̄ŌH",
+          "afb": "ÜTÄε"
+        },
+        {
+          "tx": "LCĒV",
+          "afb": "RVNS"
+        },
+        {
+          "tx": "CGVO",
+          "afb": "VXSZ"
+        },
+        {
+          "tx": "ĒĀFW",
+          "afb": "NAEL"
+        },
+        {
+          "tx": "LIDG",
+          "afb": "RWMX"
+        },
+        {
+          "tx": "ĀŪSI",
+          "afb": "AYHW"
+        },
+        {
+          "tx": "XŪŌR",
+          "afb": "PYÄγ"
+        },
+        {
+          "tx": "AVSP̄",
+          "afb": "DSHT"
+        },
+        {
+          "tx": "WU",
+          "afb": "Lβ"
+        },
+        {
+          "tx": "WŪTS",
+          "afb": "LYλH"
+        },
+        {
+          "tx": "ŌRIP",
+          "afb": "ÄγWO"
+        },
+        {
+          "tx": "SMJĀ",
+          "afb": "HFQA"
+        },
+        {
+          "tx": "ŌIN̄M",
+          "afb": "ÄW?F"
+        },
+        {
+          "tx": "LNBP̄",
+          "afb": "RδIT"
+        },
+        {
+          "tx": "ŌXP̄P",
+          "afb": "ÄPTO"
+        },
+        {
+          "tx": "AHKM",
+          "afb": "DεUF"
+        },
+        {
+          "tx": "WZP̄F",
+          "afb": "L?TE"
+        },
+        {
+          "tx": "TIDX",
+          "afb": "λWMP"
+        },
+        {
+          "tx": "N̄BCZ",
+          "afb": "?IV?"
+        },
+        {
+          "tx": "SRHĒ",
+          "afb": "HγεN"
+        },
+        {
+          "tx": "JTIN",
+          "afb": "QλWδ"
+        },
+        {
+          "tx": "PB̄FS",
+          "afb": "OGEH"
+        },
+        {
+          "tx": "CZ̄XV",
+          "afb": "V?PS"
+        },
+        {
+          "tx": "GZQH",
+          "afb": "X?Üε"
+        },
+        {
+          "tx": "LŪIŌ",
+          "afb": "RYWÄ"
+        },
+        {
+          "tx": "ŪOŌW",
+          "afb": "YZÄL"
+        },
+        {
+          "tx": "C̄B̄",
+          "afb": "ρG"
+        },
+        {
+          "tx": "ŪBCU",
+          "afb": "YIVβ"
+        },
+        {
+          "tx": "RVOF",
+          "afb": "γSZE"
+        },
+        {
+          "tx": "UZER",
+          "afb": "β?Nγ"
+        },
+        {
+          "tx": "ŪUĀM",
+          "afb": "YβAF"
+        },
+        {
+          "tx": "KĀCĒ",
+          "afb": "UAVN"
+        },
+        {
+          "tx": "KNIT",
+          "afb": "UδWλ"
+        },
+        {
+          "tx": "RNLC",
+          "afb": "γδRV"
+        },
+        {
+          "tx": "XRED",
+          "afb": "PγNM"
+        },
+        {
+          "tx": "XŌĒA",
+          "afb": "PÄND"
+        },
+        {
+          "tx": "JN̄RX",
+          "afb": "Q?γP"
+        },
+        {
+          "tx": "HIQε",
+          "afb": "εWÜ?"
+        },
+        {
+          "tx": "ZCFO",
+          "afb": "?VEZ"
+        },
+        {
+          "tx": "PLN̄F̄",
+          "afb": "OR??"
+        }
+      ]
+    }
+  ]
+}

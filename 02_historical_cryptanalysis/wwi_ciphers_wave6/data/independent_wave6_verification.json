@@ -1,0 +1,118 @@
+{
+  "campaign": "WWI Wave 6 Independent Coordinator Verification Gate (100.0% Live ww1ciphers.com Completion)",
+  "OVERALL_VERIFICATION_PASS": true,
+  "1_strict_deduplication_check": {
+    "n_wave6_live_targets": 23,
+    "n_prior_slugs_checked": 1083,
+    "overlap_count": 0,
+    "PASS": true
+  },
+  "2_cameroon_1914_ebermaier_21306": {
+    "raw_html": "w6_18_paaa-rz201-21306-img100-unidentified.html",
+    "key": "FRISCH GEWAGT IST HALB GEWONNEN",
+    "width": 27,
+    "n_letters": 166,
+    "exact_forward_reenc": true,
+    "plaintext_raw": "andasreiohskolonialamtbcrlininhaberdiescsausweisesistrechtsanwaltprangeauskribikamerunderdcmrciohskolonialamteinenwiahtigenauftragvonmirzuibermittelnhatcbermaierduala",
+    "anchors": {
+      "kolonialamt": true,
+      "ausweises_rechtsanwalt_prange": true,
+      "auftrag_von_mir": true,
+      "bermaier_duala": true
+    },
+    "PASS": true
+  },
+  "3_ukrainian_1918_doroshenko_14384": {
+    "raw_html": "w6_14_paaa-rz201-14384-img100-ukrainian.html",
+    "keyword": "ОЛЕКСАНДЕР",
+    "n_symbols": 103,
+    "verbatim_reenc_exact": "102/103",
+    "garbles": [
+      [
+        34,
+        92
+      ]
+    ],
+    "plaintext_raw": "ЛИШАЙТЕСЬНАМІСЦІІСТАРАЙТЕСЬДОВІДАТ[И]СЬОДПРЕДСТАВНИКІВАНТАНТИЙХВЇДНОШЕННЯДННАСНАШАПОЦИЦЇЯСТРОГОНЕКТРАЛЬНА",
+    "anchors": {
+      "lyshaites_na_mistsi": true,
+      "predstavnykiv_antanty": true,
+      "vidnoshennya": true,
+      "stroho_neitralna_raw": true
+    },
+    "PASS": true
+  },
+  "4_fbi_rg65_little_leather_library_6files": {
+    "book_identified": "Little Leather Library (1919-1920) numbered back-page title catalogue",
+    "total_new_code_coords_verified": 46,
+    "cases": {
+      "w6_01_nara-rg65-m1085-r940a-0493-unidentified.html": {
+        "n_coords": 5,
+        "decoded": "MINOR",
+        "PASS": true
+      },
+      "w6_02_nara-rg65-m1085-r940a-0527-unidentified.html": {
+        "n_coords": 5,
+        "decoded": "MAY12",
+        "PASS": true
+      },
+      "w6_03_nara-rg65-m1085-r940a-0706-unidentified.html": {
+        "n_coords": 17,
+        "decoded": "ATWOODCPUCPCPHPCP",
+        "PASS": true
+      },
+      "w6_04_nara-rg65-m1085-r940a-0880-unidentified.html": {
+        "n_coords": 5,
+        "decoded": "ARDEN",
+        "PASS": true
+      },
+      "w6_05_nara-rg65-m1085-r940a-0888-unidentified.html": {
+        "n_coords": 8,
+        "decoded": "1148S8ST",
+        "PASS": true
+      },
+      "w6_06_nara-rg65-m1085-r940b-0494-unidentified.html": {
+        "n_coords": 6,
+        "decoded": "SRUBIN",
+        "PASS": true
+      }
+    },
+    "PASS": true
+  },
+  "5_bulgarian_1918_509_superencipherment": {
+    "raw_html": "w6_15_paaa-rz201-14384-img017-509-bulgarian.html",
+    "indicator": "50988",
+    "n_intact_body_groups": 89,
+    "n_total_intact_5dig_incl_indicator": 90,
+    "min_unmasked": "02173",
+    "max_unmasked": "48394",
+    "all_in_0_49999": true,
+    "count_483xx_groups": 18,
+    "PASS": true
+  },
+  "6_persian_1755_and_swedish_1731_layers": {
+    "persian_1755_3in15": {
+      "n_chars": 477,
+      "phase_repeats": [
+        27,
+        4,
+        8
+      ],
+      "PASS": true
+    },
+    "swedish_1731_vs_3601": {
+      "n_swe_grps": 27,
+      "n_3601_grps": 27,
+      "shared_exact_5grps": 25,
+      "PASS": true
+    },
+    "PASS": true
+  },
+  "7_track_ledgers_accounted": {
+    "trackA_targets": 10,
+    "trackB_targets": 7,
+    "trackC_targets": 6,
+    "total_live_wave6": 23,
+    "PASS": true
+  }
+}

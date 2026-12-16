@@ -117,6 +117,10 @@ def check_json_ledgers():
         ("02_historical_cryptanalysis/wwi_ciphers_wave5/data/results_w5_ottoman_french.json", lambda d: d["headline_breakthroughs"]["cracked_wwi_ottoman_cables_count"] == 6),
         ("02_historical_cryptanalysis/wwi_ciphers_wave5/data/results_w5_wireless_royal.json", lambda d: len(d["verified_full_plaintext_cracks"]) == 1 and d["verified_full_plaintext_cracks"][0]["id"] == 3643),
         ("02_historical_cryptanalysis/wwi_ciphers_wave5/data/results_w5_hintze_admiralstab.json", lambda d: isinstance(d, dict) and len(d) > 0),
+        ("02_historical_cryptanalysis/wwi_ciphers_wave6/data/independent_wave6_verification.json", lambda d: d["OVERALL_VERIFICATION_PASS"] is True and d["1_strict_deduplication_check"]["overlap_count"] == 0),
+        ("02_historical_cryptanalysis/wwi_ciphers_wave6/data/results_w6_trackA_fbi_naval.json", lambda d: d["total_targets"] == 10),
+        ("02_historical_cryptanalysis/wwi_ciphers_wave6/data/results_w6_trackB_paaa.json", lambda d: d["total_targets"] == 7),
+        ("02_historical_cryptanalysis/wwi_ciphers_wave6/data/results_w6_trackC_soviet.json", lambda d: d["total_targets"] == 6),
     ]
     print(f"[2/4] JSON Audit Ledgers: validating {len(checks)} core datasets...")
     for rel, pred in checks:
@@ -150,6 +154,7 @@ def check_standalone_verifiers():
         ("Early Modern Wave 2 (1450-1911)", os.path.join(ROOT, "02_historical_cryptanalysis", "early_modern_wave2", "verify_standalone.py")),
         ("WWI Wave 4 (Gallipoli ID 3328 & Bopp ID 3321)", os.path.join(ROOT, "02_historical_cryptanalysis", "wwi_ciphers_wave4", "verify_standalone.py")),
         ("WWI Wave 5 (Enver Pasha ID 7452, Chkhenkeli ID 7434, Ottoman 6x, IOOF ID 3643)", os.path.join(ROOT, "02_historical_cryptanalysis", "wwi_ciphers_wave5", "verify_standalone.py")),
+        ("WWI Wave 6 (Cameroon 21306, Ukrainian 14384, Little Leather Library RG 65, Bulgarian 509)", os.path.join(ROOT, "02_historical_cryptanalysis", "wwi_ciphers_wave6", "verify_standalone.py")),
     ]
     print(f"[4/4] Running {len(verifiers)} zero-dependency standalone cryptographic verifiers...")
     for label, script in verifiers:
