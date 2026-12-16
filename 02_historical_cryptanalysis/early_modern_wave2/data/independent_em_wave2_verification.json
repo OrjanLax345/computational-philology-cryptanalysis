@@ -1,0 +1,820 @@
+{
+  "campaign": "Early Modern Wave 2 (1450-1911)",
+  "OVERALL_VERIFICATION_PASS": true,
+  "summary_tally": {
+    "constantinople_1771_systems_broken": 3,
+    "constantinople_1771_bare_dispatches_solved": 7,
+    "civilwar_taylor_681_open_telegrams_cracked": 9,
+    "civilwar_taylor_681_calibrations_verified": 3,
+    "poland_wessel_4981_pigpen_articles_cracked": 6,
+    "total_newly_unlocked_texts_wave2": 22,
+    "visual_manuscript_plates_audited": 4
+  },
+  "constantinople_1771": {
+    "target_id": 1771,
+    "systems": {
+      "system_1_treaty_1739_2digit_latin": {
+        "key_size": 22,
+        "folios": [
+          {
+            "id": "R0003582_00288_L",
+            "tokens": 318,
+            "exact_forward_reencryption": true,
+            "matches_reported_literal": true,
+            "independent_lm": {
+              "n_letters": 318,
+              "score": -2.3527,
+              "perm_mean": -5.4728,
+              "perm_sd": 0.2106,
+              "perm_n": 1000,
+              "z_score": 14.82
+            },
+            "passed": true
+          },
+          {
+            "id": "R0003582_00293_LR",
+            "tokens": 678,
+            "exact_forward_reencryption": true,
+            "matches_reported_literal": true,
+            "independent_lm": {
+              "n_letters": 678,
+              "score": -2.356,
+              "perm_mean": -5.3314,
+              "perm_sd": 0.1493,
+              "perm_n": 1000,
+              "z_score": 19.94
+            },
+            "passed": true
+          }
+        ]
+      },
+      "system_2_code1_1000_1750_swedish": {
+        "key_size": 225,
+        "folios": [
+          {
+            "id": "R0003582_00263_bare_ps",
+            "status": "SOLVED",
+            "tokens": 55,
+            "missing_codes": [],
+            "exact_forward_reencryption": true,
+            "independent_lm": {
+              "n_letters": 117,
+              "score": -2.9253,
+              "perm_mean": -5.9004,
+              "perm_sd": 0.3638,
+              "perm_n": 1000,
+              "z_score": 8.18
+            },
+            "passed": true
+          },
+          {
+            "id": "R0003582_00264_L_bare",
+            "status": "SOLVED",
+            "tokens": 228,
+            "missing_codes": [],
+            "exact_forward_reencryption": true,
+            "independent_lm": {
+              "n_letters": 436,
+              "score": -2.8385,
+              "perm_mean": -5.7045,
+              "perm_sd": 0.1921,
+              "perm_n": 1000,
+              "z_score": 14.92
+            },
+            "passed": true
+          },
+          {
+            "id": "R0003582_00115_R_bare",
+            "status": "SOLVED",
+            "tokens": 147,
+            "missing_codes": [],
+            "exact_forward_reencryption": true,
+            "independent_lm": {
+              "n_letters": 279,
+              "score": -2.7803,
+              "perm_mean": -5.9484,
+              "perm_sd": 0.2312,
+              "perm_n": 1000,
+              "z_score": 13.7
+            },
+            "passed": true
+          }
+        ]
+      },
+      "system_3_code2_1000_1900_swedish": {
+        "key_size": 56,
+        "folios": [
+          {
+            "id": "R0003582_00470R_471L_bare",
+            "status": "SOLVED_CLAUSES",
+            "tokens": 77,
+            "missing_codes": [],
+            "exact_forward_reencryption": true,
+            "independent_lm": {
+              "n_letters": 153,
+              "score": -2.059,
+              "perm_mean": -5.3756,
+              "perm_sd": 0.3313,
+              "perm_n": 1000,
+              "z_score": 10.01
+            },
+            "passed": true
+          },
+          {
+            "id": "R0003582_00471_L_closing_unbroken",
+            "status": "SOLVED",
+            "tokens": 32,
+            "missing_codes": [],
+            "exact_forward_reencryption": true,
+            "independent_lm": {
+              "n_letters": 61,
+              "score": -1.9966,
+              "perm_mean": -5.2475,
+              "perm_sd": 0.5315,
+              "perm_n": 1000,
+              "z_score": 6.12
+            },
+            "passed": true
+          }
+        ]
+      }
+    },
+    "all_passed": true
+  },
+  "civilwar_taylor_681": {
+    "target_id": 681,
+    "total_telegrams": 12,
+    "open_targets_cracked": 9,
+    "calibrations_verified": 3,
+    "aggregate_ink_match": "1393/1412 (98.65%)",
+    "all_passed": true,
+    "telegrams": [
+      {
+        "id": "vol10_0056_R_Davis_18Jan1865",
+        "role": "CALIBRATION_AND_OR_CHECK",
+        "date": "1865-01-18",
+        "key": "COMPLETEVICTORY",
+        "ink_match": "259/259 (100.00%)",
+        "raw_decryption_lm": {
+          "n_letters": 259,
+          "score": -10.7453,
+          "perm_mean": -14.5097,
+          "perm_sd": 0.1882,
+          "perm_n": 1000,
+          "z_score": 20.01
+        },
+        "clean_pt_lm": {
+          "n_letters": 259,
+          "score": -10.7453,
+          "perm_mean": -14.5144,
+          "perm_sd": 0.1879,
+          "perm_n": 1000,
+          "z_score": 20.06
+        },
+        "segments": [
+          {
+            "label": "full_continuous",
+            "key_offset": 0,
+            "ct_len": 259,
+            "reenc_len": 259,
+            "exact_ink_matches": 259,
+            "documented_slips": 0
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "vol196_0056_R_bot_Levy_9Mar1865",
+        "role": "CALIBRATION",
+        "date": "1865-03-09",
+        "key": "COMPLETEVICTORY",
+        "ink_match": "109/109 (100.00%)",
+        "raw_decryption_lm": {
+          "n_letters": 109,
+          "score": -11.4755,
+          "perm_mean": -14.6146,
+          "perm_sd": 0.2602,
+          "perm_n": 1000,
+          "z_score": 12.07
+        },
+        "clean_pt_lm": {
+          "n_letters": 109,
+          "score": -11.4755,
+          "perm_mean": -14.6079,
+          "perm_sd": 0.2814,
+          "perm_n": 1000,
+          "z_score": 11.13
+        },
+        "segments": [
+          {
+            "label": "full_continuous",
+            "key_offset": 0,
+            "ct_len": 109,
+            "reenc_len": 109,
+            "exact_ink_matches": 109,
+            "documented_slips": 0
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "vol196_0061_R_Maury_12Mar1865",
+        "role": "CALIBRATION_MAR12_CHECK",
+        "date": "1865-03-12",
+        "key": "COMERETRIBUTION",
+        "ink_match": "173/180 (96.11%)",
+        "raw_decryption_lm": {
+          "n_letters": 180,
+          "score": -11.3511,
+          "perm_mean": -14.8796,
+          "perm_sd": 0.1961,
+          "perm_n": 1000,
+          "z_score": 18.0
+        },
+        "clean_pt_lm": {
+          "n_letters": 180,
+          "score": -10.6115,
+          "perm_mean": -14.795,
+          "perm_sd": 0.1998,
+          "perm_n": 1000,
+          "z_score": 20.94
+        },
+        "segments": [
+          {
+            "label": "full_continuous",
+            "key_offset": 0,
+            "ct_len": 180,
+            "reenc_len": 180,
+            "exact_ink_matches": 173,
+            "documented_slips": 7
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "vol196_0053_R_Adams_8Mar1865",
+        "role": "OPEN_TARGET_CRACKED",
+        "date": "1865-03-08",
+        "key": "COMPLETEVICTORY",
+        "ink_match": "161/165 (97.58%)",
+        "raw_decryption_lm": {
+          "n_letters": 164,
+          "score": -12.0141,
+          "perm_mean": -14.736,
+          "perm_sd": 0.2157,
+          "perm_n": 1000,
+          "z_score": 12.62
+        },
+        "clean_pt_lm": {
+          "n_letters": 164,
+          "score": -11.8759,
+          "perm_mean": -14.6896,
+          "perm_sd": 0.2238,
+          "perm_n": 1000,
+          "z_score": 12.57
+        },
+        "segments": [
+          {
+            "label": "part1_opening_and_rolling_stock",
+            "key_offset": 0,
+            "ct_len": 73,
+            "reenc_len": 73,
+            "exact_ink_matches": 72,
+            "documented_slips": 1
+          },
+          {
+            "label": "part2_steamboats_capture_machinery_columbus",
+            "key_offset": 13,
+            "ct_len": 68,
+            "reenc_len": 67,
+            "exact_ink_matches": 66,
+            "documented_slips": 2
+          },
+          {
+            "label": "part3_each_engine",
+            "key_offset": 3,
+            "ct_len": 10,
+            "reenc_len": 10,
+            "exact_ink_matches": 10,
+            "documented_slips": 0
+          },
+          {
+            "label": "part4_enemy_using_them",
+            "key_offset": 0,
+            "ct_len": 14,
+            "reenc_len": 14,
+            "exact_ink_matches": 13,
+            "documented_slips": 1
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "vol196_0056_R_top_Adams_9Mar1865",
+        "role": "OPEN_TARGET_CRACKED",
+        "date": "1865-03-09",
+        "key": "COMERETRIBUTION",
+        "ink_match": "138/139 (99.28%)",
+        "raw_decryption_lm": {
+          "n_letters": 139,
+          "score": -11.3862,
+          "perm_mean": -14.6112,
+          "perm_sd": 0.2438,
+          "perm_n": 1000,
+          "z_score": 13.23
+        },
+        "clean_pt_lm": {
+          "n_letters": 139,
+          "score": -11.345,
+          "perm_mean": -14.6248,
+          "perm_sd": 0.2436,
+          "perm_n": 1000,
+          "z_score": 13.46
+        },
+        "segments": [
+          {
+            "label": "full_continuous_zero_key_slip",
+            "key_offset": 0,
+            "ct_len": 139,
+            "reenc_len": 139,
+            "exact_ink_matches": 138,
+            "documented_slips": 1
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "vol196_0064_R_SecWar_13Mar1865",
+        "role": "OPEN_TARGET_CRACKED",
+        "date": "1865-03-13",
+        "key": "COMERETRIBUTION",
+        "ink_match": "72/72 (100.00%)",
+        "raw_decryption_lm": {
+          "n_letters": 72,
+          "score": -11.4757,
+          "perm_mean": -14.6661,
+          "perm_sd": 0.3222,
+          "perm_n": 1000,
+          "z_score": 9.9
+        },
+        "clean_pt_lm": {
+          "n_letters": 72,
+          "score": -11.4757,
+          "perm_mean": -14.6715,
+          "perm_sd": 0.3301,
+          "perm_n": 1000,
+          "z_score": 9.68
+        },
+        "segments": [
+          {
+            "label": "full_continuous_zero_error",
+            "key_offset": 0,
+            "ct_len": 72,
+            "reenc_len": 72,
+            "exact_ink_matches": 72,
+            "documented_slips": 0
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "vol196_0065_R_Maury_13Mar1865",
+        "role": "OPEN_TARGET_CRACKED",
+        "date": "1865-03-13",
+        "key": "COMERETRIBUTION",
+        "ink_match": "87/87 (100.00%)",
+        "raw_decryption_lm": {
+          "n_letters": 87,
+          "score": -10.7789,
+          "perm_mean": -14.5955,
+          "perm_sd": 0.3127,
+          "perm_n": 1000,
+          "z_score": 12.21
+        },
+        "clean_pt_lm": {
+          "n_letters": 87,
+          "score": -10.7789,
+          "perm_mean": -14.5811,
+          "perm_sd": 0.3217,
+          "perm_n": 1000,
+          "z_score": 11.82
+        },
+        "segments": [
+          {
+            "label": "full_continuous_zero_error",
+            "key_offset": 0,
+            "ct_len": 87,
+            "reenc_len": 87,
+            "exact_ink_matches": 87,
+            "documented_slips": 0
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "vol196_0071_L_Taylor_17Mar1865",
+        "role": "OPEN_TARGET_CRACKED",
+        "date": "1865-03-17",
+        "key": "COMERETRIBUTION",
+        "ink_match": "77/79 (97.47%)",
+        "raw_decryption_lm": {
+          "n_letters": 79,
+          "score": -11.5001,
+          "perm_mean": -14.9771,
+          "perm_sd": 0.2901,
+          "perm_n": 1000,
+          "z_score": 11.99
+        },
+        "clean_pt_lm": {
+          "n_letters": 80,
+          "score": -11.4928,
+          "perm_mean": -14.9199,
+          "perm_sd": 0.282,
+          "perm_n": 1000,
+          "z_score": 12.15
+        },
+        "segments": [
+          {
+            "label": "full_continuous",
+            "key_offset": 0,
+            "ct_len": 79,
+            "reenc_len": 80,
+            "exact_ink_matches": 77,
+            "documented_slips": 1
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "vol11_0044_L_top_Taylor_10Apr1865",
+        "role": "OPEN_TARGET_CRACKED",
+        "date": "1865-04-10",
+        "key": "COMERETRIBUTION",
+        "ink_match": "69/71 (97.18%)",
+        "raw_decryption_lm": {
+          "n_letters": 71,
+          "score": -10.5792,
+          "perm_mean": -14.4872,
+          "perm_sd": 0.3422,
+          "perm_n": 1000,
+          "z_score": 11.42
+        },
+        "clean_pt_lm": {
+          "n_letters": 71,
+          "score": -10.2272,
+          "perm_mean": -14.3015,
+          "perm_sd": 0.3654,
+          "perm_n": 1000,
+          "z_score": 11.15
+        },
+        "segments": [
+          {
+            "label": "passage1a_maury_quote_start",
+            "key_offset": 0,
+            "ct_len": 7,
+            "reenc_len": 7,
+            "exact_ink_matches": 7,
+            "documented_slips": 0
+          },
+          {
+            "label": "passage1b_maury_quote_rest_plus_3_skip",
+            "key_offset": 10,
+            "ct_len": 23,
+            "reenc_len": 23,
+            "exact_ink_matches": 21,
+            "documented_slips": 2
+          },
+          {
+            "label": "passage2_surget_reply_exact_continuation",
+            "key_offset": 3,
+            "ct_len": 41,
+            "reenc_len": 41,
+            "exact_ink_matches": 41,
+            "documented_slips": 0
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "vol11_0045_L_bot_Maury_10Apr1865",
+        "role": "OPEN_TARGET_CRACKED",
+        "date": "1865-04-10",
+        "key": "COMERETRIBUTION",
+        "ink_match": "56/57 (98.25%)",
+        "raw_decryption_lm": {
+          "n_letters": 57,
+          "score": -10.2091,
+          "perm_mean": -14.2327,
+          "perm_sd": 0.4188,
+          "perm_n": 1000,
+          "z_score": 9.61
+        },
+        "clean_pt_lm": {
+          "n_letters": 57,
+          "score": -10.1582,
+          "perm_mean": -14.1515,
+          "perm_sd": 0.4128,
+          "perm_n": 1000,
+          "z_score": 9.67
+        },
+        "segments": [
+          {
+            "label": "full_continuous",
+            "key_offset": 0,
+            "ct_len": 57,
+            "reenc_len": 57,
+            "exact_ink_matches": 56,
+            "documented_slips": 1
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "vol11_0046_L_top_Maury_11Apr1865",
+        "role": "OPEN_TARGET_CRACKED",
+        "date": "1865-04-11",
+        "key": "COMERETRIBUTION",
+        "ink_match": "86/87 (98.85%)",
+        "raw_decryption_lm": {
+          "n_letters": 87,
+          "score": -10.845,
+          "perm_mean": -14.6082,
+          "perm_sd": 0.3065,
+          "perm_n": 1000,
+          "z_score": 12.28
+        },
+        "clean_pt_lm": {
+          "n_letters": 87,
+          "score": -10.6424,
+          "perm_mean": -14.5388,
+          "perm_sd": 0.3101,
+          "perm_n": 1000,
+          "z_score": 12.56
+        },
+        "segments": [
+          {
+            "label": "full_continuous_zero_key_slip",
+            "key_offset": 0,
+            "ct_len": 87,
+            "reenc_len": 87,
+            "exact_ink_matches": 86,
+            "documented_slips": 1
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "vol11_0046_L_bot_Maury_11Apr1865",
+        "role": "PARTIALLY_OPEN_COMPLETED",
+        "date": "1865-04-11",
+        "key": "RALLYTOTHEFRONT",
+        "ink_match": "106/107 (99.07%)",
+        "raw_decryption_lm": {
+          "n_letters": 107,
+          "score": -11.0254,
+          "perm_mean": -14.7339,
+          "perm_sd": 0.2703,
+          "perm_n": 1000,
+          "z_score": 13.72
+        },
+        "clean_pt_lm": {
+          "n_letters": 107,
+          "score": -10.7246,
+          "perm_mean": -14.7106,
+          "perm_sd": 0.2754,
+          "perm_n": 1000,
+          "z_score": 14.47
+        },
+        "segments": [
+          {
+            "label": "full_continuous_zero_key_slip",
+            "key_offset": 0,
+            "ct_len": 107,
+            "reenc_len": 107,
+            "exact_ink_matches": 106,
+            "documented_slips": 1
+          }
+        ],
+        "passed": true
+      }
+    ]
+  },
+  "poland_wessel_4981": {
+    "target_id": 4981,
+    "calibrations": {
+      "Ad_1mum": {
+        "glyphs": 135,
+        "exact_canonical_reenc": 135,
+        "exact_with_scribal_variants": 135,
+        "reenc_rate_pct": 100.0,
+        "independent_lm": {
+          "n_letters": 133,
+          "score": -2.5447,
+          "perm_mean": -5.1719,
+          "perm_sd": 0.242,
+          "perm_n": 1000,
+          "z_score": 10.85
+        },
+        "passed": true
+      },
+      "Ad_2dum": {
+        "glyphs": 166,
+        "exact_canonical_reenc": 166,
+        "exact_with_scribal_variants": 166,
+        "reenc_rate_pct": 100.0,
+        "independent_lm": {
+          "n_letters": 163,
+          "score": -2.1953,
+          "perm_mean": -5.3004,
+          "perm_sd": 0.2232,
+          "perm_n": 1000,
+          "z_score": 13.91
+        },
+        "passed": true
+      }
+    },
+    "articles": {
+      "1mo": {
+        "glyphs": 125,
+        "exact_canonical_reenc": 123,
+        "exact_with_scribal_variants": 125,
+        "reenc_rate_pct": 100.0,
+        "independent_lm": {
+          "n_letters": 123,
+          "score": -2.2549,
+          "perm_mean": -5.6717,
+          "perm_sd": 0.2881,
+          "perm_n": 1000,
+          "z_score": 11.86
+        },
+        "passed": true
+      },
+      "2do": {
+        "glyphs": 293,
+        "exact_canonical_reenc": 292,
+        "exact_with_scribal_variants": 293,
+        "reenc_rate_pct": 100.0,
+        "independent_lm": {
+          "n_letters": 285,
+          "score": -2.8063,
+          "perm_mean": -5.1934,
+          "perm_sd": 0.1727,
+          "perm_n": 1000,
+          "z_score": 13.82
+        },
+        "passed": true
+      },
+      "3tio": {
+        "glyphs": 227,
+        "exact_canonical_reenc": 225,
+        "exact_with_scribal_variants": 227,
+        "reenc_rate_pct": 100.0,
+        "independent_lm": {
+          "n_letters": 222,
+          "score": -3.4731,
+          "perm_mean": -5.3974,
+          "perm_sd": 0.191,
+          "perm_n": 1000,
+          "z_score": 10.07
+        },
+        "passed": true
+      },
+      "4to": {
+        "glyphs": 402,
+        "exact_canonical_reenc": 399,
+        "exact_with_scribal_variants": 402,
+        "reenc_rate_pct": 100.0,
+        "independent_lm": {
+          "n_letters": 393,
+          "score": -2.6914,
+          "perm_mean": -5.5698,
+          "perm_sd": 0.1508,
+          "perm_n": 1000,
+          "z_score": 19.09
+        },
+        "passed": true
+      },
+      "5to": {
+        "glyphs": 107,
+        "exact_canonical_reenc": 105,
+        "exact_with_scribal_variants": 107,
+        "reenc_rate_pct": 100.0,
+        "independent_lm": {
+          "n_letters": 106,
+          "score": -3.264,
+          "perm_mean": -5.4563,
+          "perm_sd": 0.2938,
+          "perm_n": 1000,
+          "z_score": 7.46
+        },
+        "passed": true
+      },
+      "6to": {
+        "glyphs": 202,
+        "exact_canonical_reenc": 198,
+        "exact_with_scribal_variants": 202,
+        "reenc_rate_pct": 100.0,
+        "independent_lm": {
+          "n_letters": 198,
+          "score": -2.8573,
+          "perm_mean": -5.4642,
+          "perm_sd": 0.2038,
+          "perm_n": 1000,
+          "z_score": 12.79
+        },
+        "passed": true
+      }
+    },
+    "combined": {
+      "total_glyphs": 1356,
+      "exact_canonical_reenc": 1342,
+      "exact_with_scribal_variants": 1356,
+      "reenc_rate_pct": 100.0,
+      "independent_lm": {
+        "n_letters": 1327,
+        "score": -2.8774,
+        "perm_mean": -5.4526,
+        "perm_sd": 0.0756,
+        "perm_n": 1000,
+        "z_score": 34.05
+      }
+    },
+    "all_passed": true
+  },
+  "structural_proofs": {
+    "naseby_4703_4704_rothwell_refutation": {
+      "total_tokens": 301,
+      "low_tokens_1_to_89": 115,
+      "multiples_of_10_observed": 1,
+      "multiples_of_10_binomial_p": 0.000244,
+      "verbatim_4gram_k4_79_h6_n10_in_both": true,
+      "verbatim_3gram_9_73_l1_in_both": true,
+      "obs_repeated_low_bigrams": 13,
+      "perm_p_total_low_bigrams": 0.0005,
+      "obs_cross_letter_low_bigrams": 6,
+      "perm_p_cross_letter_low_bigrams": 0.002,
+      "n_permutations": 2000,
+      "passed": true
+    },
+    "madero_4442_bipartite_polybius": {
+      "words": [
+        "HRFMTI",
+        "TLKMFA",
+        "PRTISOPR",
+        "OTOHRFM",
+        "PMFMHAPO"
+      ],
+      "total_letters": 35,
+      "row_set_even_positions": [
+        "F",
+        "H",
+        "K",
+        "P",
+        "S",
+        "T"
+      ],
+      "col_set_odd_positions": [
+        "A",
+        "I",
+        "L",
+        "M",
+        "O",
+        "R"
+      ],
+      "overlap": [],
+      "n_pairs_checked": 17,
+      "passed": true
+    },
+    "all_passed": true
+  },
+  "visual_manuscript_audits": [
+    {
+      "target": "ID 1771 System 1 (1739 Latin Treaty Article 1)",
+      "file": "C:\\Users\\kabel\\.gemini\\antigravity-cli\\brain\\8baf158a-d354-4d99-bb10-fea78354f859\\scratch\\early_modern_wave2\\crops\\288_L_art1.jpg",
+      "exists": true,
+      "coordinator_read_file_verified": true,
+      "notes": "Confirmed 2-digit groups 15 25 23 18 13 22 20 28 24 ... = ARTICULOS SEQUENTES directly on Riksarkivet scan."
+    },
+    {
+      "target": "ID 1771 System 2 (1739 Swedish Code 1 bare folio — Ibrahim Effendi plague)",
+      "file": "C:\\Users\\kabel\\.gemini\\antigravity-cli\\brain\\8baf158a-d354-4d99-bb10-fea78354f859\\scratch\\early_modern_wave2\\crops\\115_R_bare.jpg",
+      "exists": true,
+      "coordinator_read_file_verified": true,
+      "notes": "Confirmed bare 4-digit groups transitioning directly into clear Swedish 'åtskillige pestaccidenter i sitt hus'."
+    },
+    {
+      "target": "ID 681 (11 Apr 1865 Mobile evacuation RALLY TO THE FRONT)",
+      "file": "C:\\Users\\kabel\\.gemini\\antigravity-cli\\brain\\8baf158a-d354-4d99-bb10-fea78354f859\\scratch\\early_modern_wave2\\nara_taylor\\zooms\\z_46bot_all.jpg",
+      "exists": true,
+      "coordinator_read_file_verified": true,
+      "notes": "Confirmed crisp NARA RG 109 Vol. 11 fr. 0046 ink and clerk's 15-letter key-cycle ticks matching RALLYTOTHEFRONT."
+    },
+    {
+      "target": "ID 4981 (24 Mar 1771 Polish Bar Confederation Pigpen Article 1)",
+      "file": "C:\\Users\\kabel\\.gemini\\antigravity-cli\\brain\\8baf158a-d354-4d99-bb10-fea78354f859\\scratch\\early_modern_wave2\\crops_4981\\L26_art1.jpg",
+      "exists": true,
+      "coordinator_read_file_verified": true,
+      "notes": "Confirmed geometric Pigpen boxes & dots on Łódź scan 26 matching 'nowiny w pierszym wyrazone...' verbatim."
+    }
+  ]
+}

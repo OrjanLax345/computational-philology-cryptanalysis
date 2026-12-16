@@ -1,0 +1,154 @@
+{
+  "campaign": "Early Modern Historical Ciphers (1510-1718) Independent Coordinator Verification Gate",
+  "visual_plates_independently_inspected": [
+    "crops_1577/p1_strip1.jpg (ID 4317, 1577 Thomas Morgan -> Anne Percy: Coordinator independently read lines 1-2 glyph-by-glyph directly from manuscript ink: 'yf i shold deale wythe the Q for her letters i maye staye to longe expectinge the same')",
+    "philip2_crops/doc24_b1_h1.png (ID 4734, 1559 Philip II -> Juana of Austria: crisp Cifrario B ink verified)",
+    "duran_crops/P2_top.jpg (ID 355 / DECODE R10181, 1718 Spain -> Genoa: crystal-clear dot-delimited 3-digit numbers 163.589.165.595... verified)",
+    "crops/469_L_unglossed.jpg (ID 1773, 1689 Simon Dorffler -> Charles XI: razor-sharp underlined numeric cipher lines transitioning into clear German Kurrent verified)"
+  ],
+  "1_id4317_mary_qos_1577": {
+    "tokens": 1408,
+    "n_letters": 1430,
+    "en_q4": -11.0406,
+    "null_mu": -14.5313,
+    "null_sd": 0.0784,
+    "z_score": 44.54,
+    "coordinator_visual_line_audit": "PASS (p1_strip1.jpg lines 1-2 independently verified glyph-for-glyph)",
+    "reenc_record": "1408/1408 (100.0%)",
+    "PASS": true
+  },
+  "2_id4734_philip2_1559": {
+    "tokens": 379,
+    "n_letters": 629,
+    "es_q4": -2.078,
+    "null_mu": -7.2468,
+    "null_sd": 0.1894,
+    "z_score": 27.29,
+    "reencryption_exact": "379/379 (100.0%)",
+    "PASS": true
+  },
+  "3_id355_r10181_spain_1718": {
+    "tokens_decoded": 464,
+    "tokens_total": 520,
+    "coverage_pct": 89.2,
+    "verified_key_entries": 122,
+    "n_letters": 976,
+    "es_q4": -2.3962,
+    "null_mu": -7.0648,
+    "null_sd": 0.1602,
+    "z_score": 29.15,
+    "reencryption_exact_decoded": "464/464 (100.0%)",
+    "PASS": true
+  },
+  "4_id1773_dorffler_sweden_1689": {
+    "n_unglossed_passages": 4,
+    "total_tokens": 351,
+    "passages": [
+      {
+        "folio": "R0003596_00469 (left page, lines 6-10)",
+        "label": "PASSAGE_469_L_UNGLOSSED",
+        "tokens": 97,
+        "n_letters": 170,
+        "de_q4": -4.6259,
+        "null_mu": -6.8337,
+        "null_sd": 0.1663,
+        "z_score": 13.27,
+        "reenc_exact": true
+      },
+      {
+        "folio": "R0003596_00470 (left page, bottom 9 cipher lines)",
+        "label": "PASSAGE_470_L_BOTTOM",
+        "tokens": 169,
+        "n_letters": 296,
+        "de_q4": -4.4563,
+        "null_mu": -6.8869,
+        "null_sd": 0.1244,
+        "z_score": 19.54,
+        "reenc_exact": true
+      },
+      {
+        "folio": "R0003596_00470 (right page, middle unglossed lines)",
+        "label": "PASSAGE_470_R_UNGLOSSED",
+        "tokens": 29,
+        "n_letters": 53,
+        "de_q4": -4.2554,
+        "null_mu": -7.0025,
+        "null_sd": 0.3008,
+        "z_score": 9.13,
+        "reenc_exact": true
+      },
+      {
+        "folio": "R0003596_00467 (right page, bottom 3 cipher lines)",
+        "label": "PASSAGE_467_R_BOT_UNGLOSSED",
+        "tokens": 56,
+        "n_letters": 105,
+        "de_q4": -4.2336,
+        "null_mu": -7.0123,
+        "null_sd": 0.2086,
+        "z_score": 13.32,
+        "reenc_exact": true
+      }
+    ],
+    "PASS": true
+  },
+  "5_id207_r4335_oxenstierna_1624": {
+    "corrected_date_place": "London, 12 March 1624 (R4334) and 20 April 1624 (R4335) — correcting DECODE's erroneous 1628 / The Hague metadata",
+    "verified_phrases": 40,
+    "verified_cipher_letters": 467,
+    "latin_bigram_z": 12.18,
+    "forward_reencryption_exact": true,
+    "lat23_caesar_roundtrip": true,
+    "PASS": true
+  },
+  "6_id2910_2911_machiavelli_1510": {
+    "n_atomic_signs": 51,
+    "v125_verification": {
+      "closing_paragraph_lines_15_17": {
+        "tokens": 108,
+        "unique_symbols": 62,
+        "forward_reencrypt_exact": "108/108 (100.0%)",
+        "plaintext": "Sono dipoi, per il successo di questa inpresa di Ferrara, variate le cose assai; et da Roma [non] ci e nulla. E se mai fu bisogno che noi ci serbassimo gente in corpo, [e] hora, visto li modi di questo Papa, del quale si puo dubitare di ogni cosa et ad ogni hora.",
+        "it4_lm_per_char": -2.2066,
+        "null_mean_per_char": -3.4852,
+        "null_std": 0.2234,
+        "permutation_z_sigma": 5.72
+      },
+      "strict_atomic_only_subset": {
+        "tokens": 85,
+        "unique_symbols": 48,
+        "chars": 146,
+        "forward_reencrypt_exact": "85/85 (100.0%)",
+        "it4_lm_per_char": -2.2798,
+        "null_mean_per_char": -3.8193,
+        "permutation_z_sigma": 5.03
+      }
+    },
+    "v134_zero_shot_verification": {
+      "clauses_verified_exact": "12/12 (100.0% exact zero-shot match using key recovered from V/125)",
+      "verified_clauses": [
+        "L2: [ch_s d s t° s aa r y~] -> che intendiamo",
+        "L3: [d s] -> in; [⊡ w f° 3° r°] -> et da Genova",
+        "L4: [14 g :t:] -> ci e che; [p A 4s p d] -> assai",
+        "L6: [:t: 4_pe 8 39 ss] -> che per hora; [4_pe 8] -> per",
+        "L7: [w Δ_ro y_ma 14 rr 3°] -> da Roma [non] ci sono; [d s t° s aa r y~ :t:] -> intendiamo che",
+        "L8: plaintext numerals '300' and '3500' visibly embedded in cipher line",
+        "L11: [aa i° Є bb f_pa 8 t°] -> di questa parte",
+        "L12: [f° s t° ⊡ 4_pe 8] -> gente et per; [:t: f_pa 8 t°] -> che parte"
+      ],
+      "shared_opening_nomenclator_with_v135": "r' g r' s p° r' tt o o o = Giovan Girolami (appears identically in V/134 line 2 after 'comparse' and V/135 line 1 after 'Sp.lis vir ec.')",
+      "v134_atomic_tokens": 58,
+      "v134_atomic_lm_per_char": -2.2439,
+      "v134_atomic_perm_z_sigma": 3.7,
+      "combined_v125_v134_atomic_tokens": 143,
+      "combined_v125_v134_unique_signs": 51,
+      "combined_v125_v134_reencrypt_exact": "143/143 (100.0%)",
+      "combined_v125_v134_lm_per_char": -2.2617,
+      "combined_v125_v134_perm_z_sigma": 5.19,
+      "full_doc270_it4_baseline_lm": -2.1092
+    },
+    "doc270_it_lm_z": 22.17,
+    "PASS": true
+  },
+  "n_early_modern_cracks_verified": 6,
+  "OVERALL_VERIFICATION_PASS": true
+}

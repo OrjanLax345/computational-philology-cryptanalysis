@@ -1,0 +1,240 @@
+{
+  "agent": "Early Modern Blitz Agent 4 - Renaissance Crown Jewels Specialist",
+  "targets": [
+    {
+      "id": 2910,
+      "title": "Dieci di Balia -> Niccolo Machiavelli (22 Aug 1510): Summario di lettera de 18 di",
+      "shelfmark": "Firenze, BNCF, Autografi Palatini, Carte Machiavelli V/125 (c. 252r, Teca BNCF0003856940)",
+      "status": "SOLVED_KEY_RECOVERED_AND_VERIFIED",
+      "catalogue_update": "Published plaintext already identified in Denis Fachard (ed.), Legazioni, commissarie, scritti di governo VI (2011), Doc. 276, pp. 505-507 (portalemachiavelli.it #np-4533). Now aligned sign-by-sign with the 1510 Dieci cipher leaf and 100.0% forward re-encryption verified.",
+      "cipher_type": "1510 Florentine Dieci di Balia homophonic + syllabic nomenclator (Carte Machiavelli VI/82 family): single letters with homophones (p/r=a, d=i, s=n/m, 8/k=r, !=/z=p, q=o, g=e, Delta=d, n=u, lunate-E/A/4=s), doubled-letter syllables (aa=di, rr=so, ss=ra, tt=sa, bb=ta), diacritic syllables (t°=te, f°=ge, 2°=co, 3°=no, p°=ni, r°=va, y~=mo, i°=que, p'=vi), word/syllable nomenclator signs (box-dot=et, circled-dot=la, :t:=che, C=to, w=da, 14=ci, 43=Papa, 3q=noi, 39=ho), and plaintext numerals (18, 14).",
+      "recovered_atomic_key_51_signs": {
+        "p": "a",
+        "r": "a",
+        "d": "i",
+        "s": "n",
+        "8": "r",
+        "k": "r",
+        "≠": "p",
+        "z": "p",
+        "q": "o",
+        "g": "e",
+        "Δ": "d",
+        "n": "u",
+        "Є": "s",
+        "A": "s",
+        "4s": "s",
+        "r_g": "g",
+        "b": "bi",
+        "aa": "di",
+        "rr": "so",
+        "ss": "ra",
+        "tt": "sa",
+        "bb": "ta",
+        "t°": "te",
+        "f°": "ge",
+        "2°": "co",
+        "3°": "no",
+        "p°": "ni",
+        "r°": "va",
+        "y~": "mo",
+        "i°": "que",
+        "p'": "vi",
+        "⊡": "et",
+        "⊙": "la",
+        ":t:": "che",
+        "C": "to",
+        "w": "da",
+        "14": "ci",
+        "4_pe": "pe",
+        "3q": "noi",
+        "39": "ho",
+        "θ": "ri",
+        "δ": "fe",
+        "G": "re",
+        "§": "li",
+        "g_qu": "qua",
+        "y_mm": "mm",
+        "f_pa": "pa",
+        "Δ_ro": "ro",
+        "y_ma": "ma",
+        "8_re": "re",
+        "43": "papa"
+      },
+      "verification": {
+        "closing_paragraph_lines_15_17": {
+          "tokens": 108,
+          "unique_symbols": 62,
+          "forward_reencrypt_exact": "108/108 (100.0%)",
+          "plaintext": "Sono dipoi, per il successo di questa inpresa di Ferrara, variate le cose assai; et da Roma [non] ci e nulla. E se mai fu bisogno che noi ci serbassimo gente in corpo, [e] hora, visto li modi di questo Papa, del quale si puo dubitare di ogni cosa et ad ogni hora.",
+          "it4_lm_per_char": -2.2066,
+          "null_mean_per_char": -3.4852,
+          "null_std": 0.2234,
+          "permutation_z_sigma": 5.72
+        },
+        "strict_atomic_only_subset": {
+          "tokens": 85,
+          "unique_symbols": 48,
+          "chars": 146,
+          "forward_reencrypt_exact": "85/85 (100.0%)",
+          "it4_lm_per_char": -2.2798,
+          "null_mean_per_char": -3.8193,
+          "permutation_z_sigma": 5.03
+        }
+      },
+      "visual_plates": [
+        "C:\\Users\\kabel\\.gemini\\antigravity-cli\\brain\\8baf158a-d354-4d99-bb10-fea78354f859\\scratch\\early_modern_blitz\\machiavelli\\test_940_0.jpg",
+        "C:\\Users\\kabel\\.gemini\\antigravity-cli\\brain\\8baf158a-d354-4d99-bb10-fea78354f859\\scratch\\early_modern_blitz\\machiavelli\\crops\\v125_3x_top.png",
+        "C:\\Users\\kabel\\.gemini\\antigravity-cli\\brain\\8baf158a-d354-4d99-bb10-fea78354f859\\scratch\\early_modern_blitz\\machiavelli\\crops\\v125_3x_bot.png",
+        "C:\\Users\\kabel\\.gemini\\antigravity-cli\\brain\\8baf158a-d354-4d99-bb10-fea78354f859\\scratch\\early_modern_blitz\\machiavelli\\crops\\v130_strip1.png",
+        "C:\\Users\\kabel\\.gemini\\antigravity-cli\\brain\\8baf158a-d354-4d99-bb10-fea78354f859\\scratch\\early_modern_blitz\\machiavelli\\crops\\v136_5r_part1.png"
+      ]
+    },
+    {
+      "id": 2911,
+      "title": "Dieci di Balia -> Niccolo Machiavelli (17 Aug 1510): Letter in cipher except first two lines",
+      "shelfmark": "Firenze, BNCF, Autografi Palatini, Carte Machiavelli V/134 (f. 1r, c. 230r, Teca BNCF0003856982)",
+      "status": "CLOSED_AS_KNOWN_PLAINTEXT_AND_KEY_VERIFIED",
+      "catalogue_update": "PREVIOUSLY UNLINKED PUBLISHED EDITION LOCATED! Full plaintext is printed in Denis Fachard (ed.), Legazioni, commissarie, scritti di governo VI (Edizione Nazionale, Salerno Editrice, 2011), Doc. 270 (online at portalemachiavelli.it/testi/6-legazioni-commissarie-scritti-di-governo-1507-1510/), edited from the ASF Dieci di Balia missive register minute. Catalogue entry 2911 explicitly requested checking the Edizione Nazionale and closing as known plaintext if printed.",
+      "published_plaintext_doc270": "Spectabilis vir etc. Dopo la nostra de' x mandatati per mano del Pandolfino comparse [cipher:] Giovan Girolami [clear:] E di nuovo non aviamo dipoi che dirti, salvo [cipher:] che intendiamo le galee viniziane in numero xv si trovano a Civita Vecchia surte in porto; e da Genova ci e che l'armata franzese ingrossata assai disegna andarla a trovare e poi che dette galee viniziane furono alla Torre a San Vincenzi sanza fare altro si ritirorono a Piombino, dipoi a Civita. Ne si vede che per ora sieno per fare altra fazione. Da Roma non ci sono avvisi molti di. Delle cose di Romagna intendiamo che avanti ieri il Duca di Urbino con 300 lance e tremilacinquecento fanti, lasciato conveniente guardia in quelli luoghi presi, se ne torno in Bologna. Alcuni credono per timore e molti altri per pigliare il Bondeno e molti altri luoghi in sul Po; di questa parte ne debbe essere la medesima notizia costi. Marcantonio si trova nel Sanese a rassettare le gente, e per ancora non si vede a che parte sia per volgersi. Bene vale. Ex Palatio florentino, die xvii augusti 1510.",
+      "zero_shot_cross_letter_verification": {
+        "clauses_verified_exact": "12/12 (100.0% exact zero-shot match using key recovered from V/125)",
+        "verified_clauses": [
+          "L2: [ch_s d s t° s aa r y~] -> che intendiamo",
+          "L3: [d s] -> in; [⊡ w f° 3° r°] -> et da Genova",
+          "L4: [14 g :t:] -> ci e che; [p A 4s p d] -> assai",
+          "L6: [:t: 4_pe 8 39 ss] -> che per hora; [4_pe 8] -> per",
+          "L7: [w Δ_ro y_ma 14 rr 3°] -> da Roma [non] ci sono; [d s t° s aa r y~ :t:] -> intendiamo che",
+          "L8: plaintext numerals '300' and '3500' visibly embedded in cipher line",
+          "L11: [aa i° Є bb f_pa 8 t°] -> di questa parte",
+          "L12: [f° s t° ⊡ 4_pe 8] -> gente et per; [:t: f_pa 8 t°] -> che parte"
+        ],
+        "shared_opening_nomenclator_with_v135": "r' g r' s p° r' tt o o o = Giovan Girolami (appears identically in V/134 line 2 after 'comparse' and V/135 line 1 after 'Sp.lis vir ec.')",
+        "v134_atomic_tokens": 58,
+        "v134_atomic_lm_per_char": -2.2439,
+        "v134_atomic_perm_z_sigma": 3.7,
+        "combined_v125_v134_atomic_tokens": 143,
+        "combined_v125_v134_unique_signs": 51,
+        "combined_v125_v134_reencrypt_exact": "143/143 (100.0%)",
+        "combined_v125_v134_lm_per_char": -2.2617,
+        "combined_v125_v134_perm_z_sigma": 5.19,
+        "full_doc270_it4_baseline_lm": -2.1092
+      },
+      "visual_plates": [
+        "C:\\Users\\kabel\\.gemini\\antigravity-cli\\brain\\8baf158a-d354-4d99-bb10-fea78354f859\\scratch\\early_modern_blitz\\machiavelli\\v134_1r_BNCF0003856982.jpg",
+        "C:\\Users\\kabel\\.gemini\\antigravity-cli\\brain\\8baf158a-d354-4d99-bb10-fea78354f859\\scratch\\early_modern_blitz\\machiavelli\\crops\\v134_3x_half1.png",
+        "C:\\Users\\kabel\\.gemini\\antigravity-cli\\brain\\8baf158a-d354-4d99-bb10-fea78354f859\\scratch\\early_modern_blitz\\machiavelli\\crops\\v134_3x_half2.png",
+        "C:\\Users\\kabel\\.gemini\\antigravity-cli\\brain\\8baf158a-d354-4d99-bb10-fea78354f859\\scratch\\early_modern_blitz\\machiavelli\\v135_3r_BNCF0003856986.jpg"
+      ]
+    },
+    {
+      "id": 4375,
+      "title": "Rodrigo del Castillo -> Emperor Charles V (12 May 1527, Leon de Nicaragua / Honduras)",
+      "shelfmark": "Archivo General de Indias (Sevilla), PATRONATO, 26, R. 5 (37), f. 179r; PARES 121902",
+      "status": "HONEST_WALL_UNICITY_AND_MIXED_NOMENCLATOR",
+      "visual_assessment": "Extracted native full-resolution JPEG (566x796) from PDF page 60 of Costa Rica National Archive catalogue (honduras_1527.pdf -> honduras/p60_Im1_obj684_566x796.jpg). Crisp, high-contrast black ink on cream paper; heading + 22 uninterrupted lines fully legible and transcribed (3x cropped strips saved).",
+      "transcription_forensics": {
+        "heading_tokens": [
+          "X",
+          "DBAR",
+          "SIG",
+          "PBAR"
+        ],
+        "lines": 22,
+        "N_tokens": 362,
+        "V_unique_symbols": 67,
+        "tokens_per_symbol": 5.4,
+        "IoC": 0.02247,
+        "IoC_if_HE_split": 0.02767,
+        "H1_bits_per_token": 5.603,
+        "singletons_f1": 16,
+        "low_freq_le4": 34,
+        "token_classes": {
+          "two_digit_numerals": {
+            "count": 85,
+            "pct": 23.5,
+            "types": 15,
+            "values": [
+              "13",
+              "14",
+              "15",
+              "18",
+              "24",
+              "27",
+              "30",
+              "33",
+              "35",
+              "45",
+              "63",
+              "64",
+              "69",
+              "86",
+              "99"
+            ],
+            "note": "Explicitly dot-delimited by Castillo on lines 1, 2, 14, 20 (proving indivisible 2-digit codegroups)"
+          },
+          "single_digit_numerals": {
+            "count": 34,
+            "pct": 9.4,
+            "types": 6,
+            "values": [
+              "3",
+              "5",
+              "6",
+              "7",
+              "8",
+              "9"
+            ]
+          },
+          "graphic_and_ligature_signs": {
+            "count": 243,
+            "pct": 67.1,
+            "types": 46
+          }
+        }
+      },
+      "verified_linguistic_signal_and_anchors": {
+        "sequential_bigram_repeat_pairs": 74,
+        "null_mean_2000_shuffles": 32.98,
+        "null_std": 5.83,
+        "bigram_repeat_z_sigma": 7.04,
+        "bigram_repeat_p": "<0.0005",
+        "bigram_entropy_H2_bits": 8.1654,
+        "null_H2_bits": 8.3235,
+        "H2_z_sigma": -5.73,
+        "real_vs_5_shuffled_homophonic_SA_gap_lm": "+0.2828/char (+108.8 obj, z = +5.58 sigma)",
+        "structural_anchors": [
+          "Heading '. X . DBAR . SIG . PBAR .' = '. S . C . C . M .' (Sacra Cesarea Catolica Majestad, matching Pizarro's clear letter on p. 58 of the same catalogue; proves homophonic 'C' via distinct DBAR and SIG, and 'M' via PBAR).",
+          "TBAR -> PBAR: 2/2 body occurrences of PBAR (lines 2 & 9) are preceded by TBAR (E[null]=0.07, perm p=0.00020) -> strong anchor for 'V. M.' (Vuestra Majestad, TBAR=v/u).",
+          "99 -> 30: 4/5 occurrences of 99 (80.0%) immediately followed by 30 (E[null]=0.18, perm p<0.0002; twice as trigram '99 30 FF' on lines 14 & 18).",
+          "DX -> HASH: 6/14 occurrences of DX (42.9%) followed by HASH (E[null]=0.81, perm p<0.0002).",
+          "BBAR -> HE: 4/10 occurrences of BBAR (40.0%) followed by HE (E[null]=0.39, perm p=0.00040).",
+          "AT -> 24: 3/10 occurrences of AT (30.0%) followed by 24 (E[null]=0.25, perm p=0.00120; twice as trigram 'AT 24 FF' on lines 19 & 21)."
+        ]
+      },
+      "mathematical_wall_proof": {
+        "spanish_4gram_lm_corpus": "393,531 Spanish letters extracted from the 177-page Costa Rica / AGI colonial Central America volume (honduras_1527.pdf); real 1527 Spanish scores -1.94 to -2.19/char vs random -4.73/char.",
+        "synthetic_control_N362_V62_pure_homophonic": {
+          "true_plaintext_lm": -2.1866,
+          "upgraded_SA_lm": -2.144,
+          "exact_char_accuracy_pct": 39.8,
+          "diagnosis": "Even on a pure 1-char-per-symbol synthetic homophonic cipher with N=362, V=62, spurious keys OUTSCORE the true plaintext (-2.1440 vs -2.1866) at only 39.8% accuracy — proving blind single-folio character-LM recovery is strictly below unicity distance at V=62..67, N=362."
+        },
+        "real_f179r_upgraded_SA": {
+          "unconstrained_1char_lm": -2.2472,
+          "anchored_SCCM_VM_qu_1char_lm": -2.592,
+          "diagnosis": "Anchored 1-char LM drops sharply to -2.5920/char while unconstrained stalls at -2.2472/char gibberish — confirming f. 179r is a 1520s Charles V mixed homophonic + 2-digit syllabic/word nomenclator (keyspace > 112^67 ~ 456 bits, 50.7% of symbols occurring <=4 times, 23.9% singletons). Solving requires locating the matching 1524-1528 Charles V / Francisco de los Cobos / Juan de Samano / Consejo de Indias cipher key in AGS (Estado) or AGI (Patronato / Indiferente General), or a second cipher leaf in the same key."
+        }
+      },
+      "visual_plates": [
+        "C:\\Users\\kabel\\.gemini\\antigravity-cli\\brain\\8baf158a-d354-4d99-bb10-fea78354f859\\scratch\\early_modern_blitz\\honduras\\p60_Im1_obj684_566x796.jpg",
+        "C:\\Users\\kabel\\.gemini\\antigravity-cli\\brain\\8baf158a-d354-4d99-bb10-fea78354f859\\scratch\\early_modern_blitz\\honduras\\crops\\f179r_heading.png",
+        "C:\\Users\\kabel\\.gemini\\antigravity-cli\\brain\\8baf158a-d354-4d99-bb10-fea78354f859\\scratch\\early_modern_blitz\\honduras\\crops\\f179r_lines_01_06.png",
+        "C:\\Users\\kabel\\.gemini\\antigravity-cli\\brain\\8baf158a-d354-4d99-bb10-fea78354f859\\scratch\\early_modern_blitz\\honduras\\crops\\f179r_lines_06_12.png",
+        "C:\\Users\\kabel\\.gemini\\antigravity-cli\\brain\\8baf158a-d354-4d99-bb10-fea78354f859\\scratch\\early_modern_blitz\\honduras\\crops\\f179r_lines_12_18.png",
+        "C:\\Users\\kabel\\.gemini\\antigravity-cli\\brain\\8baf158a-d354-4d99-bb10-fea78354f859\\scratch\\early_modern_blitz\\honduras\\crops\\f179r_lines_17_22.png"
+      ],
+      "transcription_file": "C:\\Users\\kabel\\.gemini\\antigravity-cli\\brain\\8baf158a-d354-4d99-bb10-fea78354f859\\scratch\\early_modern_blitz\\honduras\\f179r_transcription.json"
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "agent": "Early Modern Blitz Agent 1 — Elizabethan & Stuart Britain Specialist (1577-1660)",
+  "summary_counts": {
+    "solved": 1,
+    "partial_structural": 1,
+    "unicity_wall": 1,
+    "archival_access_wall": 2
+  },
+  "targets": [
+    {
+      "target_id": "4317",
+      "name": "Thomas Morgan to Anne Percy, Countess of Northumberland (25 December 1577)",
+      "archive_shelfmark": "TNA SP 53/10/99 (Paris, 25 Dec 1577)",
+      "source_file": "raw_cache/mary_qos_1577.pdf (Jade Scott 2017 Glasgow PhD thesis, pp. 339-345; high-res folio scans extracted from PDF ObjStms)",
+      "status": "SOLVED",
+      "cipher_system": "Elizabethan homophonic substitution with small nomenclator (28 single-letter graphic/letter/digit glyphs covering 23 Elizabethan letters with homophones for a, e, i, u/v, w + 2 word-ligatures 'and' and 'which' + 3 person/title code marks [☩]=Mary Queen of Scots, [LL], [⊕], plus 'the Q' for Mary Queen of Scots)",
+      "total_cipher_tokens": 1408,
+      "forward_reencryption_verification": "1408/1408 (100.0%)",
+      "lm_metrics": {
+        "n_pure_letter_tokens": 1385,
+        "n_q4_pure": 1382,
+        "real_q4_pure": -11.067,
+        "perm_mean_pure": -15.5107,
+        "perm_std_pure": 0.2074,
+        "z_score_pure_1000": 21.42,
+        "real_q4_full": -11.0428,
+        "perm_mean_full": -15.3932,
+        "perm_std_full": 0.2132,
+        "z_score_full_1000": 20.4
+      },
+      "paleographic_notes": [
+        "Caret insertion verified on Block E L02: superscript 'o' (=e) inserted above '= 3 a' -> 'he is an heretick'.",
+        "One 1-glyph homoglyph slip immediately after a crossed-out ink blot on Block A L18 ('w' written for 'm'=i -> 'come [i]n a tyme of seruice').",
+        "Diamond glyph (◊) represents u/v in 'greue', 'but', and 'uhose' (=whose).",
+        "3 tiny ink blots (crossed-out scribal false starts) marked explicitly and excluded from letter count."
+      ],
+      "recovered_key_table": {
+        "c": "a",
+        "/": "a",
+        "e": "b",
+        "k": "c",
+        "h": "d",
+        "+": "e",
+        "o": "e",
+        "1": "e",
+        "p": "f",
+        "F": "g",
+        "=": "h",
+        "3": "i",
+        "m": "i",
+        "6": "k",
+        "q": "l",
+        "w": "m",
+        "N": "n",
+        "2": "o",
+        "G": "p",
+        "T": "q",
+        "r": "r",
+        "a": "s",
+        "f": "t",
+        "4": "u",
+        "8": "u",
+        "V": "u",
+        "y": "u",
+        "W": "w",
+        "x": "w",
+        "J": "x",
+        "Y": "y",
+        "D": "and",
+        "S": "which",
+        "L": "[LL]",
+        "O": "[⊕]",
+        "M": "[☩]",
+        "Z": "yow",
+        ".": ".",
+        "?": ""
+      },
+      "decoded_plaintext_diplomatic": {
+        "Block_A_Page1": "yf i shold deale wythe the Q for her letters, i maye staye to longe expectinge the same, and peraduenture i shal require her letters to suche as her maiestie wil not writte unto. And besides, theare is upon some letters of her maiestie directed to my lord seaton to flaundres some of [LL] beste seruantes in england discouered, and therby now forsed to come, as they saye, to take parte of my banishement, which dothe not a litle greue me, for the dutie i bare the one and the frendship i bare thother, uhose [whose] cominge i doe expecte, and maye not from hence sturr for anye respect until his cominge. yow muste retayne this to your selfe until you heare more. The lord seaton shold haue gon into england, but the discipheringe of the letters hath altered the matter, and he wil be here shortly, onlesse the states doe staye him or send him into england. Yf [⊕] will yet frame himself to serue in the place yow knowe, he shall come [i]n [ms: w/m slip after ink blot] a tyme of seruice",
+        "Block_B_Page2_Top": "master coppley here pretended himself to be altogeather for the seruice of my mystres [☩]. i had not manye woordes wythe him, but he demaunded of me at oure firste conference when i hard of youre ladyshippe; upon which occations i confessed my good wyll and duetye that i bare yow, and so wythe good wordes of yow he made an ende",
+        "Block_C_Page2_Mid1": "a copie of the alphabet that is betwene us, which he maye more surelye receaue from yow then from me",
+        "Block_D_Page2_Mid2": "and as i perceaue by him, the letters that come from hence be alwayes opened",
+        "Block_D2_Page2_Mid3": "master copley gaue me some encoradgmente to goe wythe him into hispayne, but i cannot remoue hence until i doe understand more of the state of my frend nowe in truble",
+        "Block_E_Page2_Postscript": "theare is one meluin, a scottishe man, gon of late from hence to serue the Q in master betons place. he is an heretick at this present, but the Q hath some hope to recouar him in that point."
+      },
+      "decoded_plaintext_raw_blocks": {
+        "A_page1": "yfisholddealewythetheqforherlettersimayestayetolongeexpectingethesameandperaduentureishalrequireherletterstosucheashermaiestiewilnotwritteuntoandbesidestheareisuponsomelettersofhermaiestiedirectedtomylordseatontoflaundressomeof[LL]besteseruantesinenglanddiscoueredandtherbynowforsedtocomeastheysayetotakeparteofmybanishementwhichdothenotalitlegreuemeforthedutieibaretheoneandthefrendshipibarethotheruhosecomingeidoeexpecteandmayenotfromhencesturrforanyerespectuntilhiscomingeyowmusteretaynethistoyourselfeuntilyouhearemore.thelordseatonsholdhauegonintoenglandbutthediscipheringeofthelettershathalteredthematterandhewilbehereshortlyonlessethestatesdoestayehimorsendhimintoengland.yf[⊕]willyetframehimselftoserueintheplaceyowknoweheshallcomemnatymeofseruice",
+        "B_page2_top": "mastercoppleyherepretendedhimselftobealtogeatherfortheseruiceofmymystres[☩]ihadnotmanyewoordeswythehimbuthedemaundedofmeatourefirsteconferencewhenihardofyoureladyshippeuponwhichoccationsiconfessedmygoodwyllandduetyethatibareyowandsowythegoodwordesofyowhemadeanende",
+        "C_page2_mid1": "acopieofthealphabetthatisbetweneuswhichhemayemoresurelyereceauefromyowthenfromme",
+        "D_page2_mid2": "andasiperceauebyhimthelettersthatcomefromhencebealwayesopened",
+        "D2_page2_mid3": "mastercopleygauemesomeencoradgmentetogoewythehimintohispaynebuticannotremouehenceuntilidoeunderstandmoreofthestateofmyfrendnoweintruble",
+        "E_page2_ps": "theareisonemeluinascottishemangonoflatefromhencetoseruetheqinmasterbetonsplace.heisanheretickatthispresentbuttheqhathsomehopetorecouarhiminthatpoint."
+      },
+      "historical_findings": [
+        "Reveals a major 1577 intelligence breach: Mary Queen of Scots' letters to George Seton, 7th Lord Seton in Flanders were intercepted and deciphered ('the discipheringe of the letters hath altered the matter'), exposing 'some of [LL] beste seruantes in england' and aborting Seton's planned mission to England.",
+        "Discusses Sir Thomas Copley (just created baron by Henri III of France on 30 Nov 1577) trying to recruit Morgan to go to Spain and probing Morgan about the Countess of Northumberland.",
+        "Reports that 'M.' seeks 'a copie of the alphabet that is betwene us' because letters sent from Paris 'be alwayes opened'.",
+        "Postscript identifies 'one Meluin [Melville], a Scottishe man' sent from Paris to serve Mary Queen of Scots in Master [Andrew/James] Beaton's place — noting he is currently a Protestant ('an heretick at this present'), though Mary hopes to convert him."
+      ]
+    },
+    {
+      "target_id": "352",
+      "name": "Sir Edward Hyde to 'Mr. Milles' (1 November 1659)",
+      "archive_shelfmark": "BL Add MS 4166 f.92-93 (DECODE R4886); printed in Thurloe State Papers Vol. 7, p. 776",
+      "status": "HONEST_WALL_WITH_STRUCTURAL_FINDINGS",
+      "cipher_system": "Large numerical nomenclator/syllabary (~970+ elements: 1..60 for single letters/nulls, 101..966 for words/syllables/names; Hyde states in clear it is 'his cypher, which he hath with honest Tom. S.')",
+      "corpus_metrics": {
+        "total_numeric_tokens": 132,
+        "prose_tokens": 35,
+        "pseudonym_list_tokens": 97,
+        "pseudonym_entries": 39,
+        "unique_numbers": 101,
+        "hapax_legomena_singletons": 82,
+        "singleton_fraction": 0.8119,
+        "min_code": 5,
+        "max_code": 966,
+        "tokens_under_100": 21,
+        "unique_under_100": 15
+      },
+      "structural_findings": [
+        "Cross-checked against all published Thurloe/Royalist 1653-1660 ciphers (Peterson, Manning, Stamford, Butler, Blake, Montagu, White, Lockhart, Blank Marshall, Jephson, Meadowe, Bampfield 1/2, Downing, Barwick, Massey, Kingston) — NO match.",
+        "Prose-vs-list structure: folio 93 transmits a NEW pseudonym key ('Mr. Perkins', 'Mr. Tush', ..., 'Mr. Holt') whose true referents are encoded in Tom S.'s ~1000-element numerical cipher.",
+        "Strong non-random structural signature in the 25 non-670 two-number entries: first < second in 20/25 cases (exact binomial one-tailed p = 0.00204, two-tailed p = 0.00408), with tight clusters in the 2nd-element slot (331-337 [6x], 406-409 [3x], 450-451 [3x], 467 [2x], 491-492 [3x], 641-671 [4x]), pointing to a 1-part alphabetical or banded syllabary/nomenclator where common surname/place endings or second components cluster.",
+        "Key high-frequency anchors identified structurally: 670 (6x: prefixes 5 personal pseudonyms + follows 'as'), 101 (6x, including '101 953' twice), 772 25 (3x word/name ending), 966 232 ('I pray direct [your] [letters/dispatches]'), 18 ('[I] am')."
+      ],
+      "mathematical_wall": "Strictly underdetermined without an external sibling letter using 'honest Tom. S.'s cipher: 82 of 101 unique codes (81.2%) are singletons, 97 of 132 tokens are 39 isolated proper-name definitions lacking syntactic constraints, and only 35 tokens are connected prose (28 of which are singletons within prose). No verifiable, unique plaintext can be recovered from this lone specimen alone."
+    },
+    {
+      "target_id": "357",
+      "name": "Intercepted Royalist Note from Brussels (3 April 1660 N.S.)",
+      "archive_shelfmark": "Thurloe State Papers Vol. 7, p. 869 (Vol. lxvii, p. 270)",
+      "status": "HONEST_UNICITY_WALL",
+      "cipher_system": "Short numerical substitution/nomenclator: 4 fragments of lengths 6, 1, 10, 5; 20 tokens in range 44..72 plus low codes 4 and 8",
+      "corpus_metrics": {
+        "total_numeric_tokens": 22,
+        "unique_numbers": 17,
+        "singletons": 12,
+        "singleton_fraction": 0.7059,
+        "repeats": {
+          "45": 2,
+          "50": 2,
+          "61": 2,
+          "62": 2,
+          "72": 2
+        },
+        "segments": {
+          "seg1": [
+            71,
+            55,
+            45,
+            62,
+            47,
+            8
+          ],
+          "seg2": [
+            4
+          ],
+          "seg3": [
+            61,
+            50,
+            57,
+            62,
+            72,
+            66,
+            54,
+            61,
+            68,
+            60
+          ],
+          "seg4": [
+            45,
+            58,
+            44,
+            50,
+            72
+          ]
+        }
+      },
+      "tests_performed": [
+        "Exhaustive Caesar/shifted/reversed linear alphabet scan across EN26, EN25, EN24, EN23 alphabets (all shifts and directions): best q4 = -13.40 (noise; no English reading).",
+        "Tested against published Thurloe/Royalist 1653-1660 tables (Barwick, Massey, Downing, Hague 1/2, Broghill, etc.): no match.",
+        "Pure Early Modern English 1-to-1 pattern multiplicity test: 1062 strict 1-to-1 two-word 10-letter English matches for seg3 alone, and 645 distinct strictly 1-to-1 English pairs for (seg3, seg4) simultaneously."
+      ],
+      "mathematical_wall": "Information-theoretically below unicity distance: N = 22 tokens across 4 short disconnected fragments (len 6, 1, 10, 5) with 17 distinct symbols and 12/17 (70.6%) singletons. Even assuming a strict monoalphabetic 1-to-1 cipher (zero homophones), continuous English unicity distance is U = log2(26!)/3.2 ≈ 27.6 chars; fragmented across 4 snippets with 70.6% singletons (and likely nomenclator codes 4, 8), hundreds of distinct English solutions satisfy 100% of constraints. Cannot be uniquely solved without an external key or sibling message."
+    },
+    {
+      "target_id": "131",
+      "name": "Lord Cobham (in Belgium) to Sir Francis Walsingham (May-June 1588, Armada Year)",
+      "archive_shelfmark": "BL Harley MS 287 ff. 75-97 (DECODE R8488, R8493 glossed siblings; R8490, R8492, R8495, R8496 targets)",
+      "status": "ARCHIVAL_ACCESS_WALL",
+      "reason": "All six DECODE records (R8488, R8493, R8490, R8492, R8495, R8496) are marked 'Access mode: Authentication required' and 'Private Ciphertext: True' ('The image is not in the public domain. Publishing it is only possible with the permission of the Library'). DECODE DocumentsList redirects to login, and publicly embedded RecordsView thumbnails are 200x284px (verified visually on thumb_R8488_1.jpg: illegible pixel mush for 16th-c cursive + graphic cipher). No open-access raw transcription exists in cache. Access controls were strictly respected (no bypass attempted)."
+    },
+    {
+      "target_id": "350",
+      "name": "William, Baron Craven to Prince Rupert (The Hague, 6 November 1648)",
+      "archive_shelfmark": "BL Add MS 18982 f. 134-135 (DECODE R8447)",
+      "status": "ARCHIVAL_ACCESS_WALL",
+      "reason": "DECODE R8447 is marked 'Access mode: Authentication required' and 'Private Ciphertext: True'. DocumentsList redirects to login, and the 3 publicly embedded RecordsView thumbnails are 200x261px (verified visually on thumb_R8447_1.jpg: completely unreadable at 200px width). Tomokiyo's unsolved.htm notes R8447 but prints no transcription. Access controls were strictly respected."
+    }
+  ]
+}

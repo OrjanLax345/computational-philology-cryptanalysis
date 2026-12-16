@@ -1,0 +1,770 @@
+{
+  "agent": "Early Modern Wave 2 Agent 1 \u2014 1645 English Civil War (Aftermath of Naseby \u2014 Lord Digby)",
+  "targets": [
+    "4703",
+    "4704"
+  ],
+  "volume_sweep": {
+    "source": "HMC 13th Report, Appendix I: The Manuscripts of His Grace the Duke of Portland, Vol. I (1891), digby_1645_djvu.txt (2.74 MB)",
+    "total_cipher_clusters_found": 7,
+    "deciphered_in_volume": [
+      {
+        "offset": 407216,
+        "desc": "Charles I to Queen Henrietta Maria (Jan 1643 fragment, deciphered in print)"
+      },
+      {
+        "offset": 425340,
+        "desc": "Charles I to Queen Henrietta Maria (2 Mar 1643, deciphered in print; letter+digit + 1-75 + 100-350 family)"
+      },
+      {
+        "offset": 493397,
+        "desc": "Royalist agent at Rotterdam (May 1643, deciphered by editor except a few proper names)"
+      },
+      {
+        "offset": 522141,
+        "desc": "Cavalier at Oxford (5 July 1643, deciphered by editor)"
+      },
+      {
+        "offset": 610543,
+        "desc": "Sir E. Nicholas to Lord Goring (1 Nov 1643, deciphered in print)"
+      }
+    ],
+    "undeciphered_in_volume": [
+      "4703 (pp. 231-232, N. IV., 7)",
+      "4704 (pp. 245-246, N. IV., 34)"
+    ]
+  },
+  "prior_art_discovered": {
+    "missed_by_catalogue_vetting": true,
+    "citation": "HMC 14th Report, Appendix II: The Manuscripts of His Grace the Duke of Portland, Vol. III (1894), pp. xi-xiii ('Note on Volume I' \u2014 partial reconstruction by Colonel J. S. Rothwell, R.A.); also summarized on Satoshi Tomokiyo, cryptiana.web.fc2.com/code/digby.htm.",
+    "cached_scans": [
+      "C:\\Users\\kabel\\.gemini\\antigravity-cli\\brain\\8baf158a-d354-4d99-bb10-fea78354f859\\scratch\\early_modern_wave2\\refs\\vol3_n16.jpg",
+      "C:\\Users\\kabel\\.gemini\\antigravity-cli\\brain\\8baf158a-d354-4d99-bb10-fea78354f859\\scratch\\early_modern_wave2\\refs\\vol3_n17.jpg",
+      "C:\\Users\\kabel\\.gemini\\antigravity-cli\\brain\\8baf158a-d354-4d99-bb10-fea78354f859\\scratch\\early_modern_wave2\\refs\\vol3_n18.jpg",
+      "C:\\Users\\kabel\\.gemini\\antigravity-cli\\brain\\8baf158a-d354-4d99-bb10-fea78354f859\\scratch\\early_modern_wave2\\refs\\digby1.jpg",
+      "C:\\Users\\kabel\\.gemini\\antigravity-cli\\brain\\8baf158a-d354-4d99-bb10-fea78354f859\\scratch\\early_modern_wave2\\refs\\digby2.jpg",
+      "C:\\Users\\kabel\\.gemini\\antigravity-cli\\brain\\8baf158a-d354-4d99-bb10-fea78354f859\\scratch\\early_modern_wave2\\refs\\digby3.jpg"
+    ],
+    "audit_of_rothwell_1894": {
+      "verdict": "PARTIALLY SOUND ON 1-PART ALPHABETICAL 91..511 ANCHORS, BUT FUNDAMENTALLY BROKEN ON 1..89 AND SEVERAL LETTER-DIGIT ENTRIES",
+      "proven_errors": [
+        "Rothwell claimed 'All numbers below 90 are nils'. Refuted statistically (stratified within-letter permutation test N=5,000: total repeated bigrams involving 1..89 = 14 vs 5.08 expected, p=0.0020; cross-letter shared bigrams 39 days apart = 6 vs 1.51 expected, p=0.0026: k4:79:h6:n10, 9:73:l1, 69:83, 124:6) AND grammatically.",
+        "Rothwell misread printed '14' as 'l4' ('turn') in 4704_B7 (l1:51:14:9:73:l1:497) and printed '18' as 'l8' ('troops') in 4704_B2a (e8:18:6). Visual check of high-res scan pdf_p278.jpg confirms both are digits '14' and '18'. Without 51:14:9:73, 4704_B7 ('he was now resolved to [51 14 9 73] to-ward...') has NO VERB.",
+        "In 4704_B4 ('...f6:228:rr:e7:h7:457:69:8:79:8:6.'), treating 1..89 as nulls leaves the sentence dangling on 'in the.' with no noun.",
+        "Rothwell's Roman-confidence reading c1='and' is directly refuted by 4704_B2b: clear 'and c1 : 14 : 457' (which would read 'and and ... the').",
+        "Rothwell's letter-digit grid violates alphabetical order in 5 places (e9=from before f6=for; g2=go before g7=get; h6=into before h7=in; k8=some, k9=so before k10=shall; q7,q8,u8,y4 beyond o9=would).",
+        "Rothwell's 123='about' violates 1-part alphabetical order (28 slots after 95='all', putting 123 in B/C range, e.g., 'concerning'/'command'); 465='that' falls after 462='this'."
+      ]
+    }
+  },
+  "visual_verification_and_ocr_corrections": {
+    "scans_inspected": [
+      "C:\\Users\\kabel\\.gemini\\antigravity-cli\\brain\\8baf158a-d354-4d99-bb10-fea78354f859\\scratch\\early_modern_wave2\\pages\\pdf_p263.jpg",
+      "C:\\Users\\kabel\\.gemini\\antigravity-cli\\brain\\8baf158a-d354-4d99-bb10-fea78354f859\\scratch\\early_modern_wave2\\pages\\pdf_p264.jpg",
+      "C:\\Users\\kabel\\.gemini\\antigravity-cli\\brain\\8baf158a-d354-4d99-bb10-fea78354f859\\scratch\\early_modern_wave2\\pages\\pdf_p277.jpg",
+      "C:\\Users\\kabel\\.gemini\\antigravity-cli\\brain\\8baf158a-d354-4d99-bb10-fea78354f859\\scratch\\early_modern_wave2\\pages\\pdf_p278.jpg"
+    ],
+    "key_corrections_vs_djvu_and_catalogue": [
+      "Catalogue (em_wave2_corpus.json) misread lowercase 'l1' (8 occurrences across both letters = 'to') as '11' (which actually occurs only ONCE, in 4703_B3a: o:69:83:11:g2).",
+      "Catalogue/DJVU misread 'l2' (4704_B3) and 'l3' (4704_B5) as '1 2' / '13'.",
+      "DJVU misread f6->fO, h6->hO, l1->U, 6->0, c1/e1->el, 69->09, 361->liCA, e4->c4, 476->470, 376->370, 469->409, k8->kS, k10->klO.",
+      "Original 1891 footnote on p. 246 notes that '0' vs 'o' is ambiguous throughout both letters (marked with '*' on '*0' in 4704_B6: l1:72:5:*0:376)."
+    ],
+    "verified_ciphertexts": {
+      "4703": {
+        "title": "George Lord Digby to George Lord Goring, 4 July 1645, Ragland Castle",
+        "source": "HMC Portland Vol. I, pp. 231-232 (MS Nalson IV, 7)",
+        "blocks": [
+          {
+            "id": "4703_B1a",
+            "before": "...to resolve and agree upon what you shall think best and accordingly to give directions unto",
+            "tokens": [
+              "224",
+              "123",
+              "2",
+              "37",
+              "457",
+              "u8",
+              "9"
+            ],
+            "after": "and"
+          },
+          {
+            "id": "4703_B1b",
+            "before": "and",
+            "tokens": [
+              "3",
+              "7",
+              "k8",
+              "k10",
+              "g2",
+              "f6",
+              "239",
+              "312",
+              "502"
+            ],
+            "after": "and"
+          },
+          {
+            "id": "4703_B1c",
+            "before": "and",
+            "tokens": [
+              "501"
+            ],
+            "after": "His Highness will also have acquainted you... the orders were issued, and"
+          },
+          {
+            "id": "4703_B2",
+            "before": "...the orders were issued, and",
+            "tokens": [
+              "56",
+              "362",
+              "228"
+            ],
+            "after": "are by this time drawing towards"
+          },
+          {
+            "id": "4703_B3a",
+            "before": "are by this time drawing towards",
+            "tokens": [
+              "490",
+              "188",
+              "457",
+              "9",
+              "73",
+              "l1",
+              "22",
+              "60",
+              "31",
+              "s",
+              "61",
+              "186",
+              "362",
+              "185",
+              "478",
+              "362",
+              "287",
+              "18",
+              "96",
+              "236",
+              "67",
+              "17",
+              "95",
+              "o3",
+              "33",
+              "87",
+              "c6",
+              "23",
+              "69",
+              "340",
+              "d10",
+              "c9",
+              "o",
+              "69",
+              "83",
+              "11",
+              "g2",
+              "k4",
+              "79",
+              "h6",
+              "n10",
+              "93",
+              "g7",
+              "14",
+              "15",
+              "l1",
+              "d10",
+              "8",
+              "31",
+              "h9",
+              "4",
+              "36"
+            ],
+            "after": "and"
+          },
+          {
+            "id": "4703_B3b",
+            "before": "and",
+            "tokens": [
+              "k6",
+              "h3",
+              "44",
+              "c6",
+              "6",
+              "91",
+              "o3"
+            ],
+            "after": "Besides that"
+          },
+          {
+            "id": "4703_B4",
+            "before": "Besides that",
+            "tokens": [
+              "c1",
+              "k5",
+              "281",
+              "o",
+              "74",
+              "8",
+              "q8"
+            ],
+            "after": "especially"
+          },
+          {
+            "id": "4703_B5",
+            "before": "especially",
+            "tokens": [
+              "459",
+              "124",
+              "6",
+              "23",
+              "24",
+              "y4",
+              "m3",
+              "12",
+              "67",
+              "d6",
+              "c9",
+              "d9",
+              "l1",
+              "5",
+              "27",
+              "k3",
+              "e3",
+              "48",
+              "f6",
+              "362",
+              "3",
+              "23",
+              "e7",
+              "312"
+            ],
+            "after": "so that of necessity the use which is to be made of"
+          },
+          {
+            "id": "4703_B6a",
+            "before": "so that of necessity the use which is to be made of",
+            "tokens": [
+              "457",
+              "185",
+              "e4",
+              "48",
+              "67",
+              "71",
+              "u8",
+              "9"
+            ],
+            "after": "and"
+          },
+          {
+            "id": "4703_B6b",
+            "before": "and",
+            "tokens": [
+              "3",
+              "8",
+              "k8",
+              "k10",
+              "g2",
+              "361",
+              "439"
+            ],
+            "after": "according as you shall direct. His Majesty is very well pleased... in that resolution which upon your advice he had before taken"
+          },
+          {
+            "id": "4703_B7",
+            "before": "...in that resolution which upon your advice he had before taken",
+            "tokens": [
+              "f6",
+              "75",
+              "e2",
+              "9",
+              "14",
+              "361",
+              "l1",
+              "511",
+              "c1",
+              "h1",
+              "8",
+              "k5",
+              "9"
+            ],
+            "after": "which will be no longer deferred than till such time as he hear again from Prince Rupert."
+          }
+        ]
+      },
+      "4704": {
+        "title": "George Lord Digby to John Lord Culpeper (copy to Goring), 12 August 1645, Lichfield",
+        "source": "HMC Portland Vol. I, pp. 245-246 (MS Nalson IV, 34)",
+        "blocks": [
+          {
+            "id": "4704_B1",
+            "before": "...we are very luckily got thus far out of their reach free to pursue",
+            "tokens": [
+              "362",
+              "338",
+              "95",
+              "e7",
+              "79",
+              "k4",
+              "14",
+              "e7"
+            ],
+            "after": "if they follow us not very quickly with their whole army..."
+          },
+          {
+            "id": "4704_B2a",
+            "before": "If they do give us any competent leisure we have very good hopes given us",
+            "tokens": [
+              "71",
+              "56",
+              "457",
+              "341",
+              "457",
+              "8",
+              "e7",
+              "o9",
+              "9",
+              "7",
+              "d5",
+              "312",
+              "e9",
+              "23",
+              "62",
+              "355",
+              "f6",
+              "58",
+              "4",
+              "e8",
+              "18",
+              "6",
+              "56",
+              "k1",
+              "6",
+              "c1",
+              "14",
+              "f6",
+              "460",
+              "124",
+              "6",
+              "186",
+              "m9",
+              "340",
+              "504",
+              "48"
+            ],
+            "after": "and"
+          },
+          {
+            "id": "4704_B2b",
+            "before": "and",
+            "tokens": [
+              "c1",
+              "14",
+              "457",
+              "d6",
+              "6",
+              "f6",
+              "405"
+            ],
+            "after": "and"
+          },
+          {
+            "id": "4704_B2c",
+            "before": "and",
+            "tokens": [
+              "442"
+            ],
+            "after": "and that we shall within very few days have up a considerable army of foot and possibly"
+          },
+          {
+            "id": "4704_B3",
+            "before": "...a considerable army of foot and possibly",
+            "tokens": [
+              "k5",
+              "e1",
+              "75",
+              "9",
+              "k4",
+              "79",
+              "h6",
+              "n10",
+              "374",
+              "6",
+              "79",
+              "q7",
+              "h7",
+              "186",
+              "m9",
+              "k6",
+              "31",
+              "o",
+              "79",
+              "k9",
+              "6",
+              "k8",
+              "k10",
+              "g2",
+              "231",
+              "k3",
+              "6",
+              "1",
+              "48",
+              "458",
+              "56",
+              "f6",
+              "462",
+              "d4",
+              "k9",
+              "k3",
+              "8",
+              "m1",
+              "l2",
+              "79",
+              "m5",
+              "79",
+              "8",
+              "457",
+              "409",
+              "6"
+            ],
+            "after": "Over and above all this, our hopes from Scotland are such, as if all the rest should fail"
+          },
+          {
+            "id": "4704_B4",
+            "before": "...as if all the rest should fail",
+            "tokens": [
+              "476",
+              "457",
+              "267",
+              "6",
+              "209",
+              "c1",
+              "14",
+              "504",
+              "o",
+              "208",
+              "69",
+              "83",
+              "f6",
+              "228",
+              "rr",
+              "e7",
+              "h7",
+              "457",
+              "69",
+              "8",
+              "79",
+              "8",
+              "6"
+            ],
+            "after": "We may reasonably promise ourselves"
+          },
+          {
+            "id": "4704_B5",
+            "before": "We may reasonably promise ourselves",
+            "tokens": [
+              "l1",
+              "230",
+              "465",
+              "267",
+              "81",
+              "e1",
+              "k5",
+              "93",
+              "l3",
+              "h7",
+              "61"
+            ],
+            "after": "to draw even this summer a powerful army thence..."
+          },
+          {
+            "id": "4704_B6",
+            "before": "...if he beat them once more he should be in a condition",
+            "tokens": [
+              "l1",
+              "72",
+              "5",
+              "0",
+              "376"
+            ],
+            "after": "and to send the King a better army thence than ever came against him, that however whether he had another blow at them or not he was now resolved"
+          },
+          {
+            "id": "4704_B7",
+            "before": "...he was now resolved",
+            "tokens": [
+              "l1",
+              "51",
+              "14",
+              "9",
+              "73",
+              "l1",
+              "497",
+              "12",
+              "6",
+              "457",
+              "k5",
+              "4",
+              "457",
+              "8",
+              "e7",
+              "387",
+              "6",
+              "f6",
+              "440"
+            ],
+            "after": "Since this he writes me another of the 2nd of July... I suppose we may imagine"
+          },
+          {
+            "id": "4704_B8",
+            "before": "...I suppose we may imagine",
+            "tokens": [
+              "240",
+              "95",
+              "1",
+              "469",
+              "e7",
+              "87",
+              "181"
+            ],
+            "after": "Thus, my Lord, you see..."
+          }
+        ]
+      }
+    }
+  },
+  "corpus_statistics": {
+    "letter_4703_tokens": 138,
+    "letter_4703_unique": 95,
+    "letter_4704_tokens": 163,
+    "letter_4704_unique": 93,
+    "combined_tokens": 301,
+    "combined_unique": 143,
+    "hapax_legomena_overall": {
+      "count": 82,
+      "pct_of_unique": 57.3,
+      "pct_of_tokens": 27.2
+    },
+    "by_token_class": {
+      "low_1_to_89": {
+        "tokens": 115,
+        "unique": 42,
+        "hapax": 18,
+        "freq_ge_3": 13,
+        "top5": [
+          [
+            "6",
+            14
+          ],
+          [
+            "8",
+            10
+          ],
+          [
+            "9",
+            8
+          ],
+          [
+            "79",
+            8
+          ],
+          [
+            "14",
+            7
+          ]
+        ]
+      },
+      "letter_digit_c1_to_y4": {
+        "tokens": 99,
+        "unique": 45,
+        "hapax": 22,
+        "freq_ge_3": 11,
+        "top5": [
+          [
+            "f6",
+            9
+          ],
+          [
+            "l1",
+            8
+          ],
+          [
+            "e7",
+            7
+          ],
+          [
+            "c1",
+            5
+          ],
+          [
+            "k5",
+            5
+          ]
+        ]
+      },
+      "high_91_to_511": {
+        "tokens": 80,
+        "unique": 52,
+        "hapax": 39,
+        "freq_ge_3": 5,
+        "top5": [
+          [
+            "457",
+            11
+          ],
+          [
+            "362",
+            5
+          ],
+          [
+            "312",
+            3
+          ],
+          [
+            "186",
+            3
+          ],
+          [
+            "95",
+            3
+          ]
+        ]
+      },
+      "plain_and_zero_o": {
+        "tokens": 7,
+        "unique": 4,
+        "items": {
+          "o": 4,
+          "0": 1,
+          "s": 1,
+          "rr": 1
+        }
+      }
+    }
+  },
+  "structural_discoveries": {
+    "three_part_royalist_nomenclator": "Same 1642-1650 Royalist cipher family as Charles I-Henrietta Maria 2nd cipher (1642-43), Charles I-Rupert/Digby/Ormonde key 118 (1644-45), and Charles II-Nicholas (1650): (1) low numbers 1..89 + nulls, (2) 10-column letter+digit grid c1..y4 for short words/syllables, (3) 1-part alphabetical nomenclator 91..511 (~425 words).",
+    "multiples_of_10_depletion": {
+      "observed_in_1_to_89": 1,
+      "token": "60 (1x in 4703_B3a)",
+      "expected_if_uniform": 10.3,
+      "binomial_p_value": 0.00028,
+      "interpretation": "Matches Charles I's Summer 1645 convention (Charles I to Nicholas, Aug 1645: 'Numbers 10, 20, ..., 90 are nulls'), indicating multiples of 10 are excluded/nulls while non-multiples carry plaintext meaning."
+    },
+    "low_number_non_null_proof": {
+      "stratified_permutation_N": 5000,
+      "total_repeated_bigrams_involving_low": {
+        "observed": 14,
+        "expected": 5.08,
+        "p_value": 0.002
+      },
+      "cross_letter_shared_bigrams_39_days_apart": {
+        "observed": 6,
+        "expected": 1.51,
+        "p_value": 0.0026
+      },
+      "cross_letter_verbatim_matches": [
+        "k4 : 79 : h6 : n10 (4-token match: 4703_B3a and 4704_B3)",
+        "9 : 73 : l1 (3-token match: 4703_B3a and 4704_B7)",
+        "69 : 83 (2-token match: 4703_B3a and 4704_B4)",
+        "124 : 6 (2-token match: 4703_B5 and 4704_B2a)"
+      ],
+      "within_letter_notable_repeats": [
+        "c1 : 14 (3x in 4704: B2a, B2b, B4)",
+        "457 : 8 : e7 (2x in 4704: B2a, B7)",
+        "u8 : 9 (2x in 4703: B1a, B6a; followed by 'and 3:[7/8]:k8:k10:g2')",
+        "6 : f6 (2x in 4704: B2b, B7)",
+        "79 : 8 (2x in 4704: B3, B4)"
+      ]
+    },
+    "linear_alphabetical_fit_91_to_511": {
+      "correlation": ">0.99 across confirmed anchors",
+      "confirmed_high_confidence_anchors": {
+        "95": "all",
+        "185": "force",
+        "228": "horse",
+        "312": "men",
+        "338": "motion (or movement)",
+        "361": "or",
+        "362": "our",
+        "439": "stay",
+        "457": "the",
+        "458": "them",
+        "460": "these",
+        "462": "this",
+        "469": "those",
+        "476": "when",
+        "478": "while",
+        "f6": "for",
+        "l1": "to",
+        "g2": "go"
+      },
+      "tentative_unverified_candidates": {
+        "123": "concerning / command (B/C range, correcting Rothwell's 'about')",
+        "224": "Hopton / Hereford (H-range proper name)",
+        "230": "have / hold",
+        "239": "his",
+        "240": "how",
+        "267": "kingdom",
+        "340": "much / many",
+        "341": "more",
+        "355": "Newark / North",
+        "376": "return",
+        "409": "Scot(s) (with 6)",
+        "459": "their / there",
+        "497": "ward (in l1:497 = to-ward)",
+        "e7": "foot (fits 228:rr:e7='horse or foot' and e7:312='foot men', though 457:8:e7 x2 and 95:e7:79:k4:14:e7 remain unresolved)",
+        "k8_k10_g2": "3-word modal phrase ending in 'go' (e.g. 'some/they/we shall go', 3x across both letters)"
+      },
+      "coverage_of_high_confidence_anchors": "56/301 tokens (18.6%)"
+    }
+  },
+  "cryptanalytic_attacks_and_honest_wall": {
+    "verdict_4703": "UNSOLVED_BELOW_UNICITY_WALL (partial structural/anchor recovery only; NO full plaintext claimed)",
+    "verdict_4704": "UNSOLVED_BELOW_UNICITY_WALL (partial structural/anchor recovery only; NO full plaintext claimed)",
+    "domain_lm": {
+      "path": "C:\\Users\\kabel\\.gemini\\antigravity-cli\\brain\\8baf158a-d354-4d99-bb10-fea78354f859\\scratch\\early_modern_wave2\\em1645_q4.npy",
+      "training_corpus": "315,981 words of clean 1645 Civil War prose from HMC Portland Vol. I",
+      "calibration_real_digby": -9.349,
+      "calibration_shuffled": -13.508
+    },
+    "attacks_executed_on_1_to_89": [
+      {
+        "method": "Systematic alphabetical / reverse-alphabetical / cyclic / block-homophonic / vowel-weighted scan (1,568 keys)",
+        "result": "NEGATIVE \u2014 no coherent 1645 English words across the 11 runs of length 3-5; 1..89 is NOT alphabetically ordered (consistent with Digby-Maurice Aug 1645 which used a scrambled homophonic alphabet)."
+      },
+      {
+        "method": "Consecutive-block scrambled homophonic SA (widths 2, 3, 4) vs 8 shuffled controls",
+        "result": "NEGATIVE \u2014 width=2: z=-1.96; width=3: z=-0.37; width=4: z=-0.22."
+      },
+      {
+        "method": "Unconstrained frequency-regularized homophonic SA (no nulls) vs 8 shuffled controls",
+        "result": "NEGATIVE \u2014 REAL=-261.29 vs CTRL=-264.89 +/- 3.21, z=+1.12."
+      },
+      {
+        "method": "Unconstrained frequency-regularized homophonic SA WITH nulls (up to 25%) vs 6 shuffled controls",
+        "result": "NEGATIVE \u2014 REAL=-261.75 vs CTRL=-262.19 +/- 4.46, z=+0.10."
+      }
+    ],
+    "ground_truth_unicity_proof": {
+      "experiment": "Enciphered real 1645 English words of the EXACT 34 run lengths in 4703+4704 (23x2, 8x3, 2x4, 1x5 = 85 tokens) using Lord Digby's real 1645 scrambled homophonic cipher (Digby-Maurice).",
+      "synthetic_simple_sub_20_uniq": {
+        "z_vs_shuffled": 4.19,
+        "char_accuracy_pct": 12.9
+      },
+      "synthetic_homophonic_33_uniq": {
+        "z_vs_shuffled": 1.86,
+        "char_accuracy_pct": 5.9
+      },
+      "real_digby_42_uniq_with_nulls": {
+        "z_vs_shuffled": 0.1
+      },
+      "mathematical_conclusion": "With 85 fragmented letter tokens spread across 42 unique symbols (max run length 5, 37 isolated tokens) inside a 301-token corpus where 82/143 unique symbols (57.3%) are hapax legomena, ciphertext-only cryptanalysis is strictly below Shannon's unicity distance. Any full plaintext claim without the archival key sheet would be unverifiable hallucination."
+    },
+    "exact_archival_unlock_path": [
+      "DECODE metadata audit shows BL Add MS 72438 f. 80-81 (DECODE R8706, 'Lo. Goring') is pure Numerical + Simple substitution + Nulls \u2014 it LACKS the Alphabet+Numerical symbol set and is therefore almost certainly NOT the key to 4703/4704.",
+      "BL Add MS 72438 f. 43r-v, no. 105 (DECODE R8642, Culpeper-Dyve) IS recorded as 'Symbol Set: Alphabet, Numerical' + 'Homophonic substitution, Nomenclatures' \u2014 making R8642 (and any other Alphabet+Numerical sheets in BL Add MS 72438) the primary archival target to test once BL/DECODE restricted scans are obtained.",
+      "Inspecting the Bodleian originals (MS. Nalson IV, items 7 and 34) will also resolve the 0/o, s, and rr ('or'?) editorial ambiguities."
+    ]
+  }
+}

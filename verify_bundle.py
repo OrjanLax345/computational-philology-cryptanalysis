@@ -91,6 +91,18 @@ def check_json_ledgers():
         ("02_historical_cryptanalysis/wwi_ciphers_wave4/data/results_shd_wireless.json", lambda d: isinstance(d, dict) and len(d) > 0),
         ("02_historical_cryptanalysis/wwi_ciphers_wave4/data/results_naval_wireless.json", lambda d: isinstance(d, dict) and len(d) > 0),
         ("02_historical_cryptanalysis/wwi_ciphers_wave4/data/results_scand_mexico.json", lambda d: isinstance(d, dict) and len(d) > 0),
+        ("02_historical_cryptanalysis/early_modern_wave1/data/independent_early_modern_verification.json", lambda d: d["OVERALL_VERIFICATION_PASS"] is True and d["n_early_modern_cracks_verified"] == 6),
+        ("02_historical_cryptanalysis/early_modern_wave1/data/results_britain.json", lambda d: isinstance(d, dict) and len(d) > 0),
+        ("02_historical_cryptanalysis/early_modern_wave1/data/results_france_spain.json", lambda d: isinstance(d, dict) and len(d) > 0),
+        ("02_historical_cryptanalysis/early_modern_wave1/data/results_sweden_habsburg.json", lambda d: isinstance(d, dict) and len(d) > 0),
+        ("02_historical_cryptanalysis/early_modern_wave1/data/results_renaissance.json", lambda d: isinstance(d, dict) and len(d) > 0),
+        ("02_historical_cryptanalysis/early_modern_wave1/data/morgan_1577_verified.json", lambda d: isinstance(d, dict) and len(d) > 0),
+        ("02_historical_cryptanalysis/early_modern_wave2/data/independent_em_wave2_verification.json", lambda d: d["OVERALL_VERIFICATION_PASS"] is True and d["summary_tally"]["total_newly_unlocked_texts_wave2"] == 22),
+        ("02_historical_cryptanalysis/early_modern_wave2/data/results_constantinople_1740.json", lambda d: d["summary"]["distinct_cipher_systems_broken"] == 3),
+        ("02_historical_cryptanalysis/early_modern_wave2/data/results_civilwar_sforza.json", lambda d: d["targets"]["id_681_richard_taylor_1865"]["summary_counts"]["open_targets_cracked"] == 9),
+        ("02_historical_cryptanalysis/early_modern_wave2/data/results_poland_mexico.json", lambda d: d["targets"]["4981"]["combined_metrics"]["total_glyphs"] == 1356),
+        ("02_historical_cryptanalysis/early_modern_wave2/data/results_naseby_1645.json", lambda d: d["corpus_statistics"]["combined_tokens"] == 301),
+        ("02_historical_cryptanalysis/early_modern_wave2/data/digby_verified_tokens.json", lambda d: "4703" in d and "4704" in d),
     ]
     print(f"[2/3] JSON Audit Ledgers: validating {len(checks)} core datasets...")
     for rel, pred in checks:
