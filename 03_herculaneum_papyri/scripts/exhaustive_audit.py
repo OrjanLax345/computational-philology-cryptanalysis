@@ -1,6 +1,6 @@
 import json, os, re, sqlite3, sys, unicodedata
 
-BASE_DIR = r"C:\Users\kabel\.gemini\antigravity-cli\brain\8baf158a-d354-4d99-bb10-fea78354f859\scratch\herculaneum"
+BASE_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
 DB_PATH = os.path.join(BASE_DIR, "herc_concordance.db")
 TRANS_PATH = os.path.join(BASE_DIR, "exhaustive_transcriptions.json")
 OUT_PATH = os.path.join(BASE_DIR, "exhaustive_audit_report.json")

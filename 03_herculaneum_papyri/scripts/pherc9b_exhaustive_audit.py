@@ -4,7 +4,7 @@ from PIL import Image, ImageDraw
 from scipy import ndimage
 
 Image.MAX_IMAGE_PIXELS = None
-BASE_DIR = r"C:\Users\kabel\.gemini\antigravity-cli\brain\8baf158a-d354-4d99-bb10-fea78354f859\scratch\herculaneum"
+BASE_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
 META_PATH = os.path.join(BASE_DIR, "metadata.json")
 TIF_DIR = os.path.join(BASE_DIR, "fullres_tifs")
 OUT_DIR = os.path.join(BASE_DIR, "pherc9b_exhaustive")

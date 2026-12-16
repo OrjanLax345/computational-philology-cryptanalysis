@@ -9,7 +9,7 @@ Reads ONLY from:
 
 Never imports solvers/, triage/, or tests/.
 Writes:
-  C:/Users/kabel/.gemini/antigravity-cli/brain/8baf158a-d354-4d99-bb10-fea78354f859/unlocked_plaintexts_report.md
+  <local_scratch_dir>
 """
 
 from __future__ import annotations
@@ -83,7 +83,7 @@ def build_report() -> Path:
     add(f"- **Generated (UTC)**: `{datetime.datetime.now(datetime.timezone.utc).isoformat()}`")
     add(f"- **Verification Timestamp (UTC)**: `{verify_sum['generated_at_utc']}`")
     add(f"- **Workspace Containment**: All triage caches, external corpora, solver scripts, solution artifacts, verification proofs, and report generators reside strictly inside `sweet_spot_cracks\\`, with this final report as the sole output at the brain root.")
-    add(f"- **Untouched Repository Confirmation**: `C:\\Users\\kabel\\projects\\test` remained 100% untouched (`git -C C:\\Users\\kabel\\projects\\test status --porcelain` SHA-256 = `{verify_sum['repo_git_status_sha256']}`, `repo_untouched = {str(verify_sum['repo_untouched']).lower()}`).")
+    add(f"- **Untouched Repository Confirmation**: `<local_scratch_dir> remained 100% untouched (`git -C <local_scratch_dir> status --porcelain` SHA-256 = `{verify_sum['repo_git_status_sha256']}`, `repo_untouched = {str(verify_sum['repo_untouched']).lower()}`).")
     add("")
 
     # Section 1: Executive Summary
@@ -113,7 +113,7 @@ def build_report() -> Path:
     )
     add("")
     add(
-        "> **Hygiene Confirmation**: `C:\\Users\\kabel\\projects\\test` was never modified, created, deleted, or staged. "
+        "> **Hygiene Confirmation**: `<local_scratch_dir> was never modified, created, deleted, or staged. "
         f"Its `git status --porcelain` SHA-256 digest remains `{verify_sum['repo_git_status_sha256']}`."
     )
     add("")

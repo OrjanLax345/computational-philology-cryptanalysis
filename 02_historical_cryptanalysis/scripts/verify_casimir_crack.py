@@ -1,7 +1,7 @@
 import math, os, random, re, unicodedata
 from collections import Counter
 
-WORK = r"C:\Users\kabel\.gemini\antigravity-cli\brain\8baf158a-d354-4d99-bb10-fea78354f859\scratch\casimir1618_work"
+WORK = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
 
 # Load signs_027.md descriptions
 desc = {}

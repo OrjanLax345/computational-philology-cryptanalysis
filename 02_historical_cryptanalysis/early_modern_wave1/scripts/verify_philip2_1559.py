@@ -1,7 +1,7 @@
 import json, re, numpy as np
 from pathlib import Path
 
-BASE = Path(r"C:\Users\kabel\.gemini\antigravity-cli\brain\8baf158a-d354-4d99-bb10-fea78354f859\scratch\early_modern_blitz")
+BASE = Path(__file__).resolve().parent.parent / "data"
 
 # Canonical glyph-code -> plaintext table from Wanruo Luo (2025) Cifrario B (pp. 109-110)
 # + 2 verified extensions found in AGS Est. Leg. 518 doc. 24 (tre = crossed-e with dot below; rr = Co)

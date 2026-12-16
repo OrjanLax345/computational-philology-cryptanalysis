@@ -14,7 +14,7 @@ Validates:
 3. `phase2_deep_dive_report.md` completeness, key metric consistency with JSONs, and on-disk
    existence of every referenced file path under `scratch\overnight_ciphers\` or the brain root.
 4. Workspace hygiene boundaries:
-   - `C:\Users\kabel\projects\test` `git status --porcelain` SHA-256 unchanged and `forbidden_artifact_hits == []`
+   - `<local_scratch_dir> `git status --porcelain` SHA-256 unchanged and `forbidden_artifact_hits == []`
    - `targets\*` strictly equals the 5 expected target directories (and no `phase2_*` in `manchester_1783` if untriggered)
    - No stray Phase 2 files in brain root outside `scratch\overnight_ciphers\` (or `scratch\` root).
 
@@ -50,7 +50,7 @@ GATE1_AUDIT_PATH = BASE_DIR / "phase2_gate1_audit.json"
 GATE2_AUDIT_PATH = BASE_DIR / "phase2_rubric_audit.json"
 OUTPUT_SUMMARY_PATH = BASE_DIR / "verification_phase2_summary.json"
 
-TEST_REPO_DIR = Path(r"C:\Users\kabel\projects\test")
+TEST_REPO_DIR = Path(__file__).resolve().parent.parent / "data"
 BASELINE_GIT_STATUS_SHA256 = "d475ec1b2585feb563c46747e82a21b17edcdd0b0af65178f58cfc7083dfc115"
 
 EXPECTED_TARGETS = [

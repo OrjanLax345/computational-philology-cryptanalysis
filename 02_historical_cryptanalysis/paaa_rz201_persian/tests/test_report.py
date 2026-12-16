@@ -24,8 +24,8 @@ def test_report_exists_with_required_top_level_sections() -> None:
     assert re.search(
         r"^#+\s+.*Mathematical Triage Summary", text, flags=re.MULTILINE | re.IGNORECASE
     ), "Report missing Mathematical Triage Summary section"
-    assert r"C:\Users\kabel\projects\test" in text, (
-        "Executive Summary must confirm C:\\Users\\kabel\\projects\\test remained untouched"
+    assert os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data") in text, (
+        "Executive Summary must confirm <local_scratch_dir> remained untouched"
     )
 
 

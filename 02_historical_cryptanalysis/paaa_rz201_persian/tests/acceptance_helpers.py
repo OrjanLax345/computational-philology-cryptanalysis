@@ -16,7 +16,7 @@ TESTS_DIR = Path(__file__).resolve().parent
 WORK_ROOT = TESTS_DIR.parent
 OVERNIGHT_DIR = WORK_ROOT.parent
 BRAIN_ROOT = OVERNIGHT_DIR.parent.parent
-REPO_ROOT = Path(r"C:\Users\kabel\projects\test")
+REPO_ROOT = Path(__file__).resolve().parent.parent / "data"
 REPORT_PATH = BRAIN_ROOT / "unlocked_plaintexts_report.md"
 
 BASELINE_GIT_STATUS_SHA256 = (

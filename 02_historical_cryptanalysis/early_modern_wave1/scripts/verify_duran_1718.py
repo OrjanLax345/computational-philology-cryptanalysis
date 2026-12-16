@@ -2,7 +2,7 @@ import json, re, numpy as np
 from collections import Counter
 from pathlib import Path
 
-BASE = Path(r"C:\Users\kabel\.gemini\antigravity-cli\brain\8baf158a-d354-4d99-bb10-fea78354f859\scratch\early_modern_blitz")
+BASE = Path(__file__).resolve().parent.parent / "data"
 
 # Full verified transcription of DECODE R10181 (El Pardo, 1 Nov 1718; D. Miguel Fernandez Duran -> Marques de San Felipe)
 # Includes 3 image-zoom refinements: L09 663 (not 668), L18 376 (not 378), L44 162 (not 167)

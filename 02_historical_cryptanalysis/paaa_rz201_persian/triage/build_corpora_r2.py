@@ -6,7 +6,7 @@ import re
 import unicodedata
 import urllib.request
 
-ROOT = r"C:\Users\kabel\.gemini\antigravity-cli\brain\8baf158a-d354-4d99-bb10-fea78354f859\scratch\overnight_ciphers\sweet_spot_cracks\cache\corpora"
+ROOT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
 NGRAMS_DIR = os.path.join(ROOT, "ngrams")
 WORDLISTS_DIR = os.path.join(ROOT, "wordlists")
 MANIFEST_PATH = os.path.join(ROOT, "corpora_manifest.json")

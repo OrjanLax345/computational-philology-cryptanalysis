@@ -8,7 +8,7 @@ Executes without importing solvers/, triage/, or tests/:
 - Check C: Non-circular reverse re-encode without reading raw_token
 - 200-shuffle Monte Carlo permutation control (seed=20261214) using external
   zero-leakage corpora in cache/corpora/ with strict scorer parity
-- Workspace hygiene check on C:/Users/kabel/projects/test
+- Workspace hygiene check on <local_scratch_dir>
 
 Writes full results to sweet_spot_cracks/verify/verification_summary.json.
 """
@@ -35,7 +35,7 @@ TRIAGE_LOG_PATH = WORK_ROOT / "triage" / "triage_log.json"
 CORPORA_DIR = WORK_ROOT / "cache" / "corpora"
 MANIFEST_PATH = CORPORA_DIR / "corpora_manifest.json"
 SUMMARY_OUT_PATH = VERIFY_DIR / "verification_summary.json"
-REPO_ROOT = Path(r"C:\Users\kabel\projects\test")
+REPO_ROOT = Path(__file__).resolve().parent.parent / "data"
 BASELINE_GIT_STATUS_SHA256 = (
     "d475ec1b2585feb563c46747e82a21b17edcdd0b0af65178f58cfc7083dfc115"
 )

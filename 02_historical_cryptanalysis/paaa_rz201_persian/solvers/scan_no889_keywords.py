@@ -8,9 +8,7 @@ from collections import Counter
 from pathlib import Path
 import numpy as np
 
-ROOT = Path(
-    r"C:\Users\kabel\.gemini\antigravity-cli\brain\8baf158a-d354-4d99-bb10-fea78354f859\scratch\overnight_ciphers\sweet_spot_cracks"
-)
+ROOT = Path(__file__).resolve().parent.parent / "data"
 NGRAM4_PATH = ROOT / "cache" / "corpora" / "ngrams" / "de_umlaut29_4gram.json"
 WORDLIST_PATH = ROOT / "cache" / "corpora" / "wordlists" / "de_words.txt"
 

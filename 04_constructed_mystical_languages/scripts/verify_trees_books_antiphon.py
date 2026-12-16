@@ -1,7 +1,7 @@
 import json, math, os, random, re
 from collections import Counter
 
-WORK = r"C:\Users\kabel\.gemini\antigravity-cli\brain\8baf158a-d354-4d99-bb10-fea78354f859\scratch\lingua_ignota_work"
+WORK = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
 entries = json.load(open(os.path.join(WORK, "lingua_ignota_1011.json"), encoding="utf8"))
 
 # 1. Inspect ALL Trees (#740-#800) and check -buz / -biz / -boz rate vs rest of glossary!

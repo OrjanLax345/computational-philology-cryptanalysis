@@ -1,7 +1,7 @@
 import html, json, math, os, random, re, unicodedata
 from collections import Counter, defaultdict
 
-WORK = r"C:\Users\kabel\.gemini\antigravity-cli\brain\8baf158a-d354-4d99-bb10-fea78354f859\scratch\lingua_ignota_work"
+WORK = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
 raw = open(os.path.join(WORK, "unmasqued.html"), encoding="utf8", errors="ignore").read()
 
 # Parse every glossary entry from unmasqued.html

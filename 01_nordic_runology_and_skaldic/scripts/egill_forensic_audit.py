@@ -8,7 +8,7 @@ Benchmarked against our 988-line Snorra Edda timeline (850-1200 AD) & Gísla sag
 import re
 import html
 import sys
-sys.path.insert(0, r"C:\Users\kabel\.gemini\antigravity-cli\brain\8baf158a-d354-4d99-bb10-fea78354f859\scratch\skaldic_work")
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data"))
 import drottkvaett_audit as da
 import gisli_forensic_audit as gfa
 
@@ -78,7 +78,7 @@ da.HIATUS_CANDIDATES.update({
 
 
 def extract_egill_verses():
-    with open(r"C:\Users\kabel\.gemini\antigravity-cli\brain\8baf158a-d354-4d99-bb10-fea78354f859\scratch\skaldic_work\egill_source.html", encoding="utf-8") as f:
+    with open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data"), encoding="utf-8") as f:
         raw = f.read()
 
     # In Egils saga on heimskringla.no, verses sit inside <blockquote>...</blockquote> blocks separated by <br />!
@@ -162,7 +162,7 @@ def main():
                 da.audit_stanza(f"{title} [St.{num}]", lns, verbose=True)
 
     # Also check specifically if 'Þat mælti mín móðir' was skipped due to meter (e.g. non-dróttkvætt!)
-    with open(r"C:\Users\kabel\.gemini\antigravity-cli\brain\8baf158a-d354-4d99-bb10-fea78354f859\scratch\skaldic_work\egill_source.html", encoding="utf-8") as f:
+    with open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data"), encoding="utf-8") as f:
         raw = f.read()
     pos = raw.find("Þat mælti mín móðir")
     if pos != -1:

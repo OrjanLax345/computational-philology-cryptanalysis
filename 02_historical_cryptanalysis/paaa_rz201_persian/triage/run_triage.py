@@ -8,7 +8,7 @@ import urllib.error
 import urllib.request
 from collections import Counter
 
-BASE_DIR = r"C:\Users\kabel\.gemini\antigravity-cli\brain\8baf158a-d354-4d99-bb10-fea78354f859\scratch\overnight_ciphers"
+BASE_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
 OUT_ROOT = os.path.join(BASE_DIR, "sweet_spot_cracks")
 TRIAGE_DIR = os.path.join(OUT_ROOT, "triage")
 CACHE_DECRYPT = os.path.join(OUT_ROOT, "cache", "decrypt")

@@ -7,7 +7,7 @@ import urllib.request
 from collections import Counter
 from datetime import datetime, timezone
 
-BASE_CRACKS = r"C:\Users\kabel\.gemini\antigravity-cli\brain\8baf158a-d354-4d99-bb10-fea78354f859\scratch\overnight_ciphers\sweet_spot_cracks"
+BASE_CRACKS = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
 CORPORA_DIR = os.path.join(BASE_CRACKS, "cache", "corpora")
 RAW_DIR = os.path.join(CORPORA_DIR, "raw")
 NGRAM_DIR = os.path.join(CORPORA_DIR, "ngrams")

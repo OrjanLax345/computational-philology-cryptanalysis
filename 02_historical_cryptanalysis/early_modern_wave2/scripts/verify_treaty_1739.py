@@ -1,7 +1,7 @@
 import json, numpy as np
 from pathlib import Path
 
-BASE = Path(r"C:\Users\kabel\.gemini\antigravity-cli\brain\8baf158a-d354-4d99-bb10-fea78354f859\scratch\early_modern_wave2")
+BASE = Path(__file__).resolve().parent.parent / "data"
 lm = np.load(BASE / "lms" / "la_lm.npz")
 logp4 = lm["logp4"]
 

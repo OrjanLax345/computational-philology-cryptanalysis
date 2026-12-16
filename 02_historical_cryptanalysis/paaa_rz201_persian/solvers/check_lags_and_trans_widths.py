@@ -10,9 +10,7 @@ import unicodedata
 from collections import Counter
 from pathlib import Path
 
-ROOT = Path(
-    r"C:\Users\kabel\.gemini\antigravity-cli\brain\8baf158a-d354-4d99-bb10-fea78354f859\scratch\overnight_ciphers\sweet_spot_cracks"
-)
+ROOT = Path(__file__).resolve().parent.parent / "data"
 DE4 = json.loads((ROOT / "cache" / "corpora" / "ngrams" / "de_4gram.json").read_text(encoding="utf-8"))
 LOG4, FLOOR4 = DE4["log10_probs"], DE4["floor_log10_prob"]
 

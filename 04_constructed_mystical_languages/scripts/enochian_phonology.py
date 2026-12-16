@@ -2,10 +2,10 @@ import json, math, os, re, random, sys
 from collections import Counter
 import numpy as np
 
-BASE = r"C:\Users\kabel\.gemini\antigravity-cli\brain\8baf158a-d354-4d99-bb10-fea78354f859\scratch\enochian_work"
+BASE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
 CORPUS = json.load(open(os.path.join(BASE, "enochian_corpus.json"), encoding="utf-8"))
 DEE_ENG = open(os.path.join(BASE, "dee_1584_english.txt"), encoding="utf-8").read().split()
-HILDEGARD_PATH = r"C:\Users\kabel\.gemini\antigravity-cli\brain\8baf158a-d354-4d99-bb10-fea78354f859\scratch\lingua_ignota_work\lingua_ignota_1011.json"
+HILDEGARD_PATH = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
 OUT_PATH = os.path.join(BASE, "enochian_phonology_report.json")
 
 # Core Biblical / Theological / Renaissance concept parallel table:

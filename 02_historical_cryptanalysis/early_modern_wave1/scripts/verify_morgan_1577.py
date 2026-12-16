@@ -5,8 +5,8 @@ import random
 from collections import Counter
 import numpy as np
 
-OUT_DIR = r"C:\Users\kabel\.gemini\antigravity-cli\brain\8baf158a-d354-4d99-bb10-fea78354f859\scratch\early_modern_blitz"
-LM_PATH = r"C:\Users\kabel\.gemini\antigravity-cli\brain\8baf158a-d354-4d99-bb10-fea78354f859\scratch\wwi_wave4\en_q4_quick.npy"
+OUT_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
+LM_PATH = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
 
 # Verified paleographic transcription of TNA SP 53/10/99 (Thomas Morgan -> Anne Percy, Countess of Northumberland, 25 Dec 1577)
 # Every single token verified against 2x and 3x manuscript crops (v1..v6).

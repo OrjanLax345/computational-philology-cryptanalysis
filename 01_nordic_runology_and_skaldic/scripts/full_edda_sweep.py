@@ -13,7 +13,7 @@ import json
 import pypdfium2 as pdfium
 from collections import defaultdict
 
-sys.path.insert(0, r"C:\Users\kabel\.gemini\antigravity-cli\brain\8baf158a-d354-4d99-bb10-fea78354f859\scratch\skaldic_work")
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data"))
 import drottkvaett_audit as da
 
 # Extend enclitic contractions for full-book coverage
@@ -89,7 +89,7 @@ da.CLITIC_CONTRACTIONS.extend([
     (r"\ben\s+ek\b", "enk"),
 ])
 
-PDF_PATH = r"C:\Users\kabel\.gemini\antigravity-cli\brain\8baf158a-d354-4d99-bb10-fea78354f859\scratch\skaldic_work\Skaldskaparmal_1.pdf"
+PDF_PATH = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
 
 # Historical dating table for Skáldskaparmál poets (mid-career floral dates, standard SkP / Fidjestøl / Faulkes)
 POET_DATES = {

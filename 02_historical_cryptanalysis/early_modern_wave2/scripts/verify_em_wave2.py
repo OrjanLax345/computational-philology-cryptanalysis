@@ -28,8 +28,8 @@ import unicodedata
 from collections import Counter
 import numpy as np
 
-BASE = r"C:\Users\kabel\.gemini\antigravity-cli\brain\8baf158a-d354-4d99-bb10-fea78354f859\scratch\early_modern_wave2"
-EN_LM_PATH = r"C:\Users\kabel\.gemini\antigravity-cli\brain\8baf158a-d354-4d99-bb10-fea78354f859\scratch\wwi_wave4\en_q4_quick.npy"
+BASE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
+EN_LM_PATH = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
 OUT_PATH = os.path.join(BASE, "independent_em_wave2_verification.json")
 
 

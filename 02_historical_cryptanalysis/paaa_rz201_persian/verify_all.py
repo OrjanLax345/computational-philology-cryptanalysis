@@ -12,7 +12,7 @@ Two-phase execution (SPEC.md §5):
         CRACKED / PARTIALLY CRACKED; plus baner_1640 14-code status guard & "9?" check).
       - Executes all 3 bidirectional round-trip verification checks (§3.2) for every
         CRACKED or PARTIALLY CRACKED target.
-      - Verifies C:\\Users\\kabel\\projects\\test cleanliness.
+      - Verifies <local_scratch_dir> cleanliness.
       - Writes verification_summary.json and exits 0 iff all checks pass.
 
   Phase B (--verify-briefing):
@@ -22,7 +22,7 @@ Two-phase execution (SPEC.md §5):
         provenance (including DECRYPT 1469/1470 [transc] / no-[dec] / no-[key]),
         quantitative metrics matching verification_summary.json, recovered key tables /
         wall analyses, translations where recovered, and exact verification proof citations.
-      - Re-verifies C:\\Users\\kabel\\projects\\test cleanliness.
+      - Re-verifies <local_scratch_dir> cleanliness.
       - Writes briefing_verification.json WITHOUT modifying verification_summary.json.
 """
 
@@ -48,9 +48,9 @@ TARGETS_DIR = BASE_DIR / "targets"
 BRIEFING_PATH = BASE_DIR.parent.parent / "overnight_cryptanalysis_briefing.md"
 VERIFICATION_SUMMARY_PATH = BASE_DIR / "verification_summary.json"
 BRIEFING_VERIFICATION_PATH = BASE_DIR / "briefing_verification.json"
-TEST_REPO_DIR = Path(r"C:\Users\kabel\projects\test")
+TEST_REPO_DIR = Path(__file__).resolve().parent.parent / "data"
 
-# Baseline git status --porcelain SHA-256 of C:\Users\kabel\projects\test captured before M1-M7
+# Baseline git status --porcelain SHA-256 of <local_scratch_dir> captured before M1-M7
 BASELINE_GIT_STATUS_SHA256 = "d475ec1b2585feb563c46747e82a21b17edcdd0b0af65178f58cfc7083dfc115"
 
 EXPECTED_TARGETS = [
@@ -869,7 +869,7 @@ def verify_round_trip(slug: str, target_dir: Path, status: str, parsed: Dict[str
 
 
 # ---------------------------------------------------------------------------
-# Workspace Cleanliness Check (C:\Users\kabel\projects\test)
+# Workspace Cleanliness Check (<local_scratch_dir>)
 # ---------------------------------------------------------------------------
 
 def check_test_repo_clean() -> Dict[str, Any]:
@@ -1136,8 +1136,8 @@ def run_phase_b() -> int:
 
         if "verification_summary.json" not in briefing_text or "verify_all.py" not in briefing_text:
             errors.append("Briefing missing explicit citations to verify_all.py and verification_summary.json")
-        if r"C:\Users\kabel\projects\test" not in briefing_text and "projects\\test" not in briefing_text:
-            errors.append("Briefing missing confirmation of zero modifications inside C:\\Users\\kabel\\projects\\test")
+        if os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data") not in briefing_text and "projects\\test" not in briefing_text:
+            errors.append("Briefing missing confirmation of zero modifications inside <local_scratch_dir>")
 
     repo_check = check_test_repo_clean()
     errors.extend(repo_check["errors"])

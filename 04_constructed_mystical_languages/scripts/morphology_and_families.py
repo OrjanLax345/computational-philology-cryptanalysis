@@ -1,7 +1,7 @@
 import json, math, os, re
 from collections import Counter, defaultdict
 
-WORK = r"C:\Users\kabel\.gemini\antigravity-cli\brain\8baf158a-d354-4d99-bb10-fea78354f859\scratch\lingua_ignota_work"
+WORK = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
 entries = json.load(open(os.path.join(WORK, "lingua_ignota_1011.json"), encoding="utf8"))
 
 # 1. Inspect the exact thematic hierarchy (Scala Naturae) by sampling every ~25 entries

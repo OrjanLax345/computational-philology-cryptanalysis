@@ -5,7 +5,7 @@ import random
 import re
 import numpy as np
 
-BRAIN = r"C:\Users\kabel\.gemini\antigravity-cli\brain\8baf158a-d354-4d99-bb10-fea78354f859"
+BRAIN = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
 BASE = os.path.join(BRAIN, "scratch", "early_modern_blitz")
 
 EN_LM = np.load(os.path.join(BRAIN, "scratch", "wwi_wave4", "en_q4_quick.npy")).ravel()

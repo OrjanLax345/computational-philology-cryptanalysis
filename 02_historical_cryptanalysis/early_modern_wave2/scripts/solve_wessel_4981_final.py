@@ -1,7 +1,7 @@
 import numpy as np
 import os, json
 
-base = r"C:\Users\kabel\.gemini\antigravity-cli\brain\8baf158a-d354-4d99-bb10-fea78354f859\scratch\early_modern_wave2"
+base = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
 lm = np.load(os.path.join(base, "pl18_lm.npz"))
 logp4 = lm["logp4"]
 
@@ -229,7 +229,7 @@ summary = {
             "corpus": "Franciszek Pułaski, Teki Teodora Wessla (1909, PU-352.pdf), 419 decoded pages, 615,166 letters of 1770-1772 Bar Confederation Polish",
             "format": "Conditional 4-gram log P(c4 | c1 c2 c3) matching es16_lm.npz"
         },
-        "spanish_16c": r"C:\Users\kabel\.gemini\antigravity-cli\brain\8baf158a-d354-4d99-bb10-fea78354f859\scratch\early_modern_blitz\es16_lm.npz"
+        "spanish_16c": os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
     },
     "targets": {
         "4981": {

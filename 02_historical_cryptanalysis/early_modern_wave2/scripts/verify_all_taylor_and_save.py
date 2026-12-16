@@ -3,7 +3,7 @@ import re
 import numpy as np
 from pathlib import Path
 
-BASE = Path(r"C:\Users\kabel\.gemini\antigravity-cli\brain\8baf158a-d354-4d99-bb10-fea78354f859\scratch")
+BASE = Path(__file__).resolve().parent.parent / "data"
 OUT_DIR = BASE / "early_modern_wave2"
 LM_PATH = BASE / "wwi_wave4" / "en_q4_quick.npy"
 Q4 = np.load(LM_PATH)

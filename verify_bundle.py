@@ -1,4 +1,4 @@
-import json, os, re, subprocess, sys
+import hashlib, json, os, re, subprocess, sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 
@@ -8,15 +8,24 @@ def check_markdown_hygiene_and_links():
     broken_imgs = []
     broken_links = []
     md_count = 0
+    py_count = 0
     img_count = 0
 
-    for dirpath, _, files in os.walk(ROOT):
+    for dirpath, dirs, files in os.walk(ROOT):
+        dirs[:] = [d for d in dirs if d != ".git"]
         for fn in files:
+            fp = os.path.join(dirpath, fn)
+            rel_fp = os.path.relpath(fp, ROOT)
+            if fn.endswith(".py"):
+                py_count += 1
+                if fn != "verify_bundle.py":
+                    txt = open(fp, encoding="utf-8", errors="ignore").read()
+                    if re.search(r"C:[\\/]+Users[\\/]+kabel", txt, re.I):
+                        leaked.append(rel_fp)
+                continue
             if not fn.endswith(".md"):
                 continue
             md_count += 1
-            fp = os.path.join(dirpath, fn)
-            rel_fp = os.path.relpath(fp, ROOT)
             txt = open(fp, encoding="utf-8", errors="ignore").read()
 
             # Check for leaked Windows user paths
@@ -42,11 +51,11 @@ def check_markdown_hygiene_and_links():
                 if not os.path.exists(abs_t):
                     broken_links.append((rel_fp, target))
 
-    print(f"[1/3] Markdown Hygiene: {md_count} .md files, {img_count} embedded images checked.")
+    print(f"[1/4] Markdown & Python Hygiene: {md_count} .md files, {py_count} .py files, {img_count} embedded images checked.")
     assert not leaked, f"Leaked local paths found in: {leaked}"
     assert not broken_imgs, f"Broken image links: {broken_imgs[:10]}"
     assert not broken_links, f"Broken relative links: {broken_links[:10]}"
-    print("      PASS: 0 leaked local paths, 0 broken images, 0 broken relative links.")
+    print("      PASS: 0 leaked local paths (.md/.py), 0 broken images, 0 broken relative links.")
 
 
 def check_json_ledgers():
@@ -104,7 +113,7 @@ def check_json_ledgers():
         ("02_historical_cryptanalysis/early_modern_wave2/data/results_naseby_1645.json", lambda d: d["corpus_statistics"]["combined_tokens"] == 301),
         ("02_historical_cryptanalysis/early_modern_wave2/data/digby_verified_tokens.json", lambda d: "4703" in d and "4704" in d),
     ]
-    print(f"[2/3] JSON Audit Ledgers: validating {len(checks)} core datasets...")
+    print(f"[2/4] JSON Audit Ledgers: validating {len(checks)} core datasets...")
     for rel, pred in checks:
         p = os.path.join(ROOT, rel)
         assert os.path.exists(p), f"Missing ledger: {rel}"
@@ -113,19 +122,40 @@ def check_json_ledgers():
     print(f"      PASS: All {len(checks)} JSON audit ledgers verified against headline stats.")
 
 
-def check_willem_lodewijk():
-    wl_script = os.path.join(ROOT, "02_historical_cryptanalysis", "willem_lodewijk_1594", "verify.py")
-    if os.path.exists(wl_script):
-        print("[3/3] Running Willem Lodewijk (1594) standalone verify.py...")
-        res = subprocess.run([sys.executable, wl_script], cwd=os.path.dirname(wl_script), capture_output=True, text=True)
-        assert res.returncode == 0, f"Willem Lodewijk verify.py failed:\n{res.stderr}"
-        print("      PASS: Willem Lodewijk (1594) standalone verification exited 0.")
-    else:
-        print("[3/3] SKIP: Willem Lodewijk verify.py not found.")
+def check_sha256_manifest():
+    manifest = os.path.join(ROOT, "CHECKSUMS.sha256")
+    assert os.path.exists(manifest), "Missing CHECKSUMS.sha256"
+    lines = [ln.strip() for ln in open(manifest, encoding="utf-8") if ln.strip()]
+    checked = 0
+    for ln in lines:
+        expected_hex, rel_path = ln.split("  ", 1)
+        fp = os.path.join(ROOT, rel_path.replace("/", os.sep))
+        assert os.path.exists(fp), f"Checksum manifest references missing file: {rel_path}"
+        h = hashlib.sha256(open(fp, "rb").read()).hexdigest()
+        assert h == expected_hex, f"SHA-256 mismatch on {rel_path}: expected {expected_hex}, got {h}"
+        checked += 1
+    print(f"[3/4] SHA-256 Integrity Manifest (CHECKSUMS.sha256): {checked} files verified.")
+    print("      PASS: 100.0% cryptographic SHA-256 match across all tracked files.")
+
+
+def check_standalone_verifiers():
+    verifiers = [
+        ("Willem Lodewijk (1594)", os.path.join(ROOT, "02_historical_cryptanalysis", "willem_lodewijk_1594", "verify.py")),
+        ("Early Modern Wave 1 (1498-1718)", os.path.join(ROOT, "02_historical_cryptanalysis", "early_modern_wave1", "verify_standalone.py")),
+        ("Early Modern Wave 2 (1450-1911)", os.path.join(ROOT, "02_historical_cryptanalysis", "early_modern_wave2", "verify_standalone.py")),
+        ("WWI Wave 4 (Gallipoli ID 3328 & Bopp ID 3321)", os.path.join(ROOT, "02_historical_cryptanalysis", "wwi_ciphers_wave4", "verify_standalone.py")),
+    ]
+    print(f"[4/4] Running {len(verifiers)} zero-dependency standalone cryptographic verifiers...")
+    for label, script in verifiers:
+        assert os.path.exists(script), f"Missing standalone verifier: {script}"
+        res = subprocess.run([sys.executable, script], cwd=os.path.dirname(script), capture_output=True, text=True)
+        assert res.returncode == 0, f"{label} verifier failed:\n{res.stdout}\n{res.stderr}"
+        print(f"      PASS: {label} exited 0.")
 
 
 if __name__ == "__main__":
     check_markdown_hygiene_and_links()
     check_json_ledgers()
-    check_willem_lodewijk()
-    print("\nALL BUNDLE CHECKS PASSED 100% — READY FOR GITHUB!")
+    check_sha256_manifest()
+    check_standalone_verifiers()
+    print("\nALL 4 BUNDLE AUDIT GATES PASSED 100% — READY FOR PEER REVIEW!")

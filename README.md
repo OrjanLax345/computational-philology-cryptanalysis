@@ -2,6 +2,8 @@
 
 A self-contained, audit-ready collection of six computational humanities investigations pairing primary archival sources with permutation-controlled statistics, multi-model X-ray ink fusion, and historical cryptanalysis.
 
+> **For Reviewers & Cryptologists (HistoCrypt 2027 / Cyphersolver):** Start with **[FOR_REVIEWERS.md](FOR_REVIEWERS.md)** for a 1-command zero-dependency verification (`python verify_bundle.py`), direct links to every manuscript plate and standalone verifier, and full SHA-256 archive integrity ([CHECKSUMS.sha256](CHECKSUMS.sha256)). Permanent CERN Zenodo DOI: `https://doi.org/10.5281/zenodo.25299387`.
+>
 > **Methodology Standard:** Every positive claim in this repository is backed by explicit null-control permutation testing (`z`-scores), automated verification JSONs, and honest documentation of negative results and self-corrections.
 
 ---
