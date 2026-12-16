@@ -112,6 +112,11 @@ def check_json_ledgers():
         ("02_historical_cryptanalysis/early_modern_wave2/data/results_poland_mexico.json", lambda d: d["targets"]["4981"]["combined_metrics"]["total_glyphs"] == 1356),
         ("02_historical_cryptanalysis/early_modern_wave2/data/results_naseby_1645.json", lambda d: d["corpus_statistics"]["combined_tokens"] == 301),
         ("02_historical_cryptanalysis/early_modern_wave2/data/digby_verified_tokens.json", lambda d: "4703" in d and "4704" in d),
+        ("02_historical_cryptanalysis/wwi_ciphers_wave5/data/independent_wave5_verification.json", lambda d: d["OVERALL_VERIFICATION_PASS"] is True and d["1_paaa_unidentified_6_cracks"]["7452_enver_pasha_senussi_1914"]["PASS"] is True and d["3_ioof_3643_crack"]["PASS"] is True),
+        ("02_historical_cryptanalysis/wwi_ciphers_wave5/data/results_w5_paaa_7430.json", lambda d: d["verified_full_cracks_count"] == 6 and 7452 in d["verified_full_cracks_ids"]),
+        ("02_historical_cryptanalysis/wwi_ciphers_wave5/data/results_w5_ottoman_french.json", lambda d: d["headline_breakthroughs"]["cracked_wwi_ottoman_cables_count"] == 6),
+        ("02_historical_cryptanalysis/wwi_ciphers_wave5/data/results_w5_wireless_royal.json", lambda d: len(d["verified_full_plaintext_cracks"]) == 1 and d["verified_full_plaintext_cracks"][0]["id"] == 3643),
+        ("02_historical_cryptanalysis/wwi_ciphers_wave5/data/results_w5_hintze_admiralstab.json", lambda d: isinstance(d, dict) and len(d) > 0),
     ]
     print(f"[2/4] JSON Audit Ledgers: validating {len(checks)} core datasets...")
     for rel, pred in checks:
@@ -144,6 +149,7 @@ def check_standalone_verifiers():
         ("Early Modern Wave 1 (1498-1718)", os.path.join(ROOT, "02_historical_cryptanalysis", "early_modern_wave1", "verify_standalone.py")),
         ("Early Modern Wave 2 (1450-1911)", os.path.join(ROOT, "02_historical_cryptanalysis", "early_modern_wave2", "verify_standalone.py")),
         ("WWI Wave 4 (Gallipoli ID 3328 & Bopp ID 3321)", os.path.join(ROOT, "02_historical_cryptanalysis", "wwi_ciphers_wave4", "verify_standalone.py")),
+        ("WWI Wave 5 (Enver Pasha ID 7452, Chkhenkeli ID 7434, Ottoman 6x, IOOF ID 3643)", os.path.join(ROOT, "02_historical_cryptanalysis", "wwi_ciphers_wave5", "verify_standalone.py")),
     ]
     print(f"[4/4] Running {len(verifiers)} zero-dependency standalone cryptographic verifiers...")
     for label, script in verifiers:

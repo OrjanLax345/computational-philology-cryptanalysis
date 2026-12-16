@@ -1,0 +1,181 @@
+{
+  "campaign": "WWI Wave 5 Independent Coordinator Verification Gate",
+  "OVERALL_VERIFICATION_PASS": true,
+  "n_full_plaintext_cracks_verified": 13,
+  "1_paaa_unidentified_6_cracks": {
+    "7434_georgian_sodet_ganzi": {
+      "raw_html": "t_7434_paaa-rz201-7309-img289-unidentified.html",
+      "n_symbols": 155,
+      "exact_forward_reenc": true,
+      "polybius_rows": "SODET",
+      "polybius_cols": "GANZI",
+      "plaintext_head": "berlinitvrametiivnisiaravistanaravitarikelchekrulobaardadvathcertilitkveniaravic",
+      "plaintext_tail": "gvecitcertiliaksakmekargatmidistchenkeli",
+      "agent_perm_z": 6.27,
+      "PASS": true
+    },
+    "7436_persian_wahid_al_molk": {
+      "raw_html": "t_7436_paaa-rz201-19162-img208-unidentified.html",
+      "n_symbols": 177,
+      "exact_forward_reenc": true,
+      "decoded_preview": "ziratgereftaihazaminehbelnslambulbehamdarimtazminsteghlalhokumatkuchidhalmanhanachedeandmm",
+      "agent_perm_z": 10.42,
+      "PASS": true
+    },
+    "7437_persian_wahid_al_molk": {
+      "raw_html": "t_7437_paaa-rz201-19163-img040-unidentified.html",
+      "n_symbols": 153,
+      "exact_forward_reenc": true,
+      "decoded_preview": "darzaminehfransavichodehhartchehmiresanamazsoueghasdafsousmortakabinhamdardiinjanedarandmi",
+      "agent_perm_z": 8.69,
+      "PASS": true
+    },
+    "7438_persian_wahid_al_molk": {
+      "raw_html": "t_7438_paaa-rz201-19163-img082-unidentified.html",
+      "n_symbols": 247,
+      "exact_forward_reenc": true,
+      "decoded_preview": "rajekhodamfecharakhztazminatadamrezayetchayadvojoudedarinjabamonafimesalehnauabeghdamikard",
+      "agent_perm_z": 8.89,
+      "PASS": true
+    },
+    "7439_persian_wahid_al_molk": {
+      "raw_html": "t_7439_paaa-rz201-19164-img055-unidentified.html",
+      "n_symbols": 193,
+      "exact_forward_reenc": true,
+      "decoded_preview": "novenotaghzadhzaharaveazsolouknadolniagdamathastamtazminatchevandmirzasolaimankhanbaedvalv",
+      "agent_perm_z": 10.62,
+      "PASS": true
+    },
+    "7452_enver_pasha_senussi_1914": {
+      "raw_html": "t_7452_paaa-rz201-21289-img217-unidentified.html",
+      "n_symbols": 288,
+      "trailing_rumi_date_rtl": [
+        "30",
+        "10",
+        "11"
+      ],
+      "exact_forward_reenc": true,
+      "arabic_anchors_verified": {
+        "senusi": true,
+        "rus": true,
+        "misir": true,
+        "enver": true
+      },
+      "agent_perm_z": 6.38,
+      "PASS": true
+    }
+  },
+  "2_ottoman_6_spelling_cracks": {
+    "7330_ottoman_spelling": {
+      "raw_html": "t_7330_paaa-rz201-20015-img164-turkish.html",
+      "raw_html_total_digits": 300,
+      "spelling_pairs_checked": 127,
+      "exact_table_pairs": 126,
+      "valid_pair_pct": 99.21,
+      "exact_forward_reenc_valid_pairs": true,
+      "arabic_preview": "جوابفاسدهكيتشبثات[62]زايچونبورادنطرفكزهكوندرلمكاوزرهماهيهنهق",
+      "agent_lex_z": 45.98,
+      "agent_lpo_z": 5.88,
+      "PASS": true
+    },
+    "7334_ottoman_spelling": {
+      "raw_html": "t_7334_paaa-rz201-20090-img046-turkish.html",
+      "raw_html_total_digits": 406,
+      "spelling_pairs_checked": 149,
+      "exact_table_pairs": 146,
+      "valid_pair_pct": 97.99,
+      "exact_forward_reenc_valid_pairs": true,
+      "arabic_preview": "[85][64][00]جوابيكرميالتيايلولروميمورودتلغرافنامهلرحلاولنديم",
+      "agent_lex_z": 49.58,
+      "agent_lpo_z": 5.21,
+      "PASS": true
+    },
+    "7338_ottoman_spelling": {
+      "raw_html": "t_7338_paaa-rz201-20025-img070-turkish.html",
+      "raw_html_total_digits": 380,
+      "spelling_pairs_checked": 152,
+      "exact_table_pairs": 152,
+      "valid_pair_pct": 100.0,
+      "exact_forward_reenc_valid_pairs": true,
+      "arabic_preview": "جالمانياسفارتنهبالمراجعهلزومياولانمبالغانكواسطهسيلهتسويهايدي",
+      "agent_lex_z": 60.42,
+      "agent_lpo_z": 5.17,
+      "PASS": true
+    },
+    "7339_ottoman_spelling": {
+      "raw_html": "t_7339_paaa-rz201-20025-img072-turkish.html",
+      "raw_html_total_digits": 392,
+      "spelling_pairs_checked": 151,
+      "exact_table_pairs": 150,
+      "valid_pair_pct": 99.34,
+      "exact_forward_reenc_valid_pairs": true,
+      "arabic_preview": "ملازمثانيعصمتنوريرمزيافنديلركخدماتفوقالعادهلرينهبناءملازماول",
+      "agent_lex_z": 45.91,
+      "agent_lpo_z": 3.33,
+      "PASS": true
+    },
+    "7341_ottoman_spelling": {
+      "raw_html": "t_7341_paaa-rz201-20034-img165-turkish.html",
+      "raw_html_total_digits": 392,
+      "spelling_pairs_checked": 180,
+      "exact_table_pairs": 180,
+      "valid_pair_pct": 100.0,
+      "exact_forward_reenc_valid_pairs": true,
+      "arabic_preview": "حلاولنهميانتلغرافكتكراريدرجالمانياسفارتنهباللراجعهلزومياولان",
+      "agent_lex_z": 50.89,
+      "agent_lpo_z": 6.42,
+      "PASS": true
+    },
+    "7347_ottoman_spelling": {
+      "raw_html": "t_7347_paaa-rz201-20064-img011-turkish.html",
+      "raw_html_total_digits": 341,
+      "spelling_pairs_checked": 135,
+      "exact_table_pairs": 130,
+      "valid_pair_pct": 96.3,
+      "exact_forward_reenc_valid_pairs": true,
+      "arabic_preview": "ض[95][00]همشيرهلريكزكتءمينادارهلريايچونمخصصاتكزدنماهيهدرتيوز",
+      "agent_lex_z": 50.09,
+      "agent_lpo_z": 5.09,
+      "PASS": true
+    }
+  },
+  "3_ioof_3643_crack": {
+    "raw_html": "t_3643_nara-rg65-m1085-r324-0060-unidentified.html",
+    "reencoded_initials": "T U W, I F D, O T D O F, S D, O T D O B L, T D, O T D O T,",
+    "exact_match_in_raw_html": true,
+    "n_letters": 26,
+    "n_commas": 7,
+    "PASS": true
+  },
+  "4_key_layer_and_structural_proofs": {
+    "adm223_781_3505_3513_4in5": {
+      "shared_12dig_6055_9341_9607": true,
+      "PASS": true
+    },
+    "bulgarian_1915_3614_3615": {
+      "n_groups": 69,
+      "pos1_in_2_6": 69,
+      "p_exact": 1.6940658945086007e-21,
+      "PASS": true
+    },
+    "soviet_berlin_3584_ppp_ll": {
+      "n_groups": 93,
+      "d3d4_in_01_31": 93,
+      "p_exact": 4.97321834041786e-48,
+      "PASS": true
+    },
+    "admiralstab_3204_16letter_collapse": {
+      "n_groups": 20,
+      "n_chars": 80,
+      "distinct_letters": 16,
+      "alphabet": "abfgiklopstuwxyz",
+      "ic": 0.0636,
+      "PASS": true
+    },
+    "catalog_duplicates_verified": {
+      "3577_eq_4146": true,
+      "3578_eq_4147": true,
+      "PASS": true
+    }
+  }
+}

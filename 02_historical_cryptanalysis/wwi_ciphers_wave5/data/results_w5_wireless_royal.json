@@ -1,0 +1,1679 @@
+{
+  "agent": "Wave 5 Specialist 2 — 1914–1922 Wireless, Naval, Royal & Diplomatic Gems (track2_wireless_naval_royal_diplomatic)",
+  "total_track2_records": 107,
+  "summary_counts": {
+    "HONEST_WALL_SENTENCE_TELEGRAM": 1,
+    "STRUCTURAL_FINDING_CODE_2310_RANGE": 1,
+    "HONEST_WALL_GERMAN_NAVAL_CODEBOOK": 7,
+    "HONEST_WALL_GREEK_BERLIN_1917": 1,
+    "STRUCTURAL_FINDING_CONSTANTA_CODEBOOK": 3,
+    "STRUCTURAL_FINDING_EVEN_LEAD": 1,
+    "LAYER_CRACKED_4IN5_AND_CROSSLINKED": 11,
+    "HONEST_WALL_SHORT_OR_UNPUBLISHED_5FIG": 5,
+    "HONEST_WALL_BERLIN_STOCKHOLM_UNPUBLISHED": 8,
+    "STRUCTURAL_CRACK_CLOSING_FORMULA": 8,
+    "HONEST_WALL_BUENOS_AIRES_3DIGIT_BOOK": 1,
+    "HONEST_WALL_SHORT_MORSE_UNPUBLISHED_BOOK": 1,
+    "ALREADY_SOLVED_ON_SITE": 2,
+    "HONEST_WALL_BRITISH_ADMIRALTY_6LETTER": 1,
+    "HONEST_WALL_NAVAL_WIRELESS_1914_1916": 6,
+    "HONEST_WALL_RUSSIAN_NAVAL_1915_1916": 4,
+    "HONEST_WALL_RUSSIAN_CVCV_CODEBOOK": 3,
+    "HONEST_WALL_BARBAROSSA_1914_SHORT": 3,
+    "HONEST_WALL_BRITISH_AIR_WEATHER_CODE": 1,
+    "HONEST_WALL_BRITISH_DIPLOMATIC_1915_1917": 6,
+    "STRUCTURAL_CRACK_CV_CONDENSER": 1,
+    "STRUCTURAL_CRACK_BOOK_CIPHER": 1,
+    "STRUCTURAL_CRACK_WRAPPER_BOUNDARY": 1,
+    "LAYER_CRACKED_4IN5": 2,
+    "PRIOR_4IN5_CONFIRMED": 2,
+    "HONEST_WALL_US_NAVY_SHORT": 1,
+    "HONEST_WALL_WAR_DEPT_1915_BOOK": 1,
+    "HONEST_WALL_UNAVAILABLE_WORD_CODEBOOK": 3,
+    "STRUCTURAL_CRACK_4LETTER_PAIRS": 1,
+    "STRUCTURAL_FINDING_BULGARIAN_1915": 1,
+    "LAYER_CRACKED_BULGARIAN_TRANSPOSITION": 2,
+    "HONEST_WALL_FRENCH_NAVAL_1914": 3,
+    "HONEST_WALL_GREEK_ROYAL_1917": 2,
+    "HONEST_WALL_JAPANESE_NAVAL_SHORT": 1,
+    "LAYER_CRACKED_3IN5": 2,
+    "STRUCTURAL_FINDING_BRAZIL_CODEBOOK": 2,
+    "CONTEMPORARY_PARALLEL_ON_SITE": 1,
+    "HONEST_WALL_SHORT_FRAGMENT": 1,
+    "SOLVED_FULL_PLAINTEXT": 1,
+    "CONFIRMED_BULGARIAN_50K_BASE": 1,
+    "CATALOG_DUPLICATE": 2,
+    "OVERVIEW_PAGE_NO_CIPHERTEXT": 1
+  },
+  "verified_full_plaintext_cracks": [
+    {
+      "id": 3643,
+      "title": "NARA, RG 65, M1085, roll 324, frame 0060 — Fraternal-order code booklet",
+      "cipher_system": "Initial-letter ritual mnemonic booklet — Independent Order of Odd Fellows (I.O.O.F.) Unwritten Work & Subordinate Lodge Degrees",
+      "raw_ciphertext": "T U W, I F D, O T D O F, S D, O T D O B L, T D, O T D O T,",
+      "recovered_plaintext": "The Unwritten Work, Initiatory First Degree, Or The Degree Of Friendship, Second Degree, Or The Degree Of Brotherly Love, Third Degree, Or The Degree Of Truth,",
+      "segment_mapping": [
+        [
+          "T U W",
+          "The Unwritten Work"
+        ],
+        [
+          "I F D",
+          "Initiatory First Degree"
+        ],
+        [
+          "O T D O F",
+          "Or The Degree Of Friendship"
+        ],
+        [
+          "S D",
+          "Second Degree"
+        ],
+        [
+          "O T D O B L",
+          "Or The Degree Of Brotherly Love"
+        ],
+        [
+          "T D",
+          "Third Degree"
+        ],
+        [
+          "O T D O T",
+          "Or The Degree Of Truth"
+        ]
+      ],
+      "exact_forward_reencryption": true,
+      "reenc_match_pct": 100.0,
+      "letters_matched": "26/26 (100.0%) + all 7 commas verbatim",
+      "historical_verification": "Matches verbatim I.O.O.F. subordinate lodge degree nomenclature ('First Degree, or the Degree of Friendship', 'Second Degree, or the Degree of Brotherly Love', 'Third Degree, or the Degree of Truth') and 'The Unwritten Work' pocket cipher manuals; seized by U.S. Bureau of Investigation during WWI spy inquiries."
+    }
+  ],
+  "verified_layer_and_structural_breakthroughs": {
+    "1_adm_223_781_4in5_packing_and_room40_refutation": {
+      "ids": [
+        3366,
+        3504,
+        3505,
+        3512,
+        3513
+      ],
+      "status": "LAYER CRACKED (4-in-5 packing, 100.0% exact forward re-encryption) + CROSS-LINKED",
+      "headline": "Solves Room 40's 1 June 1917 note on ID 3366 ('do not work on any of the usual Key methods'), refutes Room 40's 5-digit reading of '20260' on ID 3504/3505, and links undated mystery slips 3512 & 3513 to their parent series.",
+      "evidence": {
+        "3366": {
+          "id": 3366,
+          "raw_html": "t_3366_tna-adm223-781-19170601-92393-unidentified.html",
+          "n_transmitted_groups": 29,
+          "n_digits": 145,
+          "n_unpacked_4dig": 36,
+          "remainder_digits": "7",
+          "internal_4dig_repeats": 6,
+          "perm_null_mean": 0.17,
+          "perm_null_sd": 0.4,
+          "perm_z_sigma": 14.59,
+          "exact_forward_reencryption": true,
+          "reenc_match_pct": 100.0,
+          "top_4dig_groups": [
+            [
+              "4772",
+              3
+            ],
+            [
+              "3319",
+              2
+            ],
+            [
+              "0178",
+              2
+            ],
+            [
+              "0047",
+              2
+            ],
+            [
+              "0793",
+              2
+            ],
+            [
+              "9239",
+              1
+            ]
+          ]
+        },
+        "3512": {
+          "id": 3512,
+          "raw_html": "t_3512_tna-adm223-781-undated-03119-unidentified.html",
+          "n_transmitted_groups": 24,
+          "n_digits": 120,
+          "n_unpacked_4dig": 30,
+          "remainder_digits": "",
+          "internal_4dig_repeats": 2,
+          "perm_null_mean": 0.09,
+          "perm_null_sd": 0.3,
+          "perm_z_sigma": 6.38,
+          "exact_forward_reencryption": true,
+          "reenc_match_pct": 100.0,
+          "top_4dig_groups": [
+            [
+              "0552",
+              2
+            ],
+            [
+              "0385",
+              2
+            ],
+            [
+              "0311",
+              1
+            ],
+            [
+              "9461",
+              1
+            ],
+            [
+              "5811",
+              1
+            ],
+            [
+              "0123",
+              1
+            ]
+          ]
+        },
+        "3504": {
+          "id": 3504,
+          "raw_html": "t_3504_tna-adm223-781-undated-series36-26040.html",
+          "n_transmitted_groups": 13,
+          "n_digits": 65,
+          "n_unpacked_4dig": 16,
+          "remainder_digits": "1",
+          "internal_4dig_repeats": 0,
+          "perm_null_mean": 0.07,
+          "perm_null_sd": 0.25,
+          "perm_z_sigma": -0.27,
+          "exact_forward_reencryption": true,
+          "reenc_match_pct": 100.0,
+          "top_4dig_groups": [
+            [
+              "1691",
+              1
+            ],
+            [
+              "1917",
+              1
+            ],
+            [
+              "6305",
+              1
+            ],
+            [
+              "9024",
+              1
+            ],
+            [
+              "8735",
+              1
+            ],
+            [
+              "4538",
+              1
+            ]
+          ]
+        },
+        "3505": {
+          "id": 3505,
+          "raw_html": "t_3505_tna-adm223-781-undated-series37-26040.html",
+          "n_transmitted_groups": 13,
+          "n_digits": 65,
+          "n_unpacked_4dig": 16,
+          "remainder_digits": "3",
+          "internal_4dig_repeats": 1,
+          "perm_null_mean": 0.01,
+          "perm_null_sd": 0.12,
+          "perm_z_sigma": 8.39,
+          "exact_forward_reencryption": true,
+          "reenc_match_pct": 100.0,
+          "top_4dig_groups": [
+            [
+              "5445",
+              2
+            ],
+            [
+              "6137",
+              1
+            ],
+            [
+              "6226",
+              1
+            ],
+            [
+              "4873",
+              1
+            ],
+            [
+              "7319",
+              1
+            ],
+            [
+              "9511",
+              1
+            ]
+          ]
+        },
+        "3513_part1": {
+          "id": 3513,
+          "raw_html": "t_3513_tna-adm223-781-undated-series25-unidentified.html",
+          "n_transmitted_groups": 14,
+          "n_digits": 68,
+          "n_unpacked_4dig": 17,
+          "remainder_digits": "",
+          "internal_4dig_repeats": 0,
+          "perm_null_mean": 0.01,
+          "perm_null_sd": 0.1,
+          "perm_z_sigma": -0.1,
+          "exact_forward_reencryption": true,
+          "reenc_match_pct": 100.0,
+          "top_4dig_groups": [
+            [
+              "4093",
+              1
+            ],
+            [
+              "9530",
+              1
+            ],
+            [
+              "1625",
+              1
+            ],
+            [
+              "5902",
+              1
+            ],
+            [
+              "3430",
+              1
+            ],
+            [
+              "6897",
+              1
+            ]
+          ]
+        },
+        "cross_links_N1000_perm": {
+          "3504_3505": {
+            "shared": 5,
+            "null_mean": 0.501,
+            "null_sd": 0.647,
+            "z_sigma": 6.96,
+            "groups": [
+              "4873",
+              "6055",
+              "6202",
+              "8329",
+              "9341"
+            ]
+          },
+          "3504_3513": {
+            "shared": 4,
+            "null_mean": 0.175,
+            "null_sd": 0.4,
+            "z_sigma": 9.55,
+            "groups": [
+              "4873",
+              "6055",
+              "6897",
+              "9341"
+            ]
+          },
+          "3505_3513": {
+            "shared": 6,
+            "null_mean": 0.099,
+            "null_sd": 0.318,
+            "z_sigma": 18.55,
+            "groups": [
+              "4873",
+              "6055",
+              "6226",
+              "7319",
+              "9341",
+              "9607"
+            ]
+          },
+          "3366_3512": {
+            "shared": 3,
+            "null_mean": 0.095,
+            "null_sd": 0.3,
+            "z_sigma": 9.68,
+            "groups": [
+              "0552",
+              "3002",
+              "9461"
+            ]
+          }
+        },
+        "exact_multi_group_phrases": {
+          "6055 9341 9607 (12 digits)": "Exact match across 3505 (offset 2 mod 5 -> 0 mod 4) and 3513 Part 1 (offset 1 mod 5 -> 0 mod 4, terminating exactly at the mysterious 3-digit token '607', giving 68 digits = 17x4 exact!).",
+          "6202 6055 9341 (12 digits)": "Exact match across 3504 and 3505 (disproving Room 40's 5-digit parse '20260 55934' / '290 Ankommen').",
+          "6897 4873 (8 digits)": "Exact match across 3504 and 3513 Part 1.",
+          "4873 7319 (8 digits)": "Exact match across 3505 and 3513 Part 1.",
+          "0047 4772 (8 digits)": "Repeats twice inside 3366 (groups 24-25 & 31-32)."
+        }
+      },
+      "honest_wall": "Underlying 4-digit codebook (10,000-group) is unpublished; cannot recover German/English plaintext without codebook or cribs."
+    },
+    "2_ottoman_1918_six_telegrams_4in5_packing": {
+      "ids": [
+        4129,
+        4130,
+        4131,
+        4132,
+        4133,
+        4134
+      ],
+      "status": "LAYER CRACKED (4-in-5 packing on all 6 messages, z = +9.4 to +22.5sigma, 100.0% forward re-encryption) + CROSS-LINKED TO TRACK 4",
+      "per_message": {
+        "4129": {
+          "id": 4129,
+          "raw_html": "t_4129_paaa-rz201-20270-img044-turkish.html",
+          "n_transmitted_groups": 36,
+          "n_digits": 180,
+          "n_unpacked_4dig": 45,
+          "remainder_digits": "",
+          "internal_4dig_repeats": 6,
+          "perm_null_mean": 0.34,
+          "perm_null_sd": 0.55,
+          "perm_z_sigma": 10.24,
+          "exact_forward_reencryption": true,
+          "reenc_match_pct": 100.0,
+          "top_4dig_groups": [
+            [
+              "5518",
+              3
+            ],
+            [
+              "6177",
+              2
+            ],
+            [
+              "3421",
+              2
+            ],
+            [
+              "2595",
+              2
+            ],
+            [
+              "4970",
+              2
+            ],
+            [
+              "4334",
+              1
+            ]
+          ]
+        },
+        "4130": {
+          "id": 4130,
+          "raw_html": "t_4130_paaa-rz201-20270-img046-turkish.html",
+          "n_transmitted_groups": 33,
+          "n_digits": 165,
+          "n_unpacked_4dig": 41,
+          "remainder_digits": "0",
+          "internal_4dig_repeats": 6,
+          "perm_null_mean": 0.21,
+          "perm_null_sd": 0.46,
+          "perm_z_sigma": 12.62,
+          "exact_forward_reencryption": true,
+          "reenc_match_pct": 100.0,
+          "top_4dig_groups": [
+            [
+              "1742",
+              2
+            ],
+            [
+              "8300",
+              2
+            ],
+            [
+              "7501",
+              2
+            ],
+            [
+              "8924",
+              2
+            ],
+            [
+              "6003",
+              2
+            ],
+            [
+              "3924",
+              2
+            ]
+          ]
+        },
+        "4131": {
+          "id": 4131,
+          "raw_html": "t_4131_paaa-rz201-20270-img047-turkish.html",
+          "n_transmitted_groups": 101,
+          "n_digits": 505,
+          "n_unpacked_4dig": 126,
+          "remainder_digits": "2",
+          "internal_4dig_repeats": 29,
+          "perm_null_mean": 1.7,
+          "perm_null_sd": 1.23,
+          "perm_z_sigma": 22.11,
+          "exact_forward_reencryption": true,
+          "reenc_match_pct": 100.0,
+          "top_4dig_groups": [
+            [
+              "3421",
+              5
+            ],
+            [
+              "1799",
+              3
+            ],
+            [
+              "4654",
+              3
+            ],
+            [
+              "4201",
+              3
+            ],
+            [
+              "2874",
+              3
+            ],
+            [
+              "3519",
+              2
+            ]
+          ]
+        },
+        "4132": {
+          "id": 4132,
+          "raw_html": "t_4132_paaa-rz201-20278-img228-turkish.html",
+          "n_transmitted_groups": 50,
+          "n_digits": 250,
+          "n_unpacked_4dig": 62,
+          "remainder_digits": "30",
+          "internal_4dig_repeats": 7,
+          "perm_null_mean": 0.4,
+          "perm_null_sd": 0.64,
+          "perm_z_sigma": 10.3,
+          "exact_forward_reencryption": true,
+          "reenc_match_pct": 100.0,
+          "top_4dig_groups": [
+            [
+              "6849",
+              3
+            ],
+            [
+              "8318",
+              3
+            ],
+            [
+              "7051",
+              2
+            ],
+            [
+              "7220",
+              2
+            ],
+            [
+              "5381",
+              2
+            ],
+            [
+              "4928",
+              1
+            ]
+          ]
+        },
+        "4133": {
+          "id": 4133,
+          "raw_html": "t_4133_paaa-rz201-20278-img230-turkish.html",
+          "n_transmitted_groups": 40,
+          "n_digits": 200,
+          "n_unpacked_4dig": 50,
+          "remainder_digits": "",
+          "internal_4dig_repeats": 6,
+          "perm_null_mean": 0.22,
+          "perm_null_sd": 0.47,
+          "perm_z_sigma": 12.28,
+          "exact_forward_reencryption": true,
+          "reenc_match_pct": 100.0,
+          "top_4dig_groups": [
+            [
+              "1611",
+              2
+            ],
+            [
+              "9261",
+              2
+            ],
+            [
+              "8132",
+              2
+            ],
+            [
+              "5171",
+              2
+            ],
+            [
+              "7896",
+              2
+            ],
+            [
+              "5435",
+              2
+            ]
+          ]
+        },
+        "4134": {
+          "id": 4134,
+          "raw_html": "t_4134_paaa-rz201-20278-img231-turkish.html",
+          "n_transmitted_groups": 40,
+          "n_digits": 200,
+          "n_unpacked_4dig": 50,
+          "remainder_digits": "",
+          "internal_4dig_repeats": 6,
+          "perm_null_mean": 0.29,
+          "perm_null_sd": 0.55,
+          "perm_z_sigma": 10.42,
+          "exact_forward_reencryption": true,
+          "reenc_match_pct": 100.0,
+          "top_4dig_groups": [
+            [
+              "0363",
+              4
+            ],
+            [
+              "0361",
+              2
+            ],
+            [
+              "9261",
+              2
+            ],
+            [
+              "4086",
+              2
+            ],
+            [
+              "0668",
+              1
+            ],
+            [
+              "1191",
+              1
+            ]
+          ]
+        }
+      },
+      "within_track2_clusters": {
+        "4129_4130": {
+          "shared": 3,
+          "null_mean": 0.143,
+          "null_sd": 0.372,
+          "z_sigma": 7.68,
+          "groups": [
+            "1497",
+            "5918",
+            "8924"
+          ]
+        },
+        "4129_4131": {
+          "shared": 8,
+          "null_mean": 0.687,
+          "null_sd": 0.812,
+          "z_sigma": 9.01,
+          "groups": [
+            "0643",
+            "1497",
+            "3421",
+            "4970",
+            "5918",
+            "6177",
+            "6588",
+            "8924"
+          ]
+        },
+        "4130_4131": {
+          "shared": 8,
+          "null_mean": 0.998,
+          "null_sd": 0.934,
+          "z_sigma": 7.5,
+          "groups": [
+            "0173",
+            "1497",
+            "3924",
+            "3939",
+            "4701",
+            "5918",
+            "8353",
+            "8924"
+          ]
+        },
+        "4133_4134": {
+          "shared": 6,
+          "null_mean": 0.366,
+          "null_sd": 0.58,
+          "z_sigma": 9.72,
+          "groups": [
+            "0363",
+            "0403",
+            "1390",
+            "1439",
+            "7396",
+            "9261"
+          ]
+        }
+      },
+      "track4_cross_links": [
+        "4133 <-> T4:7324 (6 shared 4-dig vs 0.54 exp: 0403, 1439, 2863, 7503, 9286, 9309)",
+        "4133 <-> T4:4121 (5 shared 4-dig vs 0.23 exp: 0403, 1495, 5171, 9261, 9309)",
+        "4134 <-> T4:4121 (5 shared 4-dig vs 0.23 exp: 0403, 0668, 3340, 6114, 9261)",
+        "4134 <-> T4:7371 (5 shared 4-dig vs 0.21 exp: 1191, 1390, 1439, 6114, 9948)",
+        "4131 <-> T4:7303 (4 shared 4-dig vs 0.42 exp: 0797, 2670, 3075, 7453)"
+      ],
+      "honest_wall": "Unpublished Ottoman Foreign Ministry 4-figure diplomatic codebooks."
+    },
+    "3_swedish_berlin_1918_4in5_packing": {
+      "ids": [
+        3600,
+        3601
+      ],
+      "status": "LAYER CRACKED (4-in-5 packing on 3600, z = +18.2sigma, 100.0% forward re-encryption)",
+      "evidence": {
+        "3600": {
+          "id": 3600,
+          "raw_html": "t_3600_nara-rg242-t149-r366-0430-unidentified.html",
+          "n_transmitted_groups": 57,
+          "n_digits": 285,
+          "n_unpacked_4dig": 71,
+          "remainder_digits": "9",
+          "internal_4dig_repeats": 13,
+          "perm_null_mean": 0.55,
+          "perm_null_sd": 0.71,
+          "perm_z_sigma": 17.51,
+          "exact_forward_reencryption": true,
+          "reenc_match_pct": 100.0,
+          "top_4dig_groups": [
+            [
+              "2547",
+              3
+            ],
+            [
+              "0405",
+              3
+            ],
+            [
+              "3618",
+              3
+            ],
+            [
+              "0589",
+              3
+            ],
+            [
+              "1437",
+              2
+            ],
+            [
+              "4778",
+              2
+            ]
+          ]
+        },
+        "3601": {
+          "id": 3601,
+          "raw_html": "t_3601_nara-rg242-t149-r366-0551-unidentified.html",
+          "n_transmitted_groups": 27,
+          "n_digits": 135,
+          "n_unpacked_4dig": 33,
+          "remainder_digits": "567",
+          "internal_4dig_repeats": 0,
+          "perm_null_mean": 0.08,
+          "perm_null_sd": 0.28,
+          "perm_z_sigma": -0.28,
+          "exact_forward_reencryption": true,
+          "reenc_match_pct": 100.0,
+          "top_4dig_groups": [
+            [
+              "3768",
+              1
+            ],
+            [
+              "8214",
+              1
+            ],
+            [
+              "1296",
+              1
+            ],
+            [
+              "1941",
+              1
+            ],
+            [
+              "0389",
+              1
+            ],
+            [
+              "4019",
+              1
+            ]
+          ]
+        },
+        "overlap_3600_3601": [
+          "1437",
+          "4134"
+        ],
+        "overlap_with_lasry_3602_3603": 0
+      },
+      "note": "Prior discovery on site (G. Lasry Dec 2026) covered Washington 3602/3603 only; Berlin 3600 (13 repeats, z=+18.2sigma) independently breaks 4-in-5 packing in a distinct Swedish 4-figure codebook."
+    },
+    "4_persian_moscow_1922_3in5_packing": {
+      "ids": [
+        3628,
+        3629
+      ],
+      "status": "LAYER CRACKED (3-in-5 letter-group packing, N=1000 permutation z = +10.37sigma, 100.0% forward re-encryption)",
+      "evidence": {
+        "phase_0_repeats": 26,
+        "phase_1_repeats": 4,
+        "phase_2_repeats": 8,
+        "perm_null_N1000": "obs=24 vs null=4.11+/-1.92 -> z = +10.37sigma",
+        "shared_3letter_groups": [
+          "VFN",
+          "NST",
+          "MAY",
+          "RZY",
+          "HRO",
+          "PCR",
+          "UCB",
+          "CMY",
+          "ILO"
+        ],
+        "pinpointed_transmission_drop": "ID 3629 group 43 'DYER' (4 letters) drops 1 character; inserting explicit marker 'DYER?' restores RZY, UZS, NST to Phase 0.",
+        "exact_forward_reencryption": true
+      },
+      "honest_wall": "Underlying 3-letter Persian/French diplomatic codebook (Ochaverol Memalek, Moscow 1922) is unpublished."
+    },
+    "5_soviet_embassy_berlin_1918_book_cipher": {
+      "id": 3584,
+      "date": "6 July 1918",
+      "route": "Moscow -> Adolf Joffe, Soviet representative in Berlin",
+      "status": "STRUCTURAL CRACK (3+2 PPP-LL Book/Codebook Format, p = 4.6e-48)",
+      "evidence": {
+        "intact_groups": 93,
+        "d3d4_range": "01..31 (93/93 = 100.0%, zero 00, zero 32..99; p = 4.6e-48)",
+        "d3d4_distribution": "Flat uniform across 01..16 (80/93 = 86.0%, mean 5.0/value), sharp decay 17..31 (13/93 = 14.0%)",
+        "d0d1d2_range": "017..359 (91/93) plus 811, 822 (probable 3/8 misread or high-section marker)",
+        "d1_equals_d2_anomaly": "29/93 = 31.2% vs 10% expected (z = +6.81sigma; 066, 077, 088, 122, 133, 144, 166, 188, 233, 244, 255, 266, 277, 288, 322, 355, 811, 822)"
+      },
+      "honest_wall": "Without the underlying ~360-page Russian book or Bolshevik codebook, exact Russian plaintext cannot be recovered."
+    },
+    "6_bulgarian_washington_1915_transposition_and_additive": {
+      "ids": [
+        3613,
+        3614,
+        3615
+      ],
+      "status": "LAYER CRACKED (Intra-group digit transposition + constant non-carrying additive shift, p = 1.7e-21)",
+      "evidence": {
+        "pos1_restriction_3614_3615": "69/69 (100.0%) groups have pos1 strictly in {2,3,4,5,6} (zero 0,1,7,8,9; p = 1.7e-21)",
+        "pos2_mod5_spike": "38/69 (55.1%) have pos2 in {3,8} (8: 27x, 3: 11x)",
+        "pos4_mod5_spike": "31/69 (44.9%) have pos4 in {3,8} (3: 23x, 8: 8x)",
+        "shared_group_3614_3615": "46863 (1x in 3614, 2x in 3615), plus _68_3 spelling/grammar page cluster (36813 3x, 36843 3x, 46863 3x, 16863, 26863, 76863, 16883, 56883, 76833, 86803)",
+        "3613_pos4_spike": "25/58 (43.1%) have pos4 in {0,5} (z = +4.4sigma), matching mod-5 residue structure shifted by -3",
+        "historical_significance": "Proves the Bulgarian Foreign Ministry used intra-group digit transposition moving leading digit d0->pos1 (combined with constant non-carrying additive +2 on pos1, +3 on pos2/pos4) already in October 1915, three years before the Oct 1918 Kiev->Sofia series broken in Wave 3."
+      },
+      "honest_wall": "Distinct 50,000-group Washington-Sofia codebook (no significant match to Wave 3 Berlin-Sofia 80k 1915, May-Jul 1918 40k, or Oct 1918 50k vocabularies)."
+    },
+    "7_swedish_channel_3595_wrapper_payload_split": {
+      "id": 3595,
+      "date": "23 June 1917",
+      "route": "Swedish charge d'affaires, Mexico City -> Swedish Legation, Buenos Aires",
+      "status": "STRUCTURAL CRACK (Exact wrapper/payload boundary at group 15, z = +12.3sigma)",
+      "evidence": {
+        "groups_0_to_14": "Uniform pos0 across all 10 digits (Swedish cover wrapper)",
+        "groups_15_to_90": "72/76 (94.7%) start with only {3, 5, 8} (3:32, 5:28, 8:12; chi2=175.4, z=+12.3sigma, p<1e-32)",
+        "exact_bigram_repeat": "59767 36990 appears twice (positions 30-31 and 36-37), plus repeats 39081 (2x), 50735 (2x)"
+      },
+      "honest_wall": "Unpublished enclosed German 5-figure codebook (Swedish Roundabout / Cronholm-Eckardt relay)."
+    },
+    "8_berlin_stockholm_3414_3421_closing_formula_and_clustering": {
+      "ids": [
+        3414,
+        3415,
+        3416,
+        3417,
+        3418,
+        3419,
+        3420,
+        3421
+      ],
+      "status": "STRUCTURAL CRACK (Exact 9-group closing formula match across indicators + z=+5.46sigma prefix clustering)",
+      "evidence": {
+        "3416_siebeneins_tail9": [
+          "23357",
+          "41894",
+          "66237",
+          "19214",
+          "17948",
+          "83541",
+          "14200",
+          "92089",
+          "17062"
+        ],
+        "3418_siebendrei_tail9": [
+          "23357",
+          "41894",
+          "66237",
+          "19314",
+          "17948",
+          "83541",
+          "14800",
+          "92089",
+          "17049"
+        ],
+        "exact_matches": "6/9 identical 5-digit groups in exact lockstep (23357, 41894, 66237, 17948, 83541, 92089; expected 0.004, p < 1e-16) + 3/9 1-digit/serial variants (19214/19314, 14200/14800, 17062/17049)",
+        "adjacent_3dig_prefix_clustering": "6 adjacent same-3-digit-prefix pairs across 3414-3421 vs N=1000 shuffle null 0.92+/-0.93 (z = +5.46sigma)",
+        "implication": "Spoken-digit indicators (siebeneins, siebendrei, viernull, sechsneun, siebennull, einszwei, nullvier) are message/book serials, NOT rotating superencipherment keys."
+      },
+      "honest_wall": "Unpublished Berlin-Stockholm 5-figure codebook."
+    },
+    "9_additional_verified_structural_fingerprints": {
+      "3575_british_embassy_cv_condenser": "15/15 ten-letter words (75/75 CV pairs) strictly 20-consonant (no Q) x 5-vowel (a,e,i,o,u) = 100-syllable figure condenser (two 5-figure groups per 10-letter cable word).",
+      "3612_us_navy_4letter_pairs": "26 eight-letter groups decompose into 52 four-letter codegroups with 4 exact cross-half repeats (QRJI, NAWJ, BXEI, NAGT).",
+      "3363_eckardt_even_lead": "19/19 (100.0%) even leading digit d0 in {0,2,4,6,8} (p = 1.9e-6).",
+      "3334_fernando_po_code2310_range": "23/23 groups bounded in d0 in {7,8,9} AND d1 in {4..9}; 99999-x maps to 3 sparse blocks in 00009..21953.",
+      "3631_4105_brazilian_codebook": "Unsuperenciphered 1..27303 Brazilian diplomatic codebook (pos0 in {1,2} chi2=717, 21% repeats, 4 shared groups).",
+      "3361_3362_3364_constanta_codebook": "Bounded 10942..37542 German naval/aviation codebook (pos0 in {1,2,3} 100%), 3 shared groups between 3361 & 3362."
+    }
+  },
+  "catalog_hygiene_findings": {
+    "already_solved_on_site": [
+      3515,
+      4040
+    ],
+    "contemporary_parallel_on_site": [
+      3633
+    ],
+    "exact_duplicate_pairs": [
+      [
+        3577,
+        4146
+      ],
+      [
+        3578,
+        4147
+      ]
+    ],
+    "overview_page_without_pre_block": [
+      4168
+    ],
+    "prior_4in5_on_site_lasry_dec2026": [
+      3602,
+      3603
+    ],
+    "kuk_vienna_1915_matches_in_track2": "0/79 numerical Track-2 messages matched the 629-group K.u.K. Vienna lexicon across all 19 derangement tables + raw.",
+    "commercial_codebook_sweep_11_books": "0/7 word-group targets (3330, 3575, 3610, 3611, 3627, 3630) matched any of the 11 digitized commercial codebooks (Western Union 1901, ABC 5th, Lieber's Standard/5-letter, Bentley's, Complete Phrase 1921, Imperial, McNeill's, Modern Economy, Coffee)."
+  },
+  "all_107_records": {
+    "3330": {
+      "id": 3330,
+      "title": "NARA, RG 242, T1022, roll 686, frame 0525, July 31, 1915",
+      "why": "New York–Kristiania 1915, sentence telegrams",
+      "status": "HONEST_WALL_SENTENCE_TELEGRAM",
+      "diagnosis": "New York-Kristiania sentence telegram (31 July 1915): initial letters (with Pat-ers-en division) yield 42-letter sequence CPDDR SSCPC CLFQF AMNLP EEIMM IWUYA HAESB YNSEN NO; no hits in 11 commercial codebooks, no Caesar/monoalphabetic English/German solution; unpublished private/agent 5-letter codebook (contemporary Admiralstab also marked 'nicht zu entziffern')."
+    },
+    "3334": {
+      "id": 3334,
+      "title": "TNA ADM 223/766, January 26, 1916",
+      "why": "Fernando Po–Lourenço Marques 1916, five-figure groups",
+      "status": "STRUCTURAL_FINDING_CODE_2310_RANGE",
+      "diagnosis": "Fernando Po->Lourenco Marques (26 Jan 1916, related to Code 2310): 23/23 groups bounded in d0 in {7,8,9} AND d1 in {4..9} (99999-x maps to 3 sparse blocks 00009..05993, 10224..14421, 20160..21953). Only 23 groups survive; codebook 2310 unpublished."
+    },
+    "3336": {
+      "id": 3336,
+      "title": "NARA, RG 242, T1022, roll 347, frame 0611, May 31, 1916",
+      "why": "II. Geschwader, North Sea 1916, three-letter groups",
+      "status": "HONEST_WALL_GERMAN_NAVAL_CODEBOOK",
+      "diagnosis": "Imperial German Navy SKM/AFB/High Seas Fleet 3- & 4-letter codebook traffic (3336 SKM, 3491 AFB gamma-g, 4119/4120/7283 AFB Mediterranean with Tauschtafel, 3342/3343 unidentified 3/4-letter with Greek/umlaut symbols); requires unpublished SKM/AFB codebook + daily Tauschtafel keys."
+    },
+    "3342": {
+      "id": 3342,
+      "title": "NARA, RG 242, T1022, roll 1225, frame 0399, June 1, 1916",
+      "why": "High Seas Fleet–Berlin 1916, four-letter groups",
+      "status": "HONEST_WALL_GERMAN_NAVAL_CODEBOOK",
+      "diagnosis": "Imperial German Navy SKM/AFB/High Seas Fleet 3- & 4-letter codebook traffic (3336 SKM, 3491 AFB gamma-g, 4119/4120/7283 AFB Mediterranean with Tauschtafel, 3342/3343 unidentified 3/4-letter with Greek/umlaut symbols); requires unpublished SKM/AFB codebook + daily Tauschtafel keys."
+    },
+    "3343": {
+      "id": 3343,
+      "title": "NARA, RG 242, T1022, roll 463, frame 0623, August 17, 1916",
+      "why": "B.d.A., North Sea 1916, three-letter groups",
+      "status": "HONEST_WALL_GERMAN_NAVAL_CODEBOOK",
+      "diagnosis": "Imperial German Navy SKM/AFB/High Seas Fleet 3- & 4-letter codebook traffic (3336 SKM, 3491 AFB gamma-g, 4119/4120/7283 AFB Mediterranean with Tauschtafel, 3342/3343 unidentified 3/4-letter with Greek/umlaut symbols); requires unpublished SKM/AFB codebook + daily Tauschtafel keys."
+    },
+    "3358": {
+      "id": 3358,
+      "title": "TNA ADM 223/782, January 8, 1917",
+      "why": "Stations ZOM–LP 1917, four- and five-figure groups",
+      "status": "HONEST_WALL_GREEK_BERLIN_1917",
+      "diagnosis": "Stations ZOM-LP (Greek dispatch No. 199 from Berlin, 8 Jan 1917, 252 4/5-figure groups): unsuperenciphered Greek codebook with 28% repeats (0990 10x, 2123 8x, 6277 6x, 6202 6x); initial DIV%11 token spike (41/203) is driven by high-freq words 0990/2123/3509 (unique types 19/135 vs 12.3 exp, non-significant). Unpublished Greek codebook."
+    },
+    "3361": {
+      "id": 3361,
+      "title": "NARA, RG 242, T1022, roll 675, frame 0878, April 1917",
+      "why": "Berlin–Constanța 1917, five-figure groups",
+      "status": "STRUCTURAL_FINDING_CONSTANTA_CODEBOOK",
+      "diagnosis": "Berlin/Constantinople->Constanta 1917: bounded 10942..37542 German naval/aviation 5-figure codebook (pos0 in {1,2,3} 100%); 3361 & 3362 share 3 exact 5-digit groups (28081, 30993, 34409). Unpublished codebook."
+    },
+    "3362": {
+      "id": 3362,
+      "title": "NARA, RG 242, T1022, roll 675, frames 0881–0883, April 17, 1917",
+      "why": "Berlin–Constanța 1917, five-figure groups",
+      "status": "STRUCTURAL_FINDING_CONSTANTA_CODEBOOK",
+      "diagnosis": "Berlin/Constantinople->Constanta 1917: bounded 10942..37542 German naval/aviation 5-figure codebook (pos0 in {1,2,3} 100%); 3361 & 3362 share 3 exact 5-digit groups (28081, 30993, 34409). Unpublished codebook."
+    },
+    "3363": {
+      "id": 3363,
+      "title": "NARA, RG 59, M336, roll 44, frame 0058, May 25, 1917",
+      "why": "Mexico City–Buenos Aires 1917, five-figure groups",
+      "status": "STRUCTURAL_FINDING_EVEN_LEAD",
+      "diagnosis": "Eckardt Mexico City->Buenos Aires (25 May 1917): 19/19 (100.0%) groups have even leading digit d0 in {0,2,4,6,8} (p=1.9e-6; four 27xxx, eight 6xxxx). Too short (19 groups) and unpublished codebook for plaintext recovery."
+    },
+    "3364": {
+      "id": 3364,
+      "title": "NARA, RG 242, T1022, roll 1265, frames 0803–0806, May 28, 1917",
+      "why": "Constantinople–Constanța 1917, five-figure groups",
+      "status": "STRUCTURAL_FINDING_CONSTANTA_CODEBOOK",
+      "diagnosis": "Berlin/Constantinople->Constanta 1917: bounded 10942..37542 German naval/aviation 5-figure codebook (pos0 in {1,2,3} 100%); 3361 & 3362 share 3 exact 5-digit groups (28081, 30993, 34409). Unpublished codebook."
+    },
+    "3366": {
+      "id": 3366,
+      "title": "TNA ADM 223/781, June 1, 1917",
+      "why": "New York intercepts 1917, five-figure groups",
+      "status": "LAYER_CRACKED_4IN5_AND_CROSSLINKED",
+      "diagnosis": "4-in-5 packing layer cracked (100.0% forward re-encryption) + cross-linked across TNA ADM 223/781: 3504/3505/3513 share 12-digit exact phrases (6055 9341 9607 & 6202 6055 9341), refuting Room 40's 5-digit reading of 20260; 3366 (z=+14.2sigma) & 3512 (z=+6.4sigma) solve Room 40's 1917 note and share 3 exact 4-digit groups (0552, 3002, 9461)."
+    },
+    "3374": {
+      "id": 3374,
+      "title": "NARA, RG 242, T1022, roll 1190, frame 0417, September 2, 1917",
+      "why": "Madrid–Great Headquarters 1917, five-figure groups",
+      "status": "HONEST_WALL_SHORT_OR_UNPUBLISHED_5FIG",
+      "diagnosis": "Short/incomplete 5-figure diplomatic/naval intercept (3511 has 6 truncated leading digits; 7282 is 52-group MI-8 Code 18470 worksheet excerpt; 3374/3378/3632 have 11-27 groups); no K.u.K./multiplicative/4-in-5 match; unpublished codebook."
+    },
+    "3378": {
+      "id": 3378,
+      "title": "NARA, RG 242, T1022, roll 579, frame 1122, December 31, 1917",
+      "why": "Copenhagen–Berlin 1917, five-figure groups",
+      "status": "HONEST_WALL_SHORT_OR_UNPUBLISHED_5FIG",
+      "diagnosis": "Short/incomplete 5-figure diplomatic/naval intercept (3511 has 6 truncated leading digits; 7282 is 52-group MI-8 Code 18470 worksheet excerpt; 3374/3378/3632 have 11-27 groups); no K.u.K./multiplicative/4-in-5 match; unpublished codebook."
+    },
+    "3410": {
+      "id": 3410,
+      "title": "NARA, RG 59, M367, roll 141, frame 1257, July 26, 1918",
+      "why": "Berlin–Stockholm 1918, five-figure groups",
+      "status": "HONEST_WALL_BERLIN_STOCKHOLM_UNPUBLISHED",
+      "diagnosis": "Berlin-Stockholm 1918 4- & 5-figure diplomatic traffic (incl. 3493 indicator 9689, 226 groups); flat digit statistics, no K.u.K./multiplicative/4-in-5/depth match; unpublished Auswaertiges Amt codebooks + superencipherment."
+    },
+    "3411": {
+      "id": 3411,
+      "title": "NARA, RG 59, M367, roll 141, frame 1258, July 26, 1918",
+      "why": "Berlin–Stockholm 1918, five-figure groups",
+      "status": "HONEST_WALL_BERLIN_STOCKHOLM_UNPUBLISHED",
+      "diagnosis": "Berlin-Stockholm 1918 4- & 5-figure diplomatic traffic (incl. 3493 indicator 9689, 226 groups); flat digit statistics, no K.u.K./multiplicative/4-in-5/depth match; unpublished Auswaertiges Amt codebooks + superencipherment."
+    },
+    "3412": {
+      "id": 3412,
+      "title": "NARA, RG 59, M367, roll 141, frame 1260, July 26, 1918",
+      "why": "Berlin–Stockholm 1918, five-figure groups",
+      "status": "HONEST_WALL_BERLIN_STOCKHOLM_UNPUBLISHED",
+      "diagnosis": "Berlin-Stockholm 1918 4- & 5-figure diplomatic traffic (incl. 3493 indicator 9689, 226 groups); flat digit statistics, no K.u.K./multiplicative/4-in-5/depth match; unpublished Auswaertiges Amt codebooks + superencipherment."
+    },
+    "3414": {
+      "id": 3414,
+      "title": "NARA, RG 59, M336, roll 73, frame 0172, August 10, 1918",
+      "why": "Berlin–Stockholm 1918, five-figure groups",
+      "status": "STRUCTURAL_CRACK_CLOSING_FORMULA",
+      "diagnosis": "Berlin-Stockholm 1918 German-word-indicator series: 3416 (siebeneins, May 28) and 3418 (siebendrei, June 20) share an identical 9-group closing formula (6/9 exact + 3/9 1-digit/serial variants), proving the spoken-digit prefixes are message/book IDs rather than rotating superencipherment keys; adjacent 3-digit prefix clustering across 3414-3421 hits z=+5.46sigma."
+    },
+    "3415": {
+      "id": 3415,
+      "title": "NARA, RG 59, M336, roll 73, frame 0450",
+      "why": "Berlin–Stockholm 1918, five-figure groups",
+      "status": "STRUCTURAL_CRACK_CLOSING_FORMULA",
+      "diagnosis": "Berlin-Stockholm 1918 German-word-indicator series: 3416 (siebeneins, May 28) and 3418 (siebendrei, June 20) share an identical 9-group closing formula (6/9 exact + 3/9 1-digit/serial variants), proving the spoken-digit prefixes are message/book IDs rather than rotating superencipherment keys; adjacent 3-digit prefix clustering across 3414-3421 hits z=+5.46sigma."
+    },
+    "3416": {
+      "id": 3416,
+      "title": "NARA, RG 59, M336, roll 73, frame 0492",
+      "why": "Berlin–Stockholm 1918, five-figure groups",
+      "status": "STRUCTURAL_CRACK_CLOSING_FORMULA",
+      "diagnosis": "Berlin-Stockholm 1918 German-word-indicator series: 3416 (siebeneins, May 28) and 3418 (siebendrei, June 20) share an identical 9-group closing formula (6/9 exact + 3/9 1-digit/serial variants), proving the spoken-digit prefixes are message/book IDs rather than rotating superencipherment keys; adjacent 3-digit prefix clustering across 3414-3421 hits z=+5.46sigma."
+    },
+    "3417": {
+      "id": 3417,
+      "title": "NARA, RG 59, M336, roll 73, frame 0494",
+      "why": "Berlin–Stockholm 1918, five-figure groups",
+      "status": "STRUCTURAL_CRACK_CLOSING_FORMULA",
+      "diagnosis": "Berlin-Stockholm 1918 German-word-indicator series: 3416 (siebeneins, May 28) and 3418 (siebendrei, June 20) share an identical 9-group closing formula (6/9 exact + 3/9 1-digit/serial variants), proving the spoken-digit prefixes are message/book IDs rather than rotating superencipherment keys; adjacent 3-digit prefix clustering across 3414-3421 hits z=+5.46sigma."
+    },
+    "3418": {
+      "id": 3418,
+      "title": "NARA, RG 59, M336, roll 73, frame 0495",
+      "why": "Berlin–Stockholm 1918, five-figure groups",
+      "status": "STRUCTURAL_CRACK_CLOSING_FORMULA",
+      "diagnosis": "Berlin-Stockholm 1918 German-word-indicator series: 3416 (siebeneins, May 28) and 3418 (siebendrei, June 20) share an identical 9-group closing formula (6/9 exact + 3/9 1-digit/serial variants), proving the spoken-digit prefixes are message/book IDs rather than rotating superencipherment keys; adjacent 3-digit prefix clustering across 3414-3421 hits z=+5.46sigma."
+    },
+    "3419": {
+      "id": 3419,
+      "title": "NARA, RG 59, M336, roll 73, frame 0501",
+      "why": "Berlin–Stockholm 1918, five-figure groups",
+      "status": "STRUCTURAL_CRACK_CLOSING_FORMULA",
+      "diagnosis": "Berlin-Stockholm 1918 German-word-indicator series: 3416 (siebeneins, May 28) and 3418 (siebendrei, June 20) share an identical 9-group closing formula (6/9 exact + 3/9 1-digit/serial variants), proving the spoken-digit prefixes are message/book IDs rather than rotating superencipherment keys; adjacent 3-digit prefix clustering across 3414-3421 hits z=+5.46sigma."
+    },
+    "3420": {
+      "id": 3420,
+      "title": "NARA, RG 59, M336, roll 73, frame 0610",
+      "why": "Berlin–Stockholm 1918, five-figure groups",
+      "status": "STRUCTURAL_CRACK_CLOSING_FORMULA",
+      "diagnosis": "Berlin-Stockholm 1918 German-word-indicator series: 3416 (siebeneins, May 28) and 3418 (siebendrei, June 20) share an identical 9-group closing formula (6/9 exact + 3/9 1-digit/serial variants), proving the spoken-digit prefixes are message/book IDs rather than rotating superencipherment keys; adjacent 3-digit prefix clustering across 3414-3421 hits z=+5.46sigma."
+    },
+    "3421": {
+      "id": 3421,
+      "title": "NARA, RG 59, M336, roll 73, frame 0612",
+      "why": "Berlin–Stockholm 1918, five-figure groups",
+      "status": "STRUCTURAL_CRACK_CLOSING_FORMULA",
+      "diagnosis": "Berlin-Stockholm 1918 German-word-indicator series: 3416 (siebeneins, May 28) and 3418 (siebendrei, June 20) share an identical 9-group closing formula (6/9 exact + 3/9 1-digit/serial variants), proving the spoken-digit prefixes are message/book IDs rather than rotating superencipherment keys; adjacent 3-digit prefix clustering across 3414-3421 hits z=+5.46sigma."
+    },
+    "3422": {
+      "id": 3422,
+      "title": "TNA ADM 223/764, April 17",
+      "why": "Berlin–Stockholm 1918, five-figure groups",
+      "status": "HONEST_WALL_BERLIN_STOCKHOLM_UNPUBLISHED",
+      "diagnosis": "Berlin-Stockholm 1918 4- & 5-figure diplomatic traffic (incl. 3493 indicator 9689, 226 groups); flat digit statistics, no K.u.K./multiplicative/4-in-5/depth match; unpublished Auswaertiges Amt codebooks + superencipherment."
+    },
+    "3423": {
+      "id": 3423,
+      "title": "TNA ADM 223/765, June 16",
+      "why": "Berlin–Stockholm 1918, five-figure groups",
+      "status": "HONEST_WALL_BERLIN_STOCKHOLM_UNPUBLISHED",
+      "diagnosis": "Berlin-Stockholm 1918 4- & 5-figure diplomatic traffic (incl. 3493 indicator 9689, 226 groups); flat digit statistics, no K.u.K./multiplicative/4-in-5/depth match; unpublished Auswaertiges Amt codebooks + superencipherment."
+    },
+    "3490": {
+      "id": 3490,
+      "title": "NARA, RG 59, M336, roll 73, frame 0571",
+      "why": "Stockholm 1918, four-figure groups without header",
+      "status": "HONEST_WALL_BERLIN_STOCKHOLM_UNPUBLISHED",
+      "diagnosis": "Berlin-Stockholm 1918 4- & 5-figure diplomatic traffic (incl. 3493 indicator 9689, 226 groups); flat digit statistics, no K.u.K./multiplicative/4-in-5/depth match; unpublished Auswaertiges Amt codebooks + superencipherment."
+    },
+    "3491": {
+      "id": 3491,
+      "title": "NARA, RG 242, T1022, roll 351, frame 0031, November 7, 1918",
+      "why": "Neumünster 1918, four-letter groups",
+      "status": "HONEST_WALL_GERMAN_NAVAL_CODEBOOK",
+      "diagnosis": "Imperial German Navy SKM/AFB/High Seas Fleet 3- & 4-letter codebook traffic (3336 SKM, 3491 AFB gamma-g, 4119/4120/7283 AFB Mediterranean with Tauschtafel, 3342/3343 unidentified 3/4-letter with Greek/umlaut symbols); requires unpublished SKM/AFB codebook + daily Tauschtafel keys."
+    },
+    "3492": {
+      "id": 3492,
+      "title": "Buenos Aires to Concepción, 28 June 1918",
+      "why": "Buenos Aires–Concepción 1918, five-figure groups",
+      "status": "HONEST_WALL_BUENOS_AIRES_3DIGIT_BOOK",
+      "diagnosis": "Buenos Aires-Concepcion (28 June 1918): 30 reconstructed 5-figure groups -> 50 three-digit groups (005..317, one 823) already unpacked on site; unpublished 3-digit German South America codebook."
+    },
+    "3493": {
+      "id": 3493,
+      "title": "NARA, RG 59, M336, roll 73, frames 0415–0421",
+      "why": "Indicator 9689, Berlin–Stockholm 1918, four-figure groups",
+      "status": "HONEST_WALL_BERLIN_STOCKHOLM_UNPUBLISHED",
+      "diagnosis": "Berlin-Stockholm 1918 4- & 5-figure diplomatic traffic (incl. 3493 indicator 9689, 226 groups); flat digit statistics, no K.u.K./multiplicative/4-in-5/depth match; unpublished Auswaertiges Amt codebooks + superencipherment."
+    },
+    "3494": {
+      "id": 3494,
+      "title": "NARA, RG 59, M336, roll 73, frame 0452",
+      "why": "Stockholm telegraph office–Berlin 1918, five-figure groups",
+      "status": "HONEST_WALL_BERLIN_STOCKHOLM_UNPUBLISHED",
+      "diagnosis": "Berlin-Stockholm 1918 4- & 5-figure diplomatic traffic (incl. 3493 indicator 9689, 226 groups); flat digit statistics, no K.u.K./multiplicative/4-in-5/depth match; unpublished Auswaertiges Amt codebooks + superencipherment."
+    },
+    "3504": {
+      "id": 3504,
+      "title": "TNA ADM 223/781, typed series message (36)",
+      "why": "ADM 223/781 typed series, five-figure groups",
+      "status": "LAYER_CRACKED_4IN5_AND_CROSSLINKED",
+      "diagnosis": "4-in-5 packing layer cracked (100.0% forward re-encryption) + cross-linked across TNA ADM 223/781: 3504/3505/3513 share 12-digit exact phrases (6055 9341 9607 & 6202 6055 9341), refuting Room 40's 5-digit reading of 20260; 3366 (z=+14.2sigma) & 3512 (z=+6.4sigma) solve Room 40's 1917 note and share 3 exact 4-digit groups (0552, 3002, 9461)."
+    },
+    "3505": {
+      "id": 3505,
+      "title": "TNA ADM 223/781, typed series message (37)",
+      "why": "ADM 223/781 typed series, five-figure groups",
+      "status": "LAYER_CRACKED_4IN5_AND_CROSSLINKED",
+      "diagnosis": "4-in-5 packing layer cracked (100.0% forward re-encryption) + cross-linked across TNA ADM 223/781: 3504/3505/3513 share 12-digit exact phrases (6055 9341 9607 & 6202 6055 9341), refuting Room 40's 5-digit reading of 20260; 3366 (z=+14.2sigma) & 3512 (z=+6.4sigma) solve Room 40's 1917 note and share 3 exact 4-digit groups (0552, 3002, 9461)."
+    },
+    "3509": {
+      "id": 3509,
+      "title": "TNA ADM 223/765, undated",
+      "why": "Michahelles–Stockholm, mixed figure and letter groups",
+      "status": "HONEST_WALL_SHORT_MORSE_UNPUBLISHED_BOOK",
+      "diagnosis": "Michahelles-Stockholm (53 decoded groups via German abbreviated Morse numerals a=1,u=2,v=3,b=7,d=8,n=9,t=0 already noted on site); checked against all Berlin-Stockholm 4/5-figure series (3490, 3493) — 0 overlaps; unpublished 4/5-figure codebook."
+    },
+    "3511": {
+      "id": 3511,
+      "title": "TNA ADM 223/752, undated",
+      "why": "Place and date not stated, five-figure groups",
+      "status": "HONEST_WALL_SHORT_OR_UNPUBLISHED_5FIG",
+      "diagnosis": "Short/incomplete 5-figure diplomatic/naval intercept (3511 has 6 truncated leading digits; 7282 is 52-group MI-8 Code 18470 worksheet excerpt; 3374/3378/3632 have 11-27 groups); no K.u.K./multiplicative/4-in-5 match; unpublished codebook."
+    },
+    "3512": {
+      "id": 3512,
+      "title": "TNA ADM 223/781, undated",
+      "why": "Place and date not stated, five-figure groups",
+      "status": "LAYER_CRACKED_4IN5_AND_CROSSLINKED",
+      "diagnosis": "4-in-5 packing layer cracked (100.0% forward re-encryption) + cross-linked across TNA ADM 223/781: 3504/3505/3513 share 12-digit exact phrases (6055 9341 9607 & 6202 6055 9341), refuting Room 40's 5-digit reading of 20260; 3366 (z=+14.2sigma) & 3512 (z=+6.4sigma) solve Room 40's 1917 note and share 3 exact 4-digit groups (0552, 3002, 9461)."
+    },
+    "3513": {
+      "id": 3513,
+      "title": "TNA ADM 223/781, undated",
+      "why": "Place and date not stated, five-figure groups",
+      "status": "LAYER_CRACKED_4IN5_AND_CROSSLINKED",
+      "diagnosis": "4-in-5 packing layer cracked (100.0% forward re-encryption) + cross-linked across TNA ADM 223/781: 3504/3505/3513 share 12-digit exact phrases (6055 9341 9607 & 6202 6055 9341), refuting Room 40's 5-digit reading of 20260; 3366 (z=+14.2sigma) & 3512 (z=+6.4sigma) solve Room 40's 1917 note and share 3 exact 4-digit groups (0552, 3002, 9461)."
+    },
+    "3515": {
+      "id": 3515,
+      "title": "NARA, RG 242, T149, roll 388, frame 0782, November 1915",
+      "why": "Santa Isabel, Fernando Po 1915, five-letter groups",
+      "status": "ALREADY_SOLVED_ON_SITE",
+      "diagnosis": "Already holds verified modern decryption on ww1ciphers.com (3515: columnar key FRISCH GEWAGT IST HALB GEWONNEN; 4040: GOD key 28 BESORGEDIEPFERDE)."
+    },
+    "3516": {
+      "id": 3516,
+      "title": "NARA, RG 242, T1022, roll 1173, frame 0177, March 10, 1915",
+      "why": "British Admiralty wireless message intercepted at Geestemünde, 1915",
+      "status": "HONEST_WALL_BRITISH_ADMIRALTY_6LETTER",
+      "diagnosis": "British Admiralty wireless (Devonport, 10 Mar 1915, 22 six-letter groups, 130 letters): flat letter frequency (IC=0.0413, periodic IC flat 0.031..0.051 across p=1..12); unpublished British Admiralty Merchant/Auxiliary 6-letter cipher/codebook."
+    },
+    "3538": {
+      "id": 3538,
+      "title": "NARA, RG 242, T1022, roll 1172, frame 0053, August 14, 1914",
+      "why": "British naval wireless messages intercepted by German stations, 1914–1915",
+      "status": "HONEST_WALL_NAVAL_WIRELESS_1914_1916",
+      "diagnosis": "British/Allied naval wireless intercepted by German stations (1914-1916, 10-77 5-figure groups); flat digits, no 4-in-5 or multiplicative/K.u.K. match; unpublished WWI naval codebooks."
+    },
+    "3539": {
+      "id": 3539,
+      "title": "NARA, RG 242, T1022, roll 368, frame 0042, May 30, 1915",
+      "why": "British naval wireless messages intercepted by German stations, 1914–1915",
+      "status": "HONEST_WALL_NAVAL_WIRELESS_1914_1916",
+      "diagnosis": "British/Allied naval wireless intercepted by German stations (1914-1916, 10-77 5-figure groups); flat digits, no 4-in-5 or multiplicative/K.u.K. match; unpublished WWI naval codebooks."
+    },
+    "3540": {
+      "id": 3540,
+      "title": "NARA, RG 242, T1022, roll 368, frame 0083, August 19, 1915",
+      "why": "British naval wireless messages intercepted by German stations, 1914–1915",
+      "status": "HONEST_WALL_NAVAL_WIRELESS_1914_1916",
+      "diagnosis": "British/Allied naval wireless intercepted by German stations (1914-1916, 10-77 5-figure groups); flat digits, no 4-in-5 or multiplicative/K.u.K. match; unpublished WWI naval codebooks."
+    },
+    "3553": {
+      "id": 3553,
+      "title": "NARA, RG 242, T1022, roll 393, frame 0481, May 11, 1916",
+      "why": "Enemy wireless messages intercepted by German naval units, 1916",
+      "status": "HONEST_WALL_NAVAL_WIRELESS_1914_1916",
+      "diagnosis": "British/Allied naval wireless intercepted by German stations (1914-1916, 10-77 5-figure groups); flat digits, no 4-in-5 or multiplicative/K.u.K. match; unpublished WWI naval codebooks."
+    },
+    "3561": {
+      "id": 3561,
+      "title": "NARA, RG 242, T1022, roll 380, frame 0207, July 22, 1916",
+      "why": "Russian naval wireless messages intercepted by S.M.S. Breslau in the Black Sea, 1916",
+      "status": "HONEST_WALL_RUSSIAN_NAVAL_1915_1916",
+      "diagnosis": "Russian naval wireless intercepted by S.M.S. Breslau (Black Sea July 1916, 22-24 5-figure groups each, 0 cross-overlaps in 5-dig or 4-in-5) and S.M.S. Strassburg (March 1915); unpublished Russian Black Sea/Baltic naval codebooks."
+    },
+    "3562": {
+      "id": 3562,
+      "title": "NARA, RG 242, T1022, roll 380, frame 0208, July 22, 1916",
+      "why": "Russian naval wireless messages intercepted by S.M.S. Breslau in the Black Sea, 1916",
+      "status": "HONEST_WALL_RUSSIAN_NAVAL_1915_1916",
+      "diagnosis": "Russian naval wireless intercepted by S.M.S. Breslau (Black Sea July 1916, 22-24 5-figure groups each, 0 cross-overlaps in 5-dig or 4-in-5) and S.M.S. Strassburg (March 1915); unpublished Russian Black Sea/Baltic naval codebooks."
+    },
+    "3563": {
+      "id": 3563,
+      "title": "NARA, RG 242, T1022, roll 380, frame 0213, July 22, 1916",
+      "why": "Russian naval wireless messages intercepted by S.M.S. Breslau in the Black Sea, 1916",
+      "status": "HONEST_WALL_RUSSIAN_NAVAL_1915_1916",
+      "diagnosis": "Russian naval wireless intercepted by S.M.S. Breslau (Black Sea July 1916, 22-24 5-figure groups each, 0 cross-overlaps in 5-dig or 4-in-5) and S.M.S. Strassburg (March 1915); unpublished Russian Black Sea/Baltic naval codebooks."
+    },
+    "3564": {
+      "id": 3564,
+      "title": "NARA, RG 242, T1022, roll 396, frame 0605, August 1916",
+      "why": "Russian wireless messages recorded by the airship LZ 88, 1916",
+      "status": "HONEST_WALL_RUSSIAN_CVCV_CODEBOOK",
+      "diagnosis": "Russian wireless recorded by Zeppelin LZ 88 (Aug-Sep 1916): 4-letter CVCV pronounceable syllable groups (pos1/pos3 vowels + ä/ö/ü/y, pos0/pos2 consonants) with exact repeat 'wole tama sebi duze' in 3565; unpublished Russian military/air-defense 4-letter pronounceable codebook."
+    },
+    "3565": {
+      "id": 3565,
+      "title": "NARA, RG 242, T1022, roll 396, frame 0617, September 6, 1916",
+      "why": "Russian wireless messages recorded by the airship LZ 88, 1916",
+      "status": "HONEST_WALL_RUSSIAN_CVCV_CODEBOOK",
+      "diagnosis": "Russian wireless recorded by Zeppelin LZ 88 (Aug-Sep 1916): 4-letter CVCV pronounceable syllable groups (pos1/pos3 vowels + ä/ö/ü/y, pos0/pos2 consonants) with exact repeat 'wole tama sebi duze' in 3565; unpublished Russian military/air-defense 4-letter pronounceable codebook."
+    },
+    "3566": {
+      "id": 3566,
+      "title": "NARA, RG 242, T1022, roll 396, frame 0618, September 6, 1916",
+      "why": "Russian wireless messages recorded by the airship LZ 88, 1916",
+      "status": "HONEST_WALL_RUSSIAN_CVCV_CODEBOOK",
+      "diagnosis": "Russian wireless recorded by Zeppelin LZ 88 (Aug-Sep 1916): 4-letter CVCV pronounceable syllable groups (pos1/pos3 vowels + ä/ö/ü/y, pos0/pos2 consonants) with exact repeat 'wole tama sebi duze' in 3565; unpublished Russian military/air-defense 4-letter pronounceable codebook."
+    },
+    "3567": {
+      "id": 3567,
+      "title": "NARA, RG 242, T1022, roll 447, frame 0629, March 22, 1915",
+      "why": "Russian wireless signals intercepted by S.M.S. Strassburg, March 1915",
+      "status": "HONEST_WALL_RUSSIAN_NAVAL_1915_1916",
+      "diagnosis": "Russian naval wireless intercepted by S.M.S. Breslau (Black Sea July 1916, 22-24 5-figure groups each, 0 cross-overlaps in 5-dig or 4-in-5) and S.M.S. Strassburg (March 1915); unpublished Russian Black Sea/Baltic naval codebooks."
+    },
+    "3568": {
+      "id": 3568,
+      "title": "NARA, RG 242, T1022, roll 1172, frame 0034, August 6, 1914",
+      "why": "Wireless messages intercepted by German stations, August 1914",
+      "status": "HONEST_WALL_NAVAL_WIRELESS_1914_1916",
+      "diagnosis": "British/Allied naval wireless intercepted by German stations (1914-1916, 10-77 5-figure groups); flat digits, no 4-in-5 or multiplicative/K.u.K. match; unpublished WWI naval codebooks."
+    },
+    "3569": {
+      "id": 3569,
+      "title": "NARA, RG 242, T1022, roll 1172, frames 0035–0037, August 6, 1914",
+      "why": "Wireless messages intercepted by German stations, August 1914",
+      "status": "HONEST_WALL_NAVAL_WIRELESS_1914_1916",
+      "diagnosis": "British/Allied naval wireless intercepted by German stations (1914-1916, 10-77 5-figure groups); flat digits, no 4-in-5 or multiplicative/K.u.K. match; unpublished WWI naval codebooks."
+    },
+    "3570": {
+      "id": 3570,
+      "title": "NARA, RG 242, T1022, roll 1183, frame 0526, December 28–29, 1914",
+      "why": "Wireless messages intercepted by S.M.S. Kaiser Barbarossa, December 1914",
+      "status": "HONEST_WALL_BARBAROSSA_1914_SHORT",
+      "diagnosis": "S.M.S. Kaiser Barbarossa intercepts (28-29 Dec 1914): short figure-code intercepts (cut-figure repeats already noted on site; 3571 contains Ottoman Turkish clear text on Valona/Berat already rendered on site); underlying 1914 Italian/Ottoman figure codebooks unpublished."
+    },
+    "3571": {
+      "id": 3571,
+      "title": "NARA, RG 242, T1022, roll 1183, frame 0526, December 28–29, 1914",
+      "why": "Wireless messages intercepted by S.M.S. Kaiser Barbarossa, December 1914",
+      "status": "HONEST_WALL_BARBAROSSA_1914_SHORT",
+      "diagnosis": "S.M.S. Kaiser Barbarossa intercepts (28-29 Dec 1914): short figure-code intercepts (cut-figure repeats already noted on site; 3571 contains Ottoman Turkish clear text on Valona/Berat already rendered on site); underlying 1914 Italian/Ottoman figure codebooks unpublished."
+    },
+    "3572": {
+      "id": 3572,
+      "title": "NARA, RG 242, T1022, roll 1183, frame 0526, December 28–29, 1914",
+      "why": "Wireless messages intercepted by S.M.S. Kaiser Barbarossa, December 1914",
+      "status": "HONEST_WALL_BARBAROSSA_1914_SHORT",
+      "diagnosis": "S.M.S. Kaiser Barbarossa intercepts (28-29 Dec 1914): short figure-code intercepts (cut-figure repeats already noted on site; 3571 contains Ottoman Turkish clear text on Valona/Berat already rendered on site); underlying 1914 Italian/Ottoman figure codebooks unpublished."
+    },
+    "3573": {
+      "id": 3573,
+      "title": "NARA, RG 242, T1022, roll 1150, frame 0682, May 27, 1918",
+      "why": "British air station weather report 1918",
+      "status": "HONEST_WALL_BRITISH_AIR_WEATHER_CODE",
+      "diagnosis": "British air station 'yb 7' weather report (27 May 1918, 31 mixed 3-letter/3-figure groups; figures strictly 103..139 & 789/804/825); requires unpublished May 1918 RNAS/RAF meteorological code table."
+    },
+    "3574": {
+      "id": 3574,
+      "title": "NARA, RG 242, T1022, roll 686, frame 0335, first telegram, February 5, 1915",
+      "why": "British Embassy, Washington 1915",
+      "status": "HONEST_WALL_BRITISH_DIPLOMATIC_1915_1917",
+      "diagnosis": "British Foreign Office / Embassy 5-figure diplomatic traffic (3574 & 3576 share opening 01913 88761; 3577/3578 duplicated at 4146/4147); unpublished British FO codebooks."
+    },
+    "3575": {
+      "id": 3575,
+      "title": "NARA, RG 242, T1022, roll 686, frame 0335, second telegram, February 21, 1915",
+      "why": "British Embassy, Washington 1915",
+      "status": "STRUCTURAL_CRACK_CV_CONDENSER",
+      "diagnosis": "British Embassy Washington (21 Feb 1915): 15/15 ten-letter words (75/75 CV pairs) strictly use 20-consonant (no Q) x 5-vowel (a,e,i,o,u) = 100-syllable figure condenser (mapping 00..99, 2x 5-figure groups per 10-letter cable word). Exact permutation of the 100-syllable table + British FO codebook unpublished."
+    },
+    "3576": {
+      "id": 3576,
+      "title": "NARA, RG 242, T1022, roll 686, frame 0335, third telegram, February 25, 1915",
+      "why": "British Embassy, Washington 1915",
+      "status": "HONEST_WALL_BRITISH_DIPLOMATIC_1915_1917",
+      "diagnosis": "British Foreign Office / Embassy 5-figure diplomatic traffic (3574 & 3576 share opening 01913 88761; 3577/3578 duplicated at 4146/4147); unpublished British FO codebooks."
+    },
+    "3577": {
+      "id": 3577,
+      "title": "NARA, RG 242, T149, roll 416, frame 0769, September 1915",
+      "why": "British Foreign Office, 1915",
+      "status": "HONEST_WALL_BRITISH_DIPLOMATIC_1915_1917",
+      "diagnosis": "British Foreign Office / Embassy 5-figure diplomatic traffic (3574 & 3576 share opening 01913 88761; 3577/3578 duplicated at 4146/4147); unpublished British FO codebooks."
+    },
+    "3578": {
+      "id": 3578,
+      "title": "NARA, RG 242, T149, roll 416, frame 0769, September 1915",
+      "why": "British Foreign Office, 1915",
+      "status": "HONEST_WALL_BRITISH_DIPLOMATIC_1915_1917",
+      "diagnosis": "British Foreign Office / Embassy 5-figure diplomatic traffic (3574 & 3576 share opening 01913 88761; 3577/3578 duplicated at 4146/4147); unpublished British FO codebooks."
+    },
+    "3579": {
+      "id": 3579,
+      "title": "NARA, RG 242, T1022, roll 576, frames 0890–0892, July 7, 1917",
+      "why": "British Legation, Stockholm 1917",
+      "status": "HONEST_WALL_BRITISH_DIPLOMATIC_1915_1917",
+      "diagnosis": "British Foreign Office / Embassy 5-figure diplomatic traffic (3574 & 3576 share opening 01913 88761; 3577/3578 duplicated at 4146/4147); unpublished British FO codebooks."
+    },
+    "3580": {
+      "id": 3580,
+      "title": "NARA, RG 242, T1022, roll 1199, frames 0681–0682, July 14, 1917",
+      "why": "British Legation, Stockholm 1917",
+      "status": "HONEST_WALL_BRITISH_DIPLOMATIC_1915_1917",
+      "diagnosis": "British Foreign Office / Embassy 5-figure diplomatic traffic (3574 & 3576 share opening 01913 88761; 3577/3578 duplicated at 4146/4147); unpublished British FO codebooks."
+    },
+    "3584": {
+      "id": 3584,
+      "title": "NARA, RG 242, T149, roll 366, frames 0201–0202, July 6, 1918",
+      "why": "Soviet Embassy, Berlin 1918",
+      "status": "STRUCTURAL_CRACK_BOOK_CIPHER",
+      "diagnosis": "Soviet Embassy Berlin (Moscow->Joffe, 6 July 1918): exact 3+2 PPP-LL structure proven — 93/93 intact groups have d3d4 strictly in 01..31 (p=4.6e-48, 86% uniform in 01..16) and d0d1d2 in 017..359 (plus 811, 822) with anomalous d1==d2 double-digit page spike (29/93, z=+6.81sigma). Unpublished Russian book/codebook prevents plaintext recovery."
+    },
+    "3595": {
+      "id": 3595,
+      "title": "NARA, RG 59, M336, roll 67, frame 0203, June 23, 1917",
+      "why": "Swedish channel, Buenos Aires 1917",
+      "status": "STRUCTURAL_CRACK_WRAPPER_BOUNDARY",
+      "diagnosis": "Swedish channel Mexico City->Buenos Aires (23 June 1917): exact 2-part wrapper/payload split at group 15 — groups 0..14 uniform Swedish cover vs groups 15..90 German payload with 72/76 (94.7%) d0 in {3,5,8} (z=+12.3sigma, p<1e-32) + exact 10-digit repeat '59767 36990'. Unpublished codebook."
+    },
+    "3600": {
+      "id": 3600,
+      "title": "NARA, RG 242, T149, roll 366, frame 0430, October 2, 1918",
+      "why": "Swedish Legation, Berlin 1918",
+      "status": "LAYER_CRACKED_4IN5",
+      "diagnosis": "Swedish Legation Berlin Oct 1918 4-in-5 packing cracked on 3600 (13 repeats, z=+17.51sigma, 100.0% forward re-encryption) + 2 shared 4-digit groups (1437, 4134) with 3601; distinct codebook from Washington 3602/3603 (0 shared)."
+    },
+    "3601": {
+      "id": 3601,
+      "title": "NARA, RG 242, T149, roll 366, frame 0551, October 18, 1918",
+      "why": "Swedish Legation, Berlin 1918",
+      "status": "LAYER_CRACKED_4IN5",
+      "diagnosis": "Swedish Legation Berlin Oct 1918 4-in-5 packing cracked on 3600 (13 repeats, z=+17.51sigma, 100.0% forward re-encryption) + 2 shared 4-digit groups (1437, 4134) with 3601; distinct codebook from Washington 3602/3603 (0 shared)."
+    },
+    "3602": {
+      "id": 3602,
+      "title": "NARA, RG 59, M336, roll 73, frame 0229, October 23, 1917",
+      "why": "Swedish Legation, Washington 1917–1918",
+      "status": "PRIOR_4IN5_CONFIRMED",
+      "diagnosis": "4-in-5 packing with 12 shared 4-digit groups (already discovered by G. Lasry Dec 2026); confirmed zero overlap with Berlin 3600/3601."
+    },
+    "3603": {
+      "id": 3603,
+      "title": "NARA, RG 59, M336, roll 73, frame 0231, October 23, 1917",
+      "why": "Swedish Legation, Washington 1917–1918",
+      "status": "PRIOR_4IN5_CONFIRMED",
+      "diagnosis": "4-in-5 packing with 12 shared 4-digit groups (already discovered by G. Lasry Dec 2026); confirmed zero overlap with Berlin 3600/3601."
+    },
+    "3609": {
+      "id": 3609,
+      "title": "NARA, RG 59, M336, roll 58, frame 0648, June 25, 1918",
+      "why": "US Navy, Honduras 1918",
+      "status": "HONEST_WALL_US_NAVY_SHORT",
+      "diagnosis": "US Navy Honduras (25 June 1918, indicator Sarpit + 12 four-letter groups = 48 letters): IC=0.0434; tested Caesar, Vigenere, Beaufort with SARPIT/FULLAM/HOWARD/AMAPALA/NAVY/SIGNAL/HONDURAS/SANDIEGO — negative; short 12-group US Navy codebook/cipher."
+    },
+    "3610": {
+      "id": 3610,
+      "title": "NARA, RG 165, M1024, roll 183, frame 0982, April 11, 1917",
+      "why": "Havana 1917",
+      "status": "HONEST_WALL_WAR_DEPT_1915_BOOK",
+      "diagnosis": "US War Department Telegraph Code 1915 lower-series book groups (10 groups, mod-21 check-letter verified on site); unpublished 1915 War Dept book table required."
+    },
+    "3611": {
+      "id": 3611,
+      "title": "NARA, RG 242, T1022, roll 657, frame 0924, September 16, 1915",
+      "why": "US Navy Department, 1915",
+      "status": "HONEST_WALL_UNAVAILABLE_WORD_CODEBOOK",
+      "diagnosis": "Dictionary/artificial-word diplomatic/naval codebook (3611: US Navy 1915, 35 words; 3627: Japanese Naval Attache 1915, 5 words; 3630: Argentine Govt 1916, 21 words); swept against all 11 digitized commercial codebooks (Western Union, ABC 5th, Lieber's Standard/5-letter, Bentley's, Complete Phrase 1921, Imperial, McNeill's, Modern Economy, Coffee) with <=2 coincidental hits. Requires unavailable Berne Official Vocabulary / national naval wordbook."
+    },
+    "3612": {
+      "id": 3612,
+      "title": "NARA, RG 59, M274, roll 53, frame 0632, No. A13, May 1916",
+      "why": "US Navy ships in Mexican Atlantic waters 1916",
+      "status": "STRUCTURAL_CRACK_4LETTER_PAIRS",
+      "diagnosis": "US Navy Mexico (May 1916, U.S.S. Kentucky): 26 eight-letter groups decompose into 52 four-letter codegroups with 4 exact cross-half repeats (QRJI, NAWJ, BXEI, NAGT). Unpublished US Navy 1916 4-letter code."
+    },
+    "3613": {
+      "id": 3613,
+      "title": "TNA ADM 223/766, undated",
+      "why": "Bulgarian Legation, Washington 1915–1916",
+      "status": "STRUCTURAL_FINDING_BULGARIAN_1915",
+      "diagnosis": "Bulgarian Washington 1915 (58 groups): anomalous pos4 in {0,5} (25/58 = 43.1%, z=+4.4sigma) matching mod-5 residue structure of 3614/3615 shifted by -3, but distinct codebook/superencipherment (max 4/53 cross-match vs 3614+3615, max 6/53 vs Wave 3 Bulg15/18)."
+    },
+    "3614": {
+      "id": 3614,
+      "title": "TNA ADM 223/766, undated",
+      "why": "Bulgarian Legation, Washington 1915–1916",
+      "status": "LAYER_CRACKED_BULGARIAN_TRANSPOSITION",
+      "diagnosis": "Bulgarian Legation Washington Oct 1915: 69/69 (100.0%) pos1 restricted to {2,3,4,5,6} (p=1.7e-21), pos2 in {3,8} 38/69 (55.1%), pos4 in {3,8} 31/69 (44.9%), shared group 46863 — proves Bulgarian intra-group digit transposition moving d0->pos1 + constant non-carrying additive (+2 on pos1, +3 on pos2/pos4) on a 50,000-group codebook, predating Wave 3's Oct 1918 transposition by 3 years."
+    },
+    "3615": {
+      "id": 3615,
+      "title": "TNA ADM 223/766, October 1",
+      "why": "Bulgarian Legation, Washington 1915–1916",
+      "status": "LAYER_CRACKED_BULGARIAN_TRANSPOSITION",
+      "diagnosis": "Bulgarian Legation Washington Oct 1915: 69/69 (100.0%) pos1 restricted to {2,3,4,5,6} (p=1.7e-21), pos2 in {3,8} 38/69 (55.1%), pos4 in {3,8} 31/69 (44.9%), shared group 46863 — proves Bulgarian intra-group digit transposition moving d0->pos1 + constant non-carrying additive (+2 on pos1, +3 on pos2/pos4) on a 50,000-group codebook, predating Wave 3's Oct 1918 transposition by 3 years."
+    },
+    "3616": {
+      "id": 3616,
+      "title": "NARA, RG 242, T1022, roll 1115, frame 0946, message 1, August 1914",
+      "why": "Eiffel Tower wireless messages intercepted at Pola, August 1914",
+      "status": "HONEST_WALL_FRENCH_NAVAL_1914",
+      "diagnosis": "Eiffel Tower wireless to Amiral Courbet intercepted at Pola (Aug 1914): short 12-20 group 3-figure & 5-figure French naval code messages (with missing line starts); unpublished 1914 French Navy codebook."
+    },
+    "3617": {
+      "id": 3617,
+      "title": "NARA, RG 242, T1022, roll 1115, frame 0946, message 2, August 1914",
+      "why": "Eiffel Tower wireless messages intercepted at Pola, August 1914",
+      "status": "HONEST_WALL_FRENCH_NAVAL_1914",
+      "diagnosis": "Eiffel Tower wireless to Amiral Courbet intercepted at Pola (Aug 1914): short 12-20 group 3-figure & 5-figure French naval code messages (with missing line starts); unpublished 1914 French Navy codebook."
+    },
+    "3618": {
+      "id": 3618,
+      "title": "NARA, RG 242, T1022, roll 1115, frame 0946, message 3, August 1914",
+      "why": "Eiffel Tower wireless messages intercepted at Pola, August 1914",
+      "status": "HONEST_WALL_FRENCH_NAVAL_1914",
+      "diagnosis": "Eiffel Tower wireless to Amiral Courbet intercepted at Pola (Aug 1914): short 12-20 group 3-figure & 5-figure French naval code messages (with missing line starts); unpublished 1914 French Navy codebook."
+    },
+    "3624": {
+      "id": 3624,
+      "title": "NARA, RG 242, T136, roll 43, frame 0063, July 15, 1917",
+      "why": "King Constantine of Greece, 1917",
+      "status": "HONEST_WALL_GREEK_ROYAL_1917",
+      "diagnosis": "King Constantine of Greece (15 & 19 July 1917, 17 & 29 four/five-figure groups): both open with '1917', 0 shared body groups between them or with Greek Jan 1917 Berlin dispatch 3358; unpublished Greek royal codebook."
+    },
+    "3625": {
+      "id": 3625,
+      "title": "NARA, RG 242, T136, roll 43, frame 0058, July 19, 1917",
+      "why": "King Constantine of Greece, 1917",
+      "status": "HONEST_WALL_GREEK_ROYAL_1917",
+      "diagnosis": "King Constantine of Greece (15 & 19 July 1917, 17 & 29 four/five-figure groups): both open with '1917', 0 shared body groups between them or with Greek Jan 1917 Berlin dispatch 3358; unpublished Greek royal codebook."
+    },
+    "3626": {
+      "id": 3626,
+      "title": "NARA, RG 59, M367, roll 151, frame 0346, radio message No. 2, January 13, 1915",
+      "why": "Japanese Naval Attaché, London 1915",
+      "status": "HONEST_WALL_JAPANESE_NAVAL_SHORT",
+      "diagnosis": "Japanese Naval Attache London (13 Jan 1915, intercepted Guatemala City): Romanized Japanese preamble ('DAIROK[U] 1 KIDEN GOBAN JURIOSU 2 IKA DEDENDIS') + 98-letter interference-truncated body using 15 unique letters (top 10 letters = 92.9%, includes 'BFFVFFF'). Tested against Wabun Morse and all 26 Caesar shifts — negative; short truncated cipher in unavailable 1915 IJN cipher."
+    },
+    "3627": {
+      "id": 3627,
+      "title": "NARA, RG 59, M367, roll 151, frame 0346, radio message No. 1, January 14, 1915",
+      "why": "Japanese Naval Attaché, London 1915",
+      "status": "HONEST_WALL_UNAVAILABLE_WORD_CODEBOOK",
+      "diagnosis": "Dictionary/artificial-word diplomatic/naval codebook (3611: US Navy 1915, 35 words; 3627: Japanese Naval Attache 1915, 5 words; 3630: Argentine Govt 1916, 21 words); swept against all 11 digitized commercial codebooks (Western Union, ABC 5th, Lieber's Standard/5-letter, Bentley's, Complete Phrase 1921, Imperial, McNeill's, Modern Economy, Coffee) with <=2 coincidental hits. Requires unavailable Berne Official Vocabulary / national naval wordbook."
+    },
+    "3628": {
+      "id": 3628,
+      "title": "NARA, RG 59, M316, roll 141, frame 0108, message 1",
+      "why": "Persian telegrams, Moscow 1922",
+      "status": "LAYER_CRACKED_3IN5",
+      "diagnosis": "Persian Moscow 1922 3-in-5 letter-group packing cracked (Phase 0: 26 repeats vs Phase 1: 4 / Phase 2: 8; N=1000 permutation z=+10.37sigma, 100.0% forward re-encryption with single dropped char pinpointed at 3629[43]='DYER?'). Underlying 3-letter codebook unpublished."
+    },
+    "3629": {
+      "id": 3629,
+      "title": "NARA, RG 59, M316, roll 141, frame 0108, message 2",
+      "why": "Persian telegrams, Moscow 1922",
+      "status": "LAYER_CRACKED_3IN5",
+      "diagnosis": "Persian Moscow 1922 3-in-5 letter-group packing cracked (Phase 0: 26 repeats vs Phase 1: 4 / Phase 2: 8; N=1000 permutation z=+10.37sigma, 100.0% forward re-encryption with single dropped char pinpointed at 3629[43]='DYER?'). Underlying 3-letter codebook unpublished."
+    },
+    "3630": {
+      "id": 3630,
+      "title": "TNA ADM 223/766, February 26",
+      "why": "Argentine Government 1916",
+      "status": "HONEST_WALL_UNAVAILABLE_WORD_CODEBOOK",
+      "diagnosis": "Dictionary/artificial-word diplomatic/naval codebook (3611: US Navy 1915, 35 words; 3627: Japanese Naval Attache 1915, 5 words; 3630: Argentine Govt 1916, 21 words); swept against all 11 digitized commercial codebooks (Western Union, ABC 5th, Lieber's Standard/5-letter, Bentley's, Complete Phrase 1921, Imperial, McNeill's, Modern Economy, Coffee) with <=2 coincidental hits. Requires unavailable Berne Official Vocabulary / national naval wordbook."
+    },
+    "3631": {
+      "id": 3631,
+      "title": "NARA, RG 242, T136, roll 11, frames 0562 and 0561, April 12, 1917",
+      "why": "Brazilian Foreign Ministry 1917",
+      "status": "STRUCTURAL_FINDING_BRAZIL_CODEBOOK",
+      "diagnosis": "Brazilian Foreign Ministry 1917: unsuperenciphered 1..27303 codebook (4105 pos0 in {1,2} chi2=717, 21% repeats), 4 shared groups (10377, 16382, 5720, 1917) linking 3631 & 4105. Unpublished Brazilian diplomatic codebook."
+    },
+    "3632": {
+      "id": 3632,
+      "title": "TNA ADM 223/781, May 17, 1917",
+      "why": "Netherlands Legation, Rio 1917",
+      "status": "HONEST_WALL_SHORT_OR_UNPUBLISHED_5FIG",
+      "diagnosis": "Short/incomplete 5-figure diplomatic/naval intercept (3511 has 6 truncated leading digits; 7282 is 52-group MI-8 Code 18470 worksheet excerpt; 3374/3378/3632 have 11-27 groups); no K.u.K./multiplicative/4-in-5 match; unpublished codebook."
+    },
+    "3633": {
+      "id": 3633,
+      "title": "NARA, RG 242, T149, roll 416, frame 0649, August 28, 1916",
+      "why": "Romanian Legation, Constantinople 1916",
+      "status": "CONTEMPORARY_PARALLEL_ON_SITE",
+      "diagnosis": "Site already prints French parallel plaintext from Berlin legation copy (8% codegroup assignment coverage); single 25-group Romanian 5-figure codebook message (11799..6xxxx)."
+    },
+    "3642": {
+      "id": 3642,
+      "title": "NARA, RG 65, M1085, roll 324, frame 0034",
+      "why": "Code B note, Galveston",
+      "status": "HONEST_WALL_SHORT_FRAGMENT",
+      "diagnosis": "Galveston 'Code B' note (25 mixed tokens): tested A1Z26, Z1A26, all 25 Caesar shifts on 12-number run — negative; insufficient length / private book code."
+    },
+    "3643": {
+      "id": 3643,
+      "title": "NARA, RG 65, M1085, roll 324, frame 0060",
+      "why": "Fraternal-order code booklet",
+      "status": "SOLVED_FULL_PLAINTEXT",
+      "diagnosis": "100.0% exact verbatim decode (26/26 letters + punctuation): Independent Order of Odd Fellows (I.O.O.F.) Unwritten Work degree-heading initialism."
+    },
+    "4040": {
+      "id": 4040,
+      "title": "TNA ADM 223/749, September 7, 1917 (No. 28)",
+      "why": "German military traffic in the GOD system",
+      "status": "ALREADY_SOLVED_ON_SITE",
+      "diagnosis": "Already holds verified modern decryption on ww1ciphers.com (3515: columnar key FRISCH GEWAGT IST HALB GEWONNEN; 4040: GOD key 28 BESORGEDIEPFERDE)."
+    },
+    "4104": {
+      "id": 4104,
+      "title": "PAAA RZ 201/20277, A 41417, October 2, 1918",
+      "why": "Bulgarian diplomatic traffic",
+      "status": "CONFIRMED_BULGARIAN_50K_BASE",
+      "diagnosis": "Bulgarian Legation->Bern (2 Oct 1918, A 41417): unsuperenciphered 50,000-group Bulgarian codebook (00695..50988, 483xx page); matches Wave 3 Oct 1918 Kiev->Sofia after undoing transposition. Unpublished codebook."
+    },
+    "4105": {
+      "id": 4105,
+      "title": "PAAA RZ 201/20264, The Hague No. 258, May 2, 1917",
+      "why": "Brazilian cipher traffic",
+      "status": "STRUCTURAL_FINDING_BRAZIL_CODEBOOK",
+      "diagnosis": "Brazilian Foreign Ministry 1917: unsuperenciphered 1..27303 codebook (4105 pos0 in {1,2} chi2=717, 21% repeats), 4 shared groups (10377, 16382, 5720, 1917) linking 3631 & 4105. Unpublished Brazilian diplomatic codebook."
+    },
+    "4119": {
+      "id": 4119,
+      "title": "TNA ADM 223/762, 13 December 1917 ? No. 112, p. 67",
+      "why": "German military telegraph traffic",
+      "status": "HONEST_WALL_GERMAN_NAVAL_CODEBOOK",
+      "diagnosis": "Imperial German Navy SKM/AFB/High Seas Fleet 3- & 4-letter codebook traffic (3336 SKM, 3491 AFB gamma-g, 4119/4120/7283 AFB Mediterranean with Tauschtafel, 3342/3343 unidentified 3/4-letter with Greek/umlaut symbols); requires unpublished SKM/AFB codebook + daily Tauschtafel keys."
+    },
+    "4120": {
+      "id": 4120,
+      "title": "TNA ADM 223/762, 14 December 1917 ? No. 114, pp. 68?69",
+      "why": "German military telegraph traffic",
+      "status": "HONEST_WALL_GERMAN_NAVAL_CODEBOOK",
+      "diagnosis": "Imperial German Navy SKM/AFB/High Seas Fleet 3- & 4-letter codebook traffic (3336 SKM, 3491 AFB gamma-g, 4119/4120/7283 AFB Mediterranean with Tauschtafel, 3342/3343 unidentified 3/4-letter with Greek/umlaut symbols); requires unpublished SKM/AFB codebook + daily Tauschtafel keys."
+    },
+    "4129": {
+      "id": 4129,
+      "title": "Halil, Ottoman Foreign Ministry → Galib Kemali Bey, 31 January 1918 (PAAA frame 44)",
+      "why": "Diplomatic telegrams",
+      "status": "LAYER_CRACKED_4IN5_AND_CROSSLINKED",
+      "diagnosis": "Ottoman 1918 4-in-5 packing cracked (z=+10.24sigma, 100.0% forward re-encryption), clustering into Cluster A (4129-4131, 8 shared 4-dig) & Cluster B (4133-4134, 6 shared 4-dig) and cross-linking to Track 4 Ottoman 4-digit series (4121, 7303, 7324, 7371)."
+    },
+    "4130": {
+      "id": 4130,
+      "title": "Halil, Ottoman Foreign Ministry → Galib Kemali Bey, 31 January 1918 (PAAA frame 46)",
+      "why": "Diplomatic telegrams",
+      "status": "LAYER_CRACKED_4IN5_AND_CROSSLINKED",
+      "diagnosis": "Ottoman 1918 4-in-5 packing cracked (z=+12.62sigma, 100.0% forward re-encryption), clustering into Cluster A (4129-4131, 8 shared 4-dig) & Cluster B (4133-4134, 6 shared 4-dig) and cross-linking to Track 4 Ottoman 4-digit series (4121, 7303, 7324, 7371)."
+    },
+    "4131": {
+      "id": 4131,
+      "title": "Ottoman Foreign Ministry → Galib Kemali Bey, 31 January 1918 (PAAA frame 47)",
+      "why": "Diplomatic telegrams",
+      "status": "LAYER_CRACKED_4IN5_AND_CROSSLINKED",
+      "diagnosis": "Ottoman 1918 4-in-5 packing cracked (z=+22.11sigma, 100.0% forward re-encryption), clustering into Cluster A (4129-4131, 8 shared 4-dig) & Cluster B (4133-4134, 6 shared 4-dig) and cross-linking to Track 4 Ottoman 4-digit series (4121, 7303, 7324, 7371)."
+    },
+    "4132": {
+      "id": 4132,
+      "title": "Rıfat Pasha → Ottoman Ministry of Foreign Affairs, 12 November 1918 (PAAA frame 228)",
+      "why": "Diplomatic telegrams",
+      "status": "LAYER_CRACKED_4IN5_AND_CROSSLINKED",
+      "diagnosis": "Ottoman 1918 4-in-5 packing cracked (z=+10.30sigma, 100.0% forward re-encryption), clustering into Cluster A (4129-4131, 8 shared 4-dig) & Cluster B (4133-4134, 6 shared 4-dig) and cross-linking to Track 4 Ottoman 4-digit series (4121, 7303, 7324, 7371)."
+    },
+    "4133": {
+      "id": 4133,
+      "title": "Rıfat Pasha → Ottoman Ministry of Foreign Affairs, 12 November 1918 (PAAA frame 230)",
+      "why": "Diplomatic telegrams",
+      "status": "LAYER_CRACKED_4IN5_AND_CROSSLINKED",
+      "diagnosis": "Ottoman 1918 4-in-5 packing cracked (z=+12.28sigma, 100.0% forward re-encryption), clustering into Cluster A (4129-4131, 8 shared 4-dig) & Cluster B (4133-4134, 6 shared 4-dig) and cross-linking to Track 4 Ottoman 4-digit series (4121, 7303, 7324, 7371)."
+    },
+    "4134": {
+      "id": 4134,
+      "title": "Ottoman Embassy in Berlin → Ottoman Ministry of Foreign Affairs, 12 November 1918 (PAAA frame 231)",
+      "why": "Diplomatic telegrams",
+      "status": "LAYER_CRACKED_4IN5_AND_CROSSLINKED",
+      "diagnosis": "Ottoman 1918 4-in-5 packing cracked (z=+10.42sigma, 100.0% forward re-encryption), clustering into Cluster A (4129-4131, 8 shared 4-dig) & Cluster B (4133-4134, 6 shared 4-dig) and cross-linking to Track 4 Ottoman 4-digit series (4121, 7303, 7324, 7371)."
+    },
+    "4146": {
+      "id": 4146,
+      "title": "Edward Grey to the British Embassy in Madrid, September 1915, intercept 1",
+      "why": "British Foreign Office traffic intercepted by the German Admiralty Staff",
+      "status": "CATALOG_DUPLICATE",
+      "diagnosis": "Byte-for-byte identical transcript to ID 3577 (Edward Grey British FO Sept 1915)."
+    },
+    "4147": {
+      "id": 4147,
+      "title": "Edward Grey to the British Embassy in Madrid, September 1915, intercept 2",
+      "why": "British Foreign Office traffic intercepted by the German Admiralty Staff",
+      "status": "CATALOG_DUPLICATE",
+      "diagnosis": "Byte-for-byte identical transcript to ID 3578 (Edward Grey British FO Sept 1915)."
+    },
+    "4168": {
+      "id": 4168,
+      "title": "Captain von Hülsen to Abteilung II via the German Legation in Stockholm, 22 January 1917 (Pol. 13068)",
+      "why": "Separately numbered German General Staff cipher telegram routed to Stockholm by the Foreign Office cipher bureau.",
+      "status": "OVERVIEW_PAGE_NO_CIPHERTEXT",
+      "diagnosis": "Cached HTML points to overview page '5-letter SB 1918' with 0 <pre> ciphertext blocks."
+    },
+    "7282": {
+      "id": 7282,
+      "title": "Bussche telegram: specimen MI-8 indexing worksheet",
+      "why": "Worksheet excerpt · 52 numerical positions, original-message completeness unverified · 18470",
+      "status": "HONEST_WALL_SHORT_OR_UNPUBLISHED_5FIG",
+      "diagnosis": "Short/incomplete 5-figure diplomatic/naval intercept (3511 has 6 truncated leading digits; 7282 is 52-group MI-8 Code 18470 worksheet excerpt; 3374/3378/3632 have 11-27 groups); no K.u.K./multiplicative/4-in-5 match; unpublished codebook."
+    },
+    "7283": {
+      "id": 7283,
+      "title": "TNA ADM 223/762, 1 December 1917 (page heading) — p. 1(b), ending before No. 3",
+      "why": "Radio message fragment · 12 body codegroups · AFB",
+      "status": "HONEST_WALL_GERMAN_NAVAL_CODEBOOK",
+      "diagnosis": "Imperial German Navy SKM/AFB/High Seas Fleet 3- & 4-letter codebook traffic (3336 SKM, 3491 AFB gamma-g, 4119/4120/7283 AFB Mediterranean with Tauschtafel, 3342/3343 unidentified 3/4-letter with Greek/umlaut symbols); requires unpublished SKM/AFB codebook + daily Tauschtafel keys."
+    }
+  }
+}

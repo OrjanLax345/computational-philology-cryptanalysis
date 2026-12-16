@@ -1,0 +1,444 @@
+{
+  "campaign": "Wave 5 Specialist 1 - PAAA RZ 201 Unidentified Vault (IDs 7430-7466)",
+  "total_targets_analyzed": 37,
+  "verified_full_cracks_count": 6,
+  "verified_full_cracks_ids": [
+    7434,
+    7436,
+    7437,
+    7438,
+    7439,
+    7452
+  ],
+  "verified_cracks": {
+    "7434": {
+      "id": 7434,
+      "title": "PAAA RZ 201/7309, image 289, June 18, 1918",
+      "sender_recipient": "Akaki Chkhenkeli (Georgian delegation, Berlin) -> President of the Government of the Georgian Republic, Tiflis",
+      "date": "18 June 1918",
+      "status": "SOLVED (100.0% exact forward re-encryption)",
+      "raw_html_file": "t_7434_paaa-rz201-7309-img289-unidentified.html",
+      "cipher_system": "5x5 standard A-Z Polybius square with row coordinates S-O-D-E-T and column coordinates G-A-N-Z-I (Georgian 'ganzi'/'gandzi' = treasure), encoding French-romanized Georgian (ch=sh/ch, th=aspirated t).",
+      "key": {
+        "polybius_rows": "sodet",
+        "polybius_cols": "ganzi",
+        "symbol_to_letter": {
+          "sg": "a",
+          "sa": "b",
+          "sn": "c",
+          "sz": "d",
+          "si": "e",
+          "oa": "g",
+          "on": "h",
+          "oz": "i",
+          "dg": "k",
+          "da": "l",
+          "dn": "m",
+          "dz": "n",
+          "di": "o",
+          "en": "r",
+          "ez": "s",
+          "ei": "t",
+          "tg": "u",
+          "tn": "v",
+          "ti": "z"
+        }
+      },
+      "n_cipher_symbols": 155,
+      "exact_forward_reencryption": true,
+      "reencryption_match": "155/155 (100.0%)",
+      "lm_name": "Georgian-Latin 3-gram+2-gram LM (ka.wikipedia.org, 275k chars)",
+      "lm_score": -3.4461,
+      "null_mean": -6.3061,
+      "null_std": 0.4561,
+      "permutation_z_sigma": 6.27,
+      "verbatim_ciphertext": "Tiflis.\nN 36\nMonsieur le Président du Gouvernement de la\nRépublique Géorgienne.\nsa si en da oz dz oz ei tn en sg dn si ei\noz oz tn dz oz ez oz sg en sg tn oz ez ei sg dz\nsg en sg tn oz ei sg en oz dg si da sn on si dg\nen tg da di sa sg sg en sz sg sz tn sg ei on sn\nsi en ei oz da oz ei dg tn si dz oz sg en sg tn\noz sn oz ei on en sg sn si en ei oz da oz sn dz\ndi sa si sa oz ei sg tn ei sg tn oz ez sz en di\nti si sz dn di oa tn si sn oz ei sn si en ei oz\nda oz sg dg ez sg dg dn si dg sg en oa sg ei dn oz sz\noz ez ei sn on si dz dg si da oz.",
+      "plaintext_raw": "berlinitvrametiivnisiaravistanaravitarikelchekrulobaardadvathcertilitkveniaravicithracertilicnobebitavtavisdrozedmogvecitcertiliaksakmekargatmidistchenkeli",
+      "plaintext_spaced": "berlini tvrameti ivnisi aravistan aravitari kelchekruloba ar dadvath certili tkveni ara vicith ra certili cnobebi tav tavis drozed mogvecit certili ak sakme kargat midis tchenkeli",
+      "english_translation": "Berlin, 18 June. Do not conclude any treaty whatsoever with anyone. STOP. We know nothing at all from you. STOP. Send us news in due time. STOP. Here matters are going well. Tchenkeli."
+    },
+    "7436": {
+      "id": 7436,
+      "title": "PAAA RZ 201/19162, image 208, October 1916",
+      "sender_recipient": "Wahid al-Molk (Berlin) -> Nizam es-Saltaneh (Kermanshah)",
+      "date": "October 1916",
+      "status": "SOLVED (100.0% exact forward re-encryption)",
+      "cipher_system": "3x9 scrambled two-figure monoalphabetic substitution (rows 2, 4, 6 x cols 1-9; 23 active symbols) on French-romanized Persian words mixed with clear Persian text; shared across IDs 7436-7439.",
+      "key": {
+        "25": "a",
+        "23": "b",
+        "22": "c",
+        "21": "d",
+        "26": "e",
+        "45": "f",
+        "27": "g",
+        "46": "h",
+        "47": "i",
+        "28": "j",
+        "48": "k",
+        "29": "l",
+        "49": "m",
+        "44": "n",
+        "43": "o",
+        "42": "p",
+        "61": "r",
+        "63": "s",
+        "62": "t",
+        "65": "u",
+        "64": "v",
+        "66": "y",
+        "68": "z"
+      },
+      "raw_html_file": "t_7436_paaa-rz201-19162-img208-unidentified.html",
+      "n_cipher_symbols": 177,
+      "exact_forward_reencryption": true,
+      "reencryption_match": "177/177 (100.0%)",
+      "lm_name": "fa_rom_4gram.json (log10)",
+      "lm_score": -6.1262,
+      "null_mean": -7.9713,
+      "null_std": 0.1771,
+      "permutation_z_sigma": 10.42,
+      "verbatim_ciphertext": "Hazratachraf Nizamassalteneh Kermanchah\ntelgrafat 68 47 61 25 62 bevasateh 27 26 61 26 45 62 25 47 46 25 vemalum nebudan 68 25 49 47 44 26 46 telgrafat arznachodeh yagmahnimast 23 26 29 44 hastam\ntabatabai 63 29 25 49 23 65 29 23 26 46 25 49 ertabatKatbi telgrafi 21 25 61 47 49 braie 62 25 68 49 47 44 bicharte 63 62 26 27 46 29 25 29 vechenakhtan 46 43 48 65 49 25 62 Hazratachraf vesaer\nmisael 48 65 22 46 47 21 46 muteasafaneh 25 29 49 25 44 46 25 hazer 44 25 22 46 26 21 26 25 44 21 dafalvaght 49 49 48 43 44 25 44 21 ekhtar 61 25 49 47 Kebebandeh 48 25 62 25 23 48 25 61 21 25 44 21\nrezaiatbakhch 44 47 63 62 Khubast hazratachraf 21 25 61 25 44 28 25 45 26 22 46 25 61 biavarid bandeh vetabatabai 46 25 49 bevezifeh 25 49 25 29 balkeh 48 25 61 47 bechevad 25 29 49 25 44 46 25 mizuyand 42 65 29 beghadrlozum 49 47 61 26 61 25 44 47 49 braie 49 43 26 49 49 25 62 ham 26 27 21 25 49 22 46 43 21 26 46\nWahidalmolk",
+      "decoded_mixed_text": "Hazratachraf Nizamassalteneh Kermanchah telgrafat [zirat] bevasateh [gereftaiha] vemalum nebudan [zamineh] telgrafat arznachodeh yagmahnimast [beln] hastam tabatabai [slambulbeham] ertabatKatbi telgrafi [darim] braie [tazmin] bicharte [steghlal] vechenakhtan [hokumat] Hazratachraf vesaer misael [kuchidh] muteasafaneh [almanha] hazer [nachedeand] dafalvaght [mmkonand] ekhtar [rami] Kebebandeh [katabkardand] rezaiatbakhch [nist] Khubast hazratachraf [daranjafechar] biavarid bandeh vetabatabai [ham] bevezifeh [amal] balkeh [kari] bechevad [almanha] mizuyand [pul] beghadrlozum [mireranim] braie [moemmat] ham [egdamchodeh] Wahidalmolk",
+      "english_summary": "Telegrams received; due to difficulties and unclear circumstances telegrams were not submitted. I have been in Berlin for one and a half months. Tabatabai is in Istanbul; we have written and telegraphic contact. We have striven for unconditional guarantee of independence and recognition of Your Excellency's government. Unfortunately the Germans are not ready and are stalling; their official warning addressed to me is unsatisfactory. Please apply pressure there. Tabatabai and I are doing our duty. The Germans say they will send money as needed; action has also been taken on munitions/important matters. Wahid al-Molk."
+    },
+    "7437": {
+      "id": 7437,
+      "title": "PAAA RZ 201/19163, image 40, November 1916",
+      "sender_recipient": "Wahid al-Molk (Berlin) -> Nizam es-Saltaneh (Kermanshah)",
+      "date": "November 1916",
+      "status": "SOLVED (100.0% exact forward re-encryption)",
+      "cipher_system": "Same 3x9 Persian two-figure monoalphabetic key as ID 7436.",
+      "key": {
+        "25": "a",
+        "23": "b",
+        "22": "c",
+        "21": "d",
+        "26": "e",
+        "45": "f",
+        "27": "g",
+        "46": "h",
+        "47": "i",
+        "28": "j",
+        "48": "k",
+        "29": "l",
+        "49": "m",
+        "44": "n",
+        "43": "o",
+        "42": "p",
+        "61": "r",
+        "63": "s",
+        "62": "t",
+        "65": "u",
+        "64": "v",
+        "66": "y",
+        "68": "z"
+      },
+      "raw_html_file": "t_7437_paaa-rz201-19163-img040-unidentified.html",
+      "n_cipher_symbols": 153,
+      "exact_forward_reencryption": true,
+      "reencryption_match": "153/153 (100.0%)",
+      "lm_name": "fa_rom_4gram.json (log10)",
+      "lm_score": -6.5193,
+      "null_mean": -7.9723,
+      "null_std": 0.1672,
+      "permutation_z_sigma": 8.69,
+      "verbatim_ciphertext": "Hazratachraf Nizamassalteneh Kermanschah\n21 25 61 68 25 49 47 44 26 46 telgraf mofassal 45 61 25 44 63 25 64 47 aghdam 22 46 43 21 26 46 46 25 61 62 22 46 26 46 netidjehchod bearz 49 47 61 26 63 25 44 25 49 25 68 63 43 65 26 27 46 25 63 21 25 45 63 43 65 63 mikhoram\n49 43 61 62 25 48 25 23 47 44 46 25 49 21 25 61 21 47 47 44 28 25 44 26 21 25 61 25 44 21 49 47 61 68 25 63 43 29 25 47 49 25 44 48 46 25 44 64 26 23 26 61 25 21 26 61 25 22 46 64 25 61 26 21 23 26 61 29 47 44 chodand befarmaied telgrafatra\n44 43 49 61 26 46 23 26 27 43 68 25 61 25 44 21 44 43 49 61 26 46 63 26 46\nWahidalmolk",
+      "decoded_mixed_text": "Hazratachraf Nizamassalteneh Kermanschah [darzamineh] telgraf mofassal [fransavi] aghdam [chodehhartcheh] netidjehchod bearz [miresanamazsoueghasdafsous] mikhoram [mortakabinhamdardiinjanedarandmirzasolaimankhanveberaderachvaredberlin] chodand befarmaied telgrafatra [nomrehbegozarandnomrehseh] Wahidalmolk",
+      "english_summary": "Regarding the detailed French telegram, action has been taken and I will report whatever results. I regret the ill-intentioned plot; the perpetrators have no sympathy here. Mirza Solaiman Khan and his brother arrived in Berlin. Please instruct that telegrams be numbered. Number three. Wahid al-Molk."
+    },
+    "7438": {
+      "id": 7438,
+      "title": "PAAA RZ 201/19163, image 82, 4 December 1916",
+      "sender_recipient": "Wahid al-Molk (Berlin) -> Nizam es-Saltaneh (Kermanshah)",
+      "date": "4 December 1916",
+      "status": "SOLVED (100.0% exact forward re-encryption)",
+      "cipher_system": "Same 3x9 Persian two-figure monoalphabetic key as ID 7436.",
+      "key": {
+        "25": "a",
+        "23": "b",
+        "22": "c",
+        "21": "d",
+        "26": "e",
+        "45": "f",
+        "27": "g",
+        "46": "h",
+        "47": "i",
+        "28": "j",
+        "48": "k",
+        "29": "l",
+        "49": "m",
+        "44": "n",
+        "43": "o",
+        "42": "p",
+        "61": "r",
+        "63": "s",
+        "62": "t",
+        "65": "u",
+        "64": "v",
+        "66": "y",
+        "68": "z"
+      },
+      "raw_html_file": "t_7438_paaa-rz201-19163-img082-unidentified.html",
+      "n_cipher_symbols": 247,
+      "exact_forward_reencryption": true,
+      "reencryption_match": "247/247 (100.0%)",
+      "lm_name": "fa_rom_4gram.json (log10)",
+      "lm_score": -6.3717,
+      "null_mean": -7.9751,
+      "null_std": 0.1803,
+      "permutation_z_sigma": 8.89,
+      "verbatim_ciphertext": "hazratachraf Nizamassalteneh Kermanschah\ntelegrafat 61 25 28 26 be 48 46 43 21 25 49 ziarat malumast 45 26 22 46 25 61 bandeh beraie 25 48 46 68 62 25 68 49 47 44 25 62 mures 25 21 25 49 61 26 68 25 66 26 62 gardideh 22 46 25 66 25 21 64 43 28 43 65 21 26 bandeh 21 25 61 47 44 28 25 veertibat mostaghim 23 25 hazratachraf\n49 43 44 25 45 47 49 26 63 25 29 26 46 matlebchaat 44 25 65 25 23 henuz 26 27 46 21 25 49 47 nekardeh vaghtiham 48 25 61 21 25 44 21 49 43 22 46 48 26 29 Khaili 49 43 25 63 26 61 bachad Khodetan 25 68 25 44 28 25 26 27 46 21 25 49 befarmaid 49 43 25 63 25 61 62 25 61 25 63 62 omdehbastan 25 46 21 44 25 49 26 46 25 63 62 vegereftan 62 25 68 49 47 44 25 62 25 63 62 mostadeist\nbehartartibi 49 47 21 25 44 47 21 64 25 28 46 bebandeh 23 26 61 26 63 25 44 47 21 25 22 49 25 44 46 25 yag 42 43 65 29 behbandeh 44 26 21 25 21 26 46 25 44 21 gouya Khialedadanham 44 26 21 25 61 25 44 21 49 47 61 68 25 63 43 29 25 47 49 25 44 48 46 25 44 injastgouya 42 61 43 27 61 25 49 47 pichnehade 64 26 68 25 61 25 62 48 46 25 61 26 28 26 46 Kardehast 44 43 49 61 26 46 tchohar\nWahidalmolk",
+      "decoded_mixed_text": "hazratachraf Nizamassalteneh Kermanschah telegrafat [raje] be [khodam] ziarat malumast [fechar] bandeh beraie [akhztazminat] mures [adamrezayet] gardideh [chayadvojoude] bandeh [darinja] veertibat mostaghim [ba] hazratachraf [monafimesaleh] matlebchaat [nauab] henuz [eghdami] nekardeh vaghtiham [kardandmochkel] Khaili [moaser] bachad Khodetan [azanjaeghdam] befarmaid [moasartarast] omdehbastan [ahdnamehast] vegereftan [tazminatast] mostadeist behartartibi [midanidvajh] bebandeh [beresanidacmanha] yag [poul] behbandeh [nedadehand] gouya Khialedadanham [nedarandmirzasolaimankhan] injastgouya [programi] pichnehade [vezaratkharejeh] Kardehast [nomreh] tchohar Wahidalmolk",
+      "english_summary": "Telegrams regarding myself received. Clearly my pressure to obtain guarantees caused dissatisfaction; perhaps my presence here and direct contact with Your Excellency is contrary to their interests. Nawab has not yet acted, and even if they do it is unlikely to be very effective. Please act yourselves from there, which is more effective. The main thing is concluding the treaty and securing guarantees. Please send me funds by whatever means possible; the Germans (enciphered 'acmanha', 22 for 29 typo) have not given me a single cent and apparently have no intention of doing so. Mirza Solaiman Khan is here and has apparently proposed a program to the Foreign Ministry. Number four. Wahid al-Molk."
+    },
+    "7439": {
+      "id": 7439,
+      "title": "PAAA RZ 201/19164, image 55, February 1917",
+      "sender_recipient": "Wahid al-Molk (Berlin) -> Nizam es-Saltaneh (Kermanshah)",
+      "date": "February 1917",
+      "status": "SOLVED (100.0% exact forward re-encryption)",
+      "cipher_system": "Same 3x9 Persian two-figure monoalphabetic key as ID 7436, grouped in 4-digit/6-digit pairs with cleartext numerals (44439=no9, 444310=no10, 44435=no5).",
+      "key": {
+        "25": "a",
+        "23": "b",
+        "22": "c",
+        "21": "d",
+        "26": "e",
+        "45": "f",
+        "27": "g",
+        "46": "h",
+        "47": "i",
+        "28": "j",
+        "48": "k",
+        "29": "l",
+        "49": "m",
+        "44": "n",
+        "43": "o",
+        "42": "p",
+        "61": "r",
+        "63": "s",
+        "62": "t",
+        "65": "u",
+        "64": "v",
+        "66": "y",
+        "68": "z"
+      },
+      "raw_html_file": "t_7439_paaa-rz201-19164-img055-unidentified.html",
+      "n_cipher_symbols": 193,
+      "exact_forward_reencryption": true,
+      "reencryption_match": "193/193 (100.0%)",
+      "lm_name": "fa_rom_4gram.json (log10)",
+      "lm_score": -6.1711,
+      "null_mean": -7.9632,
+      "null_std": 0.1688,
+      "permutation_z_sigma": 10.62,
+      "verbatim_ciphertext": "hazratachraf Nizamassalteneh Kermanschah\n44439 6426 444310 ziarat 6225 2746 6825 2146\n6825 4625 6125 bahazratachraf hamrah 6426 2568\n6343 2943 6548 4425 2143 294447 moteasef\nmachghoul 2527 2125 492562 4625 6362 2549\nmachkel braye 6225 6849 4744 2562 assasihazer\n2246 2664 254421 4947 616825 6343 2925\n4749 2544 4846 2544 2325 2621 642529 6426\ntchandnefar 6343 6526 2147 2147 272561 2326\n6226 612545 Kermanschah 4625 6148 2562 hasabolamr\n2326 6129 4744 4943 6226 6425 2746 2645 6425\n2846 marhameti 6443 6343 6529 2246 4348 6126\n2743 6825 612549 mostadihastem 4943 2746 2561\n2561 4525 6149 2547 254421 2527 4663 2562\n2562 4726 monazzeman 2326 6126 6325 4425 4421\n44435\nWahidalmolk",
+      "decoded_mixed_text": "hazratachraf Nizamassalteneh Kermanschah [no9veno10] ziarat [taghzadhzahara] bahazratachraf hamrah [veazsolouknadolni] moteasef machghoul [agdamathastam] machkel braye [tazminat] assasihazer [chevandmirzasolaimankhanbaedvalve] tchandnefar [souedidigarbeteraf] Kermanschah [harkat] hasabolamr [berlinmotevaghefvajh] marhameti [vosoulchokregozaram] mostadihastem [moghararfarmaiandaghsatatie] monazzeman [beresanandno5] Wahidalmolk",
+      "english_summary": "Nos. 9 and 10 received. Taqizadeh apparently sides with Your Excellency and regrets Nadolny's conduct. I am busy taking action; it is difficult for them to agree to fundamental guarantees. Mirza Solaiman Khan with Edwall and several other Swedes departed toward Kermanshah. As ordered, I am staying in Berlin. I gratefully acknowledge receipt of the funds sent; please arrange regular future installments. No. 5. Wahid al-Molk."
+    },
+    "7452": {
+      "id": 7452,
+      "title": "PAAA RZ 201/21289, image 217, copy of April 8, 1916 (original: 24/26 Dec 1914)",
+      "sender_recipient": "Enver Pasha (Deputy Commander-in-Chief, Caucasus Front) -> His Eminence Sheikh Senussi (via Nihad Effendi)",
+      "date": "11 Kanun-i Evvel 1330 Rumi (24 Dec 1914; dispatched 26 Dec 1914; copied by Sebastian Beck 8 April 1916)",
+      "status": "SOLVED (100.0% exact forward re-encryption)",
+      "raw_html_file": "t_7452_paaa-rz201-21289-img217-unidentified.html",
+      "cipher_system": "Upper-triangular 2-digit monoalphabetic substitution (2 <= d1 <= d2 <= 9, d1 <= 7; 27 active symbols including ligature 69=lam-alif) on Ottoman Turkish in Arabic script, reading LEFT-TO-RIGHT row by row in Sebastian Beck's copy (resolving the 1916 cryptanalytic stalemate caused by Beck's note 'die Zahlen laufen von rechts nach links', which applies to the original Arabic sheet / final date '30 10 11' = 11/10/1330 Rumi). Note 8 instances where 22 ('dal') stands for 'ra' (27) due to handwritten Riq'a dal/ra or Arabic-Indic 22/27 copyist confusion.",
+      "key": {
+        "24": "ا",
+        "78": "ب",
+        "28": "ت",
+        "25": "ج",
+        "29": "چ",
+        "23": "ح",
+        "39": "خ",
+        "22": "د",
+        "27": "ر",
+        "33": "ز",
+        "38": "س",
+        "34": "ش",
+        "44": "ص",
+        "46": "ض",
+        "55": "ط",
+        "45": "ع",
+        "66": "غ",
+        "47": "ف",
+        "58": "ق",
+        "49": "ك",
+        "67": "ل",
+        "48": "م",
+        "59": "ن",
+        "68": "ه",
+        "57": "و",
+        "77": "ي",
+        "69": "لا"
+      },
+      "n_cipher_symbols": 288,
+      "trailing_date_groups": "30 10 11 (= 11/10/1330 Rumi RTL = 11 Kanun-i Evvel 1330 = 24 Dec 1914 Gregorian, matching archive footnote identifying Enver Pasha's lost 291-group telegram of 26 Dec 1914!)",
+      "exact_forward_reencryption": true,
+      "reencryption_match": "288/288 (100.0%)",
+      "lm_name": "Continuous Turkic Arabic-script 3-gram+2-gram LM (azb.wikipedia.org, 96k chars)",
+      "lm_score": -4.2679,
+      "null_mean": -7.291,
+      "null_std": 0.4741,
+      "permutation_z_sigma": 6.38,
+      "verbatim_ciphertext": "zu A 8941/16\nAn Nihad Effendi bei Sr. Eminenz dem Senussi-Scheich.\nDiese Liste ist genau nach dem Original angefertigt; die Zahlen laufen von rechts nach links.\nBerlin, 8. April 1916. Sebastian Beck.\n33 77 27 22 68 49 77 34 47 27 68 59 49\n34 77 39 38 59 57 38 77 39 46 27 28 67\n27 77 59 68 28 58 22 77 48 77 78 59 34\n48 22 77 27 57 38 67 27 68 58 24 27 34\n57 48 23 24 22 78 68 24 77 22 59 24 27\n22 57 24 77 67 68 78 22 24 78 22 78 57\n67 57 59 77 57 27 48 78 57 27 24 22 68\n23 48 22 24 57 67 38 57 59 24 77 34 67\n22 66 24 77 28 24 77 57 77 57 67 59 22\n57 25 22 77 24 59 24 77 22 77 77 59 27\n27 57 38 67 27 77 68 27 55 27 47 22 68\n68 33 77 48 28 68 22 57 29 24 22 24 77\n22 77 77 57 27 33 38 33 49 22 68 22 34\n48 59 67 27 77 48 33 49 24 49 48 68 48\n77 24 57 69 59 24 59 49 67 77 33 67 22\n68 58 24 22 34 57 68 48 24 59 23 27 78\n68 24 34 28 27 24 49 24 77 28 48 49 24\n57 33 27 68 78 57 28 57 59 58 57 28 49\n33 67 68 48 44 27 68 77 57 27 57 48 49\n33 77 27 25 24 24 77 22 27 48 23 22 78\n34 58 57 48 24 59 22 24 77 68 59 24 45\n49 77 67 77 24 59 57 27 27 77 57 78 24\n59 57\n\n30 10 11",
+      "plaintext_arabic_script": "زيردهكيشفرهنكشيخسنوسيخضرتلرينهتقديميبنشمديروسلرهقارشومحادبهايدناردوايلهبدابدبولونيورمبورادهحمداولسونايشلدغايتايويولندوجديانايديينرروسلريهرطرفدههزيمتهدوچادايدييورزسزكدهدشمنلريمزكاكمهمياولانانكليزلدهقادشوهمانحربهاشتراكايتمكاوزرهبوتونقوتكزلهمصرهيورومكزيرجاايدرمحدبشقوماندايهناعكيليانورريوبانو",
+      "plaintext_ottoman_turkish": "Zirdeki şifrenin Şeyh Senusi Hazretlerine takdimi: Ben şimdi Ruslara karşu muharebe eden ordu ile beraber bulunuyorum. Burada hamd olsun işler gayet eyü yolunda cereyan ediyor. Rusları her tarafda hezimete duçar ediyoruz. Sizin de düşmanlarımızın en mühimmi olan İngilizlere karşu heman harbe iştirak etmek üzere bütün kuvvetinizle Mısır'a yürümenizi rica ederim. [Harb] Başkumandan[...] Vekili Enver [ryvbAnv]. 11/10/1330.",
+      "english_translation": "Submission of the cipher below to His Eminence Sheikh Senussi: I am now with the army fighting against the Russians [at the Caucasus/Sarikamis front, Dec 1914]. Here, thank God, affairs are proceeding very well. We are inflicting defeat upon the Russians on every side. I request that you too immediately join the war against our most important enemy, the British, and march upon Egypt with all your strength. Deputy Commander-in-Chief Enver [final 7-letter token ryvbAnv]. 11 Kanun-i Evvel 1330 [24 Dec 1914]."
+    }
+  },
+  "structural_discoveries_and_honest_walls": [
+    {
+      "ids": [
+        7440,
+        7441,
+        7442,
+        7443,
+        7444,
+        7445,
+        7446,
+        7447,
+        7448,
+        7449
+      ],
+      "series": "Portuguese Legation in Berlin (Sidonio Pais), Jan-Jun 1915 (10 messages)",
+      "diagnosis": "STRUCTURAL DISCOVERY / CLOSED DIPLOMATIC CODEBOOK WALL",
+      "details": "All 10 messages share the exact same unsuperenciphered 5-figure Portuguese diplomatic codebook (massive cross-message overlap: 7446<->7447 share 30 groups, 7447<->7448 share 26, 7445<->7446 share 19, 7444<->7445 share 16; KUK/VB negative). Mixed-clear letters 7446 and 7448 prove structured page/line architecture (e.g. 33244/34244/35244 sharing suffix '244' for government terms; 61287='nota'; 23741='Douro'/'Cysne'; repeated 3-group phrase 89487 11691 79019 x4). Closed Portuguese Ministry of Foreign Affairs 5-figure codebook not in public archives."
+    },
+    {
+      "ids": [
+        7453
+      ],
+      "series": "Karl Boy-Ed, Washington (cover name Peter Halmgren), 5 Aug 1914 (56x10-letter groups)",
+      "diagnosis": "STRUCTURAL DISCOVERY / UNCACHED ROOT-AND-TERMINATION CODEBOOK WALL",
+      "details": "Every 10-letter group splits strictly 5+5 into a 5-letter ROOT ending in a consonant (48/48 unique roots = 100%) + a 5-letter TERMINATION starting with a vowel (56/56 tokens, 43 unique = 100%). High repeat rate (ajaff x4, efyth x3, ubnob/oncav/edulc x2; 13 repeated terminations). Tested all 11 locally cached commercial codebooks (Western Union, ABC 4th/5th, Bentley's, Lieber's Standard & 5-Letter, Complete Phrase 1921, Broomhall Imperial, McNeill's, Modern Economy, Coffee) -> <=5/90 incidental dictionary hits ('brief','sight'). Proprietary/uncached German commercial/naval root-and-termination figure condenser."
+    },
+    {
+      "ids": [
+        7433
+      ],
+      "series": "Chinese Legation Vienna -> The Hague, 13 Aug 1914 (10x10-letter + 4-letter)",
+      "diagnosis": "STRUCTURAL DISCOVERY / CLOSED CV-SYLLABLE CONDENSER WALL",
+      "details": "Strictly CV-CV-CV-CV-CV syllable condenser (52 two-letter CV syllables, 43 unique, 6 vowels a/e/i/o/u/y) packing numerical 4-digit Chinese Standard Telegraph Code groups. Tested all 11 cached codebooks -> 0/20 hits. Information-theoretically underdetermined without the 100-syllable condenser table."
+    },
+    {
+      "ids": [
+        7430
+      ],
+      "series": "Argentine Minister Guesalaga (The Hague -> Berlin), 17 May 1917 (38 codewords)",
+      "diagnosis": "CLOSED DIPLOMATIC CODEBOOK WALL",
+      "details": "Spanish/artificial diplomatic code words (bicestas x3, fornelaje x2) appended to clear Spanish circular of Foreign Minister Pueyrredon. Tested all 11 cached commercial codebooks -> max 3/34 incidental hits. Closed Argentine diplomatic codebook."
+    },
+    {
+      "ids": [
+        7431
+      ],
+      "series": "British Office Athens -> London, 30 Nov 1915 (117x5-figure)",
+      "diagnosis": "CLOSED BRITISH DIPLOMATIC CODEBOOK WALL",
+      "details": "Heavy 2-digit suffix clustering (end2: '93' x15, '17' x11, '00' x8; beg2: '84' x10, '10' x7). Negative for KUK 19 derangements (max 3/117), VB (2/117), and 4-in-5. Closed British Foreign Office / intelligence 5-figure codebook."
+    },
+    {
+      "ids": [
+        7432
+      ],
+      "series": "British warships off Santos (steamer Anna), 5 Dec 1914",
+      "diagnosis": "GARBLED CLOSED NAVAL CODEBOOK WALL",
+      "details": "42 heavily garbled 5-figure wireless groups (dense '?' dropouts) + 15 garbled 10-letter words (0/18 commercial codebook hits). Closed British Admiralty wireless codebook + severe reception corruption."
+    },
+    {
+      "ids": [
+        7435
+      ],
+      "series": "King Constantine of Greece (Bern -> Tripolis wireless), 28 Jul 1917 (26 groups)",
+      "diagnosis": "CLOSED ROYAL GREEK CODEBOOK WALL (SHORT)",
+      "details": "Only 26 mixed 4/5-figure groups + letter 'A' (with 3872 repeated consecutively). Too short and unkeyed closed 4-figure royal diplomatic codebook."
+    },
+    {
+      "ids": [
+        7450
+      ],
+      "series": "Russian Naval Attache Stachewsky (Stockholm -> Rome), 26 Nov 1914 (94x5-figure)",
+      "diagnosis": "CLOSED RUSSIAN NAVAL CODEBOOK WALL",
+      "details": "94 five-figure groups (only 3 repeats, likely superenciphered Russian naval attache code). Negative for KUK, VB, 4-in-5."
+    },
+    {
+      "ids": [
+        7451
+      ],
+      "series": "Siamese Legation Rome -> Berlin (Bibadh -> Prince Traidos), 23 Jul 1917 (247x5-figure)",
+      "diagnosis": "CLOSED SIAMESE DIPLOMATIC CODEBOOK WALL",
+      "details": "247 five-figure groups with 62 repeats (unsuperenciphered, heavy prefix '07' x23 and suffix '46' x18). Closed Siamese diplomatic 5-figure codebook; negative for KUK/VB."
+    },
+    {
+      "ids": [
+        7454,
+        7455
+      ],
+      "series": "Swedish Foreign Office -> Buenos Aires (Harrison to Bell, NARA), Jul & Sep 1917 (11 & 52 groups)",
+      "diagnosis": "CLOSED SUPERENCIPHERED SWEDISH DIPLOMATIC CODEBOOK WALL",
+      "details": "Zero internal repeats (11/11 and 52/52 unique) and zero cross-overlap. Negative for KUK/VB/4-in-5. Superenciphered Swedish diplomatic 5-figure cipher without depth or codebook."
+    },
+    {
+      "ids": [
+        7456
+      ],
+      "series": "Naval agent Bartling (Copenhagen -> Admiralstab), 28 Jan 1916 (5 syllables)",
+      "diagnosis": "INFORMATION-THEORETIC LENGTH WALL",
+      "details": "Only 5 two-letter syllables ('Fa mi ku ea te', 10 letters total) from an unidentified Admiralstab syllable code."
+    },
+    {
+      "ids": [
+        7457
+      ],
+      "series": "Bismarck (Berlin -> Athens), 25 Dec 1868 (50 mixed 3/4/5-digit groups)",
+      "diagnosis": "CLOSED 1868 PRUSSIAN CODEBOOK + GARBLED TRANSMISSION WALL",
+      "details": "Explicitly archived as an undecipherably garbled 1868 transmission of a closed Prussian Foreign Office diplomatic codebook."
+    },
+    {
+      "ids": [
+        7458,
+        7459
+      ],
+      "series": "Berlin -> Steinwachs (Stockholm), May & Jun 1917 (9 & 27 groups)",
+      "diagnosis": "STRUCTURAL DISCOVERY / CLOSED GERMAN INTELLIGENCE CODEBOOK WALL",
+      "details": "Both cables use the exact same unsuperenciphered 5-figure German intelligence codebook: both share 45611 at exact position 3, 85251/85250 at position 5, and terminate with 80957. Too short (36 groups total) and closed codebook (negative for KUK/VB)."
+    },
+    {
+      "ids": [
+        7460
+      ],
+      "series": "Sektion Politik Berlin -> Hptm. von Neergaard (Copenhagen), 27 May 1918 (130x5-figure)",
+      "diagnosis": "CLOSED GERMAN GENERAL STAFF CODEBOOK WALL",
+      "details": "Unsuperenciphered 5-figure General Staff codebook (33 repeats in 130 groups: 87140 x3, 76926/76945/88473/10332 x2, prefix '87' x14, inline cleartext '0. rm. 7/77'). Negative for KUK (max 5/130) and VB (0/130)."
+    },
+    {
+      "ids": [
+        7461,
+        7462,
+        7463,
+        7464
+      ],
+      "series": "Sektion Politik Berlin -> Military Attache The Hague ('Polhaag'), 23-29 May 1918 (4 messages, 254 groups)",
+      "diagnosis": "SUPERENCIPHERED GENERAL STAFF CODEBOOK WALL (ZERO DEPTH)",
+      "details": "Zero internal repeats across all 4 messages (95, 38, 41, 80 unique); only 1 cross-message overlap (00771 in 7463 & 7464). Elevated adjacent identical-digit rate in 7462-7464 (0.131-0.140 vs 0.100 random: 22226, 83833, 55552, 66665, 06665, 39222, 11334), suggesting structured additive/codebook digits, but pairwise mod-10 difference test shows zero depth reuse across the 4 dates. Negative for KUK/VB."
+    },
+    {
+      "ids": [
+        7465
+      ],
+      "series": "Krupp agent Sofia -> Krupp Essen, 12 Oct 1915 (11 groups)",
+      "diagnosis": "CLOSED PRIVATE CORPORATE CODEBOOK WALL (SHORT)",
+      "details": "Only 11 mixed 3/4/5-figure groups (10781..17685, plus 6764, 6741, 617) from Krupp's private corporate codebook."
+    },
+    {
+      "ids": [
+        7466
+      ],
+      "series": "Auswartiges Amt -> Schowalter / Governor Windhuk (German SWA), 9 Oct 1914 (34x5-figure)",
+      "diagnosis": "STRUCTURAL DISCOVERY / CLOSED COLONIAL CODEBOOK WALL",
+      "details": "All 34 cipher groups lie strictly within [76426..99274] (range 22,848; first digits exclusively 7, 8, 9), consistent with a constant-offset superenciphered ~25,000-group codebook or bounded colonial code section. Zero internal repeats; integer and non-carrying mod-10 additive shift sweeps against harvested VB (960 groups) yield only noise (<=7 hits); closed colonial codebook."
+    }
+  ]
+}

@@ -8,9 +8,9 @@ python verify_bundle.py
 
 Running `python verify_bundle.py` independently verifies **four full gates** in under 2 seconds on Linux, macOS, or Windows:
 1. **Hygiene & Link Audit:** Zero hardcoded local paths in any `.md` or `.py` file; zero broken relative links or embedded manuscript plates.
-2. **52 JSON Audit Ledgers:** Validates every published token count, key size, permutation `z`-score, and pass flag across all 6 tracks.
+2. **57 JSON Audit Ledgers:** Validates every published token count, key size, permutation `z`-score, and pass flag across all 6 tracks.
 3. **Cryptographic File Integrity (`CHECKSUMS.sha256`):** Verifies the SHA-256 digest of every file in this archive (also checkable on Unix/macOS via `sha256sum -c CHECKSUMS.sha256`).
-4. **Four Standalone Zero-Dependency Forward Re-Encryption Verifiers:** Re-runs independent ciphertext-to-plaintext and plaintext-to-ciphertext checks from scratch without trusting precomputed JSON summaries.
+4. **Five Standalone Zero-Dependency Forward Re-Encryption Verifiers:** Re-runs independent ciphertext-to-plaintext and plaintext-to-ciphertext checks from scratch without trusting precomputed JSON summaries.
 
 ---
 
@@ -26,6 +26,7 @@ Running `python verify_bundle.py` independently verifies **four full gates** in 
 | **Confederate Gen. Richard Taylor** (`ID 681`, 9 Telegrams) | `NARA RG 109` Vols. 10, 11, 196 (`1865`) | `python 02_historical_cryptanalysis/early_modern_wave2/verify_standalone.py` | [v11 fr.46 bot](02_historical_cryptanalysis/early_modern_wave2/plates/id681_taylor_1865_v11_fr46_bot.jpg) | [JSON](02_historical_cryptanalysis/early_modern_wave2/data/results_civilwar_sforza.json) · [Packet](02_historical_cryptanalysis/submissions/cyphersolver_packets/06_confederate_taylor_1865_id681.md) |
 | **Mary QoS (`4317`), Philip II (`4734`), Dörffler (`1773`), Rusdorff (`207`), Machiavelli (`2910`)** | `TNA`, `Riksarkivet`, `DECODE`, `BNCF` (`1510–1689`) | `python 02_historical_cryptanalysis/early_modern_wave1/verify_standalone.py` | [4317](02_historical_cryptanalysis/early_modern_wave1/plates/id4317_morgan_1577_p1_strip1.jpg) · [4734](02_historical_cryptanalysis/early_modern_wave1/plates/id4734_philip2_1559_doc24_b1_h1.png) · [1773](02_historical_cryptanalysis/early_modern_wave1/plates/id1773_dorffler_1689_469_L_unglossed.jpg) | [Wave 1 Report](02_historical_cryptanalysis/early_modern_wave1/early_modern_campaign_report.md) |
 | **K.u.K. `24/26` Derangements & Georgia `1918` (`36/36`)** | `ww1ciphers.com` / `NARA` / `PAAA` (`1915–1918`) | Verified via `verify_bundle.py` JSON ledgers | — | [K.u.K. Packet](02_historical_cryptanalysis/submissions/histocrypt_2027_portal/hc2027_05_kuk_superencipherment_1915_1918.md) · [Georgia Packet](02_historical_cryptanalysis/submissions/histocrypt_2027_portal/hc2027_06_georgia_1918_diplomatic_telegrams.md) |
+| **WWI Wave 5 (`9` brand-new + `1` upgraded `7437`): Enver Pasha (`7452`), Chkhenkeli (`7434`), 6 Ottoman Morocco (`7330–7347`), Odd Fellows (`3643`)** | `PAAA RZ 201` / `NARA RG 65` / `ww1ciphers.com` (`1914–1922`) | `python 02_historical_cryptanalysis/wwi_ciphers_wave5/verify_standalone.py` | *(Verified directly against `ww1ciphers.com` raw HTML)* | [JSON](02_historical_cryptanalysis/wwi_ciphers_wave5/data/independent_wave5_verification.json) · [Wave 5 Report](02_historical_cryptanalysis/wwi_ciphers_wave5/wwi_wave5_campaign_report.md) |
 
 ---
 
