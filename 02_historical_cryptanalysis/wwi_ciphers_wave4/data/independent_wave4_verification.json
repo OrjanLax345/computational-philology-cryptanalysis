@@ -1,0 +1,184 @@
+{
+  "campaign": "WWI Wave 4 Independent Coordinator Verification Gate",
+  "1_full_crack_3328_souchon_gallipoli": {
+    "raw_html": "t_3328_nara-rg242-t1022-r1268-0581-unidentified.html",
+    "n_4dig_groups": 45,
+    "n_pairs": 90,
+    "n_letters": 77,
+    "n_nulls_used": 13,
+    "table_null_cells": [
+      36,
+      37,
+      41,
+      42,
+      46,
+      47,
+      50,
+      51,
+      52,
+      55,
+      56,
+      57,
+      60,
+      61
+    ],
+    "plaintext_raw": "EIN NEUES KLEINES UBOOT AUSLAEUFT POLAGESTERN PUNKT GESTERN UBGOT AUSGELAUFEN ZUR AKTION",
+    "plaintext_corrected": "EIN NEUES KLEINES UBOOT AUSLAEUFT POLAGESTERN PUNKT GESTERN UBOOT AUSGELAUFEN ZUR AKTION",
+    "single_digit_clerical_typo": "pair 56: 33 ('G') -> 34 ('O') in UBGOT -> UBOOT",
+    "exact_forward_reenc_45_of_45": true,
+    "de_lm_raw": -4.763,
+    "de_lm_corr": -4.7553,
+    "perm_mc_n": 2000,
+    "perm_mc_mean": -6.7509,
+    "perm_mc_sd": 0.244,
+    "z_raw": 8.15,
+    "z_corr": 8.18,
+    "PASS": true
+  },
+  "2_full_crack_3321_bopp_western_union": {
+    "raw_html": "t_3321_nara-rg21-354626532-0272-unidentified.html",
+    "all_raw_wire_tokens_present": true,
+    "wu_1901_primary_source_checks": {
+      "Emerelimus": {
+        "canonical_wu_pattern": "Emerebimus",
+        "code_num": "35711",
+        "expected_phrase_pattern": "Have\\s+heard\\s+nothing\\s+since",
+        "word_found_in_wu_1901": true,
+        "phrase_found_on_same_page": true,
+        "snippet": "caturo. . .   Emerebas   Emerebimus . .  Emerebunt . . .  Emergemua. . .  Emergence. . . .  Emergeneia. . .  Emergen  tern. .  Eme"
+      },
+      "commodore": {
+        "canonical_wu_pattern": "Commodore",
+        "code_num": "16851",
+        "expected_phrase_pattern": "If\\s+we\\s+deliver\\s+to",
+        "word_found_in_wu_1901": true,
+        "phrase_found_on_same_page": true,
+        "snippet": "f  we  deliver.   16851  Commodore  . . If  we  deliver  to.   16852  Oommodorum.  If  we  do  not  deliver.   16868  Commodnlia  "
+      },
+      "Thram": {
+        "canonical_wu_pattern": "Ihram",
+        "code_num": "65795",
+        "expected_phrase_pattern": "When\\s+was\\s+last\\s+seen",
+        "word_found_in_wu_1901": true,
+        "phrase_found_on_same_page": true,
+        "snippet": "en  last  seen.   65795  Ihram When  was last  seen  ?   65796  Ihretwegen Where  can be  seen  ?   65797  Ijadeaba Where  can  it"
+      },
+      "flasconein": {
+        "canonical_wu_pattern": "Flas[co]onem",
+        "code_num": "48064",
+        "expected_phrase_pattern": "If\\s+not\\s+missing",
+        "word_found_in_wu_1901": true,
+        "phrase_found_on_same_page": true,
+        "snippet": "  are  missing.   48064  Flasoonem. ...  If  not  missing.   48065  Flasconis  . > . . . In  the  list  of  missing.   48066  Fluh"
+      },
+      "funguntur": {
+        "canonical_wu_pattern": "Funguntur",
+        "code_num": "51235",
+        "expected_phrase_pattern": "Have\\s+offered\\s+the\\s+option",
+        "word_found_in_wu_1901": true,
+        "phrase_found_on_same_page": true,
+        "snippet": "51234  Fnngnlos   51235  Funguntur. . . .   51236  Funibns   51237  Fnnioolare. . . .   51238  Funiculine  . . .   51239  Funioulo"
+      }
+    },
+    "PASS": true
+  },
+  "3_codebook_layer_breaks": {
+    "id_3333_abc5_vb_converter": {
+      "raw_html": "t_3333_nara-rg242-t1022-r721-0380-unidentified.html",
+      "present_in_raw_html": "9/9",
+      "verbatim_in_abc5_1901": "9/9",
+      "detail": {
+        "arguimos": true,
+        "contandoli": true,
+        "conacring": true,
+        "natchnee": true,
+        "necropole": true,
+        "diplandre": true,
+        "consularem": true,
+        "raubnest": true,
+        "bothyne": true
+      }
+    },
+    "id_3338_bentley_scott10": {
+      "raw_html": "t_3338_tna-adm223-766-undated-roland-unidentified.html",
+      "unique_5L_halves_in_bentley": "11/14",
+      "uzzul_blank_line_hit": true,
+      "detail": {
+        "ULTEF": true,
+        "IDERV": true,
+        "IDEPS": true,
+        "UZFEM": true,
+        "UVANK": true,
+        "ITDEV": true,
+        "ESDDA": true,
+        "OWLUC": false,
+        "ISSME": true,
+        "IDPYX": true,
+        "USBLA": false,
+        "ODBAJ": true,
+        "UZZUL": true,
+        "UBYOZ": false
+      }
+    },
+    "PASS": true
+  },
+  "4_shd_1k686_structural": {
+    "gh_dh_3306_3309_french_not_german": {
+      "n_chars": 365,
+      "BKWJ_count": 0,
+      "p_under_german": 5.03694879576298e-09,
+      "Q_count": 5,
+      "H_count": 4,
+      "O_count": 26
+    },
+    "lf_pr_hl_3303_period5": {
+      "n_5groups": 68,
+      "period5_ioc": 0.061,
+      "non5_mean_ioc": 0.0398
+    },
+    "zx_zy_3319_3320_no_abc": {
+      "n_chars": 195,
+      "B_J_P_count": 0
+    },
+    "PASS": true
+  },
+  "5_naval_and_diplomatic_structural": {
+    "norwegian_3604_3608": {
+      "all5_distinct": "281/305",
+      "pct": 92.13,
+      "z": 23.53
+    },
+    "turkish_3242_3245": {
+      "n_4groups": 381,
+      "ioc": 0.00565,
+      "ends_7002": "4/4"
+    },
+    "pontos_neckar_shared": {
+      "count": 9,
+      "groups": [
+        "19361",
+        "21240",
+        "24282",
+        "27784",
+        "38761",
+        "39109",
+        "40770",
+        "75267",
+        "80140"
+      ]
+    },
+    "frankfurt_3558_3559": {
+      "n_chars": 153,
+      "idwy_count": 0
+    },
+    "lima_3365_cvcvc": {
+      "strict_cvcvc": "40/40"
+    },
+    "us_navy_3206_3207_cvcv": {
+      "strict_cvcv_vcvc": "52/70"
+    },
+    "PASS": true
+  },
+  "n_full_cracks_verified": 2,
+  "OVERALL_VERIFICATION_PASS": true
+}

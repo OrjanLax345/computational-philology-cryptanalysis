@@ -1,0 +1,484 @@
+{
+  "agent": "Wave 4 Agent 2 — SHD 1K686 1914-1915 Wireless Transposition & Substitution Specialist",
+  "calibration_self_tests": {
+    "ubchi_1914_10_01_ud_v_sd": {
+      "passed": true,
+      "exact_roundtrip_pct": 100.0,
+      "key_len": 20,
+      "nulls": "KRUG",
+      "de_lm_score": -5.096,
+      "perm_zscore": 5.67
+    },
+    "abc_1915_01_09_sd_v_df": {
+      "passed": true,
+      "exact_roundtrip_pct": 100.0,
+      "key_len": 19,
+      "de_lm_score": -4.736,
+      "perm_zscore": 10.78
+    },
+    "abc_84char_L17_sa_recovery": {
+      "passed": true,
+      "exact_plaintext_match": true,
+      "de_lm_score": -4.586,
+      "runtime_sec": 6.9
+    },
+    "french_4gram_lm_sanity": {
+      "passed": true,
+      "fr_lm_score": -1.838,
+      "perm_zscore": 6.67
+    }
+  },
+  "summary": {
+    "total_targets": 25,
+    "plaintext_solved": 0,
+    "structural_identifications_and_walls": 25,
+    "key_discoveries": [
+      "3316 (GD->FU/OD, 15 Mar 1915, ZIF 84) strongly identified as German Army ABC (0,1,2 mod 25) cipher (r=+0.728, E+F+G=22.6% vs exact 22.1%, zero J, attested ABC net), with single-transposition ABC L=7..24 ruled out by 100%-calibrated SA -> post-March 6 double-transposition (ÜBCHI) + ABC with unknown multi-word key.",
+      "3306-3309 (GH->DH, 5 Feb 1915, Remiremont, 377 letters) mathematically proven NOT unsubstituted German (p<1e-20: B=K=W=J=0 p=1.42e-9, Q=5 p=1.86e-8, H=4 p=6.7e-5, O=26 p=4.85e-6) but exact French unigram frequencies (FR LL=-2.833/char) with residual local adjacency (V-C alternation z=+3.05σ, d=1 forward FR bigrams z=+3.5σ, adjacent 5-group bigram overlap z=+2.64σ). All standard single/double columnar, route, grille, Nihilist, Myszkowski, digraphic/trigraphic, and disrupted transpositions ruled out.",
+      "3303-3305 (+ 3301) (LF/PR/HL net, 29-letter A-ZÄÖÜ) proven exact period-5 substitution (3303 p5=0.0597 vs flat 0.039 non-multiples; mod-5 locked repeats Δ=150, 130, 10). Standard 29-letter Vigenere/Beaufort and Quagmire I-III (incl. 25,000 German keyword alphabets) ruled out -> 5 independent/non-standard 29-letter alphabets (synthetic control confirms 511.5-bit key stalls under unconstrained SA without table rule).",
+      "3319-3320 (ZX->ZY, 12 May 1915, 20-col worksheet grids) mathematically proven NOT standard ABC(0,1,2) (joint B=J=P=0 has p=1.98e-7 under ABC(0,1,2); E+F+G=11.5% vs 22.1%). All 25^3/26^3 period-3 shifts, p1..20 Vig/Beau, mono/Playfair/Bifid/Keyed-ABC, and joint 20-col perms + Caesar/Beaufort/ABC ruled out.",
+      "3312 (HU->HR, 7 Mar 1915, CHI 40) identified structurally as two 20-char halves both ending in XX with literal alphabetical runs (BCKL MNPQR VWX, OPLMN) — keyed-alphabet tail or operator test sequence, not prose.",
+      "3075 (Code 53), 3205 (HVB 'zwei'), 3255/3295/3296 (SKM 3-letter) confirmed unbreakable codebook walls without unavailable WWI codebooks."
+    ]
+  },
+  "targets": [
+    {
+      "cat_id": 3075,
+      "title": "SHD 1K686, October 9, 1915 (No. 36)",
+      "date": "9 October 1915",
+      "url": "https://www.ww1ciphers.com/message/shd-1k686-135-19151009-no36-53",
+      "from_to": "ZOM (Constantinople) → LP (Königs Wusterhausen)",
+      "archive_ref": "SHD 1K686",
+      "ww1ciphers_label": "Code 53 (indicator 5003)",
+      "status": "UNSOLVED_CODEBOOK_WALL",
+      "cipher_family_diagnosis": "German Diplomatic Hat Code 53 (indicator 5003), 64 groups (mostly 4-digit, five 5-digit groups).",
+      "tests_run": [
+        "header/indicator verification",
+        "digit frequency & IoC analysis (IoC=0.1006, uniform)"
+      ],
+      "wall_proof": "Hat Code 53 is a 10,000-entry randomized diplomatic hat codebook (non-alphabetical). Without the Code 53 codebook (not digitized/on disk), 64 isolated codegroups (168..9966) cannot be uniquely inverted."
+    },
+    {
+      "cat_id": 3205,
+      "title": "SHD 1K686, December 22, 1914 (TM v TQ, 2335)",
+      "date": "22 December 1914",
+      "url": "https://www.ww1ciphers.com/message/shd-1k686-134-19141222-tm-v-tq-2335-unidentified",
+      "from_to": "Station TQ → Station TM",
+      "archive_ref": "SHD 1K686",
+      "ww1ciphers_label": "HVB “zwei”",
+      "status": "UNSOLVED_CODEBOOK_WALL",
+      "cipher_family_diagnosis": "German Naval Handelsverkehrsbuch (HVB) 4-letter F.T. codebook with unattested substitution key 'zwei' (8 groups, 32 letters).",
+      "tests_run": [
+        "group structure & IoC (0.0383)",
+        "Caesar/affine scan"
+      ],
+      "wall_proof": "Contains H and I absent from plain 1913 HVB 4-letter F.T. groups, confirming 'zwei' superencipherment. Only 8 four-letter codegroups (32 letters) and neither the 'zwei' substitution table nor the HVB 4-letter codebook is available."
+    },
+    {
+      "cat_id": 3255,
+      "title": "SHD 1K686, December 22, 1914 (KAV, 12h)",
+      "date": "22 December 1914",
+      "url": "https://www.ww1ciphers.com/message/shd-1k686-134-19141222-kav-1200-unidentified",
+      "from_to": "Norddeich (KAV)",
+      "archive_ref": "SHD 1K686",
+      "ww1ciphers_label": "Signalbuch der Kaiserlichen Marine (SKM)",
+      "status": "UNSOLVED_CODEBOOK_WALL",
+      "cipher_family_diagnosis": "Signalbuch der Kaiserlichen Marine (SKM) unenciphered 3-letter Norddeich (KAV) noon weather report (23 groups, 29-symbol Morse alphabet with Ä, Ö, Ü).",
+      "tests_run": [
+        "group overlap with Dec 4 sibling",
+        "IoC=0.0537 (AZU)",
+        "known Givierge glosses verified (vzm=Norddeich weather header, cvn=bis, uit=und, utm/ütm=von)"
+      ],
+      "wall_proof": "3-letter naval codebook (SKM weather section); full translation of the remaining ~19 groups requires the 1914 SKM codebook (not publicly digitized)."
+    },
+    {
+      "cat_id": 3295,
+      "title": "SHD 1K686, December 23, 1914 (DK v TH, 2240)",
+      "date": "23 December 1914",
+      "url": "https://www.ww1ciphers.com/message/shd-1k686-134-19141223-dk-v-th-2240-unidentified",
+      "from_to": "Station TH → Station DK",
+      "archive_ref": "SHD 1K686",
+      "ww1ciphers_label": "Signalbuch der Kaiserlichen Marine with Kaé (c′e′) letter substitution. Substitution alphabet unrecovered.",
+      "status": "UNSOLVED_CODEBOOK_WALL",
+      "cipher_family_diagnosis": "SKM 3-letter naval codebook with Kaé (+é / c'e') letter substitution (11 groups, with Morse signs + and Δ).",
+      "tests_run": [
+        "token/indicator inspection (+é confirmed)",
+        "IoC=0.0507"
+      ],
+      "wall_proof": "Only 11 three-letter groups (24 letters + Morse signs) under an unrecovered Kaé substitution alphabet over the unavailable SKM codebook."
+    },
+    {
+      "cat_id": 3296,
+      "title": "SHD 1K686, December 23, 1914 (DK v TH, 2250)",
+      "date": "23 December 1914",
+      "url": "https://www.ww1ciphers.com/message/shd-1k686-134-19141223-dk-v-th-2250-unidentified",
+      "from_to": "Station TH → Station DK",
+      "archive_ref": "SHD 1K686",
+      "ww1ciphers_label": "System not identified",
+      "status": "UNSOLVED_CODEBOOK_WALL",
+      "cipher_family_diagnosis": "SKM 3-letter naval codebook with Kaé (+é) indicator (10 groups, 10 minutes after 3295, partly jammed by Eiffel Tower).",
+      "tests_run": [
+        "token/indicator inspection (+é confirmed as 3rd token, matching 3295)",
+        "IoC=0.0254"
+      ],
+      "wall_proof": "Only 10 three-letter groups (24 letters + Morse signs +/Δ/ñ) under an unrecovered Kaé substitution alphabet over the unavailable SKM codebook."
+    },
+    {
+      "cat_id": 3300,
+      "title": "SHD 1K686, January 14, 1915 (I9 v 96, 0928)",
+      "date": "14 January 1915",
+      "url": "https://www.ww1ciphers.com/message/shd-1k686-134-19150114-i9-v-96-0928-unidentified",
+      "from_to": "Station 96 (?) → Station I9 (?)",
+      "archive_ref": "SHD 1K686",
+      "ww1ciphers_label": "Not identified",
+      "status": "UNSOLVED_SHORT_UNDERDETERMINED_WALL",
+      "cipher_family_diagnosis": "Unidentified 5-letter groups (Station 96? -> I9?, 49 letters, no J, IoC=0.0434).",
+      "tests_run": [
+        "104 historical WWI keys (single/double/ABC)",
+        "ABC SA L=6..21",
+        "affine mod25/26",
+        "autokey",
+        "monoalphabetic SA",
+        "periodic IoC p=1..20"
+      ],
+      "wall_proof": "Only 49 letters (10 five-letter groups) with flat IoC (0.0434); ruled out single-transposition ABC, simple substitution, affine, autokey, and 104 known WWI keys. Below unicity distance for polyalphabetic or double-transposition ciphers."
+    },
+    {
+      "cat_id": 3301,
+      "title": "SHD 1K686, January 29, 1915 (UR v LF, 1928)",
+      "date": "29 January 1915",
+      "url": "https://www.ww1ciphers.com/message/shd-1k686-134-19150129-ur-v-lf-1928-unidentified",
+      "from_to": "Station LF → Station UR",
+      "archive_ref": "SHD 1K686",
+      "ww1ciphers_label": "Not identified",
+      "status": "UNSOLVED_STRUCTURAL_DIAGNOSIS",
+      "cipher_family_diagnosis": "Stations LF -> UR (29 Jan 1915, 2-part garbled fragment, 106 letters, IoC=0.0546) showing a period-5 IoC spike (p5=0.0725, p10=0.0687, p15=0.0722) matching the LF/PR/HL period-5 family.",
+      "tests_run": [
+        "periodic IoC p=1..20 (p5=0.0725)",
+        "Vigenere/Beaufort p=1..15 on full & clean Part 2 (68 chars)",
+        "monoalphabetic SA",
+        "affine/autokey",
+        "104 known WWI keys"
+      ],
+      "wall_proof": "Heavily jammed by Valencia ('très douteux, illisible') with broken group lengths and repeated 'LEGUG LEGUG LE'. Standard Vigenere/Beaufort fails; same non-standard period-5 substitution family as 3303-3305, severely underdetermined at 68 clean chars."
+    },
+    {
+      "cat_id": 3302,
+      "title": "SHD 1K686, January 31, 1915 (UR KO v LF, 1815)",
+      "date": "31 January 1915",
+      "url": "https://www.ww1ciphers.com/message/shd-1k686-134-19150131-ur-ko-v-lf-1815-unidentified",
+      "from_to": "Station LF → Stations UR and KO",
+      "archive_ref": "SHD 1K686",
+      "ww1ciphers_label": "Not identified",
+      "status": "UNSOLVED_GARBLED_WALL",
+      "cipher_family_diagnosis": "Stations LF -> UR/KO (31 Jan 1915, ZIF 84, 74 known letters with ~18 missing '?' chars, IoC=0.0404).",
+      "tests_run": [
+        "periodic IoC p=1..20",
+        "Vigenere/Beaufort p=1..15",
+        "affine/autokey",
+        "monoalphabetic SA",
+        "104 known WWI keys"
+      ],
+      "wall_proof": "21% of the 84-letter message is missing ('?'), destroying transposition alignment and leaving insufficient depth (~74 chars, IoC=0.0404) for polyalphabetic recovery."
+    },
+    {
+      "cat_id": 3303,
+      "title": "SHD 1K686, February 7, 1915 (LF HL v PR, No. 889)",
+      "date": "7 February 1915",
+      "url": "https://www.ww1ciphers.com/message/shd-1k686-134-19150207-lf-hl-v-pr-no889-unidentified",
+      "from_to": "Station PR → Wireless stations LF and HL",
+      "archive_ref": "SHD 1K686",
+      "ww1ciphers_label": "Not identified",
+      "status": "UNSOLVED_STRUCTURAL_DIAGNOSIS",
+      "cipher_family_diagnosis": "Confirmed Period-5 Polyalphabetic Substitution over 29-letter German Morse alphabet (A-ZÄÖÜ), 81 five-letter groups (405 slots, 374 known).",
+      "tests_run": [
+        "aligned periodic IoC p=1..25 (exact period-5 lock: non-multiples 0.034-0.043 vs p5=0.0597, p10=0.0623, p15=0.0634, p20=0.0595, p25=0.0674; pos0..4 IoCs=[0.0894, 0.0470, 0.0578, 0.0469, 0.0575])",
+        "exact mod-5 repeat analysis (N QQI?I BRWEH d=150=30*5; F QAGQ d=130=26*5; ÜGGV d=10=2*5)",
+        "standard 29-letter Vigenere/Beaufort/Variant-Beaufort (multiple umlaut orders)",
+        "Quagmire I/II/III/III-Beaufort free SA + 25,000 German keyword-alphabet sweep (incl. TYPALPHA, TYPGYAM, GAMMA, PRZEMYSL)",
+        "staged bigram+quadgram 5-independent-alphabet SA (both free & seeded with French crib ÜGGV=ZEHN) calibrated against a 374-char synthetic German 5-alphabet control"
+      ],
+      "wall_proof": "Proved exact period-5 29-letter substitution, ruling out straight Vigenere/Beaufort and Quagmire I-III (including 25,000 keyword alphabets). Synthetic control proves that 5 independent 29-letter alphabets (H(K)=511.5 bits, ~74 chars/alphabet, ~2.5 chars/symbol, zero within-alphabet bigrams) cannot converge under unconstrained SA (synthetic stalls at 34.2% acc / DE=-4.74; real 3303 gets -5.03) without the key-table generation rule or longer known plaintext."
+    },
+    {
+      "cat_id": 3304,
+      "title": "SHD 1K686, March 17, 1915 (HL v PR, No. 705)",
+      "date": "17 March 1915",
+      "url": "https://www.ww1ciphers.com/message/shd-1k686-134-19150317-hl-v-pr-no705-unidentified",
+      "from_to": "Station PR (radio PR de LF) → Station HL",
+      "archive_ref": "SHD 1K686",
+      "ww1ciphers_label": "Not identified",
+      "status": "UNSOLVED_STRUCTURAL_DIAGNOSIS",
+      "cipher_family_diagnosis": "Same 29-letter (A-ZÄÖÜ, A'/O' for Ä/Ö) period-5 substitution family as 3303 (Stations PR -> HL, 17 Mar 1915, 35 groups = 169 known chars, asks for 'TYPGYAM').",
+      "tests_run": [
+        "group-aligned pos0..4 IoCs ([0.0420, 0.0511, 0.0606, 0.0455, 0.0463], mean=0.0491 vs raw 0.0387)",
+        "29-letter Vigenere/Beaufort p=1..15",
+        "Quagmire I/II/III SA + 25,000 German keyword sweep",
+        "104 known WWI keys"
+      ],
+      "wall_proof": "Same non-standard period-5 29-letter substitution system as 3303, with only ~34 letters per alphabet (at Shannon unicity limit for 5 independent 29-letter alphabets; different per-position letter distributions from same-day 3305)."
+    },
+    {
+      "cat_id": 3305,
+      "title": "SHD 1K686, March 17, 1915 (PR de LF, No. 706)",
+      "date": "17 March 1915",
+      "url": "https://www.ww1ciphers.com/message/shd-1k686-134-19150317-pr-de-lf-no706-unidentified",
+      "from_to": "Station LF → Station PR",
+      "archive_ref": "SHD 1K686",
+      "ww1ciphers_label": "Not identified",
+      "status": "UNSOLVED_STRUCTURAL_DIAGNOSIS",
+      "cipher_family_diagnosis": "Same 29-letter (A-ZÄÖÜ) period-5 substitution family as 3303-3304 (Stations LF -> PR, 17 Mar 1915, 16 groups = 76 known chars, header 'TYPALPHA eins').",
+      "tests_run": [
+        "group-aligned pos0..4 IoCs ([0.0333, 0.0762, 0.0330, 0.0667, 0.0381], mean=0.0495 vs raw 0.0404)",
+        "29-letter Vigenere/Beaufort p=1..15",
+        "104 known WWI keys"
+      ],
+      "wall_proof": "Only ~15 letters per alphabet (strictly below Shannon unicity distance ~160 chars for 5 independent 29-letter alphabets; distinct key/distribution from 3304)."
+    },
+    {
+      "cat_id": 3306,
+      "title": "SHD 1K686, February 5, 1915 (DH v GH, Chiffre 112)",
+      "date": "5 February 1915",
+      "url": "https://www.ww1ciphers.com/message/shd-1k686-134-19150205-dh-v-gh-chiffre112-unidentified",
+      "from_to": "Station GH → Station DH",
+      "archive_ref": "SHD 1K686",
+      "ww1ciphers_label": "Not identified",
+      "status": "UNSOLVED_STRUCTURAL_DIAGNOSIS",
+      "cipher_family_diagnosis": "Stations GH -> DH (5 Feb 1915, Remiremont, Chiffre 112, 111 known letters + 1 '?'). Unsubstituted FRENCH-frequency plaintext (IoC=0.0737) under an unidentified local/non-standard transposition.",
+      "tests_run": [
+        "exact binomial language proof across 3306-3309 (n=377): vs German P(B+K+W+J=0)=1.42e-9, P(Q>=5)=1.86e-8, P(H<=4)=6.70e-5, P(O>=26)=4.85e-6 (p<1e-20); vs French all consistent (Q:p=1.00, U:p=0.83, H:p=0.37, O:p=0.21, FR LL=-2.833/char)",
+        "V-C alternation excess (obs_VC=0.591 vs rand 0.491, diff=+0.100; combined 3306-3309 z=+3.05σ) & raw d=1 forward FR bigram excess (f=+1.81; combined z=+3.5σ)",
+        "unkeyed columnar/Scytale W=2..40, rail-fence R=2..20, spiral/diagonal/boustrophedon routes, block perms B=3..6",
+        "exhaustive single columnar L=3..7, individual & joint SA single columnar L=8..22 (FR & DE), alternating-col columnar, Myszkowski L=6..16, disrupted triangular L=6..16",
+        "243,459 German + 82,736 French dictionary keys for single & double columnar (k=0..4 nulls)",
+        "joint monoalphabetic SA, affine, autokey, FR Vigenere/Beaufort p=1..15 (best key AAAAAAAAAZ = zero shift)"
+      ],
+      "wall_proof": "Mathematically proven unsubstituted French-frequency text (NOT German!) with significant residual local adjacency (V-C +3.05σ, d=1 forward FR bigrams +3.5σ, adjacent 5-group bigram overlap z=+2.64σ across 3306-3309). Exhaustive ruling out of all standard WWI columnar, double-columnar, route, grille, Myszkowski, digraphic, and disrupted transpositions indicates a non-standard/unattested local transposition or irregular grille/keyed-chunk scheme."
+    },
+    {
+      "cat_id": 3307,
+      "title": "SHD 1K686, February 5, 1915 (DH v GH, Chiffre 117)",
+      "date": "5 February 1915",
+      "url": "https://www.ww1ciphers.com/message/shd-1k686-134-19150205-dh-v-gh-chiffre117-unidentified",
+      "from_to": "Station GH → Station DH",
+      "archive_ref": "SHD 1K686",
+      "ww1ciphers_label": "Not identified",
+      "status": "UNSOLVED_STRUCTURAL_DIAGNOSIS",
+      "cipher_family_diagnosis": "Stations GH -> DH (5 Feb 1915, Remiremont, Chiffre 117, 71 known letters + 10 '?' gap). Same unsubstituted French-frequency system as 3306/3308/3309 (IoC=0.0793, obs_VC=0.614 vs rand 0.492).",
+      "tests_run": [
+        "same full battery as 3306 (unkeyed routes, rail-fence, block perms, exhaustive L=3..7, SA single columnar, FR/DE Vigenere, affine, joint monoalphabetic)",
+        "group adjacency analysis (MONTE/MORNT, SLUAA/SLAIC, EDERE/UCEDE)"
+      ],
+      "wall_proof": "Same unidentified French-frequency local-transposition family as 3306/3308/3309, compounded by a missing ~36-46 letter interior gap ('????? ?????' vs header Chiffre 117)."
+    },
+    {
+      "cat_id": 3308,
+      "title": "SHD 1K686, February 5, 1915 (DH v GH, Chiffre 91)",
+      "date": "5 February 1915",
+      "url": "https://www.ww1ciphers.com/message/shd-1k686-134-19150205-dh-v-gh-chiffre91-unidentified",
+      "from_to": "Station GH → Station DH",
+      "archive_ref": "SHD 1K686",
+      "ww1ciphers_label": "Not identified",
+      "status": "UNSOLVED_STRUCTURAL_DIAGNOSIS",
+      "cipher_family_diagnosis": "Stations GH -> DH (5 Feb 1915, Remiremont, Chiffre 91, 100 letters). Same unsubstituted French-frequency system as 3306/3307/3309 (IoC=0.0642, 3 Q's including two QU pairs, raw d=1 FR bigram f=+2.60).",
+      "tests_run": [
+        "same full battery as 3306 PLUS 10x10 Turning Grille SA (CW & CCW, FR & DE), Nihilist row x col SA (10x10, 5x20, 20x5), row-perm SA (W=3..12), digraphic/trigraphic columnar SA (k=2,3), 243k DE + 82k FR double-transposition dict sweep"
+      ],
+      "wall_proof": "All standard single/double columnar, route, turning-grille, Nihilist, Myszkowski, digraphic/trigraphic, and disrupted transpositions ruled out on both French and German LMs despite strong residual French unigram/bigram/V-C signal."
+    },
+    {
+      "cat_id": 3309,
+      "title": "SHD 1K686, February 5, 1915 (DH v GH, Chiffre 98)",
+      "date": "5 February 1915",
+      "url": "https://www.ww1ciphers.com/message/shd-1k686-134-19150205-dh-v-gh-chiffre98-unidentified",
+      "from_to": "Station GH → Station DH",
+      "archive_ref": "SHD 1K686",
+      "ww1ciphers_label": "Not identified",
+      "status": "UNSOLVED_STRUCTURAL_DIAGNOSIS",
+      "cipher_family_diagnosis": "Stations GH -> DH (5 Feb 1915, Remiremont, Chiffre 98, 95 letters). Same unsubstituted French-frequency system as 3306-3308 (IoC=0.0741, obs_VC=0.553 vs rand 0.476, SIMOT/SIMST, NERML/NERGA).",
+      "tests_run": [
+        "same full battery as 3306 PLUS Nihilist row x col SA (5x19, 19x5), row-perm SA (W=3..12), digraphic/trigraphic columnar SA (k=2,3), 243k DE + 82k FR double-transposition dict sweep"
+      ],
+      "wall_proof": "All standard single/double columnar, route, Nihilist, Myszkowski, digraphic/trigraphic, and disrupted transpositions ruled out on both French and German LMs."
+    },
+    {
+      "cat_id": 3310,
+      "title": "SHD 1K686, March 5, 1915 (HR v TL, 1018)",
+      "date": "5 March 1915",
+      "url": "https://www.ww1ciphers.com/message/shd-1k686-134-19150305-hr-v-tl-1018-unidentified",
+      "from_to": "Station TL → Station HR",
+      "archive_ref": "SHD 1K686",
+      "ww1ciphers_label": "Not identified",
+      "status": "UNSOLVED_SHORT_KEY_WALL",
+      "cipher_family_diagnosis": "Stations TL -> HR (5 Mar 1915, ZIF 42 UB, 44 letters with archival correction S over Ö in ZÖABO -> ZSABO, contains J, IoC=0.0487).",
+      "tests_run": [
+        "243,459 German dictionary keys (single & double UBCHI k=0..4)",
+        "104 harvested WWI keys",
+        "Caesar + unkeyed columnar W=2..22 (on 44 & 42 chars)",
+        "affine/autokey",
+        "monoalphabetic SA"
+      ],
+      "wall_proof": "44-letter message marked 'UB' (Übchi/Übung) containing J; ruled out single/double columnar over 243,459 German corpus words/phrases, Caesar+columnar, and simple substitution. Too short (44 chars) for unconstrained double-transposition SA without key or same-day depth."
+    },
+    {
+      "cat_id": 3311,
+      "title": "SHD 1K686, March 6, 1915 (HU v HR, 0940)",
+      "date": "6 March 1915",
+      "url": "https://www.ww1ciphers.com/message/shd-1k686-134-19150306-hu-v-hr-0940-unidentified",
+      "from_to": "Station HR → Station HU",
+      "archive_ref": "SHD 1K686",
+      "ww1ciphers_label": "Not identified",
+      "status": "UNSOLVED_SHORT_UNDERDETERMINED_WALL",
+      "cipher_family_diagnosis": "Stations HR -> HU (6 Mar 1915, CHI 39, 39 letters, IoC=0.0648, only 15 distinct letters with I=S=T=U=H=G=0 and N=1).",
+      "tests_run": [
+        "unigram test vs German (I+S+T+N=1/39 vs expected 12/39, p<1e-5 -> NOT unsubstituted German!)",
+        "243,459 German dictionary keys (single/double)",
+        "monoalphabetic SA",
+        "Playfair 5x5 SA",
+        "affine/autokey",
+        "Caesar + unkeyed columnar W=2..19"
+      ],
+      "wall_proof": "Mathematically ruled out unsubstituted German plaintext (p<1e-5). At only 39 letters, any combined substitution + transposition or non-standard cipher is strictly underdetermined."
+    },
+    {
+      "cat_id": 3312,
+      "title": "SHD 1K686, March 7, 1915 (HR v HU, 1940)",
+      "date": "7 March 1915",
+      "url": "https://www.ww1ciphers.com/message/shd-1k686-134-19150307-hr-v-hu-1940-unidentified",
+      "from_to": "Station HU → Station HR",
+      "archive_ref": "SHD 1K686",
+      "ww1ciphers_label": "Not identified",
+      "status": "UNSOLVED_STRUCTURAL_DIAGNOSIS",
+      "cipher_family_diagnosis": "Stations HU -> HR (7 Mar 1915, CHI 40, 40 letters): two exact 20-letter halves BOTH ending in 'XX' (IBCKLMNPQRVWXAKAFZXX / OPLMNVSLKVBISTFOMSXX) with long alphabetical runs (BCKL MNPQR VWX, OPLMN, ST).",
+      "tests_run": [
+        "structural/alphabetical-run analysis",
+        "Caesar/affine/autokey",
+        "monoalphabetic SA",
+        "Playfair SA",
+        "104 known WWI keys"
+      ],
+      "wall_proof": "Extremely low vowel rate (15.0%) and literal alphabetical runs (BCKL MNPQR VWX, OPLMN) in two XX-terminated 20-char halves indicate a keyed-alphabet tail, cipher-table fragment, or operator test/key transmission rather than enciphered prose."
+    },
+    {
+      "cat_id": 3313,
+      "title": "SHD 1K686, March 6, 1915 (HR v HU, 1440)",
+      "date": "6 March 1915",
+      "url": "https://www.ww1ciphers.com/message/shd-1k686-134-19150306-hr-v-hu-1440-unidentified",
+      "from_to": "Station HU → Station HR",
+      "archive_ref": "SHD 1K686",
+      "ww1ciphers_label": "Not identified",
+      "status": "UNSOLVED_SHORT_NUMERIC_WALL",
+      "cipher_family_diagnosis": "Stations HU -> HR (6 Mar 1915, CHI 35, 35 digits in 7 five-figure groups, HR-HU-TL 'ÜB' numeric series).",
+      "tests_run": [
+        "digit frequency & IoC (0.0941, uniform)",
+        "2-digit pair IoC (0.0074)",
+        "even/odd position distribution"
+      ],
+      "wall_proof": "Only 35 uniform digits (odd length rules out simple 2-digit Polybius); unidentifiable cipher/exercise ('ÜB') with insufficient length for blind cryptanalysis."
+    },
+    {
+      "cat_id": 3314,
+      "title": "SHD 1K686, March 7, 1915 (TL HR v HU, 0830)",
+      "date": "7 March 1915",
+      "url": "https://www.ww1ciphers.com/message/shd-1k686-134-19150307-tl-hr-v-hu-0830-unidentified",
+      "from_to": "Station HU → Stations TL and HR",
+      "archive_ref": "SHD 1K686",
+      "ww1ciphers_label": "Cipher and key undetermined",
+      "status": "UNSOLVED_SHORT_NUMERIC_WALL",
+      "cipher_family_diagnosis": "Stations HU -> TL/HR (7 Mar 1915, CHI 42 (UeB), 41 known digits + 1 '?').",
+      "tests_run": [
+        "digit frequency & IoC (0.0878, uniform)",
+        "2-digit pair IoC (0.0105)",
+        "even/odd position distribution"
+      ],
+      "wall_proof": "Only 41 uniform digits with flat pair IoC (0.0105); unidentifiable numeric cipher/exercise ('UeB') without key or method specification."
+    },
+    {
+      "cat_id": 3315,
+      "title": "SHD 1K686, March 7, 1915 (HU v TL, 0956)",
+      "date": "7 March 1915",
+      "url": "https://www.ww1ciphers.com/message/shd-1k686-134-19150307-hu-v-tl-0956-unidentified",
+      "from_to": "Station TL → Station HU",
+      "archive_ref": "SHD 1K686",
+      "ww1ciphers_label": "Not identified",
+      "status": "UNSOLVED_SHORT_NUMERIC_WALL",
+      "cipher_family_diagnosis": "Stations TL -> HU (7 Mar 1915, CHI 27 ÜB, 24 known digits + 3 '?' in 9 three-figure groups).",
+      "tests_run": [
+        "digit frequency & IoC (0.0978, uniform)",
+        "2-digit pair IoC (0.0182)"
+      ],
+      "wall_proof": "Only 24 known digits in 9 three-figure groups (3 garbled '?'); strictly below unicity for any cipher or codebook."
+    },
+    {
+      "cat_id": 3316,
+      "title": "SHD 1K686, March 15, 1915 (FU OD v GD, 2102)",
+      "date": "15 March 1915",
+      "url": "https://www.ww1ciphers.com/message/shd-1k686-134-19150315-fu-od-v-gd-2102-unidentified",
+      "from_to": "Station GD → Stations FU and OD",
+      "archive_ref": "SHD 1K686",
+      "ww1ciphers_label": "Not identified",
+      "status": "UNSOLVED_DOUBLE_ABC_WALL",
+      "cipher_family_diagnosis": "Stations GD -> FU/OD (15 Mar 1915, ZIF 84, 84 letters, no J, IoC=0.0539). STRONGLY IDENTIFIED as German Army ABC Field Cipher (0,1,2 mod 25) with post-March 6 double transposition (ÜBCHI+ABC).",
+      "tests_run": [
+        "exact ABC (0,1,2) frequency fingerprint: E+F+G = 19/84 (22.6% vs exact theoretical 22.1%), zero J, correlation r=+0.728 with standard ABC(0,1,2) vs r=+0.331 2nd best, on attested GD->FU ABC net",
+        "100%-calibrated 24-core ABC SA (L=7..24, 48 restarts x 30k steps; verified 100% exact on 84-char L=17 synthetic ABC)",
+        "extra ABC SA variants: phases (0,1,2)/(1,2,0)/(2,0,1), (0,2,1), (2,1,0), row-ABC, col-ABC, ABC-after-trans, enc_dir, UBCHI+ABC SA L=7..18 (k=0..4)",
+        "243,459 German dictionary keys (ABC single, ABC double k=0..4, plain double k=0..4)",
+        "Playfair, Bifid, Keyed-ABC, monoalphabetic, affine/autokey"
+      ],
+      "wall_proof": "Calibrated SA definitively rules out single-transposition ABC (L=7..24), proving 3316 uses the upgraded post-March 6, 1915 double-transposition (ÜBCHI) + ABC scheme (attested on Mar 6 BF v DO 0941, K=18, k=3). With 243,459 German 1-2 word keys swept, an isolated 84-char double-transposition ABC message with an unknown multi-word/non-dictionary key is a hard cryptographic wall without same-key depth."
+    },
+    {
+      "cat_id": 3317,
+      "title": "SHD 1K686, March 17, 1915 (no call signs, 1035)",
+      "date": "17 March 1915",
+      "url": "https://www.ww1ciphers.com/message/shd-1k686-134-19150317-chalons-1035-unidentified",
+      "from_to": "",
+      "archive_ref": "SHD 1K686",
+      "ww1ciphers_label": "Not identified",
+      "status": "UNSOLVED_UNKNOWN_SYSTEM_WALL",
+      "cipher_family_diagnosis": "Station without call signs (17 Mar 1915, Châlons, 144 letters, no J, IoC=0.0512, low vowel rate 21.5%).",
+      "tests_run": [
+        "24-core calibrated ABC SA L=8..24 (shifts 012 & 123)",
+        "243,459 German dictionary keys (ABC single & double k=0..4)",
+        "Playfair 5x5 SA, Bifid (P=5,7,9,144) SA, Keyed-ABC SA",
+        "monoalphabetic SA, affine mod25/26, autokey, periodic IoC p=1..20, Vigenere/Beaufort"
+      ],
+      "wall_proof": "Low vowel rate (21.5% vs 38% German / 35% ABC) and uniform bigram strides rule out pure transposition and standard ABC; ruled out Playfair, Bifid, monoalphabetic, affine, Keyed-ABC, and 243k dictionary ABC keys. Unidentified cipher system (possibly superenciphered 5-letter code or multi-stage substitution+transposition)."
+    },
+    {
+      "cat_id": 3319,
+      "title": "SHD 1K686, May 12, 1915 (ZY v ZX, 0839)",
+      "date": "12 May 1915",
+      "url": "https://www.ww1ciphers.com/message/shd-1k686-134-19150512-zy-v-zx-0839-unidentified",
+      "from_to": "Station ZX → Station ZY",
+      "archive_ref": "SHD 1K686",
+      "ww1ciphers_label": "Not identified",
+      "status": "UNSOLVED_STRUCTURAL_DIAGNOSIS",
+      "cipher_family_diagnosis": "Stations ZX -> ZY (12 May 1915, 0839, 107 letters in French 20-col worksheet grid, IoC=0.0547, missing B, J, P).",
+      "tests_run": [
+        "exact binomial proof against standard ABC(0,1,2) across 3319+3320 (n=200): B=J=P=0 has P=1.98e-7 under standard ABC(0,1,2), and E+F+G=23/200=11.5% vs expected 22.1%",
+        "exhaustive 25^3=15,625 & 26^3=17,576 period-3 Vigenere/Beaufort shifts",
+        "Vigenere/Beaufort p=1..20 (mod 25), affine mod25/26, autokey",
+        "monoalphabetic SA (individual & joint with 3320), Keyed-ABC (0,1,2) SA (individual & joint), Playfair 5x5 SA, Bifid SA",
+        "all 20-col grid read orders + Caesar/Beaufort/ABC shifts, AND joint 20-col grid column-permutation SA + plain / ABC(0,1,2) / all 25 Caesar / all 25 Beaufort shifts"
+      ],
+      "wall_proof": "Mathematically ruled out standard ABC(0,1,2) (p=1.98e-7), all period-3 shifts, simple/keyed-ABC/Playfair/Bifid substitutions, and joint 20-col transposition with Caesar/Beaufort/ABC shifts. Shared B=J=P=0 suppression across 3319 & 3320 points to a modified/non-standard 25-letter substitution or cipher combined with an undetermined column order."
+    },
+    {
+      "cat_id": 3320,
+      "title": "SHD 1K686, May 12, 1915 (ZY v ZX, 0911)",
+      "date": "12 May 1915",
+      "url": "https://www.ww1ciphers.com/message/shd-1k686-134-19150512-zy-v-zx-0911-unidentified",
+      "from_to": "Station ZX → Station ZY",
+      "archive_ref": "SHD 1K686",
+      "ww1ciphers_label": "Not identified",
+      "status": "UNSOLVED_STRUCTURAL_DIAGNOSIS",
+      "cipher_family_diagnosis": "Stations ZX -> ZY (12 May 1915, 0911, chi 93, 93 letters in French 20-col worksheet grid, IoC=0.0453, missing the exact same B, J, P as 3319).",
+      "tests_run": [
+        "same full individual & joint battery as 3319 (all 25^3/26^3 p3 shifts, p1..20 Vig/Beau, affine, autokey, mono SA, Keyed-ABC, Playfair, Bifid, all 20-col grid reads, joint 20-col perm + 25 Caesar/25 Beaufort/ABC)"
+      ],
+      "wall_proof": "Same non-standard 25-letter system as 3319 (joint B=J=P=0, p=1.98e-7 against standard ABC; French worksheet also failed standard ABC shifts)."
+    }
+  ]
+}

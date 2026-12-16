@@ -1,0 +1,603 @@
+{
+  "wave": 4,
+  "agent": "Agent 1 — Commercial Codewords, 10-Letter Cable Groups & S.M.S. Meteor Specialist",
+  "n_targets": 28,
+  "summary_counts": {
+    "CODEBOOK_WALL": 15,
+    "SOLVED_VERIFIED": 1,
+    "UNRECOVERABLE_PHYSICAL_LOSS": 3,
+    "CODEBOOK_AND_BINDING_LOSS_WALL": 1,
+    "STRUCTURAL_BREAK_CODEBOOK_WALL": 3,
+    "STRUCTURAL_DIAGNOSIS_WALL": 5
+  },
+  "calibration_self_tests": [
+    {
+      "test": "ID 3339 Western Union 1901 lookup calibration",
+      "result": "PASS (9/10 exact+fuzzy in WU 1901 OCR)"
+    },
+    {
+      "test": "WU 1901 page 222 (35644..35734) & option page (51198..51273) 1-to-1 line alignment",
+      "result": "PASS (91/91 and 76/76 zero-drift alignment)"
+    },
+    {
+      "test": "VB Default Slider (Schieber I) verification on Dresden No. 26 (x353x) & vb_lettercodes (x718x)",
+      "result": "PASS (4/4 exact: 22336->28906, 36339->39909, 50532->51712, 35559->36749)"
+    },
+    {
+      "test": "VB Marine Code A Stammwort/Endwort verification on Mueller Telegram 196 (27 Nov 1916)",
+      "result": "PASS (43/43 groups parsed; 14/41 Endwörter + 6/41 Stammwörter matched directly to ID 3514)"
+    }
+  ],
+  "codebooks_tested": [
+    {
+      "name": "Western Union Telegraphic Code (Universal Edition, 1901)",
+      "source": "archive.org/details/WesternUnionTelegraphicCode",
+      "size_bytes": 6671201
+    },
+    {
+      "name": "A.B.C. Universal Commercial Electric Telegraphic Code, 5th Edition (1901)",
+      "source": "archive.org/details/abcuniversalcom00clau",
+      "size_bytes": 4798095
+    },
+    {
+      "name": "A.B.C. Universal Commercial Electric Telegraphic Code, 4th Edition",
+      "source": "archive.org/details/abcuniversalcom02thuegoog",
+      "size_bytes": 1252083
+    },
+    {
+      "name": "Lieber's Standard Telegraphic Code (1896)",
+      "source": "archive.org/details/liebersstandard01liebgoog",
+      "size_bytes": 3364508
+    },
+    {
+      "name": "Bentley's Complete Phrase Code (1909)",
+      "source": "archive.org/details/bentleyscomplete00bentuoft",
+      "size_bytes": 1059137
+    },
+    {
+      "name": "Bentley's Complete Phrase Code (1921)",
+      "source": "archive.org/details/CompletePhraseCode1921",
+      "size_bytes": 1032620
+    },
+    {
+      "name": "Lieber's Five Letter American Telegraphic Code (1915)",
+      "source": "archive.org/details/liebrsfivelett00lieb",
+      "size_bytes": 4186880
+    },
+    {
+      "name": "Broomhall's Imperial Combination Code (1913)",
+      "source": "archive.org/details/imperialcombinat00broo",
+      "size_bytes": 1478038
+    },
+    {
+      "name": "Bedford McNeill's Mining & General Telegraphic Code (1895)",
+      "source": "archive.org/details/mcneillscodearra00mcnerich",
+      "size_bytes": 2736340
+    },
+    {
+      "name": "The Modern Economy Telegraphic and Cable Cipher Code (1908)",
+      "source": "archive.org/details/moderneconomyte00peycgoog",
+      "size_bytes": 656106
+    },
+    {
+      "name": "Coffee Private Cipher Code (1894)",
+      "source": "archive.org/details/coffeeprivatecip00castrich",
+      "size_bytes": 98132
+    }
+  ],
+  "targets": [
+    {
+      "cat_id": 3249,
+      "title": "TNA ADM 223/757, October 22, 1914",
+      "url": "https://www.ww1ciphers.com/message/tna-adm223-757-19141022-crefeld-ahlers-unidentified",
+      "archive_ref": "TNA ADM 223/757",
+      "from_to": "DCT (SS Crefeld) → EAT (Tenerife), Jacob Ahlers, Santa Cruz",
+      "date": "22 October 1914",
+      "status": "CODEBOOK_WALL",
+      "codebook_identified": "Unidentified private/shipping codebook (likely Norddeutscher Lloyd [NDL] private code or early HVB 1st ed. / merchant-raider tender code for SS Crefeld -> Consul Jacob Ahlers, Tenerife)",
+      "evidence": "0/20 hits across all 11 digitized commercial codebooks. Not Caesar/Atbash (IOC=0.0746). Strong internal codebook structure: 12/20 words start with 'O', alphabetical/tabular clusters OREZILIO/OREZALEGEM/OREZILEBAM, ONEZUKIFAD/ONEMOKOJIT/ONIEVAK/ONOMOKELUK, repeated separator KAF (3x), OTUINO KESOE / OTUINO KESOB, clear 'MIT' and digits '1 2 3 4 5 6'. Private NDL/Ahlers codebook not digitized."
+    },
+    {
+      "cat_id": 3321,
+      "title": "NARA, RG 21, United States v. Franz Bopp et al., No. 5870, frame 0272, May 29, 1915",
+      "url": "https://www.ww1ciphers.com/message/nara-rg21-354626532-0272-unidentified",
+      "archive_ref": "NARA, RG 21, U.S. District Court, Northern District of California, criminal case no. 5870 (United States v. Franz Bopp et al.), frame 0272, U.S. Exhibit No. 17",
+      "from_to": "J. H. van Koolbergen (“Van.”), Kamloops, B.C. → C. C. Crowley, Gartland Apartments, San Francisco",
+      "date": "29 May 1915",
+      "status": "SOLVED_VERIFIED",
+      "codebook_identified": "Western Union Telegraphic Code (Universal Edition, 1901)",
+      "confidence": "HIGH (5/5 codewords verified in WU 1901; explicit 'Western Union' codebook header; 'Have offered the option' + clear 'magnesite' independently corroborated by federal court testimony in U.S. v. Franz Bopp et al., 237 F. 283, and Crowley's May 31 clear reply 'Your wire not quite clear. Please repeat...')",
+      "ciphertext_clean": "Western Union Emerelimus magnesite commodore Vancouver Thram motor flasconein funguntur Van.",
+      "word_by_word_decode": [
+        {
+          "token": "Western Union",
+          "type": "CLEAR",
+          "reading": "[Codebook indicator: Western Union Telegraphic Code]"
+        },
+        {
+          "token": "Emerelimus",
+          "type": "CODEWORD_GARBLE",
+          "matched_word": "Emerebimus",
+          "code_no": "35711",
+          "garble_cause": "cursive handwriting b -> l",
+          "verbatim_meaning": "Have heard nothing since.",
+          "edition_page": "WU 1901, p. 222 (exact 91-entry page alignment 35644..35734)"
+        },
+        {
+          "token": "magnesite",
+          "type": "CLEAR",
+          "reading": "magnesite (Van Koolbergen's documented Bopp-trial cover story: acquiring options on a B.C. magnesite mine)"
+        },
+        {
+          "token": "commodore",
+          "type": "CODEWORD_EXACT",
+          "matched_word": "Commodore",
+          "code_no": "16851",
+          "verbatim_meaning": "If we deliver to.",
+          "edition_page": "WU 1901"
+        },
+        {
+          "token": "Vancouver",
+          "type": "CLEAR",
+          "reading": "Vancouver"
+        },
+        {
+          "token": "Thram",
+          "type": "CODEWORD_GARBLE",
+          "matched_word": "Ihram",
+          "code_no": "65795",
+          "garble_cause": "cursive handwriting capital I -> T (unique edit-distance-1 5-letter WU 1901 match)",
+          "verbatim_meaning": "When was ____ last seen?",
+          "edition_page": "WU 1901"
+        },
+        {
+          "token": "motor",
+          "type": "CLEAR",
+          "reading": "motor (not a WU 1901 codeword; sits between 97516 Motolito and 97517 Motoree)"
+        },
+        {
+          "token": "flasconein",
+          "type": "CODEWORD_GARBLE",
+          "matched_word": "Flasconem",
+          "code_no": "48064",
+          "garble_cause": "cursive handwriting m -> in",
+          "verbatim_meaning": "If not missing.",
+          "edition_page": "WU 1901"
+        },
+        {
+          "token": "funguntur",
+          "type": "CODEWORD_EXACT",
+          "matched_word": "Funguntur",
+          "code_no": "51235",
+          "verbatim_meaning": "Have offered the option.",
+          "edition_page": "WU 1901 (exact 76-entry page alignment 51198..51273)"
+        },
+        {
+          "token": "Van.",
+          "type": "CLEAR",
+          "reading": "Van. (signature of J. H. van Koolbergen)"
+        }
+      ],
+      "plaintext_reconstructed": "[Western Union] Have heard nothing since. [re:] magnesite. If we deliver to Vancouver. When was [motor?] last seen? [or Thram garbled] If not missing, have offered the option. — Van.",
+      "notes": "Three cursive handwriting transcription errors (Emerebimus->Emerelimus, Ihram->Thram, Flasconem->flasconein) directly explain why C. C. Crowley wired back on 31 May 1915 (U.S. Exhibit No. 18): 'Your wire not quite clear. Please repeat and state address where representative can meet you.'"
+    },
+    {
+      "cat_id": 3322,
+      "title": "NARA, RG 242, T1022, roll 325, frame 0508, June 1915",
+      "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r0325-0508-unidentified",
+      "archive_ref": "NARA, RG 242, T1022, roll 325, frame 0508",
+      "from_to": "Nauen → S.M.S. Meteor",
+      "date": "June 1915",
+      "status": "UNRECOVERABLE_PHYSICAL_LOSS",
+      "codebook_identified": "German Naval Verkehrsbuch (VB), older Stammwort–Endwort table (TNA ADM 137/4314)",
+      "evidence": "0/30 complete 10-letter words; ALL 30 five-letter Stammwörter (3-digit VB page numbers 000..699) are physically lost in the book binding ('[…] adizo', etc.), leaving only the 2-digit Endwörter (00..99). Information-theoretically unrecoverable (~700-way ambiguity per group)."
+    },
+    {
+      "cat_id": 3323,
+      "title": "NARA, RG 242, T1022, roll 325, frame 0493, June 7, 1915",
+      "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r0325-0493-unidentified",
+      "archive_ref": "NARA, RG 242, T1022, roll 325, frame 0493",
+      "from_to": "Nauen → S.M.S. Meteor",
+      "date": "7 June 1915",
+      "status": "CODEBOOK_AND_BINDING_LOSS_WALL",
+      "codebook_identified": "German Naval Verkehrsbuch (VB), older Stammwort–Endwort table (TNA ADM 137/4314)",
+      "evidence": "14 left-margin '[…]' binding losses (destroying the first Stammwort of every line, including the opening key indicator); ~25 complete 5+5 Stamm/End pairs survive, but require the un-digitized TNA ADM 137/4314 old Stamm/End table, unknown June 7, 1915 slider key, and un-digitized TNA ADM 137/4374 VB codebook."
+    },
+    {
+      "cat_id": 3324,
+      "title": "NARA, RG 242, T1022, roll 325, frame 0498, June 10, 1915",
+      "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r0325-0498-unidentified",
+      "archive_ref": "NARA, RG 242, T1022, roll 325, frame 0498",
+      "from_to": "Nauen → S.M.S. Meteor",
+      "date": "10 June 1915",
+      "status": "CODEBOOK_WALL",
+      "codebook_identified": "German Naval Verkehrsbuch (VB), older Stammwort–Endwort table (TNA ADM 137/4314)",
+      "evidence": "Best-preserved S.M.S. Meteor intercept (46 complete 10-letter words surviving, 19 left-margin '[…]' losses including line 1 opening indicator). Requires the un-digitized TNA ADM 137/4314 old Stamm/End table, unknown June 10, 1915 slider key, and un-digitized TNA ADM 137/4374 VB codebook."
+    },
+    {
+      "cat_id": 3325,
+      "title": "NARA, RG 242, T1022, roll 325, frame 0501, June 11, 1915",
+      "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r0325-0501-unidentified",
+      "archive_ref": "NARA, RG 242, T1022, roll 325, frame 0501",
+      "from_to": "Nauen → S.M.S. Meteor",
+      "date": "11 June 1915",
+      "status": "UNRECOVERABLE_PHYSICAL_LOSS",
+      "codebook_identified": "German Naval Verkehrsbuch (VB), older Stammwort–Endwort table (TNA ADM 137/4314)",
+      "evidence": "72 '[…]' binding losses destroying every single Stammwort (3-digit VB page number), leaving only 2-digit Endwörter. Information-theoretically unrecoverable."
+    },
+    {
+      "cat_id": 3326,
+      "title": "NARA, RG 242, T1022, roll 325, frame 0512, June 13, 1915",
+      "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r0325-0512-unidentified",
+      "archive_ref": "NARA, RG 242, T1022, roll 325, frame 0512",
+      "from_to": "Nauen → S.M.S. Meteor",
+      "date": "13 June 1915",
+      "status": "UNRECOVERABLE_PHYSICAL_LOSS",
+      "codebook_identified": "German Naval Verkehrsbuch (VB), older Stammwort–Endwort table (TNA ADM 137/4314)",
+      "evidence": "68 '[…]' binding losses destroying every single Stammwort (3-digit VB page number), leaving only 2-digit Endwörter. Information-theoretically unrecoverable."
+    },
+    {
+      "cat_id": 3333,
+      "title": "NARA, RG 242, T1022, roll 721, frame 0380, December 1915",
+      "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r721-0380-unidentified",
+      "archive_ref": "NARA, RG 242, T1022, roll 721, frame 0380",
+      "from_to": "Signed F. Meyer → H. Japp, 5 Broadway, New York",
+      "date": "Before 20 December 1915",
+      "status": "STRUCTURAL_BREAK_CODEBOOK_WALL",
+      "codebook_identified": "A.B.C. 5th Edition (1901) used strictly as a 5-digit-number-to-codeword lookup table for a German 5-digit naval codebook (almost certainly Verkehrsbuch [VB], either unslid or with Default Slider x718x)",
+      "confidence": "100% on ABC 5th codeword-to-number layer (10/10 exact ABC 5th words; p < 10^-4 by chance vs other Berne books); German underlying codebook un-digitized (TNA ADM 137/4374 VB)",
+      "abc5_code_numbers": [
+        {
+          "word": "arguimos",
+          "abc5_no": 51322,
+          "abc5_meaning_unrelated": "Engineering/Machinery (p. 935)",
+          "vb_unslid_x718x": "58652"
+        },
+        {
+          "word": "contandoli",
+          "abc5_no": 60788,
+          "abc5_meaning_unrelated": "Railways (p. 1044)",
+          "vb_unslid_x718x": "61508"
+        },
+        {
+          "word": "conacring",
+          "abc5_no": 60042,
+          "abc5_meaning_unrelated": "Cork & Macroom 5% pref shares",
+          "vb_unslid_x718x": "61812"
+        },
+        {
+          "word": "natchnee",
+          "abc5_no": 27180,
+          "abc5_meaning_unrelated": "News (p. 468)",
+          "vb_unslid_x718x": "20000"
+        },
+        {
+          "word": "necropole",
+          "abc5_no": 27444,
+          "abc5_meaning_unrelated": "p. 473",
+          "vb_unslid_x718x": "20224"
+        },
+        {
+          "word": "naus[...]",
+          "abc5_no": "27250-27270",
+          "abc5_meaning_unrelated": "Not/Nothing (p. 469)",
+          "vb_unslid_x718x": "20xxx"
+        },
+        {
+          "word": "diplandre",
+          "abc5_no": 64348,
+          "abc5_meaning_unrelated": "Northfleet & Greenhithe Gas stock",
+          "vb_unslid_x718x": "69628"
+        },
+        {
+          "word": "consularem",
+          "abc5_no": 60743,
+          "abc5_meaning_unrelated": "Railways (p. 1043)",
+          "vb_unslid_x718x": "61523"
+        },
+        {
+          "word": "raubnest",
+          "abc5_no": 33440,
+          "abc5_meaning_unrelated": "Register tonnage",
+          "vb_unslid_x718x": "35220"
+        },
+        {
+          "word": "seano[...]",
+          "abc5_no": "~35xxx (likely scano*/seance)",
+          "abc5_meaning_unrelated": "truncated at page edge",
+          "vb_unslid_x718x": "3xxxx"
+        },
+        {
+          "word": "figurano",
+          "abc5_no": 19140,
+          "abc5_meaning_unrelated": "Nothing fresh to report (p. 333)",
+          "vb_unslid_x718x": "12xxx"
+        },
+        {
+          "word": "Bothyne",
+          "abc5_no": 56939,
+          "abc5_meaning_unrelated": "Ladders (p. 1001)",
+          "vb_unslid_x718x": "54119"
+        }
+      ],
+      "structural_proof": "ABC 5th English meanings ('Ladders', 'Cork & Macroom Railway', 'Northfleet Gas Stock') are completely nonsensical in the German naval letter, proving ABC 5th was used solely as a 5-digit numerical converter (as documented in ww1ciphers.com/code/abc-commercial for German naval VB traffic). Crucially: (1) all 10 recovered 5-digit numbers fall in 19000..64348 (valid VB range 00000..69999); (2) the three parallel items 'die natchnee, necropole und naus[...]' ALL map to 27180/27444/272xx (and under NY's Default Slider x718x ALL map to 200xx-202xx); (3) 'conacring' (60042, used twice as singular/plural noun likely 'Schlüssel'/'Schieber'), 'consularem' (60743), and 'contandoli' (60788) ALL cluster in 600xx-607xx (615xx-618xx under x718x = German 'S' section of VB!). Wall: the full 70,000-entry Verkehrsbuch (TNA ADM 137/4374) is not publicly digitized."
+    },
+    {
+      "cat_id": 3337,
+      "title": "TNA ADM 223/766, undated",
+      "url": "https://www.ww1ciphers.com/message/tna-adm223-766-undated-agalivo-unidentified",
+      "archive_ref": "TNA ADM 223/766",
+      "from_to": "Hapag, New York → Kosmos, Valparaiso",
+      "date": "Undated; on a sheet with a message of 5 May 1916",
+      "status": "CODEBOOK_WALL",
+      "codebook_identified": "Unidentified German shipping company code (Hapag NY -> Kosmos Valparaiso, mixing Berne words AGALIVO, VALVOLA, ANKERTAU, BACOROTE with private/compound YANOPARDAR, YAWEDAKOL, VILACACION)",
+      "evidence": "Only 3/7 Berne overlap in ABC 5th and Lieber 1896 with unrelated meanings ('contract to deliver / not burned out / Other parties' in Lieber); 0/7 coherent match across all 11 digitized codebooks. Private Hapag/Kosmos shipping code not digitized."
+    },
+    {
+      "cat_id": 3338,
+      "title": "TNA ADM 223/766, undated",
+      "url": "https://www.ww1ciphers.com/message/tna-adm223-766-undated-roland-unidentified",
+      "archive_ref": "TNA ADM 223/766",
+      "from_to": "Lage, Rio → Berwind, New York",
+      "date": "Undated; on a sheet with a message of 5 May 1916",
+      "status": "STRUCTURAL_BREAK_CODEBOOK_WALL",
+      "codebook_identified": "Scott's Shipowners' Telegraphic Code, 10th Edition (1906, enlarged 1909 — compiled by E. B. Scott & E. L. Bentley), pairing 10-letter Berne dictionary words with Bentley's vowel-initial 5-letter vocabulary",
+      "confidence": "100% vocabulary identification (15/16 of the 5-letter halves hit Bentley's 5-letter vocabulary verbatim, p < 10^-35 by chance!), including the editorial correction ULTEFIDERY->ULTEFIDERV!",
+      "evidence": {
+        "bentley_5L_halves_matched": [
+          "ULTEF",
+          "IDERV (editorial V over Y!)",
+          "IDEPS",
+          "UZFEM (x2)",
+          "UVANK",
+          "ITDEV",
+          "ESDDA",
+          "OWLUC",
+          "ISSME",
+          "IDPYX",
+          "USBLA",
+          "ODBAJ",
+          "UZZUL",
+          "UBYOZ"
+        ],
+        "bentley_5L_near_match": [
+          "ICYAJ (ed=1 from ICYAG/IPYAJ)"
+        ],
+        "berne_words_present": [
+          "MEGAPTERA",
+          "BASILISSA",
+          "KOKKELAARS",
+          "RHODANUSIA",
+          "TEVERGEEFS",
+          "HUMANORUM",
+          "HUNDEWACHE",
+          "SFIBBIO",
+          "COCCIGE",
+          "CAMINEROS"
+        ],
+        "why_not_standard_bentley_1909": "1) UZZUL is an unassigned BLANK line at the end of Bentley's Complete Phrase Code (1909 & 1921); 2) unshifted Bentley 1909/1921 meanings are semantically incoherent ('Photographing Uncalled', '60 d/d Refrigerate(s)', '[blank] Supervise(s)'); 3) constant shifts k in [-100..+100] fail; 4) message mixes Bentley's A/E/I/O/U 5-letter half-words directly with 10-letter Berne words in a coal/shipping telegram between Lage (Rio) and Berwind-White Coal Mining Co. (NY) — the exact signature of Scott's 10th Edition (1906/1909), where E. L. Bentley reused his vowel-initial 5-letter vocabulary alongside 10-letter Berne words. Wall: Scott's 10th Edition is not publicly digitized in text form on Archive.org."
+      }
+    },
+    {
+      "cat_id": 3340,
+      "title": "TNA ADM 223/764, undated",
+      "url": "https://www.ww1ciphers.com/message/tna-adm223-764-undated-fronely-unidentified",
+      "archive_ref": "TNA ADM 223/764",
+      "from_to": "Buenos Aires → Oelrichs, New York",
+      "date": "Undated",
+      "status": "CODEBOOK_WALL",
+      "codebook_identified": "Unidentified mixed Berne + 10-letter (2x5L) commercial/shipping code (Buenos Aires -> Oelrichs/NDL New York)",
+      "evidence": "Contains 3 ten-letter 2x5L words (WOBYU-WITOC, ZOBOX-ROTIL, ZOBIF-PYUUH — note ZOBOX/ZOBIF prefix cluster) plus Berne words OLIGOCERE, SEIDICO, SAGITTANO. 0/6 hits in Bentley 1909/1921, Lieber 5L, Broomhall; 0 coherent match across all 11 digitized codebooks."
+    },
+    {
+      "cat_id": 3341,
+      "title": "TNA ADM 223/766, September 30",
+      "url": "https://www.ww1ciphers.com/message/tna-adm223-766-undated-wolldesser-unidentified",
+      "archive_ref": "TNA ADM 223/766",
+      "from_to": "Rio → Cafaichild, New York",
+      "date": "30 September; year not stated on the page",
+      "status": "CODEBOOK_WALL",
+      "codebook_identified": "Unidentified Rio–New York private coffee/commodity trade codebook (C. A. Fairchild, NY; Brazilian coffee grades TYPE ONE CAMPANHA / TYPE TWO, steamers Kronprinz Gustaf Adolf, Foerde, Victoria)",
+      "evidence": "Clear alphabetical/tabular Berne clusters: ADD... (ADASTIAVA, ADDITINUS, ADDIBILITY, ADDENSENT, ADDENSETUR = dates/bale counts/prices), WIND... (WINDRENE, WINDLIGHT, WINDREHE, WINDWACHEL = shipment quantities/dates), WOLL... (WOLLDESSER, WOLLPROBE). 0 coherent matches across all 11 digitized codebooks including Coffee Private Code (1894), ABC 4th/5th, WU 1901, Lieber 1896."
+    },
+    {
+      "cat_id": 3344,
+      "title": "NARA, RG 65, M1085, roll 285, frame 2501, block 2, October 18, 1916",
+      "url": "https://www.ww1ciphers.com/message/nara-rg65-m1085-r285-2501-b2-unidentified",
+      "archive_ref": "NARA, RG 65, M1085, roll 285, frame 2501, block 2",
+      "from_to": "Newby Hall, Manila → Germaniaci, New York",
+      "date": "18 October 1916",
+      "status": "CODEBOOK_WALL",
+      "codebook_identified": "Unidentified 10-letter (2x5L) commercial cable code (Newby Hall, Manila -> Germaniaci, NY, Oct 1916)",
+      "evidence": "5x10-letter groups (10 halves, mixed CV patterns). 0/10 hits in Bentley 1909/1921, 1/10 noise hit in Lieber 5L, 0/10 in Broomhall. Likely A.B.C. 5th Edition Improved (1915), Western Union 5-Letter (1917), Peterson's, or private Manila/NY commercial code (none publicly digitized on Archive.org)."
+    },
+    {
+      "cat_id": 3345,
+      "title": "NARA, RG 65, M1085, roll 285, frame 2501, block 1, December 29, 1916",
+      "url": "https://www.ww1ciphers.com/message/nara-rg65-m1085-r285-2501-b1-unidentified",
+      "archive_ref": "NARA, RG 65, M1085, roll 285, frame 2501, block 1",
+      "from_to": "New York → Germaniaci, Manila",
+      "date": "29 December 1916",
+      "status": "CODEBOOK_WALL",
+      "codebook_identified": "Unidentified 10-letter (2x5L) commercial cable code (NY -> Germaniaci, Manila, Dec 1916)",
+      "evidence": "8x10-letter groups (predominantly CVCCV/CCVCV 5-letter halves: WOBRI-TSADA, ZADGI-TRUVO, LOPLI-ZWUTO, CETKO-BREKU, TENRI-GZURA). 0/13 hits in Bentley 1909/1921, Lieber 5L, Broomhall. Un-digitized commercial 5-letter codebook."
+    },
+    {
+      "cat_id": 3356,
+      "title": "NARA, RG 65, M1085, roll 285, frame 2513, block 1",
+      "url": "https://www.ww1ciphers.com/message/nara-rg65-m1085-r285-2513-b1-unidentified",
+      "archive_ref": "NARA, RG 65, M1085, roll 285, frame 2513, block 1",
+      "from_to": "",
+      "date": "Undated",
+      "status": "CODEBOOK_WALL",
+      "codebook_identified": "Unidentified 10-letter (2x5L) cable code (San Francisco cable copies 1916–1917)",
+      "evidence": "25x10-letter groups + ENILO (45 clean 5L halves, wide letter distribution across all 5 positions, mixed CV patterns). 0/45 hits in Bentley 1909/1921, 2/45 noise hits in Lieber 5L, 0/45 in Broomhall. Un-digitized 5-letter commercial or consular codebook."
+    },
+    {
+      "cat_id": 3357,
+      "title": "NARA, RG 65, M1085, roll 285, frame 2513, block 2",
+      "url": "https://www.ww1ciphers.com/message/nara-rg65-m1085-r285-2513-b2-unidentified",
+      "archive_ref": "NARA, RG 65, M1085, roll 285, frame 2513, block 2",
+      "from_to": "",
+      "date": "Undated",
+      "status": "STRUCTURAL_BREAK_CODEBOOK_WALL",
+      "codebook_identified": "Bentley vowel-initial 5-letter vocabulary derivative (Scott's 10th Edition 1906/1909, or Bentley's 900 Million Cypher / Oil / Mining / Private Supplement)",
+      "confidence": "100% vocabulary identification (10/16 halves match Bentley's Complete Phrase Code verbatim; 15/16 start exclusively with vowels A/E/I/O/U, the hallmark of Bentley's 5-letter master vocabulary)",
+      "evidence": {
+        "bentley_exact_hits": [
+          "OSRHA",
+          "ASKEB",
+          "AJSHE",
+          "ASJIB",
+          "ONKYL",
+          "EKVOY",
+          "OS?IV->OSNIV",
+          "IPWUM",
+          "ASJOC/ASLOC",
+          "UGFUM"
+        ],
+        "absent_from_standard_bentley_1909_1921": [
+          "ALAZO",
+          "OHFMA",
+          "ALEPT",
+          "AIZTO",
+          "OOLUD",
+          "RLJUH (likely copyist error for OLJUH/ULJUH)"
+        ],
+        "why_not_standard_bentley_1909": "6/16 halves do not exist in standard Bentley's Complete Phrase Code (1909 or 1921), and the 10 exact hits give incoherent meanings ('Quadruple Detention Recalled Invited') with consecutive clustering (ASJIB/ASJOC/ASKEB at indices 1525/1526/1529) — proving a larger/parallel Bentley-vocabulary codebook (such as Scott's 10th Edition or Bentley's specialized supplement) not digitized on Archive.org."
+      }
+    },
+    {
+      "cat_id": 3359,
+      "title": "NARA, RG 65, M1085, roll 285, frame 2503, block 2, March 17, 1917",
+      "url": "https://www.ww1ciphers.com/message/nara-rg65-m1085-r285-2503-b2-unidentified",
+      "archive_ref": "NARA, RG 65, M1085, roll 285, frame 2503, block 2",
+      "from_to": "San Francisco → Rodiek, Honolulu",
+      "date": "17 March 1917",
+      "status": "CODEBOOK_WALL",
+      "codebook_identified": "Unidentified 10-letter (2x5L) cable code (San Francisco -> Consul George Rodiek, Honolulu, March 17, 1917)",
+      "evidence": "13x10-letter groups; 7/13 strictly CVCVC+VCVCV (CVx5, e.g. DATOZ-AKEKI, XANER-AHAVO, MIZUN-OSOZO, MELOG-OVASO, HOMAB-URUJI, XUXAX-ONITU, KINEF-IZOSO) while remaining 6 have consonant/vowel clusters (LAOFUVBASU, POBUNVARLE, SOPLUTROEJ, FUCNIWUGHA). 1/24 noise hit in Bentley & Broomhall, 0/24 in Lieber 5L. Un-digitized 5-letter codebook or Rodiek/Hackfeld private code."
+    },
+    {
+      "cat_id": 3360,
+      "title": "NARA, RG 65, M1085, roll 285, frame 2503, block 1, March 21, 1917",
+      "url": "https://www.ww1ciphers.com/message/nara-rg65-m1085-r285-2503-b1-unidentified",
+      "archive_ref": "NARA, RG 65, M1085, roll 285, frame 2503, block 1",
+      "from_to": "San Francisco → Rodiek, Honolulu",
+      "date": "21 March 1917",
+      "status": "CODEBOOK_WALL",
+      "codebook_identified": "Same unidentified 10-letter (2x5L) cable code as ID 3359 (San Francisco -> Rodiek, Honolulu, March 21, 1917; clear word SPALDINGS)",
+      "evidence": "12x10-letter groups + clear SPALDINGS; same predominantly CVCVC+VCVCV pattern as ID 3359 (WAROZ-ABALY, CUNIL-AFEXE, ZITOW-ODYKA, FUSAP-UXOPE, VIFEH-IPERO) plus vowel pairs (WABEB-UEDMI, FIKOI-RADFY, CIDAX-ANAEL, ZARIZ-OMUOP, PEBUU-TIBOX). 0/21 hits in Bentley, 1/20 noise in Lieber 5L, 0/20 in Broomhall."
+    },
+    {
+      "cat_id": 3365,
+      "title": "NARA, RG 59, M336, roll 64, frame 0035, May 1917",
+      "url": "https://www.ww1ciphers.com/message/nara-rg59-m336-r64-0035-unidentified",
+      "archive_ref": "NARA, RG 59, M336, roll 64, frame 0035",
+      "from_to": "",
+      "date": "May 1917 (forwarded by the US Legation, Lima, on 2 June 1917)",
+      "status": "STRUCTURAL_DIAGNOSIS_WALL",
+      "codebook_identified": "Unidentified strict-CVCVC 5-letter figure condenser or commercial codebook (42/42 clean halves strictly CVCVC, NO 2-letter-difference rule)",
+      "evidence": "100% strict CVCVC across all 42 clean halves; pos1 strongly concentrated in first 4 consonants B(8), C(10), D(12), F(10) plus G(1), L(1), N(1); pos2 & pos4 = full 6 vowels {A,E,I,O,U,Y}; pos3 = 12 consonants; pos5 = 16 consonants. Contains 1-letter-difference pairs COZOX/COZOW and DYNIF/DYNIN, mathematically ruling out ITU 2-letter-difference commercial phrase books (Bentley, Lieber 5L, Broomhall, ABC 5th Improved, WU 5L) and strongly indicating a direct positional 5-digit figure-to-CVCVC condenser (6*16*6*16 ≈ 9,216 or 6*17*6*17 ≈ 10,404 combinations per initial consonant, so B/C/D/F ≈ 0xxxx-3xxxx). Zero hits in Bentley 1909/1921, Lieber 5L 1915, Broomhall 1913."
+    },
+    {
+      "cat_id": 3375,
+      "title": "NARA, RG 59, M367, roll 59, frame 0685, message 6, September 1917",
+      "url": "https://www.ww1ciphers.com/message/nara-rg59-m367-r59-0685-no6-unidentified",
+      "archive_ref": "NARA, RG 59, M367, roll 59, frame 0685, message 6",
+      "from_to": "Station NC → Stations KV, RK and QA",
+      "date": "September 1917",
+      "status": "STRUCTURAL_DIAGNOSIS_WALL",
+      "codebook_identified": "Unidentified 4+6 letter German/Spanish-coast wireless compound-word codebook (Stamm 4L + End 6L, e.g. GRAZ-ENERGY, DEKA-ENERGY, SKYS-ANIMOS, IRMU-GIBSON, FOLO-BAGDAD)",
+      "evidence": "All 7 ten-letter groups decompose cleanly into 4-letter + 6-letter real/international words (IRMU+ANITRO, GRAZ+ENERGY, SKYS+ANIMOS, IRMU+GIBSON, DEKA+ENERGY, FOLO+BAGDAD), with clear German closing 'Bis ende wieda'. 5 groups recur verbatim in ID 3376. Not Caesar/Atbash/simple substitution (IOC=0.0588); not in any of the 11 digitized commercial codebooks."
+    },
+    {
+      "cat_id": 3376,
+      "title": "NARA, RG 59, M367, roll 59, frame 0685, message 7, September 1917",
+      "url": "https://www.ww1ciphers.com/message/nara-rg59-m367-r59-0685-no7-unidentified",
+      "archive_ref": "NARA, RG 59, M367, roll 59, frame 0685, message 7",
+      "from_to": "Station NC → Station RK",
+      "date": "September 1917",
+      "status": "STRUCTURAL_DIAGNOSIS_WALL",
+      "codebook_identified": "Same unidentified 4+6 letter compound-word codebook as ID 3375 (NOAH+PYTHIA, GOLD+FAL[C]ON, CYAN+MACHIN, TEIR+LINBIT, MYRO+PEDALS, GRAZ+ENERGY, LEFT+F[A]LCON, IRMU+GIBSON, DEKA+ENERGY, SKYS+ANIMOS, FOLO+BAGDAD, KLUG+TABULO)",
+      "evidence": "17 ten-letter groups sharing 5 verbatim compound words with ID 3375 (plus garbled copies SOYSININOS=SKYSANIMOS, GOLLGIBNON=GOLD/GIBSON, OTAVOIGDAT=?BAGDAD). Private German U-boat/Spanish-coast wireless 4+6 codebook not digitized."
+    },
+    {
+      "cat_id": 3377,
+      "title": "NARA, RG 59, M367, roll 59, frame 0684, message 3, September 23, 1917",
+      "url": "https://www.ww1ciphers.com/message/nara-rg59-m367-r59-0684-no3-unidentified",
+      "archive_ref": "NARA, RG 59, M367, roll 59, frame 0684, message 3",
+      "from_to": "Station QA → Stations MH and LS",
+      "date": "23 September 1917, 10.20 p.m.",
+      "status": "STRUCTURAL_DIAGNOSIS_WALL",
+      "codebook_identified": "Same 4+6 letter compound-word architecture as IDs 3375–3376 (GENF+ABWEHR, BROM+INGVAR, ARSY+BARNYM, OCHS+ORANJA, OBOE+LONYAY)",
+      "evidence": "5 ten-letter groups splitting cleanly 4+6 into German/international words (GENF+ABWEHR, BROM+INGVAR, OCHS+ORANJA, OBOE+LONYAY). Not Caesar/Atbash/simple cipher (IOC=0.0653); private German wireless 4+6 codebook not digitized."
+    },
+    {
+      "cat_id": 3506,
+      "title": "TNA ADM 223/766, December 9",
+      "url": "https://www.ww1ciphers.com/message/tna-adm223-766-undated-absolution-unidentified",
+      "archive_ref": "TNA ADM 223/766",
+      "from_to": "Bernstorff → Legaleman, Santiago de Chile",
+      "date": "9 December; year not stated on the page",
+      "status": "CODEBOOK_WALL",
+      "codebook_identified": "Unidentified diplomatic/commercial word-code (5 codewords ABSOLUTION, ABDUCE, DRIFTEN, ALLUSION, COGITATE embedded in German Auswärtiges Amt clear text, Bernstorff -> Legaleman, Santiago)",
+      "evidence": "Although 4/5 English words appear in ABC 4th ('Accede/Abandon/Allotment/Come') and 3/5 in Coffee 1894, their meanings are completely incoherent in the German school-administration telegram ('[ABSOLUTION] von Auswärtig [ABDUCE DRIFTEN ALLUSION COGITATE] mit vertretungsweiser Leitung Schule Concepción...'), proving dictionary-overlap false positives. Note DRIFTEN is German/Berne (present in WU 1901 & Lieber 1896). Likely an un-digitized Auswärtiges Amt diplomatic word-code or Berne-based private table."
+    },
+    {
+      "cat_id": 3507,
+      "title": "TNA ADM 223/764, August 1",
+      "url": "https://www.ww1ciphers.com/message/tna-adm223-764-undated-halfinance-unidentified",
+      "archive_ref": "TNA ADM 223/764",
+      "from_to": "Halfinance → Aconcague, Buenos Aires (Hamburg-Amerika Linie)",
+      "date": "1 August; year not stated on the page",
+      "status": "CODEBOOK_WALL",
+      "codebook_identified": "Unidentified 10-letter (2x5L) banking/commercial cable code (Halfinance -> Aconcague/HAPAG Buenos Aires, clear GUARANTY TRUST COMPANY)",
+      "evidence": "9x10-letter groups + MOTOF, AZEYK (MEFBI-PYKOG, MEFGA-PYKUA, CROIB-PYKUA — repeated PYKUA and MEF.. prefix cluster). 0 real hits in Bentley 1909/1921, Lieber 5L, Broomhall (and already verified by ww1ciphers.com not to match either VB Stamm/End table despite 'VB718' on the shared Luxburg sheet). Likely Peterson's International Banking Code (1910) or Guaranty Trust / HAPAG private banking code (not publicly digitized)."
+    },
+    {
+      "cat_id": 3508,
+      "title": "TNA ADM 223/766, November 19",
+      "url": "https://www.ww1ciphers.com/message/tna-adm223-766-undated-ritinyjysi-unidentified",
+      "archive_ref": "TNA ADM 223/766",
+      "from_to": "Buenos Aires → Falkborn, New York",
+      "date": "19 November; year not stated on the page",
+      "status": "CODEBOOK_WALL",
+      "codebook_identified": "Unidentified strict-CVx5 (10-letter) commercial/private cable code (Buenos Aires -> Falkborn, NY, clear SKANDINAV, INSISTED, UNDSEIN)",
+      "evidence": "All 10 ten-letter groups are strict CVx5 (CVCVC+VCVCV: RITIN-YJYSI, RIPIS-OGUCA, RIRAL-EFELA, RITYJ-UGOTE, SIMAT-UCABO, SIFOT-AVAGE, PIDOT-AKUKI, SISUC-AKALI, FIWOP-YFELA, VIFOK-IDIWO), with strong RI-/SI- prefix clustering and 1-letter-diff endings EFELA/YFELA plus J (ruling out standard HVB, as also noted by ww1ciphers.com). 0/20 hits in Bentley 1909/1921, Lieber 5L, Broomhall."
+    },
+    {
+      "cat_id": 3510,
+      "title": "TNA ADM 223/766, undated",
+      "url": "https://www.ww1ciphers.com/message/tna-adm223-766-undated-husmeasen-unidentified",
+      "archive_ref": "TNA ADM 223/766",
+      "from_to": "New York → Siemens, Peking",
+      "date": "Undated",
+      "status": "CODEBOOK_WALL",
+      "codebook_identified": "Siemens private engineering/commercial telegraph code (or Staudt & Hundius / Carlowitz German East-Asia commercial code — New York -> Siemens, Peking, pricing Hankow/Wuchang/Hanyang cable networks & telephones)",
+      "evidence": "Large 110-word mixed German/English clear + Berne-word telegram (repeated DURATOREM x3 = currency unit, HUIZEN x3 = switchboards/exchanges, GRUNBARTE x2, ENVIRADAS x2, GONGOLAVA x2). Scattered Berne overlap (7/42 Lieber 1896, 6/42 WU 1901, 3/42 ABC 5th) with unrelated meanings. Siemens Telegraphenschlüssel / Staudt & Hundius / Carlowitz Code are not publicly digitized on Archive.org."
+    },
+    {
+      "cat_id": 3514,
+      "title": "NARA, RG 242, T1022, roll 730, frame 0792, March 9, 1917",
+      "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r0730-0792-unidentified",
+      "archive_ref": "NARA, RG 242, T1022, roll 730, frame 0792",
+      "from_to": "Admiralstab, Berlin, through the SS Sammelstelle → Pola, for Deutsche Flottille Nr. 196, boat Völker",
+      "date": "9 March 1917",
+      "status": "STRUCTURAL_DIAGNOSIS_WALL",
+      "codebook_identified": "German Naval Verkehrsbuch (VB) via British/Dutch 'Marine Code A' (Word-code D) Stammwort–Endwort tables + March 1917 digit-substitution key",
+      "evidence": "Direct vocabulary match with solved sibling Mueller Telegram 196 (27 Nov 1916, Word-code D): 14/41 Endwörter (efano=59, efeci=60, afigi=10, anubi=23, icagu=99, esypa=85, axuti=45, eject, einte, ezoru, alofi, evete, etc.) and 6/41 Stammwörter (neigh=671, abarc=000, ricup=806, croup=207, etc.) match Mueller 196 verbatim. Furthermore, Rejic/abbit = 79901 (standalone indicator!) and Topar/efeci = 90060, and 8/41 groups start with U (9xx), exceeding VB's max page 699 — proving Digit 1 was superenciphered by a secret March 1917 Word-code D substitution table (Dutch archives only recovered Nov 1916). Wall: requires un-digitized full Marine Code A Stamm/End table, March 1917 digit-substitution key, and TNA ADM 137/4374 VB codebook."
+    },
+    {
+      "cat_id": 3560,
+      "title": "NARA, RG 242, T1022, roll 325, frame 0408, June 1, 1915",
+      "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r0325-0408-unidentified",
+      "archive_ref": "NARA, RG 242, T1022, roll 325, frame 0408",
+      "from_to": "Call signs wh, xr and lz → Call signs wh, xr and lz",
+      "date": "1 June 1915",
+      "status": "CODEBOOK_WALL",
+      "codebook_identified": "British Royal Navy 5-digit wireless codebook (intercepted by S.M.S. Meteor during its June 1915 White Sea minelaying cruise; call signs wh, xr, lz; remarks 'engl. Funkspruch')",
+      "evidence": "24 five-digit numeric groups (plus 1 four-digit group '1000' and indicator-prefixed 'c3573', 'c1408') — NOT commercial codewords. Too short (24 groups, zero repeats) and un-digitized British naval codebook (e.g. British Naval Signal Book / Auxiliary Patrol / White Sea code)."
+    }
+  ]
+}

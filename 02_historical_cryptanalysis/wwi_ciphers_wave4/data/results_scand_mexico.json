@@ -1,0 +1,879 @@
+{
+  "agent": "Wave 4 Agent 4 — Scandinavia, Mexico 1916, Sektion IIIb & Diplomatic Wildcards Specialist",
+  "group": "scand_mexico",
+  "total_targets": 42,
+  "status_breakdown": {
+    "HONEST_WALL_UNDIGITIZED_CODEBOOK": 3,
+    "HONEST_WALL_PARTIAL_CODEBOOK": 3,
+    "HONEST_WALL_PARTIAL_PREAMBLE_ONLY": 1,
+    "STRUCTURAL_BREAKTHROUGH_WALL": 12,
+    "ALREADY_SOLVED_ON_SITE_VERIFIED": 5,
+    "HONEST_WALL_PLAINTEXT_PLUS_6_GROUPS": 1,
+    "STRUCTURAL_DIAGNOSIS_UNDIGITIZED_CODEBOOK": 7,
+    "SOLVED_NEW": 1,
+    "HONEST_WALL_CLEAR_TEXT_WITH_VESSEL_IDS": 1,
+    "HONEST_WALL_SUPERENCIPHERED_OR_UNDIGITIZED": 4,
+    "HONEST_WALL_TOO_SHORT_UNDIGITIZED": 4
+  },
+  "verified_new_cracks_count": 1,
+  "verified_new_cracks": [
+    {
+      "cat_id": 3328,
+      "title": "NARA, RG 242, T1022, roll 1268, frame 0581, July 16, 1915",
+      "date": "16 July 1915",
+      "from_to": "Souchon, Kommando der Flotte, Konstantinopel → Liman Pascha (Liman von Sanders), Gallipoli",
+      "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r1268-0581-unidentified",
+      "status": "SOLVED_NEW",
+      "cipher_identified": "Custom 8x5 numeric substitution table (22..61, step +5 down 5 columns) with 14 blank-cell homophonic word-end nulls",
+      "key": {
+        "table_layout": "8 rows x 5 columns covering 22..61 (col step +5)",
+        "letter_map": {
+          "A": "31",
+          "B": "22",
+          "C": "27",
+          "D": "32",
+          "E": "23",
+          "F": "28",
+          "G": "33",
+          "H": "38",
+          "I": "43",
+          "J": "48",
+          "K": "53",
+          "L": "58",
+          "M": "24",
+          "N": "29",
+          "O": "34",
+          "P": "39",
+          "Q": "44",
+          "R": "49",
+          "S": "54",
+          "T": "59",
+          "U": "25",
+          "V": "30",
+          "W": "35",
+          "X": "40",
+          "Y": "45",
+          "Z": "26"
+        },
+        "null_cells_observed": [
+          "36",
+          "41",
+          "42",
+          "46",
+          "51",
+          "55",
+          "60",
+          "61"
+        ],
+        "null_cells_all_14_blanks": [
+          "36",
+          "37",
+          "41",
+          "42",
+          "46",
+          "47",
+          "50",
+          "51",
+          "52",
+          "55",
+          "56",
+          "57",
+          "60",
+          "61"
+        ],
+        "padding_rule": "Odd-length words padded at end with 1 null from unused cells to form integer 4-digit groups; 2 closing nulls (41, 51) after final word AKTION"
+      },
+      "plaintext_raw": "EIN NEUES KLEINES UBOOT AUSLAEUFT POLA GESTERN PUNKT GESTERN UBGOT AUSGELAUFEN ZUR AKTION",
+      "plaintext_corrected": "EIN NEUES KLEINES UBOOT AUSLAEUFT POLA GESTERN PUNKT GESTERN UBOOT AUSGELAUFEN ZUR AKTION",
+      "explicit_garbles": [
+        "Line 12 pair 3 (global pair 56): '33' (G) for adjacent cell '34' (O) in UBOOT ('2522 3334 5955' -> '2522 3434 5955')"
+      ],
+      "english_translation": "A new small U-boat leaves Pola yesterday. Period. Yesterday U-boat sailed out for action.",
+      "historical_verification": "On 15 July 1915, German coastal submarine UB 14 departed Pola for the Dardanelles; Souchon in Constantinople cabled Liman von Sanders at Gallipoli on 16 July 1915.",
+      "reencryption_proof": "PASS — 45/45 four-digit groups (180/180 digits, 100.0% exact match to raw HTML with <sup> stripped, with 1 explicit 1-digit garble 33->34)",
+      "lm_score_per_char": -4.763,
+      "lm_score_corrected_per_char": -4.7553,
+      "perm_null_mean": -8.1131,
+      "perm_null_std": 0.2464,
+      "perm_z_score": 13.6,
+      "perm_z_score_corrected": 13.63,
+      "n_perm": 10000
+    }
+  ],
+  "already_solved_on_site_verified_count": 5,
+  "major_structural_breakthroughs": [
+    {
+      "cluster": "Turkish Diplomatic 1918 (3242-3245, 4 msgs)",
+      "finding": "Unsuperenciphered 4-in-5 codebook (phase=0 mod 4, MC z=+145.28 sigma, trailing 0-pad, universal closing group 7002, bigram 1252 7002 x8); distinct Feb 1918 edition vs Wave 3 H1/H2/Hariciye."
+    },
+    {
+      "cluster": "US Navy Secret Code 1916 (3206-3207, 2 msgs + solved sibling)",
+      "finding": "Unsuperenciphered 4-letter CVCV/VCVC pronounceable codebook (MC L=4 z=+144.01 sigma; 30/30 CVCV/VCVC in 3206, 34/35 in 3207 with AIDREREHHU; 1-letter framing offset in solved sibling Marietta->Kentucky)."
+    },
+    {
+      "cluster": "Norwegian Legation Moscow 1922 (3604-3608, 5 msgs)",
+      "finding": "Unsuperenciphered 5-digit distinct-digit error-detecting codebook (281/305 = 92.13% all-distinct digits vs 30.24% random, z=+23.53 sigma; native L=5 MC z=+58.75 sigma)."
+    },
+    {
+      "cluster": "German Minister Tehran 1915 (3327, 1 msg)",
+      "finding": "Static 46-symbol 2-digit syllabary/nomenclator re-blocked into 5-digit groups (1st digit in {1,2,3} for 92%/91%/96%/83%/65% across segments, L=2 MC z=+6.26 sigma; single-digit parity slip pinpointed in Seg 1 index 45)."
+    },
+    {
+      "cluster": "Sektion Politik Stockholm 5-letter SB 1918 (4033-4038, 6 msgs)",
+      "finding": "3-letter CVC/VCV page + 2-letter VC/CV line structure with universal closing formula 'aneko len__ iho__ apeko ... xacek mimuw'."
+    },
+    {
+      "cluster": "Madrid-Norddeich 1914 (3250, 1 msg)",
+      "finding": "Range 7..24680 (<25,000) with tight 4-digit prefix clusters on EGC->KAV circuit flanked by confirmed VB telegrams -> Verkehrsbuch (VB) with leading zeros stripped."
+    }
+  ],
+  "calibration_self_tests": [
+    {
+      "target": "cat_id=3247 (St. Petersburg -> Berlin, 9 Jun 1914, General Staff straddling checkerboard)",
+      "result": "PASS — independently cracked from scratch via de_q4_arr.npy SA (-4.559/char, exact plaintext recovered)"
+    },
+    {
+      "target": "cat_id=3246 (Chakravarty, 5 Sep 1916, Indian Nihilist LAMP)",
+      "result": "PASS — 4x7 Polybius square + key LAMP verified across all 28 name tokens"
+    },
+    {
+      "target": "cat_id=4039 (PAAA Pol. 30821, 30 Aug 1918, SBi 20-column transposition)",
+      "result": "PASS — 100.0% exact untransposition verified against raw HTML"
+    }
+  ],
+  "per_target": [
+    {
+      "cat_id": 2959,
+      "title": "BAM RM 5/2415, No. 340, March 26, 1917",
+      "date": "26 March 1917",
+      "from_to": "Auswärtiges Amt, Berlin (Zimmermann)",
+      "url": "https://www.ww1ciphers.com/message/barch-rm5-2415-no340-27082",
+      "status": "HONEST_WALL_UNDIGITIZED_CODEBOOK",
+      "cipher_identified": "Code 27082 (Code 18470 family, block shift 1, unknown repagination)",
+      "wall_diagnosis": "37 body codegroups (range 1235..29798; 4 Dreinummerheft header groups already read on site). Zero direct group overlap with same-day Code 18470 sibling No. 341; no digitized Code 18470 dictionary available locally."
+    },
+    {
+      "cat_id": 3072,
+      "title": "TNA ADM 223/781, message (29)",
+      "date": "Undated",
+      "from_to": "",
+      "url": "https://www.ww1ciphers.com/message/tna-adm223-781-undated-series29-27",
+      "cluster": "CODE27_12345",
+      "status": "HONEST_WALL_PARTIAL_CODEBOOK",
+      "cipher_identified": "Hat code 27 (indicator 2707) with constant additive +12345 (preceded by British 4-in-5 covering line)",
+      "wall_diagnosis": "Already 31%-41% read on site via reconstructed Code 27 vocabulary after subtracting 12345; remaining groups are unrecovered Code 27 entries. Identified 6 out-of-[12345..22344] groups in 3074 (10082, 23928, 25043, 23304, 26089, 24593) indicating 5-digit entries or shifted additive in continuation 32/2."
+    },
+    {
+      "cat_id": 3073,
+      "title": "TNA ADM 223/781, message (31)",
+      "date": "Undated",
+      "from_to": "",
+      "url": "https://www.ww1ciphers.com/message/tna-adm223-781-undated-series31-27",
+      "cluster": "CODE27_12345",
+      "status": "HONEST_WALL_PARTIAL_CODEBOOK",
+      "cipher_identified": "Hat code 27 (indicator 2707) with constant additive +12345 (preceded by British 4-in-5 covering line)",
+      "wall_diagnosis": "Already 31%-41% read on site via reconstructed Code 27 vocabulary after subtracting 12345; remaining groups are unrecovered Code 27 entries. Identified 6 out-of-[12345..22344] groups in 3074 (10082, 23928, 25043, 23304, 26089, 24593) indicating 5-digit entries or shifted additive in continuation 32/2."
+    },
+    {
+      "cat_id": 3074,
+      "title": "TNA ADM 223/781, message (32)",
+      "date": "Undated",
+      "from_to": "",
+      "url": "https://www.ww1ciphers.com/message/tna-adm223-781-undated-series32-27",
+      "cluster": "CODE27_12345",
+      "status": "HONEST_WALL_PARTIAL_CODEBOOK",
+      "cipher_identified": "Hat code 27 (indicator 2707) with constant additive +12345 (preceded by British 4-in-5 covering line)",
+      "wall_diagnosis": "Already 31%-41% read on site via reconstructed Code 27 vocabulary after subtracting 12345; remaining groups are unrecovered Code 27 entries. Identified 6 out-of-[12345..22344] groups in 3074 (10082, 23928, 25043, 23304, 26089, 24593) indicating 5-digit entries or shifted additive in continuation 32/2."
+    },
+    {
+      "cat_id": 3076,
+      "title": "Mendelsohn, AEF intercept #230, January 28, 1918",
+      "date": "28 January 1918",
+      "from_to": "Bussche, Berlin → Madrid",
+      "url": "https://www.ww1ciphers.com/message/mendelsohn-1918-01-28-no230-53",
+      "status": "HONEST_WALL_UNDIGITIZED_CODEBOOK",
+      "cipher_identified": "Hat code 53 (indicator 1357)",
+      "wall_diagnosis": "Only 14 body groups (Bussche, Berlin -> Madrid, 28 Jan 1918); undigitized 4/5-figure Hat code 53."
+    },
+    {
+      "cat_id": 3079,
+      "title": "TNA ADM 223/765, May 31, 1914",
+      "date": "31 May 1914 (as written)",
+      "from_to": "",
+      "url": "https://www.ww1ciphers.com/message/tna-adm223-765-19140531-0064-64",
+      "status": "HONEST_WALL_PARTIAL_PREAMBLE_ONLY",
+      "cipher_identified": "Hat code 64 (indicator 0064)",
+      "wall_diagnosis": "10-group preamble only (body not copied on British docket); already 83% (5/6) read on site via contemporary British pencil readings ('[...] für Ad. St.: [...] folgendes Ad. St.')."
+    },
+    {
+      "cat_id": 3206,
+      "title": "NARA, RG 59, M274, roll 53, frame 0508, No. 10, May 1916",
+      "date": "May 1916",
+      "from_to": "Secretary of the Navy, Washington (Benson) → U.S.S. Kentucky",
+      "url": "https://www.ww1ciphers.com/message/nara-rg59-m274-r53-0508-10-unidentified",
+      "cluster": "US_NAVY_3206_3207",
+      "status": "STRUCTURAL_BREAKTHROUGH_WALL",
+      "cipher_identified": "US Navy 1916 'Secret Code' — unsuperenciphered 4-letter pronounceable (CVCV/VCVC) codebook",
+      "structural_findings": {
+        "mc_reblock_L4_off0_z_pooled_with_sibling": 144.01,
+        "pooled_L4_ioc": 0.005659,
+        "cvcv_vcvc_compliance": "3206: 30/30 (100.0%); 3207 (with archival variant AIDREREHHU restoring 1 dropped letter): 34/35 (97.1%); solved sibling Marietta->Kentucky (skipping 1-letter prefix A): 58/63 (92.1%)",
+        "shared_4letter_codegroups": {
+          "HUSE": 7,
+          "JELU": 5,
+          "MOSU": 3,
+          "LARE": 2,
+          "MYFI": 2,
+          "UDOB": 2
+        }
+      },
+      "wall_diagnosis": "Unsuperenciphered 4-letter pronounceable codebook (proven at +144.01 sigma with exact 1-letter offset alignment against solved sibling) without digitized 1916 US Navy Secret Code dictionary."
+    },
+    {
+      "cat_id": 3207,
+      "title": "NARA, RG 59, M274, roll 53, frame 0515, No. 63, May 1916",
+      "date": "May 1916",
+      "from_to": "U.S.S. Kentucky (Dismukes) → Secretary of the Navy, Washington",
+      "url": "https://www.ww1ciphers.com/message/nara-rg59-m274-r53-0515-63-unidentified",
+      "cluster": "US_NAVY_3206_3207",
+      "status": "STRUCTURAL_BREAKTHROUGH_WALL",
+      "cipher_identified": "US Navy 1916 'Secret Code' — unsuperenciphered 4-letter pronounceable (CVCV/VCVC) codebook",
+      "structural_findings": {
+        "mc_reblock_L4_off0_z_pooled_with_sibling": 144.01,
+        "pooled_L4_ioc": 0.005659,
+        "cvcv_vcvc_compliance": "3206: 30/30 (100.0%); 3207 (with archival variant AIDREREHHU restoring 1 dropped letter): 34/35 (97.1%); solved sibling Marietta->Kentucky (skipping 1-letter prefix A): 58/63 (92.1%)",
+        "shared_4letter_codegroups": {
+          "HUSE": 7,
+          "JELU": 5,
+          "MOSU": 3,
+          "LARE": 2,
+          "MYFI": 2,
+          "UDOB": 2
+        }
+      },
+      "wall_diagnosis": "Unsuperenciphered 4-letter pronounceable codebook (proven at +144.01 sigma with exact 1-letter offset alignment against solved sibling) without digitized 1916 US Navy Secret Code dictionary."
+    },
+    {
+      "cat_id": 3242,
+      "title": "TNA ADM 223/791, February 6, 1918",
+      "date": "6 February 1918",
+      "from_to": "Turkish chargé d'affaires → Ministry of Foreign Affairs, Constantinople",
+      "url": "https://www.ww1ciphers.com/message/tna-adm223-791-19180206-no17-10-unidentified",
+      "cluster": "TURK_3242_3245",
+      "status": "STRUCTURAL_BREAKTHROUGH_WALL",
+      "cipher_identified": "Distinct 1918 Turkish diplomatic unsuperenciphered 4-digit codebook re-blocked into 5-digit groups (phase=0 mod 4)",
+      "structural_findings": {
+        "mc_reblock_L4_off0_z": 145.28,
+        "pooled_L4_ioc": 0.00562,
+        "pooled_L4_ratio_vs_random": 56.2,
+        "pooled_n_groups": 382,
+        "pooled_unique_groups": 229,
+        "trailing_zero_padding": "000 (3242), 0 (3243), 0000 (3244), 000 (3245)",
+        "universal_closing_group": "7002 (ends all 4 messages; bigram '1252 7002' occurs 8 times)",
+        "wave3_ottoman_cross_check": "Random-baseline overlap only: 8.3% vs H1, 5.7% vs H2, 0.9% vs Oct-Nov 1918 Hariciye -> proves distinct Feb 1918 Turkish diplomatic 4-in-5 codebook"
+      },
+      "wall_diagnosis": "Unsuperenciphered 4-in-5 diplomatic codebook (proven at +145.28 sigma) without digitized codebook dictionary."
+    },
+    {
+      "cat_id": 3243,
+      "title": "TNA ADM 223/791, February 6, 1918",
+      "date": "6 February 1918",
+      "from_to": "Turkish chargé d'affaires → Ministry of Foreign Affairs, Constantinople",
+      "url": "https://www.ww1ciphers.com/message/tna-adm223-791-19180206-no17-11-unidentified",
+      "cluster": "TURK_3242_3245",
+      "status": "STRUCTURAL_BREAKTHROUGH_WALL",
+      "cipher_identified": "Distinct 1918 Turkish diplomatic unsuperenciphered 4-digit codebook re-blocked into 5-digit groups (phase=0 mod 4)",
+      "structural_findings": {
+        "mc_reblock_L4_off0_z": 145.28,
+        "pooled_L4_ioc": 0.00562,
+        "pooled_L4_ratio_vs_random": 56.2,
+        "pooled_n_groups": 382,
+        "pooled_unique_groups": 229,
+        "trailing_zero_padding": "000 (3242), 0 (3243), 0000 (3244), 000 (3245)",
+        "universal_closing_group": "7002 (ends all 4 messages; bigram '1252 7002' occurs 8 times)",
+        "wave3_ottoman_cross_check": "Random-baseline overlap only: 8.3% vs H1, 5.7% vs H2, 0.9% vs Oct-Nov 1918 Hariciye -> proves distinct Feb 1918 Turkish diplomatic 4-in-5 codebook"
+      },
+      "wall_diagnosis": "Unsuperenciphered 4-in-5 diplomatic codebook (proven at +145.28 sigma) without digitized codebook dictionary."
+    },
+    {
+      "cat_id": 3244,
+      "title": "TNA ADM 223/791, February 6, 1918",
+      "date": "6 February 1918",
+      "from_to": "Turkish chargé d'affaires → Ministry of Foreign Affairs, Constantinople",
+      "url": "https://www.ww1ciphers.com/message/tna-adm223-791-19180206-no17-8-unidentified",
+      "cluster": "TURK_3242_3245",
+      "status": "STRUCTURAL_BREAKTHROUGH_WALL",
+      "cipher_identified": "Distinct 1918 Turkish diplomatic unsuperenciphered 4-digit codebook re-blocked into 5-digit groups (phase=0 mod 4)",
+      "structural_findings": {
+        "mc_reblock_L4_off0_z": 145.28,
+        "pooled_L4_ioc": 0.00562,
+        "pooled_L4_ratio_vs_random": 56.2,
+        "pooled_n_groups": 382,
+        "pooled_unique_groups": 229,
+        "trailing_zero_padding": "000 (3242), 0 (3243), 0000 (3244), 000 (3245)",
+        "universal_closing_group": "7002 (ends all 4 messages; bigram '1252 7002' occurs 8 times)",
+        "wave3_ottoman_cross_check": "Random-baseline overlap only: 8.3% vs H1, 5.7% vs H2, 0.9% vs Oct-Nov 1918 Hariciye -> proves distinct Feb 1918 Turkish diplomatic 4-in-5 codebook"
+      },
+      "wall_diagnosis": "Unsuperenciphered 4-in-5 diplomatic codebook (proven at +145.28 sigma) without digitized codebook dictionary."
+    },
+    {
+      "cat_id": 3245,
+      "title": "TNA ADM 223/791, February 6, 1918",
+      "date": "6 February 1918",
+      "from_to": "Turkish chargé d'affaires → Ministry of Foreign Affairs, Constantinople",
+      "url": "https://www.ww1ciphers.com/message/tna-adm223-791-19180206-no17-9-unidentified",
+      "cluster": "TURK_3242_3245",
+      "status": "STRUCTURAL_BREAKTHROUGH_WALL",
+      "cipher_identified": "Distinct 1918 Turkish diplomatic unsuperenciphered 4-digit codebook re-blocked into 5-digit groups (phase=0 mod 4)",
+      "structural_findings": {
+        "mc_reblock_L4_off0_z": 145.28,
+        "pooled_L4_ioc": 0.00562,
+        "pooled_L4_ratio_vs_random": 56.2,
+        "pooled_n_groups": 382,
+        "pooled_unique_groups": 229,
+        "trailing_zero_padding": "000 (3242), 0 (3243), 0000 (3244), 000 (3245)",
+        "universal_closing_group": "7002 (ends all 4 messages; bigram '1252 7002' occurs 8 times)",
+        "wave3_ottoman_cross_check": "Random-baseline overlap only: 8.3% vs H1, 5.7% vs H2, 0.9% vs Oct-Nov 1918 Hariciye -> proves distinct Feb 1918 Turkish diplomatic 4-in-5 codebook"
+      },
+      "wall_diagnosis": "Unsuperenciphered 4-in-5 diplomatic codebook (proven at +145.28 sigma) without digitized codebook dictionary."
+    },
+    {
+      "cat_id": 3246,
+      "title": "NARA, RG 65, M1085, roll 285, frames 2438–2439",
+      "date": "5 September 1916 (“5-IX-16/3” at the end of the letter)",
+      "from_to": "Chakravarty, New York → Berlin, through H. Eisenhuth, Gentofte near Copenhagen",
+      "url": "https://www.ww1ciphers.com/message/nara-rg65-m1085-r285-2438-unidentified",
+      "status": "ALREADY_SOLVED_ON_SITE_VERIFIED",
+      "cipher_identified": "CHAK dictionary code (Lindemann 1911 English-German pocket dictionary) + Indian Nihilist cipher (key LAMP, 4x7 square A..G=11..17..V..Z=41..45)",
+      "verification": "Site HTML already contains 100% (430/431) modern decryption (George Lasry, Dec 2026). Independently verified all 28 Indian Nihilist name tokens with key LAMP (PEKIN, LAJPATRAI, GUPTA, GHOSH, BANKOK, CHATERJI, RASHBEHARIBOSE, BKROY, DRBOSE, RAMCHANDRA, GADAR, GOBINDBEHARILAL, GURUDWARA, SHIKH, HARDAYAL, THAKURDASSARMAN, MAUDRALSTON, BRISBANE)."
+    },
+    {
+      "cat_id": 3247,
+      "title": "NARA, RG 242, T136, roll 129, frame 0553, June 9, 1914",
+      "date": "9 June 1914",
+      "from_to": "Military attaché, German embassy, St. Petersburg, through the ambassador (Pourtalès) → General Staff (Großer Generalstab), Berlin, through the Auswärtiges Amt",
+      "url": "https://www.ww1ciphers.com/message/nara-rg242-t136-r129-0553-unidentified",
+      "status": "ALREADY_SOLVED_ON_SITE_VERIFIED",
+      "cipher_identified": "General Staff attaché straddling checkerboard (1914): singletons {0,1,2,3,6}, pairs {4,5,7,8,9}^2",
+      "verification": "Site HTML already contains 100% (60/60) modern decryption (George Lasry, Dec 2026). Used as calibration self-test: independently re-cracked from scratch by German 4-gram SA (-4.559/char, BITTESOFORTDRAHTNACHRICHTOBMEINTELEGRAMMVONSONNABENDEINGETROFFEN...)."
+    },
+    {
+      "cat_id": 3248,
+      "title": "NARA, RG 242, T1022, roll 1060, frame 0988, October 7, 1914",
+      "date": "7 October 1914, 4.15 a.m.",
+      "from_to": "Sektion IIIb, Wesel (Leutnant von Böttinger) → Stellvertretender Chef des Admiralstabes, Berlin",
+      "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r1060-0988-unidentified",
+      "status": "HONEST_WALL_PLAINTEXT_PLUS_6_GROUPS",
+      "cipher_identified": "German clear text + 6 doubled 3-digit numbers (759759 838838 976976 878878 376376 623623)",
+      "wall_diagnosis": "High alpha_IoC (0.0716) is plain German text (Sektion IIIb Wesel report on S.S. Dawdon & wireless intercepts at Flushing), NOT a transposition cipher. Only 6 doubled 3-digit numbers from an unknown distant Marconi station — mathematically impossible to solve without codebook."
+    },
+    {
+      "cat_id": 3250,
+      "title": "TNA ADM 223/757, December 29, 1914",
+      "date": "29 December 1914",
+      "from_to": "EGC (Madrid) → KAV (Norddeich)",
+      "url": "https://www.ww1ciphers.com/message/tna-adm223-757-19141229-3261-unidentified",
+      "status": "STRUCTURAL_DIAGNOSIS_UNDIGITIZED_CODEBOOK",
+      "cipher_identified": "Likely Verkehrsbuch (VB) or 25,000-entry German naval attaché codebook (leading zeros stripped)",
+      "wall_diagnosis": "64 numeric groups in range 7..24680 (<25,000, exact VB range) with tight 4-digit alphabetical/stem prefix clusters (22810/22814/22818, 1586/15867/15869, 8160/8166/8168, 18940/18947, 11214/11215) on EGC Madrid -> KAV Norddeich circuit flanked by confirmed VB telegrams (Dec 1914 & Feb 1915). Undigitized VB dictionary."
+    },
+    {
+      "cat_id": 3297,
+      "title": "NARA, RG 242, T136, roll 67, frame 0030, 1914",
+      "date": "30 October 1914",
+      "from_to": "Direction der Disconto-Gesellschaft, Chef-Cabinet, Berlin (A. Salomonsohn), through the Auswärtiges Amt → Dr. Stange, Kreditbank, Sofia, through the German Legation in Sofia (No. 417)",
+      "url": "https://www.ww1ciphers.com/message/nara-rg242-t136-r67-0030-unidentified",
+      "status": "ALREADY_SOLVED_ON_SITE_VERIFIED",
+      "cipher_identified": "Disconto-Gesellschaft private 5-figure bank code",
+      "verification": "Site HTML already contains 100% (65/65) word-by-word alignment against contemporary clear text ('Für die Akten', PAAA RZ 201/4707 img 256)."
+    },
+    {
+      "cat_id": 3298,
+      "title": "NARA, RG 242, T136, roll 68, frame 0448, April 1916",
+      "date": "17 April 1916",
+      "from_to": "Direction der Disconto-Gesellschaft, Chef-Cabinet, Berlin, through the Auswärtiges Amt → Kreditbank (Banque de Crédit), Sofia, through the German Legation in Sofia (No. 135)",
+      "url": "https://www.ww1ciphers.com/message/nara-rg242-t136-r68-0448-unidentified",
+      "status": "ALREADY_SOLVED_ON_SITE_VERIFIED",
+      "cipher_identified": "Disconto-Gesellschaft private 5-figure bank code",
+      "verification": "Site HTML already contains 100% (29/29) word-by-word alignment against contemporary clear text ('Übersetzung!', PAAA RZ 201/4710 img 42)."
+    },
+    {
+      "cat_id": 3318,
+      "title": "NARA, RG 242, T1022, roll 383, frame 0413, c. March 29, 1915",
+      "date": "c. 29 March 1915, 6.45",
+      "from_to": "S.M.S. Lübeck (war diary) → Not named",
+      "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r0383-0413-unidentified",
+      "status": "HONEST_WALL_UNDIGITIZED_CODEBOOK",
+      "cipher_identified": "German naval 3-letter signal book (likely SKM — Signalbuch der Kaiserlichen Marine, using ä, ö, ü, ß, Kurrent ch/d=λ)",
+      "wall_diagnosis": "Only 20 handwritten three-letter groups (with 4 uncertain Kurrent λ glyphs) from S.M.S. Lübeck war diary; undigitized 3-letter naval signal book."
+    },
+    {
+      "cat_id": 3327,
+      "title": "TNA ADM 223/765, June 1915",
+      "date": "June 1915 (British covering telegram of 15 June 1915)",
+      "from_to": "German Minister, Tehran",
+      "url": "https://www.ww1ciphers.com/message/tna-adm223-765-191506-tehran-1011-unidentified",
+      "status": "STRUCTURAL_BREAKTHROUGH_WALL",
+      "cipher_identified": "Static 2-digit syllabary / nomenclator cipher re-blocked into 5-digit transmission groups (with 1-digit parity slip in Seg 1)",
+      "structural_findings": {
+        "digit_ioc": 0.1382,
+        "dominant_2digit_parity_1st_in_123": {
+          "seg0": "12/13 (92%)",
+          "seg1a": "20/22 (91%)",
+          "seg1b": "23/24 (96%)",
+          "seg2": "19/23 (83%)",
+          "seg3": "81/125 (65%, z=+3.55 sigma)"
+        },
+        "parity_slip_location": "Seg 1 around digit index 45 ('29217'), flipping pair alignment from off=1 to off=0",
+        "mc_reblock_seg3_L2_off1_z": 6.26,
+        "symbol_inventory": "46 unique aligned 2-digit pairs: 24 in 10..39 (missing 11,21,30,34,36,37; 155 occurrences), 9 in 42..61 (19 occ), 12 in 81..96 (32 occ), 0x empty, 7x only final 79 before 0000 pad",
+        "static_table_proof": "Exact multi-pair repeats at non-periodic distances: '28 32 26 94' (Seg0 & Seg3, d=339), '39 17 46 13 26' (Seg1a & Seg2, d=79), '19 31 81 32 13' (Seg3, d=56), '35 83 32 88 24' (Seg3, d=210)"
+      },
+      "wall_diagnosis": "Exhaustive 1,024-subset straddling checkerboard search, structured alphabetical grid scans, forward/reversed German 4-gram+bigram SA on the 24 10..39 symbols, and homophonic SA all fail to yield grammatical German — proving the 46-symbol 2-digit table is a syllabary/nomenclator or mixed code requiring external key/table or larger corpus."
+    },
+    {
+      "cat_id": 3328,
+      "title": "NARA, RG 242, T1022, roll 1268, frame 0581, July 16, 1915",
+      "date": "16 July 1915",
+      "from_to": "Souchon, Kommando der Flotte, Konstantinopel → Liman Pascha (Liman von Sanders), Gallipoli",
+      "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r1268-0581-unidentified",
+      "status": "SOLVED_NEW",
+      "cipher_identified": "Custom 8x5 numeric substitution table (22..61, step +5 down 5 columns) with 14 blank-cell homophonic word-end nulls",
+      "key": {
+        "table_layout": "8 rows x 5 columns covering 22..61 (col step +5)",
+        "letter_map": {
+          "A": "31",
+          "B": "22",
+          "C": "27",
+          "D": "32",
+          "E": "23",
+          "F": "28",
+          "G": "33",
+          "H": "38",
+          "I": "43",
+          "J": "48",
+          "K": "53",
+          "L": "58",
+          "M": "24",
+          "N": "29",
+          "O": "34",
+          "P": "39",
+          "Q": "44",
+          "R": "49",
+          "S": "54",
+          "T": "59",
+          "U": "25",
+          "V": "30",
+          "W": "35",
+          "X": "40",
+          "Y": "45",
+          "Z": "26"
+        },
+        "null_cells_observed": [
+          "36",
+          "41",
+          "42",
+          "46",
+          "51",
+          "55",
+          "60",
+          "61"
+        ],
+        "null_cells_all_14_blanks": [
+          "36",
+          "37",
+          "41",
+          "42",
+          "46",
+          "47",
+          "50",
+          "51",
+          "52",
+          "55",
+          "56",
+          "57",
+          "60",
+          "61"
+        ],
+        "padding_rule": "Odd-length words padded at end with 1 null from unused cells to form integer 4-digit groups; 2 closing nulls (41, 51) after final word AKTION"
+      },
+      "plaintext_raw": "EIN NEUES KLEINES UBOOT AUSLAEUFT POLA GESTERN PUNKT GESTERN UBGOT AUSGELAUFEN ZUR AKTION",
+      "plaintext_corrected": "EIN NEUES KLEINES UBOOT AUSLAEUFT POLA GESTERN PUNKT GESTERN UBOOT AUSGELAUFEN ZUR AKTION",
+      "explicit_garbles": [
+        "Line 12 pair 3 (global pair 56): '33' (G) for adjacent cell '34' (O) in UBOOT ('2522 3334 5955' -> '2522 3434 5955')"
+      ],
+      "english_translation": "A new small U-boat leaves Pola yesterday. Period. Yesterday U-boat sailed out for action.",
+      "historical_verification": "On 15 July 1915, German coastal submarine UB 14 departed Pola for the Dardanelles; Souchon in Constantinople cabled Liman von Sanders at Gallipoli on 16 July 1915.",
+      "reencryption_proof": "PASS — 45/45 four-digit groups (180/180 digits, 100.0% exact match to raw HTML with <sup> stripped, with 1 explicit 1-digit garble 33->34)",
+      "lm_score_per_char": -4.763,
+      "lm_score_corrected_per_char": -4.7553,
+      "perm_null_mean": -8.1131,
+      "perm_null_std": 0.2464,
+      "perm_z_score": 13.6,
+      "perm_z_score_corrected": 13.63,
+      "n_perm": 10000
+    },
+    {
+      "cat_id": 3329,
+      "title": "NARA, RG 242, T1022, roll 1116, frame 0997, July 24, 1915",
+      "date": "24 July 1915",
+      "from_to": "Antwerp (signed Hunt), telegram no. 5996; copied by the Stellv. Generalstab, Abt. IIIb, Berlin, on 25 July 1915 (Nr. 10767 A Geheim) for the Nachrichtenabteilung des Admiralstabes → Relief Commission, Rotterdam",
+      "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r1116-0997-unidentified",
+      "status": "HONEST_WALL_CLEAR_TEXT_WITH_VESSEL_IDS",
+      "cipher_identified": "German clear text with vessel/barge names and 4-digit registration numbers (not a cipher)",
+      "wall_diagnosis": "Relief Commission telegram from Antwerp to Rotterdam in plain German listing 5 named lighters/barges with 4-digit numbers (volharding 1847, roger 1777, rosalie 18 1851, joseph 1704, augustina 1779) towed from Antwerp on 23 July 1915."
+    },
+    {
+      "cat_id": 3352,
+      "title": "NARA, RG 65, M1085, roll 285, frame 2509, block 3",
+      "date": "Undated",
+      "from_to": "",
+      "url": "https://www.ww1ciphers.com/message/nara-rg65-m1085-r285-2509-b3-unidentified",
+      "cluster": "SF_3352_3355",
+      "status": "HONEST_WALL_SUPERENCIPHERED_OR_UNDIGITIZED",
+      "cipher_identified": "Unidentified 5-figure cables (adjacent to Code 27 frames; trailing 4-digit groups in 3354/3355 overlap Code 27)",
+      "wall_diagnosis": "Monte Carlo re-blocking L=2..6 all null (|z| < 2.0), 0 repeated 5-digit groups across 94 tokens, 0 pairwise additive depth, spans 68,760..98,273 (no constant additive into 0000..9999). Trailing 4-digit groups 8245 (3354) and 5454, 9640 (3355) match Code 27 vocabulary."
+    },
+    {
+      "cat_id": 3353,
+      "title": "NARA, RG 65, M1085, roll 285, frame 2509, block 4",
+      "date": "Undated",
+      "from_to": "",
+      "url": "https://www.ww1ciphers.com/message/nara-rg65-m1085-r285-2509-b4-unidentified",
+      "cluster": "SF_3352_3355",
+      "status": "HONEST_WALL_SUPERENCIPHERED_OR_UNDIGITIZED",
+      "cipher_identified": "Unidentified 5-figure cables (adjacent to Code 27 frames; trailing 4-digit groups in 3354/3355 overlap Code 27)",
+      "wall_diagnosis": "Monte Carlo re-blocking L=2..6 all null (|z| < 2.0), 0 repeated 5-digit groups across 94 tokens, 0 pairwise additive depth, spans 68,760..98,273 (no constant additive into 0000..9999). Trailing 4-digit groups 8245 (3354) and 5454, 9640 (3355) match Code 27 vocabulary."
+    },
+    {
+      "cat_id": 3354,
+      "title": "NARA, RG 65, M1085, roll 285, frame 2510, block 2",
+      "date": "Undated",
+      "from_to": "",
+      "url": "https://www.ww1ciphers.com/message/nara-rg65-m1085-r285-2510-b2-unidentified",
+      "cluster": "SF_3352_3355",
+      "status": "HONEST_WALL_SUPERENCIPHERED_OR_UNDIGITIZED",
+      "cipher_identified": "Unidentified 5-figure cables (adjacent to Code 27 frames; trailing 4-digit groups in 3354/3355 overlap Code 27)",
+      "wall_diagnosis": "Monte Carlo re-blocking L=2..6 all null (|z| < 2.0), 0 repeated 5-digit groups across 94 tokens, 0 pairwise additive depth, spans 68,760..98,273 (no constant additive into 0000..9999). Trailing 4-digit groups 8245 (3354) and 5454, 9640 (3355) match Code 27 vocabulary."
+    },
+    {
+      "cat_id": 3355,
+      "title": "NARA, RG 65, M1085, roll 285, frame 2511, block 4",
+      "date": "Undated",
+      "from_to": "",
+      "url": "https://www.ww1ciphers.com/message/nara-rg65-m1085-r285-2511-b4-unidentified",
+      "cluster": "SF_3352_3355",
+      "status": "HONEST_WALL_SUPERENCIPHERED_OR_UNDIGITIZED",
+      "cipher_identified": "Unidentified 5-figure cables (adjacent to Code 27 frames; trailing 4-digit groups in 3354/3355 overlap Code 27)",
+      "wall_diagnosis": "Monte Carlo re-blocking L=2..6 all null (|z| < 2.0), 0 repeated 5-digit groups across 94 tokens, 0 pairwise additive depth, spans 68,760..98,273 (no constant additive into 0000..9999). Trailing 4-digit groups 8245 (3354) and 5454, 9640 (3355) match Code 27 vocabulary."
+    },
+    {
+      "cat_id": 3596,
+      "title": "TNA ADM 223/748, March 13, 1916",
+      "date": "13 March 1916",
+      "from_to": "Cronholm, Swedish chargé d’affaires, Mexico City → Swedish Legation, Washington",
+      "url": "https://www.ww1ciphers.com/message/tna-adm223-748-19160313-cronholm-unidentified",
+      "cluster": "SWE_MEX_3596_3599",
+      "status": "HONEST_WALL_TOO_SHORT_UNDIGITIZED",
+      "cipher_identified": "Swedish diplomatic 5-figure codebook (Mexico City <-> Stockholm, 1916)",
+      "wall_diagnosis": "Only 50 total 5-digit groups across 4 short telegrams (5, 10, 11, 24 groups; 49 unique; '19247' repeats once between 3598 & 3599; near-duplicates 08442/08444 & 14860/14862 indicate ordered 5-digit codebook). Zero pairwise additive depth. Undigitized Swedish diplomatic codebook."
+    },
+    {
+      "cat_id": 3597,
+      "title": "TNA ADM 223/748, May 2, 1916",
+      "date": "2 May 1916",
+      "from_to": "Foreign Minister, Stockholm → Swedish chargé d’affaires, Mexico City",
+      "url": "https://www.ww1ciphers.com/message/tna-adm223-748-19160502-no18-unidentified",
+      "cluster": "SWE_MEX_3596_3599",
+      "status": "HONEST_WALL_TOO_SHORT_UNDIGITIZED",
+      "cipher_identified": "Swedish diplomatic 5-figure codebook (Mexico City <-> Stockholm, 1916)",
+      "wall_diagnosis": "Only 50 total 5-digit groups across 4 short telegrams (5, 10, 11, 24 groups; 49 unique; '19247' repeats once between 3598 & 3599; near-duplicates 08442/08444 & 14860/14862 indicate ordered 5-digit codebook). Zero pairwise additive depth. Undigitized Swedish diplomatic codebook."
+    },
+    {
+      "cat_id": 3598,
+      "title": "TNA ADM 223/748, May 2, 1916",
+      "date": "2 May 1916",
+      "from_to": "Foreign Minister, Stockholm → Swedish chargé d’affaires, Mexico City",
+      "url": "https://www.ww1ciphers.com/message/tna-adm223-748-19160502-stockholm-unidentified",
+      "cluster": "SWE_MEX_3596_3599",
+      "status": "HONEST_WALL_TOO_SHORT_UNDIGITIZED",
+      "cipher_identified": "Swedish diplomatic 5-figure codebook (Mexico City <-> Stockholm, 1916)",
+      "wall_diagnosis": "Only 50 total 5-digit groups across 4 short telegrams (5, 10, 11, 24 groups; 49 unique; '19247' repeats once between 3598 & 3599; near-duplicates 08442/08444 & 14860/14862 indicate ordered 5-digit codebook). Zero pairwise additive depth. Undigitized Swedish diplomatic codebook."
+    },
+    {
+      "cat_id": 3599,
+      "title": "TNA ADM 223/748, 1916",
+      "date": "1916",
+      "from_to": "Foreign Minister, Stockholm → Swedish chargé d’affaires, Mexico City",
+      "url": "https://www.ww1ciphers.com/message/tna-adm223-748-1916-stockholm-unidentified",
+      "cluster": "SWE_MEX_3596_3599",
+      "status": "HONEST_WALL_TOO_SHORT_UNDIGITIZED",
+      "cipher_identified": "Swedish diplomatic 5-figure codebook (Mexico City <-> Stockholm, 1916)",
+      "wall_diagnosis": "Only 50 total 5-digit groups across 4 short telegrams (5, 10, 11, 24 groups; 49 unique; '19247' repeats once between 3598 & 3599; near-duplicates 08442/08444 & 14860/14862 indicate ordered 5-digit codebook). Zero pairwise additive depth. Undigitized Swedish diplomatic codebook."
+    },
+    {
+      "cat_id": 3604,
+      "title": "NARA, RG 59, M316, roll 141, frame 0086, message 1",
+      "date": "10 February 1922; received 11 February 1922",
+      "from_to": "Jakhelln, Moscow → Ministère des Affaires étrangères, Kristiania",
+      "url": "https://www.ww1ciphers.com/message/nara-rg59-m316-r141-0086-1-unidentified",
+      "cluster": "NOR_MOS_3604_3608",
+      "status": "STRUCTURAL_BREAKTHROUGH_WALL",
+      "cipher_identified": "Norwegian diplomatic unsuperenciphered 5-digit distinct-digit (error-detecting) codebook",
+      "structural_findings": {
+        "distinct_5digit_groups": "281/305 (92.13%) vs 30.24% random -> binomial z = +23.53 sigma",
+        "codebook_space": "30,240 five-digit permutations of distinct digits (10*9*8*7*6)",
+        "mc_reblock_L5_off0_z": 58.75,
+        "pooled_L5_ioc": 0.000862,
+        "top_repeated_groups": [
+          "60253 (4x)",
+          "06375 (4x)",
+          "96845 (3x)",
+          "41876 (3x)",
+          "21634 (3x)",
+          "09674 (3x)",
+          "72159 (3x)",
+          "30429 (3x)"
+        ],
+        "additive_depth_test": "Negative (0 repeated non-carrying/integer diffs across all 10 message pairs)"
+      },
+      "wall_diagnosis": "Unsuperenciphered 5-digit distinct-digit diplomatic codebook (proven at +23.53 sigma & +58.75 sigma) without digitized Norwegian MFA 1922 codebook."
+    },
+    {
+      "cat_id": 3605,
+      "title": "NARA, RG 59, M316, roll 141, frame 0086, message 2",
+      "date": "10 February 1922; received 11 February 1922",
+      "from_to": "Jakhelln, Moscow → Ministère des Affaires étrangères, Kristiania",
+      "url": "https://www.ww1ciphers.com/message/nara-rg59-m316-r141-0086-2-unidentified",
+      "cluster": "NOR_MOS_3604_3608",
+      "status": "STRUCTURAL_BREAKTHROUGH_WALL",
+      "cipher_identified": "Norwegian diplomatic unsuperenciphered 5-digit distinct-digit (error-detecting) codebook",
+      "structural_findings": {
+        "distinct_5digit_groups": "281/305 (92.13%) vs 30.24% random -> binomial z = +23.53 sigma",
+        "codebook_space": "30,240 five-digit permutations of distinct digits (10*9*8*7*6)",
+        "mc_reblock_L5_off0_z": 58.75,
+        "pooled_L5_ioc": 0.000862,
+        "top_repeated_groups": [
+          "60253 (4x)",
+          "06375 (4x)",
+          "96845 (3x)",
+          "41876 (3x)",
+          "21634 (3x)",
+          "09674 (3x)",
+          "72159 (3x)",
+          "30429 (3x)"
+        ],
+        "additive_depth_test": "Negative (0 repeated non-carrying/integer diffs across all 10 message pairs)"
+      },
+      "wall_diagnosis": "Unsuperenciphered 5-digit distinct-digit diplomatic codebook (proven at +23.53 sigma & +58.75 sigma) without digitized Norwegian MFA 1922 codebook."
+    },
+    {
+      "cat_id": 3606,
+      "title": "NARA, RG 59, M316, roll 141, frame 0086, message 3",
+      "date": "10 February 1922; received 11 February 1922",
+      "from_to": "Jakhelln, Moscow → Ministère des Affaires étrangères, Kristiania",
+      "url": "https://www.ww1ciphers.com/message/nara-rg59-m316-r141-0086-3-unidentified",
+      "cluster": "NOR_MOS_3604_3608",
+      "status": "STRUCTURAL_BREAKTHROUGH_WALL",
+      "cipher_identified": "Norwegian diplomatic unsuperenciphered 5-digit distinct-digit (error-detecting) codebook",
+      "structural_findings": {
+        "distinct_5digit_groups": "281/305 (92.13%) vs 30.24% random -> binomial z = +23.53 sigma",
+        "codebook_space": "30,240 five-digit permutations of distinct digits (10*9*8*7*6)",
+        "mc_reblock_L5_off0_z": 58.75,
+        "pooled_L5_ioc": 0.000862,
+        "top_repeated_groups": [
+          "60253 (4x)",
+          "06375 (4x)",
+          "96845 (3x)",
+          "41876 (3x)",
+          "21634 (3x)",
+          "09674 (3x)",
+          "72159 (3x)",
+          "30429 (3x)"
+        ],
+        "additive_depth_test": "Negative (0 repeated non-carrying/integer diffs across all 10 message pairs)"
+      },
+      "wall_diagnosis": "Unsuperenciphered 5-digit distinct-digit diplomatic codebook (proven at +23.53 sigma & +58.75 sigma) without digitized Norwegian MFA 1922 codebook."
+    },
+    {
+      "cat_id": 3607,
+      "title": "NARA, RG 59, M316, roll 141, frame 0087, message 2",
+      "date": "10 February 1922; received 11 February 1922",
+      "from_to": "Jakhelln, Moscow → Ministère des Affaires étrangères, Kristiania",
+      "url": "https://www.ww1ciphers.com/message/nara-rg59-m316-r141-0087-2-unidentified",
+      "cluster": "NOR_MOS_3604_3608",
+      "status": "STRUCTURAL_BREAKTHROUGH_WALL",
+      "cipher_identified": "Norwegian diplomatic unsuperenciphered 5-digit distinct-digit (error-detecting) codebook",
+      "structural_findings": {
+        "distinct_5digit_groups": "281/305 (92.13%) vs 30.24% random -> binomial z = +23.53 sigma",
+        "codebook_space": "30,240 five-digit permutations of distinct digits (10*9*8*7*6)",
+        "mc_reblock_L5_off0_z": 58.75,
+        "pooled_L5_ioc": 0.000862,
+        "top_repeated_groups": [
+          "60253 (4x)",
+          "06375 (4x)",
+          "96845 (3x)",
+          "41876 (3x)",
+          "21634 (3x)",
+          "09674 (3x)",
+          "72159 (3x)",
+          "30429 (3x)"
+        ],
+        "additive_depth_test": "Negative (0 repeated non-carrying/integer diffs across all 10 message pairs)"
+      },
+      "wall_diagnosis": "Unsuperenciphered 5-digit distinct-digit diplomatic codebook (proven at +23.53 sigma & +58.75 sigma) without digitized Norwegian MFA 1922 codebook."
+    },
+    {
+      "cat_id": 3608,
+      "title": "NARA, RG 59, M316, roll 141, frame 0087, message 1",
+      "date": "Received 11 February 1922",
+      "from_to": "Moscow → Ministère des Affaires étrangères, Kristiania",
+      "url": "https://www.ww1ciphers.com/message/nara-rg59-m316-r141-0087-1-unidentified",
+      "cluster": "NOR_MOS_3604_3608",
+      "status": "STRUCTURAL_BREAKTHROUGH_WALL",
+      "cipher_identified": "Norwegian diplomatic unsuperenciphered 5-digit distinct-digit (error-detecting) codebook",
+      "structural_findings": {
+        "distinct_5digit_groups": "281/305 (92.13%) vs 30.24% random -> binomial z = +23.53 sigma",
+        "codebook_space": "30,240 five-digit permutations of distinct digits (10*9*8*7*6)",
+        "mc_reblock_L5_off0_z": 58.75,
+        "pooled_L5_ioc": 0.000862,
+        "top_repeated_groups": [
+          "60253 (4x)",
+          "06375 (4x)",
+          "96845 (3x)",
+          "41876 (3x)",
+          "21634 (3x)",
+          "09674 (3x)",
+          "72159 (3x)",
+          "30429 (3x)"
+        ],
+        "additive_depth_test": "Negative (0 repeated non-carrying/integer diffs across all 10 message pairs)"
+      },
+      "wall_diagnosis": "Unsuperenciphered 5-digit distinct-digit diplomatic codebook (proven at +23.53 sigma & +58.75 sigma) without digitized Norwegian MFA 1922 codebook."
+    },
+    {
+      "cat_id": 4033,
+      "title": "PAAA RZ 201/20273, Pol. 27473, May 17, 1918",
+      "date": "17 May 1918",
+      "from_to": "Sektion Politik Berlin des Generalstabes (von Hülsen) → Foreign Office cipher bureau, Berlin, for the Imperial German Legation in Stockholm, for the military attaché, Colonel von Giese",
+      "url": "https://www.ww1ciphers.com/message/paaa-rz201-20273-pol27473-unidentified",
+      "cluster": "SB_1918_4033_4038",
+      "status": "STRUCTURAL_DIAGNOSIS_UNDIGITIZED_CODEBOOK",
+      "cipher_identified": "German General Staff 5-letter Satzbuch (1918): 3-letter page (CVC/VCV) + 2-letter line (VC/CV)",
+      "structural_findings": {
+        "total_groups": 400,
+        "unique_groups": 266,
+        "unique_3letter_pages": 114,
+        "unique_2letter_lines": 141,
+        "universal_closing_formula": "aneko len__ iho__ apeko ... xacek mimuw (telegram Pol. Nr./date + signature 'xacek mimuw' = Generalstab Politik Berlin / von Hülsen)",
+        "shared_openings": "widic erixe utal[o/u] abedu (4033/4037); momaj memif momoh (4035/4038)"
+      },
+      "wall_diagnosis": "Unsuperenciphered 5-letter Satzbuch codebook without digitized 3-letter-page/2-letter-line vocabulary."
+    },
+    {
+      "cat_id": 4034,
+      "title": "PAAA RZ 201/20273, Pol. 28054, May 30, 1918",
+      "date": "30 May 1918",
+      "from_to": "Sektion Politik Berlin des Generalstabes (von Hülsen) → Military attaché at the Imperial German Legation in Stockholm",
+      "url": "https://www.ww1ciphers.com/message/paaa-rz201-20273-pol28054-unidentified",
+      "cluster": "SB_1918_4033_4038",
+      "status": "STRUCTURAL_DIAGNOSIS_UNDIGITIZED_CODEBOOK",
+      "cipher_identified": "German General Staff 5-letter Satzbuch (1918): 3-letter page (CVC/VCV) + 2-letter line (VC/CV)",
+      "structural_findings": {
+        "total_groups": 400,
+        "unique_groups": 266,
+        "unique_3letter_pages": 114,
+        "unique_2letter_lines": 141,
+        "universal_closing_formula": "aneko len__ iho__ apeko ... xacek mimuw (telegram Pol. Nr./date + signature 'xacek mimuw' = Generalstab Politik Berlin / von Hülsen)",
+        "shared_openings": "widic erixe utal[o/u] abedu (4033/4037); momaj memif momoh (4035/4038)"
+      },
+      "wall_diagnosis": "Unsuperenciphered 5-letter Satzbuch codebook without digitized 3-letter-page/2-letter-line vocabulary."
+    },
+    {
+      "cat_id": 4035,
+      "title": "PAAA RZ 201/20273, Pol. 28229, June 3, 1918",
+      "date": "3 June 1918",
+      "from_to": "Sektion Politik Berlin des Generalstabes (von Hülsen) → Foreign Office cipher bureau, Berlin, for the military attaché at the Imperial German Legation in Stockholm",
+      "url": "https://www.ww1ciphers.com/message/paaa-rz201-20273-pol28229-unidentified",
+      "cluster": "SB_1918_4033_4038",
+      "status": "STRUCTURAL_DIAGNOSIS_UNDIGITIZED_CODEBOOK",
+      "cipher_identified": "German General Staff 5-letter Satzbuch (1918): 3-letter page (CVC/VCV) + 2-letter line (VC/CV)",
+      "structural_findings": {
+        "total_groups": 400,
+        "unique_groups": 266,
+        "unique_3letter_pages": 114,
+        "unique_2letter_lines": 141,
+        "universal_closing_formula": "aneko len__ iho__ apeko ... xacek mimuw (telegram Pol. Nr./date + signature 'xacek mimuw' = Generalstab Politik Berlin / von Hülsen)",
+        "shared_openings": "widic erixe utal[o/u] abedu (4033/4037); momaj memif momoh (4035/4038)"
+      },
+      "wall_diagnosis": "Unsuperenciphered 5-letter Satzbuch codebook without digitized 3-letter-page/2-letter-line vocabulary."
+    },
+    {
+      "cat_id": 4036,
+      "title": "PAAA RZ 201/20273, Pol. 28425, June 7, 1918",
+      "date": "7 June 1918",
+      "from_to": "Sektion Politik Berlin des Generalstabes (von Hülsen) → Military attaché at the Imperial German Legation in Stockholm",
+      "url": "https://www.ww1ciphers.com/message/paaa-rz201-20273-pol28425-unidentified",
+      "cluster": "SB_1918_4033_4038",
+      "status": "STRUCTURAL_DIAGNOSIS_UNDIGITIZED_CODEBOOK",
+      "cipher_identified": "German General Staff 5-letter Satzbuch (1918): 3-letter page (CVC/VCV) + 2-letter line (VC/CV)",
+      "structural_findings": {
+        "total_groups": 400,
+        "unique_groups": 266,
+        "unique_3letter_pages": 114,
+        "unique_2letter_lines": 141,
+        "universal_closing_formula": "aneko len__ iho__ apeko ... xacek mimuw (telegram Pol. Nr./date + signature 'xacek mimuw' = Generalstab Politik Berlin / von Hülsen)",
+        "shared_openings": "widic erixe utal[o/u] abedu (4033/4037); momaj memif momoh (4035/4038)"
+      },
+      "wall_diagnosis": "Unsuperenciphered 5-letter Satzbuch codebook without digitized 3-letter-page/2-letter-line vocabulary."
+    },
+    {
+      "cat_id": 4037,
+      "title": "PAAA RZ 201/20274, Pol. 28619, June 12, 1918",
+      "date": "12 June 1918",
+      "from_to": "Sektion Politik Berlin des Generalstabes (von Hülsen) → Foreign Office cipher bureau, Berlin, for the military attaché at the Imperial German Legation in Stockholm",
+      "url": "https://www.ww1ciphers.com/message/paaa-rz201-20274-pol28619-unidentified",
+      "cluster": "SB_1918_4033_4038",
+      "status": "STRUCTURAL_DIAGNOSIS_UNDIGITIZED_CODEBOOK",
+      "cipher_identified": "German General Staff 5-letter Satzbuch (1918): 3-letter page (CVC/VCV) + 2-letter line (VC/CV)",
+      "structural_findings": {
+        "total_groups": 400,
+        "unique_groups": 266,
+        "unique_3letter_pages": 114,
+        "unique_2letter_lines": 141,
+        "universal_closing_formula": "aneko len__ iho__ apeko ... xacek mimuw (telegram Pol. Nr./date + signature 'xacek mimuw' = Generalstab Politik Berlin / von Hülsen)",
+        "shared_openings": "widic erixe utal[o/u] abedu (4033/4037); momaj memif momoh (4035/4038)"
+      },
+      "wall_diagnosis": "Unsuperenciphered 5-letter Satzbuch codebook without digitized 3-letter-page/2-letter-line vocabulary."
+    },
+    {
+      "cat_id": 4038,
+      "title": "PAAA RZ 201/20274, Pol. 29022, June 26, 1918",
+      "date": "26 June 1918",
+      "from_to": "Sektion Politik Berlin des Generalstabes (Marguerre) → Foreign Office cipher bureau, Berlin, for the military attaché at the Imperial German Legation in Stockholm",
+      "url": "https://www.ww1ciphers.com/message/paaa-rz201-20274-pol29022-unidentified",
+      "cluster": "SB_1918_4033_4038",
+      "status": "STRUCTURAL_DIAGNOSIS_UNDIGITIZED_CODEBOOK",
+      "cipher_identified": "German General Staff 5-letter Satzbuch (1918): 3-letter page (CVC/VCV) + 2-letter line (VC/CV)",
+      "structural_findings": {
+        "total_groups": 400,
+        "unique_groups": 266,
+        "unique_3letter_pages": 114,
+        "unique_2letter_lines": 141,
+        "universal_closing_formula": "aneko len__ iho__ apeko ... xacek mimuw (telegram Pol. Nr./date + signature 'xacek mimuw' = Generalstab Politik Berlin / von Hülsen)",
+        "shared_openings": "widic erixe utal[o/u] abedu (4033/4037); momaj memif momoh (4035/4038)"
+      },
+      "wall_diagnosis": "Unsuperenciphered 5-letter Satzbuch codebook without digitized 3-letter-page/2-letter-line vocabulary."
+    },
+    {
+      "cat_id": 4039,
+      "title": "PAAA RZ 201/20276, Pol. 30821, August 30, 1918",
+      "date": "30 August 1918",
+      "from_to": "Sektion Politik Berlin des Generalstabes (von Hülsen) → Imperial Legation, Stockholm, for Colonel von Giese",
+      "url": "https://www.ww1ciphers.com/message/paaa-rz201-20276-pol30821-unidentified",
+      "status": "ALREADY_SOLVED_ON_SITE_VERIFIED",
+      "cipher_identified": "SBi (20-column columnar transposition + repaginated Satzbuch)",
+      "verification": "Site HTML already contains 100% (11/11) modern decryption (George Lasry, Dec 2026). Independently verified 100.0% exact untransposition with key [11,8,3,0,14,19,17,10,6,4,12,18,16,7,1,13,5,9,15,2] -> 92456 64552 03335 64480 39684 83184 06678 94529 28010 62628 39684."
+    }
+  ]
+}

@@ -1,0 +1,836 @@
+{
+  "agent": "Wave 4 Agent 3 — High-Seas Naval Wireless & London-NY 1916 Specialist",
+  "group": "naval_wireless",
+  "total_targets": 29,
+  "solved_count": 0,
+  "partial_count": 0,
+  "unsolved_wall_count": 29,
+  "unsolved_with_contemporary_archive_translation": 3,
+  "major_discoveries": [
+    "Pontos (Sept 1914, South Atlantic, 12 msgs) and Neckar (Jan 1915, Baltimore, msgs 3517/3519/3520) use the EXACT SAME unsuperenciphered 5-figure British Royal Navy General Naval Code: 9 shared exact 5-figure groups (39109 [24x], 75267 [9x], 80140 [6x], 38761 [5x], 40770 [4x], 21240 [2x], 19361 [2x], 24282 [2x], 27784 [2x]); L=5 phase-0 re-blocking peaks at 1035.6x random (3552) and 456.8x random (3542). Neckar 3518 & 3522 have 0 overlap and show superenciphered/alternate-table signatures; Neckar 3521 is a 4-letter naval code fragment with 7-letter indicator cyb?rmf paralleling Pontos's 7-letter tokens (xtawbnj, jlcwsoj, qzczrbj).",
+    "London-NY wireless intercepts 3581, 3582 (incl. 2-word tail e---5362), and 3583 ALREADY contain contemporary English press-dispatch translations in the NARA archive (signed 'ct.', Jan 11-14, 1916). Their extreme IoC (0.0977) and Germanic-looking phonology are proven NOT to be a transposition or classical letter cipher: {k,m,v,w,x,y,z} are 0/418 (p=2.86e-17 EN, 1.20e-15 DE), e+r+n=45.93%, CT/EN length ratios range from 0.50x to 3.90x, raw 2-to-4-digit numbers are counted words with no English numerals, 0/54 words appear in ABC5/Lieber/WU, words reach 16 letters (>10-char ITU limit), and 22 4-to-6-char morphemes repeat (herlin, enega, egres, stern, terer, nster) across a private reduced-alphabet press condenser/codebook.",
+    "S.M.S. Frankfurt March 1918 traffic (3554-3559) reveals a unified British/Allied naval wireless family: 3558-3559 use a strictly alternating CV/VC 2-/4-/6-letter pronounceable codebook over 4 vowels {a,e,o,u} x 18 consonants omitting {i,d,w,y} (p=2.18e-17 vs EN; pure alternation p=2.27e-13; 4-letter capacity 10,368), sharing exact codegroup 'enoc' with 3556, sharing strong 'e'-initial 4-letter chapter bias (6/9 in 3559; 15/54=27.8% pos-0 across 3554-3557, IoC=0.1034), and sharing identical alternating CV/VC no-{i,d,w,y} phonology with the repeated 6-letter framing indicators of 3554 (nomamu) and 3555 (obovuf).",
+    "S.M.S. Regensburg/Westfalen/Neumunster (3331-3332, Dec 18-19, 1915) are rigorously identified as Kaiserliche Marine superenciphered SKM 34-symbol 3-letter codegroups re-blocked in 5s with Fo...Fbeta framing (33 unique symbols observed, flat uniform IoC=0.0313 vs 1/33=0.0303, chi2=45.29 on df=33, flat periodic IoC p=2..14, 3331 body=105=35x3 symbols)."
+  ],
+  "targets": [
+    {
+      "cat_id": 3331,
+      "title": "NARA, RG 242, T1022, roll 1218, frame 0758, December 18, 1915",
+      "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r1218-0758-unidentified",
+      "cluster": "S.M.S. Regensburg, Westfalen and Neumünster 1915, five-letter groups",
+      "status": "UNSOLVED_WALL",
+      "cipher_identification": "Kaiserliche Marine superenciphered SKM (Signalbuch der Kaiserlichen Marine, Dec 1915) 34-symbol 3-letter codegroups re-blocked into 5-symbol wireless groups with Fo ... Fbeta framing",
+      "tests_run": [
+        "Exact 33-symbol naval Morse alphabet parsing (ch=1 symbol; E,F distinct from f; Greek alpha,beta,delta,epsilon,lambda; umlauts a/o/u)",
+        "Unigram IoC & chi-square uniformity test vs uniform(34)",
+        "Periodic IoC scan (p=2..15)",
+        "Bigram/trigram repeat & phase-0/1/2 aligned 3-gram scan",
+        "Cross-message repeat check between 3331 (Dec 18) and 3332 (Dec 19)"
+      ],
+      "key_metrics": {
+        "n_symbols": 110,
+        "n_body_symbols": 105,
+        "unique_symbols": 31,
+        "combined_unique_symbols": 33,
+        "ioc": 0.02969,
+        "combined_ioc": 0.0313,
+        "uniform_33_expected_ioc": 0.0303,
+        "combined_chi2_df33": 45.29,
+        "internal_trigram_repeats": 0
+      },
+      "wall_diagnosis": "Flat uniform IoC (0.0313 vs 1/33=0.0303, chi2=45.29 on df=33) and flat periodic IoC (0.025-0.038 for p=2..14) rigorously exclude German transposition, monoalphabetic, and short-period Vigenere. Matches Kaiserliche Marine Dec 1915 SKM superencipherment (3-symbol codegroups in 34-symbol alphabet re-blocked in 5s, 3331 body=105=35x3, framed by Fo...Fbeta); unbreakable from 2 short single-day messages without the Dec 1915 Schluesseltafel."
+    },
+    {
+      "cat_id": 3332,
+      "title": "NARA, RG 242, T1022, roll 1218, frame 0759, December 19, 1915",
+      "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r1218-0759-unidentified",
+      "cluster": "S.M.S. Regensburg, Westfalen and Neumünster 1915, five-letter groups",
+      "status": "UNSOLVED_WALL",
+      "cipher_identification": "Kaiserliche Marine superenciphered SKM (Signalbuch der Kaiserlichen Marine, Dec 1915) 34-symbol 3-letter codegroups re-blocked into 5-symbol wireless groups with Fo ... Fbeta framing",
+      "tests_run": [
+        "Exact 33-symbol naval Morse alphabet parsing (ch=1 symbol; E,F distinct from f; Greek alpha,beta,delta,epsilon,lambda; umlauts a/o/u)",
+        "Unigram IoC & chi-square uniformity test vs uniform(34)",
+        "Periodic IoC scan (p=2..15)",
+        "Bigram/trigram repeat & phase-0/1/2 aligned 3-gram scan",
+        "Cross-message repeat check between 3331 (Dec 18) and 3332 (Dec 19)"
+      ],
+      "key_metrics": {
+        "n_symbols": 82,
+        "n_body_symbols": 80,
+        "unique_symbols": 31,
+        "combined_unique_symbols": 33,
+        "ioc": 0.03162,
+        "combined_ioc": 0.0313,
+        "uniform_33_expected_ioc": 0.0303,
+        "combined_chi2_df33": 45.29,
+        "internal_trigram_repeats": 0
+      },
+      "wall_diagnosis": "Flat uniform IoC (0.0313 vs 1/33=0.0303, chi2=45.29 on df=33) and flat periodic IoC (0.025-0.038 for p=2..14) rigorously exclude German transposition, monoalphabetic, and short-period Vigenere. Matches Kaiserliche Marine Dec 1915 SKM superencipherment (3-symbol codegroups in 34-symbol alphabet re-blocked in 5s, 3331 body=105=35x3, framed by Fo...Fbeta); unbreakable from 2 short single-day messages without the Dec 1915 Schluesseltafel."
+    },
+    {
+      "cat_id": 3517,
+      "title": "NARA, RG 242, T1022, roll 685, frame 0873, January 10, 1915",
+      "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r685-0873-unidentified",
+      "cluster": "British cruiser telegrams copied by the Neckar, 1915",
+      "status": "UNSOLVED_WALL",
+      "cipher_identification": "Unpublished British Royal Navy 1914-1915 5-figure General Naval Code (unsuperenciphered; proven identical codebook to Pontos Sept 1914 intercepts)",
+      "tests_run": [
+        "Cross-series exact 5-figure match against Pontos 1914 (3541-3552) and all wave4/blitz 5-figure corpora",
+        "Multi-phase digit re-blocking (L=2..6)",
+        "Commercial codebook lookup (ABC 5th, Lieber, Western Union)"
+      ],
+      "key_metrics": {
+        "n_5fig_groups": 28,
+        "unique_5fig_groups": 28,
+        "exact_matches_with_pontos_1914": 5,
+        "matched_groups": [
+          "38761",
+          "39109",
+          "24282",
+          "19361",
+          "27784"
+        ]
+      },
+      "wall_diagnosis": "Proven identical unsuperenciphered 5-figure Royal Navy codebook to Pontos Sept 1914 (5 exact matches: 38761, 39109, 24282, 19361, 27784; 9 shared groups across the two series). Zero valid hits in commercial codebooks (ABC5/Lieber/WU). Unpublished Admiralty 5-figure Naval Codebook cannot be uniquely inverted without the physical codebook."
+    },
+    {
+      "cat_id": 3518,
+      "title": "NARA, RG 242, T1022, roll 685, frame 0874, January 11, 1915",
+      "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r685-0874-unidentified",
+      "cluster": "British cruiser telegrams copied by the Neckar, 1915",
+      "status": "UNSOLVED_WALL",
+      "cipher_identification": "Unpublished British Royal Navy 1915 5-figure Naval Code (superenciphered with running additive/subtractor OR alternate Royal Navy 5-figure codebook)",
+      "tests_run": [
+        "Cross-series exact 5-figure match against Pontos 1914 and Neckar 1915",
+        "Constant mod-100000 and non-carrying digit-wise difference scan against top 11 Pontos codegroups",
+        "Multi-phase digit re-blocking (L=2..6)"
+      ],
+      "key_metrics": {
+        "n_5fig_groups": 27,
+        "unique_5fig_groups": 27,
+        "exact_matches_with_pontos_1914": 0,
+        "max_constant_shift_hits": 2
+      },
+      "wall_diagnosis": "Zero exact repeats with Pontos 1914 or other Neckar messages, and no constant additive/subtractor offset found. (ID 3522 opens with boundary-wrap groups 00671 99873 99272 00816, characteristic of running-key/subtractor superencipherment or distinct high/low-block naval table.) Unbreakable without codebook and superencipherment table."
+    },
+    {
+      "cat_id": 3519,
+      "title": "NARA, RG 242, T1022, roll 685, frame 0875, January 12, 1915",
+      "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r685-0875-unidentified",
+      "cluster": "British cruiser telegrams copied by the Neckar, 1915",
+      "status": "UNSOLVED_WALL",
+      "cipher_identification": "Unpublished British Royal Navy 1914-1915 5-figure General Naval Code (unsuperenciphered; proven identical codebook to Pontos Sept 1914 intercepts)",
+      "tests_run": [
+        "Cross-series exact 5-figure match against Pontos 1914 (3541-3552) and all wave4/blitz 5-figure corpora",
+        "Multi-phase digit re-blocking (L=2..6)",
+        "Commercial codebook lookup (ABC 5th, Lieber, Western Union)"
+      ],
+      "key_metrics": {
+        "n_5fig_groups": 9,
+        "unique_5fig_groups": 9,
+        "exact_matches_with_pontos_1914": 2,
+        "matched_groups": [
+          "80140",
+          "21240"
+        ]
+      },
+      "wall_diagnosis": "Proven identical unsuperenciphered 5-figure Royal Navy codebook to Pontos Sept 1914 (2 exact matches: 80140, 21240; 9 shared groups across the two series). Zero valid hits in commercial codebooks (ABC5/Lieber/WU). Unpublished Admiralty 5-figure Naval Codebook cannot be uniquely inverted without the physical codebook."
+    },
+    {
+      "cat_id": 3520,
+      "title": "NARA, RG 242, T1022, roll 685, frame 0876, January 13, 1915",
+      "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r685-0876-unidentified",
+      "cluster": "British cruiser telegrams copied by the Neckar, 1915",
+      "status": "UNSOLVED_WALL",
+      "cipher_identification": "Unpublished British Royal Navy 1914-1915 5-figure General Naval Code (unsuperenciphered; proven identical codebook to Pontos Sept 1914 intercepts)",
+      "tests_run": [
+        "Cross-series exact 5-figure match against Pontos 1914 (3541-3552) and all wave4/blitz 5-figure corpora",
+        "Multi-phase digit re-blocking (L=2..6)",
+        "Commercial codebook lookup (ABC 5th, Lieber, Western Union)"
+      ],
+      "key_metrics": {
+        "n_5fig_groups": 10,
+        "unique_5fig_groups": 10,
+        "exact_matches_with_pontos_1914": 2,
+        "matched_groups": [
+          "40770",
+          "75267"
+        ]
+      },
+      "wall_diagnosis": "Proven identical unsuperenciphered 5-figure Royal Navy codebook to Pontos Sept 1914 (2 exact matches: 40770, 75267; 9 shared groups across the two series). Zero valid hits in commercial codebooks (ABC5/Lieber/WU). Unpublished Admiralty 5-figure Naval Codebook cannot be uniquely inverted without the physical codebook."
+    },
+    {
+      "cat_id": 3521,
+      "title": "NARA, RG 242, T1022, roll 685, frame 0877, letter-group fragment, January 14, 1915",
+      "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r685-0877-1-unidentified",
+      "cluster": "British cruiser telegrams copied by the Neckar, 1915",
+      "status": "UNSOLVED_WALL",
+      "cipher_identification": "Unpublished British Royal Navy 1915 4-letter Naval Code / Cypher fragment (preceded by 7-letter indicator cyb?rmf)",
+      "tests_run": [
+        "Unigram IoC & position-0..3 letter distribution",
+        "Periodic IoC (p=1..8)",
+        "Monoalphabetic SA against English 4-gram LM",
+        "Cross-message 4-letter repeat check against Frankfurt 3554-3559"
+      ],
+      "key_metrics": {
+        "n_4letter_groups": 15,
+        "n_chars": 60,
+        "unique_letters": 25,
+        "ioc": 0.03559,
+        "en_sa_best": -12.57
+      },
+      "wall_diagnosis": "Short 60-character 4-letter group fragment with flat random-like IoC (0.0356 vs 1/26=0.0385), flat periodic IoC (p=1..6), and failed monoalphabetic SA. Preceded by 7-letter token cyb?rmf paralleling Pontos 7-letter tokens (xtawbnj, jlcwsoj, qzczrbj). Unpublished British naval 4-letter code/cypher."
+    },
+    {
+      "cat_id": 3522,
+      "title": "NARA, RG 242, T1022, roll 685, frame 0877, second telegram, January 14, 1915",
+      "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r685-0877-2-unidentified",
+      "cluster": "British cruiser telegrams copied by the Neckar, 1915",
+      "status": "UNSOLVED_WALL",
+      "cipher_identification": "Unpublished British Royal Navy 1915 5-figure Naval Code (superenciphered with running additive/subtractor OR alternate Royal Navy 5-figure codebook)",
+      "tests_run": [
+        "Cross-series exact 5-figure match against Pontos 1914 and Neckar 1915",
+        "Constant mod-100000 and non-carrying digit-wise difference scan against top 11 Pontos codegroups",
+        "Multi-phase digit re-blocking (L=2..6)"
+      ],
+      "key_metrics": {
+        "n_5fig_groups": 10,
+        "unique_5fig_groups": 10,
+        "exact_matches_with_pontos_1914": 0,
+        "max_constant_shift_hits": 1
+      },
+      "wall_diagnosis": "Zero exact repeats with Pontos 1914 or other Neckar messages, and no constant additive/subtractor offset found. (ID 3522 opens with boundary-wrap groups 00671 99873 99272 00816, characteristic of running-key/subtractor superencipherment or distinct high/low-block naval table.) Unbreakable without codebook and superencipherment table."
+    },
+    {
+      "cat_id": 3541,
+      "title": "NARA, RG 242, T1022, roll 657, frame 0732, September 1914",
+      "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r657-0732-unidentified",
+      "cluster": "British warship telegrams copied by the Pontos, 1914",
+      "status": "UNSOLVED_WALL",
+      "cipher_identification": "Unpublished British Royal Navy 1914-1915 5-figure General Naval Code (unsuperenciphered; proven identical codebook to Neckar Jan 1915 intercepts) + embedded 4-letter/7-letter naval signal indicators (lapn/ybak/...j/a.o.a)",
+      "tests_run": [
+        "Multi-phase digit re-blocking (L=2..6) confirming exact 5-digit phase-0 codebook structure",
+        "Cross-series overlap with Neckar Jan 1915 (9 shared exact groups)",
+        "5-figure frequency, spacing (39109), and multi-group bigram/trigram repeat analysis",
+        "Commercial codebook check (ABC 5th, Lieber, Western Union)",
+        "Caesar/shift check on embedded alpha tokens (lapn, ybak, yolu, xolo, xtawbnj, jlcwsoj, qzczrbj)"
+      ],
+      "key_metrics": {
+        "n_5fig_groups": 19,
+        "unique_5fig_groups": 18,
+        "msg_5fig_ioc": 0.005848,
+        "series_combined_ioc": 0.003811,
+        "series_ioc_ratio_vs_random": 381.1,
+        "count_39109": 1,
+        "matches_with_neckar_1915": [
+          "39109",
+          "75267"
+        ]
+      },
+      "wall_diagnosis": "Proven unsuperenciphered 5-figure Royal Navy Naval Code (combined Pontos+Neckar IoC=0.003811 = 381x random; L=5 phase-0 re-blocking peaks at 1035.6x random in 3552 and 456.8x in 3542; 39109 appears 24x with regular 6-group tabular spacing in 3552; recurring phrases 16025 40991 [3x] and 50024 70022 79889 [2x]). Zero matches in ABC5/Lieber/WU. Unpublished Royal Navy 1914 codebook cannot be inverted without the physical book."
+    },
+    {
+      "cat_id": 3542,
+      "title": "NARA, RG 242, T1022, roll 657, frames 0732–0733, September 1914",
+      "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r657-0733-1-unidentified",
+      "cluster": "British warship telegrams copied by the Pontos, 1914",
+      "status": "UNSOLVED_WALL",
+      "cipher_identification": "Unpublished British Royal Navy 1914-1915 5-figure General Naval Code (unsuperenciphered; proven identical codebook to Neckar Jan 1915 intercepts) + embedded 4-letter/7-letter naval signal indicators (lapn/ybak/...j/a.o.a)",
+      "tests_run": [
+        "Multi-phase digit re-blocking (L=2..6) confirming exact 5-digit phase-0 codebook structure",
+        "Cross-series overlap with Neckar Jan 1915 (9 shared exact groups)",
+        "5-figure frequency, spacing (39109), and multi-group bigram/trigram repeat analysis",
+        "Commercial codebook check (ABC 5th, Lieber, Western Union)",
+        "Caesar/shift check on embedded alpha tokens (lapn, ybak, yolu, xolo, xtawbnj, jlcwsoj, qzczrbj)"
+      ],
+      "key_metrics": {
+        "n_5fig_groups": 117,
+        "unique_5fig_groups": 99,
+        "msg_5fig_ioc": 0.004568,
+        "series_combined_ioc": 0.003811,
+        "series_ioc_ratio_vs_random": 381.1,
+        "count_39109": 6,
+        "matches_with_neckar_1915": [
+          "21240",
+          "38761",
+          "39109",
+          "75267"
+        ]
+      },
+      "wall_diagnosis": "Proven unsuperenciphered 5-figure Royal Navy Naval Code (combined Pontos+Neckar IoC=0.003811 = 381x random; L=5 phase-0 re-blocking peaks at 1035.6x random in 3552 and 456.8x in 3542; 39109 appears 24x with regular 6-group tabular spacing in 3552; recurring phrases 16025 40991 [3x] and 50024 70022 79889 [2x]). Zero matches in ABC5/Lieber/WU. Unpublished Royal Navy 1914 codebook cannot be inverted without the physical book."
+    },
+    {
+      "cat_id": 3543,
+      "title": "NARA, RG 242, T1022, roll 657, frame 0733, September 1914",
+      "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r657-0733-2-unidentified",
+      "cluster": "British warship telegrams copied by the Pontos, 1914",
+      "status": "UNSOLVED_WALL",
+      "cipher_identification": "Unpublished British Royal Navy 1914-1915 5-figure General Naval Code (unsuperenciphered; proven identical codebook to Neckar Jan 1915 intercepts)",
+      "tests_run": [
+        "Multi-phase digit re-blocking (L=2..6) confirming exact 5-digit phase-0 codebook structure",
+        "Cross-series overlap with Neckar Jan 1915 (9 shared exact groups)",
+        "5-figure frequency, spacing (39109), and multi-group bigram/trigram repeat analysis",
+        "Commercial codebook check (ABC 5th, Lieber, Western Union)",
+        "Caesar/shift check on embedded alpha tokens (lapn, ybak, yolu, xolo, xtawbnj, jlcwsoj, qzczrbj)"
+      ],
+      "key_metrics": {
+        "n_5fig_groups": 31,
+        "unique_5fig_groups": 26,
+        "msg_5fig_ioc": 0.010753,
+        "series_combined_ioc": 0.003811,
+        "series_ioc_ratio_vs_random": 381.1,
+        "count_39109": 1,
+        "matches_with_neckar_1915": [
+          "38761",
+          "39109"
+        ]
+      },
+      "wall_diagnosis": "Proven unsuperenciphered 5-figure Royal Navy Naval Code (combined Pontos+Neckar IoC=0.003811 = 381x random; L=5 phase-0 re-blocking peaks at 1035.6x random in 3552 and 456.8x in 3542; 39109 appears 24x with regular 6-group tabular spacing in 3552; recurring phrases 16025 40991 [3x] and 50024 70022 79889 [2x]). Zero matches in ABC5/Lieber/WU. Unpublished Royal Navy 1914 codebook cannot be inverted without the physical book."
+    },
+    {
+      "cat_id": 3544,
+      "title": "NARA, RG 242, T1022, roll 657, frame 0734, September 1914",
+      "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r657-0734-1-unidentified",
+      "cluster": "British warship telegrams copied by the Pontos, 1914",
+      "status": "UNSOLVED_WALL",
+      "cipher_identification": "Unpublished British Royal Navy 1914-1915 5-figure General Naval Code (unsuperenciphered; proven identical codebook to Neckar Jan 1915 intercepts)",
+      "tests_run": [
+        "Multi-phase digit re-blocking (L=2..6) confirming exact 5-digit phase-0 codebook structure",
+        "Cross-series overlap with Neckar Jan 1915 (9 shared exact groups)",
+        "5-figure frequency, spacing (39109), and multi-group bigram/trigram repeat analysis",
+        "Commercial codebook check (ABC 5th, Lieber, Western Union)",
+        "Caesar/shift check on embedded alpha tokens (lapn, ybak, yolu, xolo, xtawbnj, jlcwsoj, qzczrbj)"
+      ],
+      "key_metrics": {
+        "n_5fig_groups": 29,
+        "unique_5fig_groups": 29,
+        "msg_5fig_ioc": 0.0,
+        "series_combined_ioc": 0.003811,
+        "series_ioc_ratio_vs_random": 381.1,
+        "count_39109": 0,
+        "matches_with_neckar_1915": [
+          "75267",
+          "80140"
+        ]
+      },
+      "wall_diagnosis": "Proven unsuperenciphered 5-figure Royal Navy Naval Code (combined Pontos+Neckar IoC=0.003811 = 381x random; L=5 phase-0 re-blocking peaks at 1035.6x random in 3552 and 456.8x in 3542; 39109 appears 24x with regular 6-group tabular spacing in 3552; recurring phrases 16025 40991 [3x] and 50024 70022 79889 [2x]). Zero matches in ABC5/Lieber/WU. Unpublished Royal Navy 1914 codebook cannot be inverted without the physical book."
+    },
+    {
+      "cat_id": 3545,
+      "title": "NARA, RG 242, T1022, roll 657, frame 0734, September 1914",
+      "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r657-0734-2-unidentified",
+      "cluster": "British warship telegrams copied by the Pontos, 1914",
+      "status": "UNSOLVED_WALL",
+      "cipher_identification": "Unpublished British Royal Navy 1914-1915 5-figure General Naval Code (unsuperenciphered; proven identical codebook to Neckar Jan 1915 intercepts)",
+      "tests_run": [
+        "Multi-phase digit re-blocking (L=2..6) confirming exact 5-digit phase-0 codebook structure",
+        "Cross-series overlap with Neckar Jan 1915 (9 shared exact groups)",
+        "5-figure frequency, spacing (39109), and multi-group bigram/trigram repeat analysis",
+        "Commercial codebook check (ABC 5th, Lieber, Western Union)",
+        "Caesar/shift check on embedded alpha tokens (lapn, ybak, yolu, xolo, xtawbnj, jlcwsoj, qzczrbj)"
+      ],
+      "key_metrics": {
+        "n_5fig_groups": 31,
+        "unique_5fig_groups": 30,
+        "msg_5fig_ioc": 0.002151,
+        "series_combined_ioc": 0.003811,
+        "series_ioc_ratio_vs_random": 381.1,
+        "count_39109": 1,
+        "matches_with_neckar_1915": [
+          "39109",
+          "40770",
+          "75267"
+        ]
+      },
+      "wall_diagnosis": "Proven unsuperenciphered 5-figure Royal Navy Naval Code (combined Pontos+Neckar IoC=0.003811 = 381x random; L=5 phase-0 re-blocking peaks at 1035.6x random in 3552 and 456.8x in 3542; 39109 appears 24x with regular 6-group tabular spacing in 3552; recurring phrases 16025 40991 [3x] and 50024 70022 79889 [2x]). Zero matches in ABC5/Lieber/WU. Unpublished Royal Navy 1914 codebook cannot be inverted without the physical book."
+    },
+    {
+      "cat_id": 3546,
+      "title": "NARA, RG 242, T1022, roll 657, frame 0734, September 1914",
+      "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r657-0734-3-unidentified",
+      "cluster": "British warship telegrams copied by the Pontos, 1914",
+      "status": "UNSOLVED_WALL",
+      "cipher_identification": "Unpublished British Royal Navy 1914-1915 5-figure General Naval Code (unsuperenciphered; proven identical codebook to Neckar Jan 1915 intercepts)",
+      "tests_run": [
+        "Multi-phase digit re-blocking (L=2..6) confirming exact 5-digit phase-0 codebook structure",
+        "Cross-series overlap with Neckar Jan 1915 (9 shared exact groups)",
+        "5-figure frequency, spacing (39109), and multi-group bigram/trigram repeat analysis",
+        "Commercial codebook check (ABC 5th, Lieber, Western Union)",
+        "Caesar/shift check on embedded alpha tokens (lapn, ybak, yolu, xolo, xtawbnj, jlcwsoj, qzczrbj)"
+      ],
+      "key_metrics": {
+        "n_5fig_groups": 17,
+        "unique_5fig_groups": 17,
+        "msg_5fig_ioc": 0.0,
+        "series_combined_ioc": 0.003811,
+        "series_ioc_ratio_vs_random": 381.1,
+        "count_39109": 0,
+        "matches_with_neckar_1915": [
+          "40770"
+        ]
+      },
+      "wall_diagnosis": "Proven unsuperenciphered 5-figure Royal Navy Naval Code (combined Pontos+Neckar IoC=0.003811 = 381x random; L=5 phase-0 re-blocking peaks at 1035.6x random in 3552 and 456.8x in 3542; 39109 appears 24x with regular 6-group tabular spacing in 3552; recurring phrases 16025 40991 [3x] and 50024 70022 79889 [2x]). Zero matches in ABC5/Lieber/WU. Unpublished Royal Navy 1914 codebook cannot be inverted without the physical book."
+    },
+    {
+      "cat_id": 3547,
+      "title": "NARA, RG 242, T1022, roll 657, frame 0734, September 1914",
+      "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r657-0734-4-unidentified",
+      "cluster": "British warship telegrams copied by the Pontos, 1914",
+      "status": "UNSOLVED_WALL",
+      "cipher_identification": "Unpublished British Royal Navy 1914-1915 5-figure General Naval Code (unsuperenciphered; proven identical codebook to Neckar Jan 1915 intercepts)",
+      "tests_run": [
+        "Multi-phase digit re-blocking (L=2..6) confirming exact 5-digit phase-0 codebook structure",
+        "Cross-series overlap with Neckar Jan 1915 (9 shared exact groups)",
+        "5-figure frequency, spacing (39109), and multi-group bigram/trigram repeat analysis",
+        "Commercial codebook check (ABC 5th, Lieber, Western Union)",
+        "Caesar/shift check on embedded alpha tokens (lapn, ybak, yolu, xolo, xtawbnj, jlcwsoj, qzczrbj)"
+      ],
+      "key_metrics": {
+        "n_5fig_groups": 9,
+        "unique_5fig_groups": 8,
+        "msg_5fig_ioc": 0.027778,
+        "series_combined_ioc": 0.003811,
+        "series_ioc_ratio_vs_random": 381.1,
+        "count_39109": 2,
+        "matches_with_neckar_1915": [
+          "39109"
+        ]
+      },
+      "wall_diagnosis": "Proven unsuperenciphered 5-figure Royal Navy Naval Code (combined Pontos+Neckar IoC=0.003811 = 381x random; L=5 phase-0 re-blocking peaks at 1035.6x random in 3552 and 456.8x in 3542; 39109 appears 24x with regular 6-group tabular spacing in 3552; recurring phrases 16025 40991 [3x] and 50024 70022 79889 [2x]). Zero matches in ABC5/Lieber/WU. Unpublished Royal Navy 1914 codebook cannot be inverted without the physical book."
+    },
+    {
+      "cat_id": 3548,
+      "title": "NARA, RG 242, T1022, roll 657, frame 0734, September 1914",
+      "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r657-0734-5-unidentified",
+      "cluster": "British warship telegrams copied by the Pontos, 1914",
+      "status": "UNSOLVED_WALL",
+      "cipher_identification": "Unpublished British Royal Navy 1914-1915 5-figure General Naval Code (unsuperenciphered; proven identical codebook to Neckar Jan 1915 intercepts) + embedded 4-letter/7-letter naval signal indicators (lapn/ybak/...j/a.o.a)",
+      "tests_run": [
+        "Multi-phase digit re-blocking (L=2..6) confirming exact 5-digit phase-0 codebook structure",
+        "Cross-series overlap with Neckar Jan 1915 (9 shared exact groups)",
+        "5-figure frequency, spacing (39109), and multi-group bigram/trigram repeat analysis",
+        "Commercial codebook check (ABC 5th, Lieber, Western Union)",
+        "Caesar/shift check on embedded alpha tokens (lapn, ybak, yolu, xolo, xtawbnj, jlcwsoj, qzczrbj)"
+      ],
+      "key_metrics": {
+        "n_5fig_groups": 18,
+        "unique_5fig_groups": 16,
+        "msg_5fig_ioc": 0.013072,
+        "series_combined_ioc": 0.003811,
+        "series_ioc_ratio_vs_random": 381.1,
+        "count_39109": 2,
+        "matches_with_neckar_1915": [
+          "39109",
+          "40770"
+        ]
+      },
+      "wall_diagnosis": "Proven unsuperenciphered 5-figure Royal Navy Naval Code (combined Pontos+Neckar IoC=0.003811 = 381x random; L=5 phase-0 re-blocking peaks at 1035.6x random in 3552 and 456.8x in 3542; 39109 appears 24x with regular 6-group tabular spacing in 3552; recurring phrases 16025 40991 [3x] and 50024 70022 79889 [2x]). Zero matches in ABC5/Lieber/WU. Unpublished Royal Navy 1914 codebook cannot be inverted without the physical book."
+    },
+    {
+      "cat_id": 3549,
+      "title": "NARA, RG 242, T1022, roll 657, frame 0735, September 1914",
+      "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r657-0735-1-unidentified",
+      "cluster": "British warship telegrams copied by the Pontos, 1914",
+      "status": "UNSOLVED_WALL",
+      "cipher_identification": "Unpublished British Royal Navy 1914-1915 5-figure General Naval Code (unsuperenciphered; proven identical codebook to Neckar Jan 1915 intercepts) + embedded 4-letter/7-letter naval signal indicators (lapn/ybak/...j/a.o.a)",
+      "tests_run": [
+        "Multi-phase digit re-blocking (L=2..6) confirming exact 5-digit phase-0 codebook structure",
+        "Cross-series overlap with Neckar Jan 1915 (9 shared exact groups)",
+        "5-figure frequency, spacing (39109), and multi-group bigram/trigram repeat analysis",
+        "Commercial codebook check (ABC 5th, Lieber, Western Union)",
+        "Caesar/shift check on embedded alpha tokens (lapn, ybak, yolu, xolo, xtawbnj, jlcwsoj, qzczrbj)"
+      ],
+      "key_metrics": {
+        "n_5fig_groups": 18,
+        "unique_5fig_groups": 16,
+        "msg_5fig_ioc": 0.019608,
+        "series_combined_ioc": 0.003811,
+        "series_ioc_ratio_vs_random": 381.1,
+        "count_39109": 0,
+        "matches_with_neckar_1915": []
+      },
+      "wall_diagnosis": "Proven unsuperenciphered 5-figure Royal Navy Naval Code (combined Pontos+Neckar IoC=0.003811 = 381x random; L=5 phase-0 re-blocking peaks at 1035.6x random in 3552 and 456.8x in 3542; 39109 appears 24x with regular 6-group tabular spacing in 3552; recurring phrases 16025 40991 [3x] and 50024 70022 79889 [2x]). Zero matches in ABC5/Lieber/WU. Unpublished Royal Navy 1914 codebook cannot be inverted without the physical book."
+    },
+    {
+      "cat_id": 3550,
+      "title": "NARA, RG 242, T1022, roll 657, frame 0735, September 1914",
+      "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r657-0735-2-unidentified",
+      "cluster": "British warship telegrams copied by the Pontos, 1914",
+      "status": "UNSOLVED_WALL",
+      "cipher_identification": "Unpublished British Royal Navy 1914-1915 5-figure General Naval Code (unsuperenciphered; proven identical codebook to Neckar Jan 1915 intercepts)",
+      "tests_run": [
+        "Multi-phase digit re-blocking (L=2..6) confirming exact 5-digit phase-0 codebook structure",
+        "Cross-series overlap with Neckar Jan 1915 (9 shared exact groups)",
+        "5-figure frequency, spacing (39109), and multi-group bigram/trigram repeat analysis",
+        "Commercial codebook check (ABC 5th, Lieber, Western Union)",
+        "Caesar/shift check on embedded alpha tokens (lapn, ybak, yolu, xolo, xtawbnj, jlcwsoj, qzczrbj)"
+      ],
+      "key_metrics": {
+        "n_5fig_groups": 6,
+        "unique_5fig_groups": 6,
+        "msg_5fig_ioc": 0.0,
+        "series_combined_ioc": 0.003811,
+        "series_ioc_ratio_vs_random": 381.1,
+        "count_39109": 0,
+        "matches_with_neckar_1915": [
+          "80140"
+        ]
+      },
+      "wall_diagnosis": "Proven unsuperenciphered 5-figure Royal Navy Naval Code (combined Pontos+Neckar IoC=0.003811 = 381x random; L=5 phase-0 re-blocking peaks at 1035.6x random in 3552 and 456.8x in 3542; 39109 appears 24x with regular 6-group tabular spacing in 3552; recurring phrases 16025 40991 [3x] and 50024 70022 79889 [2x]). Zero matches in ABC5/Lieber/WU. Unpublished Royal Navy 1914 codebook cannot be inverted without the physical book."
+    },
+    {
+      "cat_id": 3551,
+      "title": "NARA, RG 242, T1022, roll 657, frame 0735, September 1914",
+      "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r657-0735-3-unidentified",
+      "cluster": "British warship telegrams copied by the Pontos, 1914",
+      "status": "UNSOLVED_WALL",
+      "cipher_identification": "Unpublished British Royal Navy 1914-1915 5-figure General Naval Code (unsuperenciphered; proven identical codebook to Neckar Jan 1915 intercepts)",
+      "tests_run": [
+        "Multi-phase digit re-blocking (L=2..6) confirming exact 5-digit phase-0 codebook structure",
+        "Cross-series overlap with Neckar Jan 1915 (9 shared exact groups)",
+        "5-figure frequency, spacing (39109), and multi-group bigram/trigram repeat analysis",
+        "Commercial codebook check (ABC 5th, Lieber, Western Union)",
+        "Caesar/shift check on embedded alpha tokens (lapn, ybak, yolu, xolo, xtawbnj, jlcwsoj, qzczrbj)"
+      ],
+      "key_metrics": {
+        "n_5fig_groups": 37,
+        "unique_5fig_groups": 26,
+        "msg_5fig_ioc": 0.022523,
+        "series_combined_ioc": 0.003811,
+        "series_ioc_ratio_vs_random": 381.1,
+        "count_39109": 0,
+        "matches_with_neckar_1915": [
+          "75267"
+        ]
+      },
+      "wall_diagnosis": "Proven unsuperenciphered 5-figure Royal Navy Naval Code (combined Pontos+Neckar IoC=0.003811 = 381x random; L=5 phase-0 re-blocking peaks at 1035.6x random in 3552 and 456.8x in 3542; 39109 appears 24x with regular 6-group tabular spacing in 3552; recurring phrases 16025 40991 [3x] and 50024 70022 79889 [2x]). Zero matches in ABC5/Lieber/WU. Unpublished Royal Navy 1914 codebook cannot be inverted without the physical book."
+    },
+    {
+      "cat_id": 3552,
+      "title": "NARA, RG 242, T1022, roll 657, frame 0731, September 17, 1914",
+      "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r657-0731-unidentified",
+      "cluster": "British warship telegrams copied by the Pontos, 1914",
+      "status": "UNSOLVED_WALL",
+      "cipher_identification": "Unpublished British Royal Navy 1914-1915 5-figure General Naval Code (unsuperenciphered; proven identical codebook to Neckar Jan 1915 intercepts)",
+      "tests_run": [
+        "Multi-phase digit re-blocking (L=2..6) confirming exact 5-digit phase-0 codebook structure",
+        "Cross-series overlap with Neckar Jan 1915 (9 shared exact groups)",
+        "5-figure frequency, spacing (39109), and multi-group bigram/trigram repeat analysis",
+        "Commercial codebook check (ABC 5th, Lieber, Western Union)",
+        "Caesar/shift check on embedded alpha tokens (lapn, ybak, yolu, xolo, xtawbnj, jlcwsoj, qzczrbj)"
+      ],
+      "key_metrics": {
+        "n_5fig_groups": 154,
+        "unique_5fig_groups": 117,
+        "msg_5fig_ioc": 0.010356,
+        "series_combined_ioc": 0.003811,
+        "series_ioc_ratio_vs_random": 381.1,
+        "count_39109": 10,
+        "matches_with_neckar_1915": [
+          "19361",
+          "24282",
+          "27784",
+          "39109",
+          "80140"
+        ]
+      },
+      "wall_diagnosis": "Proven unsuperenciphered 5-figure Royal Navy Naval Code (combined Pontos+Neckar IoC=0.003811 = 381x random; L=5 phase-0 re-blocking peaks at 1035.6x random in 3552 and 456.8x in 3542; 39109 appears 24x with regular 6-group tabular spacing in 3552; recurring phrases 16025 40991 [3x] and 50024 70022 79889 [2x]). Zero matches in ABC5/Lieber/WU. Unpublished Royal Navy 1914 codebook cannot be inverted without the physical book."
+    },
+    {
+      "cat_id": 3554,
+      "title": "NARA, RG 242, T1022, roll 381, frame 0242, first signal, March 10, 1918",
+      "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r0381-0242-1-unidentified",
+      "cluster": "Enemy wireless traffic observed by S.M.S. Frankfurt, March 1918",
+      "status": "UNSOLVED_WALL",
+      "cipher_identification": "Unpublished British Royal Navy March 1918 4-letter Naval Code / Auxiliary Patrol Code framed by 6-letter pronounceable indicator (nomamu) + time + ve",
+      "tests_run": [
+        "Positional letter bias analysis (pos 0..3 across 3554-3557)",
+        "Periodic IoC scan (p=1..8)",
+        "Monoalphabetic SA (EN & DE 4-gram LMs) individually and combined",
+        "Cross-message 4-letter group repeat scan across 3554-3559 & Neckar 3521"
+      ],
+      "key_metrics": {
+        "framing_indicator": "nomamu",
+        "n_body_groups": 10,
+        "body_ioc": 0.0538,
+        "series_pos0_ioc": 0.1034,
+        "series_pos0_e_fraction": "15/54 (27.8%; 8/16 in 3557)",
+        "en_sa_best": -11.281,
+        "shared_group_with_3559": []
+      },
+      "wall_diagnosis": "4-letter British naval wireless codebook (call signs gcc=Cullercoats, bwc, byd) with heavy position-0 chapter concentration (pos-0 IoC=0.1034, e=27.8%, peaking at 50% in 3557 vs flat pos 1-3 IoC 0.043-0.057). Framing indicators nomamu (3554) and obovuf (3555) follow the exact alternating CV/VC no-{i,d,w,y} phonology of 3558-3559, and 3556 shares exact codegroup enoc with 3559. Monoalphabetic/periodic cipher hypotheses rejected; unpublished 1918 Royal Navy codebook."
+    },
+    {
+      "cat_id": 3555,
+      "title": "NARA, RG 242, T1022, roll 381, frame 0242, second signal, March 10, 1918",
+      "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r0381-0242-2-unidentified",
+      "cluster": "Enemy wireless traffic observed by S.M.S. Frankfurt, March 1918",
+      "status": "UNSOLVED_WALL",
+      "cipher_identification": "Unpublished British Royal Navy March 1918 4-letter Naval Code / Auxiliary Patrol Code framed by 6-letter pronounceable indicator (obovuf) + time + ve",
+      "tests_run": [
+        "Positional letter bias analysis (pos 0..3 across 3554-3557)",
+        "Periodic IoC scan (p=1..8)",
+        "Monoalphabetic SA (EN & DE 4-gram LMs) individually and combined",
+        "Cross-message 4-letter group repeat scan across 3554-3559 & Neckar 3521"
+      ],
+      "key_metrics": {
+        "framing_indicator": "obovuf",
+        "n_body_groups": 14,
+        "body_ioc": 0.0604,
+        "series_pos0_ioc": 0.1034,
+        "series_pos0_e_fraction": "15/54 (27.8%; 8/16 in 3557)",
+        "en_sa_best": -11.347,
+        "shared_group_with_3559": []
+      },
+      "wall_diagnosis": "4-letter British naval wireless codebook (call signs gcc=Cullercoats, bwc, byd) with heavy position-0 chapter concentration (pos-0 IoC=0.1034, e=27.8%, peaking at 50% in 3557 vs flat pos 1-3 IoC 0.043-0.057). Framing indicators nomamu (3554) and obovuf (3555) follow the exact alternating CV/VC no-{i,d,w,y} phonology of 3558-3559, and 3556 shares exact codegroup enoc with 3559. Monoalphabetic/periodic cipher hypotheses rejected; unpublished 1918 Royal Navy codebook."
+    },
+    {
+      "cat_id": 3556,
+      "title": "NARA, RG 242, T1022, roll 381, frame 0242, March 10, 1918",
+      "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r0381-0242-unidentified",
+      "cluster": "Enemy wireless traffic observed by S.M.S. Frankfurt, March 1918",
+      "status": "UNSOLVED_WALL",
+      "cipher_identification": "Unpublished British Royal Navy March 1918 4-letter Naval Code / Auxiliary Patrol Code framed by 6-letter pronounceable indicator (hjjkkn) + time + ve",
+      "tests_run": [
+        "Positional letter bias analysis (pos 0..3 across 3554-3557)",
+        "Periodic IoC scan (p=1..8)",
+        "Monoalphabetic SA (EN & DE 4-gram LMs) individually and combined",
+        "Cross-message 4-letter group repeat scan across 3554-3559 & Neckar 3521"
+      ],
+      "key_metrics": {
+        "framing_indicator": "hjjkkn",
+        "n_body_groups": 15,
+        "body_ioc": 0.0475,
+        "series_pos0_ioc": 0.1034,
+        "series_pos0_e_fraction": "15/54 (27.8%; 8/16 in 3557)",
+        "en_sa_best": -12.225,
+        "shared_group_with_3559": [
+          "enoc"
+        ]
+      },
+      "wall_diagnosis": "4-letter British naval wireless codebook (call signs gcc=Cullercoats, bwc, byd) with heavy position-0 chapter concentration (pos-0 IoC=0.1034, e=27.8%, peaking at 50% in 3557 vs flat pos 1-3 IoC 0.043-0.057). Framing indicators nomamu (3554) and obovuf (3555) follow the exact alternating CV/VC no-{i,d,w,y} phonology of 3558-3559, and 3556 shares exact codegroup enoc with 3559. Monoalphabetic/periodic cipher hypotheses rejected; unpublished 1918 Royal Navy codebook."
+    },
+    {
+      "cat_id": 3557,
+      "title": "NARA, RG 242, T1022, roll 381, frame 0243, March 10, 1918",
+      "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r0381-0243-unidentified",
+      "cluster": "Enemy wireless traffic observed by S.M.S. Frankfurt, March 1918",
+      "status": "UNSOLVED_WALL",
+      "cipher_identification": "Unpublished British Royal Navy March 1918 4-letter Naval Code / Auxiliary Patrol Code framed by 6-letter pronounceable indicator (uuvayu) + time + ve",
+      "tests_run": [
+        "Positional letter bias analysis (pos 0..3 across 3554-3557)",
+        "Periodic IoC scan (p=1..8)",
+        "Monoalphabetic SA (EN & DE 4-gram LMs) individually and combined",
+        "Cross-message 4-letter group repeat scan across 3554-3559 & Neckar 3521"
+      ],
+      "key_metrics": {
+        "framing_indicator": "uuvayu",
+        "n_body_groups": 16,
+        "body_ioc": 0.065,
+        "series_pos0_ioc": 0.1034,
+        "series_pos0_e_fraction": "15/54 (27.8%; 8/16 in 3557)",
+        "en_sa_best": -11.974,
+        "shared_group_with_3559": []
+      },
+      "wall_diagnosis": "4-letter British naval wireless codebook (call signs gcc=Cullercoats, bwc, byd) with heavy position-0 chapter concentration (pos-0 IoC=0.1034, e=27.8%, peaking at 50% in 3557 vs flat pos 1-3 IoC 0.043-0.057). Framing indicators nomamu (3554) and obovuf (3555) follow the exact alternating CV/VC no-{i,d,w,y} phonology of 3558-3559, and 3556 shares exact codegroup enoc with 3559. Monoalphabetic/periodic cipher hypotheses rejected; unpublished 1918 Royal Navy codebook."
+    },
+    {
+      "cat_id": 3558,
+      "title": "NARA, RG 242, T1022, roll 381, frame 0243, March 11, 1918",
+      "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r0381-0243-2-unidentified",
+      "cluster": "Enemy wireless traffic observed by S.M.S. Frankfurt, March 1918",
+      "status": "UNSOLVED_WALL",
+      "cipher_identification": "Unpublished British/Allied March 1918 2-/4-/6-letter strictly alternating CV/VC pronounceable Naval Codebook (4 vowels {a,e,o,u} x 18 consonants, omitting {i,d,w,y}), framed by beta fubu / beta bezu beta",
+      "tests_run": [
+        "Exact vowel/consonant alphabet and strict CV/VC alternation p-value analysis",
+        "Mutual Information I(C;V) permutation test (1000 shuffles)",
+        "Unordered {V,C} pair (30 unique) and consonants-only (14 unique) SA attacks against EN & DE 4-gram LMs with shuffled-null controls",
+        "Commercial codebook lookup (ABC 5th, Lieber, Western Union)",
+        "Cross-message comparison with 3554-3557 (shared codegroup enoc with 3556; shared e-initial 4-letter bias)"
+      ],
+      "key_metrics": {
+        "alpha_ioc": 0.08989,
+        "vowels_used": [
+          "a",
+          "e",
+          "o",
+          "u"
+        ],
+        "letters_absent_in_both": [
+          "d",
+          "i",
+          "w",
+          "y"
+        ],
+        "p_zero_idwy_en": 2.178e-17,
+        "p_strict_cv_vc_alternation": 2.274e-13,
+        "mi_c_v_z_score": 0.47,
+        "combinatorial_4letter_capacity": 10368,
+        "internal_word_repeats": [
+          "beta",
+          "fubu"
+        ],
+        "contemporary_german_note": null
+      },
+      "wall_diagnosis": "High IoC (0.090-0.103) is structurally caused by a restricted 4-vowel ({a,e,o,u}) x 18-consonant strictly alternating CV/VC codebook grammar (p=2.27e-13 against independent syllables; zero {i,d,w,y}, p=2.18e-17 vs English; 4-letter capacity 2*4^2*18^2=10,368). Non-significant I(C;V) (z=+0.47/+1.52) rules out a fixed syllabary, and SA on unordered {V,C} pairs (30 uniq > 26) & consonants-only fails against shuffled nulls. Shares exact codegroup enoc with 3556 and identical alternating CV/VC no-{i,d,w,y} phonology with 3554/3555 indicators (nomamu, obovuf). Unpublished 1918 naval codebook."
+    },
+    {
+      "cat_id": 3559,
+      "title": "NARA, RG 242, T1022, roll 381, frame 0244, March 12, 1918",
+      "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r0381-0244-unidentified",
+      "cluster": "Enemy wireless traffic observed by S.M.S. Frankfurt, March 1918",
+      "status": "UNSOLVED_WALL",
+      "cipher_identification": "Unpublished British/Allied March 1918 2-/4-/6-letter strictly alternating CV/VC pronounceable Naval Codebook (4 vowels {a,e,o,u} x 18 consonants, omitting {i,d,w,y}), framed by beta fubu / beta bezu beta",
+      "tests_run": [
+        "Exact vowel/consonant alphabet and strict CV/VC alternation p-value analysis",
+        "Mutual Information I(C;V) permutation test (1000 shuffles)",
+        "Unordered {V,C} pair (30 unique) and consonants-only (14 unique) SA attacks against EN & DE 4-gram LMs with shuffled-null controls",
+        "Commercial codebook lookup (ABC 5th, Lieber, Western Union)",
+        "Cross-message comparison with 3554-3557 (shared codegroup enoc with 3556; shared e-initial 4-letter bias)"
+      ],
+      "key_metrics": {
+        "alpha_ioc": 0.10251,
+        "vowels_used": [
+          "a",
+          "e",
+          "o",
+          "u"
+        ],
+        "letters_absent_in_both": [
+          "d",
+          "i",
+          "w",
+          "y"
+        ],
+        "p_zero_idwy_en": 2.178e-17,
+        "p_strict_cv_vc_alternation": 2.274e-13,
+        "mi_c_v_z_score": 1.52,
+        "combinatorial_4letter_capacity": 10368,
+        "internal_word_repeats": [
+          "beta",
+          "penezo",
+          "enoz"
+        ],
+        "contemporary_german_note": "Sighted cruiser (Frankfurt) and four destroyers; sender near Anhalt Knob lightship"
+      },
+      "wall_diagnosis": "High IoC (0.090-0.103) is structurally caused by a restricted 4-vowel ({a,e,o,u}) x 18-consonant strictly alternating CV/VC codebook grammar (p=2.27e-13 against independent syllables; zero {i,d,w,y}, p=2.18e-17 vs English; 4-letter capacity 2*4^2*18^2=10,368). Non-significant I(C;V) (z=+0.47/+1.52) rules out a fixed syllabary, and SA on unordered {V,C} pairs (30 uniq > 26) & consonants-only fails against shuffled nulls. Shares exact codegroup enoc with 3556 and identical alternating CV/VC no-{i,d,w,y} phonology with 3554/3555 indicators (nomamu, obovuf). Unpublished 1918 naval codebook."
+    },
+    {
+      "cat_id": 3581,
+      "title": "NARA, RG 242, T1022, roll 721, frame 0985, first message, January 11, 1916",
+      "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r721-0985-1-unidentified",
+      "cluster": "London wireless messages taken at New York, January 1916",
+      "status": "UNSOLVED_WALL_HAS_CONTEMPORARY_TRANSLATION",
+      "cipher_identification": "Unpublished private London-to-New York transatlantic press/intelligence condenser/codebook (Jan 1916, signed 'ct.', e.g. Chicago Tribune / private press bureau; reduced ~17-letter generator alphabet omitting {k,m,v,w,x,y,z} + embedded raw 2-to-4-digit groups)",
+      "contemporary_translation_in_archive": "nothing to report stop ct.",
+      "tests_run": [
+        "Exact unigram/bigram/trigram/entropy analysis & missing-letter probability test (k,m,v,w,x,y,z)",
+        "Caesar, Atbash, Reversal, Rail Fence (rails 2..9), Periodic IoC (p=1..20)",
+        "Monoalphabetic SA against both English and German 4-gram LMs",
+        "Morse dot/dash & ITA2/Murray 5-bit stuck-bit diagnostic tests",
+        "Commercial codebook lookup (ABC 5th 98,825w, Lieber 77,810w, Western Union 172,290w)",
+        "Cross-message substring & English-translation alignment test"
+      ],
+      "key_metrics": {
+        "n_tokens": 9,
+        "n_alpha_chars": 82,
+        "alpha_ioc": 0.0801,
+        "combined_alpha_ioc": 0.09774,
+        "ct_to_en_char_ratio": 3.9,
+        "missing_letters_combined": [
+          "k",
+          "m",
+          "v",
+          "w",
+          "x",
+          "y",
+          "z"
+        ],
+        "p_zero_kmvwxyz_en": 2.864e-17,
+        "p_zero_kmvwxyz_de": 1.203e-15,
+        "top3_letters_share": "e=20.33%, r=13.88%, n=11.72% (sum=45.93%)",
+        "commercial_codebook_hits": 0,
+        "max_word_len": 15
+      },
+      "wall_diagnosis": "All three messages already carry contemporary English translations in Pretzell's NARA report (while Berlin's Admiralstab noted it could not break the code). Mathematically proven NOT a transposition or mono/polyalphabetic cipher of English/German: {k,m,v,w,x,y,z} are completely absent across all 418 chars (p=2.86e-17 EN, 1.20e-15 DE), e+r+n=45.93% (IoC=0.0977), CT/EN length ratios vary wildly (3.90x in 3581, 0.50x in 3582a, 1.00x in 3582b, 0.81x in 3583), counted raw numbers (5782, 6475, 6450, 431, 39, 889, 5287) appear where no numbers occur in English, and repeated English words ('stop' 10x, 'ct.' 4x, 'reports' 4x, 'aden' 2x) produce zero repeating whole codewords (only 'pted' repeats between 3581 & 3583). Meanwhile 0/54 words match ABC5/Lieber/WU and words reach 13-16 chars (>10-char ITU limit), while 22 4-to-6-char morphemes repeat (herlin, enega, egres, stern, terer, nster, gres, egre, ster) — diagnostic of a private/condensed multi-syllable press codebook using a reduced ~17-letter alphabet."
+    },
+    {
+      "cat_id": 3582,
+      "title": "NARA, RG 242, T1022, roll 721, frame 0985, second message, January 12, 1916",
+      "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r721-0985-2-unidentified",
+      "cluster": "London wireless messages taken at New York, January 1916",
+      "status": "UNSOLVED_WALL_HAS_CONTEMPORARY_TRANSLATION",
+      "cipher_identification": "Unpublished private London-to-New York transatlantic press/intelligence condenser/codebook (Jan 1916, signed 'ct.', e.g. Chicago Tribune / private press bureau; reduced ~17-letter generator alphabet omitting {k,m,v,w,x,y,z} + embedded raw 2-to-4-digit groups)",
+      "contemporary_translation_in_archive": "reports russian activities again ceased ... conditions here remain critical stop ct. — [no] further traffic stop ct.",
+      "tests_run": [
+        "Exact unigram/bigram/trigram/entropy analysis & missing-letter probability test (k,m,v,w,x,y,z)",
+        "Caesar, Atbash, Reversal, Rail Fence (rails 2..9), Periodic IoC (p=1..20)",
+        "Monoalphabetic SA against both English and German 4-gram LMs",
+        "Morse dot/dash & ITA2/Murray 5-bit stuck-bit diagnostic tests",
+        "Commercial codebook lookup (ABC 5th 98,825w, Lieber 77,810w, Western Union 172,290w)",
+        "Cross-message substring & English-translation alignment test"
+      ],
+      "key_metrics": {
+        "n_tokens": 26,
+        "n_alpha_chars": 164,
+        "alpha_ioc": 0.10557,
+        "combined_alpha_ioc": 0.09774,
+        "ct_to_en_char_ratio": 0.5,
+        "missing_letters_combined": [
+          "k",
+          "m",
+          "v",
+          "w",
+          "x",
+          "y",
+          "z"
+        ],
+        "p_zero_kmvwxyz_en": 2.864e-17,
+        "p_zero_kmvwxyz_de": 1.203e-15,
+        "top3_letters_share": "e=20.33%, r=13.88%, n=11.72% (sum=45.93%)",
+        "commercial_codebook_hits": 0,
+        "max_word_len": 14
+      },
+      "wall_diagnosis": "All three messages already carry contemporary English translations in Pretzell's NARA report (while Berlin's Admiralstab noted it could not break the code). Mathematically proven NOT a transposition or mono/polyalphabetic cipher of English/German: {k,m,v,w,x,y,z} are completely absent across all 418 chars (p=2.86e-17 EN, 1.20e-15 DE), e+r+n=45.93% (IoC=0.0977), CT/EN length ratios vary wildly (3.90x in 3581, 0.50x in 3582a, 1.00x in 3582b, 0.81x in 3583), counted raw numbers (5782, 6475, 6450, 431, 39, 889, 5287) appear where no numbers occur in English, and repeated English words ('stop' 10x, 'ct.' 4x, 'reports' 4x, 'aden' 2x) produce zero repeating whole codewords (only 'pted' repeats between 3581 & 3583). Meanwhile 0/54 words match ABC5/Lieber/WU and words reach 13-16 chars (>10-char ITU limit), while 22 4-to-6-char morphemes repeat (herlin, enega, egres, stern, terer, nster, gres, egre, ster) — diagnostic of a private/condensed multi-syllable press codebook using a reduced ~17-letter alphabet."
+    },
+    {
+      "cat_id": 3583,
+      "title": "NARA, RG 242, T1022, roll 721, frame 0986, January 14, 1916",
+      "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r721-0986-unidentified",
+      "cluster": "London wireless messages taken at New York, January 1916",
+      "status": "UNSOLVED_WALL_HAS_CONTEMPORARY_TRANSLATION",
+      "cipher_identification": "Unpublished private London-to-New York transatlantic press/intelligence condenser/codebook (Jan 1916, signed 'ct.', e.g. Chicago Tribune / private press bureau; reduced ~17-letter generator alphabet omitting {k,m,v,w,x,y,z} + embedded raw 2-to-4-digit groups)",
+      "contemporary_translation_in_archive": "[…] announces probable successful result military service question ... general feeling here noticeably downcast stop ct.",
+      "tests_run": [
+        "Exact unigram/bigram/trigram/entropy analysis & missing-letter probability test (k,m,v,w,x,y,z)",
+        "Caesar, Atbash, Reversal, Rail Fence (rails 2..9), Periodic IoC (p=1..20)",
+        "Monoalphabetic SA against both English and German 4-gram LMs",
+        "Morse dot/dash & ITA2/Murray 5-bit stuck-bit diagnostic tests",
+        "Commercial codebook lookup (ABC 5th 98,825w, Lieber 77,810w, Western Union 172,290w)",
+        "Cross-message substring & English-translation alignment test"
+      ],
+      "key_metrics": {
+        "n_tokens": 26,
+        "n_alpha_chars": 172,
+        "alpha_ioc": 0.09418,
+        "combined_alpha_ioc": 0.09774,
+        "ct_to_en_char_ratio": 0.81,
+        "missing_letters_combined": [
+          "k",
+          "m",
+          "v",
+          "w",
+          "x",
+          "y",
+          "z"
+        ],
+        "p_zero_kmvwxyz_en": 2.864e-17,
+        "p_zero_kmvwxyz_de": 1.203e-15,
+        "top3_letters_share": "e=20.33%, r=13.88%, n=11.72% (sum=45.93%)",
+        "commercial_codebook_hits": 0,
+        "max_word_len": 16
+      },
+      "wall_diagnosis": "All three messages already carry contemporary English translations in Pretzell's NARA report (while Berlin's Admiralstab noted it could not break the code). Mathematically proven NOT a transposition or mono/polyalphabetic cipher of English/German: {k,m,v,w,x,y,z} are completely absent across all 418 chars (p=2.86e-17 EN, 1.20e-15 DE), e+r+n=45.93% (IoC=0.0977), CT/EN length ratios vary wildly (3.90x in 3581, 0.50x in 3582a, 1.00x in 3582b, 0.81x in 3583), counted raw numbers (5782, 6475, 6450, 431, 39, 889, 5287) appear where no numbers occur in English, and repeated English words ('stop' 10x, 'ct.' 4x, 'reports' 4x, 'aden' 2x) produce zero repeating whole codewords (only 'pted' repeats between 3581 & 3583). Meanwhile 0/54 words match ABC5/Lieber/WU and words reach 13-16 chars (>10-char ITU limit), while 22 4-to-6-char morphemes repeat (herlin, enega, egres, stern, terer, nster, gres, egre, ster) — diagnostic of a private/condensed multi-syllable press codebook using a reduced ~17-letter alphabet."
+    }
+  ]
+}
