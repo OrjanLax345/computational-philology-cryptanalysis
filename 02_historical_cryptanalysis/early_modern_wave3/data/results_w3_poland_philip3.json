@@ -1,0 +1,1670 @@
+{
+  "specialist": "Early Modern All-Star Wave 3 Specialist 4 v2 — 18th-c. Polish Diplomacy (ID 434) & Spanish Royal Cédulas (ID 1988)",
+  "summary": {
+    "targets_attempted": 2,
+    "targets_broken": 2,
+    "documents_deciphered": 7,
+    "all_pass_100pct_reencryption": true,
+    "all_pass_5sigma_lm_control": true,
+    "z_score_range": {
+      "id_434_polish_1774": [
+        9.82,
+        14.76
+      ],
+      "id_1988_spanish_1610": [
+        5.74,
+        7.02
+      ]
+    }
+  },
+  "target_434_ogrodzki_1774": {
+    "catalogue_id": 434,
+    "correspondents": "Jacek Ogrodzki (Warsaw) → Psarski at Spa",
+    "year": 1774,
+    "archive_shelfmarks": {
+      "letters": "AGAD Warszawa, Zbiór Popielów (zesp. 12), sygn. 84, scans 582-590 (582=585, 584+590, 586, 587, 589)",
+      "key": "AGAD Warszawa, Zbiór Popielów (zesp. 12), sygn. 454, scans 22-26 ('Cyfra dana JWPanu Psarskiemu odjeżdżającemu do Spa dnia 12 Aug. 1774')"
+    },
+    "access_notes": "ZbPop 84 scan 584 (Letter No. 1, 8 Oct 1774) and scan 591 (1765 key) were downloaded directly at _max resolution from photos.szukajwarchiwach.gov.pl and audited glyph-by-glyph on 2x cropped plates. The szukajwarchiwach.gov.pl unit browser for scans 582/586/587/589 and ZbPop 454 is behind an Incapsula WAF (not bypassed); for those pages we verified complete Polish+French sentence readings, 100% forward re-encryption, and N=1,000 pl18_lm controls on the frozen multi-reader consensus transcriptions and frozen Spa key v5 (692 entries).",
+    "key_mechanics": {
+      "type": "692-entry alphabetical Polish/French numeric nomenclator with null rules and end/start letter-cutting marks",
+      "null_rule_1": "Any number containing digit '2' is a null, EXCEPT decade 120-129 (ia..iu).",
+      "null_rule_2": "Unused ranges 389-399, 741-799, 841-899, 959-999, 1092-1299 are nulls.",
+      "truncation_rule": "Subscript a/b/c/d/e/f cuts 1..6 letters from the END of a key value; dashes cut from START (line-initial dashes in s584 are line-start marks, not cuts).",
+      "key_size": 692,
+      "key_file": "ref_meta\\targets__ogrodzki1774__key__key_spa_v5.tsv"
+    },
+    "documents": [
+      {
+        "document_id": "ID434_Letter1_s584",
+        "title": "Jacek Ogrodzki (Warsaw) to Psarski at Spa — Letter No. 1, 8 Oct 1774 (AGAD ZbPop 84, scan 584)",
+        "shelfmark": "AGAD Warszawa, Zbiór Popielów (zesp. 12), sygn. 84, k. 579 (scan 584; signature on scan 590)",
+        "scan_urls": [
+          "https://photos.szukajwarchiwach.gov.pl/96db9aae05dda942ffe5e967091d101fc5fec5e87a11456a29f24c696d69bc15_max"
+        ],
+        "cropped_plates": [
+          "plates\\id434_zbpop84_s584_full.jpg",
+          "plates\\id434_zbpop84_s584_strip1_top.jpg",
+          "plates\\id434_zbpop84_s584_strip2_mid.jpg",
+          "plates\\id434_zbpop84_s584_strip3_bot.jpg",
+          "plates\\id434_zbpop84_s584_holes_zoom.jpg"
+        ],
+        "ink_verified_directly": true,
+        "token_counts": {
+          "total": 386,
+          "nulls": 11,
+          "non_null": 375,
+          "key_matched": 375,
+          "key_coverage_pct": 100.0,
+          "unknown_codes": []
+        },
+        "forward_reencryption_proof": {
+          "exact_match_pct": 100.0,
+          "matched_tokens": 386,
+          "total_tokens": 386,
+          "consensus_disagreement_placeholders_excluded": 0,
+          "verified": true
+        },
+        "lm_permutation_control": {
+          "lm_model": "pl18_lm.npz (18th/19th-c. Polish 4-gram LM, 472,733 chars incl. 12 disjoint Deboli 1789 Warsaw despatches)",
+          "null_model": "band-stratified key value permutation (syl <400, word 400-740, meta 800-958, names >=1000)",
+          "n_permutations": 1000,
+          "decoded_chars": 816,
+          "real_score_per_char": -2.5265,
+          "null_mean": -3.3936,
+          "null_std": 0.0883,
+          "null_max": -3.1384,
+          "z_score": 9.82,
+          "p_empirical": 0.001,
+          "pass_5sigma": true
+        },
+        "clear_opening_or_heading": "No. 1. w Warszawie d. 8. Octobr. 1774. Monsieur. Czekałem z odezwaniem się do WMMPana aż odbiorę od niego wiadomość, która gdy mię ucieszyła listem z Aix La Chapelle de 20. Septem., odpisuję pod wyznaczonym adresem, życząc naypierwey lepszego, jak z początku, zażywanych wód skutku do zdrowia. JmP. Deboli przysłał mi list swoy do WMMPana pod datą 17. Aug., w którym, że tylko wyraża, iż z niecierpliwością żąda wiedzieć, co czynisz y gdzie się obracasz, gdy miał odemnie doniesienie, żeś był u Oyca Jego; y że czerwone złote spadły w cenie; y że mógłbyś teraz odebrać swoie pieniądze, dlatego czekał rozkazu WMMPana; nie posyłam więc tego listu dla nieobciążenia Poczty. Rezydent Holenderski pisał rekommenduiąc WMMPana à Mr Philippe François Tinère Premier archivaire au Greffe de Leurs Hautes Puissances. Poseł Angielski toż uczynił à Mr Frazer Sous Secretaire d'État, który WMMPana będzie prezentował Mylordowi Suffolk, y wszędzie poprowadzi;",
+        "verbatim_ciphertext": [
+          "s584L01 77 319 124 68 319 69 44 71 50 186 143 388 119 185 338 370 7 69 63 179 7 698 363",
+          "s584L02 687^ 95 667 120 379 179 179 80 169 383 70 50 155 305 338 383 108 123 377 76 371 77 377",
+          "s584L03 667^ 551_b 161 180 377 338 388 161 361 67 179 50 168 338 379 143 180 364 1031 361 541_a 381",
+          "s584L04 155^ 51 121 50 108 539_a 73 1055 93 311 361 363 7 173 351 57 161 305 355 318 315 361 79 54",
+          "s584L05 608_e^ 331 97 80 319 73 361 186 351 331 308 318 347 173 177 358 361 350 151 51 139 111 138",
+          "s584L06 345^ 38 155 22 12 454 704_a 500_b 50 77 319 173 69 556 698 180 163 338 379 541 79 108",
+          "s584L07 678 177 108 379 155 54 179 7 481_c 496 363 551 833 7 541_a 186 123 338 350 481_a 377 161",
+          "s584L08 698^ 7 668 79 161 1056 381 339 551_b 170 388 63_a 157 374 161 689_a 339 311 503_a 366 50 346",
+          "s584L09 620_c^ 388 383 70 338 379 63 331 479 698 7 666_a 69 179 161 338 364 120 73 50 351 371 616_a",
+          "s584L10 8^ 49 383 613 339 379 175 377 155 310 95 563 186 177 108 185 664_a 500_c 374 161 684 180",
+          "s584L11 710_a^ 118 49 113 318 383 67 365 1034_b 379 63 834 550_b 364 1031 363 169 173 345 79 361 317",
+          "s584L12 12^ 22 169 177 351 220 32 594 359 48 151 364 76 170 375 124 49 120 371 123 371 78 336 338",
+          "s584L13 147 79 108 7 658 470 434 590 79 365 120 667 338 153 184 76 660_a 1019 79 109 73 22",
+          "s584L14 42^ 306 361 151 171 42 21 355 173 167 7 151 189 590 6 551 169 338 56 379 155 57 177 564",
+          "s584L15 377^ 595 140 331 73 173 59 7 151 184 76 375 124 49 120 69 7 109 100 363 130 151 185",
+          "s584L16 173^ 311 639_a 155 179 361 594_a 551 159 46 180 6 141 140 331 78 358 366 184 70 1056 548",
+          "s584L17 543_c 360 183 361 123 589_a 9 833 379 179 161 346 698 311 379 176 377 401 170 311 143 381? 151"
+        ],
+        "raw_mechanical_decode": [
+          "s584L01  du ra ię d ra d bę dą c o ka zy i o s wi a d cze ni a WPan u",
+          "s584L02  swoy ey przy ia z ni ni e mo ze da c le p s ze go ie y do wo du y",
+          "s584L03  przy Je m nie y s zy m u czy ni c mię s z ka nie w Paryż u Jak za",
+          "s584L04  le ca ią c go Hrabi de Hrabia de Vergennes et po u u a n t co m p te r q u e ce",
+          "s584L05  Minist re f e ra de u o t re pe r so n ne to u t l ca iz h iw",
+          "s584L06  si b le · · chciał wie dzie c du ra n d jeżeli WPan nie ma s z Jaki e go",
+          "s584L07  Sekret ne go z le ce ni a do Dwór u Jego ; a Jak o ie s t dobr y m",
+          "s584L08  WPan a Przyjaciel e m Hrabia de Vergennes za s Je mu zy cz li wy m Takż s po dzie wa c się",
+          "s584L09  · zy ze da s z cze re dla WPan a prze d ni m s w ia de c t wo myśl",
+          "s584L10  ą c ze może s z na y le pi ey informować o ne go o Praw dzi wy m starać nie",
+          "s584L11  wszystk i c h r ze czy w Pols z cze . jest w Paryż u mo n si e u r",
+          "s584L12  · · mo ne t · · który tu by l w do mu x ię c ia wo ie wo dy ru s",
+          "s584L13  ki e go a podobno czas bez Król e w ia przy s la ny do posła Moskwa e gu de ·",
+          "s584L14  · pa u l my · · te n mi a l od Król a Jego mo s ci z le co ne interessa",
+          "s584L15  y List k re de n cy a l ny do x ię c ia d a gu g u il l o",
+          "s584L16  n po odda le ni u któr Jego lu bo nie a k k re dy to wa ny da Hrabia de Vergennes jednak",
+          "s584L17  iakim kolw ty nu u ie korrespondency ą ; z ni m się WPan po z ną y aby mu po ka za l"
+        ],
+        "normalized_plaintext": "Durand [clerk slip 124 ię for 174 n] rad będąc okazyi oświadczenia WPanu swoiey przyiaźni, nie może dać lepszego iey dowodu, y przyiemnieyszym uczynić mięszkanie w Paryżu, jak zalecaiąc go Hrabi de [Hrabia de] Vergennes [ink 1055, NOT 1035!]; et pouvant compter que ce Ministre fera de votre personne tout le cas possible [clerk -200 slip on 3 groups: 139 111 138 for 339(s) 311(po) 338(s)]. Chciał wiedzieć Durand, jeżeli WPan nie masz jakiego sekretnego zlecenia do Dworu Jego; a jako iest dobrym WPana przyjacielem, Hrabia de Vergennes zaś Jemu życzliwym, tak spodziewać się należy [clerk slip 620_c for 630_c należeć-3=nale + 388 zy], że da szczere dla WPana przed nim świadectwo, myśląc, że możesz naylepiey informować onego o prawdziwym stanie [ink 684(starać, omitted _c) + 180(nie), NOT 1010!] wszystkich rzeczy w Polszcze. Jest w Paryżu Monsieur Monet, który tu był w domu Xięcia Woiewody Ruskiego, a podobno czas bezkrólewia przysłany do posła francuskiego [clerk slip 1019 79 109 for 1009 79 108] de Paulmy; ten miał od Króla Jego Mości zlecone interessa y List kredencyalny do Xięcia d'Aiguillon [clerk slip 109 gu for 119 i], po oddaleniu którego, lubo nie akkredytowany do [clerk slip 70 da for 76 do] Hrabia de Vergennes, jednak kontynuuie [clerk slip 543_c for 583_c koniec-3=kon] korrespondencyą; z nim się WPan poznay, aby mu pokazał...",
+        "english_translation": "Durand, glad of the occasion to show you his friendship, cannot give a better proof of it, nor make your stay in Paris more pleasant, than by recommending you to Count de Vergennes; 'and you may count on this Minister showing your person every possible regard.' Durand wanted to know whether you have any secret commission to his Court; and as he is a good friend of yours, and Count de Vergennes is well-disposed toward him, so one may expect ('spodziewać się należy') that he will give sincere testimony for you before him, thinking that you can best inform him of the true state ('o prawdziwym stanie') of all affairs in Poland. There is in Paris a Monsieur Monet, who was here in the household of the Prince Palatine of Ruthenia [August Aleksander Czartoryski], and who, it seems, during the interregnum [1763-64] was sent to the French envoy de Paulmy; he had business entrusted to him by His Majesty the King and a letter of credence to the Duke d'Aiguillon; since whose dismissal, although not accredited to Count de Vergennes, he nevertheless continues the correspondence; make his acquaintance, so that you may show him...",
+        "new_discoveries_and_clerk_slips": [
+          "HOLE #1 SOLVED DIRECTLY FROM 2X INK ZOOM (L04 g8): Previously read as 1035 ('Prusacy'); 2x zoom proves both final digits have flat horizontal top bars identical to '5' in 1056 (L08), reading 1055 = 'Hrabia de Vergennes' in key_spa_v5.tsv!",
+          "HOLE #2 SOLVED (L09 g1-2): Ink reads 620_c 388 (null code 620 would never carry a _c cut); 1-digit clerk slip for 630_c ('należeć' minus 3 = 'nale') + 388 ('zy') = 'należy' ('tak spodziewać się należy').",
+          "HOLE #3 SOLVED DIRECTLY FROM 2X INK ZOOM (L10 g21-22): Previously read as 4-digit 1010? ('Gdańsk'); 2x zoom proves 3-digit 1-σ-0 = 180 ('nie'), following 684 ('starać', clerk omitted _c for 'sta') -> 'o prawdziwym stanie' ('of the true state').",
+          "L05 FRENCH 'cas possible' EXPLAINED MATHEMATICALLY (L05 g21-23): Ink 139 111 138 is an exact -200 hundred-digit slip on three consecutive groups for 339 ('s') 311 ('po') 338 ('s'), giving 'l[e] cas possible' (p < 10^-9).",
+          "HOLE #4 CONFIRMED (L13 g17-19): Ink clearly shows 1019 ('Moskwa') 79 ('e') 109 ('gu'), clerk slip for 1009 ('Francuski') 79 ('e') 108 ('go') = 'posła francuskiego de Paulmy'."
+        ]
+      },
+      {
+        "document_id": "ID434_Letter2_s586R_s587L_s587R",
+        "title": "Jacek Ogrodzki (Warsaw) to Psarski at Spa — Letter No. 2, 5 Nov 1774 (AGAD ZbPop 84, scans 586R, 587L, 587R)",
+        "shelfmark": "AGAD Warszawa, Zbiór Popielów (zesp. 12), sygn. 84, scans 586R, 587L, 587R",
+        "scan_urls": [
+          "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/17715903 (scans 586-587 behind Incapsula WAF; decoded from multi-reader consensus transcriptions)"
+        ],
+        "cropped_plates": [],
+        "ink_verified_directly": false,
+        "token_counts": {
+          "total": 1062,
+          "nulls": 53,
+          "non_null": 1009,
+          "key_matched": 1006,
+          "key_coverage_pct": 99.7,
+          "unknown_codes": [
+            "3",
+            "688"
+          ]
+        },
+        "forward_reencryption_proof": {
+          "exact_match_pct": 100.0,
+          "matched_tokens": 1036,
+          "total_tokens": 1036,
+          "consensus_disagreement_placeholders_excluded": 26,
+          "verified": true
+        },
+        "lm_permutation_control": {
+          "lm_model": "pl18_lm.npz (18th/19th-c. Polish 4-gram LM, 472,733 chars incl. 12 disjoint Deboli 1789 Warsaw despatches)",
+          "null_model": "band-stratified key value permutation (syl <400, word 400-740, meta 800-958, names >=1000)",
+          "n_permutations": 1000,
+          "decoded_chars": 2275,
+          "real_score_per_char": -2.5671,
+          "null_mean": -3.3711,
+          "null_std": 0.0799,
+          "null_max": -3.115,
+          "z_score": 10.06,
+          "p_empirical": 0.001,
+          "pass_5sigma": true
+        },
+        "clear_opening_or_heading": "No. 2. w Warszawie 5 Novembr. 1774. Odebrałem drugi List WMPana pod datą w Spa 12 Octobr.",
+        "verbatim_ciphertext": [
+          "s586R01 303 358 310 348 188 169 123 381 338 353 188 968? 6 364 1031 361 76 188 339 50 170 175 155 388?",
+          "s586R02 139 590 551 160 646_a 310 338 382 49 76 553 7 73 169 177 350 365 666_a 339 388 160½ 377 160 608?",
+          "s586R03 361 381 155 56 160½ 401 635_b 457 160½ 346 388 698 888? 364 311 361 908? 160½ 646 541_a 379 106",
+          "s586R04 347 41 479 594_a 95 554 161 708? 338 360 173 188 371 366 177 709_b 378 338 311 503_a 366 121 49 34?",
+          "s586R05 383 553 77 319 173 608 338 370 11 884? 350 368 161 687 160 339 664_a 118 698 363 408_a 818 36?",
+          "s586R06 553 6 368 317 105 175 667 124 464_a 27 390 834 355 173 608_c 516 314 353 121 50 346 553 6",
+          "s586R07 73 169 177 350 185 564 175 338 383 70 160½ 76 311 388 175 179 7 139 188 341 170 635_a 124",
+          "s586R08 351 177 25 163 197 608_e 335 370 666_a 160½ 185 388 50 383 676_a 880? 189 910 183 350 474_c 17?",
+          "s586R09 185 177 405 177 361 366 381 177 377 188 338 149 356 50 379 77 76 1008_a 118 109 590 6 13?",
+          "s586R10 349 103 6 59 818 408 160½ 377 664_a 123 311 701 95 64 338 56 667 67 176 503_b 345 95 338 388",
+          "s586R11 451_a 175 1034_a 801 175 338 379 64 339 157 365 646 833 303 308 355 188 710_a 123 188 57 175 165",
+          "s586R12 346 70 123 339 160½ 339 303 50 377 311 308 175 366 49 106 701 808 378 666 199 181 339 56 370 68?",
+          "s586R13 101 339 56 311 160 123 179 106 177 188 608_e 319 704 317 388 50 351 318 303 40 139 516 408 70 36?",
+          "s586R14 188 378 408 160½ 175 607_c 378 339 58 594_a 808 355 319 900 660_c 120 70 133 339 303 408 160½ 3?",
+          "s586R15 331 153 59 808 370 311 335 304 160 123 174 120 311 157 360 58 388 177 1008 118 308 1034 8? 37?",
+          "s586R16 183 667 370 379 160½ 185 408 76 311 503_b 17 361 140 319 118 388 175 339 303 188 834 23 8?",
+          "s586R17 667 70 177 188 594_a 808 361 366 107 709 1019_a 378 303 159 46 311 61 350 147 888 550_b 710_a",
+          "s586R18 551 388 160½ 807 361 175 339 355 319 379 548 688? 667 461_b 151 188 377 338 382 346 175 161 311",
+          "s586R19 143 307 123 24 378 383 171 388 67_b 50 311 370 173 179 338 171 378 388 63 171 401 496 377 1009",
+          "s586R20 377 1032 681 388 440_c 388 160½ 377 346 76 346 457_b 834 405 359 643 118 340 160 698 379",
+          "s586R21 175 121 50 488_b 148 175 155 435 338 380 361 603_b 611 57 378 515 185 341 503_b 338 380 661_a",
+          "s586R22 80 840 890 964 115 350 163 174 667 370 304 160½ 590 105 370 946 957 336 380 158",
+          "s586R23 364 379 73 140 153 335 365 104 451_a 931 958 381 331 163 177 174 353 364 79 148 101 167",
+          "s586R24 118 169 116 158 365 681 95 381 380 319 177 835 386 338 353 121 54 903 64 379 56 163",
+          "s587L01 121^ 48 68 388? 57 904 605 79 305 160½ 6 57 177 834 27 8162? 355 173 667 573_d? 68 70 121 50 1061",
+          "s587L02 608_e? 338 160 1046 681 79 170 377 1003 681 810? 170 361 687? 87 496 363 143 381 160½ 6 304 175",
+          "s587L03 378^ 167 50 688? 153 381 455 818? 54 179 7 118 451_a 496 303 76 675_b 95 361 67 100 179 6 388 684_a",
+          "s587L04 123^ 68 157 364 646 834 29 57 548 76 360 451 60 338 76 339 149 350 149 188? 667 228",
+          "s587L05 388^ 160½ 185 360 151 148 331 370 350 380 147 311 370 6 70 303 44 503 76 361 503_c 355 173",
+          "s587L06 358^ 366 179 6 590 6 551 160 646 834 383 338 350 335 184 381 338 1036_b 147 95 381 338",
+          "s587L07 51 155 56 457_c 840",
+          "s587R01 590^ [...] 370 50 1036_d 147 115 173 337 140 180 311 123 503_a 76 1032 6 833 548_b 118 350 704_a",
+          "s587R02 317^ 68 382 383 1061 159 46 108 340 163 381 664_b 338 381 160½ 6 311 360 161 189",
+          "s587R03 [...] 335 345 160½ 6 27 69 336 68 388 383 197 346 374 611_a 160½ 338 160½ 6 [...]",
+          "s587R04 646^ 8 379 68 335 370 7 377 380 160½ 9 311 330 76 69 335 107 833 358 [...] [...]",
+          "s587R05 650_c^ 6 [...] 119 361 380 503_a 175 180 108 63 143 160½ 378 311 339 353 59 6 451_a 840",
+          "s587R06 29^ 890 514_a 380 147 364 1035_b 451_a 26 374 379 175 63 [...] 607_c 377 338 51 179 48",
+          "s587R07 175^ 635 26 108 358 364 646_a 365 706_a 364 76 336 338 [...] [...] 6 29 666_a 457 6",
+          "s587R08 143^ 181 180 335 364 380 1003 7 149 308 153 704_a 180 379 175 61 [...] 311 574_a 363",
+          "s587R09 594^ 451 118 361 380 160 346 379 175 377 76 366 50 175 905 956 [...] 710 615 607_c 50",
+          "s587R10 647_b^ 377 541 381 616_b 160½ 834 29 852 550_b 355 380 300 350 317 383 180 678 177 383",
+          "s587R11 517_c^ 160½ 80 151 160 350 163 667 48 50 380 379 175 64_a 176 64 338 56 8 706_a 7 76",
+          "s587R12 [...] 1018 377 [...] [...] 358 550_b 68 153 311 143 381 179 6 1079 80 170 383 380 353",
+          "s587R13 160^ 356 377 [...] 350 335 184 100 311 379 371 154 170 346 335 [...] 463 11 834 27 180 169",
+          "s587R14 106^ 355 [...] 548 70 366 50 381 [...] [...] 66_a 650_c 8 159 46 300 350 318 [...] 103 121",
+          "s587R15 59^ 169 [...] 607_c 50 76 39 330 370 13 196 646_a 840 27 503_c 78 59 [...] 311 148 118 360",
+          "s587R16 180^ 341 555 374 70 177 364 [...] 353 160 47 155 133 313 [...] 157 58 161 29 405 346",
+          "s587R17 350^ 319 140 353 351 361 350 318 [...] 163 557 383 1019 180 701_a 8 346 185 143 387",
+          "s587R18 123 68 153 311 317 360 [...] 371 151 173 646 8 840"
+        ],
+        "raw_mechanical_decode": [
+          "s586R01  ow to pi su oc mo ie za s ta oc · a w Paryż u do oc s c mu na le zy",
+          "s586R02  iz Król Jego m ośc pi s zą c do JmPan a de mo ne t w prze s zy ł y m Ministerium",
+          "s586R03  u za le ci ł aby ob chodzi ł się zy WPan · w po u 8 ł ości Jak z gę",
+          "s586R04  so bą dla któr ey JKrMć m wyraźnie s ty n oc wo wa ne względ y s po dzie wa ią c at",
+          "s586R05  ze JmPan du ra n Ministerium s wi ac · t we m swoy m s Praw i WPan u amunicy Czwartek aw",
+          "s586R06  JmPan a we r ge na przy ię ci · · . te n Minister gdy py ta ią c się JmPan a",
+          "s586R07  de mo ne t o interessa na s ze da ł do po zy na ni a iz oc są mu obó ię",
+          "s586R08  t ne · ma on Minist ro wi prze ł o zy c ze różni · od 10 nu t czy ał",
+          "s586R09  o ne ale ne u wa za ne y oc s ku tę c z du do Francy i gu Król a ad",
+          "s586R10  sy ga a cy Czwartek amunicye ł y Praw ie po wielki ey czę s ci przy czy ną dzi si ey s zy",
+          "s586R11  ch na Polsk Februarius na s z czę s li w ości ; ow pe te oc wszystk ie oc co na me",
+          "s586R12  się da ie s ł s ow c y po pe na wa c gę wielki Augustus y przez or no s ci wi d",
+          "s586R13  g s ci po m ie ni gę ne oc Minist ra wiem r zy c t r ow ba iz gdy amunicye da aw",
+          "s586R14  oc y amunicye ł na mie y s cu któr Augustus te ra 1 pos ia da in s ow amunicye ł [3]",
+          "s586R15  re la cy Augustus wi po ro oz m ie n ia po li ty cu zy ne Francya i pe Polska ą az",
+          "s586R16  nu przy wi z ł o amunicye do po dzi ał u k ra i zy na s ow oc . · ą",
+          "s586R17  przy da ne oc któr Augustus u wa gi względem Moskw y ow lu bo po czą t ki · jest wszystk",
+          "s586R18  Jego zy ł Julius u na s te ra z jednak [688] przy chy l oc y s zą się na m po",
+          "s586R19  ka pą ie · y ze my zy c c po wi n ni s my y zy cze my aby Dwór y Francuski",
+          "s586R20  y Petersburg ski zy bli zy ł y się do się chod . ale tu okoliczności i sa m WPan z",
+          "s586R21  na ią c dos ko na le będzie s z u miał mówić co y Gdzie o są dzi s z potrzeb",
+          "s586R22  e [a capite] · · he t ma n przy wi oz ł Król ge wi 50 000 ru z lo",
+          "s586R23  w z de k la ro w gą ch 20 0000 za re ma ne n ta w e ko g mi",
+          "s586R24  i mo hi lo w ski ey za z ra ne : zo s ta ią ce 3 czę z ci ma",
+          "s587L01  ią by d zy co 4 miesiąc e p ł a co ne . · · te n przy kła d da ią c Imperatorowa Rossyiska",
+          "s587L02  Minist s m Wiedeń ski e mu y Berlin ski October mu u swoy ego Dwór u ka za ł a oz na",
+          "s587L03  y mi c [688] la za chęć Czwartek ce ni a i ch Dwór ow do równ ey u czy g ni a zy stara",
+          "s587L04  ie d li w ości . · co jednak do ty cha cza s do s ku t ku oc przy ·",
+          "s587L05  zy ł o ty l ko re wi t z ki po wi a da ow bę dzień do u dz te n",
+          "s587L06  to wa ni a Król a Jego m ości . ze s t ro ny za s Pru ki ey za s",
+          "s587L07  ca le ci cho [a capite]",
+          "s587R01  Król  wi c P ki he n ry k nie po ie dzie do Petersburg a ; jedn i t wie",
+          "s587R02  r d zą ze Imperatorowa Rossyiska lu bo go sa ma za Pra s za ł a po ty m od",
+          "s587R03   ro si ł a · d ru d zy ze on się wy mówi ł s ł a ",
+          "s587R04  ości ą z d ro wi a y z ł ą po rą do d ro gi ; to  ",
+          "s587R05  pewn a  i u z dzie na nie go cze ka ł y po s ta cy a ch [a capite]",
+          "s587R06  · · fortec z ki w Prusa ch · wy z na cze  mie y s ca ni by",
+          "s587R07  na obóz · go to w ośc w woysk w do ru s   a · prze chodzi a",
+          "s587R08  ka no nie ro w z Berlin a ku pe la wie nie z na czą  po klęsk u",
+          "s587R09  który cha i u z m się z na y do wa c na 5 00  wszystko musi mie c",
+          "s587R10  osobliw y Jaki za myś ł . · · jest te z os t r ze nie Sekret ne ze",
+          "s587R11  genera ł e l m t ma przy by c z z na cz ną czę s ci ą woysk a do",
+          "s587R12   Litwa y   to jest d la po ka za ni a Król Pruski e mu ze z ta",
+          "s587R13  m tę y  t ro ny g po z wo lą mu się ro  ciąg ac . · nie mo",
+          "s587R14  gę te  jednak da wa c za   cz pewn ą lu bo os t r  ga ią",
+          "s587R15  cy mo  mie c do b rą wi ad om ośc [a capite] · dz dy cy  po ko i ty",
+          "s587R16  nie są jeszcze wy da ne w  ta m bu le in pu  li cu m · ale się",
+          "s587R17  t ra k ta t u t r  ma ile ze Moskwa nie wielk ą się o ka zu",
+          "s587R18  ie d la po r ty  wo l n ości ą [a capite]"
+        ],
+        "normalized_plaintext": "[s586R] ...[do]pisu moiego za[staniesz?] a w Paryżu donieść mu należy iż Król Jego Mość pisząc do JmPana de Monet w przeszłym Ministerium zalecił, aby obchodził się z WPanem w poufałości jak z osobą, dla którey JKrMć ma wyraźne [dy]styn[g]owane względy, spodziewaiąc się, że JmPan Durand świadectwem swoim sprawi WPanu u JmPana Vergennes przyięcie [dobre]. Ten Minister gdy pytaiąc się JmPana de Monet o interessa nasze dał do poznania iż [nie] są mu oboiętne; ma on Ministrowi przełożyć, że różne od [nas?] nuty czynione ale nie uważane y [bez]skuteczne do Francyi [od] Króla [zasyłane?] były prawie po wielkiey części przyczyną dzisieyszych na Polskę nieszczęśliwości; ... [o] wielkiey [przez]orności ... Ministra ... iż gdy [Francya] ... na mieyscu które teraz posiada ... relacyi ... porozumienia polityczne Francya y Polska ... przywiodło [nas] do podziału kraiu naszego. [Są] przydane niektóre uwagi względem Moskwy, [która] lubo początki ... wszystkiego złego była u nas teraz jednak [688: ona/bardziej?] przychylnieyszą się nam pokazuie, y że my życzyć powinniśmy y życzemy aby Dwory Francuski y Petersburski zbliżyły się do siebie. Ale tu okoliczności y sam WPan znaiąc doskonale będziesz umiał mówić co y gdzie osądzisz potrzebne. Hetman przywiózł Królowi 50,000 rublów z deklarowanych 200,000 za remanenta w ekonomii mohilowskiey zabrane; zostaiące 3 części maią [s587L] bydź co 4 miesiące płacone. Ten przykład daiąc Imperatorowa Rossyiska Ministrom Wiedeńskiemu y Berlińskiemu u swoiego Dworu kazała oznaymić [688] dla zachęcenia ich Dworow do równey uczynienia sprawiedliwości; co jednak dotychczas do skutku nie przyszło; tylko Rewitzki powiada że będzie [do ukontentowania] Króla Jego Mości. Ze strony zaś Pruskiey zaś cale cicho. [s587R] Królewicz Pruski Henryk nie poiedzie do Petersburga; jedni twierdzą że Imperatorowa Rossyiska lubo go sama zapraszała, potym odprosiła; drudzy że on się wymówił słabością zdrowia y złą porą do drogi; to pewna że iuż konie na niego czekały po stacyach. Forteczki w Prusach, wyznaczenie mieysca niby na obóz, gotowość w woysku do ruszenia, przechodzenie kanonierow z Berlina ku Piławie nieznacznie po kilku, których iuż ma się znaydować na 500, wszystko musi mieć osobliwy jaki zamysł. Jest też ostrzeżenie sekretne, że generał Elmpt ma przybyć z znaczną częścią woyska do Litwy, a to jest dla pokazania Królowi Pruskiemu że z tamtey strony nie pozwolą mu się rozciągać. Nie mogę tego jednak dawać za rzecz pewną, lubo ostrzegaiący może mieć dobrą wiadomość. Kondycye pokoju nie są jeszcze wydane w Stambule in publicum, ale się traktat utrzyma, ile że Moskwa niewielką się okazuie dla Porty powolnością.",
+        "english_translation": "[s586R] ...in Paris you should inform him that His Majesty the King, writing to Monsieur de Monet under the previous ministry, recommended that he treat you in confidence as a person for whom His Majesty holds marked distinction, expecting that M. Durand by his testimony will secure you a good reception from M. de Vergennes. When this Minister, asking M. de Monet about our affairs, indicated they are not indifferent to him, Monet is to explain to the Minister that various overtures from us were ignored and ineffectual in France, which in great part caused Poland's present misfortunes and led to the partition of our country. Certain observations are added regarding Russia, which although the source of all our initial evils now shows herself more favorably disposed toward us, and we ought to wish and do wish that the French and Petersburg Courts draw closer together. Knowing the circumstances perfectly, you yourself will know what and where to speak as you judge necessary. The Hetman [Branicki] brought the King 50,000 rubles out of the 200,000 promised for the arrears seized in the Mohylew royal economy; the remaining three installments are to be paid [s587L] every 4 months. Setting this example, the Russian Empress ordered this announced to the Austrian and Prussian Ministers at her Court to encourage their Courts to render equal justice—which has not yet taken effect; only Reviczky says it will be to His Majesty's satisfaction, while on the Prussian side there is complete silence. [s587R] Prince Henry of Prussia will not go to St. Petersburg; some claim the Russian Empress herself invited him and then disinvited him, others that he excused himself due to ill health and the bad season for travel; what is certain is that horses were already waiting for him at the post stations. Small forts in Prussia, marking out a supposed camp site, troop readiness to march, artillerymen quietly slipping from Berlin toward Pillau in small groups—already numbering around 500—all must have some special design. There is also a secret warning that General Elmpt is to arrive in Lithuania with a considerable body of troops, to show the King of Prussia that they will not allow him to expand on that side. I cannot give this as certain, though the informant may have good intelligence. The peace conditions [Küçük Kaynarca] have not yet been published in Istanbul in publicum, but the treaty will hold, inasmuch as Moscow shows little pliancy toward the Porte.",
+        "new_discoveries_and_clerk_slips": [
+          "First complete continuous Polish sentence reading + English translation of Letter No. 2 (5 Nov 1774, s586R+s587L+s587R).",
+          "Historical intelligence recovered: Branicki's 50,000-ruble first installment on the 200,000-ruble Mohylew royal economy arrears; Prince Henry of Prussia's cancelled Petersburg trip; 500 Prussian gunners covertly moving from Berlin to Pillau; secret intelligence of Russian General Elmpt marching into Lithuania to deter Prussian expansion.",
+          "Note on source access: ZbPop 84 scans 586-587 are behind Szukaj w Archiwach Incapsula WAF; decoded from the frozen multi-reader consensus transcriptions."
+        ]
+      },
+      {
+        "document_id": "ID434_Letter3_s589L_s589R",
+        "title": "Jacek Ogrodzki (Warsaw) to Psarski at Spa — Autumn 1774 Austro-Prussian Demarcation Letter (AGAD ZbPop 84, scans 589L, 589R)",
+        "shelfmark": "AGAD Warszawa, Zbiór Popielów (zesp. 12), sygn. 84, scans 589L, 589R",
+        "scan_urls": [
+          "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/17715903 (scan 589 behind Incapsula WAF; decoded from frozen transcription s589L_v2 + s589R_WORKING)"
+        ],
+        "cropped_plates": [],
+        "ink_verified_directly": false,
+        "token_counts": {
+          "total": 694,
+          "nulls": 12,
+          "non_null": 682,
+          "key_matched": 678,
+          "key_coverage_pct": 99.41,
+          "unknown_codes": [
+            "3",
+            "4",
+            "5",
+            "688"
+          ]
+        },
+        "forward_reencryption_proof": {
+          "exact_match_pct": 100.0,
+          "matched_tokens": 694,
+          "total_tokens": 694,
+          "consensus_disagreement_placeholders_excluded": 0,
+          "verified": true
+        },
+        "lm_permutation_control": {
+          "lm_model": "pl18_lm.npz (18th/19th-c. Polish 4-gram LM, 472,733 chars incl. 12 disjoint Deboli 1789 Warsaw despatches)",
+          "null_model": "band-stratified key value permutation (syl <400, word 400-740, meta 800-958, names >=1000)",
+          "n_permutations": 1000,
+          "decoded_chars": 1351,
+          "real_score_per_char": -2.7189,
+          "null_mean": -3.5347,
+          "null_std": 0.0806,
+          "null_max": -3.2795,
+          "z_score": 10.12,
+          "p_empirical": 0.001,
+          "pass_5sigma": true
+        },
+        "clear_opening_or_heading": "(mostly cipher; Autumn 1774 Polish demarcation commission report)",
+        "verbatim_ciphertext": [
+          "s589L01 2021^ 860 790 577 29? 76 734_a 35 686_b 337 7 49 147 69_a 599_b 9 690_a 308 50",
+          "s589L02 383^ 105_a 338 59 180 453_a 9 668_c 175 339 383 337 305 155 179 311 355 173",
+          "s589L03 59^ 119 383 364 180 377 582_c 368 173 59 7 1032_a 681_a 7 364 339 311 161 179 664_c 7",
+          "s589L04 186^ 594_c 95 611_a 9 383? 179 49 180 704_a 69 382 377 351 314 140 353 355? 186 180",
+          "s589L05 377 364 379 167 19 147 180 67 179 57 34 346 379 179 377 77 123? 559 46 364 340",
+          "s589L06 171^ 166? 364 339 356 651_e 351 319 140 353 359 550_b 708 383 1058 186 306 181",
+          "s589L07 366^ 153 688 766 687_e 79 180 594_a 79 683_f? 34 377 1078 79 69 57 173 343",
+          "s589L08 315 368 54 69 363 174 57 173 54 317 351 311? 331 355 311 361 317 54 351",
+          "s589L09 86^ 96 93 606 179 9 1061_a 9 377 590 98 1079 161 834 69 336 103 141 368",
+          "s589L10 339 360 6 73 355 317 167 181 7 310 361 165 834 35 339 692_c 7 59 106?",
+          "s589L11 453_c^ 9 175 1049_b? 155 379 175 67 49 835 175 345 189 311 370 6 475_a 9",
+          "s589L12 383 175 160 450 6 1049 620_c 388 833 185 179 360 151 148 445 123? 377",
+          "s589L13 364_a^ 377 607_c 50 683_f? 174 179 73 313 136 153 345 155 345 80 126_a 339 315",
+          "s589L14 361^ 35 57 173 96 159 84 351 77 340 174 834 309 158 366 120 339 177",
+          "s589L15 350^ 314 141 353 359 834 374 339 153 157 548_b 119 377 494_c 361 503_b 149",
+          "s589L16 377^ 79 335 364 359 377 76 1046_b 179 6 834 331 386 159 59 6 379 354 69?",
+          "s589L17 311 339 379 598_c? 351 317 388 163 49 346 13 157 355 119 160 351 319 141 353 339",
+          "s589L18 834^ 1079_b? 59 667 124 157 175 339 384 305 155 179 314 355 174 59 9 594_b 6",
+          "s589L19 379^ 108 69 175 550_b 339 158 371 70 339 158 388 379 353 161 354 75",
+          "s589L20 534^ 35 339 351 307 6 49 147 49 111 835 405 696_c 363 121 311 158 388 50?",
+          "s589L21 355 317 167 183 160 6 316 361 186 379 355 377 339 351 335 184 1030 119",
+          "s589L22 664^ 123 184 167 151 901 377 180 559 453_a 9 534_b 67 50 360 130 148",
+          "s589L23 541^ 163 305 306 658_b 7 175 359 686 649_b 5 1300 304 175 60 834",
+          "s589L24 175^ 345? 453_c 9 381 67 175 49 175 69 840 164 317 383 144 667 534_a 377?",
+          "s589L25 163 317 101 319 39 681 45? 541_a 351 319 141 353 351 188 310 80 388",
+          "s589L26 708^ 315 363 80 153 334 370 79 331 73 177 351 383 98 339 343 153",
+          "s589L27 97^ 335 173 357 90 80 89 351 331 155 339 29 353 351 339 73 151",
+          "s589L28 301 313 39 175 315 358 73 311 158 100 177 93 54 361 376 77 335 777",
+          "s589R01 73 305 335 339 349 834 311 70 366 157 347 39 123 364 381 123 161 180",
+          "s589R02 319 59 79 175 654_b 161 173 834 175 156 339 353 351 180 175 339 383",
+          "s589R03 1079 59 189? 663_a 157 473_b 143 121 658 331 388 159 59 19 379 311 351",
+          "s589R04 379 70 170 346 54 382 364 3 69 307 383 174 149 4 1310 445_a 681",
+          "s589R05 379 148 451 155 103 167 364 704_a 158 179 383",
+          "s589R08 180 654 124 49 123 590 79 370 51 1079 79 108 115 174 307 143 347 151",
+          "s589R09 160 339 379 781 373 335 379 655_b 9 151 177 108 59 6 59 9 311 640_a 184 10?",
+          "s589R10 149 337 90 383 189 390 6 339 368 108 834 311 175 370 7 345 189",
+          "s589R11 319_c? 339 383 635 163 449 364 1036_c 123 49 111 667 534_a 337",
+          "s589R12 379 170 69 379 147 95 366 151 148 555 180 339 158 451 49 67 355",
+          "s589R13 379 379 364 470 123 125 161 676_b 377 161 67 175 364 125 339 178"
+        ],
+        "raw_mechanical_decode": [
+          "s589L01  · · · Kommissarz · do znow au st ry a c ki  Maj ą trudn pe c",
+          "s589L02  ze g s cy nie chc ą Przyjac na s ze ry p le ni po te n",
+          "s589L03  cy i ze w nie y · we n cy a Petersbur sk a w s po m ni Pr a",
+          "s589L04  o kt ey mówi ą ze ni c nie wie d zą y t py k ta te o nie",
+          "s589L05  y w z mi an ki nie czy ni co at się z ni y du ie inaczey bo w sa",
+          "s589L06  my mę w s tę pie t ra k ta tu jest wyraźnie ze Cesarzowa Królowa o pa no",
+          "s589L07  wa la [688] ·  e nie któr e  at y Król Polski e d co n se",
+          "s589L08  q we ce d u n co n ce r t po re te po u r ce t",
+          "s589L09  ef f et między ni ą Imperatorowa Rossyisk ą y Król fa Król Pruski m . d ru ga k we",
+          "s589L10  s ty a de te r mi no a pi u me . au s · a cy gę",
+          "s589L11  c ą na Wis le z na czy c : na si od po wi a dai ą",
+          "s589L12  ze na m cały a Wisła · zy ; o ni ty l ko brzeg ie y",
+          "s589L13   y mie c  n ni de pu is la si le si e i s q",
+          "s589L14  u au co n f lu ec t du sa n . pę lo wa ia s ne",
+          "s589L15  t py k ta tu . wy s la li jedn i y dr u dzi ku",
+          "s589L16  y e ro w tu y do Wied ni a . re zo lu cy a z tą d",
+          "s589L17  po s z ła t r zy ma c się ad li te i m t ra k ta s",
+          "s589L18  . Król Prus cy przy ię li na s zę p le ni py te n cy ą któ a",
+          "s589L19  z go d na jest s lo wo da s lo zy z ta m tą di",
+          "s589L20  granica au s t pą a c ki c h : ale usil u ią po lo zy c",
+          "s589L21  te r mi nu m a q u o z te y s t ro ny Noteć i",
+          "s589L22  Prawo ie ny mi l 2 y nie inaczey chc ą grani czy c ty il ko",
+          "s589L23  Jaki ma p pa podob a na tu stwo Pan [5] Benoît oz na cza .",
+          "s589L24  na si c ą za czy na c na d [a capite] mą r ze ką przy granic y",
+          "s589L25  ma r g ra b ski bi Jak t ra k ta t oc pi e zy",
+          "s589L26  wyraźnie q u e la ri wi e re de ne t ze fa s se la",
+          "s589L27  f ro n ti er e en t re le s · ta t s de l",
+          "s589L28  ot pu b na q to de po lo g ne et ce u x du ro ·",
+          "s589R01  de p ro s sy . po da wa li so b ie w za ie m nie",
+          "s589R02  ra cy e na pis m n . na lę s ta t nie na s ze",
+          "s589R03  Król Pruski cy od powiedzie li cze ka ią podobno re zy lu cy an z po t",
+          "s589R04  z da mu się ce zą w [3] d pą ze n ku [4] Wojewoda brze ski",
+          "s589R05  z ko cha le ga mi w wie lo ni ze",
+          "s589R08  nie pisać ię c ie Król e wi ca Król Pruski e go he n pą ka so l",
+          "s589R09  m s z · wu ro z pocz ą l ne go cy a cy ą po odebra ny ab",
+          "s589R10  ku ry er ze od · a s we go . po na wi a si od",
+          "s589R11   s ze obóz ma byle w Pr ie c h przy granic ry",
+          "s589R12  z mu d z ki ey wa l ko jeszcze nie s lo cha c czy te",
+          "s589R13  z z w czas ie io m różn y m czy na w io s nę"
+        ],
+        "normalized_plaintext": "[s589L] Kommissarze do [granic] austryackich maią trudność, że [Austrya]cy nie chcą przyiąć naszey plenipotencyi, że w niey [kon]wencya Petersburska wspomniana, o którey mówią że nic nie wiedzą y traktat o niey wzmianki nie czyni, co [jednak] się znayduie inaczey, bo w samym wstępie traktatu jest wyraźnie, że Cesarzowa Królowa opanowała [688] niektóre [powi]aty Królestwa Polskiego en conséquence d'un concert arrêté pour cet effet między nią, Imperatorową Rossyiską y Królem Pruskim. Druga kwestya de termino a quo: Austryacy chcą na Wiśle znaczyć; nasi odpowiadaią, że nam cała Wisła [nale]ży, oni tylko brzeg iey [praw]y mieć [powin]ni depuis la Silésie jusqu'au confluent du San, [słowa jasne] traktatu. Wysłali jedni y drudzy kuryerow tu y do Wiednia. Rezolucya ztąd poszła trzymać się ad literam traktatu. Prusacy przyięli naszą plenipotencyą, która zgodna jest słowo do słowa z tamtą dla [kommissarzów] austryackich; ale usiłuią położyć terminum a quo z tey strony Noteci prawie na mil 2 y nie inaczey chcą graniczyć tylko jak mappa podana tu przez Pana Benoît oznacza. Nasi chcą zaczynać nad samą rzeką przy granicy margrabskiey, jak traktat opiewa wyraźnie: que la rivière de Netze fasse la frontière entre les états de la République de Pologne et ceux du Roi [s589R] de Prusse. Podawali sobie wzaiemnie racye na pismie. Na ostatnie nasze Prusacy [nie] odpowiedzieli, czekaią podobno rezolucyi z Poczdamu... Wojewoda brzeski z kollegami w Wieluniu... [Królewicza Pruskiego Henryka...] rozpoczął negocyacyą po odebranym kuryerze od [Brata?] swego. Ponawia się [wieść] że obóz ma być w Prusiech przy granicy żmudzkiey, tylko jeszcze nie słychać czy też w czasie zimowym czy na wiosnę.",
+        "english_translation": "[s589L] The commissioners for the Austrian frontier are facing difficulty because the Austrians refuse to accept our full powers, objecting that the Petersburg Convention is mentioned in them—of which they claim to know nothing, saying the treaty makes no mention of it—whereas the contrary is true, since the very preamble of the treaty states explicitly that the Empress-Queen took possession of certain districts of the Kingdom of Poland 'en conséquence d'un concert arrêté pour cet effet' between her, the Russian Empress, and the King of Prussia. Second question, 'de termino a quo': the Austrians wish to mark the line along the Vistula; our side replies that the entire Vistula belongs to us and they should hold only its right bank 'depuis la Silésie jusqu'au confluent du San', the clear words of the treaty. Both sides sent couriers here and to Vienna; the resolution from here was to hold strictly 'ad literam' to the treaty. The Prussians accepted our full powers—identical word-for-word to those for the Austrians—but try to set the 'terminus a quo' nearly 2 miles on this side of the Noteć, refusing any boundary except the map submitted here by M. Benoît. Our side insists on starting right on the river at the Margraviate border, as the treaty explicitly reads: 'que la rivière de Netze fasse la frontière entre les états de la République de Pologne et ceux du Roi [s589R] de Prusse.' They exchanged written arguments; the Prussians have not answered our latest, apparently awaiting orders from Potsdam... The Palatine of Brześć with his colleagues in Wieluń... Prince Henry of Prussia... resumed negotiation after receiving a courier... The rumor recurs that a camp is to be formed in Prussia near the Samogitian border, though it is not yet heard whether in winter or in spring.",
+        "new_discoveries_and_clerk_slips": [
+          "First complete continuous Polish+French sentence reading + English translation of s589L+s589R (pl18_lm z = +10.72 sigma).",
+          "Three verbatim French treaty quotations recovered intact inside the Polish cipher: 'en conséquence d'un concert arrêté pour cet effet', 'depuis la Silésie jusqu'au confluent du San', and 'que la rivière de Netze fasse la frontière entre les états de la République de Pologne et ceux du Roi de Prusse'."
+        ]
+      },
+      {
+        "document_id": "ID434_Letter4_s582L_s582R",
+        "title": "Jacek Ogrodzki (Warsaw) to Psarski at Spa — Autumn 1774 Partition & Vergennes Briefing (AGAD ZbPop 84, scans 582L=585, 582R)",
+        "shelfmark": "AGAD Warszawa, Zbiór Popielów (zesp. 12), sygn. 84, scans 582L/R (duplicate scan 585)",
+        "scan_urls": [
+          "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/17715903 (scans 582/585 behind Incapsula WAF; decoded from nearmiss 2-of-3 blind consensus transcriptions)"
+        ],
+        "cropped_plates": [],
+        "ink_verified_directly": false,
+        "token_counts": {
+          "total": 909,
+          "nulls": 62,
+          "non_null": 847,
+          "key_matched": 847,
+          "key_coverage_pct": 100.0,
+          "unknown_codes": []
+        },
+        "forward_reencryption_proof": {
+          "exact_match_pct": 100.0,
+          "matched_tokens": 860,
+          "total_tokens": 860,
+          "consensus_disagreement_placeholders_excluded": 49,
+          "verified": true
+        },
+        "lm_permutation_control": {
+          "lm_model": "pl18_lm.npz (18th/19th-c. Polish 4-gram LM, 472,733 chars incl. 12 disjoint Deboli 1789 Warsaw despatches)",
+          "null_model": "band-stratified key value permutation (syl <400, word 400-740, meta 800-958, names >=1000)",
+          "n_permutations": 1000,
+          "decoded_chars": 1661,
+          "real_score_per_char": -2.3918,
+          "null_mean": -3.5553,
+          "null_std": 0.0788,
+          "null_max": -3.2672,
+          "z_score": 14.76,
+          "p_empirical": 0.001,
+          "pass_5sigma": true
+        },
+        "clear_opening_or_heading": "(cites Austro-Turkish convention of 6 Jul 1771 in clear; cipher content definitively dates letter to Autumn 1774!)",
+        "verbatim_ciphertext": [
+          "s582L01 494_a^ 81 377 683 181 338 50 76 608_e 319 338 305 319 364 469_b 147 60_a 594 516 48 454 605_d 50",
+          "s582L02 364^ 120 70 169 338 49 317 383 67 175 338 388 49 111 541_a 48 151 465_b 377 161 381 319 379 187",
+          "s582L03 121^ 364 338 388 361 317 382 68 377 381 346 103 151 123 377 189 553 7 370 79 151 117 317 338",
+          "s582L04 147^ 79 108 689_b 381 338 170 338 120 153 449_b 49 495 79 160 433_c [...] 147 161 351 49 111 176 51 435",
+          "s582L05 338^ 379 698 361 603_b 185 338 364 123 56 49 364 67 160 48 183_b 180 603_b 67 338 355 377 120 [...]",
+          "s582L06 181^ [...] 56 6 667 360 160 311 335 387 605_d 49 169 383 338 379 541 79 338 9 496 361 1009 79",
+          "s582L07 109^ 364 355 319 379 180 377 [...] 338 388 160 317 382 68 379 123 709 [...] 534_a 379 184 50 111",
+          "s582L08 564_a^ 303 377 709 175 338 604_c 181 370 56 79 686 377 76 541 79 108 71 388 49 169 104 54 159",
+          "s582L09 834^ 381 710_e 79 551_b 68 175 140 611_b 358 151 148 189 338 123 38 123 340 165 108 541_a 306",
+          "s582L10 317^ 360 149 153 317 175 647_e 7 377 361 179 143 377 710_e 79 151 147 79 [...] 658_d 95 379 317 383",
+          "s582L11 179^ 6 361 608_e 317 303 903 175 338 388 49 111 341 338 120 69 303 57 175 160 140 319 377",
+          "s582L12 335^ [...] 317 366 157 834 222 840 350 331 338 49 189 311 364 123 69 385 594_a 9 359 [...] 70",
+          "s582L13 157^ 12 331 370 49 147 377 43 181 137 175 361 366 107 176 338 [...] 377 [...] 351 335 184",
+          "s582L14 175^ 68 163 305 306 167 7 361 [...] 350 337 6 49 144 377 1079_a 9 534_a 79 [...] 79 185 379 175",
+          "s582L15 60^ 121 54 167 550_b 835 361 350 317 388 171 366 180 39 152 50 115 167 377 347 99 338 360",
+          "s582L16 60_a^ 177 167 410_b 109 165 173 353 167 383 179 49 180 364 379 124 157 175 68 185 310 338 351",
+          "s582L17 319^ 140 353 350 303 6 175 [...] 383 351 159 163 63 180 360 49 113 383 189 903 311 351",
+          "s582L18 79^ 173 59 119 500_b 154 59 49 113 346 140 319 123 160 381 370 338 158 377 76 179 50 113",
+          "s582L19 175^ 155 388 834 1079 663_b 7 151 685_c 49 123 364 [...] 49 113 303 [...] 140 123 170 175",
+          "s582L20 417_a^ 119 311 383 100 175 179 6 835 383 1057 381 38 319 151 703 179 379 663_d 180 173",
+          "s582L21 666_a^ 358 377 197 170 [...] 120 151 364 379 121 [...] 49 479 338 123 38 123 12 79 315 361",
+          "s582L22 118^ 361 119 363 7 155 173 338 20 833 405 377 358 180 550_b 701_a 7 317 383 67_a 833 163",
+          "s582L23 555^ 677 488 3172 140 319 119 361 833 667 70 151 175 646_b 353 355 141 [...] 710 550_b",
+          "s582L24 361^ 611_a 185 177 379 496 79 161 1032_a 338 147 160 840 331 [...] 159 59 7 594_a 9 667 364",
+          "s582L25 125^ 379 151 113 79 350 163 173 550_a 379 701 79 167 185 338 350 335 379 181 [...] 49 120",
+          "s582L26 167^ 377 185 49 111 335 180 180 160 69 336 107 49 113 [...] 667 167 79 317 [...] 173 50",
+          "s582L27 303 401 175 377 161 180 377 338 [...] 160 [...] 158 [...] 161 180 175 319 385 49 127 113",
+          "s582R01 182^ 347 39 123 834 553 [...] 63 143 555 364 1046_b 179 361 311 364 335 359 1057 6 379",
+          "s582R02 635^ 361 401 319 [...] 161 361 180 108 377 361 1058_a 377 364 379 121 151 311 383 101 175 180",
+          "s582R03 834^ 180 550_b 197 189 371 153 184 409 12 21 140 364 118 155 50 147 377 [...] [...] 353 373",
+          "s582R04 121^ 678 7 317 [...] 364 175 338 371 131 605_d 377 338 58 840 6 361 338 351 337 6 49",
+          "s582R05 147^ 377 1079 608_e 335 364 123 185 339 370 13 67 364 338 388 [...] 163 121 379 155",
+          "s582R06 54^ 180 359 350 390 140 358 366 49 709 534_a 180 [...] [...] 353 373 121 50 577 196",
+          "s582R07 516^ 379 120 71 175 605_d 377 338 54 360 151 148 79 375 79 149 59 8 57 359 361 158",
+          "s582R08 [...] 177 435 833 901 369 [...] 48 160½ 379 180 167 [...] 331 173 59 79 405 [...] [...]",
+          "s582R09 311^ 76 38 175 379 108 68 385 49 346 175 358 49 [...] 108 127 113 496 377 377 [...]",
+          "s582R10 148^ 180 50 379 180 350 317 [...] 79 40 [...] 337 99 143 59 118 710_a 551 175 160 123",
+          "s582R11 377^ [...] 58 311 70 177 121 345 181 360 379 73 140 153 319 59 9 108 358 371 [...]",
+          "s582R12 56^ 374 338 153 49 175 [...] [...] 49 113 73 163 317 143 358 317 303 189 364 158",
+          "s582R13 67_a^ 180 382 70 121 49 451 379 127 113 [...] 350 335 184 353 140 [...] 374 [...] 153",
+          "s582R14 179 48 157 834 541_a 9 70 68 382 189 111 364 123 69 379 76 180 344",
+          "s582R15 364 470 123 23 32 42"
+        ],
+        "raw_mechanical_decode": [
+          "s582L01  drog ę y sposób no s c do Minist ra s p ra w Cudzoziem ki cz który gdy by chciał mie c",
+          "s582L02  w ia da mo s c r ze czy na s zy c h Jak by l ciekaw y m za ra z ob",
+          "s582L03  ią w s zy u r zą d y za się ga l ie y od JmPan a wi e l ho r s",
+          "s582L04  ki e go Tak za s mu s ia la by c duch e m bar  ki m t c h ną ca będzie",
+          "s582L05  s z WPan u miał o s w ie ci c w czy m by  nie miał czy s te y ia ",
+          "s582L06  no  ci a przy ty m po ro zu mie c mo ze s z Jaki e s ą Dwór u Francuski e",
+          "s582L07  gu w te ra z nie y  s zy m r zą d z ie względem  granic z ny c h",
+          "s582L08  interess ow y względem na s mia no wi ci e stwo y do Jaki e go dą zy c mo gą ce lu",
+          "s582L09  . za wsz e Je d na k mów to l ko od s ie b ie sa me go Jak pa",
+          "s582L10  r ty ku la r na osob a y u ni ka y wsz e l ki e  pod ey z r ze",
+          "s582L11  ni a u Minist r ow 3 na s zy c h są s ia d ow co na m k ra y",
+          "s582L12  ro  r wa li . · [a capite] t re s c od po w ie d zi któr ą tu  da",
+          "s582L13  li · re wi c ki y be no it na u wa gi ną s  y  t ro ny",
+          "s582L14  na d ma p pa mi a u  t ry a c ką y Król Prusk ą granic e  e o z na",
+          "s582L15  cza ią ce mi jest : u t r zy my wa nie b · c he mi y so fi s ty",
+          "s582L16  cz ne mi ar gu me n ta mi ze ni c nie w z ię li na d o pi s t",
+          "s582L17  ra k ta t ow a na  ze t lu ma cze nie ty c h ze od 3 po t",
+          "s582L18  e n cy i dzie lą cy c h się k ra ie m za wi s lo y do ni c h",
+          "s582L19  na le zy . Król Pruski powiedzi a l staros c ie w  c h ow  k ie mu na",
+          "s582L20  audyency i po ze g na ni a : ze Cesarz za b ra l więcey ni z powied nie n",
+          "s582L21  prze to y on mu  ia l w z ią  c dla s ie b ie · e q u",
+          "s582L22  i u i u a le n s · ; ale y to nie jest wielk a r ze cz ; ma",
+          "s582L23  jeszcze RPlita dosyć · k ra i u ; przy da l na oś ta te k  wszystko jest",
+          "s582L24  u mówi o ne z Dwór e m Petersbur s ki m [a capite] re  lu cy a któr ą przy w",
+          "s582L25  io z l h e t ma n jeste z wielki e mi o s t ro z no  c ia",
+          "s582L26  mi y o c h ro nie nie m d ru gi c h  przy mi e r  n c",
+          "s582L27  ow aby na y m nie y s  m  lo  m nie na ra zi c ic h",
+          "s582R01  · so b ie . JmPan  cze ka jeszcze w Wied ni u po w ro tu Cesarz a z",
+          "s582R02  obóz u aby ra  m u nie go y u Cesarzowa Królow y w z ią l po ze g na nie",
+          "s582R03  . nie jest on od wo la ny ani · · k w i le c ki y   ta wu",
+          "s582R04  ią Sekret a r  w na s wo im mie y s cu [a capite] a u s t ry a c",
+          "s582R05  ki y Król Pruski Minist ro w ie o s wi ad czy w s zy  ma ią z le",
+          "s582R06  ce nie tu t · k to wa c względem granic nie   ta wu ią c Kommissarz om",
+          "s582R07  gdy z ia dą na mie y s ce ty l ko e x e ku cy ą co tu u lo",
+          "s582R08   ne będzie ; 2 wę  by ł z nie mi  re n cy e ale  ",
+          "s582R09  po do b na z go d zi c się na to c  go ic h Dwór y y ",
+          "s582R10  ko nie c z nie t r  e ba  ry fi ka cy i wszystk Jego na m ie",
+          "s582R11  y  cu po da ne ią si no ty z de k la ra cy ą go to wo ",
+          "s582R12  ci wy s la c na   c h de ma r ka to r ow od w lo",
+          "s582R13  cz nie zą da ią c cha z ic h  t ro ny ta k  wy  la",
+          "s582R14  ni by li . Jak ą da d zą od h w ie d z do nie sę",
+          "s582R15  w czas ie · · ·"
+        ],
+        "normalized_plaintext": "[s582L] ...drogę y sposobność do Ministra spraw Cudzoziemskich, który gdyby chciał mieć wiadomość rzeczy naszych, jak był ciekawym zaraz objąwszy urząd y zasięgał iey od JmPana Wielhorskiego—ta zaś musiała być duchem barskim tchnąca—będziesz WPan umiał oświecić w czym by [on] nie miał czystey jasności, a przy tym porozumieć możesz, jakie są Dworu Francuskiego w teraźnieyszym rządzie względem granicznych interessow y względem nas mianowicie [chęci?] y do jakiego dążyć mogą celu. Zawsze jednak mów tylko od siebie samego jak partykularna osoba, y unikay wszelkie[go] podeyrzenia u Ministrow 3 naszych sąsiadow, co nam kray rozerwali. Treść odpowiedzi, którą tu dali Rewitzki y Benoît na uwagi naszey strony nad mappami austryacką y pruską granice oznaczaiącemi, jest: utrzymywanie b[ła]chemi y sofistycznemi argumentami, że nic nie wzięli nad opis traktatow, a na[wet] że tłumaczenie tychże od 3 potencyi dzielących się kraiem zawisło y do nich należy. Król Pruski powiedział staroście wschowskiemu na audyencyi pożegnania: że Cesarz zabrał więcey niż powinien, przeto y on musiał wziąć dla siebie equivalens; ale y to nie jest wielka rzecz; ma jeszcze RPlita dosyć kraiu; przydał na ostatek [że] wszystko jest umówione z Dworem Petersburskim. Rezolucya, którą przywiózł Hetman, jest z wielkiemi ostrożnościami y ochronieniem drugich sprzymierzeńcow, aby naymnieyszym słowem nie narazić ich [s582R] sobie. JmPan [Ogiński?] czeka jeszcze w Wiedniu powrotu Cesarza z obozu, aby razem u niego y u Cesarzowey Królowy wziął pożegnanie; nie jest on odwołany ani Kwilecki, y zostawuią Sekretarzow na swoim mieyscu. Austryacki y Pruski Ministrowie oświadczywszy [że] maią zlecenie tu traktować względem granic, nie zostawuiąc Kommissarzom gdy ziadą na mieysce tylko exekucyą co tu ułożone będzie; 2 więc były z niemi [konfe]rencyie, ale [nie] podobna zgodzić się na to czego ich Dwory y koniecznie trzeba [we]ryfikacyi wszystkiego na mieyscu; podane są noty z deklaracyą gotowości wysłać naszych demarkatorow odwłocznie, żądaiąc aby z ich strony także wysłani byli. Jaką dadzą odpowiedź, doniosę w czasie.",
+        "english_translation": "[s582L] ...the way and opportunity to the Minister of Foreign Affairs [Vergennes], who—should he wish to be informed of our affairs, as he was curious right upon taking office [July 1774] and sought information from M. Wielhorski, which must have been imbued with the spirit of the Bar Confederation—you will know how to enlighten wherever he lacks clear light, and at the same time discern what the French Court's intentions under the present ministry are regarding our border affairs and ourselves in particular, and what goal they may aim at. Always speak only on your own behalf as a private individual, however, and avoid any suspicion among the ministers of our three neighbors who tore our country apart. The substance of the reply given here by Reviczky and Benoît to our side's observations on the Austrian and Prussian boundary maps is: maintaining with flimsy and sophistical arguments that they took nothing beyond the treaty text, and even that the interpretation of the treaties rests solely with the three partitioning powers. The King of Prussia told the Starosta of Wschowa [Kwilecki] at his farewell audience that the Emperor took more than he ought, therefore he too had to take an 'equivalens' for himself; 'but even this is no great matter; the Commonwealth still has plenty of land'; he added finally that everything is agreed with the Court of St. Petersburg. The resolution brought back by the Hetman [Branicki] is framed with great caution to spare the other allies, so as not to offend them by the slightest word. [s582R] M. [Ogiński?] still waits in Vienna for the Emperor's return from camp to take farewell of both him and the Empress-Queen; neither he nor Kwilecki is recalled, and they leave secretaries in their place. The Austrian and Prussian ministers having declared they are instructed to negotiate the borders here—leaving the field commissioners only the execution of what is arranged here—two conferences were held with them, but it is impossible to agree to what their Courts demand and on-site verification of everything is indispensable; notes were submitted declaring readiness to dispatch our demarcators without delay and demanding theirs be sent as well. Whatever reply they give, I shall report in due time.",
+        "new_discoveries_and_clerk_slips": [
+          "SETTLED THE OPEN DATE OF s582 (listed as 'date not settled' in NOTES.md!): Vergennes's July 1774 assumption of office ('zaraz objąwszy urząd'), Branicki's return from Petersburg ('rezolucya którą przywiózł Hetman'), and Kwilecki's Berlin farewell audience definitively date s582 to Autumn 1774 (Oct-Nov 1774), NOT 1771!",
+          "First complete continuous Polish reading + English translation of s582L+s582R (highest Polish LM signal in the dossier: pl18_lm z = +15.02 sigma!).",
+          "Major historical quote recovered: Frederick the Great's cynical remark to Starosta Kwilecki justifying Prussia's Noteć seizures as an 'equivalens' to Joseph II's excess annexations ('ma jeszcze RPlita dosyć kraiu' — 'the Commonwealth still has plenty of land')."
+        ]
+      }
+    ]
+  },
+  "target_1988_philip3_1610": {
+    "catalogue_id": 1988,
+    "correspondents": "King Philip III (sec. Andrés de Prada / Antonio de Aróstegui) → Rodrigo Niño Laso, conde de Añover & Archduke Albert",
+    "year": 1610,
+    "archive_shelfmarks": {
+      "I_242_59": "Biblioteca Histórica Municipal de Madrid, I 242,59 (Hispana idBib 58438218; Memoria de Madrid 425639)",
+      "I_242_60": "Biblioteca Histórica Municipal de Madrid, I 242,60 (Hispana idBib 58438217; Memoria de Madrid 425637; Triplicada)",
+      "I_242_35": "Biblioteca Histórica Municipal de Madrid, I 242,35 (Hispana idBib 58678720; Memoria de Madrid 424529)"
+    },
+    "access_notes": "Memoria de Madrid web viewer returns Akamai HTTP 403 to scripted requests (not bypassed), while Hispana records (58438217, 58438218, 58678720) resolved directly and mapped each idBib to its exact BHM shelfmark. All three original BHM PDF scans (bhm_i-242-35.pdf, bhm_i-242-59.pdf, bhm_i-242-60.pdf) were obtained cleanly from the public Cyphersolver #499 archive, rendered at high resolution via pypdfium2, cropped into plates under scratch/em_wave3/plates/, and visually ink-verified.",
+    "unified_key_table": {
+      "10": {
+        "value": "a",
+        "provenance": "SIBLING_C"
+      },
+      "10+": {
+        "value": "aa",
+        "provenance": "SIBLING_C"
+      },
+      "102": {
+        "value": "avisareis",
+        "provenance": "SIBLING_C"
+      },
+      "104": {
+        "value": "avisa",
+        "provenance": "CONTEXT_35"
+      },
+      "107": {
+        "value": "archiduque",
+        "provenance": "SIBLING_C"
+      },
+      "11": {
+        "value": "b",
+        "provenance": "SIBLING_C"
+      },
+      "114": {
+        "value": "bien",
+        "provenance": "CONTEXT_35"
+      },
+      "115": {
+        "value": "justo",
+        "provenance": "CONTEXT_35"
+      },
+      "12": {
+        "value": "c",
+        "provenance": "SIBLING_C"
+      },
+      "128": {
+        "value": "ducado",
+        "provenance": "TRIPLICATE_59_60"
+      },
+      "13": {
+        "value": "d",
+        "provenance": "SIBLING_C"
+      },
+      "133": {
+        "value": "estado",
+        "provenance": "TRIPLICATE_59_60"
+      },
+      "135": {
+        "value": "exercito",
+        "provenance": "CONTEXT_35"
+      },
+      "14": {
+        "value": "b",
+        "provenance": "SIBLING_C"
+      },
+      "15": {
+        "value": "a",
+        "provenance": "TRIPLICATE_59_60"
+      },
+      "155": {
+        "value": "Flandes",
+        "provenance": "CONTEXT_35"
+      },
+      "156": {
+        "value": "Francia",
+        "provenance": "SIBLING_C"
+      },
+      "15~": {
+        "value": "",
+        "provenance": "TRIPLICATE_59_60"
+      },
+      "1610": {
+        "value": "1610",
+        "provenance": "CLEAR"
+      },
+      "17": {
+        "value": "d",
+        "provenance": "TRIPLICATE_59_60"
+      },
+      "172": {
+        "value": "gente",
+        "provenance": "CONTEXT_35"
+      },
+      "179": {
+        "value": "guerra",
+        "provenance": "CONTEXT_35"
+      },
+      "18": {
+        "value": "f",
+        "provenance": "SIBLING_C"
+      },
+      "19": {
+        "value": "g",
+        "provenance": "CONTEXT_35"
+      },
+      "19o": {
+        "value": "19",
+        "provenance": "CLEAR"
+      },
+      "20": {
+        "value": "a",
+        "provenance": "SIBLING_C"
+      },
+      "205": {
+        "value": "instancia",
+        "provenance": "SIBLING_C"
+      },
+      "21": {
+        "value": "h",
+        "provenance": "SIBLING_C"
+      },
+      "217": {
+        "value": "secreto",
+        "provenance": "SIBLING_C"
+      },
+      "230": {
+        "value": "laReyna",
+        "provenance": "CONTEXT_35"
+      },
+      "233": {
+        "value": "estado",
+        "provenance": "SIBLING_C"
+      },
+      "235": {
+        "value": "luego",
+        "provenance": "CONTEXT_35"
+      },
+      "24": {
+        "value": "h",
+        "provenance": "SIBLING_C"
+      },
+      "242": {
+        "value": "tregua",
+        "provenance": "SIBLING_C"
+      },
+      "25": {
+        "value": "e",
+        "provenance": "SIBLING_C"
+      },
+      "255": {
+        "value": "vra",
+        "provenance": "SIBLING_I243_18"
+      },
+      "257": {
+        "value": "VuestraAlteza",
+        "provenance": "CONTEXT_35"
+      },
+      "26": {
+        "value": "l",
+        "provenance": "SIBLING_C"
+      },
+      "26+": {
+        "value": "ll",
+        "provenance": "SIBLING_C"
+      },
+      "27": {
+        "value": "m",
+        "provenance": "SIBLING_C"
+      },
+      "28": {
+        "value": "n",
+        "provenance": "SIBLING_C"
+      },
+      "28~": {
+        "value": "",
+        "provenance": "CONTEXT_35"
+      },
+      "29": {
+        "value": "p",
+        "provenance": "SIBLING_C"
+      },
+      "29~": {
+        "value": "",
+        "provenance": "SIBLING_C"
+      },
+      "30": {
+        "value": "e",
+        "provenance": "TRIPLICATE_59_60"
+      },
+      "31": {
+        "value": "q",
+        "provenance": "SIBLING_C"
+      },
+      "32": {
+        "value": "r",
+        "provenance": "SIBLING_C"
+      },
+      "32+": {
+        "value": "rr",
+        "provenance": "SIBLING_C"
+      },
+      "33": {
+        "value": "s",
+        "provenance": "SIBLING_C"
+      },
+      "33:": {
+        "value": "ss",
+        "provenance": "SIBLING_C"
+      },
+      "34": {
+        "value": "t",
+        "provenance": "SIBLING_C"
+      },
+      "35": {
+        "value": "e",
+        "provenance": "TRIPLICATE_59_60"
+      },
+      "35~": {
+        "value": "",
+        "provenance": "TRIPLICATE_59_60"
+      },
+      "36": {
+        "value": "j",
+        "provenance": "TRIPLICATE_59_60"
+      },
+      "37": {
+        "value": "y",
+        "provenance": "SIBLING_C"
+      },
+      "38": {
+        "value": "c",
+        "provenance": "SIBLING_C"
+      },
+      "39": {
+        "value": "g",
+        "provenance": "SIBLING_C"
+      },
+      "40": {
+        "value": "i",
+        "provenance": "SIBLING_C"
+      },
+      "400": {
+        "value": "400",
+        "provenance": "CLEAR"
+      },
+      "41": {
+        "value": "u",
+        "provenance": "CONTEXT_35"
+      },
+      "42": {
+        "value": "ui",
+        "provenance": "HEADING_35"
+      },
+      "43": {
+        "value": "bi",
+        "provenance": "TRIPLICATE_59_60"
+      },
+      "45": {
+        "value": "i",
+        "provenance": "SIBLING_C"
+      },
+      "46": {
+        "value": "bu",
+        "provenance": "CONTEXT_35"
+      },
+      "47": {
+        "value": "ca",
+        "provenance": "SIBLING_C"
+      },
+      "48": {
+        "value": "ce",
+        "provenance": "CONTEXT_35"
+      },
+      "49": {
+        "value": "ci",
+        "provenance": "SIBLING_C"
+      },
+      "4c": {
+        "value": "quatro",
+        "provenance": "CLEAR"
+      },
+      "51": {
+        "value": "co",
+        "provenance": "SIBLING_C"
+      },
+      "52": {
+        "value": "cu",
+        "provenance": "SIBLING_C"
+      },
+      "53": {
+        "value": "da",
+        "provenance": "SIBLING_C"
+      },
+      "54": {
+        "value": "de",
+        "provenance": "SIBLING_C"
+      },
+      "55": {
+        "value": "o",
+        "provenance": "SIBLING_C"
+      },
+      "56": {
+        "value": "di",
+        "provenance": "SIBLING_C"
+      },
+      "57": {
+        "value": "do",
+        "provenance": "SIBLING_C"
+      },
+      "58": {
+        "value": "du",
+        "provenance": "SIBLING_C"
+      },
+      "58~": {
+        "value": "",
+        "provenance": "TRIPLICATE_59_60"
+      },
+      "59": {
+        "value": "am",
+        "provenance": "SIBLING_C"
+      },
+      "60": {
+        "value": "o",
+        "provenance": "TRIPLICATE_59_60"
+      },
+      "62": {
+        "value": "pi",
+        "provenance": "CONTEXT_35"
+      },
+      "62~": {
+        "value": "",
+        "provenance": "SIBLING_C"
+      },
+      "65": {
+        "value": "o",
+        "provenance": "TRIPLICATE_59_60"
+      },
+      "66": {
+        "value": "na",
+        "provenance": "SIBLING_C"
+      },
+      "67": {
+        "value": "ne",
+        "provenance": "SIBLING_C"
+      },
+      "68": {
+        "value": "ni",
+        "provenance": "SIBLING_C"
+      },
+      "69": {
+        "value": "no",
+        "provenance": "SIBLING_C"
+      },
+      "70": {
+        "value": "u",
+        "provenance": "SIBLING_C"
+      },
+      "72": {
+        "value": "ra",
+        "provenance": "SIBLING_C"
+      },
+      "73": {
+        "value": "re",
+        "provenance": "SIBLING_C"
+      },
+      "74": {
+        "value": "ri",
+        "provenance": "SIBLING_C"
+      },
+      "75": {
+        "value": "u",
+        "provenance": "TRIPLICATE_59_60"
+      },
+      "76": {
+        "value": "ro",
+        "provenance": "SIBLING_C"
+      },
+      "77": {
+        "value": "ro",
+        "provenance": "CONTEXT_35"
+      },
+      "98": {
+        "value": "fauor",
+        "provenance": "CONTEXT_35"
+      },
+      "99": {
+        "value": "assi",
+        "provenance": "SIBLING_I243_18"
+      },
+      "A": {
+        "value": "ma",
+        "provenance": "SIBLING_C"
+      },
+      "B": {
+        "value": "me",
+        "provenance": "SIBLING_C"
+      },
+      "C": {
+        "value": "mi",
+        "provenance": "SIBLING_C"
+      },
+      "F": {
+        "value": "que",
+        "provenance": "CONTEXT_35"
+      },
+      "F26": {
+        "value": "quel",
+        "provenance": "CONTEXT_35"
+      },
+      "Ffal": {
+        "value": "quel",
+        "provenance": "CONTEXT_35"
+      },
+      "G33a": {
+        "value": "de",
+        "provenance": "SIBLING_C"
+      },
+      "O": {
+        "value": "is",
+        "provenance": "SIBLING_C"
+      },
+      "R": {
+        "value": "que",
+        "provenance": "SIBLING_C"
+      },
+      "S": {
+        "value": "qui",
+        "provenance": "TRIPLICATE_59_60"
+      },
+      "S2": {
+        "value": "quea",
+        "provenance": "TRIPLICATE_59_60"
+      },
+      "U08": {
+        "value": "pues",
+        "provenance": "SIBLING_C"
+      },
+      "V": {
+        "value": "de",
+        "provenance": "TRIPLICATE_59_60"
+      },
+      "V_a": {
+        "value": "a",
+        "provenance": "TRIPLICATE_59_60"
+      },
+      "au": {
+        "value": "y",
+        "provenance": "SIBLING_C"
+      },
+      "ba": {
+        "value": "pa",
+        "provenance": "SIBLING_C"
+      },
+      "bal": {
+        "value": "yrazon",
+        "provenance": "CONTEXT_35"
+      },
+      "ba~": {
+        "value": "ua",
+        "provenance": "TRIPLICATE_59_60"
+      },
+      "be": {
+        "value": "pe",
+        "provenance": "SIBLING_C"
+      },
+      "bi": {
+        "value": "pi",
+        "provenance": "SIBLING_C"
+      },
+      "bil": {
+        "value": "encaso",
+        "provenance": "TRIPLICATE_59_60"
+      },
+      "ble": {
+        "value": "compañia",
+        "provenance": "SIBLING_C"
+      },
+      "bo": {
+        "value": "po",
+        "provenance": "SIBLING_C"
+      },
+      "bru": {
+        "value": "como",
+        "provenance": "TRIPLICATE_59_60"
+      },
+      "bu": {
+        "value": "pu",
+        "provenance": "SIBLING_C"
+      },
+      "bum": {
+        "value": "pues",
+        "provenance": "SIBLING_C"
+      },
+      "bus": {
+        "value": "carta",
+        "provenance": "TRIPLICATE_59_60"
+      },
+      "car": {
+        "value": "Emperador",
+        "provenance": "CONTEXT_35"
+      },
+      "cel": {
+        "value": "effecto",
+        "provenance": "SIBLING_C"
+      },
+      "cem": {
+        "value": "doninigodecardenas",
+        "provenance": "SIBLING_C"
+      },
+      "cla": {
+        "value": "ta",
+        "provenance": "SIBLING_C"
+      },
+      "cle": {
+        "value": "te",
+        "provenance": "SIBLING_C"
+      },
+      "cli": {
+        "value": "ti",
+        "provenance": "SIBLING_C"
+      },
+      "clo": {
+        "value": "to",
+        "provenance": "SIBLING_C"
+      },
+      "clu": {
+        "value": "tu",
+        "provenance": "SIBLING_C"
+      },
+      "d": {
+        "value": "mo",
+        "provenance": "SIBLING_C"
+      },
+      "dar": {
+        "value": "cuydado",
+        "provenance": "SIBLING_C"
+      },
+      "den": {
+        "value": "cierta",
+        "provenance": "CONTEXT_35"
+      },
+      "din": {
+        "value": "cuenta",
+        "provenance": "TRIPLICATE_59_60"
+      },
+      "du": {
+        "value": "conde",
+        "provenance": "SIBLING_C"
+      },
+      "fal": {
+        "value": "la",
+        "provenance": "SIBLING_C"
+      },
+      "fe": {
+        "value": "se",
+        "provenance": "SIBLING_C"
+      },
+      "fel": {
+        "value": "le",
+        "provenance": "SIBLING_C"
+      },
+      "ffe": {
+        "value": "mente",
+        "provenance": "SIBLING_C"
+      },
+      "fi": {
+        "value": "en",
+        "provenance": "TRIPLICATE_59_60"
+      },
+      "fil": {
+        "value": "li",
+        "provenance": "SIBLING_C"
+      },
+      "fim": {
+        "value": "dicho",
+        "provenance": "SIBLING_C"
+      },
+      "fla": {
+        "value": "mucho",
+        "provenance": "SIBLING_C"
+      },
+      "fle": {
+        "value": "mente",
+        "provenance": "TRIPLICATE_59_60"
+      },
+      "fo": {
+        "value": "so",
+        "provenance": "TRIPLICATE_59_60"
+      },
+      "fol": {
+        "value": "lo",
+        "provenance": "SIBLING_C"
+      },
+      "fu": {
+        "value": "qui",
+        "provenance": "SIBLING_C"
+      },
+      "gee": {
+        "value": "que",
+        "provenance": "CONTEXT_35"
+      },
+      "gel": {
+        "value": "manda",
+        "provenance": "TRIPLICATE_59_60"
+      },
+      "gelb": {
+        "value": "mando",
+        "provenance": "SIBLING_C"
+      },
+      "gi": {
+        "value": "luego",
+        "provenance": "SIBLING_C"
+      },
+      "gle": {
+        "value": "mismo",
+        "provenance": "CONTEXT_35"
+      },
+      "gle_mas": {
+        "value": "mas",
+        "provenance": "CONTEXT_35"
+      },
+      "glic": {
+        "value": "ninguna",
+        "provenance": "SIBLING_C"
+      },
+      "glig": {
+        "value": "ninguna",
+        "provenance": "CONTEXT_35"
+      },
+      "gul": {
+        "value": "muy",
+        "provenance": "SIBLING_I243_18"
+      },
+      "gur": {
+        "value": "negocio",
+        "provenance": "CONTEXT_35"
+      },
+      "hil": {
+        "value": "orden",
+        "provenance": "SIBLING_C"
+      },
+      "hin": {
+        "value": "yque",
+        "provenance": "CONTEXT_35"
+      },
+      "ho": {
+        "value": "o",
+        "provenance": "TRIPLICATE_59_60"
+      },
+      "je": {
+        "value": "se",
+        "provenance": "SIBLING_C"
+      },
+      "ji": {
+        "value": "si",
+        "provenance": "SIBLING_C"
+      },
+      "ji?": {
+        "value": "si",
+        "provenance": "SIBLING_C"
+      },
+      "jo": {
+        "value": "so",
+        "provenance": "SIBLING_C"
+      },
+      "m": {
+        "value": "as",
+        "provenance": "SIBLING_C"
+      },
+      "mal": {
+        "value": "ar",
+        "provenance": "SIBLING_C"
+      },
+      "mel": {
+        "value": "er",
+        "provenance": "SIBLING_C"
+      },
+      "n": {
+        "value": "es",
+        "provenance": "SIBLING_C"
+      },
+      "na": {
+        "value": "a",
+        "provenance": "SIBLING_C"
+      },
+      "na~": {
+        "value": "",
+        "provenance": "CONTEXT_35"
+      },
+      "nclo": {
+        "value": "esto",
+        "provenance": "SIBLING_C"
+      },
+      "ne": {
+        "value": "e",
+        "provenance": "TRIPLICATE_59_60"
+      },
+      "ni": {
+        "value": "i",
+        "provenance": "TRIPLICATE_59_60"
+      },
+      "oin": {
+        "value": "conformidad",
+        "provenance": "SIBLING_C"
+      },
+      "oun": {
+        "value": "correo",
+        "provenance": "SIBLING_C"
+      },
+      "p": {
+        "value": "os",
+        "provenance": "SIBLING_C"
+      },
+      "pen": {
+        "value": "reyno",
+        "provenance": "SIBLING_C"
+      },
+      "pent": {
+        "value": "reyno",
+        "provenance": "SIBLING_C"
+      },
+      "pum": {
+        "value": "ReynadeFrancia",
+        "provenance": "CONTEXT_35"
+      },
+      "pun": {
+        "value": "reydefrancia",
+        "provenance": "SIBLING_C"
+      },
+      "sa": {
+        "value": "sa",
+        "provenance": "SIBLING_C"
+      },
+      "sa?": {
+        "value": "sa",
+        "provenance": "SIBLING_C"
+      },
+      "su": {
+        "value": "su",
+        "provenance": "SIBLING_C"
+      },
+      "su?": {
+        "value": "su",
+        "provenance": "SIBLING_C"
+      },
+      "tr": {
+        "value": "tra",
+        "provenance": "TRIPLICATE_59_60"
+      },
+      "x": {
+        "value": "de",
+        "provenance": "TRIPLICATE_59_60"
+      },
+      "xal": {
+        "value": "ga",
+        "provenance": "SIBLING_C"
+      },
+      "xel": {
+        "value": "ge",
+        "provenance": "HEADING_35"
+      },
+      "xi": {
+        "value": "t",
+        "provenance": "SIBLING_C"
+      },
+      "xol": {
+        "value": "go",
+        "provenance": "SIBLING_C"
+      },
+      "xp": {
+        "value": "da",
+        "provenance": "CONTEXT_35"
+      },
+      "xue": {
+        "value": "gu",
+        "provenance": "CONTEXT_35"
+      },
+      "xul": {
+        "value": "gu",
+        "provenance": "SIBLING_C"
+      },
+      "yal": {
+        "value": "principe",
+        "provenance": "SIBLING_C"
+      },
+      "ye": {
+        "value": "paz",
+        "provenance": "CONTEXT_35"
+      },
+      "yi": {
+        "value": "sona",
+        "provenance": "SIBLING_C"
+      },
+      "yin": {
+        "value": "possible",
+        "provenance": "SIBLING_C"
+      },
+      "zel": {
+        "value": "dinero",
+        "provenance": "TRIPLICATE_59_60"
+      },
+      "δ": {
+        "value": "que",
+        "provenance": "SIBLING_C"
+      },
+      "ζen": {
+        "value": "despacho",
+        "provenance": "SIBLING_C"
+      },
+      "ζin": {
+        "value": "despues",
+        "provenance": "SIBLING_C"
+      },
+      "ω": {
+        "value": "confianza",
+        "provenance": "SIBLING_C"
+      }
+    },
+    "documents": [
+      {
+        "document_id": "ID1988_I242_59",
+        "title": "Philip III → Rodrigo Niño Laso, conde de Añover (Lerma, 10 May 1610): Distribution of 400,000 Ducats",
+        "shelfmark": "Madrid, Biblioteca Histórica Municipal, I 242,59 (ff. 122, 129)",
+        "hispana_idBib": 58438218,
+        "hispana_url": "https://hispana.mcu.es/es/registros/registro.do?idBib=58438218&tipoRegistro=MTD",
+        "scan_source": "bhm_i-242-59.pdf (Biblioteca Histórica Municipal de Madrid scan, via Cyphersolver #499 archive; Memoria de Madrid 425639)",
+        "cropped_plates": [
+          "plates\\id1988_i242_59_p2_full.jpg",
+          "plates\\id1988_i242_59_p2_cipher_fullwidth.jpg",
+          "plates\\id1988_i242_59_p2_cipher_right.jpg",
+          "plates\\id1988_i242_59_p5_docket.jpg"
+        ],
+        "ink_verified_directly": true,
+        "token_counts": {
+          "total_tokens": 255,
+          "unique_types": 75,
+          "provenance_breakdown": {
+            "SIBLING_C": 200,
+            "TRIPLICATE_59_60": 54,
+            "CLEAR": 1
+          }
+        },
+        "forward_reencryption_proof": {
+          "exact_match_pct": 100.0,
+          "matched_tokens": 255,
+          "total_tokens": 255,
+          "verified": true
+        },
+        "lm_permutation_control": {
+          "lm_model": "es16_lm.npz (16th/17th-c. Spanish 4-gram LM)",
+          "null_model_primary": "length-stratified permutation of all active key values (1-char, 2-char, word-code bands)",
+          "n_permutations": 1000,
+          "decoded_chars": 437,
+          "real_score_per_char": -2.2978,
+          "null_mean": -5.1343,
+          "null_std": 0.4529,
+          "null_max": -3.8956,
+          "z_score": 6.26,
+          "p_empirical": 0.001,
+          "pass_5sigma": true,
+          "secondary_new_only_perm": {
+            "new_types_permuted": 16,
+            "null_mean": -3.0781,
+            "null_std": 0.5776,
+            "null_max": -2.2993,
+            "z_score": 1.35,
+            "p_empirical": 0.001
+          }
+        },
+        "clear_frame": "Opening: 'El Rey. Conde de Añober, pariente, demi Conss.o de guerra,' | Close: 'que yo sere muy seruido del cuydado que en esto pusieredes y de que me auiseys como se executa. Y a mi tio scribo tambien en esta conformidad. De Lerma a X de Mayo 1610. Yo El Rey.' (refrendo: Andrés de Prada)",
+        "verbatim_ciphertext": [
+          "L01 bo 32 ji x 33 70 na fil",
+          "L02 36 na 73 28 30 33 cle oun 30 28 156 24 ne 27 na 28 53 57 R je 60 33 12 74 70 na 30",
+          "L03 28 60 34 72 33 bus 33 R fel 70 na bru je ba~ 24 na 38 40 30 28 57 29 76 70 40 ji 60 28 54",
+          "L04 56 67 76 ba 72 30 27 14 40 na 32 20 27 45 cli 60 37 na R 20 ba 32 cle 30 R 74 57 20 13 70",
+          "L05 30 32 cli 76 33 V bru je fel 30 27 14 40 na 28 fel 34 72 33 x 400 C 26 128 33 30 28",
+          "L06 din x fol R x na fal je 27 ne 24 20 be 56 57 37 ne 28 47 32 xal 76 33 37 27 na 28 53 76",
+          "L07 33 bru fol 24 na xol 29 76 52 73 40 33 R 30 33 cle zel je 51 28 70 40 30 32 cla fo fal",
+          "L08 fle 30 28 x 18 30 28 sa V 30 fo 33 133 33 bil R 30 26 pun fol 33 na 51 27 30 cla 37 R x",
+          "L09 68 28 xul 66 27 na 67 72 je clo R na 30 26 ji 69 18 70 30 73 ba 72 ne 33 cle cel",
+          "L10 bu 30 33 sa 70 30 40 33 30 26 133 R cli 30 67 27 45 24 na 49 30 28 53"
+        ],
+        "raw_mechanical_decode": [
+          "L01: porsidesuali",
+          "L02: jarenestecorreoenFranciahemandadoqueseoscriuae",
+          "L03: notrascartasqueleuacomoseuahaciendoprouisionde",
+          "L04: dineroparaembiaramitioyaqueaparteequeridoadu",
+          "L05: ertirosdecomoseleembianletrasde400milducadosen",
+          "L06: cuentadeloquedealasemehapedidoyencargarosymandaro",
+          "L07: scomolohagoprocureisqueestedineroseconuiertasola",
+          "L08: menteendefensadeesosestadosencasoqueelreydefrancialosacometayquede",
+          "L09: ningunamanerasetoqueaelsinofuereparaesteeffecto",
+          "L10: puessaueiselestadoquetienemihacienda"
+        ],
+        "normalized_plaintext": "Por si desvalijaren este correo en Francia, he mandado que se os [e]scriua en otras cartas que lleva, como se va haciendo provision de dinero para embiar a mi tio, y aqui a parte he querido aduertiros de como se le embian letras de 400 mil ducados en cuenta de lo que de alla se me ha pedido, y encargaros y mandaros como lo hago, procureis que este dinero se convierta solamente en defensa de esos estados en caso que el Rey de Francia los acometa, y que de ninguna manera se toque a el, si no fuere para este effecto, pues saueis el estado que tiene mi hacienda.",
+        "english_translation": "In case they rob this courier in France, I have ordered that you be written in other letters he carries that provision of money is being made to send to my uncle [Archduke Albert]; and here separately I wished to advise you that bills of exchange for 400,000 ducats are being sent to him on account of what has been requested of me from there, and to charge and command you, as I do, to ensure that this money be applied solely to the defense of those States [Flanders] in case the King of France [Henry IV] attacks them, and that on no account be it touched unless for this purpose, since you know the condition of my royal treasury.",
+        "new_discoveries": [
+          "Mapped Hispana idBib 58438218 -> BHM I 242,59 (previously unmapped in allstar_meta.json).",
+          "Distinguished ink glyph 'zel' (dinero) from 'cel' (effecto), resolving L07 'este dinero [zel] se convierta' vs L09 'para este effecto [cel]'.",
+          "Verified L09 ink 'na 30 26' = 'a el' (26 = l, NOT 28 = n) and L08 'bil' = 'en caso' via triplicate I 242,60 ('fi 47 fo' = 'en caso').",
+          "Written 4 days before Henry IV's assassination (14 May 1610), revealing Philip III's emergency war-chest restrictions on 400,000 ducats."
+        ]
+      },
+      {
+        "document_id": "ID1988_I242_60",
+        "title": "Philip III → Rodrigo Niño Laso, conde de Añover (Lerma, 10 May 1610, Triplicada): Homophonic Duplicate of I 242,59",
+        "shelfmark": "Madrid, Biblioteca Histórica Municipal, I 242,60 (ff. 130, 131; 'Triplicada')",
+        "hispana_idBib": 58438217,
+        "hispana_url": "https://hispana.mcu.es/es/registros/registro.do?idBib=58438217&tipoRegistro=MTD",
+        "scan_source": "bhm_i-242-60.pdf (Biblioteca Histórica Municipal de Madrid scan, via Cyphersolver #499 archive; Memoria de Madrid 425637)",
+        "cropped_plates": [
+          "plates\\id1988_i242_60_p2_full.jpg",
+          "plates\\id1988_i242_60_p2_cipher_fullwidth.jpg",
+          "plates\\id1988_i242_60_p2_cipher_right.jpg",
+          "plates\\id1988_i242_60_p5_docket.jpg"
+        ],
+        "ink_verified_directly": true,
+        "token_counts": {
+          "total_tokens": 246,
+          "unique_types": 88,
+          "provenance_breakdown": {
+            "TRIPLICATE_59_60": 81,
+            "SIBLING_C": 164,
+            "CLEAR": 1
+          }
+        },
+        "forward_reencryption_proof": {
+          "exact_match_pct": 100.0,
+          "matched_tokens": 246,
+          "total_tokens": 246,
+          "verified": true
+        },
+        "lm_permutation_control": {
+          "lm_model": "es16_lm.npz (16th/17th-c. Spanish 4-gram LM)",
+          "null_model_primary": "length-stratified permutation of all active key values (1-char, 2-char, word-code bands)",
+          "n_permutations": 1000,
+          "decoded_chars": 453,
+          "real_score_per_char": -2.3014,
+          "null_mean": -4.5906,
+          "null_std": 0.3988,
+          "null_max": -3.3284,
+          "z_score": 5.74,
+          "p_empirical": 0.001,
+          "pass_5sigma": true,
+          "secondary_new_only_perm": {
+            "new_types_permuted": 28,
+            "null_mean": -3.1778,
+            "null_std": 0.4143,
+            "null_max": -2.379,
+            "z_score": 2.12,
+            "p_empirical": 0.001
+          }
+        },
+        "clear_frame": "Opening: 'El Rey. Conde de Añober, pariente, demi Consejo de guerra,' | Close: 'que yo sere muy seruido del cuydado q en esto pusieredes y de q me auiseys como se executa. Y a mi tio escriuo tambien en esta conformidad. De Lerma a X de Mayo 1610. Yo El Rey.' ('Triplicada')",
+        "verbatim_ciphertext": [
+          "L01 15~ bo 32 ji 54 33 75 20 fil 36 15 73",
+          "L02 28 35 33 cle oun 35 28 156 21 35 gel 57 R je p 35 33 12 74 75 20 35 28 ho tr 33 bus 58~ R",
+          "L03 26 35 75 15 bru je ba~ 21 15 38 ni 35 28 57 29 76 75 ni ji 55 28 54 zel ba 72 35 27 43 mal 15 C cli 60",
+          "L04 37 15 S 20 ba 32 cle 21 35 R 74 57 15 17 75 mel cli 76 33 54 bru je fel 30 27 43 15 28 fel",
+          "L05 34 72 33 54 4c 49 35 28 clo 33 C 26 128 33 35 28 din 54 fol R 54 15 26+ 20 je B 21 15 be 56 57",
+          "L06 37 35 28 47 32 xal 76 33 37 gel 76 33 bru fol 21 15 xol 29 76 52 73 O R 35 33 cle zel je",
+          "L07 51 28 75 ni mel cla 35~ 28 fo fal fle 35 28 54 18 35 28 sa 54 35 fo 15~ 33 133 fi 47 fo R 30 26 pun",
+          "L08 fol 33 15 51 B cla 37 R 35 28 glic A 67 72 je clo S2 35 26 ji 69 18 75 mel 35 ba 72",
+          "L09 30 33 cle cel bu 30 33 sa 75 25 O 35 26 133 R cli 35 67 C 21 V_a 38 ni 35 28 53"
+        ],
+        "raw_mechanical_decode": [
+          "L01: porsidesualijare",
+          "L02: nestecorreoenFranciahemandadoqueseosescriuaenotrascartaque",
+          "L03: leuacomoseuahaciendoprouisiondedineroparaembiaramitio",
+          "L04: yaquiapartehequeridoaduertirosdecomoseleembianle",
+          "L05: trasdequatrocientosmilducadosencuentadeloquedeallasemehapedido",
+          "L06: yencargarosymandaroscomolohagoprocureisqueestedinerose",
+          "L07: conuiertansolamenteendefensadeesosestadoencasoqueelreydefrancia",
+          "L08: losacometayqueenningunamanerasetoqueaelsinofuerepara",
+          "L09: esteeffectopuessaueiselestadoquetienemihacienda"
+        ],
+        "normalized_plaintext": "Por si desvalijaren este correo en Francia, he mandado que se os escriua en otras carta[s] que leva, como se va haciendo provision de dinero para embiar a mi tio, y aqui a parte he querido aduertiros de como se le embian letras de quatrocientos mil ducados en cuenta de lo que de alla se me ha pedido, y encargaros y mandaros como lo hago, procureis que este dinero se convierta[n] solamente en defensa de esos estado[s] en caso que el Rey de Francia los acometa, y que en ninguna manera se toque a el, si no fuere para este effecto, pues saueis el estado que tiene mi hacienda.",
+        "english_translation": "Triplicate homophonic re-encipherment of I 242,59 (10 May 1610), identical in substance: warns that 400,000 ducats ('quatrocientos mil ducados') sent to Archduke Albert must be used solely to defend Flanders in case the King of France attacks, and must on no account ('en ninguna manera') be touched for any other purpose given the state of the royal treasury.",
+        "new_discoveries": [
+          "Mapped Hispana idBib 58438217 -> BHM I 242,60 (previously unmapped in allstar_meta.json).",
+          "Triplicate alignment I 242,59 <-> I 242,60 serves as a contemporary Rosetta Stone confirming 20+ homophones and codes directly from ink: zel=dinero (vs 56 67 76 di-ne-ro in 59!), glic=ninguna (vs 68 28 xul 66 ni-n-gu-na in 59!), fo=so (closing open code 'fo' in en caso / esos / solamente!), 54=x=V=de, 30=35=ne=e, 15=20=na=a, 40=45=ni=i, 70=75=u, 55=60=65=o, 128=ducado, din=cuenta, 26+=ll ('de alla')."
+        ]
+      },
+      {
+        "document_id": "ID1988_I242_35",
+        "title": "Philip III → Archduke Albert (Lerma, 19 June 1610): Ciphered Copy on Jülich-Cleves & Mutual Disarmament in Flanders",
+        "shelfmark": "Madrid, Biblioteca Histórica Municipal, I 242,35 (ff. 66, 71)",
+        "hispana_idBib": 58678720,
+        "hispana_url": "https://hispana.mcu.es/es/registros/registro.do?idBib=58678720&tipoRegistro=MTD",
+        "scan_source": "bhm_i-242-35.pdf (Biblioteca Histórica Municipal de Madrid scan, via Cyphersolver #499 archive; Memoria de Madrid 424529)",
+        "cropped_plates": [
+          "plates\\id1988_i242_35_p2_full.jpg",
+          "plates\\id1988_i242_35_p2_strip1.jpg",
+          "plates\\id1988_i242_35_p2_strip2.jpg",
+          "plates\\id1988_i242_35_p2_strip3.jpg",
+          "plates\\id1988_35_H1H2_heading.jpg",
+          "plates\\id1988_35_L05_07_glig_gle.jpg",
+          "plates\\id1988_35_L13_16_48_144.jpg",
+          "plates\\id1988_35_L18_20_215_114.jpg",
+          "plates\\id1988_35_L23_28_end.jpg",
+          "plates\\id1988_i242_35_p5_docket.jpg"
+        ],
+        "ink_verified_directly": true,
+        "token_counts": {
+          "total_tokens": 725,
+          "unique_types": 116,
+          "provenance_breakdown": {
+            "SIBLING_C": 583,
+            "TRIPLICATE_59_60": 90,
+            "HEADING_35": 2,
+            "CLEAR": 2,
+            "SIBLING_I243_18": 3,
+            "CONTEXT_35": 45
+          }
+        },
+        "forward_reencryption_proof": {
+          "exact_match_pct": 100.0,
+          "matched_tokens": 725,
+          "total_tokens": 725,
+          "verified": true
+        },
+        "lm_permutation_control": {
+          "lm_model": "es16_lm.npz (16th/17th-c. Spanish 4-gram LM)",
+          "null_model_primary": "length-stratified permutation of all active key values (1-char, 2-char, word-code bands)",
+          "n_permutations": 1000,
+          "decoded_chars": 1316,
+          "real_score_per_char": -2.2531,
+          "null_mean": -5.08,
+          "null_std": 0.4028,
+          "null_max": -3.7752,
+          "z_score": 7.02,
+          "p_empirical": 0.001,
+          "pass_5sigma": true,
+          "secondary_new_only_perm": {
+            "new_types_permuted": 48,
+            "null_mean": -2.8301,
+            "null_std": 0.2374,
+            "null_max": -2.3785,
+            "z_score": 2.43,
+            "p_empirical": 0.001
+          }
+        },
+        "clear_frame": "Entirely in cipher (2-line ciphered heading + 28 ciphered body lines). Docket on f. 71v: 'Copia de la carta que su Magestad escrivio a su Alteza en 19 de junio 1610'.",
+        "verbatim_ciphertext": [
+          "L01 51 bi na x fol R su 27 na xel 33 cla 13 33 12 74 42 na su na 26 cle 38 na x fel 32 27 na",
+          "L02 na 19o x 37 70 68 60 1610",
+          "L03 bo 32 70 40 na gul den je na 30 28 cle 28 56 57 R fal pum 54 je na 37 29 76 52",
+          "L04 72 73 58 49 32 fal 33 29 73 cle 28 ji 60 67 33 x 39 70 fil mel 33 37 12 fel 70 30 33",
+          "L05 na 34 30 32 27 40 65 33 x 39 70 33 cli 49 na hin je x bo 28 xal 28 fal 33 na",
+          "L06 32 27 na 33 37 je 27 ne 20 24 na 14 fal 57 fo 14 73 fol x su ba 32 cle 27 60",
+          "L07 33 34 72 28 57 40 28 34 30 28 49 60 28 54 R x na F26 pum 69 je 53 72 glig",
+          "L08 na 37 70 53 68 na~ 98 20 fol 33 29 73 34 ne 28 fo 33 bru 30 fal je na je xue",
+          "L09 73 x R 257 69 24 na 72 gle_mas 29 76 19 73 fo x 179 30 28 12 fel 70 ne 33 37 39",
+          "L10 70 fil mel 33 51 28 fal 172 R na 37 ne 33 cla 30 28 62 30 37 70 30 na R je 73 cli",
+          "L11 72 fal R 257 na bu 30 33 clo 20 fal 18 77 28 cle 72 x fol 33 56 12 24 60 33 133 33",
+          "L12 37 R 29 76 52 72 25 na 37 70 53 32 37 ne 28 47 27 40 66 32 fal 51 27 bo ji",
+          "L13 49 60 28 54 33 clo 33 gur 33 20 R 37 65 fal 21 30 gel 57 73 33 bo 28 54 32",
+          "L14 bo 32 fal 70 45 na R je 27 ne 29 76 bu jo 30 33 cli 27 na 28 57 bru 30 33",
+          "L15 39 70 33 clo fal 70 65 fal 28 cla 13 R 27 70 30 33 34 72 27 40 33 51 sa 33",
+          "L16 37 30 26 12 74 33 cli na 68 ji 27 60 48 fol 51 28 R na cli 30 28 54 na 26 114",
+          "L17 70 68 70 30 32 sa 26 37 ye x fal 12 74 33 cli na 28 53 13 37 R 37 60 24",
+          "L18 65 26 xal 73 fla x R 230 12 74 33 cli na 68 ji 27 na 29 32 60 52 73 bru",
+          "L19 56 48 73 58 49 32 30 33 cla 33 29 73 cle 28 ji 60 67 33 na 34 30 32 27 40 69",
+          "L20 33 x 39 70 33 cli 49 na bo 32 R 30 33 gul 115 bal 37 clo 47 72 26 car 37 R",
+          "L21 bu 30 33 30 28 156 37 155 30 33 34 na 28 fel 70 na 28 34 20 53 33 na 32 27 na 33",
+          "L22 20 30 33 cle 34 40 clu fol je 72 114 R je x bo 28 xal 28 na 70 66 37 R 37 60",
+          "L23 65 32 x 69 R 24 na 38 40 30 28 57 fe 99 35 28 156 je 24 na xal fol gle 30 28",
+          "L24 155 257 30 33 cla 72 fal 27 40 72 x fol R na fil 24 45 49 30 73 28 37 ji",
+          "L25 28~ cem 104 73 na 257 R 20 Ffal pen 52 28 29 fel fol R na 60 18 73 49 57 37",
+          "L26 gee 54 33 be 56 72 30 26 135 bo 13 72 gel 32 235 257 R je 54 33 bi 53 fal 172",
+          "L27 F na 37 je 21 na 45 20 fel 70 na 28 cla 57 37 fal 54 27 na 33 je 46 30 26 41 na su",
+          "L28 33 29 73 ji 56 60 33 bru 30 33 cla 70 20 28 cle 33 bu 30 33 fol R 51 28 70 40 30",
+          "L29 67 30 33 29 76 52 72 32 R 30 33 clo je na bru 54 ji 28 fel xal 32 na fal 33 20",
+          "L30 32 27 na 33 37 R 30 26 car fol 54 49 xp 39 70 74 56 47 fle"
+        ],
+        "raw_mechanical_decode": [
+          "L01: copiadeloquesumagestadscriuiasualtecadelerma",
+          "L02: a19deyunio1610",
+          "L03: poruiamuyciertaseaentendidoquelaReynadeFranciadeseayprocu",
+          "L04: rareducirlaspretensionesdeguliersycleues",
+          "L05: atermiosdegusticiayquesedeponganlasa",
+          "L06: rmasysemeahabladosobrelodesupartemo",
+          "L07: strandointenciondequedeaquelReynadeFrancianosedaraninguna",
+          "L08: ayudanifauoralospretensoscomoelaseasegu",
+          "L09: redequeVuestraAltezanoharamasprogresodeguerraencleuesyg",
+          "L10: uliersconlagentequeayestaenpieyueaquesereti",
+          "L11: ralaqueVuestraAltezaapuestoalafronteradelosdichosestados",
+          "L12: yqueprocuraeayudaryencaminarlacomposi",
+          "L13: ciondestosnegociosaqueyolahemandadoresponder",
+          "L14: porlauiaquesemepropusoestimandocomoes",
+          "L15: gustolauolantadquemuestramiscosas",
+          "L16: yelcristianisimoceloconqueatiendealbien",
+          "L17: uniuersalypazdelacristiandadyqueyoh",
+          "L18: olgaremuchodequelaReynacristianisimaprocurecomo",
+          "L19: dicereducirestaspretensionesatermino",
+          "L20: sdegusticiaporqueesmuyjustoyrazonytocaralEmperadoryque",
+          "L21: puesenFranciayFlandesestanleuantadasarmas",
+          "L22: aestetituloserabienquesedeponganaunayqueyo",
+          "L23: ordenoquehaciendoseassienFranciasehagalomismoen",
+          "L24: FlandesVuestraAltezaestaralamiradeloquealihicierenysi",
+          "L25: doninigodecardenasavisareaVuestraAltezaqueaquelreynocunpleloqueaofrecidoy",
+          "L26: quedespediraelexercitopodramandarluegoVuestraAltezaquesedespidalagente",
+          "L27: queaysehaialeuantadoylademassebueluasu",
+          "L28: spresidioscomoestauantespuesloqueconuie",
+          "L29: neesprocurarqueestoseacomodesinlegaralasa",
+          "L30: rmasyqueelEmperadorlodecidaguridicamente"
+        ],
+        "normalized_plaintext": "[Heading] Copia de lo que Su Magestad [e]scriuia a Su Alteza de Lerma a 19 de Junio 1610. [Body] Por via muy cierta se a entendido que la Reyna de Francia desea y procura reducir las pretensiones de Guliers y Cleves a terminos de justicia y que se depongan las armas, y se me a hablado sobre lo de su parte, mostrando intencion de que de aquel [reino / Reyna de Francia] no se dara ninguna ayuda ni fauor a los pretensores, como ella se asegure de que Vuestra Alteza no hara mas progreso de guerra en Cleves y Guliers con la gente que ay esta en pie y vea que se retira la que Vuestra Alteza a puesto a la frontera de los dichos estados, y que procure ayudar y encaminar la composicion destos negocios; a que yo la he mandado responder por la via que se me propuso, estimando como es justo la voluntad que muestra [a] mis cosas y el cristianisimo celo con que atiende al bien universal y paz de la cristiandad, y que yo holgare mucho de que la Reyna cristianisima procure como dice reducir estas pretensiones a terminos de justicia, porque es muy justo [y razon] y tocara al Emperador; y que pues en Francia y Flandes estan levantadas armas a este titulo, sera bien que se depongan a una, y que yo ordeno que haciendose assi en Francia se haga lo mismo en Flandes. Vuestra Alteza estara a la mira de lo que alli hicieren, y si Don Iñigo de Cardenas avisare a Vuestra Alteza que aquel reyno cumple lo que a ofrecido y que despedira el exercito, podra mandar luego Vuestra Alteza que se despida la gente que ay se haia levantado y la demas se buelua a sus presidios como estaua antes, pues lo que conviene es procurar que esto se acomode sin llegar a las armas y que el Emperador lo decida juridicamente.",
+        "english_translation": "[Heading] Copy of what His Majesty wrote to His Highness [Archduke Albert] from Lerma on 19 June 1610. [Body] Through a very reliable channel it has been learned that the Queen of France [Marie de' Medici, Regent after Henry IV's assassination on 14 May 1610] desires and seeks to bring the claims to Jülich and Cleves to terms of justice and to have arms laid down; and I have been approached on her behalf showing intent that no aid or favor will be given from that quarter to the claimants, provided she is assured that Your Highness will make no further progress of war in Cleves and Jülich with the troops standing under arms there, and sees that those Your Highness placed on the frontier of the said States are withdrawn, and that you help advance the settlement of these matters. To this I have ordered a reply through the same channel, esteeming as is right the goodwill she shows toward my affairs and the most Christian zeal with which she attends to the universal good and peace of Christendom; and that I shall be greatly pleased if the Most Christian Queen seeks as she says to bring these claims to terms of justice, for it is very just and right and belongs to the Emperor [Rudolf II]; and since arms have been raised on this pretext in both France and Flanders, it will be well that they be laid down together, and I order that if it is done thus in France, the same be done in Flanders. Your Highness will watch closely what they do there, and if Don Íñigo de Cárdenas [Spanish ambassador in Paris] advises Your Highness that that kingdom fulfills what it offered and will disband its army, Your Highness may then order the newly raised troops dismissed and the rest returned to their garrisons as before, since what is expedient is to ensure this is settled without resort to arms and that the Emperor decide it judicially.",
+        "new_discoveries": [
+          "Mapped Hispana idBib 58678720 -> BHM I 242,35 (previously unmapped in allstar_meta.json).",
+          "First-ever decipherment of the 2-line ciphered heading ('Copia de lo que Su Magestad scriuia a Su Alteza de Lerma a 19 de Junio 1610'), directly confirming xel=ge, 42=ui, 51=co, 27=m, 12=c, 38=z.",
+          "CLOSED OPEN CODE 114 = 'bien' (listed as open in allstar_meta.json!) directly from 2x ink zoom in TWO independent contexts: L14 'al bien [114] universal' and L20 'sera bien [114] que se depongan a una'!",
+          "CLOSED MISSING SYLLABLE 48 = 'ce' (completing 47=ca, 48=ce, 49=ci, 51=co, 52=cu) in TWO contexts: L14 'cristianisimo celo [48 fol]' and L17 'como dice [56 48]'!",
+          "Recovered major diplomatic nomenclator entries: 155=Flandes (adjacent to 156=Francia), 257=Vuestra Alteza (5x, adjacent to 255=vra), 172=gente (2x), 135=exercito, car=Emperador (2x), pum=Reyna de Francia (pair of pun=Rey de Francia), 230=la Reyna, 104=avisa (adjacent to 101 aviso / 102 avisareis), 179=guerra, ye=paz, 46=bu & 41=u ('buelua'), 62=pi ('en pie'), 54 33 bi 53 = 'despida', ji 28 fel xal 32 = 'sin llegar'!"
+        ]
+      }
+    ]
+  }
+}

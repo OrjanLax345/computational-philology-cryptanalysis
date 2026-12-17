@@ -121,6 +121,11 @@ def check_json_ledgers():
         ("02_historical_cryptanalysis/wwi_ciphers_wave6/data/results_w6_trackA_fbi_naval.json", lambda d: d["total_targets"] == 10),
         ("02_historical_cryptanalysis/wwi_ciphers_wave6/data/results_w6_trackB_paaa.json", lambda d: d["total_targets"] == 7),
         ("02_historical_cryptanalysis/wwi_ciphers_wave6/data/results_w6_trackC_soviet.json", lambda d: d["total_targets"] == 6),
+        ("02_historical_cryptanalysis/early_modern_wave3/data/independent_em_wave3_verification.json", lambda d: d["OVERALL_VERIFICATION_PASS"] is True and d["summary_tally"]["total_verified_documents"] == 33),
+        ("02_historical_cryptanalysis/early_modern_wave3/data/results_w3_nordic_courts.json", lambda d: d["summary"]["id_1616_lovisa_ulrika_87_89"]["unread_tokens_cracked"] == 303),
+        ("02_historical_cryptanalysis/early_modern_wave3/data/results_w3_mexico_cehm.json", lambda d: len(d["verified_cracks"]) == 12),
+        ("02_historical_cryptanalysis/early_modern_wave3/data/results_w3_habsburg_sirtori.json", lambda d: len(d["targets"]["ID_1561"]["unread_letters_cracked"]) == 2),
+        ("02_historical_cryptanalysis/early_modern_wave3/data/results_w3_poland_philip3.json", lambda d: d["summary"]["documents_deciphered"] == 7),
     ]
     print(f"[2/4] JSON Audit Ledgers: validating {len(checks)} core datasets...")
     for rel, pred in checks:
@@ -155,6 +160,7 @@ def check_standalone_verifiers():
         ("WWI Wave 4 (Gallipoli ID 3328 & Bopp ID 3321)", os.path.join(ROOT, "02_historical_cryptanalysis", "wwi_ciphers_wave4", "verify_standalone.py")),
         ("WWI Wave 5 (Enver Pasha ID 7452, Chkhenkeli ID 7434, Ottoman 6x, IOOF ID 3643)", os.path.join(ROOT, "02_historical_cryptanalysis", "wwi_ciphers_wave5", "verify_standalone.py")),
         ("WWI Wave 6 (Cameroon 21306, Ukrainian 14384, Little Leather Library RG 65, Bulgarian 509)", os.path.join(ROOT, "02_historical_cryptanalysis", "wwi_ciphers_wave6", "verify_standalone.py")),
+        ("Early Modern & Modern Wave 3 (Veracruz 1914, Lovisa Ulrika 1765, Biermann 1675, Philip II/III, Ogrodzki 1774)", os.path.join(ROOT, "02_historical_cryptanalysis", "early_modern_wave3", "verify_standalone.py")),
     ]
     print(f"[4/4] Running {len(verifiers)} zero-dependency standalone cryptographic verifiers...")
     for label, script in verifiers:

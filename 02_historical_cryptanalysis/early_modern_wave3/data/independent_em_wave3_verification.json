@@ -1,0 +1,43 @@
+{
+  "campaign": "Early Modern & Modern All-Star Wave 3 Independent Coordinator Verification Gate",
+  "OVERALL_VERIFICATION_PASS": true,
+  "strict_zero_overlap_with_waves_1_2": true,
+  "summary_tally": {
+    "total_verified_documents": 33,
+    "newly_unlocked_or_closed_documents": 32,
+    "breakdown": {
+      "ID_1616_lovisa_ulrika_swedish_1765": 1,
+      "ID_465_biermann_1675_scanian_war_unread": 7,
+      "ID_465_biermann_12jan_open_codes_closed": 1,
+      "ID_1468_huertista_veracruz_torreon_1913_1918": 10,
+      "ID_1462_maderista_el_paso_1911": 5,
+      "ID_1561_prince_philip_1546_1553": 2,
+      "ID_1988_king_philip3_1610": 3,
+      "ID_434_ogrodzki_poland_1774": 4
+    },
+    "major_refutations_and_prior_art_audits": 2
+  },
+  "1_direct_atoyac_reencryption_from_plate": {
+    "n_tokens": 109,
+    "decoded": "ENTERADOSUTELEGRAMACIFRADOFECHADEAYERRECOMIENDOLEEXTREMEVIGILANCIAYPROCEDACONENERGIACONTRALOSENEMIGOSDELORDEN",
+    "PASS": true
+  },
+  "2_nordic_courts_1616_465_450_pass": true,
+  "3_mexico_cehm_1468_1462_pass": true,
+  "4_habsburg_1561_and_sirtori_358_pass": true,
+  "5_poland_434_and_philip3_1988_pass": true,
+  "6_coordinator_visual_plate_audit": {
+    "n_plates_directly_visually_audited": 7,
+    "audited_plates": [
+      "id1561_1546_0005r_cipher_top.jpg",
+      "id1561_1553jun_0024v_cipher_bot.jpg",
+      "k259_088R_unread_zoom.jpg",
+      "dlxxiii_2_41_40_41_full.jpg",
+      "dlxxiii_2_41_19_41_p1.jpg",
+      "id1988_35_H1H2_heading.jpg",
+      "id434_zbpop84_s584_holes_zoom.jpg"
+    ],
+    "total_plates_on_disk": 198,
+    "PASS": true
+  }
+}
