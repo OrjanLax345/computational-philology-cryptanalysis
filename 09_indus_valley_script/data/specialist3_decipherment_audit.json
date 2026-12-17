@@ -1,0 +1,3336 @@
+{
+  "meta": {
+    "script": "specialist3_decipherment_audit.py",
+    "n_random_trials": 1000,
+    "seed": 20260417,
+    "sanskrit_lexicon_counts": {
+      "total_unique_forms": 195593,
+      "mw_xml_headwords": 194047,
+      "mw_json_entries": 1177,
+      "dhatu_roots": 1922,
+      "words_csv_forms": 549,
+      "lexicons_json_forms": 16,
+      "unique_folded_trie_forms": 172998
+    },
+    "runtime_sec": 169.67
+  },
+  "audit1_yajnadevam_sanskrit": {
+    "homophony_conflation_and_coverage": {
+      "decipher_csv_unique_signs": 78,
+      "decipher_csv_total_assignments": 79,
+      "decipher_csv_polyvalent_signs": {
+        "001": [
+          "a",
+          "e"
+        ]
+      },
+      "decipher_csv_phoneme_classes": 22,
+      "max_signs_per_class": 10,
+      "max_sanskrit_phonemes_collapsed_in_one_class": 7,
+      "class_breakdown": [
+        {
+          "class_label": "a",
+          "varna": "अ",
+          "n_indus_signs": 6,
+          "indus_signs": [
+            "001",
+            "090",
+            "500",
+            "900",
+            "031",
+            "490"
+          ],
+          "n_sanskrit_phonemes_collapsed": 2,
+          "collapsed_phonemes": [
+            "a",
+            "ā"
+          ]
+        },
+        {
+          "class_label": "i",
+          "varna": "इ",
+          "n_indus_signs": 1,
+          "indus_signs": [
+            "400"
+          ],
+          "n_sanskrit_phonemes_collapsed": 2,
+          "collapsed_phonemes": [
+            "i",
+            "ī"
+          ]
+        },
+        {
+          "class_label": "ū",
+          "varna": "उ",
+          "n_indus_signs": 3,
+          "indus_signs": [
+            "510",
+            "794",
+            "171"
+          ],
+          "n_sanskrit_phonemes_collapsed": 2,
+          "collapsed_phonemes": [
+            "u",
+            "ū"
+          ]
+        },
+        {
+          "class_label": "e",
+          "varna": "ए",
+          "n_indus_signs": 1,
+          "indus_signs": [
+            "001"
+          ],
+          "n_sanskrit_phonemes_collapsed": 2,
+          "collapsed_phonemes": [
+            "e",
+            "ai"
+          ]
+        },
+        {
+          "class_label": "o",
+          "varna": "ओ",
+          "n_indus_signs": 1,
+          "indus_signs": [
+            "436"
+          ],
+          "n_sanskrit_phonemes_collapsed": 2,
+          "collapsed_phonemes": [
+            "o",
+            "au"
+          ]
+        },
+        {
+          "class_label": "an aṃ",
+          "varna": "अन् अं",
+          "n_indus_signs": 2,
+          "indus_signs": [
+            "740",
+            "705"
+          ],
+          "n_sanskrit_phonemes_collapsed": 7,
+          "collapsed_phonemes": [
+            "an",
+            "ān",
+            "aṇ",
+            "āṇ",
+            "am",
+            "ām",
+            "aṃ"
+          ]
+        },
+        {
+          "class_label": "as aḥ",
+          "varna": "अस् अः",
+          "n_indus_signs": 2,
+          "indus_signs": [
+            "550",
+            "018"
+          ],
+          "n_sanskrit_phonemes_collapsed": 7,
+          "collapsed_phonemes": [
+            "as",
+            "ās",
+            "aś",
+            "aṣ",
+            "ah",
+            "āh",
+            "aḥ"
+          ]
+        },
+        {
+          "class_label": "k kh",
+          "varna": "क ख",
+          "n_indus_signs": 4,
+          "indus_signs": [
+            "645",
+            "611",
+            "371",
+            "470"
+          ],
+          "n_sanskrit_phonemes_collapsed": 2,
+          "collapsed_phonemes": [
+            "k",
+            "kh"
+          ]
+        },
+        {
+          "class_label": "g gh",
+          "varna": "ग घ",
+          "n_indus_signs": 1,
+          "indus_signs": [
+            "066"
+          ],
+          "n_sanskrit_phonemes_collapsed": 2,
+          "collapsed_phonemes": [
+            "g",
+            "gh"
+          ]
+        },
+        {
+          "class_label": "c ch",
+          "varna": "च छ",
+          "n_indus_signs": 2,
+          "indus_signs": [
+            "034",
+            "350"
+          ],
+          "n_sanskrit_phonemes_collapsed": 2,
+          "collapsed_phonemes": [
+            "c",
+            "ch"
+          ]
+        },
+        {
+          "class_label": "j jh",
+          "varna": "ज झ",
+          "n_indus_signs": 2,
+          "indus_signs": [
+            "033",
+            "055"
+          ],
+          "n_sanskrit_phonemes_collapsed": 2,
+          "collapsed_phonemes": [
+            "j",
+            "jh"
+          ]
+        },
+        {
+          "class_label": "t th ṭ ṭh",
+          "varna": "त थ ट ठ",
+          "n_indus_signs": 8,
+          "indus_signs": [
+            "374",
+            "140",
+            "063",
+            "630",
+            "808",
+            "415",
+            "260",
+            "013"
+          ],
+          "n_sanskrit_phonemes_collapsed": 4,
+          "collapsed_phonemes": [
+            "t",
+            "th",
+            "ṭ",
+            "ṭh"
+          ]
+        },
+        {
+          "class_label": "d dh ḍ ḍh",
+          "varna": "द ध ड ढ",
+          "n_indus_signs": 5,
+          "indus_signs": [
+            "892",
+            "717",
+            "463",
+            "540",
+            "840"
+          ],
+          "n_sanskrit_phonemes_collapsed": 4,
+          "collapsed_phonemes": [
+            "d",
+            "dh",
+            "ḍ",
+            "ḍh"
+          ]
+        },
+        {
+          "class_label": "n",
+          "varna": "न",
+          "n_indus_signs": 5,
+          "indus_signs": [
+            "615",
+            "368",
+            "520",
+            "012",
+            "019"
+          ],
+          "n_sanskrit_phonemes_collapsed": 4,
+          "collapsed_phonemes": [
+            "n",
+            "ṇ",
+            "ñ",
+            "ṅ"
+          ]
+        },
+        {
+          "class_label": "p ph",
+          "varna": "प फ",
+          "n_indus_signs": 2,
+          "indus_signs": [
+            "015",
+            "440"
+          ],
+          "n_sanskrit_phonemes_collapsed": 2,
+          "collapsed_phonemes": [
+            "p",
+            "ph"
+          ]
+        },
+        {
+          "class_label": "b bh",
+          "varna": "ब भ",
+          "n_indus_signs": 2,
+          "indus_signs": [
+            "625",
+            "585"
+          ],
+          "n_sanskrit_phonemes_collapsed": 2,
+          "collapsed_phonemes": [
+            "b",
+            "bh"
+          ]
+        },
+        {
+          "class_label": "m",
+          "varna": "म",
+          "n_indus_signs": 10,
+          "indus_signs": [
+            "220",
+            "504",
+            "527",
+            "255",
+            "070",
+            "060",
+            "092",
+            "335",
+            "340",
+            "322"
+          ],
+          "n_sanskrit_phonemes_collapsed": 2,
+          "collapsed_phonemes": [
+            "m",
+            "ṃ"
+          ]
+        },
+        {
+          "class_label": "y",
+          "varna": "य",
+          "n_indus_signs": 4,
+          "indus_signs": [
+            "156",
+            "422",
+            "215",
+            "277"
+          ],
+          "n_sanskrit_phonemes_collapsed": 1,
+          "collapsed_phonemes": [
+            "y"
+          ]
+        },
+        {
+          "class_label": "r",
+          "varna": "र",
+          "n_indus_signs": 4,
+          "indus_signs": [
+            "390",
+            "820",
+            "861",
+            "760"
+          ],
+          "n_sanskrit_phonemes_collapsed": 3,
+          "collapsed_phonemes": [
+            "r",
+            "ṛ",
+            "ṝ"
+          ]
+        },
+        {
+          "class_label": "l",
+          "varna": "ल",
+          "n_indus_signs": 1,
+          "indus_signs": [
+            "297"
+          ],
+          "n_sanskrit_phonemes_collapsed": 2,
+          "collapsed_phonemes": [
+            "l",
+            "ḷ"
+          ]
+        },
+        {
+          "class_label": "v",
+          "varna": "व",
+          "n_indus_signs": 4,
+          "indus_signs": [
+            "590",
+            "002",
+            "388",
+            "363"
+          ],
+          "n_sanskrit_phonemes_collapsed": 1,
+          "collapsed_phonemes": [
+            "v"
+          ]
+        },
+        {
+          "class_label": "ś ṣ s h",
+          "varna": "श ष स ह",
+          "n_indus_signs": 9,
+          "indus_signs": [
+            "176",
+            "803",
+            "480",
+            "684",
+            "244",
+            "014",
+            "016",
+            "017",
+            "032"
+          ],
+          "n_sanskrit_phonemes_collapsed": 5,
+          "collapsed_phonemes": [
+            "ś",
+            "ṣ",
+            "s",
+            "h",
+            "ḥ"
+          ]
+        }
+      ],
+      "xlits_csv_mapped_signs": 681,
+      "xlits_csv_distinct_values": 123,
+      "xlits_csv_top12_homophonic_values": [
+        [
+          "r",
+          58
+        ],
+        [
+          "t",
+          52
+        ],
+        [
+          "s",
+          49
+        ],
+        [
+          "as",
+          46
+        ],
+        [
+          "y",
+          42
+        ],
+        [
+          "m",
+          41
+        ],
+        [
+          "a",
+          40
+        ],
+        [
+          "d",
+          32
+        ],
+        [
+          "an",
+          25
+        ],
+        [
+          "l",
+          23
+        ],
+        [
+          "k",
+          19
+        ],
+        [
+          "n",
+          15
+        ]
+      ],
+      "strict_complete_unique_global_len_ge2": 2082,
+      "decipher_csv_fully_covered_inscriptions": 169,
+      "decipher_csv_fully_covered_pct": 8.12,
+      "decipher_csv_fully_covered_len_2_8": 169,
+      "decipher_csv_token_coverage_pct": 56.15,
+      "xlits_csv_fully_covered_inscriptions": 1550,
+      "xlits_csv_fully_covered_pct": 74.45,
+      "xlits_csv_fully_covered_len_2_8": 1506,
+      "xlits_csv_token_coverage_pct": 93.36,
+      "published_non_ref_readings_total": 1756,
+      "published_non_ref_decipher_csv_covered": 148,
+      "published_non_ref_decipher_csv_covered_pct": 8.43,
+      "published_non_ref_xlits_csv_covered": 1287,
+      "published_non_ref_xlits_csv_covered_pct": 73.29
+    },
+    "internal_consistency_audit": {
+      "strict_in_order_abjad_alignment_on_125_decipher_covered": {
+        "matched": 114,
+        "total": 125,
+        "rate_pct": 91.2,
+        "exceptions": [
+          {
+            "id": "371.2",
+            "signs_rl": "140-001-031-740",
+            "claimed_classes": "t/a/a/an",
+            "published_sanskrit": "tAna"
+          },
+          {
+            "id": "554.2",
+            "signs_rl": "090-400-740-090-400",
+            "claimed_classes": "a/i/an/a/i",
+            "published_sanskrit": "EnEH"
+          },
+          {
+            "id": "632.1",
+            "signs_rl": "220-032-590",
+            "claimed_classes": "m/ś/v",
+            "published_sanskrit": "vaham"
+          },
+          {
+            "id": "1540.1",
+            "signs_rl": "861-002-032-070-590-390-740",
+            "claimed_classes": "r/v/ś/m/v/r/an",
+            "published_sanskrit": "ravasa-svarRa"
+          },
+          {
+            "id": "1594.2",
+            "signs_rl": "820-140",
+            "claimed_classes": "r/t",
+            "published_sanskrit": "raRa"
+          },
+          {
+            "id": "1758.1",
+            "signs_rl": "013-840-740-400",
+            "claimed_classes": "t/d/an/i",
+            "published_sanskrit": "tat dAnI"
+          },
+          {
+            "id": "2714.1",
+            "signs_rl": "176-740-436",
+            "claimed_classes": "ś/an/o",
+            "published_sanskrit": "sana"
+          },
+          {
+            "id": "2745.1",
+            "signs_rl": "820-002-032-220-335-760-740",
+            "claimed_classes": "r/v/ś/m/m/r/an",
+            "published_sanskrit": "rava sama-mfRan"
+          },
+          {
+            "id": "3559.1",
+            "signs_rl": "840-032-740-090-400",
+            "claimed_classes": "d/ś/an/a/i",
+            "published_sanskrit": "dahanEH"
+          },
+          {
+            "id": "3934.1",
+            "signs_rl": "032-032-034",
+            "claimed_classes": "ś/ś/c",
+            "published_sanskrit": "sahat ca"
+          },
+          {
+            "id": "5308.1",
+            "signs_rl": "033-033-034",
+            "claimed_classes": "j/j/c",
+            "published_sanskrit": "jajat ca"
+          }
+        ]
+      },
+      "top25_signs_claimed_class_realization": [
+        {
+          "sign": "740",
+          "claimed_class": "an aṃ",
+          "tokens_in_non_ref": 821,
+          "inscriptions_with_sign": 804,
+          "class_realized_in_reading": 804,
+          "realization_rate_pct": 100.0
+        },
+        {
+          "sign": "002",
+          "claimed_class": "v",
+          "tokens_in_non_ref": 451,
+          "inscriptions_with_sign": 450,
+          "class_realized_in_reading": 443,
+          "realization_rate_pct": 98.44
+        },
+        {
+          "sign": "032",
+          "claimed_class": "ś ṣ s h",
+          "tokens_in_non_ref": 233,
+          "inscriptions_with_sign": 218,
+          "class_realized_in_reading": 217,
+          "realization_rate_pct": 99.54
+        },
+        {
+          "sign": "220",
+          "claimed_class": "m",
+          "tokens_in_non_ref": 204,
+          "inscriptions_with_sign": 200,
+          "class_realized_in_reading": 200,
+          "realization_rate_pct": 100.0
+        },
+        {
+          "sign": "400",
+          "claimed_class": "i",
+          "tokens_in_non_ref": 167,
+          "inscriptions_with_sign": 164,
+          "class_realized_in_reading": 162,
+          "realization_rate_pct": 98.78
+        },
+        {
+          "sign": "060",
+          "claimed_class": "m",
+          "tokens_in_non_ref": 166,
+          "inscriptions_with_sign": 165,
+          "class_realized_in_reading": 165,
+          "realization_rate_pct": 100.0
+        },
+        {
+          "sign": "390",
+          "claimed_class": "r",
+          "tokens_in_non_ref": 153,
+          "inscriptions_with_sign": 147,
+          "class_realized_in_reading": 147,
+          "realization_rate_pct": 100.0
+        },
+        {
+          "sign": "033",
+          "claimed_class": "j jh",
+          "tokens_in_non_ref": 151,
+          "inscriptions_with_sign": 143,
+          "class_realized_in_reading": 140,
+          "realization_rate_pct": 97.9
+        },
+        {
+          "sign": "520",
+          "claimed_class": "n",
+          "tokens_in_non_ref": 144,
+          "inscriptions_with_sign": 143,
+          "class_realized_in_reading": 143,
+          "realization_rate_pct": 100.0
+        },
+        {
+          "sign": "820",
+          "claimed_class": "r",
+          "tokens_in_non_ref": 141,
+          "inscriptions_with_sign": 136,
+          "class_realized_in_reading": 136,
+          "realization_rate_pct": 100.0
+        },
+        {
+          "sign": "861",
+          "claimed_class": "r",
+          "tokens_in_non_ref": 138,
+          "inscriptions_with_sign": 138,
+          "class_realized_in_reading": 138,
+          "realization_rate_pct": 100.0
+        },
+        {
+          "sign": "031",
+          "claimed_class": "a",
+          "tokens_in_non_ref": 132,
+          "inscriptions_with_sign": 127,
+          "class_realized_in_reading": 127,
+          "realization_rate_pct": 100.0
+        },
+        {
+          "sign": "001",
+          "claimed_class": "a",
+          "tokens_in_non_ref": 127,
+          "inscriptions_with_sign": 126,
+          "class_realized_in_reading": 126,
+          "realization_rate_pct": 100.0
+        },
+        {
+          "sign": "590",
+          "claimed_class": "v",
+          "tokens_in_non_ref": 113,
+          "inscriptions_with_sign": 113,
+          "class_realized_in_reading": 112,
+          "realization_rate_pct": 99.12
+        },
+        {
+          "sign": "705",
+          "claimed_class": "an aṃ",
+          "tokens_in_non_ref": 97,
+          "inscriptions_with_sign": 97,
+          "class_realized_in_reading": 97,
+          "realization_rate_pct": 100.0
+        },
+        {
+          "sign": "090",
+          "claimed_class": "a",
+          "tokens_in_non_ref": 89,
+          "inscriptions_with_sign": 87,
+          "class_realized_in_reading": 86,
+          "realization_rate_pct": 98.85
+        },
+        {
+          "sign": "415",
+          "claimed_class": "t th ṭ ṭh",
+          "tokens_in_non_ref": 83,
+          "inscriptions_with_sign": 83,
+          "class_realized_in_reading": 83,
+          "realization_rate_pct": 100.0
+        },
+        {
+          "sign": "803",
+          "claimed_class": "ś ṣ s h",
+          "tokens_in_non_ref": 79,
+          "inscriptions_with_sign": 79,
+          "class_realized_in_reading": 79,
+          "realization_rate_pct": 100.0
+        },
+        {
+          "sign": "368",
+          "claimed_class": "n",
+          "tokens_in_non_ref": 72,
+          "inscriptions_with_sign": 71,
+          "class_realized_in_reading": 70,
+          "realization_rate_pct": 98.59
+        },
+        {
+          "sign": "176",
+          "claimed_class": "ś ṣ s h",
+          "tokens_in_non_ref": 71,
+          "inscriptions_with_sign": 71,
+          "class_realized_in_reading": 71,
+          "realization_rate_pct": 100.0
+        },
+        {
+          "sign": "140",
+          "claimed_class": "t th ṭ ṭh",
+          "tokens_in_non_ref": 70,
+          "inscriptions_with_sign": 70,
+          "class_realized_in_reading": 69,
+          "realization_rate_pct": 98.57
+        },
+        {
+          "sign": "760",
+          "claimed_class": "r",
+          "tokens_in_non_ref": 69,
+          "inscriptions_with_sign": 69,
+          "class_realized_in_reading": 69,
+          "realization_rate_pct": 100.0
+        },
+        {
+          "sign": "255",
+          "claimed_class": "m",
+          "tokens_in_non_ref": 65,
+          "inscriptions_with_sign": 65,
+          "class_realized_in_reading": 65,
+          "realization_rate_pct": 100.0
+        },
+        {
+          "sign": "550",
+          "claimed_class": "as aḥ",
+          "tokens_in_non_ref": 60,
+          "inscriptions_with_sign": 59,
+          "class_realized_in_reading": 59,
+          "realization_rate_pct": 100.0
+        },
+        {
+          "sign": "840",
+          "claimed_class": "d dh ḍ ḍh",
+          "tokens_in_non_ref": 59,
+          "inscriptions_with_sign": 59,
+          "class_realized_in_reading": 58,
+          "realization_rate_pct": 98.31
+        }
+      ],
+      "top25_mean_realization_rate_pct": 99.52,
+      "identical_full_sequences_with_variant_readings": 5,
+      "variant_full_sequence_examples": [
+        {
+          "seq_rl": "235-482-740",
+          "readings": [
+            [
+              "ama-han",
+              1
+            ],
+            [
+              "A-mahan",
+              1
+            ]
+          ]
+        },
+        {
+          "seq_rl": "817-002-803-233-520",
+          "readings": [
+            [
+              "rava Samana",
+              1
+            ],
+            [
+              "rava-Samana",
+              1
+            ]
+          ]
+        },
+        {
+          "seq_rl": "034",
+          "readings": [
+            [
+              "ca",
+              12
+            ],
+            [
+              "caH",
+              1
+            ]
+          ]
+        },
+        {
+          "seq_rl": "255-435-690-740",
+          "readings": [
+            [
+              "mAKam",
+              1
+            ],
+            [
+              "mAKaM",
+              1
+            ]
+          ]
+        },
+        {
+          "seq_rl": "790-740-400",
+          "readings": [
+            [
+              "raRI",
+              1
+            ],
+            [
+              "rARI",
+              1
+            ]
+          ]
+        }
+      ],
+      "recurring_3sign_blocks": [
+        {
+          "block_rl": "590-390-740",
+          "classes": "v/r/an",
+          "occurrences": 30,
+          "distinct_realizations": 8,
+          "modal_realization": "varam",
+          "modal_share_pct": 50.0,
+          "realization_entropy_bits": 2.211,
+          "top_realizations": [
+            [
+              "varam",
+              15
+            ],
+            [
+              "varan",
+              6
+            ],
+            [
+              "varaM",
+              3
+            ],
+            [
+              "varRa",
+              2
+            ],
+            [
+              "va-raRa",
+              1
+            ],
+            [
+              "varARi",
+              1
+            ]
+          ],
+          "sample_full_readings": [
+            "varan",
+            "asama-varam",
+            "rava-varam",
+            "mava-raRa",
+            "damana-ama mama varan",
+            "varARi"
+          ]
+        },
+        {
+          "block_rl": "705-033-520",
+          "classes": "an/j/n",
+          "occurrences": 21,
+          "distinct_realizations": 9,
+          "modal_realization": "aYjan",
+          "modal_share_pct": 33.3,
+          "realization_entropy_bits": 2.521,
+          "top_realizations": [
+            [
+              "aYjan",
+              7
+            ],
+            [
+              "aYjana",
+              7
+            ],
+            [
+              "AYjanA",
+              1
+            ],
+            [
+              "an jana",
+              1
+            ],
+            [
+              "aM-jana",
+              1
+            ],
+            [
+              "aM-jAn",
+              1
+            ]
+          ],
+          "sample_full_readings": [
+            "ravata-ama-aYjan",
+            "Sata-madana-AYjanAya",
+            "hayavan jana",
+            "ravasam maYjanam",
+            "ravata-maYjana",
+            "sadA-Anava mama aYjan"
+          ]
+        },
+        {
+          "block_rl": "002-032-220",
+          "classes": "v/ś/m",
+          "occurrences": 18,
+          "distinct_realizations": 15,
+          "modal_realization": "va-sama",
+          "modal_share_pct": 16.7,
+          "realization_entropy_bits": 3.795,
+          "top_realizations": [
+            [
+              "va-sama",
+              3
+            ],
+            [
+              "vasa-ma",
+              2
+            ],
+            [
+              "vaha mA",
+              1
+            ],
+            [
+              "va-Sama",
+              1
+            ],
+            [
+              "vahamA",
+              1
+            ],
+            [
+              "vaSam",
+              1
+            ]
+          ],
+          "sample_full_readings": [
+            "ravasa-mammana",
+            "Dakka vaha mAMsaja-ASa-varam",
+            "rava-Samana-mana",
+            "rava-samam asi aTa",
+            "AvahamAna",
+            "rava-samam jaya"
+          ]
+        },
+        {
+          "block_rl": "840-032-740",
+          "classes": "d/ś/an",
+          "occurrences": 17,
+          "distinct_realizations": 8,
+          "modal_realization": "dahana",
+          "modal_share_pct": 35.3,
+          "realization_entropy_bits": 2.616,
+          "top_realizations": [
+            [
+              "dahana",
+              6
+            ],
+            [
+              "dahan",
+              3
+            ],
+            [
+              "da-han",
+              3
+            ],
+            [
+              "dDa-han",
+              1
+            ],
+            [
+              "daham",
+              1
+            ],
+            [
+              "Da-han",
+              1
+            ]
+          ],
+          "sample_full_readings": [
+            "dahan",
+            "radDa-han",
+            "Aka-dahana",
+            "asamam daham",
+            "vaDa-han",
+            "varma-sama mada-han"
+          ]
+        },
+        {
+          "block_rl": "220-740-090",
+          "classes": "m/an/a",
+          "occurrences": 10,
+          "distinct_realizations": 4,
+          "modal_realization": "mAna",
+          "modal_share_pct": 40.0,
+          "realization_entropy_bits": 1.722,
+          "top_realizations": [
+            [
+              "mAna",
+              4
+            ],
+            [
+              "mana",
+              4
+            ],
+            [
+              "UNALIGNED",
+              1
+            ],
+            [
+              "ma-mA",
+              1
+            ]
+          ],
+          "sample_full_readings": [
+            "rarAsa nava-mAna",
+            "jamanEH",
+            "sarva-jamana",
+            "sa-mAna",
+            "anA anna-jamana",
+            "tad Sala-vahamAna"
+          ]
+        },
+        {
+          "block_rl": "415-220-520",
+          "classes": "t/m/n",
+          "occurrences": 9,
+          "distinct_realizations": 2,
+          "modal_realization": "tman",
+          "modal_share_pct": 88.9,
+          "realization_entropy_bits": 0.503,
+          "top_realizations": [
+            [
+              "tman",
+              8
+            ],
+            [
+              "Ta-manaH",
+              1
+            ]
+          ],
+          "sample_full_readings": [
+            "tman",
+            "dama-tman",
+            "sama-tman",
+            "saha-tman",
+            "maTa-manaH",
+            "rama-tman"
+          ]
+        },
+        {
+          "block_rl": "017-585-740",
+          "classes": "ś/b/an",
+          "occurrences": 9,
+          "distinct_realizations": 4,
+          "modal_realization": "saBam",
+          "modal_share_pct": 44.4,
+          "realization_entropy_bits": 1.753,
+          "top_realizations": [
+            [
+              "saBam",
+              4
+            ],
+            [
+              "saBAm",
+              3
+            ],
+            [
+              "ha-BAR",
+              1
+            ],
+            [
+              "ha-BaRa",
+              1
+            ]
+          ],
+          "sample_full_readings": [
+            "anaNka-vaha-BAR",
+            "dasma vaha aYjas saBAm",
+            "Aha lava-maha-BaRa",
+            "tana-saBam",
+            "saBam",
+            "ravasam aYja-saBam"
+          ]
+        },
+        {
+          "block_rl": "861-002-032",
+          "classes": "r/v/ś",
+          "occurrences": 8,
+          "distinct_realizations": 5,
+          "modal_realization": "ravasa",
+          "modal_share_pct": 37.5,
+          "realization_entropy_bits": 2.156,
+          "top_realizations": [
+            [
+              "ravasa",
+              3
+            ],
+            [
+              "rava-Sa",
+              2
+            ],
+            [
+              "rava sa",
+              1
+            ],
+            [
+              "rava-sa",
+              1
+            ],
+            [
+              "ra-vaSa",
+              1
+            ]
+          ],
+          "sample_full_readings": [
+            "rava sahana",
+            "rava-Samana-mana",
+            "ravasa-svarRa",
+            "rava-samam asi aTa",
+            "rava-Sakmane ca",
+            "tamra-vaSa-mahan"
+          ]
+        },
+        {
+          "block_rl": "176-740-400",
+          "classes": "ś/an/i",
+          "occurrences": 7,
+          "distinct_realizations": 5,
+          "modal_realization": "SaniH",
+          "modal_share_pct": 42.9,
+          "realization_entropy_bits": 2.128,
+          "top_realizations": [
+            [
+              "SaniH",
+              3
+            ],
+            [
+              "hanI",
+              1
+            ],
+            [
+              "sAnI",
+              1
+            ],
+            [
+              "hAni",
+              1
+            ],
+            [
+              "sanI",
+              1
+            ]
+          ],
+          "sample_full_readings": [
+            "SaniH",
+            "ama-SaniH",
+            "dahanI",
+            "sahasAnI",
+            "mahAni",
+            "jAn SaniH"
+          ]
+        },
+        {
+          "block_rl": "013-840-740",
+          "classes": "t/d/an",
+          "occurrences": 6,
+          "distinct_realizations": 6,
+          "modal_realization": "tad an",
+          "modal_share_pct": 16.7,
+          "realization_entropy_bits": 2.585,
+          "top_realizations": [
+            [
+              "tad an",
+              1
+            ],
+            [
+              "ta-DAna",
+              1
+            ],
+            [
+              "taqan",
+              1
+            ],
+            [
+              "t dAnI",
+              1
+            ],
+            [
+              "Ta-dAnI",
+              1
+            ],
+            [
+              "t Dana",
+              1
+            ]
+          ],
+          "sample_full_readings": [
+            "tad annAdAH",
+            "kAnta-DAna",
+            "taqan",
+            "tat dAnI",
+            "maTa-dAnI",
+            "ravAt Danam"
+          ]
+        },
+        {
+          "block_rl": "740-090-400",
+          "classes": "an/a/i",
+          "occurrences": 6,
+          "distinct_realizations": 1,
+          "modal_realization": "UNALIGNED",
+          "modal_share_pct": 100.0,
+          "realization_entropy_bits": -0.0,
+          "top_realizations": [
+            [
+              "UNALIGNED",
+              6
+            ]
+          ],
+          "sample_full_readings": [
+            "jamanEH",
+            "EnEH",
+            "mara-anEH",
+            "tAnEH",
+            "tu pAnEH",
+            "dahanEH"
+          ]
+        },
+        {
+          "block_rl": "002-590-390",
+          "classes": "v/v/r",
+          "occurrences": 6,
+          "distinct_realizations": 5,
+          "modal_realization": "va-var",
+          "modal_share_pct": 33.3,
+          "realization_entropy_bits": 2.252,
+          "top_realizations": [
+            [
+              "va-var",
+              2
+            ],
+            [
+              "va-vara",
+              1
+            ],
+            [
+              "va vra",
+              1
+            ],
+            [
+              "vavra",
+              1
+            ],
+            [
+              "va vara",
+              1
+            ]
+          ],
+          "sample_full_readings": [
+            "rava-varam",
+            "rava-varya",
+            "rava-varRam",
+            "Dakka-rava vrata-tara",
+            "datta-vavraya",
+            "rava vara-ra"
+          ]
+        }
+      ],
+      "recurring_2sign_blocks": [
+        {
+          "block_rl": "861-002",
+          "classes": "r/v",
+          "occurrences": 102,
+          "distinct_realizations": 9,
+          "modal_realization": "rava",
+          "modal_share_pct": 86.3,
+          "realization_entropy_bits": 0.975,
+          "top_realizations": [
+            [
+              "rava",
+              88
+            ],
+            [
+              "rva",
+              3
+            ],
+            [
+              "ravaH",
+              2
+            ],
+            [
+              "ra-va",
+              2
+            ],
+            [
+              "ra va",
+              2
+            ],
+            [
+              "ravA",
+              2
+            ]
+          ]
+        },
+        {
+          "block_rl": "740-090",
+          "classes": "an/a",
+          "occurrences": 66,
+          "distinct_realizations": 16,
+          "modal_realization": "ma",
+          "modal_share_pct": 18.2,
+          "realization_entropy_bits": 3.493,
+          "top_realizations": [
+            [
+              "ma",
+              12
+            ],
+            [
+              "Ana",
+              12
+            ],
+            [
+              "ama",
+              8
+            ],
+            [
+              "mA",
+              7
+            ],
+            [
+              "UNALIGNED",
+              5
+            ],
+            [
+              "amA",
+              5
+            ]
+          ]
+        },
+        {
+          "block_rl": "740-400",
+          "classes": "an/i",
+          "occurrences": 65,
+          "distinct_realizations": 12,
+          "modal_realization": "Ani",
+          "modal_share_pct": 23.1,
+          "realization_entropy_bits": 3.063,
+          "top_realizations": [
+            [
+              "Ani",
+              15
+            ],
+            [
+              "AnI",
+              12
+            ],
+            [
+              "aniH",
+              10
+            ],
+            [
+              "anI",
+              8
+            ],
+            [
+              "ARi",
+              6
+            ],
+            [
+              "ARI",
+              4
+            ]
+          ]
+        },
+        {
+          "block_rl": "760-740",
+          "classes": "r/an",
+          "occurrences": 63,
+          "distinct_realizations": 15,
+          "modal_realization": "ram",
+          "modal_share_pct": 38.1,
+          "realization_entropy_bits": 2.947,
+          "top_realizations": [
+            [
+              "ram",
+              24
+            ],
+            [
+              "raRa",
+              12
+            ],
+            [
+              "ran",
+              6
+            ],
+            [
+              "rRa",
+              5
+            ],
+            [
+              "rARa",
+              3
+            ],
+            [
+              "rARi",
+              2
+            ]
+          ]
+        },
+        {
+          "block_rl": "705-033",
+          "classes": "an/j",
+          "occurrences": 55,
+          "distinct_realizations": 10,
+          "modal_realization": "aYja",
+          "modal_share_pct": 74.5,
+          "realization_entropy_bits": 1.569,
+          "top_realizations": [
+            [
+              "aYja",
+              41
+            ],
+            [
+              "aYjA",
+              4
+            ],
+            [
+              "AYja",
+              2
+            ],
+            [
+              "an ja",
+              2
+            ],
+            [
+              "ana-ja",
+              1
+            ],
+            [
+              "am ja",
+              1
+            ]
+          ]
+        },
+        {
+          "block_rl": "820-002",
+          "classes": "r/v",
+          "occurrences": 55,
+          "distinct_realizations": 6,
+          "modal_realization": "rava",
+          "modal_share_pct": 83.6,
+          "realization_entropy_bits": 1.002,
+          "top_realizations": [
+            [
+              "rava",
+              46
+            ],
+            [
+              "ravA",
+              3
+            ],
+            [
+              "ra-va",
+              2
+            ],
+            [
+              "rva",
+              2
+            ],
+            [
+              "UNALIGNED",
+              1
+            ],
+            [
+              "rvA",
+              1
+            ]
+          ]
+        },
+        {
+          "block_rl": "590-390",
+          "classes": "v/r",
+          "occurrences": 44,
+          "distinct_realizations": 5,
+          "modal_realization": "vara",
+          "modal_share_pct": 65.9,
+          "realization_entropy_bits": 1.456,
+          "top_realizations": [
+            [
+              "vara",
+              29
+            ],
+            [
+              "var",
+              9
+            ],
+            [
+              "va-ra",
+              3
+            ],
+            [
+              "vra",
+              2
+            ],
+            [
+              "varA",
+              1
+            ]
+          ]
+        },
+        {
+          "block_rl": "032-220",
+          "classes": "ś/m",
+          "occurrences": 44,
+          "distinct_realizations": 19,
+          "modal_realization": "sama",
+          "modal_share_pct": 15.9,
+          "realization_entropy_bits": 3.925,
+          "top_realizations": [
+            [
+              "sama",
+              7
+            ],
+            [
+              "Sama",
+              5
+            ],
+            [
+              "saM",
+              4
+            ],
+            [
+              "sam",
+              4
+            ],
+            [
+              "sa-ma",
+              3
+            ],
+            [
+              "SaM",
+              3
+            ]
+          ]
+        },
+        {
+          "block_rl": "176-740",
+          "classes": "ś/an",
+          "occurrences": 43,
+          "distinct_realizations": 24,
+          "modal_realization": "han",
+          "modal_share_pct": 18.6,
+          "realization_entropy_bits": 4.24,
+          "top_realizations": [
+            [
+              "han",
+              8
+            ],
+            [
+              "SaniH",
+              3
+            ],
+            [
+              "sam",
+              3
+            ],
+            [
+              "hAna",
+              3
+            ],
+            [
+              "SAn",
+              3
+            ],
+            [
+              "hana",
+              2
+            ]
+          ]
+        },
+        {
+          "block_rl": "033-520",
+          "classes": "j/n",
+          "occurrences": 37,
+          "distinct_realizations": 7,
+          "modal_realization": "jana",
+          "modal_share_pct": 43.2,
+          "realization_entropy_bits": 1.997,
+          "top_realizations": [
+            [
+              "jana",
+              16
+            ],
+            [
+              "jan",
+              13
+            ],
+            [
+              "jAn",
+              3
+            ],
+            [
+              "janA",
+              2
+            ],
+            [
+              "UNALIGNED",
+              1
+            ],
+            [
+              "janI",
+              1
+            ]
+          ]
+        }
+      ],
+      "mean_3sign_block_distinct_realizations": 6,
+      "mean_3sign_block_entropy_bits": 2.02
+    },
+    "shannon_unicity_distance": {
+      "key_entropy_decipher78_multinomial_bits": 276.41,
+      "key_entropy_decipher78_unconstrained_bits": 347.84,
+      "key_entropy_xlits681_multinomial_bits": 3461.11,
+      "alphabet_H0_22class_bits_per_sign": 4.4594,
+      "sanskrit_22class_unigram_H1_bits": 4.0379,
+      "sanskrit_22class_bigram_H2_bits": 3.6856,
+      "sanskrit_22class_trigram_H3_bits": 3.4486,
+      "redundancy_D_bigram_bits_per_sign": 0.7738,
+      "redundancy_D_trigram_bits_per_sign": 1.0108,
+      "unicity_distance_decipher78_bigram_signs": 357.2,
+      "unicity_distance_decipher78_trigram_signs": 273.5,
+      "unicity_distance_xlits681_trigram_signs": 3424.1,
+      "effective_unicity_1word_at_L3_74_signs": 1074.1,
+      "effective_unicity_1word_at_L4_50_signs": 648.9,
+      "effective_unicity_2word_at_L4_50_signs": 20474.9,
+      "mean_indus_strict_complete_length": 3.736,
+      "mean_decipher_covered_length": 3.509,
+      "random_string_parse_rate_by_length": {
+        "2": {
+          "random_1word_parse_rate_pct": 97.45,
+          "random_1_or_2word_parse_rate_pct": 97.45,
+          "random_1_to_3word_parse_rate_pct": 97.45,
+          "effective_constraint_bits_per_sign_1word": 0.019,
+          "effective_constraint_bits_per_sign_1_or_2word": 0.019
+        },
+        "3": {
+          "random_1word_parse_rate_pct": 78.5,
+          "random_1_or_2word_parse_rate_pct": 98.0,
+          "random_1_to_3word_parse_rate_pct": 98.0,
+          "effective_constraint_bits_per_sign_1word": 0.116,
+          "effective_constraint_bits_per_sign_1_or_2word": 0.01
+        },
+        "4": {
+          "random_1word_parse_rate_pct": 42.65,
+          "random_1_or_2word_parse_rate_pct": 97.95,
+          "random_1_to_3word_parse_rate_pct": 98.5,
+          "effective_constraint_bits_per_sign_1word": 0.307,
+          "effective_constraint_bits_per_sign_1_or_2word": 0.007
+        },
+        "5": {
+          "random_1word_parse_rate_pct": 15.1,
+          "random_1_or_2word_parse_rate_pct": 93.2,
+          "random_1_to_3word_parse_rate_pct": 98.1,
+          "effective_constraint_bits_per_sign_1word": 0.545,
+          "effective_constraint_bits_per_sign_1_or_2word": 0.02
+        },
+        "6": {
+          "random_1word_parse_rate_pct": 3.5,
+          "random_1_or_2word_parse_rate_pct": 80.15,
+          "random_1_to_3word_parse_rate_pct": 97.8,
+          "effective_constraint_bits_per_sign_1word": 0.806,
+          "effective_constraint_bits_per_sign_1_or_2word": 0.053
+        }
+      }
+    },
+    "courtroom_decipher78_1000trials": {
+      "n_inscriptions": 169,
+      "n_inscriptions_len_ge4": 78,
+      "real_yajnadevam": {
+        "1word_hit_rate": 0.6805,
+        "1_or_2word_hit_rate": 0.9704,
+        "1_to_3word_hit_rate": 0.9882,
+        "bigram_ll": -2.97148,
+        "compact_lexicon_1word_hit_rate": 0.5621,
+        "compact_lexicon_1_or_2word_hit_rate": 0.9527,
+        "len_ge4_1word_hit_rate": 0.3974,
+        "len_ge4_1_or_2word_hit_rate": 0.9615
+      },
+      "controls": {
+        "unconstrained_random_keys": {
+          "1word": {
+            "obs": 0.68047,
+            "null_mean": 0.51808,
+            "null_sd": 0.05712,
+            "z_score": 2.843,
+            "p_empirical_one_sided": 0.00599,
+            "n_trials": 1000
+          },
+          "1_or_2word": {
+            "obs": 0.97041,
+            "null_mean": 0.88441,
+            "null_sd": 0.05032,
+            "z_score": 1.709,
+            "p_empirical_one_sided": 0.01499,
+            "n_trials": 1000
+          },
+          "1_to_3word": {
+            "obs": 0.98817,
+            "null_mean": 0.94051,
+            "null_sd": 0.04706,
+            "z_score": 1.012,
+            "p_empirical_one_sided": 0.08691,
+            "n_trials": 1000
+          },
+          "bigram_ll": {
+            "obs": -2.97148,
+            "null_mean": -3.38203,
+            "null_sd": 0.41594,
+            "z_score": 0.987,
+            "p_empirical_one_sided": 0.08392,
+            "n_trials": 1000
+          },
+          "len_ge4_1word": {
+            "obs": 0.39744,
+            "null_mean": 0.17074,
+            "null_sd": 0.07256,
+            "z_score": 3.124,
+            "p_empirical_one_sided": 0.00799,
+            "n_trials": 1000
+          },
+          "len_ge4_1_or_2word": {
+            "obs": 0.96154,
+            "null_mean": 0.82085,
+            "null_sd": 0.07757,
+            "z_score": 1.814,
+            "p_empirical_one_sided": 0.01798,
+            "n_trials": 1000
+          },
+          "compact_1word": {
+            "obs": 0.56213,
+            "null_mean": 0.3663,
+            "null_sd": 0.04417,
+            "z_score": 4.433,
+            "p_empirical_one_sided": 0.00398,
+            "n_trials": 250
+          },
+          "compact_1_or_2word": {
+            "obs": 0.95266,
+            "null_mean": 0.74925,
+            "null_sd": 0.06795,
+            "z_score": 2.993,
+            "p_empirical_one_sided": 0.00398,
+            "n_trials": 250
+          }
+        },
+        "freq_stratified_random_keys": {
+          "1word": {
+            "obs": 0.68047,
+            "null_mean": 0.56307,
+            "null_sd": 0.04798,
+            "z_score": 2.447,
+            "p_empirical_one_sided": 0.004,
+            "n_trials": 1000
+          },
+          "1_or_2word": {
+            "obs": 0.97041,
+            "null_mean": 0.90448,
+            "null_sd": 0.03576,
+            "z_score": 1.844,
+            "p_empirical_one_sided": 0.01598,
+            "n_trials": 1000
+          },
+          "1_to_3word": {
+            "obs": 0.98817,
+            "null_mean": 0.94152,
+            "null_sd": 0.03478,
+            "z_score": 1.341,
+            "p_empirical_one_sided": 0.04296,
+            "n_trials": 1000
+          },
+          "bigram_ll": {
+            "obs": -2.97148,
+            "null_mean": -3.70788,
+            "null_sd": 0.47156,
+            "z_score": 1.562,
+            "p_empirical_one_sided": 0.002,
+            "n_trials": 1000
+          },
+          "len_ge4_1word": {
+            "obs": 0.39744,
+            "null_mean": 0.24376,
+            "null_sd": 0.07238,
+            "z_score": 2.123,
+            "p_empirical_one_sided": 0.02697,
+            "n_trials": 1000
+          },
+          "len_ge4_1_or_2word": {
+            "obs": 0.96154,
+            "null_mean": 0.86749,
+            "null_sd": 0.05676,
+            "z_score": 1.657,
+            "p_empirical_one_sided": 0.03497,
+            "n_trials": 1000
+          }
+        },
+        "affix_pinned_random_keys": {
+          "1word": {
+            "obs": 0.68047,
+            "null_mean": 0.5795,
+            "null_sd": 0.04157,
+            "z_score": 2.429,
+            "p_empirical_one_sided": 0.01399,
+            "n_trials": 1000
+          },
+          "1_or_2word": {
+            "obs": 0.97041,
+            "null_mean": 0.91319,
+            "null_sd": 0.03498,
+            "z_score": 1.636,
+            "p_empirical_one_sided": 0.02398,
+            "n_trials": 1000
+          },
+          "1_to_3word": {
+            "obs": 0.98817,
+            "null_mean": 0.95689,
+            "null_sd": 0.03049,
+            "z_score": 1.026,
+            "p_empirical_one_sided": 0.13387,
+            "n_trials": 1000
+          },
+          "bigram_ll": {
+            "obs": -2.97148,
+            "null_mean": -3.08177,
+            "null_sd": 0.21838,
+            "z_score": 0.505,
+            "p_empirical_one_sided": 0.35564,
+            "n_trials": 1000
+          },
+          "len_ge4_1word": {
+            "obs": 0.39744,
+            "null_mean": 0.23978,
+            "null_sd": 0.06729,
+            "z_score": 2.343,
+            "p_empirical_one_sided": 0.02298,
+            "n_trials": 1000
+          },
+          "len_ge4_1_or_2word": {
+            "obs": 0.96154,
+            "null_mean": 0.86686,
+            "null_sd": 0.05821,
+            "z_score": 1.627,
+            "p_empirical_one_sided": 0.02597,
+            "n_trials": 1000
+          }
+        },
+        "full_shuffled_indus": {
+          "1word": {
+            "obs": 0.68047,
+            "null_mean": 0.61291,
+            "null_sd": 0.02231,
+            "z_score": 3.028,
+            "p_empirical_one_sided": 0.002,
+            "n_trials": 1000
+          },
+          "1_or_2word": {
+            "obs": 0.97041,
+            "null_mean": 0.94134,
+            "null_sd": 0.01156,
+            "z_score": 2.515,
+            "p_empirical_one_sided": 0.00699,
+            "n_trials": 1000
+          },
+          "1_to_3word": {
+            "obs": 0.98817,
+            "null_mean": 0.97417,
+            "null_sd": 0.00754,
+            "z_score": 1.858,
+            "p_empirical_one_sided": 0.06194,
+            "n_trials": 1000
+          },
+          "bigram_ll": {
+            "obs": -2.97148,
+            "null_mean": -3.17042,
+            "null_sd": 0.0679,
+            "z_score": 2.93,
+            "p_empirical_one_sided": 0.003,
+            "n_trials": 1000
+          },
+          "len_ge4_1word": {
+            "obs": 0.39744,
+            "null_mean": 0.31344,
+            "null_sd": 0.04201,
+            "z_score": 2.0,
+            "p_empirical_one_sided": 0.03497,
+            "n_trials": 1000
+          },
+          "len_ge4_1_or_2word": {
+            "obs": 0.96154,
+            "null_mean": 0.91141,
+            "null_sd": 0.02319,
+            "z_score": 2.161,
+            "p_empirical_one_sided": 0.02398,
+            "n_trials": 1000
+          }
+        },
+        "stem_only_shuffled_indus": {
+          "1word": {
+            "obs": 0.68047,
+            "null_mean": 0.64925,
+            "null_sd": 0.01946,
+            "z_score": 1.605,
+            "p_empirical_one_sided": 0.08192,
+            "n_trials": 1000
+          },
+          "1_or_2word": {
+            "obs": 0.97041,
+            "null_mean": 0.94541,
+            "null_sd": 0.01129,
+            "z_score": 2.214,
+            "p_empirical_one_sided": 0.02198,
+            "n_trials": 1000
+          },
+          "1_to_3word": {
+            "obs": 0.98817,
+            "null_mean": 0.97605,
+            "null_sd": 0.00683,
+            "z_score": 1.774,
+            "p_empirical_one_sided": 0.07193,
+            "n_trials": 1000
+          },
+          "bigram_ll": {
+            "obs": -2.97148,
+            "null_mean": -3.01187,
+            "null_sd": 0.06129,
+            "z_score": 0.659,
+            "p_empirical_one_sided": 0.25275,
+            "n_trials": 1000
+          },
+          "len_ge4_1word": {
+            "obs": 0.39744,
+            "null_mean": 0.38355,
+            "null_sd": 0.03773,
+            "z_score": 0.368,
+            "p_empirical_one_sided": 0.42358,
+            "n_trials": 1000
+          },
+          "len_ge4_1_or_2word": {
+            "obs": 0.96154,
+            "null_mean": 0.91801,
+            "null_sd": 0.02258,
+            "z_score": 1.928,
+            "p_empirical_one_sided": 0.04695,
+            "n_trials": 1000
+          }
+        }
+      }
+    },
+    "courtroom_xlits681_250trials": {
+      "n_inscriptions": 1506,
+      "real_xlits": {
+        "1word_hit_rate": 0.4861,
+        "1_or_2word_hit_rate": 0.8811,
+        "bigram_ll": -2.52526
+      },
+      "unconstrained_random_keys_250": {
+        "1word": {
+          "obs": 0.48606,
+          "null_mean": 0.29037,
+          "null_sd": 0.03904,
+          "z_score": 5.012,
+          "p_empirical_one_sided": 0.00398,
+          "n_trials": 250
+        },
+        "1_or_2word": {
+          "obs": 0.88114,
+          "null_mean": 0.65409,
+          "null_sd": 0.06641,
+          "z_score": 3.419,
+          "p_empirical_one_sided": 0.00398,
+          "n_trials": 250
+        },
+        "bigram_ll": {
+          "obs": -2.52526,
+          "null_mean": -2.72664,
+          "null_sd": 0.08324,
+          "z_score": 2.419,
+          "p_empirical_one_sided": 0.00398,
+          "n_trials": 250
+        }
+      },
+      "full_shuffled_indus_250": {
+        "1word": {
+          "obs": 0.48606,
+          "null_mean": 0.41432,
+          "null_sd": 0.0068,
+          "z_score": 10.555,
+          "p_empirical_one_sided": 0.00398,
+          "n_trials": 250
+        },
+        "1_or_2word": {
+          "obs": 0.88114,
+          "null_mean": 0.83561,
+          "null_sd": 0.00648,
+          "z_score": 7.023,
+          "p_empirical_one_sided": 0.00398,
+          "n_trials": 250
+        },
+        "bigram_ll": {
+          "obs": -2.52526,
+          "null_mean": -2.64751,
+          "null_sd": 0.0095,
+          "z_score": 12.866,
+          "p_empirical_one_sided": 0.00398,
+          "n_trials": 250
+        }
+      }
+    },
+    "random_key_fluent_sanskrit_examples": [
+      {
+        "icit_id": "1370.1",
+        "site": "Harappa",
+        "artifact_type": "TAB:I",
+        "signs_rl": "013-060-032-740-400",
+        "n_signs": 5,
+        "random_key_classes": "t/a/t/m/v",
+        "random_key_mw_sanskrit_slp1": "tAt + mav",
+        "random_key_mw_glosses": [
+          "tA/t ind. ( obs. abl. of 2. ta/ ) thus, in this way, RV. vi, 21, 6 ; x, 95, 16 ; obs. acc. pl. [!] of 2. ta/ , Pāṇ. vii, 1, 39 , Kāś. ; cf. ",
+          "mav ( cf. √ mavy and mU ) cl. 1. P. ( Dhātup. xv, 90 ) mavati , only pf. mevuH ( v.l. nehuH ), Bhaṭṭ. : Intens. mammavyate , mAmavyate , Vop"
+        ],
+        "yajnadevam_published_sanskrit": "tama-SaniH"
+      },
+      {
+        "icit_id": "1459.1",
+        "site": "Harappa",
+        "artifact_type": "SEAL:S",
+        "signs_rl": "820-014-900-585-740",
+        "n_signs": 5,
+        "random_key_classes": "j/m/ś/g/m",
+        "random_key_mw_sanskrit_slp1": "JAM + Sagma",
+        "random_key_mw_glosses": [
+          "JAM ind. ( onomat. ) in comp.",
+          "Sagma/ mf( A/ )n. powerful, mighty, strong, effective (others ‘helpful, kind, friendly’), RV. ; AV. ; VS. ; Br. ; Kauś."
+        ],
+        "yajnadevam_published_sanskrit": "rasa-ABAM"
+      },
+      {
+        "icit_id": "1540.1",
+        "site": "Harappa",
+        "artifact_type": "SEAL:S",
+        "signs_rl": "861-002-032-070-590-390-740",
+        "n_signs": 7,
+        "random_key_classes": "v/as/t/ś/ś/m/m",
+        "random_key_mw_sanskrit_slp1": "vaSatas + Samam",
+        "random_key_mw_glosses": [
+          "vaSa—tas ind. ( ifc. ) in consequence of, on account of, through the influence of Bhartṛ. ; Gol.",
+          "शम m. tranquillity, calmness, rest, equanimity, quietude or quietism, absence of passion, abstraction from external objects through intense "
+        ],
+        "yajnadevam_published_sanskrit": "ravasa-svarRa"
+      },
+      {
+        "icit_id": "2354.1",
+        "site": "Mohenjo-daro",
+        "artifact_type": "SEAL:S",
+        "signs_rl": "390-090-390-176-740",
+        "n_signs": 5,
+        "random_key_classes": "m/a/m/n/m",
+        "random_key_mw_sanskrit_slp1": "mA + manma",
+        "random_key_mw_glosses": [
+          "mA f. a mother, L.",
+          "manma in comp. for manman ."
+        ],
+        "yajnadevam_published_sanskrit": "rA rahan"
+      },
+      {
+        "icit_id": "2531.1",
+        "site": "Mohenjo-daro",
+        "artifact_type": "SEAL:S",
+        "signs_rl": "371-255-861-368-001",
+        "n_signs": 5,
+        "random_key_classes": "n/k/v/ś/t",
+        "random_key_mw_sanskrit_slp1": "Na + kvasTa",
+        "random_key_mw_glosses": [
+          "1. Na the 5th consonant of the Sanskṛt alphabet, nasal of the 1st class. No word in use begins with this letter",
+          "kva/sTa mfn. where being? Pat. on Śivas. 2, Vārtt. 3."
+        ],
+        "yajnadevam_published_sanskrit": "kam raRe"
+      },
+      {
+        "icit_id": "2543.1",
+        "site": "Mohenjo-daro",
+        "artifact_type": "SEAL:S",
+        "signs_rl": "861-002-176-740-090",
+        "n_signs": 5,
+        "random_key_classes": "v/as/n/m/a",
+        "random_key_mw_sanskrit_slp1": "vAH + sanAma",
+        "random_key_mw_glosses": [
+          "vAH in comp. for vAr .",
+          "sa—nAma mf( A )n. having the same name as ( gen. ), MBh."
+        ],
+        "yajnadevam_published_sanskrit": "rava-hAna"
+      },
+      {
+        "icit_id": "2627.1",
+        "site": "Mohenjo-daro",
+        "artifact_type": "SEAL:S",
+        "signs_rl": "861-002-705-255-740-090",
+        "n_signs": 6,
+        "random_key_classes": "v/as/t/k/m/a",
+        "random_key_mw_sanskrit_slp1": "vast + kAmA",
+        "random_key_mw_glosses": [
+          "vast cl. 10. Ā. vastayate , to waste, hurt, Dhātup. xxxiii, 10 ; to go, W. ; to ask, ib.",
+          "kA/mA f. ‘wish, desire’ (only instr. kAmayA , q.v. )"
+        ],
+        "yajnadevam_published_sanskrit": "ravARa-mAna"
+      },
+      {
+        "icit_id": "2676.1",
+        "site": "Mohenjo-daro",
+        "artifact_type": "SEAL:S",
+        "signs_rl": "550-060-440-760-740",
+        "n_signs": 5,
+        "random_key_classes": "y/a/m/b/m",
+        "random_key_mw_sanskrit_slp1": "yam + BAM",
+        "random_key_mw_glosses": [
+          "yam cl. 1. P. ( Dhātup. xxiii, 15 ) ya/cCati ( Ved. also °te , and Ved. ep. ya/mati , °te ; pf. yayAma , yeme ; 2. sg. yayanTa , 3. pl. yemu",
+          "भा f. (आ) light or a beam of light, lustre, splendour, MBh.; Hariv.; Var. &c. (cf. 2. भा)[ID=147502.2]"
+        ],
+        "yajnadevam_published_sanskrit": "aSma-parRa"
+      }
+    ]
+  },
+  "audit2_fieldcady_proto_dravidian": {
+    "coverage": {
+      "mapped_signs": 99,
+      "unique_syllable_values": 99,
+      "key_permutation_entropy_bits": 518.12,
+      "strict_complete_unique_global_len_ge2": 2082,
+      "fully_covered_len_ge2": 851,
+      "fully_covered_pct": 40.87,
+      "fully_covered_len_2_8": 828,
+      "token_coverage_pct": 81.58,
+      "syllables_vowel_initial": 71,
+      "syllables_vowel_final": 4
+    },
+    "per_language_1000trial_courtroom": {
+      "proto_dravidian_old_tamil": {
+        "lexicon_info": {
+          "n_roots": 240,
+          "n_suffixes": 20,
+          "mean_root_len": 4.675
+        },
+        "real_fc_rl": {
+          "full_bigram_ll": -2.87285,
+          "boundary_bigram_ll": -2.66519,
+          "boundary_crossing_root4_rate": 0.09283,
+          "morph_root3_plus_suffix_rate": 0.19506
+        },
+        "vs_1000_unconstrained_random_keys": {
+          "full_bigram_ll": {
+            "obs": -2.87285,
+            "null_mean": -3.3963,
+            "null_sd": 0.15548,
+            "z_score": 3.367,
+            "p_empirical_one_sided": 0.001,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 0.005
+          },
+          "boundary_bigram_ll": {
+            "obs": -2.66519,
+            "null_mean": -3.38374,
+            "null_sd": 0.26775,
+            "z_score": 2.684,
+            "p_empirical_one_sided": 0.002,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 0.01
+          },
+          "boundary_crossing_root4_rate": {
+            "obs": 0.09283,
+            "null_mean": 0.09393,
+            "null_sd": 0.03861,
+            "z_score": -0.028,
+            "p_empirical_one_sided": 0.47453,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 1.0
+          },
+          "morph_root3_plus_suffix_rate": {
+            "obs": 0.19506,
+            "null_mean": 0.04687,
+            "null_sd": 0.0461,
+            "z_score": 3.214,
+            "p_empirical_one_sided": 0.01199,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 0.05995
+          }
+        },
+        "vs_1000_freq_stratified_random_keys": {
+          "full_bigram_ll": {
+            "obs": -2.87285,
+            "null_mean": -3.10053,
+            "null_sd": 0.1251,
+            "z_score": 1.82,
+            "p_empirical_one_sided": 0.004,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 0.02
+          },
+          "boundary_bigram_ll": {
+            "obs": -2.66519,
+            "null_mean": -3.11155,
+            "null_sd": 0.2029,
+            "z_score": 2.2,
+            "p_empirical_one_sided": 0.003,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 0.015
+          },
+          "boundary_crossing_root4_rate": {
+            "obs": 0.09283,
+            "null_mean": 0.1113,
+            "null_sd": 0.03728,
+            "z_score": -0.495,
+            "p_empirical_one_sided": 0.65634,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 1.0
+          },
+          "morph_root3_plus_suffix_rate": {
+            "obs": 0.19506,
+            "null_mean": 0.07894,
+            "null_sd": 0.06886,
+            "z_score": 1.686,
+            "p_empirical_one_sided": 0.09091,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 0.45455
+          }
+        },
+        "vs_1000_shuffled_indus": {
+          "full_bigram_ll": {
+            "obs": -2.87285,
+            "null_mean": -3.00075,
+            "null_sd": 0.00891,
+            "z_score": 14.349,
+            "p_empirical_one_sided": 0.001,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 0.005
+          },
+          "boundary_bigram_ll": {
+            "obs": -2.66519,
+            "null_mean": -2.9405,
+            "null_sd": 0.01919,
+            "z_score": 14.349,
+            "p_empirical_one_sided": 0.001,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 0.005
+          },
+          "boundary_crossing_root4_rate": {
+            "obs": 0.09283,
+            "null_mean": 0.12975,
+            "null_sd": 0.00937,
+            "z_score": -3.938,
+            "p_empirical_one_sided": 1.0,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 1.0
+          },
+          "morph_root3_plus_suffix_rate": {
+            "obs": 0.19506,
+            "null_mean": 0.11362,
+            "null_sd": 0.00955,
+            "z_score": 8.531,
+            "p_empirical_one_sided": 0.001,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 0.005
+          }
+        }
+      },
+      "finnish_outgroup": {
+        "lexicon_info": {
+          "n_roots": 240,
+          "n_suffixes": 20,
+          "mean_root_len": 4.975
+        },
+        "real_fc_rl": {
+          "full_bigram_ll": -3.5997,
+          "boundary_bigram_ll": -3.56295,
+          "boundary_crossing_root4_rate": 0.00235,
+          "morph_root3_plus_suffix_rate": 0.00118
+        },
+        "vs_1000_unconstrained_random_keys": {
+          "full_bigram_ll": {
+            "obs": -3.5997,
+            "null_mean": -3.76804,
+            "null_sd": 0.14315,
+            "z_score": 1.176,
+            "p_empirical_one_sided": 0.13387,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 0.66935
+          },
+          "boundary_bigram_ll": {
+            "obs": -3.56295,
+            "null_mean": -3.7077,
+            "null_sd": 0.26538,
+            "z_score": 0.545,
+            "p_empirical_one_sided": 0.2967,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 1.0
+          },
+          "boundary_crossing_root4_rate": {
+            "obs": 0.00235,
+            "null_mean": 0.01063,
+            "null_sd": 0.00856,
+            "z_score": -0.967,
+            "p_empirical_one_sided": 0.92308,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 1.0
+          },
+          "morph_root3_plus_suffix_rate": {
+            "obs": 0.00118,
+            "null_mean": 0.00372,
+            "null_sd": 0.0092,
+            "z_score": -0.277,
+            "p_empirical_one_sided": 0.61039,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 1.0
+          }
+        },
+        "vs_1000_freq_stratified_random_keys": {
+          "full_bigram_ll": {
+            "obs": -3.5997,
+            "null_mean": -3.61357,
+            "null_sd": 0.12056,
+            "z_score": 0.115,
+            "p_empirical_one_sided": 0.38062,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 1.0
+          },
+          "boundary_bigram_ll": {
+            "obs": -3.56295,
+            "null_mean": -3.44877,
+            "null_sd": 0.19065,
+            "z_score": -0.599,
+            "p_empirical_one_sided": 0.7033,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 1.0
+          },
+          "boundary_crossing_root4_rate": {
+            "obs": 0.00235,
+            "null_mean": 0.01101,
+            "null_sd": 0.0078,
+            "z_score": -1.111,
+            "p_empirical_one_sided": 0.97203,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 1.0
+          },
+          "morph_root3_plus_suffix_rate": {
+            "obs": 0.00118,
+            "null_mean": 0.00554,
+            "null_sd": 0.01213,
+            "z_score": -0.36,
+            "p_empirical_one_sided": 0.60739,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 1.0
+          }
+        },
+        "vs_1000_shuffled_indus": {
+          "full_bigram_ll": {
+            "obs": -3.5997,
+            "null_mean": -3.50591,
+            "null_sd": 0.00916,
+            "z_score": -10.241,
+            "p_empirical_one_sided": 1.0,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 1.0
+          },
+          "boundary_bigram_ll": {
+            "obs": -3.56295,
+            "null_mean": -3.36107,
+            "null_sd": 0.01971,
+            "z_score": -10.241,
+            "p_empirical_one_sided": 1.0,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 1.0
+          },
+          "boundary_crossing_root4_rate": {
+            "obs": 0.00235,
+            "null_mean": 0.0148,
+            "null_sd": 0.00402,
+            "z_score": -3.094,
+            "p_empirical_one_sided": 1.0,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 1.0
+          },
+          "morph_root3_plus_suffix_rate": {
+            "obs": 0.00118,
+            "null_mean": 0.00875,
+            "null_sd": 0.00306,
+            "z_score": -2.475,
+            "p_empirical_one_sided": 1.0,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 1.0
+          }
+        }
+      },
+      "basque_outgroup": {
+        "lexicon_info": {
+          "n_roots": 240,
+          "n_suffixes": 20,
+          "mean_root_len": 4.979
+        },
+        "real_fc_rl": {
+          "full_bigram_ll": -3.60274,
+          "boundary_bigram_ll": -3.28167,
+          "boundary_crossing_root4_rate": 0.01528,
+          "morph_root3_plus_suffix_rate": 0.0
+        },
+        "vs_1000_unconstrained_random_keys": {
+          "full_bigram_ll": {
+            "obs": -3.60274,
+            "null_mean": -3.91174,
+            "null_sd": 0.14912,
+            "z_score": 2.072,
+            "p_empirical_one_sided": 0.02098,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 0.1049
+          },
+          "boundary_bigram_ll": {
+            "obs": -3.28167,
+            "null_mean": -3.55511,
+            "null_sd": 0.2672,
+            "z_score": 1.023,
+            "p_empirical_one_sided": 0.15684,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 0.7842
+          },
+          "boundary_crossing_root4_rate": {
+            "obs": 0.01528,
+            "null_mean": 0.01572,
+            "null_sd": 0.01418,
+            "z_score": -0.031,
+            "p_empirical_one_sided": 0.37063,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 1.0
+          },
+          "morph_root3_plus_suffix_rate": {
+            "obs": 0.0,
+            "null_mean": 0.00445,
+            "null_sd": 0.00986,
+            "z_score": -0.451,
+            "p_empirical_one_sided": 1.0,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 1.0
+          }
+        },
+        "vs_1000_freq_stratified_random_keys": {
+          "full_bigram_ll": {
+            "obs": -3.60274,
+            "null_mean": -3.69116,
+            "null_sd": 0.11435,
+            "z_score": 0.773,
+            "p_empirical_one_sided": 0.22877,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 1.0
+          },
+          "boundary_bigram_ll": {
+            "obs": -3.28167,
+            "null_mean": -3.27862,
+            "null_sd": 0.19695,
+            "z_score": -0.016,
+            "p_empirical_one_sided": 0.52048,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 1.0
+          },
+          "boundary_crossing_root4_rate": {
+            "obs": 0.01528,
+            "null_mean": 0.0177,
+            "null_sd": 0.01407,
+            "z_score": -0.172,
+            "p_empirical_one_sided": 0.46653,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 1.0
+          },
+          "morph_root3_plus_suffix_rate": {
+            "obs": 0.0,
+            "null_mean": 0.00974,
+            "null_sd": 0.01949,
+            "z_score": -0.5,
+            "p_empirical_one_sided": 1.0,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 1.0
+          }
+        },
+        "vs_1000_shuffled_indus": {
+          "full_bigram_ll": {
+            "obs": -3.60274,
+            "null_mean": -3.53852,
+            "null_sd": 0.00872,
+            "z_score": -7.361,
+            "p_empirical_one_sided": 1.0,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 1.0
+          },
+          "boundary_bigram_ll": {
+            "obs": -3.28167,
+            "null_mean": -3.14344,
+            "null_sd": 0.01878,
+            "z_score": -7.361,
+            "p_empirical_one_sided": 1.0,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 1.0
+          },
+          "boundary_crossing_root4_rate": {
+            "obs": 0.01528,
+            "null_mean": 0.01654,
+            "null_sd": 0.00388,
+            "z_score": -0.326,
+            "p_empirical_one_sided": 0.66434,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 1.0
+          },
+          "morph_root3_plus_suffix_rate": {
+            "obs": 0.0,
+            "null_mean": 0.01162,
+            "null_sd": 0.00354,
+            "z_score": -3.28,
+            "p_empirical_one_sided": 1.0,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 1.0
+          }
+        }
+      },
+      "swahili_outgroup": {
+        "lexicon_info": {
+          "n_roots": 240,
+          "n_suffixes": 20,
+          "mean_root_len": 5.042
+        },
+        "real_fc_rl": {
+          "full_bigram_ll": -3.79333,
+          "boundary_bigram_ll": -3.62736,
+          "boundary_crossing_root4_rate": 0.03408,
+          "morph_root3_plus_suffix_rate": 0.0
+        },
+        "vs_1000_unconstrained_random_keys": {
+          "full_bigram_ll": {
+            "obs": -3.79333,
+            "null_mean": -3.98887,
+            "null_sd": 0.12766,
+            "z_score": 1.532,
+            "p_empirical_one_sided": 0.06793,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 0.33965
+          },
+          "boundary_bigram_ll": {
+            "obs": -3.62736,
+            "null_mean": -4.05284,
+            "null_sd": 0.25659,
+            "z_score": 1.658,
+            "p_empirical_one_sided": 0.03297,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 0.16485
+          },
+          "boundary_crossing_root4_rate": {
+            "obs": 0.03408,
+            "null_mean": 0.0154,
+            "null_sd": 0.01328,
+            "z_score": 1.406,
+            "p_empirical_one_sided": 0.08691,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 0.43455
+          },
+          "morph_root3_plus_suffix_rate": {
+            "obs": 0.0,
+            "null_mean": 0.00019,
+            "null_sd": 0.00089,
+            "z_score": -0.208,
+            "p_empirical_one_sided": 1.0,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 1.0
+          }
+        },
+        "vs_1000_freq_stratified_random_keys": {
+          "full_bigram_ll": {
+            "obs": -3.79333,
+            "null_mean": -3.82397,
+            "null_sd": 0.11389,
+            "z_score": 0.269,
+            "p_empirical_one_sided": 0.39461,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 1.0
+          },
+          "boundary_bigram_ll": {
+            "obs": -3.62736,
+            "null_mean": -3.75066,
+            "null_sd": 0.21045,
+            "z_score": 0.586,
+            "p_empirical_one_sided": 0.21079,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 1.0
+          },
+          "boundary_crossing_root4_rate": {
+            "obs": 0.03408,
+            "null_mean": 0.01431,
+            "null_sd": 0.0093,
+            "z_score": 2.127,
+            "p_empirical_one_sided": 0.04895,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 0.24475
+          },
+          "morph_root3_plus_suffix_rate": {
+            "obs": 0.0,
+            "null_mean": 0.00067,
+            "null_sd": 0.00202,
+            "z_score": -0.33,
+            "p_empirical_one_sided": 1.0,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 1.0
+          }
+        },
+        "vs_1000_shuffled_indus": {
+          "full_bigram_ll": {
+            "obs": -3.79333,
+            "null_mean": -3.79823,
+            "null_sd": 0.00832,
+            "z_score": 0.59,
+            "p_empirical_one_sided": 0.27473,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 1.0
+          },
+          "boundary_bigram_ll": {
+            "obs": -3.62736,
+            "null_mean": -3.63793,
+            "null_sd": 0.0179,
+            "z_score": 0.59,
+            "p_empirical_one_sided": 0.27473,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 1.0
+          },
+          "boundary_crossing_root4_rate": {
+            "obs": 0.03408,
+            "null_mean": 0.02199,
+            "null_sd": 0.00464,
+            "z_score": 2.607,
+            "p_empirical_one_sided": 0.00999,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 0.04995
+          },
+          "morph_root3_plus_suffix_rate": {
+            "obs": 0.0,
+            "null_mean": 0.0013,
+            "null_sd": 0.00118,
+            "z_score": -1.099,
+            "p_empirical_one_sided": 1.0,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 1.0
+          }
+        }
+      },
+      "quechua_outgroup": {
+        "lexicon_info": {
+          "n_roots": 233,
+          "n_suffixes": 20,
+          "mean_root_len": 5.017
+        },
+        "real_fc_rl": {
+          "full_bigram_ll": -4.03921,
+          "boundary_bigram_ll": -3.86471,
+          "boundary_crossing_root4_rate": 0.02233,
+          "morph_root3_plus_suffix_rate": 0.0
+        },
+        "vs_1000_unconstrained_random_keys": {
+          "full_bigram_ll": {
+            "obs": -4.03921,
+            "null_mean": -4.14658,
+            "null_sd": 0.15958,
+            "z_score": 0.673,
+            "p_empirical_one_sided": 0.25574,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 1.0
+          },
+          "boundary_bigram_ll": {
+            "obs": -3.86471,
+            "null_mean": -3.8977,
+            "null_sd": 0.27363,
+            "z_score": 0.121,
+            "p_empirical_one_sided": 0.45754,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 1.0
+          },
+          "boundary_crossing_root4_rate": {
+            "obs": 0.02233,
+            "null_mean": 0.02637,
+            "null_sd": 0.02045,
+            "z_score": -0.198,
+            "p_empirical_one_sided": 0.47353,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 1.0
+          },
+          "morph_root3_plus_suffix_rate": {
+            "obs": 0.0,
+            "null_mean": 0.00064,
+            "null_sd": 0.00227,
+            "z_score": -0.282,
+            "p_empirical_one_sided": 1.0,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 1.0
+          }
+        },
+        "vs_1000_freq_stratified_random_keys": {
+          "full_bigram_ll": {
+            "obs": -4.03921,
+            "null_mean": -4.02072,
+            "null_sd": 0.11398,
+            "z_score": -0.162,
+            "p_empirical_one_sided": 0.54246,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 1.0
+          },
+          "boundary_bigram_ll": {
+            "obs": -3.86471,
+            "null_mean": -3.60269,
+            "null_sd": 0.20614,
+            "z_score": -1.271,
+            "p_empirical_one_sided": 0.88412,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 1.0
+          },
+          "boundary_crossing_root4_rate": {
+            "obs": 0.02233,
+            "null_mean": 0.01711,
+            "null_sd": 0.01022,
+            "z_score": 0.511,
+            "p_empirical_one_sided": 0.25275,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 1.0
+          },
+          "morph_root3_plus_suffix_rate": {
+            "obs": 0.0,
+            "null_mean": 0.00194,
+            "null_sd": 0.00492,
+            "z_score": -0.395,
+            "p_empirical_one_sided": 1.0,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 1.0
+          }
+        },
+        "vs_1000_shuffled_indus": {
+          "full_bigram_ll": {
+            "obs": -4.03921,
+            "null_mean": -3.93393,
+            "null_sd": 0.01096,
+            "z_score": -9.606,
+            "p_empirical_one_sided": 1.0,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 1.0
+          },
+          "boundary_bigram_ll": {
+            "obs": -3.86471,
+            "null_mean": -3.6381,
+            "null_sd": 0.02359,
+            "z_score": -9.606,
+            "p_empirical_one_sided": 1.0,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 1.0
+          },
+          "boundary_crossing_root4_rate": {
+            "obs": 0.02233,
+            "null_mean": 0.02256,
+            "null_sd": 0.0046,
+            "z_score": -0.05,
+            "p_empirical_one_sided": 0.56543,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 1.0
+          },
+          "morph_root3_plus_suffix_rate": {
+            "obs": 0.0,
+            "null_mean": 0.00135,
+            "null_sd": 0.00125,
+            "z_score": -1.082,
+            "p_empirical_one_sided": 1.0,
+            "n_trials": 1000,
+            "p_bonferroni_5langs": 1.0
+          }
+        }
+      }
+    },
+    "pdr_vs_outgroup_paired_contrasts": {
+      "finnish_outgroup": {
+        "full_bigram_ll": {
+          "real_pdr_minus_outgroup": 0.72684,
+          "vs_1000_random_key_diffs": {
+            "obs": 0.72684,
+            "null_mean": 0.37174,
+            "null_sd": 0.16103,
+            "z_score": 2.205,
+            "p_empirical_one_sided": 0.01099,
+            "n_trials": 1000,
+            "p_bonferroni_4outgroups": 0.04396
+          },
+          "vs_1000_shuffled_indus_diffs": {
+            "obs": 0.72684,
+            "null_mean": 0.50516,
+            "null_sd": 0.01196,
+            "z_score": 18.543,
+            "p_empirical_one_sided": 0.001,
+            "n_trials": 1000,
+            "p_bonferroni_4outgroups": 0.004
+          }
+        },
+        "boundary_bigram_ll": {
+          "real_pdr_minus_outgroup": 0.89777,
+          "vs_1000_random_key_diffs": {
+            "obs": 0.89777,
+            "null_mean": 0.32395,
+            "null_sd": 0.2596,
+            "z_score": 2.21,
+            "p_empirical_one_sided": 0.01299,
+            "n_trials": 1000,
+            "p_bonferroni_4outgroups": 0.05196
+          },
+          "vs_1000_shuffled_indus_diffs": {
+            "obs": 0.89777,
+            "null_mean": 0.42057,
+            "null_sd": 0.02574,
+            "z_score": 18.543,
+            "p_empirical_one_sided": 0.001,
+            "n_trials": 1000,
+            "p_bonferroni_4outgroups": 0.004
+          }
+        },
+        "boundary_crossing_root4_rate": {
+          "real_pdr_minus_outgroup": 0.09048,
+          "vs_1000_random_key_diffs": {
+            "obs": 0.09048,
+            "null_mean": 0.0833,
+            "null_sd": 0.03931,
+            "z_score": 0.183,
+            "p_empirical_one_sided": 0.38462,
+            "n_trials": 1000,
+            "p_bonferroni_4outgroups": 1.0
+          },
+          "vs_1000_shuffled_indus_diffs": {
+            "obs": 0.09048,
+            "null_mean": 0.11495,
+            "null_sd": 0.00987,
+            "z_score": -2.48,
+            "p_empirical_one_sided": 0.99301,
+            "n_trials": 1000,
+            "p_bonferroni_4outgroups": 1.0
+          }
+        },
+        "morph_root3_plus_suffix_rate": {
+          "real_pdr_minus_outgroup": 0.19389,
+          "vs_1000_random_key_diffs": {
+            "obs": 0.19389,
+            "null_mean": 0.04315,
+            "null_sd": 0.04437,
+            "z_score": 3.398,
+            "p_empirical_one_sided": 0.00999,
+            "n_trials": 1000,
+            "p_bonferroni_4outgroups": 0.03996
+          },
+          "vs_1000_shuffled_indus_diffs": {
+            "obs": 0.19389,
+            "null_mean": 0.10487,
+            "null_sd": 0.0098,
+            "z_score": 9.086,
+            "p_empirical_one_sided": 0.001,
+            "n_trials": 1000,
+            "p_bonferroni_4outgroups": 0.004
+          }
+        }
+      },
+      "basque_outgroup": {
+        "full_bigram_ll": {
+          "real_pdr_minus_outgroup": 0.72989,
+          "vs_1000_random_key_diffs": {
+            "obs": 0.72989,
+            "null_mean": 0.51545,
+            "null_sd": 0.16347,
+            "z_score": 1.312,
+            "p_empirical_one_sided": 0.10689,
+            "n_trials": 1000,
+            "p_bonferroni_4outgroups": 0.42756
+          },
+          "vs_1000_shuffled_indus_diffs": {
+            "obs": 0.72989,
+            "null_mean": 0.53777,
+            "null_sd": 0.01144,
+            "z_score": 16.79,
+            "p_empirical_one_sided": 0.001,
+            "n_trials": 1000,
+            "p_bonferroni_4outgroups": 0.004
+          }
+        },
+        "boundary_bigram_ll": {
+          "real_pdr_minus_outgroup": 0.61649,
+          "vs_1000_random_key_diffs": {
+            "obs": 0.61649,
+            "null_mean": 0.17136,
+            "null_sd": 0.25623,
+            "z_score": 1.737,
+            "p_empirical_one_sided": 0.02198,
+            "n_trials": 1000,
+            "p_bonferroni_4outgroups": 0.08792
+          },
+          "vs_1000_shuffled_indus_diffs": {
+            "obs": 0.61649,
+            "null_mean": 0.20294,
+            "null_sd": 0.02463,
+            "z_score": 16.79,
+            "p_empirical_one_sided": 0.001,
+            "n_trials": 1000,
+            "p_bonferroni_4outgroups": 0.004
+          }
+        },
+        "boundary_crossing_root4_rate": {
+          "real_pdr_minus_outgroup": 0.07756,
+          "vs_1000_random_key_diffs": {
+            "obs": 0.07756,
+            "null_mean": 0.07821,
+            "null_sd": 0.04186,
+            "z_score": -0.016,
+            "p_empirical_one_sided": 0.46254,
+            "n_trials": 1000,
+            "p_bonferroni_4outgroups": 1.0
+          },
+          "vs_1000_shuffled_indus_diffs": {
+            "obs": 0.07756,
+            "null_mean": 0.11321,
+            "null_sd": 0.00999,
+            "z_score": -3.567,
+            "p_empirical_one_sided": 1.0,
+            "n_trials": 1000,
+            "p_bonferroni_4outgroups": 1.0
+          }
+        },
+        "morph_root3_plus_suffix_rate": {
+          "real_pdr_minus_outgroup": 0.19506,
+          "vs_1000_random_key_diffs": {
+            "obs": 0.19506,
+            "null_mean": 0.04242,
+            "null_sd": 0.04457,
+            "z_score": 3.425,
+            "p_empirical_one_sided": 0.00899,
+            "n_trials": 1000,
+            "p_bonferroni_4outgroups": 0.03596
+          },
+          "vs_1000_shuffled_indus_diffs": {
+            "obs": 0.19506,
+            "null_mean": 0.102,
+            "null_sd": 0.00992,
+            "z_score": 9.382,
+            "p_empirical_one_sided": 0.001,
+            "n_trials": 1000,
+            "p_bonferroni_4outgroups": 0.004
+          }
+        }
+      },
+      "swahili_outgroup": {
+        "full_bigram_ll": {
+          "real_pdr_minus_outgroup": 0.92047,
+          "vs_1000_random_key_diffs": {
+            "obs": 0.92047,
+            "null_mean": 0.59257,
+            "null_sd": 0.17964,
+            "z_score": 1.825,
+            "p_empirical_one_sided": 0.04296,
+            "n_trials": 1000,
+            "p_bonferroni_4outgroups": 0.17184
+          },
+          "vs_1000_shuffled_indus_diffs": {
+            "obs": 0.92047,
+            "null_mean": 0.79748,
+            "null_sd": 0.01059,
+            "z_score": 11.614,
+            "p_empirical_one_sided": 0.001,
+            "n_trials": 1000,
+            "p_bonferroni_4outgroups": 0.004
+          }
+        },
+        "boundary_bigram_ll": {
+          "real_pdr_minus_outgroup": 0.96218,
+          "vs_1000_random_key_diffs": {
+            "obs": 0.96218,
+            "null_mean": 0.66909,
+            "null_sd": 0.23839,
+            "z_score": 1.229,
+            "p_empirical_one_sided": 0.11089,
+            "n_trials": 1000,
+            "p_bonferroni_4outgroups": 0.44356
+          },
+          "vs_1000_shuffled_indus_diffs": {
+            "obs": 0.96218,
+            "null_mean": 0.69743,
+            "null_sd": 0.02279,
+            "z_score": 11.614,
+            "p_empirical_one_sided": 0.001,
+            "n_trials": 1000,
+            "p_bonferroni_4outgroups": 0.004
+          }
+        },
+        "boundary_crossing_root4_rate": {
+          "real_pdr_minus_outgroup": 0.05875,
+          "vs_1000_random_key_diffs": {
+            "obs": 0.05875,
+            "null_mean": 0.07852,
+            "null_sd": 0.04002,
+            "z_score": -0.494,
+            "p_empirical_one_sided": 0.67233,
+            "n_trials": 1000,
+            "p_bonferroni_4outgroups": 1.0
+          },
+          "vs_1000_shuffled_indus_diffs": {
+            "obs": 0.05875,
+            "null_mean": 0.10775,
+            "null_sd": 0.01045,
+            "z_score": -4.687,
+            "p_empirical_one_sided": 1.0,
+            "n_trials": 1000,
+            "p_bonferroni_4outgroups": 1.0
+          }
+        },
+        "morph_root3_plus_suffix_rate": {
+          "real_pdr_minus_outgroup": 0.19506,
+          "vs_1000_random_key_diffs": {
+            "obs": 0.19506,
+            "null_mean": 0.04669,
+            "null_sd": 0.0462,
+            "z_score": 3.212,
+            "p_empirical_one_sided": 0.01199,
+            "n_trials": 1000,
+            "p_bonferroni_4outgroups": 0.04796
+          },
+          "vs_1000_shuffled_indus_diffs": {
+            "obs": 0.19506,
+            "null_mean": 0.11233,
+            "null_sd": 0.00969,
+            "z_score": 8.536,
+            "p_empirical_one_sided": 0.001,
+            "n_trials": 1000,
+            "p_bonferroni_4outgroups": 0.004
+          }
+        }
+      },
+      "quechua_outgroup": {
+        "full_bigram_ll": {
+          "real_pdr_minus_outgroup": 1.16635,
+          "vs_1000_random_key_diffs": {
+            "obs": 1.16635,
+            "null_mean": 0.75028,
+            "null_sd": 0.1794,
+            "z_score": 2.319,
+            "p_empirical_one_sided": 0.00699,
+            "n_trials": 1000,
+            "p_bonferroni_4outgroups": 0.02796
+          },
+          "vs_1000_shuffled_indus_diffs": {
+            "obs": 1.16635,
+            "null_mean": 0.93318,
+            "null_sd": 0.01409,
+            "z_score": 16.545,
+            "p_empirical_one_sided": 0.001,
+            "n_trials": 1000,
+            "p_bonferroni_4outgroups": 0.004
+          }
+        },
+        "boundary_bigram_ll": {
+          "real_pdr_minus_outgroup": 1.19952,
+          "vs_1000_random_key_diffs": {
+            "obs": 1.19952,
+            "null_mean": 0.51395,
+            "null_sd": 0.31502,
+            "z_score": 2.176,
+            "p_empirical_one_sided": 0.01399,
+            "n_trials": 1000,
+            "p_bonferroni_4outgroups": 0.05596
+          },
+          "vs_1000_shuffled_indus_diffs": {
+            "obs": 1.19952,
+            "null_mean": 0.6976,
+            "null_sd": 0.03034,
+            "z_score": 16.545,
+            "p_empirical_one_sided": 0.001,
+            "n_trials": 1000,
+            "p_bonferroni_4outgroups": 0.004
+          }
+        },
+        "boundary_crossing_root4_rate": {
+          "real_pdr_minus_outgroup": 0.07051,
+          "vs_1000_random_key_diffs": {
+            "obs": 0.07051,
+            "null_mean": 0.06755,
+            "null_sd": 0.04238,
+            "z_score": 0.07,
+            "p_empirical_one_sided": 0.45055,
+            "n_trials": 1000,
+            "p_bonferroni_4outgroups": 1.0
+          },
+          "vs_1000_shuffled_indus_diffs": {
+            "obs": 0.07051,
+            "null_mean": 0.10719,
+            "null_sd": 0.01055,
+            "z_score": -3.477,
+            "p_empirical_one_sided": 1.0,
+            "n_trials": 1000,
+            "p_bonferroni_4outgroups": 1.0
+          }
+        },
+        "morph_root3_plus_suffix_rate": {
+          "real_pdr_minus_outgroup": 0.19506,
+          "vs_1000_random_key_diffs": {
+            "obs": 0.19506,
+            "null_mean": 0.04623,
+            "null_sd": 0.04624,
+            "z_score": 3.219,
+            "p_empirical_one_sided": 0.01199,
+            "n_trials": 1000,
+            "p_bonferroni_4outgroups": 0.04796
+          },
+          "vs_1000_shuffled_indus_diffs": {
+            "obs": 0.19506,
+            "null_mean": 0.11227,
+            "null_sd": 0.00966,
+            "z_score": 8.575,
+            "p_empirical_one_sided": 0.001,
+            "n_trials": 1000,
+            "p_bonferroni_4outgroups": 0.004
+          }
+        }
+      }
+    },
+    "affix_pinning_and_junction_decomposition_1000trials": {
+      "pinned_terminal_signs": {
+        "740": "al",
+        "400": "ir",
+        "520": "er"
+      },
+      "real_fc_rl": {
+        "internal_sign_junction_ll": -2.6785,
+        "start_end_edge_ll": -2.64313
+      },
+      "vs_1000_unconstrained_random": {
+        "internal_sign_junction_ll": {
+          "obs": -2.6785,
+          "null_mean": -3.27606,
+          "null_sd": 0.35357,
+          "z_score": 1.69,
+          "p_empirical_one_sided": 0.02298,
+          "n_trials": 1000
+        },
+        "start_end_edge_ll": {
+          "obs": -2.64313,
+          "null_mean": -3.56146,
+          "null_sd": 0.4815,
+          "z_score": 1.907,
+          "p_empirical_one_sided": 0.01199,
+          "n_trials": 1000
+        }
+      },
+      "vs_1000_shuffled_indus": {
+        "internal_sign_junction_ll": {
+          "obs": -2.6785,
+          "null_mean": -2.76146,
+          "null_sd": 0.02426,
+          "z_score": 3.42,
+          "p_empirical_one_sided": 0.002,
+          "n_trials": 1000
+        },
+        "start_end_edge_ll": {
+          "obs": -2.64313,
+          "null_mean": -3.23879,
+          "null_sd": 0.04042,
+          "z_score": 14.736,
+          "p_empirical_one_sided": 0.001,
+          "n_trials": 1000
+        }
+      },
+      "vs_1000_affix_pinned_random": {
+        "internal_sign_junction_ll": {
+          "obs": -2.6785,
+          "null_mean": -2.96354,
+          "null_sd": 0.20485,
+          "z_score": 1.391,
+          "p_empirical_one_sided": 0.07493,
+          "n_trials": 1000
+        },
+        "start_end_edge_ll": {
+          "obs": -2.64313,
+          "null_mean": -2.69613,
+          "null_sd": 0.15073,
+          "z_score": 0.352,
+          "p_empirical_one_sided": 0.37662,
+          "n_trials": 1000
+        }
+      }
+    },
+    "visual_lr_direction_sensitivity": {
+      "real_fc_lr_pdr": {
+        "full_bigram_ll": -3.09564,
+        "boundary_bigram_ll": -3.14475,
+        "boundary_crossing_root4_rate": 0.09518,
+        "morph_root3_plus_suffix_rate": 0.05288
+      },
+      "vs_250_unconstrained_random_keys": {
+        "full_bigram_ll": {
+          "obs": -3.09564,
+          "null_mean": -3.39818,
+          "null_sd": 0.13137,
+          "z_score": 2.303,
+          "p_empirical_one_sided": 0.01594,
+          "n_trials": 250
+        },
+        "boundary_bigram_ll": {
+          "obs": -3.14475,
+          "null_mean": -3.35772,
+          "null_sd": 0.21065,
+          "z_score": 1.011,
+          "p_empirical_one_sided": 0.18327,
+          "n_trials": 250
+        },
+        "boundary_crossing_root4_rate": {
+          "obs": 0.09518,
+          "null_mean": 0.09185,
+          "null_sd": 0.04666,
+          "z_score": 0.071,
+          "p_empirical_one_sided": 0.40637,
+          "n_trials": 250
+        },
+        "morph_root3_plus_suffix_rate": {
+          "obs": 0.05288,
+          "null_mean": 0.04944,
+          "null_sd": 0.02419,
+          "z_score": 0.142,
+          "p_empirical_one_sided": 0.36653,
+          "n_trials": 250
+        }
+      },
+      "vs_250_shuffled_indus": {
+        "full_bigram_ll": {
+          "obs": -3.09564,
+          "null_mean": -3.0002,
+          "null_sd": 0.00959,
+          "z_score": -9.953,
+          "p_empirical_one_sided": 1.0,
+          "n_trials": 250
+        },
+        "boundary_bigram_ll": {
+          "obs": -3.14475,
+          "null_mean": -2.93931,
+          "null_sd": 0.02064,
+          "z_score": -9.953,
+          "p_empirical_one_sided": 1.0,
+          "n_trials": 250
+        },
+        "boundary_crossing_root4_rate": {
+          "obs": 0.09518,
+          "null_mean": 0.13,
+          "null_sd": 0.00972,
+          "z_score": -3.582,
+          "p_empirical_one_sided": 1.0,
+          "n_trials": 250
+        },
+        "morph_root3_plus_suffix_rate": {
+          "obs": 0.05288,
+          "null_mean": 0.11365,
+          "null_sd": 0.01066,
+          "z_score": -5.698,
+          "p_empirical_one_sided": 1.0,
+          "n_trials": 250
+        }
+      }
+    }
+  },
+  "audit3_head_to_head_verdict": {
+    "yajnadevam_sanskrit_decipher78": {
+      "target_language": "Vedic / Classical Sanskrit (Monier-Williams + Dhatu, 198k forms)",
+      "mapped_signs": 78,
+      "covered_inscriptions_pct": 8.12,
+      "token_coverage_pct": 56.15,
+      "key_entropy_bits": 276.41,
+      "shannon_unicity_distance_signs": 273.5,
+      "primary_1word_hit_rate_pct": 68.0,
+      "random_key_1word_null_pct": 51.8,
+      "primary_1_or_2word_hit_rate_pct": 97.0,
+      "random_key_1_or_2word_null_pct": 88.4,
+      "z_1word_vs_unconstrained_random": 2.843,
+      "p_1word_vs_unconstrained_random": 0.00599,
+      "z_1word_vs_freq_stratified_random": 2.447,
+      "p_1word_vs_freq_stratified_random": 0.004,
+      "z_1word_vs_affix_pinned_random": 2.429,
+      "p_1word_vs_affix_pinned_random": 0.01399,
+      "z_1word_vs_full_shuffled_indus": 3.028,
+      "z_1word_vs_stem_only_shuffled_indus": 1.605,
+      "p_1word_vs_stem_only_shuffled_indus": 0.08192,
+      "z_bigram_ll_vs_unconstrained_random": 0.987,
+      "p_bigram_ll_vs_unconstrained_random": 0.08392,
+      "z_bigram_ll_vs_freq_stratified_random": 1.562,
+      "z_bigram_ll_vs_affix_pinned_random": 0.505,
+      "z_bigram_ll_vs_stem_only_shuffled_indus": 0.659,
+      "p_bigram_ll_vs_stem_only_shuffled_indus": 0.25275,
+      "clears_blind_negative_control_bar": false
+    },
+    "yajnadevam_sanskrit_xlits681": {
+      "mapped_signs": 681,
+      "covered_inscriptions_pct": 74.45,
+      "key_entropy_bits": 3461.11,
+      "shannon_unicity_distance_signs": 3424.1,
+      "1word_hit_rate_pct": 48.6,
+      "random_key_1word_null_pct": 29.0,
+      "1_or_2word_hit_rate_pct": 88.1,
+      "random_key_1_or_2word_null_pct": 65.4,
+      "z_bigram_ll_vs_random": 2.419,
+      "p_bigram_ll_vs_random": 0.00398,
+      "z_bigram_ll_vs_shuffled": 12.866
+    },
+    "field_cady_proto_dravidian99": {
+      "target_language": "Proto-Dravidian / Old Tamil (240 verified DEDR roots + 20 suffixes vs 4 outgroups)",
+      "mapped_signs": 99,
+      "covered_inscriptions_pct": 40.87,
+      "token_coverage_pct": 81.58,
+      "key_entropy_bits": 518.12,
+      "boundary_bigram_ll_obs": -2.66519,
+      "boundary_bigram_ll_random_null": -3.38374,
+      "z_boundary_ll_vs_unconstrained_random": 2.684,
+      "p_boundary_ll_vs_unconstrained_random_bonf5": 0.01,
+      "z_boundary_ll_vs_freq_stratified_random": 2.2,
+      "z_boundary_ll_vs_shuffled_indus": 14.349,
+      "p_boundary_ll_vs_shuffled_indus_bonf5": 0.005,
+      "boundary_root4_hit_rate_pct": 9.3,
+      "random_key_root4_null_pct": 9.4,
+      "z_root4_vs_unconstrained_random": -0.028,
+      "p_root4_vs_unconstrained_random_bonf5": 1.0,
+      "z_root4_vs_shuffled_indus": -3.938,
+      "morph_root3_suffix_hit_rate_pct": 19.5,
+      "random_key_morph_null_pct": 4.7,
+      "z_morph_vs_unconstrained_random": 3.214,
+      "p_morph_vs_unconstrained_random_bonf5": 0.05995,
+      "z_morph_vs_shuffled_indus": 8.531,
+      "z_internal_junction_ll_vs_unconstrained_random": 1.69,
+      "p_internal_junction_ll_vs_unconstrained_random": 0.02298,
+      "z_internal_junction_ll_vs_affix_pinned_random": 1.391,
+      "p_internal_junction_ll_vs_affix_pinned_random": 0.07493,
+      "z_start_end_ll_vs_affix_pinned_random": 0.352,
+      "beats_all_4_outgroups_boundary_ll_bonf": false,
+      "beats_all_4_outgroups_root4_bonf": false,
+      "clears_blind_negative_control_bar": false
+    }
+  }
+}

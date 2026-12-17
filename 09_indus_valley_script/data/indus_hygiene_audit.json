@@ -1,0 +1,235 @@
+{
+  "total_icit_records": 5680,
+  "duplicate_ids_removed": 0,
+  "synthetic_rows_count": 0,
+  "strict_complete_intact_records": 3678,
+  "strict_complete_len_ge2": 3315,
+  "strict_complete_len_ge2_unique_site_type": 2284,
+  "strict_complete_len_ge2_unique_global": 2082,
+  "unique_sign_types_excluding_000": 713,
+  "total_clean_sign_tokens": 18067,
+  "mean_length_strict_complete": 3.736,
+  "max_length_strict_complete": 17,
+  "west_asia_foreign_total": 42,
+  "west_asia_foreign_clean_ge2": 36,
+  "west_asia_foreign_strict_complete": 24,
+  "jar_740_visual_lr_audit": {
+    "visual_left": 929,
+    "visual_right": 6,
+    "visual_mid": 432,
+    "by_direction_tag": {
+      "R/L": {
+        "n": 2992,
+        "jar_visual_left": 883,
+        "jar_visual_right": 3
+      },
+      "L/R": {
+        "n": 164,
+        "jar_visual_left": 40,
+        "jar_visual_right": 1
+      },
+      "-": {
+        "n": 123,
+        "jar_visual_left": 0,
+        "jar_visual_right": 1
+      }
+    },
+    "note": "ICIT encodes texts standardized so reading-terminal Jar '740' sits at visual LEFT (index 0) even on L/R-tagged rows; reversing visual_lr yields canonical reading order (start -> terminal 740)."
+  },
+  "macro_region_counts": {
+    "EASTERN_HEADWATERS": 65,
+    "LOWER_INDUS": 2098,
+    "WEST_ASIA_FOREIGN": 42,
+    "INTER_RIVERINE": 2950,
+    "SOUTH_INDIA": 2,
+    "GUJARAT_KUTCH": 489,
+    "UPPER_INDUS": 6,
+    "OTHER": 28
+  },
+  "animal_group_counts_seals": {
+    "UNICORN": 1267,
+    "NONE": 136,
+    "SHORT_HORNED_BULL": 87,
+    "OTHER_ZEBU": 58,
+    "ELEPHANT": 41,
+    "OTHER_BULL": 33,
+    "RHINO": 25,
+    "TIGER": 18,
+    "WATER_BUFFALO": 17,
+    "OTHER_COMP": 9,
+    "OTHER_COMPBULL": 9,
+    "OTHER_BULL3": 8,
+    "OTHER_SCENE": 8,
+    "COMPOSITE_MULTI": 7,
+    "OTHER_GOAT:3": 6
+  },
+  "duplication_by_artifact_type": {
+    "SEAL:S": {
+      "strict_complete_len_ge2": 1264,
+      "unique_site_type": 1210,
+      "unique_global": 1119,
+      "duplicate_rate_site_type": 0.0427,
+      "duplicate_rate_global": 0.1147
+    },
+    "SEAL:R": {
+      "strict_complete_len_ge2": 249,
+      "unique_site_type": 243,
+      "unique_global": 224,
+      "duplicate_rate_site_type": 0.0241,
+      "duplicate_rate_global": 0.1004
+    },
+    "TAB:B": {
+      "strict_complete_len_ge2": 743,
+      "unique_site_type": 329,
+      "unique_global": 294,
+      "duplicate_rate_site_type": 0.5572,
+      "duplicate_rate_global": 0.6043
+    },
+    "TAB:I": {
+      "strict_complete_len_ge2": 570,
+      "unique_site_type": 180,
+      "unique_global": 159,
+      "duplicate_rate_site_type": 0.6842,
+      "duplicate_rate_global": 0.7211
+    },
+    "TAB:C": {
+      "strict_complete_len_ge2": 174,
+      "unique_site_type": 59,
+      "unique_global": 56,
+      "duplicate_rate_site_type": 0.6609,
+      "duplicate_rate_global": 0.6782
+    },
+    "POT:T:g": {
+      "strict_complete_len_ge2": 94,
+      "unique_site_type": 88,
+      "unique_global": 75,
+      "duplicate_rate_site_type": 0.0638,
+      "duplicate_rate_global": 0.2021
+    },
+    "TAG": {
+      "strict_complete_len_ge2": 29,
+      "unique_site_type": 16,
+      "unique_global": 14,
+      "duplicate_rate_site_type": 0.4483,
+      "duplicate_rate_global": 0.5172
+    }
+  },
+  "top_12_duplicated_sequences": [
+    {
+      "seq_rl": "033-700",
+      "total_copies": 129,
+      "sample_types": {
+        "TAB:I": 63,
+        "TAB:B": 60,
+        "POT:T:g": 2
+      }
+    },
+    {
+      "seq_rl": "740",
+      "total_copies": 123,
+      "sample_types": {
+        "POT:T:g": 37,
+        "TAB:I": 27,
+        "SEAL:S": 17
+      }
+    },
+    {
+      "seq_rl": "034-700",
+      "total_copies": 111,
+      "sample_types": {
+        "TAB:I": 72,
+        "TAB:B": 38,
+        "SEAL:R": 1
+      }
+    },
+    {
+      "seq_rl": "032-700",
+      "total_copies": 94,
+      "sample_types": {
+        "TAB:B": 52,
+        "TAB:I": 41,
+        "TAG": 1
+      }
+    },
+    {
+      "seq_rl": "700",
+      "total_copies": 68,
+      "sample_types": {
+        "TAB:I": 30,
+        "TAB:B": 23,
+        "POT:T:g": 11
+      }
+    },
+    {
+      "seq_rl": "032",
+      "total_copies": 67,
+      "sample_types": {
+        "POT:T:g": 44,
+        "TAG": 10,
+        "TAB:I": 5
+      }
+    },
+    {
+      "seq_rl": "033",
+      "total_copies": 62,
+      "sample_types": {
+        "POT:T:g": 27,
+        "TAB:I": 13,
+        "TAB:B": 13
+      }
+    },
+    {
+      "seq_rl": "176-740-400",
+      "total_copies": 39,
+      "sample_types": {
+        "TAB:I": 33,
+        "TAB:B": 3,
+        "SEAL:R": 2
+      }
+    },
+    {
+      "seq_rl": "700-033",
+      "total_copies": 34,
+      "sample_types": {
+        "TAB:B": 26,
+        "TAB:I": 6,
+        "POT:T:g": 2
+      }
+    },
+    {
+      "seq_rl": "220",
+      "total_copies": 33,
+      "sample_types": {
+        "POT:T:g": 9,
+        "TAB:I": 8,
+        "TAB:B": 4
+      }
+    },
+    {
+      "seq_rl": "740-400",
+      "total_copies": 33,
+      "sample_types": {
+        "TAB:I": 20,
+        "TAB:B": 10,
+        "POT:T:g": 3
+      }
+    },
+    {
+      "seq_rl": "034",
+      "total_copies": 32,
+      "sample_types": {
+        "POT:T:g": 15,
+        "TAB:B": 10,
+        "TAB:I": 6
+      }
+    }
+  ],
+  "yajnadevam_key_stats": {
+    "phoneme_classes": 22,
+    "mapped_signs": 78,
+    "total_readings_in_csv": 3826
+  },
+  "fieldcady_pdr_key_stats": {
+    "mapped_signs": 99
+  }
+}

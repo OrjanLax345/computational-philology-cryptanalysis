@@ -1,0 +1,42 @@
+{
+  "OVERALL_VERIFICATION_PASS": true,
+  "checks_passed": 7,
+  "checks_total": 7,
+  "checks": [
+    {
+      "check": "corpus_hygiene_mold_dedup_and_jar740_direction",
+      "pass": true,
+      "details": "total=5680, complete_ge2=3315, unique_global=2082, SEAL:S_ust=1210, TAB:I_dup=72.1%, SEAL:S_dup=4.3%, Jar740_fin/ini=928/6"
+    },
+    {
+      "check": "independent_por_and_antirepetition_seals",
+      "pass": true,
+      "details": "SEAL:S POR=0.8676 (n_pairs=516), rep=4.88% vs iid_null=20.61% (4.23x suppression)"
+    },
+    {
+      "check": "independent_right_edge_entropy_compression",
+      "pass": true,
+      "details": "unique_global H_init=7.152 vs H_fin=5.071 (Delta_H=+2.081 bits); excl_740_final Delta_H=+1.084 bits"
+    },
+    {
+      "check": "iconography_null_vs_artifact_type_coupling",
+      "pass": true,
+      "details": "Animal MI z=+0.42 (p=0.3365, NULL) vs Artifact Type deduplicated MI z=+30.80 (MASSIVE)"
+    },
+    {
+      "check": "independent_west_asia_foreign_seals_and_gulf_split",
+      "pass": true,
+      "details": "WA len>=2 n=36, common-sign OOV bigram=48/77 (62.3%); Gulf SEAL:C Jar740=11.8% vs Domestic SEAL:S=37.9%"
+    },
+    {
+      "check": "cryptanalytic_courtroom_both_camps_fail_nulls",
+      "pass": true,
+      "details": "Yajnadevam U=273.5 signs, rand_1or2w=88.4%, affix_pin_LL z=+0.51, stem_shuf_LL z=+0.66; FieldCady root4 z=-0.03, affix_pin_int_LL z=+1.39"
+    },
+    {
+      "check": "independent_shannon_key_entropy",
+      "pass": true,
+      "details": "Yajnadevam multinomial H(K)=282.72 bits (n=79); FieldCady 99! H(K)=518.12 bits"
+    }
+  ]
+}

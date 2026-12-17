@@ -8,9 +8,9 @@ python verify_bundle.py
 
 Running `python verify_bundle.py` independently verifies **four full gates** in under 2 seconds on Linux, macOS, or Windows:
 1. **Hygiene & Link Audit:** Zero hardcoded local paths in any `.md` or `.py` file; zero broken relative links or embedded manuscript plates.
-2. **75 JSON Audit Ledgers:** Validates every published token count, key size, permutation `z`-score, and pass flag across all 8 tracks.
+2. **80 JSON Audit Ledgers:** Validates every published token count, key size, permutation `z`-score, and pass flag across all 9 tracks.
 3. **Cryptographic File Integrity (`CHECKSUMS.sha256`):** Verifies the SHA-256 digest of every file in this archive (also checkable on Unix/macOS via `sha256sum -c CHECKSUMS.sha256`).
-4. **Nine Standalone Zero-Dependency Verification Scripts:** Re-runs independent ciphertext-to-plaintext, plaintext-to-ciphertext, and statistical/corpus checks from scratch without trusting precomputed summaries.
+4. **Ten Standalone Zero-Dependency Verification Scripts:** Re-runs independent ciphertext-to-plaintext, plaintext-to-ciphertext, and statistical/corpus checks from scratch without trusting precomputed summaries.
 
 ---
 
@@ -31,6 +31,7 @@ Running `python verify_bundle.py` independently verifies **four full gates** in 
 | **Early Modern & Modern All-Star Wave 3 (`33` Verified Docs / `32` Newly Unlocked): Veracruz 1914 (`1468`), Lovisa Ulrika (`1616`), Biermann (`465`), Philip II/III (`1561`/`1988`), Ogrodzki (`434`)** | `CEHM-Carso`, `Riksarkivet`, `Rigsarkivet`, `Estense`, `BHM`, `AGAD` (`1546–1918`) | `python 02_historical_cryptanalysis/early_modern_wave3/verify_standalone.py` | [Veracruz 1914](02_historical_cryptanalysis/early_modern_wave3/plates/dlxxiii_2_41_19_41_p1.jpg) · [Lovisa 1765](02_historical_cryptanalysis/early_modern_wave3/plates/k259_088R_unread_zoom.jpg) · [Philip II 1553](02_historical_cryptanalysis/early_modern_wave3/plates/id1561_1553jun_0024v_cipher_bot.jpg) | [JSON](02_historical_cryptanalysis/early_modern_wave3/data/independent_em_wave3_verification.json) · [Wave 3 Report](02_historical_cryptanalysis/early_modern_wave3/early_modern_wave3_report.md) |
 | **Track 7: Meroitic (Ancient Kingdom of Kush — Morphology, 4-Channel Sieve & Royal Stelae `REM 1044/1003/0094`)** | `REM`, `KELLIA`, `ASJP` (`~200 BCE – 450 CE`) | `python 07_meroitic_kush/verify_standalone.py` | *(Epigraphic transcriptions & statistical audit ledgers)* | [JSON](07_meroitic_kush/data/independent_meroitic_verification.json) · [Meroitic Report](07_meroitic_kush/meroitic_decipherment_report.md) |
 | **Track 8: Pre-Roman Spain (Iberian, Celtiberian, Tartessian & Lusitanian — Lead Plaques, Basque–Iberian & Koch Audit)** | `Hesperia`, `AEMAP`, `CIL I² 709` (`~700–50 BCE`) | `python 08_palaeohispanic_iberian/verify_standalone.py` | *(Epigraphic transcriptions & statistical audit ledgers)* | [JSON](08_palaeohispanic_iberian/data/independent_palaeohispanic_verification.json) · [Palaeohispanic Report](08_palaeohispanic_iberian/palaeohispanic_iberian_tartessian_report.md) |
+| **Track 9: Indus Valley Script (Speech vs. Symbols, West Asian Gulf Seals & Blind Sanskrit/Dravidian Courtroom)** | `ICIT` (`5,680` texts), `MW` (`194k`), `yajnadevam/lipi`, `fieldcady_pdr` (`~2600–1900 BCE`) | `python 09_indus_valley_script/verify_standalone.py` | *(Epigraphic transcriptions & statistical audit ledgers)* | [JSON](09_indus_valley_script/data/independent_indus_verification.json) · [Indus Report](09_indus_valley_script/indus_valley_script_report.md) |
 
 ---
 

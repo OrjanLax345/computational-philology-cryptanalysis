@@ -135,6 +135,11 @@ def check_json_ledgers():
         ("08_palaeohispanic_iberian/data/specialist1_phonotactics_geography.json", lambda d: isinstance(d, dict) and len(d) > 0),
         ("08_palaeohispanic_iberian/data/specialist2_morphology_plomo.json", lambda d: d["analysis2_turma_salluitana_bipartite_classifier"]["blind_turma_eval_raw_folded"]["POOLED_ALL_NEGATIVES"]["roc_auc"] > 0.84),
         ("08_palaeohispanic_iberian/data/specialist3_comparative_sieve.json", lambda d: isinstance(d, dict) and len(d) > 0),
+        ("09_indus_valley_script/data/independent_indus_verification.json", lambda d: d["OVERALL_VERIFICATION_PASS"] is True and d["checks_passed"] == d["checks_total"] == 7),
+        ("09_indus_valley_script/data/indus_hygiene_audit.json", lambda d: d["total_icit_records"] == 5680 and d["strict_complete_len_ge2_unique_global"] == 2082 and d["west_asia_foreign_total"] == 42),
+        ("09_indus_valley_script/data/specialist1_speech_vs_symbols.json", lambda d: abs(d["analysis3_iconography_and_artifact_mi"]["animal_mi"]["SEAL_S_ust2_major8_token"]["MI_z"]) < 2.0 and d["analysis3_iconography_and_artifact_mi"]["artifact_mi"]["Artifact6_Unique_SiteType_token"]["MI_z"] > 25.0),
+        ("09_indus_valley_script/data/specialist2_grammar_geography_westasia.json", lambda d: isinstance(d, dict) and len(d) > 0),
+        ("09_indus_valley_script/data/specialist3_decipherment_audit.json", lambda d: d["audit1_yajnadevam_sanskrit"]["shannon_unicity_distance"]["unicity_distance_decipher78_trigram_signs"] > 250.0),
     ]
     print(f"[2/4] JSON Audit Ledgers: validating {len(checks)} core datasets...")
     for rel, pred in checks:
@@ -172,6 +177,7 @@ def check_standalone_verifiers():
         ("Early Modern & Modern Wave 3 (Veracruz 1914, Lovisa Ulrika 1765, Biermann 1675, Philip II/III, Ogrodzki 1774)", os.path.join(ROOT, "02_historical_cryptanalysis", "early_modern_wave3", "verify_standalone.py")),
         ("Track 7: Meroitic (Ancient Kingdom of Kush — Morphology, 4-Channel Sieve & Royal Stelae)", os.path.join(ROOT, "07_meroitic_kush", "verify_standalone.py")),
         ("Track 8: Pre-Roman Spain (Iberian, Celtiberian, Tartessian & Lusitanian)", os.path.join(ROOT, "08_palaeohispanic_iberian", "verify_standalone.py")),
+        ("Track 9: Indus Valley Script (Speech vs. Symbols, West Asian Seals & Decipherment Courtroom)", os.path.join(ROOT, "09_indus_valley_script", "verify_standalone.py")),
     ]
     print(f"[4/4] Running {len(verifiers)} zero-dependency standalone cryptographic verifiers...")
     for label, script in verifiers:
