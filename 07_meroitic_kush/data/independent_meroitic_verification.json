@@ -1,0 +1,26 @@
+{
+  "campaign": "Meroitic Full-Force Computational Linguistics — Independent Coordinator Verification Gate",
+  "OVERALL_VERIFICATION_PASS": true,
+  "1_zero_synthetic_contamination": {
+    "synth_file_present": false,
+    "raw_dedup_inscriptions": 429,
+    "secondary_token_dedup_inscriptions": 384,
+    "PASS": true
+  },
+  "2_track2_morphology_and_grammar": {
+    "json_bytes": 371610,
+    "PASS": true
+  },
+  "3_track3_4channel_comparative_sieve": {
+    "json_bytes": 150494,
+    "asjp_nes_verified_exists": true,
+    "PASS": true
+  },
+  "4_track4_royal_stelae_alignment": {
+    "json_bytes": 320113,
+    "independent_rem1003_captive_sex_ratio_p": 1.8271939932405415e-26,
+    "independent_rem1044_pre_roman_armi_present": true,
+    "independent_rem1044_12_and_120_present": true,
+    "PASS": true
+  }
+}

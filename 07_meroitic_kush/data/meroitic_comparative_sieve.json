@@ -1,0 +1,4823 @@
+{
+  "campaign": "Meroitic Track 3 — Slot-Constrained 4-Channel Comparative Phonological Sieve",
+  "elapsed_seconds": 172.27,
+  "corpus_audit": {
+    "raw_inscriptions_loaded": 430,
+    "hidden_token_duplicates_purged": 43,
+    "unique_authentic_inscriptions": 384,
+    "unknown_bare_roots_freq3_docs2": 226,
+    "unknown_roots_by_slot": {
+      "NOMINAL_BASIC": 137,
+      "ADMIN_TITLE": 47,
+      "VERBAL": 28,
+      "LOCATIVE_TE": 5,
+      "PERSONAL_NAME": 9
+    },
+    "lower_nubia_unknown_roots_freq2": 249,
+    "nonverbal_te_stems_freq2": 59,
+    "kellia_native_entries_used": 6100,
+    "kellia_greek_ddglc_excluded_from_channel_A": 3241,
+    "asjp_nes_hygiene_fix": "Purged Chadic BIRGIT (birg1239) and Cariban TAMANAKU (tama1338); restored 1,183 verified 4-branch NES forms incl. OLD_NUBIAN & PROTO_NUBIAN."
+  },
+  "calibrations": {
+    "Channel_A_Egyptian_Coptic": {
+      "channel": "A_Egyptian_Demotic_Coptic",
+      "n_native_kellia_entries": 6100,
+      "n_held_out_loans": 16,
+      "real_mean_sim": 0.8267,
+      "real_mean_global_percentile": 0.9882,
+      "shuffle_null_mean": 0.6696,
+      "shuffle_null_std": 0.0233,
+      "z_score_shuffle": 6.76,
+      "p_value_shuffle": 0.0005,
+      "random_pool_null_mean": 0.6371,
+      "z_score_random_pool": 8.95,
+      "p_value_random_pool": 0.0005,
+      "outgroup_controls": {
+        "NegCtrl_Finnish": {
+          "n_unique_forms": 186,
+          "mean_max_sim_to_16_loans": 0.7378,
+          "size_matched_null_mean": 0.5351,
+          "egy_minus_outgroup_z": 13.52
+        },
+        "NegCtrl_Basque": {
+          "n_unique_forms": 237,
+          "mean_max_sim_to_16_loans": 0.7593,
+          "size_matched_null_mean": 0.5461,
+          "egy_minus_outgroup_z": 12.97
+        },
+        "NegCtrl_Japanese": {
+          "n_unique_forms": 240,
+          "mean_max_sim_to_16_loans": 0.7057,
+          "size_matched_null_mean": 0.5147,
+          "egy_minus_outgroup_z": 15.87
+        },
+        "NegCtrl_Swahili": {
+          "n_unique_forms": 261,
+          "mean_max_sim_to_16_loans": 0.7213,
+          "size_matched_null_mean": 0.5083,
+          "egy_minus_outgroup_z": 14.57
+        }
+      },
+      "calibration_passed": true,
+      "per_loan_recovery": [
+        {
+          "meroitic": "pelmos",
+          "norm": "pelmos",
+          "pool_size": 9,
+          "best_score": 0.8552,
+          "global_rank": 11,
+          "global_percentile": 0.9982,
+          "matched_coptic": "ⲗⲉⲙⲏⲏϣⲉ",
+          "matched_egy": "jm.j-rʾ-mšꜥ",
+          "matched_demo": "mr-mšꜥ",
+          "matched_gloss": "overseer of work-gangs (i.e. expedition leader) | Krieger, Champion; warrior, champion"
+        },
+        {
+          "meroitic": "perite",
+          "norm": "perite",
+          "pool_size": 3,
+          "best_score": 0.9043,
+          "global_rank": 11,
+          "global_percentile": 0.9982,
+          "matched_coptic": "ⲣⲏⲧ",
+          "matched_egy": "rwḏ.w",
+          "matched_demo": "rd",
+          "matched_gloss": "agent; inspector | ein Titel (Verwalter, Bevollmächtigter ?); a title (administrator, cont"
+        },
+        {
+          "meroitic": "plsn",
+          "norm": "plsn",
+          "pool_size": 11,
+          "best_score": 1.0,
+          "global_rank": 1,
+          "global_percentile": 0.9998,
+          "matched_coptic": "ⲗⲁϣⲁⲛⲉ",
+          "matched_egy": "jm.j-rʾ-šn.w",
+          "matched_demo": "mr-šn",
+          "matched_gloss": "head of the tax audit | Dorfbeamter; village magistrate or official"
+        },
+        {
+          "meroitic": "ant",
+          "norm": "ant",
+          "pool_size": 8,
+          "best_score": 0.9349,
+          "global_rank": 8,
+          "global_percentile": 0.9987,
+          "matched_coptic": "ϩⲟⲛⲧ",
+          "matched_egy": "ḥm-nṯr",
+          "matched_demo": "ḥm-nṯr",
+          "matched_gloss": "priest | (heidnischer) Priester; (pagan) priest"
+        },
+        {
+          "meroitic": "ssor",
+          "norm": "ssor",
+          "pool_size": 7,
+          "best_score": 0.663,
+          "global_rank": 662,
+          "global_percentile": 0.8915,
+          "matched_coptic": "ⲥⲁϩ",
+          "matched_egy": "zẖꜣ.w",
+          "matched_demo": "sẖ",
+          "matched_gloss": "Writer | Schreiber, Lehrer, Meister; writer, teacher, master"
+        },
+        {
+          "meroitic": "xrpxe",
+          "norm": "xrpxe",
+          "pool_size": 6,
+          "best_score": 0.7719,
+          "global_rank": 4,
+          "global_percentile": 0.9993,
+          "matched_coptic": "ϣⲱⲣⲡ",
+          "matched_egy": "ḫrp",
+          "matched_demo": "ḫrp",
+          "matched_gloss": "to govern; to control; to administer | früh sein; be early"
+        },
+        {
+          "meroitic": "nbr",
+          "norm": "nbr",
+          "pool_size": 2,
+          "best_score": 0.75,
+          "global_rank": 38,
+          "global_percentile": 0.9938,
+          "matched_coptic": "ⲛⲟⲩⲃ",
+          "matched_egy": "nbw",
+          "matched_demo": "nb",
+          "matched_gloss": "gold | Gold; gold"
+        },
+        {
+          "meroitic": "wos",
+          "norm": "wos",
+          "pool_size": 2,
+          "best_score": 0.6841,
+          "global_rank": 121,
+          "global_percentile": 0.9802,
+          "matched_coptic": "ⲏⲥⲉ",
+          "matched_egy": "Ꜣs.t",
+          "matched_demo": "Ꜣs.t",
+          "matched_gloss": "Isis | die Göttin Isis; the goddess Isis"
+        },
+        {
+          "meroitic": "asori",
+          "norm": "asori",
+          "pool_size": 6,
+          "best_score": 0.7784,
+          "global_rank": 53,
+          "global_percentile": 0.9913,
+          "matched_coptic": "ⲟⲩⲥⲓⲣⲉ",
+          "matched_egy": "Wsjr",
+          "matched_demo": "Wsı ͗r",
+          "matched_gloss": "Osiris | Osiris; Osiris"
+        },
+        {
+          "meroitic": "amni",
+          "norm": "amni",
+          "pool_size": 3,
+          "best_score": 0.9138,
+          "global_rank": 5,
+          "global_percentile": 0.9992,
+          "matched_coptic": "ⲁⲙⲟⲩⲛ",
+          "matched_egy": "Jmn",
+          "matched_demo": "I ͗mn",
+          "matched_gloss": "Amun | der Gott Amun; the god Amun"
+        },
+        {
+          "meroitic": "tewiseti",
+          "norm": "tewiseti",
+          "pool_size": 14,
+          "best_score": 0.7583,
+          "global_rank": 20,
+          "global_percentile": 0.9967,
+          "matched_coptic": "ⲟⲩⲱϣⲧ",
+          "matched_egy": "wšd",
+          "matched_demo": "wšd(e)",
+          "matched_gloss": "to address (someone); to question; to greet | verehren, begrüßen, küssen; worship, greet, "
+        },
+        {
+          "meroitic": "pesto",
+          "norm": "pesto",
+          "pool_size": 10,
+          "best_score": 0.88,
+          "global_rank": 41,
+          "global_percentile": 0.9933,
+          "matched_coptic": "ⲥⲓⲧ",
+          "matched_egy": "zꜣ-tꜣ",
+          "matched_demo": "sjt",
+          "matched_gloss": "son of the earth (i.e. snake) | Basilisk; basilisk"
+        },
+        {
+          "meroitic": "apote",
+          "norm": "apote",
+          "pool_size": 15,
+          "best_score": 0.9237,
+          "global_rank": 2,
+          "global_percentile": 0.9997,
+          "matched_coptic": "ⲟⲩⲱⲧⲉ",
+          "matched_egy": "wḏꜥ",
+          "matched_demo": "wd",
+          "matched_gloss": "to separate; to judge; to appoint | senden, ausgesondert, ausgewählt (qual.); send, separa"
+        },
+        {
+          "meroitic": "pHome",
+          "norm": "pHome",
+          "pool_size": 14,
+          "best_score": 0.8419,
+          "global_rank": 38,
+          "global_percentile": 0.9938,
+          "matched_coptic": "ⲁϩⲱⲙ",
+          "matched_egy": "ꜥẖm",
+          "matched_demo": "ꜥẖm",
+          "matched_gloss": "falcon; eagle | Adler, Geier; eagle, vulture"
+        },
+        {
+          "meroitic": "at",
+          "norm": "at",
+          "pool_size": 16,
+          "best_score": 0.7324,
+          "global_rank": 98,
+          "global_percentile": 0.9839,
+          "matched_coptic": "ⲟⲟⲩϣ",
+          "matched_egy": "jwšš",
+          "matched_demo": "ꜥwš",
+          "matched_gloss": "[mash (med.)]; [dough (med.)] | Brei, Grütze; gruel (of bread or lentils)"
+        },
+        {
+          "meroitic": "mt",
+          "norm": "mt",
+          "pool_size": 9,
+          "best_score": 0.8361,
+          "global_rank": 38,
+          "global_percentile": 0.9938,
+          "matched_coptic": "ⲙⲁⲁⲩ",
+          "matched_egy": "mw.t",
+          "matched_demo": "mw.t",
+          "matched_gloss": "mother | Mutter; mother"
+        }
+      ]
+    },
+    "Channel_B_Proto_NES_Nubian": {
+      "channel": "B_Proto_NES_and_Nubian",
+      "data_hygiene_fix": "Purged Chadic BIRGIT (birg1239) and Cariban TAMANAKU (tama1338) from Track 1 cache; restored genuine OLD_NUBIAN, PROTO_NUBIAN, BIRKED, MEIDOB, KENZI, TAMA, MARARIT, ASSANGORI, AMA_AFRICA (1,183 verified NES forms).",
+      "n_gold_concepts_tested": 17,
+      "gold_concepts": [
+        [
+          "ato",
+          "WATER"
+        ],
+        [
+          "abr",
+          "MAN"
+        ],
+        [
+          "kdi",
+          "WOMAN"
+        ],
+        [
+          "asr",
+          "FLESH"
+        ],
+        [
+          "ked",
+          "KILL"
+        ],
+        [
+          "l",
+          "GIVE"
+        ],
+        [
+          "lH",
+          "BIG"
+        ],
+        [
+          "mlo",
+          "GOOD"
+        ],
+        [
+          "sxi",
+          "SMALL"
+        ],
+        [
+          "wle",
+          "DOG"
+        ],
+        [
+          "st",
+          "FOOT"
+        ],
+        [
+          "tbo",
+          "TWO"
+        ],
+        [
+          "mHe",
+          "MANY"
+        ],
+        [
+          "ms",
+          "SUN"
+        ],
+        [
+          "xre",
+          "EAT"
+        ],
+        [
+          "adb",
+          "EARTH (SOIL)"
+        ],
+        [
+          "qo",
+          "THIS"
+        ]
+      ],
+      "nes_best_z": 1.98,
+      "negctrl_max_z": 0.74,
+      "calibration_passed": false,
+      "group_benchmarks": {
+        "NES_ALL_4_BRANCHES": {
+          "n_concepts": 17,
+          "real_max_sim": 0.6104,
+          "null_max_mean": 0.5579,
+          "z_max": 1.98,
+          "p_max": 0.026987,
+          "real_mean_sim": 0.4017,
+          "null_mean_mean": 0.3762,
+          "z_mean": 1.51,
+          "p_mean": 0.065967,
+          "loo_z_min": 1.32,
+          "loo_z_median": 2.02,
+          "matches": [
+            {
+              "meroitic": "ato",
+              "concept": "WATER",
+              "best_form": "oto",
+              "best_sim": 0.9086,
+              "mean_sim": 0.5724
+            },
+            {
+              "meroitic": "abr",
+              "concept": "MAN",
+              "best_form": "agwor",
+              "best_sim": 0.6453,
+              "mean_sim": 0.4035
+            },
+            {
+              "meroitic": "kdi",
+              "concept": "WOMAN",
+              "best_form": "kiri",
+              "best_sim": 0.8585,
+              "mean_sim": 0.464
+            },
+            {
+              "meroitic": "asr",
+              "concept": "FLESH",
+              "best_form": "kusu",
+              "best_sim": 0.3574,
+              "mean_sim": 0.3046
+            },
+            {
+              "meroitic": "ked",
+              "concept": "KILL",
+              "best_form": "kino",
+              "best_sim": 0.6879,
+              "mean_sim": 0.3925
+            },
+            {
+              "meroitic": "l",
+              "concept": "GIVE",
+              "best_form": "tir",
+              "best_sim": 0.4553,
+              "mean_sim": 0.3263
+            },
+            {
+              "meroitic": "lH",
+              "concept": "BIG",
+              "best_form": "dut",
+              "best_sim": 0.495,
+              "mean_sim": 0.4377
+            },
+            {
+              "meroitic": "mlo",
+              "concept": "GOOD",
+              "best_form": "weli",
+              "best_sim": 0.7002,
+              "mean_sim": 0.3892
+            },
+            {
+              "meroitic": "sxi",
+              "concept": "SMALL",
+              "best_form": "Sin",
+              "best_sim": 0.4411,
+              "mean_sim": 0.3759
+            },
+            {
+              "meroitic": "wle",
+              "concept": "DOG",
+              "best_form": "wul",
+              "best_sim": 0.771,
+              "mean_sim": 0.6362
+            },
+            {
+              "meroitic": "st",
+              "concept": "FOOT",
+              "best_form": "os",
+              "best_sim": 0.5011,
+              "mean_sim": 0.3835
+            },
+            {
+              "meroitic": "tbo",
+              "concept": "TWO",
+              "best_form": "eddi",
+              "best_sim": 0.5828,
+              "mean_sim": 0.3145
+            },
+            {
+              "meroitic": "mHe",
+              "concept": "MANY",
+              "best_form": "musak",
+              "best_sim": 0.5293,
+              "mean_sim": 0.3209
+            },
+            {
+              "meroitic": "ms",
+              "concept": "SUN",
+              "best_form": "maSa",
+              "best_sim": 0.7878,
+              "mean_sim": 0.404
+            },
+            {
+              "meroitic": "xre",
+              "concept": "EAT",
+              "best_form": "kelo",
+              "best_sim": 0.7087,
+              "mean_sim": 0.4721
+            },
+            {
+              "meroitic": "adb",
+              "concept": "EARTH (SOIL)",
+              "best_form": "log",
+              "best_sim": 0.5367,
+              "mean_sim": 0.3768
+            },
+            {
+              "meroitic": "qo",
+              "concept": "THIS",
+              "best_form": "no",
+              "best_sim": 0.41,
+              "mean_sim": 0.2555
+            }
+          ]
+        },
+        "NES_Nubian": {
+          "n_concepts": 17,
+          "real_max_sim": 0.4703,
+          "null_max_mean": 0.4344,
+          "z_max": 1.23,
+          "p_max": 0.113443,
+          "real_mean_sim": 0.4118,
+          "null_mean_mean": 0.3847,
+          "z_mean": 1.01,
+          "p_mean": 0.161419,
+          "loo_z_min": 0.69,
+          "loo_z_median": 1.33,
+          "matches": [
+            {
+              "meroitic": "ato",
+              "concept": "WATER",
+              "best_form": "oto",
+              "best_sim": 0.9086,
+              "mean_sim": 0.664
+            },
+            {
+              "meroitic": "abr",
+              "concept": "MAN",
+              "best_form": "ogij",
+              "best_sim": 0.419,
+              "mean_sim": 0.419
+            },
+            {
+              "meroitic": "kdi",
+              "concept": "WOMAN",
+              "best_form": "en",
+              "best_sim": 0.2452,
+              "mean_sim": 0.2452
+            },
+            {
+              "meroitic": "asr",
+              "concept": "FLESH",
+              "best_form": "kusu",
+              "best_sim": 0.3574,
+              "mean_sim": 0.3574
+            },
+            {
+              "meroitic": "ked",
+              "concept": "KILL",
+              "best_form": "be",
+              "best_sim": 0.4156,
+              "mean_sim": 0.4156
+            },
+            {
+              "meroitic": "l",
+              "concept": "GIVE",
+              "best_form": "tir",
+              "best_sim": 0.4553,
+              "mean_sim": 0.4428
+            },
+            {
+              "meroitic": "lH",
+              "concept": "BIG",
+              "best_form": "dul",
+              "best_sim": 0.4629,
+              "mean_sim": 0.4629
+            },
+            {
+              "meroitic": "mlo",
+              "concept": "GOOD",
+              "best_form": "sere",
+              "best_sim": 0.4687,
+              "mean_sim": 0.4687
+            },
+            {
+              "meroitic": "sxi",
+              "concept": "SMALL",
+              "best_form": "kina",
+              "best_sim": 0.3231,
+              "mean_sim": 0.3231
+            },
+            {
+              "meroitic": "wle",
+              "concept": "DOG",
+              "best_form": "wel",
+              "best_sim": 0.771,
+              "mean_sim": 0.6661
+            },
+            {
+              "meroitic": "st",
+              "concept": "FOOT",
+              "best_form": "os",
+              "best_sim": 0.5011,
+              "mean_sim": 0.5011
+            },
+            {
+              "meroitic": "tbo",
+              "concept": "TWO",
+              "best_form": "eddi",
+              "best_sim": 0.5828,
+              "mean_sim": 0.2969
+            },
+            {
+              "meroitic": "mHe",
+              "concept": "MANY",
+              "best_form": "degri",
+              "best_sim": 0.3086,
+              "mean_sim": 0.3086
+            },
+            {
+              "meroitic": "ms",
+              "concept": "SUN",
+              "best_form": "maSa",
+              "best_sim": 0.7878,
+              "mean_sim": 0.4403
+            },
+            {
+              "meroitic": "xre",
+              "concept": "EAT",
+              "best_form": "kal",
+              "best_sim": 0.6768,
+              "mean_sim": 0.6768
+            },
+            {
+              "meroitic": "adb",
+              "concept": "EARTH (SOIL)",
+              "best_form": "gu",
+              "best_sim": 0.2315,
+              "mean_sim": 0.2315
+            },
+            {
+              "meroitic": "qo",
+              "concept": "THIS",
+              "best_form": "in",
+              "best_sim": 0.0796,
+              "mean_sim": 0.0796
+            }
+          ]
+        },
+        "NES_Nile_Nubian_Core": {
+          "n_concepts": 17,
+          "real_max_sim": 0.459,
+          "null_max_mean": 0.4052,
+          "z_max": 1.7,
+          "p_max": 0.047476,
+          "real_mean_sim": 0.4137,
+          "null_mean_mean": 0.3767,
+          "z_mean": 1.29,
+          "p_mean": 0.105447,
+          "loo_z_min": 1.19,
+          "loo_z_median": 1.86,
+          "matches": [
+            {
+              "meroitic": "ato",
+              "concept": "WATER",
+              "best_form": "etu",
+              "best_sim": 0.8172,
+              "mean_sim": 0.5508
+            },
+            {
+              "meroitic": "abr",
+              "concept": "MAN",
+              "best_form": "ogij",
+              "best_sim": 0.419,
+              "mean_sim": 0.419
+            },
+            {
+              "meroitic": "kdi",
+              "concept": "WOMAN",
+              "best_form": "en",
+              "best_sim": 0.2452,
+              "mean_sim": 0.2452
+            },
+            {
+              "meroitic": "asr",
+              "concept": "FLESH",
+              "best_form": "kusu",
+              "best_sim": 0.3574,
+              "mean_sim": 0.3574
+            },
+            {
+              "meroitic": "ked",
+              "concept": "KILL",
+              "best_form": "be",
+              "best_sim": 0.4156,
+              "mean_sim": 0.4156
+            },
+            {
+              "meroitic": "l",
+              "concept": "GIVE",
+              "best_form": "tir",
+              "best_sim": 0.4553,
+              "mean_sim": 0.4428
+            },
+            {
+              "meroitic": "lH",
+              "concept": "BIG",
+              "best_form": "dul",
+              "best_sim": 0.4629,
+              "mean_sim": 0.4629
+            },
+            {
+              "meroitic": "mlo",
+              "concept": "GOOD",
+              "best_form": "sere",
+              "best_sim": 0.4687,
+              "mean_sim": 0.4687
+            },
+            {
+              "meroitic": "sxi",
+              "concept": "SMALL",
+              "best_form": "kina",
+              "best_sim": 0.3231,
+              "mean_sim": 0.3231
+            },
+            {
+              "meroitic": "wle",
+              "concept": "DOG",
+              "best_form": "wel",
+              "best_sim": 0.771,
+              "mean_sim": 0.616
+            },
+            {
+              "meroitic": "st",
+              "concept": "FOOT",
+              "best_form": "os",
+              "best_sim": 0.5011,
+              "mean_sim": 0.5011
+            },
+            {
+              "meroitic": "tbo",
+              "concept": "TWO",
+              "best_form": "uwo",
+              "best_sim": 0.4821,
+              "mean_sim": 0.251
+            },
+            {
+              "meroitic": "mHe",
+              "concept": "MANY",
+              "best_form": "degri",
+              "best_sim": 0.3086,
+              "mean_sim": 0.3086
+            },
+            {
+              "meroitic": "ms",
+              "concept": "SUN",
+              "best_form": "maSa",
+              "best_sim": 0.7878,
+              "mean_sim": 0.6835
+            },
+            {
+              "meroitic": "xre",
+              "concept": "EAT",
+              "best_form": "kal",
+              "best_sim": 0.6768,
+              "mean_sim": 0.6768
+            },
+            {
+              "meroitic": "adb",
+              "concept": "EARTH (SOIL)",
+              "best_form": "gu",
+              "best_sim": 0.2315,
+              "mean_sim": 0.2315
+            },
+            {
+              "meroitic": "qo",
+              "concept": "THIS",
+              "best_form": "in",
+              "best_sim": 0.0796,
+              "mean_sim": 0.0796
+            }
+          ]
+        },
+        "NES_Nara": {
+          "n_concepts": 17,
+          "real_max_sim": 0.3977,
+          "null_max_mean": 0.3784,
+          "z_max": 0.61,
+          "p_max": 0.25987,
+          "real_mean_sim": 0.3977,
+          "null_mean_mean": 0.3784,
+          "z_mean": 0.61,
+          "p_mean": 0.25987,
+          "loo_z_min": 0.24,
+          "loo_z_median": 0.67,
+          "matches": [
+            {
+              "meroitic": "ato",
+              "concept": "WATER",
+              "best_form": "mba",
+              "best_sim": 0.281,
+              "mean_sim": 0.281
+            },
+            {
+              "meroitic": "abr",
+              "concept": "MAN",
+              "best_form": "ku",
+              "best_sim": 0.2073,
+              "mean_sim": 0.2073
+            },
+            {
+              "meroitic": "kdi",
+              "concept": "WOMAN",
+              "best_form": "anen",
+              "best_sim": 0.2674,
+              "mean_sim": 0.2674
+            },
+            {
+              "meroitic": "asr",
+              "concept": "FLESH",
+              "best_form": "noti",
+              "best_sim": 0.3062,
+              "mean_sim": 0.3062
+            },
+            {
+              "meroitic": "ked",
+              "concept": "KILL",
+              "best_form": "si",
+              "best_sim": 0.3196,
+              "mean_sim": 0.3196
+            },
+            {
+              "meroitic": "l",
+              "concept": "GIVE",
+              "best_form": "ni",
+              "best_sim": 0.427,
+              "mean_sim": 0.427
+            },
+            {
+              "meroitic": "lH",
+              "concept": "BIG",
+              "best_form": "dub",
+              "best_sim": 0.4733,
+              "mean_sim": 0.4733
+            },
+            {
+              "meroitic": "mlo",
+              "concept": "GOOD",
+              "best_form": "hagi",
+              "best_sim": 0.1073,
+              "mean_sim": 0.1073
+            },
+            {
+              "meroitic": "sxi",
+              "concept": "SMALL",
+              "best_form": "Sin",
+              "best_sim": 0.4411,
+              "mean_sim": 0.4411
+            },
+            {
+              "meroitic": "wle",
+              "concept": "DOG",
+              "best_form": "wes",
+              "best_sim": 0.5533,
+              "mean_sim": 0.5533
+            },
+            {
+              "meroitic": "st",
+              "concept": "FOOT",
+              "best_form": "Sokna",
+              "best_sim": 0.4733,
+              "mean_sim": 0.4733
+            },
+            {
+              "meroitic": "tbo",
+              "concept": "TWO",
+              "best_form": "eriga",
+              "best_sim": 0.433,
+              "mean_sim": 0.433
+            },
+            {
+              "meroitic": "mHe",
+              "concept": "MANY",
+              "best_form": "musak",
+              "best_sim": 0.5293,
+              "mean_sim": 0.5293
+            },
+            {
+              "meroitic": "ms",
+              "concept": "SUN",
+              "best_form": "kos",
+              "best_sim": 0.5477,
+              "mean_sim": 0.5477
+            },
+            {
+              "meroitic": "xre",
+              "concept": "EAT",
+              "best_form": "kelo",
+              "best_sim": 0.7087,
+              "mean_sim": 0.7087
+            },
+            {
+              "meroitic": "adb",
+              "concept": "EARTH (SOIL)",
+              "best_form": "log",
+              "best_sim": 0.5367,
+              "mean_sim": 0.5367
+            },
+            {
+              "meroitic": "qo",
+              "concept": "THIS",
+              "best_form": "yi",
+              "best_sim": 0.1494,
+              "mean_sim": 0.1494
+            }
+          ]
+        },
+        "NES_Taman": {
+          "n_concepts": 17,
+          "real_max_sim": 0.3843,
+          "null_max_mean": 0.371,
+          "z_max": 0.42,
+          "p_max": 0.335832,
+          "real_mean_sim": 0.3504,
+          "null_mean_mean": 0.344,
+          "z_mean": 0.21,
+          "p_mean": 0.411294,
+          "loo_z_min": 0.07,
+          "loo_z_median": 0.35,
+          "matches": [
+            {
+              "meroitic": "ato",
+              "concept": "WATER",
+              "best_form": "kal",
+              "best_sim": 0.3287,
+              "mean_sim": 0.2835
+            },
+            {
+              "meroitic": "abr",
+              "concept": "MAN",
+              "best_form": "ma",
+              "best_sim": 0.3635,
+              "mean_sim": 0.3635
+            },
+            {
+              "meroitic": "kdi",
+              "concept": "WOMAN",
+              "best_form": "i",
+              "best_sim": 0.1981,
+              "mean_sim": 0.1981
+            },
+            {
+              "meroitic": "asr",
+              "concept": "FLESH",
+              "best_form": "iya",
+              "best_sim": 0.2351,
+              "mean_sim": 0.2351
+            },
+            {
+              "meroitic": "ked",
+              "concept": "KILL",
+              "best_form": "kino",
+              "best_sim": 0.6879,
+              "mean_sim": 0.4968
+            },
+            {
+              "meroitic": "l",
+              "concept": "GIVE",
+              "best_form": "sek",
+              "best_sim": 0.3089,
+              "mean_sim": 0.3089
+            },
+            {
+              "meroitic": "lH",
+              "concept": "BIG",
+              "best_form": "dut",
+              "best_sim": 0.495,
+              "mean_sim": 0.495
+            },
+            {
+              "meroitic": "mlo",
+              "concept": "GOOD",
+              "best_form": "weli",
+              "best_sim": 0.7002,
+              "mean_sim": 0.5044
+            },
+            {
+              "meroitic": "sxi",
+              "concept": "SMALL",
+              "best_form": "ili",
+              "best_sim": 0.381,
+              "mean_sim": 0.381
+            },
+            {
+              "meroitic": "wle",
+              "concept": "DOG",
+              "best_form": "wuSi",
+              "best_sim": 0.5474,
+              "mean_sim": 0.5154
+            },
+            {
+              "meroitic": "st",
+              "concept": "FOOT",
+              "best_form": "mar",
+              "best_sim": 0.3101,
+              "mean_sim": 0.3101
+            },
+            {
+              "meroitic": "tbo",
+              "concept": "TWO",
+              "best_form": "wari",
+              "best_sim": 0.1914,
+              "mean_sim": 0.1914
+            },
+            {
+              "meroitic": "mHe",
+              "concept": "MANY",
+              "best_form": "teriNga",
+              "best_sim": 0.3224,
+              "mean_sim": 0.3224
+            },
+            {
+              "meroitic": "ms",
+              "concept": "SUN",
+              "best_form": "arir",
+              "best_sim": 0.3273,
+              "mean_sim": 0.2457
+            },
+            {
+              "meroitic": "xre",
+              "concept": "EAT",
+              "best_form": "Nan",
+              "best_sim": 0.3026,
+              "mean_sim": 0.3026
+            },
+            {
+              "meroitic": "adb",
+              "concept": "EARTH (SOIL)",
+              "best_form": "eri",
+              "best_sim": 0.4513,
+              "mean_sim": 0.4201
+            },
+            {
+              "meroitic": "qo",
+              "concept": "THIS",
+              "best_form": "iNg",
+              "best_sim": 0.3831,
+              "mean_sim": 0.3831
+            }
+          ]
+        },
+        "NES_Nyima": {
+          "n_concepts": 17,
+          "real_max_sim": 0.4476,
+          "null_max_mean": 0.434,
+          "z_max": 0.47,
+          "p_max": 0.311844,
+          "real_mean_sim": 0.3923,
+          "null_mean_mean": 0.3846,
+          "z_mean": 0.3,
+          "p_mean": 0.364318,
+          "loo_z_min": -0.05,
+          "loo_z_median": 0.47,
+          "matches": [
+            {
+              "meroitic": "ato",
+              "concept": "WATER",
+              "best_form": "boN",
+              "best_sim": 0.3418,
+              "mean_sim": 0.3418
+            },
+            {
+              "meroitic": "abr",
+              "concept": "MAN",
+              "best_form": "agwor",
+              "best_sim": 0.6453,
+              "mean_sim": 0.4587
+            },
+            {
+              "meroitic": "kdi",
+              "concept": "WOMAN",
+              "best_form": "kiri",
+              "best_sim": 0.8585,
+              "mean_sim": 0.8047
+            },
+            {
+              "meroitic": "asr",
+              "concept": "FLESH",
+              "best_form": "kwun",
+              "best_sim": 0.312,
+              "mean_sim": 0.312
+            },
+            {
+              "meroitic": "ked",
+              "concept": "KILL",
+              "best_form": "ni",
+              "best_sim": 0.2335,
+              "mean_sim": 0.2335
+            },
+            {
+              "meroitic": "l",
+              "concept": "GIVE",
+              "best_form": "teg",
+              "best_sim": 0.2506,
+              "mean_sim": 0.221
+            },
+            {
+              "meroitic": "lH",
+              "concept": "BIG",
+              "best_form": "dubo",
+              "best_sim": 0.4307,
+              "mean_sim": 0.3786
+            },
+            {
+              "meroitic": "mlo",
+              "concept": "GOOD",
+              "best_form": "keru",
+              "best_sim": 0.4913,
+              "mean_sim": 0.375
+            },
+            {
+              "meroitic": "sxi",
+              "concept": "SMALL",
+              "best_form": "kica",
+              "best_sim": 0.4126,
+              "mean_sim": 0.3671
+            },
+            {
+              "meroitic": "wle",
+              "concept": "DOG",
+              "best_form": "wul",
+              "best_sim": 0.771,
+              "mean_sim": 0.6846
+            },
+            {
+              "meroitic": "st",
+              "concept": "FOOT",
+              "best_form": "kire",
+              "best_sim": 0.3734,
+              "mean_sim": 0.3164
+            },
+            {
+              "meroitic": "tbo",
+              "concept": "TWO",
+              "best_form": "armba",
+              "best_sim": 0.5132,
+              "mean_sim": 0.484
+            },
+            {
+              "meroitic": "mHe",
+              "concept": "MANY",
+              "best_form": "dila",
+              "best_sim": 0.24,
+              "mean_sim": 0.222
+            },
+            {
+              "meroitic": "ms",
+              "concept": "SUN",
+              "best_form": "niji",
+              "best_sim": 0.458,
+              "mean_sim": 0.352
+            },
+            {
+              "meroitic": "xre",
+              "concept": "EAT",
+              "best_form": "tulo",
+              "best_sim": 0.5075,
+              "mean_sim": 0.3815
+            },
+            {
+              "meroitic": "adb",
+              "concept": "EARTH (SOIL)",
+              "best_form": "kwoya",
+              "best_sim": 0.3596,
+              "mean_sim": 0.3262
+            },
+            {
+              "meroitic": "qo",
+              "concept": "THIS",
+              "best_form": "no",
+              "best_sim": 0.41,
+              "mean_sim": 0.41
+            }
+          ]
+        },
+        "Contact_Beja": {
+          "n_concepts": 11,
+          "real_max_sim": 0.3943,
+          "null_max_mean": 0.4261,
+          "z_max": -0.87,
+          "p_max": 0.797101,
+          "real_mean_sim": 0.3427,
+          "null_mean_mean": 0.3806,
+          "z_mean": -1.13,
+          "p_mean": 0.871064,
+          "loo_z_min": -1.29,
+          "loo_z_median": -0.81,
+          "matches": [
+            {
+              "meroitic": "ato",
+              "concept": "WATER",
+              "best_form": "yam",
+              "best_sim": 0.2377,
+              "mean_sim": 0.2377
+            },
+            {
+              "meroitic": "kdi",
+              "concept": "WOMAN",
+              "best_form": "amna",
+              "best_sim": 0.3577,
+              "mean_sim": 0.3577
+            },
+            {
+              "meroitic": "ked",
+              "concept": "KILL",
+              "best_form": "dir",
+              "best_sim": 0.6597,
+              "mean_sim": 0.6597
+            },
+            {
+              "meroitic": "l",
+              "concept": "GIVE",
+              "best_form": "nun",
+              "best_sim": 0.2761,
+              "mean_sim": 0.1759
+            },
+            {
+              "meroitic": "mlo",
+              "concept": "GOOD",
+              "best_form": "dai",
+              "best_sim": 0.4178,
+              "mean_sim": 0.3081
+            },
+            {
+              "meroitic": "sxi",
+              "concept": "SMALL",
+              "best_form": "dis",
+              "best_sim": 0.4561,
+              "mean_sim": 0.4128
+            },
+            {
+              "meroitic": "wle",
+              "concept": "DOG",
+              "best_form": "oyas",
+              "best_sim": 0.3443,
+              "mean_sim": 0.3167
+            },
+            {
+              "meroitic": "st",
+              "concept": "FOOT",
+              "best_form": "lagad",
+              "best_sim": 0.4692,
+              "mean_sim": 0.4692
+            },
+            {
+              "meroitic": "tbo",
+              "concept": "TWO",
+              "best_form": "malob",
+              "best_sim": 0.4238,
+              "mean_sim": 0.3327
+            },
+            {
+              "meroitic": "ms",
+              "concept": "SUN",
+              "best_form": "yint",
+              "best_sim": 0.5147,
+              "mean_sim": 0.3191
+            },
+            {
+              "meroitic": "xre",
+              "concept": "EAT",
+              "best_form": "tam",
+              "best_sim": 0.1805,
+              "mean_sim": 0.1805
+            }
+          ]
+        },
+        "Contact_Greek": {
+          "n_concepts": 16,
+          "real_max_sim": 0.4374,
+          "null_max_mean": 0.4274,
+          "z_max": 0.43,
+          "p_max": 0.334333,
+          "real_mean_sim": 0.4217,
+          "null_mean_mean": 0.4121,
+          "z_mean": 0.43,
+          "p_mean": 0.334333,
+          "loo_z_min": 0.01,
+          "loo_z_median": 0.36,
+          "matches": [
+            {
+              "meroitic": "ato",
+              "concept": "WATER",
+              "best_form": "hidor",
+              "best_sim": 0.4873,
+              "mean_sim": 0.4543
+            },
+            {
+              "meroitic": "abr",
+              "concept": "MAN",
+              "best_form": "andras",
+              "best_sim": 0.4837,
+              "mean_sim": 0.4837
+            },
+            {
+              "meroitic": "kdi",
+              "concept": "WOMAN",
+              "best_form": "Sineka",
+              "best_sim": 0.399,
+              "mean_sim": 0.399
+            },
+            {
+              "meroitic": "asr",
+              "concept": "FLESH",
+              "best_form": "kreas",
+              "best_sim": 0.4131,
+              "mean_sim": 0.4131
+            },
+            {
+              "meroitic": "ked",
+              "concept": "KILL",
+              "best_form": "skotono",
+              "best_sim": 0.4863,
+              "mean_sim": 0.4228
+            },
+            {
+              "meroitic": "l",
+              "concept": "GIVE",
+              "best_form": "dino",
+              "best_sim": 0.3855,
+              "mean_sim": 0.3855
+            },
+            {
+              "meroitic": "lH",
+              "concept": "BIG",
+              "best_form": "mexalos",
+              "best_sim": 0.3499,
+              "mean_sim": 0.3499
+            },
+            {
+              "meroitic": "mlo",
+              "concept": "GOOD",
+              "best_form": "kalos",
+              "best_sim": 0.4805,
+              "mean_sim": 0.4805
+            },
+            {
+              "meroitic": "sxi",
+              "concept": "SMALL",
+              "best_form": "mikros",
+              "best_sim": 0.2848,
+              "mean_sim": 0.2848
+            },
+            {
+              "meroitic": "wle",
+              "concept": "DOG",
+              "best_form": "stili",
+              "best_sim": 0.4081,
+              "mean_sim": 0.3331
+            },
+            {
+              "meroitic": "st",
+              "concept": "FOOT",
+              "best_form": "podi",
+              "best_sim": 0.5382,
+              "mean_sim": 0.5382
+            },
+            {
+              "meroitic": "tbo",
+              "concept": "TWO",
+              "best_form": "dyo",
+              "best_sim": 0.585,
+              "mean_sim": 0.5578
+            },
+            {
+              "meroitic": "ms",
+              "concept": "SUN",
+              "best_form": "ilos",
+              "best_sim": 0.4984,
+              "mean_sim": 0.4459
+            },
+            {
+              "meroitic": "xre",
+              "concept": "EAT",
+              "best_form": "tro",
+              "best_sim": 0.6159,
+              "mean_sim": 0.6159
+            },
+            {
+              "meroitic": "adb",
+              "concept": "EARTH (SOIL)",
+              "best_form": "Si",
+              "best_sim": 0.2418,
+              "mean_sim": 0.2418
+            },
+            {
+              "meroitic": "qo",
+              "concept": "THIS",
+              "best_form": "avto",
+              "best_sim": 0.3403,
+              "mean_sim": 0.3403
+            }
+          ]
+        },
+        "Contact_Egyptian_Coptic": {
+          "n_concepts": 4,
+          "error": "too_few_concepts"
+        },
+        "NegCtrl_Finnish": {
+          "n_concepts": 17,
+          "real_max_sim": 0.3704,
+          "null_max_mean": 0.3932,
+          "z_max": -0.75,
+          "p_max": 0.765617,
+          "real_mean_sim": 0.358,
+          "null_mean_mean": 0.3719,
+          "z_mean": -0.48,
+          "p_mean": 0.671164,
+          "loo_z_min": -1.21,
+          "loo_z_median": -0.78,
+          "matches": [
+            {
+              "meroitic": "ato",
+              "concept": "WATER",
+              "best_form": "wesi",
+              "best_sim": 0.5053,
+              "mean_sim": 0.4755
+            },
+            {
+              "meroitic": "abr",
+              "concept": "MAN",
+              "best_form": "mies",
+              "best_sim": 0.504,
+              "mean_sim": 0.504
+            },
+            {
+              "meroitic": "kdi",
+              "concept": "WOMAN",
+              "best_form": "noinen",
+              "best_sim": 0.2821,
+              "mean_sim": 0.2821
+            },
+            {
+              "meroitic": "asr",
+              "concept": "FLESH",
+              "best_form": "liho",
+              "best_sim": 0.2198,
+              "mean_sim": 0.2198
+            },
+            {
+              "meroitic": "ked",
+              "concept": "KILL",
+              "best_form": "tappa",
+              "best_sim": 0.3813,
+              "mean_sim": 0.3724
+            },
+            {
+              "meroitic": "l",
+              "concept": "GIVE",
+              "best_form": "onto",
+              "best_sim": 0.2473,
+              "mean_sim": 0.2473
+            },
+            {
+              "meroitic": "lH",
+              "concept": "BIG",
+              "best_form": "suri",
+              "best_sim": 0.3273,
+              "mean_sim": 0.2775
+            },
+            {
+              "meroitic": "mlo",
+              "concept": "GOOD",
+              "best_form": "hiwe",
+              "best_sim": 0.2186,
+              "mean_sim": 0.1862
+            },
+            {
+              "meroitic": "sxi",
+              "concept": "SMALL",
+              "best_form": "pieni",
+              "best_sim": 0.3552,
+              "mean_sim": 0.3552
+            },
+            {
+              "meroitic": "wle",
+              "concept": "DOG",
+              "best_form": "koira",
+              "best_sim": 0.4863,
+              "mean_sim": 0.4754
+            },
+            {
+              "meroitic": "st",
+              "concept": "FOOT",
+              "best_form": "yolko",
+              "best_sim": 0.3994,
+              "mean_sim": 0.3818
+            },
+            {
+              "meroitic": "tbo",
+              "concept": "TWO",
+              "best_form": "koksi",
+              "best_sim": 0.3456,
+              "mean_sim": 0.3456
+            },
+            {
+              "meroitic": "mHe",
+              "concept": "MANY",
+              "best_form": "moni",
+              "best_sim": 0.5467,
+              "mean_sim": 0.5467
+            },
+            {
+              "meroitic": "ms",
+              "concept": "SUN",
+              "best_form": "owriNko",
+              "best_sim": 0.297,
+              "mean_sim": 0.2877
+            },
+            {
+              "meroitic": "xre",
+              "concept": "EAT",
+              "best_form": "siede",
+              "best_sim": 0.5825,
+              "mean_sim": 0.5664
+            },
+            {
+              "meroitic": "adb",
+              "concept": "EARTH (SOIL)",
+              "best_form": "mo",
+              "best_sim": 0.3517,
+              "mean_sim": 0.3164
+            },
+            {
+              "meroitic": "qo",
+              "concept": "THIS",
+              "best_form": "teme",
+              "best_sim": 0.2459,
+              "mean_sim": 0.2459
+            }
+          ]
+        },
+        "NegCtrl_Basque": {
+          "n_concepts": 17,
+          "real_max_sim": 0.4433,
+          "null_max_mean": 0.4238,
+          "z_max": 0.74,
+          "p_max": 0.24038,
+          "real_mean_sim": 0.3847,
+          "null_mean_mean": 0.3645,
+          "z_mean": 0.91,
+          "p_mean": 0.190405,
+          "loo_z_min": -0.05,
+          "loo_z_median": 0.82,
+          "matches": [
+            {
+              "meroitic": "ato",
+              "concept": "WATER",
+              "best_form": "ur",
+              "best_sim": 0.3828,
+              "mean_sim": 0.3828
+            },
+            {
+              "meroitic": "abr",
+              "concept": "MAN",
+              "best_form": "gizon",
+              "best_sim": 0.3356,
+              "mean_sim": 0.3068
+            },
+            {
+              "meroitic": "kdi",
+              "concept": "WOMAN",
+              "best_form": "andre",
+              "best_sim": 0.4779,
+              "mean_sim": 0.4357
+            },
+            {
+              "meroitic": "asr",
+              "concept": "FLESH",
+              "best_form": "okela",
+              "best_sim": 0.5327,
+              "mean_sim": 0.4592
+            },
+            {
+              "meroitic": "ked",
+              "concept": "KILL",
+              "best_form": "hil",
+              "best_sim": 0.6138,
+              "mean_sim": 0.3875
+            },
+            {
+              "meroitic": "l",
+              "concept": "GIVE",
+              "best_form": "eman",
+              "best_sim": 0.2473,
+              "mean_sim": 0.1711
+            },
+            {
+              "meroitic": "lH",
+              "concept": "BIG",
+              "best_form": "handi",
+              "best_sim": 0.2683,
+              "mean_sim": 0.2586
+            },
+            {
+              "meroitic": "mlo",
+              "concept": "GOOD",
+              "best_form": "zinco",
+              "best_sim": 0.3643,
+              "mean_sim": 0.292
+            },
+            {
+              "meroitic": "sxi",
+              "concept": "SMALL",
+              "best_form": "ciki",
+              "best_sim": 0.7908,
+              "mean_sim": 0.767
+            },
+            {
+              "meroitic": "wle",
+              "concept": "DOG",
+              "best_form": "zakur",
+              "best_sim": 0.3223,
+              "mean_sim": 0.3223
+            },
+            {
+              "meroitic": "st",
+              "concept": "FOOT",
+              "best_form": "oyn",
+              "best_sim": 0.3888,
+              "mean_sim": 0.3019
+            },
+            {
+              "meroitic": "tbo",
+              "concept": "TWO",
+              "best_form": "bi",
+              "best_sim": 0.5324,
+              "mean_sim": 0.5067
+            },
+            {
+              "meroitic": "mHe",
+              "concept": "MANY",
+              "best_form": "hamaikoco",
+              "best_sim": 0.4528,
+              "mean_sim": 0.4515
+            },
+            {
+              "meroitic": "ms",
+              "concept": "SUN",
+              "best_form": "eguski",
+              "best_sim": 0.3663,
+              "mean_sim": 0.276
+            },
+            {
+              "meroitic": "xre",
+              "concept": "EAT",
+              "best_form": "yanari",
+              "best_sim": 0.4409,
+              "mean_sim": 0.4042
+            },
+            {
+              "meroitic": "adb",
+              "concept": "EARTH (SOIL)",
+              "best_form": "lurbira",
+              "best_sim": 0.4825,
+              "mean_sim": 0.4382
+            },
+            {
+              "meroitic": "qo",
+              "concept": "THIS",
+              "best_form": "hou",
+              "best_sim": 0.5372,
+              "mean_sim": 0.3775
+            }
+          ]
+        },
+        "NegCtrl_Japanese": {
+          "n_concepts": 17,
+          "real_max_sim": 0.4024,
+          "null_max_mean": 0.4199,
+          "z_max": -0.66,
+          "p_max": 0.736132,
+          "real_mean_sim": 0.362,
+          "null_mean_mean": 0.3659,
+          "z_mean": -0.17,
+          "p_mean": 0.541229,
+          "loo_z_min": -0.96,
+          "loo_z_median": -0.55,
+          "matches": [
+            {
+              "meroitic": "ato",
+              "concept": "WATER",
+              "best_form": "mizu",
+              "best_sim": 0.4497,
+              "mean_sim": 0.4251
+            },
+            {
+              "meroitic": "abr",
+              "concept": "MAN",
+              "best_form": "dansei",
+              "best_sim": 0.329,
+              "mean_sim": 0.2985
+            },
+            {
+              "meroitic": "kdi",
+              "concept": "WOMAN",
+              "best_form": "Sosei",
+              "best_sim": 0.6119,
+              "mean_sim": 0.4848
+            },
+            {
+              "meroitic": "asr",
+              "concept": "FLESH",
+              "best_form": "nyiku",
+              "best_sim": 0.2118,
+              "mean_sim": 0.2086
+            },
+            {
+              "meroitic": "ked",
+              "concept": "KILL",
+              "best_form": "karasu",
+              "best_sim": 0.5928,
+              "mean_sim": 0.5845
+            },
+            {
+              "meroitic": "l",
+              "concept": "GIVE",
+              "best_form": "agyeru",
+              "best_sim": 0.316,
+              "mean_sim": 0.2345
+            },
+            {
+              "meroitic": "lH",
+              "concept": "BIG",
+              "best_form": "erai",
+              "best_sim": 0.277,
+              "mean_sim": 0.2326
+            },
+            {
+              "meroitic": "mlo",
+              "concept": "GOOD",
+              "best_form": "yoi",
+              "best_sim": 0.3413,
+              "mean_sim": 0.3413
+            },
+            {
+              "meroitic": "sxi",
+              "concept": "SMALL",
+              "best_form": "cisai",
+              "best_sim": 0.5825,
+              "mean_sim": 0.5825
+            },
+            {
+              "meroitic": "wle",
+              "concept": "DOG",
+              "best_form": "inu",
+              "best_sim": 0.2587,
+              "mean_sim": 0.1601
+            },
+            {
+              "meroitic": "st",
+              "concept": "FOOT",
+              "best_form": "aSi",
+              "best_sim": 0.3846,
+              "mean_sim": 0.3846
+            },
+            {
+              "meroitic": "tbo",
+              "concept": "TWO",
+              "best_form": "hutacu",
+              "best_sim": 0.4743,
+              "mean_sim": 0.3841
+            },
+            {
+              "meroitic": "mHe",
+              "concept": "MANY",
+              "best_form": "tasu",
+              "best_sim": 0.265,
+              "mean_sim": 0.265
+            },
+            {
+              "meroitic": "ms",
+              "concept": "SUN",
+              "best_form": "teNdo",
+              "best_sim": 0.4173,
+              "mean_sim": 0.278
+            },
+            {
+              "meroitic": "xre",
+              "concept": "EAT",
+              "best_form": "taberu",
+              "best_sim": 0.4009,
+              "mean_sim": 0.3691
+            },
+            {
+              "meroitic": "adb",
+              "concept": "EARTH (SOIL)",
+              "best_form": "cikyu",
+              "best_sim": 0.3636,
+              "mean_sim": 0.3565
+            },
+            {
+              "meroitic": "qo",
+              "concept": "THIS",
+              "best_form": "kore",
+              "best_sim": 0.5646,
+              "mean_sim": 0.5646
+            }
+          ]
+        },
+        "NegCtrl_Swahili": {
+          "n_concepts": 17,
+          "real_max_sim": 0.4021,
+          "null_max_mean": 0.3841,
+          "z_max": 0.56,
+          "p_max": 0.283358,
+          "real_mean_sim": 0.3575,
+          "null_mean_mean": 0.333,
+          "z_mean": 0.8,
+          "p_mean": 0.204398,
+          "loo_z_min": 0.2,
+          "loo_z_median": 0.47,
+          "matches": [
+            {
+              "meroitic": "ato",
+              "concept": "WATER",
+              "best_form": "aji",
+              "best_sim": 0.6457,
+              "mean_sim": 0.4371
+            },
+            {
+              "meroitic": "abr",
+              "concept": "MAN",
+              "best_form": "ume",
+              "best_sim": 0.4016,
+              "mean_sim": 0.4016
+            },
+            {
+              "meroitic": "kdi",
+              "concept": "WOMAN",
+              "best_form": "gaSi",
+              "best_sim": 0.7017,
+              "mean_sim": 0.6211
+            },
+            {
+              "meroitic": "asr",
+              "concept": "FLESH",
+              "best_form": "nama",
+              "best_sim": 0.2054,
+              "mean_sim": 0.2054
+            },
+            {
+              "meroitic": "ked",
+              "concept": "KILL",
+              "best_form": "ua",
+              "best_sim": 0.0516,
+              "mean_sim": 0.0516
+            },
+            {
+              "meroitic": "l",
+              "concept": "GIVE",
+              "best_form": "pa",
+              "best_sim": 0.1768,
+              "mean_sim": 0.1768
+            },
+            {
+              "meroitic": "lH",
+              "concept": "BIG",
+              "best_form": "ku",
+              "best_sim": 0.3951,
+              "mean_sim": 0.3951
+            },
+            {
+              "meroitic": "mlo",
+              "concept": "GOOD",
+              "best_form": "ema",
+              "best_sim": 0.5071,
+              "mean_sim": 0.5071
+            },
+            {
+              "meroitic": "sxi",
+              "concept": "SMALL",
+              "best_form": "dogo",
+              "best_sim": 0.5627,
+              "mean_sim": 0.5627
+            },
+            {
+              "meroitic": "wle",
+              "concept": "DOG",
+              "best_form": "ba",
+              "best_sim": 0.4336,
+              "mean_sim": 0.3859
+            },
+            {
+              "meroitic": "st",
+              "concept": "FOOT",
+              "best_form": "gu",
+              "best_sim": 0.2197,
+              "mean_sim": 0.2197
+            },
+            {
+              "meroitic": "tbo",
+              "concept": "TWO",
+              "best_form": "mbili",
+              "best_sim": 0.3976,
+              "mean_sim": 0.2462
+            },
+            {
+              "meroitic": "mHe",
+              "concept": "MANY",
+              "best_form": "iNi",
+              "best_sim": 0.2926,
+              "mean_sim": 0.2658
+            },
+            {
+              "meroitic": "ms",
+              "concept": "SUN",
+              "best_form": "mezibaiba",
+              "best_sim": 0.4265,
+              "mean_sim": 0.2166
+            },
+            {
+              "meroitic": "xre",
+              "concept": "EAT",
+              "best_form": "la",
+              "best_sim": 0.5193,
+              "mean_sim": 0.5193
+            },
+            {
+              "meroitic": "adb",
+              "concept": "EARTH (SOIL)",
+              "best_form": "ardi",
+              "best_sim": 0.6813,
+              "mean_sim": 0.6813
+            },
+            {
+              "meroitic": "qo",
+              "concept": "THIS",
+              "best_form": "ule",
+              "best_sim": 0.2169,
+              "mean_sim": 0.1843
+            }
+          ]
+        }
+      }
+    },
+    "Channel_C_Beja_and_Greek": {
+      "channel": "C_Beja_and_Koine_Greek_Contact",
+      "C1_Koine_Greek": {
+        "n_greek_admin_lemmas": 55,
+        "n_targets_tested": 64,
+        "positive_control_recovery": [
+          {
+            "meroitic": "kisri",
+            "true_greek": "kaisar",
+            "score": 0.8301,
+            "rank_out_of_55": 1,
+            "top_match": "kaisar",
+            "top_score": 0.8301
+          },
+          {
+            "meroitic": "arome",
+            "true_greek": "rhome",
+            "score": 1.0,
+            "rank_out_of_55": 1,
+            "top_match": "rhome",
+            "top_score": 1.0
+          }
+        ],
+        "real_mean_sim_on_unknown_targets": 0.6637,
+        "outgroup_controls_size_matched": {
+          "NegCtrl_Finnish": {
+            "mean_sim": 0.6589,
+            "z_greek_vs_og": 0.52
+          },
+          "NegCtrl_Basque": {
+            "mean_sim": 0.6412,
+            "z_greek_vs_og": 2.61
+          },
+          "NegCtrl_Japanese": {
+            "mean_sim": 0.6388,
+            "z_greek_vs_og": 3.25
+          },
+          "NegCtrl_Swahili": {
+            "mean_sim": 0.6417,
+            "z_greek_vs_og": 3.14
+          }
+        },
+        "beats_all_outgroups_at_4sigma": false,
+        "note": "Positive control recovers kisri=Kaisar (#1/55) and arome=Rhome (#1/55), confirming transducer validity; check outgroup z-scores for unknown-root enrichment!",
+        "top_15_candidates": [
+          {
+            "root": "trtekes",
+            "freq": 4,
+            "n_docs": 3,
+            "kalabsha_freq": 0,
+            "lower_nubia_freq": 4,
+            "greek_lemma": "strategos",
+            "greek_gloss": "general / military governor",
+            "sim": 0.9271,
+            "z_char_shuffle": 3.55,
+            "p_char_shuffle": 0.0033,
+            "examples": [
+              "REM_0129: trtekes [pedemeteleb yetmdelowi trtekes tketoreteleb yetmdelowi]",
+              "REM_0260: trtekes [sleketey terikelebkwi trtekes sxibeHe yetmdelebkwi]"
+            ]
+          },
+          {
+            "root": "simlok",
+            "freq": 2,
+            "n_docs": 1,
+            "kalabsha_freq": 2,
+            "lower_nubia_freq": 2,
+            "greek_lemma": "sitologos",
+            "greek_gloss": "granary official",
+            "sim": 0.7942,
+            "z_char_shuffle": 2.39,
+            "p_char_shuffle": 0.0166,
+            "examples": [
+              "REM_0094: simlok [nxbres bqobx simlok dik pilqoyte]",
+              "REM_0094: simlok [wes bqobte simlok dik sleleyte]"
+            ]
+          },
+          {
+            "root": "mreperi",
+            "freq": 4,
+            "n_docs": 4,
+            "kalabsha_freq": 0,
+            "lower_nubia_freq": 4,
+            "greek_lemma": "prophetes",
+            "greek_gloss": "prophet / senior priest",
+            "sim": 0.7577,
+            "z_char_shuffle": 2.1,
+            "p_char_shuffle": 0.0266,
+            "examples": [
+              "REM_0217: mreperi [qoqoli terikelowi mreperi simlotelowi pqr]",
+              "REM_0249: mreperi [qoqoli terikelowi mreperi si mlotelowi]"
+            ]
+          },
+          {
+            "root": "bqob",
+            "freq": 2,
+            "n_docs": 1,
+            "kalabsha_freq": 2,
+            "lower_nubia_freq": 2,
+            "greek_lemma": "episkopos",
+            "greek_gloss": "bishop / overseer",
+            "sim": 0.6693,
+            "z_char_shuffle": 1.98,
+            "p_char_shuffle": 0.0831,
+            "examples": [
+              "REM_0094: bqobte [aqtoyes w bqobte wido xrosyeqo]",
+              "REM_0094: bqobte [ste wes bqobte simlok dik]"
+            ]
+          },
+          {
+            "root": "kene",
+            "freq": 9,
+            "n_docs": 8,
+            "kalabsha_freq": 0,
+            "lower_nubia_freq": 8,
+            "greek_lemma": "komes",
+            "greek_gloss": "count / military commander",
+            "sim": 0.7514,
+            "z_char_shuffle": 1.88,
+            "p_char_shuffle": 0.0897,
+            "examples": [
+              "REM_0101: kene [atmi wes kene arite wil]",
+              "REM_0101: kene [akene tmi kene arotrot xe]"
+            ]
+          },
+          {
+            "root": "tmot",
+            "freq": 6,
+            "n_docs": 3,
+            "kalabsha_freq": 2,
+            "lower_nubia_freq": 2,
+            "greek_lemma": "tamias",
+            "greek_gloss": "treasurer",
+            "sim": 0.789,
+            "z_char_shuffle": 1.84,
+            "p_char_shuffle": 0.1561,
+            "examples": [
+              "REM_0075: tmot [aterepe boke tmot tolw eptereqe]",
+              "REM_0075: tmot [te sd tmot wos tewi]"
+            ]
+          },
+          {
+            "root": "ptpotekye",
+            "freq": 2,
+            "n_docs": 1,
+            "kalabsha_freq": 2,
+            "lower_nubia_freq": 2,
+            "greek_lemma": "strategion",
+            "greek_gloss": "headquarters",
+            "sim": 0.7427,
+            "z_char_shuffle": 1.82,
+            "p_char_shuffle": 0.0664,
+            "examples": [
+              "REM_0094: ptpotekye [yiti yoto ptpotekye able ywito]",
+              "REM_0094: ptpotekye [pikedelwi yed ptpotekye wkdiwikete ttews]"
+            ]
+          },
+          {
+            "root": "mlomrs",
+            "freq": 14,
+            "n_docs": 14,
+            "kalabsha_freq": 0,
+            "lower_nubia_freq": 14,
+            "greek_lemma": "polemarchos",
+            "greek_gloss": "war leader",
+            "sim": 0.706,
+            "z_char_shuffle": 1.76,
+            "p_char_shuffle": 0.0731,
+            "examples": [
+              "REM_0217: mlomrs [s mtelowi mlomrs nlotetelowi stmdes]",
+              "REM_0229: mlomrs [pestoleb yetmdelebkwi mlomrs akinetelebkwi soni]"
+            ]
+          },
+          {
+            "root": "pilqoy",
+            "freq": 2,
+            "n_docs": 1,
+            "kalabsha_freq": 2,
+            "lower_nubia_freq": 2,
+            "greek_lemma": "eparchos",
+            "greek_gloss": "eparch / viceroy of Nobadia",
+            "sim": 0.7218,
+            "z_char_shuffle": 1.65,
+            "p_char_shuffle": 0.093,
+            "examples": [
+              "REM_0094: pilqoyte [qorelik dik pilqoyte bqok eks]",
+              "REM_0094: pilqoyte [simlok dik pilqoyte bqol pro]"
+            ]
+          },
+          {
+            "root": "adere",
+            "freq": 3,
+            "n_docs": 2,
+            "kalabsha_freq": 2,
+            "lower_nubia_freq": 3,
+            "greek_lemma": "archiereus",
+            "greek_gloss": "high priest",
+            "sim": 0.7206,
+            "z_char_shuffle": 1.65,
+            "p_char_shuffle": 0.1229,
+            "examples": [
+              "REM_0094: adereke [mrorbe qesw adereke mtr ws]",
+              "REM_0094: adereke [ws yireqw adereke mtr ws]"
+            ]
+          },
+          {
+            "root": "mnpteb",
+            "freq": 2,
+            "n_docs": 2,
+            "kalabsha_freq": 0,
+            "lower_nubia_freq": 2,
+            "greek_lemma": "prophetes",
+            "greek_gloss": "prophet / senior priest",
+            "sim": 0.6532,
+            "z_char_shuffle": 1.63,
+            "p_char_shuffle": 0.0831,
+            "examples": [
+              "REM_0221: mnpteb [lowi ant mnpteb yetmdelowi mHe]",
+              "REM_0223: mnpteb [yetmdelebkwi beloloke mnpteb yetmdelebkwi ato]"
+            ]
+          },
+          {
+            "root": "temey",
+            "freq": 3,
+            "n_docs": 2,
+            "kalabsha_freq": 2,
+            "lower_nubia_freq": 3,
+            "greek_lemma": "tamias",
+            "greek_gloss": "treasurer",
+            "sim": 0.8495,
+            "z_char_shuffle": 1.57,
+            "p_char_shuffle": 0.0399,
+            "examples": [
+              "REM_0094: temey [sleleyte mHo temey nsdoke kdike]",
+              "REM_0094: temeyli [kbx mHoli temeyli dk pro]"
+            ]
+          },
+          {
+            "root": "dole",
+            "freq": 8,
+            "n_docs": 7,
+            "kalabsha_freq": 2,
+            "lower_nubia_freq": 8,
+            "greek_lemma": "phrourion",
+            "greek_gloss": "fortress / garrison",
+            "sim": 0.646,
+            "z_char_shuffle": 1.49,
+            "p_char_shuffle": 0.1728,
+            "examples": [
+              "REM_0094: dole [bqol pro dole plw penn]",
+              "REM_0094: dole [dk pro dole plw penn]"
+            ]
+          },
+          {
+            "root": "bxem",
+            "freq": 2,
+            "n_docs": 1,
+            "kalabsha_freq": 2,
+            "lower_nubia_freq": 2,
+            "greek_lemma": "hegemon",
+            "greek_gloss": "governor / leader",
+            "sim": 0.7227,
+            "z_char_shuffle": 1.41,
+            "p_char_shuffle": 0.1329,
+            "examples": [
+              "REM_0094: bxemi [br pxinel bxemi yenet byekelx]",
+              "REM_0094: bxemi [br kHole bxemi yenet Hrw]"
+            ]
+          },
+          {
+            "root": "mleyos",
+            "freq": 3,
+            "n_docs": 3,
+            "kalabsha_freq": 0,
+            "lower_nubia_freq": 3,
+            "greek_lemma": "meizon",
+            "greek_gloss": "headman / elder",
+            "sim": 0.7152,
+            "z_char_shuffle": 1.37,
+            "p_char_shuffle": 0.1196,
+            "examples": [
+              "REM_0129: mleyos [tketoreteleb yetmdelowi mleyos atiyeteleb yetmdelowi]",
+              "REM_0256: mleyos [ntwitr terikelowi mleyos atiyetel yetmdelo]"
+            ]
+          }
+        ]
+      },
+      "C2_Beja_Contact": {
+        "n_beja_forms": 191,
+        "n_lower_nubia_unknown_roots": 249,
+        "size_matched_beja_mean_sim": 0.6807,
+        "outgroup_controls_size_matched": {
+          "NegCtrl_Finnish": {
+            "size_matched_mean_sim": 0.694,
+            "beja_minus_og_z": -3.6
+          },
+          "NegCtrl_Basque": {
+            "size_matched_mean_sim": 0.6728,
+            "beja_minus_og_z": 1.86
+          },
+          "NegCtrl_Japanese": {
+            "size_matched_mean_sim": 0.6668,
+            "beja_minus_og_z": 3.42
+          },
+          "NegCtrl_Swahili": {
+            "size_matched_mean_sim": 0.6732,
+            "beja_minus_og_z": 1.38
+          }
+        },
+        "beats_all_outgroups_at_4sigma": false
+      },
+      "calibration_passed_C1": false,
+      "calibration_passed_C2": false
+    },
+    "Channel_D_Nile_Toponyms": {
+      "channel": "D_Nile_Toponyms_te_Locative",
+      "n_gazetteer_entries": 80,
+      "n_known_anchors": 12,
+      "anchor_real_mean_sim": 0.8063,
+      "anchor_null_mean_sim": 0.4737,
+      "anchor_top1_accuracy": 0.75,
+      "anchor_top3_accuracy": 0.8333,
+      "z_score_gazetteer_perm": 10.69,
+      "p_value_gazetteer_perm": 0.0005,
+      "outgroup_controls": {
+        "NegCtrl_Finnish": {
+          "null_mean": 0.5177,
+          "z_toponym_vs_og": 10.67
+        },
+        "NegCtrl_Basque": {
+          "null_mean": 0.5015,
+          "z_toponym_vs_og": 12.74
+        },
+        "NegCtrl_Japanese": {
+          "null_mean": 0.4999,
+          "z_toponym_vs_og": 12.51
+        },
+        "NegCtrl_Swahili": {
+          "null_mean": 0.4908,
+          "z_toponym_vs_og": 11.72
+        }
+      },
+      "calibration_passed": true,
+      "anchor_recovery": [
+        {
+          "meroitic": "npte",
+          "true_site": "Napata",
+          "true_score": 0.8432,
+          "rank_out_of_gazetteer": 1,
+          "top_predicted_site": "Napata",
+          "top_score": 0.8432
+        },
+        {
+          "meroitic": "medewi",
+          "true_site": "Meroe",
+          "true_score": 0.8596,
+          "rank_out_of_gazetteer": 1,
+          "top_predicted_site": "Meroe",
+          "top_score": 0.8596
+        },
+        {
+          "meroitic": "pileqe",
+          "true_site": "Philae",
+          "true_score": 0.9043,
+          "rank_out_of_gazetteer": 1,
+          "top_predicted_site": "Philae",
+          "top_score": 0.9043
+        },
+        {
+          "meroitic": "qorte",
+          "true_site": "Qorte",
+          "true_score": 0.9829,
+          "rank_out_of_gazetteer": 1,
+          "top_predicted_site": "Qorte",
+          "top_score": 0.9829
+        },
+        {
+          "meroitic": "pedeme",
+          "true_site": "Qasr_Ibrim_Primis",
+          "true_score": 0.8679,
+          "rank_out_of_gazetteer": 1,
+          "top_predicted_site": "Qasr_Ibrim_Primis",
+          "top_score": 0.8679
+        },
+        {
+          "meroitic": "pHrs",
+          "true_site": "Faras_Pachoras",
+          "true_score": 0.8451,
+          "rank_out_of_gazetteer": 1,
+          "top_predicted_site": "Faras_Pachoras",
+          "top_score": 0.8451
+        },
+        {
+          "meroitic": "atiye",
+          "true_site": "Sedeinga",
+          "true_score": 0.8397,
+          "rank_out_of_gazetteer": 1,
+          "top_predicted_site": "Sedeinga",
+          "top_score": 0.8397
+        },
+        {
+          "meroitic": "sye",
+          "true_site": "Sai",
+          "true_score": 0.666,
+          "rank_out_of_gazetteer": 3,
+          "top_predicted_site": "Syene_Aswan",
+          "top_score": 0.6839
+        },
+        {
+          "meroitic": "tebwe",
+          "true_site": "Abaton_Biga",
+          "true_score": 0.6045,
+          "rank_out_of_gazetteer": 15,
+          "top_predicted_site": "Sabua",
+          "top_score": 0.8328
+        },
+        {
+          "meroitic": "qes",
+          "true_site": "Kush",
+          "true_score": 0.8833,
+          "rank_out_of_gazetteer": 1,
+          "top_predicted_site": "Kush",
+          "top_score": 0.8833
+        },
+        {
+          "meroitic": "arome",
+          "true_site": "Rome",
+          "true_score": 0.9237,
+          "rank_out_of_gazetteer": 1,
+          "top_predicted_site": "Rome",
+          "top_score": 0.9237
+        },
+        {
+          "meroitic": "tolkte",
+          "true_site": "Wad_ban_Naqa",
+          "true_score": 0.456,
+          "rank_out_of_gazetteer": 54,
+          "top_predicted_site": "Tergedum_Pliny",
+          "top_score": 0.807
+        }
+      ],
+      "n_unattributed_te_stems_freq2": 34,
+      "unattributed_te_candidates": [
+        {
+          "stem": "amod",
+          "freq": 2,
+          "n_docs": 1,
+          "syntactic_locative_verified": true,
+          "nominalized_te_count": 2,
+          "after_title_or_deity_count": 0,
+          "best_gazetteer_site": "Amada",
+          "region": "Lower Nubia",
+          "gazetteer_variants": [
+            "amad",
+            "amada",
+            "amda",
+            "amed"
+          ],
+          "sim": 0.943,
+          "z_within_gazetteer": 3.87,
+          "z_vs_outgroup_bg": 4.61,
+          "p_emp_bg": 0.0005,
+          "runner_up": "Amara (0.822)",
+          "top_sites_findspots": [
+            [
+              "faras",
+              2
+            ]
+          ],
+          "examples": [
+            "REM_0521: amodtelo [akinetelo wyekite amodtelo wyekitewitkw sor]",
+            "REM_0521: amodteli [tketoreteli aHrr amodteli tereki tkbxelo]"
+          ],
+          "p_bonf_loc": 0.0065
+        },
+        {
+          "stem": "mene",
+          "freq": 2,
+          "n_docs": 2,
+          "syntactic_locative_verified": true,
+          "nominalized_te_count": 2,
+          "after_title_or_deity_count": 2,
+          "best_gazetteer_site": "Meinarti",
+          "region": "2nd Cataract",
+          "gazetteer_variants": [
+            "meinarti",
+            "menarti",
+            "meni"
+          ],
+          "sim": 0.943,
+          "z_within_gazetteer": 3.67,
+          "z_vs_outgroup_bg": 4.09,
+          "p_emp_bg": 0.0015,
+          "runner_up": "Meroe (0.757)",
+          "top_sites_findspots": [
+            [
+              "faras",
+              1
+            ],
+            [
+              "buhen, west of the south temple (philade",
+              1
+            ]
+          ],
+          "examples": [
+            "REM_0518: menetelowi [dktelitowi ssor menetelowi mslHslowi siremrek]",
+            "core_B_O_3: menetel [wi arbte menetel qoli yereke]"
+          ],
+          "p_bonf_loc": 0.0195
+        },
+        {
+          "stem": "sdos",
+          "freq": 2,
+          "n_docs": 2,
+          "syntactic_locative_verified": true,
+          "nominalized_te_count": 2,
+          "after_title_or_deity_count": 2,
+          "best_gazetteer_site": "Stadissis_Pliny",
+          "region": "Pliny VI",
+          "gazetteer_variants": [
+            "sados",
+            "stadisis",
+            "stados"
+          ],
+          "sim": 0.9381,
+          "z_within_gazetteer": 3.56,
+          "z_vs_outgroup_bg": 4.34,
+          "p_emp_bg": 0.0005,
+          "runner_up": "Faras_Pachoras (0.728)",
+          "top_sites_findspots": [
+            [
+              "faras: \"from the island of faras\" (bm re",
+              1
+            ],
+            [
+              "karanog",
+              1
+            ]
+          ],
+          "examples": [
+            "REM_0129: sdosteleb [yetmdelowi ateqi sdosteleb yetmdelowi beliloke]",
+            "REM_0256: sdostel [yetmdelo ateqi sdostel yetmdelowi apotelH]"
+          ],
+          "p_bonf_loc": 0.0065
+        },
+        {
+          "stem": "tene",
+          "freq": 6,
+          "n_docs": 5,
+          "syntactic_locative_verified": true,
+          "nominalized_te_count": 6,
+          "after_title_or_deity_count": 5,
+          "best_gazetteer_site": "Syene_Aswan",
+          "region": "1st Cataract",
+          "gazetteer_variants": [
+            "sowan",
+            "suene",
+            "swen",
+            "swnw",
+            "syene"
+          ],
+          "sim": 0.8528,
+          "z_within_gazetteer": 3.51,
+          "z_vs_outgroup_bg": 3.23,
+          "p_emp_bg": 0.0035,
+          "runner_up": "Sennar (0.693)",
+          "top_sites_findspots": [
+            [
+              "shablul",
+              6
+            ]
+          ],
+          "examples": [
+            "core_Sh_1: tenetel [terikelowi snmdes tenetel yetmdelowi mlomrs]",
+            "core_Sh_1: tenetelowi [yetmdelowi mlomrs tenetelowi ato mHe]",
+            "core_Sh_19: tenetelowi [yetmdelowi mlomrs tenetelowi at mHe]"
+          ],
+          "p_bonf_loc": 0.0455
+        },
+        {
+          "stem": "adxi",
+          "freq": 3,
+          "n_docs": 1,
+          "syntactic_locative_verified": true,
+          "nominalized_te_count": 0,
+          "after_title_or_deity_count": 2,
+          "best_gazetteer_site": "Kerma_Pnubs",
+          "region": "Dongola Reach",
+          "gazetteer_variants": [
+            "duki",
+            "kerma",
+            "penubs",
+            "pnubs"
+          ],
+          "sim": 0.7758,
+          "z_within_gazetteer": 3.29,
+          "z_vs_outgroup_bg": 3.47,
+          "p_emp_bg": 0.0015,
+          "runner_up": "Argo_Tabo (0.705)",
+          "top_sites_findspots": [
+            [
+              "hamadab, near meroe city",
+              3
+            ]
+          ],
+          "examples": [
+            "REM_1003: adxite [yerki armeyslxe adxite qeper abr]",
+            "REM_1003: adxite [skte arobe adxite perite abr]",
+            "REM_1003: adxite [mki wetetxe adxite prite abr]"
+          ],
+          "p_bonf_loc": 0.0195
+        },
+        {
+          "stem": "ssime",
+          "freq": 6,
+          "n_docs": 6,
+          "syntactic_locative_verified": true,
+          "nominalized_te_count": 1,
+          "after_title_or_deity_count": 0,
+          "best_gazetteer_site": "Sesebi",
+          "region": "Upper Nubia",
+          "gazetteer_variants": [
+            "sesbi",
+            "sesebi"
+          ],
+          "sim": 0.8247,
+          "z_within_gazetteer": 3.17,
+          "z_vs_outgroup_bg": 3.99,
+          "p_emp_bg": 0.0005,
+          "runner_up": "Sanam (0.703)",
+          "top_sites_findspots": [
+            [
+              "karanog",
+              2
+            ],
+            [
+              "amâra (pezeme), found with an old woman ",
+              1
+            ],
+            [
+              "faras",
+              1
+            ]
+          ],
+          "examples": [
+            "REM_0085: ssimete [mnitme erikelowi ssimete mnitowi at]",
+            "REM_0131: ssimete [terikeli terikelebkwi ssimete pelmetreyos mnptme]",
+            "REM_0241: ssimete [brxetlowi womniskrorolowi ssimete mloyos mneptetowi]"
+          ],
+          "p_bonf_loc": 0.0065
+        },
+        {
+          "stem": "tmne",
+          "freq": 2,
+          "n_docs": 2,
+          "syntactic_locative_verified": true,
+          "nominalized_te_count": 2,
+          "after_title_or_deity_count": 0,
+          "best_gazetteer_site": "Semna",
+          "region": "2nd Cataract",
+          "gazetteer_variants": [
+            "sekem",
+            "semen",
+            "semna"
+          ],
+          "sim": 0.8379,
+          "z_within_gazetteer": 3.04,
+          "z_vs_outgroup_bg": 3.92,
+          "p_emp_bg": 0.0005,
+          "runner_up": "Tamit (0.814)",
+          "top_sites_findspots": [
+            [
+              "karanog",
+              1
+            ],
+            [
+              "faras, the \"western palace\"",
+              1
+            ]
+          ],
+          "examples": [
+            "REM_0247: tmnetelo [lHsmlowoto tbqo tmnetelo qoredeklo amoke]",
+            "core_F_O_19: tmneteke [dotke boqe tmneteke ilkde blilemo]"
+          ],
+          "p_bonf_loc": 0.0065
+        },
+        {
+          "stem": "note",
+          "freq": 2,
+          "n_docs": 2,
+          "syntactic_locative_verified": true,
+          "nominalized_te_count": 0,
+          "after_title_or_deity_count": 2,
+          "best_gazetteer_site": "Thebes",
+          "region": "Upper Egypt",
+          "gazetteer_variants": [
+            "niwt",
+            "no",
+            "thebai",
+            "waset"
+          ],
+          "sim": 0.7839,
+          "z_within_gazetteer": 3.02,
+          "z_vs_outgroup_bg": 3.04,
+          "p_emp_bg": 0.006,
+          "runner_up": "Nobatae_Noba (0.755)",
+          "top_sites_findspots": [
+            [
+              "naga, temple of ammon (lepsius's temple ",
+              1
+            ],
+            [
+              "naga, temple of ammon",
+              1
+            ]
+          ],
+          "examples": [
+            "REM_0023: notete [amni notete aqedis qomlis]",
+            "REM_0037: notete [amni notete aqodis qomlis]"
+          ],
+          "p_bonf_loc": 0.078
+        },
+        {
+          "stem": "mno",
+          "freq": 4,
+          "n_docs": 3,
+          "syntactic_locative_verified": true,
+          "nominalized_te_count": 2,
+          "after_title_or_deity_count": 0,
+          "best_gazetteer_site": "Meinarti",
+          "region": "2nd Cataract",
+          "gazetteer_variants": [
+            "meinarti",
+            "menarti",
+            "meni"
+          ],
+          "sim": 0.8092,
+          "z_within_gazetteer": 2.96,
+          "z_vs_outgroup_bg": 3.46,
+          "p_emp_bg": 0.007,
+          "runner_up": "Meroe (0.739)",
+          "top_sites_findspots": [
+            [
+              "kalabsha (talmis), great temple of mandu",
+              2
+            ],
+            [
+              "karanog",
+              2
+            ]
+          ],
+          "examples": [
+            "REM_0094: mnote [qoreyi tx mnote s lw]",
+            "REM_0094: mnoteslw [sobneyi tx mnoteslw txneyi arette]",
+            "REM_0219: mnoteli [ant mnps mnoteli yetmdelowi ant]"
+          ],
+          "p_bonf_loc": 0.091
+        },
+        {
+          "stem": "ssihe",
+          "freq": 2,
+          "n_docs": 2,
+          "syntactic_locative_verified": true,
+          "nominalized_te_count": 1,
+          "after_title_or_deity_count": 0,
+          "best_gazetteer_site": "Sesebi",
+          "region": "Upper Nubia",
+          "gazetteer_variants": [
+            "sesbi",
+            "sesebi"
+          ],
+          "sim": 0.7119,
+          "z_within_gazetteer": 2.72,
+          "z_vs_outgroup_bg": 3.01,
+          "p_emp_bg": 0.0015,
+          "runner_up": "Toshka (0.673)",
+          "top_sites_findspots": [
+            [
+              "purchased by schäfer at aswan, 1909",
+              1
+            ],
+            [
+              "meroe city, temple of the lion-god (aped",
+              1
+            ]
+          ],
+          "examples": [
+            "REM_0137: ssiHetelo [nweliqo mlewye ssiHetelo qorislo kdeyoneqo]",
+            "core_Meroe_6: ssiHete [woyekite qeswi ssiHete qeswi ttne]"
+          ],
+          "p_bonf_loc": 0.0195
+        },
+        {
+          "stem": "bekeme",
+          "freq": 4,
+          "n_docs": 4,
+          "syntactic_locative_verified": true,
+          "nominalized_te_count": 3,
+          "after_title_or_deity_count": 3,
+          "best_gazetteer_site": "Kubban",
+          "region": "Dodekaschoinos",
+          "gazetteer_variants": [
+            "baken",
+            "baki",
+            "bq",
+            "kuban"
+          ],
+          "sim": 0.7878,
+          "z_within_gazetteer": 2.71,
+          "z_vs_outgroup_bg": 3.62,
+          "p_emp_bg": 0.001,
+          "runner_up": "Semna (0.786)",
+          "top_sites_findspots": [
+            [
+              "philae, great temple of isis, meroitic c",
+              2
+            ],
+            [
+              "philae, temple of isis, the meroitic cha",
+              2
+            ]
+          ],
+          "examples": [
+            "REM_0097: bekemeteli [pelmos atolis bekemeteli ste mnitwwiqo]",
+            "REM_0098: bekemete [qo kroro bekemete mte pelmos]",
+            "REM_0106: bekemetelo [qo kroro bekemetelo pestolo]"
+          ],
+          "p_bonf_loc": 0.013
+        },
+        {
+          "stem": "hlite",
+          "freq": 2,
+          "n_docs": 1,
+          "syntactic_locative_verified": true,
+          "nominalized_te_count": 2,
+          "after_title_or_deity_count": 2,
+          "best_gazetteer_site": "Qorte",
+          "region": "Dodekaschoinos",
+          "gazetteer_variants": [
+            "corte",
+            "korte",
+            "qrtt"
+          ],
+          "sim": 0.6913,
+          "z_within_gazetteer": 2.68,
+          "z_vs_outgroup_bg": 2.62,
+          "p_emp_bg": 0.009,
+          "runner_up": "Sembritae (0.608)",
+          "top_sites_findspots": [
+            [
+              "faras: \"from the island of faras\" (bm re",
+              2
+            ]
+          ],
+          "examples": [
+            "REM_0129: Hlitetelowi [mleyotowi apote Hlitetelowi xlbene Hlitetelowi]",
+            "REM_0129: Hlitetelowi [Hlitetelowi xlbene Hlitetelowi qoHdxy akilopkri]"
+          ],
+          "p_bonf_loc": 0.117
+        },
+        {
+          "stem": "simlo",
+          "freq": 4,
+          "n_docs": 4,
+          "syntactic_locative_verified": true,
+          "nominalized_te_count": 4,
+          "after_title_or_deity_count": 4,
+          "best_gazetteer_site": "Semna",
+          "region": "2nd Cataract",
+          "gazetteer_variants": [
+            "sekem",
+            "semen",
+            "semna"
+          ],
+          "sim": 0.7861,
+          "z_within_gazetteer": 2.63,
+          "z_vs_outgroup_bg": 3.23,
+          "p_emp_bg": 0.0005,
+          "runner_up": "Abu_Simbel (0.744)",
+          "top_sites_findspots": [
+            [
+              "karanog",
+              4
+            ]
+          ],
+          "examples": [
+            "REM_0217: simlotelowi [terikelowi mreperi simlotelowi pqr yetmetlHl]",
+            "REM_0238: simlotelowi [mstowi qorene simlotelowi wosi soreyi]",
+            "REM_0292: simlotelowi [lptenkelowi arebetke simlotelowi tneyine wosptkideqo]"
+          ],
+          "p_bonf_loc": 0.0065
+        },
+        {
+          "stem": "mtm",
+          "freq": 2,
+          "n_docs": 2,
+          "syntactic_locative_verified": true,
+          "nominalized_te_count": 2,
+          "after_title_or_deity_count": 0,
+          "best_gazetteer_site": "Qasr_Ibrim_Primis",
+          "region": "Lower Nubia",
+          "gazetteer_variants": [
+            "ibrim",
+            "perim",
+            "premnis",
+            "primis"
+          ],
+          "sim": 0.6733,
+          "z_within_gazetteer": 2.2,
+          "z_vs_outgroup_bg": 2.99,
+          "p_emp_bg": 0.0005,
+          "runner_up": "Blemmyes_Beja (0.673)",
+          "top_sites_findspots": [
+            [
+              "karanog",
+              2
+            ]
+          ],
+          "examples": [
+            "REM_0272: mtmtelowi [dolek pHolkete mtmtelowi mlomrtowi wosi]",
+            "REM_0275: mtmtelowi [terikeli terikeliowi mtmtelowi pqrle yemdelowi]"
+          ],
+          "p_bonf_loc": 0.0065
+        },
+        {
+          "stem": "nlote",
+          "freq": 6,
+          "n_docs": 6,
+          "syntactic_locative_verified": true,
+          "nominalized_te_count": 6,
+          "after_title_or_deity_count": 4,
+          "best_gazetteer_site": "Qorte",
+          "region": "Dodekaschoinos",
+          "gazetteer_variants": [
+            "corte",
+            "korte",
+            "qrtt"
+          ],
+          "sim": 0.6634,
+          "z_within_gazetteer": 2.2,
+          "z_vs_outgroup_bg": 2.59,
+          "p_emp_bg": 0.006,
+          "runner_up": "Napata (0.663)",
+          "top_sites_findspots": [
+            [
+              "karanog",
+              6
+            ]
+          ],
+          "examples": [
+            "REM_0217: nlotetelowi [mtelowi mlomrs nlotetelowi stmdes pestolitowi]",
+            "REM_0259: nlotetelowi [mlomrs amoke nlotetelowi atqolHl kditowi]",
+            "REM_0273: nlotetelowi [yetmdelowi mlomrs nlotetelowi ato mHe]"
+          ],
+          "p_bonf_loc": 0.078
+        },
+        {
+          "stem": "tketore",
+          "freq": 3,
+          "n_docs": 3,
+          "syntactic_locative_verified": true,
+          "nominalized_te_count": 2,
+          "after_title_or_deity_count": 2,
+          "best_gazetteer_site": "Atbara_Astaboras",
+          "region": "Atbara Reach",
+          "gazetteer_variants": [
+            "astaboras",
+            "atbara",
+            "stabor"
+          ],
+          "sim": 0.687,
+          "z_within_gazetteer": 2.12,
+          "z_vs_outgroup_bg": 2.55,
+          "p_emp_bg": 0.0065,
+          "runner_up": "Ghazali (0.685)",
+          "top_sites_findspots": [
+            [
+              "faras",
+              2
+            ],
+            [
+              "faras: \"from the island of faras\" (bm re",
+              1
+            ]
+          ],
+          "examples": [
+            "REM_0129: tketoreteleb [yetmdelowi trtekes tketoreteleb yetmdelowi mleyos]",
+            "REM_0504: tketorete [yetmdelowi trtekes tketorete tenekitnide yetmdelowi]",
+            "REM_0521: tketoreteli [mlolo aHrrb tketoreteli aHrr amodteli]"
+          ],
+          "p_bonf_loc": 0.0845
+        },
+        {
+          "stem": "sne",
+          "freq": 3,
+          "n_docs": 3,
+          "syntactic_locative_verified": false,
+          "nominalized_te_count": 0,
+          "after_title_or_deity_count": 0,
+          "best_gazetteer_site": "Syene_Aswan",
+          "region": "1st Cataract",
+          "gazetteer_variants": [
+            "sowan",
+            "suene",
+            "swen",
+            "swnw",
+            "syene"
+          ],
+          "sim": 0.8414,
+          "z_within_gazetteer": 3.83,
+          "z_vs_outgroup_bg": 3.21,
+          "p_emp_bg": 0.0045,
+          "runner_up": "Sanam (0.689)",
+          "top_sites_findspots": [
+            [
+              "karanog",
+              3
+            ]
+          ],
+          "examples": [
+            "REM_0219: snete [tni stelowi snete]",
+            "REM_0259: snete [yilHemli tedxelowi snete sweyibr terikelowi]",
+            "REM_0289: snete [tni stelowi snete mnps mskel]"
+          ]
+        },
+        {
+          "stem": "wtede",
+          "freq": 2,
+          "n_docs": 1,
+          "syntactic_locative_verified": false,
+          "nominalized_te_count": 0,
+          "after_title_or_deity_count": 0,
+          "best_gazetteer_site": "Thebes",
+          "region": "Upper Egypt",
+          "gazetteer_variants": [
+            "niwt",
+            "no",
+            "thebai",
+            "waset"
+          ],
+          "sim": 0.768,
+          "z_within_gazetteer": 3.24,
+          "z_vs_outgroup_bg": 2.88,
+          "p_emp_bg": 0.0075,
+          "runner_up": "Serra (0.709)",
+          "top_sites_findspots": [
+            [
+              "hamadab, near meroe city",
+              2
+            ]
+          ],
+          "examples": [
+            "REM_1003: wtedete [xrpxlke qoleb wtedete mk wite]",
+            "REM_1003: wtedete [axil plke wtedete amnpte pidelke]"
+          ]
+        },
+        {
+          "stem": "wlikidb",
+          "freq": 2,
+          "n_docs": 1,
+          "syntactic_locative_verified": false,
+          "nominalized_te_count": 0,
+          "after_title_or_deity_count": 0,
+          "best_gazetteer_site": "Brachman_Pliny",
+          "region": "Pliny VI",
+          "gazetteer_variants": [
+            "brakman",
+            "brkm"
+          ],
+          "sim": 0.6769,
+          "z_within_gazetteer": 3.24,
+          "z_vs_outgroup_bg": 3.64,
+          "p_emp_bg": 0.0005,
+          "runner_up": "Tergedum_Pliny (0.651)",
+          "top_sites_findspots": [
+            [
+              "hamadab, near meroe city",
+              2
+            ]
+          ],
+          "examples": [
+            "REM_1003: wlikidbte [erote tinneke wlikidbte asnte qerlislw]",
+            "REM_1003: wlikidbte [erote tinnki wlikidbte asnte qerlislw]"
+          ]
+        },
+        {
+          "stem": "wkb",
+          "freq": 2,
+          "n_docs": 1,
+          "syntactic_locative_verified": false,
+          "nominalized_te_count": 0,
+          "after_title_or_deity_count": 0,
+          "best_gazetteer_site": "Ukma",
+          "region": "Batn el-Hajar",
+          "gazetteer_variants": [
+            "okma",
+            "ukma"
+          ],
+          "sim": 0.7917,
+          "z_within_gazetteer": 3.19,
+          "z_vs_outgroup_bg": 3.97,
+          "p_emp_bg": 0.0005,
+          "runner_up": "Brachman_Pliny (0.722)",
+          "top_sites_findspots": [
+            [
+              "hamadab, near meroe city",
+              2
+            ]
+          ],
+          "examples": [
+            "REM_1003: wkbte [abrslw yemoqeeqebeswit wkbte tenekelxe etewwite]",
+            "REM_1003: wkbte [abrslw emoqeqebeswit wkbte pedekeslke xrpxlke]"
+          ]
+        },
+        {
+          "stem": "tbre",
+          "freq": 2,
+          "n_docs": 1,
+          "syntactic_locative_verified": false,
+          "nominalized_te_count": 0,
+          "after_title_or_deity_count": 0,
+          "best_gazetteer_site": "Atbara_Astaboras",
+          "region": "Atbara Reach",
+          "gazetteer_variants": [
+            "astaboras",
+            "atbara",
+            "stabor"
+          ],
+          "sim": 0.8432,
+          "z_within_gazetteer": 3.13,
+          "z_vs_outgroup_bg": 3.68,
+          "p_emp_bg": 0.0005,
+          "runner_up": "Musawwarat (0.756)",
+          "top_sites_findspots": [
+            [
+              "hamadab, near meroe city",
+              2
+            ]
+          ],
+          "examples": [
+            "REM_1003: tbrete [sqtesneli adblelx tbrete qesli lolitike]",
+            "REM_1003: tbrete [sqtesneli adblelx tbrete qesli Holitike]"
+          ]
+        },
+        {
+          "stem": "yido",
+          "freq": 2,
+          "n_docs": 2,
+          "syntactic_locative_verified": false,
+          "nominalized_te_count": 0,
+          "after_title_or_deity_count": 0,
+          "best_gazetteer_site": "Elephantine",
+          "region": "1st Cataract",
+          "gazetteer_variants": [
+            "abu",
+            "elepantine",
+            "yebu"
+          ],
+          "sim": 0.664,
+          "z_within_gazetteer": 3.01,
+          "z_vs_outgroup_bg": 1.93,
+          "p_emp_bg": 0.04248,
+          "runner_up": "Serra (0.620)",
+          "top_sites_findspots": [
+            [
+              "karanog",
+              2
+            ]
+          ],
+          "examples": [
+            "REM_0225: yidote [nsdokel dole yidote dikte pqorleb]",
+            "REM_0300: yidote [pisiHte xmlol yidote dikte]"
+          ]
+        },
+        {
+          "stem": "elx",
+          "freq": 4,
+          "n_docs": 4,
+          "syntactic_locative_verified": false,
+          "nominalized_te_count": 0,
+          "after_title_or_deity_count": 0,
+          "best_gazetteer_site": "Dakka",
+          "region": "Dodekaschoinos",
+          "gazetteer_variants": [
+            "daka",
+            "pselkis",
+            "pselqet",
+            "selq"
+          ],
+          "sim": 0.7093,
+          "z_within_gazetteer": 3.0,
+          "z_vs_outgroup_bg": 3.57,
+          "p_emp_bg": 0.002,
+          "runner_up": "Delgo (0.676)",
+          "top_sites_findspots": [
+            [
+              "meroe, middle cemetery, tomb 307",
+              2
+            ],
+            [
+              "meroe city, temple of the lion-god (aped",
+              1
+            ],
+            [
+              "faras",
+              1
+            ]
+          ],
+          "examples": [
+            "REM_0405: elxte [tneyidmni pwrite elxte dqrito Hewito]",
+            "REM_0543: elxte [ato mlo elxte at mHo]",
+            "core_Meroe_27: elxte [ato mlo elxte at mlo]"
+          ]
+        },
+        {
+          "stem": "arb",
+          "freq": 5,
+          "n_docs": 5,
+          "syntactic_locative_verified": false,
+          "nominalized_te_count": 0,
+          "after_title_or_deity_count": 0,
+          "best_gazetteer_site": "Soba_Alwa",
+          "region": "Blue Nile",
+          "gazetteer_variants": [
+            "alodia",
+            "alwa",
+            "soba",
+            "sopa"
+          ],
+          "sim": 0.7751,
+          "z_within_gazetteer": 2.83,
+          "z_vs_outgroup_bg": 3.78,
+          "p_emp_bg": 0.0005,
+          "runner_up": "Argo_Tabo (0.737)",
+          "top_sites_findspots": [
+            [
+              "faras, the \"western palace\"",
+              4
+            ],
+            [
+              "buhen, west of the south temple (philade",
+              1
+            ]
+          ],
+          "examples": [
+            "core_B_O_3: arbte [mro wi arbte menetel qoli]",
+            "core_F_O_1: arbte [abelte mn arbte trodeslw atr]",
+            "core_F_O_14: arbte [li xr arbte antlislw simeto]"
+          ]
+        },
+        {
+          "stem": "wlbr",
+          "freq": 2,
+          "n_docs": 1,
+          "syntactic_locative_verified": false,
+          "nominalized_te_count": 0,
+          "after_title_or_deity_count": 0,
+          "best_gazetteer_site": "Blemmyes_Beja",
+          "region": "Eastern Desert",
+          "gazetteer_variants": [
+            "balah",
+            "beja",
+            "blemi",
+            "blemies",
+            "medjay"
+          ],
+          "sim": 0.6926,
+          "z_within_gazetteer": 2.71,
+          "z_vs_outgroup_bg": 3.05,
+          "p_emp_bg": 0.0045,
+          "runner_up": "Kalabsha (0.612)",
+          "top_sites_findspots": [
+            [
+              "hamadab, near meroe city",
+              2
+            ]
+          ],
+          "examples": [
+            "REM_1003: wlbrte [sblxe enowilo wlbrte xrpxlke swido]",
+            "REM_1003: wlbrte [sblx enowite wlbrte xrpxlke swido]"
+          ]
+        },
+        {
+          "stem": "lbx",
+          "freq": 9,
+          "n_docs": 7,
+          "syntactic_locative_verified": false,
+          "nominalized_te_count": 0,
+          "after_title_or_deity_count": 0,
+          "best_gazetteer_site": "Kubban",
+          "region": "Dodekaschoinos",
+          "gazetteer_variants": [
+            "baken",
+            "baki",
+            "bq",
+            "kuban"
+          ],
+          "sim": 0.6734,
+          "z_within_gazetteer": 2.71,
+          "z_vs_outgroup_bg": 3.46,
+          "p_emp_bg": 0.0005,
+          "runner_up": "Kalabsha (0.561)",
+          "top_sites_findspots": [
+            [
+              "naga, temple of the lion-god",
+              7
+            ],
+            [
+              "naga, temple of ammon",
+              1
+            ],
+            [
+              "amâra (pezeme), east bank, temple of nat",
+              1
+            ]
+          ],
+          "examples": [
+            "REM_0013: lbxte [pwrite lbxte bxte]",
+            "REM_0015: lbxte [lbxy ntke lbxte]",
+            "REM_0016: lbxte [pwrite lbxte ntki lbxte]"
+          ]
+        },
+        {
+          "stem": "asn",
+          "freq": 2,
+          "n_docs": 1,
+          "syntactic_locative_verified": false,
+          "nominalized_te_count": 0,
+          "after_title_or_deity_count": 0,
+          "best_gazetteer_site": "Syene_Aswan",
+          "region": "1st Cataract",
+          "gazetteer_variants": [
+            "sowan",
+            "suene",
+            "swen",
+            "swnw",
+            "syene"
+          ],
+          "sim": 0.6945,
+          "z_within_gazetteer": 2.65,
+          "z_vs_outgroup_bg": 2.37,
+          "p_emp_bg": 0.02399,
+          "runner_up": "Sanam (0.681)",
+          "top_sites_findspots": [
+            [
+              "hamadab, near meroe city",
+              2
+            ]
+          ],
+          "examples": [
+            "REM_1003: asnte [tinneke wlikidbte asnte qerlislw asr]",
+            "REM_1003: asnte [tinnki wlikidbte asnte qerlislw asr]"
+          ]
+        },
+        {
+          "stem": "apet",
+          "freq": 2,
+          "n_docs": 1,
+          "syntactic_locative_verified": false,
+          "nominalized_te_count": 0,
+          "after_title_or_deity_count": 0,
+          "best_gazetteer_site": "Amada",
+          "region": "Lower Nubia",
+          "gazetteer_variants": [
+            "amad",
+            "amada",
+            "amda",
+            "amed"
+          ],
+          "sim": 0.7811,
+          "z_within_gazetteer": 2.64,
+          "z_vs_outgroup_bg": 3.89,
+          "p_emp_bg": 0.003,
+          "runner_up": "Napata (0.754)",
+          "top_sites_findspots": [
+            [
+              "napata (jebel barkal)",
+              2
+            ]
+          ],
+          "examples": [
+            "REM_1044: apette [mHe pteno apette sber dd]",
+            "REM_1044: apette [mHe pteno apette sber dd]"
+          ]
+        },
+        {
+          "stem": "senbo",
+          "freq": 2,
+          "n_docs": 1,
+          "syntactic_locative_verified": false,
+          "nominalized_te_count": 0,
+          "after_title_or_deity_count": 0,
+          "best_gazetteer_site": "Sanam",
+          "region": "4th Cataract",
+          "gazetteer_variants": [
+            "sanam",
+            "snm"
+          ],
+          "sim": 0.8267,
+          "z_within_gazetteer": 2.57,
+          "z_vs_outgroup_bg": 3.4,
+          "p_emp_bg": 0.001,
+          "runner_up": "Abaton_Biga (0.775)",
+          "top_sites_findspots": [
+            [
+              "napata (jebel barkal)",
+              2
+            ]
+          ],
+          "examples": [
+            "REM_1044: senbote [s wey senbote te lise]",
+            "REM_1044: senbote [nebe ke senbote ptri lise]"
+          ]
+        },
+        {
+          "stem": "abel",
+          "freq": 2,
+          "n_docs": 1,
+          "syntactic_locative_verified": false,
+          "nominalized_te_count": 0,
+          "after_title_or_deity_count": 0,
+          "best_gazetteer_site": "Mallen_Pliny",
+          "region": "Pliny VI",
+          "gazetteer_variants": [
+            "malen",
+            "melen",
+            "melo"
+          ],
+          "sim": 0.7758,
+          "z_within_gazetteer": 2.52,
+          "z_vs_outgroup_bg": 3.12,
+          "p_emp_bg": 0.0085,
+          "runner_up": "Amara (0.767)",
+          "top_sites_findspots": [
+            [
+              "faras, the \"western palace\"",
+              2
+            ]
+          ],
+          "examples": [
+            "core_F_O_1: abelte [mlewos winqerems abelte mn arbte]",
+            "core_F_O_1: abelte [do lHlik abelte aloH antmnos]"
+          ]
+        },
+        {
+          "stem": "ipl",
+          "freq": 2,
+          "n_docs": 2,
+          "syntactic_locative_verified": false,
+          "nominalized_te_count": 0,
+          "after_title_or_deity_count": 0,
+          "best_gazetteer_site": "Philae",
+          "region": "1st Cataract",
+          "gazetteer_variants": [
+            "pajwrq",
+            "pilai",
+            "pilak",
+            "pilaq"
+          ],
+          "sim": 0.6827,
+          "z_within_gazetteer": 2.47,
+          "z_vs_outgroup_bg": 2.9,
+          "p_emp_bg": 0.01099,
+          "runner_up": "Qasr_Ibrim_Primis (0.646)",
+          "top_sites_findspots": [
+            [
+              "karanog",
+              1
+            ],
+            [
+              "napata (jebel barkal)",
+              1
+            ]
+          ],
+          "examples": [
+            "REM_0301: iplte [Hlkte xmloli iplte]",
+            "REM_1044: iplte [qes sorse iplte eqexm de]"
+          ]
+        },
+        {
+          "stem": "ero",
+          "freq": 2,
+          "n_docs": 1,
+          "syntactic_locative_verified": false,
+          "nominalized_te_count": 0,
+          "after_title_or_deity_count": 0,
+          "best_gazetteer_site": "Soba_Alwa",
+          "region": "Blue Nile",
+          "gazetteer_variants": [
+            "alodia",
+            "alwa",
+            "soba",
+            "sopa"
+          ],
+          "sim": 0.666,
+          "z_within_gazetteer": 2.42,
+          "z_vs_outgroup_bg": 2.44,
+          "p_emp_bg": 0.01899,
+          "runner_up": "Mallen_Pliny (0.653)",
+          "top_sites_findspots": [
+            [
+              "hamadab, near meroe city",
+              2
+            ]
+          ],
+          "examples": [
+            "REM_1003: erote [wi wwikewi erote tinneke wlikidbte]",
+            "REM_1003: erote [tenekelxe wwikewi erote tinnki wlikidbte]"
+          ]
+        },
+        {
+          "stem": "aret",
+          "freq": 2,
+          "n_docs": 2,
+          "syntactic_locative_verified": false,
+          "nominalized_te_count": 0,
+          "after_title_or_deity_count": 0,
+          "best_gazetteer_site": "Thebes",
+          "region": "Upper Egypt",
+          "gazetteer_variants": [
+            "niwt",
+            "no",
+            "thebai",
+            "waset"
+          ],
+          "sim": 0.7347,
+          "z_within_gazetteer": 2.39,
+          "z_vs_outgroup_bg": 2.75,
+          "p_emp_bg": 0.0015,
+          "runner_up": "Soba_Alwa (0.710)",
+          "top_sites_findspots": [
+            [
+              "kalabsha (talmis), great temple of mandu",
+              1
+            ],
+            [
+              "philae, loose block on the island; griff",
+              1
+            ]
+          ],
+          "examples": [
+            "REM_0094: arette [mnoteslw txneyi arette wosslw xiretteneyi]",
+            "REM_0125: arette [nxreds keneydi arette te bwetele]"
+          ]
+        },
+        {
+          "stem": "bqob",
+          "freq": 2,
+          "n_docs": 1,
+          "syntactic_locative_verified": false,
+          "nominalized_te_count": 0,
+          "after_title_or_deity_count": 0,
+          "best_gazetteer_site": "Brachman_Pliny",
+          "region": "Pliny VI",
+          "gazetteer_variants": [
+            "brakman",
+            "brkm"
+          ],
+          "sim": 0.7072,
+          "z_within_gazetteer": 2.37,
+          "z_vs_outgroup_bg": 3.03,
+          "p_emp_bg": 0.0005,
+          "runner_up": "Kubban (0.693)",
+          "top_sites_findspots": [
+            [
+              "kalabsha (talmis), great temple of mandu",
+              2
+            ]
+          ],
+          "examples": [
+            "REM_0094: bqobte [aqtoyes w bqobte wido xrosyeqo]",
+            "REM_0094: bqobte [ste wes bqobte simlok dik]"
+          ]
+        }
+      ]
+    }
+  },
+  "discovery": {
+    "Channel_A_Admin_Discovery": {
+      "n_admin_title_unknown_roots": 44,
+      "n_egy_coptic_admin_entries": 238,
+      "mean_z_across_admin_unknowns": 0.424,
+      "top_25_admin_candidates": [
+        {
+          "root": "ari",
+          "slot": "ADMIN_TITLE",
+          "freq": 5,
+          "n_docs": 5,
+          "titulary_frame": 6,
+          "before_te_place": 3,
+          "sim": 1.0,
+          "null_mean_same_len": 0.8202,
+          "z_score": 2.2,
+          "p_emp": 0.04478,
+          "p_bonf": 1.0,
+          "matched_coptic": "ϩⲱⲣ",
+          "matched_egy": "ḥri̯",
+          "matched_demo": "ḥr",
+          "matched_gloss": "to be far (from); to remove (oneself) | sich hüten, sich fernhalten; guard (oneself) against, take h",
+          "examples": [
+            "REM_0024: aritene [amni lH aritene tolktete]",
+            "REM_0034: aritene [amni aritene tolktetel ntkmni]",
+            "REM_0037: aritene [amni lH aritene tolktete]"
+          ]
+        },
+        {
+          "root": "snte",
+          "slot": "ADMIN_TITLE",
+          "freq": 4,
+          "n_docs": 4,
+          "titulary_frame": 4,
+          "before_te_place": 0,
+          "sim": 0.9387,
+          "null_mean_same_len": 0.7834,
+          "z_score": 2.16,
+          "p_emp": 0.01493,
+          "p_bonf": 0.65672,
+          "matched_coptic": "ⲛⲟⲩⲧⲉ",
+          "matched_egy": "nṯr",
+          "matched_demo": "nṯr",
+          "matched_gloss": "god | Gott; god",
+          "examples": [
+            "REM_0227: snte [atepedemo yetmdelo snte yetmdelowi stmdes]",
+            "REM_0228: snte [adoye tedxelowi snte msdni terikelowi]",
+            "REM_0287: snteleb [atepedemoleb wilowi snteleb wilowi mlo]"
+          ]
+        },
+        {
+          "root": "penn",
+          "slot": "ADMIN_TITLE",
+          "freq": 4,
+          "n_docs": 2,
+          "titulary_frame": 2,
+          "before_te_place": 2,
+          "sim": 0.9381,
+          "null_mean_same_len": 0.7834,
+          "z_score": 2.15,
+          "p_emp": 0.01493,
+          "p_bonf": 0.65672,
+          "matched_coptic": "ⲛⲟⲉⲓⲛ",
+          "matched_egy": "",
+          "matched_demo": "",
+          "matched_gloss": "Beben, Erschüttern; shaking",
+          "examples": [
+            "REM_0089: penn [plHn sobneti penn ani yetekelo]",
+            "REM_0089: penn [qorodeli yroHetelo penn nekw xtkelo]",
+            "REM_0094: penn [dole plw penn tlte br]"
+          ]
+        },
+        {
+          "root": "bxte",
+          "slot": "ADMIN_TITLE",
+          "freq": 3,
+          "n_docs": 3,
+          "titulary_frame": 3,
+          "before_te_place": 2,
+          "sim": 0.9121,
+          "null_mean_same_len": 0.7834,
+          "z_score": 1.79,
+          "p_emp": 0.0398,
+          "p_bonf": 1.0,
+          "matched_coptic": "ϩⲓⲧⲉ",
+          "matched_egy": "ḫti̯",
+          "matched_demo": "ẖjṱ",
+          "matched_gloss": "to carve; to inscribe | hin und her bewegen, reiben; move to and fro, rub",
+          "examples": [
+            "REM_0006: bxte [pwri bxte itebxte]",
+            "REM_0008: bxte [pwrite mlowi bxte sneptete]",
+            "REM_0013: bxte [pwrite lbxte bxte]"
+          ]
+        },
+        {
+          "root": "dole",
+          "slot": "ADMIN_TITLE",
+          "freq": 8,
+          "n_docs": 7,
+          "titulary_frame": 4,
+          "before_te_place": 4,
+          "sim": 0.8987,
+          "null_mean_same_len": 0.7834,
+          "z_score": 1.61,
+          "p_emp": 0.06965,
+          "p_bonf": 1.0,
+          "matched_coptic": "ⲱⲗⲓ",
+          "matched_egy": "",
+          "matched_demo": "",
+          "matched_gloss": "Streich, Schlag (in ⲡⲓϩⲓⲱ(ⲓ)ⲗⲓ); striking, blow (in ⲡⲓϩⲓⲱ(ⲓ)ⲗⲓ)",
+          "examples": [
+            "REM_0094: dole [bqol pro dole plw penn]",
+            "REM_0094: dole [dk pro dole plw penn]",
+            "REM_0225: dole [Holkete nsdokel dole yidote dikte]"
+          ]
+        },
+        {
+          "root": "arb",
+          "slot": "ADMIN_TITLE",
+          "freq": 5,
+          "n_docs": 5,
+          "titulary_frame": 2,
+          "before_te_place": 2,
+          "sim": 0.9349,
+          "null_mean_same_len": 0.8202,
+          "z_score": 1.4,
+          "p_emp": 0.09453,
+          "p_bonf": 1.0,
+          "matched_coptic": "ϩⲱⲣⲃ",
+          "matched_egy": "ḫrp",
+          "matched_demo": "ḫrp",
+          "matched_gloss": "to govern; to control; to administer | zerbrechen, aufgebracht sein; break, be broken",
+          "examples": [
+            "core_B_O_3: arbte [mro wi arbte menetel qoli]",
+            "core_F_O_1: arbte [abelte mn arbte trodeslw atr]",
+            "core_F_O_14: arbte [li xr arbte antlislw simeto]"
+          ]
+        },
+        {
+          "root": "mreperi",
+          "slot": "ADMIN_TITLE",
+          "freq": 4,
+          "n_docs": 4,
+          "titulary_frame": 3,
+          "before_te_place": 1,
+          "sim": 0.8041,
+          "null_mean_same_len": 0.7205,
+          "z_score": 1.27,
+          "p_emp": 0.10448,
+          "p_bonf": 1.0,
+          "matched_coptic": "ⲡⲉⲣⲓⲡⲉⲣⲟⲓ",
+          "matched_egy": "NA",
+          "matched_demo": "pr-pr-ꜥꜣ",
+          "matched_gloss": "Royal Palace | Königspalast; royal palace",
+          "examples": [
+            "REM_0217: mreperi [qoqoli terikelowi mreperi simlotelowi pqr]",
+            "REM_0249: mreperi [qoqoli terikelowi mreperi si mlotelowi]",
+            "REM_0253: mreperi [pestoleb yetmdelowi mreperi ppl terikelowi]"
+          ]
+        },
+        {
+          "root": "atepedemo",
+          "slot": "ADMIN_TITLE",
+          "freq": 4,
+          "n_docs": 4,
+          "titulary_frame": 2,
+          "before_te_place": 0,
+          "sim": 0.7349,
+          "null_mean_same_len": 0.6703,
+          "z_score": 1.22,
+          "p_emp": 0.0796,
+          "p_bonf": 1.0,
+          "matched_coptic": "ⲡⲉⲧⲃⲉ",
+          "matched_egy": "",
+          "matched_demo": "",
+          "matched_gloss": "\"Vergelter\" (Name eines Gottes); \"Requiter\" (name of a god)",
+          "examples": [
+            "REM_0227: atepedemo [soreyi qodotqowi atepedemo yetmdelo snte]",
+            "REM_0268: atepedemo [wyeteye terikelowi atepedemo yetmdelowi stmdes]",
+            "REM_0287: atepedemoleb [ant mnitowi atepedemoleb wilowi snteleb]"
+          ]
+        },
+        {
+          "root": "psto",
+          "slot": "ADMIN_TITLE",
+          "freq": 3,
+          "n_docs": 3,
+          "titulary_frame": 4,
+          "before_te_place": 0,
+          "sim": 0.8681,
+          "null_mean_same_len": 0.7834,
+          "z_score": 1.18,
+          "p_emp": 0.1393,
+          "p_bonf": 1.0,
+          "matched_coptic": "ⲏⲥⲉ",
+          "matched_egy": "Ꜣs.t",
+          "matched_demo": "Ꜣs.t",
+          "matched_gloss": "Isis | die Göttin Isis; the goddess Isis",
+          "examples": [
+            "REM_0254: pstoleb [pqrleb yetmdelowi pstoleb yetmdelowi womnis]",
+            "REM_0325: pstoli [pqrli edmdelowi pstoli kditowi xrpxli]",
+            "REM_0544: psto [pqmotxror yetmdeqebltowi psto krinkror pesto]"
+          ]
+        },
+        {
+          "root": "adblito",
+          "slot": "ADMIN_TITLE",
+          "freq": 3,
+          "n_docs": 3,
+          "titulary_frame": 2,
+          "before_te_place": 0,
+          "sim": 0.7898,
+          "null_mean_same_len": 0.7205,
+          "z_score": 1.05,
+          "p_emp": 0.18408,
+          "p_bonf": 1.0,
+          "matched_coptic": "ϩⲁⲧⲃⲛⲟⲩⲧⲉ",
+          "matched_egy": "",
+          "matched_demo": "",
+          "matched_gloss": "gottesmordend; god-slaying",
+          "examples": [
+            "REM_0098: adblito [pestolo pelmos adblito nobow kelbo]",
+            "REM_0107: adblito [bekemetelo pelmos adblito]",
+            "REM_0132: adblito [wyeteyeqowi xlbine adblito mlekye xlbine]"
+          ]
+        },
+        {
+          "root": "kene",
+          "slot": "ADMIN_TITLE",
+          "freq": 9,
+          "n_docs": 8,
+          "titulary_frame": 3,
+          "before_te_place": 3,
+          "sim": 0.8564,
+          "null_mean_same_len": 0.7834,
+          "z_score": 1.02,
+          "p_emp": 0.15423,
+          "p_bonf": 1.0,
+          "matched_coptic": "ϭⲟⲟⲩⲛⲉ",
+          "matched_egy": "gwn",
+          "matched_demo": "NA",
+          "matched_gloss": "haversack (Sem. loan word?) | Sack, Beutel, Tasche, Sacktuch, Sackleinen; sack, sacking",
+          "examples": [
+            "REM_0101: kene [atmi wes kene arite wil]",
+            "REM_0101: kene [akene tmi kene arotrot xe]",
+            "core_F_O_10: kene [qo li kene abinte bd]"
+          ]
+        },
+        {
+          "root": "sor",
+          "slot": "ADMIN_TITLE",
+          "freq": 9,
+          "n_docs": 6,
+          "titulary_frame": 2,
+          "before_te_place": 2,
+          "sim": 0.9011,
+          "null_mean_same_len": 0.8202,
+          "z_score": 0.99,
+          "p_emp": 0.18408,
+          "p_bonf": 1.0,
+          "matched_coptic": "ⲥⲓⲟⲩⲣ",
+          "matched_egy": "sr",
+          "matched_demo": "sr(e)",
+          "matched_gloss": "nobleman; official | Eunuch, Höfling; eunuch",
+          "examples": [
+            "REM_0085: sori [wos qetneyineli sori qetrri ademeqolowi]",
+            "REM_0089: sor [ani yetekelo sor qorodeli yroHetelo]",
+            "REM_0133: sori [wetneyine qeli sori wetrri qo]"
+          ]
+        },
+        {
+          "root": "mdek",
+          "slot": "ADMIN_TITLE",
+          "freq": 3,
+          "n_docs": 3,
+          "titulary_frame": 2,
+          "before_te_place": 1,
+          "sim": 0.8534,
+          "null_mean_same_len": 0.7834,
+          "z_score": 0.98,
+          "p_emp": 0.1791,
+          "p_bonf": 1.0,
+          "matched_coptic": "ⲙⲟⲩⲥⲕ",
+          "matched_egy": "msq",
+          "matched_demo": "NA",
+          "matched_gloss": "[metalworking activity (to emboss?) (Sem. loan words)] | schlagen, reiben; strike, rub",
+          "examples": [
+            "REM_0122: mdek [mebrs penylito mdek pileqetelo mde]",
+            "REM_0269: mdek [ant mstowi mdek xstowi teter]",
+            "REM_0288: mdek [terikelowi yetmdolowi mdek mittowi stmdetowi]"
+          ]
+        },
+        {
+          "root": "pteno",
+          "slot": "ADMIN_TITLE",
+          "freq": 3,
+          "n_docs": 2,
+          "titulary_frame": 2,
+          "before_te_place": 2,
+          "sim": 0.8385,
+          "null_mean_same_len": 0.7688,
+          "z_score": 0.93,
+          "p_emp": 0.1791,
+          "p_bonf": 1.0,
+          "matched_coptic": "ϭⲟⲟⲩⲛⲉ",
+          "matched_egy": "gwn",
+          "matched_demo": "NA",
+          "matched_gloss": "haversack (Sem. loan word?) | Sack, Beutel, Tasche, Sacktuch, Sackleinen; sack, sacking",
+          "examples": [
+            "REM_0088: ptenowi [yetmdelowi kroro ptenowi kdi kmom]",
+            "REM_1044: pteno [ti mHe pteno apette sber]",
+            "REM_1044: pteno [ti mHe pteno apette sber]"
+          ]
+        },
+        {
+          "root": "xlh",
+          "slot": "ADMIN_TITLE",
+          "freq": 8,
+          "n_docs": 8,
+          "titulary_frame": 2,
+          "before_te_place": 2,
+          "sim": 0.888,
+          "null_mean_same_len": 0.8202,
+          "z_score": 0.83,
+          "p_emp": 0.18905,
+          "p_bonf": 1.0,
+          "matched_coptic": "ϩⲁⲣⲉϩ",
+          "matched_egy": "ḥrḥr",
+          "matched_demo": "ḥrḥ",
+          "matched_gloss": "to guard; to keep | hüten, bewahren, beachten; keep, guard",
+          "examples": [
+            "REM_0237: xlHl [mHe psixrbxte xlHl Holbxte]",
+            "REM_0259: xlHl [xmlol Holkete xlHl yetxkete]",
+            "REM_0261: xlHl [xmlol Holkes xlHl yetxkes nsdokel]"
+          ]
+        },
+        {
+          "root": "wete",
+          "slot": "ADMIN_TITLE",
+          "freq": 3,
+          "n_docs": 3,
+          "titulary_frame": 2,
+          "before_te_place": 2,
+          "sim": 0.8356,
+          "null_mean_same_len": 0.7834,
+          "z_score": 0.73,
+          "p_emp": 0.22886,
+          "p_bonf": 1.0,
+          "matched_coptic": "ⲟⲩⲱⲧⲉ",
+          "matched_egy": "wḏꜥ",
+          "matched_demo": "wd",
+          "matched_gloss": "to separate; to judge; to appoint | senden, ausgesondert, ausgewählt (qual.); send, separated (qual.",
+          "examples": [
+            "REM_0097: wete [ste mnitwwiqo wete siyeteli yetetke]",
+            "REM_0409: wete [Hlol yesboHe wete yk ato]",
+            "core_D_O_1: wete [pe deye wete mte bo]"
+          ]
+        },
+        {
+          "root": "mlomrto",
+          "slot": "ADMIN_TITLE",
+          "freq": 6,
+          "n_docs": 6,
+          "titulary_frame": 5,
+          "before_te_place": 0,
+          "sim": 0.7679,
+          "null_mean_same_len": 0.7205,
+          "z_score": 0.72,
+          "p_emp": 0.28856,
+          "p_bonf": 1.0,
+          "matched_coptic": "ⲣⲙⲣⲁⲧ⸗",
+          "matched_egy": "",
+          "matched_demo": "",
+          "matched_gloss": "Fußsoldat, Infanterist; footman",
+          "examples": [
+            "REM_0227: mlomrtowi [ye tedxelo mlomrtowi ato mHe]",
+            "REM_0271: mlomrtowi [xmlol psHolkete mlomrtowi]",
+            "REM_0272: mlomrtowi [pHolkete mtmtelowi mlomrtowi wosi]"
+          ]
+        },
+        {
+          "root": "mho",
+          "slot": "ADMIN_TITLE",
+          "freq": 10,
+          "n_docs": 7,
+          "titulary_frame": 5,
+          "before_te_place": 5,
+          "sim": 0.8785,
+          "null_mean_same_len": 0.8202,
+          "z_score": 0.71,
+          "p_emp": 0.20398,
+          "p_bonf": 1.0,
+          "matched_coptic": "ⲁⲙⲁϩⲧⲉ",
+          "matched_egy": "mḥ",
+          "matched_demo": "ꜣmḥṱ",
+          "matched_gloss": "to hold; to sieze | die Oberhand haben über, beherrschen, Verfügung haben über; prevail, rule, be in",
+          "examples": [
+            "REM_0094: mHo [dik sleleyte mHo temey nsdoke]",
+            "REM_0094: mHoli [nxbres kbx mHoli temeyli dk]",
+            "REM_0300: mHo [pisixrkte ato mHo pisiHte xmlol]"
+          ]
+        },
+        {
+          "root": "pedemk",
+          "slot": "ADMIN_TITLE",
+          "freq": 4,
+          "n_docs": 4,
+          "titulary_frame": 4,
+          "before_te_place": 4,
+          "sim": 0.7885,
+          "null_mean_same_len": 0.7432,
+          "z_score": 0.68,
+          "p_emp": 0.25373,
+          "p_bonf": 1.0,
+          "matched_coptic": "ⲧⲙⲉⲧ",
+          "matched_egy": "dmḏ",
+          "matched_demo": "dmḏ",
+          "matched_gloss": "total | Gesamtheit; totality",
+          "examples": [
+            "REM_0407: pedemk [pedemk soborete kempl]",
+            "REM_0408: pedemk [pedemk remyete teqride]",
+            "REM_0409: pedemk [pedemk siqyete teqride]"
+          ]
+        },
+        {
+          "root": "dol",
+          "slot": "ADMIN_TITLE",
+          "freq": 3,
+          "n_docs": 3,
+          "titulary_frame": 2,
+          "before_te_place": 2,
+          "sim": 0.8677,
+          "null_mean_same_len": 0.8202,
+          "z_score": 0.58,
+          "p_emp": 0.26368,
+          "p_bonf": 1.0,
+          "matched_coptic": "ⲱⲗⲓ",
+          "matched_egy": "",
+          "matched_demo": "",
+          "matched_gloss": "Streich, Schlag (in ⲡⲓϩⲓⲱ(ⲓ)ⲗⲓ); striking, blow (in ⲡⲓϩⲓⲱ(ⲓ)ⲗⲓ)",
+          "examples": [
+            "REM_0218: doli [terikelowi nsdokeli doli yidotedikte xmlol]",
+            "REM_0325: doli [psixrkte nsdokeli doli idotedikte]",
+            "core_F_O_37: doli [teke deteyi doli s kepone]"
+          ]
+        },
+        {
+          "root": "kroro",
+          "slot": "ADMIN_TITLE",
+          "freq": 16,
+          "n_docs": 10,
+          "titulary_frame": 10,
+          "before_te_place": 4,
+          "sim": 0.8108,
+          "null_mean_same_len": 0.7688,
+          "z_score": 0.56,
+          "p_emp": 0.29353,
+          "p_bonf": 1.0,
+          "matched_coptic": "ⲣⲣⲟ",
+          "matched_egy": "pr-ꜥꜣ",
+          "matched_demo": "pr-ꜥꜣ",
+          "matched_gloss": "palace; pharaoh (lit. great house) | König; king",
+          "examples": [
+            "REM_0088: kroro [pelmos yetmdelowi kroro ptenowi kdi]",
+            "REM_0098: kroro [qo kroro bekemete mte]",
+            "REM_0106: kroro [qo kroro bekemetelo pestolo]"
+          ]
+        },
+        {
+          "root": "asor",
+          "slot": "ADMIN_TITLE",
+          "freq": 3,
+          "n_docs": 2,
+          "titulary_frame": 4,
+          "before_te_place": 2,
+          "sim": 0.8199,
+          "null_mean_same_len": 0.7834,
+          "z_score": 0.51,
+          "p_emp": 0.32836,
+          "p_bonf": 1.0,
+          "matched_coptic": "ⲥⲓⲟⲩⲣ",
+          "matched_egy": "sr",
+          "matched_demo": "sr(e)",
+          "matched_gloss": "nobleman; official | Eunuch, Höfling; eunuch",
+          "examples": [
+            "REM_0101: asori [xe twdto asori pilqeteleb tbo]",
+            "REM_0101: asori [yini txebto asori tebweteli yni]",
+            "core_Meroe_51: asori [mlonki tkkete asori pwrit troy]"
+          ]
+        },
+        {
+          "root": "brtoye",
+          "slot": "ADMIN_TITLE",
+          "freq": 3,
+          "n_docs": 3,
+          "titulary_frame": 3,
+          "before_te_place": 0,
+          "sim": 0.772,
+          "null_mean_same_len": 0.7432,
+          "z_score": 0.43,
+          "p_emp": 0.35323,
+          "p_bonf": 1.0,
+          "matched_coptic": "ⲛⲧⲱⲣⲉ",
+          "matched_egy": "nṯr.t",
+          "matched_demo": "nṯr.t",
+          "matched_gloss": "goddess | Göttin; goddess",
+          "examples": [
+            "REM_0251: brtoye [mrosikliqowi pesto brtoye yetmdelowi srbikde]",
+            "REM_0252: brtoye [sxloyeterikelowi pesto brtoye yetmdelowi ato]",
+            "REM_0544: brtoye [mlotoye pesto brtoye pesto tewineye]"
+          ]
+        },
+        {
+          "root": "yeso",
+          "slot": "ADMIN_TITLE",
+          "freq": 4,
+          "n_docs": 4,
+          "titulary_frame": 4,
+          "before_te_place": 1,
+          "sim": 0.8088,
+          "null_mean_same_len": 0.7834,
+          "z_score": 0.35,
+          "p_emp": 0.40299,
+          "p_bonf": 1.0,
+          "matched_coptic": "ⲟⲩⲏⲏϣ",
+          "matched_egy": "",
+          "matched_demo": "",
+          "matched_gloss": "unbekannte Bedeutung (Amt oder Beruf, Wächter?); meaning unknown (an office or occupation, guardian?",
+          "examples": [
+            "REM_0095: yeso [tewisti apote yeso wos pileqetel]",
+            "REM_0096: yeso [wide apote yeso]",
+            "REM_0116: yeso [smeti sxi yeso mete tiy]"
+          ]
+        },
+        {
+          "root": "stmdes",
+          "slot": "ADMIN_TITLE",
+          "freq": 8,
+          "n_docs": 8,
+          "titulary_frame": 9,
+          "before_te_place": 3,
+          "sim": 0.7636,
+          "null_mean_same_len": 0.7432,
+          "z_score": 0.31,
+          "p_emp": 0.38806,
+          "p_bonf": 1.0,
+          "matched_coptic": "ⲣⲙⲣⲁⲧ⸗",
+          "matched_egy": "",
+          "matched_demo": "",
+          "matched_gloss": "Fußsoldat, Infanterist; footman",
+          "examples": [
+            "REM_0078: stmdeslo [pkrtrl widelo stmdeslo qorpslo pnqoslo]",
+            "REM_0217: stmdes [mlomrs nlotetelowi stmdes pestolitowi belolokeleb]",
+            "REM_0221: stmdes [arere teliqowi stmdes wi antmnptowi]"
+          ]
+        }
+      ]
+    },
+    "Channel_B_Unknown_Roots_Diagnostic": {
+      "n_verbal_and_nominal_unknown_roots": 140,
+      "group_level_nes_mean_sim": 0.7343,
+      "group_level_outgroup_comparison": {
+        "NegCtrl_Finnish": {
+          "mean_sim": 0.7343,
+          "nes_minus_og_z": 0.0
+        },
+        "NegCtrl_Basque": {
+          "mean_sim": 0.7203,
+          "nes_minus_og_z": 5.05
+        },
+        "NegCtrl_Japanese": {
+          "mean_sim": 0.7126,
+          "nes_minus_og_z": 7.73
+        },
+        "NegCtrl_Swahili": {
+          "mean_sim": 0.7195,
+          "nes_minus_og_z": 4.17
+        }
+      },
+      "top_15_exploratory_hits": [
+        {
+          "root": "wes",
+          "slot": "NOMINAL_BASIC",
+          "freq": 3,
+          "n_docs": 3,
+          "best_concept": "DOG",
+          "best_branch": "Nara",
+          "best_lang": "NARA",
+          "best_form": "wes",
+          "sim": 1.0,
+          "n_nes_branches_ge_072": 3,
+          "z_vs_single_word_bg": 5.14,
+          "examples": [
+            "REM_0094: wes [tkbte ste wes bqobte simlok]",
+            "REM_0101: wes [do atmi wes kene arite]"
+          ]
+        },
+        {
+          "root": "kete",
+          "slot": "VERBAL",
+          "freq": 14,
+          "n_docs": 8,
+          "best_concept": "BONE",
+          "best_branch": "Nara",
+          "best_lang": "NARA",
+          "best_form": "keti",
+          "sim": 0.943,
+          "n_nes_branches_ge_072": 3,
+          "z_vs_single_word_bg": 4.25,
+          "examples": [
+            "REM_0221: kete [mHe psoHe kete at mHe]",
+            "REM_0291: kete [mHe psoHe kete attmHe psxrkete]"
+          ]
+        },
+        {
+          "root": "yete",
+          "slot": "NOMINAL_BASIC",
+          "freq": 4,
+          "n_docs": 4,
+          "best_concept": "LOUSE",
+          "best_branch": "Nubian",
+          "best_lang": "KARKO",
+          "best_form": "ite",
+          "sim": 0.8088,
+          "n_nes_branches_ge_072": 3,
+          "z_vs_single_word_bg": 3.6,
+          "examples": [
+            "REM_0089: yetekelo [penn ani yetekelo sor qorodeli]",
+            "REM_0094: yetete [lHleb yexoyke yetete mrorbe qesw]"
+          ]
+        },
+        {
+          "root": "ere",
+          "slot": "NOMINAL_BASIC",
+          "freq": 6,
+          "n_docs": 3,
+          "best_concept": "TWO",
+          "best_branch": "Nubian",
+          "best_lang": "WALI_SUDAN",
+          "best_form": "ere",
+          "sim": 1.0,
+          "n_nes_branches_ge_072": 2,
+          "z_vs_single_word_bg": 4.62,
+          "examples": [
+            "REM_0051: ere [bkelo ere berekel smlo]",
+            "REM_0052: ere [oyi bkelo ere berekel smlo]"
+          ]
+        },
+        {
+          "root": "aret",
+          "slot": "NOMINAL_BASIC",
+          "freq": 3,
+          "n_docs": 3,
+          "best_concept": "TONGUE",
+          "best_branch": "Taman",
+          "best_lang": "TAMA",
+          "best_form": "arat",
+          "sim": 0.943,
+          "n_nes_branches_ge_072": 2,
+          "z_vs_single_word_bg": 4.63,
+          "examples": [
+            "REM_0094: arette [mnoteslw txneyi arette wosslw xiretteneyi]",
+            "REM_0125: arette [nxreds keneydi arette te bwetele]"
+          ]
+        },
+        {
+          "root": "medo",
+          "slot": "NOMINAL_BASIC",
+          "freq": 4,
+          "n_docs": 4,
+          "best_concept": "MOUNTAIN",
+          "best_branch": "Nyima",
+          "best_lang": "AMA_AFRICA",
+          "best_form": "mede",
+          "sim": 0.9213,
+          "n_nes_branches_ge_072": 2,
+          "z_vs_single_word_bg": 3.68,
+          "examples": [
+            "REM_0305: medo [mesn mnitowi medo mnptowi slH]",
+            "REM_0538: medo [qo stmdes medo pesto mHes]"
+          ]
+        },
+        {
+          "root": "mde",
+          "slot": "NOMINAL_BASIC",
+          "freq": 12,
+          "n_docs": 8,
+          "best_concept": "MOUNTAIN",
+          "best_branch": "Nyima",
+          "best_lang": "AMA_AFRICA",
+          "best_form": "mede",
+          "sim": 0.9138,
+          "n_nes_branches_ge_072": 2,
+          "z_vs_single_word_bg": 3.77,
+          "examples": [
+            "REM_0034: mdesl [arkxtni mkedkel mdesl Hpl lbxte]",
+            "REM_0084: mdesl [mnitore aritenel mdesl sorkror mkedekel]"
+          ]
+        },
+        {
+          "root": "mle",
+          "slot": "NOMINAL_BASIC",
+          "freq": 4,
+          "n_docs": 4,
+          "best_concept": "MOUNTAIN",
+          "best_branch": "Nubian",
+          "best_lang": "NOBIIN",
+          "best_form": "mule",
+          "sim": 0.9138,
+          "n_nes_branches_ge_072": 2,
+          "z_vs_single_word_bg": 3.77,
+          "examples": [
+            "REM_0237: mleke [ltlemome terikelowi mleke mstowi qorene]",
+            "REM_0238: mleke [ltlemome terikelo mleke mstowi qorene]"
+          ]
+        },
+        {
+          "root": "tlo",
+          "slot": "NOMINAL_BASIC",
+          "freq": 3,
+          "n_docs": 3,
+          "best_concept": "EAT",
+          "best_branch": "Nyima",
+          "best_lang": "AFITTI",
+          "best_form": "tulo",
+          "sim": 0.9138,
+          "n_nes_branches_ge_072": 2,
+          "z_vs_single_word_bg": 3.83,
+          "examples": [
+            "REM_0094: tlo [mnpte pdHos tlo lis kidketet]",
+            "REM_0119: tlo [mret mete tlo wos slo]"
+          ]
+        },
+        {
+          "root": "qed",
+          "slot": "NOMINAL_BASIC",
+          "freq": 3,
+          "n_docs": 3,
+          "best_concept": "PATH",
+          "best_branch": "Nubian",
+          "best_lang": "OLD_NUBIAN",
+          "best_form": "ket",
+          "sim": 0.9125,
+          "n_nes_branches_ge_072": 2,
+          "z_vs_single_word_bg": 4.04,
+          "examples": [
+            "REM_0126: qedi [te ntene qedi te debneqo]",
+            "REM_0128: qedi [nek ttoto qedi s telm]"
+          ]
+        },
+        {
+          "root": "deke",
+          "slot": "NOMINAL_BASIC",
+          "freq": 3,
+          "n_docs": 2,
+          "best_concept": "GIVE",
+          "best_branch": "Nyima",
+          "best_lang": "AFITTI",
+          "best_form": "tege",
+          "sim": 0.9115,
+          "n_nes_branches_ge_072": 2,
+          "z_vs_single_word_bg": 3.84,
+          "examples": [
+            "REM_0304: deke [deke mlo mdetebkwi]",
+            "core_Meroe_13: dekeli [yesorli yinsi dekeli nkeyi mkedokeli]"
+          ]
+        },
+        {
+          "root": "yte",
+          "slot": "NOMINAL_BASIC",
+          "freq": 3,
+          "n_docs": 3,
+          "best_concept": "LOUSE",
+          "best_branch": "Nubian",
+          "best_lang": "KARKO",
+          "best_form": "ite",
+          "sim": 0.9058,
+          "n_nes_branches_ge_072": 2,
+          "z_vs_single_word_bg": 4.77,
+          "examples": [
+            "REM_0076: ytekes [nsper dimel ytekes tislke]",
+            "REM_0408: yte [bete sowte yte bntke tomlo]"
+          ]
+        },
+        {
+          "root": "kdito",
+          "slot": "NOMINAL_BASIC",
+          "freq": 18,
+          "n_docs": 11,
+          "best_concept": "MOUNTAIN",
+          "best_branch": "Taman",
+          "best_lang": "MARARIT",
+          "best_form": "kadit",
+          "sim": 0.88,
+          "n_nes_branches_ge_072": 2,
+          "z_vs_single_word_bg": 3.83,
+          "examples": [
+            "REM_0208: kditowi [terikelowi slHs kditowi ssorl kditowi]",
+            "REM_0208: kditowi [kditowi ssorl kditowi wosi soryi]"
+          ]
+        },
+        {
+          "root": "teter",
+          "slot": "NOMINAL_BASIC",
+          "freq": 6,
+          "n_docs": 5,
+          "best_concept": "TREE",
+          "best_branch": "Nubian",
+          "best_lang": "NUBIAN_OF_DONGOLA",
+          "best_form": "Sitar",
+          "sim": 0.8125,
+          "n_nes_branches_ge_072": 2,
+          "z_vs_single_word_bg": 3.29,
+          "examples": [
+            "REM_0254: teterl [stmdet kditowi teterl smlowi ato]",
+            "REM_0261: teter [pedeqye tedxelowi teter mnpt terikelowi]"
+          ]
+        },
+        {
+          "root": "aro",
+          "slot": "NOMINAL_BASIC",
+          "freq": 4,
+          "n_docs": 4,
+          "best_concept": "WHITE",
+          "best_branch": "Nubian",
+          "best_lang": "DONGOLESE_NUBIAN",
+          "best_form": "aro",
+          "sim": 1.0,
+          "n_nes_branches_ge_072": 1,
+          "z_vs_single_word_bg": 5.11,
+          "examples": [
+            "REM_0101: arol [tdbto wos arol trot sdrte]",
+            "REM_0241: aroslowi [mneptetowi mHeli aroslowi mkesxe npteotel]"
+          ]
+        }
+      ]
+    }
+  },
+  "tiered_verdicts": {
+    "Tier_A_High_Confidence_Candidates": [
+      {
+        "channel": "D_Nile_Toponyms",
+        "stem": "mene",
+        "freq": 2,
+        "n_docs": 2,
+        "syntactic_locative_verified": true,
+        "nominalized_te_count": 2,
+        "after_title_or_deity_count": 2,
+        "best_gazetteer_site": "Meinarti",
+        "region": "2nd Cataract",
+        "gazetteer_variants": [
+          "meinarti",
+          "menarti",
+          "meni"
+        ],
+        "sim": 0.943,
+        "z_within_gazetteer": 3.67,
+        "z_vs_outgroup_bg": 4.09,
+        "p_emp_bg": 0.0015,
+        "runner_up": "Meroe (0.757)",
+        "top_sites_findspots": [
+          [
+            "faras",
+            1
+          ],
+          [
+            "buhen, west of the south temple (philade",
+            1
+          ]
+        ],
+        "examples": [
+          "REM_0518: menetelowi [dktelitowi ssor menetelowi mslHslowi siremrek]",
+          "core_B_O_3: menetel [wi arbte menetel qoli yereke]"
+        ],
+        "p_bonf_loc": 0.0195
+      },
+      {
+        "channel": "D_Nile_Toponyms",
+        "stem": "sdos",
+        "freq": 2,
+        "n_docs": 2,
+        "syntactic_locative_verified": true,
+        "nominalized_te_count": 2,
+        "after_title_or_deity_count": 2,
+        "best_gazetteer_site": "Stadissis_Pliny",
+        "region": "Pliny VI",
+        "gazetteer_variants": [
+          "sados",
+          "stadisis",
+          "stados"
+        ],
+        "sim": 0.9381,
+        "z_within_gazetteer": 3.56,
+        "z_vs_outgroup_bg": 4.34,
+        "p_emp_bg": 0.0005,
+        "runner_up": "Faras_Pachoras (0.728)",
+        "top_sites_findspots": [
+          [
+            "faras: \"from the island of faras\" (bm re",
+            1
+          ],
+          [
+            "karanog",
+            1
+          ]
+        ],
+        "examples": [
+          "REM_0129: sdosteleb [yetmdelowi ateqi sdosteleb yetmdelowi beliloke]",
+          "REM_0256: sdostel [yetmdelo ateqi sdostel yetmdelowi apotelH]"
+        ],
+        "p_bonf_loc": 0.0065
+      }
+    ],
+    "Tier_B_Exploratory_Hypotheses": [
+      {
+        "channel": "C1_Koine_Greek_Exploratory",
+        "root": "trtekes",
+        "freq": 4,
+        "n_docs": 3,
+        "kalabsha_freq": 0,
+        "lower_nubia_freq": 4,
+        "greek_lemma": "strategos",
+        "greek_gloss": "general / military governor",
+        "sim": 0.9271,
+        "z_char_shuffle": 3.55,
+        "p_char_shuffle": 0.0033,
+        "examples": [
+          "REM_0129: trtekes [pedemeteleb yetmdelowi trtekes tketoreteleb yetmdelowi]",
+          "REM_0260: trtekes [sleketey terikelebkwi trtekes sxibeHe yetmdelebkwi]"
+        ]
+      },
+      {
+        "channel": "D_Nile_Toponyms",
+        "stem": "amod",
+        "freq": 2,
+        "n_docs": 1,
+        "syntactic_locative_verified": true,
+        "nominalized_te_count": 2,
+        "after_title_or_deity_count": 0,
+        "best_gazetteer_site": "Amada",
+        "region": "Lower Nubia",
+        "gazetteer_variants": [
+          "amad",
+          "amada",
+          "amda",
+          "amed"
+        ],
+        "sim": 0.943,
+        "z_within_gazetteer": 3.87,
+        "z_vs_outgroup_bg": 4.61,
+        "p_emp_bg": 0.0005,
+        "runner_up": "Amara (0.822)",
+        "top_sites_findspots": [
+          [
+            "faras",
+            2
+          ]
+        ],
+        "examples": [
+          "REM_0521: amodtelo [akinetelo wyekite amodtelo wyekitewitkw sor]",
+          "REM_0521: amodteli [tketoreteli aHrr amodteli tereki tkbxelo]"
+        ],
+        "p_bonf_loc": 0.0065
+      },
+      {
+        "channel": "D_Nile_Toponyms",
+        "stem": "tene",
+        "freq": 6,
+        "n_docs": 5,
+        "syntactic_locative_verified": true,
+        "nominalized_te_count": 6,
+        "after_title_or_deity_count": 5,
+        "best_gazetteer_site": "Syene_Aswan",
+        "region": "1st Cataract",
+        "gazetteer_variants": [
+          "sowan",
+          "suene",
+          "swen",
+          "swnw",
+          "syene"
+        ],
+        "sim": 0.8528,
+        "z_within_gazetteer": 3.51,
+        "z_vs_outgroup_bg": 3.23,
+        "p_emp_bg": 0.0035,
+        "runner_up": "Sennar (0.693)",
+        "top_sites_findspots": [
+          [
+            "shablul",
+            6
+          ]
+        ],
+        "examples": [
+          "core_Sh_1: tenetel [terikelowi snmdes tenetel yetmdelowi mlomrs]",
+          "core_Sh_1: tenetelowi [yetmdelowi mlomrs tenetelowi ato mHe]",
+          "core_Sh_19: tenetelowi [yetmdelowi mlomrs tenetelowi at mHe]"
+        ],
+        "p_bonf_loc": 0.0455
+      },
+      {
+        "channel": "D_Nile_Toponyms",
+        "stem": "adxi",
+        "freq": 3,
+        "n_docs": 1,
+        "syntactic_locative_verified": true,
+        "nominalized_te_count": 0,
+        "after_title_or_deity_count": 2,
+        "best_gazetteer_site": "Kerma_Pnubs",
+        "region": "Dongola Reach",
+        "gazetteer_variants": [
+          "duki",
+          "kerma",
+          "penubs",
+          "pnubs"
+        ],
+        "sim": 0.7758,
+        "z_within_gazetteer": 3.29,
+        "z_vs_outgroup_bg": 3.47,
+        "p_emp_bg": 0.0015,
+        "runner_up": "Argo_Tabo (0.705)",
+        "top_sites_findspots": [
+          [
+            "hamadab, near meroe city",
+            3
+          ]
+        ],
+        "examples": [
+          "REM_1003: adxite [yerki armeyslxe adxite qeper abr]",
+          "REM_1003: adxite [skte arobe adxite perite abr]",
+          "REM_1003: adxite [mki wetetxe adxite prite abr]"
+        ],
+        "p_bonf_loc": 0.0195
+      },
+      {
+        "channel": "D_Nile_Toponyms",
+        "stem": "ssime",
+        "freq": 6,
+        "n_docs": 6,
+        "syntactic_locative_verified": true,
+        "nominalized_te_count": 1,
+        "after_title_or_deity_count": 0,
+        "best_gazetteer_site": "Sesebi",
+        "region": "Upper Nubia",
+        "gazetteer_variants": [
+          "sesbi",
+          "sesebi"
+        ],
+        "sim": 0.8247,
+        "z_within_gazetteer": 3.17,
+        "z_vs_outgroup_bg": 3.99,
+        "p_emp_bg": 0.0005,
+        "runner_up": "Sanam (0.703)",
+        "top_sites_findspots": [
+          [
+            "karanog",
+            2
+          ],
+          [
+            "amâra (pezeme), found with an old woman ",
+            1
+          ],
+          [
+            "faras",
+            1
+          ]
+        ],
+        "examples": [
+          "REM_0085: ssimete [mnitme erikelowi ssimete mnitowi at]",
+          "REM_0131: ssimete [terikeli terikelebkwi ssimete pelmetreyos mnptme]",
+          "REM_0241: ssimete [brxetlowi womniskrorolowi ssimete mloyos mneptetowi]"
+        ],
+        "p_bonf_loc": 0.0065
+      },
+      {
+        "channel": "D_Nile_Toponyms",
+        "stem": "tmne",
+        "freq": 2,
+        "n_docs": 2,
+        "syntactic_locative_verified": true,
+        "nominalized_te_count": 2,
+        "after_title_or_deity_count": 0,
+        "best_gazetteer_site": "Semna",
+        "region": "2nd Cataract",
+        "gazetteer_variants": [
+          "sekem",
+          "semen",
+          "semna"
+        ],
+        "sim": 0.8379,
+        "z_within_gazetteer": 3.04,
+        "z_vs_outgroup_bg": 3.92,
+        "p_emp_bg": 0.0005,
+        "runner_up": "Tamit (0.814)",
+        "top_sites_findspots": [
+          [
+            "karanog",
+            1
+          ],
+          [
+            "faras, the \"western palace\"",
+            1
+          ]
+        ],
+        "examples": [
+          "REM_0247: tmnetelo [lHsmlowoto tbqo tmnetelo qoredeklo amoke]",
+          "core_F_O_19: tmneteke [dotke boqe tmneteke ilkde blilemo]"
+        ],
+        "p_bonf_loc": 0.0065
+      },
+      {
+        "channel": "D_Nile_Toponyms",
+        "stem": "note",
+        "freq": 2,
+        "n_docs": 2,
+        "syntactic_locative_verified": true,
+        "nominalized_te_count": 0,
+        "after_title_or_deity_count": 2,
+        "best_gazetteer_site": "Thebes",
+        "region": "Upper Egypt",
+        "gazetteer_variants": [
+          "niwt",
+          "no",
+          "thebai",
+          "waset"
+        ],
+        "sim": 0.7839,
+        "z_within_gazetteer": 3.02,
+        "z_vs_outgroup_bg": 3.04,
+        "p_emp_bg": 0.006,
+        "runner_up": "Nobatae_Noba (0.755)",
+        "top_sites_findspots": [
+          [
+            "naga, temple of ammon (lepsius's temple ",
+            1
+          ],
+          [
+            "naga, temple of ammon",
+            1
+          ]
+        ],
+        "examples": [
+          "REM_0023: notete [amni notete aqedis qomlis]",
+          "REM_0037: notete [amni notete aqodis qomlis]"
+        ],
+        "p_bonf_loc": 0.078
+      },
+      {
+        "channel": "D_Nile_Toponyms",
+        "stem": "mno",
+        "freq": 4,
+        "n_docs": 3,
+        "syntactic_locative_verified": true,
+        "nominalized_te_count": 2,
+        "after_title_or_deity_count": 0,
+        "best_gazetteer_site": "Meinarti",
+        "region": "2nd Cataract",
+        "gazetteer_variants": [
+          "meinarti",
+          "menarti",
+          "meni"
+        ],
+        "sim": 0.8092,
+        "z_within_gazetteer": 2.96,
+        "z_vs_outgroup_bg": 3.46,
+        "p_emp_bg": 0.007,
+        "runner_up": "Meroe (0.739)",
+        "top_sites_findspots": [
+          [
+            "kalabsha (talmis), great temple of mandu",
+            2
+          ],
+          [
+            "karanog",
+            2
+          ]
+        ],
+        "examples": [
+          "REM_0094: mnote [qoreyi tx mnote s lw]",
+          "REM_0094: mnoteslw [sobneyi tx mnoteslw txneyi arette]",
+          "REM_0219: mnoteli [ant mnps mnoteli yetmdelowi ant]"
+        ],
+        "p_bonf_loc": 0.091
+      },
+      {
+        "channel": "D_Nile_Toponyms",
+        "stem": "ssihe",
+        "freq": 2,
+        "n_docs": 2,
+        "syntactic_locative_verified": true,
+        "nominalized_te_count": 1,
+        "after_title_or_deity_count": 0,
+        "best_gazetteer_site": "Sesebi",
+        "region": "Upper Nubia",
+        "gazetteer_variants": [
+          "sesbi",
+          "sesebi"
+        ],
+        "sim": 0.7119,
+        "z_within_gazetteer": 2.72,
+        "z_vs_outgroup_bg": 3.01,
+        "p_emp_bg": 0.0015,
+        "runner_up": "Toshka (0.673)",
+        "top_sites_findspots": [
+          [
+            "purchased by schäfer at aswan, 1909",
+            1
+          ],
+          [
+            "meroe city, temple of the lion-god (aped",
+            1
+          ]
+        ],
+        "examples": [
+          "REM_0137: ssiHetelo [nweliqo mlewye ssiHetelo qorislo kdeyoneqo]",
+          "core_Meroe_6: ssiHete [woyekite qeswi ssiHete qeswi ttne]"
+        ],
+        "p_bonf_loc": 0.0195
+      },
+      {
+        "channel": "D_Nile_Toponyms",
+        "stem": "bekeme",
+        "freq": 4,
+        "n_docs": 4,
+        "syntactic_locative_verified": true,
+        "nominalized_te_count": 3,
+        "after_title_or_deity_count": 3,
+        "best_gazetteer_site": "Kubban",
+        "region": "Dodekaschoinos",
+        "gazetteer_variants": [
+          "baken",
+          "baki",
+          "bq",
+          "kuban"
+        ],
+        "sim": 0.7878,
+        "z_within_gazetteer": 2.71,
+        "z_vs_outgroup_bg": 3.62,
+        "p_emp_bg": 0.001,
+        "runner_up": "Semna (0.786)",
+        "top_sites_findspots": [
+          [
+            "philae, great temple of isis, meroitic c",
+            2
+          ],
+          [
+            "philae, temple of isis, the meroitic cha",
+            2
+          ]
+        ],
+        "examples": [
+          "REM_0097: bekemeteli [pelmos atolis bekemeteli ste mnitwwiqo]",
+          "REM_0098: bekemete [qo kroro bekemete mte pelmos]",
+          "REM_0106: bekemetelo [qo kroro bekemetelo pestolo]"
+        ],
+        "p_bonf_loc": 0.013
+      },
+      {
+        "channel": "D_Nile_Toponyms",
+        "stem": "hlite",
+        "freq": 2,
+        "n_docs": 1,
+        "syntactic_locative_verified": true,
+        "nominalized_te_count": 2,
+        "after_title_or_deity_count": 2,
+        "best_gazetteer_site": "Qorte",
+        "region": "Dodekaschoinos",
+        "gazetteer_variants": [
+          "corte",
+          "korte",
+          "qrtt"
+        ],
+        "sim": 0.6913,
+        "z_within_gazetteer": 2.68,
+        "z_vs_outgroup_bg": 2.62,
+        "p_emp_bg": 0.009,
+        "runner_up": "Sembritae (0.608)",
+        "top_sites_findspots": [
+          [
+            "faras: \"from the island of faras\" (bm re",
+            2
+          ]
+        ],
+        "examples": [
+          "REM_0129: Hlitetelowi [mleyotowi apote Hlitetelowi xlbene Hlitetelowi]",
+          "REM_0129: Hlitetelowi [Hlitetelowi xlbene Hlitetelowi qoHdxy akilopkri]"
+        ],
+        "p_bonf_loc": 0.117
+      },
+      {
+        "channel": "D_Nile_Toponyms",
+        "stem": "simlo",
+        "freq": 4,
+        "n_docs": 4,
+        "syntactic_locative_verified": true,
+        "nominalized_te_count": 4,
+        "after_title_or_deity_count": 4,
+        "best_gazetteer_site": "Semna",
+        "region": "2nd Cataract",
+        "gazetteer_variants": [
+          "sekem",
+          "semen",
+          "semna"
+        ],
+        "sim": 0.7861,
+        "z_within_gazetteer": 2.63,
+        "z_vs_outgroup_bg": 3.23,
+        "p_emp_bg": 0.0005,
+        "runner_up": "Abu_Simbel (0.744)",
+        "top_sites_findspots": [
+          [
+            "karanog",
+            4
+          ]
+        ],
+        "examples": [
+          "REM_0217: simlotelowi [terikelowi mreperi simlotelowi pqr yetmetlHl]",
+          "REM_0238: simlotelowi [mstowi qorene simlotelowi wosi soreyi]",
+          "REM_0292: simlotelowi [lptenkelowi arebetke simlotelowi tneyine wosptkideqo]"
+        ],
+        "p_bonf_loc": 0.0065
+      }
+    ],
+    "Honest_Null_Results": [
+      {
+        "channel": "A_Egyptian_Coptic (Discovery on Unknown ADMIN_TITLE Roots)",
+        "calibration_status": "PASSED (z_shuf=+6.76, z_rand=+8.95)",
+        "finding": "Despite strong positive-control recovery on the 16 known Egyptian loans (mean sim 0.827, z=+6.76), unknown ADMIN_TITLE roots (N=44) show mean z=+0.424 against the Egyptian/Coptic administrative sub-lexicon, with zero Bonferroni-significant (z>=4.0, p_bonf<0.05) new loans. This indicates that most transparent Egyptian administrative titles in the corpus were already identified by Griffith/Millet/Rilly, while remaining untranslated titles are predominantly native Meroitic compounds or heavily eroded forms."
+      },
+      {
+        "channel": "B_Proto_NES_and_Nubian",
+        "calibration_status": "BELOW 4-SIGMA GATE (NES_best_z=+1.98 vs NegCtrl_max_z=+0.74)",
+        "finding": "On the blind 17-concept Swadesh-100 gold benchmark (zero cherry-picking), automated phonological comparison against modern/medieval NES doculects yields weak/moderate signal that does not clear the strict +4.0 sigma gate, AND unknown verbal/nominal epigraphic roots show no group-level excess over Finnish/Basque/Japanese/Swahili. Reason: (1) ~4,000+ years of divergence between Proto-NES and Meroitic plus alphasyllabic vowel loss obscures automated Swadesh-100 matching without Rilly's full multi-branch comparative reconstructions; (2) surviving Meroitic epigraphic vocabulary is overwhelmingly funerary/administrative/royal rather than basic Swadesh-100 core vocabulary."
+      },
+      {
+        "channel": "C1_Koine_Greek_Admin_Titles",
+        "calibration_status": "Positive control valid (kisri=Kaisar #1/55, arome=Rhome #1/55), NULL on unknown roots",
+        "finding": "Unknown Lower Nubian / Kalabsha / ADMIN_TITLE Meroitic roots show NO statistically significant excess similarity to 55 Ptolemaic/Roman/Byzantine Greek administrative titles over size-matched Finnish/Basque/Japanese/Swahili controls. Exploratory individual hits (if any) are reported strictly in Tier B / diagnostics."
+      },
+      {
+        "channel": "C2_Beja_North_Cushitic_Contact",
+        "calibration_status": "NULL (indistinguishable from 4 negative-control outgroups)",
+        "finding": "On both the 17-concept gold test (Channel B Contact_Beja benchmark) and Lower Nubian/Kalabsha unknown roots, Beja (231 ASJP forms) does NOT exceed Finnish, Basque, Japanese, or Swahili negative controls."
+      }
+    ]
+  }
+}

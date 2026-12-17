@@ -8,9 +8,9 @@ python verify_bundle.py
 
 Running `python verify_bundle.py` independently verifies **four full gates** in under 2 seconds on Linux, macOS, or Windows:
 1. **Hygiene & Link Audit:** Zero hardcoded local paths in any `.md` or `.py` file; zero broken relative links or embedded manuscript plates.
-2. **66 JSON Audit Ledgers:** Validates every published token count, key size, permutation `z`-score, and pass flag across all 6 tracks.
+2. **70 JSON Audit Ledgers:** Validates every published token count, key size, permutation `z`-score, and pass flag across all 7 tracks.
 3. **Cryptographic File Integrity (`CHECKSUMS.sha256`):** Verifies the SHA-256 digest of every file in this archive (also checkable on Unix/macOS via `sha256sum -c CHECKSUMS.sha256`).
-4. **Seven Standalone Zero-Dependency Forward Re-Encryption Verifiers:** Re-runs independent ciphertext-to-plaintext and plaintext-to-ciphertext checks from scratch without trusting precomputed JSON summaries.
+4. **Eight Standalone Zero-Dependency Verification Scripts:** Re-runs independent ciphertext-to-plaintext, plaintext-to-ciphertext, and statistical/corpus checks from scratch without trusting precomputed summaries.
 
 ---
 
@@ -29,6 +29,7 @@ Running `python verify_bundle.py` independently verifies **four full gates** in 
 | **WWI Wave 5 (`9` brand-new + `1` upgraded `7437`): Enver Pasha (`7452`), Chkhenkeli (`7434`), 6 Ottoman Morocco (`7330–7347`), Odd Fellows (`3643`)** | `PAAA RZ 201` / `NARA RG 65` / `ww1ciphers.com` (`1914–1922`) | `python 02_historical_cryptanalysis/wwi_ciphers_wave5/verify_standalone.py` | *(Verified directly against `ww1ciphers.com` raw HTML)* | [JSON](02_historical_cryptanalysis/wwi_ciphers_wave5/data/independent_wave5_verification.json) · [Wave 5 Report](02_historical_cryptanalysis/wwi_ciphers_wave5/wwi_wave5_campaign_report.md) |
 | **WWI Wave 6 (`100.0%` Live `ww1ciphers.com` Completion): Cameroon (`21306`), Ukrainian (`14384`), *Little Leather Library* CPA Book Code (`6x RG 65`), Bulgarian `509`** | `PAAA RZ 201` / `NARA RG 65` / `TNA ADM 223` (`1908–1921`) | `python 02_historical_cryptanalysis/wwi_ciphers_wave6/verify_standalone.py` | *(Verified directly against `ww1ciphers.com` raw HTML)* | [JSON](02_historical_cryptanalysis/wwi_ciphers_wave6/data/independent_wave6_verification.json) · [Wave 6 Report](02_historical_cryptanalysis/wwi_ciphers_wave6/wwi_wave6_campaign_report.md) |
 | **Early Modern & Modern All-Star Wave 3 (`33` Verified Docs / `32` Newly Unlocked): Veracruz 1914 (`1468`), Lovisa Ulrika (`1616`), Biermann (`465`), Philip II/III (`1561`/`1988`), Ogrodzki (`434`)** | `CEHM-Carso`, `Riksarkivet`, `Rigsarkivet`, `Estense`, `BHM`, `AGAD` (`1546–1918`) | `python 02_historical_cryptanalysis/early_modern_wave3/verify_standalone.py` | [Veracruz 1914](02_historical_cryptanalysis/early_modern_wave3/plates/dlxxiii_2_41_19_41_p1.jpg) · [Lovisa 1765](02_historical_cryptanalysis/early_modern_wave3/plates/k259_088R_unread_zoom.jpg) · [Philip II 1553](02_historical_cryptanalysis/early_modern_wave3/plates/id1561_1553jun_0024v_cipher_bot.jpg) | [JSON](02_historical_cryptanalysis/early_modern_wave3/data/independent_em_wave3_verification.json) · [Wave 3 Report](02_historical_cryptanalysis/early_modern_wave3/early_modern_wave3_report.md) |
+| **Track 7: Meroitic (Ancient Kingdom of Kush — Morphology, 4-Channel Sieve & Royal Stelae `REM 1044/1003/0094`)** | `REM`, `KELLIA`, `ASJP` (`~200 BCE – 450 CE`) | `python 07_meroitic_kush/verify_standalone.py` | *(Epigraphic transcriptions & statistical audit ledgers)* | [JSON](07_meroitic_kush/data/independent_meroitic_verification.json) · [Meroitic Report](07_meroitic_kush/meroitic_decipherment_report.md) |
 
 ---
 
