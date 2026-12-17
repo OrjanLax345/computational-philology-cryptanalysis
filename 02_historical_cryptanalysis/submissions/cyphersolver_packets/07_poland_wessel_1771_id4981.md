@@ -3,9 +3,11 @@
 - **Target:** Catalogue `ID 4981` — Undeciphered left-column geometric Pigpen articles (`1mo–6to`, 24 March 1771)
 - **Archive & Shelfmark:** Archiwum Państwowe w Łodzi, *Teki Wessla*, unit `6537289`, scans `26–29`
 - **Contributor / Solver:** Vincent Johansson
-- **Status:** **All `6` undeciphered Pigpen articles (`1mo–6to`) cracked (`1,356 / 1,356` glyphs = `100.0%` exact forward re-encryption with 14 documented scribal orientation flips; combined `pl18_lm z = +34.05σ`, `N = 1,000`), corroborated point-by-point by glossed 10 April right-column replies (`Ad 1mum–Ad 6tum`)**
-- **Method:** Calibrated 9-cell `3×3` geometric Pigpen grid (`0/1/2` dots + `V = y`) to `301/301 = 100.0%` on right-column glosses (`Ad 1mum`, `Ad 2dum`), then transcribed and decoded all 6 undeciphered left-column articles directly from the Łódź scans.
-- **Audit Data, Glyph Script & Plate:** [`../../early_modern_wave2/data/results_poland_mexico.json`](../../early_modern_wave2/data/results_poland_mexico.json) · [`../../early_modern_wave2/scripts/solve_wessel_4981_final.py`](../../early_modern_wave2/scripts/solve_wessel_4981_final.py) · [`../../early_modern_wave2/plates/id4981_wessel_1771_L26_art1.jpg`](../../early_modern_wave2/plates/id4981_wessel_1771_L26_art1.jpg).
+- **Status (Amended 17 Dec 2026 per Cyphersolver `#2536` review):** **Independent second transcription pass & decode of all `6` left-column Pigpen articles (`1mo–6to`, `1,356` tokens, combined `pl18_lm z = +34.05σ`, `N = 1,000`).** This target was **already solved in `dbourdeau/cyphersolver` (`targets/wessel1771`, 9 Dec 2026)** and is **NOT** a first solution. Moreover, `1,356/1,356` forward re-encryption demonstrates deterministic table application to our token arrays rather than a noise-free paleographic transcription: raw decode output contains garbled non-words in Articles 2–4 (`zecm be się bormnz`, `ziecynp`, `dozdizencye`), so this pass is properly classed as **decoded**, not a 100% complete reading.
+- **Paleographic Reconciliation (17 Dec 2026):**
+  - **Amended in favor of Cyphersolver (bare `⌜ = p`):** Direct full-resolution re-inspection of Scan 26 (`L26_art1.jpg`: `sprawdziły`, `proszę`, `sprawdziło`) confirms that Wessel's left-column `p` glyph is **bare `⌜` (`r` / `TL0`) with NO dot** — our initial pass over-projected the canonical dotted `TL1` onto those glyphs.
+  - **Maintained against Cyphersolver (`U** = r`, NOT `h`):** In our transcription, `U2` (`U**`, open top with 2 dots) reads **`r`** in 8/10 words (`przyiacioł`, `przy`, `proszę`, `proiektami`, `ktore`, `wkrotce`, `pros`, `prosdowa`), and in Cyphersolver's own `wessel1771/decryption.txt`, `U**` occurs **once (`s29-g11`)** where `U** = h` produces `phoiektami` → immediately corrected in their own `reading.md` to `proiektami` (`r`), while 12/12 real `ch` words in their file use `J**`.
+- **Audit Data, Glyph Script, Line-by-Line Export & Plate:** [`../../early_modern_wave2/data/results_poland_mexico.json`](../../early_modern_wave2/data/results_poland_mexico.json) · [`../../early_modern_wave2/data/wessel_4981_tokens_spec_glyphes.txt`](../../early_modern_wave2/data/wessel_4981_tokens_spec_glyphes.txt) · [`../../early_modern_wave2/scripts/solve_wessel_4981_final.py`](../../early_modern_wave2/scripts/solve_wessel_4981_final.py) · [`../../early_modern_wave2/plates/id4981_wessel_1771_L26_art1.jpg`](../../early_modern_wave2/plates/id4981_wessel_1771_L26_art1.jpg).
 
 ## Complete Pigpen Key Table
 | Geometric Cell | 0 / 1 / 2 Dots Mapping |
@@ -18,7 +20,7 @@
 | `CR (⊂)` | `{'0_dots': 'w', '1_dot': 'ł', '2_dots_or_bar': 'ę'}` |
 | `TR (┐)` | `{'0_dots': 'g', '1_dot': 'c (also ć)', '2_dots_or_bar': 'l'}` |
 | `N (⊓)` | `{'0_dots': 't', '1_dot': 'n (also ń)', '2_dots_or_bar': 'r'}` |
-| `TL (┌)` | `{'1_dot': 'p', '2_dots_or_bar': 'ą'}` |
+| `TL (┌)` | `{'0_dots (left col bare r, confirmed Scan 26) / 1_dot (right col)': 'p', '2_dots_or_bar': 'ą'}` |
 | `Chevrons` | `{'V (∨)': 'y', '/ or <': ',', '^': '.'}` |
 
 ## All 6 Unlocked Articles (`1mo–6to`)
