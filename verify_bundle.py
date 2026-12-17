@@ -130,6 +130,11 @@ def check_json_ledgers():
         ("07_meroitic_kush/data/meroitic_morphology.json", lambda d: isinstance(d, dict) and len(d) > 0),
         ("07_meroitic_kush/data/meroitic_comparative_sieve.json", lambda d: isinstance(d, dict) and len(d) > 0),
         ("07_meroitic_kush/data/meroitic_royal_stelae.json", lambda d: isinstance(d, dict) and len(d) > 0),
+        ("08_palaeohispanic_iberian/data/independent_palaeohispanic_verification.json", lambda d: d["OVERALL_VERIFICATION_PASS"] is True and d["checks_passed"] == d["checks_total"] == 7),
+        ("08_palaeohispanic_iberian/data/corpus_hygiene_audit.json", lambda d: d["synthetic_rows_count"] == 0 and d["hesperia_audit"]["forgeries_purged_count"] == 14 and d["tartessian_audit"]["unique_tartessian_inscriptions"] == 55),
+        ("08_palaeohispanic_iberian/data/specialist1_phonotactics_geography.json", lambda d: isinstance(d, dict) and len(d) > 0),
+        ("08_palaeohispanic_iberian/data/specialist2_morphology_plomo.json", lambda d: d["analysis2_turma_salluitana_bipartite_classifier"]["blind_turma_eval_raw_folded"]["POOLED_ALL_NEGATIVES"]["roc_auc"] > 0.84),
+        ("08_palaeohispanic_iberian/data/specialist3_comparative_sieve.json", lambda d: isinstance(d, dict) and len(d) > 0),
     ]
     print(f"[2/4] JSON Audit Ledgers: validating {len(checks)} core datasets...")
     for rel, pred in checks:
@@ -166,6 +171,7 @@ def check_standalone_verifiers():
         ("WWI Wave 6 (Cameroon 21306, Ukrainian 14384, Little Leather Library RG 65, Bulgarian 509)", os.path.join(ROOT, "02_historical_cryptanalysis", "wwi_ciphers_wave6", "verify_standalone.py")),
         ("Early Modern & Modern Wave 3 (Veracruz 1914, Lovisa Ulrika 1765, Biermann 1675, Philip II/III, Ogrodzki 1774)", os.path.join(ROOT, "02_historical_cryptanalysis", "early_modern_wave3", "verify_standalone.py")),
         ("Track 7: Meroitic (Ancient Kingdom of Kush — Morphology, 4-Channel Sieve & Royal Stelae)", os.path.join(ROOT, "07_meroitic_kush", "verify_standalone.py")),
+        ("Track 8: Pre-Roman Spain (Iberian, Celtiberian, Tartessian & Lusitanian)", os.path.join(ROOT, "08_palaeohispanic_iberian", "verify_standalone.py")),
     ]
     print(f"[4/4] Running {len(verifiers)} zero-dependency standalone cryptographic verifiers...")
     for label, script in verifiers:

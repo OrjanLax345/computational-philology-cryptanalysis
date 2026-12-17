@@ -1,0 +1,84 @@
+{
+  "OVERALL_VERIFICATION_PASS": true,
+  "checks_passed": 7,
+  "checks_total": 7,
+  "checks": [
+    {
+      "check": "corpus_hygiene_and_zero_leakage",
+      "pass": true,
+      "details": "ib=1580, cb=155, tart=55, lus=25, falsa_remaining=0, celt_leak=0, purged_forgeries=14"
+    },
+    {
+      "check": "p_absence_iberian_tartessian_vs_lusitanian",
+      "pass": true,
+      "details": "ib_p=0/17251, tart_p=0/1171, lus_p=19/1521, Fisher p=1.65e-21"
+    },
+    {
+      "check": "levantine_dual_voicing_and_chronological_collapse",
+      "pass": true,
+      "details": "DUAL_voice=438/1169 (37.5%) vs NODUAL=15/1498 (1.00%), p=3.80e-157; early_DUAL=122/219 vs late=221/1085, p=1.62e-24"
+    },
+    {
+      "check": "vasconic_word_final_consonant_lock",
+      "pass": true,
+      "details": "ib_vasc=1040/1110 (93.69%) vs cb_vasc=299/639 (46.79%, cb_-m=44.91%), p=2.82e-110"
+    },
+    {
+      "check": "plomo_salir_exclusivity_morphology_and_turma_blind_auc",
+      "pass": true,
+      "details": "salir PLOMO=16/141 vs non-PLOMO=0/1439 (p=7.21e-18); Turma AUC=0.8454 (vs 4OG=0.9536); held-out morph z=+11.73"
+    },
+    {
+      "check": "independent_basque_iberian_numeral_homology_vs_outgroups",
+      "pass": true,
+      "details": "ModernBasque={'obs': 0.775, 'z': 6.9, 'p': 0.0001}, ProtoBasque={'obs': 0.7467, 'z': 6.82, 'p': 0.0001}, best_outgroup_z=+0.91"
+    },
+    {
+      "check": "independent_tartessian_koch_circularity_and_3gram_audit",
+      "pass": true,
+      "details": "3g_cos(Tart,Ib)=0.469 vs 3g_cos(Tart,Celtib)=0.216 (2.17x); Koch roots all=48 -> non-circular=3 (3.00/1k vs Ib 2.78/1k)"
+    }
+  ],
+  "independent_numeral_table": {
+    "basque_modern": {
+      "obs": 0.775,
+      "z": 6.9,
+      "p": 0.0001
+    },
+    "proto_basque_trask_michelena": {
+      "obs": 0.7467,
+      "z": 6.82,
+      "p": 0.0001
+    },
+    "proto_celtic_control": {
+      "obs": 0.1938,
+      "z": 2.6,
+      "p": 0.0076
+    },
+    "latin_control": {
+      "obs": 0.1944,
+      "z": 2.19,
+      "p": 0.0237
+    },
+    "finnish_outgroup": {
+      "obs": 0.1021,
+      "z": -0.89,
+      "p": 0.80702
+    },
+    "japanese_outgroup": {
+      "obs": 0.0167,
+      "z": -1.49,
+      "p": 0.972
+    },
+    "swahili_outgroup": {
+      "obs": 0.1536,
+      "z": 0.91,
+      "p": 0.18918
+    },
+    "quechua_outgroup": {
+      "obs": 0.0917,
+      "z": -0.03,
+      "p": 0.52275
+    }
+  }
+}

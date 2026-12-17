@@ -1,0 +1,92 @@
+{
+  "hesperia_audit": {
+    "total_rows_read": 1757,
+    "forgeries_purged_count": 14,
+    "forgeries_purged": [
+      "A.04.02FALSA",
+      "A.09.04FALSA",
+      "T.11.49FALSA",
+      "L.01.05FALSA",
+      "L.25.01FALSA",
+      "L.23.01FALSA",
+      "L.22.01FALSA",
+      "SP.02.32FALSA",
+      "SP.02.31FALSA",
+      "SO.01.14FALSA",
+      "SP.02.36FALSA",
+      "SP.02.17FALSA",
+      "SP.02.28 FALSA",
+      "BU.00.01FALSA"
+    ],
+    "unique_ref_records": 1743,
+    "dup_by_ref": [],
+    "long_text_duplicates_flagged": [
+      [
+        "HGA.01.21",
+        "HGA.01.20",
+        "binuki ko s l ti πι"
+      ],
+      [
+        "HGA.01.30",
+        "HGA.01.29",
+        "ka ko ss iii ti iiii"
+      ],
+      [
+        "HGA.01.33",
+        "HGA.01.32",
+        "anbi ko ssss l iii ti iii"
+      ],
+      [
+        "B.41.48",
+        "B.41.47",
+        "be ii baitolo"
+      ]
+    ]
+  },
+  "dual_system_csv_audit": {
+    "dual_system_csv_total_rows": 1926,
+    "dual_system_csv_unique_refs": 1477,
+    "dual_system_csv_excluded_reason": "Contains chunked multi-row duplicates (e.g. Z.09.03 repeated 222x); excluded from primary statistics to prevent severe inflation."
+  },
+  "tartessian_audit": {
+    "aemap_sites_read": 62,
+    "unique_tartessian_inscriptions": 55,
+    "excluded_non_tartessian_celtiberian": 19,
+    "duplicates_removed": 4,
+    "koch_label_counts": {
+      "undetermined": 6,
+      "probably all Celtic": 24,
+      "Indo-European, possibly Celtic": 5,
+      "some Celtic at least": 4,
+      "possibly some Celtic": 5,
+      "possibly Celtic": 3,
+      "None": 7,
+      "possibly all Celtic": 1
+    }
+  },
+  "lusitanian_count": 25,
+  "synthetic_rows_count": 0,
+  "summary": {
+    "hesperia_unique_records": 1743,
+    "hesperia_by_group": {
+      "IBERIAN_LEVANTINO": 1485,
+      "IBERIAN_OTHER": 9,
+      "IBERIAN_GRECOIBERICO": 35,
+      "IBERIAN_MERIDIONAL": 55,
+      "OTHER_LATIN_SCRIPT": 2,
+      "CELTIBERIAN": 155,
+      "OTHER_GREEK_SCRIPT": 2
+    },
+    "iberian_unique_nondup": 1580,
+    "iberian_tokens_all": 4672,
+    "iberian_tokens_complete": 3332,
+    "iberian_lead_plaques": 141,
+    "iberian_greco_iberian": 35,
+    "celtiberian_unique_nondup": 155,
+    "celtiberian_tokens_all": 1549,
+    "tartessian_unique": 55,
+    "tartessian_total_chars": 1295,
+    "lusitanian_unique": 25,
+    "lusitanian_tokens_all": 309
+  }
+}
