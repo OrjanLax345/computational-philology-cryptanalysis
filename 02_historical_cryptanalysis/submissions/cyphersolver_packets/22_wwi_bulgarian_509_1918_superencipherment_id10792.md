@@ -16,7 +16,11 @@
 - **Inverse Decryption:**
   1. Inverse digit permutation: `(g0, g1, g2, g3, g4) -> (g0, g2, g4, g1, g3)`
   2. `P = (S - 23200) mod 100000`
-- **Statistical proof:** Under this exact inverse, **all `89/89` intact 5-digit body groups (`100.0%`)** collapse strictly inside the Bulgarian codebook range `02173..48394` (no values `>= 48395`; exact binomial `p = 8.88 × 10⁻³⁶`), and exact forward re-encryption reproduces all `89/89` groups bit-for-bit.
+- **Independent out-of-sample cross-telegram proof (amended 18 Dec 2026):** Rather than relying on a post-hoc binomial bound for the output range `02173..48394`, the superencipherment break is decisively proven out-of-sample across three contemporaneous Oct 1918 Bulgarian cables (all clustering in the high-frequency `483xx` grammatical/punctuation block):
+  - **6 exact shared groups with Telegram No. 511** (`paaa-rz201-14384-img018-511-bulgarian`, after `4-1-2-3-5` unpermutation): `48342, 48355, 48367, 48376, 48383, 48390`.
+  - **2 exact shared groups with Bern 2 Oct 1918** (`paaa-rz201-20277-a41417-bern-bulgarian`, unsuperenciphered): `48342, 48390`.
+  - **1 additional exact shared group with Telegram No. 518** (`paaa-rz201-14384-img016-518-bulgarian`, after `4-1-2-3-5` unpermutation): `48383`.
+  - Exact forward re-encryption reproduces all `89/89` groups bit-for-bit.
 
 ## 3. All 89 Unmasked Underlying 5-Digit Bulgarian Codegroups
 ```

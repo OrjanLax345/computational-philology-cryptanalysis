@@ -1,56 +1,110 @@
 # Cyphersolver Submission Packet — `tellez1913` (Catalogue 1468): Completing the División del Bravo Syllabary (`+24` Active Entries), Held-Out `DLXXIII.1.29.12-30`, and Cracking the Missed 10 July 1913 Letter (`DLXXIII.1.30.15-49`, `Clave #10` = `-1` Shift)
 
-## 1. Prior-Work & Relationship to `targets/tellez1913/`
-- **Destination target:** `targets/tellez1913/` (catalogue 1468; PR `#905`, Andrew Beling, 18–22 Nov 2026), currently listed as **`in progress (decoded, not read; no page)`** with:
-  - `DLXXIII.1.32.5-41` (14 Oct 1913): `7 of 16` cipher words read under `candidate15.tsv` (`78` entries);
-  - `DLXXIII.1.32.6-41` (15 Oct 1913): `3 of 29` cipher words read under `candidate15.tsv`;
-  - `DLXXIII.1.32.3-41` (8 Oct 1913): used only for 13 training values, no continuous reading published;
-  - `NOTES.md` line 77 explicitly records: **`"(an earlier test on a 10 July letter missed)"`** (referring to **`DLXXIII.1.30.15-49`**).
-- **What is new here:**
-  1. **24 new active syllabary values** (beyond `targets/tellez1913/candidate15.tsv`, with zero `0`-occurrence entries) that bring **`1.32.5-41`**, **`1.32.6-41`**, and **`1.32.3-41`** to continuous Spanish readings.
-  2. **Brand-new held-out sibling telegram `DLXXIII.1.29.12-30`** (Fernando González -> Gen. Guillermo Rubio Navarrete, 1913, completely unglossed and absent from `targets/tellez1913/`), independently confirming 10 of the newly added values (`23=l, 25=ll, 52=z, 63=ca, 89=ga, 110=lo, 111=lu, 120=no, 154=so, 249=cincuenta`) in fluent Spanish (`MONCLOVA`, `MIL CIENTO CINCUENTA`, `CASSO LÓPEZ`, `SALTILLO`, `CIENTO RECLUTAS`, `GANÓ`).
-  3. **Exact structural solution to why the 10 July 1913 letter (`DLXXIII.1.30.15-49`) missed:** it uses **`Clave #10`**, in which **every syllable and word code `>= 51` is an exact `-1` index shift** of the División del Bravo `1..255` syllabary (`52..255` -> `51..254`; **`46/46` overlapping codes match `-1` with zero exceptions**), paired with a shifted letter block `1..50`. Applying `Clave #10` cleanly decodes the unglossed Paragraph 3 (`177` tokens, `key_perm z = +6.35σ`, `char_perm z = +12.96σ`).
+> **Amended 18 Dec 2026 (post-Round-14 native-scan red-team audit):** Includes complete line-by-line group transcriptions for `1.29.12-30`, `1.32.3-41` (both sheets), and `1.30.15-49` (Paragraph 3, all 33 runs); retracts the earlier "100.0% forward re-encryption" claim on `1.32.6-41` (`oct15`) to record all 6 ink-verified clerk slips (`39` for `30` 3×, `32` for `30`, `25` for `23`, `64` for `69`); corrects `130=or -> 131=or` (typed `13 1`), `1.32.3-41` p.2 L5 `no espere`, `de Matamoros`, and `1.29.12-30` `ENFERMOS` + `112 5 34 34` (`MAASS`); gives exact per-value provenance for all 24 new entries; and compares both `DLXXIII.1.28.8-23` (3×9 grid) and `DLXXIII.1.29.15-30` (Zacatecas `"ALFAVETO. / SILABAS."` `+14` template).
 
-## 2. Mechanical Key Hygiene & Attestation Splits (Gate 2)
+## 1. Prior-Work & Relationship to `targets/tellez1913/`
+- **Destination target:** `targets/tellez1913/` (catalogue 1468; PR `#905`, Andrew Beling, 18–22 Nov 2026), currently listed as **`in progress (decoded, not read; no page)`**.
+- **What is new here:**
+  1. **24 new active syllabary values** beyond `targets/tellez1913/candidate15.tsv` (zero `0`-occurrence entries) bringing `1.32.5-41`, `1.32.6-41`, and `1.32.3-41` to continuous Spanish readings.
+  2. **Held-out sibling telegram `DLXXIII.1.29.12-30`** (Fernando González -> Gen. Guillermo Rubio Navarrete, 1913, 34 tokens in 8 runs, 100% unglossed, absent from `targets/tellez1913/`).
+  3. **Exact solution to the missed 10 July 1913 letter (`DLXXIII.1.30.15-49`, `Clave #10`):** every syllable/word code `>= 51` is an exact **`-1` shift** of División del Bravo (`46/46` exact matches, `0` conflicts on Paragraph 3 alone; `48/48`, `0` conflicts including Para 2 `194=fuerza` and p.2 L1 `137=po`).
+  4. **Period sheet comparison:** `DLXXIII.1.28.8-23` (1 page) is a 3×9 Polybius coordinate grid (`Clave Nº 10 - Con Sria Gobernación`); the actual `"ALFAVETO. / SILABAS."` sheet in Fondo DLXXIII is **`DLXXIII.1.29.15-30`** (CEHM `137828`, Zacatecas Governor's table), which matches División del Bravo with `+11..+15` in the syllables (`118 OR -> 131 or`) and an **exact `+14` shift across all 5 overlapping military word codes** (`181->195 FUERZA`, `184->198 GENERAL`, `189->203 MARCH`, `192->206 NOTICIA`, `201->215 REBELDES`, and `+13` into `Clave #10`: `179->192 DESTAC`, `185->198 GUERRA`, `208->221 SECRETARIA`).
+
+## 2. Mechanical Key Hygiene & Per-Value Provenance (Gate 2)
 Full per-entry attestation tables (all `0`-occurrence keys pruned):
 - [`tellez1913_active_key_attestation.tsv`](../../early_modern_wave3/data/tellez1913_active_key_attestation.tsv)
 - [`clave10_1_30_15_49_attestation.tsv`](../../early_modern_wave3/data/clave10_1_30_15_49_attestation.tsv)
 
-| Table | Documents Covered | Total Tokens | Active Entries (`count >= 1`) | Attested `>= 2×` | Singletons (`1×`) | Zero-Occ Dropped |
-|---|---|---:|---:|---:|---:|---:|
-| **División del Bravo (unshifted)** | `1.32.5-41`, `1.32.6-41`, `1.32.3-41`, `1.29.12-30` | `279` | **`85`** (`24` new vs `candidate15.tsv`) | **`55`** | **`30`** | `19` pruned |
-| **`Clave #10` (`-1` shifted)** | `1.30.15-49` (Paragraph 3, 10 Jul 1913) | `177` | **`83`** (`46/46` `>=51` exact `-1` shift) | **`45`** | **`38`** | `36` pruned |
+### Honest Per-Value Provenance of All 24 New Active Entries (+ `255=ciento`)
+- **Cross-confirmed in `>= 2` unshifted División del Bravo telegrams (8 entries):** `23=l` (`32.6`, `29.12`), `52=z` (`32.6`, `29.12`), `89=ga` (`32.6`, `32.3`, `29.12` + Clave10), `92=gu` (`32.6`, `32.3` + Clave10), `119=ni` (`32.6`, `32.3`), `120=no` (`32.3` p.2 L5, `29.12` + Clave10), `154=so` (`32.3` p.1 L11, `29.12` + Clave10), `195=fuerza` (`32.6`, `32.3` + Clave10 Para 2).
+- **Single unshifted telegram, independently confirmed at `-1` in `Clave #10` `1.30.15-49` (8 entries):** `63=ca` (`29.12` + C10 `62`), `109=li` (`32.6` + C10 `108`), `110=lo` (`29.12` + C10 `109`), `111=lu` (`29.12` + C10 `110`), `138=po` (`32.6` + C10 `137` p.2 L1), `152=se` (`32.3` + C10 `151`), `153=si` (`32.6` + C10 `152`), `215=rebeldes` (`32.6` + C10 `214`).
+- **Single unshifted telegram, NOT yet seen in `1.30.15-49` Para 3 (8 entries — explicitly flagged single-doc):** `13=d` (`32.6`), `25=ll` (true `ll` only in `29.12`; clerk slip `25` for `23` in `32.6`), `42=x` (`32.6`), `99=im` (`32.6`; Zacatecas `86+13=99`), **`131=or`** *(fixed from `130`! `32.3` `13 1`; Zacatecas `118+13=131`)*, `137=pi` (`32.6`; Zacatecas `125+12=137`), `206=noticia` (`32.6`; Zacatecas `192+14=206`), `249=cincuenta` (`29.12`; immediately precedes `250=sesenta`).
+- Plus **`255=ciento`** (vs `cien` in `candidate15.tsv`, directly attested by `114 23 255 249` = `mil ciento cincuenta` in `1.29.12-30` and `254` in `Clave #10`).
 
-### The 24 New Active Entries Beyond `targets/tellez1913/candidate15.tsv`
-`13=d (1×)`, `23=l (4×)`, `25=ll (1×)`, `42=x (1×)`, `52=z (2×)`, `63=ca (1×)`, `89=ga (3×)`, `92=gu (2×)`, `99=im (1×)`, `109=li (1×)`, `110=lo (2×)`, `111=lu (1×)`, `119=ni (4×)`, `120=no (1×)`, `130=or (1×)`, `137=pi (1×)`, `138=po (1×)`, `152=se (1×)`, `153=si (4×)`, `154=so (1×)`, `195=fuerza (4×)`, `206=noticia (1×)`, `215=rebeldes (1×)`, `249=cincuenta (1×)` (plus `255=ciento` vs `cien` in `candidate15.tsv`, directly attested by `114-23-255-249` = `mil ciento cincuenta` in `1.29.12-30`).
+## 3. Scan-Verified Audit of `DLXXIII.1.32.6-41` (`oct15`, 103 Cipher Tokens)
+Native 2× scan inspection confirms all **6 ink clerk slips** on `1.32.6-41` (retracting our earlier "100.0% forward re-encryption" claim) AND catches 1 blind-reader misread in `targets/tellez1913/oct15.runs` line 15:
 
-## 3. Document-by-Document Raw Decodes, Readings & Visual Ink Notes (Gates 3–5)
+| Run | Scan Pos | `oct15.runs` | True Ink on Scan | Literal Key Decode | Editorial Word | Note |
+|---:|---|---|---|---|---|---|
+| 6 | p.1 L6 | `32 33 39 137 39 133 4` | `32 33 39 137 39 133 4` | `prupiu para` | `propio para` | Clerk slip `39` for `30` (2×) |
+| 7 | p.1 L6 | `33 39 13 ...` | `33 39 13 ...` | `rudriguez...` | `Rodríguez` | Clerk slip `39` for `30` (3rd on L6) |
+| 7 | p.1 L7 | `107 ? 74 153` | `107 145 74 153` | `laredo sin` | `Laredo sin` | `145` crossed by ascender of `Esperar` |
+| 9 | p.1 L9 | `81 99 138 153 9 25 14` | `81 99 138 153 9 25 14` | `es imposiblle` | `es imposible` | Clerk slip `25` for `23` |
+| 11 | p.1 L11 | `? 74 153 26` | `141 74 153 26` | `quedo sin` | `quedo sin` | `141` overlapped by descender of `Nuestros` |
+| 12 | p.1 L11–L12 | `112 119 32 9 33 ? ?` | `112 119 32 9 33 5 / 33` | `manipbrar` | `maniobrar` | Clerk slip `32` for `30` (clearly `32` in ink) |
+| 15 | p.2 L3 | `203 ?` (`visual2`: `203 40`) | `203` + clear `yo.` | `marcha` + `yo.` | `marcha yo` | Clear Spanish `yo.` (cf. `pues yo` p.1 L10) -> true count `103`, not `104` |
+| 19 | p.2 L5–L6 | `145 ? 34 38 33 39 67` | `145 64 34 38 33 39 67` | `re[64]strucion` | `reconstrución` | Clerk slip `64` for `69` (`con`) |
 
-### A. `DLXXIII.1.32.5-41` (14 Oct 1913, Rubio -> Téllez; `53` tokens, unglossed, `100.0%` forward re-encryption)
-- **Raw unedited decode:** `materialdoreparacion | lareparacion | laredo | deesaplaza | trenreparacion | conpletamentedestruida | desviasen | puentes`
-- **Reading (`⟦ ⟧` = cipher):** *Hónrome en comunicarle carecer de ⟦material de [raw `74=do`, slip for `72=de`] reparación⟧ suficiente para llevar ⟦la reparación⟧ hasta ⟦Laredo⟧. Yo trabajaré con toda actividad día y noche, pero ruego a usted que ⟦de esa plaza⟧ parta otro ⟦tren [de] reparación⟧. He tenido el tráfico al sur interrumpido y la línea telegráfica ⟦conpletamente destruida⟧; por esta razón carecía de comunicaciones. Antier quedó la vía lista y ayer noche el telégrafo. Repararé la vía haciendo ⟦desvías en⟧ vez de ⟦puentes⟧ y espero que pronto restableceremos el tráfico. Respetuosamente, Guillermo Rubio.*
-- **Visual note:** Crisp blue typewriter ribbon, zero glosses; `72-34-170-34-78` literally spells `de-s-via-s-en` (followed by clear `vez de`), i.e., `desvías [for desvíos] en vez de puentes`.
+## 4. Scan-Verified Line-by-Line Group Transcriptions
 
-### B. `DLXXIII.1.32.6-41` (15 Oct 1913, Rubio -> Jefe Div. Bravo; `103` tokens, unglossed, `100.0%` forward re-encryption)
-- **Raw unedited decode:** `estadestruida | fuerza | mande | relevara | detenida | propiopara | rodriguezmarchalaredosin | relevo | esimposible | elementos | quedosin | maniobrar | fuerzaenpleada | amagado | marcha | auxilio | fuerzas | rebeldes | reconstrucion | temo | sinnoticias`
-- **Reading:** *Hónrome comunicar a Ud. que la vía ⟦está destruida⟧ a Rodríguez. ⟦Fuerza⟧ que ⟦mandé⟧ para que ⟦relevara⟧ destacamento Rodríguez está ⟦detenida⟧ en Mesa. Ya mandé ⟦propio para⟧ decir a ⟦Rodríguez marcha [for marche a] Laredo sin⟧ esperar ⟦relevo⟧. Creo que tráfico ⟦es imposible⟧ con nuestros ⟦elementos⟧, pues yo ⟦quedo sin⟧ poder ⟦maniobrar⟧ a causa de tener toda ⟦fuerza enpleada⟧ [en] reparación. Si está Ud. ⟦amagado⟧ suplícole ⟦marcha [for marche]⟧ yo con ⟦auxilio⟧; con ⟦fuerzas⟧ [de] Lampazos destrocemos ⟦rebeldes⟧ y después es fácil ⟦reconstrución⟧, pues ⟦temo⟧ quedar ⟦sin noticias⟧ de Ud. Resp., G. Rubio.*
-- **Visual note (Gate 3):** Handwritten ink on p. 1 line 8 (`es imposible`) writes `9-25-14` (cursive `25`/`23` loop — if read strictly as `25=ll`, it is a 1-digit slip for `23=l`; on p. 2 line 1 `32-23-14-7-71` clearly uses `23=l`). On p. 1 line 10 `maniobrar` uses a cursive `30` (`o`) that resembles `32`.
+### A. `DLXXIII.1.29.12-30` (1913, Fernando González -> Rubio; `34` tokens in 8 runs, 100% unglossed)
+```text
+p1 L3-L4 | 191 112 5 34 34        -> [191]maass          (Zacatecas +14 predicts 191=CORONEL -> "del [Coronel] Maass")
+p1 L4    | 115 26 8 110 165       -> monclova
+p1 L5    | 114 23 255 249         -> milcientocincuenta
+p1 L6    | 63 34 154 110 135 52   -> cassolopez
+p1 L6    | 151 23 161 25 30       -> saltillo
+p1 L6-L7 | 239 255 34             -> [239]cientos        (followed by clear "ENFERMOS")
+p1 L7    | 145 8 111 158 34       -> reclutas
+p1 L8    | 89 120                 -> gano
+```
+- **Reading:** *No sé una palabra del `[191]` ⟦Maass⟧ [que] tuvo la bondad de anunciarme su entrada a ⟦Monclova⟧ ... y ni siquiera sé de los ⟦mil ciento cincuenta⟧ hombres que le prestó ⟦Casso López⟧ el ⟦Saltillo⟧ a cambio de `[239]`-⟦cientos⟧ enfermos ⟦reclutas⟧ que dejó a nuestro cuidado, y que son probablemente con los que ⟦ganó⟧ esa jornada de Téllez...*
 
-### C. `DLXXIII.1.32.3-41` (8 Oct 1913, Téllez -> Rubio; `95` core tokens verified; `3` numeral/word codes left open)
-- **Visual note (Gate 3 — Prior Gloss Disclosure):** Page 1 lines 4–5 carry a **faint contemporary pencil gloss** only over the first half of Run 2 (`Gral`, `que ... Bravo munguia evacuaron Torreon toda la`). Everything from `MONTERREY` onward across both pages is completely unglossed. Typewriter faded `9` in `92` (`gu`, p. 1 line 5) and faint `0` in `130` (`or`, p. 1 line 8); left margin of p. 2 line 5 clips `[81]` before `135 145` (`[es]pere`). Three isolated higher codes (`237`, `227`, `167`) plus `72-115-148-34` (`de mo ro s`?) are left explicitly open.
-- **Raw unedited decode (12 core runs):** `graltrucy | quegralsbravomunguiaevacuarontorreotodalaguarnicion | monterrey | aagraltrucy | ba | lasfuerzasdetorre | sereorganizaran | plazaevacuadarecuperandolaatodacosta | trucy | viene | torreon | pere`
-- **Reading:** *[...] Como este Cuartel Gral. dirigía la marcha de columna ⟦Gral. Trucy⟧, tuvo conocimiento oportunamente ⟦que Grals. Bravo [y] Munguía evacuaron Torreó[n] toda la guarnición⟧ y se dirigían a ⟦Monterrey⟧. Anticipadamente todo el Gral. Ocaranza se incorporó ⟦a [a] Gral. Trucy⟧ marcha⟦ba⟧ [en] combinación como movimiento iniciado por ⟦las fuerzas de Torre[ón]⟧. Dispuse que todas estas fuerzas ⟦se reorganizaran⟧ y volvieran [a] la ⟦plaza evacuada recuperándola a toda costa⟧. Reforcé columna ⟦Trucy⟧ con `[237]`-cientos `[227]` Primer Batallón e igual núm. `[147-167-148]`. A la vez fuerzas de Chihuahua que derrotaron partidas de bandoleros en Camargo ⟦viene[n]⟧ sobre ⟦Torreón⟧. Mis determinaciones fueron aprobadas por la Sría. de Guerra y la operación `[72-115-148-34]` solamente se suspenderá unos días. En consecuencia de todo esto [es]⟦pere⟧ Ud. tropas. — Téllez.*
+### B. `DLXXIII.1.32.3-41` (8 Oct 1913, Téllez -> Rubio; both sheets `.0001` & `.0002`, `112` tokens in 16 runs)
+*(Prior gloss disclosure: p.1 L4–L5 carry a faint contemporary pencil gloss over only the first half of Run 2; everything from `MONTERREY` onward across both sheets is unglossed.)*
+```text
+p1 L5     | 198 38 150 8 49                                                                     -> graltrucy
+p1 L6-L7  | 141 198 34 9 143 171 116 26 95 5 14 165 70 4 149 163 35 14 30 26 69 163 71 107 [9]2 55 119 67 -> quegralsbravomunguiaevacuarontorreoncontodalaguarnicion
+p1 L7     | 115 26 160 33 145 49                                                                -> monterrey
+p1 L8     | 5 5 198 38 33 39 8 49                                                               -> aagraltrucy
+p1 L8-L9  | 57 23                                                                               -> bal (23 slip for 26 n -> marchaban)
+p1 L9-L10 | 107 34 195 34 72 163 35 14 30 26                                                    -> lasfuerzasdetorreon
+p1 L10    | 152 145 13 1 89 119 176 144                                                         -> sereorganizaran (131=or typed "13 1")
+p1 L11    | 154 145                                                                             -> sore (= so[b]re)
+p1 L11    | 32 107 176 14 165 70 7 71 145 70 135 144 74 107 5 163 71 68 34 158                  -> plazaevacuadarecuperandolaatodacosta
+p1 L12    | 37 150 8 49                                                                         -> trucy
+p1 L12    | 237 255 34 227                                                                      -> [237]cientos[227]
+p2 L1     | 147 167 148                                                                         -> ri[167]ro (open)
+p2 L2     | 169 78 14                                                                           -> viene
+p2 L2     | 163 33 145 30 26                                                                    -> torreon
+p2 L3-L4  | 72 112 158 115 148 34                                                               -> dematamoros ("y la operación de Matamoros")
+p2 L5     | 120 81 135 145                                                                      -> noespere ("no espere Ud. tropas." — unclipped!)
+```
 
-### D. `DLXXIII.1.29.12-30` (1913, Fernando González -> Rubio; `28` core tokens, **100% unglossed, NEW held-out sibling**)
-- **Raw unedited decode:** `monclova | milcientocincuenta | cassolopez | saltillo | cientoreclutas | gano`
-- **Reading:** *No sé una palabra del `[191]` [que] tuvo la bondad de anunciarme su entrada a ⟦Monclova⟧ a raíz [...] después ha hecho mutis y ni siquiera sé de los ⟦mil ciento cincuenta⟧ hombres [que] le prestó ⟦Casso López⟧ [en] el ⟦Saltillo⟧ a cambio de `[239]`-⟦ciento[s] reclutas⟧ que dejó a nuestro cuidado, y que son probablemente los que ⟦ganó⟧ esa jornada de Téllez. Solo sé que ha venido reparando vía [...]. — Fernando González.*
-- **Open codes honestly flagged:** `[191]` (title/person code) and `[239]` (single-digit multiplier before `255=ciento`).
-
-### E. `DLXXIII.1.30.15-49` (10 July 1913, Téllez -> Rubio, **`Clave #10` = exact `-1` shift**, Paragraph 3: `177` tokens verified, unglossed)
-- **Key discovery:** Every syllable and word code `>= 51` equals `(División del Bravo code) - 1` (`46/46` exact matches; `0` exceptions), e.g., `67=co` (`68-1`), `71=de` (`72-1`), `106=la` (`107-1`), `112=me` (`113-1`), `144=re` (`145-1`), `214=rebeldes` (`215-1`), `254=ciento` (`255-1`), `255=mil`.
-- **Visual ink notes (Gate 3):**
-  1. Line 3 of para 3 (`comprometemos`) physically types `67-25-30-147-112-158-114-35` (`158` = `tan`, 1-digit clerk slip for `159` = `te`, giving raw `comprometanmos` -> `comprometemos`).
-  2. Line 9 of para 3 (`mayor 71-24-254-35-255-134-153-35`) physically types `24` (`n`, underlined in pencil on the scan) before `254-35-255` (`cientos mil pesos`), raw `dencientosmilpesos` (likely clerk slip/omission before `cientos`, left explicitly flagged).
-  3. Several shorter interleaved runs in para 3 (e.g., `72-102` = `dije`, `134-140-124-35-...` = `pequeñas ...`, `2-7-31-100-76-34-142-85-67-77-34-144-...` = `abrir el tráfico entre Laredo y Monterrey`) and Paragraphs 1–2 on pp. 1–2 decode under the exact same `Clave #10` table and are ready for full-letter extension.
-- **Raw unedited decode (27 verified runs of para 3):** `comprendera | esbastante | micolumnapues | comprometanmos [158 for 159] | contestoqueyalo | austed | meayudara | delgobierno | interrumpan | necesita | deunefectomoralmuygrande | loseeuu | paraeltesoro | entraran | recaudacion | dencientosmilpesos | desmoralizaciondelosrebeldes | conviccion | movimientos | nollevan | plan | no | yaseanflanqueantes | envolventes | agotan | noresuelvenlasituacion | llegararodriguez`
-- **Null controls (`es16_lm.npz`, `N = 2,000`):** Pooled unshifted 4 telegrams `char_perm z = +14.81σ` (`p = 0.0005`); `Clave #10` `1.30.15-49` para 3 `key_perm z = +6.35σ`, `char_perm z = +12.96σ` (`p = 0.0005`).
+### C. `DLXXIII.1.30.15-49` (`Clave #10`, 10 July 1913, Téllez -> Rubio; Paragraph 3 all 33 runs, `231` tokens)
+```text
+p1 P3.L1      | 67 25 30 144 24 71 142                                                  -> comprendera
+p1 P3.L1      | 79 7 55 158 159                                                         -> esbastante
+p1 P3.L2      | 113 67 110 25 116 139 79                                                -> micolumnapues
+p1 P3.L2-L3   | 134 140 124 35 192 112 24 162 35                                        -> pequeñasdestac[a]mentos
+p1 P3.L3      | 67 25 30 147 112 158 114 35                                             -> comprometanmos (158 slip for 159)
+p1 P3.L3      | 72 102                                                                  -> dije
+p1 P3.L3      | 4 106 221 198                                                           -> alasecretariaguerra
+p1 P3.L4      | 68 159 35 162 140 172 109                                               -> contestoqueyalo
+p1 P3.L4      | 6 38 35 159 10                                                          -> austed
+p1 P3.L4-L5   | 112 6 42 37 70 142                                                      -> meayudara
+p1 P3.L5      | 10 76 90 58 78 119                                                      -> delgobierno
+p1 P3.L5-L6   | 2 7 31 100 76 34 142 85 67 77 34 144 106 144 73 42 114 24 159 31 144 42 -> abrireltraficoentrelaredoymonterrey
+p1 P3.L6      | 99 159 31 149 25 131 24                                                 -> interrumpan
+p1 P3.L6-L7   | 117 63 152 157                                                          -> necesita
+p1 P3.L7      | 71 37 24 12 84 9 162 114 142 21 115 42 16 143 71                        -> deunefectomoralmuygrande
+p1 P3.L7-L8   | 76 81 34 143 102 147                                                    -> elextranjero
+p1 P3.L8      | 109 35 11 13 36 38                                                      -> loseeuu
+p1 P3.L8-L9   | 227 65 131 142 76 159 153 147                                           -> [227][65]paraeltesoro
+p1 P3.L9      | 77 34 142 143                                                           -> entraran
+p1 P3.L9      | 112 35 25 55 71 251 34 145 79                                           -> mesmasde[251]t[145]es
+p1 P3.L9-L10  | 144 62 37 70 66                                                         -> recaudacion
+p1 P3.L10     | 71 24 254 35 255 134 153 35                                             -> dencientosmilpesos (24 underlined)
+p1 P3.L10-L11 | 71 35 114 142 108 175 66 71 109 35 214                                  -> desmoralizaciondelosrebeldes
+p1 P3.L13     | 68 168 9 64 29 24                                                       -> conviccion
+p1 P3.L13     | 114 168 113 77 162 35                                                   -> movimientos
+p1 P3.L13     | 119 23 13 165                                                           -> nollevan
+p1 P3.L13     | 30 106 24                                                               -> plan
+p1 P3.L14     | 119                                                                     -> no
+p1 P3.L14-L15 | 172 151 53 14 106 24 140 53 159 35                                      -> yaseanflanqueantes
+p1 P3.L15     | 77 170 21 167 159 35                                                    -> envolventes
+p1 P3.L15     | 6 90 158                                                                -> agotan
+p1 P3.L16     | 119 144 155 76 167 106 152 163 4 66                                     -> noresuelvenlasituacion
+p1 P3.L16-L17 | 23 13 88 31 6 147 10 146 91 12 49                                       -> llegararodriguez
+```
+- **Exact `-1` shift verification (`code >= 51`):** `46/46` exact matches (`0` conflicts) on Paragraph 3; `48/48` (`0` conflicts) including Para 2 L6 `194=fuerza` and p.2 L1 `137=po`.

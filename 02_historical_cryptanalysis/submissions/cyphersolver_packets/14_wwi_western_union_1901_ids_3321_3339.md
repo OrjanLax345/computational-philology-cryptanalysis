@@ -20,10 +20,10 @@ Both open entries use the printed **Western Union Telegraphic Code (Universal Ed
 | `Thram` | Codeword (slip) | `65795 Ihram` | *When was ____ last seen?* | Cursive `I -> T` (unique 5-letter dist-1 WU match) |
 | `motor` | Clear | — | *motor* (absent from WU 1901 between `97516 Motolito` and `97517 Motoree`) | Exact |
 | `flasconein` | Codeword (slip) | `48064 Flasconem` | *If not missing.* | Cursive `m -> in` |
-| `funguntur` | Codeword (exact) | `51235 Funguntur` | *Have offered the option.* | Exact |
+| `funguntur` | Codeword (exact) | `51235 Funguntur` (p. 314) | *If it is absolutely necessary to give option, final decision must be given not later than.* | Exact *(amended 18 Dec 2026: earlier draft shifted 9 lines onto `51226 Fungitur`)* |
 | `Van.` | Clear | — | Signature (`J. H. van Koolbergen`) | Exact |
 
-- **Reading:** *Have heard nothing since [re:] magnesite. If we deliver to Vancouver — when was motor last seen? If not missing, have offered the option. — Van.* (Independently corroborated by Bopp-trial testimony, 237 F. 283, and Crowley's May 31 reply *"Your wire not quite clear. Please repeat..."*.)
+- **Reading:** *Have heard nothing since [re:] magnesite. If we deliver to Vancouver — when was motor last seen? If not missing, if it is absolutely necessary to give option, final decision must be given not later than [___]. — Van.* (Independently corroborated by Bopp-trial testimony, 237 F. 283, and Crowley's May 31 reply *"Your wire not quite clear. Please repeat..."*.)
 
 ## 2. Catalogue 3339 — `TNA ADM 223/781` (May 1917, Suffern New York -> Strong Rio de Janeiro)
 - **Archive:** TNA ADM 223/781, May 1917 (`ww1ciphers.com/message/tna-adm223-781-191705-newyork-strong-abc`).
@@ -48,3 +48,7 @@ Both open entries use the printed **Western Union Telegraphic Code (Universal Ed
 | 13 | `EXEDURATION` | `43277 Exeduratum` *(handwriting `-um -> -ion`)* | *Do not leave until further advised.* |
 
 - **Reading:** *Co-operate with Hard, Rand [& Co.]. Unless we can do better, try to deliver 1,000 tons [of/to] Fontes. Deliver to [S.S.] Hallfrid 500 tons Wigg [manganese ore], 4,000 tons Fontes [manganese ore]. Do not leave until further advised.*
+- **Primary historical sources for Brazilian manganese entities (amended 18 Dec 2026):**
+  - **Carlos Wigg (`WIGG`):** E. C. Harder, *"Manganese Ores of Russia, India, Brazil, and Chile"*, *Transactions of the American Institute of Mining Engineers*, Vol. 56 (1917), pp. 31–76; USGS *Mineral Resources of the United States, 1917*, Part I: Metals (Miguel Burnier manganese mines, Minas Gerais, shipping via Central do Brasil to Rio).
+  - **E. G. Fontes (`FONTIS` / `Fontes`):** Ernesto Garside Fontes / E. G. Fontes & Cia. (Rio de Janeiro), controller of *Companhia Morro da Mina* (Queluz/Conselheiro Lafaiete, Minas Gerais, Brazil's largest WWI manganese exporter, peaking at 296,110 tonnes in 1917; *Wileman's Brazilian Review*, 1917–1918).
+  - **D/S *Hallfried* (`HALLFRID`):** Norwegian steel cargo steamer built May 1907 by John Blumer & Co., Sunderland, as *Duke of York* (~3,125–3,163 GRT / ~5,300 tons DWT, matching a 4,500-ton ore cargo), purchased Aug 1915 by Peder Kleppe (A/S D/S Hallfried, Bergen) for South America (Rio/Santos) ↔ NY cargo trade (Lloyd's Register; Norwegian maritime registers; April 1920 Brooklyn Pier 5 nitrate fire admiralty records). *(Caveat: May 1917 Rio port manifest not yet inspected.)*

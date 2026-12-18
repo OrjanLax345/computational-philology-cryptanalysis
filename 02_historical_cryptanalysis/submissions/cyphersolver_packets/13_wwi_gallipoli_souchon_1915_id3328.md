@@ -17,12 +17,12 @@ An `8 × 5` vertical-column numeric grid covering `22..61` (column step `+5`, ro
 
 **Attestation split in ID 3328 (`90` pairs total):**
 - **Active letter codes (`16`):** **`15` attested `>= 2×`** (`22=B, 23=E, 25=U, 28=F, 29=N, 31=A, 33=G, 34=O, 39=P, 43=I, 49=R, 53=K, 54=S, 58=L, 59=T`) + **`1` singleton (`1×`: `26=Z`)**.
-- **Active null/separator codes (`13`, `1×` each):** `36, 37, 41, 42, 46, 50, 51, 52, 55, 56, 57, 60, 61`.
-- **Unattested algebraic grid cells (`0×` in ID 3328, predicted strictly by the vertical column progression):** letters `24=M, 27=C, 30=V, 32=D, 35=W, 38=H, 40=X, 44=Q, 45=Y, 48=J` and null `47`.
+- **Active null/separator codes (`13` null tokens across `8` distinct null codes, amended 18 Dec 2026 to match NARA T1022 r1268 fr 0581 verbatim):** `36 (3×), 46 (2×), 60 (2×), 61 (2×), 41 (1×), 42 (1×), 51 (1×), 55 (1×)`.
+- **Unattested algebraic grid cells (`0×` in ID 3328, predicted strictly by the vertical column progression):** letters `24=M, 27=C, 30=V, 32=D, 35=W, 38=H, 40=X, 44=Q, 45=Y, 48=J` and nulls `37, 47, 50, 52, 56, 57`.
 
 ## 3. Verbatim Ciphertext, Raw Unedited Decode & Translation
-- **Verbatim 45 four-digit groups (`90` pairs):**
-  `2343 2942 2923 2523 5446 5358 2343 2923 5450 2522 3434 5951 3125 5458 3123 2528 5952 3934 5831 3323 5459 2349 2955 3925 2953 5956 3323 5459 2349 2957 2522 3334 5960 3125 5433 2358 3125 2823 2961 2625 4936 3153 5943 3429 3741`
+- **Verbatim 45 four-digit groups (`90` pairs, NARA T1022 r1268 fr 0581 / `ww1ciphers.com`):**
+  `2343 2942 2923 2523 5446 5358 2343 2923 5461 2522 3434 5936 3125 5458 3123 2528 5960 3934 5831 3323 5459 2349 2946 3925 2953 5936 3323 5459 2349 2936 2522 3334 5955 3125 5433 2358 3125 2823 2960 2625 4961 3153 5943 3429 4151`
 - **Raw unedited decode (nulls rendered as spaces):**
   `EIN NEUES KLEINES UBOOT AUSLAEUFT POLAGESTERN PUNKT GESTERN UBGOT AUSGELAUFEN ZUR AKTION`
 - **Single-digit clerical typo:** Pair 56 is `33` (`G`) for `34` (`O`) in `UBGOT` -> `UBOOT`.

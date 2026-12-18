@@ -6,22 +6,21 @@
   > *"Colonel Rothwell's partial key and his reading of both letters are there as you describe, with the numbers below 90 as nulls... Extending Rothwell's key over the groups he left open stays an open task. If you want to try it, the two printed letters are enough text for a first attempt."*
 - This follow-up reports three concrete findings from inspecting the high-resolution *HMC Portland I* scans (pp. 231–232, 245–246) and testing the 301-token corpus mathematically:
   1. **Rothwell's `"All numbers below 90 are nils"` premise is statistically and grammatically false** — only multiples of 10 (`10, 20, ..., 90`) are depleted/nulls, while non-multiples `1..89` carry real plaintext.
-  2. **Specific scan/transcription errors** in both Rothwell (1894) and the DJVU/catalogue text (including `l1` vs `11`, and Rothwell misreading printed digits `14` and `18` as `l4` and `l8`).
+  2. **Specific scan/OCR corrections** in the DJVU/catalogue text (`l1` vs `11`, `l2` vs `1 2`, `l3` vs `13`). *(Amended 18 Dec 2026 after 4× native-res visual re-audit of HMC Portland I p. 246: we **retract** our earlier claim that Rothwell misread `14` and `18` as `l4` and `l8`. The 1891 HMSO typeface clearly distinguishes tall thin flat-serif `l` from short thick beaked-serif `1` right inside `l1` itself — proving p. 246 L20 prints `l1 : 51 : l4 : 9 : 73 : l1` and L2 prints `e8 : l8 : 6`, so Rothwell was RIGHT on `l4`/`l8`, and we withdraw our `4704_B7` grammatical argument.)*
   3. **Ground-truth unicity calibration** showing that the 301-token printed pair alone (`82/143 = 57.3%` hapax legomena) lies strictly below Shannon's unicity distance for ciphertext-only recovery of the scrambled `1..89` homophonic alphabet.
 
-## 2. Proof That Numbers `1..89` Are NOT Nulls (Refuting Rothwell 1894)
-1. **Multiples-of-10 depletion (`p = 0.00028`):** Out of `115` low-number tokens in `1..89`, only **1** multiple of 10 occurs (`60`, once in `4703_B3a`), against **`10.3` expected** under uniformity (exact binomial `p = 0.00028`). This matches Charles I's exact Summer 1645 convention (Charles I -> Nicholas, Aug 1645: *"Numbers 10, 20, ..., 90 are nulls"*), showing that multiples of 10 — **not** all numbers `< 90` — are the nulls.
-2. **Stratified permutation test (`N = 5,000`):**
-   - **Total repeated bigrams involving `1..89`:** **`14` observed vs `5.08` expected (`p = 0.0020`)**.
-   - **Cross-letter shared bigrams involving `1..89` (39 days apart, Ragland Castle 4 July vs Lichfield 12 August):** **`6` observed vs `1.51` expected (`p = 0.0026`)**, including four verbatim multi-token strings:
+## 2. Proof That Numbers `1..89` Are NOT Nulls (Refuting Rothwell 1894 — Re-verified After `l4`/`l8` Fix)
+1. **Multiples-of-10 depletion (`p = 0.000290`):** Out of `113` low-number tokens in `1..89` (corrected after moving `l4` and `l8` back to letter-digit tokens), only **1** multiple of 10 occurs (`60`, once in `4703_B3a`), against **`10.16` expected** under uniformity (exact binomial `p = 0.000290`). This matches Charles I's exact Summer 1645 convention (Charles I -> Nicholas, Aug 1645: *"Numbers 10, 20, ..., 90 are nulls"*), showing that multiples of 10 — **not** all numbers `< 90` — are the nulls.
+2. **Stratified permutation test (`N = 5,000`, corrected transcription):**
+   - **Total repeated bigrams involving `1..89`:** **`12` distinct repeated types (`13` excess) observed vs `3.86` (`4.07`) expected (`p = 0.0002` / `p = 0.0004`)**.
+   - **Cross-letter shared bigrams involving `1..89` (39 days apart, Ragland Castle 4 July vs Lichfield 12 August):** **`6` observed vs `1.85` expected (`p = 0.0068`)**, including four verbatim multi-token strings:
      - `k4 : 79 : h6 : n10` (4-token match: `4703_B3a` and `4704_B3`)
      - `9 : 73 : l1` (3-token match: `4703_B3a` and `4704_B7`)
      - `69 : 83` (2-token match: `4703_B3a` and `4704_B4`)
      - `124 : 6` (2-token match: `4703_B5` and `4704_B2a`)
-   - Within-letter structured repeats: `c1 : 14` (3× in `4704`), `457 : 8 : e7` (2× in `4704`), `u8 : 9` (2× in `4703`, both followed by `and 3:[7/8]:k8:k10:g2`), `6 : f6` (2× in `4704`), `79 : 8` (2× in `4704`).
+   - Within-letter structured repeats: `c1 : 14` (3× in `4704`, where `14` IS numeral `14` on p. 246 L3/L4/L11), `457 : 8 : e7` (2× in `4704`), `u8 : 9` (2× in `4703`, both followed by `and 3:[7/8]:k8:k10:g2`), `6 : f6` (2× in `4704`), `79 : 8` (2× in `4704`).
 3. **Grammatical refutation on printed scans:**
-   - In `4704_B7` (*"...he was now resolved `l1:51:14:9:73:l1:497`..."*), treating `1..89` as nulls leaves *"resolved to [nothing] to-ward"* with **no verb**. Rothwell had to misread printed digit `14` as `l4` (*"turn"*) to invent a verb; high-resolution scan `HMC Portland I p. 246` confirms the type is clearly numeral `14` (and similarly numeral `18`, not `l8`, in `4704_B2a` `e8:18:6`).
-   - In `4704_B4` (*"...`f6:228:rr:e7:h7:457:69:8:79:8:6`."*), treating `1..89` as nulls leaves the sentence dangling on *"in the."* with no object noun.
+   - In `4704_B4` (*"...`f6:228:rr:e7:h7:457:69:8:79:8:6`."*), treating `1..89` as nulls leaves the sentence dangling on *"in the."* with no object noun. *(Our earlier `4704_B7` argument is retracted because p. 246 L20 prints `l4`, not `14`.)*
 
 ## 3. Additional Rothwell (1894) & Scan/OCR Corrections
 - **`c1` cannot be `"and"`** (marked Roman-confidence by Rothwell): directly contradicted by `4704_B2b`, where clear `and` immediately precedes `c1 : 14 : 457` (which would read *"and and ... the"*).

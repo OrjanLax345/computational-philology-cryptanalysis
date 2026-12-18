@@ -3,9 +3,9 @@
 > **Prior-work & attribution note:** Checked against `dbourdeau/cyphersolver/catalogue.json`, `SOLVED_CATALOGUE.md`, `targets/`, and live issues — all listed catalogue IDs currently stand open (`outcome: None`, *"Listed as undeciphered by the WWI Cipher Repository"*). These solutions were also emailed to Dr. George Lasry for `ww1ciphers.com` and are filed here with complete keys, raw unedited outputs, garble notes, and zero-dependency verifiers.
 
 ## 1. Documents & Historical Context
-- **Catalogue IDs:** `7330` (1 Oct 1915), `7334` (15 Oct 1915), `7338` (9 Nov 1915), `7339` (9 Nov 1915), `7341` (16 Dec 1915 — literal repeat of `7338`), `7347` (12 Apr 1916); all `PAAA RZ 201/20015–20064`.
+- **Catalogue IDs & exact archives (amended 18 Dec 2026):** `7330` (1 Oct 1915, `PAAA RZ 201/20015` img 164), `7334` (15 Oct 1915, **`PAAA RZ 201/20090` img 46**), `7338` (9 Nov 1915, `PAAA RZ 201/20025` img 70), `7339` (9 Nov 1915, `PAAA RZ 201/20025` img 72), `7341` (16 Dec 1915 — literal repeat of `7338`, `PAAA RZ 201/20034` img 165), `7347` (12 Apr 1916, `PAAA RZ 201/20064` img 11).
 - **Correspondents:** Hakki Pasha (Ottoman Ambassador, Berlin) -> Ottoman Legation, Madrid (relayed via Auswärtiges Amt & German Embassy Madrid).
-- **Classification:** **Read** (`886` decoded Arabic letters across 6 cables; every single binding-edge defect, single-digit typo, and 1-digit phase slip transparently flagged below).
+- **Classification:** **Read in part** (`886` decoded Arabic letters across the 6 spelling bodies — `74%–92%` total cable coverage; the opening 4-in-5 diplomatic codebook preambles remain unread; every single binding-edge defect, single-digit typo, and 1-digit phase slip is transparently flagged below).
 
 ## 2. Cipher System & Key Hygiene (Gate 2)
 Each telegram begins with an Ottoman diplomatic 4-in-5 codebook preamble (`H2` Jul–Dec 1915 or `H1` Jan–Jun 1916) and then switches (via `9071` / `00` framing markers) into an **odd-ending 2-digit Ottoman Arabic spelling cipher** — the exact 31-letter Ottoman alphabet rotated by 2 (`11=ي, 13=ه, 15=ا, 17=ب ... 71=و`) plus `77=.`, `88=ء`, `99=لا`, read LEFT-TO-RIGHT across the contiguous digit stream.
