@@ -1,0 +1,66 @@
+{
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "targets": [
+    "3802",
+    "3760"
+  ],
+  "cat3802_clm3131": {
+    "f162r_groups": 3,
+    "f162r_glyphs": 14,
+    "f162r_G2_ends_SOZ": true,
+    "f169v_words": 4,
+    "f169v_glyphs": 34,
+    "f169v_ends_Z": 4,
+    "f169v_ends_OZ": 3,
+    "f169v_ends_SOZ": 2
+  },
+  "cat3760_egerton88": {
+    "isos_text_chars": 129562,
+    "ogrady_stopped_cipher": true,
+    "pixel_opening_differs_from_ogrady": "manus filius (3-minim m + macron) vs O'Grady 'Dus máirlise (?)'"
+  },
+  "scans": {
+    "clm3131_f162r_331.jpg": {
+      "bytes": 716340,
+      "sha256": "c81e5c8cfc47671285e4872ee01ef3c36f3a4fab2116ab9670e4834a34ba0ad1"
+    },
+    "clm3131_f169v_348.jpg": {
+      "bytes": 517982,
+      "sha256": "167d7b75aa13d0ec344ecb8d04bd20fc150a492418d9411c15ad77b347984b98"
+    },
+    "clm3131_f170r_349.jpg": {
+      "bytes": 520178,
+      "sha256": "2c0d1254764953f6e2d79e64b7efcf1098bfb8a5eef75f70d2e8b472d2813197"
+    },
+    "egerton88_f28r_065.jpg": {
+      "bytes": 1463083,
+      "sha256": "4ca859d061f638b0d6c015b98f8873a794ec7f41c2aabaa4a4d94a11b2bb0ef6"
+    },
+    "wiki_alphabetum_kaldeorum.jpg": {
+      "bytes": 58160,
+      "sha256": "cd6e5ca5d385cc2fe575682df9bedd819dc256a0bbb1770eae1b1a0945885f3c"
+    },
+    "bischoff_b023446.pdf": {
+      "bytes": 3716813,
+      "sha256": "dd6c6df9085613e868880084e4b4399f2cde55aeef68436d025468a9f53123b8"
+    }
+  },
+  "plates": {
+    "fig_3802_clm3131_plate.png": {
+      "size": [
+        1416,
+        1294
+      ],
+      "bytes": 704140,
+      "sha256": "d81b8e2734a823844edfb7f970e7495d37737027e7848070edbe77d54785de25"
+    },
+    "fig_3760_egerton88_plate.png": {
+      "size": [
+        1416,
+        1497
+      ],
+      "bytes": 2228521,
+      "sha256": "0609faeeca412a3e60d7c384810e296fcf8a8155ddde08d3bd68c9458517c833"
+    }
+  }
+}

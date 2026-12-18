@@ -1,0 +1,269 @@
+{
+  "plaintext_files": 64,
+  "plaintext_total_4kana_slots": 2001,
+  "plaintext_checksum_valid": 1472,
+  "plaintext_unique_valid_groups": 901,
+  "plaintext_top20": [
+    [
+      "Sa He Sa Mo",
+      16
+    ],
+    [
+      "Mi I Wa Na",
+      15
+    ],
+    [
+      "Fu Me Ku Ta",
+      15
+    ],
+    [
+      "Ka Ni Ta Na",
+      15
+    ],
+    [
+      "Mi Ra A Wa",
+      14
+    ],
+    [
+      "Ho Fu Ku Re",
+      12
+    ],
+    [
+      "Mi Ru No Ni",
+      12
+    ],
+    [
+      "Ki Ke A Ni",
+      12
+    ],
+    [
+      "Ro Re Ru Te",
+      11
+    ],
+    [
+      "A Shi A So",
+      10
+    ],
+    [
+      "Mi I Ka So",
+      10
+    ],
+    [
+      "Mo Ko Ru Ko",
+      9
+    ],
+    [
+      "So Ku Ku Ku",
+      9
+    ],
+    [
+      "Ro Ne Ha Hi",
+      9
+    ],
+    [
+      "Mo Na Ta Re",
+      8
+    ],
+    [
+      "Mi I Chi Me",
+      8
+    ],
+    [
+      "Ni Ka Ku Ya",
+      7
+    ],
+    [
+      "Ra Ho Chi Ni",
+      6
+    ],
+    [
+      "Re Ke Ka Yo",
+      6
+    ],
+    [
+      "Ki Na So Mo",
+      6
+    ]
+  ],
+  "telegram_files": 38,
+  "targets_6": {
+    "11085": {
+      "file": "10 068002141",
+      "sha256": "f9344fa958362b0ed2ac451f2397332e9010b8787847a19316c14b429554abd7",
+      "n_tokens": 132,
+      "non_kana": [],
+      "raw_csum_pass": "1/33",
+      "raw_vocab_hits": 0,
+      "first8": [
+        "Ka",
+        "Yu",
+        "Ri",
+        "E",
+        "He",
+        "Yo",
+        "E",
+        "Tsu"
+      ],
+      "last8": [
+        "Me",
+        "A",
+        "Ma",
+        "Chi",
+        "To",
+        "Shi",
+        "O",
+        "Mu"
+      ]
+    },
+    "11088": {
+      "file": "19 044005162",
+      "sha256": "0e20b3efc1eef774508ba20f9f0f207634112cdacc41ef2c10e08900163d1672",
+      "n_tokens": 167,
+      "non_kana": [],
+      "raw_csum_pass": "0/41",
+      "raw_vocab_hits": 0,
+      "first8": [
+        "Na",
+        "Te",
+        "Ya",
+        "Ne",
+        "Su",
+        "A",
+        "Chi",
+        "Hi"
+      ],
+      "last8": [
+        "Ni",
+        "A",
+        "Ni",
+        "He",
+        "Ha",
+        "U",
+        "Shi",
+        "A"
+      ]
+    },
+    "11089": {
+      "file": "24 018006141",
+      "sha256": "955285914f66407c4b3d82d1353a761050478764ebe3a2c7b49c8675424ffd32",
+      "n_tokens": 54,
+      "non_kana": [],
+      "raw_csum_pass": "0/13",
+      "raw_vocab_hits": 0,
+      "first8": [
+        "Ka",
+        "U",
+        "So",
+        "Ko",
+        "Mi",
+        "Su",
+        "Me",
+        "Me"
+      ],
+      "last8": [
+        "Ke",
+        "Ku",
+        "Ko",
+        "Ki",
+        "Ru",
+        "Ka",
+        "Te",
+        "Ka"
+      ]
+    },
+    "11090": {
+      "file": "25 002006252",
+      "sha256": "c42ad57f34425808876b15f56048711f04082fa1d4e340064a04136ee38e0153",
+      "n_tokens": 42,
+      "non_kana": [],
+      "raw_csum_pass": "0/10",
+      "raw_vocab_hits": 0,
+      "first8": [
+        "Ha",
+        "He",
+        "Ku",
+        "Ne",
+        "O",
+        "Ko",
+        "Ke",
+        "Mu"
+      ],
+      "last8": [
+        "Ya",
+        "So",
+        "Na",
+        "Ho",
+        "Fu",
+        "Ri",
+        "Re",
+        "Ku"
+      ]
+    },
+    "11093": {
+      "file": "31 765008194",
+      "sha256": "ea915123841bac1f0fb74e3bd27367f85298b7fed8ba8cc9bcb0ee98aa1cb199",
+      "n_tokens": 124,
+      "non_kana": [],
+      "raw_csum_pass": "3/31",
+      "raw_vocab_hits": 0,
+      "first8": [
+        "Yu",
+        "Re",
+        "Re",
+        "Tsu",
+        "Yo",
+        "Ru",
+        "Ke",
+        "Ya"
+      ],
+      "last8": [
+        "U",
+        "Ki",
+        "Ki",
+        "Re",
+        "Mo",
+        "Tsu",
+        "Ra",
+        "Ki"
+      ]
+    },
+    "11096": {
+      "file": "34 205008185",
+      "sha256": "aef09ca3be67ae6c77f115a9712f51afc00d3e6c178351ea04b8bc2b7d48c0c1",
+      "n_tokens": 338,
+      "non_kana": [
+        "..",
+        "..",
+        "..",
+        "..",
+        "..",
+        "Hone",
+        "4:"
+      ],
+      "raw_csum_pass": "1/84",
+      "raw_vocab_hits": 0,
+      "first8": [
+        "Me",
+        "No",
+        "So",
+        "Yu",
+        "Ru",
+        "Ko",
+        "Ma",
+        "Tsu"
+      ],
+      "last8": [
+        "Se",
+        "Shi",
+        "Ri",
+        "Wa",
+        "Ri",
+        "No",
+        "Na",
+        "Fu"
+      ]
+    }
+  },
+  "raw_high_checksum_telegrams": [],
+  "j2_9_vs_10_shared_raw_4kana": []
+}
