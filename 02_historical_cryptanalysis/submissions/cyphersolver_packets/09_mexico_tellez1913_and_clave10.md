@@ -6,7 +6,7 @@
 - **Destination target:** `targets/tellez1913/` (catalogue 1468; PR `#905`, Andrew Beling, 18–22 Nov 2026), currently listed as **`in progress (decoded, not read; no page)`**.
 - **What is new here:**
   1. **24 new active syllabary values** beyond `targets/tellez1913/candidate15.tsv` (zero `0`-occurrence entries) bringing `1.32.5-41`, `1.32.6-41`, and `1.32.3-41` to continuous Spanish readings.
-  2. **Held-out sibling telegram `DLXXIII.1.29.12-30`** (Fernando González -> Gen. Guillermo Rubio Navarrete, 1913, 34 tokens in 8 runs, 100% unglossed, absent from `targets/tellez1913/`).
+  2. **Held-out sibling telegram `DLXXIII.1.29.12-30`** (Fernando González -> Gen. Guillermo Rubio Navarrete, 1913, 35 tokens in 8 runs, 100% unglossed, absent from `targets/tellez1913/`).
   3. **Exact solution to the missed 10 July 1913 letter (`DLXXIII.1.30.15-49`, `Clave #10`):** every syllable/word code `>= 51` is an exact **`-1` shift** of División del Bravo (`46/46` exact matches, `0` conflicts on Paragraph 3 alone; `48/48`, `0` conflicts including Para 2 `194=fuerza` and p.2 L1 `137=po`).
   4. **Period sheet comparison:** `DLXXIII.1.28.8-23` (1 page) is a 3×9 Polybius coordinate grid (`Clave Nº 10 - Con Sria Gobernación`); the actual `"ALFAVETO. / SILABAS."` sheet in Fondo DLXXIII is **`DLXXIII.1.29.15-30`** (CEHM `137828`, Zacatecas Governor's table), which matches División del Bravo with `+11..+15` in the syllables (`118 OR -> 131 or`) and an **exact `+14` shift across all 5 overlapping military word codes** (`181->195 FUERZA`, `184->198 GENERAL`, `189->203 MARCH`, `192->206 NOTICIA`, `201->215 REBELDES`, and `+13` into `Clave #10`: `179->192 DESTAC`, `185->198 GUERRA`, `208->221 SECRETARIA`).
 
@@ -37,7 +37,7 @@ Native 2× scan inspection confirms all **6 ink clerk slips** on `1.32.6-41` (re
 
 ## 4. Scan-Verified Line-by-Line Group Transcriptions
 
-### A. `DLXXIII.1.29.12-30` (1913, Fernando González -> Rubio; `34` tokens in 8 runs, 100% unglossed)
+### A. `DLXXIII.1.29.12-30` (1913, Fernando González -> Rubio; `35` tokens in 8 runs, 100% unglossed)
 ```text
 p1 L3-L4 | 191 112 5 34 34        -> [191]maass          (Zacatecas +14 predicts 191=CORONEL -> "del [Coronel] Maass")
 p1 L4    | 115 26 8 110 165       -> monclova
