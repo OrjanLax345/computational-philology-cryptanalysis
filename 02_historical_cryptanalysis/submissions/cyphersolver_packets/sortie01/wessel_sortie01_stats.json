@@ -1,0 +1,96 @@
+{
+  "consensus": {
+    "lines": 75,
+    "tokens": 1379,
+    "r_bare_TL0": 42,
+    "r_dotted_TL1": 1,
+    "r_dotted_lines": [
+      "s28-g03"
+    ],
+    "r_two_dot_TL2": 9,
+    "U2_count": 1,
+    "U2_lines": [
+      "s29-g11"
+    ],
+    "U2_s29_g11_key_decode": "phoiektamiziazdami",
+    "U2_s29_g11_flip_decode": "proiektamiziazdami",
+    "J2_count": 12,
+    "J2_in_ch": 10,
+    "J2_ch_breakdown": {
+      "raw_7star_J2": [
+        "s27-g10",
+        "s28-g05",
+        "s28-g09",
+        "s28-g10",
+        "s28-g16",
+        "s28-g17",
+        "s28-g19",
+        "s29-g03"
+      ],
+      "raw_qmark_J2": [
+        "s27-g08"
+      ],
+      "raw_7bare_J2": [
+        "s28-g02"
+      ]
+    },
+    "J2_standalone_h_lines": [
+      "s27-g12",
+      "s29-g19"
+    ],
+    "s29_g13_check": "n* (ktone), NOT n**",
+    "D2_count": 4,
+    "D2_lines": [
+      "s27-g05",
+      "s27-g07",
+      "s27-g14"
+    ],
+    "ch_using_U2": 0
+  },
+  "our_earlier_draft_not_replacement": {
+    "lines": 75,
+    "tokens": 1356,
+    "r_bare_TL0": 45,
+    "r_dotted_TL1": 0,
+    "U2_count": 1,
+    "J2_count": 11,
+    "D2_count": 0
+  },
+  "images": {
+    "fig_wessel1771_ink_proof.png": {
+      "size": [
+        1424,
+        2508
+      ],
+      "sha256": "b8f6612406fea1a2f08433b4d970a6ceac31516dce565b858cb5cdbc996cee5d"
+    },
+    "crop_s28_g03.jpg": {
+      "size": [
+        1114,
+        492
+      ],
+      "sha256": "8b5055d0b2b163c6b3a34e68bd845fe4cbedd2dc70b78e7d6133e2904cb81526"
+    },
+    "crop_s27_3tio.jpg": {
+      "size": [
+        1160,
+        675
+      ],
+      "sha256": "9d5f860f797924a275528bfb54204c53bc3523cb4af25a933e7bbf3650d88f85"
+    },
+    "crop_s29_6to.jpg": {
+      "size": [
+        1155,
+        927
+      ],
+      "sha256": "6fef41a8a8d239a419fbdee5c5dd4a928abbe85d267456913b49dbecffdd5076"
+    },
+    "crop_s584_L11_L16.jpg": {
+      "size": [
+        1260,
+        481
+      ],
+      "sha256": "12c1c6be9ae96e60d5436797ac5f057cb1e71a4a4f68b209833cdae092afe0e1"
+    }
+  }
+}

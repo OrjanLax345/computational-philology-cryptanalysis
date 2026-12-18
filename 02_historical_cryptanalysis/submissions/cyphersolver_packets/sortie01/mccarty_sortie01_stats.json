@@ -1,0 +1,111 @@
+{
+  "source_url": "http://www.antorcha.net/biblioteca_virtual/historia/vazquez/11.html",
+  "source_edition": "Francisco Vazquez Gomez, Memorias politicas (1909-1913), Part I, Ch. XI (online transcription on Biblioteca Virtual Antorcha of the 1933 Imprenta Mundial print edition; physical page number not independently verified).",
+  "ch11_raw_chars": 18152,
+  "ch11_raw_sha256": "e60d6dc71fa3715d7ec42f830ac6b699d0267ee40a9a9e00ea598d769481fa21",
+  "key_tsv_sha256": "d2cadd998606bd36184edb902f4f73e4adeb6aaeb2a70dc17c6b6849feb35407",
+  "tx_sha256": "13c7c79fdf7b815fb413b0e5b37ae2a88380df82b2a99c55afbfaa5ae07c62f9",
+  "dec_sha256": "dce19bbe4a2338fb9a943cf937135e43a3ea2d5401a69ff545bd06ba05d52827",
+  "reading_sha256": "e17078d2376af774d7ce014ee09e36542b25fe4b3a0097ad9255783c76578cab",
+  "memoir_tg_offset": [
+    8462,
+    8953
+  ],
+  "memoir_tg_verbatim": "Washington, D. C. 19 de abril de 1911. A Francisco I. Madero. C/o. Federico González Garza. El Paso, Texas. Conviene déme facultades telégrafo arreglar armisticio inmediato Chihuahua y norte Sonora. Triunfo está dándolo Coahuila y sur del país. Durante tregua trataré con México condiciones fundamentales de paz con instrucciones daráme usted aquí. Gobierno ofrece pronta y fácil comunicación. Convenido lo fundamental, comisiones harán tratos formales. Mis felicitaciones. F. Vázquez Gómez.",
+  "memoir_body_word_count": 51,
+  "collation_rows": 47,
+  "cipher_runs_confirmed": 6,
+  "cipher_pairs_decoded": 40,
+  "cipher_repaired_pairs": 5,
+  "category_counts": {
+    "FORM_METADATA": 2,
+    "PUNCT_FORMAT": 1,
+    "ABBREV": 4,
+    "ABBREV_ADDR": 1,
+    "EXACT": 17,
+    "ACCENT": 5,
+    "CIPHER_RUN_1": 1,
+    "ABBREV_TYPO": 1,
+    "CIPHER_RUN_2": 1,
+    "ABBREV_MERGE": 1,
+    "CIPHER_RUN_3": 1,
+    "FUSED_ACCENT": 1,
+    "CIPHER_RUN_4": 1,
+    "CIPHER_RUN_5": 1,
+    "TELEGRAPH_TYPO": 4,
+    "WORDING_VARIANT": 1,
+    "WORD_MERGE": 2,
+    "READING_FIX": 1,
+    "CIPHER_RUN_6": 1
+  },
+  "runs": [
+    {
+      "run": "Run 1",
+      "ciphertext_groups": "iegbt azlwf coglp ytlwo",
+      "pairs": "ie gb ta zl wf co gl py tl wo",
+      "pair_count": 10,
+      "raw_card_decode": "armisticit",
+      "repairs": [
+        "wo->wq (t->o)"
+      ],
+      "fused_tail": "",
+      "memoir_span": "armisticio"
+    },
+    {
+      "run": "Run 2",
+      "ciphertext_groups": "ztwbg lznka mlmk pbzf goth",
+      "pairs": "zt wb gl zn ka ml mk pb zf go th",
+      "pair_count": 11,
+      "raw_card_decode": "?riunf?esta",
+      "repairs": [
+        "zt->zo (?->t)",
+        "mk->mj (?->o)"
+      ],
+      "fused_tail": "",
+      "memoir_span": "Triunfo está"
+    },
+    {
+      "run": "Run 3",
+      "ciphertext_groups": "gthbi. bkhzn",
+      "pairs": "gt hb ib kh zn",
+      "pair_count": 5,
+      "raw_card_decode": "??egu",
+      "repairs": [
+        "gt->go (?->t)",
+        "hb->wb (?->r)"
+      ],
+      "fused_tail": "a (fused to clear 'atratare')",
+      "memoir_span": "tregua"
+    },
+    {
+      "run": "Run 4",
+      "ciphertext_groups": "pyzqn zaibx",
+      "pairs": "py zq [n] za ib [x]",
+      "pair_count": 4,
+      "raw_card_decode": "conmex",
+      "repairs": [],
+      "fused_tail": "",
+      "memoir_span": "con México"
+    },
+    {
+      "run": "Run 5",
+      "ciphertext_groups": "pnibk fiems",
+      "pairs": "pn ib kf ie ms",
+      "pair_count": 5,
+      "raw_card_decode": "depaz",
+      "repairs": [],
+      "fused_tail": "",
+      "memoir_span": "de paz"
+    },
+    {
+      "run": "Run 6",
+      "ciphertext_groups": "gowbt hzocq",
+      "pairs": "go wb th zo cq",
+      "pair_count": 5,
+      "raw_card_decode": "trato",
+      "repairs": [],
+      "fused_tail": "",
+      "memoir_span": "tratos"
+    }
+  ]
+}
