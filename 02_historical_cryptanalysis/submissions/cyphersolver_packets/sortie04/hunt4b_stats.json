@@ -1,0 +1,38 @@
+{
+  "p1p2_runs": 62,
+  "p1p2_groups": 447,
+  "p1p2_q": 3,
+  "sheet2_runs": 14,
+  "sheet2_groups": 124,
+  "sheet2_q": 5,
+  "p3_runs": 33,
+  "p3_groups": 231,
+  "discoveries_total": 25,
+  "tiers": {
+    "bravo_cross_confirmed": 1,
+    "bravo_cross_tentative": 1,
+    "bravo_table_confirmed": 2,
+    "clave10_multi_run_fitted": 5,
+    "clave10_multi_run_upgraded": 1,
+    "clave10_only_provisional": 13,
+    "clave10_singleton_fitted": 1,
+    "unresolved_singleton": 1
+  },
+  "bravo_cross_confirmed": {
+    "236_seis_to_237": [
+      "oct8.consensus:L8"
+    ],
+    "166_ve_to_167": [
+      "sib_1-32-3-41_p2.runs:L4"
+    ],
+    "136_pi_to_137": [
+      "oct15.runs:L6"
+    ],
+    "164_va_to_165": [
+      "oct8.consensus:L2",
+      "oct8.consensus:L7",
+      "oct15.runs:L4",
+      "sib_1-29-12-30.runs:L5"
+    ]
+  }
+}
