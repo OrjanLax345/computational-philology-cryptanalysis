@@ -1,0 +1,297 @@
+{
+  "agent": "Wave 7 Specialist 3 — Ottoman & Turkish Cryptanalysis (Track C)",
+  "targets_analyzed": [
+    "paaa-rz202-22358-0089-ottoman-attache",
+    "paaa-rz202-22358-0510-turkish-ambassador"
+  ],
+  "corpus_cross_checked": {
+    "ww1ciphers_sitemap_ottoman_messages": 158,
+    "local_cached_ottoman_messages_checked": 160,
+    "missing_from_corpus": 0,
+    "reference_pages_consulted": [
+      "https://www.ww1ciphers.com/code/german-codebreaking-turkey",
+      "https://www.ww1ciphers.com/code/turkish-diplomatic",
+      "Wave 3 results_ottoman.json (62 cables, incl. ID 4092 OTTOMAN_GENSTAFF_5DIG_ENVER)",
+      "Wave 5 results_w5_ottoman_french.json (86 cables + 4129-4134 + TNA ADM 223/791 Feb 1918)"
+    ],
+    "incidental_1918_taxonomy_findings": {
+      "IDs_4133_4134_12Nov1918_Berlin_Hariciye": "Proven Ottoman Diplomatic 4-in-5 H2 (33/50 and 32/50 H2 hits; share 6 groups z=+13.2).",
+      "IDs_4129_4130_4131_31Jan1918_Petrograd_plus_ID_4089_Moscow": "Proven single shared 4-in-5 codebook cluster (pairwise z=+7.8 to +13.1).",
+      "TNA_ADM223_791_no17_8_to_11_6Feb1918": "Proven single shared 4-in-5 codebook cluster (pairwise z=+15.8 to +24.9)."
+    }
+  },
+  "cracked_plaintexts_count": 0,
+  "major_identifications_count": 2,
+  "targets": {
+    "paaa-rz202-22358-0089-ottoman-attache": {
+      "date": "12 December 1916",
+      "archive_ref": "PAAA, RZ 202/22358, page 0089",
+      "route": "Ottoman Military Attaché (in the field) -> Berlin",
+      "n_5digit_groups": 33,
+      "n_unique_5digit_groups": 31,
+      "clear_ottoman_turkish_words": [
+        "zeyil 7 techrinc sani 332 (Addendum to 7 Teşrin-i sânî 1332 Rumi = 20 November 1916)",
+        "kiliumich olan (kılınmış olan = 'having been made/done')"
+      ],
+      "ww1ciphers_status": "Ottoman code, not identified (looked up against all site value tables without result)",
+      "verdict": "CODEBOOK_IDENTIFIED_EXACT_MATCH_TO_ID_4092_OTTOMAN_GENSTAFF_5DIG_ENVER__UNBREAKABLE_CODEBOOK_WALL",
+      "breakthrough_identification": {
+        "matched_codebook_family": "OTTOMAN_GENSTAFF_5DIG_ENVER (Wave 3 ID 4092, paaa-rz201-20275-img103-turkish, 24 July 1918, Enver Pasha / Berlin -> Moscow, 556 groups)",
+        "historical_significance": "Unreported on ww1ciphers.com. Proves that the 12 December 1916 Ottoman Military Attaché cable (0089) and the 24 July 1918 Enver Pasha / General Staff Berlin->Moscow cable (4092) use the EXACT SAME native 5-digit Ottoman General Staff military codebook, extending its proven operational lifespan across at least 19 months (Dec 1916 - Jul 1918) and linking field attaché traffic directly to Enver Pasha's General Staff cipher.",
+        "exact_5digit_overlap": {
+          "unique_matched_groups": [
+            "11734",
+            "27934",
+            "28234",
+            "28634",
+            "29934",
+            "38935",
+            "41137",
+            "69953",
+            "88724"
+          ],
+          "n_unique_overlap": 9,
+          "n_unique_0089": 31,
+          "n_unique_4092_body": 168,
+          "token_hits_in_0089": "11/33 (33.3%)",
+          "expected_random_overlap_100k": 0.05208,
+          "exact_hypergeometric_p_100k": "1.675e-18",
+          "exact_hypergeometric_p_zero_free_65610": "7.316e-17",
+          "shared_content_words_6xxxx_9xxxx": [
+            "69953 (5x in 4092, incl. Clause 1 opener; in 0089 immediately after 'kiliumich olan')",
+            "88724 (1x in 4092; in 0089 immediately after 69953)"
+          ],
+          "shared_front_section_codes_de_34_35_37": [
+            "11734",
+            "27934",
+            "28234",
+            "28634",
+            "29934",
+            "38935",
+            "41137"
+          ]
+        },
+        "independent_structural_laws_verified_100pct_on_0089": {
+          "zero_forbidding_pos_0_to_3": {
+            "0089_zero_counts_pos_0_to_4": [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "4092_zero_counts_pos_0_to_4": [
+              0,
+              0,
+              0,
+              0,
+              12
+            ],
+            "note": "Digit '0' is 0/132 in pos 0..3 of 0089 (and 0/2180 in 4092 body), appearing ONLY in pos 4 (88550 in 0089; 12x in 4092).",
+            "p_value": "9.120e-07"
+          },
+          "split_parity_law_on_6xxxx_9xxxx": {
+            "abc_le_764_odd_d4": "11/11 (100.0% ODD: ['62361', '63243', '63549', '64127', '64167', '65161', '69393', '69953', '71179', '72397', '75357'])",
+            "abc_ge_765_even_d4": "8/8 (100.0% EVEN: ['79124', '81192', '81894', '83622', '85146', '86916', '88550', '88724'])",
+            "exact_binomial_p_value": "1.907e-06"
+          },
+          "front_section_de_33_to_37_monotonic_intervals": {
+            "small_groups_in_0089": "14/14 end strictly in {34, 35, 37}",
+            "p_value": "6.104e-19",
+            "all_5_new_0089_small_codes_inside_4092_ranges": true,
+            "combined_table_summary": {
+              "de=33": {
+                "genuine_unique_codes": 4,
+                "abc_range": [
+                  116,
+                  183
+                ],
+                "new_from_0089": [],
+                "shared_with_4092": []
+              },
+              "de=34": {
+                "genuine_unique_codes": 31,
+                "abc_range": [
+                  117,
+                  382
+                ],
+                "new_from_0089": [
+                  "14934",
+                  "33634",
+                  "35534"
+                ],
+                "shared_with_4092": [
+                  "11734",
+                  "27934",
+                  "28234",
+                  "28634",
+                  "29934"
+                ]
+              },
+              "de=35": {
+                "genuine_unique_codes": 10,
+                "abc_range": [
+                  371,
+                  491
+                ],
+                "new_from_0089": [
+                  "39935",
+                  "45435"
+                ],
+                "shared_with_4092": [
+                  "38935"
+                ]
+              },
+              "de=36": {
+                "genuine_unique_codes": 6,
+                "abc_range": [
+                  512,
+                  564
+                ],
+                "new_from_0089": [],
+                "shared_with_4092": []
+              },
+              "de=37": {
+                "genuine_unique_codes": 11,
+                "abc_range": [
+                  398,
+                  478
+                ],
+                "new_from_0089": [],
+                "shared_with_4092": [
+                  "41137"
+                ]
+              }
+            }
+          }
+        }
+      },
+      "cryptanalytic_attack_on_de_34_to_36_spelling_section": {
+        "combined_genuine_unique_codes_de_34_to_36": 47,
+        "breakdown": "de=34: 31 codes (abc 117..382); de=35: 10 codes (abc 371..491); de=36: 6 codes (abc 512..564); de=37: 11 particle/punctuation codes (abc 398..478, incl. 44937 full stop & shared 41137); de=33: 4 bracket/section codes (18333..17933).",
+        "nature_of_de_34_to_36": "PROVEN continuous monotonic syllabary/morpheme+letter front section, NOT a simple 1-to-1 monoalphabetic letter cipher: (1) 47 genuine unique codes across the continuous monotonic range abc 117..564 exceeds both the 31-letter Ottoman Arabic alphabet and 26-letter Latin alphabet; (2) de=35 and de=36 codes appear INSIDE de=34 spelling runs (e.g., 28234 28634 19334 28634 [51336] 22434 26834 in 4092; 38935 39935 29934 in 0089); (3) grammatical suffix tokens show rigid syntactic slots (32234 follows a 6xxxx-9xxxx content word 9/9 times and precedes [28934/43837] 33234 44937; 29934 appears isolated between content words 18/40 = 45% of the time); (4) deduplicated runs len>=2 yield only N=176 tokens / 43 unique codes (IoC=0.0493) and 135 bigrams (IoC=0.0086).",
+        "0089_spelled_run": "28634 11734 14934 27934 11734 28234 29934 (7 consecutive de=34 tokens, pattern A B C D B E F, with 11734 repeating at positions 2 and 5).",
+        "wall_diagnosis": "Two-part / randomized undigitized 5-digit Ottoman General Staff military codebook (proven non-alphabetical from Clause 1..7 content markers 69953, 74351, 79550, 68871, 81754, 63639, 75927). Even combining 0089 (33 groups) and 4092 (545 body groups), the 126 unique opaque 6xxxx-9xxxx content words and the 47-entry syllabary/morpheme table (de=34..36) cannot be inverted to verified plaintext without the physical General Staff codebook or parallel plaintexts."
+      }
+    },
+    "paaa-rz202-22358-0510-turkish-ambassador": {
+      "date": "9 November 1918",
+      "archive_ref": "PAAA, RZ 202/22358, pages 0510-0511",
+      "route": "Not named -> Turkish Ambassador, Berlin (forwarded to Lt. Stützel for urgent decryption; Stützel gave up 11 Nov 1918)",
+      "n_5digit_groups": 12,
+      "n_digits": 60,
+      "repacked_4in5_phase0": [
+        "2433",
+        "0337",
+        "2668",
+        "3121",
+        "1744",
+        "8851",
+        "5698",
+        "3176",
+        "7051",
+        "8476",
+        "5638",
+        "0779",
+        "6310",
+        "6310",
+        "2342"
+      ],
+      "ww1ciphers_status": "Turkish code, not identified (looked up against all site value tables without result)",
+      "verdict": "STRUCTURALLY_IDENTIFIED_AS_4IN5_PHASE0_CODEBOOK__UNBREAKABLE_SHORT_CODEBOOK_WALL",
+      "structural_proof_4in5_phase0": {
+        "n_4digit_groups_ph0": 15,
+        "n_unique_4digit_groups_ph0": 14,
+        "exact_adjacent_repeat": "6310 6310 at 4-group indices 12 and 13 (digits 48..55, spanning 5-digit groups 10-12: '...77963 10631 02342')",
+        "ioc_L4_ph0": 0.00952,
+        "ioc_L4_ph1_ph2_ph3": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ioc_L3_all_phases": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ioc_L5_all_phases": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "half_group_alignment_ph0": {
+          "h1_first_2_digits": [
+            "24",
+            "03",
+            "26",
+            "31",
+            "17",
+            "88",
+            "56",
+            "31",
+            "70",
+            "84",
+            "56",
+            "07",
+            "63",
+            "63",
+            "23"
+          ],
+          "h2_last_2_digits": [
+            "33",
+            "37",
+            "68",
+            "21",
+            "44",
+            "51",
+            "98",
+            "76",
+            "51",
+            "76",
+            "38",
+            "79",
+            "10",
+            "10",
+            "42"
+          ],
+          "h1_repeats": {
+            "31": 2,
+            "56": 2,
+            "63": 2
+          },
+          "h2_repeats": {
+            "51": 2,
+            "76": 2,
+            "10": 2
+          },
+          "ioc_h1": 0.02857,
+          "ioc_h2": 0.02857,
+          "same_half_repeat_pairs": 6,
+          "cross_half_overlap_h1_cap_h2": 0
+        },
+        "monte_carlo_significance_N100000": {
+          "uniform_null_P_any_4dig_repeat_ph0": 0.01068,
+          "uniform_null_P_adjacent_4dig_repeat_ph0": 0.00136,
+          "uniform_null_P_same_half_ge_6": 0.02191,
+          "uniform_null_P_joint_rep4_and_same_half_ge_6": 0.0019,
+          "digit_perm_null_P_any_4dig_repeat_ph0": 0.0096,
+          "digit_perm_null_P_adjacent_4dig_repeat_ph0": 0.00136,
+          "digit_perm_null_P_same_half_ge_6": 0.01646,
+          "digit_perm_null_P_joint_rep4_and_same_half_ge_6": 0.00129
+        },
+        "conclusion": "Despite having only 60 digits, the simultaneous phase=0 adjacent 4-digit repeat ('6310 6310', p=0.00136) and 6 same-half 2-digit repeats with 0 cross-half overlap (joint p=0.00129 under digit-preserving permutations, while ph=1,2,3 and L=3,5 show 0 repeats) proves 0510 is an unenciphered (or constant-offset) 4-figure codebook written in 5-figure groups (4-in-5, phase=0)."
+      },
+      "exhaustively_ruled_out_hypotheses": {
+        "ottoman_2dig_odd_ending_spelling_cipher": "RULED_OUT (ph=0: 14/30 odd, 12/30 valid, max run=3; ph=1: 17/29 odd, 13/29 valid, max run=3).",
+        "direct_match_H1_and_H2": "RULED_OUT (H1 V=1622: best 3/15 at ph=2 z=+0.53; H2 V=1536: best 4/15 at ph=1 z=+1.42).",
+        "direct_match_other_1918_families": "RULED_OUT for 4093 (0-1/15), 4094 (0-1/15), Petrograd 4129-4131 (0/15), Moscow 4089-4091 (1/15), TNA Feb 1918 (0/15), Bahriye (1/15), Enver 4092 (0/15 at L=5).",
+        "note_on_ID_4132_12Nov1918_Berlin_Hariciye": "Shares 2/14 unique 4-groups ('1744', '7051') at ph=0 with ID 4132 (paaa-rz201-20278-img228-turkish, V=55, 3 days later on the same Berlin<->Constantinople diplomatic channel; single-test p=0.00274, z=+6.69). However, across 160x4=640 corpus-phase tests this falls within expected multiple-testing false positives (E=1.75; cf. unrelated Aug 1915 H2 cable ID 7322 also matching 2/15 at ph=1, z=+6.63). Therefore recorded strictly as an UNPROVEN/SUGGESTIVE channel-adjacent possibility, NOT a confirmed match.",
+        "exhaustive_10k_carrying_and_10k_noncarrying_additives_x4_phases": "RULED_OUT against H1, H2, 4093, 4094, 4132, Petrograd 4129-4131, and TNA Feb 1918 (all peaks are Bonferroni extreme-value noise across 40,000 trials; e.g., best peak 4132 non-carrying k=6034 hits 4/15 including duplicated 6310->2344 with single-trial p=1.19e-6 -> Bonferroni p=0.0476).",
+        "all_24_digit_permutations_x4_phases": "RULED_OUT against H1, H2, 4093, 4094, 4132 (max z=+3.36 vs H2)."
+      },
+      "historical_context_and_wall_diagnosis": "Historical context from ww1ciphers.com/code/german-codebreaking-turkey (PAAA RZ 201/20661): Lt. Stützel routinely read Ottoman T.D.2 traffic from 25 Sep to 6 Nov 1918, while Ottoman missions also held multiple other codes ('der französische mai (blau)', 'der allgemeine türkische Code', plus the distinct unread Hariciye Oct-Nov 1918 4-in-5 codes in IDs 4093, 4132, 4094). Stützel's brief hesitation before reporting on 11 Nov 1918 that 0510 could not be read matches a very short (15-group) 4-in-5 cable in an edition/codebook outside his T.D.2 tables (or superenciphered/too short for recovery). With only 15 four-digit groups (14 unique) and no codebook or parallel plaintext, plaintext recovery is mathematically impossible."
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "campaign": "WWI Wave 7 Independent Coordinator Verification Gate",
+  "checks": {
+    "trackA_italian": {
+      "5847_count_across_10_cb1": 18,
+      "22540_count_in_0213": 15,
+      "0205_head_overlap": "34/148",
+      "0205_tail_overlap": "0/50",
+      "0205_tail_max": 40118,
+      "codebook_hygiene": {
+        "recovered_codebooks.CB1_verified_61_entries": {
+          "entries": 61,
+          "zero_occ": 0
+        },
+        "recovered_codebooks.CB2_verified_33_entries": {
+          "entries": 33,
+          "zero_occ": 0
+        },
+        "recovered_codebooks.CB3_verified_37_entries": {
+          "entries": 37,
+          "zero_occ": 0
+        }
+      },
+      "PASS": true
+    },
+    "trackB_russian": {
+      "0189_4dig_tokens": 112,
+      "0194_repaired_4dig_tokens": 76,
+      "shared_4dig_types": 20,
+      "cross_pairs": 39,
+      "adj_repeats_4683_4713": true,
+      "shared_terminal_1124": true,
+      "syntax_lock_37_to_00xx": "14/15",
+      "syntax_lock_38_to_01_02xx": "5/5",
+      "PASS": true
+    },
+    "trackC_ottoman": {
+      "0089_groups": 33,
+      "0089_zero_in_pos0_3": 0,
+      "0089_split_parity_law": "19/19 (100.0%)",
+      "0089_front_suffix_34_35_37": "14/14 (100.0%)",
+      "0510_repacked_4in5_groups": 15,
+      "0510_adj_repeat_6310_6310": true,
+      "PASS": true
+    }
+  },
+  "OVERALL_PASS": true
+}

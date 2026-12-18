@@ -1,0 +1,885 @@
+{
+  "track": "W7_TrackA_Italian_Carlotti_1917",
+  "archive_source": "PAAA RZ 202/22358, pages 0196-0222 (11 wireless dispatches, Petrograd -> Rome, 27 May - 3 June 1917)",
+  "published_ddi_matches": [
+    {
+      "message_id": "paaa-rz202-22358-0197-italian-carlotti-9",
+      "telegram_no": "417",
+      "groups": 229,
+      "ddi_citation": "I Documenti Diplomatici Italiani, Quinta Serie (1914-1918), Vol. VIII (16 maggio - 31 agosto 1917), Doc. 90, T. 1866/417, Pietrogrado, 25 maggio 1917, ore 14 (per. ore 13,15 del 27), p. 64",
+      "archive_org_item": "documenti-diplomatici-italiani-1914-1918.-quinta-serie-volume-viii",
+      "status": "PUBLISHED_TEXT_MATCHES_CIPHERTEXT -> RECOVERS_CODEBOOK_1",
+      "subject": "Biographical and political profile of Mikhail Tereshchenko, new Russian Foreign Minister",
+      "codebook": "CB1 (0..31,999, 32,000-group two-part Italian ordinary diplomatic codebook)"
+    },
+    {
+      "message_id": "paaa-rz202-22358-0213-italian-carlotti-23",
+      "telegram_no": "218 (T. GAB. RR. 1366/218; radio serial nr 23, 2 parts: 612 + 449 = 1061 grs)",
+      "groups": 1055,
+      "ddi_citation": "I Documenti Diplomatici Italiani, Quinta Serie (1914-1918), Vol. VIII (16 maggio - 31 agosto 1917), Doc. 95, T. GAB. RR. 1366/218, Pietrogrado, 25 maggio 1917, ore 14 (per. ore 19,40 del 28), pp. 67-69",
+      "archive_org_item": "documenti-diplomatici-italiani-1914-1918.-quinta-serie-volume-viii",
+      "status": "PUBLISHED_TEXT_MATCHES_CIPHERTEXT -> RECOVERS_3_CODEBOOKS_AND_PROVES_MIXED_CODEBOOK_STRUCTURE",
+      "subject": "Carlotti's Italian cover note (pos 0-53) forwarding Belgian Minister Emile Vandervelde's secret French report to Baron Beyens on the Russian military/political situation (Para 1 pos 54-296; Paras 2-9 pos 297-1054)",
+      "regimes": {
+        "segA": {
+          "pos": "0..53",
+          "n": 54,
+          "range": "11..40192",
+          "language": "Italian",
+          "content": "Header (36508 218 ... 24 maggio) + Carlotti cover note (50 words)",
+          "codebook": "CB4 (~40,200-group Cabinet codebook)"
+        },
+        "segB": {
+          "pos": "54..296",
+          "n": 243,
+          "range": "55..13820 (241/242 <=13820; 1 typo 20512 for 10512)",
+          "language": "French",
+          "content": "Vandervelde report Paragraph 1 ('Mon cher collègue...' through '...internationalisation des détroits etc ».')",
+          "codebook": "CB2 (~14,000-group two-part French diplomatic codebook)"
+        },
+        "segC": {
+          "pos": "297..1054",
+          "n": 758,
+          "range": "10020..29982 (735/747 in [10000..29999]; pos 297 indicator 2515)",
+          "language": "French",
+          "content": "Vandervelde report Paragraphs 2-9 ('D'autre part...' through '...centaines de milliers d'exemplaires ».')",
+          "codebook": "CB3 (20,000-group [10000..29999] two-part French diplomatic codebook; 22540 underlined in red by German analyst = 'de')"
+        }
+      },
+      "undeciphered_group_correspondence": "Three '(1) Gruppo indecifrato' footnotes in the published DDI text correspond directly to Morse-corrupted/missing groups in the German Radio Metz intercept (e.g., pos 78 plain 'd' after garble, pos 680 '§§', pos 751 '21.20', pos 976 '2.609')."
+    }
+  ],
+  "unpublished_telegrams_in_ddi_v8": [
+    {
+      "id": "paaa-rz202-22358-0196-italian-carlotti-3",
+      "telegram_no": "412",
+      "body_tokens": 62,
+      "cb1_decoded_tokens": 8,
+      "cb1_decoded_pct": 12.9,
+      "unique_recovered_glosses": [
+        "maggio",
+        ". [punto]",
+        "ebbe",
+        "e",
+        "del"
+      ]
+    },
+    {
+      "id": "paaa-rz202-22358-0200-italian-carlotti-17",
+      "telegram_no": "421",
+      "body_tokens": 46,
+      "cb1_decoded_tokens": 7,
+      "cb1_decoded_pct": 15.2,
+      "unique_recovered_glosses": [
+        "del",
+        "4",
+        ". [punto]",
+        "Governo provvisorio",
+        "è / È",
+        "facoltà"
+      ]
+    },
+    {
+      "id": "paaa-rz202-22358-0202-italian-carlotti-22",
+      "telegram_no": "426",
+      "body_tokens": 106,
+      "cb1_decoded_tokens": 18,
+      "cb1_decoded_pct": 17.0,
+      "unique_recovered_glosses": [
+        "maggio (plain)",
+        "e",
+        "della",
+        "del",
+        "di",
+        "è / È",
+        "a / ad",
+        ". [punto]",
+        "ebbe"
+      ]
+    },
+    {
+      "id": "paaa-rz202-22358-0205-italian-carlotti-29",
+      "telegram_no": "431",
+      "body_tokens": 198,
+      "cb1_decoded_tokens": 15,
+      "cb1_decoded_pct": 10.1,
+      "unique_recovered_glosses": [
+        "e",
+        "Russia",
+        "di",
+        "a / ad",
+        "rubli",
+        "Governo",
+        "In",
+        ". [punto]"
+      ]
+    },
+    {
+      "id": "paaa-rz202-22358-0208-italian-carlotti-31",
+      "telegram_no": "432",
+      "body_tokens": 20,
+      "cb1_decoded_tokens": 3,
+      "cb1_decoded_pct": 15.0,
+      "unique_recovered_glosses": [
+        "maggio",
+        ". [punto]",
+        "-ò [3sg past suffix]"
+      ]
+    },
+    {
+      "id": "paaa-rz202-22358-0209-italian-carlotti-30",
+      "telegram_no": "433",
+      "body_tokens": 27,
+      "cb1_decoded_tokens": 4,
+      "cb1_decoded_pct": 14.8,
+      "unique_recovered_glosses": [
+        "maggio",
+        ". [punto]",
+        "In",
+        "del"
+      ]
+    },
+    {
+      "id": "paaa-rz202-22358-0210-italian-carlotti-65",
+      "telegram_no": "462",
+      "body_tokens": 33,
+      "cb1_decoded_tokens": 0,
+      "cb1_decoded_pct": 0.0,
+      "unique_recovered_glosses": []
+    },
+    {
+      "id": "paaa-rz202-22358-0211-italian-carlotti-74",
+      "telegram_no": "471",
+      "body_tokens": 25,
+      "cb1_decoded_tokens": 2,
+      "cb1_decoded_pct": 8.0,
+      "unique_recovered_glosses": [
+        "di",
+        ". [punto]"
+      ]
+    },
+    {
+      "id": "paaa-rz202-22358-0212-italian-carlotti-75",
+      "telegram_no": "472",
+      "body_tokens": 18,
+      "cb1_decoded_tokens": 2,
+      "cb1_decoded_pct": 11.1,
+      "unique_recovered_glosses": [
+        ". [punto]",
+        "di"
+      ]
+    }
+  ],
+  "change_point_0205": {
+    "message_id": "paaa-rz202-22358-0205-italian-carlotti-29",
+    "telegram_no": "431",
+    "split_position": 149,
+    "head_tokens": 148,
+    "head_overlap_other9": 34,
+    "tail_tokens": 50,
+    "tail_overlap_other9": 0,
+    "tail_max": 40118,
+    "hypergeometric_p_at_149": 1.667e-05,
+    "best_zero_hit_split_pos": 141,
+    "best_raw_p": 1.948e-06,
+    "bonferroni_p": 0.0003877,
+    "interpretation": "Mid-message switch from CB1 (0..31,999; contains 'Russia', 'Governo', 'rubli' 3x) to a ~40,200-group codebook (max 40118, matching CB4's numerical range; repeat spacings gcd=1 rule out periodic additive)."
+  },
+  "superencipherment_tests_0213": {
+    "constant_additive_0_99999": "NEGATIVE (max unique overlap 19 for 0213_C vs CB1, 12 for 0213_C vs 0213_B = random chance)",
+    "non_carrying_mod10_00000_99999": "NEGATIVE (max unique overlap 20 for 0213_C vs CB1, 15 for 0213_C vs 0213_B = random chance)",
+    "constant_sum_reversal": "NEGATIVE (max unique overlap 21 = random chance)",
+    "digit_permutations_120": "NEGATIVE (max overlap 12 = random chance)",
+    "periodic_additive": "RULED OUT (6-group repeat '19501 24654 27858/7 20854 21004 26755' ['Kienthaliste(s)'] at spacing 18 and '11222 24111' ['que la'] at spacing 8, plus 15x '22540' ['de'] at arbitrary spacings gcd=1)",
+    "direct_aligned_shared_words_CB2_vs_CB3": [
+      {
+        "word": "et",
+        "cb2": 12850,
+        "cb3": 21609,
+        "diff": 8759
+      },
+      {
+        "word": "les",
+        "cb2": 11306,
+        "cb3": 20602,
+        "diff": 9296
+      },
+      {
+        "word": "paix",
+        "cb2": 9999,
+        "cb3": 12593,
+        "diff": 2594
+      },
+      {
+        "word": "France",
+        "cb2": 9353,
+        "cb3": 27291,
+        "diff": 17938
+      },
+      {
+        "word": "Belgique",
+        "cb2": 8695,
+        "cb3": 26634,
+        "diff": 17939
+      },
+      {
+        "word": "russe/russes",
+        "cb2": 9488,
+        "cb3": 15919,
+        "diff": 6431
+      },
+      {
+        "word": "comité",
+        "cb2": 10693,
+        "cb3": 26139,
+        "diff": 15446
+      },
+      {
+        "word": "»",
+        "cb2": 11678,
+        "cb3": 26755,
+        "diff": 15077
+      }
+    ],
+    "note_on_france_belgique_diff": "CB3(France)-CB2(France)=17938 and CB3(Belgique)-CB2(Belgique)=17939 (diff within 1!), whereas et (+8759), les (+9296), paix (+2594), russes (+6431), » (+15077), comité (+15446) are completely unrelated — proving CB2 and CB3 are distinct two-part codebooks (possibly sharing a small inherited geographical sub-block or coincidental near-match; p~0.007 across 45 pairs)."
+  },
+  "one_part_vs_two_part_tests": {
+    "CB1": {
+      "n": 58,
+      "spearman_rho": 0.0787,
+      "z": 0.594,
+      "p_two_sided": 0.5526,
+      "verdict": "2-part randomized"
+    },
+    "CB2": {
+      "n": 31,
+      "spearman_rho": 0.144,
+      "z": 0.788,
+      "p_two_sided": 0.4304,
+      "verdict": "2-part randomized"
+    },
+    "CB3": {
+      "n": 35,
+      "spearman_rho": -0.2866,
+      "z": -1.671,
+      "p_two_sided": 0.0947,
+      "verdict": "2-part randomized"
+    },
+    "verdict": "ALL THREE tested codebooks (CB1 0..31999: rho=+0.079 p=0.553; CB2 0..13999: rho=+0.144 p=0.430; CB3 10000..29999: rho=-0.287 p=0.095) are definitively TWO-PART (randomized / hat) codebooks. The 19673/33528 = 0.587 position of 'maggio' in CB1 was coincidental; CB1's true ceiling is 31,999 (25 tokens in 31xxx, 0 in 32xxx, 1 stray 33528), matching the first 71 groups of Bollati's April 1915 telegram (PAAA RZ 201/1828, max 31,879)."
+  },
+  "key_table_audits": {
+    "CB1_in_0197": {
+      "total": 61,
+      "attested_ge2": 20,
+      "singletons": 41
+    },
+    "CB1_in_all_short": {
+      "total": 61,
+      "attested_ge2": 29,
+      "singletons": 32
+    },
+    "CB2_in_0213B": {
+      "total": 33,
+      "attested_ge2": 20,
+      "singletons": 13
+    },
+    "CB3_in_0213C": {
+      "total": 37,
+      "attested_ge2": 29,
+      "singletons": 8
+    }
+  },
+  "recovered_codebooks": {
+    "CB1_verified_61_entries": {
+      "5847": {
+        "gloss": ". [punto]",
+        "tier": "T1_multi_anchor",
+        "evidence": "5x in 0197 at exact sentence boundaries; 18x across 9 Carlotti msgs"
+      },
+      "6551": {
+        "gloss": "e",
+        "tier": "T1_multi_anchor",
+        "evidence": "6x in 0197 (pos 9,25,31,190,197,218); 13x across 4 msgs"
+      },
+      "2012": {
+        "gloss": "del",
+        "tier": "T1_multi_anchor",
+        "evidence": "5x in 0197 (pos 60,97,123,185,192); 12x across 5 msgs"
+      },
+      "20100": {
+        "gloss": "a / ad",
+        "tier": "T1_multi_anchor",
+        "evidence": "6x in 0197 (pos 65,83,106,147,158,170); 11x across 3 msgs"
+      },
+      "23056": {
+        "gloss": "di",
+        "tier": "T1_multi_anchor",
+        "evidence": "4x in 0197 (pos 71,99,130,152); 9x across 5 msgs"
+      },
+      "29251": {
+        "gloss": "è / È",
+        "tier": "T1_multi_anchor",
+        "evidence": "6x in 0197 (pos 34, 62-63 doubled, 74-75 doubled, 132); 8x across 3 msgs"
+      },
+      "19673": {
+        "gloss": "maggio",
+        "tier": "T1_multi_anchor",
+        "evidence": "0197 pos 187 ('del 4 maggio') + headers of 0196 ('18 maggio'), 0208 ('25 maggio'), 0209 ('25 maggio')"
+      },
+      "19046": {
+        "gloss": "4",
+        "tier": "T1_multi_anchor",
+        "evidence": "0197 pos 186 ('del 4 maggio') + 0200 ('del 4 ...')"
+      },
+      "1765": {
+        "gloss": "non",
+        "tier": "T1_multi_anchor",
+        "evidence": "2x in 0197 (pos 10 'non ha un', pos 174 'non ha che si sappia un')"
+      },
+      "22511": {
+        "gloss": "nelle",
+        "tier": "T1_multi_anchor",
+        "evidence": "2x in 0197 (pos 16 'nelle amministrazioni', pos 86 'nelle sedute') — sole shared word between spans"
+      },
+      "974": {
+        "gloss": "come",
+        "tier": "T1_multi_anchor",
+        "evidence": "2x in 0197 (pos 28 'come economista', pos 81 'come ebbe a')"
+      },
+      "757": {
+        "gloss": "un / una",
+        "tier": "T1_multi_anchor",
+        "evidence": "2x in 0197 (pos 36 'un contadino', pos 67 'una quarantina')"
+      },
+      "29106": {
+        "gloss": "della",
+        "tier": "T1_multi_anchor",
+        "evidence": "2x in 0197 (pos 38 'della Piccola Russia', pos 44 'della liberazione'); 4x total"
+      },
+      "30155": {
+        "gloss": "ebbe",
+        "tier": "T1_multi_anchor",
+        "evidence": "2x in 0197 (pos 82 'ebbe a dimostrarlo', pos 105 'ebbe ad esprimersi'); 4x total"
+      },
+      "13560": {
+        "gloss": "dimostr-[are] (stem)",
+        "tier": "T1_multi_anchor",
+        "evidence": "2x in 0197 (pos 84-85 '13560 20138' = dimostrar-lo; pos 195-196 '13560 25810' = dimostr-ò)"
+      },
+      "20138": {
+        "gloss": "-lo (enclitic)",
+        "tier": "T1_multi_anchor",
+        "evidence": "2x in 0197 (pos 85 dimostrar-lo, pos 224 aiutar-lo)"
+      },
+      "17075": {
+        "gloss": "comitato",
+        "tier": "T1_multi_anchor",
+        "evidence": "2x in 0197 (pos 98 'del comitato di ricevimenti', pos 191 'e comitato del consiglio')"
+      },
+      "11791": {
+        "gloss": "più",
+        "tier": "T1_multi_anchor",
+        "evidence": "2x in 0197 (pos 109 'più simpatico', pos 135 'più moderati')"
+      },
+      "21015": {
+        "gloss": "necessità",
+        "tier": "T1_multi_anchor",
+        "evidence": "2x in 0197 (pos 122 'necessità del', pos 200 'necessità di')"
+      },
+      "12323": {
+        "gloss": "ma",
+        "tier": "T1_multi_anchor",
+        "evidence": "2x in 0197 (pos 139 'ma abbastanza', pos 156 'ma rimane')"
+      },
+      "20591": {
+        "gloss": "rese",
+        "tier": "T2_span_locked",
+        "evidence": "0197 pos 26: [25:e] 26:rese 27:servizi [28:come]"
+      },
+      "1180": {
+        "gloss": "servizi",
+        "tier": "T2_span_locked",
+        "evidence": "0197 pos 27: [25:e] 26:rese 27:servizi [28:come]"
+      },
+      "8997": {
+        "gloss": "finanziere",
+        "tier": "T2_span_locked",
+        "evidence": "0197 pos 32: [31:e] 32:finanziere [33:.]"
+      },
+      "4796": {
+        "gloss": "figlio di",
+        "tier": "T2_span_locked",
+        "evidence": "0197 pos 35: [34:È] 35:figlio di [36:un] 37:contadino [38:della]"
+      },
+      "19569": {
+        "gloss": "contadino",
+        "tier": "T2_span_locked",
+        "evidence": "0197 pos 37: [36:un] 37:contadino [38:della]"
+      },
+      "1398": {
+        "gloss": "Piccola",
+        "tier": "T2_span_locked",
+        "evidence": "0197 pos 39: [38:della] 39:Piccola 40:Russia 41:che 42:all' 43:epoca [44:della]"
+      },
+      "22086": {
+        "gloss": "Russia",
+        "tier": "T2_span_locked",
+        "evidence": "0197 pos 40 (also 2x in 0205!)"
+      },
+      "14225": {
+        "gloss": "che",
+        "tier": "T2_span_locked",
+        "evidence": "0197 pos 41"
+      },
+      "8493": {
+        "gloss": "all'",
+        "tier": "T2_span_locked",
+        "evidence": "0197 pos 42"
+      },
+      "1737": {
+        "gloss": "epoca",
+        "tier": "T2_span_locked",
+        "evidence": "0197 pos 43"
+      },
+      "26505": {
+        "gloss": "Patrimonio",
+        "tier": "T2_span_locked",
+        "evidence": "0197 pos 59: [58:.] 59:Patrimonio [60:del] 61:ministro [62-63:è]"
+      },
+      "21267": {
+        "gloss": "ministro",
+        "tier": "T2_span_locked",
+        "evidence": "0197 pos 61: [60:del] 61:ministro [62-63:è]"
+      },
+      "14558": {
+        "gloss": "valutato",
+        "tier": "T2_span_locked",
+        "evidence": "0197 pos 64: [62-63:è] 64:valutato [65:a]"
+      },
+      "31338": {
+        "gloss": "rubli",
+        "tier": "T2_span_locked",
+        "evidence": "0197 pos 72: [71:di] 72:rubli [73:.]; also 3x in 0205!"
+      },
+      "7345": {
+        "gloss": "ricevimenti",
+        "tier": "T2_span_locked",
+        "evidence": "0197 pos 100: [99:di] 100:ricevimenti [101:.]"
+      },
+      "6237": {
+        "gloss": "In",
+        "tier": "T2_span_locked",
+        "evidence": "0197 pos 128: [127:.] 128:In 129:fatto [130:di]; also in 0205, 0209"
+      },
+      "15546": {
+        "gloss": "fatto",
+        "tier": "T2_span_locked",
+        "evidence": "0197 pos 129: [127:.] 128:In 129:fatto [130:di]"
+      },
+      "7567": {
+        "gloss": "moderati",
+        "tier": "T2_span_locked",
+        "evidence": "0197 pos 136: [135:più] 136:moderati 137:del 138:Governo [139:ma]"
+      },
+      "6191": {
+        "gloss": "Governo",
+        "tier": "T2_span_locked",
+        "evidence": "0197 pos 138 (also in 0205!)"
+      },
+      "26914": {
+        "gloss": "tendenze",
+        "tier": "T2_span_locked",
+        "evidence": "0197 pos 153-154 (doubled): [152:di] 153-154:tendenze 155:temperate [156:ma]"
+      },
+      "4463": {
+        "gloss": "temperate",
+        "tier": "T2_span_locked",
+        "evidence": "0197 pos 155"
+      },
+      "23686": {
+        "gloss": "rimane",
+        "tier": "T2_span_locked",
+        "evidence": "0197 pos 157: [156:ma] 157:rimane [158:a]"
+      },
+      "21307": {
+        "gloss": "vedere",
+        "tier": "T2_span_locked",
+        "evidence": "0197 pos 159: [158:a] 159:vedere 160:quale 161:sarà 162:la 163-164:misura 165:delle 166:facoltà"
+      },
+      "7247": {
+        "gloss": "quale",
+        "tier": "T2_span_locked",
+        "evidence": "0197 pos 160"
+      },
+      "11984": {
+        "gloss": "sarà",
+        "tier": "T2_span_locked",
+        "evidence": "0197 pos 161"
+      },
+      "3418": {
+        "gloss": "la",
+        "tier": "T2_span_locked",
+        "evidence": "0197 pos 162"
+      },
+      "20906": {
+        "gloss": "misura",
+        "tier": "T2_span_locked",
+        "evidence": "0197 pos 163-164 (doubled)"
+      },
+      "18356": {
+        "gloss": "delle",
+        "tier": "T2_span_locked",
+        "evidence": "0197 pos 165"
+      },
+      "18623": {
+        "gloss": "facoltà",
+        "tier": "T2_span_locked",
+        "evidence": "0197 pos 166 (also in 0200!)"
+      },
+      "21556": {
+        "gloss": "differenza",
+        "tier": "T2_span_locked",
+        "evidence": "0197 pos 171: [170:A] 171:differenza 172:del suo 173:predecessore [174:non]"
+      },
+      "1364": {
+        "gloss": "predecessore",
+        "tier": "T2_span_locked",
+        "evidence": "0197 pos 173"
+      },
+      "8257": {
+        "gloss": "discorso",
+        "tier": "T2_span_locked",
+        "evidence": "0197 pos 184: ... 184:discorso [185:del] [186:4] [187:maggio]"
+      },
+      "1593": {
+        "gloss": "Governo provvisorio",
+        "tier": "T2_span_locked",
+        "evidence": "0197 pos 189: ... 189:Governo provvisorio [190:e] [191:comitato]; also in 0200!"
+      },
+      "29419": {
+        "gloss": "consiglio",
+        "tier": "T2_span_locked",
+        "evidence": "0197 pos 193: [192:del] 193:consiglio 194:operai [195:dimostr-]"
+      },
+      "3010": {
+        "gloss": "operai",
+        "tier": "T2_span_locked",
+        "evidence": "0197 pos 194"
+      },
+      "25810": {
+        "gloss": "-ò [3sg past suffix]",
+        "tier": "T2_span_locked",
+        "evidence": "0197 pos 196: [195:dimostr-] 196:-ò [197:e]; also in 0208"
+      },
+      "17632": {
+        "gloss": "sostenne",
+        "tier": "T2_span_locked",
+        "evidence": "0197 pos 198: [197:e] 198:sostenne 199:calorosamente [200:necessità]"
+      },
+      "830": {
+        "gloss": "calorosamente",
+        "tier": "T2_span_locked",
+        "evidence": "0197 pos 199"
+      },
+      "31086": {
+        "gloss": "ritengono",
+        "tier": "T2_span_locked",
+        "evidence": "0197 pos 219: [218:e] 219:ritengono"
+      },
+      "5697": {
+        "gloss": "prime",
+        "tier": "T2_span_locked",
+        "evidence": "0197 pos 226: ... 226:prime 227:mosse"
+      },
+      "16913": {
+        "gloss": "mosse",
+        "tier": "T2_span_locked",
+        "evidence": "0197 pos 227"
+      }
+    },
+    "CB2_verified_33_entries": {
+      "5358": {
+        "gloss": ", [comma]",
+        "tier": "T1_multi_anchor"
+      },
+      "4604": {
+        "gloss": "des",
+        "tier": "T1_multi_anchor"
+      },
+      "9999": {
+        "gloss": "paix",
+        "tier": "T1_multi_anchor"
+      },
+      "7782": {
+        "gloss": "séparée",
+        "tier": "T1_multi_anchor"
+      },
+      "12738": {
+        "gloss": "de la",
+        "tier": "T1_multi_anchor"
+      },
+      "5099": {
+        "gloss": "à la",
+        "tier": "T1_multi_anchor"
+      },
+      "11678": {
+        "gloss": "« / »",
+        "tier": "T1_multi_anchor"
+      },
+      "12850": {
+        "gloss": "et",
+        "tier": "T1_multi_anchor"
+      },
+      "9488": {
+        "gloss": "russe / russes",
+        "tier": "T1_multi_anchor"
+      },
+      "1521": {
+        "gloss": "avec",
+        "tier": "T1_multi_anchor"
+      },
+      "593": {
+        "gloss": "avons",
+        "tier": "T1_multi_anchor"
+      },
+      "6997": {
+        "gloss": "Russie",
+        "tier": "T1_multi_anchor"
+      },
+      "9900": {
+        "gloss": "conférence",
+        "tier": "T1_multi_anchor"
+      },
+      "11306": {
+        "gloss": "les",
+        "tier": "T1_multi_anchor"
+      },
+      "10693": {
+        "gloss": "comité",
+        "tier": "T1_multi_anchor"
+      },
+      "13649": {
+        "gloss": "ouvriers et soldats",
+        "tier": "T1_multi_anchor"
+      },
+      "4200": {
+        "gloss": "extrém-[iste(s)] (pt 1)",
+        "tier": "T1_multi_anchor"
+      },
+      "4656": {
+        "gloss": "extrém-[iste(s)] (pt 2)",
+        "tier": "T1_multi_anchor"
+      },
+      "10512": {
+        "gloss": "social-[iste(s)] (pt 1)",
+        "tier": "T1_multi_anchor"
+      },
+      "5969": {
+        "gloss": "social-[iste(s)] (pt 2)",
+        "tier": "T1_multi_anchor"
+      },
+      "893": {
+        "gloss": "évacuation",
+        "tier": "T2_span_locked"
+      },
+      "9353": {
+        "gloss": "France",
+        "tier": "T2_span_locked"
+      },
+      "8695": {
+        "gloss": "Belgique",
+        "tier": "T2_span_locked"
+      },
+      "10130": {
+        "gloss": "indépendance",
+        "tier": "T2_span_locked"
+      },
+      "11728": {
+        "gloss": "Pologne",
+        "tier": "T2_span_locked"
+      },
+      "4363": {
+        "gloss": "Serbie",
+        "tier": "T2_span_locked"
+      },
+      "2339": {
+        "gloss": "mer",
+        "tier": "T2_span_locked"
+      },
+      "278": {
+        "gloss": "attribution",
+        "tier": "T2_span_locked"
+      },
+      "3373": {
+        "gloss": "Macédoine",
+        "tier": "T2_span_locked"
+      },
+      "4328": {
+        "gloss": "Bulgarie",
+        "tier": "T2_span_locked"
+      },
+      "2502": {
+        "gloss": "internationalisation",
+        "tier": "T2_span_locked"
+      },
+      "7972": {
+        "gloss": "détroits",
+        "tier": "T2_span_locked"
+      },
+      "3515": {
+        "gloss": "etc",
+        "tier": "T2_span_locked"
+      }
+    },
+    "CB3_verified_37_entries": {
+      "22540": {
+        "gloss": "de",
+        "tier": "T1_multi_anchor"
+      },
+      "11222": {
+        "gloss": "que",
+        "tier": "T1_multi_anchor"
+      },
+      "15315": {
+        "gloss": "du",
+        "tier": "T1_multi_anchor"
+      },
+      "17360": {
+        "gloss": ". [punto]",
+        "tier": "T1_multi_anchor"
+      },
+      "17127": {
+        "gloss": "une",
+        "tier": "T1_multi_anchor"
+      },
+      "21609": {
+        "gloss": "et",
+        "tier": "T1_multi_anchor"
+      },
+      "18850": {
+        "gloss": "le",
+        "tier": "T1_multi_anchor"
+      },
+      "24111": {
+        "gloss": "la",
+        "tier": "T1_multi_anchor"
+      },
+      "20602": {
+        "gloss": "les",
+        "tier": "T1_multi_anchor"
+      },
+      "12358": {
+        "gloss": "Gouvernement",
+        "tier": "T1_multi_anchor"
+      },
+      "26927": {
+        "gloss": "ait",
+        "tier": "T1_multi_anchor"
+      },
+      "20327": {
+        "gloss": "sur",
+        "tier": "T1_multi_anchor"
+      },
+      "26634": {
+        "gloss": "Belgique",
+        "tier": "T1_multi_anchor"
+      },
+      "20272": {
+        "gloss": "armée / armées",
+        "tier": "T1_multi_anchor"
+      },
+      "26755": {
+        "gloss": "»",
+        "tier": "T1_multi_anchor"
+      },
+      "17185": {
+        "gloss": "soit",
+        "tier": "T1_multi_anchor"
+      },
+      "13551": {
+        "gloss": "Il",
+        "tier": "T1_multi_anchor"
+      },
+      "27291": {
+        "gloss": "France",
+        "tier": "T1_multi_anchor"
+      },
+      "15919": {
+        "gloss": "russes",
+        "tier": "T1_multi_anchor"
+      },
+      "20285": {
+        "gloss": "soldats",
+        "tier": "T1_multi_anchor"
+      },
+      "23639": {
+        "gloss": "dans",
+        "tier": "T1_multi_anchor"
+      },
+      "12593": {
+        "gloss": "paix",
+        "tier": "T1_multi_anchor"
+      },
+      "13841": {
+        "gloss": "nous",
+        "tier": "T1_multi_anchor"
+      },
+      "19622": {
+        "gloss": "allons",
+        "tier": "T1_multi_anchor"
+      },
+      "20391": {
+        "gloss": "plus",
+        "tier": "T1_multi_anchor"
+      },
+      "23709": {
+        "gloss": "en ce qui concerne",
+        "tier": "T1_multi_anchor"
+      },
+      "24401": {
+        "gloss": "membres (pt 1)",
+        "tier": "T1_multi_anchor"
+      },
+      "28518": {
+        "gloss": "membres (pt 2)",
+        "tier": "T1_multi_anchor"
+      },
+      "26139": {
+        "gloss": "comité",
+        "tier": "T2_span_locked"
+      },
+      "22754": {
+        "gloss": "des ouvriers",
+        "tier": "T2_span_locked"
+      },
+      "25246": {
+        "gloss": "inspire",
+        "tier": "T2_span_locked"
+      },
+      "21592": {
+        "gloss": "notamment",
+        "tier": "T2_span_locked"
+      },
+      "13711": {
+        "gloss": "président du conseil des ministres",
+        "tier": "T2_span_locked"
+      },
+      "28398": {
+        "gloss": "ministre de l'intérieur",
+        "tier": "T2_span_locked"
+      },
+      "13398": {
+        "gloss": "ministre de la guerre",
+        "tier": "T2_span_locked"
+      },
+      "28538": {
+        "gloss": "principaux",
+        "tier": "T2_span_locked"
+      },
+      "13232": {
+        "gloss": "conférence internationale",
+        "tier": "T2_span_locked"
+      }
+    }
+  }
+}
