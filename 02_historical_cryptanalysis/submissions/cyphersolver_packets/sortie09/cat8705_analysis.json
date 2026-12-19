@@ -1,0 +1,698 @@
+{
+  "catalogue_id": 8705,
+  "title": "Matthew Prior to James Vernon, 15 October 1698 [N.S.], Paris (Brocard cipher report)",
+  "verdict": "PARTIAL_OUT_OF_SAMPLE_BREAK",
+  "archive_ref": "Longleat, Prior Papers XI, 239-241; HMC Bath III (1908), pp. 274-275",
+  "out_of_sample_key_source": "L. G. Wickham Legg, Matthew Prior: A Study of His Public Career and Correspondence (Cambridge UP, 1921), Appendix B, No. 31, p. 303 (Middleton Park MSS, Prior to Jersey, 15/25 July 1699)",
+  "brocard_identity": "Trant ('Tr . . .' in HMC Bath III p. 360; 'Tr(ant)' in Legg 1921 p. 78), an Irishman encouraged by Secretary James Vernon posing as a merchant of English stockings/hats",
+  "counts": {
+    "total_token_occurrences": 21,
+    "sentence_1_tokens": 20,
+    "sentence_2_tokens": 1,
+    "distinct_codes": 19,
+    "repeated_codes": {
+      "209": 2,
+      "1339": 2
+    },
+    "suffix_attached_tokens": [
+      "1123d"
+    ],
+    "decoded_occurrences_total": 6,
+    "decoded_occurrences_legg_no31": 5,
+    "decoded_occurrences_bath3_fn": 1,
+    "decoded_pct_occurrences": 28.6,
+    "decoded_distinct_total": 6,
+    "decoded_distinct_legg_no31": 5,
+    "decoded_pct_distinct": 31.6,
+    "unknown_occurrences": 15,
+    "unknown_distinct": 13,
+    "legg_no31_distinct_codes": 31
+  },
+  "hypergeometric_match_test": {
+    "1595": {
+      "N": 1595,
+      "K_legg31": 31,
+      "n_cat8705": 19,
+      "k_obs": 5,
+      "expected": 0.3693,
+      "p_value": 1.9069207167827394e-05
+    },
+    "1600": {
+      "N": 1600,
+      "K_legg31": 31,
+      "n_cat8705": 19,
+      "k_obs": 5,
+      "expected": 0.3681,
+      "p_value": 1.8784143265886708e-05
+    },
+    "2000": {
+      "N": 2000,
+      "K_legg31": 31,
+      "n_cat8705": 19,
+      "k_obs": 5,
+      "expected": 0.2945,
+      "p_value": 6.389817084959471e-06
+    }
+  },
+  "raw_mechanical_readout": "Brocard has again been with me : he tells me [859], [480], a, [1339], the King, [209], [127], [1123d], [447], [832], [494], [429], went, [209], England, [489], week, [465], this, [1339]. He knows not [525], but hopes he shall in some time.",
+  "decoded_slots": [
+    {
+      "pos": 1,
+      "raw": "859",
+      "code": 859,
+      "suffix": "",
+      "sentence": 1,
+      "status": "UNKNOWN",
+      "gloss": null,
+      "source": null
+    },
+    {
+      "pos": 2,
+      "raw": "480",
+      "code": 480,
+      "suffix": "",
+      "sentence": 1,
+      "status": "UNKNOWN",
+      "gloss": null,
+      "source": null
+    },
+    {
+      "pos": 3,
+      "raw": "9",
+      "code": 9,
+      "suffix": "",
+      "sentence": 1,
+      "status": "DECODED_OUT_OF_SAMPLE",
+      "gloss": "a",
+      "source": "HMC Bath III p. 274 fn."
+    },
+    {
+      "pos": 4,
+      "raw": "1339",
+      "code": 1339,
+      "suffix": "",
+      "sentence": 1,
+      "status": "UNKNOWN",
+      "gloss": null,
+      "source": null
+    },
+    {
+      "pos": 5,
+      "raw": "1035",
+      "code": 1035,
+      "suffix": "",
+      "sentence": 1,
+      "status": "DECODED_OUT_OF_SAMPLE",
+      "gloss": "the King",
+      "source": "Legg (1921) App. B No. 31, p. 303"
+    },
+    {
+      "pos": 6,
+      "raw": "209",
+      "code": 209,
+      "suffix": "",
+      "sentence": 1,
+      "status": "UNKNOWN",
+      "gloss": null,
+      "source": null
+    },
+    {
+      "pos": 7,
+      "raw": "127",
+      "code": 127,
+      "suffix": "",
+      "sentence": 1,
+      "status": "UNKNOWN",
+      "gloss": null,
+      "source": null
+    },
+    {
+      "pos": 8,
+      "raw": "1123d",
+      "code": 1123,
+      "suffix": "d",
+      "sentence": 1,
+      "status": "UNKNOWN",
+      "gloss": null,
+      "source": null
+    },
+    {
+      "pos": 9,
+      "raw": "447",
+      "code": 447,
+      "suffix": "",
+      "sentence": 1,
+      "status": "UNKNOWN",
+      "gloss": null,
+      "source": null
+    },
+    {
+      "pos": 10,
+      "raw": "832",
+      "code": 832,
+      "suffix": "",
+      "sentence": 1,
+      "status": "UNKNOWN",
+      "gloss": null,
+      "source": null
+    },
+    {
+      "pos": 11,
+      "raw": "494",
+      "code": 494,
+      "suffix": "",
+      "sentence": 1,
+      "status": "UNKNOWN",
+      "gloss": null,
+      "source": null
+    },
+    {
+      "pos": 12,
+      "raw": "429",
+      "code": 429,
+      "suffix": "",
+      "sentence": 1,
+      "status": "UNKNOWN",
+      "gloss": null,
+      "source": null
+    },
+    {
+      "pos": 13,
+      "raw": "540",
+      "code": 540,
+      "suffix": "",
+      "sentence": 1,
+      "status": "DECODED_OUT_OF_SAMPLE",
+      "gloss": "went",
+      "source": "Legg (1921) App. B No. 31, p. 303"
+    },
+    {
+      "pos": 14,
+      "raw": "209",
+      "code": 209,
+      "suffix": "",
+      "sentence": 1,
+      "status": "UNKNOWN",
+      "gloss": null,
+      "source": null
+    },
+    {
+      "pos": 15,
+      "raw": "1454",
+      "code": 1454,
+      "suffix": "",
+      "sentence": 1,
+      "status": "DECODED_OUT_OF_SAMPLE",
+      "gloss": "England",
+      "source": "Legg (1921) App. B No. 31, p. 303",
+      "note": "No comma printed after 1454 in HMC Bath III p. 274"
+    },
+    {
+      "pos": 16,
+      "raw": "489",
+      "code": 489,
+      "suffix": "",
+      "sentence": 1,
+      "status": "UNKNOWN",
+      "gloss": null,
+      "source": null
+    },
+    {
+      "pos": 17,
+      "raw": "865",
+      "code": 865,
+      "suffix": "",
+      "sentence": 1,
+      "status": "DECODED_OUT_OF_SAMPLE",
+      "gloss": "week",
+      "source": "Legg (1921) App. B No. 31, p. 303"
+    },
+    {
+      "pos": 18,
+      "raw": "465",
+      "code": 465,
+      "suffix": "",
+      "sentence": 1,
+      "status": "UNKNOWN",
+      "gloss": null,
+      "source": null
+    },
+    {
+      "pos": 19,
+      "raw": "637",
+      "code": 637,
+      "suffix": "",
+      "sentence": 1,
+      "status": "DECODED_OUT_OF_SAMPLE",
+      "gloss": "this",
+      "source": "Legg (1921) App. B No. 31, p. 303"
+    },
+    {
+      "pos": 20,
+      "raw": "1339",
+      "code": 1339,
+      "suffix": "",
+      "sentence": 1,
+      "status": "UNKNOWN",
+      "gloss": null,
+      "source": null
+    },
+    {
+      "pos": 21,
+      "raw": "525",
+      "code": 525,
+      "suffix": "",
+      "sentence": 2,
+      "status": "UNKNOWN",
+      "gloss": null,
+      "source": null
+    }
+  ],
+  "legg_no31_full_table": [
+    {
+      "code": 27,
+      "gloss": "d",
+      "type": "letter",
+      "source": "HMC Bath III p. 274 fn.; Davis; Legg No. 31 ('Sandwich')"
+    },
+    {
+      "code": 42,
+      "gloss": "g",
+      "type": "letter",
+      "source": "HMC Bath III p. 274 fn.; Jinnings; Legg No. 31 ('Higgins')"
+    },
+    {
+      "code": 44,
+      "gloss": "g",
+      "type": "letter",
+      "source": "Legg (1921) No. 31, p. 303 ('Higgins') -- new homophone not in HMC Bath III p. 274 fn."
+    },
+    {
+      "code": 45,
+      "gloss": "h",
+      "type": "letter",
+      "source": "HMC Bath III p. 274 fn.; Hamilton; Legg No. 31 ('45 (h) 833 (our) 89 (s)')"
+    },
+    {
+      "code": 68,
+      "gloss": "n",
+      "type": "letter",
+      "source": "HMC Bath III p. 274 fn.; Hamilton; Jinnings; Legg No. 31 ('Sandwich')"
+    },
+    {
+      "code": 89,
+      "gloss": "s",
+      "type": "letter",
+      "source": "HMC Bath III p. 274 fn.; Davis; Jinnings; Legg No. 31 (x2)"
+    },
+    {
+      "code": 158,
+      "gloss": "hi",
+      "type": "syllable",
+      "source": "Legg (1921) No. 31, p. 303 ('158 (hi) 42 (g) 44 (g) 483 (in) 89 (s)' = Higgins)"
+    },
+    {
+      "code": 199,
+      "gloss": "[sa] (in Sandwich)",
+      "type": "inferred_syllable",
+      "source": "Legg (1921) No. 31, p. 303 ('199, 68, 27, 538, (Sandwich)')"
+    },
+    {
+      "code": 368,
+      "gloss": "her",
+      "type": "word",
+      "source": "Legg (1921) No. 31, p. 303"
+    },
+    {
+      "code": 439,
+      "gloss": "an",
+      "type": "syllable",
+      "source": "Legg (1921) No. 31, p. 303 ('1059 (protes) 439, (an)ts')"
+    },
+    {
+      "code": 454,
+      "gloss": "com",
+      "type": "syllable",
+      "source": "Legg (1921) No. 31, p. 303 ('454 (com)ing')"
+    },
+    {
+      "code": 483,
+      "gloss": "in",
+      "type": "syllable_or_word",
+      "source": "Legg (1921) No. 31, p. 303 ('Higgins')"
+    },
+    {
+      "code": 538,
+      "gloss": "[wich] (in Sandwich)",
+      "type": "inferred_syllable",
+      "source": "Legg (1921) No. 31, p. 303 ('199, 68, 27, 538, (Sandwich)')"
+    },
+    {
+      "code": 540,
+      "gloss": "went",
+      "type": "word",
+      "source": "Legg (1921) No. 31, p. 303"
+    },
+    {
+      "code": 637,
+      "gloss": "this",
+      "type": "word",
+      "source": "Legg (1921) No. 31, p. 303"
+    },
+    {
+      "code": 774,
+      "gloss": "audience",
+      "type": "word",
+      "source": "Legg (1921) No. 31, p. 303"
+    },
+    {
+      "code": 833,
+      "gloss": "our",
+      "type": "syllable_or_word",
+      "source": "Legg (1921) No. 31, p. 303 ('hours') -- OVERRIDES HMC Bath III p. 370 conjectural '[to parties of horse]'"
+    },
+    {
+      "code": 865,
+      "gloss": "week",
+      "type": "word",
+      "source": "Legg (1921) No. 31, p. 303"
+    },
+    {
+      "code": 889,
+      "gloss": "bring",
+      "type": "word",
+      "source": "Legg (1921) No. 31, p. 303"
+    },
+    {
+      "code": 917,
+      "gloss": "hath had",
+      "type": "phrase",
+      "source": "Legg (1921) No. 31, p. 303"
+    },
+    {
+      "code": 965,
+      "gloss": "three",
+      "type": "word",
+      "source": "Legg (1921) No. 31, p. 303"
+    },
+    {
+      "code": 1035,
+      "gloss": "the King",
+      "type": "nomenclator",
+      "source": "Legg (1921) No. 31, p. 303 (William III)"
+    },
+    {
+      "code": 1038,
+      "gloss": "Lady",
+      "type": "word",
+      "source": "Legg (1921) No. 31, p. 303 (x2: '1038 (Lady)', '1038, (lady)')"
+    },
+    {
+      "code": 1059,
+      "gloss": "protes",
+      "type": "syllable",
+      "source": "Legg (1921) No. 31, p. 303 ('1059 (protes) 439, (an)ts' [sic, missing t])"
+    },
+    {
+      "code": 1127,
+      "gloss": "France",
+      "type": "nomenclator",
+      "source": "Legg (1921) No. 31, p. 303 -- OVERRIDES HMC Bath III p. 370 conjectural '[Calais]'"
+    },
+    {
+      "code": 1237,
+      "gloss": "French",
+      "type": "nomenclator",
+      "source": "Legg (1921) No. 31, p. 303; confirms HMC Bath III p. 370"
+    },
+    {
+      "code": 1454,
+      "gloss": "England",
+      "type": "nomenclator",
+      "source": "Legg (1921) No. 31, p. 303; confirms HMC Bath III pp. 330, 370"
+    },
+    {
+      "code": 1478,
+      "gloss": "late King",
+      "type": "nomenclator",
+      "source": "Legg (1921) No. 31, p. 303; HMC Bath III pp. 274, 281, 284, 297 [King James]"
+    },
+    {
+      "code": 1479,
+      "gloss": "late queen",
+      "type": "nomenclator",
+      "source": "Legg (1921) No. 31, p. 303; HMC Bath III pp. 274, 281, 297 [Queen Mary]"
+    },
+    {
+      "code": 1494,
+      "gloss": "overture",
+      "type": "word",
+      "source": "Legg (1921) No. 31, p. 303"
+    },
+    {
+      "code": 1595,
+      "gloss": "Middleton",
+      "type": "nomenclator",
+      "source": "Legg (1921) No. 31, p. 303"
+    }
+  ],
+  "cipher_a_alphabet": [
+    {
+      "code": 9,
+      "value": "a",
+      "evidence": "HMC Bath III p. 274 fn.; Hamilton (p. 274); Davis (p. 297)"
+    },
+    {
+      "code": 15,
+      "value": "b",
+      "evidence": "HMC Bath III p. 274 fn.; Brierly (p. 307); p. 325 ('15,84,114,32,85,58,114' = Bryerly)"
+    },
+    {
+      "code": 27,
+      "value": "d",
+      "evidence": "HMC Bath III p. 274 fn.; Davis (p. 297); Legg No. 31 ('Sandwich')"
+    },
+    {
+      "code": 32,
+      "value": "e",
+      "evidence": "HMC Bath III p. 274 fn.; Brierly (p. 307); p. 325"
+    },
+    {
+      "code": 42,
+      "value": "g",
+      "evidence": "HMC Bath III p. 274 fn.; Jinnings (p. 297); Legg No. 31 ('Higgins')"
+    },
+    {
+      "code": 44,
+      "value": "g",
+      "evidence": "Legg (1921) No. 31, p. 303 ('Higgins': 158, 42, 44, 483, 89) -- homophone"
+    },
+    {
+      "code": 45,
+      "value": "h",
+      "evidence": "HMC Bath III p. 274 fn.; Hamilton (p. 274); Legg No. 31 ('hours')"
+    },
+    {
+      "code": 50,
+      "value": "i / j",
+      "evidence": "HMC Bath III p. 274 fn.; Hamilton, Jinnings, Davis, Brierly"
+    },
+    {
+      "code": 55,
+      "value": "l",
+      "evidence": "HMC Bath III p. 274 fn.; Hamilton (p. 274)"
+    },
+    {
+      "code": 58,
+      "value": "l",
+      "evidence": "HMC Bath III p. 274 fn.; Brierly (p. 307); p. 325 -- homophone"
+    },
+    {
+      "code": 63,
+      "value": "m",
+      "evidence": "HMC Bath III p. 274 fn.; Hamilton (p. 274)"
+    },
+    {
+      "code": 68,
+      "value": "n",
+      "evidence": "HMC Bath III p. 274 fn.; Hamilton (p. 274); Jinnings (p. 297); Legg No. 31 ('Sandwich')"
+    },
+    {
+      "code": 72,
+      "value": "o",
+      "evidence": "HMC Bath III p. 274 fn.; Hamilton (p. 274)"
+    },
+    {
+      "code": 84,
+      "value": "r",
+      "evidence": "HMC Bath III p. 274 fn.; Brierly (p. 307); p. 325"
+    },
+    {
+      "code": 85,
+      "value": "r",
+      "evidence": "HMC Bath III p. 274 fn.; p. 325 ('15,84,114,32,85,58,114') -- homophone"
+    },
+    {
+      "code": 89,
+      "value": "s",
+      "evidence": "HMC Bath III p. 274 fn.; Jinnings, Davis (p. 297); Legg No. 31 (x2)"
+    },
+    {
+      "code": 95,
+      "value": "t",
+      "evidence": "HMC Bath III p. 274 fn.; Hamilton (p. 274)"
+    },
+    {
+      "code": 102,
+      "value": "u / v",
+      "evidence": "HMC Bath III p. 274 fn.; Davis (p. 297)"
+    },
+    {
+      "code": 114,
+      "value": "y",
+      "evidence": "HMC Bath III p. 274 fn.; Brierly (p. 307); p. 325"
+    }
+  ],
+  "cipher_a_sorted_ge115": [
+    {
+      "code": 158,
+      "gloss": "hi"
+    },
+    {
+      "code": 368,
+      "gloss": "her"
+    },
+    {
+      "code": 439,
+      "gloss": "an"
+    },
+    {
+      "code": 454,
+      "gloss": "com"
+    },
+    {
+      "code": 483,
+      "gloss": "in"
+    },
+    {
+      "code": 540,
+      "gloss": "went"
+    },
+    {
+      "code": 637,
+      "gloss": "this"
+    },
+    {
+      "code": 774,
+      "gloss": "audience"
+    },
+    {
+      "code": 833,
+      "gloss": "our"
+    },
+    {
+      "code": 865,
+      "gloss": "week"
+    },
+    {
+      "code": 889,
+      "gloss": "bring"
+    },
+    {
+      "code": 917,
+      "gloss": "hath had"
+    },
+    {
+      "code": 965,
+      "gloss": "three"
+    },
+    {
+      "code": 1035,
+      "gloss": "the King"
+    },
+    {
+      "code": 1038,
+      "gloss": "Lady"
+    },
+    {
+      "code": 1059,
+      "gloss": "protes"
+    },
+    {
+      "code": 1127,
+      "gloss": "France"
+    },
+    {
+      "code": 1237,
+      "gloss": "French"
+    },
+    {
+      "code": 1255,
+      "gloss": "French King (Louis XIV)"
+    },
+    {
+      "code": 1454,
+      "gloss": "England"
+    },
+    {
+      "code": 1478,
+      "gloss": "late King"
+    },
+    {
+      "code": 1479,
+      "gloss": "late queen"
+    },
+    {
+      "code": 1494,
+      "gloss": "overture"
+    },
+    {
+      "code": 1595,
+      "gloss": "Middleton"
+    }
+  ],
+  "hmc_bath3_p370_audit": [
+    {
+      "code": "1127",
+      "hmc_p370_conjecture": "[Calais]",
+      "legg_no31_verified": "France",
+      "status": "OVERRIDDEN"
+    },
+    {
+      "code": "833",
+      "hmc_p370_conjecture": "[to parties of horse] (for 221 833 414 221)",
+      "legg_no31_verified": "our (in '45 (h) 833 (our) 89 (s)' = hours)",
+      "status": "OVERRIDDEN"
+    },
+    {
+      "code": "1454",
+      "hmc_p370_conjecture": "[England]",
+      "legg_no31_verified": "England",
+      "status": "CONFIRMED"
+    },
+    {
+      "code": "1237",
+      "hmc_p370_conjecture": "[French]",
+      "legg_no31_verified": "French (No. 31, final para.)",
+      "status": "CONFIRMED"
+    },
+    {
+      "code": "1255",
+      "hmc_p370_conjecture": "[the French King's] (1255s)",
+      "legg_no31_verified": "French King (No. 30, p. 303 top)",
+      "status": "CONFIRMED"
+    }
+  ],
+  "hmc_unresolved_and_cipher_b_note": {
+    "p.274_1438": "1438 (sender/intermediary; also p. 330 '1438 330')",
+    "p.274_984": "984 (addressee/recipient: Portland or William III)",
+    "p.325_1055": "1055 (location where 15,84,114,32,85,58,114 [Brierly] 'is still in')",
+    "p.325_583_588": "583, 588 ('I wish to God I could 583, 588')",
+    "p.330_330": "330 (paired with 1438)",
+    "p.330_1129": "1129 ('that 1129 in 1454 [England] writes all the twittle-twattle')",
+    "p.370_1228": "1228 ('the 1115 [captain] of the 630 [seamen], the 1228 and other 1115s')",
+    "p.297_1487": "1487 [sic] -- printed alongside 1478 [King James] & 1255 [Louis XIV]; likely scribal/typographical transposition of 1478",
+    "p.390_manchester": "DIFFERENT CIPHER (Cipher B, Jan 1700 N.S., Earl of Manchester): e.g. late King=1776 (vs 1478), went=887 (vs 540), him=798, Majesty=1621. Excluded from Cipher A."
+  },
+  "source_manifest_count": 25
+}

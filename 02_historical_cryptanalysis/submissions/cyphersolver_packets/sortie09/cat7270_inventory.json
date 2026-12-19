@@ -1,0 +1,49 @@
+{
+  "catalogue_id": 7270,
+  "date_reported_hayhurst": "1870-10-23",
+  "date_readable_on_82693": false,
+  "source": "La Postale Philatelie sale 53, lot 1012, photo 82693.jpg (first-series Tours official pigeongram)",
+  "scans": {
+    "lapostale_82693.jpg": {
+      "bytes": 101082,
+      "width": 527,
+      "height": 874,
+      "sha256": "ea063f04d1f6fe74d8b7edda2c5bf2c9e7c55680e2527d1d07b6e217aa59aa66"
+    },
+    "Wodehouse_1870-71.pdf": {
+      "bytes": 3610797,
+      "sha256": "584ad136d268be7539e3245682669015ef96d67d6bb3287f4b958cdd02b14ead"
+    }
+  },
+  "plate_sha256": "46568cdd6b17f6a1db7f75a6d58882db66cd0469de02a33e499bee96c848a4fb",
+  "panel_geometry": {
+    "bbox_norm": [
+      0.508,
+      0.548,
+      0.922,
+      0.89
+    ],
+    "panel_px": [
+      218,
+      299
+    ],
+    "grid_rows": 12,
+    "grid_cols": 9,
+    "cipher_groups": 107,
+    "signature_cell": "R12C9 = 'Lyons'",
+    "approx_px_per_digit": 4,
+    "digit_format": "4-digit groups (~1xxx-7xxx range visible in upper rows)"
+  },
+  "provisional_upper_rows_note": "Rows 1-2 show 4-digit groups (~4 px/digit); NOT claimed as transcription-grade. Rows 3-11 illegible due to JPEG compression.",
+  "blockers": [
+    "low_resolution_public_image_527x874_whole_sheet",
+    "no_published_1870_british_fo_codebook_online"
+  ],
+  "wodehouse_check": {
+    "oct_20_evening": "Bismarck conveyed Lord Granville instructions to leave Paris",
+    "oct_21": "Received pigeon despatch from Lord Lyons instructing Wodehouse to leave (precedes 23 Oct; NOT companion plaintext)",
+    "oct_22_28": "Favre refusal (22), permission (24), Bismarck false start (27), second permission (28)"
+  },
+  "archive_next_step": "UK National Archives FO 27 (France 1870) / FO 146 (British Embassy Paris 1870) + >=2500 px scan of lot 1012 / Musee de La Poste copy",
+  "verdict": "TRAFFIC_CARD_ONLY"
+}
