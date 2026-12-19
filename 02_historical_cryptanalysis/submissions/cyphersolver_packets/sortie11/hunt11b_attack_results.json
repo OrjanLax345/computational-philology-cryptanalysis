@@ -1,0 +1,597 @@
+{
+  "sortie": "11",
+  "subtask": "Hunt 11B-ATTACK",
+  "generated_utc": "2026-12-19T18:20:46Z",
+  "desk": "desk3-archival",
+  "overall_verdict": "TRAFFIC_CARD_ONLY",
+  "targets": {
+    "alachi_1918": {
+      "collection_url": "https://www.ww1ciphers.com/messages/alachi-transposition/x-berlin-tiflis-and-nikolaev-1918",
+      "verdict": "TRAFFIC_CARD_ONLY",
+      "target_1_clean": {
+        "id": "childs-19180703-alachi-114",
+        "date": "1918-07-03",
+        "route": "Berlin (LP) -> Constantinople (OSM) -> Gen. von Kress, Tiflis (COS)",
+        "raw_transcript": "CREEA NUEIE ETRRA HESRH CARKU BTUXC CSAWA EEXLR HRELH REACX CRSEN XTTES KEGHV CORAD SXNIK BUNFT VAPTE EESIO NTKBD ORRAD DHPIN EETKE EIRE",
+        "stats": {
+          "raw_len": 114,
+          "alpha_len": 114,
+          "qmarks": 0,
+          "ic": 0.0728,
+          "vowel_pct": 36.84,
+          "counts": {
+            "A": 9,
+            "B": 3,
+            "C": 7,
+            "D": 4,
+            "E": 21,
+            "F": 1,
+            "G": 1,
+            "H": 6,
+            "I": 5,
+            "K": 5,
+            "L": 2,
+            "N": 6,
+            "O": 3,
+            "P": 2,
+            "R": 13,
+            "S": 6,
+            "T": 8,
+            "U": 4,
+            "V": 2,
+            "W": 1,
+            "X": 5
+          }
+        },
+        "language_fit": {
+          "FR": {
+            "r": 0.7857,
+            "chi2": 150.1,
+            "bhat": 0.8952
+          },
+          "DE": {
+            "r": 0.8523,
+            "chi2": 81.2,
+            "bhat": 0.9243
+          },
+          "DE_X": {
+            "r": 0.8763,
+            "chi2": 32.3,
+            "bhat": 0.9615
+          },
+          "EN": {
+            "r": 0.7804,
+            "chi2": 96.4,
+            "bhat": 0.9264
+          },
+          "IT": {
+            "r": 0.6532,
+            "chi2": 175.1,
+            "bhat": 0.8789
+          },
+          "ES": {
+            "r": 0.7366,
+            "chi2": 159.2,
+            "bhat": 0.8967
+          },
+          "LA": {
+            "r": 0.6665,
+            "chi2": 145.3,
+            "bhat": 0.8894
+          }
+        },
+        "crib_multiset_exclusions": {
+          "missing_letters": [
+            "J",
+            "M",
+            "Q",
+            "Y",
+            "Z"
+          ],
+          "low_count_letters": {
+            "F": 1,
+            "G": 1,
+            "W": 1,
+            "L": 2,
+            "P": 2,
+            "V": 2
+          },
+          "generalstabpolitikberlin_feasible": false,
+          "reason": "Requires 3 L's; only 2 L's occur in ciphertext",
+          "excluded_words_zero_M": [
+            "GEHEIM",
+            "TELEGRAMM",
+            "BATUM"
+          ]
+        },
+        "typescript_ambiguity_note": "Footnote 2 notes D and O hard to distinguish on ORRAD."
+      },
+      "target_2_damaged": {
+        "id": "nara-rg242-t1022-r580-0669-alachi",
+        "date": "1918-07-17",
+        "status": "Blotted tape with [?] gaps; Berlin covering letter Nr. Pol. 29685 (26 Jul 1918) states 'offenbar unrichtig chiffriert' (evidently wrongly enciphered) and requests repeat."
+      },
+      "solved_siblings_verified": {
+        "childs-19180724-alachi-152": {
+          "passes": 1,
+          "width": 22,
+          "nulls": 0,
+          "length": 152,
+          "key_rank_1based": [
+            16,
+            4,
+            5,
+            1,
+            22,
+            11,
+            14,
+            21,
+            8,
+            3,
+            19,
+            13,
+            7,
+            20,
+            10,
+            6,
+            12,
+            18,
+            15,
+            2,
+            9,
+            17
+          ],
+          "exact_round_trip": true,
+          "credit": "Contemporary American decryption (GHQ AEF), Childs 1969"
+        },
+        "childs-19180724-alachi-266": {
+          "passes": 2,
+          "width": 22,
+          "nulls": 0,
+          "length": 266,
+          "key_rank_1based": [
+            16,
+            4,
+            5,
+            1,
+            22,
+            11,
+            14,
+            21,
+            8,
+            3,
+            19,
+            13,
+            7,
+            20,
+            10,
+            6,
+            12,
+            18,
+            15,
+            2,
+            9,
+            17
+          ],
+          "exact_round_trip": true,
+          "credit": "Contemporary American decryption (GHQ AEF), Childs 1969"
+        },
+        "nara-rg242-t136-r98-0398-alachi_part7": {
+          "passes": 2,
+          "width": 20,
+          "nulls": 0,
+          "length": 217,
+          "col_read_order_1based": [
+            19,
+            17,
+            10,
+            5,
+            2,
+            8,
+            13,
+            16,
+            20,
+            6,
+            1,
+            9,
+            18,
+            12,
+            7,
+            3,
+            15,
+            11,
+            14,
+            4
+          ],
+          "exact_round_trip": true,
+          "credit": "Modern decryption (Parts 1-7; Part 8 Mark Allan Dec 2026)"
+        },
+        "itochi_20oct1918_note": {
+          "passes": 2,
+          "width": 21,
+          "nulls": 0,
+          "col_read_order_1based": [
+            16,
+            10,
+            17,
+            2,
+            20,
+            7,
+            11,
+            1,
+            9,
+            19,
+            6,
+            15,
+            3,
+            18,
+            5,
+            12,
+            21,
+            4,
+            13,
+            8,
+            14
+          ],
+          "credit": "Modern decryption by George Lasry, 7 December 2026"
+        }
+      },
+      "calibration_de_114": {
+        "lm": "de_quad.bin",
+        "true_pt_score": -5.0817,
+        "single_exact_max_k": 16,
+        "single_alachi152_blind_22col": {
+          "score": -5.4754,
+          "dt_s": 0.8,
+          "note": "Partial ~90% plaintext recovered blindly in 0.80s (240->480 restarts)"
+        },
+        "double_same_key_exact_max_k": 12,
+        "double_k14_best_planted": -5.6974
+      },
+      "best_real_scores": {
+        "single_de_punct_k17_to_23_1920x60k": {
+          "k22": -5.102,
+          "k21": -5.2155,
+          "k23": -5.2002,
+          "verdict": "overfit gibberish (column len ~5)"
+        },
+        "double_same_key_de_punct_k13_to_16_1920x60k": {
+          "k13": -5.7103,
+          "k14": -5.6228,
+          "k15": -5.553,
+          "k16": -5.488,
+          "verdict": "no plaintext"
+        },
+        "double_same_key_de_quad_k12_to_15_960x50k": {
+          "k12": -5.8311,
+          "k13": -5.8573,
+          "k14": -5.6885,
+          "k15": -5.727,
+          "verdict": "no plaintext"
+        },
+        "published_8_wwi_keys": "0 hits (best single -6.68, best dbl -6.58)",
+        "exact_factor_156_routes": "0 hits (best -6.5802)"
+      }
+    },
+    "shd_1k686_ghdh_1915": {
+      "collection_url": "https://www.ww1ciphers.com/messages/unidentified/x-stations-gh-dh-1915-five-letter-groups",
+      "verdict": "TRAFFIC_CARD_ONLY",
+      "language_finding": {
+        "site_category": "Unidentified German Codes",
+        "statistical_language_proof": "FRENCH",
+        "all4_n": 377,
+        "all4_language_fit": {
+          "FR": {
+            "r": 0.9658,
+            "chi2": 29.9,
+            "bhat": 0.9711
+          },
+          "DE": {
+            "r": 0.8899,
+            "chi2": 162.9,
+            "bhat": 0.9306
+          },
+          "DE_X": {
+            "r": 0.8701,
+            "chi2": 166.7,
+            "bhat": 0.9429
+          },
+          "EN": {
+            "r": 0.8952,
+            "chi2": 130.9,
+            "bhat": 0.9487
+          },
+          "IT": {
+            "r": 0.8665,
+            "chi2": 79.7,
+            "bhat": 0.9657
+          },
+          "ES": {
+            "r": 0.8646,
+            "chi2": 70.4,
+            "bhat": 0.9705
+          },
+          "LA": {
+            "r": 0.9054,
+            "chi2": 69.1,
+            "bhat": 0.9731
+          }
+        },
+        "absent_letters": [
+          "B",
+          "J",
+          "K",
+          "W"
+        ],
+        "present_rare_french": {
+          "Q": 5,
+          "U": 22,
+          "Z": 3,
+          "Y": 2,
+          "X": 2,
+          "C": 6,
+          "H": 4
+        }
+      },
+      "messages": {
+        "chiffre_91": {
+          "raw": "UUEGN LSNNT OHTUT IZHOU RSSRI RINOS AIARQ CRDPE NDPER SETNO AMDOT NAFEU NEOVI NORDU EUEPI ELLAE AMORQ URGPS QUONO UITTR",
+          "stats": {
+            "raw_len": 100,
+            "alpha_len": 100,
+            "qmarks": 0,
+            "ic": 0.0642,
+            "vowel_pct": 43.0,
+            "counts": {
+              "A": 6,
+              "C": 1,
+              "D": 4,
+              "E": 10,
+              "F": 1,
+              "G": 2,
+              "H": 2,
+              "I": 7,
+              "L": 3,
+              "M": 2,
+              "N": 10,
+              "O": 10,
+              "P": 4,
+              "Q": 3,
+              "R": 10,
+              "S": 6,
+              "T": 7,
+              "U": 10,
+              "V": 1,
+              "Z": 1
+            }
+          },
+          "runs_vc": {
+            "runs": 52,
+            "expected": 50.02,
+            "z": 0.41
+          }
+        },
+        "chiffre_98": {
+          "raw": "ETEEE TIRMM UTSRU RLEED RRCVR SSUOF EEIZA ALTOD SIMOT SIMST TUARP VICOP EVORL NERML RPEOR NERGA ELPOT EFEFL ISLDE",
+          "stats": {
+            "raw_len": 95,
+            "alpha_len": 95,
+            "qmarks": 0,
+            "ic": 0.0741,
+            "vowel_pct": 38.95,
+            "counts": {
+              "A": 4,
+              "C": 2,
+              "D": 3,
+              "E": 16,
+              "F": 3,
+              "G": 1,
+              "I": 6,
+              "L": 7,
+              "M": 5,
+              "N": 2,
+              "O": 7,
+              "P": 4,
+              "R": 12,
+              "S": 7,
+              "T": 8,
+              "U": 4,
+              "V": 3,
+              "Z": 1
+            }
+          },
+          "runs_vc": {
+            "runs": 53,
+            "expected": 46.18,
+            "z": 1.48
+          }
+        },
+        "chiffre_112": {
+          "raw": "LTSMN TUDLT FURTY INNFD NEISNI PRENT ENGAL NNAMO ADONE QARHM IXOTI ETUNA ZENIG NEITD SRAVI XISAI OESNE RTOMT LEEEO ?ITVOE HEITE LUECI",
+          "stats": {
+            "raw_len": 112,
+            "alpha_len": 111,
+            "qmarks": 1,
+            "ic": 0.0737,
+            "vowel_pct": 42.34,
+            "counts": {
+              "A": 7,
+              "C": 1,
+              "D": 4,
+              "E": 16,
+              "F": 2,
+              "G": 2,
+              "H": 2,
+              "I": 13,
+              "L": 5,
+              "M": 4,
+              "N": 14,
+              "O": 7,
+              "P": 1,
+              "Q": 1,
+              "R": 5,
+              "S": 5,
+              "T": 12,
+              "U": 4,
+              "V": 2,
+              "X": 2,
+              "Y": 1,
+              "Z": 1
+            }
+          },
+          "runs_vc": {
+            "runs": 66,
+            "expected": 55.2,
+            "z": 2.11
+          }
+        },
+        "chiffre_117": {
+          "raw": "QYENM MONTE MORNT ATTNI NRSAN EDLTI NUESTI ????? ????? SLUAA SLAIC RERAE DDUNT EDERE UCEDE ISTAE",
+          "stats": {
+            "raw_len": 81,
+            "alpha_len": 71,
+            "qmarks": 10,
+            "ic": 0.0793,
+            "vowel_pct": 42.25,
+            "counts": {
+              "A": 7,
+              "C": 2,
+              "D": 5,
+              "E": 12,
+              "I": 5,
+              "L": 3,
+              "M": 3,
+              "N": 8,
+              "O": 2,
+              "Q": 1,
+              "R": 5,
+              "S": 5,
+              "T": 8,
+              "U": 4,
+              "Y": 1
+            }
+          },
+          "runs_vc_a": {
+            "runs": 22,
+            "expected": 17.0,
+            "z": 1.91
+          },
+          "runs_vc_b": {
+            "runs": 22,
+            "expected": 18.49,
+            "z": 1.21
+          }
+        }
+      },
+      "length_corrections_vs_recon": {
+        "chiffre_91": 100,
+        "chiffre_98": 95,
+        "chiffre_112": "111 alpha + 1 '?' (22 groups incl. two 6-letter groups NEISNI, ?ITVOE)",
+        "chiffre_117": "71 alpha + 10 '?' (incl. 6-letter group NUESTI + ????? ?????)",
+        "equal_length_pair_exists": false
+      },
+      "structural_anomalies": {
+        "vc_runs_5_of_5_positive": true,
+        "combined_vc_runs_z": 3.18,
+        "ch112_vowel_drift_r": 0.2731,
+        "ch112_vowel_drift_t": 2.96,
+        "ch91_raw_fr_qg_z": 3.27,
+        "mod15_vow_chi2_mc_lookelsewhere_p": 0.0515,
+        "caesar_sanity_shift0_vs_shift13": [
+          -6.5204,
+          -7.6388
+        ]
+      },
+      "calibration_fr_joint_306": {
+        "lm": "fr_quad.bin",
+        "true_pt_score": -3.9953,
+        "single_exact_max_k": 20,
+        "double_same_key_exact_max_k": 14
+      },
+      "best_real_scores": {
+        "joint_single_mode0_k21_to_25_1200x60k": {
+          "k24": -5.5696,
+          "k22": -5.5933,
+          "k23": -5.6029,
+          "gap_to_true": 1.57
+        },
+        "joint_single_mode4_rev_k20_to_26": {
+          "k24": -5.6044,
+          "k23": -5.605
+        },
+        "joint_double_same_key_k15_to_17_1440x60k": {
+          "k17": -5.8545,
+          "k16": -5.8832,
+          "k15": -5.9063,
+          "gap_to_true": 1.86
+        },
+        "joint_double_nulls1_to_3_k8_to_18": {
+          "best_k18_n2": -5.8634
+        },
+        "two_key_double_k1k2_5to12_and_deep_6to10": {
+          "best_10x10_deep": -5.7789,
+          "best_10x9": -5.8759
+        },
+        "grille10_ch91_null_control": {
+          "real": -5.0606,
+          "shuffle_1": -5.1605,
+          "shuffle_2": -5.2683,
+          "shuffle_3": -5.1297,
+          "verdict": "REJECTED (4^25 anagramming overfit)"
+        },
+        "published_8_wwi_keys": "0 hits (best single -6.35, best dbl -6.38)",
+        "exact_factor_routes_ch91_ch98": "0 hits (Ch91 -6.1680, Ch98 -6.2600)",
+        "within_block_perms_k4_5_6": "0 hits (best -6.4028)"
+      }
+    }
+  },
+  "gate1_html_badges": {
+    "pages/alachi/childs-19180703-alachi-114.html": {
+      "not_deciphered_badge": true,
+      "modern_decryption": false,
+      "contemporary_decryption": false
+    },
+    "pages/alachi/nara-rg242-t1022-r580-0669-alachi.html": {
+      "not_deciphered_badge": true,
+      "modern_decryption": false,
+      "contemporary_decryption": false
+    },
+    "pages/ghdh/shd-1k686-134-19150205-dh-v-gh-chiffre91-unidentified.html": {
+      "not_deciphered_badge": true,
+      "modern_decryption": false,
+      "contemporary_decryption": false
+    },
+    "pages/ghdh/shd-1k686-134-19150205-dh-v-gh-chiffre98-unidentified.html": {
+      "not_deciphered_badge": true,
+      "modern_decryption": false,
+      "contemporary_decryption": false
+    },
+    "pages/ghdh/shd-1k686-134-19150205-dh-v-gh-chiffre112-unidentified.html": {
+      "not_deciphered_badge": true,
+      "modern_decryption": false,
+      "contemporary_decryption": false
+    },
+    "pages/ghdh/shd-1k686-134-19150205-dh-v-gh-chiffre117-unidentified.html": {
+      "not_deciphered_badge": true,
+      "modern_decryption": false,
+      "contemporary_decryption": false
+    }
+  },
+  "sha256_manifest": {
+    "trans_solver.cpp": "029e1d3d579e09d1b20f5dd78f9b30ad3ffb08cb9c7ee099c2c392c46a57e836",
+    "extra_attacks.cpp": "ed55fdbcab5aeba3a85d568ccec4365efcf395b01f28cb0c22c8b0a0e18de788",
+    "run_phase1.sh": "8d6f932e24188b6dcb71d08586d3ce9d9ecfcfca1d0c3aa147ab3941fc8e8727",
+    "run_phase2.sh": "04918156d83b1aa69bdc062dadf18f7a98153758825bccc2e44dfd554bd929d9",
+    "run_phase3.sh": "1fe44d6ba97fda805cc918f189c7065e0c71c7dc78e54c9b4242fcba34110121",
+    "run_phase4.sh": "663e8c2e859cd4492c53cf720c396a0d34836cd0fbe9e9233309ebe0d26aef1b",
+    "run_phase5.sh": "2e6cbf870009f20624477bc85987ba0137599d742e7e9791a7fcb810e190c293",
+    "de_quad.bin": "73d8916b4b1a15c386617fd68c7372f5bde83fc4c31673afac100397dc0ddb62",
+    "de_punct_quad.bin": "7d36f82faf220a64885de3a1805f5a1536121c615197b896648ef6f18d2750e9",
+    "fr_quad.bin": "c71f7412fc450d96909feeff4ff26a8430b06e006aff34b437be178d1f4195f6",
+    "phase1_out.txt": "3382fb79061c9d2618f7c8582c3b6e8436fc26860d24d0c3f0c60f5d02286d60",
+    "phase2_out.txt": "20823de7d7f7afede9f27e37488655d90ae157fa80c4742fc6504dae65357823",
+    "phase3_out.txt": "37df551a97a70ed9e0069fbec64aab804235b8ffcb12ac03afbca5db37a55add",
+    "phase4_out.txt": "1ebbb08f9ff8b7cd4af728699695f0890e24ca09f60b9b5c9a0a700fe85b562e",
+    "phase5_out.txt": "0dd3f09b0fa5b680673f9232778bef08ba652dfb8947f18ea76ec95c7882ef7a"
+  }
+}

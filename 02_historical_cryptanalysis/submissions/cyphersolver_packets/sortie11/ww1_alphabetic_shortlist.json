@@ -1,0 +1,4448 @@
+{
+  "mission": "Sortie 11 / Hunt 11B — Pure Classical Alphabetic WWI Field-Cipher Sweep",
+  "source": "https://www.ww1ciphers.com",
+  "robots_compliant": true,
+  "api_endpoints_used": [
+    "/api/bootstrap"
+  ],
+  "bootstrap_counts": {
+    "total": 6023,
+    "contemporary": 2757,
+    "modern": 2470,
+    "none": 796
+  },
+  "excluded_already_active": "messages/unidentified/x-stations-ura-go-ko-sd-and-others-1914-five-letter-groups (Desk 2 Hunt 11A)",
+  "scan_coverage": {
+    "primary_list_pages": 132,
+    "extra_list_pages": 23,
+    "nested_sub_pages": 50,
+    "single_classical_msgs_checked": 4,
+    "unique_routes_with_open_messages": 100,
+    "unique_open_tiles_discovered": 329,
+    "live_message_pages_analyzed": 87,
+    "scan_errors": 0
+  },
+  "top_5_ranked_targets": [
+    {
+      "rank": 1,
+      "crackability_tier": "TIER_1_IMMEDIATE",
+      "title": "SHD 1K686 Stations GH–DH (5 Feb 1915, Chiffre 91/98/112/117)",
+      "cipher_family": "Pure French transposition (unidentified — likely single or double columnar transposition)",
+      "why_ranked_here": "4/4 clean Not deciphered sibling messages copied together on ONE night (377 letters total, 95 & 100 letters completely ungarbled); French unshifted r0 = +0.9637 (Q occurs 6/377 = 1.6% vs DE 0.02%, FR 1.36%), IC = 0.0721, IC-X = 0.0728, X = 0.53% (no X-as-space!), Vow = 41.64%. Classic textbook target for a French quadgram columnar/double-transposition solver.",
+      "recommended_attack": "Single columnar (w=4..25), route/grille, Myszkowski, and same-key/two-key double transposition with French quadgram LM (jointly across Chiffre 91, 98, 112, 117).",
+      "data": {
+        "route": "messages/unidentified/x-stations-gh-dh-1915-five-letter-groups",
+        "url": "https://www.ww1ciphers.com/messages/unidentified/x-stations-gh-dh-1915-five-letter-groups",
+        "label": "Stations GH–DH 1915, five-letter groups",
+        "summary": "4 messages in Unidentified German Codes from the Service historique de la Défense, Vincennes (1K686): 4 not deciphered, 4 in unidentified codes.",
+        "total_tiles": 4,
+        "not_deciphered_count": 4,
+        "sampled_count": 4,
+        "pooled_stats": {
+          "letter_count": 377,
+          "alphabet_size": 22,
+          "ic": 0.0721,
+          "ic_no_x": 0.0728,
+          "x_pct": 0.53,
+          "vowel_pct": 41.64,
+          "best_periodic_ic": {
+            "period": 10,
+            "ic": 0.0757
+          },
+          "shift0_corr_no_x": {
+            "de": 0.8895,
+            "fr": 0.9637,
+            "en": 0.8978,
+            "it": 0.8626,
+            "ru_lat": 0.8101,
+            "tr": 0.7235
+          },
+          "top_letters": [
+            [
+              "E",
+              54,
+              14.3
+            ],
+            [
+              "T",
+              35,
+              9.3
+            ],
+            [
+              "N",
+              34,
+              9.0
+            ],
+            [
+              "R",
+              32,
+              8.5
+            ],
+            [
+              "I",
+              31,
+              8.2
+            ],
+            [
+              "O",
+              26,
+              6.9
+            ],
+            [
+              "A",
+              24,
+              6.4
+            ],
+            [
+              "S",
+              23,
+              6.1
+            ]
+          ],
+          "missing_letters": "BJKW",
+          "diagnosis": "PURE_TRANSPOSITION_LIKELY (FR r0=0.964)"
+        },
+        "sample_messages": [
+          {
+            "slug": "shd-1k686-134-19150205-dh-v-gh-chiffre112-unidentified",
+            "url": "https://www.ww1ciphers.com/message/shd-1k686-134-19150205-dh-v-gh-chiffre112-unidentified",
+            "read_status": "Not deciphered",
+            "cipher_type": "Unidentified – 5-letter",
+            "has_image": false,
+            "letter_count": 111,
+            "alphabet_size": 22,
+            "ic": 0.0737,
+            "ic_no_x": 0.0763,
+            "x_pct": 1.8,
+            "vowel_pct": 42.34,
+            "dominant_group_len": 5,
+            "best_periodic_ic": {
+              "period": 13,
+              "ic": 0.1038
+            },
+            "shift0_corr_no_x": {
+              "de": 0.8626,
+              "fr": 0.8797,
+              "en": 0.8728,
+              "it": 0.8344,
+              "ru_lat": 0.7949,
+              "tr": 0.72
+            },
+            "best_caesar_lang": "fr",
+            "best_caesar_shift": 0,
+            "best_caesar_r_nox": 0.8797,
+            "top_letters": [
+              [
+                "E",
+                16,
+                14.4
+              ],
+              [
+                "N",
+                14,
+                12.6
+              ],
+              [
+                "I",
+                13,
+                11.7
+              ],
+              [
+                "T",
+                12,
+                10.8
+              ],
+              [
+                "A",
+                7,
+                6.3
+              ],
+              [
+                "O",
+                7,
+                6.3
+              ]
+            ],
+            "missing_letters": "BJKW",
+            "repeated_tokens": {},
+            "diagnosis": "PURE_TRANSPOSITION_LIKELY (FR r0=0.880)",
+            "sample_ciphertext": "LTSMN TUDLT FURTY INNFD NEISNI PRENT ENGAL NNAMO ADONE QARHM IXOTI ETUNA ZENIG NEITD SRAVI XISAI OESNE RTOMT LEEEO ?ITVOE HEITE LUECI",
+            "note_excerpt": "The letter frequencies are those of plaintext without substitution, with frequent Q and U; the four texts are headed Chiffre 98, 112, 117 and 91. ↩"
+          },
+          {
+            "slug": "shd-1k686-134-19150205-dh-v-gh-chiffre117-unidentified",
+            "url": "https://www.ww1ciphers.com/message/shd-1k686-134-19150205-dh-v-gh-chiffre117-unidentified",
+            "read_status": "Not deciphered",
+            "cipher_type": "Unidentified – 5-letter",
+            "has_image": false,
+            "letter_count": 71,
+            "alphabet_size": 15,
+            "ic": 0.0793,
+            "ic_no_x": 0.0793,
+            "x_pct": 0.0,
+            "vowel_pct": 42.25,
+            "dominant_group_len": 5,
+            "best_periodic_ic": {
+              "period": 15,
+              "ic": 0.1022
+            },
+            "shift0_corr_no_x": {
+              "de": 0.9063,
+              "fr": 0.9341,
+              "en": 0.8633,
+              "it": 0.7879,
+              "ru_lat": 0.6992,
+              "tr": 0.7737
+            },
+            "best_caesar_lang": "fr",
+            "best_caesar_shift": 0,
+            "best_caesar_r_nox": 0.9341,
+            "top_letters": [
+              [
+                "E",
+                12,
+                16.9
+              ],
+              [
+                "N",
+                8,
+                11.3
+              ],
+              [
+                "T",
+                8,
+                11.3
+              ],
+              [
+                "A",
+                7,
+                9.9
+              ],
+              [
+                "R",
+                5,
+                7.0
+              ],
+              [
+                "I",
+                5,
+                7.0
+              ]
+            ],
+            "missing_letters": "BFGHJKPVWXZ",
+            "repeated_tokens": {},
+            "diagnosis": "PURE_TRANSPOSITION_LIKELY (FR r0=0.934)",
+            "sample_ciphertext": "QYENM MONTE MORNT ATTNI NRSAN EDLTI NUESTI ????? ????? SLUAA SLAIC RERAE DDUNT EDERE UCEDE ISTAE",
+            "note_excerpt": "The letter frequencies are those of plaintext without substitution, with frequent Q and U; the four texts are headed Chiffre 98, 112, 117 and 91. ↩"
+          },
+          {
+            "slug": "shd-1k686-134-19150205-dh-v-gh-chiffre91-unidentified",
+            "url": "https://www.ww1ciphers.com/message/shd-1k686-134-19150205-dh-v-gh-chiffre91-unidentified",
+            "read_status": "Not deciphered",
+            "cipher_type": "Unidentified – 5-letter",
+            "has_image": false,
+            "letter_count": 100,
+            "alphabet_size": 20,
+            "ic": 0.0642,
+            "ic_no_x": 0.0642,
+            "x_pct": 0.0,
+            "vowel_pct": 43.0,
+            "dominant_group_len": 5,
+            "best_periodic_ic": {
+              "period": 12,
+              "ic": 0.0893
+            },
+            "shift0_corr_no_x": {
+              "de": 0.729,
+              "fr": 0.8438,
+              "en": 0.7661,
+              "it": 0.7742,
+              "ru_lat": 0.761,
+              "tr": 0.597
+            },
+            "best_caesar_lang": "fr",
+            "best_caesar_shift": 0,
+            "best_caesar_r_nox": 0.8438,
+            "top_letters": [
+              [
+                "U",
+                10,
+                10.0
+              ],
+              [
+                "E",
+                10,
+                10.0
+              ],
+              [
+                "N",
+                10,
+                10.0
+              ],
+              [
+                "O",
+                10,
+                10.0
+              ],
+              [
+                "R",
+                10,
+                10.0
+              ],
+              [
+                "T",
+                7,
+                7.0
+              ]
+            ],
+            "missing_letters": "BJKWXY",
+            "repeated_tokens": {},
+            "diagnosis": "PURE_TRANSPOSITION_LIKELY (FR r0=0.844)",
+            "sample_ciphertext": "UUEGN LSNNT OHTUT IZHOU RSSRI RINOS AIARQ CRDPE NDPER SETNO AMDOT NAFEU NEOVI NORDU EUEPI ELLAE AMORQ URGPS QUONO UITTR",
+            "note_excerpt": "The letter frequencies are those of plaintext without substitution, with frequent Q and U; the four texts are headed Chiffre 98, 112, 117 and 91. ↩"
+          },
+          {
+            "slug": "shd-1k686-134-19150205-dh-v-gh-chiffre98-unidentified",
+            "url": "https://www.ww1ciphers.com/message/shd-1k686-134-19150205-dh-v-gh-chiffre98-unidentified",
+            "read_status": "Not deciphered",
+            "cipher_type": "Unidentified – 5-letter",
+            "has_image": false,
+            "letter_count": 95,
+            "alphabet_size": 18,
+            "ic": 0.0741,
+            "ic_no_x": 0.0741,
+            "x_pct": 0.0,
+            "vowel_pct": 38.95,
+            "dominant_group_len": 5,
+            "best_periodic_ic": {
+              "period": 14,
+              "ic": 0.1122
+            },
+            "shift0_corr_no_x": {
+              "de": 0.7514,
+              "fr": 0.8667,
+              "en": 0.7698,
+              "it": 0.7428,
+              "ru_lat": 0.6865,
+              "tr": 0.5567
+            },
+            "best_caesar_lang": "fr",
+            "best_caesar_shift": 0,
+            "best_caesar_r_nox": 0.8667,
+            "top_letters": [
+              [
+                "E",
+                16,
+                16.8
+              ],
+              [
+                "R",
+                12,
+                12.6
+              ],
+              [
+                "T",
+                8,
+                8.4
+              ],
+              [
+                "S",
+                7,
+                7.4
+              ],
+              [
+                "L",
+                7,
+                7.4
+              ],
+              [
+                "O",
+                7,
+                7.4
+              ]
+            ],
+            "missing_letters": "BHJKQWXY",
+            "repeated_tokens": {},
+            "diagnosis": "PURE_TRANSPOSITION_LIKELY (FR r0=0.867)",
+            "sample_ciphertext": "ETEEE TIRMM UTSRU RLEED RRCVR SSUOF EEIZA ALTOD SIMOT SIMST TUARP VICOP EVORL NERML RPEOR NERGA ELPOT EFEFL ISLDE",
+            "note_excerpt": "The letter frequencies are those of plaintext without substitution, with frequent Q and U; the four texts are headed Chiffre 98, 112, 117 and 91. ↩"
+          }
+        ]
+      }
+    },
+    {
+      "rank": 2,
+      "crackability_tier": "TIER_1_IMMEDIATE",
+      "title": "ALACHI Berlin–Tiflis (3 & 17 Jul 1918, Gen. von Kress)",
+      "cipher_family": "Pure German ALACHI transposition (known cipher family, 3 solved siblings!)",
+      "why_ranked_here": "2/5 Not deciphered (270 letters total; childs-19180703-alachi-114 is 114 clean ungarbled letters); German unshifted r0 = +0.9407, IC = 0.0714, IC-X = 0.0763, X = 4.44%, Vow = 34.81%. 3 already-solved ALACHI sibling messages (2 contemporary, 1 modern) expose exact mechanics; second message (nara-rg242-t1022-r580-0669-alachi, 156 letters) noted 'wrongly enciphered' by Berlin.",
+      "recommended_attack": "Inspect the 3 solved ALACHI siblings in the same folder for exact mechanics/key length, then attack childs-19180703-alachi-114 with compiled C/C++ German X-delimited quadgram solver (plus garble/error-tolerant attack on frame 0669).",
+      "data": {
+        "route": "messages/alachi-transposition/x-berlin-tiflis-and-nikolaev-1918",
+        "url": "https://www.ww1ciphers.com/messages/alachi-transposition/x-berlin-tiflis-and-nikolaev-1918",
+        "label": "Berlin–Tiflis and Nikolaev 1918",
+        "summary": "5 messages in ALACHI family (“-chi”), 1918 from the U.S. National Archives, Record Group 242: 2 contemporary decryption, 1 modern decryption, 2 not deciphered.",
+        "total_tiles": 5,
+        "not_deciphered_count": 2,
+        "sampled_count": 2,
+        "pooled_stats": {
+          "letter_count": 270,
+          "alphabet_size": 22,
+          "ic": 0.0714,
+          "ic_no_x": 0.0763,
+          "x_pct": 4.44,
+          "vowel_pct": 34.81,
+          "best_periodic_ic": {
+            "period": 14,
+            "ic": 0.075
+          },
+          "shift0_corr_no_x": {
+            "de": 0.9407,
+            "fr": 0.888,
+            "en": 0.8577,
+            "it": 0.7555,
+            "ru_lat": 0.647,
+            "tr": 0.7245
+          },
+          "top_letters": [
+            [
+              "E",
+              45,
+              16.7
+            ],
+            [
+              "R",
+              23,
+              8.5
+            ],
+            [
+              "A",
+              23,
+              8.5
+            ],
+            [
+              "N",
+              23,
+              8.5
+            ],
+            [
+              "S",
+              21,
+              7.8
+            ],
+            [
+              "T",
+              17,
+              6.3
+            ],
+            [
+              "L",
+              14,
+              5.2
+            ],
+            [
+              "C",
+              13,
+              4.8
+            ]
+          ],
+          "missing_letters": "JMQY",
+          "diagnosis": "PURE_TRANSPOSITION_LIKELY (DE r0=0.941)"
+        },
+        "sample_messages": [
+          {
+            "slug": "childs-19180703-alachi-114",
+            "url": "https://www.ww1ciphers.com/message/childs-19180703-alachi-114",
+            "read_status": "Not deciphered",
+            "cipher_type": "ALACHI",
+            "has_image": false,
+            "letter_count": 114,
+            "alphabet_size": 21,
+            "ic": 0.0728,
+            "ic_no_x": 0.078,
+            "x_pct": 4.39,
+            "vowel_pct": 36.84,
+            "dominant_group_len": 5,
+            "best_periodic_ic": {
+              "period": 15,
+              "ic": 0.0833
+            },
+            "shift0_corr_no_x": {
+              "de": 0.8808,
+              "fr": 0.8128,
+              "en": 0.8141,
+              "it": 0.6834,
+              "ru_lat": 0.5724,
+              "tr": 0.6479
+            },
+            "best_caesar_lang": "de",
+            "best_caesar_shift": 0,
+            "best_caesar_r_nox": 0.8808,
+            "top_letters": [
+              [
+                "E",
+                21,
+                18.4
+              ],
+              [
+                "R",
+                13,
+                11.4
+              ],
+              [
+                "A",
+                9,
+                7.9
+              ],
+              [
+                "T",
+                8,
+                7.0
+              ],
+              [
+                "C",
+                7,
+                6.1
+              ],
+              [
+                "N",
+                6,
+                5.3
+              ]
+            ],
+            "missing_letters": "JMQYZ",
+            "repeated_tokens": {},
+            "diagnosis": "PURE_TRANSPOSITION_LIKELY (DE r0=0.881)",
+            "sample_ciphertext": "CREEA NUEIE ETRRA HESRH CARKU BTUXC CSAWA EEXLR HRELH REACX CRSEN XTTES KEGHV CORAD SXNIK BUNFT VAPTE EESIO NTKBD ORRAD DHPIN EETKE EIRE",
+            "note_excerpt": "The first of the telegrams from Berlin to General von Kress at Tiflis taken by the wireless intercept station at American General Headquarters in France. Childs gives the call signs as OSM Constantinople, COS Tiflis and LP Berlin (Königs Wu"
+          },
+          {
+            "slug": "nara-rg242-t1022-r580-0669-alachi",
+            "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r580-0669-alachi",
+            "read_status": "Not deciphered",
+            "cipher_type": "ALACHI",
+            "has_image": false,
+            "letter_count": 156,
+            "alphabet_size": 20,
+            "ic": 0.0713,
+            "ic_no_x": 0.0763,
+            "x_pct": 4.49,
+            "vowel_pct": 33.33,
+            "dominant_group_len": 7,
+            "best_periodic_ic": {
+              "period": 14,
+              "ic": 0.0922
+            },
+            "shift0_corr_no_x": {
+              "de": 0.9065,
+              "fr": 0.8699,
+              "en": 0.8181,
+              "it": 0.7463,
+              "ru_lat": 0.649,
+              "tr": 0.7214
+            },
+            "best_caesar_lang": "de",
+            "best_caesar_shift": 0,
+            "best_caesar_r_nox": 0.9065,
+            "top_letters": [
+              [
+                "E",
+                24,
+                15.4
+              ],
+              [
+                "N",
+                17,
+                10.9
+              ],
+              [
+                "S",
+                15,
+                9.6
+              ],
+              [
+                "A",
+                14,
+                9.0
+              ],
+              [
+                "L",
+                12,
+                7.7
+              ],
+              [
+                "R",
+                10,
+                6.4
+              ]
+            ],
+            "missing_letters": "JMPQWY",
+            "repeated_tokens": {},
+            "diagnosis": "PURE_TRANSPOSITION_LIKELY (DE r0=0.906)",
+            "sample_ciphertext": "e[?]ins rnens fedlr alne[?] [?????] hsuae k[??]xf irerd gh[?]ee andat gsexn vsski tl[?]et [?]axla [?]sdhc ennhr goxsx nxlla ne[?]ns ezeee ntrea eurus [?]idax ns",
+            "note_excerpt": "General Friedrich Kress von Kressenstein headed the German delegation in the Caucasus at Tiflis from June 1918. ↩ The covering letter on frame 0668 , Sektion Politik Berlin des Generalstabes des Feldheeres, Nr. Pol. 29685, Berlin, 26 July 1"
+          }
+        ]
+      }
+    },
+    {
+      "rank": 3,
+      "crackability_tier": "TIER_1_CRIBBED_DEPTH",
+      "title": "SHD 1K686 Western Front Übchi (Jan–Jun 1915, 10 open of 33!)",
+      "cipher_family": "German Übchi double transposition (known cipher family, 23 solved siblings + French cribs!)",
+      "why_ranked_here": "10/33 Not deciphered real Übchi intercepts alongside 23 solved siblings! Two Jan 1915 messages carry verbatim contemporary French translations/cribs ('Wilhelm Busse bei Helenow beerdigt' on 9 Jan 1915; 'an alle Stationen : Ausgabe für Bekleidungs..... und Schlaf....' on 13 Jan 1915). Pooled 5-msg sample (275 letters): DE r0 = +0.9226, IC = 0.0593, X = 11.64% (X-as-space!). Recovering Jan 9–14, 1915 keys directly supports desk2-crypt's Dec 1914 SHD 1K686 Hunt 11A!",
+      "recommended_attack": "Crib-assisted exact Übchi key recovery on 9 Jan & 13 Jan 1915, then sweep those keys & variants across the other 8 open Übchi messages (esp. 14 Jan 1915 GH v SA 130 letters) + feed exact mechanics back to Hunt 11A.",
+      "data": {
+        "route": "messages/double-transposition/x-western-front-1914-1915",
+        "url": "https://www.ww1ciphers.com/messages/double-transposition/x-western-front-1914-1915",
+        "label": "Western Front 1914–1915",
+        "summary": "33 messages in UBCHI (double transposition ) from the Service historique de la Défense, Vincennes, 1K686: 11 contemporary decryption, 12 modern decryption, 10 not deciphered.",
+        "total_tiles": 33,
+        "not_deciphered_count": 10,
+        "sampled_count": 5,
+        "pooled_stats": {
+          "letter_count": 275,
+          "alphabet_size": 24,
+          "ic": 0.0593,
+          "ic_no_x": 0.0591,
+          "x_pct": 11.64,
+          "vowel_pct": 32.36,
+          "best_periodic_ic": {
+            "period": 7,
+            "ic": 0.0681
+          },
+          "shift0_corr_no_x": {
+            "de": 0.9226,
+            "fr": 0.9038,
+            "en": 0.8901,
+            "it": 0.8372,
+            "ru_lat": 0.7836,
+            "tr": 0.7536
+          },
+          "top_letters": [
+            [
+              "E",
+              33,
+              12.0
+            ],
+            [
+              "X",
+              32,
+              11.6
+            ],
+            [
+              "I",
+              20,
+              7.3
+            ],
+            [
+              "T",
+              18,
+              6.5
+            ],
+            [
+              "N",
+              18,
+              6.5
+            ],
+            [
+              "A",
+              16,
+              5.8
+            ],
+            [
+              "S",
+              15,
+              5.5
+            ],
+            [
+              "R",
+              15,
+              5.5
+            ]
+          ],
+          "missing_letters": "JQ",
+          "diagnosis": "PURE_TRANSPOSITION_LIKELY (DE r0=0.923)"
+        },
+        "sample_messages": [
+          {
+            "slug": "shd-1k686-134-19150109-nz-v-cf-1855-double-transposition",
+            "url": "https://www.ww1ciphers.com/message/shd-1k686-134-19150109-nz-v-cf-1855-double-transposition",
+            "read_status": "Not deciphered",
+            "cipher_type": "Übchi",
+            "has_image": false,
+            "letter_count": 34,
+            "alphabet_size": 17,
+            "ic": 0.0588,
+            "ic_no_x": 0.0567,
+            "x_pct": 14.71,
+            "vowel_pct": 32.35,
+            "dominant_group_len": 5,
+            "best_periodic_ic": {
+              "period": 8,
+              "ic": 0.075
+            },
+            "shift0_corr_no_x": {
+              "de": 0.6701,
+              "fr": 0.6262,
+              "en": 0.6541,
+              "it": 0.6,
+              "ru_lat": 0.4877,
+              "tr": 0.5853
+            },
+            "best_caesar_lang": "de",
+            "best_caesar_shift": 0,
+            "best_caesar_r_nox": 0.6701,
+            "top_letters": [
+              [
+                "R",
+                5,
+                14.7
+              ],
+              [
+                "X",
+                5,
+                14.7
+              ],
+              [
+                "E",
+                4,
+                11.8
+              ],
+              [
+                "I",
+                3,
+                8.8
+              ],
+              [
+                "G",
+                2,
+                5.9
+              ],
+              [
+                "T",
+                2,
+                5.9
+              ]
+            ],
+            "missing_letters": "BCJMNPQYZ",
+            "repeated_tokens": {},
+            "diagnosis": "MONOALPHABETIC_OR_CODEBOOK_HIGH_IC",
+            "sample_ciphertext": "HGVSL TTEUD FARAK XEIXE ERG?? ??OWR ?XRIR IXXD",
+            "note_excerpt": "French translation written under the groups: “Wilhelm Busse bei Helenow beerdigt” (Wilhelm Busse buried near Helenow). ↩ The letter frequencies are those of German plaintext, with x frequent between words, so the text is transposed without "
+          },
+          {
+            "slug": "shd-1k686-134-19150113-ko-v-ura-1800-double-transposition",
+            "url": "https://www.ww1ciphers.com/message/shd-1k686-134-19150113-ko-v-ura-1800-double-transposition",
+            "read_status": "Not deciphered",
+            "cipher_type": "Übchi",
+            "has_image": false,
+            "letter_count": 40,
+            "alphabet_size": 15,
+            "ic": 0.0705,
+            "ic_no_x": 0.0781,
+            "x_pct": 7.5,
+            "vowel_pct": 27.5,
+            "dominant_group_len": 5,
+            "best_periodic_ic": {
+              "period": 7,
+              "ic": 0.1286
+            },
+            "shift0_corr_no_x": {
+              "de": 0.7234,
+              "fr": 0.6119,
+              "en": 0.6671,
+              "it": 0.4551,
+              "ru_lat": 0.4132,
+              "tr": 0.3903
+            },
+            "best_caesar_lang": "de",
+            "best_caesar_shift": 0,
+            "best_caesar_r_nox": 0.7234,
+            "top_letters": [
+              [
+                "E",
+                6,
+                15.0
+              ],
+              [
+                "T",
+                6,
+                15.0
+              ],
+              [
+                "N",
+                5,
+                12.5
+              ],
+              [
+                "H",
+                3,
+                7.5
+              ],
+              [
+                "I",
+                3,
+                7.5
+              ],
+              [
+                "X",
+                3,
+                7.5
+              ]
+            ],
+            "missing_letters": "DFGJKOPQRVY",
+            "repeated_tokens": {},
+            "diagnosis": "MONOALPHABETIC_OR_CODEBOOK_HIGH_IC",
+            "sample_ciphertext": "CHIXEB WHISE NLNTN CZMZE TNTTE AEINX TZMEU HSXT",
+            "note_excerpt": "The French partial reading typed above the groups: “an alle Stationen : Ausgabe für Bekleidungs..... und Schlaf....” (to all stations: issue of clothing … and sleeping …). ↩ The letter frequencies are those of German plaintext, with x frequ"
+          },
+          {
+            "slug": "shd-1k686-134-19150114-gh-v-sa-1900-double-transposition",
+            "url": "https://www.ww1ciphers.com/message/shd-1k686-134-19150114-gh-v-sa-1900-double-transposition",
+            "read_status": "Not deciphered",
+            "cipher_type": "Übchi",
+            "has_image": false,
+            "letter_count": 130,
+            "alphabet_size": 23,
+            "ic": 0.0562,
+            "ic_no_x": 0.0529,
+            "x_pct": 13.08,
+            "vowel_pct": 33.08,
+            "dominant_group_len": 5,
+            "best_periodic_ic": {
+              "period": 7,
+              "ic": 0.0701
+            },
+            "shift0_corr_no_x": {
+              "de": 0.8083,
+              "fr": 0.8696,
+              "en": 0.8173,
+              "it": 0.8437,
+              "ru_lat": 0.8568,
+              "tr": 0.7388
+            },
+            "best_caesar_lang": "fr",
+            "best_caesar_shift": 0,
+            "best_caesar_r_nox": 0.8696,
+            "top_letters": [
+              [
+                "X",
+                17,
+                13.1
+              ],
+              [
+                "E",
+                12,
+                9.2
+              ],
+              [
+                "O",
+                9,
+                6.9
+              ],
+              [
+                "N",
+                9,
+                6.9
+              ],
+              [
+                "T",
+                8,
+                6.2
+              ],
+              [
+                "A",
+                8,
+                6.2
+              ]
+            ],
+            "missing_letters": "JQY",
+            "repeated_tokens": {},
+            "diagnosis": "PURE_TRANSPOSITION_LIKELY (FR r0=0.870)",
+            "sample_ciphertext": "MTAZS LUIOL UXINB KXCXN NRLTU VEXXA NTTOK KSRMB UFOBZ ZADXO EXEEO HIALG WAESZ XEXWI IR PUXCX PEZSG DEER? NIEIN OARGN NEXIE UXTKL AXVZO RXRAO CMNXS TXSTR SODT",
+            "note_excerpt": "The letter frequencies are those of German plaintext, with x frequent between words, so the text is transposed without substitution, as in Übchi. Part 1 (CHI 72) ends with IR, part 2 (CHI 69) begins with PUXCX. ↩ Pencil beside part 2 gives "
+          },
+          {
+            "slug": "shd-1k686-134-19150114-sa-v-gh-1930-double-transposition",
+            "url": "https://www.ww1ciphers.com/message/shd-1k686-134-19150114-sa-v-gh-1930-double-transposition",
+            "read_status": "Not deciphered",
+            "cipher_type": "Übchi",
+            "has_image": false,
+            "letter_count": 39,
+            "alphabet_size": 15,
+            "ic": 0.0621,
+            "ic_no_x": 0.0587,
+            "x_pct": 15.38,
+            "vowel_pct": 33.33,
+            "dominant_group_len": 5,
+            "best_periodic_ic": {
+              "period": 9,
+              "ic": 0.1407
+            },
+            "shift0_corr_no_x": {
+              "de": 0.5532,
+              "fr": 0.5783,
+              "en": 0.6238,
+              "it": 0.7309,
+              "ru_lat": 0.5694,
+              "tr": 0.7348
+            },
+            "best_caesar_lang": "tr",
+            "best_caesar_shift": 0,
+            "best_caesar_r_nox": 0.7348,
+            "top_letters": [
+              [
+                "X",
+                6,
+                15.4
+              ],
+              [
+                "A",
+                5,
+                12.8
+              ],
+              [
+                "L",
+                4,
+                10.3
+              ],
+              [
+                "I",
+                3,
+                7.7
+              ],
+              [
+                "E",
+                3,
+                7.7
+              ],
+              [
+                "M",
+                3,
+                7.7
+              ]
+            ],
+            "missing_letters": "FGJKPQTUVYZ",
+            "repeated_tokens": {},
+            "diagnosis": "MONOALPHABETIC_OR_CODEBOOK_HIGH_IC",
+            "sample_ciphertext": "WSBIE LIMXL DAOHX AEXN? NXCHIA ELAMA ORLXM WXRS",
+            "note_excerpt": "The letter frequencies are those of German plaintext, with x frequent between words, so the text is transposed without substitution, as in Übchi. The first letters of group 6 are typed [Ch]. ↩"
+          },
+          {
+            "slug": "shd-1k686-134-19150114-ta-v-yd-1910-double-transposition",
+            "url": "https://www.ww1ciphers.com/message/shd-1k686-134-19150114-ta-v-yd-1910-double-transposition",
+            "read_status": "Not deciphered",
+            "cipher_type": "Übchi",
+            "has_image": false,
+            "letter_count": 32,
+            "alphabet_size": 12,
+            "ic": 0.0948,
+            "ic_no_x": 0.1011,
+            "x_pct": 3.12,
+            "vowel_pct": 34.38,
+            "dominant_group_len": 5,
+            "best_periodic_ic": {
+              "period": 7,
+              "ic": 0.1429
+            },
+            "shift0_corr_no_x": {
+              "de": 0.6518,
+              "fr": 0.5864,
+              "en": 0.5158,
+              "it": 0.4201,
+              "ru_lat": 0.4241,
+              "tr": 0.3439
+            },
+            "best_caesar_lang": "de",
+            "best_caesar_shift": 0,
+            "best_caesar_r_nox": 0.6518,
+            "top_letters": [
+              [
+                "E",
+                8,
+                25.0
+              ],
+              [
+                "V",
+                4,
+                12.5
+              ],
+              [
+                "S",
+                3,
+                9.4
+              ],
+              [
+                "I",
+                3,
+                9.4
+              ],
+              [
+                "G",
+                3,
+                9.4
+              ],
+              [
+                "T",
+                2,
+                6.2
+              ]
+            ],
+            "missing_letters": "ACDFHJKMOPQRUZ",
+            "repeated_tokens": {},
+            "diagnosis": "PRONOUNCEABLE_5LETTER_CODEBOOK_LIKELY",
+            "sample_ciphertext": "VETNS EIEIW ETESV IGEE? […] SBLXG GYEYL VNV",
+            "note_excerpt": "The letter frequencies are those of German plaintext, with x frequent between words, so the text is transposed without substitution, as in Übchi. About 26 letters in the middle were not received; “ru ru ru” stands in the gap. ↩"
+          }
+        ]
+      }
+    },
+    {
+      "rank": 4,
+      "crackability_tier": "TIER_2_KNOWN_PLAIN_AND_SOLVED_SIBLINGS",
+      "title": "Soviet Transposition Moscow–Berlin (26 Apr 1921, Lejava → Kopp, 1/9 open)",
+      "cipher_family": "Pure Russian-transliterated transposition (8 solved siblings in same folder!)",
+      "why_ranked_here": "1/9 Not deciphered (226 clean ungarbled letters, X = 0.0%, Vow = 40.27%, IC = 0.0618, transliterated Russian r0 = +0.873). 8 already-solved sibling messages in the exact same cluster expose exact Soviet transposition scheme; ww1ciphers notes a tentative unconfirmed Russian alignment by tttzqw ('not confirmed by an independent...'), leaving a clean verifiable break opportunity.",
+      "recommended_attack": "Inspect the 8 solved Soviet transposition siblings to lock exact column/block rules, then run transliterated-Russian quadgram solver with strict round-trip + Monte Carlo p < 1e-6 verification.",
+      "data": {
+        "route": "messages/soviet-transposition/x-moscow-berlin-radiograms-1921",
+        "url": "https://www.ww1ciphers.com/messages/soviet-transposition/x-moscow-berlin-radiograms-1921",
+        "label": "Moscow–Berlin radiograms 1921",
+        "summary": "9 messages in Soviet transposition (1919–1920) from the U.S. National Archives (RG 59): 8 modern decryption, 1 not deciphered.",
+        "total_tiles": 9,
+        "not_deciphered_count": 1,
+        "sampled_count": 1,
+        "pooled_stats": null,
+        "sample_messages": [
+          {
+            "slug": "nara-rg59-m316-r42-0250-unidentified",
+            "url": "https://www.ww1ciphers.com/message/nara-rg59-m316-r42-0250-unidentified",
+            "read_status": "Not deciphered",
+            "cipher_type": "Soviet transposition",
+            "has_image": false,
+            "letter_count": 226,
+            "alphabet_size": 23,
+            "ic": 0.0618,
+            "ic_no_x": 0.0618,
+            "x_pct": 0.0,
+            "vowel_pct": 40.27,
+            "dominant_group_len": 5,
+            "best_periodic_ic": {
+              "period": 14,
+              "ic": 0.0685
+            },
+            "shift0_corr_no_x": {
+              "de": 0.4802,
+              "fr": 0.6485,
+              "en": 0.6985,
+              "it": 0.8154,
+              "ru_lat": 0.8734,
+              "tr": 0.6085
+            },
+            "best_caesar_lang": "ru_lat",
+            "best_caesar_shift": 0,
+            "best_caesar_r_nox": 0.8734,
+            "top_letters": [
+              [
+                "O",
+                26,
+                11.5
+              ],
+              [
+                "A",
+                22,
+                9.7
+              ],
+              [
+                "T",
+                21,
+                9.3
+              ],
+              [
+                "I",
+                20,
+                8.8
+              ],
+              [
+                "R",
+                16,
+                7.1
+              ],
+              [
+                "E",
+                14,
+                6.2
+              ]
+            ],
+            "missing_letters": "JQX",
+            "repeated_tokens": {},
+            "diagnosis": "PURE_TRANSPOSITION_LIKELY (RU_LAT r0=0.873)",
+            "sample_ciphertext": "ICACD SONKE HWNIT OEOUO NHCAK ATLTZ ITAOZ CZOTR NTTZT OOHZV RKUOO LLANV IVIAZ USNAL FZPIA APSAO GVECI TBUSO RHAGD TRAIE OOOTT RILHN EOPIP LZZRR COZMT TTZAT DIME",
+            "note_excerpt": "Found by tttzqw (cyphersolver.com): the 226 surviving letters form two blocks of columns that give short Russian fragments in a tentative alignment, not confirmed by an independent run; classed by the cyphersolver project as decoded, not re"
+          }
+        ]
+      }
+    },
+    {
+      "rank": 5,
+      "crackability_tier": "TIER_2_HIGH_PRESTIGE_HARD",
+      "title": "ADFGX Western Front — 13 Mar 1918 (4/4 open, 382 clean letters — Childs' first intercepts!)",
+      "cipher_family": "German ADFGX (fractionated Polybius square + columnar transposition, A=5, IC=0.2017)",
+      "why_ranked_here": "4/4 genuinely Not deciphered, clean, ungarbled ADFGX intercepts on ONE single key day (13 Mar 1918: 184, 66, 50, 82 letters = 382 letters in depth, A=5 = ADFGX, X=19.9%). High historical prestige (among the very first ADFGX messages ever intercepted, cited by J. Rives Childs). Harder than pure transposition (#1–#4) because it requires recovering both columnar key and 5×5 Polybius square — an ideal compiled C/C++ follow-up target once #1–#3 are dispatched.",
+      "recommended_attack": "Compiled C/C++ ADFGX joint-depth solver (columnar width search + IC/bipartite pairing + Polybius hill-climbing with German quadgrams across all 4 messages of 13 Mar 1918; also note key-1918-03-29/04-01/04-05 have solved keys but corrupt/truncated copies).",
+      "data": {
+        "route": "messages/adfgx/x-western-front/key-1918-03-13",
+        "url": "https://www.ww1ciphers.com/messages/adfgx/x-western-front/key-1918-03-13",
+        "label": "Mar 13 1918 key",
+        "summary": "4 messages in ADFGX , Western Front: 4 not deciphered.",
+        "total_tiles": 4,
+        "not_deciphered_count": 4,
+        "sampled_count": 4,
+        "pooled_stats": {
+          "letter_count": 382,
+          "alphabet_size": 5,
+          "ic": 0.2017,
+          "ic_no_x": 0.2535,
+          "x_pct": 19.9,
+          "vowel_pct": 20.42,
+          "best_periodic_ic": {
+            "period": 14,
+            "ic": 0.21
+          },
+          "shift0_corr_no_x": {
+            "de": 0.0204,
+            "fr": -0.0583,
+            "en": 0.0341,
+            "it": 0.0721,
+            "ru_lat": -0.0473,
+            "tr": 0.1509
+          },
+          "top_letters": [
+            [
+              "G",
+              95,
+              24.9
+            ],
+            [
+              "A",
+              78,
+              20.4
+            ],
+            [
+              "X",
+              76,
+              19.9
+            ],
+            [
+              "F",
+              69,
+              18.1
+            ],
+            [
+              "D",
+              64,
+              16.8
+            ]
+          ],
+          "missing_letters": "BCEHIJKLMNOPQRSTUVWYZ",
+          "diagnosis": "ADFGX_OR_ADFGVX"
+        },
+        "sample_messages": [
+          {
+            "slug": "childs-19180313-c7-ui-1220-adfgx",
+            "url": "https://www.ww1ciphers.com/message/childs-19180313-c7-ui-1220-adfgx",
+            "read_status": "Not deciphered",
+            "cipher_type": "ADFGX",
+            "has_image": false,
+            "letter_count": 184,
+            "alphabet_size": 5,
+            "ic": 0.2027,
+            "ic_no_x": 0.2525,
+            "x_pct": 24.46,
+            "vowel_pct": 13.59,
+            "dominant_group_len": 5,
+            "best_periodic_ic": {
+              "period": 14,
+              "ic": 0.2207
+            },
+            "shift0_corr_no_x": {
+              "de": -0.0049,
+              "fr": -0.1029,
+              "en": -0.0124,
+              "it": -0.0052,
+              "ru_lat": -0.1163,
+              "tr": 0.0585
+            },
+            "best_caesar_lang": "ru_lat",
+            "best_caesar_shift": 18,
+            "best_caesar_r_nox": 0.5731,
+            "top_letters": [
+              [
+                "X",
+                45,
+                24.5
+              ],
+              [
+                "G",
+                42,
+                22.8
+              ],
+              [
+                "F",
+                37,
+                20.1
+              ],
+              [
+                "D",
+                35,
+                19.0
+              ],
+              [
+                "A",
+                25,
+                13.6
+              ]
+            ],
+            "missing_letters": "BCEHIJKLMNOPQRSTUVWYZ",
+            "repeated_tokens": {},
+            "diagnosis": "ADFGX_OR_ADFGVX",
+            "sample_ciphertext": "FGGXD DXDGX DXGDD GDDXX XFXAF AAFAX XXGAX XDXGA GFXFG XAFXX FAFXX GDFXD XAFFX GAAFA XGGAX XGDXD XGGFX FAGXA DFXAA DGGGD DGAGF FXGXD FGDGG GFFXD ADFDA GFFDD DXDG",
+            "note_excerpt": ""
+          },
+          {
+            "slug": "childs-19180313-hm-pi-2005-adfgx",
+            "url": "https://www.ww1ciphers.com/message/childs-19180313-hm-pi-2005-adfgx",
+            "read_status": "Not deciphered",
+            "cipher_type": "ADFGX",
+            "has_image": false,
+            "letter_count": 66,
+            "alphabet_size": 5,
+            "ic": 0.2112,
+            "ic_no_x": 0.273,
+            "x_pct": 21.21,
+            "vowel_pct": 27.27,
+            "dominant_group_len": 5,
+            "best_periodic_ic": {
+              "period": 15,
+              "ic": 0.2578
+            },
+            "shift0_corr_no_x": {
+              "de": 0.0502,
+              "fr": -0.0049,
+              "en": 0.0834,
+              "it": 0.1563,
+              "ru_lat": 0.0386,
+              "tr": 0.2466
+            },
+            "best_caesar_lang": "ru_lat",
+            "best_caesar_shift": 18,
+            "best_caesar_r_nox": 0.6095,
+            "top_letters": [
+              [
+                "A",
+                18,
+                27.3
+              ],
+              [
+                "G",
+                18,
+                27.3
+              ],
+              [
+                "X",
+                14,
+                21.2
+              ],
+              [
+                "D",
+                8,
+                12.1
+              ],
+              [
+                "F",
+                8,
+                12.1
+              ]
+            ],
+            "missing_letters": "BCEHIJKLMNOPQRSTUVWYZ",
+            "repeated_tokens": {},
+            "diagnosis": "ADFGX_OR_ADFGVX",
+            "sample_ciphertext": "AGAAG XXGDG XDAXA GDFAX AAGAG GXFAF XAXAA XDGXA ADGAG DFXGG DAGFX GDXAF XGFGG F",
+            "note_excerpt": ""
+          },
+          {
+            "slug": "childs-19180313-ir-do-1949-adfgx",
+            "url": "https://www.ww1ciphers.com/message/childs-19180313-ir-do-1949-adfgx",
+            "read_status": "Not deciphered",
+            "cipher_type": "ADFGX",
+            "has_image": false,
+            "letter_count": 50,
+            "alphabet_size": 5,
+            "ic": 0.2261,
+            "ic_no_x": 0.2697,
+            "x_pct": 10.0,
+            "vowel_pct": 30.0,
+            "dominant_group_len": 5,
+            "best_periodic_ic": {
+              "period": 8,
+              "ic": 0.2655
+            },
+            "shift0_corr_no_x": {
+              "de": 0.0458,
+              "fr": -0.0139,
+              "en": 0.0745,
+              "it": 0.1434,
+              "ru_lat": 0.0276,
+              "tr": 0.2304
+            },
+            "best_caesar_lang": "ru_lat",
+            "best_caesar_shift": 18,
+            "best_caesar_r_nox": 0.6146,
+            "top_letters": [
+              [
+                "G",
+                16,
+                32.0
+              ],
+              [
+                "A",
+                15,
+                30.0
+              ],
+              [
+                "D",
+                7,
+                14.0
+              ],
+              [
+                "F",
+                7,
+                14.0
+              ],
+              [
+                "X",
+                5,
+                10.0
+              ]
+            ],
+            "missing_letters": "BCEHIJKLMNOPQRSTUVWYZ",
+            "repeated_tokens": {},
+            "diagnosis": "ADFGX_OR_ADFGVX",
+            "sample_ciphertext": "AGDAG GFDAG XAGAG DFGAG XDDGA FGADA FAGFA FXAGX DAGAX AGGFG",
+            "note_excerpt": ""
+          },
+          {
+            "slug": "childs-19180313-kr-zs-0922-adfgx",
+            "url": "https://www.ww1ciphers.com/message/childs-19180313-kr-zs-0922-adfgx",
+            "read_status": "Not deciphered",
+            "cipher_type": "ADFGX",
+            "has_image": false,
+            "letter_count": 82,
+            "alphabet_size": 5,
+            "ic": 0.1969,
+            "ic_no_x": 0.2435,
+            "x_pct": 14.63,
+            "vowel_pct": 24.39,
+            "dominant_group_len": 5,
+            "best_periodic_ic": {
+              "period": 13,
+              "ic": 0.2469
+            },
+            "shift0_corr_no_x": {
+              "de": 0.0277,
+              "fr": -0.0364,
+              "en": 0.0568,
+              "it": 0.1036,
+              "ru_lat": -0.0244,
+              "tr": 0.1897
+            },
+            "best_caesar_lang": "ru_lat",
+            "best_caesar_shift": 18,
+            "best_caesar_r_nox": 0.5861,
+            "top_letters": [
+              [
+                "A",
+                20,
+                24.4
+              ],
+              [
+                "G",
+                19,
+                23.2
+              ],
+              [
+                "F",
+                17,
+                20.7
+              ],
+              [
+                "D",
+                14,
+                17.1
+              ],
+              [
+                "X",
+                12,
+                14.6
+              ]
+            ],
+            "missing_letters": "BCEHIJKLMNOPQRSTUVWYZ",
+            "repeated_tokens": {},
+            "diagnosis": "ADFGX_OR_ADFGVX",
+            "sample_ciphertext": "AFADG FXGFG AGGFF DADFX FFGFD GFXXA DGAGA FFGGD FADFA AGXDG AADAX AFDAG DGAXG GDXGD AXFAD AFXGX AX",
+            "note_excerpt": ""
+          }
+        ]
+      }
+    }
+  ],
+  "secondary_interesting_targets": [
+    {
+      "note": "INTRIGUING_CRIBBED_CODE_OR_TRANSPOSITION: 3/3 open, Pretzell/London wireless, DE r0=0.903, IC=0.0985, A=16–18 (missing CJKMQVWXYZ!), spaced pseudo-words + English summaries ('nothing to report', Aden/Russia). Verify whether word/syllable distortion or fixed code.",
+      "data": {
+        "route": "messages/non-german-unidentified/x-london-wireless-messages-taken-at-new-york-january-1916",
+        "url": "https://www.ww1ciphers.com/messages/non-german-unidentified/x-london-wireless-messages-taken-at-new-york-january-1916",
+        "label": "London wireless messages taken at New York, January 1916",
+        "summary": "3 messages in Other non-German messages from the U.S. National Archives (RG 242): 3 not deciphered.",
+        "total_tiles": 3,
+        "not_deciphered_count": 3,
+        "sampled_count": 2,
+        "pooled_stats": {
+          "letter_count": 246,
+          "alphabet_size": 18,
+          "ic": 0.0985,
+          "ic_no_x": 0.0985,
+          "x_pct": 0.0,
+          "vowel_pct": 38.62,
+          "best_periodic_ic": {
+            "period": 13,
+            "ic": 0.1072
+          },
+          "shift0_corr_no_x": {
+            "de": 0.9031,
+            "fr": 0.8533,
+            "en": 0.804,
+            "it": 0.7103,
+            "ru_lat": 0.648,
+            "tr": 0.6493
+          },
+          "top_letters": [
+            [
+              "E",
+              52,
+              21.1
+            ],
+            [
+              "R",
+              31,
+              12.6
+            ],
+            [
+              "N",
+              30,
+              12.2
+            ],
+            [
+              "S",
+              19,
+              7.7
+            ],
+            [
+              "A",
+              15,
+              6.1
+            ],
+            [
+              "L",
+              14,
+              5.7
+            ],
+            [
+              "O",
+              14,
+              5.7
+            ],
+            [
+              "T",
+              13,
+              5.3
+            ]
+          ],
+          "missing_letters": "JKMVWXYZ",
+          "diagnosis": "PURE_TRANSPOSITION_LIKELY (DE r0=0.903)"
+        },
+        "sample_messages": [
+          {
+            "slug": "nara-rg242-t1022-r721-0985-1-unidentified",
+            "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r721-0985-1-unidentified",
+            "read_status": "Not deciphered",
+            "cipher_type": "Ciphertext",
+            "has_image": false,
+            "letter_count": 82,
+            "alphabet_size": 18,
+            "ic": 0.0801,
+            "ic_no_x": 0.0801,
+            "x_pct": 0.0,
+            "vowel_pct": 37.8,
+            "dominant_group_len": 8,
+            "best_periodic_ic": {
+              "period": 12,
+              "ic": 0.1254
+            },
+            "shift0_corr_no_x": {
+              "de": 0.8951,
+              "fr": 0.8421,
+              "en": 0.8018,
+              "it": 0.74,
+              "ru_lat": 0.6342,
+              "tr": 0.7017
+            },
+            "best_caesar_lang": "de",
+            "best_caesar_shift": 0,
+            "best_caesar_r_nox": 0.8951,
+            "top_letters": [
+              [
+                "E",
+                15,
+                18.3
+              ],
+              [
+                "N",
+                10,
+                12.2
+              ],
+              [
+                "R",
+                8,
+                9.8
+              ],
+              [
+                "A",
+                8,
+                9.8
+              ],
+              [
+                "G",
+                6,
+                7.3
+              ],
+              [
+                "S",
+                6,
+                7.3
+              ]
+            ],
+            "missing_letters": "JKMVWXYZ",
+            "repeated_tokens": {},
+            "diagnosis": "PURE_TRANSPOSITION_LIKELY (DE r0=0.895)",
+            "sample_ciphertext": "[…]rebrangelef starning alda surnecoper hegesens pted largenden […]qelunisenegat ortahalgrespion.",
+            "note_excerpt": "The Admiralstab noted in pencil on the forwarding copy that reports B.N. 66 and 73 of Pretzell, Oberleutnant zur See, New York, could not be deciphered in Berlin and are London wireless messages (“Londoner Funksprüche”) (NARA, RG 242, T1022"
+          },
+          {
+            "slug": "nara-rg242-t1022-r721-0985-2-unidentified",
+            "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r721-0985-2-unidentified",
+            "read_status": "Not deciphered",
+            "cipher_type": "Ciphertext",
+            "has_image": false,
+            "letter_count": 164,
+            "alphabet_size": 16,
+            "ic": 0.1056,
+            "ic_no_x": 0.1056,
+            "x_pct": 0.0,
+            "vowel_pct": 39.02,
+            "dominant_group_len": 7,
+            "best_periodic_ic": {
+              "period": 13,
+              "ic": 0.1312
+            },
+            "shift0_corr_no_x": {
+              "de": 0.8875,
+              "fr": 0.8402,
+              "en": 0.788,
+              "it": 0.6827,
+              "ru_lat": 0.6402,
+              "tr": 0.6133
+            },
+            "best_caesar_lang": "de",
+            "best_caesar_shift": 0,
+            "best_caesar_r_nox": 0.8875,
+            "top_letters": [
+              [
+                "E",
+                37,
+                22.6
+              ],
+              [
+                "R",
+                23,
+                14.0
+              ],
+              [
+                "N",
+                20,
+                12.2
+              ],
+              [
+                "S",
+                13,
+                7.9
+              ],
+              [
+                "O",
+                11,
+                6.7
+              ],
+              [
+                "L",
+                9,
+                5.5
+              ]
+            ],
+            "missing_letters": "CJKMQVWXYZ",
+            "repeated_tokens": {},
+            "diagnosis": "PURE_TRANSPOSITION_LIKELY (DE r0=0.887)",
+            "sample_ciphertext": "[…]erendregol parnegres eestens legrebentebal degresherlin oneolune […]atrieloe suprens epsardin nulteris ped brenegard nestern fus doe brt […]eterer lo 5782 no",
+            "note_excerpt": "The Admiralstab noted in pencil on the forwarding copy that reports B.N. 66 and 73 of Pretzell, Oberleutnant zur See, New York, could not be deciphered in Berlin and are London wireless messages (“Londoner Funksprüche”) (NARA, RG 242, T1022"
+          }
+        ]
+      }
+    },
+    {
+      "note": "TINY_KNOWN_KEY: 2/47 open (38 & 43 letters); French worksheet on 4 Mar 1915 msg literally gives the key (3 8 2 4 9 14 13 7 10 6 15 1 16 17 11 5 18 12)!",
+      "data": {
+        "route": "messages/abc/x-western-front-1914-1915/year-1915",
+        "url": "https://www.ww1ciphers.com/messages/abc/x-western-front-1914-1915/year-1915",
+        "label": "1915",
+        "summary": "47 messages in ABC field cipher, Western Front 1914–1915: 38 contemporary decryption, 7 modern decryption, 2 not deciphered.",
+        "total_tiles": 47,
+        "not_deciphered_count": 2,
+        "sampled_count": 2,
+        "pooled_stats": {
+          "letter_count": 81,
+          "alphabet_size": 23,
+          "ic": 0.0485,
+          "ic_no_x": 0.0516,
+          "x_pct": 6.17,
+          "vowel_pct": 29.63,
+          "best_periodic_ic": {
+            "period": 11,
+            "ic": 0.0747
+          },
+          "shift0_corr_no_x": {
+            "de": 0.4091,
+            "fr": 0.4312,
+            "en": 0.3176,
+            "it": 0.4506,
+            "ru_lat": 0.3687,
+            "tr": 0.6163
+          },
+          "top_letters": [
+            [
+              "L",
+              8,
+              9.9
+            ],
+            [
+              "N",
+              8,
+              9.9
+            ],
+            [
+              "A",
+              7,
+              8.6
+            ],
+            [
+              "E",
+              6,
+              7.4
+            ],
+            [
+              "U",
+              6,
+              7.4
+            ],
+            [
+              "X",
+              5,
+              6.2
+            ],
+            [
+              "R",
+              4,
+              4.9
+            ],
+            [
+              "F",
+              4,
+              4.9
+            ]
+          ],
+          "missing_letters": "JST",
+          "diagnosis": "POLYALPHABETIC_LIKELY (p=11, pIC=0.0747)"
+        },
+        "sample_messages": [
+          {
+            "slug": "shd-1k686-134-19150304-hu-v-hr-1040-abc",
+            "url": "https://www.ww1ciphers.com/message/shd-1k686-134-19150304-hu-v-hr-1040-abc",
+            "read_status": "Not deciphered",
+            "cipher_type": "ABC field cipher",
+            "has_image": false,
+            "letter_count": 38,
+            "alphabet_size": 16,
+            "ic": 0.0555,
+            "ic_no_x": 0.0603,
+            "x_pct": 5.26,
+            "vowel_pct": 34.21,
+            "dominant_group_len": 5,
+            "best_periodic_ic": {
+              "period": 9,
+              "ic": 0.1481
+            },
+            "shift0_corr_no_x": {
+              "de": 0.2042,
+              "fr": 0.2761,
+              "en": 0.1622,
+              "it": 0.2623,
+              "ru_lat": 0.1487,
+              "tr": 0.4152
+            },
+            "best_caesar_lang": "ru_lat",
+            "best_caesar_shift": 12,
+            "best_caesar_r_nox": 0.5794,
+            "top_letters": [
+              [
+                "A",
+                5,
+                13.2
+              ],
+              [
+                "F",
+                4,
+                10.5
+              ],
+              [
+                "U",
+                4,
+                10.5
+              ],
+              [
+                "M",
+                4,
+                10.5
+              ],
+              [
+                "L",
+                3,
+                7.9
+              ],
+              [
+                "E",
+                3,
+                7.9
+              ]
+            ],
+            "missing_letters": "DGHIJQSTVY",
+            "repeated_tokens": {},
+            "diagnosis": "PRONOUNCEABLE_5LETTER_CODEBOOK_LIKELY",
+            "sample_ciphertext": "RLABX FOELE KZPAU FUAMR LMAFF UMXAZ MWUCE KWN",
+            "note_excerpt": "The letter frequencies are flat and the text has no J, as after the ABC substitution in the 25-letter alphabet. ↩"
+          },
+          {
+            "slug": "shd-1k686-134-19150304-hu-v-hr-1045-abc",
+            "url": "https://www.ww1ciphers.com/message/shd-1k686-134-19150304-hu-v-hr-1045-abc",
+            "read_status": "Not deciphered",
+            "cipher_type": "ABC field cipher",
+            "has_image": false,
+            "letter_count": 43,
+            "alphabet_size": 20,
+            "ic": 0.0509,
+            "ic_no_x": 0.0551,
+            "x_pct": 6.98,
+            "vowel_pct": 25.58,
+            "dominant_group_len": 5,
+            "best_periodic_ic": {
+              "period": 10,
+              "ic": 0.0867
+            },
+            "shift0_corr_no_x": {
+              "de": 0.419,
+              "fr": 0.3819,
+              "en": 0.3217,
+              "it": 0.4248,
+              "ru_lat": 0.4124,
+              "tr": 0.5257
+            },
+            "best_caesar_lang": "tr",
+            "best_caesar_shift": 13,
+            "best_caesar_r_nox": 0.5805,
+            "top_letters": [
+              [
+                "N",
+                7,
+                16.3
+              ],
+              [
+                "L",
+                5,
+                11.6
+              ],
+              [
+                "X",
+                3,
+                7.0
+              ],
+              [
+                "E",
+                3,
+                7.0
+              ],
+              [
+                "A",
+                2,
+                4.7
+              ],
+              [
+                "G",
+                2,
+                4.7
+              ]
+            ],
+            "missing_letters": "CFJMST",
+            "repeated_tokens": {},
+            "diagnosis": "POLYALPHABETIC_LIKELY (p=10, pIC=0.0867)",
+            "sample_ciphertext": "AXNNB GLOLN XXLNU EGYHN IRKAN VZYZD QENEW OILLR PPU",
+            "note_excerpt": "A French worksheet writes out the letters with the ABC shifts undone and tries grids under the key 3 8 2 4 9 14 13 7 10 6 15 1 16 17 11 5 18 12, the ABC key of the same day. ↩ The letter frequencies are flat and the text has no J, as after "
+          }
+        ]
+      }
+    },
+    {
+      "note": "HARD_ADFGVX: 5/5 open (679 letters, A=6, IC=0.1668) + 1/19 on key-1918-10-04; several messages have missing/jammed stretches ('-----').",
+      "data": {
+        "route": "messages/adfgvx/x-eastern-front/key-not-established",
+        "url": "https://www.ww1ciphers.com/messages/adfgvx/x-eastern-front/key-not-established",
+        "label": "Key not established",
+        "summary": "5 messages in ADFGVX , Eastern Front: 5 not deciphered.",
+        "total_tiles": 5,
+        "not_deciphered_count": 5,
+        "sampled_count": 5,
+        "pooled_stats": {
+          "letter_count": 679,
+          "alphabet_size": 6,
+          "ic": 0.1668,
+          "ic_no_x": 0.1988,
+          "x_pct": 19.73,
+          "vowel_pct": 17.08,
+          "best_periodic_ic": {
+            "period": 14,
+            "ic": 0.1713
+          },
+          "shift0_corr_no_x": {
+            "de": -0.055,
+            "fr": -0.0861,
+            "en": -0.0377,
+            "it": 0.0401,
+            "ru_lat": 0.0037,
+            "tr": 0.0918
+          },
+          "top_letters": [
+            [
+              "X",
+              134,
+              19.7
+            ],
+            [
+              "A",
+              116,
+              17.1
+            ],
+            [
+              "V",
+              112,
+              16.5
+            ],
+            [
+              "D",
+              106,
+              15.6
+            ],
+            [
+              "G",
+              106,
+              15.6
+            ],
+            [
+              "F",
+              105,
+              15.5
+            ]
+          ],
+          "missing_letters": "BCEHIJKLMNOPQRSTUWYZ",
+          "diagnosis": "ADFGX_OR_ADFGVX"
+        },
+        "sample_messages": [
+          {
+            "slug": "childs-ef-p73a-adfgvx",
+            "url": "https://www.ww1ciphers.com/message/childs-ef-p73a-adfgvx",
+            "read_status": "Not deciphered",
+            "cipher_type": "ADFGVX",
+            "has_image": false,
+            "letter_count": 176,
+            "alphabet_size": 6,
+            "ic": 0.2003,
+            "ic_no_x": 0.2521,
+            "x_pct": 19.32,
+            "vowel_pct": 9.09,
+            "dominant_group_len": 5,
+            "best_periodic_ic": {
+              "period": 8,
+              "ic": 0.2213
+            },
+            "shift0_corr_no_x": {
+              "de": -0.0116,
+              "fr": -0.0972,
+              "en": -0.0392,
+              "it": -0.034,
+              "ru_lat": -0.0893,
+              "tr": 0.0366
+            },
+            "best_caesar_lang": "de",
+            "best_caesar_shift": 25,
+            "best_caesar_r_nox": 0.5549,
+            "top_letters": [
+              [
+                "D",
+                57,
+                32.4
+              ],
+              [
+                "X",
+                34,
+                19.3
+              ],
+              [
+                "G",
+                28,
+                15.9
+              ],
+              [
+                "F",
+                26,
+                14.8
+              ],
+              [
+                "A",
+                16,
+                9.1
+              ],
+              [
+                "V",
+                15,
+                8.5
+              ]
+            ],
+            "missing_letters": "BCEHIJKLMNOPQRSTUWYZ",
+            "repeated_tokens": {},
+            "diagnosis": "ADFGX_OR_ADFGVX",
+            "sample_ciphertext": "D--FX GDVDX DGGAA AGFFD DVDXF XFGGD DAVGD DDADG DGFGG DDVVD XDGDA FDDXG XXDGX AVDXX DDGAD DFGFA GVDXV FDXFD DFDDD FXDFG XFXVF DDDXX DXGDA GXFDG DDVFX GAXDF VFDV",
+            "note_excerpt": "The page is dated 26 October, while the interception is logged at 2.33 a.m. on 8 November. ↩ Hyphens in the transcription mark letters that the interception operator could not read. ↩"
+          },
+          {
+            "slug": "childs-ef-p145a-adfgvx",
+            "url": "https://www.ww1ciphers.com/message/childs-ef-p145a-adfgvx",
+            "read_status": "Not deciphered",
+            "cipher_type": "ADFGVX",
+            "has_image": false,
+            "letter_count": 187,
+            "alphabet_size": 6,
+            "ic": 0.1777,
+            "ic_no_x": 0.2124,
+            "x_pct": 22.99,
+            "vowel_pct": 22.99,
+            "dominant_group_len": 5,
+            "best_periodic_ic": {
+              "period": 14,
+              "ic": 0.2045
+            },
+            "shift0_corr_no_x": {
+              "de": -0.0316,
+              "fr": -0.0197,
+              "en": 0.0255,
+              "it": 0.1325,
+              "ru_lat": 0.0826,
+              "tr": 0.199
+            },
+            "best_caesar_lang": "it",
+            "best_caesar_shift": 18,
+            "best_caesar_r_nox": 0.4865,
+            "top_letters": [
+              [
+                "X",
+                43,
+                23.0
+              ],
+              [
+                "A",
+                43,
+                23.0
+              ],
+              [
+                "V",
+                31,
+                16.6
+              ],
+              [
+                "F",
+                30,
+                16.0
+              ],
+              [
+                "D",
+                22,
+                11.8
+              ],
+              [
+                "G",
+                18,
+                9.6
+              ]
+            ],
+            "missing_letters": "BCEHIJKLMNOPQRSTUWYZ",
+            "repeated_tokens": {},
+            "diagnosis": "ADFGX_OR_ADFGVX",
+            "sample_ciphertext": "----- FDVXF AVXXF AXAFA XVVGA XXFDD FVDVA XFAFF XFGVX FFVFG VAGVV GAXGD XAXGX AAVXA AXAXA XDGGD XAXFX AADXV AVXAX AFAXD XDFVX XVGAX XFXAD DAVFV XADAG XGDGD DAXF",
+            "note_excerpt": "Hyphens in the transcription mark letters that the interception operator could not read. ↩"
+          },
+          {
+            "slug": "childs-ef-p170a-adfgvx",
+            "url": "https://www.ww1ciphers.com/message/childs-ef-p170a-adfgvx",
+            "read_status": "Not deciphered",
+            "cipher_type": "ADFGVX",
+            "has_image": false,
+            "letter_count": 106,
+            "alphabet_size": 6,
+            "ic": 0.2004,
+            "ic_no_x": 0.2424,
+            "x_pct": 12.26,
+            "vowel_pct": 25.47,
+            "dominant_group_len": 5,
+            "best_periodic_ic": {
+              "period": 15,
+              "ic": 0.2294
+            },
+            "shift0_corr_no_x": {
+              "de": -0.0373,
+              "fr": -0.0513,
+              "en": -0.0124,
+              "it": 0.1048,
+              "ru_lat": 0.0885,
+              "tr": 0.1468
+            },
+            "best_caesar_lang": "ru_lat",
+            "best_caesar_shift": 18,
+            "best_caesar_r_nox": 0.5297,
+            "top_letters": [
+              [
+                "G",
+                29,
+                27.4
+              ],
+              [
+                "A",
+                27,
+                25.5
+              ],
+              [
+                "V",
+                22,
+                20.8
+              ],
+              [
+                "X",
+                13,
+                12.3
+              ],
+              [
+                "F",
+                8,
+                7.5
+              ],
+              [
+                "D",
+                7,
+                6.6
+              ]
+            ],
+            "missing_letters": "BCEHIJKLMNOPQRSTUWYZ",
+            "repeated_tokens": {},
+            "diagnosis": "ADFGX_OR_ADFGVX",
+            "sample_ciphertext": "AAGVG VVDAG GAGAV AGGAA VAXGV AAAXF AAXAF AGVGV VVVVG DADAF GDVGV GVGAD XAGAA GXGGA GVFVG XGXAG GGAFA XGFXX AGXVG VFDVX VDFGX V",
+            "note_excerpt": "106 is written in by hand. ↩"
+          },
+          {
+            "slug": "childs-ef-p194d-adfgvx",
+            "url": "https://www.ww1ciphers.com/message/childs-ef-p194d-adfgvx",
+            "read_status": "Not deciphered",
+            "cipher_type": "ADFGVX",
+            "has_image": false,
+            "letter_count": 45,
+            "alphabet_size": 6,
+            "ic": 0.1768,
+            "ic_no_x": 0.2206,
+            "x_pct": 20.0,
+            "vowel_pct": 26.67,
+            "dominant_group_len": 5,
+            "best_periodic_ic": {
+              "period": 5,
+              "ic": 0.1944
+            },
+            "shift0_corr_no_x": {
+              "de": -0.0416,
+              "fr": -0.02,
+              "en": 0.0174,
+              "it": 0.1464,
+              "ru_lat": 0.1156,
+              "tr": 0.1946
+            },
+            "best_caesar_lang": "it",
+            "best_caesar_shift": 18,
+            "best_caesar_r_nox": 0.4891,
+            "top_letters": [
+              [
+                "A",
+                12,
+                26.7
+              ],
+              [
+                "V",
+                9,
+                20.0
+              ],
+              [
+                "X",
+                9,
+                20.0
+              ],
+              [
+                "G",
+                7,
+                15.6
+              ],
+              [
+                "F",
+                6,
+                13.3
+              ],
+              [
+                "D",
+                2,
+                4.4
+              ]
+            ],
+            "missing_letters": "BCEHIJKLMNOPQRSTUWYZ",
+            "repeated_tokens": {},
+            "diagnosis": "ADFGX_OR_ADFGVX",
+            "sample_ciphertext": "GAFGG AAVAA AFXVX GAXGF AAFGX FDAXX XXVGA AVVVV DXFVV",
+            "note_excerpt": "The heading gives a length of 214; 45 letters are received. ↩"
+          },
+          {
+            "slug": "childs-ef-p198d-adfgvx",
+            "url": "https://www.ww1ciphers.com/message/childs-ef-p198d-adfgvx",
+            "read_status": "Not deciphered",
+            "cipher_type": "ADFGVX",
+            "has_image": false,
+            "letter_count": 165,
+            "alphabet_size": 6,
+            "ic": 0.1749,
+            "ic_no_x": 0.2113,
+            "x_pct": 21.21,
+            "vowel_pct": 10.91,
+            "dominant_group_len": 5,
+            "best_periodic_ic": {
+              "period": 7,
+              "ic": 0.18
+            },
+            "shift0_corr_no_x": {
+              "de": -0.1289,
+              "fr": -0.1581,
+              "en": -0.1266,
+              "it": -0.071,
+              "ru_lat": -0.072,
+              "tr": -0.0707
+            },
+            "best_caesar_lang": "tr",
+            "best_caesar_shift": 21,
+            "best_caesar_r_nox": 0.5073,
+            "top_letters": [
+              [
+                "F",
+                35,
+                21.2
+              ],
+              [
+                "V",
+                35,
+                21.2
+              ],
+              [
+                "X",
+                35,
+                21.2
+              ],
+              [
+                "G",
+                24,
+                14.5
+              ],
+              [
+                "D",
+                18,
+                10.9
+              ],
+              [
+                "A",
+                18,
+                10.9
+              ]
+            ],
+            "missing_letters": "BCEHIJKLMNOPQRSTUWYZ",
+            "repeated_tokens": {},
+            "diagnosis": "ADFGX_OR_ADFGVX",
+            "sample_ciphertext": "DFVXV XGAXD GXVXD VGVGD VADXF FADVX XXVFV AAXGF DGFFA VXAVV VXVFV GFVFG DGVFG FFFGV VVGGG XVFXF XXFVD VDFDD FXAAX VVXAA FXXXV GXFVD VVXXF FGXGV FGXFG GFAAA FGXV",
+            "note_excerpt": "The heading gives a length of 170; 165 letters are received. ↩"
+          }
+        ]
+      }
+    },
+    {
+      "note": "EXTENDED_ALPHABET_NAVAL_SUBSTITUTION: 3/3 open; uses >26-symbol German naval alphabet (ä/ö/ü/ß/ch/α/β/δ/ε/λ) on Funkspruch forms! Requires non-ASCII-preserving transcription.",
+      "data": {
+        "route": "messages/unidentified/x-s-m-s-regensburg-westfalen-and-neum-nster-1915-five-letter-groups",
+        "url": "https://www.ww1ciphers.com/messages/unidentified/x-s-m-s-regensburg-westfalen-and-neum-nster-1915-five-letter-groups",
+        "label": "S.M.S. Regensburg, Westfalen and Neumünster 1915, five-letter groups",
+        "summary": "3 messages in Unidentified German Codes from the U.S. National Archives (RG 242): 3 not deciphered, 3 in unidentified codes.",
+        "total_tiles": 3,
+        "not_deciphered_count": 3,
+        "sampled_count": 3,
+        "pooled_stats": {
+          "letter_count": 217,
+          "alphabet_size": 24,
+          "ic": 0.0445,
+          "ic_no_x": 0.0469,
+          "x_pct": 4.61,
+          "vowel_pct": 13.36,
+          "best_periodic_ic": {
+            "period": 8,
+            "ic": 0.0511
+          },
+          "shift0_corr_no_x": {
+            "de": -0.012,
+            "fr": -0.2347,
+            "en": -0.0019,
+            "it": -0.1345,
+            "ru_lat": -0.2214,
+            "tr": -0.1879
+          },
+          "top_letters": [
+            [
+              "F",
+              19,
+              8.8
+            ],
+            [
+              "C",
+              14,
+              6.5
+            ],
+            [
+              "G",
+              14,
+              6.5
+            ],
+            [
+              "H",
+              13,
+              6.0
+            ],
+            [
+              "D",
+              11,
+              5.1
+            ],
+            [
+              "W",
+              11,
+              5.1
+            ],
+            [
+              "J",
+              11,
+              5.1
+            ],
+            [
+              "N",
+              10,
+              4.6
+            ]
+          ],
+          "missing_letters": "UV",
+          "diagnosis": "PLAYFAIR_DIGRAPHIC_OR_CODEBOOK_LOW_IC"
+        },
+        "sample_messages": [
+          {
+            "slug": "nara-rg242-t1022-r1218-0758-unidentified",
+            "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r1218-0758-unidentified",
+            "read_status": "Not deciphered",
+            "cipher_type": "Unidentified – 5-letter",
+            "has_image": false,
+            "letter_count": 89,
+            "alphabet_size": 22,
+            "ic": 0.0498,
+            "ic_no_x": 0.0525,
+            "x_pct": 3.37,
+            "vowel_pct": 10.11,
+            "dominant_group_len": 5,
+            "best_periodic_ic": {
+              "period": 14,
+              "ic": 0.0891
+            },
+            "shift0_corr_no_x": {
+              "de": -0.1003,
+              "fr": -0.3358,
+              "en": -0.1759,
+              "it": -0.2557,
+              "ru_lat": -0.3986,
+              "tr": -0.2453
+            },
+            "best_caesar_lang": "tr",
+            "best_caesar_shift": 5,
+            "best_caesar_r_nox": 0.4119,
+            "top_letters": [
+              [
+                "F",
+                11,
+                12.4
+              ],
+              [
+                "C",
+                7,
+                7.9
+              ],
+              [
+                "H",
+                7,
+                7.9
+              ],
+              [
+                "J",
+                6,
+                6.7
+              ],
+              [
+                "D",
+                5,
+                5.6
+              ],
+              [
+                "W",
+                5,
+                5.6
+              ]
+            ],
+            "missing_letters": "QTUV",
+            "repeated_tokens": {},
+            "diagnosis": "POLYALPHABETIC_LIKELY (p=14, pIC=0.0891)",
+            "sample_ciphertext": "dnmil abwchö Fβrüc jzpmδ bömnF pδhnF Efβxü käλεö λεEüg fFypβ chjwbl mzpsy jgdwh chδFkn dwoEi xpβgü chöwzi jicdf bhyöδ xcFjz εdkzf Fβ βgj",
+            "note_excerpt": "The front of the Funkspruch form ( frame 0758 , numbered 210) is read down the left column and then down the right; the signal continues on the back of the form ( frame 0756 ), the second line of the transcription. The form records it as pa"
+          },
+          {
+            "slug": "nara-rg242-t1022-r1218-0759-unidentified",
+            "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r1218-0759-unidentified",
+            "read_status": "Not deciphered",
+            "cipher_type": "Unidentified – 5-letter",
+            "has_image": false,
+            "letter_count": 62,
+            "alphabet_size": 22,
+            "ic": 0.0471,
+            "ic_no_x": 0.0497,
+            "x_pct": 3.23,
+            "vowel_pct": 17.74,
+            "dominant_group_len": 5,
+            "best_periodic_ic": {
+              "period": 9,
+              "ic": 0.0921
+            },
+            "shift0_corr_no_x": {
+              "de": 0.1531,
+              "fr": -0.0196,
+              "en": 0.1969,
+              "it": 0.1424,
+              "ru_lat": 0.0171,
+              "tr": 0.07
+            },
+            "best_caesar_lang": "ru_lat",
+            "best_caesar_shift": 18,
+            "best_caesar_r_nox": 0.4619,
+            "top_letters": [
+              [
+                "G",
+                7,
+                11.3
+              ],
+              [
+                "F",
+                6,
+                9.7
+              ],
+              [
+                "D",
+                5,
+                8.1
+              ],
+              [
+                "C",
+                5,
+                8.1
+              ],
+              [
+                "M",
+                4,
+                6.5
+              ],
+              [
+                "H",
+                4,
+                6.5
+              ]
+            ],
+            "missing_letters": "QRUV",
+            "repeated_tokens": {},
+            "diagnosis": "POLYALPHABETIC_LIKELY (p=9, pIC=0.0921)",
+            "sample_ciphertext": "dägmö aktoi wügchβ mFtαn xcEld üüjzd ongüch Eacmw fsαog üβödp föcni gαämä iδnaλ bghdy flühx Fβgyü Fβ",
+            "note_excerpt": "The Funkspruch form, numbered 211, is read down the left column and then down the right; one line of the transcription is one column. The form records the signal as passed to Deutschland. ↩ ch counts as one letter. Greek letters are underli"
+          },
+          {
+            "slug": "nara-rg242-t1022-r1218-0760-unidentified",
+            "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r1218-0760-unidentified",
+            "read_status": "Not deciphered",
+            "cipher_type": "Unidentified – 5-letter",
+            "has_image": false,
+            "letter_count": 66,
+            "alphabet_size": 23,
+            "ic": 0.0373,
+            "ic_no_x": 0.0383,
+            "x_pct": 7.58,
+            "vowel_pct": 13.64,
+            "dominant_group_len": 5,
+            "best_periodic_ic": {
+              "period": 10,
+              "ic": 0.06
+            },
+            "shift0_corr_no_x": {
+              "de": -0.0563,
+              "fr": -0.1012,
+              "en": 0.0532,
+              "it": -0.1442,
+              "ru_lat": 0.0045,
+              "tr": -0.2346
+            },
+            "best_caesar_lang": "it",
+            "best_caesar_shift": 11,
+            "best_caesar_r_nox": 0.4114,
+            "top_letters": [
+              [
+                "T",
+                6,
+                9.1
+              ],
+              [
+                "X",
+                5,
+                7.6
+              ],
+              [
+                "P",
+                4,
+                6.1
+              ],
+              [
+                "K",
+                4,
+                6.1
+              ],
+              [
+                "W",
+                4,
+                6.1
+              ],
+              [
+                "Z",
+                4,
+                6.1
+              ]
+            ],
+            "missing_letters": "RUV",
+            "repeated_tokens": {},
+            "diagnosis": "POLYALPHABETIC_LIKELY (p=10, pIC=0.0600)",
+            "sample_ciphertext": "lFsgb Exüpo ahtδk bwyxä smβtch zλüzk jmλüd ptxji Ekcüj qxgzt wnptq jxαyq λonzδ öEwαf piogy süwkt",
+            "note_excerpt": "The report sends this copy on purpose without its clear text: if the signal is used for trial decipherment, the decipherer must not know its content beforehand. It says the key was held only by the staffs and ships of the High Seas Forces a"
+          }
+        ]
+      }
+    },
+    {
+      "note": "SYLLABIC_OR_TRANSLITERATED_RUSSIAN: 3/3 open (390 letters, IC=0.0581, Vow=45.64%, repeats DUZE/HIBU/EIPÄ).",
+      "data": {
+        "route": "messages/german-ship-intercepts/x-russian-wireless-messages-recorded-by-the-airship-lz-88-1916",
+        "url": "https://www.ww1ciphers.com/messages/german-ship-intercepts/x-russian-wireless-messages-recorded-by-the-airship-lz-88-1916",
+        "label": "Russian wireless messages recorded by the airship LZ 88, 1916",
+        "summary": "3 messages in Intercepts by German ships and stations from the U.S. National Archives (RG 242): 3 not deciphered.",
+        "total_tiles": 3,
+        "not_deciphered_count": 3,
+        "sampled_count": 3,
+        "pooled_stats": {
+          "letter_count": 390,
+          "alphabet_size": 25,
+          "ic": 0.0581,
+          "ic_no_x": 0.0594,
+          "x_pct": 1.28,
+          "vowel_pct": 45.64,
+          "best_periodic_ic": {
+            "period": 13,
+            "ic": 0.0622
+          },
+          "shift0_corr_no_x": {
+            "de": 0.5541,
+            "fr": 0.6145,
+            "en": 0.6132,
+            "it": 0.7149,
+            "ru_lat": 0.6809,
+            "tr": 0.6179
+          },
+          "top_letters": [
+            [
+              "O",
+              40,
+              10.3
+            ],
+            [
+              "I",
+              38,
+              9.7
+            ],
+            [
+              "E",
+              37,
+              9.5
+            ],
+            [
+              "U",
+              35,
+              9.0
+            ],
+            [
+              "A",
+              28,
+              7.2
+            ],
+            [
+              "B",
+              24,
+              6.2
+            ],
+            [
+              "N",
+              17,
+              4.4
+            ],
+            [
+              "R",
+              17,
+              4.4
+            ]
+          ],
+          "missing_letters": "J",
+          "diagnosis": "MONOALPHABETIC_OR_CODEBOOK_HIGH_IC"
+        },
+        "sample_messages": [
+          {
+            "slug": "nara-rg242-t1022-r0396-0605-unidentified",
+            "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r0396-0605-unidentified",
+            "read_status": "Not deciphered",
+            "cipher_type": "4-letter",
+            "has_image": false,
+            "letter_count": 77,
+            "alphabet_size": 21,
+            "ic": 0.0557,
+            "ic_no_x": 0.0584,
+            "x_pct": 2.6,
+            "vowel_pct": 42.86,
+            "dominant_group_len": 4,
+            "best_periodic_ic": {
+              "period": 13,
+              "ic": 0.0872
+            },
+            "shift0_corr_no_x": {
+              "de": 0.3891,
+              "fr": 0.3711,
+              "en": 0.4355,
+              "it": 0.4745,
+              "ru_lat": 0.4322,
+              "tr": 0.5641
+            },
+            "best_caesar_lang": "tr",
+            "best_caesar_shift": 0,
+            "best_caesar_r_nox": 0.5641,
+            "top_letters": [
+              [
+                "A",
+                9,
+                11.7
+              ],
+              [
+                "B",
+                8,
+                10.4
+              ],
+              [
+                "U",
+                7,
+                9.1
+              ],
+              [
+                "H",
+                6,
+                7.8
+              ],
+              [
+                "I",
+                6,
+                7.8
+              ],
+              [
+                "E",
+                6,
+                7.8
+              ]
+            ],
+            "missing_letters": "CFJSV",
+            "repeated_tokens": {
+              "HIBU": 2
+            },
+            "diagnosis": "POLYALPHABETIC_LIKELY (p=13, pIC=0.0872)",
+            "sample_ciphertext": "ba ba had gub ohizu enik rüba pomä ehazu enämnuk hibu welk xawy qodu hapü tipa hibu rümä eiz otmä bxöa 13 eo5 bα",
+            "note_excerpt": "Copied as typed, with the umlauts of the copy; bα is the closing signal. ↩"
+          },
+          {
+            "slug": "nara-rg242-t1022-r0396-0617-unidentified",
+            "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r0396-0617-unidentified",
+            "read_status": "Not deciphered",
+            "cipher_type": "4-letter",
+            "has_image": false,
+            "letter_count": 200,
+            "alphabet_size": 24,
+            "ic": 0.0595,
+            "ic_no_x": 0.0601,
+            "x_pct": 0.5,
+            "vowel_pct": 45.5,
+            "dominant_group_len": 4,
+            "best_periodic_ic": {
+              "period": 6,
+              "ic": 0.0609
+            },
+            "shift0_corr_no_x": {
+              "de": 0.3911,
+              "fr": 0.4991,
+              "en": 0.4771,
+              "it": 0.6014,
+              "ru_lat": 0.624,
+              "tr": 0.4721
+            },
+            "best_caesar_lang": "ru_lat",
+            "best_caesar_shift": 0,
+            "best_caesar_r_nox": 0.624,
+            "top_letters": [
+              [
+                "O",
+                24,
+                12.0
+              ],
+              [
+                "I",
+                21,
+                10.5
+              ],
+              [
+                "U",
+                20,
+                10.0
+              ],
+              [
+                "E",
+                16,
+                8.0
+              ],
+              [
+                "B",
+                12,
+                6.0
+              ],
+              [
+                "D",
+                10,
+                5.0
+              ]
+            ],
+            "missing_letters": "CJ",
+            "repeated_tokens": {
+              "DUZE": 3,
+              "EIP": 2,
+              "BAGU": 2,
+              "WOLE": 2,
+              "TAMA": 2,
+              "SEBI": 2
+            },
+            "diagnosis": "MONOALPHABETIC_OR_CODEBOOK_HIGH_IC",
+            "sample_ciphertext": "mihu zogu eiku gidi lumy pämi pulä quro zopy oas fuvu öuby nufo kiex öobo eipä zosu puou eitä zopo bagu higi hilä eipä oino duze loti rogi bagu eivi nr 196 gt d",
+            "note_excerpt": "The copy notes that the following groups were repeated (“u.s.w. wdhlg”). ↩"
+          },
+          {
+            "slug": "nara-rg242-t1022-r0396-0618-unidentified",
+            "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r0396-0618-unidentified",
+            "read_status": "Not deciphered",
+            "cipher_type": "4-letter",
+            "has_image": false,
+            "letter_count": 113,
+            "alphabet_size": 24,
+            "ic": 0.0612,
+            "ic_no_x": 0.0632,
+            "x_pct": 1.77,
+            "vowel_pct": 47.79,
+            "dominant_group_len": 4,
+            "best_periodic_ic": {
+              "period": 15,
+              "ic": 0.0754
+            },
+            "shift0_corr_no_x": {
+              "de": 0.7289,
+              "fr": 0.7441,
+              "en": 0.7325,
+              "it": 0.8041,
+              "ru_lat": 0.6971,
+              "tr": 0.6683
+            },
+            "best_caesar_lang": "it",
+            "best_caesar_shift": 0,
+            "best_caesar_r_nox": 0.8041,
+            "top_letters": [
+              [
+                "E",
+                15,
+                13.3
+              ],
+              [
+                "O",
+                11,
+                9.7
+              ],
+              [
+                "I",
+                11,
+                9.7
+              ],
+              [
+                "R",
+                9,
+                8.0
+              ],
+              [
+                "A",
+                9,
+                8.0
+              ],
+              [
+                "U",
+                8,
+                7.1
+              ]
+            ],
+            "missing_letters": "FJ",
+            "repeated_tokens": {
+              "RIRU": 2
+            },
+            "diagnosis": "PURE_TRANSPOSITION_LIKELY (IT r0=0.804)",
+            "sample_ciphertext": "be xx pywe ceco riqa nati riru liä mora vage qisu soli koche nace hizo webi dihu oena meone huce nome raöu nomä riru geko koöi huwa qura nr 233 be et bc.",
+            "note_excerpt": "Copied as typed, with the umlauts of the copy. ↩"
+          }
+        ]
+      }
+    }
+  ],
+  "low_priority_or_codebooks": [
+    {
+      "route": "messages/unidentified/x-chapultepec-mexico-city-1918-five-letter-groups/month-1918-07",
+      "reason": "65/65 open across 4 months (07–10/1918), sampled 8 msgs: IC=0.0216–0.0441, very short 17–35 letters each -> likely superenciphered/codebook 5-letter groups.",
+      "sampled_stats": {
+        "letter_count": 54,
+        "alphabet_size": 24,
+        "ic": 0.0349,
+        "ic_no_x": 0.0359,
+        "x_pct": 7.41,
+        "vowel_pct": 24.07,
+        "best_periodic_ic": {
+          "period": 10,
+          "ic": 0.0667
+        },
+        "shift0_corr_no_x": {
+          "de": 0.2126,
+          "fr": 0.2336,
+          "en": 0.2581,
+          "it": 0.3241,
+          "ru_lat": 0.4326,
+          "tr": 0.2022
+        },
+        "top_letters": [
+          [
+            "O",
+            5,
+            9.3
+          ],
+          [
+            "N",
+            4,
+            7.4
+          ],
+          [
+            "M",
+            4,
+            7.4
+          ],
+          [
+            "X",
+            4,
+            7.4
+          ],
+          [
+            "I",
+            3,
+            5.6
+          ],
+          [
+            "R",
+            3,
+            5.6
+          ],
+          [
+            "G",
+            3,
+            5.6
+          ],
+          [
+            "W",
+            3,
+            5.6
+          ]
+        ],
+        "missing_letters": "CK",
+        "diagnosis": "POLYALPHABETIC_LIKELY (p=10, pIC=0.0667)"
+      }
+    },
+    {
+      "route": "messages/unidentified/x-stations-lf-pr-and-hl-1915-five-letter-groups",
+      "reason": "5/5 open (763 letters), IC=0.0421, Vow=23.7%, r0=0.44 -> polyalphabetic/superenciphered/codebook.",
+      "sampled_stats": {
+        "letter_count": 763,
+        "alphabet_size": 26,
+        "ic": 0.0421,
+        "ic_no_x": 0.044,
+        "x_pct": 3.67,
+        "vowel_pct": 23.72,
+        "best_periodic_ic": {
+          "period": 13,
+          "ic": 0.0435
+        },
+        "shift0_corr_no_x": {
+          "de": 0.4449,
+          "fr": 0.4001,
+          "en": 0.4453,
+          "it": 0.4063,
+          "ru_lat": 0.3704,
+          "tr": 0.3742
+        },
+        "top_letters": [
+          [
+            "G",
+            52,
+            6.8
+          ],
+          [
+            "A",
+            49,
+            6.4
+          ],
+          [
+            "N",
+            48,
+            6.3
+          ],
+          [
+            "F",
+            45,
+            5.9
+          ],
+          [
+            "E",
+            39,
+            5.1
+          ],
+          [
+            "Q",
+            37,
+            4.8
+          ],
+          [
+            "T",
+            35,
+            4.6
+          ],
+          [
+            "U",
+            33,
+            4.3
+          ]
+        ],
+        "missing_letters": "",
+        "diagnosis": "LOW_IC_CODEBOOK_OR_COMPLEX_CIPHER"
+      }
+    },
+    {
+      "route": "messages/unidentified/x-stations-hr-hu-and-tl-1915-five-letter-groups",
+      "reason": "3/3 open (122 letters), short mixed IC=0.041–0.065.",
+      "sampled_stats": {
+        "letter_count": 122,
+        "alphabet_size": 26,
+        "ic": 0.0442,
+        "ic_no_x": 0.0458,
+        "x_pct": 7.38,
+        "vowel_pct": 26.23,
+        "best_periodic_ic": {
+          "period": 15,
+          "ic": 0.0579
+        },
+        "shift0_corr_no_x": {
+          "de": 0.6206,
+          "fr": 0.649,
+          "en": 0.5771,
+          "it": 0.6403,
+          "ru_lat": 0.653,
+          "tr": 0.773
+        },
+        "top_letters": [
+          [
+            "E",
+            11,
+            9.0
+          ],
+          [
+            "A",
+            10,
+            8.2
+          ],
+          [
+            "L",
+            9,
+            7.4
+          ],
+          [
+            "X",
+            9,
+            7.4
+          ],
+          [
+            "N",
+            8,
+            6.6
+          ],
+          [
+            "M",
+            7,
+            5.7
+          ],
+          [
+            "B",
+            6,
+            4.9
+          ],
+          [
+            "R",
+            6,
+            4.9
+          ]
+        ],
+        "missing_letters": "",
+        "diagnosis": "LOW_IC_CODEBOOK_OR_COMPLEX_CIPHER"
+      }
+    },
+    {
+      "route": "messages/unidentified/x-stations-zx-zy-1915-five-letter-groups",
+      "reason": "2/2 open (200 letters), pronounceable 5-letter codebook signature.",
+      "sampled_stats": {
+        "letter_count": 200,
+        "alphabet_size": 23,
+        "ic": 0.052,
+        "ic_no_x": 0.055,
+        "x_pct": 6.5,
+        "vowel_pct": 36.5,
+        "best_periodic_ic": {
+          "period": 3,
+          "ic": 0.0571
+        },
+        "shift0_corr_no_x": {
+          "de": 0.3446,
+          "fr": 0.4906,
+          "en": 0.4659,
+          "it": 0.717,
+          "ru_lat": 0.5599,
+          "tr": 0.5165
+        },
+        "top_letters": [
+          [
+            "I",
+            22,
+            11.0
+          ],
+          [
+            "A",
+            17,
+            8.5
+          ],
+          [
+            "O",
+            16,
+            8.0
+          ],
+          [
+            "X",
+            13,
+            6.5
+          ],
+          [
+            "C",
+            13,
+            6.5
+          ],
+          [
+            "R",
+            11,
+            5.5
+          ],
+          [
+            "E",
+            10,
+            5.0
+          ],
+          [
+            "F",
+            9,
+            4.5
+          ]
+        ],
+        "missing_letters": "BJP",
+        "diagnosis": "PRONOUNCEABLE_5LETTER_CODEBOOK_LIKELY"
+      }
+    },
+    {
+      "route": "messages/unidentified/x-stations-dl-and-kav-tq-1914-three-letter-groups",
+      "reason": "4/4 open (226 letters), 3-letter trigraphic codebook signature.",
+      "sampled_stats": {
+        "letter_count": 226,
+        "alphabet_size": 26,
+        "ic": 0.0448,
+        "ic_no_x": 0.0467,
+        "x_pct": 2.65,
+        "vowel_pct": 16.37,
+        "best_periodic_ic": {
+          "period": 5,
+          "ic": 0.0483
+        },
+        "shift0_corr_no_x": {
+          "de": 0.0455,
+          "fr": 0.1008,
+          "en": 0.2112,
+          "it": 0.1066,
+          "ru_lat": 0.1503,
+          "tr": -0.0518
+        },
+        "top_letters": [
+          [
+            "T",
+            24,
+            10.6
+          ],
+          [
+            "C",
+            16,
+            7.1
+          ],
+          [
+            "G",
+            13,
+            5.8
+          ],
+          [
+            "N",
+            13,
+            5.8
+          ],
+          [
+            "I",
+            11,
+            4.9
+          ],
+          [
+            "U",
+            11,
+            4.9
+          ],
+          [
+            "F",
+            10,
+            4.4
+          ],
+          [
+            "H",
+            10,
+            4.4
+          ]
+        ],
+        "missing_letters": "",
+        "diagnosis": "3LETTER_TRIGRAPHIC_CODEBOOK_OR_FRACTIONATED"
+      }
+    },
+    {
+      "route": "messages/unidentified/x-station-without-call-signs-1915-five-letter-groups",
+      "reason": "1/1 open (144 letters), IC=0.0512.",
+      "sampled_stats": {
+        "slug": "shd-1k686-134-19150317-chalons-1035-unidentified",
+        "url": "https://www.ww1ciphers.com/message/shd-1k686-134-19150317-chalons-1035-unidentified",
+        "read_status": "Not deciphered",
+        "cipher_type": "Unidentified – 5-letter",
+        "has_image": false,
+        "letter_count": 144,
+        "alphabet_size": 25,
+        "ic": 0.0512,
+        "ic_no_x": 0.0525,
+        "x_pct": 1.39,
+        "vowel_pct": 18.06,
+        "dominant_group_len": 5,
+        "best_periodic_ic": {
+          "period": 14,
+          "ic": 0.0664
+        },
+        "shift0_corr_no_x": {
+          "de": 0.1226,
+          "fr": 0.0643,
+          "en": 0.1944,
+          "it": 0.1297,
+          "ru_lat": 0.3053,
+          "tr": 0.1726
+        },
+        "best_caesar_lang": "de",
+        "best_caesar_shift": 2,
+        "best_caesar_r_nox": 0.4053,
+        "top_letters": [
+          [
+            "K",
+            14,
+            9.7
+          ],
+          [
+            "G",
+            13,
+            9.0
+          ],
+          [
+            "O",
+            11,
+            7.6
+          ],
+          [
+            "N",
+            10,
+            6.9
+          ],
+          [
+            "P",
+            10,
+            6.9
+          ],
+          [
+            "D",
+            9,
+            6.2
+          ]
+        ],
+        "missing_letters": "J",
+        "repeated_tokens": {},
+        "diagnosis": "POLYALPHABETIC_LIKELY (p=14, pIC=0.0664)",
+        "sample_ciphertext": "XRKND GOQDP POZRD PKPRG ETHGH OKLGD EYYUK AONFE SPPHY RUGKW NHFSG MCADD GVYEV QNNLM NKKSU KKLSD LNMVA TOORK KTGGF VFKOP BSGKG RLOLL AOGUO FHFOV RHID PPAND SGNXY",
+        "note_excerpt": "The groups are followed by “IO IO ? o: 85 v 22”. ↩"
+      }
+    },
+    {
+      "route": "messages/unidentified/x-stations-gd-fu-and-od-1915-five-letter-groups",
+      "reason": "1/1 open (84 letters), pronounceable 5-letter codebook.",
+      "sampled_stats": {
+        "slug": "shd-1k686-134-19150315-fu-od-v-gd-2102-unidentified",
+        "url": "https://www.ww1ciphers.com/message/shd-1k686-134-19150315-fu-od-v-gd-2102-unidentified",
+        "read_status": "Not deciphered",
+        "cipher_type": "Unidentified – 5-letter",
+        "has_image": false,
+        "letter_count": 84,
+        "alphabet_size": 21,
+        "ic": 0.0539,
+        "ic_no_x": 0.0571,
+        "x_pct": 3.57,
+        "vowel_pct": 33.33,
+        "dominant_group_len": 5,
+        "best_periodic_ic": {
+          "period": 8,
+          "ic": 0.0745
+        },
+        "shift0_corr_no_x": {
+          "de": 0.6116,
+          "fr": 0.6343,
+          "en": 0.6359,
+          "it": 0.5343,
+          "ru_lat": 0.5194,
+          "tr": 0.4241
+        },
+        "best_caesar_lang": "en",
+        "best_caesar_shift": 0,
+        "best_caesar_r_nox": 0.6359,
+        "top_letters": [
+          [
+            "E",
+            9,
+            10.7
+          ],
+          [
+            "T",
+            9,
+            10.7
+          ],
+          [
+            "G",
+            8,
+            9.5
+          ],
+          [
+            "U",
+            7,
+            8.3
+          ],
+          [
+            "L",
+            6,
+            7.1
+          ],
+          [
+            "I",
+            5,
+            6.0
+          ]
+        ],
+        "missing_letters": "BJMQW",
+        "repeated_tokens": {},
+        "diagnosis": "PRONOUNCEABLE_5LETTER_CODEBOOK_LIKELY",
+        "sample_ciphertext": "EIEET ENULU TACYU NVGKU GRTIP TGGDE EIHPP NXPHN LXLAV LOTHS GGXSO TRGKZ TFFAG IUSTL AUDOL ETKHI UEVE",
+        "note_excerpt": ""
+      }
+    },
+    {
+      "route": "messages/unidentified/x-stations-96-i9-1915-five-letter-groups",
+      "reason": "1/1 open (49 letters), IC=0.0434.",
+      "sampled_stats": {
+        "slug": "shd-1k686-134-19150114-i9-v-96-0928-unidentified",
+        "url": "https://www.ww1ciphers.com/message/shd-1k686-134-19150114-i9-v-96-0928-unidentified",
+        "read_status": "Not deciphered",
+        "cipher_type": "Unidentified – 5-letter",
+        "has_image": false,
+        "letter_count": 49,
+        "alphabet_size": 20,
+        "ic": 0.0434,
+        "ic_no_x": 0.0434,
+        "x_pct": 0.0,
+        "vowel_pct": 18.37,
+        "dominant_group_len": 5,
+        "best_periodic_ic": {
+          "period": 7,
+          "ic": 0.0612
+        },
+        "shift0_corr_no_x": {
+          "de": -0.1677,
+          "fr": -0.1872,
+          "en": -0.0671,
+          "it": -0.101,
+          "ru_lat": 0.0056,
+          "tr": -0.2313
+        },
+        "best_caesar_lang": "fr",
+        "best_caesar_shift": 2,
+        "best_caesar_r_nox": 0.569,
+        "top_letters": [
+          [
+            "G",
+            6,
+            12.2
+          ],
+          [
+            "F",
+            4,
+            8.2
+          ],
+          [
+            "V",
+            4,
+            8.2
+          ],
+          [
+            "O",
+            3,
+            6.1
+          ],
+          [
+            "P",
+            3,
+            6.1
+          ],
+          [
+            "W",
+            3,
+            6.1
+          ]
+        ],
+        "missing_letters": "DEJLRX",
+        "repeated_tokens": {},
+        "diagnosis": "POLYALPHABETIC_LIKELY (p=7, pIC=0.0612)",
+        "sample_ciphertext": "FBOU? GUCGF GHPZP VOKWH VNGYS TAWSM NQIOF VSBQW FVYGA GATNP",
+        "note_excerpt": "The French query both call signs. ↩"
+      }
+    },
+    {
+      "route": "messages/unidentified/x-high-seas-fleet-berlin-1916-four-letter-groups",
+      "reason": "1/1 open (75 letters), extended Greek/umlaut naval alphabet (α/γ/ä/ö).",
+      "sampled_stats": {
+        "slug": "nara-rg242-t1022-r1225-0399-unidentified",
+        "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r1225-0399-unidentified",
+        "read_status": "Not deciphered",
+        "cipher_type": "Unidentified – 4-letter",
+        "has_image": false,
+        "letter_count": 75,
+        "alphabet_size": 23,
+        "ic": 0.0461,
+        "ic_no_x": 0.0483,
+        "x_pct": 2.67,
+        "vowel_pct": 10.67,
+        "dominant_group_len": 4,
+        "best_periodic_ic": {
+          "period": 11,
+          "ic": 0.0753
+        },
+        "shift0_corr_no_x": {
+          "de": 0.0455,
+          "fr": -0.061,
+          "en": 0.0228,
+          "it": -0.0964,
+          "ru_lat": 0.0084,
+          "tr": 0.1893
+        },
+        "best_caesar_lang": "fr",
+        "best_caesar_shift": 25,
+        "best_caesar_r_nox": 0.5311,
+        "top_letters": [
+          [
+            "K",
+            9,
+            12.0
+          ],
+          [
+            "D",
+            6,
+            8.0
+          ],
+          [
+            "R",
+            6,
+            8.0
+          ],
+          [
+            "H",
+            5,
+            6.7
+          ],
+          [
+            "A",
+            5,
+            6.7
+          ],
+          [
+            "J",
+            4,
+            5.3
+          ]
+        ],
+        "missing_letters": "GIO",
+        "repeated_tokens": {},
+        "diagnosis": "POLYALPHABETIC_LIKELY (p=11, pIC=0.0753)",
+        "sample_ciphertext": "γü kαhe vjdr γxtw vtjα adαγ rpnä käöz kezw kdlj kpyh γntc pzrt acpu dγfs kcrv kbyd hamq hamr kzsh adαs rqjä kxnä",
+        "note_excerpt": "Typed on a form of the Admiralstab der Marine, Kriegszentrale, headed “Telegrammabschrift”, numbered K.Z. 8837, received 1.6.16, 10.45 p.m. ↩ The special letters are typed as names, gamma, alfa, aegir, oel and ulli, for γ, α, ä, ö and ü (ga"
+      }
+    },
+    {
+      "route": "messages/unidentified/x-b-d-a-north-sea-1916-three-letter-groups",
+      "reason": "1/1 open (87 letters), extended Greek/umlaut naval alphabet (λ/ä/ö/ü/ß).",
+      "sampled_stats": {
+        "slug": "nara-rg242-t1022-r0463-0623-unidentified",
+        "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r0463-0623-unidentified",
+        "read_status": "Not deciphered",
+        "cipher_type": "Unidentified – 3-letter",
+        "has_image": false,
+        "letter_count": 87,
+        "alphabet_size": 19,
+        "ic": 0.0708,
+        "ic_no_x": 0.0708,
+        "x_pct": 0.0,
+        "vowel_pct": 12.64,
+        "dominant_group_len": 3,
+        "best_periodic_ic": {
+          "period": 13,
+          "ic": 0.0945
+        },
+        "shift0_corr_no_x": {
+          "de": -0.1271,
+          "fr": -0.2129,
+          "en": -0.0948,
+          "it": -0.181,
+          "ru_lat": -0.172,
+          "tr": -0.1895
+        },
+        "best_caesar_lang": "fr",
+        "best_caesar_shift": 18,
+        "best_caesar_r_nox": 0.5721,
+        "top_letters": [
+          [
+            "F",
+            13,
+            14.9
+          ],
+          [
+            "W",
+            11,
+            12.6
+          ],
+          [
+            "G",
+            10,
+            11.5
+          ],
+          [
+            "R",
+            7,
+            8.0
+          ],
+          [
+            "O",
+            6,
+            6.9
+          ],
+          [
+            "S",
+            5,
+            5.7
+          ]
+        ],
+        "missing_letters": "CNQTVXZ",
+        "repeated_tokens": {},
+        "diagnosis": "MONOALPHABETIC_OR_CODEBOOK_HIGH_IC",
+        "sample_ciphertext": "oλg üfg owl Brw ürg oλw üpr fλ mod msk ödw äwü üpk üfg jiö güλ oλf λkr mwf ylλ Emd gfj fgw lud üfg wyE fß sgü awf bjλ Bgw sfö oür üpk hrf rfk wyl",
+        "note_excerpt": "Funkspruch form, box “chiffriert”, No. 1128. Handwritten copy (Abschrift). ↩ The form number 1128 stands before the first group and is not counted. The first group of line 6 is overwritten and replaced by ylλ; the first group of line 3 has "
+      }
+    },
+    {
+      "route": "messages/unidentified/x-michahelles-stockholm-mixed-figure-and-letter-groups",
+      "reason": "1/1 open (191 letters), A=10 / mixed figure+letter.",
+      "sampled_stats": {
+        "slug": "tna-adm223-765-undated-os381-unidentified",
+        "url": "https://www.ww1ciphers.com/message/tna-adm223-765-undated-os381-unidentified",
+        "read_status": "Not deciphered",
+        "cipher_type": "Unidentified – 4-letter",
+        "has_image": false,
+        "letter_count": 191,
+        "alphabet_size": 10,
+        "ic": 0.1237,
+        "ic_no_x": 0.1237,
+        "x_pct": 0.0,
+        "vowel_pct": 34.55,
+        "dominant_group_len": 4,
+        "best_periodic_ic": {
+          "period": 12,
+          "ic": 0.13
+        },
+        "shift0_corr_no_x": {
+          "de": 0.4061,
+          "fr": 0.4331,
+          "en": 0.3858,
+          "it": 0.2858,
+          "ru_lat": 0.3491,
+          "tr": 0.3423
+        },
+        "best_caesar_lang": "fr",
+        "best_caesar_shift": 0,
+        "best_caesar_r_nox": 0.4331,
+        "top_letters": [
+          [
+            "T",
+            33,
+            17.3
+          ],
+          [
+            "V",
+            29,
+            15.2
+          ],
+          [
+            "D",
+            26,
+            13.6
+          ],
+          [
+            "U",
+            24,
+            12.6
+          ],
+          [
+            "E",
+            22,
+            11.5
+          ],
+          [
+            "A",
+            20,
+            10.5
+          ]
+        ],
+        "missing_letters": "CFGIJLMOPQRSWXYZ",
+        "repeated_tokens": {
+          "VAT": 2,
+          "TAUA": 2,
+          "DVTB": 2
+        },
+        "diagnosis": "MONOALPHABETIC_OR_CODEBOOK_HIGH_IC",
+        "sample_ciphertext": "tnth unbn6 ttb4t n4dd 5nu4 daaa ndb4 va4t t655 v6du a6b4 5utt vdv6 4nv6 v4ta 45d5 taua u5ub ttav4 5vvnv dn54 6dtd t46v6 6ntv dutv vu45 tdnn 64tb dvtb 5nav eeeee",
+        "note_excerpt": "The letters a, u, v, b, d, n and t are the abbreviated Morse figures 1, 2, 3, 7, 8, 9 and 0; with the figures 4, 5 and 6 they give four- and five-figure groups, shown in the second column (h and k, which are not such figures, as ?). taua (0"
+      }
+    },
+    {
+      "route": "messages/unidentified/x-bartling-copenhagen-admiralstab-1916-code-syllables",
+      "reason": "1/1 open (10 letters), 2-letter code syllables.",
+      "sampled_stats": {
+        "slug": "paaa-rz201-20045-a2619-unidentified",
+        "url": "https://www.ww1ciphers.com/message/paaa-rz201-20045-a2619-unidentified",
+        "read_status": "Not deciphered",
+        "cipher_type": "Unidentified – 2-letter",
+        "has_image": false,
+        "letter_count": 10,
+        "alphabet_size": 8,
+        "ic": 0.0444,
+        "ic_no_x": 0.0444,
+        "x_pct": 0.0,
+        "vowel_pct": 60.0,
+        "dominant_group_len": 2,
+        "best_periodic_ic": {
+          "period": 1,
+          "ic": 0.0444
+        },
+        "shift0_corr_no_x": {},
+        "best_caesar_lang": "",
+        "best_caesar_shift": 0,
+        "best_caesar_r_nox": 0.0,
+        "top_letters": [
+          [
+            "A",
+            2,
+            20.0
+          ],
+          [
+            "E",
+            2,
+            20.0
+          ],
+          [
+            "F",
+            1,
+            10.0
+          ],
+          [
+            "M",
+            1,
+            10.0
+          ],
+          [
+            "I",
+            1,
+            10.0
+          ],
+          [
+            "K",
+            1,
+            10.0
+          ]
+        ],
+        "missing_letters": "BCDGHJLNOPQRSVWXYZ",
+        "repeated_tokens": {},
+        "diagnosis": "LOW_IC_CODEBOOK_OR_COMPLEX_CIPHER",
+        "sample_ciphertext": "Fa mi ku ea te",
+        "note_excerpt": ""
+      }
+    },
+    {
+      "route": "messages/non-german-unidentified/x-persian-telegrams-moscow-1922",
+      "reason": "2/2 open (686 letters), IC=0.0440, Vow=22.7%, codebook/complex.",
+      "sampled_stats": {
+        "letter_count": 686,
+        "alphabet_size": 26,
+        "ic": 0.044,
+        "ic_no_x": 0.0459,
+        "x_pct": 2.92,
+        "vowel_pct": 22.74,
+        "best_periodic_ic": {
+          "period": 15,
+          "ic": 0.0454
+        },
+        "shift0_corr_no_x": {
+          "de": 0.349,
+          "fr": 0.4319,
+          "en": 0.375,
+          "it": 0.3873,
+          "ru_lat": 0.4644,
+          "tr": 0.4902
+        },
+        "top_letters": [
+          [
+            "R",
+            56,
+            8.2
+          ],
+          [
+            "Y",
+            48,
+            7.0
+          ],
+          [
+            "E",
+            40,
+            5.8
+          ],
+          [
+            "A",
+            38,
+            5.5
+          ],
+          [
+            "Q",
+            34,
+            5.0
+          ],
+          [
+            "O",
+            33,
+            4.8
+          ],
+          [
+            "N",
+            32,
+            4.7
+          ],
+          [
+            "V",
+            32,
+            4.7
+          ]
+        ],
+        "missing_letters": "",
+        "diagnosis": "LOW_IC_CODEBOOK_OR_COMPLEX_CIPHER"
+      }
+    },
+    {
+      "route": "messages/non-german-unidentified/x-persian-legation-berlin-petrograd-1918",
+      "reason": "5/5 open (654 letters sampled), IC=0.0429, codebook/complex.",
+      "sampled_stats": {
+        "slug": "paaa-rz201-20273-img196-persian",
+        "url": "https://www.ww1ciphers.com/message/paaa-rz201-20273-img196-persian",
+        "read_status": "Not deciphered",
+        "cipher_type": "Ciphertext",
+        "has_image": false,
+        "letter_count": 654,
+        "alphabet_size": 25,
+        "ic": 0.0429,
+        "ic_no_x": 0.0448,
+        "x_pct": 3.52,
+        "vowel_pct": 21.41,
+        "dominant_group_len": 15,
+        "best_periodic_ic": {
+          "period": 3,
+          "ic": 0.0462
+        },
+        "shift0_corr_no_x": {
+          "de": 0.2457,
+          "fr": 0.2266,
+          "en": 0.2556,
+          "it": 0.2048,
+          "ru_lat": 0.3039,
+          "tr": 0.2089
+        },
+        "best_caesar_lang": "tr",
+        "best_caesar_shift": 7,
+        "best_caesar_r_nox": 0.4337,
+        "top_letters": [
+          [
+            "S",
+            47,
+            7.2
+          ],
+          [
+            "I",
+            43,
+            6.6
+          ],
+          [
+            "K",
+            41,
+            6.3
+          ],
+          [
+            "H",
+            40,
+            6.1
+          ],
+          [
+            "F",
+            38,
+            5.8
+          ],
+          [
+            "E",
+            28,
+            4.3
+          ]
+        ],
+        "missing_letters": "W",
+        "repeated_tokens": {},
+        "diagnosis": "PLAYFAIR_DIGRAPHIC_OR_CODEBOOK_LOW_IC",
+        "sample_ciphertext": "ROXKGSGTHJNFEQE FPKNKAPVXUBSJTS ZBAOEQZKYFJRZP IKLVHTEQHBSFJP ZIRXDKSITITHJNF EQHFPKIOYYNITSA FJLCEBXDKYNIFVT UCGESQFBKSBSFJP GXKZDJYNILKRESQ SOPHXEVMTPITH AMZU",
+        "note_excerpt": "Image 195 (leaf 000192): draft of the Foreign Office, Berlin, 9 June 1918, to Count Mirbach in Moscow, No. 312, “Tel. i. Z.”, asking him to pass the enclosed telegram to the Persian chargé d’affaires; in the margin the cipher number “3512 I"
+      }
+    },
+    {
+      "route": "messages/non-german-unidentified/x-us-navy-ships-in-mexican-atlantic-waters-1916",
+      "reason": "1/1 open (216 letters), 8-letter groups, IC=0.0391.",
+      "sampled_stats": {
+        "slug": "nara-rg59-m274-r53-0632-a13-unidentified",
+        "url": "https://www.ww1ciphers.com/message/nara-rg59-m274-r53-0632-a13-unidentified",
+        "read_status": "Not deciphered",
+        "cipher_type": "8-letter",
+        "has_image": false,
+        "letter_count": 216,
+        "alphabet_size": 26,
+        "ic": 0.0391,
+        "ic_no_x": 0.0409,
+        "x_pct": 4.63,
+        "vowel_pct": 23.15,
+        "dominant_group_len": 8,
+        "best_periodic_ic": {
+          "period": 8,
+          "ic": 0.0456
+        },
+        "shift0_corr_no_x": {
+          "de": 0.2372,
+          "fr": 0.2197,
+          "en": 0.3103,
+          "it": 0.3368,
+          "ru_lat": 0.4355,
+          "tr": 0.284
+        },
+        "best_caesar_lang": "tr",
+        "best_caesar_shift": 9,
+        "best_caesar_r_nox": 0.5086,
+        "top_letters": [
+          [
+            "J",
+            16,
+            7.4
+          ],
+          [
+            "N",
+            15,
+            6.9
+          ],
+          [
+            "O",
+            14,
+            6.5
+          ],
+          [
+            "R",
+            10,
+            4.6
+          ],
+          [
+            "X",
+            10,
+            4.6
+          ],
+          [
+            "A",
+            10,
+            4.6
+          ]
+        ],
+        "missing_letters": "",
+        "repeated_tokens": {},
+        "diagnosis": "LOW_IC_CODEBOOK_OR_COMPLEX_CIPHER",
+        "sample_ciphertext": "TCYPNWSJ OJFKSMIO QRJINXBR QATJNLXY EUBLPMHK GTWJHDXB OVFYNAWJ LFAGBXEI NLUWKVWL CJOHRHKU CRYJNAGT HNVPIOVP AUTZIONH CMPFOUXR BXFJPLRV DMOFMJOR NAWJJKED FBGKNAG",
+        "note_excerpt": ""
+      }
+    },
+    {
+      "route": "messages/non-german-unidentified/x-us-navy-honduras-1918",
+      "reason": "1/1 open (54 letters), 4-letter groups, IC=0.0447.",
+      "sampled_stats": {
+        "slug": "nara-rg59-m336-r58-0648-unidentified",
+        "url": "https://www.ww1ciphers.com/message/nara-rg59-m336-r58-0648-unidentified",
+        "read_status": "Not deciphered",
+        "cipher_type": "4-letter",
+        "has_image": false,
+        "letter_count": 54,
+        "alphabet_size": 20,
+        "ic": 0.0447,
+        "ic_no_x": 0.0447,
+        "x_pct": 0.0,
+        "vowel_pct": 14.81,
+        "dominant_group_len": 4,
+        "best_periodic_ic": {
+          "period": 10,
+          "ic": 0.0667
+        },
+        "shift0_corr_no_x": {
+          "de": -0.0452,
+          "fr": 0.0665,
+          "en": 0.056,
+          "it": 0.051,
+          "ru_lat": 0.1308,
+          "tr": 0.0575
+        },
+        "best_caesar_lang": "de",
+        "best_caesar_shift": 8,
+        "best_caesar_r_nox": 0.39,
+        "top_letters": [
+          [
+            "R",
+            5,
+            9.3
+          ],
+          [
+            "M",
+            5,
+            9.3
+          ],
+          [
+            "P",
+            4,
+            7.4
+          ],
+          [
+            "T",
+            4,
+            7.4
+          ],
+          [
+            "B",
+            4,
+            7.4
+          ],
+          [
+            "Q",
+            4,
+            7.4
+          ]
+        ],
+        "missing_letters": "CGKLUX",
+        "repeated_tokens": {},
+        "diagnosis": "POLYALPHABETIC_LIKELY (p=10, pIC=0.0667)",
+        "sample_ciphertext": "Sarpit Jswd Drbp Mzbm Imbv Jpmv Tqdy Pfon Aqmr Hyye Sboj Tqvt Rrqi",
+        "note_excerpt": ""
+      }
+    },
+    {
+      "route": "messages/non-german-unidentified/x-japanese-naval-attach-london-1915",
+      "reason": "2/2 open (132+34 letters), msg #1 IC=0.0621 Vow=15.9% (encrypted), msg #2 plain European code words (BEKRONEN/TRAJAR/ERATAIS/TRAFIK/OMINOSE).",
+      "sampled_stats": {
+        "slug": "nara-rg59-m367-r151-0346-1-unidentified",
+        "url": "https://www.ww1ciphers.com/message/nara-rg59-m367-r151-0346-1-unidentified",
+        "read_status": "Not deciphered",
+        "cipher_type": "Ciphertext",
+        "has_image": false,
+        "letter_count": 132,
+        "alphabet_size": 22,
+        "ic": 0.0621,
+        "ic_no_x": 0.0668,
+        "x_pct": 6.82,
+        "vowel_pct": 15.91,
+        "dominant_group_len": 7,
+        "best_periodic_ic": {
+          "period": 11,
+          "ic": 0.0716
+        },
+        "shift0_corr_no_x": {
+          "de": -0.0431,
+          "fr": -0.0283,
+          "en": -0.0276,
+          "it": 0.0526,
+          "ru_lat": -0.0168,
+          "tr": 0.2443
+        },
+        "best_caesar_lang": "en",
+        "best_caesar_shift": 24,
+        "best_caesar_r_nox": 0.4168,
+        "top_letters": [
+          [
+            "M",
+            15,
+            11.4
+          ],
+          [
+            "D",
+            14,
+            10.6
+          ],
+          [
+            "B",
+            13,
+            9.8
+          ],
+          [
+            "F",
+            12,
+            9.1
+          ],
+          [
+            "Y",
+            10,
+            7.6
+          ],
+          [
+            "X",
+            9,
+            6.8
+          ]
+        ],
+        "missing_letters": "HQWZ",
+        "repeated_tokens": {},
+        "diagnosis": "MONOALPHABETIC_OR_CODEBOOK_HIGH_IC",
+        "sample_ciphertext": "DAIROK? 1 KIDEN GOBAN JURIOSU 2 IKA DEDENDIS DXDTYMDF GXDCYBMDM CXMLAPA BFFVFFF FBFLMCY KFPMLAVYDM MBBXCYCLAF BYMBXLYPM LXBACCYBMDF BYBLX DXPXTMDM CYMBRMF",
+        "note_excerpt": "Words in clear (romanized Japanese): DAIROK?, KIDEN, GOBAN, JURIOSU, IKA, DEDENDIS. ↩ The rest of the message was lost through interference. ↩"
+      }
+    },
+    {
+      "route": "messages/german-ship-intercepts/x-enemy-wireless-traffic-observed-by-s-m-s-frankfurt-march-1918",
+      "reason": "6/6 open (207 letters sampled), Marconi 4-letter commercial/naval codebook, IC=0.0508.",
+      "sampled_stats": {
+        "letter_count": 207,
+        "alphabet_size": 24,
+        "ic": 0.0508,
+        "ic_no_x": 0.0508,
+        "x_pct": 0.0,
+        "vowel_pct": 34.78,
+        "best_periodic_ic": {
+          "period": 14,
+          "ic": 0.0587
+        },
+        "shift0_corr_no_x": {
+          "de": 0.1752,
+          "fr": 0.2431,
+          "en": 0.2237,
+          "it": 0.42,
+          "ru_lat": 0.5498,
+          "tr": 0.4199
+        },
+        "top_letters": [
+          [
+            "O",
+            20,
+            9.7
+          ],
+          [
+            "A",
+            20,
+            9.7
+          ],
+          [
+            "E",
+            16,
+            7.7
+          ],
+          [
+            "Z",
+            13,
+            6.3
+          ],
+          [
+            "K",
+            12,
+            5.8
+          ],
+          [
+            "N",
+            11,
+            5.3
+          ],
+          [
+            "V",
+            11,
+            5.3
+          ],
+          [
+            "G",
+            10,
+            4.8
+          ]
+        ],
+        "missing_letters": "SX",
+        "diagnosis": "PLAYFAIR_DIGRAPHIC_OR_CODEBOOK_LOW_IC"
+      }
+    },
+    {
+      "route": "messages/german-ship-intercepts/x-british-cruiser-telegrams-copied-by-the-neckar-1915",
+      "reason": "6/6 open (4-letter/5-figure), sample 66 letters IC=0.0373.",
+      "sampled_stats": {
+        "slug": "nara-rg242-t1022-r685-0877-1-unidentified",
+        "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r685-0877-1-unidentified",
+        "read_status": "Not deciphered",
+        "cipher_type": "4-letter",
+        "has_image": false,
+        "letter_count": 66,
+        "alphabet_size": 25,
+        "ic": 0.0373,
+        "ic_no_x": 0.0392,
+        "x_pct": 3.03,
+        "vowel_pct": 19.7,
+        "dominant_group_len": 4,
+        "best_periodic_ic": {
+          "period": 14,
+          "ic": 0.0571
+        },
+        "shift0_corr_no_x": {
+          "de": -0.2886,
+          "fr": -0.096,
+          "en": -0.1243,
+          "it": -0.021,
+          "ru_lat": 0.0336,
+          "tr": 0.0247
+        },
+        "best_caesar_lang": "ru_lat",
+        "best_caesar_shift": 24,
+        "best_caesar_r_nox": 0.5095,
+        "top_letters": [
+          [
+            "Y",
+            6,
+            9.1
+          ],
+          [
+            "R",
+            5,
+            7.6
+          ],
+          [
+            "M",
+            5,
+            7.6
+          ],
+          [
+            "Q",
+            5,
+            7.6
+          ],
+          [
+            "P",
+            4,
+            6.1
+          ],
+          [
+            "O",
+            4,
+            6.1
+          ]
+        ],
+        "missing_letters": "D",
+        "repeated_tokens": {},
+        "diagnosis": "PLAYFAIR_DIGRAPHIC_OR_CODEBOOK_LOW_IC",
+        "sample_ciphertext": "cyb?rmf litp fjpl htym jqcv kamj gkrb hyuv qony byps ioau laqx qowy rxuo mrez mqpr",
+        "note_excerpt": "Copied by the wireless watch of the North German Lloyd steamer Neckar, interned at Baltimore, and forwarded through the naval attaché in New York to the Admiralstab der Marine. ↩"
+      }
+    },
+    {
+      "route": "messages/german-ship-intercepts/x-british-admiralty-wireless-message-intercepted-at-geestem-nde-1915",
+      "reason": "1/1 open (130 letters, 6-letter), IC=0.0413.",
+      "sampled_stats": {
+        "slug": "nara-rg242-t1022-r1173-0177-unidentified",
+        "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r1173-0177-unidentified",
+        "read_status": "Not deciphered",
+        "cipher_type": "6-letter",
+        "has_image": false,
+        "letter_count": 130,
+        "alphabet_size": 24,
+        "ic": 0.0413,
+        "ic_no_x": 0.0434,
+        "x_pct": 3.85,
+        "vowel_pct": 20.0,
+        "dominant_group_len": 6,
+        "best_periodic_ic": {
+          "period": 15,
+          "ic": 0.0513
+        },
+        "shift0_corr_no_x": {
+          "de": -0.0104,
+          "fr": 0.0104,
+          "en": -0.0632,
+          "it": -0.0659,
+          "ru_lat": 0.019,
+          "tr": -0.0928
+        },
+        "best_caesar_lang": "en",
+        "best_caesar_shift": 3,
+        "best_caesar_r_nox": 0.4973,
+        "top_letters": [
+          [
+            "Q",
+            9,
+            6.9
+          ],
+          [
+            "K",
+            8,
+            6.2
+          ],
+          [
+            "B",
+            8,
+            6.2
+          ],
+          [
+            "R",
+            8,
+            6.2
+          ],
+          [
+            "W",
+            7,
+            5.4
+          ],
+          [
+            "M",
+            7,
+            5.4
+          ]
+        ],
+        "missing_letters": "AN",
+        "repeated_tokens": {},
+        "diagnosis": "PLAYFAIR_DIGRAPHIC_OR_CODEBOOK_LOW_IC",
+        "sample_ciphertext": "odzlkb wmrrml kkxtqs oqboev jbuevh fdpsmm rxvgpp txptrv bjsrqg iboxrk shewcb uqryuk mqgmxh lrhwld qfveqh ukides hwpul quegi bpjqww ibgsiw ukioio vvzkmz",
+        "note_excerpt": "The Kommando der Marinestation der Nordsee, Wilhelmshaven, sent the copy to the Chef des Admiralstabes der Marine in Berlin on 13 March 1915 under B.Nr.M. 7570, marked Geheim; the Admiralstab entry stamp is dated 15 March 1915. A marginal n"
+      }
+    },
+    {
+      "route": "messages/german-ship-intercepts/x-russian-wireless-signals-intercepted-by-s-m-s-strassburg-march-1915",
+      "reason": "1/1 open (198 letters), transliterated Russian code words.",
+      "sampled_stats": {
+        "slug": "nara-rg242-t1022-r0447-0629-unidentified",
+        "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r0447-0629-unidentified",
+        "read_status": "Not deciphered",
+        "cipher_type": "Ciphertext",
+        "has_image": false,
+        "letter_count": 198,
+        "alphabet_size": 24,
+        "ic": 0.0622,
+        "ic_no_x": 0.0661,
+        "x_pct": 4.04,
+        "vowel_pct": 31.31,
+        "dominant_group_len": 2,
+        "best_periodic_ic": {
+          "period": 11,
+          "ic": 0.0677
+        },
+        "shift0_corr_no_x": {
+          "de": 0.7435,
+          "fr": 0.7821,
+          "en": 0.8152,
+          "it": 0.7789,
+          "ru_lat": 0.7475,
+          "tr": 0.7523
+        },
+        "best_caesar_lang": "en",
+        "best_caesar_shift": 0,
+        "best_caesar_r_nox": 0.8152,
+        "top_letters": [
+          [
+            "A",
+            22,
+            11.1
+          ],
+          [
+            "R",
+            20,
+            10.1
+          ],
+          [
+            "S",
+            17,
+            8.6
+          ],
+          [
+            "N",
+            17,
+            8.6
+          ],
+          [
+            "E",
+            17,
+            8.6
+          ],
+          [
+            "T",
+            16,
+            8.1
+          ]
+        ],
+        "missing_letters": "MQ",
+        "repeated_tokens": {
+          "KARSTACHESPTNOL": 2
+        },
+        "diagnosis": "PURE_TRANSPOSITION_LIKELY (EN r0=0.815)",
+        "sample_ciphertext": "sik raztripätdna puchkinx se s?lona starxeches rcy?gx fekt karstachesp?tnol raztripät pät gedrinx ratnyw rodnojoerse nachays axxedüd karstachesp?tnol sabarz ve ",
+        "note_excerpt": "The first signal of the Anlage, from a Swedish station (tönend) at 10.40 a.m. on 22 March, is in clear Swedish: torpedeldave korpraler af ax klass iris af ax klass iris tanat fall göres detta fdj sthlm. ↩ A hand-drawn sign follows 'raztripä"
+      }
+    },
+    {
+      "route": "messages/unidentified/x-east-africa-1914-1915-ten-letter-groups",
+      "reason": "13/13 open, pronounceable 10-letter commercial codebook (halizoraca etc.).",
+      "sampled_stats": {
+        "letter_count": 76,
+        "alphabet_size": 19,
+        "ic": 0.0625,
+        "ic_no_x": 0.0625,
+        "x_pct": 0.0,
+        "vowel_pct": 44.74,
+        "best_periodic_ic": {
+          "period": 14,
+          "ic": 0.0976
+        },
+        "shift0_corr_no_x": {
+          "de": 0.6172,
+          "fr": 0.6651,
+          "en": 0.6839,
+          "it": 0.789,
+          "ru_lat": 0.6456,
+          "tr": 0.7516
+        },
+        "top_letters": [
+          [
+            "A",
+            11,
+            14.5
+          ],
+          [
+            "E",
+            8,
+            10.5
+          ],
+          [
+            "I",
+            6,
+            7.9
+          ],
+          [
+            "R",
+            6,
+            7.9
+          ],
+          [
+            "B",
+            6,
+            7.9
+          ],
+          [
+            "O",
+            6,
+            7.9
+          ],
+          [
+            "M",
+            5,
+            6.6
+          ],
+          [
+            "C",
+            4,
+            5.3
+          ]
+        ],
+        "missing_letters": "JPQVWXY",
+        "diagnosis": "POLYALPHABETIC_LIKELY (p=14, pIC=0.0976)"
+      }
+    },
+    {
+      "route": "messages/unidentified/x-new-york-manila-1916-ten-letter-groups",
+      "reason": "2/2 open, commercial 10-letter codebook control (IC=0.0776).",
+      "sampled_stats": {
+        "slug": "nara-rg65-m1085-r285-2501-b2-unidentified",
+        "url": "https://www.ww1ciphers.com/message/nara-rg65-m1085-r285-2501-b2-unidentified",
+        "read_status": "Not deciphered",
+        "cipher_type": "Unidentified – 10-letter",
+        "has_image": false,
+        "letter_count": 50,
+        "alphabet_size": 18,
+        "ic": 0.0776,
+        "ic_no_x": 0.0776,
+        "x_pct": 0.0,
+        "vowel_pct": 48.0,
+        "dominant_group_len": 10,
+        "best_periodic_ic": {
+          "period": 8,
+          "ic": 0.1214
+        },
+        "shift0_corr_no_x": {
+          "de": 0.1376,
+          "fr": 0.3431,
+          "en": 0.3572,
+          "it": 0.5987,
+          "ru_lat": 0.5785,
+          "tr": 0.316
+        },
+        "best_caesar_lang": "it",
+        "best_caesar_shift": 0,
+        "best_caesar_r_nox": 0.5987,
+        "top_letters": [
+          [
+            "O",
+            9,
+            18.0
+          ],
+          [
+            "L",
+            7,
+            14.0
+          ],
+          [
+            "I",
+            7,
+            14.0
+          ],
+          [
+            "J",
+            4,
+            8.0
+          ],
+          [
+            "A",
+            3,
+            6.0
+          ],
+          [
+            "U",
+            3,
+            6.0
+          ]
+        ],
+        "missing_letters": "GKMQSWXZ",
+        "repeated_tokens": {},
+        "diagnosis": "COMMERCIAL_10LETTER_CODEBOOK_LIKELY",
+        "sample_ciphertext": "JYLOHJIOIO OOHNALTELA RIPCIOLUBI OICLIFVURU JOLEDVOLAJ",
+        "note_excerpt": ""
+      }
+    },
+    {
+      "route": "messages/unidentified/x-antwerp-rotterdam-1915",
+      "reason": "1/1 open, German cleartext with code names + numbers.",
+      "sampled_stats": {
+        "slug": "nara-rg242-t1022-r1116-0997-unidentified",
+        "url": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r1116-0997-unidentified",
+        "read_status": "Not deciphered",
+        "cipher_type": "Unidentified",
+        "has_image": false,
+        "letter_count": 118,
+        "alphabet_size": 21,
+        "ic": 0.0546,
+        "ic_no_x": 0.0546,
+        "x_pct": 0.0,
+        "vowel_pct": 34.75,
+        "dominant_group_len": 4,
+        "best_periodic_ic": {
+          "period": 14,
+          "ic": 0.0799
+        },
+        "shift0_corr_no_x": {
+          "de": 0.8274,
+          "fr": 0.7891,
+          "en": 0.8569,
+          "it": 0.8045,
+          "ru_lat": 0.6856,
+          "tr": 0.7298
+        },
+        "best_caesar_lang": "en",
+        "best_caesar_shift": 0,
+        "best_caesar_r_nox": 0.8569,
+        "top_letters": [
+          [
+            "A",
+            12,
+            10.2
+          ],
+          [
+            "E",
+            11,
+            9.3
+          ],
+          [
+            "N",
+            10,
+            8.5
+          ],
+          [
+            "H",
+            8,
+            6.8
+          ],
+          [
+            "R",
+            8,
+            6.8
+          ],
+          [
+            "I",
+            8,
+            6.8
+          ]
+        ],
+        "missing_letters": "FKQXY",
+        "repeated_tokens": {},
+        "diagnosis": "POLYALPHABETIC_LIKELY (p=14, pIC=0.0799)",
+        "sample_ciphertext": "volharding 1847 roger 1777 halbacht morgens rosalie 18 1851 joseph 1704 augustina 1779 drei und zwanzigsten juli halbdrei nachmittags antwerpen abgeschleppt = h",
+        "note_excerpt": "The Stellv. Generalstab, Abt. IIIb, sent the copy to the Nachrichtenabteilung des Admiralstabes on 25 July 1915 as one telegram “mit der Bitte um Kenntnisnahme”, signed I.V. v. Roeder. A handwritten note of 29 July 1915 on the page states “"
+      }
+    }
+  ]
+}

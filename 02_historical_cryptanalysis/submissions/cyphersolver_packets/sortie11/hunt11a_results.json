@@ -1,0 +1,640 @@
+{
+  "sortie": "11A",
+  "collection_slug": "x-stations-ura-go-ko-sd-and-others-1914-five-letter-groups",
+  "verdict": "MAJOR_MULTI_MESSAGE_BREAK",
+  "keys_applied": {
+    "KEY_DEC18": {
+      "ranks_1based": [
+        5,
+        17,
+        6,
+        13,
+        10,
+        1,
+        12,
+        7,
+        16,
+        4,
+        9,
+        8,
+        2,
+        15,
+        3,
+        11,
+        14,
+        18
+      ],
+      "columns": 18,
+      "nulls_per_part": 3,
+      "source_url": "https://www.ww1ciphers.com/message/shd-1k686-134-19141218-ake-v-ura-2235-double-transposition",
+      "credit": "Published Dec 18-19, 1914 Ubchi key recovered by Mark Allan (ww1ciphers.com, Dec 2026)"
+    },
+    "KEY_DEC21": {
+      "ranks_1based": [
+        1,
+        17,
+        10,
+        6,
+        14,
+        4,
+        12,
+        9,
+        3,
+        7,
+        16,
+        18,
+        5,
+        13,
+        15,
+        11,
+        8,
+        2
+      ],
+      "columns": 18,
+      "nulls_per_part": 3,
+      "source_url": "https://www.ww1ciphers.com/message/shd-1k686-134-19141221-st-v-gh-2237-double-transposition",
+      "credit": "Published Dec 21, 1914 Ubchi key recovered by Mark Allan (ww1ciphers.com, Dec 2026); st-v-gh-2237 footnote explicitly links this key to shd-1k686-134-19141221-go-v-cf-0521-unidentified ('The key is the one of the same day's CF v GO message.')"
+    },
+    "KEY_ABC18": {
+      "ranks_1based": [
+        9,
+        17,
+        12,
+        21,
+        22,
+        1,
+        13,
+        23,
+        6,
+        14,
+        18,
+        19,
+        3,
+        10,
+        24,
+        7,
+        4,
+        15,
+        2,
+        5,
+        20,
+        11,
+        8,
+        16
+      ],
+      "columns": 24,
+      "keyword": "KONSTANTINOPELWIENBERLIN",
+      "source_url": "https://www.ww1ciphers.com/message/shd-1k686-134-19141218-la-v-sd-1830-unidentified",
+      "hits_on_16_undeciphered": 0
+    }
+  },
+  "totals": {
+    "total_undeciphered_in_collection": 16,
+    "broken_messages": 4,
+    "newly_linked_key_dec21_messages": 2,
+    "newly_linked_key_dec21_parts": 6,
+    "newly_linked_key_dec21_ct_chars": 446,
+    "previously_key_linked_not_posted_messages": 1,
+    "previously_key_linked_not_posted_parts": 3,
+    "previously_key_linked_not_posted_ct_chars": 242,
+    "tentative_short_key_dec18_messages": 1,
+    "tentative_short_key_dec18_ct_chars": 50,
+    "broken_parts": 10,
+    "broken_ciphertext_chars": 738,
+    "broken_plaintext_chars": 708,
+    "remaining_unresolved_messages": 12,
+    "all_roundtrips_exact": true
+  },
+  "broken_parts": [
+    {
+      "slug": "shd-1k686-134-19141221-ko-v-ura-2237-unidentified",
+      "part": 1,
+      "date": "21 Dec 1914",
+      "key_name": "KEY_DEC21",
+      "key_ranks_1based": [
+        1,
+        17,
+        10,
+        6,
+        14,
+        4,
+        12,
+        9,
+        3,
+        7,
+        16,
+        18,
+        5,
+        13,
+        15,
+        11,
+        8,
+        2
+      ],
+      "cipher_len": 74,
+      "plaintext_len": 71,
+      "nulls": "HAH",
+      "roundtrip_exact": true,
+      "edit_note": "exact (74/74)",
+      "ciphertext_used": "KSNEACVNHZOAMIXCFWXEOSXZJXMCATXZASRRZCDNNHHKEXCWGAFZEEDXORNZSTNNUIXTXHVATH",
+      "raw_plaintext": "KAVXKVRFSXFEHTXZMEIUNDZWANZCGSTENXNICHTXNACHXRZECZJCAXSONDERNXTOMASZOWX",
+      "lm_score_xsp": -5.4614,
+      "mc_mean": -6.8152,
+      "mc_std": 0.1101,
+      "mc_z": 12.3,
+      "mc_beat": 0,
+      "mc_trials": 10000
+    },
+    {
+      "slug": "shd-1k686-134-19141221-ko-v-ura-2237-unidentified",
+      "part": 2,
+      "date": "21 Dec 1914",
+      "key_name": "KEY_DEC21",
+      "key_ranks_1based": [
+        1,
+        17,
+        10,
+        6,
+        14,
+        4,
+        12,
+        9,
+        3,
+        7,
+        16,
+        18,
+        5,
+        13,
+        15,
+        11,
+        8,
+        2
+      ],
+      "cipher_len": 59,
+      "plaintext_len": 56,
+      "nulls": "HRH",
+      "roundtrip_exact": true,
+      "edit_note": "exact (59/59)",
+      "ciphertext_used": "WMIKUAEWXEICIMAXIHKRXTXRHXERDNIGHXDSERXTOBTRSHTMPCETXIXKEIR",
+      "raw_plaintext": "WBERSCHREITETXDORTXPIUIEAXWIRKTGEMCINSAMXMITXHXKXKXDREIX",
+      "lm_score_xsp": -5.2177,
+      "mc_mean": -6.6731,
+      "mc_std": 0.1586,
+      "mc_z": 9.18,
+      "mc_beat": 0,
+      "mc_trials": 10000
+    },
+    {
+      "slug": "shd-1k686-134-19141221-ko-v-ura-2237-unidentified",
+      "part": 3,
+      "date": "21 Dec 1914",
+      "key_name": "KEY_DEC21",
+      "key_ranks_1based": [
+        1,
+        17,
+        10,
+        6,
+        14,
+        4,
+        12,
+        9,
+        3,
+        7,
+        16,
+        18,
+        5,
+        13,
+        15,
+        11,
+        8,
+        2
+      ],
+      "cipher_len": 87,
+      "plaintext_len": 84,
+      "nulls": "HAH",
+      "roundtrip_exact": true,
+      "edit_note": "1 dup 'F' dropped from 6-letter DFTAFF (88->87)",
+      "ciphertext_used": "TRNERSHUSXUDFTEXAHZEURXHTAGKTXEXNXUSUUUXESEUNNXUTRDFTAFSRWRPSAACRXRUKETHGUMEENRUUEEXNZX",
+      "raw_plaintext": "TUFXSUDUXUFERXZNRENTEASTUNGXUTNKXRSTURDXFUUGEUSXAXSPHUTZXUNSERERRECHTENXARMEERUAWKEX",
+      "lm_score_xsp": -5.7258,
+      "mc_mean": -6.5838,
+      "mc_std": 0.1416,
+      "mc_z": 6.06,
+      "mc_beat": 0,
+      "mc_trials": 10000
+    },
+    {
+      "slug": "shd-1k686-134-19141221-ko-v-ura-2237-unidentified",
+      "part": 4,
+      "date": "21 Dec 1914",
+      "key_name": "KEY_DEC21",
+      "key_ranks_1based": [
+        1,
+        17,
+        10,
+        6,
+        14,
+        4,
+        12,
+        9,
+        3,
+        7,
+        16,
+        18,
+        5,
+        13,
+        15,
+        11,
+        8,
+        2
+      ],
+      "cipher_len": 73,
+      "plaintext_len": 70,
+      "nulls": "HAH",
+      "roundtrip_exact": true,
+      "edit_note": "exact (73/73)",
+      "ciphertext_used": "BUNXHEVUADEKAHHTNBTSKDXNPIRUXALTHXSIRMEDXXNRKNUICANNGEXHXXTXHTEKEIDLFMAUE",
+      "raw_plaintext": "BALDXMITXHXKXKXDREIXVERBINDUNGAUFNEHMENXTAKTISCHESXHANDELXUXUNTERKUNPT",
+      "lm_score_xsp": -4.7812,
+      "mc_mean": -6.672,
+      "mc_std": 0.143,
+      "mc_z": 13.22,
+      "mc_beat": 0,
+      "mc_trials": 10000
+    },
+    {
+      "slug": "shd-1k686-134-19141221-ko-v-ura-2237-unidentified",
+      "part": 5,
+      "date": "21 Dec 1914",
+      "key_name": "KEY_DEC21",
+      "key_ranks_1based": [
+        1,
+        17,
+        10,
+        6,
+        14,
+        4,
+        12,
+        9,
+        3,
+        7,
+        16,
+        18,
+        5,
+        13,
+        15,
+        11,
+        8,
+        2
+      ],
+      "cipher_len": 99,
+      "plaintext_len": 96,
+      "nulls": "HAH",
+      "roundtrip_exact": true,
+      "edit_note": "exact (99/99)",
+      "ciphertext_used": "FPUPHEMOTRTOGSLUHSWDRZMZNOXAFXVXSEOMXBWEOCOFODXSSANUAUTXREEMXRUBASHPGXERRERXRXUZXEXETTXSAAGDXTHOEIG",
+      "raw_plaintext": "FROMMERXHEUTEXSPARAXXTOMASZOWXWIRDVONXXORPSXPOSEUXZUROFFENHALTUUGXDESXDORTCGXUBERGAMGESXBESETZTX",
+      "lm_score_xsp": -5.3559,
+      "mc_mean": -6.7226,
+      "mc_std": 0.1098,
+      "mc_z": 12.45,
+      "mc_beat": 0,
+      "mc_trials": 10000
+    },
+    {
+      "slug": "shd-1k686-134-19141221-go-v-ura-0522-unidentified",
+      "part": 1,
+      "date": "21 Dec 1914",
+      "key_name": "KEY_DEC21",
+      "key_ranks_1based": [
+        1,
+        17,
+        10,
+        6,
+        14,
+        4,
+        12,
+        9,
+        3,
+        7,
+        16,
+        18,
+        5,
+        13,
+        15,
+        11,
+        8,
+        2
+      ],
+      "cipher_len": 54,
+      "plaintext_len": 51,
+      "nulls": "HAH",
+      "roundtrip_exact": true,
+      "edit_note": "exact (54/54)",
+      "ciphertext_used": "FNUEXHNICIXXIDZFGXXNUXFAONGGNXVGHAWRNXREVFFXIXIDXEXIXE",
+      "raw_plaintext": "FUNFUNDVIERZIGXINFXDIVXXXXANGRIFFXGEGENXXXXWOECINXX",
+      "lm_score_xsp": -5.7244,
+      "mc_mean": -6.7197,
+      "mc_std": 0.1576,
+      "mc_z": 6.32,
+      "mc_beat": 0,
+      "mc_trials": 10000
+    },
+    {
+      "slug": "shd-1k686-134-19141221-go-v-cf-0521-unidentified",
+      "part": 1,
+      "date": "21 Dec 1914",
+      "key_name": "KEY_DEC21",
+      "key_ranks_1based": [
+        1,
+        17,
+        10,
+        6,
+        14,
+        4,
+        12,
+        9,
+        3,
+        7,
+        16,
+        18,
+        5,
+        13,
+        15,
+        11,
+        8,
+        2
+      ],
+      "cipher_len": 91,
+      "plaintext_len": 88,
+      "nulls": "ULR",
+      "roundtrip_exact": true,
+      "edit_note": "exact (91/91)",
+      "ciphertext_used": "SRTAWRIZZOLGIXONIKXUAMTENINOEZZAIZEXSXXLUEDEKTANWEEHIWNTWBEEIBXDTWOZESINNFTSLXLXRXGXTZNNNYG",
+      "raw_plaintext": "SIEBENZWANZGGSTEXIXTXDXHAELTEINUNDZWANZIYSTENXZWOELFTENXLINIEXMNISZKOWXGORNXTRZEBIATKOWX",
+      "lm_score_xsp": -5.7022,
+      "mc_mean": -6.6967,
+      "mc_std": 0.1219,
+      "mc_z": 8.16,
+      "mc_beat": 0,
+      "mc_trials": 10000
+    },
+    {
+      "slug": "shd-1k686-134-19141221-go-v-cf-0521-unidentified",
+      "part": 2,
+      "date": "21 Dec 1914",
+      "key_name": "KEY_DEC21",
+      "key_ranks_1based": [
+        1,
+        17,
+        10,
+        6,
+        14,
+        4,
+        12,
+        9,
+        3,
+        7,
+        16,
+        18,
+        5,
+        13,
+        15,
+        11,
+        8,
+        2
+      ],
+      "cipher_len": 72,
+      "plaintext_len": 69,
+      "nulls": "ULR",
+      "roundtrip_exact": true,
+      "edit_note": "skipped stray 1-letter 'I' at idx 91 (72/72)",
+      "ciphertext_used": "NXHEEEKREITKNDXSAKDEALNXNLCCNUGLXXSESUTXEEUUWINXSKTIIIF..SLTXAGNNNZEEZBD",
+      "raw_plaintext": "NEUNTEXKXDXDECKTLINKEULANKEI.ENGENANSCHLUSSSNXSIEBEFZWANZIG.TEXIXTXDX",
+      "lm_score_xsp": -5.357,
+      "mc_mean": -6.6017,
+      "mc_std": 0.1548,
+      "mc_z": 8.04,
+      "mc_beat": 0,
+      "mc_trials": 10000
+    },
+    {
+      "slug": "shd-1k686-134-19141221-go-v-cf-0521-unidentified",
+      "part": 3,
+      "date": "21 Dec 1914",
+      "key_name": "KEY_DEC21",
+      "key_ranks_1based": [
+        1,
+        17,
+        10,
+        6,
+        14,
+        4,
+        12,
+        9,
+        3,
+        7,
+        16,
+        18,
+        5,
+        13,
+        15,
+        11,
+        8,
+        2
+      ],
+      "cipher_len": 79,
+      "plaintext_len": 76,
+      "nulls": "ALR",
+      "roundtrip_exact": true,
+      "edit_note": "1 dup 'V' dropped from 6-letter RBXVVV + 4 additional trailing '.' appended to raw E.... (8 trailing dots total, reaching declared chi 79)",
+      "ciphertext_used": "DINRHITKZLDENEERGLXGSEXTBRBXVVXMKCFKXIAUEI.SMHNETOAHRERARINBMAYXEXODPXE........",
+      "raw_plaintext": "DRIT.E.KXDXHINGIGEEXBN.YSTOVX.ICHERTUEBERMAN.D.S.KAVXKXFROMME.X.EBERNPHLIZAX",
+      "lm_score_xsp": -5.6875,
+      "mc_mean": -6.7028,
+      "mc_std": 0.1361,
+      "mc_z": 7.46,
+      "mc_beat": 0,
+      "mc_trials": 10000
+    },
+    {
+      "slug": "shd-1k686-134-19141219-go-v-ko-0305-unidentified",
+      "part": 1,
+      "date": "19 Dec 1914",
+      "key_name": "KEY_DEC18",
+      "key_ranks_1based": [
+        5,
+        17,
+        6,
+        13,
+        10,
+        1,
+        12,
+        7,
+        16,
+        4,
+        9,
+        8,
+        2,
+        15,
+        3,
+        11,
+        14,
+        18
+      ],
+      "cipher_len": 50,
+      "plaintext_len": 47,
+      "nulls": "MTG",
+      "roundtrip_exact": true,
+      "edit_note": "4 '.' inserted at manuscript vertical stroke RXXXX|AGBXE (46->50)",
+      "ciphertext_used": "XNIZATKKOWRXMLKIXDWXXKMHUIXEXWARXXXX....AGBXEKEXXI",
+      "raw_plaintext": "HX.KXXK..DXEXXXWIRXXKAWKAXXBEIXXRULIZEW.XKAMION",
+      "lm_score_xsp": -6.439,
+      "mc_mean": -6.7996,
+      "mc_std": 0.1399,
+      "mc_z": 2.58,
+      "mc_beat": 153,
+      "mc_trials": 10000
+    }
+  ],
+  "remaining_12_unresolved": [
+    {
+      "slug": "shd-1k686-134-191412-sd-v-gh-1530-unidentified",
+      "declared_chi": [],
+      "len_with_dots": 53,
+      "likely_cause": "Dec 18-19/21 low-X or heavy-corruption/missing-chars message (no match under KEY_DEC18/21/ABC18 within tested ±1..4 edits)"
+    },
+    {
+      "slug": "shd-1k686-134-19141217-sd-v-ur-1715-unidentified",
+      "declared_chi": [
+        113
+      ],
+      "len_with_dots": 109,
+      "likely_cause": "Dec 17 key (unsolved; predates KEY_DEC18)"
+    },
+    {
+      "slug": "shd-1k686-134-19141218-go-v-ura-2109-unidentified",
+      "declared_chi": [
+        80,
+        93
+      ],
+      "len_with_dots": 175,
+      "likely_cause": "Dec 18-19/21 low-X or heavy-corruption/missing-chars message (no match under KEY_DEC18/21/ABC18 within tested ±1..4 edits)"
+    },
+    {
+      "slug": "shd-1k686-134-19141218-s-v-bf-1050-unidentified",
+      "declared_chi": [
+        128
+      ],
+      "len_with_dots": 132,
+      "likely_cause": "Dec 18-19/21 low-X or heavy-corruption/missing-chars message (no match under KEY_DEC18/21/ABC18 within tested ±1..4 edits)"
+    },
+    {
+      "slug": "shd-1k686-134-19141219-chi85-unidentified",
+      "declared_chi": [
+        85
+      ],
+      "len_with_dots": 75,
+      "likely_cause": "Dec 18-19/21 low-X or heavy-corruption/missing-chars message (no match under KEY_DEC18/21/ABC18 within tested ±1..4 edits)"
+    },
+    {
+      "slug": "shd-1k686-134-19141219-fa-v-hr-zif49-unidentified",
+      "declared_chi": [
+        49
+      ],
+      "len_with_dots": 50,
+      "likely_cause": "Dec 18-19/21 low-X or heavy-corruption/missing-chars message (no match under KEY_DEC18/21/ABC18 within tested ±1..4 edits)"
+    },
+    {
+      "slug": "shd-1k686-134-19141220-ag-v-amu-2246-unidentified",
+      "declared_chi": [
+        114
+      ],
+      "len_with_dots": 65,
+      "likely_cause": "Dec 20 key (unsolved; between KEY_DEC18 and KEY_DEC21)"
+    },
+    {
+      "slug": "shd-1k686-134-19141220-go-v-ur-1740-unidentified",
+      "declared_chi": [
+        53
+      ],
+      "len_with_dots": 53,
+      "likely_cause": "Dec 20 key (unsolved; between KEY_DEC18 and KEY_DEC21)"
+    },
+    {
+      "slug": "shd-1k686-134-19141220-go-v-ur-2235-unidentified",
+      "declared_chi": [
+        78
+      ],
+      "len_with_dots": 79,
+      "likely_cause": "Dec 20 key (unsolved; between KEY_DEC18 and KEY_DEC21)"
+    },
+    {
+      "slug": "shd-1k686-134-19141220-sd-v-ura-2246-unidentified",
+      "declared_chi": [
+        112,
+        45
+      ],
+      "len_with_dots": 97,
+      "likely_cause": "Dec 20 key (unsolved; between KEY_DEC18 and KEY_DEC21)"
+    },
+    {
+      "slug": "shd-1k686-134-19141221-go-v-ura-0035-unidentified",
+      "declared_chi": [
+        44
+      ],
+      "len_with_dots": 44,
+      "likely_cause": "Dec 20 key (unsolved; between KEY_DEC18 and KEY_DEC21)"
+    },
+    {
+      "slug": "shd-1k686-134-19141226-di-v-sd-1720-unidentified",
+      "declared_chi": [],
+      "len_with_dots": 40,
+      "likely_cause": "Dec 26 key / distinct Caesar-shifted stub (ZIF douteux, O=25%)"
+    }
+  ],
+  "cpp_solver_benchmark": {
+    "toolchain": "WSL g++ -O3 -march=native -pthread (24 threads)",
+    "throughput_evals_per_sec": "~5.9 million (6-msg 18-col Ubchi)",
+    "blind_dec21_calibration": "240x20000 in 0.81s: best=-6.2803 (random=-6.483; 18!=6.4e15 exceeds naive SA)",
+    "dec20_cluster_sweep_w14_20": "192x20000 each (~0.25s/width): best=-5.6828 at w=17 (random noise on 53+45+44 chars)"
+  },
+  "manifest": {
+    "ubchi18_solver.cpp": {
+      "bytes": 8010,
+      "sha256": "a56623fe1dcfbc95e94a9ce48b5d805d32174a2669b98f8fd5ab88f9a49c1609"
+    },
+    "de_xsp_quad.bin": {
+      "bytes": 1827904,
+      "sha256": "a485edc77cf8afc5dde25eaf81506c02a4342350de705a4aafd4c55194545564"
+    },
+    "ww1_ref/dt_code.html": {
+      "bytes": 36467,
+      "sha256": "1c3e403f9fb3f4a697e5e5a2c5cbf80974ec307a60751dcf2c2645cbc06c738a"
+    },
+    "ww1_ref/shd-1k686-134-19141218-ake-v-ura-2235-double-transposition.html": {
+      "bytes": 15732,
+      "sha256": "6ea27583aa4b2d8224e24d5e31aeac5b18d8a1db316d7227e55d4b31e436f3d6"
+    },
+    "ww1_ref/shd-1k686-134-19141218-ko-v-ura-1625-double-transposition.html": {
+      "bytes": 16160,
+      "sha256": "38e998fdb09048b8dd0c962797e1aea3f2b6510b776b6d929890af3665a30dc8"
+    },
+    "ww1_ref/shd-1k686-134-19141218-ura-v-cf-2015-double-transposition.html": {
+      "bytes": 13089,
+      "sha256": "078ec86cc4bf270ab98d038f463ba4358b2350db77cc10936922040407ac7ac5"
+    },
+    "ww1_ref/shd-1k686-134-19141219-zs-v-go-0200-double-transposition.html": {
+      "bytes": 16103,
+      "sha256": "0a3103a1c9ed6f91f30b32edc0184970f8446fcbd0c955ccdab671c10129e1e7"
+    },
+    "ww1_ref/shd-1k686-134-19141221-st-v-gh-2237-double-transposition.html": {
+      "bytes": 12913,
+      "sha256": "e910075f91959455d2a334459a33536d6b9d7cb1a4f0da4a68b0c82d8e4a9fa6"
+    },
+    "ww1_ref/shd-1k686-134-19141218-la-v-sd-1830-unidentified.html": {
+      "bytes": 11430,
+      "sha256": "62f5a6e1197cbda76a7e0b3ed6f089e136a23734a397115c471b8a0d486e2184"
+    }
+  }
+}
