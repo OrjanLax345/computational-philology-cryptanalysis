@@ -1,0 +1,306 @@
+{
+  "sortie": "12",
+  "subtask": "Hunt 12B",
+  "generated_utc": "2026-12-19T19:39:08Z",
+  "desk": "desk3-archival",
+  "overall_verdict": "TRAFFIC_CARD_ONLY",
+  "targets": {
+    "london_wireless_1916": {
+      "collection_url": "https://www.ww1ciphers.com/messages/non-german-unidentified/x-london-wireless-messages-taken-at-new-york-january-1916",
+      "verdict": "TRAFFIC_CARD_ONLY",
+      "diagnosis": "UNRECOVERED_VARIABLE_LENGTH_CODEBOOK",
+      "stats": {
+        "total_alpha": 418,
+        "ic": 0.0977,
+        "unique_letters": 19,
+        "absent_letters": [
+          "K",
+          "M",
+          "V",
+          "W",
+          "X",
+          "Y",
+          "Z"
+        ],
+        "rare_possible_typos": {
+          "Q": 1,
+          "J": 1
+        },
+        "p_zero_M_in_418_de_en": 2.5e-05,
+        "de_r0": 0.9107,
+        "de_qg_shift0": -5.293,
+        "de_qg_shift13": -7.006,
+        "length_ratio_swing_factor": 7.8,
+        "repeated_tokens": {
+          "pted": 2
+        }
+      },
+      "messages": {
+        "nara-rg242-t1022-r721-0985-1-unidentified": {
+          "date": "1916-01-11",
+          "header": "e---5285---9 wds",
+          "ct_alpha": 82,
+          "en_alpha": 21,
+          "ratio_alpha": 3.9,
+          "ct_words": 9,
+          "en_words": 5,
+          "ratio_words": 1.8,
+          "raw_ct": "[…]rebrangelef starning alda surnecoper hegesens pted largenden […]qelunisenegat ortahalgrespion.",
+          "en_text": "nothing to report stop ct."
+        },
+        "nara-rg242-t1022-r721-0985-2-unidentified": {
+          "date": "1916-01-12",
+          "header": "p---5362---24 wds (+ e---5362---2 wds)",
+          "ct_alpha_main": 142,
+          "en_alpha_main": 282,
+          "ratio_alpha_main": 0.5,
+          "ct_alpha_tail": 22,
+          "en_alpha_tail": 22,
+          "ratio_alpha_tail": 1.0,
+          "digits_in_ct": [
+            "5782",
+            "6475",
+            "6450"
+          ],
+          "raw_ct": "[…]erendregol parnegres eestens legrebentebal degresherlin oneolune […]atrieloe suprens epsardin nulteris ped brenegard nestern fus doe brt […]eterer lo 5782 no 6475 6450 haragens deborn. […]ernstern dolterseinoorn"
+        },
+        "nara-rg242-t1022-r721-0986-unidentified": {
+          "date": "1916-01-14",
+          "header": "p---5562---25 wds",
+          "ct_alpha": 172,
+          "en_alpha": 213,
+          "ratio_alpha": 0.81,
+          "ct_words": 22,
+          "en_words": 33,
+          "ratio_words": 0.67,
+          "digits_in_ct": [
+            "431",
+            "39",
+            "889",
+            "5287"
+          ],
+          "raw_ct": "[…]sberneocl derintrelof hepansterinforet 431 legornilen 39 sestirtal […]eorinder luturfur centenje caterer sultreforens hisperlung dardrins […]rep see geredans pted norentubur tne herlingter ste 889 ore […]5287 barnerons."
+        }
+      }
+    },
+    "adfgx_1918_03_13": {
+      "collection_url": "https://www.ww1ciphers.com/messages/adfgx/x-western-front/key-1918-03-13",
+      "verdict": "TRAFFIC_CARD_ONLY",
+      "structural_signal": "STRONG_ODD_WIDTH_SIGNATURE_UNBROKEN",
+      "messages": {
+        "childs-19180313-c7-ui-1220-adfgx": {
+          "n": 184,
+          "ic": 0.2027,
+          "adj_same": 39,
+          "adj_exp": 37.09,
+          "adj_z": 0.35,
+          "counts": {
+            "A": 25,
+            "D": 35,
+            "F": 37,
+            "G": 42,
+            "X": 45
+          }
+        },
+        "childs-19180313-hm-pi-2005-adfgx": {
+          "n": 66,
+          "ic": 0.2112,
+          "adj_same": 8,
+          "adj_exp": 13.73,
+          "adj_z": -1.74,
+          "counts": {
+            "A": 18,
+            "D": 8,
+            "F": 8,
+            "G": 18,
+            "X": 14
+          }
+        },
+        "childs-19180313-ir-do-1949-adfgx": {
+          "n": 50,
+          "ic": 0.2261,
+          "adj_same": 3,
+          "adj_exp": 11.08,
+          "adj_z": -2.76,
+          "counts": {
+            "A": 15,
+            "D": 7,
+            "F": 7,
+            "G": 16,
+            "X": 5
+          }
+        },
+        "childs-19180313-kr-zs-0922-adfgx": {
+          "n": 82,
+          "ic": 0.1969,
+          "adj_same": 9,
+          "adj_exp": 15.95,
+          "adj_z": -1.94,
+          "counts": {
+            "A": 20,
+            "D": 14,
+            "F": 17,
+            "G": 19,
+            "X": 12
+          }
+        },
+        "ALL4": {
+          "n": 382,
+          "ic": 0.2017,
+          "adj_same": 59,
+          "adj_exp": 76.86,
+          "adj_z": -2.28,
+          "counts": {
+            "A": 78,
+            "D": 64,
+            "F": 69,
+            "G": 95,
+            "X": 76
+          }
+        }
+      },
+      "short3_adj_same": {
+        "hits": 20,
+        "pairs": 195,
+        "expected": 40.76,
+        "z": -3.66
+      },
+      "homogeneity_chi2_df12": {
+        "chi2": 19.9,
+        "z": 1.61
+      },
+      "sim_600_adj_same_le_m24": {
+        "w17_odd_pct": 1.7,
+        "w19_odd_pct": 1.5,
+        "w21_odd_pct": 1.2,
+        "w18_even_pct": 0.2,
+        "w20_even_pct": 0.0
+      },
+      "sibling_roundtrip_apr1": {
+        "exact_with_1char_html_fix": true,
+        "html_slip": "ct[5] printed 'D', true ciphertext 'F' (ACETZEHN -> ACHTZEHN)",
+        "pt": "FUENFXBOMBENWERFHAMRUECKFLUGABFANGENRICHTUNGXNOYONXKOFLXACHTZEHN",
+        "true_25sym_ic": 0.0531,
+        "ic_z_vs_rand": 3.66
+      },
+      "published_5_keys_tested": {
+        "MAR29_19": {
+          "rank_ic": 0.0412,
+          "inv_ic": 0.0393
+        },
+        "APR01_20": {
+          "rank_ic": 0.0417,
+          "inv_ic": 0.0417
+        },
+        "APR05_19": {
+          "rank_ic": 0.0393,
+          "inv_ic": 0.0406
+        },
+        "MAY28_19": {
+          "rank_ic": 0.0389,
+          "inv_ic": 0.0403
+        },
+        "MAY30_17": {
+          "rank_ic": 0.0382,
+          "inv_ic": 0.0396
+        }
+      },
+      "calibration_2stage_ic_qg": {
+        "true_ic_191pairs": 0.065,
+        "true_pt_qg": -4.8306,
+        "exact_ic_recovery_even_max_k": 16,
+        "exact_plaintext_recovery_max_k": 14,
+        "overfit_onset_k": 17
+      },
+      "deep_4800x60k_real_vs_3seed_null": {
+        "k17": {
+          "real": 0.0649,
+          "null_vals": [
+            0.0609,
+            0.0645,
+            0.067
+          ],
+          "null_mean": 0.0641,
+          "z": 0.31,
+          "best_qg": -5.9224
+        },
+        "k19": {
+          "real": 0.0739,
+          "null_vals": [
+            0.0678,
+            0.0684,
+            0.0699
+          ],
+          "null_mean": 0.0687,
+          "z": 5.89,
+          "best_qg": -5.8057
+        },
+        "k21": {
+          "real": 0.0775,
+          "null_vals": [
+            0.0746,
+            0.0744,
+            0.0754
+          ],
+          "null_mean": 0.0748,
+          "z": 5.4,
+          "best_qg": -5.8714
+        },
+        "k23": {
+          "real": 0.0822,
+          "null_vals": [
+            0.0735,
+            0.0743,
+            0.0767
+          ],
+          "null_mean": 0.0748,
+          "z": 5.42,
+          "best_qg": -5.7187
+        }
+      },
+      "joint_qg_solver_note": "Alternating joint QG hill-climbing (adfgx_qg.cpp) failed calibration even at k=10 (-6.0371) due to coupled Polybius+key landscape; 2-stage IC->QG remains strictly stronger."
+    }
+  },
+  "gate1_html_badges": {
+    "pages/london/nara-rg242-t1022-r721-0985-1-unidentified.html": {
+      "not_deciphered_badge": true,
+      "modern_decryption": false
+    },
+    "pages/london/nara-rg242-t1022-r721-0985-2-unidentified.html": {
+      "not_deciphered_badge": true,
+      "modern_decryption": false
+    },
+    "pages/london/nara-rg242-t1022-r721-0986-unidentified.html": {
+      "not_deciphered_badge": true,
+      "modern_decryption": false
+    },
+    "pages/adfgx/childs-19180313-c7-ui-1220-adfgx.html": {
+      "not_deciphered_badge": true,
+      "modern_decryption": false
+    },
+    "pages/adfgx/childs-19180313-hm-pi-2005-adfgx.html": {
+      "not_deciphered_badge": true,
+      "modern_decryption": false
+    },
+    "pages/adfgx/childs-19180313-ir-do-1949-adfgx.html": {
+      "not_deciphered_badge": true,
+      "modern_decryption": false
+    },
+    "pages/adfgx/childs-19180313-kr-zs-0922-adfgx.html": {
+      "not_deciphered_badge": true,
+      "modern_decryption": false
+    }
+  },
+  "sha256_manifest": {
+    "adfgx_solver.cpp": "5e73add8c22a4d29903ba7b98497326ca09e440ee4bdb4c4b6832b4aec77169a",
+    "adfgx_qg.cpp": "1e0db174d7074708700e66d21a1f74def2d4ebdb0c646d4702ddea1bc370178d",
+    "run_adfgx1.sh": "261bda2d435a15e6ae7f7a670defb475b1cca91617f0179ea5f68f46910a33ad",
+    "run_adfgx_null.sh": "48685ed7ab589ef1f71876b3a2b001f890fb50cc923bfe76c4b5d400e2e8014b",
+    "run_adfgx_deep.sh": "fd545de3591cd10b665e0f8deb274a764525db290675e6fbae489944a8fc6fba",
+    "run_adfgx_qg.sh": "407c4b468566040a133e45a53cb9d0e89dffb584c798bfb8b6a663c44d3ab339",
+    "adfgx1_out.txt": "15f628c5a247a7c852344c00b3594229fde3b30a03eb9d5985d43596332f4a39",
+    "adfgx_null_out.txt": "0405afe03d6c4f2353d7425b6cc17d1474755d86319d160778b733f6725b22d0",
+    "adfgx_deep_out.txt": "37eb4ec78e9863d8c28fc1f9e9a4c648e9b7917b48aab137183b8c863d071e7c",
+    "adfgx_qg_out.txt": "552843c50bc1ddd679f13acee8782443bf5c5b6ab5f897f7052dc3bb8b16c10c"
+  }
+}

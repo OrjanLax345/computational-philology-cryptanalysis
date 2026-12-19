@@ -1,0 +1,572 @@
+{
+  "sortie": "12A",
+  "targets": {
+    "double_transposition_wf_1914_1915": {
+      "url_series": "double-transposition/x-western-front-1914-1915",
+      "total_records": 33,
+      "solved_records": 23,
+      "open_not_deciphered": 10,
+      "verdict": "TRAFFIC_CARD_ONLY",
+      "breaks": 0,
+      "open_messages": [
+        {
+          "slug": "shd-1k686-134-19150109-nz-v-cf-1855-double-transposition",
+          "date": "9 January 1915",
+          "not_deciphered_badge": true,
+          "len_with_q": 39,
+          "alpha_len": 34,
+          "qmarks": 5,
+          "x_count": 5,
+          "ic": 0.0588,
+          "ct": "HGVSLTTEUDFARAKXEIXEERG????OWR?XRIRIXXD",
+          "note_links": []
+        },
+        {
+          "slug": "shd-1k686-134-19150113-ko-v-ura-1800-double-transposition",
+          "date": "13 January 1915",
+          "not_deciphered_badge": true,
+          "len_with_q": 40,
+          "alpha_len": 40,
+          "qmarks": 0,
+          "x_count": 3,
+          "ic": 0.0705,
+          "ct": "CHIXEBWHISENLNTNCZMZETNTTEAEINXTZMEUHSXT",
+          "note_links": []
+        },
+        {
+          "slug": "shd-1k686-134-19150114-gh-v-sa-1900-double-transposition",
+          "date": "14 January 1915",
+          "not_deciphered_badge": true,
+          "len_with_q": 131,
+          "alpha_len": 130,
+          "qmarks": 1,
+          "x_count": 17,
+          "ic": 0.0562,
+          "ct": "MTAZSLUIOLUXINBKXCXNNRLTUVEXXANTTOKKSRMBUFOBZZADXOEXEEOHIALGWAESZXEXWIIRPUXCXPEZSGDEER?NIEINOARGNNEXIEUXTKLAXVZORXRAOCMNXSTXSTRSODT",
+          "note_links": []
+        },
+        {
+          "slug": "shd-1k686-134-19150114-sa-v-gh-1930-double-transposition",
+          "date": "14 January 1915",
+          "not_deciphered_badge": true,
+          "len_with_q": 40,
+          "alpha_len": 39,
+          "qmarks": 1,
+          "x_count": 6,
+          "ic": 0.0621,
+          "ct": "WSBIELIMXLDAOHXAEXN?NXCHIAELAMAORLXMWXRS",
+          "note_links": []
+        },
+        {
+          "slug": "shd-1k686-134-19150114-ta-v-yd-1910-double-transposition",
+          "date": "14 January 1915",
+          "not_deciphered_badge": true,
+          "len_with_q": 33,
+          "alpha_len": 32,
+          "qmarks": 1,
+          "x_count": 1,
+          "ic": 0.0948,
+          "ct": "VETNSEIEIWETESVIGEE?SBLXGGYEYLVNV",
+          "note_links": []
+        },
+        {
+          "slug": "shd-1k686-134-19150303-1740-double-transposition",
+          "date": "3 March 1915",
+          "not_deciphered_badge": true,
+          "len_with_q": 92,
+          "alpha_len": 83,
+          "qmarks": 9,
+          "x_count": 5,
+          "ic": 0.0711,
+          "ct": "OZMERWTXVYGZRATILSSSEEDNNHGAXREINSXTTASITEDUMTDSDEMONYESUETAXEEHODUK????????ASNNSEEEXSTTTBT?",
+          "note_links": []
+        },
+        {
+          "slug": "shd-1k686-134-19150304-ws-v-bf-1605-double-transposition",
+          "date": "4 March 1915",
+          "not_deciphered_badge": true,
+          "len_with_q": 87,
+          "alpha_len": 87,
+          "qmarks": 0,
+          "x_count": 5,
+          "ic": 0.0607,
+          "ct": "OAUBENMKTNRAEMEELXHKUSNOGHWTHXEIXETITGSTSNTTSAXAORLBFKTRROLMEBBNNITOCTHSNHRWOXASTNRTNAM",
+          "note_links": []
+        },
+        {
+          "slug": "shd-1k686-134-19150306-hr-v-hu-1530-double-transposition",
+          "date": "6 March 1915",
+          "not_deciphered_badge": true,
+          "len_with_q": 40,
+          "alpha_len": 40,
+          "qmarks": 0,
+          "x_count": 0,
+          "ic": 0.0667,
+          "ct": "NFDAMDENAULEDUSWOHLAERAFSRGARGERDIDIFELD",
+          "note_links": []
+        },
+        {
+          "slug": "shd-1k686-134-19150320-sa-v-sd-0230-double-transposition",
+          "date": "20 March 1915",
+          "not_deciphered_badge": true,
+          "len_with_q": 72,
+          "alpha_len": 70,
+          "qmarks": 2,
+          "x_count": 7,
+          "ic": 0.0716,
+          "ct": "XHFENNTEENTERTDHNRFG??EOUTUXNXXGNXAEEEENMXSTRIUINHSXGALEEABGDACVMRELRIKE",
+          "note_links": []
+        },
+        {
+          "slug": "shd-1k686-134-19150603-wv-ws-v-bf-1045-double-transposition",
+          "date": "3 June 1915",
+          "not_deciphered_badge": true,
+          "len_with_q": 106,
+          "alpha_len": 106,
+          "qmarks": 0,
+          "x_count": 4,
+          "ic": 0.0762,
+          "ct": "XVRHEGBREIOHEEEENNENKWITBHGFILUEPMUSDEACNEERMUXEUTREOLLDHUESEEUHAWETINXCEBGSRATMERBUHNZAEENDRRNSXNNRORSEHT",
+          "note_links": []
+        }
+      ]
+    },
+    "abc_1915_wf": {
+      "url_series": "abc/x-western-front-1914-1915/year-1915",
+      "fetched_march_records": 6,
+      "open_not_deciphered": 2,
+      "verdict": "TRAFFIC_CARD_ONLY",
+      "breaks": 0,
+      "open_messages": [
+        {
+          "slug": "shd-1k686-134-19150304-hu-v-hr-1040-abc",
+          "date": "4 March 1915",
+          "not_deciphered_badge": true,
+          "len": 38,
+          "has_j": false,
+          "x_count": 2,
+          "ic": 0.0555,
+          "ct": "RLABXFOELEKZPAUFUAMRLMAFFUMXAZMWUCEKWN",
+          "note_links": []
+        },
+        {
+          "slug": "shd-1k686-134-19150304-hu-v-hr-1045-abc",
+          "date": "4 March 1915",
+          "not_deciphered_badge": true,
+          "len": 43,
+          "has_j": false,
+          "x_count": 3,
+          "ic": 0.0509,
+          "ct": "AXNNBGLOLNXXLNUEGYHNIRKANVZYZDQENEWOILLRPPU",
+          "note_links": []
+        }
+      ],
+      "note_1045_post_mar04_abc_p3_ic": {
+        "mean_ic_p3": 0.0784,
+        "stream_ics": [
+          0.1143,
+          0.033,
+          0.0879
+        ],
+        "mc_trials": 10000,
+        "mc_seed": 42,
+        "mc_beat_count": 177,
+        "mc_p_value": 0.0177,
+        "best_512_shift_triple_nosp_qg": -6.128,
+        "best_shifted_k_k1_k2_nosp_qg": -6.446,
+        "conclusion": "Non-break: small-sample IC fluctuation; zero coherent German under any shift triple or (k,k+1,k+2)."
+      }
+    }
+  },
+  "published_keys_tested": {
+    "AUG14_MAG(18)": {
+      "ranks": [
+        14,
+        1,
+        11,
+        5,
+        7,
+        3,
+        18,
+        16,
+        12,
+        2,
+        15,
+        6,
+        8,
+        17,
+        9,
+        13,
+        4,
+        10
+      ],
+      "nulls": 4
+    },
+    "OCT01_ZUM(20)": {
+      "ranks": [
+        20,
+        17,
+        8,
+        13,
+        15,
+        18,
+        10,
+        9,
+        5,
+        2,
+        19,
+        3,
+        6,
+        11,
+        12,
+        4,
+        1,
+        7,
+        16,
+        14
+      ],
+      "nulls": 4
+    },
+    "DEC18(18)": {
+      "ranks": [
+        5,
+        17,
+        6,
+        13,
+        10,
+        1,
+        12,
+        7,
+        16,
+        4,
+        9,
+        8,
+        2,
+        15,
+        3,
+        11,
+        14,
+        18
+      ],
+      "nulls": 3
+    },
+    "DEC21(18)": {
+      "ranks": [
+        1,
+        17,
+        10,
+        6,
+        14,
+        4,
+        12,
+        9,
+        3,
+        7,
+        16,
+        18,
+        5,
+        13,
+        15,
+        11,
+        8,
+        2
+      ],
+      "nulls": 3
+    },
+    "JAN15_PENCIL(11)": {
+      "ranks": [
+        5,
+        9,
+        1,
+        4,
+        10,
+        8,
+        11,
+        2,
+        6,
+        7,
+        3
+      ],
+      "nulls": 3
+    },
+    "JAN21_WX(18)": {
+      "ranks": [
+        12,
+        8,
+        2,
+        15,
+        18,
+        10,
+        14,
+        5,
+        16,
+        3,
+        11,
+        13,
+        7,
+        9,
+        6,
+        4,
+        1,
+        17
+      ],
+      "nulls": 3
+    },
+    "MAR04_10(10)": {
+      "ranks": [
+        10,
+        1,
+        7,
+        4,
+        6,
+        5,
+        2,
+        9,
+        3,
+        8
+      ],
+      "nulls": 3
+    },
+    "MAR04_ABC(18)": {
+      "ranks": [
+        3,
+        8,
+        2,
+        4,
+        9,
+        14,
+        13,
+        7,
+        10,
+        6,
+        15,
+        1,
+        16,
+        17,
+        11,
+        5,
+        18,
+        12
+      ],
+      "nulls": 3
+    },
+    "MAR11_EK(13)": {
+      "ranks": [
+        1,
+        5,
+        10,
+        2,
+        8,
+        7,
+        3,
+        11,
+        6,
+        9,
+        4,
+        12,
+        13
+      ],
+      "nulls": 2
+    }
+  },
+  "sibling_roundtrip_checks": [
+    {
+      "unit": "19150121-wx-v-of-2200_p1",
+      "key": "JAN21_WX(18)",
+      "mode": "ubchi",
+      "ct_len": 99,
+      "nulls": "ULR",
+      "round_trip_ok": true,
+      "nosp_qg": -5.2145,
+      "xsp_qg": -5.7444,
+      "pt_prefix": "AUFFRDLENDISTUDASSNACHANGABEVONVERTRAUENSMAENNERNIRXTONASZOWC?ER"
+    },
+    {
+      "unit": "19150121-wx-v-of-2200_p2",
+      "key": "JAN21_WX(18)",
+      "mode": "ubchi",
+      "ct_len": 119,
+      "nulls": "ULR",
+      "round_trip_ok": true,
+      "nosp_qg": -5.4557,
+      "xsp_qg": -5.9478,
+      "pt_prefix": "UNDDASUAAEMTLXVONARM?EK?OYRSCN?ENTSANDTGSPIONEU?EERNRAWAXZURTECK"
+    },
+    {
+      "unit": "19150304-zb-v-bf-1745",
+      "key": "MAR04_10(10)",
+      "mode": "ubchi",
+      "ct_len": 49,
+      "nulls": "HTR",
+      "round_trip_ok": true,
+      "nosp_qg": -5.3538,
+      "xsp_qg": -6.2164,
+      "pt_prefix": "EUREWEDLENAONUNSRENMESSUNGNNFUNFHNUDERTVIERZIG"
+    },
+    {
+      "unit": "19150307-bf-v-zb-1715",
+      "key": "MAR04_10(10)",
+      "mode": "ubchi",
+      "ct_len": 66,
+      "nulls": "KOS",
+      "round_trip_ok": true,
+      "nosp_qg": -6.3757,
+      "xsp_qg": -6.3774,
+      "pt_prefix": "SOT?DOXIXHREHVXACHTHUN?ERT?ENNBESNSXTIEATXKMX?ESRLXGROSERUMDXCH"
+    },
+    {
+      "unit": "19150311-sa-v-na-1417",
+      "key": "MAR11_EK(13)",
+      "mode": "ubchi",
+      "ct_len": 82,
+      "nulls": "BO",
+      "round_trip_ok": true,
+      "nosp_qg": -6.0571,
+      "xsp_qg": -5.0434,
+      "pt_prefix": "WETTERXFAMOSXSGHADEXDASSXIGHXXEINEDXTOERTELBRUDERXHABEXANSUNSTEN"
+    },
+    {
+      "unit": "19150312-sa-v-na-0410",
+      "key": "MAR11_EK(13)",
+      "mode": "ubchi",
+      "ct_len": 71,
+      "nulls": "KA",
+      "round_trip_ok": true,
+      "nosp_qg": -6.466,
+      "xsp_qg": -5.3483,
+      "pt_prefix": "STATXTTXMARDGHTEBTXUMXSIEBENOUHRSNNTXWIRAEUMXNEUXXURRXWIEXERXANE"
+    },
+    {
+      "unit": "19150304-do-v-bf-1615-abc",
+      "key": "MAR04_ABC(18)",
+      "mode": "abc",
+      "ct_len": 134,
+      "nulls": "",
+      "round_trip_ok": true,
+      "nosp_qg": -4.8404,
+      "xsp_qg": -5.5891,
+      "pt_prefix": "RAPPORTFEBRUARUNDANGABEUEBEREISENBAHNFAHRTUNDUNKOSTENABRECHNUNGU"
+    },
+    {
+      "unit": "19150306-bf-v-do-1050-abc",
+      "key": "MAR04_ABC(18)",
+      "mode": "abc",
+      "ct_len": 61,
+      "nulls": "",
+      "round_trip_ok": true,
+      "nosp_qg": -4.9038,
+      "xsp_qg": -5.6963,
+      "pt_prefix": "RITTEMITTEILULGVONERGEBNISDERHEUTIGENORTSBESTIMMUNGBURCKHARDT"
+    },
+    {
+      "unit": "19150307-do-v-bf-1715-abc",
+      "key": "MAR04_ABC(18)",
+      "mode": "abc",
+      "ct_len": 116,
+      "nulls": "",
+      "round_trip_ok": true,
+      "nosp_qg": -4.8859,
+      "xsp_qg": -5.3614,
+      "pt_prefix": "RICHTUNGSMESSUNGVONXXDODSXXERGABWESTFUENFZEHNGRADNORDXXBITTEANGE"
+    }
+  ],
+  "archival_crib_multiset_proofs": {
+    "19150109-nz-v-cf-1855": {
+      "ct_alpha_len": 34,
+      "qmarks": 5,
+      "crib_norm": "WILHELMBUSSEBEIHELENOWBEERDIGT",
+      "crib_len": 30,
+      "missing_from_ct_count": 13,
+      "missing_from_ct": {
+        "B": 3,
+        "E": 3,
+        "H": 1,
+        "L": 2,
+        "M": 1,
+        "N": 1,
+        "S": 1,
+        "W": 1
+      },
+      "extra_in_ct_count": 17,
+      "extra_in_ct": {
+        "A": 2,
+        "D": 1,
+        "F": 1,
+        "G": 1,
+        "K": 1,
+        "R": 4,
+        "T": 1,
+        "V": 1,
+        "X": 5
+      }
+    },
+    "19150113-ko-v-ura-1800": {
+      "ct_alpha_len": 40,
+      "qmarks": 0,
+      "crib_norm": "ANALLESTATIONENAUSGABEFUERBEKLEIDUNGSUNDSCHLAF",
+      "crib_len": 46,
+      "missing_from_ct_count": 23,
+      "missing_from_ct": {
+        "A": 5,
+        "B": 1,
+        "D": 2,
+        "F": 2,
+        "G": 2,
+        "K": 1,
+        "L": 3,
+        "O": 1,
+        "R": 1,
+        "S": 2,
+        "U": 3
+      },
+      "extra_in_ct_count": 17,
+      "extra_in_ct": {
+        "C": 1,
+        "H": 2,
+        "I": 1,
+        "M": 2,
+        "T": 4,
+        "W": 1,
+        "X": 3,
+        "Z": 3
+      }
+    }
+  },
+  "sweep_coverage": {
+    "pass1_all_9_keys": "1-pass, 2-pass (nl=0..5), forward/raw-as-order/reversed/rev-ct, front/back nulls, col_dec/col_enc, all 81 key pairs (K1->nl->K2), all single-swap column edits, 303 German WWI keywords -> 0 hits",
+    "cpp_tier1_log": "tier1_sweep.log (exit 0, 5m35s, 24-core WSL2 g++ -O3)",
+    "cpp_tier2_log": "tier2_sweep.log (exit 0, 2m48s, 24-core WSL2 g++ -O3)",
+    "calibration_wins": {
+      "19150311-sa_w13_ubchi": "Exact 13/13 rank recovery [1,5,10,2,8,7,3,11,6,9,4,12,13] in 4.06s (1200x60k, lm=1 xsp, sc=-5.0434)",
+      "19150304-do-v-bf-1615-abc_w18": "Near-exact recovery in 0.86s (120x40k, lm=0 nosp, sc=-4.9901 vs true -4.840)"
+    },
+    "calibration_walls_disclosed": {
+      "19150121-wx_joint_w18_ubchi": "218 chars (p1=99+p2=119), 1200x80k (12.13s): plateaued at -5.7276 vs true -5.215/-5.456",
+      "19150306-bf-v-do-1050-abc_w18": "61 chars, 240x40k (0.77s): overfit wall at -4.7110 gibberish vs true -4.904"
+    }
+  },
+  "manifest_sha256": {
+    "dt_wf_list.html": "6c1c0f3564455ad62197922358ec58525a88e39beeba30afa3d724d8de12a7e1",
+    "dt_wf_records.json": "16746956f48de8da0437b8bcfed501c0fc65acf6373b060519ea520203817279",
+    "abc_1915_list.html": "0a4b6ec6d0e99682da928cecfaf54da5c1dc07762e726d4edcede70d49556991",
+    "abc_1915_records.json": "a4cdbcc2385c0d1d9c2583df1923740d55d8e3994c0f157d0dd8eef49798c375",
+    "de_nosp_quad.bin": "20c42760dd6fcdcaed6044038c33f629d86a504e58faa375516079b01549bc16",
+    "de_xsp_quad.bin": "a485edc77cf8afc5dde25eaf81506c02a4342350de705a4aafd4c55194545564",
+    "hunt12a_dt_solver.cpp": "f6c8bb7cdfa80cb7664141145745960c2d7920f4808c30ee655fce788206ce49",
+    "hunt12a_abc_solver.cpp": "d3ff0a6bc11f2e6da8f24959343e67f289251b42102b325da64abb6b36681416",
+    "pass1_part2.py": "39f172db0de9cb6eed30caf5d8dc4a43849241a0c8265e832a2a36d88e64d535",
+    "diag_transforms.py": "ddcd06b06e54710271c4b8645d26333e1dc2a52aecf787227991e8b5843d67a6",
+    "check_substitutions_and_edits.py": "ad6bcdc4b730651c6423c5b3705007a5e053294467d470551c35a2903b96be9c",
+    "check_alt_grids.py": "2a7995078885da55312fe5c23d6873e9f8f0c7f8607f0304c5448f467d8b1dd0",
+    "dict_keywords.py": "9499d202521527d312cb3022336c3a0b0571854c05ea74e9ad71fb8895d4ea17",
+    "check_calibrated_thresholds.py": "d9f97c3d168d1a2b3c2876fbe8bb44e2020558f6268c7a04b31a9859cd8fabdf",
+    "check_abc_vig_and_0307.py": "55aaeeef5aa82164c2edcdbfd6c935b997c1a1189ca6d148f01fd1075ccd8bdc",
+    "check_1045_p3.py": "a751c5782684ab77fbf3191206d0ddea991cbc4b4d394ecc8f9c3fc8f4bec3c2",
+    "check_shifted_abc.py": "a578a3622e79f3d8467ca1cbdef39ccb3198643df24661cf791143088505c854",
+    "run_sweep_tier1.py": "a7f3cca812277a32dbfa62eb53f8e0068a6e1a37cf01923562e1d45edbab7df8",
+    "tier1_sweep.log": "1027cf42642404d7f37d78a0243ee71bcce75dbc6b06618e807c6404efd41229",
+    "run_sweep_tier2.py": "0df241891f36de09995157973ffede8a88ed2b16b308fea46591ea8966e38e7a",
+    "tier2_sweep.log": "abc32cb6993fe884fe30b899b73c57b6461c075420455c8d8e25676c310d3d8e"
+  },
+  "github_or_email_writes": false
+}
