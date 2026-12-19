@@ -1,0 +1,323 @@
+{
+  "sortie": "14",
+  "hunt": "14B",
+  "target": "Cat 5298 (colin-robertson-1819-unsolved)",
+  "desk": "desk3-archival",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "solved": false,
+  "solve_reason": "Partial key (HBCA D.1/12, fos. 38d-40, Alexander McDonald to Gov. Williams, 16 Jan 1819; microfilm 3M1-3M2) is not digitized (HTTP 404 on pam.minisisinc.com). Primary-scan audit significantly advances the published transcription, refutes two prior assumptions (57 = 'all's well'; key capped at ~600), corrects entry numbering ((115) vs (112)), and adds 17 newly attested codegroup occurrences (15 distinct codes) including post-discovery entry (175) PS.",
+  "sources": {
+    "primary_copybook": {
+      "shelfmark": "HBCA B.39/b/1 (Fort Chipewyan correspondence book, 1818-1819)",
+      "reel": "1M176",
+      "url": "https://pam.minisisinc.com/DIGITALOBJECTS/Access/HBCA%20Microfilm/1M176/B39-B-1.pdf",
+      "pages": 36,
+      "native_jpeg_resolution": "3150x2319",
+      "bytes": 12751478,
+      "sha256": "e38de6ee8adf4f50ebf72f8f625225a09f286d6cd827bb6fed5fc5b6ed5689f6"
+    },
+    "sibling_journal": {
+      "shelfmark": "HBCA B.39/a/14 (Fort Wedderburn post journal, 1818-1819)",
+      "reel": "1M22",
+      "url": "https://pam.minisisinc.com/DIGITALOBJECTS/Access/HBCA%20Microfilm/1M22/B39-A-14.pdf",
+      "http_head_status": 200,
+      "bytes": 45409148,
+      "downloaded": false
+    },
+    "partial_key_lead": {
+      "shelfmark": "HBCA D.1/12, fos. 38d-40 (Inward correspondence book, Gov. William Williams, 1818-1819)",
+      "reel": "3M1-3M2",
+      "citation": "Rich, E. E. (ed.), Colin Robertson's Correspondence Book (HBRS II, 1939), p. 78 n. 2",
+      "online_status": "NOT_DIGITIZED (HTTP 404 probed on pam.minisisinc.com)"
+    },
+    "prior_credit": [
+      "E. E. Rich (ed.), Colin Robertson's Correspondence Book, September 1817 to September 1822 (HBRS Vol. II / Champlain Society, 1939), pp. 76-84, xcv, 264",
+      "Jeff Fedor (@jfedor), prabal-rje/undeciphered-canada#8 (closed correction, 40 pts)",
+      "prabal-rje, commit ecbaacfa4b396fe035cfab32dc0014bff35f0c6e"
+    ]
+  },
+  "key_size_revision": {
+    "prior_assumption": "~600 entries (Rich 1939, pp. 78-79, Dec 1818 letter); @jfedor dismissed 764 as probably misread",
+    "verified_gt_600_figures": [
+      {
+        "figure": "698",
+        "entry": "(90)",
+        "date": "1819-03-04",
+        "location": "PDF p.15 left",
+        "context": "make any ^un 698 impression (proves plain-English un- prefixing)",
+        "crop": "renders/crops/c42_p15_e90_full.png"
+      },
+      {
+        "figure": "752",
+        "entry": "(119)",
+        "date": "1819-04-04 (ms slip: 4th March)",
+        "location": "PDF p.23 left (f.20)",
+        "context": "752, 155, 436, 396 proba-bility will have",
+        "crop": "renders/crops/c30_f20_752_sole_461_TRUE.png"
+      },
+      {
+        "figure": "764",
+        "entry": "(95)",
+        "date": "1819-03-13",
+        "location": "PDF p.18 right (f.18)",
+        "context": "either on 128 part or 368 would be aided by 764",
+        "crop": "renders/crops/c41_p18_e95_codes.png"
+      },
+      {
+        "figure": "875 [or 575]",
+        "entry": "(119)",
+        "date": "1819-04-04 (ms slip: 4th March)",
+        "location": "PDF p.23 left (f.20)",
+        "context": "a 168 might take 875 [closed-loop 8-like initial digit; 5 not wholly excluded]",
+        "crop": "renders/crops/c29_f20_table_AND_155_875_TRUE.png"
+      },
+      {
+        "figure": "939",
+        "entry": "(175) PS",
+        "date": "1819-05-28",
+        "location": "PDF p.29 right",
+        "context": "does 939 remain in land, how is he, I am afraid he is of a sickly constitution",
+        "crop": "renders/crops/c34_p29_e175_939_ultra.png"
+      }
+    ],
+    "conclusion": "Code list reached at least 939 by late May 1819 (or expanded beyond the initial ~600 reported in Dec 1818)."
+  },
+  "corrections_to_prior_issue8": [
+    {
+      "id": "C1",
+      "location": "PDF p.23 right (f.21 top, e.119 closing)",
+      "prior_reading": "the number of 57 (speculated as 'all's well')",
+      "verified_reading": "the number of Fr. [capital cursive F + superscript r + period + em-dash]",
+      "impact": "Refutes 57 = 'all's well' hypothesis; visually matches F in Fort Chipewyan directly below, distinct from x-height 5 and descender 7 in 573.",
+      "crop": "renders/crops/c32_f21_top_TRUE.png"
+    },
+    {
+      "id": "C2",
+      "location": "PDF p.20 right (f.18) vs PDF p.22 left",
+      "prior_reading": "Enclear staffing plan cited as entry (112)",
+      "verified_reading": "Enclear staffing plan ('Observations and suggestions to be submitted to Messrs. Clarke & McDonald') is labeled (115) [copybook numbering slip after (110)]; actual (112) (26 Mar 1819) is a 4-line note to G. Keith Esq. about undelivered letters.",
+      "impact": "Fixes cross-reference between coded staffing plan (119) and enclear staffing plan (115).",
+      "crop": "renders/crops/c12_f18_e111_header.png"
+    },
+    {
+      "id": "C3",
+      "location": "PDF p.23 left (f.20, e.119 prose x2 + code line)",
+      "prior_reading": "@jfedor: 180 (x2) and 1[0 or 8]5; prabal-rje corrected only code line to 155",
+      "verified_reading": "155 in all three occurrences ('If 155 would establish 573', 'arrival of 155', '752, 155, 436, 396')",
+      "impact": "Unifies two split ghost entries (180, 1[0/8]5) into one senior HBC officer codegroup: 155.",
+      "crop": "renders/crops/c29_f20_table_AND_155_875_TRUE.png"
+    },
+    {
+      "id": "C4",
+      "location": "PDF p.23 left (f.20, e.119 table & closing prose)",
+      "prior_reading": "@jfedor: No 4th/46, 212, No 198, 165/167; 438, 226, 377; 'sole attention'",
+      "verified_reading": "Table: No 446 (164, 253) | No 1 (170, 167, 185, 232) | No 573 (168, 158) | No 148 (165, 169) | No 5 (183, 184). Prose: 752, 155, 436, 396 proba-bility [ms slip for probably] will have 326, 597, 481, 313 this year; 'sole intention' [not attention] to 3, ... this side of 461.",
+      "impact": "Confirms prabal-rje table values (232, 148, 165/169), confirms No 446, corrects 438->436, 226->326 (repeats p.15), 377->597, and attention->intention.",
+      "crop": "renders/crops/c30_f20_752_sole_461_TRUE.png"
+    },
+    {
+      "id": "C5",
+      "location": "PDF p.18 right (f.18, e.95, 13 Mar 1819)",
+      "prior_reading": "126 [or 128], 36[6 or 8], 764 [or 164?], 126, 124 (missed 116)",
+      "verified_reading": "and if [inserted: an] 116 either on 128 part or 368 would be aided by 764. — I do not think that 128. 121 would lessen the atrocious act of the 11th of October",
+      "impact": "Adds missed 116; locks 128 (x2), 368, 121 (not 124), and confirms 764 > 600.",
+      "crop": "renders/crops/c41_p18_e95_codes.png"
+    },
+    {
+      "id": "C6",
+      "location": "PDF p.22 right (e.119 opening, line 2)",
+      "prior_reading": "Omitted from Issue #8 table",
+      "verified_reading": "I have received your different dispatches by 143 & 142. — These faithful men ought to be well rewarded",
+      "impact": "Adds two confirmed courier/person codegroups (143, 142).",
+      "crop": "renders/crops/c23_143_and_142_zoom.png"
+    }
+  ],
+  "newly_attested_occurrences": [
+    {
+      "entry": "(90)",
+      "date": "1819-03-04",
+      "pdf_page": 15,
+      "figures": [
+        "512",
+        "55",
+        "85",
+        "698 (with ^un prefix)",
+        "558",
+        "59"
+      ],
+      "notes": "512 syntactically 'not'; 558 plural group ('them'); 59 person; ^un 698 proves plain-English prefixing onto cipher code."
+    },
+    {
+      "entry": "(91)",
+      "date": "1819-03-04",
+      "pdf_page": 16,
+      "figures": [
+        "56",
+        "55",
+        "59",
+        "100",
+        "154"
+      ],
+      "notes": "100 repeats p.15 '326. 100'; 55 and 59 repeat (90); 154 witness ('in presence of 154')."
+    },
+    {
+      "entry": "(95)",
+      "date": "1819-03-13",
+      "pdf_page": 18,
+      "figures": [
+        "116"
+      ],
+      "notes": "Interlined caret insertion missed in prior Issue #8 reading."
+    },
+    {
+      "entry": "(119)",
+      "date": "1819-04-04",
+      "pdf_page": 22,
+      "figures": [
+        "143",
+        "142"
+      ],
+      "notes": "Opening line 2: 'faithful men' couriers."
+    },
+    {
+      "entry": "(134)",
+      "date": "c. 1819-04-14",
+      "pdf_page": 25,
+      "figures": [
+        "168"
+      ],
+      "notes": "'Where is [a] 168' -- repeats 'a 168' from e.(119) staffing plan (curved glyph before 168 looks like a or @)."
+    },
+    {
+      "entry": "(175) PS",
+      "date": "1819-05-28",
+      "pdf_page": 29,
+      "figures": [
+        "ninety four (94, spelled out)",
+        "939"
+      ],
+      "notes": "Post-discovery! Written 20 days after NWC detected cipher in (161) (8 May 1819). Mentions Mr. Yeal [probable James Murray Yale, Fort Wedderburn clerk]. 'does 939 remain in land, how is he, I am afraid he is of a sickly constitution' -- syntactically a person."
+    }
+  ],
+  "new_occurrence_count": 17,
+  "new_distinct_code_count": 15,
+  "frames_28_35_sweep": {
+    "range": "PDF pages 28-35 (entries 158-200, 7 May to 21 June 1819)",
+    "method": "High-res 2000x2944 visual inspection of all 8 double-page spreads plus native crop verification of (175) PS",
+    "result": "All entries after (161) (8 May 1819, NWC cipher discovery) are plaintext EXCEPT (175) PS (28 May 1819), which slips 'ninety four' (underlined) and '939' alongside 'Mr. Yeal' [Yale]."
+  },
+  "verified_entry119_table": {
+    "No 446": [
+      "164",
+      "253"
+    ],
+    "No 1": [
+      "170",
+      "167",
+      "185",
+      "232"
+    ],
+    "No 573": [
+      "168",
+      "158"
+    ],
+    "No 148": [
+      "165",
+      "169"
+    ],
+    "No 5": [
+      "183",
+      "184"
+    ]
+  },
+  "entry115_enclear_plan_summary": [
+    "1st: Augment number of establishments",
+    "2nd: Slave Lake department, with Hay River and Bears Island as outposts",
+    "3rd: Grand River (two canoes if provisions procured)",
+    "4th: Two outposts from Ft. Wedderburne: Black Lake & forks of Athabasca River",
+    "5th: Peace River existing + New Caledonia settlement",
+    "6th: Send best-disposed Indians to outposts",
+    "7th: English River thoroughly established",
+    "8th: English River divided into 2 departments (Lac la Ronge / Deers Lake / Moose Lake; Isle a la Crosse / Green Lake / Lake Clear)",
+    "9th: Lesser Slave Lake extended + two posts towards Rocky Mountain"
+  ],
+  "proof_plate": "renders/cat5298_paleography_plate.png",
+  "sha256_manifest": {
+    "B39-B-1.pdf": {
+      "bytes": 12751478,
+      "sha256": "e38de6ee8adf4f50ebf72f8f625225a09f286d6cd827bb6fed5fc5b6ed5689f6"
+    },
+    "uc_issue8.json": {
+      "bytes": 27072,
+      "sha256": "59aa71dc72a8cc396b169e3ba1944a25071c3da3d73e6d1d34f1b7c490b496d5"
+    },
+    "uc_issue8_comments.json": {
+      "bytes": 3240,
+      "sha256": "f012f9acbea7090e383280bcc3320c146a93b6f48b3e6de4a7c8fcc325c36e42"
+    },
+    "renders/cat5298_paleography_plate.png": {
+      "bytes": 1783897,
+      "sha256": "f82204e79589853c037104a732893834a608d0692587c3033840e72716270b42"
+    },
+    "renders/f20_full.png": {
+      "bytes": 859578,
+      "sha256": "25862e27e7029606a00544bafed3f6006ab37b9ea2b8796ac6daebf4c9d156f8"
+    },
+    "renders/crops/c12_f18_e111_header.png": {
+      "bytes": 175913,
+      "sha256": "243603a7c75c22c59e05b154e83e116c882c9cf5c2740c9103536606f5184fec"
+    },
+    "renders/crops/c19_f19_e112_num.png": {
+      "bytes": 78653,
+      "sha256": "c46722a7a7cba7f57fa2703724765826ab632adab35fc66f8e4728a2f8740540"
+    },
+    "renders/crops/c23_143_and_142_zoom.png": {
+      "bytes": 21910,
+      "sha256": "53b399dbe81e769ef65659421cd1a411e4c2f4f6b57b767301fb635eb3aee0cb"
+    },
+    "renders/crops/c28_e175_ninetyfour_939_zoom.png": {
+      "bytes": 124116,
+      "sha256": "fe168be09f8c7bafa459bb2d0e4647062440677164449ddab3609796b08aad88"
+    },
+    "renders/crops/c29_f20_table_AND_155_875_TRUE.png": {
+      "bytes": 163141,
+      "sha256": "e2ed904dead3e593cc6c2ffe48e912956054195d85387149639785fd7ddf8567"
+    },
+    "renders/crops/c30_f20_752_sole_461_TRUE.png": {
+      "bytes": 154849,
+      "sha256": "ac19979d85a02085bbb34b68be4a2ac2d9bc0f2894d50d9662f44659adcd9b89"
+    },
+    "renders/crops/c32_f21_top_TRUE.png": {
+      "bytes": 103105,
+      "sha256": "d38b928455328e45df9ec66338ebbd6fd2e1401b93e2eb9436b9b0804b731a37"
+    },
+    "renders/crops/c33_p25_e134_check.png": {
+      "bytes": 76139,
+      "sha256": "d537ce60815339768039ae8b1626e09ef0b930d4b672a39a9dfb59e73ea50b24"
+    },
+    "renders/crops/c34_p29_e175_939_ultra.png": {
+      "bytes": 20099,
+      "sha256": "ae2e8e2ec04619d9373c23ea8ea63f424a11083b199ade1a1347182167d84ce8"
+    },
+    "renders/crops/c35_p29_e175_yeal_ultra.png": {
+      "bytes": 23401,
+      "sha256": "4cede6e49056db92fcd182e4c848966730ed0060528ab5c42d4a171222ab8161"
+    },
+    "renders/crops/c41_p18_e95_codes.png": {
+      "bytes": 316412,
+      "sha256": "cc0b33de0f4803ed7f83d86199e46a33a62348498b3c872de5c69bde6d9077fc"
+    },
+    "renders/crops/c42_p15_e90_full.png": {
+      "bytes": 127365,
+      "sha256": "73f36a92f11b22bb28c7ca90cb400fac8d4177163c522776422f6f12c7b9c031"
+    },
+    "renders/crops/c44_p16_e91_PS_TRUE.png": {
+      "bytes": 225144,
+      "sha256": "2b6e5a7b9870bd86bb87633affa93eb01ea4b237414347687fe23862202da8ab"
+    },
+    "renders/crops/c45_p15_e90_right_edge.png": {
+      "bytes": 104827,
+      "sha256": "da13d019e632630cc29629ec6e8a51898a96ffd3e8be55549a2da89080d18bc5"
+    }
+  }
+}

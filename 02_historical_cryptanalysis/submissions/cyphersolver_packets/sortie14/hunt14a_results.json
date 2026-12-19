@@ -1,0 +1,236 @@
+{
+  "sortie": "14A",
+  "target": "Cat 7174 (1834, French, Charbonnerie democratique, Scaevole Saint-Just, Chercheurs et Curieux No. 36, Mar 1954, pp. 97-98, Gabriel Liber)",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "breaks": 0,
+  "transcription": {
+    "verbatim_citation": "Monsieur Scaevole Saint-Just, Vu(2)omr(1)n(2)p(2)g's(2)vmy(2)ix. « Je moti par s'yx(2)rx(2)mr(2)u de fu(1)y(2)xnku(2)hr(2) mes pu(1)n(1)ix(2)x(2)px x(2)m xvm pour gsyio(2)y(2)pu mon saux du xx(2)i qui y(2) x(2)tu(2)y(2)tjes et de rvatalyyi(2)s sans y(2)poaolr or gspizxxt(2)vzix(2)v(2) des e ysxy(2)mo(2)vot usv(2)zottfaurrx(2) que je x(2)un(2)rirx(2)p exclusivement ».",
+    "cipher_words": [
+      {
+        "label": "ADDR",
+        "raw": "Vu(2)omr(1)n(2)p(2)g's(2)vmy(2)ix"
+      },
+      {
+        "label": "moti",
+        "raw": "moti"
+      },
+      {
+        "label": "W1",
+        "raw": "s'yx(2)rx(2)mr(2)u"
+      },
+      {
+        "label": "W2",
+        "raw": "fu(1)y(2)xnku(2)hr(2)"
+      },
+      {
+        "label": "W3",
+        "raw": "pu(1)n(1)ix(2)x(2)px"
+      },
+      {
+        "label": "W4",
+        "raw": "x(2)m"
+      },
+      {
+        "label": "W5",
+        "raw": "xvm"
+      },
+      {
+        "label": "W6",
+        "raw": "gsyio(2)y(2)pu"
+      },
+      {
+        "label": "saux",
+        "raw": "saux"
+      },
+      {
+        "label": "W7",
+        "raw": "xx(2)i"
+      },
+      {
+        "label": "W8",
+        "raw": "y(2)"
+      },
+      {
+        "label": "W9",
+        "raw": "x(2)tu(2)y(2)tjes"
+      },
+      {
+        "label": "W10",
+        "raw": "rvatalyyi(2)s"
+      },
+      {
+        "label": "W11",
+        "raw": "y(2)poaolr"
+      },
+      {
+        "label": "W12",
+        "raw": "or"
+      },
+      {
+        "label": "W13",
+        "raw": "gspizxxt(2)vzix(2)v(2)"
+      },
+      {
+        "label": "W14",
+        "raw": "e"
+      },
+      {
+        "label": "W15",
+        "raw": "ysxy(2)mo(2)vot"
+      },
+      {
+        "label": "W16",
+        "raw": "usv(2)zottfaurrx(2)"
+      },
+      {
+        "label": "W17",
+        "raw": "x(2)un(2)rirx(2)p"
+      }
+    ],
+    "total_cipher_tokens": 135,
+    "unique_bare_letters": 21,
+    "unique_letter_mark_tokens": 35,
+    "absent_letters": [
+      "B",
+      "C",
+      "D",
+      "Q",
+      "W"
+    ],
+    "mark_counts": {
+      "0": 98,
+      "1": 4,
+      "2": 33
+    },
+    "m1_counts": {
+      "N": 1,
+      "R": 1,
+      "U": 2
+    },
+    "m2_counts": {
+      "I": 1,
+      "N": 2,
+      "O": 2,
+      "P": 1,
+      "R": 2,
+      "S": 1,
+      "T": 1,
+      "U": 3,
+      "V": 2,
+      "X": 11,
+      "Y": 7
+    },
+    "bare_counts": {
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 2,
+      "F": 2,
+      "G": 3,
+      "H": 1,
+      "I": 9,
+      "J": 1,
+      "K": 1,
+      "L": 2,
+      "M": 7,
+      "N": 4,
+      "O": 9,
+      "P": 7,
+      "Q": 0,
+      "R": 11,
+      "S": 9,
+      "T": 8,
+      "U": 11,
+      "V": 8,
+      "W": 0,
+      "X": 20,
+      "Y": 12,
+      "Z": 3
+    }
+  },
+  "structural_invariants": {
+    "ic_bare_all_135": 0.066,
+    "ic_bare_w1_w17_117": 0.0682,
+    "ic_letter_mark_35": 0.0377,
+    "ic_m0_98": 0.0541,
+    "ic_m2_33": 0.1572,
+    "m2_xy_share_pct": 54.5,
+    "p_5_letters_absent_uniform_ub": 1.98e-08,
+    "mean_letter_idx_a0_z25": {
+      "m0": 15.24,
+      "m1": 17.5,
+      "m2": 20.33
+    },
+    "mark_vs_idx_perm_mc": {
+      "obs_diff": 4.782,
+      "mc_trials": 10000,
+      "mc_seed": 42,
+      "beat": 1,
+      "p_value": 0.0001
+    },
+    "mark_rate_by_letter_group": {
+      "a_to_m_excl_i": {
+        "marked": 0,
+        "total": 24,
+        "pct": 0.0
+      },
+      "n_o_p": {
+        "marked": 6,
+        "total": 20,
+        "pct": 30.0
+      },
+      "r_to_v": {
+        "marked": 12,
+        "total": 47,
+        "pct": 25.5
+      },
+      "x_y": {
+        "marked": 18,
+        "total": 32,
+        "pct": 56.2
+      }
+    },
+    "mark_rate_by_word_pos": {
+      "start": "5/20 (25.0%)",
+      "mid": "29/97 (29.9%)",
+      "end": "3/18 (16.7%)"
+    }
+  },
+  "attack_battery_negative_bounds": {
+    "caesar_bare_26": "Best sh=6 (chi=133.0, sc=200) — artifact of B,C,D=0 & X,Y peak; no French",
+    "caesar_plus_k_mark": "All k in [-13..13], sh in [0..25] -> no French (best chi=100.8 at k=-6, sh=6)",
+    "atbash_plus_k_mark": "All k in [-13..13], sh in [0..25] -> no French",
+    "affine_mod26": "All 312 (a,b) pairs -> no French",
+    "independent_s0_s2_shifts": "All 676 (s0,s2) pairs (chi_fr best=103.0 at s0=6,s2=20) & QG_SP -> no French",
+    "mono_sa_bare_with_spaces": "Candide + Les Miserables Vol.I (685,787 chars, 14,910 words), FWD -5.925 (4/18 dict), REV -5.831 (3/18 dict) -> reject",
+    "mono_sa_bare_nospace": "150x3000 SA -> sc_q=-5.425 (real FR ~ -4.15) -> reject",
+    "homophonic_35tok_sa": "80x5000 SA -> overfit ENERAINS SERETS gibberish",
+    "vig_beau_porta_gronsfeld": "p=1..12 continuous, word-reset (p=2 exh), full-sentence-aligned (p=1..12), top 1,728 p=3 Vig/Beau, Porta p=1..12, Gronsfeld p=2..8 -> 0 hits",
+    "dict_keys_and_code_civil": "200+ Carbonari/1834/Code civil keys (VIG/BEAU/VB) + Code civil Art.1-8 running key (703 chars) + autokey k=1 -> 0 hits",
+    "rare_word_patterns_14910": "ADDR, W13, W16 = 0 hits; W1=ECRIRAIT, W3=ENTASSES, W10=TRAVAILLES, W17=MARITIME mutually conflict"
+  },
+  "bonus_item_wohlgemuth_an11": {
+    "date": "5 pluviose an XI (25 January 1803)",
+    "unit": "67e demi-brigade de ligne (Capt. Wohlgemuth)",
+    "verbatim": "32 725131 71932 62 3459 de 61 648429 ts 48 St. (signe illisible), 156.",
+    "cipher_digits_excl_156": 26,
+    "total_digits_incl_156": 32,
+    "verdict": "TRAFFIC_CARD_ONLY"
+  },
+  "manifest_sha256": {
+    "crop_cat7174_saintjust.png": "9fdf813719b421c7ebb916480e79d68ab25ac9ea253fc33a3d64b736a7a10a8c",
+    "crop_wohlgemuth_an11.png": "c82ab3225c5c0bb88f2fd21489969ee6d3acf5007b54b0f1d6faedfc64034089",
+    "make_crops.py": "a7d0608b77efb20578eb4d1b99d34cd2e78533c218ddf3a1edda73377fd7d012",
+    "analyze_cat7174.py": "0da36e7ab79768c033d90f8656d0d2754518d310f7c444885dad9fd949d454cd",
+    "crack_cat7174.py": "ab732d188790ab19d79d0b700f9281d364bb5bd80cc86ad144782a792392b8b5",
+    "solve_cat7174_deep.py": "df1df6309edc92eb09cf3990b63efba38e51df0d1dd0234d51fecf31125a7dcf",
+    "test_cat7174_hypotheses.py": "99be04093ed59613ba19f3c33e7552c3abd2e86528ab5f5a9e2ff9bc5edec74f",
+    "test_cat7174_deep2.py": "07b460515ac445c0cc454c15c221f1885785bd3447f3b3b42c1119da2c1efe6f",
+    "test_cat7174_deep3.py": "7c771607c17bc7ef2b1ad674d350516d48f0e5b54c28cdfc28ed53174d744ee1",
+    "test_cat7174_p3_and_bonus.py": "33ee26457d2b94865d594a308308118a7f9d89305ae70d46a3457f26b968c3be",
+    "test_cat7174_final_battery.py": "4a3e92bf2bcd0a2b86e1a191fa02adc93f6c488ce6b7d3c470308db66a73a09a",
+    "source_scan_cat7174_wohlgemuth_1834.jpg": "5375fa6fb418098fd673a762afbb664a9528a6055d4be43f88bdc9f34e8cbfc2"
+  },
+  "github_or_email_writes": false
+}
