@@ -1,0 +1,341 @@
+{
+  "sortie": "13",
+  "subtask": "Hunt 13B",
+  "generated_utc": "2026-12-19T20:08:41Z",
+  "desk": "desk3-archival",
+  "overall_verdict": "TRAFFIC_CARD_ONLY",
+  "target": {
+    "id": "nara-rg59-m316-r42-0250-unidentified",
+    "date": "1921-04-26 (intercepted 1921-04-27)",
+    "from_to": "Lejava, Moscow -> Victor Kopp, Berlin, Lützowufer 1",
+    "header": "LUETZOWUFER 1 ... 26 APRIL 000 26 NR 1428 LEJAVA NR 1876/S",
+    "prior_note_credit": "tttzqw (cyphersolver.com): notes 226 surviving letters form two blocks of columns giving short Russian fragments in a tentative alignment, not confirmed by an independent run; classed decoded, not read. Preceding groups before ICACD were lost.",
+    "raw_transcript": "ICACD SONKE HWNIT OEOUO NHCAK ATLTZ ITAOZ CZOTR NTTZT OOHZV RKUOO LLANV IVIAZ USNAL FZPIA APSAO GVECI TBUSO RHAGD TRAIE OOOTT RILHN EOPIP LZZRR COZMT TTZAT DIMEN IVGUI ROADI DVOUU OVPSR OPAVE AEIET ASLOP RONAU ARRTE EZAEP AURKR IMITN EYVMP IYZNS OILDC ZOITA RKSRK ETKOLV",
+    "length": 226,
+    "ic": 0.0618,
+    "vowel_pct": 40.27,
+    "absent_letters": [
+      "J",
+      "Q",
+      "X"
+    ],
+    "counts": {
+      "A": 22,
+      "B": 1,
+      "C": 7,
+      "D": 6,
+      "E": 14,
+      "F": 1,
+      "G": 3,
+      "H": 5,
+      "I": 20,
+      "K": 7,
+      "L": 9,
+      "M": 4,
+      "N": 11,
+      "O": 26,
+      "P": 9,
+      "R": 16,
+      "S": 8,
+      "T": 21,
+      "U": 9,
+      "V": 10,
+      "W": 1,
+      "Y": 2,
+      "Z": 14
+    },
+    "language_fit": {
+      "RU_Z": {
+        "r": 0.9095,
+        "chi2": 34.1
+      },
+      "RU_STD": {
+        "r": 0.8813,
+        "chi2": 50.7
+      },
+      "DE": {
+        "r": 0.483,
+        "chi2": 255.6
+      },
+      "PL": {
+        "r": 0.7671,
+        "chi2": 255.5
+      },
+      "EN": {
+        "r": 0.6982,
+        "chi2": 464.3
+      }
+    },
+    "z_split_exploratory": {
+      "ct_0_128": {
+        "Z": 11,
+        "n": 128,
+        "pct": 8.6
+      },
+      "ct_128_226": {
+        "Z": 3,
+        "n": 98,
+        "pct": 3.1
+      },
+      "two_proportion_z": 1.71
+    },
+    "crib_exclusions": {
+      "absent_J_excludes": [
+        "LEJAVA",
+        "STOMONJAKOV"
+      ],
+      "feasible": [
+        "LEZAVA",
+        "KOPP",
+        "STOMONIAKOV",
+        "BERLIN",
+        "MOSKVA",
+        "TOCHKA",
+        "ZPT",
+        "ZOLOTOM",
+        "RUBLEI"
+      ]
+    }
+  },
+  "siblings_summary": {
+    "total_pages": 9,
+    "modern_decrypted": 8,
+    "not_deciphered": 1,
+    "columnar_widths": [
+      11,
+      19,
+      20,
+      23,
+      24,
+      24
+    ],
+    "digit_squares_berlin_to_moscow": [
+      "r43-0427 (40x40)",
+      "r43-0432 (24x24)"
+    ],
+    "round_trips_verified": {
+      "r41-0787": {
+        "width": 11,
+        "length": 167,
+        "read_order_0based": [
+          1,
+          0,
+          3,
+          4,
+          9,
+          10,
+          2,
+          6,
+          5,
+          7,
+          8
+        ],
+        "exact_round_trip": true,
+        "pt_prefix": "SOOBSCHITEFEDOROVNKOMUDVOETOCHIEODNOVREMINNODANORAMPORIAJENI"
+      },
+      "r42-0614": {
+        "width": 23,
+        "length": 208,
+        "read_order_0based": [
+          4,
+          17,
+          5,
+          20,
+          0,
+          2,
+          9,
+          1,
+          7,
+          12,
+          11,
+          22,
+          6,
+          18,
+          19,
+          21,
+          3,
+          10,
+          15,
+          16,
+          14,
+          13,
+          8
+        ],
+        "exact_round_trip": true,
+        "pt_prefix": "VASHARAEIONOMTRPERVYIXDVASEMQAPRBLIADVOETOCHIESOOBSZRNIIIEIT"
+      },
+      "r42-0627": {
+        "width": 19,
+        "length": 157,
+        "read_order_0based": [
+          8,
+          6,
+          11,
+          13,
+          15,
+          2,
+          9,
+          10,
+          12,
+          16,
+          18,
+          0,
+          14,
+          1,
+          5,
+          3,
+          4,
+          7,
+          17
+        ],
+        "exact_round_trip": true,
+        "pt_prefix": "VASHERADIOSHESMOGOMAIAXODINSHESTQSEMQSHESTQSTOPTAKAIAKONZESS"
+      }
+    }
+  },
+  "calibration_24core_wsl2": {
+    "r41_0787_11col_exact": {
+      "exact_key_match": true,
+      "score": -4.6803,
+      "dt_s": 0.14
+    },
+    "r42_0627_19col_blind": {
+      "exact_key_match": false,
+      "score": -5.3543,
+      "dt_s": 0.85,
+      "note": "~85% readable Russian"
+    },
+    "r42_0627_prefix_drop_2cols_flex": {
+      "score": -5.1219,
+      "note": "Recovered SHES/TAKA/KONZ/NACN/BERLIN fragments with 16 leading chars deleted"
+    },
+    "r42_0614_23col_exact_2400x60k": {
+      "exact_key_match": true,
+      "key": [
+        4,
+        17,
+        5,
+        20,
+        0,
+        2,
+        9,
+        1,
+        7,
+        12,
+        11,
+        22,
+        6,
+        18,
+        19,
+        21,
+        3,
+        10,
+        15,
+        16,
+        14,
+        13,
+        8
+      ],
+      "score": -5.062,
+      "dt_s": 8.6
+    }
+  },
+  "attack_bounds": {
+    "published_7_keys_pad0_and_inv": "0 hits (best IND_27001 ru_z=-6.410)",
+    "deep_exact_single_k16_to_26_2400x60k": {
+      "best_k26_ru_z": -5.4246,
+      "best_k22_ru_z": -5.4777,
+      "verdict": "Rules out untruncated single columnar w=6..26"
+    },
+    "double_same_key_k6_to_18": {
+      "best_k14": -5.7431,
+      "verdict": "0 hits"
+    },
+    "uniform_slices_L8_to_20_all_offsets": {
+      "best_L11_off2": -5.4092,
+      "best_L12_off4": -5.4756
+    },
+    "exhaustive_9fact_8fact_L24_25_26": {
+      "L25": -5.9308,
+      "L24": -6.109,
+      "L26": -6.1292
+    },
+    "flex_10seed_null_controls": {
+      "L14_nlong2_s16": {
+        "real": -5.4322,
+        "null_mean": -5.5739,
+        "null_sd": 0.0619,
+        "null_max": -5.4562,
+        "z": 2.29,
+        "verdict": "borderline, no plaintext"
+      },
+      "L12_nlong10_s18": {
+        "real": -5.3143,
+        "null_mean": -5.3611,
+        "null_sd": 0.0376,
+        "null_max": -5.3153,
+        "z": 1.24,
+        "verdict": "noise/overfit"
+      }
+    },
+    "flex_all_offsets_L11_to_14": {
+      "best_L11_off7": -5.2565,
+      "best_L12_off3": -5.2716
+    },
+    "reversed_ct_flex_L10_to_15": {
+      "best_L10": -5.2603
+    }
+  },
+  "gate1_html_badges": {
+    "nara-rg59-m316-r41-0787-unidentified.html": {
+      "not_deciphered": false,
+      "modern_decryption": true
+    },
+    "nara-rg59-m316-r42-0250-unidentified.html": {
+      "not_deciphered": true,
+      "modern_decryption": false
+    },
+    "nara-rg59-m316-r42-0614-unidentified.html": {
+      "not_deciphered": false,
+      "modern_decryption": true
+    },
+    "nara-rg59-m316-r42-0627-unidentified.html": {
+      "not_deciphered": false,
+      "modern_decryption": true
+    },
+    "nara-rg59-m316-r42-1272-unidentified.html": {
+      "not_deciphered": false,
+      "modern_decryption": true
+    },
+    "nara-rg59-m316-r42-1273-unidentified.html": {
+      "not_deciphered": false,
+      "modern_decryption": true
+    },
+    "nara-rg59-m316-r43-0427-unidentified.html": {
+      "not_deciphered": false,
+      "modern_decryption": true
+    },
+    "nara-rg59-m316-r43-0432-unidentified.html": {
+      "not_deciphered": false,
+      "modern_decryption": true
+    },
+    "nara-rg59-m316-r43-0436-unidentified.html": {
+      "not_deciphered": false,
+      "modern_decryption": true
+    }
+  },
+  "sha256_manifest": {
+    "sov_solver.cpp": "96dd0bc9692379acd6556f3d003577226617a0af45d9559174af296bd508eafd",
+    "sov_flex.cpp": "4c857053f5855093c557df52f15c53e9b0af85d11a5f12b3fb49f2e62f035b68",
+    "run_sov1.sh": "e6fc331213fe7d1ef15c421f07addff92a9226aa02fbea164da469ecfbf0f61c",
+    "run_sov_flex.sh": "a0fbedc28b18784c2e0fa21f21cff4a0d5d9dafb466b32e198b123c702182e5b",
+    "run_sov_flex_deep.sh": "6f2bf2c3fbd9baeed92d83ee81d1b273061800078056b6fea70b7804e6621dbd",
+    "run_sov_flex_offsets.sh": "1627c1bbfe1b0c7d5b547c9d2373a4df6eef00800a6ec17d4b88deb5acc73522",
+    "run_sov_final.sh": "82d3fa04b983b36faed6331f2cab40cde83d5ee8ca35a7c40e2cfd2f50f2bdec",
+    "sov1_out.txt": "ee7abe119bdcf9d3bd8e888aae840c7c73342b40615fa37b45e74fee6a8b752b",
+    "sov_flex_out.txt": "c211d5e64548e591910deb441015db2640ec0c0fce6fbca8ff435b97813adaba",
+    "sov_flex_deep_out.txt": "97d959069bc17b465aedc6c498c93a21fc61883cc7d988bc1e296c55b2009061",
+    "sov_flex_offsets_out.txt": "0e2023192419fcd8d5b7081e8ba49c1056b3ca8c1187f1c3f28a1a7048cc2c3b",
+    "sov_final_out.txt": "362e57fff19aa6ac6f24d42ad309b818b9aa6912ac73786646e6c90f7d61b18e"
+  }
+}

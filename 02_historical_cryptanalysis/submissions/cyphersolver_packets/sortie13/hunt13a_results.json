@@ -1,0 +1,498 @@
+{
+  "sortie": "13A",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "breaks": 0,
+  "corpus": {
+    "total_pages_fetched": 91,
+    "solved_count": 78,
+    "open_not_deciphered_count": 13,
+    "key_days": {
+      "key-1918-03-29": {
+        "solved": 40,
+        "open": 7,
+        "solved_symbol_n": 7525,
+        "solved_pct": {
+          "A": 14.14,
+          "D": 25.4,
+          "F": 26.99,
+          "G": 15.16,
+          "X": 18.31
+        }
+      },
+      "key-1918-04-01": {
+        "solved": 18,
+        "open": 1,
+        "solved_symbol_n": 2575,
+        "solved_pct": {
+          "A": 22.1,
+          "D": 24.23,
+          "F": 17.17,
+          "G": 20.16,
+          "X": 16.35
+        }
+      },
+      "key-1918-04-05": {
+        "solved": 20,
+        "open": 5,
+        "solved_symbol_n": 3473,
+        "solved_pct": {
+          "A": 12.53,
+          "D": 13.96,
+          "F": 19.64,
+          "G": 20.41,
+          "X": 33.46
+        }
+      }
+    },
+    "distinct_solved_keys": 3
+  },
+  "published_keys_verified": {
+    "MAR29": {
+      "w": 19,
+      "ranks": [
+        18,
+        13,
+        1,
+        9,
+        12,
+        16,
+        7,
+        2,
+        10,
+        17,
+        6,
+        15,
+        5,
+        19,
+        11,
+        14,
+        3,
+        8,
+        4
+      ],
+      "grid": [
+        "YUWZT",
+        "KHEVF",
+        "LIMSN",
+        "BRDGO",
+        "CXAQP"
+      ],
+      "rt_check": "no2_p3 (L=112) 100% exact"
+    },
+    "APR01": {
+      "w": 20,
+      "ranks": [
+        13,
+        3,
+        18,
+        7,
+        6,
+        11,
+        4,
+        19,
+        9,
+        16,
+        8,
+        5,
+        17,
+        2,
+        10,
+        15,
+        1,
+        14,
+        12,
+        20
+      ],
+      "grid": [
+        "GZKNB",
+        "SAREY",
+        "LCPHX",
+        "UOWDQ",
+        "ITFVM"
+      ],
+      "rt_check": "lu_v_ag_1053 (L=128) 100% exact"
+    },
+    "APR05": {
+      "w": 19,
+      "ranks": [
+        18,
+        3,
+        10,
+        6,
+        16,
+        14,
+        4,
+        5,
+        17,
+        8,
+        15,
+        11,
+        2,
+        13,
+        7,
+        1,
+        12,
+        9,
+        19
+      ],
+      "grid": [
+        "DMQYH",
+        "PBZLT",
+        "WGNAR",
+        "KXFSI",
+        "UCVOE"
+      ],
+      "verified_sample": "STATXGEHTSECHSVORMFGEF?EHTSSTANHXTRANSAOY"
+    }
+  },
+  "landmark_finding_second_key_mar29": {
+    "slugs": [
+      "paaa-ticom1729-19180329-no1-adfgx",
+      "paaa-ticom1729-19180329-no7-adfgx",
+      "paaa-ticom1729-19180329-no12-adfgx",
+      "paaa-ticom1729-19180329-no14-adfgx",
+      "paaa-ticom1729-19180329-no74-adfgx"
+    ],
+    "pooled_unique_n": 462,
+    "pooled_counts": {
+      "A": 105,
+      "D": 67,
+      "F": 76,
+      "G": 92,
+      "X": 122
+    },
+    "pooled_pct": {
+      "A": 22.73,
+      "D": 14.5,
+      "F": 16.45,
+      "G": 19.91,
+      "X": 26.41
+    },
+    "vs_solved_key_days": {
+      "key-1918-03-29": {
+        "chi2": 88.11,
+        "p_value": 3.323e-18
+      },
+      "key-1918-04-01": {
+        "chi2": 46.87,
+        "p_value": 1.623e-09
+      },
+      "key-1918-04-05": {
+        "chi2": 47.8,
+        "p_value": 1.039e-09
+      }
+    },
+    "internal_homogeneity": {
+      "paaa-ticom1729-19180329-no1-adfgx": {
+        "n": 69,
+        "counts": {
+          "A": 17,
+          "D": 7,
+          "F": 10,
+          "G": 16,
+          "X": 19
+        },
+        "chi2_vs_rest": 1.86,
+        "p_value": 0.762
+      },
+      "paaa-ticom1729-19180329-no7-adfgx": {
+        "n": 136,
+        "counts": {
+          "A": 29,
+          "D": 15,
+          "F": 30,
+          "G": 27,
+          "X": 35
+        },
+        "chi2_vs_rest": 5.49,
+        "p_value": 0.2407
+      },
+      "paaa-ticom1729-19180329-no12-adfgx": {
+        "n": 84,
+        "counts": {
+          "A": 17,
+          "D": 16,
+          "F": 13,
+          "G": 15,
+          "X": 23
+        },
+        "chi2_vs_rest": 2.06,
+        "p_value": 0.7253
+      },
+      "paaa-ticom1729-19180329-no14-adfgx": {
+        "n": 78,
+        "counts": {
+          "A": 17,
+          "D": 12,
+          "F": 15,
+          "G": 14,
+          "X": 20
+        },
+        "chi2_vs_rest": 0.73,
+        "p_value": 0.9476
+      },
+      "paaa-ticom1729-19180329-no74-adfgx": {
+        "n": 95,
+        "counts": {
+          "A": 25,
+          "D": 17,
+          "F": 8,
+          "G": 20,
+          "X": 25
+        },
+        "chi2_vs_rest": 6.39,
+        "p_value": 0.1717
+      }
+    },
+    "blind_ic_scan_no12_no14": "k=10..22 topIC=0.0608..0.1133 vs 3-seed shuffled null k=17..21 0.0849..0.1133 (flat)"
+  },
+  "open_intercepts": [
+    {
+      "slug": "paaa-ticom1729-19180329-no1-adfgx",
+      "key_day": "key-1918-03-29",
+      "not_deciphered_badge": true,
+      "alpha_len": 69,
+      "qmarks": 0,
+      "counts": {
+        "A": 17,
+        "D": 7,
+        "F": 10,
+        "G": 16,
+        "X": 19
+      },
+      "chi2_vs_day": 21.83,
+      "cluster": "SECOND_UNRECOVERED_KEY_MAR29"
+    },
+    {
+      "slug": "paaa-ticom1729-19180329-no7-adfgx",
+      "key_day": "key-1918-03-29",
+      "not_deciphered_badge": true,
+      "alpha_len": 136,
+      "qmarks": 3,
+      "counts": {
+        "A": 29,
+        "D": 15,
+        "F": 30,
+        "G": 27,
+        "X": 35
+      },
+      "chi2_vs_day": 23.31,
+      "cluster": "SECOND_UNRECOVERED_KEY_MAR29"
+    },
+    {
+      "slug": "paaa-ticom1729-19180329-no12-adfgx",
+      "key_day": "key-1918-03-29",
+      "not_deciphered_badge": true,
+      "alpha_len": 84,
+      "qmarks": 0,
+      "counts": {
+        "A": 17,
+        "D": 16,
+        "F": 13,
+        "G": 15,
+        "X": 23
+      },
+      "chi2_vs_day": 11.84,
+      "cluster": "SECOND_UNRECOVERED_KEY_MAR29"
+    },
+    {
+      "slug": "paaa-ticom1729-19180329-no14-adfgx",
+      "key_day": "key-1918-03-29",
+      "not_deciphered_badge": true,
+      "alpha_len": 78,
+      "qmarks": 0,
+      "counts": {
+        "A": 17,
+        "D": 12,
+        "F": 15,
+        "G": 14,
+        "X": 20
+      },
+      "chi2_vs_day": 10.74,
+      "cluster": "SECOND_UNRECOVERED_KEY_MAR29"
+    },
+    {
+      "slug": "paaa-ticom1729-19180329-no69-adfgx",
+      "key_day": "key-1918-03-29",
+      "not_deciphered_badge": true,
+      "alpha_len": 142,
+      "qmarks": 0,
+      "counts": {
+        "A": 20,
+        "D": 31,
+        "F": 36,
+        "G": 26,
+        "X": 29
+      },
+      "chi2_vs_day": 2.12,
+      "cluster": "DAY_KEY_COMPATIBLE_MULTI_ERROR"
+    },
+    {
+      "slug": "paaa-ticom1729-19180329-no74-adfgx",
+      "key_day": "key-1918-03-29",
+      "not_deciphered_badge": true,
+      "alpha_len": 95,
+      "qmarks": 5,
+      "counts": {
+        "A": 25,
+        "D": 17,
+        "F": 8,
+        "G": 20,
+        "X": 25
+      },
+      "chi2_vs_day": 29.7,
+      "cluster": "SECOND_UNRECOVERED_KEY_MAR29"
+    },
+    {
+      "slug": "paaa-ticom1729-19180329-no78-adfgx",
+      "key_day": "key-1918-03-29",
+      "not_deciphered_badge": true,
+      "alpha_len": 34,
+      "qmarks": 0,
+      "counts": {
+        "A": 9,
+        "D": 5,
+        "F": 11,
+        "G": 5,
+        "X": 4
+      },
+      "chi2_vs_day": 6.35,
+      "cluster": "DAY_KEY_COMPATIBLE_MULTI_ERROR"
+    },
+    {
+      "slug": "paaa-ticom1729-19180401-no1-adfgx",
+      "key_day": "key-1918-04-01",
+      "not_deciphered_badge": true,
+      "alpha_len": 46,
+      "qmarks": 0,
+      "counts": {
+        "A": 9,
+        "D": 11,
+        "F": 2,
+        "G": 12,
+        "X": 12
+      },
+      "chi2_vs_day": 8.01,
+      "cluster": "DAY_KEY_COMPATIBLE_MULTI_ERROR"
+    },
+    {
+      "slug": "paaa-ticom1729-19180405-no15-adfgx",
+      "key_day": "key-1918-04-05",
+      "not_deciphered_badge": true,
+      "alpha_len": 74,
+      "qmarks": 6,
+      "counts": {
+        "A": 10,
+        "D": 10,
+        "F": 12,
+        "G": 19,
+        "X": 23
+      },
+      "chi2_vs_day": 1.64,
+      "cluster": "DAY_KEY_COMPATIBLE_MULTI_ERROR"
+    },
+    {
+      "slug": "paaa-ticom1729-19180405-no16-adfgx",
+      "key_day": "key-1918-04-05",
+      "not_deciphered_badge": true,
+      "alpha_len": 33,
+      "qmarks": 0,
+      "counts": {
+        "A": 5,
+        "D": 8,
+        "F": 8,
+        "G": 4,
+        "X": 8
+      },
+      "chi2_vs_day": 4.98,
+      "cluster": "DAY_KEY_COMPATIBLE_MULTI_ERROR"
+    },
+    {
+      "slug": "paaa-ticom1729-19180405-no27-adfgx",
+      "key_day": "key-1918-04-05",
+      "not_deciphered_badge": true,
+      "alpha_len": 22,
+      "qmarks": 0,
+      "counts": {
+        "A": 6,
+        "D": 4,
+        "F": 1,
+        "G": 4,
+        "X": 7
+      },
+      "chi2_vs_day": 6.72,
+      "cluster": "DAY_KEY_COMPATIBLE_MULTI_ERROR"
+    },
+    {
+      "slug": "paaa-ticom1729-19180405-no28-adfgx",
+      "key_day": "key-1918-04-05",
+      "not_deciphered_badge": true,
+      "alpha_len": 70,
+      "qmarks": 5,
+      "counts": {
+        "A": 15,
+        "D": 7,
+        "F": 14,
+        "G": 12,
+        "X": 22
+      },
+      "chi2_vs_day": 5.68,
+      "cluster": "DAY_KEY_COMPATIBLE_MULTI_ERROR"
+    },
+    {
+      "slug": "paaa-ticom1729-19180405-no33-adfgx",
+      "key_day": "key-1918-04-05",
+      "not_deciphered_badge": true,
+      "alpha_len": 56,
+      "qmarks": 0,
+      "counts": {
+        "A": 11,
+        "D": 5,
+        "F": 14,
+        "G": 8,
+        "X": 18
+      },
+      "chi2_vs_day": 5.16,
+      "cluster": "DAY_KEY_COMPATIBLE_MULTI_ERROR"
+    }
+  ],
+  "surgery_calibration_and_bonferroni_rejections": {
+    "cpp_ed2_calibration": "APR05 No.1 synthetic del17+insX40 recovered exact in 0.27s (metric=-4.734, cnt=30)",
+    "apr05_no15_gap36_mc": {
+      "bg": -3.135,
+      "mc_beat": "1541/10000",
+      "p_value": 0.1541,
+      "decision": "REJECT"
+    },
+    "apr05_no28_trim3_1_bonferroni": {
+      "L": 71,
+      "qg": -5.684,
+      "raw_pt": "W?LBVRILNHNESEIDWEHRIE?NVOMUPSRSP??",
+      "raw_mc_beat": "4/10000",
+      "raw_z": 5.06,
+      "bonferroni_trim_mc": "20/200 (10.0%)",
+      "best_3125_q_completion_qg": -5.689,
+      "decision": "REJECT_FALSE_POSITIVE"
+    }
+  },
+  "manifest_sha256": {
+    "adfgx_surgery_records.json": "3eb5735a57d4263d3d9afb5172351e18de8170b57b2784572cc8bebe54b42b5c",
+    "adfgx_surgery_24core.cpp": "3b2dd150e5294774f678338cd823031daca3e6daa1214669dcceec63e5f4b539",
+    "fetch_hunt13a.py": "362a05746368ad541d8ae78fed58951b5953f44c5646a28f503bc1d08f6fdee7",
+    "pass1_adfgx_surgery.py": "9884844d3eddd4637209e266a3ea2ebb190ce242627187fbc8dfcc314b99d86b",
+    "verify_all_78_and_diagnose.py": "3fc7bce952a08c2c1f45e570a196ef5ed872637aa3c758333c8cbf5955fd15a9",
+    "check_all_adfgx_keys_and_apr05.py": "4ec91a9529b0bc737babcd39b464f022b6501b2604042ba9e85f2504908a3023",
+    "check_chi2_homogeneity.py": "e9c8265a558e7642d54547cf394aae37c79283e3fd58f5183e1294a01713e72e",
+    "verify_no15_no69_no33.py": "f37292633400551ef9c4f3f9148bfa5fd71405303203d547423658b5359e59b5",
+    "deep_known_key_surgery.py": "db27f8e25a1dc26d9f9edef2e2c8b1d942b4f9b7f488e407781453b0f975b917",
+    "run_surgery_24core.py": "ae46a218eed497fa093d5402a4fc92c21956f3876fc814abd22241969abee00a",
+    "check_group_swaps.py": "9d9ee16201ed6b8f058d16352dfd666bb4a1de966692e79118ae133b0249bf39",
+    "check_trim_pad.py": "1b6532c63dd07fa8e6197e5eee2750fe7baf53331d8b07b18c83c45f92cfe2ef",
+    "test_no28_mc.py": "dcd8686b05c5366e1caadfd3ee5a809a549d2540792312ca26a97166329d8fe4",
+    "audit_no28_trim31.py": "fc3cdec4f2df2f7b2eb4d206ceae207c6037f4eb3da5f5d56d16ec1ea42a3db0",
+    "run_alien_scan.sh": "f23a93938ab36075b626066fe3bde1bee312a597b27bc952a1036681af3f3fe6",
+    "run_alien_null.sh": "48b30591c714a376d36ae4e4fa1e363c88eb6d4d2f89920769fdf8b8f8feb173",
+    "check_same_station_siblings.py": "7a4e989d778f00886d8c7042f26f3c8ce497db79dafa7373345e29bb5d0c4eea"
+  },
+  "github_or_email_writes": false
+}
