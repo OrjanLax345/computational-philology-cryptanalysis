@@ -1,0 +1,516 @@
+{
+  "sortie": "10A",
+  "collection_slug": "x-stations-ura-go-ko-sd-and-others-1914-five-letter-groups",
+  "archive_ref": "SHD Vincennes 1K686 (17-26 December 1914)",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "message_count": 16,
+  "all_16_confirmed_not_deciphered": true,
+  "status_checks": {
+    "shd-1k686-134-191412-sd-v-gh-1530-unidentified": {
+      "badge": "Unidentified – 5-letter",
+      "not_deciphered_tag": true
+    },
+    "shd-1k686-134-19141217-sd-v-ur-1715-unidentified": {
+      "badge": "Unidentified – 5-letter",
+      "not_deciphered_tag": true
+    },
+    "shd-1k686-134-19141218-go-v-ura-2109-unidentified": {
+      "badge": "Unidentified – 5-letter",
+      "not_deciphered_tag": true
+    },
+    "shd-1k686-134-19141218-s-v-bf-1050-unidentified": {
+      "badge": "Unidentified – 5-letter",
+      "not_deciphered_tag": true
+    },
+    "shd-1k686-134-19141219-chi85-unidentified": {
+      "badge": "Unidentified – 5-letter",
+      "not_deciphered_tag": true
+    },
+    "shd-1k686-134-19141219-fa-v-hr-zif49-unidentified": {
+      "badge": "Unidentified – 5-letter",
+      "not_deciphered_tag": true
+    },
+    "shd-1k686-134-19141219-go-v-ko-0305-unidentified": {
+      "badge": "Unidentified – 5-letter",
+      "not_deciphered_tag": true
+    },
+    "shd-1k686-134-19141220-ag-v-amu-2246-unidentified": {
+      "badge": "Unidentified – 5-letter",
+      "not_deciphered_tag": true
+    },
+    "shd-1k686-134-19141220-go-v-ur-1740-unidentified": {
+      "badge": "Unidentified – 5-letter",
+      "not_deciphered_tag": true
+    },
+    "shd-1k686-134-19141220-go-v-ur-2235-unidentified": {
+      "badge": "Unidentified – 5-letter",
+      "not_deciphered_tag": true
+    },
+    "shd-1k686-134-19141220-sd-v-ura-2246-unidentified": {
+      "badge": "Unidentified – 5-letter",
+      "not_deciphered_tag": true
+    },
+    "shd-1k686-134-19141221-go-v-cf-0521-unidentified": {
+      "badge": "Unidentified – 5-letter",
+      "not_deciphered_tag": true
+    },
+    "shd-1k686-134-19141221-go-v-ura-0035-unidentified": {
+      "badge": "Unidentified – 5-letter",
+      "not_deciphered_tag": true
+    },
+    "shd-1k686-134-19141221-go-v-ura-0522-unidentified": {
+      "badge": "Unidentified – 5-letter",
+      "not_deciphered_tag": true
+    },
+    "shd-1k686-134-19141221-ko-v-ura-2237-unidentified": {
+      "badge": "Unidentified – 5-letter",
+      "not_deciphered_tag": true
+    },
+    "shd-1k686-134-19141226-di-v-sd-1720-unidentified": {
+      "badge": "Unidentified – 5-letter",
+      "not_deciphered_tag": true
+    }
+  },
+  "pooled_stats_all16": {
+    "total_letters_excl_dots": 1675,
+    "total_x": 204,
+    "pct_x": 12.18,
+    "ic_incl_x": 0.06,
+    "ic_excl_x": 0.0587,
+    "corr_de_incl_x": 0.6371,
+    "corr_de_excl_x": 0.9358,
+    "corr_fr_excl_x": 0.8912,
+    "corr_ru_excl_x": 0.7694
+  },
+  "pooled_stats_15_excl_di1720": {
+    "total_letters_excl_dots": 1635,
+    "no_x_letters": 1431,
+    "total_x": 204,
+    "pct_x": 12.48,
+    "xx_obs": 24,
+    "xx_exp_iid": 25.22,
+    "v_count": 30,
+    "vv_obs": 7,
+    "vv_exp_iid": 0.55,
+    "vv_z": 8.74,
+    "vvv_obs": 2,
+    "vvv_exp_iid": 0.0099,
+    "rare_letters": {
+      "J": 2,
+      "Q": 3,
+      "Y": 6
+    }
+  },
+  "messages": [
+    {
+      "slug": "shd-1k686-134-191412-sd-v-gh-1530-unidentified",
+      "declared_chi": [],
+      "len_with_dots": 53,
+      "len_letters": 53,
+      "n_dots": 0,
+      "pct_x": 11.3,
+      "ic": 0.0566,
+      "ic_no_x": 0.0583,
+      "g2_vs_15pool_df22": 28.7
+    },
+    {
+      "slug": "shd-1k686-134-19141217-sd-v-ur-1715-unidentified",
+      "declared_chi": [
+        113
+      ],
+      "len_with_dots": 109,
+      "len_letters": 98,
+      "n_dots": 11,
+      "pct_x": 15.3,
+      "ic": 0.0745,
+      "ic_no_x": 0.0732,
+      "g2_vs_15pool_df22": 27.9
+    },
+    {
+      "slug": "shd-1k686-134-19141218-go-v-ura-2109-unidentified",
+      "declared_chi": [
+        80,
+        93
+      ],
+      "len_with_dots": 175,
+      "len_letters": 175,
+      "n_dots": 0,
+      "pct_x": 10.9,
+      "ic": 0.0582,
+      "ic_no_x": 0.0591,
+      "g2_vs_15pool_df22": 27.6
+    },
+    {
+      "slug": "shd-1k686-134-19141218-s-v-bf-1050-unidentified",
+      "declared_chi": [
+        128
+      ],
+      "len_with_dots": 132,
+      "len_letters": 132,
+      "n_dots": 0,
+      "pct_x": 3.0,
+      "ic": 0.0603,
+      "ic_no_x": 0.0634,
+      "g2_vs_15pool_df22": 52.2
+    },
+    {
+      "slug": "shd-1k686-134-19141219-chi85-unidentified",
+      "declared_chi": [
+        85
+      ],
+      "len_with_dots": 75,
+      "len_letters": 73,
+      "n_dots": 2,
+      "pct_x": 5.5,
+      "ic": 0.0586,
+      "ic_no_x": 0.0631,
+      "g2_vs_15pool_df22": 30.8
+    },
+    {
+      "slug": "shd-1k686-134-19141219-fa-v-hr-zif49-unidentified",
+      "declared_chi": [
+        49
+      ],
+      "len_with_dots": 50,
+      "len_letters": 50,
+      "n_dots": 0,
+      "pct_x": 8.0,
+      "ic": 0.0482,
+      "ic_no_x": 0.0512,
+      "g2_vs_15pool_df22": 17.7
+    },
+    {
+      "slug": "shd-1k686-134-19141219-go-v-ko-0305-unidentified",
+      "declared_chi": [
+        50
+      ],
+      "len_with_dots": 46,
+      "len_letters": 46,
+      "n_dots": 0,
+      "pct_x": 30.4,
+      "ic": 0.114,
+      "ic_no_x": 0.0544,
+      "g2_vs_15pool_df22": 27.0
+    },
+    {
+      "slug": "shd-1k686-134-19141220-ag-v-amu-2246-unidentified",
+      "declared_chi": [
+        114
+      ],
+      "len_with_dots": 65,
+      "len_letters": 55,
+      "n_dots": 10,
+      "pct_x": 16.4,
+      "ic": 0.0593,
+      "ic_no_x": 0.0502,
+      "g2_vs_15pool_df22": 24.4
+    },
+    {
+      "slug": "shd-1k686-134-19141220-go-v-ur-1740-unidentified",
+      "declared_chi": [
+        53
+      ],
+      "len_with_dots": 53,
+      "len_letters": 53,
+      "n_dots": 0,
+      "pct_x": 7.5,
+      "ic": 0.0769,
+      "ic_no_x": 0.085,
+      "g2_vs_15pool_df22": 29.5
+    },
+    {
+      "slug": "shd-1k686-134-19141220-go-v-ur-2235-unidentified",
+      "declared_chi": [
+        78
+      ],
+      "len_with_dots": 79,
+      "len_letters": 79,
+      "n_dots": 0,
+      "pct_x": 13.9,
+      "ic": 0.0526,
+      "ic_no_x": 0.047,
+      "g2_vs_15pool_df22": 15.8
+    },
+    {
+      "slug": "shd-1k686-134-19141220-sd-v-ura-2246-unidentified",
+      "declared_chi": [
+        112,
+        45
+      ],
+      "len_with_dots": 97,
+      "len_letters": 97,
+      "n_dots": 0,
+      "pct_x": 14.4,
+      "ic": 0.0674,
+      "ic_no_x": 0.0655,
+      "g2_vs_15pool_df22": 24.2
+    },
+    {
+      "slug": "shd-1k686-134-19141221-go-v-cf-0521-unidentified",
+      "declared_chi": [
+        91,
+        79
+      ],
+      "len_with_dots": 240,
+      "len_letters": 233,
+      "n_dots": 7,
+      "pct_x": 11.2,
+      "ic": 0.0617,
+      "ic_no_x": 0.063,
+      "g2_vs_15pool_df22": 29.7
+    },
+    {
+      "slug": "shd-1k686-134-19141221-go-v-ura-0035-unidentified",
+      "declared_chi": [
+        44
+      ],
+      "len_with_dots": 44,
+      "len_letters": 44,
+      "n_dots": 0,
+      "pct_x": 18.2,
+      "ic": 0.0677,
+      "ic_no_x": 0.0571,
+      "g2_vs_15pool_df22": 24.8
+    },
+    {
+      "slug": "shd-1k686-134-19141221-go-v-ura-0522-unidentified",
+      "declared_chi": [
+        54
+      ],
+      "len_with_dots": 54,
+      "len_letters": 54,
+      "n_dots": 0,
+      "pct_x": 24.1,
+      "ic": 0.095,
+      "ic_no_x": 0.0707,
+      "g2_vs_15pool_df22": 42.0
+    },
+    {
+      "slug": "shd-1k686-134-19141221-ko-v-ura-2237-unidentified",
+      "declared_chi": [
+        74,
+        59,
+        87,
+        73,
+        99
+      ],
+      "len_with_dots": 393,
+      "len_letters": 393,
+      "n_dots": 0,
+      "pct_x": 13.5,
+      "ic": 0.0621,
+      "ic_no_x": 0.0591,
+      "g2_vs_15pool_df22": 20.8
+    },
+    {
+      "slug": "shd-1k686-134-19141226-di-v-sd-1720-unidentified",
+      "declared_chi": [],
+      "len_with_dots": 40,
+      "len_letters": 40,
+      "n_dots": 0,
+      "pct_x": 0.0,
+      "ic": 0.0756,
+      "ic_no_x": 0.0756,
+      "g2_vs_15pool_df22": 45.3
+    }
+  ],
+  "cipher_diagnosis": {
+    "primary_family": "German plaintext transposition with X as word-separator/null (13-15 of 16 messages)",
+    "ruled_out_mechanisms": [
+      "Fixed ABC additive substitution (+0,+1,+2): ruled out because E=12.3%, F=2.4%, G=2.9%, J=0.14%, Q=0.21% and 14/16 messages peak at Caesar shift +0.",
+      "Monoalphabetic substitution: ruled out because unshifted German correlation is +0.9358 (excl. X).",
+      "Short-period Vigenere/Beaufort (p=2..20): ruled out by flat periodic IC (0.058-0.066 on ko-v-ura-2237) and random quadgram scores (-6.278 to -6.544).",
+      "Standard routes, spirals, diagonals, boustrophedon, rail fence (w=2..20, all 16 msgs): ruled out (best xsp -5.980 vs real German -3.217/-3.511).",
+      "Single columnar transposition, shared key w=4..18 (std, bottom-up, inverse row/col, xsp & nosp): ruled out on ko-v-ura-2237 4 exact parts (-6.304 to -6.728 vs synthetic exact solve -3.325 at w=7..11 and partial signal -4.510 to -4.886 at w=13..15).",
+      "Double columnar (Ubchi, same key, w=5..10, 0 nulls; plus w=6..14 with 1-4 trailing nulls, 1-2 leading nulls, bottom-up, reversed pass 2): ruled out within tested power (best -6.357 vs random baseline -6.483; synthetic exact solve -3.325 at w=7..9).",
+      "97 published 1914 German military keywords (single & double): ruled out (best -6.011 on short 53-char go1740)."
+    ],
+    "notable_outliers": [
+      "shd-1k686-134-19141218-s-v-bf-1050-unidentified (L=132, X=3.0%, C=0, G2=51.0): distinct formatting/low-X outlier.",
+      "shd-1k686-134-19141226-di-v-sd-1720-unidentified (L=40, X=0.0%, O=10/40=25.0%, G2=42.4, best Caesar shift -10 r=+0.7124): likely distinct cipher or Caesar-shifted short stub.",
+      "VVV anomaly: GCCVVV (go-v-ura-2109) and RBXVVV (go-v-cf-0521), both 6-letter groups; VV obs=7 vs exp=0.54 (z=+8.76), VVV obs=2 vs exp=0.0099."
+    ],
+    "honest_unresolved_boundary": "Cannot exclude: (a) same-key double columnar (Ubchi) at width w>=10 requiring high-throughput C/C++ Lasry-style SA/HC, (b) two-key double transposition (k1 != k2), (c) disrupted/myszkowski/irregular columnar transposition, or (d) message-specific per-day or per-station keys / variable internal nulls combined with heavy telegraph abbreviations (which also depress IC(excl X) from 0.0762 to 0.0587 while keeping J/Q/Y near zero)."
+  },
+  "attack_battery_summary": [
+    {
+      "attack": "LM sanity (Goethe Werther xsp)",
+      "target": "synthetic German",
+      "range": "100 chars",
+      "best_score": -3.217,
+      "random_baseline": -6.353,
+      "status": "CALIBRATION"
+    },
+    {
+      "attack": "LM sanity (4-part ko-like avg)",
+      "target": "synthetic German",
+      "range": "74,59,73,99",
+      "best_score": -3.325,
+      "random_baseline": -6.483,
+      "status": "CALIBRATION"
+    },
+    {
+      "attack": "Synthetic single columnar (block-move SA)",
+      "target": "synthetic w=11,13,15",
+      "range": "4 parts",
+      "best_score": -3.325,
+      "notes": "w=11:-3.325(EXACT), w=13:-4.886, w=15:-4.510",
+      "status": "CALIBRATION"
+    },
+    {
+      "attack": "Synthetic double columnar Ubchi (block-move SA)",
+      "target": "synthetic w=7,8,9",
+      "range": "4 parts",
+      "best_score": -3.325,
+      "notes": "w=7,8,9 ALL EXACT SOLVE (-3.325)",
+      "status": "CALIBRATION"
+    },
+    {
+      "attack": "Joint single columnar (std/bot-up/inv)",
+      "target": "ko-v-ura-2237 (4 exact parts)",
+      "range": "w=4..18",
+      "best_score": -6.304,
+      "random_baseline": -6.483,
+      "status": "NO_BREAK"
+    },
+    {
+      "attack": "Joint single columnar (nosp, X=null)",
+      "target": "ko-v-ura-2237 (4 exact parts)",
+      "range": "w=4..18",
+      "best_score": -6.107,
+      "random_baseline": -6.16,
+      "status": "NO_BREAK"
+    },
+    {
+      "attack": "Joint single columnar (7 Dec 21 msgs)",
+      "target": "ko4+cf_p1+go0035+go0522",
+      "range": "w=5..18",
+      "best_score": -6.418,
+      "random_baseline": -6.483,
+      "status": "NO_BREAK"
+    },
+    {
+      "attack": "Joint double columnar Ubchi (0 nulls, high-power)",
+      "target": "ko-v-ura-2237 (4 exact parts)",
+      "range": "w=5..15 (hp w=8..10)",
+      "best_score": -6.359,
+      "random_baseline": -6.483,
+      "status": "NO_BREAK"
+    },
+    {
+      "attack": "Joint double columnar Ubchi (nulls/dir variants)",
+      "target": "ko-v-ura-2237 (4 exact parts)",
+      "range": "1-4t/1-2l/bot-up/rev2 w=6..14",
+      "best_score": -6.357,
+      "random_baseline": -6.483,
+      "status": "NO_BREAK"
+    },
+    {
+      "attack": "Same-length L=53 pair double columnar",
+      "target": "go1740 + sd1530",
+      "range": "w=6..12, nulls=0..2",
+      "best_score": -6.019,
+      "random_baseline": -6.353,
+      "status": "NO_BREAK"
+    },
+    {
+      "attack": "Routes/spirals/diagonals/rail fence",
+      "target": "all 16 msgs",
+      "range": "w=2..20, rails=2..12",
+      "best_score": -5.98,
+      "random_baseline": -6.353,
+      "status": "NO_BREAK"
+    },
+    {
+      "attack": "Vigenere/Beaufort",
+      "target": "bf1050, cf0521, ko2237",
+      "range": "p=2..12",
+      "best_score": -6.278,
+      "random_baseline": -6.16,
+      "status": "NO_BREAK"
+    },
+    {
+      "attack": "97 German 1914 keywords (single & double)",
+      "target": "ko_p1, go1740, cf_p1",
+      "range": "97 words",
+      "best_score": -6.011,
+      "random_baseline": -6.353,
+      "status": "NO_BREAK"
+    }
+  ],
+  "manifest_file_count": 18,
+  "manifest": {
+    "collection_page.html": {
+      "bytes": 14118,
+      "sha256": "8c4cf24ae0eb2f9a5f8d5916f4b81e696db0527cf0f638c81ec4a67f30194538"
+    },
+    "de_ref.txt": {
+      "bytes": 134988,
+      "sha256": "66ae88e5265c3d51406126098e6eadadfa3aedb076046826c882b7d6e5a326be"
+    },
+    "pages/shd-1k686-134-191412-sd-v-gh-1530-unidentified.html": {
+      "bytes": 9822,
+      "sha256": "8d55aa8701a530cd2eaa8e9ce7c9516c6e76c75eac137f19c89a1cf8695debd7"
+    },
+    "pages/shd-1k686-134-19141217-sd-v-ur-1715-unidentified.html": {
+      "bytes": 9610,
+      "sha256": "c431b896ff98eac248866ce3e940eb891407e6aa5f99bd979fb0fb5f534d1324"
+    },
+    "pages/shd-1k686-134-19141218-go-v-ura-2109-unidentified.html": {
+      "bytes": 10064,
+      "sha256": "e50b75ce8c864dcf77c45a8fd5ec8e6a8114e288cf55a45590c326ff9f5c5984"
+    },
+    "pages/shd-1k686-134-19141218-s-v-bf-1050-unidentified.html": {
+      "bytes": 9916,
+      "sha256": "807750fd2b2541fe4c101871182b846e5a4e37b5795dd785139b09a4f4208dc4"
+    },
+    "pages/shd-1k686-134-19141219-chi85-unidentified.html": {
+      "bytes": 9572,
+      "sha256": "6eb42d6b9a4404ea04e21ab9963b0b075a2d5698fae26b9a064420736c2a7c77"
+    },
+    "pages/shd-1k686-134-19141219-fa-v-hr-zif49-unidentified.html": {
+      "bytes": 9736,
+      "sha256": "5180fd87ac6a6871a2826d93b0b691ab7e788aea3376318370b6b0a5ef787266"
+    },
+    "pages/shd-1k686-134-19141219-go-v-ko-0305-unidentified.html": {
+      "bytes": 9668,
+      "sha256": "72c3b90d27f8cf5cc452d22775ad4db75e58fd4c705e01dbba60b4220190505d"
+    },
+    "pages/shd-1k686-134-19141220-ag-v-amu-2246-unidentified.html": {
+      "bytes": 9817,
+      "sha256": "4958d5030fa340315a6733f7a5f0e7508ce2fc46bff65a1bcd24e518cf194277"
+    },
+    "pages/shd-1k686-134-19141220-go-v-ur-1740-unidentified.html": {
+      "bytes": 9239,
+      "sha256": "c80f4e5a8e17a9a313493939488a0b0fc36ed405151e3053186e28dcc5a50a6a"
+    },
+    "pages/shd-1k686-134-19141220-go-v-ur-2235-unidentified.html": {
+      "bytes": 11408,
+      "sha256": "638224eb18775d6c092ee77c13c642eea893e2c3cd29135d86f1b098b26c2f7e"
+    },
+    "pages/shd-1k686-134-19141220-sd-v-ura-2246-unidentified.html": {
+      "bytes": 9989,
+      "sha256": "8c80eeb1d5b9c76599a95ae4ab13baa4b88ec5cb123dacf1af85e9ca0e0d1caf"
+    },
+    "pages/shd-1k686-134-19141221-go-v-cf-0521-unidentified.html": {
+      "bytes": 11407,
+      "sha256": "a7bcdd4eaef8f9afc5a56a13c54928d7cc82940c290d0a847bf74564327718ac"
+    },
+    "pages/shd-1k686-134-19141221-go-v-ura-0035-unidentified.html": {
+      "bytes": 9272,
+      "sha256": "74587729323f0b762685562d7ed19cd372c0b10e39c6de0f3dcd1ceea0041089"
+    },
+    "pages/shd-1k686-134-19141221-go-v-ura-0522-unidentified.html": {
+      "bytes": 10749,
+      "sha256": "327dea509fe786c8b1c25a686ccb42087a6e97318d1ec02bcd3af41d35812602"
+    },
+    "pages/shd-1k686-134-19141221-ko-v-ura-2237-unidentified.html": {
+      "bytes": 10432,
+      "sha256": "7c0bd946c44613a66c8e22edd7d0d30a2ea885408abf768b12441a1674b53fed"
+    },
+    "pages/shd-1k686-134-19141226-di-v-sd-1720-unidentified.html": {
+      "bytes": 9528,
+      "sha256": "82ad5c14a9d5eb4212cf60e15d1c2ba367886deedbd011c3c3cf641fa30f1862"
+    }
+  }
+}
