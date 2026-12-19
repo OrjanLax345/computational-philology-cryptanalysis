@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "sortie": "08",
+  "hunt": "8A",
+  "catalogue_id": 4725,
+  "date": "1659-04-15",
+  "correspondents": "Unknown writer (possibly Silius Titus) to John Mordaunt",
+  "shelfmark": "John Rylands Research Institute and Library, English MS 55 (Spencer 19140), Coate no. 13; HMC 10th Rep. App. VI (1887) p. 192",
+  "verdict": "TRAFFIC_CARD_ONLY_WITH_COATE_ERRATUM",
+  "plaintext_solved": false,
+  "cipher_groups": ["120", "120", "582", "147", "95", "365"],
+  "cipher_joined_sha256": "9be1e61f2a5ee67eba08fd8c9e10ec09954590e88a7325bca64d8561b8f6b2d4",
+  "hyde_barwick_check": {
+    "source": "targets/hyde/barwick_key.py (Vita Johannis Barwick, 1721)",
+    "direct_shift_0": {"120": "se", "582": "Fleet", "147": "er", "95": "ja", "365": "resist"},
+    "shifts_tested": [-3, -2, -1, 0, 1, 2, 3],
+    "fit": false
+  },
+  "massey_hyde_1660_audit": {
+    "sources": [
+      "Thurloe S.P. VII (1742) p. 855 (thur_n0862.jpg)",
+      "Thurloe S.P. VII (1742) p. 856 (thur_n0863.jpg)",
+      "Thurloe S.P. VII (1742) p. 865 (thur_n0872.jpg)",
+      "Thurloe S.P. VII (1742) p. 866 (thur_n0873.jpg)"
+    ],
+    "coate_claim": "Massey in a letter to Hyde of 16 March 1659-60 uses the number 120 for himself (Thurloe, S.P., vii. 856).",
+    "coate_claim_refuted": true,
+    "code_474_massey_hits": 9,
+    "code_474_locations": [
+      "p.855 l.29 (460 474: 'Massey can do nothing')",
+      "p.855 l.34 (721 726 120 474: 'to Tytus and Massey')",
+      "p.856 l.8 (474 265 ...: 'Massey dares not appear')",
+      "p.856 l.13 (113 474 137 726: 'Massey and Titus')",
+      "p.856 sig (779 253 474 732: 'Massey')",
+      "p.865 l.11 (474 492 713 ...: 'Massey should act')",
+      "p.866 l.16 (732 474: 'Massey cheked')",
+      "p.866 l.26 (884 474: 'meeting betweene Massey')",
+      "p.866 l.31 (839 474 773 217: 'which Massey doubts not')"
+    ],
+    "code_120_evidence": [
+      "p.855 l.34 (721 726 120 474: 'to Tytus and Massey')",
+      "p.856 l.11 (831 377 120 726 137 497: offset gloss 'Massey and Tytus, and other')",
+      "p.865 l.4 (555 847 446 702 40 20 11 120: 'your lordship's hands' — 11[h]+120[and])",
+      "p.865 l.7 (120 497: 'and others')",
+      "p.866 l.22 (120 141 559 314 63 718 307 721 352: 'and be of good advantage to the king's service')",
+      "p.855 l.7 (359 120 627: 'and the rumpe resolve' — flagged possible offset/second sense, NOT Massey)",
+      "p.855 l.25 (120 599 354: after 'cause, and')",
+      "p.856 l.21 (735 120 599: after 'unto, and')"
+    ],
+    "other_target_codes_in_massey_hyde": {
+      "582": "1 hit (p.866 l.35, inside 'that fifty pound' = 582 267 789 876 593 — not a meeting place)",
+      "95": "1 hit (p.866 l.30, inside 'satisfy him concerning the king, to cleare those' — not a title)",
+      "147": "0 hits in Massey-Hyde pp.855-856 and pp.865-866",
+      "365": "0 hits in Massey-Hyde pp.855-856 and pp.865-866"
+    },
+    "fit": false
+  },
+  "clarendon_v4_356_check": {
+    "bracketed_356_glosses": 2,
+    "bracketed_365_glosses": 0,
+    "note": "Clarendon IV confirms '356 [Sir W. Waller?]' (Vol. 60, fo. 91, Feb 1658/9), NOT 365."
+  },
+  "proof_plate": {
+    "file": "fig_4725_coate_erratum_plate.png",
+    "width": 1800,
+    "height": 1380,
+    "sha256": "4de6b189c37f37497738efe673860caea3085daab30dd5c18bab2de34773611d"
+  }
+}

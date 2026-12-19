@@ -1,0 +1,274 @@
+{
+  "catalogue_id": 7075,
+  "date": "1740-04-23",
+  "shelfmark": "Pitts Theology Library, Emory University, MSS 159, box 1, folder 1, P_MSS159_B001_F001_I001 (images 2-3; image 1 = CW letter 16 Apr 1740)",
+  "related_witness": "MARC DDWF 27/1 (Manchester, John Rylands Library)",
+  "scans": {
+    "CW_In-letters_1736-40.pdf": {
+      "bytes": 2854855,
+      "sha256": "acbdd0f905dd3ce797a343a74732cc4adce0d4dd13317c67b2e3598794a197f7"
+    },
+    "Smith_2015_WMS_7_1.pdf": {
+      "bytes": 11124485,
+      "sha256": "a9ee5b0cf67f12b70cead5499cd09040ebc543977c3194f54da31f0d9e448c42"
+    },
+    "emory_12774_c1_cw_apr16.jpg": {
+      "bytes": 2883345,
+      "sha256": "01e1858545f85f8211024394447de7921bb4acbfe32e9bd51a678fc04f7bc722"
+    },
+    "emory_12775_c2_verso.jpg": {
+      "bytes": 4531855,
+      "sha256": "8fbaad82df5a2ba4111c493f67fb1654cecb2f842e670f44a767276ea403d69c"
+    },
+    "emory_12776_c3_recto.jpg": {
+      "bytes": 2842826,
+      "sha256": "ef0ff1cda3693af623fa5d7cfbc00c544bb98ee164c75c99c09487258315938d"
+    },
+    "iiif_12774_info.json": {
+      "bytes": 318,
+      "sha256": "fe5c4632dfecd487a9e1597f63ff1b3d4e13c81944729e710c9d0a04e7f83cb5"
+    },
+    "iiif_12775_info.json": {
+      "bytes": 318,
+      "sha256": "547066d3fe2f0c6ea639ee9db5b1f03a2c6f493da1a395c0b2ca5a31884efece"
+    },
+    "iiif_12776_info.json": {
+      "bytes": 318,
+      "sha256": "a536420519e0dec2d221ad2a1b2b3f89f790ed55945c80bc15e17c0ccd2b1016"
+    },
+    "manifest_12773.json": {
+      "bytes": 18044,
+      "sha256": "a03799c10b841e47ded7398cf5b97fb3c2f36971edd666ec0e6b1cc7c0af5c92"
+    }
+  },
+  "reference_plates": {
+    "bim_eighteen_n12.jpg": {
+      "bytes": 4044479,
+      "sha256": "b2af36c96759c03df31dd050f18843c2b7268bea858e90dfcc6e574b23c12ce7"
+    },
+    "bim_eighteen_n14.jpg": {
+      "bytes": 3923763,
+      "sha256": "2090263395ba17e3dcf5e9e76448a63288b715a29db0699c6c3fad0701acac9b"
+    },
+    "bim_eighteen_n16.jpg": {
+      "bytes": 3706950,
+      "sha256": "4900d7ea63e3eecafd00e789a8567d0bf1e1bd69fe39b071f6e0b6779f71095a"
+    },
+    "bim_eighteen_n18.jpg": {
+      "bytes": 3784661,
+      "sha256": "7224f84e1a382efeb055bf630d6c8a981180c34f1d41933808b1118322c76434"
+    },
+    "byrom_cons.png": {
+      "bytes": 28086,
+      "sha256": "38be954a07262b3b285055eff414eda109ad941f140c321dda9a8f05133f2b4c"
+    },
+    "gurney_mason_alpha.png": {
+      "bytes": 479210,
+      "sha256": "fddc1f2924c71fd2759d9d27fad6bdec0a4d4f3060fd9c6935919a08258a2d5a"
+    },
+    "shelton_alpha.png": {
+      "bytes": 15346,
+      "sha256": "b7a90b380889493ab02230f7638ffc1fe418069931eb660ca53917afd149aeec"
+    },
+    "stenographyc_n12.jpg": {
+      "bytes": 2311154,
+      "sha256": "e63253539db5bcdd5b896e106e08ddc62f596f914f56c94c3874535aa2610c5d"
+    },
+    "stenographyc_n13.jpg": {
+      "bytes": 2125112,
+      "sha256": "c43c54cff404e64f7c456e88c233192c98b67c3d2838e49d41df421c341134a6"
+    },
+    "stenographyc_n14.jpg": {
+      "bytes": 1385896,
+      "sha256": "c0d48f227a1023b5f2b4bddfdfb2cf6ed16f93a0a7dbd9511a0c9f76d8846376"
+    },
+    "stenographyc_n15.jpg": {
+      "bytes": 1931687,
+      "sha256": "2fe86ada7b04f74eefbb85db737114a33138f1ce3899c0b6f078ce6b6b5b033f"
+    },
+    "stenographyc_n16.jpg": {
+      "bytes": 1762968,
+      "sha256": "659b3c71498c04f9c28c9d13a0d39ccac7c37fc8faa8fef37b1833d9ab8778d3"
+    },
+    "stenographyc_n17.jpg": {
+      "bytes": 2164266,
+      "sha256": "2d62ac5e223438debb620d6ad09193d62a9604959170f13dfa2b2e0bcd33565b"
+    },
+    "weston_1727_alpha.jpg": {
+      "bytes": 158501,
+      "sha256": "4c69ed60a05c191a389bea3b171dbd05c27169051e3370790f747e8f8181348f"
+    },
+    "weston_vowels.png": {
+      "bytes": 98320,
+      "sha256": "79355b9f7f07fbb10aec26fb4a97cf8886843284c56d0e490c70b201f91d37c9"
+    }
+  },
+  "plate_sha256": "805c7c2c3c8759a6880ea64c9c153e5f141f10fa38d69988509978942fec7afd",
+  "clear_text_anchors": {
+    "c1_cw_apr16": "Dear Sister / The Foundry on Windmill-hill near Moorfields London / My Love to dear Phil, Mrs Berry, & Mr M. / Ch. Wesley [Apr.] 16",
+    "c3_recto_header": "Dear Bro | Ap: 23. 174[0] (torn after 174)",
+    "c3_recto_R2": "/. m^r Fitzs... (surname beginning Fitz...)",
+    "c3_recto_R4": "m^r J.",
+    "c3_recto_frag": "F5: '0:10 deg Bro,' | F7: 'Mrs A[...]'",
+    "c2_verso_V1": "m^r kelsele (long-s; Kelsell/Kelsall?)",
+    "c2_verso_V2": "m^r J. H. (unverified candidate: James Hutton, Moravian bookseller)"
+  },
+  "line_inventory": {
+    "recto_12776_main": {
+      "R1": "~17",
+      "R2": "~17",
+      "R3": "~17",
+      "R4": "~12+"
+    },
+    "recto_12776_left_frag": "9 truncated lines (F1-F9)",
+    "verso_12775_main": {
+      "V1": "~18",
+      "V2": "~17",
+      "V3": "~21",
+      "V4": "~11"
+    }
+  },
+  "morphology_matrix_13": [
+    {
+      "stroke": "7 (top bar + stem)",
+      "locs": "R1#3,R1#4,R2#1,R3#3,V2#10,V4#2",
+      "weston_val": "w",
+      "weston_has": 1,
+      "shelton_val": "f",
+      "shelton_has": 1,
+      "byrom_val": "-",
+      "byrom_has": 0
+    },
+    {
+      "stroke": "4 (descender hook)",
+      "locs": "R2#8,R2#10,R3#12,V1#2,V3#13",
+      "weston_val": "g",
+      "weston_has": 1,
+      "shelton_val": "g",
+      "shelton_has": 1,
+      "byrom_val": "-",
+      "byrom_has": 0
+    },
+    {
+      "stroke": "L (stem + flat foot)",
+      "locs": "R1#1,R1#10,V3#1,V4#6",
+      "weston_val": "f",
+      "weston_has": 1,
+      "shelton_val": "i/j",
+      "shelton_has": 1,
+      "byrom_val": "-",
+      "byrom_has": 0
+    },
+    {
+      "stroke": "h (cursive h)",
+      "locs": "R1#2,R1#8,R2#5,R2#9,V3#2,V3#9",
+      "weston_val": "h",
+      "weston_has": 1,
+      "shelton_val": "- (<)",
+      "shelton_has": 0,
+      "byrom_val": "-",
+      "byrom_has": 0
+    },
+    {
+      "stroke": "/ (forward slant)",
+      "locs": "R1#5,R2#12,R3#1,R3#5,V2#15",
+      "weston_val": "t",
+      "weston_has": 1,
+      "shelton_val": "t",
+      "shelton_has": 1,
+      "byrom_val": "r",
+      "byrom_has": 1
+    },
+    {
+      "stroke": "— (horizontal dash)",
+      "locs": "R2#3,R3#2,R3#11,V1#1,V3#3",
+      "weston_val": "n",
+      "weston_has": 1,
+      "shelton_val": "n",
+      "shelton_has": 1,
+      "byrom_val": "s/z",
+      "byrom_has": 1
+    },
+    {
+      "stroke": "\\ (back slant)",
+      "locs": "R2#9,V2#6,V3#4",
+      "weston_val": "m",
+      "weston_has": 1,
+      "shelton_val": "m",
+      "shelton_has": 1,
+      "byrom_val": "f/v",
+      "byrom_has": 1
+    },
+    {
+      "stroke": "U (cup, often dotted)",
+      "locs": "R2#5,R2#6,R3#8,R3#9,V2#1",
+      "weston_val": "l",
+      "weston_has": 1,
+      "shelton_val": "l",
+      "shelton_has": 1,
+      "byrom_val": "n",
+      "byrom_has": 1
+    },
+    {
+      "stroke": ") (right-facing curve)",
+      "locs": "R3#15,V1#11,V2#8,V3#15",
+      "weston_val": "d",
+      "weston_has": 1,
+      "shelton_val": "d",
+      "shelton_has": 1,
+      "byrom_val": "p",
+      "byrom_has": 1
+    },
+    {
+      "stroke": "rho/sigma (loop+bar)",
+      "locs": "R1#6,R3#1,R3#7,V2#3,V3#6",
+      "weston_val": "p/s",
+      "weston_has": 1,
+      "shelton_val": "p/s",
+      "shelton_has": 1,
+      "byrom_val": "l",
+      "byrom_has": 1
+    },
+    {
+      "stroke": "y (forked descender)",
+      "locs": "R1#11,R3#2,V1#14,V3#8,V4#10",
+      "weston_val": "y",
+      "weston_has": 1,
+      "shelton_val": "y",
+      "shelton_has": 1,
+      "byrom_val": "-",
+      "byrom_has": 0
+    },
+    {
+      "stroke": "| / 1 (short vertical)",
+      "locs": "R1#5,R2#12,R3#4,V1#3,V3#7",
+      "weston_val": "i/s",
+      "weston_has": 1,
+      "shelton_val": "b",
+      "shelton_has": 1,
+      "byrom_val": "t",
+      "byrom_has": 1
+    },
+    {
+      "stroke": "V / u (open v-hook)",
+      "locs": "R1#3,V1#5,V2#2",
+      "weston_val": "u/v",
+      "weston_has": 1,
+      "shelton_val": "u/v",
+      "shelton_has": 1,
+      "byrom_val": "-",
+      "byrom_has": 0
+    }
+  ],
+  "morphology_scores": {
+    "weston_1727": 13,
+    "shelton_1641": 12,
+    "byrom_1767": 7
+  },
+  "gate1_corrections": {
+    "duke_pdf_p120_typo": "Prints 'Westin' instead of 'Weston'",
+    "catalogue_author_bug": "PDF filename cites Thomas W. Smith, but WMS 7/1 pp. 28-32 article is by Timothy Underhill"
+  },
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "mason_gurney_note": "gurney_mason_alpha.png is a Genesis specimen, not a labeled alphabet plate; excluded from scored matrix."
+}
