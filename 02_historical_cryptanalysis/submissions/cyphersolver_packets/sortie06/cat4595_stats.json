@@ -1,0 +1,218 @@
+{
+  "catalogue_id": 4595,
+  "shelfmark": "HStA Dresden, 10024 Geheimer Rat, Loc. 08572/11, Teil 2, Chiffern packet, unnumbered folded sheet after fol. 1071, frames 1198-1200",
+  "scans": {
+    "frame_1196.jpg": {
+      "bytes": 1523616,
+      "sha256": "641075555a7025854b93600f7a80116b91f8f16f3ddedd5918df9067fdde5af7"
+    },
+    "frame_1197.jpg": {
+      "bytes": 1508801,
+      "sha256": "de30388065fe69ba72dba35791aa6554cb805c8b5ddd66351843d7c1e635cd27"
+    },
+    "frame_1198.jpg": {
+      "bytes": 1508554,
+      "sha256": "8ac3b364b148a03380c083e9ef9fc3461783c3bd272db560025fcec96b0758f0"
+    },
+    "frame_1199.jpg": {
+      "bytes": 1511766,
+      "sha256": "2369a59b778170b9ee65a211ff2fdc5342de45eac513746c5b7175cf5be2a35d"
+    },
+    "frame_1200.jpg": {
+      "bytes": 1529277,
+      "sha256": "853488982e4130a953947cc49bc3d6be6f0ee63313e19a84ca1733ac7d42dc12"
+    }
+  },
+  "counts": {
+    "total_all": 162,
+    "body_1198_1199": 137,
+    "recto_1198": 117,
+    "verso_1199_v1v2": 20,
+    "verso_1199_display": 8,
+    "flap_1200": 17,
+    "nondisplay_total": 154
+  },
+  "summaries": {
+    "body_1198_1199": {
+      "n": 137,
+      "full_types": 76,
+      "full_ic": 0.018,
+      "coarse_types": 71,
+      "coarse_ic": 0.0196,
+      "coarse_hapax": 39,
+      "frame_types": 10,
+      "frame_ic": 0.1385,
+      "interior_types": 30,
+      "interior_ic": 0.0781
+    },
+    "nondisplay_1198_1199_1200": {
+      "n": 154,
+      "full_types": 81,
+      "full_ic": 0.0171,
+      "coarse_types": 76,
+      "coarse_ic": 0.0186,
+      "coarse_hapax": 41,
+      "frame_types": 10,
+      "frame_ic": 0.1345,
+      "interior_types": 31,
+      "interior_ic": 0.0769
+    },
+    "all_incl_display": {
+      "n": 162,
+      "full_types": 82,
+      "full_ic": 0.0193,
+      "coarse_types": 77,
+      "coarse_ic": 0.0206,
+      "coarse_hapax": 40,
+      "frame_types": 10,
+      "frame_ic": 0.1355,
+      "interior_types": 32,
+      "interior_ic": 0.0788
+    }
+  },
+  "mi_frame_interior": {
+    "observed_bits": 1.325,
+    "permuted_mean": 0.9226,
+    "permuted_std": 0.0528,
+    "z_score": 7.63,
+    "empirical_p": 0.0
+  },
+  "adjacent_inner_R0_L0": {
+    "observed": 1,
+    "total_adjacent_pairs": 114,
+    "perm_p_low": 0.0016
+  },
+  "flap_1200_rotation_overlap": {
+    "0deg": {
+      "exact_coarse_hits": 12,
+      "body_freq_sum": 36
+    },
+    "90CW": {
+      "exact_coarse_hits": 7,
+      "body_freq_sum": 19
+    },
+    "180deg": {
+      "exact_coarse_hits": 7,
+      "body_freq_sum": 17
+    },
+    "270CW": {
+      "exact_coarse_hits": 8,
+      "body_freq_sum": 12
+    }
+  },
+  "recto_wall_pos": {
+    "n_groups": 32,
+    "n_tokens": 114,
+    "LEFT_at_end": 31,
+    "RIGHT_at_p1": 26,
+    "RIGHT_at_end": 15,
+    "Ronly_at_p1": 13,
+    "Ronly_at_end": 1,
+    "Lonly_at_p1": 6,
+    "Lonly_at_end": 17,
+    "TR": {
+      "p1": 9,
+      "p2": 1,
+      "end": 0
+    },
+    "OT": {
+      "p1": 9,
+      "p2": 3,
+      "end": 2
+    },
+    "TL": {
+      "p1": 2,
+      "p2": 8,
+      "end": 13
+    },
+    "OB": {
+      "p1": 2,
+      "p2": 9,
+      "end": 8
+    }
+  },
+  "vv_positions": {
+    "OB:vv": {
+      "tot": 13,
+      "p1": 0,
+      "p2": 7,
+      "end": 5
+    },
+    "TL:vv": {
+      "tot": 9,
+      "p1": 0,
+      "p2": 5,
+      "end": 4
+    }
+  },
+  "frame_counts_n154": {
+    "OB": 33,
+    "TL": 28,
+    "OT": 25,
+    "SQ": 16,
+    "TR": 14,
+    "OL": 12,
+    "BL": 12,
+    "OR": 7,
+    "BR": 6,
+    "DASH": 1
+  },
+  "interior_counts_n154": {
+    "vv": 26,
+    "dot": 24,
+    "plus": 14,
+    "c": 13,
+    "o": 8,
+    "odot": 7,
+    "eq": 7,
+    "perp": 6,
+    "2": 5,
+    "star": 5,
+    "dash": 5,
+    "3": 4,
+    "tri": 4,
+    "7": 3,
+    "stem": 2,
+    "iii": 2,
+    "tee": 2,
+    "hash": 2,
+    "theta": 2,
+    "EMPTY": 2,
+    "x": 1,
+    "F": 1,
+    "male": 1,
+    "ttee": 1,
+    "3dot": 1,
+    "ebar": 1,
+    "9": 1,
+    "hatch": 1,
+    "dhash": 1,
+    "6": 1,
+    "slash": 1
+  },
+  "top_coarse_n154": {
+    "OB:vv": 13,
+    "TL:vv": 9,
+    "OT:c": 7,
+    "BL:dot": 6,
+    "TL:dot": 5,
+    "OL:o": 4,
+    "OT:dot": 4,
+    "OB:dot": 4,
+    "SQ:odot": 3,
+    "SQ:eq": 3,
+    "TR:7": 3,
+    "OT:plus": 3,
+    "OL:vv": 3,
+    "TR:c": 3,
+    "OB:tri": 3
+  },
+  "prior_work_zenodo": {
+    "doi": "10.5281/zenodo.25132015",
+    "author": "Mark Vladimir Prizmic",
+    "date": "2026-12-13",
+    "reported_signs": 139,
+    "reported_types": 77
+  },
+  "verdict": "TRAFFIC_CARD_ONLY"
+}

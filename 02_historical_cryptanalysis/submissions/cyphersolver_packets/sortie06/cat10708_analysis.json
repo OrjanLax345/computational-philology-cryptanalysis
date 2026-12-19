@@ -1,0 +1,791 @@
+{
+  "catalogue_id": 10708,
+  "lang_id": "C.Rah.02",
+  "date": "1704-04-25",
+  "place": "Taksony",
+  "sender": "II. Rákóczi Ferenc",
+  "recipient": "Bercsényi Miklós",
+  "archive_ref": "Hadtörténelmi Levéltár, Budapest, Kuruckori gyűjtemény, E. 1704/7",
+  "key_used": "T.Rak.100",
+  "key_source": "Archivum Rákóczianum I. oszt. 4. köt. Melléklet (Budapest, 1875; archive.org szkesigrfber01bercuoft n0782)",
+  "total_glyph_slots": 84,
+  "line_counts": {
+    "L1": 16,
+    "L2": 37,
+    "L3": 31
+  },
+  "unambiguous_attested": 78,
+  "unique_trak100_attested": 17,
+  "attestation_split": {
+    "active": 17,
+    "repeated_ge2": [
+      "a",
+      "d",
+      "e",
+      "g",
+      "h",
+      "i",
+      "k",
+      "l",
+      "m",
+      "n",
+      "o",
+      "s",
+      "t",
+      "z"
+    ],
+    "singletons": [
+      "f",
+      "p",
+      "u"
+    ]
+  },
+  "symbol_counts_unambiguous": {
+    "[franczia]": 0,
+    "a": 11,
+    "b": 0,
+    "c": 0,
+    "d": 2,
+    "e": 15,
+    "f": 1,
+    "g": 3,
+    "h": 4,
+    "i": 5,
+    "k": 3,
+    "l": 9,
+    "m": 6,
+    "n": 4,
+    "o": 3,
+    "p": 1,
+    "q": 0,
+    "r": 0,
+    "s": 3,
+    "t": 4,
+    "u": 1,
+    "v": 0,
+    "x": 0,
+    "y": 0,
+    "z": 3
+  },
+  "symbol_counts_flagged": {
+    "[franczia]": 0,
+    "a": 0,
+    "b": 0,
+    "c": 0,
+    "d": 0,
+    "e": 0,
+    "f": 0,
+    "g": 0,
+    "h": 0,
+    "i": 0,
+    "k": 0,
+    "l": 0,
+    "m": 0,
+    "n": 0,
+    "o": 2,
+    "p": 0,
+    "q": 0,
+    "r": 0,
+    "s": 1,
+    "t": 0,
+    "u": 0,
+    "v": 0,
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "trak100_table_size": 25,
+  "roundtrip_reencryption": "78/78",
+  "raw_mechanical_lines": {
+    "1": "espata[?]nalehezha",
+    "2": "[?]eil[o?]alkalmato[s?]sagle[o?]e[?]imunkamatelkez",
+    "3": "demazonhelisegmeginehetmelifold"
+  },
+  "bigram_lm_control": {
+    "corpus": "AR I/4 (1704-1705 Bercsényi letters, folded 24-letter alphabet)",
+    "unambiguous_bigrams": 71,
+    "real_ll": -202.7867,
+    "perm_count": 10000,
+    "perm_mean": -332.5782,
+    "perm_std": 31.1436,
+    "perm_max": -227.2172,
+    "z_score": 4.1675,
+    "beat_count": 0,
+    "p_value_upper": 0.0001,
+    "seed": 17040425
+  },
+  "glyphs": [
+    {
+      "line": 1,
+      "pos": 1,
+      "glyph_id": "DELTA_E",
+      "trak100_val": "e",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 1,
+      "pos": 2,
+      "glyph_id": "DOT2_S",
+      "trak100_val": "s",
+      "certain": true,
+      "note": "2 dots slanted pair"
+    },
+    {
+      "line": 1,
+      "pos": 3,
+      "glyph_id": "HASH_P",
+      "trak100_val": "p",
+      "certain": true,
+      "note": "double-crossed strokes"
+    },
+    {
+      "line": 1,
+      "pos": 4,
+      "glyph_id": "VENUS_A",
+      "trak100_val": "a",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 1,
+      "pos": 5,
+      "glyph_id": "LOOP1_T",
+      "trak100_val": "t",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 1,
+      "pos": 6,
+      "glyph_id": "VENUS_A",
+      "trak100_val": "a",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 1,
+      "pos": 7,
+      "glyph_id": "ANOM_L107",
+      "trak100_val": null,
+      "certain": false,
+      "note": "anomalous cursive glyph (resembles k/R; not hook ς nor //)"
+    },
+    {
+      "line": 1,
+      "pos": 8,
+      "glyph_id": "SQTAIL_N",
+      "trak100_val": "n",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 1,
+      "pos": 9,
+      "glyph_id": "VENUS_A",
+      "trak100_val": "a",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 1,
+      "pos": 10,
+      "glyph_id": "WAVEBAR_L",
+      "trak100_val": "l",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 1,
+      "pos": 11,
+      "glyph_id": "DELTA_E",
+      "trak100_val": "e",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 1,
+      "pos": 12,
+      "glyph_id": "GAMMA_H",
+      "trak100_val": "h",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 1,
+      "pos": 13,
+      "glyph_id": "DELTA_E",
+      "trak100_val": "e",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 1,
+      "pos": 14,
+      "glyph_id": "M6_Z",
+      "trak100_val": "z",
+      "certain": true,
+      "note": "script m over bottom loop"
+    },
+    {
+      "line": 1,
+      "pos": 15,
+      "glyph_id": "GAMMA_H",
+      "trak100_val": "h",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 1,
+      "pos": 16,
+      "glyph_id": "VENUS_A",
+      "trak100_val": "a",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 2,
+      "pos": 1,
+      "glyph_id": "DOT5_AMB",
+      "trak100_val": null,
+      "certain": false,
+      "note": "5-dot cluster: 3 low (•,∘,•) + 2 high (•,•); possibly o+s, s+o, or v+s"
+    },
+    {
+      "line": 2,
+      "pos": 2,
+      "glyph_id": "DELTA_E",
+      "trak100_val": "e",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 2,
+      "pos": 3,
+      "glyph_id": "PI_I",
+      "trak100_val": "i",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 2,
+      "pos": 4,
+      "glyph_id": "WAVEBAR_L",
+      "trak100_val": "l",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 2,
+      "pos": 5,
+      "glyph_id": "DOT3_O",
+      "trak100_val": "o",
+      "certain": false,
+      "note": "3 marks: low dash + high dot + low open circle (could be o, incomplete v, or s+speck)"
+    },
+    {
+      "line": 2,
+      "pos": 6,
+      "glyph_id": "VENUS_A",
+      "trak100_val": "a",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 2,
+      "pos": 7,
+      "glyph_id": "WAVEBAR_L",
+      "trak100_val": "l",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 2,
+      "pos": 8,
+      "glyph_id": "HOOK_K",
+      "trak100_val": "k",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 2,
+      "pos": 9,
+      "glyph_id": "VENUS_A",
+      "trak100_val": "a",
+      "certain": true,
+      "note": "cross overlaps L3 h"
+    },
+    {
+      "line": 2,
+      "pos": 10,
+      "glyph_id": "WAVEBAR_L",
+      "trak100_val": "l",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 2,
+      "pos": 11,
+      "glyph_id": "SLASH2_M",
+      "trak100_val": "m",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 2,
+      "pos": 12,
+      "glyph_id": "VENUS_A",
+      "trak100_val": "a",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 2,
+      "pos": 13,
+      "glyph_id": "LOOP1_T",
+      "trak100_val": "t",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 2,
+      "pos": 14,
+      "glyph_id": "DOT3_O",
+      "trak100_val": "o",
+      "certain": true,
+      "note": "x≈418,435 (2 lower dots) + bulb at t terminal x≈429; part of 6-dot+bulb cluster (alkalmatossag)"
+    },
+    {
+      "line": 2,
+      "pos": 15,
+      "glyph_id": "DOT2_S",
+      "trak100_val": "s",
+      "certain": false,
+      "note": "middle slanted pair x≈449/458 crossed by L1 descender loop (flagged [s?])"
+    },
+    {
+      "line": 2,
+      "pos": 16,
+      "glyph_id": "DOT2_S",
+      "trak100_val": "s",
+      "certain": true,
+      "note": "clean slanted pair x≈468/475 immediately left of a"
+    },
+    {
+      "line": 2,
+      "pos": 17,
+      "glyph_id": "VENUS_A",
+      "trak100_val": "a",
+      "certain": true,
+      "note": "descender overlaps L3"
+    },
+    {
+      "line": 2,
+      "pos": 18,
+      "glyph_id": "DOT4BAR_G",
+      "trak100_val": "g",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 2,
+      "pos": 19,
+      "glyph_id": "WAVEBAR_L",
+      "trak100_val": "l",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 2,
+      "pos": 20,
+      "glyph_id": "DELTA_E",
+      "trak100_val": "e",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 2,
+      "pos": 21,
+      "glyph_id": "DOT3_O",
+      "trak100_val": "o",
+      "certain": false,
+      "note": "3 open circles (alt: 4-diamond v if lower arc belongs here rather than L3)"
+    },
+    {
+      "line": 2,
+      "pos": 22,
+      "glyph_id": "DELTA_E",
+      "trak100_val": "e",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 2,
+      "pos": 23,
+      "glyph_id": "SQ_D_OR_N",
+      "trak100_val": null,
+      "certain": false,
+      "note": "curved bowl + flat top bar meeting π (ambiguous d / n / c)"
+    },
+    {
+      "line": 2,
+      "pos": 24,
+      "glyph_id": "PI_I",
+      "trak100_val": "i",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 2,
+      "pos": 25,
+      "glyph_id": "SLASH2_M",
+      "trak100_val": "m",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 2,
+      "pos": 26,
+      "glyph_id": "LOOP2_U",
+      "trak100_val": "u",
+      "certain": true,
+      "note": "double cursive loop"
+    },
+    {
+      "line": 2,
+      "pos": 27,
+      "glyph_id": "SQTAIL_N",
+      "trak100_val": "n",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 2,
+      "pos": 28,
+      "glyph_id": "HOOK_K",
+      "trak100_val": "k",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 2,
+      "pos": 29,
+      "glyph_id": "VENUS_A",
+      "trak100_val": "a",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 2,
+      "pos": 30,
+      "glyph_id": "SLASH2_M",
+      "trak100_val": "m",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 2,
+      "pos": 31,
+      "glyph_id": "VENUS_A",
+      "trak100_val": "a",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 2,
+      "pos": 32,
+      "glyph_id": "LOOP1_T",
+      "trak100_val": "t",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 2,
+      "pos": 33,
+      "glyph_id": "DELTA_E",
+      "trak100_val": "e",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 2,
+      "pos": 34,
+      "glyph_id": "WAVEBAR_L",
+      "trak100_val": "l",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 2,
+      "pos": 35,
+      "glyph_id": "HOOK_K",
+      "trak100_val": "k",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 2,
+      "pos": 36,
+      "glyph_id": "DELTA_E",
+      "trak100_val": "e",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 2,
+      "pos": 37,
+      "glyph_id": "M6_Z",
+      "trak100_val": "z",
+      "certain": true,
+      "note": "long descender at right margin"
+    },
+    {
+      "line": 3,
+      "pos": 1,
+      "glyph_id": "SQ_D",
+      "trak100_val": "d",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 3,
+      "pos": 2,
+      "glyph_id": "DELTA_E",
+      "trak100_val": "e",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 3,
+      "pos": 3,
+      "glyph_id": "SLASH2_M",
+      "trak100_val": "m",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 3,
+      "pos": 4,
+      "glyph_id": "VENUS_A",
+      "trak100_val": "a",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 3,
+      "pos": 5,
+      "glyph_id": "M6_Z",
+      "trak100_val": "z",
+      "certain": true,
+      "note": "script m over bottom loop"
+    },
+    {
+      "line": 3,
+      "pos": 6,
+      "glyph_id": "DOT3_O",
+      "trak100_val": "o",
+      "certain": true,
+      "note": "dash + open circle + dot (3 marks)"
+    },
+    {
+      "line": 3,
+      "pos": 7,
+      "glyph_id": "SQTAIL_N",
+      "trak100_val": "n",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 3,
+      "pos": 8,
+      "glyph_id": "GAMMA_H",
+      "trak100_val": "h",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 3,
+      "pos": 9,
+      "glyph_id": "DELTA_E",
+      "trak100_val": "e",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 3,
+      "pos": 10,
+      "glyph_id": "WAVEBAR_L",
+      "trak100_val": "l",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 3,
+      "pos": 11,
+      "glyph_id": "PI_I",
+      "trak100_val": "i",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 3,
+      "pos": 12,
+      "glyph_id": "DOT2_S",
+      "trak100_val": "s",
+      "certain": true,
+      "note": "2 open circles vertical"
+    },
+    {
+      "line": 3,
+      "pos": 13,
+      "glyph_id": "DELTA_E",
+      "trak100_val": "e",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 3,
+      "pos": 14,
+      "glyph_id": "DOT4BAR_G",
+      "trak100_val": "g",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 3,
+      "pos": 15,
+      "glyph_id": "SLASH2_M",
+      "trak100_val": "m",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 3,
+      "pos": 16,
+      "glyph_id": "DELTA_E",
+      "trak100_val": "e",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 3,
+      "pos": 17,
+      "glyph_id": "DOT4BAR_G",
+      "trak100_val": "g",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 3,
+      "pos": 18,
+      "glyph_id": "PI_I",
+      "trak100_val": "i",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 3,
+      "pos": 19,
+      "glyph_id": "SQTAIL_N",
+      "trak100_val": "n",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 3,
+      "pos": 20,
+      "glyph_id": "DELTA_E",
+      "trak100_val": "e",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 3,
+      "pos": 21,
+      "glyph_id": "GAMMA_H",
+      "trak100_val": "h",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 3,
+      "pos": 22,
+      "glyph_id": "DELTA_E",
+      "trak100_val": "e",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 3,
+      "pos": 23,
+      "glyph_id": "LOOP1_T",
+      "trak100_val": "t",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 3,
+      "pos": 24,
+      "glyph_id": "SLASH2_M",
+      "trak100_val": "m",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 3,
+      "pos": 25,
+      "glyph_id": "DELTA_E",
+      "trak100_val": "e",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 3,
+      "pos": 26,
+      "glyph_id": "WAVEBAR_L",
+      "trak100_val": "l",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 3,
+      "pos": 27,
+      "glyph_id": "PI_I",
+      "trak100_val": "i",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 3,
+      "pos": 28,
+      "glyph_id": "GAMMA_X_F",
+      "trak100_val": "f",
+      "certain": true,
+      "note": "gamma-loop with cross beneath"
+    },
+    {
+      "line": 3,
+      "pos": 29,
+      "glyph_id": "DOT3_O",
+      "trak100_val": "o",
+      "certain": true,
+      "note": "3 open circles"
+    },
+    {
+      "line": 3,
+      "pos": 30,
+      "glyph_id": "WAVEBAR_L",
+      "trak100_val": "l",
+      "certain": true,
+      "note": ""
+    },
+    {
+      "line": 3,
+      "pos": 31,
+      "glyph_id": "SQ_D",
+      "trak100_val": "d",
+      "certain": true,
+      "note": ""
+    }
+  ]
+}
