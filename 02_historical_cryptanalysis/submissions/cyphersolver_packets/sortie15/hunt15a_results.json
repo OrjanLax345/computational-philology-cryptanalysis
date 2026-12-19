@@ -1,0 +1,211 @@
+{
+  "sortie": "15",
+  "hunt": "15A",
+  "target": "Cat 5300 (1824 Saxon diplomatic, Amade-Uchtritz box 136)",
+  "desk": "desk3-archival",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "solved": false,
+  "solve_reason": "Box 136 (1814-1834, 5 Saxon diplomatic letters in German & French from Detlev Graf von Einsiedel and Minckwitz) uses at least two distinct numerical nomenclator tables/keys: the published plaintext-bearing specimen (TMMP 2022 Fig. 8, n=347 digits, min digit=4 [5x, P=1.05e-10]) does NOT transfer statistically to Cat 5300 (HistoCrypt 2023 Fig. 7, n=269 digits, min digit=9 [3x, P=2.40e-9, all 3/3 preceded by '5']) under identity, Caesar, Atbash, reversal, or mod-100 superencipherment shifts. No box-136 key sheet is digitized; the remaining 3 plaintext-bearing box-136 letters are unpublished.",
+  "gate1_status": {
+    "cyphersolver_cat5300_hits": 0,
+    "cyphersolver_unrelated_5300_hit": "#1978 (alifuad1921)",
+    "cyphersolver_sibling_5301": "uchtritz1805 (Emil Uchtritz diary, 28 May 1805, box 150) -- solved PR #1701/#1702 by Viktor Kvant (Tydverk); different document & cipher"
+  },
+  "prior_credit": [
+    "Eugen Antal, Pavol Marak, Pavol Zajac, Tunde Lengyelova, Diana Duchonova, 'Encrypted Documents and Cipher Keys From the 18th and 19th Century in the Archives of Aristocratic Families in Slovakia', HistoCrypt 2023, ecp.ep.liu.se/index.php/histocrypt/article/download/689/595 (Fig. 7, box 136)",
+    "Eugen Antal & Pavol Marak, 'Automated Transcription of Historical Encrypted Manuscripts', Tatra Mountains Mathematical Publications 82 (2022), DOI 10.2478/tmmp-2022-0019 (Fig. 8, box 136 plaintext sibling)",
+    "Viktor Kvant (Tydverk), dbourdeau/cyphersolver PR #1701/#1702 (sibling #5301, box 150 diary)"
+  ],
+  "transcriptions": {
+    "cat5300": {
+      "source_image": "renders/native/histo_07_1662x1484.jpg",
+      "salutation": "Monsieur",
+      "lines": [
+        "4545925325164021662413312367623323542404573616811412",
+        "184163442047741743844646136640215336233560412377332466",
+        "10374185833243446235359358537431147653434204022147562417",
+        "42861464366163872057347306283463784713560207015388159",
+        "351146735544178828386614323742768428166240268283502417"
+      ],
+      "line_lengths": [
+        52,
+        54,
+        56,
+        53,
+        54
+      ],
+      "total_digits": 269,
+      "underlined_span": {
+        "line": 2,
+        "digits": "412377"
+      },
+      "digit_counts": {
+        "0": 15,
+        "1": 31,
+        "2": 32,
+        "3": 43,
+        "4": 45,
+        "5": 23,
+        "6": 34,
+        "7": 23,
+        "8": 20,
+        "9": 3
+      },
+      "chi2_uniform_df9": 54.68
+    },
+    "tmmp_fig8_box136_sibling": {
+      "source_image": "renders/tmmp_fig8_color_full.png",
+      "lines": [
+        {
+          "digits": "297640216252050270381633639771377688706631251965287725415",
+          "plaintext": "___ Bis abgang meiner letzten briefe aus Wien"
+        },
+        {
+          "digits": "1658225366088705582550517592179725622098972530623816382321",
+          "plaintext": "von siebenten dieser war die vereinigung uber"
+        },
+        {
+          "digits": "975582559193705755836016875602896510705522771386051062887043",
+          "plaintext": "die polnischen und saechsischen angelegenheiten"
+        },
+        {
+          "digits": "52158370629699377623951770102752918357046571307659251558325",
+          "plaintext": "noch nicht zu stande gekommen inzwischen"
+        },
+        {
+          "digits": "701725233397885825835582580932735622095306716386267359735",
+          "plaintext": "aeussertesichdieallgemeinestimmungimmer"
+        },
+        {
+          "digits": "99977623163363675169737510629347168722705196536889897582",
+          "plaintext": "mehrzuunseremvortheilundmanglaubteversi"
+        }
+      ],
+      "line_lengths": [
+        57,
+        58,
+        60,
+        59,
+        57,
+        56
+      ],
+      "total_digits": 347,
+      "plaintext_chars_nospace": 230,
+      "digits_per_char": 1.509,
+      "digit_counts": {
+        "0": 29,
+        "1": 29,
+        "2": 44,
+        "3": 38,
+        "4": 5,
+        "5": 54,
+        "6": 39,
+        "7": 47,
+        "8": 33,
+        "9": 29
+      },
+      "chi2_uniform_df9": 46.75
+    }
+  },
+  "structural_findings": {
+    "cat5300_digit9_anomaly": {
+      "count": 3,
+      "total": 269,
+      "binomial_p_le_3": 2.4e-09,
+      "all_contexts": [
+        "L1@3: 454[59]25",
+        "L3@21: 353[59]35",
+        "L4@51: 3881[59]"
+      ],
+      "all_preceded_by_5": true,
+      "all_local_idx_odd": true,
+      "p_all_3_preceded_by_5": 0.000625
+    },
+    "cat5300_digits_1_to_6_dominance": {
+      "count": 208,
+      "total": 269,
+      "fraction": 0.7732
+    },
+    "f8_digit4_anomaly": {
+      "count": 5,
+      "total": 347,
+      "binomial_p_le_5": 1.05e-10,
+      "contexts": [
+        "9764021",
+        "7254151",
+        "8704352",
+        "5704657",
+        "2934716"
+      ]
+    },
+    "variable_width_evidence": {
+      "cat5300_402_repeat": "L1 '...16|402|166...' and L2 '...66|402|15|336|233|560|412377...'",
+      "f8_raw_mod2_aligned": "5/10 repeats",
+      "f8_raw_mod3_aligned": "6/10 repeats",
+      "f8_raw_mod4_aligned": "3/10 repeats",
+      "f8_delete_6_control_note": "Deleting '6' aligns 9/10 repeats in parity, but fails IC control (0.0171/0.0184 vs comparable IC across all deleted digits 0..9 as alphabet shrinks 100->81); NOT claimed as a real null/escape.",
+      "straddling_checkerboard_control": "Rejected: f8 best IC=0.0837 (esc=0169) vs empirical null mean=0.0840, max=0.1083."
+    }
+  },
+  "cross_document_transfer_tests": {
+    "shared_6grams_obs": 1,
+    "shared_6gram_value": "640216",
+    "shared_6grams_mc_p": 0.0589,
+    "shared_5grams_obs": 2,
+    "shared_5grams_mc_p": 0.1763,
+    "shared_4grams_obs": 10,
+    "shared_4grams_mc_p": 0.2394,
+    "mc_trials": 10000,
+    "caesar_add_k5_r": 0.228,
+    "caesar_add_k0_r": -0.218,
+    "mod100_best_shift": {
+      "m": 35,
+      "r": 0.321,
+      "null_500_p": 0.086
+    }
+  },
+  "proof_plate": "renders/cat5300_paired_verification_plate.png",
+  "archival_lead": "Slovensky narodny archiv (Bratislava), fond Amade-Uchtritz, box 136: obtain the remaining 3 unpublished plaintext-bearing Saxon diplomatic letters (1814-1834) and check Saxon Foreign Ministry key sheets (Hauptstaatsarchiv Dresden).",
+  "sha256_manifest": {
+    "histocrypt_689_595.pdf": {
+      "bytes": 11216956,
+      "sha256": "5ff4e099e901681686e71ac20ff9b60c6677b015d15326d1d5e7d4a1a782f91a"
+    },
+    "tmmp_2022_0019.pdf": {
+      "bytes": 4275865,
+      "sha256": "0f6a04876aec353346466fbba5f4c5b78b4707465e4a10faac0c036ec0f586e1"
+    },
+    "renders/native/histo_07_1662x1484.jpg": {
+      "bytes": 594146,
+      "sha256": "e5e75e73e70249f5e6e1b6f4a47a6c8de4ff92f6bfbdea737cdab58906af3b63"
+    },
+    "renders/native/histo_08_2360x1512.jpg": {
+      "bytes": 796889,
+      "sha256": "abf5ea206adbc5f43be0eef6a5b216db2c1623e1507c56596ce84a4a411adcb9"
+    },
+    "renders/native/histo_09_1696x784.jpg": {
+      "bytes": 369574,
+      "sha256": "927aa63263dee4576de33953c208164c2bb6a2dba7fb8807100adbcbbbeff536"
+    },
+    "renders/native/tmmp_08_997x628.jpg": {
+      "bytes": 191480,
+      "sha256": "4f0053bb11b0521a7c142df9c843333726d178403ec4c2b59de21056613745c6"
+    },
+    "renders/tmmp_fig8_color_full.png": {
+      "bytes": 1612454,
+      "sha256": "bec3fcecf28b19b60a34704194cae7eb90e3f49f5abbc147e6a6e4f8aaff5951"
+    },
+    "renders/c5300_4021_compare.png": {
+      "bytes": 143166,
+      "sha256": "73341773068958a7fa13609ebdc082ecba85873cac175cda8412910ef3cdbd66"
+    },
+    "renders/tmmp_f8_L2L3_superzoom.png": {
+      "bytes": 1352947,
+      "sha256": "f41f2bcefbbc41e9e499154ab50c2e36a6563d949eb19b76336bf7d8b686b516"
+    },
+    "renders/cat5300_paired_verification_plate.png": {
+      "bytes": 1496869,
+      "sha256": "12a22cf7991aa4a10abedc4198c4268deb1057d0640b472d64ee91ab93dfa9ce"
+    }
+  }
+}

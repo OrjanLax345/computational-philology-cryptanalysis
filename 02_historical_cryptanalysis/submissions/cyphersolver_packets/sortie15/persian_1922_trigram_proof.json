@@ -1,0 +1,78 @@
+{
+  "messages": [
+    "nara-rg59-m316-r141-0108-1-unidentified",
+    "nara-rg59-m316-r141-0108-2-unidentified"
+  ],
+  "finding": "PERIOD_3_TRIGRAM_CODEBOOK_IN_5_LETTER_GROUPS",
+  "clean_lengths": {
+    "0108-1": 249,
+    "0108-2_pre_ellipsis": 249,
+    "0108-2_post_ellipsis": 55,
+    "0108-2_post_stop": 91,
+    "dyer_group_pos_in_2pre": 215
+  },
+  "zero_free_param_check": {
+    "obs_trigram_pairs": 33,
+    "off_phase_1_pairs": 2,
+    "off_phase_2_pairs": 4,
+    "n_trigrams": 164,
+    "unique_trigrams": 142,
+    "mc_10000_exceed": 0,
+    "mc_10000_max_rand": 7
+  },
+  "five_segment_slip_fixed": {
+    "phases_1_2L_2R_2E_2S": [
+      0,
+      0,
+      0,
+      2,
+      1
+    ],
+    "obs_trigram_pairs": 48,
+    "off_phase_pairs": [
+      4,
+      10
+    ],
+    "shared_0108_1_vs_2": [
+      "CMY",
+      "HRO",
+      "MAY",
+      "NST",
+      "PCR",
+      "RZY",
+      "UCB",
+      "VFN"
+    ],
+    "n_shared": 8,
+    "n_trigrams": 210,
+    "unique_trigrams": 181,
+    "position_ics_1_2_3": [
+      0.0423,
+      0.0423,
+      0.0575
+    ],
+    "mc_10000_exceed": 0,
+    "mc_10000_max_rand": 9,
+    "bonferroni_x243_p": 0.0,
+    "repeated_codewords": {
+      "VFN": 5,
+      "MAY": 5,
+      "NST": 4,
+      "RZY": 4,
+      "QBO": 3,
+      "YNE": 2,
+      "AQR": 2,
+      "QUD": 2,
+      "BPU": 2,
+      "HRO": 2,
+      "XTB": 2,
+      "PCR": 2,
+      "UCB": 2,
+      "CMY": 2,
+      "AER": 2,
+      "QZY": 2,
+      "UZS": 2,
+      "EKI": 2
+    }
+  }
+}

@@ -1,0 +1,309 @@
+{
+  "sortie": "Sortie 15 / Hunt 15B",
+  "title": "Wide WWI Vault Cross-Key Sweep & Structural Classification (ww1ciphers.com)",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "break_note": "Zero full-plaintext breaks; ONE landmark structural reclassification discovery (nara-rg59-m316-r141-0108-1 & -2: 1922 Persian diplomatic Ochaverol Memalek telegrams proven to be a period-3 trigram codebook transmitted in 5-letter groups, zero-free-param MC 0/10,000, max_rand=7 vs obs=33; single dropped letter localized in 4-letter group DYER at pos 215 restoring 48 aligned trigram pairs & 8 shared codewords).",
+  "robots_compliant": true,
+  "api_endpoints_used": [
+    "/api/bootstrap"
+  ],
+  "html_pages_fetched": 89,
+  "html_budget_cap": 120,
+  "desk1_cached_routes_reused": 192,
+  "total_bootstrap_nav_routes": 1372,
+  "total_message_families": 165,
+  "exhausted_circuits_skipped": [
+    "ura-go-ko-sd (Dec 1914)",
+    "dt_wf (1914-1915)",
+    "abc (1915)",
+    "alachi (Berlin-Tiflis Jul 1918)",
+    "gh-dh (Feb 1915)",
+    "adfgx (Mar 13 / Mar 29 / Apr 1 / Apr 5)",
+    "soviet-transposition (1921)",
+    "london-wireless (Jan 1916)"
+  ],
+  "classical_families_verified_zero_open": {
+    "count": 25,
+    "examples": [
+      "caesar (0/3)",
+      "chi-transposition (0/69)",
+      "fleet-letter-cipher-1915 (0/1)",
+      "fort-screven-substitution (0/1)",
+      "fuer-god (0/93)",
+      "general-staff-checkerboard-1914 (0/2)",
+      "georgian-checkerboard (0/8)",
+      "greek-palace-cipher (0/12)",
+      "mata-hari (0/14)",
+      "pqr-cipher (0/1)",
+      "single-transposition (0/10)",
+      "substitution-han-1918 (0/1)",
+      "substitution-lima-1917 (0/1)",
+      "substitution-odessa-1922 (0/1)",
+      "substitution-spanish-lima-1918 (0/1)",
+      "transposition-guaymas (0/1)",
+      "vigenere-auckland (0/2)",
+      "waberski-cipher (0/1)",
+      "woerndle-cipher (0/1)",
+      "cipher-777 (0/1)",
+      "chak (0/1)",
+      "persian-two-figure (0/4)",
+      "victorica-abc-concealment (0/1)",
+      "bulgarian-sittler (0/14)",
+      "von-papen (0/2)"
+    ]
+  },
+  "key_library_verified": {
+    "total_unique_transposition_keys": 34,
+    "adfgvx_keys": 18,
+    "adfgx_keys_reused_s13": 3,
+    "ubchi_abc_keys_reused_s12": 6,
+    "alachi_keys_new": 2,
+    "chi_single_keys_new": 2,
+    "single_transposition_keys_new": 3,
+    "adfgvx_roundtrip_pass": 18,
+    "adfgvx_roundtrip_fail": 0,
+    "wave3_bijection_pass": 7,
+    "wave3_bijection_fail": 0
+  },
+  "open_messages_raw_badges_verified": {
+    "childs-ef-p70b-adfgvx": true,
+    "childs-ef-p73a-adfgvx": true,
+    "childs-ef-p145a-adfgvx": true,
+    "childs-ef-p170a-adfgvx": true,
+    "childs-ef-p194d-adfgvx": true,
+    "childs-ef-p198d-adfgvx": true,
+    "shd-1k686-134-19150129-ur-v-lf-1928-unidentified": true,
+    "shd-1k686-134-19150131-ur-ko-v-lf-1815-unidentified": true,
+    "shd-1k686-134-19150207-lf-hl-v-pr-no889-unidentified": true,
+    "shd-1k686-134-19150317-hl-v-pr-no705-unidentified": true,
+    "shd-1k686-134-19150317-pr-de-lf-no706-unidentified": true,
+    "nara-rg242-t1022-r1218-0758-unidentified": true,
+    "nara-rg242-t1022-r1218-0759-unidentified": true,
+    "nara-rg242-t1022-r1218-0760-unidentified": true,
+    "shd-1k686-134-19150305-hr-v-tl-1018-unidentified": true,
+    "shd-1k686-134-19150306-hu-v-hr-0940-unidentified": true,
+    "shd-1k686-134-19150307-hr-v-hu-1940-unidentified": true,
+    "shd-1k686-134-19150512-zy-v-zx-0839-unidentified": true,
+    "shd-1k686-134-19150512-zy-v-zx-0911-unidentified": true,
+    "shd-1k686-134-19150317-chalons-1035-unidentified": true,
+    "shd-1k686-134-19150114-i9-v-96-0928-unidentified": true,
+    "shd-1k686-134-19150315-fu-od-v-gd-2102-unidentified": true,
+    "nara-rg59-m316-r141-0108-1-unidentified": true,
+    "nara-rg59-m316-r141-0108-2-unidentified": true
+  },
+  "adfgvx_open_summary": {
+    "childs-ef-p70b-adfgvx": {
+      "raw": 206,
+      "clean": 199,
+      "hyphens": 7,
+      "cnt": {
+        "F": 27,
+        "G": 28,
+        "V": 27,
+        "A": 35,
+        "D": 38,
+        "X": 44
+      }
+    },
+    "childs-ef-p73a-adfgvx": {
+      "raw": 178,
+      "clean": 176,
+      "hyphens": 2,
+      "cnt": {
+        "D": 57,
+        "F": 26,
+        "X": 34,
+        "G": 28,
+        "V": 15,
+        "A": 16
+      }
+    },
+    "childs-ef-p145a-adfgvx": {
+      "raw": 192,
+      "clean": 187,
+      "hyphens": 5,
+      "cnt": {
+        "F": 30,
+        "D": 22,
+        "V": 31,
+        "X": 43,
+        "A": 43,
+        "G": 18
+      }
+    },
+    "childs-ef-p170a-adfgvx": {
+      "raw": 106,
+      "clean": 106,
+      "hyphens": 0,
+      "cnt": {
+        "A": 27,
+        "G": 29,
+        "V": 22,
+        "D": 7,
+        "X": 13,
+        "F": 8
+      }
+    },
+    "childs-ef-p194d-adfgvx": {
+      "raw": 45,
+      "clean": 45,
+      "hyphens": 0,
+      "cnt": {
+        "G": 7,
+        "A": 12,
+        "F": 6,
+        "V": 9,
+        "X": 9,
+        "D": 2
+      }
+    },
+    "childs-ef-p198d-adfgvx": {
+      "raw": 165,
+      "clean": 165,
+      "hyphens": 0,
+      "cnt": {
+        "D": 18,
+        "F": 35,
+        "V": 35,
+        "X": 35,
+        "G": 24,
+        "A": 18
+      }
+    }
+  },
+  "adfgvx_crosskey_tests": {
+    "messages_tested": 6,
+    "same_day_and_cross_keys_tested": 21,
+    "cross_pair_perm_x_square_tested": "18x18=324 per message",
+    "p70b_4gap_jam_surgery_trials": 1080,
+    "p198d_5char_ins_trials_6keys": 996,
+    "p73a_p170a_p194d_bigram_ic_mc": {
+      "p73a": {
+        "obs_max_bic": 0.0483,
+        "mc_mean_max": 0.0466,
+        "p": 0.204,
+        "verdict": "SYMBOL_SKEW_NOISE"
+      },
+      "p170a": {
+        "obs_max_bic": 0.053,
+        "mc_mean_max": 0.0502,
+        "p": 0.236,
+        "verdict": "SYMBOL_SKEW_NOISE"
+      },
+      "p194d": {
+        "obs_max_bic": 0.0519,
+        "mc_mean_max": 0.0529,
+        "p": 0.596,
+        "verdict": "SYMBOL_SKEW_NOISE"
+      }
+    },
+    "p70b_vs_k1004_sym_freq": {
+      "chi2": 3.2,
+      "p": 0.665
+    }
+  },
+  "shd1915_and_other_open_tested": {
+    "shd_1915_alpha_messages": 13,
+    "nara_1915_mixed_greek_messages": 3,
+    "persian_1922_5letter_messages": 2,
+    "codebooks_confirmed_and_excluded": [
+      "us-green-cipher (10-letter codebook)",
+      "east-africa-1914-1915 (10-letter codebook)",
+      "spanish-coast-1917 (10-letter codebook)",
+      "cpusa-1920-1921 (line/letter book code)"
+    ]
+  },
+  "landmark_structural_discovery": {
+    "messages": [
+      "nara-rg59-m316-r141-0108-1-unidentified",
+      "nara-rg59-m316-r141-0108-2-unidentified"
+    ],
+    "finding": "PERIOD_3_TRIGRAM_CODEBOOK_IN_5_LETTER_GROUPS",
+    "clean_lengths": {
+      "0108-1": 249,
+      "0108-2_pre_ellipsis": 249,
+      "0108-2_post_ellipsis": 55,
+      "0108-2_post_stop": 91,
+      "dyer_group_pos_in_2pre": 215
+    },
+    "zero_free_param_check": {
+      "obs_trigram_pairs": 33,
+      "off_phase_1_pairs": 2,
+      "off_phase_2_pairs": 4,
+      "n_trigrams": 164,
+      "unique_trigrams": 142,
+      "mc_10000_exceed": 0,
+      "mc_10000_max_rand": 7
+    },
+    "five_segment_slip_fixed": {
+      "phases_1_2L_2R_2E_2S": [
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "obs_trigram_pairs": 48,
+      "off_phase_pairs": [
+        4,
+        10
+      ],
+      "shared_0108_1_vs_2": [
+        "CMY",
+        "HRO",
+        "MAY",
+        "NST",
+        "PCR",
+        "RZY",
+        "UCB",
+        "VFN"
+      ],
+      "n_shared": 8,
+      "n_trigrams": 210,
+      "unique_trigrams": 181,
+      "position_ics_1_2_3": [
+        0.0423,
+        0.0423,
+        0.0575
+      ],
+      "mc_10000_exceed": 0,
+      "mc_10000_max_rand": 9,
+      "bonferroni_x243_p": 0.0,
+      "repeated_codewords": {
+        "VFN": 5,
+        "MAY": 5,
+        "NST": 4,
+        "RZY": 4,
+        "QBO": 3,
+        "YNE": 2,
+        "AQR": 2,
+        "QUD": 2,
+        "BPU": 2,
+        "HRO": 2,
+        "XTB": 2,
+        "PCR": 2,
+        "UCB": 2,
+        "CMY": 2,
+        "AER": 2,
+        "QZY": 2,
+        "UZS": 2,
+        "EKI": 2
+      }
+    }
+  },
+  "breaks": [],
+  "manifest_sha256": {
+    "bootstrap.json": "57c8764ba845f8458c8645d459fcf7939a5ce51f6c890ee619a7fb874cbf5aef",
+    "fetch_log.json": "6269e8695a84f077e0a652736ac13b8703b9489a4762d276b3a32289ad3d057b",
+    "wave1_index.json": "bb991719c61a246e8ef7dee0cb1a78cc2e5cea87cfd34e3b96d57b614f0c73c6",
+    "wave1_open_parsed.json": "6f89027adfb1df6f44458df81804de1490b0a156f96cef1151888ad679f9fbfe",
+    "wave2_index.json": "00783604e04c6dcad85bd61a7e553ba0f3c98c8d22f7008730f27b2b602c427e",
+    "wave3_index.json": "e2934edb9fbaeaaa190d8713013fd9295362ce55d6fe14664f102a2dcc929b47",
+    "wave3_parsed.json": "8e0eadc1647146b56164ade9ffacdb9f2ee0a9379a3f1f3968fbfde95f62cc0a",
+    "adfgvx_keys_all.json": "c8a7e15d4b440d8add2e40992c769890a30dd8f4e7dd5d1125a66174a61c43dc",
+    "adfgvx_crosskey_results.json": "661bd8be8dd53075644b6a109d4a27ec1f7387576857514a5f3dc8c47a37ea66",
+    "shd1915_sweep_results.json": "da4af9edc285f7f6ed72b059a843212142c3b0da83ff79c3b671b6fa35005881",
+    "persian_1922_trigram_proof.json": "5f25a43bfa66ec5fc2edd55aa0285bfa88010b494f19fefa157c4973c0d5a0c0"
+  },
+  "github_or_email_writes": false
+}
