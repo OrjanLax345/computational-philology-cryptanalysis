@@ -1,0 +1,298 @@
+{
+  "sortie": "sortie19",
+  "hunt": "hunt19b_thokoly1682",
+  "desk": "desk3-archival",
+  "target": "Imre Thokoly -> Du Vernay Boucauld, Kapos, 26 April 1682 (MTT III/10, 1887, No. LXXXVIII, pp. 754-755)",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "prior_augusti_closure": "ALREADY_SOLVED_PUBLICLY (Norbert #52, 7 Aug 2015, KKK #6816) \u2014 closed in hunt19b_augusti/AUGUSTI_ALREADY_SOLVED_CLOSED.md",
+  "gate1": {
+    "cyphersolver_hits": 0,
+    "lang_2013_included": false,
+    "public_solution_found": false,
+    "editor_note": "(Eredeti. A megfejtes kulcsa hianyzik.)"
+  },
+  "metrics": {
+    "segments": 12,
+    "N": 130,
+    "S": 56,
+    "N_over_S": 2.321429,
+    "IC": 0.0360167,
+    "min": 2,
+    "max": 292,
+    "top5": [
+      {
+        "code": 217,
+        "count": 14
+      },
+      {
+        "code": 50,
+        "count": 13
+      },
+      {
+        "code": 41,
+        "count": 11
+      },
+      {
+        "code": 44,
+        "count": 7
+      },
+      {
+        "code": 45,
+        "count": 7
+      }
+    ],
+    "top5_share": 0.4,
+    "band_counts": {
+      "1_10": {
+        "tokens": 13,
+        "unique": 6
+      },
+      "11_40": {
+        "tokens": 0,
+        "unique": 0
+      },
+      "41_56": {
+        "tokens": 47,
+        "unique": 9
+      },
+      "57_99": {
+        "tokens": 10,
+        "unique": 8
+      },
+      "100_199": {
+        "tokens": 32,
+        "unique": 20
+      },
+      "200_292": {
+        "tokens": 28,
+        "unique": 13
+      }
+    },
+    "mean_freq_le56": 4.0,
+    "mean_freq_gt56_excl_217": 1.4
+  },
+  "dv1683_comparison": {
+    "dv1683_entries_extracted": 122,
+    "dv1683_in_1_300": 85,
+    "direct_key_match": false,
+    "overlap_1_300_k": 23,
+    "overlap_1_300_expected": 15.87,
+    "overlap_1_300_hypergeom_p": 0.01625,
+    "overlap_1_300_codes": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      41,
+      44,
+      45,
+      46,
+      48,
+      49,
+      50,
+      75,
+      107,
+      108,
+      164,
+      165,
+      166,
+      183,
+      215,
+      219,
+      246,
+      286
+    ],
+    "overlap_1_56_k": 12,
+    "overlap_1_56_dv_n": 31,
+    "overlap_1_56_l88_n": 15,
+    "overlap_1_56_expected": 8.3,
+    "overlap_1_56_hypergeom_p": 0.0242,
+    "best_linear_shift_delta": 0,
+    "faigel_L74_overlap_with_L88": [
+      10,
+      46,
+      166
+    ],
+    "faigel_L74_overlap_with_DV1683": [
+      46,
+      47,
+      110,
+      148,
+      166,
+      225
+    ]
+  },
+  "repeats": {
+    "len7": {
+      "seq": [
+        194,
+        175,
+        45,
+        217,
+        80,
+        41,
+        180
+      ],
+      "segments": [
+        "S9",
+        "S12"
+      ],
+      "s2_variant": [
+        45,
+        217,
+        175,
+        80,
+        41,
+        180
+      ]
+    },
+    "len5": {
+      "seq": [
+        166,
+        50,
+        217,
+        217,
+        41
+      ],
+      "segments": [
+        "S9",
+        "S12"
+      ]
+    },
+    "len3": [
+      {
+        "seq": [
+          80,
+          41,
+          180
+        ],
+        "count": 3,
+        "mc_p": 0.0
+      },
+      {
+        "seq": [
+          217,
+          50,
+          5
+        ],
+        "count": 2,
+        "segments": [
+          "S1"
+        ]
+      }
+    ],
+    "bigram_45_217": {
+      "count": 5,
+      "mc_p": 0.0003
+    },
+    "bigram_217_217": {
+      "count": 2,
+      "mc_p": 0.3777
+    }
+  },
+  "sa_bounds": {
+    "engine": "l88_homo_sa.cpp (24t OpenMP, la_quad.bin 492k Latin letters)",
+    "mode0_all_obj": -3.64251,
+    "mode0_all_pure_qg": -3.53514,
+    "mode2_drop217_obj": -3.57602,
+    "mode2_drop217_pure_qg": -3.44424,
+    "null_control_10trials": {
+      "real_obj": -3.66456,
+      "real_qg": -3.56897,
+      "null_mean": -3.80427,
+      "null_sd": 0.0404,
+      "z": 3.45818,
+      "ge_real": "0/10",
+      "caveat": "Inflated by exact 7-tok, 5-tok, and (45,217)x5 repeats destroyed by token shuffling; NOT break evidence."
+    }
+  },
+  "companion_xcii_p757": {
+    "date": "1682-05-27",
+    "sender": "Petrus Faigel",
+    "recipient": "Du Vernay",
+    "codes": [
+      240,
+      256,
+      148
+    ],
+    "overlap_l88": 0,
+    "overlap_dv1683": [
+      148
+    ]
+  },
+  "archival_leads_next": [
+    "Archives des Affaires Etrangeres (Paris), Correspondance politique \u2014 Hongrie (source of Gergely 1887)",
+    "HHStA Vienna, Hungarica / Turcica 1682"
+  ],
+  "sha256_manifest": {
+    "thokoly_1682_L88_verified.txt": {
+      "bytes": 2839,
+      "sha256": "9b0fd181a22e46a1810b82802dba07937cf4ddb0fe688ca5da212b7b35efb93f"
+    },
+    "duvernay_1683_extracted_key.json": {
+      "bytes": 2657,
+      "sha256": "c397d8836543fc6c85c9caa9f78167a648a6d93eb357e118159a47139ae75cd7"
+    },
+    "duvernay_1683_pamphlet.pdf": {
+      "bytes": 18309668,
+      "sha256": "c5356a9061ee3eca6a8a74004fbc2eea4ae6aa52e39b62502a4585597b0ad81a"
+    },
+    "HUNT19B_REPORT.md": {
+      "bytes": 10077,
+      "sha256": "2424c287d1f7fb01e5c9599e484c2648bb3936b40ef8a90a8c960ebbdc5aaf5b"
+    },
+    "renders/thokoly1682_verification_plate.png": {
+      "bytes": 853593,
+      "sha256": "051c75d053a5fb25970789f4fa2426963f25491b02e4d72ce740435477304b7a"
+    },
+    "pamphlet_pages/zooms/dv46_bot.png": {
+      "bytes": 382600,
+      "sha256": "19e0fa62cc98c98419f7576b2580f09c7601bf76ca4ba506eb4f4096cc6eb541"
+    },
+    "pamphlet_pages/zooms/dv47_top.png": {
+      "bytes": 719290,
+      "sha256": "8f183168ec5001c132f0400baeac86140fb3c4140f3826648da16f00aed128f7"
+    },
+    "pamphlet_pages/zooms/dv47_bot.png": {
+      "bytes": 592788,
+      "sha256": "91968ff63de8e73197c55a0a9b11dae6803123b89d75f7f87e231a053c030b73"
+    },
+    "pamphlet_pages/zooms/dv48_top.png": {
+      "bytes": 803217,
+      "sha256": "65dae019a83f38feb658211cafd6b5ce0bff89169aba481656cc89b142080dd8"
+    },
+    "pamphlet_pages/dv_p51_hires.png": {
+      "bytes": 1138141,
+      "sha256": "a84f62604dea288f01f74c6f1197dbea0b5ba5b5d5233de11c8fb337fe8107fe"
+    },
+    "mtt87_p761.png": {
+      "bytes": 307339,
+      "sha256": "8223245bf1c5a87da6de39a1a9b056275bab43b48b680d9977b09c7c2f6be9cc"
+    },
+    "analyze_L88.py": {
+      "bytes": 1589,
+      "sha256": "0d16e9fc28d63ee33df224d53c8b675a42d5930d9936848716fe4ed703181eb3"
+    },
+    "attack_L88.py": {
+      "bytes": 5204,
+      "sha256": "56d4fe098fbe8012f5311fa51dfd48f5c7ed09a456922023a8e91985f2e72a29"
+    },
+    "test_dv1683_on_L88.py": {
+      "bytes": 4731,
+      "sha256": "2ce73371b1062b654f59f2fcf3ebbc9b0ab95b75c2aea6d9985d5c888d2e2410"
+    },
+    "test_shifts_dv1683.py": {
+      "bytes": 3440,
+      "sha256": "e521c8a640bcc76314c7fda01109299fab54df8a35c04e78343d343909c46ec4"
+    },
+    "l88_homo_sa.cpp": {
+      "bytes": 7087,
+      "sha256": "9e4c643f8f5ab8e95cb3502583dd1d1a87ac4fd88ca386f29e72d2695b2f715e"
+    },
+    "l88_null_control.cpp": {
+      "bytes": 5747,
+      "sha256": "835c7102b057d36a209e3e25faacfd3b2f2cbb467bd38ed9ffc8f4f0f4a51fc6"
+    }
+  }
+}
