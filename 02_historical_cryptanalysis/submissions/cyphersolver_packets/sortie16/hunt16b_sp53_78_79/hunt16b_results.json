@@ -1,0 +1,394 @@
+{
+  "sortie": "16",
+  "hunt": "16B",
+  "target": "TNA SP 53/16 nos. 78 & 79 (1585?, Thomas Phelippes-endorsed Mary Queen of Scots State Papers)",
+  "desk": "desk3-archival",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "solved": false,
+  "solve_reason": "No readable plaintext in FR, EN (Early Modern English), LA, IT, or ES across 24-core WSL2 C++ homophonic SA (240x4M restarts per language, lam=2.0, calibrated to ~95% accuracy in 5.15s on control_fr_homo1151.txt), nor after stripping top-1 symbols (29 / 92), merging 01*/08* families, or rare-token nomenclator skipping (cnt<=3). Crucially, the exact same calibrated solver also fails SP53_16_28c.txt (1,622 tokens, 106 symbols, N/S=15.30, IC=0.0226), confirming that the SP 53/16 family is NOT a pure 1-letter-per-symbol homophonic cipher (likely heavy nomenclator/syllabary/nulls plus verified scribal anti-repeat cooldown). Archival page images (paywalled State Papers Online) and/or SP 53/22 f.53 key are required.",
+  "prior_credit": [
+    "Satoshi Tomokiyo (Cryptiana): SP53_16_78.txt, SP53_16_79.txt, mary.htm, unsolved.htm",
+    "George Lasry, Norbert Biermann & Satoshi Tomokiyo (2023), Cryptologia (Mary Stuart lost letters 1578-1584; SP 53/16 no.29(3) solved by Norbert Biermann)",
+    "Dan Bourdeau (dbourdeau/cyphersolver targets/sp53/NOTES.md, Sep 2026): prior Numba/Python homophonic, blocks, and nomenclator trials + matched controls"
+  ],
+  "corpus_comparison_table": {
+    "SP53/16 no.78": {
+      "tokens": 507,
+      "unique": 132,
+      "tokens_per_symbol": 3.84,
+      "ic": 0.01056,
+      "entropy_bits": 6.65,
+      "top15_pct": 30.0,
+      "singletons": 34,
+      "lag1": 0,
+      "lag2": 0,
+      "lag3": 2,
+      "expected_per_lag": 5.34
+    },
+    "SP53/16 no.79": {
+      "tokens": 644,
+      "unique": 102,
+      "tokens_per_symbol": 6.31,
+      "ic": 0.01513,
+      "entropy_bits": 6.23,
+      "top15_pct": 38.5,
+      "singletons": 13,
+      "lag1": 0,
+      "lag2": 0,
+      "lag3": 4,
+      "expected_per_lag": 9.73
+    },
+    "SP53/16 78+79": {
+      "tokens": 1151,
+      "unique": 159,
+      "tokens_per_symbol": 7.24,
+      "ic": 0.01089,
+      "entropy_bits": 6.77,
+      "top15_pct": 30.5,
+      "singletons": 26,
+      "lag1": 0,
+      "lag2": 0,
+      "lag3": 6,
+      "expected_per_lag": 12.52
+    },
+    "SP53/16 no.28c": {
+      "tokens": 1622,
+      "unique": 106,
+      "tokens_per_symbol": 15.3,
+      "ic": 0.02263,
+      "entropy_bits": 5.82,
+      "top15_pct": 49.2,
+      "singletons": 23,
+      "lag1": 3,
+      "lag2": 6,
+      "lag3": 10,
+      "expected_per_lag": 36.69
+    },
+    "SP53/16 no.29c": {
+      "tokens": 1263,
+      "unique": 88,
+      "tokens_per_symbol": 14.35,
+      "ic": 0.03792,
+      "entropy_bits": 5.32,
+      "top15_pct": 64.5,
+      "singletons": 15,
+      "lag1": 0,
+      "lag2": 22,
+      "lag3": 43,
+      "expected_per_lag": 47.86
+    },
+    "SP53/11 no.50b": {
+      "tokens": 562,
+      "unique": 78,
+      "tokens_per_symbol": 7.21,
+      "ic": 0.03356,
+      "entropy_bits": 5.32,
+      "top15_pct": 65.5,
+      "singletons": 25,
+      "lag1": 1,
+      "lag2": 5,
+      "lag3": 12,
+      "expected_per_lag": 18.83
+    },
+    "ctrl_fr_homo": {
+      "tokens": 507,
+      "unique": 128,
+      "tokens_per_symbol": 3.96,
+      "ic": 0.0084,
+      "entropy_bits": 6.77,
+      "top15_pct": 25.0,
+      "singletons": 17,
+      "lag1": 1,
+      "lag2": 3,
+      "lag3": 8,
+      "expected_per_lag": 4.25
+    },
+    "ctrl_fr_homo1151": {
+      "tokens": 1151,
+      "unique": 127,
+      "tokens_per_symbol": 9.06,
+      "ic": 0.0089,
+      "entropy_bits": 6.81,
+      "top15_pct": 21.8,
+      "singletons": 2,
+      "lag1": 7,
+      "lag2": 1,
+      "lag3": 10,
+      "expected_per_lag": 10.23
+    },
+    "ctrl_fr_nomen": {
+      "tokens": 507,
+      "unique": 95,
+      "tokens_per_symbol": 5.34,
+      "ic": 0.01204,
+      "entropy_bits": 6.33,
+      "top15_pct": 31.6,
+      "singletons": 9,
+      "lag1": 3,
+      "lag2": 2,
+      "lag3": 2,
+      "expected_per_lag": 6.09
+    },
+    "ctrl_fr_nulls": {
+      "tokens": 507,
+      "unique": 110,
+      "tokens_per_symbol": 4.61,
+      "ic": 0.01182,
+      "entropy_bits": 6.44,
+      "top15_pct": 32.0,
+      "singletons": 21,
+      "lag1": 2,
+      "lag2": 2,
+      "lag3": 2,
+      "expected_per_lag": 5.98
+    }
+  },
+  "new_discoveries_beyond_notes_md": {
+    "zero_lag1_lag2_anti_repeat": {
+      "no78_lag1_lag2": [
+        0,
+        0
+      ],
+      "no78_expected_sum": 10.67,
+      "no78_mc_p": 0.0,
+      "no79_lag1_lag2": [
+        0,
+        0
+      ],
+      "no79_expected_sum": 19.44,
+      "no79_mc_p": 0.0,
+      "pooled_lag1_lag2": [
+        0,
+        0
+      ],
+      "pooled_expected_sum": 25.02,
+      "pooled_mc_p": 0.0,
+      "mc_trials": 10000,
+      "anti_clustering_cv_top12": {
+        "no78": {
+          "obs": 0.6832,
+          "null_mean": 0.8519,
+          "mc_p": 0.003
+        },
+        "no79": {
+          "obs": 0.7598,
+          "null_mean": 0.904,
+          "mc_p": 0.003
+        },
+        "ctrl_fr_homo1151": {
+          "obs": 0.9164,
+          "null_mean": 0.9104,
+          "mc_p": 0.561
+        }
+      },
+      "family_wide_ramp": "All 5 SP 53 files (78, 79, 28c, 29c, 11/50b) show strong lag-1..3 suppression (28c: L1=3, L2=6, L3=10, L4=12, L5=17, L6=28 vs exp=36.7); synthetic controls do not."
+    },
+    "suffixes_proven_distinct_symbols": {
+      "no79_raw_lag1_lag2": [
+        0,
+        0
+      ],
+      "no79_base_stripped_lag1_lag2": [
+        10,
+        7
+      ],
+      "interpretation": "Stripping a/b/c/d/e/f suffixes creates 10 lag-1 and 7 lag-2 collisions (vs 0/0 raw), mathematically proving suffixed labels represent distinct cipher symbols (not mere glyph variants)."
+    },
+    "fam01_ordered_homophone_signal": {
+      "fam01_total": 41,
+      "variants": {
+        "01": 4,
+        "01a": 15,
+        "01b": 11,
+        "01d": 11
+      },
+      "obs_lag1_within_family": 7,
+      "exp_lag1_within_family": 1.86,
+      "obs_lag12_within_family": 10,
+      "exp_lag12_within_family": 3.72,
+      "exact_pairs": {
+        "01a->01d": 3,
+        "01b->01": 1,
+        "01b->01a": 3
+      },
+      "interpretation": "Strict directional ordering 01b->01a (3x) and 01a->01d (3x), zero reverse pairs, indicating likely homophone cycling or multi-symbol cluster."
+    },
+    "shared_key_correlation_revisited": {
+      "r_all_138_base": 0.3461,
+      "mc_p_10000_perm": 0.0005,
+      "r_excl_29": 0.3932,
+      "top20_overlap_raw": 8,
+      "top20_overlap_base": 10,
+      "interpretation": "Statistically supports a shared underlying base table between no.78 and no.79 (with 29 [27x in 79, 0x in 78] likely addressee/topic nomenclator); pooled failure reflects non-letter nomenclator/syllabary/anti-repeat structure rather than unrelated keys."
+    },
+    "empty_slot_count_correction": {
+      "notes_md_stated": 27,
+      "actual_internal_and_leading_empty_slots": 30,
+      "note": "Exact parse of SP53_16_79.txt (26 lines) contains 30 empty semicolon-delimited slots (1 leading on line 6 plus 29 internal/double-semicolon slots)."
+    },
+    "targets_sp53_broken_jpgs": [
+      {
+        "name": "sp53-16-f78.jpg",
+        "bytes": 218,
+        "is_302_html": true
+      },
+      {
+        "name": "sp53-16-f78a.jpg",
+        "bytes": 218,
+        "is_302_html": true
+      },
+      {
+        "name": "sp53-16-f78b.jpg",
+        "bytes": 218,
+        "is_302_html": true
+      },
+      {
+        "name": "sp53-16-no79.jpg",
+        "bytes": 218,
+        "is_302_html": true
+      },
+      {
+        "name": "sp53-16-no79a.jpg",
+        "bytes": 218,
+        "is_302_html": true
+      },
+      {
+        "name": "sp53-16-no79b.jpg",
+        "bytes": 218,
+        "is_302_html": true
+      }
+    ]
+  },
+  "cpp_24core_sa_results": {
+    "calibration_fr1151_lam2_48x3M": {
+      "raw_q_win": -4.0246,
+      "wall_s": 5.155,
+      "result": "SOLVED (~95% letter-perfect French: TOUIEURSAUCOURENT... PROTESTATIENDEMARIESTUART...)"
+    },
+    "phase1_79_var_240x4M": {
+      "fr": -4.4135,
+      "en": -4.5877,
+      "la": -4.4909,
+      "it": -4.4895,
+      "es": -4.4717
+    },
+    "phase2_78_240x4M": {
+      "fr": -4.0507,
+      "en": -4.1971,
+      "la": -4.1313,
+      "it": -4.1295,
+      "es": -4.1557
+    },
+    "phase3_7879_pooled_144x4M": {
+      "fr": -4.4935,
+      "en": -4.7195,
+      "la": -4.5721,
+      "it": -4.6079,
+      "es": -4.626
+    },
+    "top1_stripped_192x4M": {
+      "79_no29": {
+        "fr": -4.3937,
+        "en": -4.5312,
+        "la": -4.4598
+      },
+      "78_no92": {
+        "fr": -4.0672,
+        "en": -4.2388,
+        "la": -4.1281
+      }
+    },
+    "merged_families_79_192x4M": {
+      "79_merge01": {
+        "fr": -4.497,
+        "en": -4.6366
+      },
+      "79_merge0108": {
+        "fr": -4.3882,
+        "en": -4.6694
+      }
+    },
+    "rare_skip_cnt_le_3_48x1p5M": {
+      "79_skip3": {
+        "fr": -4.4343,
+        "en": -4.5855,
+        "la": -4.5115,
+        "it": -4.5586,
+        "es": -4.5723
+      },
+      "78_skip3": {
+        "fr": -4.0289,
+        "en": -4.2812,
+        "la": -4.2,
+        "it": -4.2267,
+        "es": -4.133
+      }
+    },
+    "diagnostic_benchmark_sp53_16_28c_48x3M": {
+      "fr": -4.6228,
+      "en": -4.8928,
+      "interpretation": "Even at N=1622, S=106 (N/S=15.30, IC=0.0226), pure homophonic SA fails completely, demonstrating SP 53/16 ciphers are NOT pure 1-letter-per-symbol homophonic ciphers."
+    }
+  },
+  "sukhotin_vc_separation": {
+    "no78": "259/360 (71.9%)",
+    "no79": "369/566 (65.2%)",
+    "sp53_28c": "984/1525 (64.5%)",
+    "sp53_29c": "805/1175 (68.5%)",
+    "ctrl_fr_homo1151": "766/1123 (68.2%)"
+  },
+  "archival_next_steps": [
+    "Obtain page images of TNA SP 53/16 nos. 78 and 79 (State Papers Online or TNA copy order) to inspect clear French lines, Phelippes endorsements, and verify whether no.78 omitted variant diacritics.",
+    "Test TNA SP 53/22 f.53 (French-nomenclature numeric key naming Paget 83, Arundel 84, Morgan 85, Fontenay 86; compatible with range 1-141) once folio scans are available."
+  ],
+  "sha256_manifest": {
+    "SP53_16_78.txt": {
+      "bytes": 1716,
+      "sha256": "1d785da7bdb3cad7e4f91f60d48677e266286b846029b0230014e0003584b29f"
+    },
+    "SP53_16_79.txt": {
+      "bytes": 2321,
+      "sha256": "679523c590eb38ac3c6c2e970c987312225858254e5bc75d52c7e9ffca6ac328"
+    },
+    "sp53_homo_sa_v2.cpp": {
+      "bytes": 16073,
+      "sha256": "1732504550caaa62d99661859579c3b9f56bd499343a620fafcc6b063b6fc0af"
+    },
+    "forensic_sp53.py": {
+      "bytes": 6365,
+      "sha256": "4caa471c9520a3cb53958ed26dadc2eaa69981678557015ad7ef93779db59777"
+    },
+    "deep_lag_forensics.py": {
+      "bytes": 6164,
+      "sha256": "2913aae90a11b281af80cd2d92c56fd83d90a15cf9b5acd589298739736e6d49"
+    },
+    "deep_structure_sp53.py": {
+      "bytes": 6036,
+      "sha256": "7ecfd452ab79689f415b6c67c455780f857ba21baab433ca5e584e66f2634e15"
+    },
+    "compare_sp53_family.py": {
+      "bytes": 5052,
+      "sha256": "fc709c21bbb8b82134926aa208a21cd0df50aa2d7d9a7f729f288e518aba92e6"
+    },
+    "corpora/fr_quad.bin": {
+      "bytes": 1827904,
+      "sha256": "c71f7412fc450d96909feeff4ff26a8430b06e006aff34b437be178d1f4195f6"
+    },
+    "corpora/en_quad.bin": {
+      "bytes": 1827904,
+      "sha256": "8e77e94d06483341bb313dd208cc54440eea7a7fc46ea603ceb4ea0ee478cfe2"
+    },
+    "corpora/la_quad.bin": {
+      "bytes": 1827904,
+      "sha256": "036717d651cf0566ad98566eaa72f10a1e174428e29ed8c2b76c64031fa0abdf"
+    },
+    "corpora/it_quad.bin": {
+      "bytes": 1827904,
+      "sha256": "3c185935ca0c1358d659abdc6801add5fea9de33d6fdca5a40716e3fb5c90baa"
+    },
+    "corpora/es_quad.bin": {
+      "bytes": 1827904,
+      "sha256": "a0cd693749a359f740dfe8a4ad75f27399a09b668159fa9b266080785c20d414"
+    }
+  }
+}
