@@ -1,0 +1,318 @@
+{
+  "sortie": "20",
+  "hunt": "20A",
+  "desk": "desk1-yservice",
+  "date": "2026-12-21",
+  "corpus_sources": {
+    "ww1ciphers_clean_telegrams": {
+      "unique_messages": 181,
+      "compact_chars": 25847,
+      "spaced_chars": 30348,
+      "file": "wwi_de_telegrams_clean.txt",
+      "sha256": "6784599e3e648ceb07843e35abfff8e9ef60687c098237b03e51e49550e986a1",
+      "note": "Stopped politely at HTTP 429 after 120 fresh pages + 261 local cached pages; 0 Turnstile bypasses."
+    },
+    "ohl_wolff_kriegsdepeschen_1914_1915": {
+      "archive_org_id": "kriegsdepeschena01berl",
+      "clean_lines": 10290,
+      "compact_chars": 658114,
+      "sha256_raw": "99a86af5f59f2155d1c72451ea2e0863ecab17b590693bf26b857350fd75d6c6",
+      "note": "Official published 1914-1915 Wolff'sches Telegraphenbureau war dispatches (Fraktur long-s normalized, strict OCR filter >=96% valid chars + >=2 German stopwords)."
+    },
+    "verified_german_gutenberg": {
+      "books": [
+        "de_ref.txt",
+        "de_faust1.txt",
+        "de_raeuber.txt",
+        "de_effi.txt",
+        "de_wahlverwandt.txt",
+        "de_zarathustra.txt"
+      ],
+      "compact_chars": 1783079,
+      "note": "All 6 verified Language: German. 5 mislabeled EN/PT Gutenberg files and English Clausewitz were caught & purged before build."
+    }
+  },
+  "anti_leakage_holdout": {
+    "excluded_slugs_fetch_stage": 11,
+    "excluded_files_extract_stage": 84,
+    "excluded_slug_list": [
+      "message/childs-19180703-alachi-114",
+      "message/childs-19180724-alachi-266",
+      "message/nara-rg242-t136-r98-0398-alachi",
+      "message/shd-1k686-134-19141219-ga-v-ri-1430-abc",
+      "message/shd-1k686-134-19141219-ga-v-ri-1545-abc",
+      "message/shd-1k686-134-19141219-ri-v-ga-1221-abc",
+      "message/shd-1k686-134-19141219-sd-v-ud-1725-abc",
+      "message/shd-1k686-134-19141219-wa-v-fh-0200-unidentified",
+      "message/shd-1k686-134-19141219-zs-v-go-0200-double-transposition",
+      "message/shd-1k686-134-19141220-ud-v-sd-0030-abc",
+      "message/shd-1k686-134-19141221-st-v-gh-2237-double-transposition"
+    ],
+    "leakage_substring_probes_passed": 0,
+    "held_out_targets": [
+      "KEY_DEC21 (ko-v-ura-2237)",
+      "go-v-ura-0522",
+      "go-v-cf-0521",
+      "go-v-ko-0305",
+      "st-v-gh-2237",
+      "ALACHI 266",
+      "ALACHI 114",
+      "nara-rg242-t136-r98-0398",
+      "13 March 1918 ADFGX",
+      "29 March 1918 ADFGX",
+      "SHD 1K686 Dec 19-21 1914",
+      "SHD 1K686 GH-DH (5 Feb 1915)"
+    ],
+    "decoded_pt_30char_probes_passed": 22,
+    "key_dec21_true_pt_30char_probes_passed": 14
+  },
+  "language_models": {
+    "xsp": {
+      "stream_lengths": {
+        "ww1ciphers_tel": 30528,
+        "ohl_kriegsdepeschen": 765877,
+        "gutenberg_de": 2134288
+      },
+      "blend_weights": {
+        "ww1ciphers_tel": 0.35,
+        "ohl_kriegsdepeschen": 0.4,
+        "gutenberg_de": 0.25
+      },
+      "noise_smoothing_eps": 0.015,
+      "wwi_de_xsp_bg_f32.bin": {
+        "bytes": 2704,
+        "sha256": "2fca6b47b5b0b78c37f00ec682d0f13cc4022595527056dc2996177851c0ac26",
+        "min": -4.65386,
+        "max": -1.4711
+      },
+      "wwi_de_xsp_tg_f32.bin": {
+        "bytes": 70304,
+        "sha256": "aca2c6b4af4d39e61f22135d590fa44bd44d0dd1dcd92c10bce0ca34d6b4f1ec",
+        "min": -6.06883,
+        "max": -1.65092
+      },
+      "wwi_de_xsp_tg_i8.bin": {
+        "min_f32": -6.068829,
+        "max_f32": -1.650915,
+        "scale": 0.017325151916387782,
+        "offset": -3.8512093395591362,
+        "max_abs_err": 0.008662,
+        "rmse": 0.003061,
+        "bytes": 17576,
+        "sha256": "93edc00c91f49cdc866989f3655aa8edd3840e362611a650f35c40ffd7da043c",
+        "dequant_formula": "f32_hat = int8(q) * scale + offset"
+      },
+      "wwi_de_xsp_qg_f32.bin": {
+        "bytes": 1827904,
+        "sha256": "43ded37c36a640c66d00f19c1f038cec382c99ca8c7fe4897f2f62af2a8a2b9a",
+        "min": -7.0,
+        "max": -2.34394
+      }
+    },
+    "nosp": {
+      "stream_lengths": {
+        "ww1ciphers_tel": 25847,
+        "ohl_kriegsdepeschen": 658114,
+        "gutenberg_de": 1783079
+      },
+      "blend_weights": {
+        "ww1ciphers_tel": 0.35,
+        "ohl_kriegsdepeschen": 0.4,
+        "gutenberg_de": 0.25
+      },
+      "noise_smoothing_eps": 0.015,
+      "wwi_de_nosp_bg_f32.bin": {
+        "bytes": 2704,
+        "sha256": "c42d332bed45f44295f0e7c62f1542526b5ebe59fdef9e41650dd6bfef5fcd18",
+        "min": -4.65386,
+        "max": -1.41593
+      },
+      "wwi_de_nosp_tg_f32.bin": {
+        "bytes": 70304,
+        "sha256": "20ba3544c9b939e9010824ee581a21eeb38875a5e71f849527d81a09e12fab21",
+        "min": -6.06883,
+        "max": -2.02026
+      },
+      "wwi_de_nosp_tg_i8.bin": {
+        "min_f32": -6.068829,
+        "max_f32": -2.020259,
+        "scale": 0.015876744019146596,
+        "offset": -4.0366055504060085,
+        "max_abs_err": 0.007938,
+        "rmse": 0.003214,
+        "bytes": 17576,
+        "sha256": "dab75bd0fe2e13cffa185d220cbb1df679f9225bbfd1d4557edcda36349542b0",
+        "dequant_formula": "f32_hat = int8(q) * scale + offset"
+      },
+      "wwi_de_nosp_qg_f32.bin": {
+        "bytes": 1827904,
+        "sha256": "0601cd1ed5c130b12422972ef8d5df5ebdf54708a7cd1a123a6e514065ab9c07",
+        "min": -7.0,
+        "max": -2.44959
+      }
+    }
+  },
+  "ablation_vs_hunt19a_book_lm": {
+    "key_dec21": {
+      "width": 18,
+      "nulls": 3,
+      "decrypt_mode": "ubchi_between_passes",
+      "x_ratio": 0.1406,
+      "true_pt_preview": "KAVXKVRFSXFEHTXZMEIUNDZWANZCGSTENXNICHTXNACHXRZECZJCAXSONDERNXTOMASZOWX",
+      "n_rand_perms": 2000,
+      "models": {
+        "old_book_xsp_tg": {
+          "true_score": -4.2302,
+          "rand_mean": -5.5642,
+          "rand_std": 0.0944,
+          "delta_log10_per_char": 1.3341,
+          "z_score": 14.13
+        },
+        "new_wwi_xsp_tg_f32": {
+          "true_score": -3.7423,
+          "rand_mean": -4.7369,
+          "rand_std": 0.0613,
+          "delta_log10_per_char": 0.9946,
+          "z_score": 16.23
+        },
+        "new_wwi_xsp_tg_i8": {
+          "true_score": -3.7421,
+          "rand_mean": -4.7367,
+          "rand_std": 0.0613,
+          "delta_log10_per_char": 0.9946,
+          "z_score": 16.24
+        },
+        "old_book_xsp_qg": {
+          "true_score": -5.331,
+          "rand_mean": -6.6938,
+          "rand_std": 0.0597,
+          "delta_log10_per_char": 1.3628,
+          "z_score": 22.84
+        },
+        "new_wwi_xsp_qg_f32": {
+          "true_score": -4.9138,
+          "rand_mean": -6.428,
+          "rand_std": 0.0651,
+          "delta_log10_per_char": 1.5142,
+          "z_score": 23.28
+        },
+        "old_book_nosp_tg": {
+          "true_score": -5.0855,
+          "rand_mean": -5.7841,
+          "rand_std": 0.0739,
+          "delta_log10_per_char": 0.6986,
+          "z_score": 9.45
+        },
+        "new_wwi_nosp_tg_f32": {
+          "true_score": -4.4978,
+          "rand_mean": -5.0756,
+          "rand_std": 0.0506,
+          "delta_log10_per_char": 0.5778,
+          "z_score": 11.42
+        },
+        "new_wwi_nosp_tg_i8": {
+          "true_score": -4.4972,
+          "rand_mean": -5.0752,
+          "rand_std": 0.0506,
+          "delta_log10_per_char": 0.578,
+          "z_score": 11.43
+        },
+        "old_book_nosp_qg": {
+          "true_score": -5.9742,
+          "rand_mean": -6.6989,
+          "rand_std": 0.0487,
+          "delta_log10_per_char": 0.7247,
+          "z_score": 14.87
+        },
+        "new_wwi_nosp_qg_f32": {
+          "true_score": -5.7445,
+          "rand_mean": -6.5946,
+          "rand_std": 0.0526,
+          "delta_log10_per_char": 0.8501,
+          "z_score": 16.15
+        }
+      },
+      "xsp_tg_f32_z_gain": 2.1,
+      "xsp_qg_f32_z_gain": 0.44,
+      "xsp_tg_f32_delta_gain": -0.3395,
+      "xsp_qg_f32_delta_gain": 0.1514,
+      "nosp_tg_f32_z_gain": 1.97,
+      "nosp_qg_f32_z_gain": 1.28,
+      "nosp_tg_f32_delta_gain": -0.1208,
+      "nosp_qg_f32_delta_gain": 0.1254
+    },
+    "alachi_266": {
+      "width": 22,
+      "nulls": 0,
+      "x_ratio": 0.0338,
+      "lm_family": "nosp",
+      "true_pt_preview": "ZUFUENFVIEREINSXANHEERESGRXEICHHORNXISTGEDRAHTETXABNAHMEDESANGEKOMMENENTRANSPORT",
+      "n_rand_perms": 2000,
+      "models": {
+        "old_book_nosp_tg": {
+          "true_score": -3.8282,
+          "rand_mean": -5.082,
+          "rand_std": 0.0943,
+          "delta_log10_per_char": 1.2538,
+          "z_score": 13.3
+        },
+        "new_wwi_nosp_tg_f32": {
+          "true_score": -3.5395,
+          "rand_mean": -4.516,
+          "rand_std": 0.0623,
+          "delta_log10_per_char": 0.9765,
+          "z_score": 15.67
+        },
+        "new_wwi_nosp_tg_i8": {
+          "true_score": -3.5397,
+          "rand_mean": -4.5159,
+          "rand_std": 0.0623,
+          "delta_log10_per_char": 0.9762,
+          "z_score": 15.67
+        },
+        "old_book_nosp_qg": {
+          "true_score": -4.8731,
+          "rand_mean": -6.4172,
+          "rand_std": 0.0792,
+          "delta_log10_per_char": 1.544,
+          "z_score": 19.49
+        },
+        "new_wwi_nosp_qg_f32": {
+          "true_score": -4.5161,
+          "rand_mean": -6.1949,
+          "rand_std": 0.0795,
+          "delta_log10_per_char": 1.6789,
+          "z_score": 21.11
+        }
+      },
+      "tg_f32_z_gain": 2.37,
+      "tg_i8_z_gain": 2.37,
+      "qg_f32_z_gain": 1.62,
+      "tg_f32_delta_gain": -0.2773,
+      "qg_f32_delta_gain": 0.1349
+    }
+  },
+  "keyword_dictionaries": {
+    "wwi_keywords_de.txt": {
+      "unique_phrases": 444758,
+      "wwi_military_compounds": 151888,
+      "gutenberg_plus_kd_phrases": 292870,
+      "length_range": [
+        13,
+        25
+      ],
+      "bytes": 8359438,
+      "sha256": "a0249a6295c56c6c13ac4fa0a8afd20080c43e135a9fc9b149db1e7509201b57",
+      "organic_contains_EISERNESKREUZ": true
+    },
+    "wwi_keywords_fr.txt": {
+      "unique_phrases": 234821,
+      "length_range": [
+        14,
+        24
+      ],
+      "bytes": 4380428,
+      "sha256": "4cd13f079eb8130871e341cf7154a887e94021facf754896218bf926016cf18c"
+    }
+  }
+}
