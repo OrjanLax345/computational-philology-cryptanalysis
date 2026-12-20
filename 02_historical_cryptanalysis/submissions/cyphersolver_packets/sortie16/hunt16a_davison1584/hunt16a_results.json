@@ -1,0 +1,628 @@
+{
+  "sortie": "Sortie 16 / Hunt 16A",
+  "revision": "rev2 (all 5 Desk 5 red-team blockers resolved)",
+  "title": "BL Cotton MS Caligula C VIII, f. 95 \u2014 William Davison to Sir Francis Walsingham (27 July 1584)",
+  "verdict": "FULL_BREAK",
+  "caveat": "Core blind solve scores strictly on raw `CottonMSDavison.txt` (28 active letter-symbols = 368/370 tokens = 99.5%, ZERO manual edits: EME qg=-4.5414, IC=0.06850, z=+11.56, 0/10,000 MC, 370/370 forward consistency). Embedded draft HTML comment in Satoshi Tomokiyo's `elizabeth.htm` (offset 63679) confirms `03` (`+`) = `& / and` (4x), exposes 13 numeric nomenclator codes (80..600) and 2 cleartext bridges, corrects `F11` (`FORBES SESFORD` [Cessford] + gap + `WITH`), refutes `F16\u2013F17` continuity, and resolves 5 `CottonMSDavison.txt` typos (`F02` `GR[O]HAM`, `F09` `BEING`, `F10` `CASSILS`, `F13` `POWER & FELOWSHIP`, `F15` `ANY BY`). *CSP Scotland* Vol. VII (ed. W. K. Boyd, 1913) print/BHO text was NOT inspected (subscription/anti-bot gated on BHO; not digitized in full on Archive.org). Physical BL `f. 95` folio inspection remains recommended (`cottonmsdavison.png` is HTTP 404).",
+  "gate1_prior_publication": {
+    "cryptiana_status": "Partly in cipher, not deciphered (elizabeth.htm)",
+    "github_cyphersolver_hits": 0,
+    "web_plaintext_hits": 0,
+    "bho_status": "anti-bot gated (stopped immediately, not bypassed)",
+    "csp_scotland_vol7_caveat": "Calendar of State Papers, Scotland, Vol. VII (1584-1585, ed. W. K. Boyd, 1913, pp. 215-245) was NOT inspected (BHO gated; not digitized in full on Archive.org).",
+    "credit_transcription": "Satoshi Tomokiyo (Cryptiana, CottonMSDavison.txt & elizabeth.htm embedded draft comment)"
+  },
+  "algebraic_key_law": {
+    "description": "Reversed half-alphabet substitution (a..m sans j <-> M..A; z..o <-> N..Y), with spare lowercase `w` repurposed as `A` homophone, plus special homophones (`T/T2/T3=E`, `02=I`, `phi/01=O`), `+`=`& / and`, and 13 numeric nomenclator codes.",
+    "half1_exact_12_of_12": {
+      "a": "M",
+      "b": "L",
+      "c": "K",
+      "d": "I",
+      "e": "H",
+      "f": "G",
+      "g": "F",
+      "h": "E",
+      "i": "D",
+      "k": "C",
+      "l": "B",
+      "m": "A"
+    },
+    "half2_exact_9_of_9_attested": {
+      "z": "N",
+      "y": "O",
+      "x": "P",
+      "u": "R",
+      "t": "S",
+      "s": "T",
+      "r": "U",
+      "q": "W",
+      "o": "Y"
+    },
+    "predicted_unattested": {
+      "v": "Q",
+      "p": "X",
+      "n": "Z"
+    },
+    "spare_lowercase_homophone": {
+      "w": "A (4/4)"
+    }
+  },
+  "attestation_split": {
+    "total_symbols_in_cottonmsdavison_txt": 29,
+    "active_letter_symbols": 28,
+    "multi_occurrence_ge2": 27,
+    "singleton_letter_symbols": [
+      "01"
+    ],
+    "nomenclator_symbol_03_plus": {
+      "symbol": "03 (transcribed `+` in elizabeth.htm)",
+      "meaning": "& / and",
+      "count_cottonmsdavison_txt": 2,
+      "count_elizabeth_htm_comment": 4
+    },
+    "t_homophone_word_final_or_es_ed": {
+      "count": 13,
+      "total": 14,
+      "pct": 92.9,
+      "exception": "F11@7 word-medial E in SESFORD (Cessford)"
+    }
+  },
+  "elizabeth_htm_crossref": {
+    "comment_offset": 63679,
+    "numeric_nomenclator_codes": [
+      80,
+      90,
+      120,
+      155,
+      160,
+      165,
+      175,
+      195,
+      205,
+      210,
+      305,
+      365,
+      600
+    ],
+    "cleartext_bridges": [
+      "[CLEARTEXT: you may make attempt of]",
+      "[CLEARTEXT: which? would be some]"
+    ],
+    "resolved_cottonmsdavison_typos": [
+      "F02: `fd[phi]ewa` (GIOHAM) -> `fu[phi]ewa` (GR[O]HAM = Graham)",
+      "F09: `lh[02]zl` (BEINB) -> `lh_zf` (BEING)",
+      "F10: `kmttfbt` (CASSGLS) -> `kmttdbt` (CASSILS)",
+      "F13: `xyqhut` + `g[T3]by[T3]edx` (POWERS FELOWEHIP) -> `xyqhu + g[T3]byqtedx` (POWER & FELOWSHIP; `e=H` was valid, `T3=E` replaced `t=S`!)",
+      "F15: `mzebo` (ANHLY) -> `mzo bo` (ANY BY)"
+    ]
+  },
+  "cipher_stats": {
+    "n_fragments": 19,
+    "n_tokens": 370,
+    "n_unique_symbols": 29,
+    "tokens_per_symbol": 12.76,
+    "raw_ct_ic": 0.04695,
+    "decrypted_24_ic": 0.0685,
+    "bacon_ref_ic_24": 0.0705,
+    "eme_quadgram_mean": -4.5414,
+    "eme_quadgram_n": 311,
+    "bacon_ref_qg": -4.074,
+    "literal_words_verified": 55,
+    "forward_reencryption_exact_tokens": 370,
+    "mc_10000_shuffled_key": {
+      "obs": -4.5414,
+      "mean": -6.4488,
+      "sd": 0.1649,
+      "z": 11.56,
+      "max_rand": -5.8445,
+      "exceed": 0,
+      "trials": 10000
+    },
+    "mc_10000_shuffled_ct": {
+      "obs": -4.5414,
+      "max_rand": -5.8166,
+      "exceed": 0,
+      "trials": 10000
+    }
+  },
+  "cipher_type": "Elizabethan English homophonic reversed-half-alphabet nomenclator (20 attested letters, I=J/U=V; E:4, O:3, I:2, A:2; `+`=`& / and`; 13 numeric codes 80..600)",
+  "homophone_table": {
+    "A": [
+      {
+        "symbol": "m",
+        "count": 14
+      },
+      {
+        "symbol": "w",
+        "count": 4
+      }
+    ],
+    "B": [
+      {
+        "symbol": "l",
+        "count": 14
+      }
+    ],
+    "C": [
+      {
+        "symbol": "k",
+        "count": 9
+      }
+    ],
+    "D": [
+      {
+        "symbol": "i",
+        "count": 19
+      }
+    ],
+    "E": [
+      {
+        "symbol": "h",
+        "count": 28
+      },
+      {
+        "symbol": "T",
+        "count": 14
+      },
+      {
+        "symbol": "T3",
+        "count": 13
+      },
+      {
+        "symbol": "T2",
+        "count": 3
+      }
+    ],
+    "F": [
+      {
+        "symbol": "g",
+        "count": 10
+      }
+    ],
+    "G": [
+      {
+        "symbol": "f",
+        "count": 8
+      }
+    ],
+    "H": [
+      {
+        "symbol": "e",
+        "count": 20
+      }
+    ],
+    "I": [
+      {
+        "symbol": "d",
+        "count": 16
+      },
+      {
+        "symbol": "02",
+        "count": 6
+      }
+    ],
+    "K": [
+      {
+        "symbol": "c",
+        "count": 2
+      }
+    ],
+    "L": [
+      {
+        "symbol": "b",
+        "count": 10
+      }
+    ],
+    "M": [
+      {
+        "symbol": "a",
+        "count": 8
+      }
+    ],
+    "N": [
+      {
+        "symbol": "z",
+        "count": 23
+      }
+    ],
+    "O": [
+      {
+        "symbol": "y",
+        "count": 20
+      },
+      {
+        "symbol": "phi",
+        "count": 7
+      },
+      {
+        "symbol": "01",
+        "count": 1
+      }
+    ],
+    "P": [
+      {
+        "symbol": "x",
+        "count": 7
+      }
+    ],
+    "R": [
+      {
+        "symbol": "u",
+        "count": 25
+      }
+    ],
+    "S": [
+      {
+        "symbol": "t",
+        "count": 31
+      }
+    ],
+    "T": [
+      {
+        "symbol": "s",
+        "count": 30
+      }
+    ],
+    "U": [
+      {
+        "symbol": "r",
+        "count": 7
+      }
+    ],
+    "W": [
+      {
+        "symbol": "q",
+        "count": 10
+      }
+    ],
+    "Y": [
+      {
+        "symbol": "o",
+        "count": 9
+      }
+    ],
+    "& / and (03 = +)": [
+      {
+        "symbol": "03",
+        "count": 2
+      }
+    ]
+  },
+  "key_flat": {
+    "m": "A",
+    "w": "A",
+    "l": "B",
+    "k": "C",
+    "i": "D",
+    "h": "E",
+    "T": "E",
+    "T2": "E",
+    "T3": "E",
+    "g": "F",
+    "f": "G",
+    "e": "H",
+    "d": "I",
+    "02": "I",
+    "c": "K",
+    "b": "L",
+    "a": "M",
+    "z": "N",
+    "y": "O",
+    "phi": "O",
+    "01": "O",
+    "x": "P",
+    "u": "R",
+    "t": "S",
+    "s": "T",
+    "r": "U",
+    "q": "W",
+    "o": "Y",
+    "03": "?"
+  },
+  "t_homophone_contexts": [
+    {
+      "frag": "F01",
+      "pos": 6,
+      "ctx": "S[E]?",
+      "word_medial_exception": false
+    },
+    {
+      "frag": "F07",
+      "pos": 4,
+      "ctx": "S[E]I",
+      "word_medial_exception": false
+    },
+    {
+      "frag": "F08",
+      "pos": 8,
+      "ctx": "G[E]D",
+      "word_medial_exception": false
+    },
+    {
+      "frag": "F08",
+      "pos": 17,
+      "ctx": "W[E]D",
+      "word_medial_exception": false
+    },
+    {
+      "frag": "F10",
+      "pos": 8,
+      "ctx": "D[E]S",
+      "word_medial_exception": false
+    },
+    {
+      "frag": "F11",
+      "pos": 7,
+      "ctx": "S[E]S",
+      "word_medial_exception": true
+    },
+    {
+      "frag": "F11",
+      "pos": 27,
+      "ctx": "D[E]W",
+      "word_medial_exception": false
+    },
+    {
+      "frag": "F12",
+      "pos": 16,
+      "ctx": "C[E]$",
+      "word_medial_exception": false
+    },
+    {
+      "frag": "F13",
+      "pos": 4,
+      "ctx": "S[E]P",
+      "word_medial_exception": false
+    },
+    {
+      "frag": "F16",
+      "pos": 20,
+      "ctx": "H[E]F",
+      "word_medial_exception": false
+    },
+    {
+      "frag": "F16",
+      "pos": 25,
+      "ctx": "D[E]B",
+      "word_medial_exception": false
+    },
+    {
+      "frag": "F17",
+      "pos": 4,
+      "ctx": "N[E]W",
+      "word_medial_exception": false
+    },
+    {
+      "frag": "F17",
+      "pos": 25,
+      "ctx": "S[E]$",
+      "word_medial_exception": false
+    },
+    {
+      "frag": "F18",
+      "pos": 11,
+      "ctx": "M[E]P",
+      "word_medial_exception": false
+    }
+  ],
+  "e_homophone_contexts": {
+    "h": [
+      "F01@9:L[E]T",
+      "F02@4:T[E]R",
+      "F04@1:B[E]C",
+      "F04@15:U[E]D",
+      "F06@3:D[E]R",
+      "F06@15:H[E]R",
+      "F06@18:S[E]L",
+      "F07@21:M[E]N",
+      "F08@15:S[E]W",
+      "F09@1:B[E]I",
+      "F10@5:R[E]N",
+      "F10@20:M[E]N",
+      "F11@4:B[E]S",
+      "F11@21:S[E]A",
+      "F12@4:D[E]N",
+      "F12@8:R[E]S",
+      "F13@8:W[E]R",
+      "F14@2:R[E]A",
+      "F15@13:B[E]N",
+      "F16@3:N[E]C",
+      "F16@22:F[E]E",
+      "F16@27:B[E]$",
+      "F17@2:W[E]N",
+      "F17@6:W[E]A",
+      "F17@18:H[E]A",
+      "F18@7:H[E]S",
+      "F18@14:R[E]S",
+      "F19@5:T[E]$"
+    ],
+    "T": [
+      "F01@6:S[E]?",
+      "F07@4:S[E]I",
+      "F08@8:G[E]D",
+      "F08@17:W[E]D",
+      "F10@8:D[E]S",
+      "F11@7:S[E]S",
+      "F11@27:D[E]W",
+      "F12@16:C[E]$",
+      "F13@4:S[E]P",
+      "F16@20:H[E]F",
+      "F16@25:D[E]B",
+      "F17@4:N[E]W",
+      "F17@25:S[E]$",
+      "F18@11:M[E]P"
+    ],
+    "T2": [
+      "F01@12:T[E]R",
+      "F04@10:R[E]S",
+      "F06@13:R[E]H"
+    ],
+    "T3": [
+      "F06@21:F[E]O",
+      "F07@12:R[E]C",
+      "F07@19:L[E]M",
+      "F10@2:H[E]F",
+      "F10@23:T[E]T",
+      "F13@12:F[E]L",
+      "F13@16:W[E]H",
+      "F15@6:D[E]A",
+      "F16@5:C[E]S",
+      "F16@23:E[E]D",
+      "F17@9:K[E]N",
+      "F17@22:U[E]R",
+      "F18@20:B[E]D"
+    ]
+  },
+  "fragments": [
+    {
+      "id": "F01",
+      "n": 16,
+      "literal": "LICSNSE?LETTERTO",
+      "reading": "license & letter to",
+      "notes": "CottonMSDavison.txt `LICSNSE` (t=S for E?); `elizabeth.htm` H01 confirms `03` = `+` (`& / and`); T=E, T2=E, phi=O"
+    },
+    {
+      "id": "F02",
+      "n": 16,
+      "literal": "MASTERIOHNGIOHAM",
+      "reading": "Master Iohn Gr[o]ham [Graham]",
+      "notes": "`elizabeth.htm` H03 reads `fu[phi]ewa` (`u=R` -> `GR[O]HAM`, resolving `CottonMSDavison.txt` `fd[phi]ewa` `GIOHAM` typo!). John Graham (3rd Earl of Montrose, Treasurer May 1584, or Halyards)."
+    },
+    {
+      "id": "F03",
+      "n": 5,
+      "literal": "BYHIM",
+      "reading": "by him",
+      "notes": "Exact"
+    },
+    {
+      "id": "F04",
+      "n": 28,
+      "literal": "BECHARGUDRESOLUEDTODISOBSYIT",
+      "reading": "be charg'd [gap] resolved to disobey it",
+      "notes": "CHARGUD (r=U for E), DISOBSY (t=S for E); `01=O` singleton (1x); `elizabeth.htm` H07 shows gap (`....`) between `lhkemufri` and `u[T2]t[phi]brhi`"
+    },
+    {
+      "id": "F05",
+      "n": 10,
+      "literal": "ABONDONHIM",
+      "reading": "abondon [abandon] him",
+      "notes": "1584 variant spelling or phi=O/A"
+    },
+    {
+      "id": "F06",
+      "n": 24,
+      "literal": "UNDERHANDASUREHERSELFEOF",
+      "reading": "underhand asure herselfe of",
+      "notes": "Exact; T2=E (ASURE), T3=E (SELFE)"
+    },
+    {
+      "id": "F07",
+      "n": 28,
+      "literal": "THOSEINTHIRRECONSILEMENTWITH",
+      "reading": "those in [305] thir reconsilement with [205] [210]",
+      "notes": "Exact (`thir`=their; `02=I`, `T=E`, `T3=E`); `elizabeth.htm` H11 places nomenclator codes `305` and `205 210`"
+    },
+    {
+      "id": "F08",
+      "n": 19,
+      "literal": "LBSCKARGED?PURSEWED",
+      "reading": "[365] [L?] [discharged?] & pursewed",
+      "notes": "`LBSCKARGED` (`b;l;t;k;c;w;u;f;T;i` \u2014 3+ glyph deviations from `DISCHARGED` incl. leading `b=L`); `elizabeth.htm` H13 has `365 b ltkcwufti + xruthqTi`, confirming `03` = `+` (`& / and`); `PURSEWED` exact"
+    },
+    {
+      "id": "F09",
+      "n": 11,
+      "literal": "BEINBAPARTY",
+      "reading": "being a party",
+      "notes": "`elizabeth.htm` H15 reads `lh_zf` (`f=G` -> `BEING`, resolving `CottonMSDavison.txt` `BEINB` `l`-for-`f` typo!); followed by `[CLEARTEXT: you may make attempt of] 90 120 80`"
+    },
+    {
+      "id": "F10",
+      "n": 31,
+      "literal": "THEFRENDESOFCASSGLSMENTETHGOWRY",
+      "reading": "the frendes of Cassils, Menteth, Gowry",
+      "notes": "`elizabeth.htm` H15 reads `kmttdbt` (`d=I` -> `CASSILS`, resolving `CottonMSDavison.txt` `CASSGLS` `f`-for-`d` typo!) and `akzstse` (`MENTETH` \u2014 note `a=M`, `k=C` copy quirk in draft), `fyquo` (`GOWRY` exact); followed by codes `175 165 160 155`"
+    },
+    {
+      "id": "F11",
+      "n": 31,
+      "literal": "FORBESSESFORDWDTHTHOSEABRODEWIL",
+      "reading": "Forbes, Sesford [Cessford] [gap] with those abrode wil",
+      "notes": "`elizabeth.htm` H15 preserves exact word/gap break: `gyulht tTtgyui **....qise seyth mluyiT qdb` (`FORBES` `SESFORD` \u2014 Sir Walter Kerr of Cessford, Middle March Warden \u2014 NOT 'Forbeses, for ...'!). `T` at F11@7 (`S[E]SFORD`) is word-medial (making `T` 13/14 = 92.9% word-final/`-ES`/`-ED`, NOT 14/14!). `qise` = `WITH` (`i=D` slip for `d=I` in `CottonMSDavison.txt`)."
+    },
+    {
+      "id": "F12",
+      "n": 17,
+      "literal": "FINDENORESISTANCE",
+      "reading": "finde no resistance",
+      "notes": "Exact (`02=I`, `T=E`)"
+    },
+    {
+      "id": "F13",
+      "n": 24,
+      "literal": "WHOSEPOWERSFELOWEHIPISSO",
+      "reading": "whose power & felowship is so",
+      "notes": "`elizabeth.htm` H17 reads `qeytT xyqhu + g[T3]byqtedx _t t[phi] fuhms` (`POWER & FELOWSHIP`!). Resolves TWO `CottonMSDavison.txt` slips: `+` (`&`) mistyped as `t=S` (`POWERS`), and `t=S` mistyped as `T3=E` (`FELOWEHIP` \u2014 `e=H` IS the `H` of `FELOWSHIP`, NOT an error!)"
+    },
+    {
+      "id": "F14",
+      "n": 5,
+      "literal": "GREAT",
+      "reading": "great",
+      "notes": "Exact (continuous after `F13` in `elizabeth.htm` H17!)"
+    },
+    {
+      "id": "F15",
+      "n": 21,
+      "literal": "TOBINDEANHLYBENIFDTTS",
+      "reading": "to binde any by benifitts",
+      "notes": "`elizabeth.htm` H19 has word break `mzo bo` (`ANY BY` \u2014 resolving `CottonMSDavison.txt` `m;z;e;b;o` `ANHLY` typo!). `BENIFDTTS` has `i=D` for `d=I`."
+    },
+    {
+      "id": "F16",
+      "n": 28,
+      "literal": "BYNECESITYCOMPOUNDTHEFEEDEBE",
+      "reading": "by necesity compound the feede betwene [120] & [195]",
+      "notes": "`elizabeth.htm` H23 places `120 + 195 [CLEARTEXT: which? would be some]` BETWEEN `F16\u2013F17`'s `BETWENE` and `WEAKENING` \u2014 so F16\u2013F17 are NOT continuous! (`feede` = feud)"
+    },
+    {
+      "id": "F17",
+      "n": 26,
+      "literal": "TWENEWEAKENINGTOTHEADUERSE",
+      "reading": "[120 & 195 which? would be some] weakening to the aduerse",
+      "notes": "Follows `120 + 195 [CLEARTEXT: which? would be some]` in `elizabeth.htm` H23 (NOT continuous from F16!). `c=K`, `02=I`, `phi=O`, `T=E`, `T3=E`."
+    },
+    {
+      "id": "F18",
+      "n": 24,
+      "literal": "PARTYTHESOMEPRESCRIBEDTO",
+      "reading": "party the some prescribed to",
+      "notes": "Exact (`some` = sum; `w=A`, `T=E`, `T3=E`)"
+    },
+    {
+      "id": "F19",
+      "n": 6,
+      "literal": "ARGYTE",
+      "reading": "Argyle",
+      "notes": "`ARGYTE` (`s=T` for `b=L`); Colin Campbell, 6th Earl of Argyll (d. Sept 1584)"
+    }
+  ],
+  "manifest_sha256": {
+    "elizabeth.htm": "567ba8024de0ee37ab3fd11b1fb0db58ea3e783dc18eafe4edb923201bc31aa2",
+    "tomokiyo_html_comment.txt": "4079c290c509ba2ef0c8fa75173b22a4a8493faea3dd8b634bf98d284de774ed",
+    "davison_data.txt": "b8a94871fa74bd32bb5beda61dad341dd45666197a2946b0d0174183fe02ce16",
+    "davison_solver.cpp": "ee38286ba5a2de1831c40f49fcdb76381b7dc7a0bb970bd92c3824bae165b185",
+    "run_mono5.txt": "8bfe46dbe47e58c6130e32b2e1a6f19dd4ed191464740d73172056b347d0e593",
+    "run_homo0.txt": "9f3897dfac263bd589097357921b41e32405c50e7632caef7f46de83745c47b9",
+    "run_homo2.txt": "f5c96359d199527ea259baf8702667194fd073b42db0e0b56e008698cd6a92c3",
+    "run_homo4.txt": "6bee0267c7c1c46b3d2113cc645da3cbac8e1a4cc40fa1992400fc2a340ed9ed",
+    "mc_davison_results.json": "450873a48e3ff0ebf1ff859a7079ed14d37642c22528974178d636acd07ca3c1",
+    "eme24_quad.bin": "0c86685f70b3c7f09cd2db330211b91fa3e6226d27bf52a35f036a8052c52e33",
+    "eme24_tri.bin": "673853474fb1ab49d915adfb2ee0f59ba0023b3cc0a7167193e88d105e53ffe7",
+    "eme24_bi.bin": "20ba348cf2d720d790b453a5a324538b207a14ba024107bb7b104a15d7c0d248",
+    "../recon/CottonMSDavison.txt": "d2e691f445f6409bdad87003753ca6a39727bf575c3ea1d681a71294869006ac"
+  },
+  "github_or_email_writes": false
+}
