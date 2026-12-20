@@ -1,0 +1,210 @@
+{
+  "sortie": "Sortie 17 / Hunt 17A",
+  "title": "The Moustier Altar Inscriptions (c. 1840s, Church of St. Martin, Moustier, Belgium)",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "gate1_status": "UNSOLVED worldwide as of June 2026 (0 dbourdeau/cyphersolver hits; credit Nick Pelling 2013, George Lasry 2022, Klaus Schmeh 2023/2026). Petraeus Cat 3896 cleanly closed as ALREADY_SOLVED_PUBLICLY (credit Richard Bean, 6 Dec 2026, Cipherbrain comment #12).",
+  "petraeus_cat3896_closure": {
+    "status": "ALREADY_SOLVED_PUBLICLY",
+    "prior_solver": "Richard Bean (University of Newcastle), Cipherbrain comment #12, 6 December 2026",
+    "closure_note_path": "../hunt17a_petraeus1700/PETRAEUS_CAT3896_CLOSED.md"
+  },
+  "transcriptions": {
+    "marian_altar_lines": [
+      "LFEGKRVQ",
+      "YPZHNRLBD",
+      "MF^NVD[",
+      "N^PVJHM^",
+      "LFN^[BKP",
+      "NCLXBPDW",
+      "RN[CHZRP",
+      "MDXR^PLN",
+      "HF^LDNXW",
+      "ENLVND^PN"
+    ],
+    "martin_altar_lines_visual": [
+      "JNLKBFPR",
+      "VMGHWH[",
+      "QLSBNFHP",
+      "MG[KHVR",
+      "^LRNFSXV",
+      "PFVBLPMR",
+      "R^LGKTD",
+      "BNDFJVRW",
+      "LUBFPNID",
+      "C[TR^QM"
+    ],
+    "martin_altar_lines_pelling": [
+      "JNLKBFPR",
+      "VMGHWH[",
+      "QLSBNFHP",
+      "MG[KHVR",
+      "^LRNFSXV",
+      "PFVBLPMR",
+      "RA[GKTD",
+      "BNDFJVRW",
+      "LUBFPNID",
+      "C[TR^QM"
+    ],
+    "visual_correction_noted": "St. Martin R2 visually shows R A/\u039b L G K T D (3rd glyph L, not \u228f `[`) vs Pelling 2013 R A [ G K T D; reduces S from 27 to 26, raises Marian-vs-Martin homogeneity p from 0.611 to 0.704, and creates 3-gram repeat R^L (2x)."
+  },
+  "statistics_visual_variant": {
+    "marian": {
+      "N": 81,
+      "S": 22,
+      "IC": 0.05494
+    },
+    "martin_visual": {
+      "N": 76,
+      "S": 23,
+      "IC": 0.04316
+    },
+    "martin_pelling": {
+      "N": 76,
+      "S": 24,
+      "IC": 0.04175
+    },
+    "pooled_visual": {
+      "N": 157,
+      "S": 26,
+      "N_over_S": 6.04,
+      "IC": 0.05104
+    },
+    "chi2_uniformity_df25": 76.01,
+    "p_uniformity": 6.1e-07,
+    "homogeneity_marian_vs_martin_vis": {
+      "chi2": 20.81,
+      "df": 25,
+      "p": 0.7037
+    },
+    "homogeneity_marian_vs_martin_pel": {
+      "chi2": 23.39,
+      "df": 26,
+      "p": 0.6112
+    },
+    "within_line_anti_repeat_mc_10000": {
+      "lag1_obs": 0,
+      "lag1_rand_mean": 7.0,
+      "lag1_p": 0.0006,
+      "lag1_exceed_le": 6,
+      "lag2_obs": 1,
+      "lag2_rand_mean": 5.97,
+      "lag2_p": 0.0141,
+      "lag2_exceed_le": 141,
+      "col_separate_lag1": 5,
+      "col_separate_lag2": 9
+    },
+    "missing_from_AZ_raw_carved": [
+      "A",
+      "O"
+    ],
+    "symbol_counts": {
+      "N": 16,
+      "L": 13,
+      "R": 12,
+      "P": 12,
+      "F": 10,
+      "^": 10,
+      "V": 9,
+      "D": 9,
+      "H": 8,
+      "B": 8,
+      "M": 7,
+      "[": 6,
+      "K": 5,
+      "G": 4,
+      "X": 4,
+      "W": 4,
+      "Q": 3,
+      "J": 3,
+      "C": 3,
+      "E": 2,
+      "Z": 2,
+      "S": 2,
+      "T": 2,
+      "Y": 1,
+      "U": 1,
+      "I": 1
+    }
+  },
+  "attack_battery_summary": {
+    "calibration_fr_157_mono": {
+      "score": -3.7546,
+      "status": "PASS (near-100% literal French recovered)"
+    },
+    "mono_best_scores": {
+      "FR": -5.2769,
+      "LA": -5.1522,
+      "DE": -5.3907,
+      "EN": -5.1816
+    },
+    "homo_best_scores_collapsed": {
+      "FR": -4.0467,
+      "LA": -4.1997,
+      "DE": -4.1588,
+      "EN": -4.2382
+    },
+    "vigenere_beaufort_p2_10_best": {
+      "FR_POOL": -6.2466,
+      "LA_POOL": -5.8982,
+      "FR_MARIAN": -5.883,
+      "LA_MARIAN": -5.6279
+    },
+    "autokey_pt_L1_8_ct_L1_12_best": {
+      "FR_AKPT": -6.5099,
+      "LA_AKPT": -6.0656,
+      "FR_AKCT": -6.7792,
+      "LA_AKCT": -6.2566
+    },
+    "liturgical_running_key_diff_ic": {
+      "AVE_MARIA": {
+        "ic_full": 0.03822,
+        "ic_marian": 0.04012,
+        "len": 157
+      },
+      "PATER_NOSTER": {
+        "ic_full": 0.03756,
+        "ic_marian": 0.03981,
+        "len": 157
+      },
+      "SALVE_REGINA": {
+        "ic_full": 0.03648,
+        "ic_marian": 0.03302,
+        "len": 156
+      },
+      "GLORIA_PATRI": {
+        "ic_full": 0.03763,
+        "ic_marian": 0.03519,
+        "len": 93
+      },
+      "MAGNIFICAT": {
+        "ic_full": 0.04143,
+        "ic_marian": 0.04506,
+        "len": 95
+      },
+      "SUB_TUUM": {
+        "ic_full": 0.04081,
+        "ic_marian": 0.04136,
+        "len": 150
+      },
+      "JE_VOUS_SALUE": {
+        "ic_full": 0.04183,
+        "ic_marian": 0.04228,
+        "len": 140
+      }
+    }
+  },
+  "breaks": [],
+  "manifest_sha256": {
+    "moustier_solver.cpp": "967fe377930899649f7af76c4cdc81fbbf4516122cb22943ff85a0dca746db76",
+    "moustier_poly.cpp": "a60cc72bee93ae08ee34a5bd4ed0011a8d899a6fb17e49534f1f607f4e9e556c",
+    "crop_moustier.py": "aec9bb7f13f033fc152f5224f7b60a69b30140a9f780b7ef1ed0b59dc2f9ceaf",
+    "profile_moustier.py": "85b605154f714ac8e74d8317f5a762d8ce975f036409da49ddd766a122cb0c23",
+    "analyze_moustier_deep.py": "a15b83cfc35970123cc2faf72984eb70a8e85956e68f52070e2111a487c6ef86",
+    "test_moustier_extra.py": "35191a79e0b05d8b5636f41702517993f0d4cfb6d9a631646e8406f562af2448",
+    "renders/moustier_glyph_plate.png": "e0442eb12fd44b6d69cb5b88676dba0eb32887184ca2a084b46beefc0ca14e9d",
+    "../recon/moustier_altar_transcription.txt": "ac64e83fe40a2cfebf23935575b9030ffcd9d6e71ae6b9dc787f2a575a85efa8",
+    "../recon/moustier_mary_altar.jpg": "15303923a83562a60fa2e4848ff3cb4efba48697e9c62ebfe2c8817927480182",
+    "../recon/moustier_martin_altar.jpg": "3609483d4c163efc9eb6a18ffa22b4070aeea010772c5a2626529362b7a8cb77"
+  },
+  "github_or_email_writes": false
+}
