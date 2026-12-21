@@ -1,0 +1,28 @@
+{
+  "schema_version": 2,
+  "sortie_id": "sortie33",
+  "track_id": "hunt33b",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "mirror_subdir": "sortie33/hunt33b",
+  "mirror_whitelist": [
+    "wbh_11193_11195_verified.json",
+    "HUNT33B_REPORT.md",
+    "verify_hunt33b.py",
+    "packet_manifest.json"
+  ],
+  "excluded_globs": [
+    "_ia/**",
+    "renders/**",
+    "crops/**",
+    "cache/**",
+    "*.jpg",
+    "*.png",
+    "*.tif",
+    "*.pdf"
+  ],
+  "public_drafts": [],
+  "tsv_files": [],
+  "verified_json_path": "wbh_11193_11195_verified.json",
+  "upstream_action": "archive_mirror_only",
+  "signoff_path": "signoffs/sortie33b_redteam_signoff.json"
+}

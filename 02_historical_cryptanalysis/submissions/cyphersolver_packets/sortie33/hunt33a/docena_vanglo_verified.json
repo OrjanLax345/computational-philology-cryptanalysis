@@ -1,0 +1,949 @@
+{
+  "target": "limantour_docena_vanglo_1912_1913_cat10756_cat10758",
+  "catalogue_ids": [
+    10756,
+    10758
+  ],
+  "verdict": "FULL_BREAK_10756_AND_PARTIAL_BREAK_10758",
+  "license": "MIT",
+  "codebook_family": "VANGLO/ANGLO ('via Anglo' cable route prefix), signed DOCENA (104p2) / Docema (108p1, 105p2) (Mexico City -> Justitia Paris = Jose Yves Limantour), distinct from 1904-1908 Speyer & Co. private book (0/103 exact hits).",
+  "counts": {
+    "documents_processed": 7,
+    "cat10756_status": "FULL_BREAK (56/56 words via 1910.18.107 p1)",
+    "cat10758_status": "PARTIAL_BREAK (23/47 tokens = 10 code + 13 clear incl. 2x clear French 'neveu'; core entities decoded: wipplank=federal army, vlasboer=Veracruz, glutinar=has been, mellaceil=Government, risogni=public)",
+    "total_unique_codewords": 102,
+    "status_breakdown": {
+      "SINGLE_WITNESS_EXACT": 68,
+      "MULTI_WITNESS_VERIFIED": 17,
+      "VARIANT_OF_VERIFIED": 1,
+      "CONTEMPORARY_KEY_SHEET": 6,
+      "AMBIGUOUS_SPAN": 8,
+      "UNDECODED_BLANK": 2
+    },
+    "source_scans_hashed": 12,
+    "contradictions_against_live": 0
+  },
+  "gate1_disqualified_targets": [
+    "#5467 (dfs1964): closed #1699 & #1700 on dbourdeau/cyphersolver; DFS server returns HTTP 521.",
+    "#7103 (madero1911): closed #1654 & #2298 on dbourdeau/cyphersolver.",
+    "#4238 (AGEC Coahuila): 0 GH hits, skipped due to expired TLS certificate on ahc.sfpcoahuila.gob.mx (strict TLS policy)."
+  ],
+  "telegrams": [
+    {
+      "id": "CDLIV.2a.1910.18.104_cat10756",
+      "catalogue_id": 10756,
+      "status": "FULL_BREAK",
+      "date": "1913-04-18",
+      "header": "PARIS MEXICO 163 56 VANGLO",
+      "signed": "DOCEMA",
+      "words_declared": 56,
+      "cipher_scans": [
+        "CDLIV.2a.1910.18.104.0002.jpg"
+      ],
+      "translation_scans": [
+        "CDLIV.2a.1910.18.107.0001.jpg"
+      ],
+      "cipher_verbatim": "VIERNESMY PICAZATO ORODUTY GYRATURI INBEUREN PENANZALAW GOARAZEL PASSED GENTUCA TREFEDAD CONVINCE UNKISSED TORTUEUX TOZZOTTO MEASURES TAMBALEO THESPIAN GELONOSIN ZWAARDAND OTHER BANKS LASANIS QUITE FREELY TREPANGS SILABAOF MONTETARIA PROMOVER RESTORE RISOGNI INNALBAIN MELLACEIS CAPACITY TO MAINTAIN MANTRAM STOP RISPENSIIS INSONUM MEZZODI TORTUEUX ZWEILAUTS GROUP TUINEPPE PESTZEITS MEETGELNEW NADEGUDOTO MELOFARO TAMANOIR WORK GALBUIS ZIRIGANAS GROUP",
+      "translation_verbatim": "Viernes my opinion is unfavorable to oro Duty but under the circumstances think is quite necessary law shall be passed and we are trying to convince Minister of Finance that at same time measures should be taken allowing Banco Nacional de México and other Banks to draw quite freely under responsibility of Monetaria in order to restore public confidence. Government's capacity to maintain foreign exchange stop for the purpose is we consider most important that Ed. Noetzlin's group which are making an offer for new loan to Mexican Government should work in accordance with Speyer Brothers' Group.",
+      "witness_note": "Exact contemporary line-by-line typed decode found 3 folders away at CDLIV.2a.1910.18.107 p1 (Abril 18/913). 10-letter billing joins visible: VIERNESMY, PICAZATO, ORODUTY, PENANZALAW, ZWAARDAND, SILABAOF, MEETGELNEW, NADEGUDOTO. Clerk typos in 107p1: 'unfavoreble', 'thik', 'responsability', 'mantain', 'Montetaria'."
+    },
+    {
+      "id": "CDLIV.2a.1910.18.108_keysheet",
+      "catalogue_id": null,
+      "status": "CONTEMPORARY_KEY_SHEET",
+      "date": "1913-04-19",
+      "header": "Docema. Mexico. (Paris Abril 19 de 1913.)",
+      "signed": "Docema",
+      "words_declared": 17,
+      "cipher_scans": [
+        "CDLIV.2a.1910.18.108.0001.jpg"
+      ],
+      "translation_scans": [
+        "CDLIV.2a.1910.18.108.0001.jpg"
+      ],
+      "cipher_verbatim": "SABADO SUGGESTION ZWEILAUT ZIRIGANA WORK GALBUISIS BUENAAND GOATHERD HECHATO ZWEILAUT TAMNES TOXEMIAHIS SIGMOID STOP MOLOQUIN SHARESY BONDS ZUWACHS HARMFUL RETULERO",
+      "translation_verbatim": "Sabado Suggestion Ed. Noetzlin Speyer Brothers work in accordance with is buena and should be hecha to Ed. Noetzlin on your side through his representative. Stop Proposed issue shares y bonds Caja de Préstamos harmful at present.",
+      "witness_note": "Two-column contemporary typed decode table (cipher word left, plaintext right); handwritten 'Stop' insertion between Sigmoid and Moloquin."
+    },
+    {
+      "id": "CDLIV.2a.1910.18.105p2",
+      "catalogue_id": null,
+      "status": "FULL_BREAK",
+      "date": "1913-04-22",
+      "header": "PARIS DE MEXICO 157 17 ANGLO",
+      "signed": "DOCEMA",
+      "words_declared": 17,
+      "cipher_scans": [
+        "CDLIV.2a.1910.18.105.0002.jpg"
+      ],
+      "translation_scans": [
+        "CDLIV.2a.1910.18.105.0002.jpg"
+      ],
+      "cipher_verbatim": "MARTES SUGGESTION TO ZWEILAUT GLUTINAR MADE BY HIS SIGMOID HERE AND GEREKEND ZWEILAUT GEHUELFEIT",
+      "translation_verbatim": "Martes suggestion to Noetzlin has been made by his representative here and it appear Noetzlin agrees with it.",
+      "witness_note": "Inline handwritten glosses directly on telegraph form: Noetzlin (ZWEILAUT), has been (GLUTINAR), representative (SIGMOID), 'it appear Noetzlin agrees with it' (GEREKEND ZWEILAUT GEHUELFEIT). Stamp reads Paris 22 AVR 13 (Tuesday)."
+    },
+    {
+      "id": "CDLIV.2a.1910.27.143p1",
+      "catalogue_id": null,
+      "status": "FULL_BREAK",
+      "date": "1912-10-08",
+      "header": "PARIS MEXICO 127 12 ANGLO",
+      "signed": "unsigned",
+      "words_declared": 12,
+      "cipher_scans": [
+        "CDLIV.2a.1910.27.143.0001.jpg"
+      ],
+      "translation_scans": [
+        "CDLIV.2a.1910.27.143.0001.jpg"
+      ],
+      "cipher_verbatim": "LUNES GSPENST MITGEBEN MONTIFER HYSSOPOS SAILING ZOEKENDE CECILIAFOR ZESKANT IAMBODIS",
+      "translation_verbatim": "Subject to your approval intend to leave 24 October sailing New York Cecilia for London 7 Nov.",
+      "witness_note": "Handwritten decode directly below cipher tape (Paris stamp 8 OCT 12). Note typo GSPENST (for Gespenst) and compound CECILIAFOR."
+    },
+    {
+      "id": "CDLIV.2a.1910.27.147p2",
+      "catalogue_id": null,
+      "status": "FULL_BREAK",
+      "date": "1912-10-17",
+      "header": "PARIS MEXICO 82 23 ANGLO",
+      "signed": "unsigned",
+      "words_declared": 23,
+      "cipher_scans": [
+        "CDLIV.2a.1910.27.147.0002.jpg"
+      ],
+      "translation_scans": [
+        "CDLIV.2a.1910.27.147.0002.jpg"
+      ],
+      "cipher_verbatim": "MIERCOLES JALABERT TRAEDIZA NEVEU ZWEIMAL OCCUPIED ULASBOER WITHOUT KANTZUIL RECOGNIZED BY WIPPLANK VIASBOER AND ABERMALS TROWSERS SYCHAEUS WE MONGOOZ HIS REPSERO",
+      "translation_verbatim": "To day 5 A.M. neveu P. D. occupied Veracruz sin difficultad recognized by federal army, V. C. and 3 warships. We know nothing about his plan.",
+      "witness_note": "Handwritten decode on form (Paris stamp 17 OCT 12; Felix Diaz's Veracruz revolt). NEVEU is clear French ('nephew' of Porfirio Diaz = Felix Diaz); ZWEIMAL ('Z*' proper-name block) = 'P. D.' (Porfirio Diaz). Telegraph noise variants for VLASBOER: ULASBOER and VIASBOER. PROVES wipplank='federal army', vlasboer='Veracruz'!"
+    },
+    {
+      "id": "CDLIV.2a.1910.27.149p2",
+      "catalogue_id": null,
+      "status": "FULL_BREAK",
+      "date": "1912-10-21",
+      "header": "PARIS MEXICO 224 59/58 VANGLO",
+      "signed": "unsigned",
+      "words_declared": 58,
+      "cipher_scans": [
+        "CDLIV.2a.1910.27.149.0002.jpg"
+      ],
+      "translation_scans": [
+        "CDLIV.2a.1910.27.149.0003.jpg",
+        "CDLIV.2a.1910.27.149.0004.jpg"
+      ],
+      "cipher_verbatim": "MONDAY INBEUREN ACTUAL MARUWAIO FURTHER JAWORTAND ALLAMIS PHYCORUM GEANKERTTO NETRIST OFFULSIT EVERYTHING MATRONLY SITUARAN STOP TANSILLO MONTUOSA HYSSOPOS TRAEMEL ZAROLHO ZARPAN ZILEAD GELHAS STOP ZOEKENDE LINNSAL SHILONI FERRONALES PERIWIDUE IARBITAM GLUMLY REHOGO REMORDAZ TUTHORN POENTO GRILLOSO ADAZAS GRILLIG AGUIVA RESPECTIVE ADALBOLD MATRONLY MELOFARO GAGUEZ VILLAGEM TREFEDAD MEMBERED UNIFLABS AND THROUGH ZAMACO ZINGHO WHO VILLAGEM PRETENDS TUNAGEDOGUTTLING",
+      "translation_verbatim": "Under the circumstances actual we expect further delay, and all friends are of the opinion it is not advisable to [BLANK: NETRIST] matter everythink so far quite satisfactory. Situation unchanged. Will leave 24 Oct. 6 A.M. P. Macedo. Schroeder [BLANK: ZILEAD] to all. N-Y renew ferronales treasury notes due Nov. 15 on the basis of 6% per annum int. 2 1/4% com. for one year with option on 4 1/2% bonds 87, 4% bonds 78 respectively 83. So far Mex Gov. has not accepted. E. M. is trying guarantee of trust Co and through L. London C. and Midland Bk who E. M. pretends are willing do business.",
+      "witness_note": "Two-page handwritten decode (p3-p4). P. Macedo's departure date '24 Oct. 6 A.M.' confirms HYSSOPOS='24 October' (2x with 143p1!), INBEUREN='under the circumstances' (2x with #10756!), MELOFARO='Mexican Government' (2x with #10756!), TREFEDAD='trying to' (2x with #10756!). NETRIST (p2 L2) and ZILEAD (p2 L3, Z* proper-name block) are underlined and left as blank gaps on p3; GELHAS='to all'. Note literal 'L.' before 'London C. and Midland Bk' on p3 bottom line."
+    },
+    {
+      "id": "CDLIV.2a.1910.27.145_cat10758",
+      "catalogue_id": 10758,
+      "status": "PARTIAL_BREAK",
+      "date": "1912-10-24",
+      "date_note": "Catalogue lists 8 Oct 1912; message begins JUEVES (Thursday) and postmark shows inverted OCT 12 with 24/hour 8 (Thursday 24 Oct 1912 matches federal recapture of Veracruz on 23 Oct 1912, vs 147p2 on 17 Oct when Felix Diaz seized it).",
+      "header": "PARIS MEXICO 195 47 VANGLO",
+      "signed": "unsigned",
+      "words_declared": 47,
+      "cipher_scans": [
+        "CDLIV.2a.1910.27.145.0001.jpg"
+      ],
+      "translation_scans": [],
+      "cipher_verbatim": "JUEVES MELLACEIL ONLY ADMITS ORTUEUD PULTIBUS WIPPLANK VLASBOERIS TURABULA NEVEU GENNADE WIPPLANK GLUTINAR STANIUM RECOVER VLASBOER WIRKUNG VLASBOER PERNOCHA TRIGGER ORTONA IMMORIOR VLASBOR ENTIRELY MERLOTTA NEVEU TURNAGRA SLIGHTEST TROWSERS FIRING STOP ENORMOUS NIVELABA RISOGNI PHYSIS IMMERSAO PELAMIDE GENNADE SIMILAR PELAMIDES MARSOUINED OTHER MEASAHAB REPNCERS MINIMANT",
+      "translation_verbatim": "[PARTIAL — NO CONTEMPORARY DECODE IN FOLDER] Thursday [Government] only admits [?] [?] [federal army] [Veracruz - is] [?] neveu [?] [federal army] [has been] [?] recover [Veracruz] [?] [Veracruz] [?] [?] [?] [?] [Veracruz] entirely [?] neveu [?] slightest [warships?] firing stop enormous [?] [public] [?] [?] [?] [?] similar [?] [?] other [?] [?] [?]",
+      "witness_note": "Partial decipherment using reconstructed ANGLO/DOCENA key from neighboring files (1910.18.104/105/107/108 & 1910.27.147/149). Reads 10 code tokens + 13 clear tokens (incl. 2x clear French nickname 'neveu' = nephew [of Porfirio Diaz, i.e. Felix Diaz]) = 23/47 tokens (48.9%), identifying the exact event: federal army recovery of Veracruz from Porfirio Diaz's nephew Felix Diaz (Oct 1912). Note TROWSERS='warships' vs 'slightest trowsers firing' flagged honestly as AMBIGUOUS_SPAN (could denote gunfire/warships)."
+    }
+  ],
+  "pairs": [
+    {
+      "code": "picaza",
+      "plain": "opinion is unfavorable",
+      "witness": "1910.18.104_107p1",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": "joined with clear 'to' -> PICAZATO"
+    },
+    {
+      "code": "gyraturi",
+      "plain": "but",
+      "witness": "1910.18.104_107p1",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": ""
+    },
+    {
+      "code": "inbeuren",
+      "plain": "under the circumstances",
+      "witness": "1910.18.104_107p1,1910.27.149p2",
+      "status": "MULTI_WITNESS_VERIFIED",
+      "note": "2x across 1912 & 1913!"
+    },
+    {
+      "code": "penanza",
+      "plain": "think is quite necessary",
+      "witness": "1910.18.104_107p1",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": "joined with clear 'law' -> PENANZALAW; 107p1 typo 'thik'"
+    },
+    {
+      "code": "goarazel",
+      "plain": "shall be",
+      "witness": "1910.18.104_107p1",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": ""
+    },
+    {
+      "code": "gentuca",
+      "plain": "and we",
+      "witness": "1910.18.104_107p1",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": ""
+    },
+    {
+      "code": "trefedad",
+      "plain": "are trying to",
+      "witness": "1910.18.104_107p1,1910.27.149p2",
+      "status": "MULTI_WITNESS_VERIFIED",
+      "note": "2x (149p3: 'is trying')"
+    },
+    {
+      "code": "unkissed",
+      "plain": "Minister of Finance",
+      "witness": "1910.18.104_107p1",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": ""
+    },
+    {
+      "code": "tortueux",
+      "plain": "that",
+      "witness": "1910.18.104_107p1",
+      "status": "MULTI_WITNESS_VERIFIED",
+      "note": "2x in #10756"
+    },
+    {
+      "code": "tozzotto",
+      "plain": "at same time",
+      "witness": "1910.18.104_107p1",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": ""
+    },
+    {
+      "code": "tambaleo",
+      "plain": "should be",
+      "witness": "1910.18.104_107p1",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": ""
+    },
+    {
+      "code": "thespian",
+      "plain": "taken",
+      "witness": "1910.18.104_107p1",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": ""
+    },
+    {
+      "code": "gelonosin",
+      "plain": "allowing",
+      "witness": "1910.18.104_107p1",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": ""
+    },
+    {
+      "code": "zwaard",
+      "plain": "Banco Nacional de Mexico",
+      "witness": "1910.18.104_107p1",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": "joined with clear 'and' -> ZWAARDAND"
+    },
+    {
+      "code": "lasanis",
+      "plain": "to draw",
+      "witness": "1910.18.104_107p1",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": ""
+    },
+    {
+      "code": "trepangs",
+      "plain": "under",
+      "witness": "1910.18.104_107p1",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": ""
+    },
+    {
+      "code": "silaba",
+      "plain": "responsibility",
+      "witness": "1910.18.104_107p1",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": "joined with clear 'of' -> SILABAOF; 107p1 'responsability'"
+    },
+    {
+      "code": "promover",
+      "plain": "in order to",
+      "witness": "1910.18.104_107p1",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": ""
+    },
+    {
+      "code": "risogni",
+      "plain": "public",
+      "witness": "1910.18.104_107p1,1910.27.145_cat10758",
+      "status": "MULTI_WITNESS_VERIFIED",
+      "note": "ALSO in #10758!"
+    },
+    {
+      "code": "innalbain",
+      "plain": "confidence",
+      "witness": "1910.18.104_107p1",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": ""
+    },
+    {
+      "code": "mellaceis",
+      "plain": "Government's",
+      "witness": "1910.18.104_107p1",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": "cf. mellaceil='Government' in #10758"
+    },
+    {
+      "code": "mellaceil",
+      "plain": "Government",
+      "witness": "1910.27.145_cat10758",
+      "status": "VARIANT_OF_VERIFIED",
+      "note": "stem of #10756 mellaceis='Government's'"
+    },
+    {
+      "code": "mantram",
+      "plain": "foreign exchange",
+      "witness": "1910.18.104_107p1",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": ""
+    },
+    {
+      "code": "rispensiis",
+      "plain": "for the purpose is",
+      "witness": "1910.18.104_107p1",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": ""
+    },
+    {
+      "code": "insonum",
+      "plain": "we consider",
+      "witness": "1910.18.104_107p1",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": ""
+    },
+    {
+      "code": "mezzodi",
+      "plain": "most important",
+      "witness": "1910.18.104_107p1",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": ""
+    },
+    {
+      "code": "zweilaut",
+      "plain": "Ed. Noetzlin",
+      "witness": "1910.18.108_keysheet,1910.18.105p2",
+      "status": "MULTI_WITNESS_VERIFIED",
+      "note": "3x (plural/poss. ZWEILAUTS in #10756)"
+    },
+    {
+      "code": "zweilauts",
+      "plain": "Ed. Noetzlin's",
+      "witness": "1910.18.104_107p1",
+      "status": "MULTI_WITNESS_VERIFIED",
+      "note": "possessive of zweilaut (3x)"
+    },
+    {
+      "code": "tuineppe",
+      "plain": "which are",
+      "witness": "1910.18.104_107p1",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": ""
+    },
+    {
+      "code": "pestzeits",
+      "plain": "making an offer",
+      "witness": "1910.18.104_107p1",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": ""
+    },
+    {
+      "code": "meetgel",
+      "plain": "for",
+      "witness": "1910.18.104_107p1",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": "joined with clear 'new' -> MEETGELNEW"
+    },
+    {
+      "code": "nadegudo",
+      "plain": "loan",
+      "witness": "1910.18.104_107p1",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": "joined with clear 'to' -> NADEGUDOTO"
+    },
+    {
+      "code": "melofaro",
+      "plain": "Mexican Government",
+      "witness": "1910.18.104_107p1,1910.27.149p2",
+      "status": "MULTI_WITNESS_VERIFIED",
+      "note": "2x across 1912 & 1913!"
+    },
+    {
+      "code": "tamanoir",
+      "plain": "should",
+      "witness": "1910.18.104_107p1",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": ""
+    },
+    {
+      "code": "galbuis",
+      "plain": "in accordance with",
+      "witness": "1910.18.104_107p1,1910.18.108_keysheet",
+      "status": "MULTI_WITNESS_VERIFIED",
+      "note": "2x (108: GALBUISIS='in accordance with - is')"
+    },
+    {
+      "code": "zirigana",
+      "plain": "Speyer Brothers",
+      "witness": "1910.18.108_keysheet,1910.18.104_107p1",
+      "status": "MULTI_WITNESS_VERIFIED",
+      "note": "2x (poss. ZIRIGANAS in #10756)"
+    },
+    {
+      "code": "goatherd",
+      "plain": "should be",
+      "witness": "1910.18.108_keysheet",
+      "status": "CONTEMPORARY_KEY_SHEET",
+      "note": ""
+    },
+    {
+      "code": "tamnes",
+      "plain": "on your side",
+      "witness": "1910.18.108_keysheet",
+      "status": "CONTEMPORARY_KEY_SHEET",
+      "note": ""
+    },
+    {
+      "code": "toxemia",
+      "plain": "through",
+      "witness": "1910.18.108_keysheet",
+      "status": "CONTEMPORARY_KEY_SHEET",
+      "note": "joined with clear 'his' -> TOXEMIAHIS"
+    },
+    {
+      "code": "sigmoid",
+      "plain": "representative",
+      "witness": "1910.18.108_keysheet,1910.18.105p2",
+      "status": "MULTI_WITNESS_VERIFIED",
+      "note": "2x across 2 documents!"
+    },
+    {
+      "code": "moloquin",
+      "plain": "Proposed issue",
+      "witness": "1910.18.108_keysheet",
+      "status": "CONTEMPORARY_KEY_SHEET",
+      "note": ""
+    },
+    {
+      "code": "zuwachs",
+      "plain": "Caja de Prestamos",
+      "witness": "1910.18.108_keysheet",
+      "status": "CONTEMPORARY_KEY_SHEET",
+      "note": ""
+    },
+    {
+      "code": "retulero",
+      "plain": "at present",
+      "witness": "1910.18.108_keysheet",
+      "status": "CONTEMPORARY_KEY_SHEET",
+      "note": ""
+    },
+    {
+      "code": "glutinar",
+      "plain": "has been",
+      "witness": "1910.18.105p2,1910.27.145_cat10758",
+      "status": "MULTI_WITNESS_VERIFIED",
+      "note": "inline gloss on 105p2; ALSO in #10758!"
+    },
+    {
+      "code": "gerekend",
+      "plain": "it appear",
+      "witness": "1910.18.105p2",
+      "status": "AMBIGUOUS_SPAN",
+      "note": "split with gehuelfeit='agrees with it'"
+    },
+    {
+      "code": "gehuelfeit",
+      "plain": "agrees with it",
+      "witness": "1910.18.105p2",
+      "status": "AMBIGUOUS_SPAN",
+      "note": "split with gerekend='it appear'"
+    },
+    {
+      "code": "gspenst",
+      "plain": "Subject to your approval",
+      "witness": "1910.27.143p1",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": "telegraph typo for Gespenst"
+    },
+    {
+      "code": "mitgeben",
+      "plain": "intend to",
+      "witness": "1910.27.143p1",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": ""
+    },
+    {
+      "code": "montifer",
+      "plain": "leave",
+      "witness": "1910.27.143p1",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": "cf. montuosa in 149p2"
+    },
+    {
+      "code": "hyssopos",
+      "plain": "24 October",
+      "witness": "1910.27.143p1,1910.27.149p2",
+      "status": "MULTI_WITNESS_VERIFIED",
+      "note": "2x across 143p1 & 149p2!"
+    },
+    {
+      "code": "zoekende",
+      "plain": "New York",
+      "witness": "1910.27.143p1,1910.27.149p2",
+      "status": "MULTI_WITNESS_VERIFIED",
+      "note": "2x across 143p1 & 149p2!"
+    },
+    {
+      "code": "zeskant",
+      "plain": "London",
+      "witness": "1910.27.143p1",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": ""
+    },
+    {
+      "code": "iambodis",
+      "plain": "7 Nov",
+      "witness": "1910.27.143p1",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": ""
+    },
+    {
+      "code": "jalabert",
+      "plain": "To day",
+      "witness": "1910.27.147p2",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": ""
+    },
+    {
+      "code": "traediza",
+      "plain": "5 A.M.",
+      "witness": "1910.27.147p2",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": ""
+    },
+    {
+      "code": "zweimal",
+      "plain": "P. D. (Porfirio Diaz)",
+      "witness": "1910.27.147p2",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": "Z* proper-name block; follows clear French 'neveu' ('neveu P. D.' = nephew of Porfirio Diaz, i.e. Felix Diaz)"
+    },
+    {
+      "code": "vlasboer",
+      "plain": "Veracruz",
+      "witness": "1910.27.147p2,1910.27.145_cat10758",
+      "status": "MULTI_WITNESS_VERIFIED",
+      "note": "4x in #10758 (vlasboeris/vlasbor) + 2x noise variants in 147p2 (ulasboer/viasboer)"
+    },
+    {
+      "code": "kantzuil",
+      "plain": "difficulty",
+      "witness": "1910.27.147p2",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": "follows clear 'WITHOUT' ('without difficulty' / 'sin dificultad')"
+    },
+    {
+      "code": "wipplank",
+      "plain": "federal army",
+      "witness": "1910.27.147p2,1910.27.145_cat10758",
+      "status": "MULTI_WITNESS_VERIFIED",
+      "note": "2x in #10758 + 147p2!"
+    },
+    {
+      "code": "abermals",
+      "plain": "3",
+      "witness": "1910.27.147p2",
+      "status": "AMBIGUOUS_SPAN",
+      "note": "147p2: 'and 3 warships'"
+    },
+    {
+      "code": "trowsers",
+      "plain": "warships",
+      "witness": "1910.27.147p2,1910.27.145_cat10758",
+      "status": "AMBIGUOUS_SPAN",
+      "note": "147p2: '3 warships'; #10758: 'slightest trowsers firing' (warships/gunfire?)"
+    },
+    {
+      "code": "sychaeus",
+      "plain": "?",
+      "witness": "1910.27.147p2",
+      "status": "AMBIGUOUS_SPAN",
+      "note": "precedes clear 'WE'; sentence break / punctuation / gloss uncertain"
+    },
+    {
+      "code": "mongooz",
+      "plain": "know nothing about",
+      "witness": "1910.27.147p2",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": ""
+    },
+    {
+      "code": "repsero",
+      "plain": "plan",
+      "witness": "1910.27.147p2",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": ""
+    },
+    {
+      "code": "maruwaio",
+      "plain": "we expect",
+      "witness": "1910.27.149p2",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": ""
+    },
+    {
+      "code": "jawort",
+      "plain": "delay",
+      "witness": "1910.27.149p2",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": "joined with clear 'and' -> JAWORTAND"
+    },
+    {
+      "code": "allamis",
+      "plain": "all friends",
+      "witness": "1910.27.149p2",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": ""
+    },
+    {
+      "code": "phycorum",
+      "plain": "are of the opinion",
+      "witness": "1910.27.149p2",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": ""
+    },
+    {
+      "code": "geankert",
+      "plain": "it is not advisable",
+      "witness": "1910.27.149p2",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": "joined with clear 'to' -> GEANKERTTO"
+    },
+    {
+      "code": "netrist",
+      "plain": "[UNDECODED_BLANK]",
+      "witness": "1910.27.149p2",
+      "status": "UNDECODED_BLANK",
+      "note": "underlined on p2 L2; corresponds to blank gap on p3 L4 ('to [BLANK] matter')"
+    },
+    {
+      "code": "offulsit",
+      "plain": "quite satisfactory",
+      "witness": "1910.27.149p2",
+      "status": "AMBIGUOUS_SPAN",
+      "note": "aligned around clear 'EVERYTHING' & matronly"
+    },
+    {
+      "code": "matronly",
+      "plain": "so far",
+      "witness": "1910.27.149p2",
+      "status": "MULTI_WITNESS_VERIFIED",
+      "note": "2x in 149p2 (so far / so far Mex Gov.)"
+    },
+    {
+      "code": "situaran",
+      "plain": "situation unchanged",
+      "witness": "1910.27.149p2",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": ""
+    },
+    {
+      "code": "tansillo",
+      "plain": "will",
+      "witness": "1910.27.149p2",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": ""
+    },
+    {
+      "code": "montuosa",
+      "plain": "leave",
+      "witness": "1910.27.149p2",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": "cf. montifer='leave' in 143p1"
+    },
+    {
+      "code": "traemel",
+      "plain": "6 A.M.",
+      "witness": "1910.27.149p2",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": ""
+    },
+    {
+      "code": "zarolho",
+      "plain": "P. Macedo",
+      "witness": "1910.27.149p2",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": ""
+    },
+    {
+      "code": "zarpan",
+      "plain": "Schroeder",
+      "witness": "1910.27.149p2",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": ""
+    },
+    {
+      "code": "zilead",
+      "plain": "[UNDECODED_BLANK]",
+      "witness": "1910.27.149p2",
+      "status": "UNDECODED_BLANK",
+      "note": "Z* proper-name block; underlined on p2 L3, blank gap after 'Schroeder' on p3 L7"
+    },
+    {
+      "code": "gelhas",
+      "plain": "to all",
+      "witness": "1910.27.149p2",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": "follows underlined blank ZILEAD before STOP ('Schroeder [BLANK] to all.')"
+    },
+    {
+      "code": "linnsal",
+      "plain": "renew",
+      "witness": "1910.27.149p2",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": ""
+    },
+    {
+      "code": "shiloni",
+      "plain": "treasury notes",
+      "witness": "1910.27.149p2",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": "follows clear 'ferronales'"
+    },
+    {
+      "code": "periwidue",
+      "plain": "due Nov. 15",
+      "witness": "1910.27.149p2",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": ""
+    },
+    {
+      "code": "iarbitam",
+      "plain": "on the basis of",
+      "witness": "1910.27.149p2",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": ""
+    },
+    {
+      "code": "glumly",
+      "plain": "6% per annum",
+      "witness": "1910.27.149p2",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": ""
+    },
+    {
+      "code": "rehogo",
+      "plain": "int.",
+      "witness": "1910.27.149p2",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": "note: different codebook from Speyer"
+    },
+    {
+      "code": "remordaz",
+      "plain": "2 1/4% com.",
+      "witness": "1910.27.149p2",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": ""
+    },
+    {
+      "code": "tuthorn",
+      "plain": "for one year",
+      "witness": "1910.27.149p2",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": ""
+    },
+    {
+      "code": "poento",
+      "plain": "with option on",
+      "witness": "1910.27.149p2",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": ""
+    },
+    {
+      "code": "grilloso",
+      "plain": "4 1/2% bonds",
+      "witness": "1910.27.149p2",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": ""
+    },
+    {
+      "code": "adazas",
+      "plain": "87",
+      "witness": "1910.27.149p2",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": ""
+    },
+    {
+      "code": "grillig",
+      "plain": "4% bonds",
+      "witness": "1910.27.149p2",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": ""
+    },
+    {
+      "code": "aguiva",
+      "plain": "78",
+      "witness": "1910.27.149p2",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": ""
+    },
+    {
+      "code": "adalbold",
+      "plain": "83",
+      "witness": "1910.27.149p2",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": ""
+    },
+    {
+      "code": "gaguez",
+      "plain": "has not accepted",
+      "witness": "1910.27.149p2",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": ""
+    },
+    {
+      "code": "villagem",
+      "plain": "E. M.",
+      "witness": "1910.27.149p2",
+      "status": "MULTI_WITNESS_VERIFIED",
+      "note": "2x in 149p2!"
+    },
+    {
+      "code": "membered",
+      "plain": "guarantee of",
+      "witness": "1910.27.149p2",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": ""
+    },
+    {
+      "code": "uniflabs",
+      "plain": "Trust Co.",
+      "witness": "1910.27.149p2",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": ""
+    },
+    {
+      "code": "zamaco",
+      "plain": "London C. and Midland Bk",
+      "witness": "1910.27.149p2",
+      "status": "AMBIGUOUS_SPAN",
+      "note": "split with zingho; p3 bottom line reads literal 'L. London C. and Midland Bk'"
+    },
+    {
+      "code": "zingho",
+      "plain": "London C. and Midland Bk",
+      "witness": "1910.27.149p2",
+      "status": "AMBIGUOUS_SPAN",
+      "note": "split with zamaco; p3 bottom line reads literal 'L. London C. and Midland Bk'"
+    },
+    {
+      "code": "tunagedo",
+      "plain": "are willing",
+      "witness": "1910.27.149p2",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": "joined with guttling"
+    },
+    {
+      "code": "guttling",
+      "plain": "do business",
+      "witness": "1910.27.149p2",
+      "status": "SINGLE_WITNESS_EXACT",
+      "note": "joined with tunagedo"
+    }
+  ],
+  "source_scans_sha256": [
+    {
+      "cehm_filename": "CDLIV.2a.1910.18.104.0001.jpg",
+      "bytes": 912482,
+      "sha256": "de9ca659f018b80976324eccd285315ec509d3eb29110141d3186a70d22beea5",
+      "description": "Cat #10756 envelope (Justitia Paris, 18 Apr 1913)"
+    },
+    {
+      "cehm_filename": "CDLIV.2a.1910.18.104.0002.jpg",
+      "bytes": 1036246,
+      "sha256": "b68d7d2f35347cb2990c5a8b92029f4e07a76b6b3d6f81422e090d94ced45503",
+      "description": "Cat #10756 cipher telegram (PARIS MEXICO 163 56 VANGLO, 18 Apr 1913)"
+    },
+    {
+      "cehm_filename": "CDLIV.2a.1910.18.107.0001.jpg",
+      "bytes": 1490918,
+      "sha256": "ad46063b5f48d9ff881e494b7b593c629d13b02c5ec3bacb9826d575d0ce8c81",
+      "description": "Contemporary line-by-line typed decode of #10756 (Abril 18/913)"
+    },
+    {
+      "cehm_filename": "CDLIV.2a.1910.18.108.0001.jpg",
+      "bytes": 1515213,
+      "sha256": "f2d075c9b5a125d8e623f71f79c093f16c05dddc133717eb470521cd9ba28a84",
+      "description": "Contemporary 2-column key sheet (Docena. Mexico., Paris 19 Apr 1913, 17 entries)"
+    },
+    {
+      "cehm_filename": "CDLIV.2a.1910.18.105.0002.jpg",
+      "bytes": 1024656,
+      "sha256": "678489ed569eb6227f0d0192ab450eb85e93275372c63ebc9d0afa25ad2edbce",
+      "description": "Cipher telegram (PARIS DE MEXICO 157 17 ANGLO, Apr 1913) + inline glosses (glutinar=has been)"
+    },
+    {
+      "cehm_filename": "CDLIV.2a.1910.27.143.0001.jpg",
+      "bytes": 976590,
+      "sha256": "754b0d7a3cf3f746cee042a5135d3526b895a86aaa944c7e8aeb6843b8a78a24",
+      "description": "Cipher telegram (PARIS MEXICO 127 12 ANGLO, Oct 1912) + handwritten decode"
+    },
+    {
+      "cehm_filename": "CDLIV.2a.1910.27.145.0001.jpg",
+      "bytes": 1045528,
+      "sha256": "f3036f03404fada0442b1b2e9b79f247b7979852baace2b653e04077b74344c8",
+      "description": "Cat #10758 cipher telegram (PARIS MEXICO 195 47 VANGLO, Jueves Oct 1912)"
+    },
+    {
+      "cehm_filename": "CDLIV.2a.1910.27.145.0002.jpg",
+      "bytes": 847871,
+      "sha256": "42ac56fa3d28b810b9d9b87de86c806470bb3264b0a2691f14aef0c093d93541",
+      "description": "Cat #10758 envelope (Justitia Paris)"
+    },
+    {
+      "cehm_filename": "CDLIV.2a.1910.27.147.0002.jpg",
+      "bytes": 1196239,
+      "sha256": "0683d6bbd8e295d1c47be67d41fce5dc30c3d7c7dd3833b9d4983fe6d0a9529a",
+      "description": "Cipher telegram (PARIS MEXICO 82 23 ANGLO, 17 Oct 1912) + handwritten decode (wipplank, vlasboer, neveu)"
+    },
+    {
+      "cehm_filename": "CDLIV.2a.1910.27.149.0002.jpg",
+      "bytes": 1280733,
+      "sha256": "422016d72a196a36d3258fb58365ea048d1c068a3af748443f122b70dc4f388d",
+      "description": "Cipher telegram (PARIS MEXICO 224 59/58 VANGLO, Oct 1912)"
+    },
+    {
+      "cehm_filename": "CDLIV.2a.1910.27.149.0003.jpg",
+      "bytes": 744949,
+      "sha256": "a5b1e623ae97946e6ea6db1209c67a43181373b8ef495896c0c19995fea21b8e",
+      "description": "Handwritten decode of 1910.27.149 p1"
+    },
+    {
+      "cehm_filename": "CDLIV.2a.1910.27.149.0004.jpg",
+      "bytes": 572770,
+      "sha256": "5c5cc2bed7b040cb65b291612e957e8d425b257235dc96fbbab549149f43cd26",
+      "description": "Handwritten decode of 1910.27.149 p2"
+    }
+  ]
+}
