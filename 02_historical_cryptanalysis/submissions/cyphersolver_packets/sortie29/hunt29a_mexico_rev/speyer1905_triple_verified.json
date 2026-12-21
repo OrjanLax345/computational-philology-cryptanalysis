@@ -1,0 +1,1114 @@
+{
+  "target": "limantour1905_extension_speyer1905_triple",
+  "catalogue_id": 1461,
+  "revision": 2,
+  "verdict": "FULL_BREAK_AND_KEY_EXPANSION",
+  "license": "MIT",
+  "upstream_credit": {
+    "repo_baseline": "targets/limantour1905/ (Brice Dudout — key_frozen.tsv [109] U key.tsv [41] = 147 unique entries; Craig Vander Galien #2459 for 12.31 translation)",
+    "archive": "CEHM-Carso, Fondo CDLIV (Colección José Y. Limantour), file CDLIV.2a.1905.12 (public viewer scans; not redistributed)"
+  },
+  "highlight_12_31_confirmation": {
+    "code_in_12_31": "stralings",
+    "attested_in_12_26": "stralinged",
+    "position_12_26": "CDLIV.2a.1905.12.26 p1 line 2: 'stralinged honening highland to outdare'",
+    "translation_12_26": "refer to our wires of 26 September 1904 to José Y. Limantour (12.26 p6)",
+    "matches_hypothesis_in": "targets/limantour1905/NOTES.md line 159 ('stralings | refer to our wires of | probable')",
+    "prior_mention_note": "Live targets/limantour1905/NOTES.md L31 already cites 'stralings / stralinged' as a morphological example, though absent from key_frozen.tsv/key.tsv and still marked 'probable'/unchecked at L159-166."
+  },
+  "key_expansion_summary": {
+    "live_key_frozen_count": 109,
+    "live_key_tsv_count": 41,
+    "live_union_count": 147,
+    "total_unique_codes_extracted": 118,
+    "status_breakdown": {
+      "NEW": 96,
+      "CONFIRMS_FROZEN": 14,
+      "VARIANT_OF_FROZEN": 1,
+      "CONFIRMS_KEY_TSV": 2,
+      "AMBIGUOUS_SPAN": 2,
+      "INFLECTION_VARIANT": 2,
+      "CLERK_SLIP": 1
+    },
+    "strict_new_unambiguous": 96,
+    "total_confirmed_against_live": 16,
+    "contradictions_against_live": 0,
+    "multi_telegram_confirmations": [
+      "stallratte = 'we understand' (4x: 12.26 p1,p2,p3 + 12.76 p1)",
+      "peperinos/perperinos = 'bonds' (3x: 12.26 p2,p3 + 12.76 p2; matches key_frozen.tsv)",
+      "stereotype = 'Veracruz' (4x: 12.76 p1)",
+      "outdwell = 'Emilio Velasco' (3x: 12.26 p1,p3,p4)",
+      "rodentia/rodentias = 'matter(s)' (3x: 12.26 p3,p4)",
+      "pickardens/picardens = 'certificates' (2x: 12.26 p1,p2)",
+      "rosenhonig = 'dollars' (2x: 12.26 p2)",
+      "russavate = 'opinion' (2x: 12.76 p1,p2)",
+      "septifores = 'revenues' (2x: 12.76 p1)",
+      "pejoration = 'will be' (2x: 12.76 p1)",
+      "outlearns = 'Banque Francaise pour le Commerce et l'Industrie' (2x: 12.23 p3)",
+      "schrank = 'quotation' (2x: 12.23 p3; matches key_frozen.tsv)"
+    ]
+  },
+  "telegrams": [
+    {
+      "id": "CDLIV.2a.1905.12.23p3_12.24p1",
+      "date": "1905-03-17",
+      "no": "240",
+      "words_declared": 55,
+      "route": "New York -> Mexico (Sr. Don José Limantour), VIA GALVESTON",
+      "witness_cipher_scans": [
+        "cdliv_1905_12_23_p3.jpg",
+        "cdliv_1905_12_24_p1.jpg"
+      ],
+      "witness_translation_scans": [
+        "cdliv_1905_12_24_p2.jpg",
+        "cdliv_1905_12_24_p3.jpg"
+      ],
+      "witness_note": "Double contemporary witness: handwritten draft (12.24 p2) + typed fair copy (12.24 p3).",
+      "cipher_verbatim": "Sturmregen plantier ravines overpass having agreed schrank provided bleus siphoned persway armborst which perlens total redderen for anjammern rosenlied sarampion when schrill paralian before histonomy stops outlearns will patois details schrank rabenfisch medikus promised outlearns about ambuling rosenlied also polidor with outmeasure whereto latter agrees stop please have luxuriance printed according and stosszeug outdare poderale",
+      "translation_typed_verbatim": "James Speyer wired strictly confidential. French Government Minister of Finance having agreed quotation provided bleus settled. We have bought to-day 400,000 bonds which bondsholders total holding for frs. 1.750,000. Payment to be made when quotation granted and if before 1st. July. Banque Francaise pour Le Commerce et l'Industrie will attend to details quotation, etc. James Speyer promised Banque Francaise pour Le Commerce et l'Industrie about frs. 100,000 also coupon payment with Credit Lyonnais whereto latter agrees. Please have U.S. of México 4 % Gold Bonds 1904 printed according and wire J.Y.Limantour so far copy. Spy."
+    },
+    {
+      "id": "CDLIV.2a.1905.12.26p1_p5",
+      "date": "1905-03-20",
+      "date_note": "p1 stamp reads MAR 16 1905 overwritten MAR 20 1905; p2-p5 all stamped MAR 20 1905, matching typed translation p6 ('20 march. 1905.').",
+      "no": "147",
+      "words_declared": 189,
+      "route": "New York -> Mexico (Sr. Don Roberto Núñez, Subsecretario de Hacienda), VIA GALVESTON",
+      "witness_cipher_scans": [
+        "cdliv_1905_12_26_p1.jpg",
+        "cdliv_1905_12_26_p2.jpg",
+        "cdliv_1905_12_26_p3.jpg",
+        "cdliv_1905_12_26_p4.jpg",
+        "cdliv_1905_12_26_p5.jpg"
+      ],
+      "witness_translation_scans": [
+        "cdliv_1905_12_26_p6.jpg"
+      ],
+      "cipher_verbatim": "Relumines for squawking effecting schlaegel nachtkerze stralinged honening highland to outdare was R J Hartman now in saltillo whom stallratte peille repintado by rayonnait cardenas and to pelignusin pitying with outdwell under outdares authority persubtile through hartman pickardens sendreche armendosse ardent languished poento about amplitudes rosenhonig plus about allonging rosenhonig sapiencal sublidunt of peperinos against sonticoof picardens this represents all our scamnella relazada in schandname except transportation pecilgos due naschhaft stallratte marauding proteanly for nameplate persepolis plipiavitly pappoforor but prologize knew ringbolzen pergamos we repinserit suedsonne outcome outdwell to prenados whether rodentia peewit further dealt with there and how or whether we should spurned to shepster perperinos as favorably as sauromate stallratte hartman has various satzglieds for dealing speisewein rodentiaat saltillo but recognized given them our parlassi and must repinserit suedsonne president outcome and outdwellto determine whether they peewit schaebiger with and have naturally rostendes satisfy yourself asto hartmans senderabas and abilityto pietanza out what he proposes harsos stagnoso forming renvers upon these rodentias here melodozing had expected going to rollzunge haystalks when recalzes had personal plantainss on subject there but detained here by serious accident to his wife",
+      "translation_typed_verbatim": "Intermediary for trying effecting purchase Coahuila & Pacific (refer to our wires of 26 September 1904 to José Y. Limantour) was R. J. Hartman, now in Saltillo, whom we understand to be known by Governor Cárdenas and to have been in communication with Emilio Velasco, under José Y. Limantour's authority. We have bought through Hartman certificates representing 60,000 Coahuila & Pacific 1st. 5s. 1930 F & A, costing about 180,000 dollars, plus about 11,000 dollars, payable on the withdrawal of bonds against surrender of certificates. This represents all our present interest in property, except transportation balance due National Railroad of Mexico. We understand that Ladenburg Thalman & Co, doubtless for Mexican Central Railway Co Ltd., have bought considerably a large amount; but we do not know how many first mortgage bonds. We leave it to you, E. N. Brown, Emilio Velasco to determine whether matter should be further dealt with there and how or whether we should try to sell bonds as favorably as possible. We understand that Hartman has various plans for dealing with the matter at Saltillo; but we have not given them our approval and must leave it to you, President Brown, and Emilio Velasco to determine whether they should be proceeded with and have naturally you must satisfy yourself as to Hartman's representations and ability to carry out what he proposes. We are unable forming judgment upon these matters. Here George S. Wickersham had expected going to Mexico 11th. March, when could have had personal conferences on subject there; but detained here by serious accident to his wife. Spy."
+    },
+    {
+      "id": "CDLIV.2a.1905.12.76p1_p2",
+      "date": "1905-07-17",
+      "date_note": "Telegram form stamped JUL 17 1905 (right stamp looks blurred '1906' while left oval & typed p3 read JUL 17 1905).",
+      "no": "189",
+      "words_declared": 76,
+      "route": "New York -> Mexico (Sr. Don José Y. Limantour), VIA GALVESTON",
+      "witness_cipher_scans": [
+        "cdliv_1905_12_76_p1.jpg",
+        "cdliv_1905_12_76_p2.jpg"
+      ],
+      "witness_translation_scans": [
+        "cdliv_1905_12_76_p3.jpg"
+      ],
+      "cipher_verbatim": "Phrasons ramicorne us with expression of russavate regarding proposed remozan about anleitung city stereotype sixes realwerth state stereotype renativit for paving etcetera stallratte abendmahl of septifores of port stereotype pejoration used after hipocras possibly earlier for sechssamig ridgelet spielhaus septifores oi city and reasoning of state stereotype pejoration sufficient shebander for prompt service of poverello in meantime stop subsisto like to rotolasse the peperinos if parriga sesbania and would much appreciate an expression of suedspitze russavate",
+      "translation_typed_verbatim": "Can you favor us with expression of opinion regarding proposed issue about 3.000,000 city Veracruz sixes guaranteed by State Veracruz, issued for paying etc.? We understand that 2% of revenues of port Veracruz will be used after 1926, possibly earlier, for redemption loan. Do you think revenues or (of?) city and guaranty of State Veracruz will be sufficient security for prompt service of debt in meantime? We would like to negotiate the bonds if they are safe, and would much appreciate an expression of your opinion. SPY.",
+      "clerk_typos_caught": [
+        "12.76 p3 typed 'paying' for clear cipher 'paving' (municipal paving bonds of Veracruz).",
+        "12.76 p3 typed 'or (of?)' for telegraph typo 'oi' (= 'of').",
+        "12.76 p1 right margin notes '# possibly' restoring skipped word before 'earlier'."
+      ]
+    }
+  ],
+  "pairs": [
+    {
+      "code": "sturmregen",
+      "plain": "James Speyer wired",
+      "witness": "12.23p3",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "plantier",
+      "plain": "strictly confidential",
+      "witness": "12.23p3",
+      "status": "CONFIRMS_FROZEN",
+      "note": "matches key_frozen.tsv (1906.9.9)"
+    },
+    {
+      "code": "ravines",
+      "plain": "French Government",
+      "witness": "12.23p3",
+      "status": "CONFIRMS_FROZEN",
+      "note": "key_frozen.tsv has 'French' (12.22); check split with moverpass/overpass"
+    },
+    {
+      "code": "overpass",
+      "plain": "Minister of Finance",
+      "witness": "12.23p3",
+      "status": "VARIANT_OF_FROZEN",
+      "note": "key_frozen.tsv has 'moverpass' (leading m typo/variant)"
+    },
+    {
+      "code": "schrank",
+      "plain": "quotation",
+      "witness": "12.23p3",
+      "status": "CONFIRMS_FROZEN",
+      "note": "2x in 12.23p3; matches key_frozen.tsv 'will agree [quotation]'"
+    },
+    {
+      "code": "siphoned",
+      "plain": "settled",
+      "witness": "12.23p3",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "persway",
+      "plain": "we have bought to-day",
+      "witness": "12.23p3",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "armborst",
+      "plain": "400,000 bonds",
+      "witness": "12.23p3",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "perlens",
+      "plain": "bondholders",
+      "witness": "12.23p3",
+      "status": "CONFIRMS_FROZEN",
+      "note": "matches key_frozen.tsv (12.41)"
+    },
+    {
+      "code": "redderen",
+      "plain": "holding",
+      "witness": "12.23p3",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "anjammern",
+      "plain": "1,750,000",
+      "witness": "12.23p3",
+      "status": "NEW",
+      "note": "followed by rosenlied = frs. and sarampion = payment to be made"
+    },
+    {
+      "code": "rosenlied",
+      "plain": "frs.",
+      "witness": "12.23p3",
+      "status": "NEW",
+      "note": "2x in 12.23p3 (resolved via live key.tsv sarampion = 'payment to be made')"
+    },
+    {
+      "code": "sarampion",
+      "plain": "payment to be made",
+      "witness": "12.23p3",
+      "status": "CONFIRMS_KEY_TSV",
+      "note": "matches live key.tsv L30 (12.106)"
+    },
+    {
+      "code": "schrill",
+      "plain": "granted",
+      "witness": "12.23p3",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "paralian",
+      "plain": "and if",
+      "witness": "12.23p3",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "histonomy",
+      "plain": "1st July",
+      "witness": "12.23p3",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "outlearns",
+      "plain": "Banque Francaise pour le Commerce et l'Industrie",
+      "witness": "12.23p3",
+      "status": "NEW",
+      "note": "2x in 12.23p3"
+    },
+    {
+      "code": "patois",
+      "plain": "attend to",
+      "witness": "12.23p3",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "rabenfisch",
+      "plain": "etc.",
+      "witness": "12.23p3",
+      "status": "CONFIRMS_FROZEN",
+      "note": "matches key_frozen.tsv (12.17)"
+    },
+    {
+      "code": "medikus",
+      "plain": "James Speyer",
+      "witness": "12.23p3",
+      "status": "CONFIRMS_FROZEN",
+      "note": "matches key_frozen.tsv (12.22, 12.81; spelled 'medicus' in 12.22)"
+    },
+    {
+      "code": "ambuling",
+      "plain": "100,000",
+      "witness": "12.23p3",
+      "status": "NEW",
+      "note": "check boundary with rosenlied (frs.)"
+    },
+    {
+      "code": "polidor",
+      "plain": "coupon payment",
+      "witness": "12.24p1",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "outmeasure",
+      "plain": "Credit Lyonnais",
+      "witness": "12.24p1",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "luxuriance",
+      "plain": "U.S. of Mexico 4% Gold Bonds 1904",
+      "witness": "12.24p1",
+      "status": "CONFIRMS_FROZEN",
+      "note": "matches key_frozen.tsv (12.17)"
+    },
+    {
+      "code": "stosszeug",
+      "plain": "wire",
+      "witness": "12.24p1",
+      "status": "CONFIRMS_FROZEN",
+      "note": "matches key_frozen.tsv (12.10)"
+    },
+    {
+      "code": "outdare",
+      "plain": "Jose Y. Limantour",
+      "witness": "12.24p1",
+      "status": "CONFIRMS_FROZEN",
+      "note": "matches key_frozen.tsv (12.10)"
+    },
+    {
+      "code": "poderale",
+      "plain": "so far copy",
+      "witness": "12.24p1",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "relumines",
+      "plain": "intermediary",
+      "witness": "12.26p1",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "squawking",
+      "plain": "trying",
+      "witness": "12.26p1",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "schlaegel",
+      "plain": "purchase",
+      "witness": "12.26p1",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "nachtkerze",
+      "plain": "Coahuila & Pacific",
+      "witness": "12.26p1",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "stralinged",
+      "plain": "refer to our wires of",
+      "witness": "12.26p1",
+      "status": "NEW",
+      "note": "CONFIRMS_12_31_HYPOTHESIS: same stem as 'stralings' in 12.31 (NOTES.md L159)"
+    },
+    {
+      "code": "honening",
+      "plain": "26 September (2-word date w/ highland)",
+      "witness": "12.26p1",
+      "status": "AMBIGUOUS_SPAN",
+      "note": "AMBIGUOUS_SPAN: exact split of '26 September 1904' across honening+highland"
+    },
+    {
+      "code": "highland",
+      "plain": "1904 (2-word date w/ honening)",
+      "witness": "12.26p1",
+      "status": "AMBIGUOUS_SPAN",
+      "note": "AMBIGUOUS_SPAN: date-section h-entry; exact split w/ honening unresolved"
+    },
+    {
+      "code": "stallratte",
+      "plain": "we understand",
+      "witness": "12.26p1,p2,p3;12.76p1",
+      "status": "NEW",
+      "note": "4 occurrences across TWO telegrams (12.26 & 12.76)!"
+    },
+    {
+      "code": "peille",
+      "plain": "to be",
+      "witness": "12.26p1",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "repintado",
+      "plain": "known",
+      "witness": "12.26p1",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "rayonnait",
+      "plain": "Governor",
+      "witness": "12.26p1",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "pelignusin",
+      "plain": "have been in",
+      "witness": "12.26p1",
+      "status": "NEW",
+      "note": "cf. live key.tsv L9 'relivesin = interested in' (-in suffix)"
+    },
+    {
+      "code": "pitying",
+      "plain": "communication",
+      "witness": "12.26p1",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "outdwell",
+      "plain": "Emilio Velasco",
+      "witness": "12.26p1,p3,p4",
+      "status": "NEW",
+      "note": "3 occurrences in 12.26 (p4 'outdwellto' = outdwell + to)"
+    },
+    {
+      "code": "outdares",
+      "plain": "Jose Y. Limantour's",
+      "witness": "12.26p1",
+      "status": "INFLECTION_VARIANT",
+      "note": "possessive inflection of frozen 'outdare'"
+    },
+    {
+      "code": "persubtile",
+      "plain": "we have bought",
+      "witness": "12.26p1",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "pickardens",
+      "plain": "certificates",
+      "witness": "12.26p1,p2",
+      "status": "NEW",
+      "note": "2 occurrences (p2 spelled 'picardens')"
+    },
+    {
+      "code": "sendreche",
+      "plain": "representing",
+      "witness": "12.26p2",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "armendosse",
+      "plain": "60,000",
+      "witness": "12.26p2",
+      "status": "NEW",
+      "note": "translation p6 adds handwritten '60,000 shares'"
+    },
+    {
+      "code": "ardent",
+      "plain": "Coahuila & Pacific",
+      "witness": "12.26p2",
+      "status": "NEW",
+      "note": "note nachtkerze also translates Coahuila & Pacific on p1"
+    },
+    {
+      "code": "languished",
+      "plain": "1st 5s 1930 F & A",
+      "witness": "12.26p2",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "poento",
+      "plain": "costing",
+      "witness": "12.26p2",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "amplitudes",
+      "plain": "180,000",
+      "witness": "12.26p2",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "rosenhonig",
+      "plain": "dollars",
+      "witness": "12.26p2",
+      "status": "NEW",
+      "note": "2 occurrences in 12.26p2"
+    },
+    {
+      "code": "allonging",
+      "plain": "11,000",
+      "witness": "12.26p2",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "sapiencal",
+      "plain": "payable",
+      "witness": "12.26p2",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "sublidunt",
+      "plain": "on the withdrawal",
+      "witness": "12.26p2",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "peperinos",
+      "plain": "bonds",
+      "witness": "12.26p2,p3;12.76p2",
+      "status": "CONFIRMS_FROZEN",
+      "note": "matches key_frozen.tsv (12.34); p3 spelled 'perperinos'"
+    },
+    {
+      "code": "sontico",
+      "plain": "surrender",
+      "witness": "12.26p2",
+      "status": "NEW",
+      "note": "pencil (x) separator on 12.26 p2 L5 splits 'sontico' + clear English 'of'"
+    },
+    {
+      "code": "scamnella",
+      "plain": "present",
+      "witness": "12.26p2",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "relazada",
+      "plain": "interest",
+      "witness": "12.26p2",
+      "status": "INFLECTION_VARIANT",
+      "note": "singular inflection of frozen 'relazadas = interests' (12.41)"
+    },
+    {
+      "code": "schandname",
+      "plain": "property",
+      "witness": "12.26p2",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "pecilgos",
+      "plain": "balance",
+      "witness": "12.26p2",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "naschhaft",
+      "plain": "National Railroad of Mexico",
+      "witness": "12.26p2",
+      "status": "CONFIRMS_FROZEN",
+      "note": "matches key_frozen.tsv (12.41, 12.81)"
+    },
+    {
+      "code": "marauding",
+      "plain": "Ladenburg Thalman & Co",
+      "witness": "12.26p2",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "proteanly",
+      "plain": "doubtless",
+      "witness": "12.26p2",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "nameplate",
+      "plain": "Mexican Central Railway Co Ltd.",
+      "witness": "12.26p2",
+      "status": "CONFIRMS_KEY_TSV",
+      "note": "matches live key.tsv L20 (12.86)"
+    },
+    {
+      "code": "persepolis",
+      "plain": "have bought",
+      "witness": "12.26p2",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "plipiavitly",
+      "plain": "considerably",
+      "witness": "12.26p2",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "pappoforor",
+      "plain": "a large amount",
+      "witness": "12.26p2",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "prologize",
+      "plain": "we do not",
+      "witness": "12.26p2",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "ringbolzen",
+      "plain": "how many",
+      "witness": "12.26p3",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "pergamos",
+      "plain": "first mortgage bonds",
+      "witness": "12.26p3",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "repinserit",
+      "plain": "leave it to",
+      "witness": "12.26p3",
+      "status": "NEW",
+      "note": "2x in 12.26p3 (first written 'repuisevit')"
+    },
+    {
+      "code": "suedsonne",
+      "plain": "you",
+      "witness": "12.26p3",
+      "status": "NEW",
+      "note": "2x in 12.26p3"
+    },
+    {
+      "code": "outcome",
+      "plain": "E. N. Brown",
+      "witness": "12.26p3,p4",
+      "status": "NEW",
+      "note": "2x in 12.26 (p4 'President Brown')"
+    },
+    {
+      "code": "prenados",
+      "plain": "determine",
+      "witness": "12.26p3",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "rodentia",
+      "plain": "matter",
+      "witness": "12.26p3,p4",
+      "status": "NEW",
+      "note": "3x in 12.26 (p3 'rodentiaat' = rodentia+at; p4 'rodentias' = matters)"
+    },
+    {
+      "code": "peewit",
+      "plain": "should be",
+      "witness": "12.26p3,p4",
+      "status": "CONFIRMS_FROZEN",
+      "note": "2x in 12.26; matches key_frozen.tsv (12.17)"
+    },
+    {
+      "code": "spurned",
+      "plain": "try",
+      "witness": "12.26p3",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "shepster",
+      "plain": "sell",
+      "witness": "12.26p3",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "sauromate",
+      "plain": "possible",
+      "witness": "12.26p3",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "satzglieds",
+      "plain": "plans",
+      "witness": "12.26p3",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "speisewein",
+      "plain": "with the",
+      "witness": "12.26p3",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "recognized",
+      "plain": "we have not",
+      "witness": "12.26p3",
+      "status": "NEW",
+      "note": "12.26 p3 L8-9: 'but recognized given them our parlassi' -> 'but we have not given them our approval'"
+    },
+    {
+      "code": "parlassi",
+      "plain": "approval",
+      "witness": "12.26p3",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "schaebiger",
+      "plain": "proceeded",
+      "witness": "12.26p4",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "rostendes",
+      "plain": "you must",
+      "witness": "12.26p4",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "senderabas",
+      "plain": "representations",
+      "witness": "12.26p4",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "pietanza",
+      "plain": "carry",
+      "witness": "12.26p4",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "harsos",
+      "plain": "we are",
+      "witness": "12.26p4",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "stagnoso",
+      "plain": "unable",
+      "witness": "12.26p4",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "renvers",
+      "plain": "judgment",
+      "witness": "12.26p4",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "melodozing",
+      "plain": "George S. Wickersham",
+      "witness": "12.26p4",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "rollzunge",
+      "plain": "Mexico",
+      "witness": "12.26p4",
+      "status": "CLERK_SLIP",
+      "note": "CLERK_SLIP: r for s vs key_frozen.tsv 'sollzunge = Mexico' (12.41)"
+    },
+    {
+      "code": "haystalks",
+      "plain": "11th March",
+      "witness": "12.26p4",
+      "status": "NEW",
+      "note": "date-section h-entry matching hawbuck/heliolatry/helmles/hemigale"
+    },
+    {
+      "code": "recalzes",
+      "plain": "could have",
+      "witness": "12.26p4",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "plantainss",
+      "plain": "conferences",
+      "witness": "12.26p4",
+      "status": "NEW",
+      "note": "plural -s on 'plantains'"
+    },
+    {
+      "code": "phrasons",
+      "plain": "can you",
+      "witness": "12.76p1",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "ramicorne",
+      "plain": "favor",
+      "witness": "12.76p1",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "russavate",
+      "plain": "opinion",
+      "witness": "12.76p1,p2",
+      "status": "NEW",
+      "note": "2 occurrences in 12.76"
+    },
+    {
+      "code": "remozan",
+      "plain": "issue",
+      "witness": "12.76p1",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "anleitung",
+      "plain": "3,000,000",
+      "witness": "12.76p1",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "stereotype",
+      "plain": "Veracruz",
+      "witness": "12.76p1",
+      "status": "NEW",
+      "note": "4 occurrences in 12.76p1 (city/State/port/State Veracruz)"
+    },
+    {
+      "code": "realwerth",
+      "plain": "guaranteed by",
+      "witness": "12.76p1",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "renativit",
+      "plain": "issued",
+      "witness": "12.76p1",
+      "status": "NEW",
+      "note": "precedes 'for paving etcetera' (translation p3 clerk typo 'paying')"
+    },
+    {
+      "code": "abendmahl",
+      "plain": "2%",
+      "witness": "12.76p1",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "septifores",
+      "plain": "revenues",
+      "witness": "12.76p1",
+      "status": "NEW",
+      "note": "2 occurrences in 12.76p1"
+    },
+    {
+      "code": "pejoration",
+      "plain": "will be",
+      "witness": "12.76p1",
+      "status": "NEW",
+      "note": "2 occurrences in 12.76p1"
+    },
+    {
+      "code": "hipocras",
+      "plain": "1926",
+      "witness": "12.76p1",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "sechssamig",
+      "plain": "redemption",
+      "witness": "12.76p1",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "ridgelet",
+      "plain": "loan",
+      "witness": "12.76p1",
+      "status": "CONFIRMS_FROZEN",
+      "note": "matches key_frozen.tsv (1906.9.9)"
+    },
+    {
+      "code": "spielhaus",
+      "plain": "do you think",
+      "witness": "12.76p1",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "reasoning",
+      "plain": "guaranty",
+      "witness": "12.76p1",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "shebander",
+      "plain": "security",
+      "witness": "12.76p1",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "poverello",
+      "plain": "debt",
+      "witness": "12.76p2",
+      "status": "CONFIRMS_FROZEN",
+      "note": "matches key_frozen.tsv (1906.9.9)"
+    },
+    {
+      "code": "subsisto",
+      "plain": "we would",
+      "witness": "12.76p2",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "rotolasse",
+      "plain": "negotiate",
+      "witness": "12.76p2",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "parriga",
+      "plain": "they are",
+      "witness": "12.76p2",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "sesbania",
+      "plain": "safe",
+      "witness": "12.76p2",
+      "status": "NEW",
+      "note": ""
+    },
+    {
+      "code": "suedspitze",
+      "plain": "your",
+      "witness": "12.76p2",
+      "status": "NEW",
+      "note": ""
+    }
+  ],
+  "secondary_sweep_findings": {
+    "lxviii_1_2_75_1_and_2_56_1": {
+      "shelfmarks": [
+        "LXVIII-1.2.75.1 (28 Feb 1913, 236 groups)",
+        "LXVIII-1.2.56.1 (27 Jan 1913, 34 groups)"
+      ],
+      "status": "STRUCTURAL_RECON_UNSOLVED (NOT a simple monoalphabetic or mod-50 homophonic cipher)",
+      "combined_stats": {
+        "N": 270,
+        "S": 65,
+        "N_per_S": 4.15,
+        "IC": 0.02098
+      },
+      "structural_anomalies": [
+        "Tens row 4x empty in 2.75.1 (0/236, p=1.6e-11; only '49' in 2.56.1).",
+        "Zero consecutive doubles (0/255) and same-ones suppressed (12/255 = 4.7% vs 11.9% expected).",
+        "Adjacent ones |d|=1 elevated: 74/255 (29.0% vs 20% expected); 8->9 occurs 15x, 9->0 9x.",
+        "Autocorrelation peaks at shift d=1 (+0.314) and d=50 (+0.286).",
+        "Global stream period-11 ones-digit IC spike: 0.1486 vs 0.1187 (z=+4.51; Col 7 in R1-R5 has 8/9 ending in 8: 26,08,58,08,58,58,38,18,58; Monte Carlo 0/1000).",
+        "KL-penalized Spanish quadgram SA negative: mod-50 q=-4.384, raw q=-4.390 vs clean Spanish -3.754."
+      ]
+    },
+    "dlxxiii_unmatched": [
+      "DLXXIII.2.41.17-41 (25 Mar 1914 -> Huerta, 106 groups): 24/106 on huerta-key, 28/106 on clave99 -> different table.",
+      "DLXXIII.1.31.29-30 (26 Sep 1913 -> Corral, 65 groups): 19/65 on huerta-key, 14/65 on clave99 -> different table."
+    ],
+    "cehm_open_catalogue_count": 29
+  },
+  "gate1_gh_api": {
+    "12_26_relumines": {
+      "q": "relumines",
+      "total": 0,
+      "items": []
+    },
+    "12_26_stralinged": {
+      "q": "stralinged",
+      "total": 0,
+      "items": []
+    },
+    "12_26_roden": {
+      "q": "rodentia",
+      "total": 0,
+      "items": []
+    },
+    "12_23_sturmregen": {
+      "q": "sturmregen",
+      "total": 0,
+      "items": []
+    },
+    "12_23_armborst": {
+      "q": "armborst",
+      "total": 0,
+      "items": []
+    },
+    "12_76_phrasons": {
+      "q": "phrasons",
+      "total": 0,
+      "items": []
+    },
+    "12_76_ramicorne": {
+      "q": "ramicorne",
+      "total": 0,
+      "items": []
+    },
+    "12_26_ref": {
+      "q": "1905.12.26",
+      "total": 1,
+      "items": [
+        {
+          "num": 1564,
+          "state": "closed",
+          "is_pr": true,
+          "title": "limantour1905 (new): Speyer & Co. code telegrams to Limantou"
+        }
+      ]
+    },
+    "12_23_ref": {
+      "q": "1905.12.23",
+      "total": 1,
+      "items": [
+        {
+          "num": 2751,
+          "state": "closed",
+          "is_pr": true,
+          "title": "limantour1905: 12.31 has a contemporary translation (12.24 i"
+        }
+      ]
+    },
+    "12_76_ref": {
+      "q": "1905.12.76",
+      "total": 0,
+      "items": []
+    },
+    "lx_2_75": {
+      "q": "LXVIII-1.2.75.1",
+      "total": 0,
+      "items": []
+    },
+    "lx_2_56": {
+      "q": "LXVIII-1.2.56.1",
+      "total": 1,
+      "items": [
+        {
+          "num": 516,
+          "state": "closed",
+          "is_pr": true,
+          "title": "gonzalez1913 (new): El General en Jefe to Col. Andrés Sauced"
+        }
+      ]
+    }
+  },
+  "local_scans_sha256_not_redistributed": {
+    "cdliv_1905_12_23_p3.jpg": {
+      "bytes": 1131239,
+      "sha256": "ddefcb8601b3b8982cc392a78accd3fb30787ab1a1acc6741d2b5ed6d7bebb09"
+    },
+    "cdliv_1905_12_24_p1.jpg": {
+      "bytes": 1000481,
+      "sha256": "e395bf0fbd97196da35cea39bfdd7d920d029349c9513d6ab37f8f6ec9f06b60"
+    },
+    "cdliv_1905_12_24_p2.jpg": {
+      "bytes": 992288,
+      "sha256": "eebc9aa14cf745c7e124fa26a13a8ff063c83069973891b5682a3613d2705d21"
+    },
+    "cdliv_1905_12_24_p3.jpg": {
+      "bytes": 1134593,
+      "sha256": "2fecd42a98ee5fcf64e0cf292cbafa7fb3b777cfba148f6e183312d7bde94422"
+    },
+    "cdliv_1905_12_26_p1.jpg": {
+      "bytes": 1384107,
+      "sha256": "c7326a626e0aa76863b8bc3489e76cce75da49ba8e9eca567a612d8dd1fe7848"
+    },
+    "cdliv_1905_12_26_p2.jpg": {
+      "bytes": 1170904,
+      "sha256": "c19bbec5b78fcc81b5a4fc2aa414388fdc88712c9ad4184712a7aeae0f9d73b5"
+    },
+    "cdliv_1905_12_26_p3.jpg": {
+      "bytes": 1166557,
+      "sha256": "e2cda075b478199f7c204c6ee6e70d0fa8df29061e564f6834c18985d3c1cce3"
+    },
+    "cdliv_1905_12_26_p4.jpg": {
+      "bytes": 1179592,
+      "sha256": "462e7af2333b004fd27888d813bde4afd47afa999066f4badc3b103fb9809ed4"
+    },
+    "cdliv_1905_12_26_p5.jpg": {
+      "bytes": 1048104,
+      "sha256": "92b4041642e0216146ac1457ff76f977e45589359b194725370700a167b6beaf"
+    },
+    "cdliv_1905_12_26_p6.jpg": {
+      "bytes": 1456773,
+      "sha256": "fbbb1d169aacb6523eac3ca295815421a4f4dc24bb5389a81cb40f098bda6e43"
+    },
+    "cdliv_1905_12_76_p1.jpg": {
+      "bytes": 1003544,
+      "sha256": "2d973368a76b0c1b3ed3e5d8d73942c5ffbdf4492cd2bea3738424f304143698"
+    },
+    "cdliv_1905_12_76_p2.jpg": {
+      "bytes": 894441,
+      "sha256": "2e850720084533182f7ef1edaf0ecc6e67a3b0bf2dee9af465f16640bbac58a1"
+    },
+    "cdliv_1905_12_76_p3.jpg": {
+      "bytes": 1124975,
+      "sha256": "e85d56083046d1e838f899a585baba1732202c13873c5848afd8bfb4a30bb423"
+    },
+    "lxviii_2_75_1.jpg": {
+      "bytes": 2205355,
+      "sha256": "c4811b7dcb5a96e3e296a45045711397b86b4fd246c5147d16402768e7d9a5e8"
+    },
+    "lx_2_56_1.jpg": {
+      "bytes": 1949472,
+      "sha256": "7f5d130a8068331864e31d080d67cee8fcc4c69eef47c7a0b498b626e6cd7ec8"
+    }
+  }
+}

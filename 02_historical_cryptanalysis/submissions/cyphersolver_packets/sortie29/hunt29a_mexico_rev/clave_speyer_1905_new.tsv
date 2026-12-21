@@ -1,0 +1,121 @@
+# Speyer & Co. private cable code (1905) — newly extracted from CDLIV.2a.1905.12.23p3+12.24p1, 12.26p1-5, and 12.76p1-2
+# Cross-checked against targets/limantour1905/key_frozen.tsv (109) U key.tsv (41) = 147 unique entries. MIT License.
+code	plain	witness	status	note
+sturmregen	James Speyer wired	12.23p3	NEW	
+plantier	strictly confidential	12.23p3	CONFIRMS_FROZEN	matches key_frozen.tsv (1906.9.9)
+ravines	French Government	12.23p3	CONFIRMS_FROZEN	key_frozen.tsv has 'French' (12.22); check split with moverpass/overpass
+overpass	Minister of Finance	12.23p3	VARIANT_OF_FROZEN	key_frozen.tsv has 'moverpass' (leading m typo/variant)
+schrank	quotation	12.23p3	CONFIRMS_FROZEN	2x in 12.23p3; matches key_frozen.tsv 'will agree [quotation]'
+siphoned	settled	12.23p3	NEW	
+persway	we have bought to-day	12.23p3	NEW	
+armborst	400,000 bonds	12.23p3	NEW	
+perlens	bondholders	12.23p3	CONFIRMS_FROZEN	matches key_frozen.tsv (12.41)
+redderen	holding	12.23p3	NEW	
+anjammern	1,750,000	12.23p3	NEW	followed by rosenlied = frs. and sarampion = payment to be made
+rosenlied	frs.	12.23p3	NEW	2x in 12.23p3 (resolved via live key.tsv sarampion = 'payment to be made')
+sarampion	payment to be made	12.23p3	CONFIRMS_KEY_TSV	matches live key.tsv L30 (12.106)
+schrill	granted	12.23p3	NEW	
+paralian	and if	12.23p3	NEW	
+histonomy	1st July	12.23p3	NEW	
+outlearns	Banque Francaise pour le Commerce et l'Industrie	12.23p3	NEW	2x in 12.23p3
+patois	attend to	12.23p3	NEW	
+rabenfisch	etc.	12.23p3	CONFIRMS_FROZEN	matches key_frozen.tsv (12.17)
+medikus	James Speyer	12.23p3	CONFIRMS_FROZEN	matches key_frozen.tsv (12.22, 12.81; spelled 'medicus' in 12.22)
+ambuling	100,000	12.23p3	NEW	check boundary with rosenlied (frs.)
+polidor	coupon payment	12.24p1	NEW	
+outmeasure	Credit Lyonnais	12.24p1	NEW	
+luxuriance	U.S. of Mexico 4% Gold Bonds 1904	12.24p1	CONFIRMS_FROZEN	matches key_frozen.tsv (12.17)
+stosszeug	wire	12.24p1	CONFIRMS_FROZEN	matches key_frozen.tsv (12.10)
+outdare	Jose Y. Limantour	12.24p1	CONFIRMS_FROZEN	matches key_frozen.tsv (12.10)
+poderale	so far copy	12.24p1	NEW	
+relumines	intermediary	12.26p1	NEW	
+squawking	trying	12.26p1	NEW	
+schlaegel	purchase	12.26p1	NEW	
+nachtkerze	Coahuila & Pacific	12.26p1	NEW	
+stralinged	refer to our wires of	12.26p1	NEW	CONFIRMS_12_31_HYPOTHESIS: same stem as 'stralings' in 12.31 (NOTES.md L159)
+honening	26 September (2-word date w/ highland)	12.26p1	AMBIGUOUS_SPAN	AMBIGUOUS_SPAN: exact split of '26 September 1904' across honening+highland
+highland	1904 (2-word date w/ honening)	12.26p1	AMBIGUOUS_SPAN	AMBIGUOUS_SPAN: date-section h-entry; exact split w/ honening unresolved
+stallratte	we understand	12.26p1,p2,p3;12.76p1	NEW	4 occurrences across TWO telegrams (12.26 & 12.76)!
+peille	to be	12.26p1	NEW	
+repintado	known	12.26p1	NEW	
+rayonnait	Governor	12.26p1	NEW	
+pelignusin	have been in	12.26p1	NEW	cf. live key.tsv L9 'relivesin = interested in' (-in suffix)
+pitying	communication	12.26p1	NEW	
+outdwell	Emilio Velasco	12.26p1,p3,p4	NEW	3 occurrences in 12.26 (p4 'outdwellto' = outdwell + to)
+outdares	Jose Y. Limantour's	12.26p1	INFLECTION_VARIANT	possessive inflection of frozen 'outdare'
+persubtile	we have bought	12.26p1	NEW	
+pickardens	certificates	12.26p1,p2	NEW	2 occurrences (p2 spelled 'picardens')
+sendreche	representing	12.26p2	NEW	
+armendosse	60,000	12.26p2	NEW	translation p6 adds handwritten '60,000 shares'
+ardent	Coahuila & Pacific	12.26p2	NEW	note nachtkerze also translates Coahuila & Pacific on p1
+languished	1st 5s 1930 F & A	12.26p2	NEW	
+poento	costing	12.26p2	NEW	
+amplitudes	180,000	12.26p2	NEW	
+rosenhonig	dollars	12.26p2	NEW	2 occurrences in 12.26p2
+allonging	11,000	12.26p2	NEW	
+sapiencal	payable	12.26p2	NEW	
+sublidunt	on the withdrawal	12.26p2	NEW	
+peperinos	bonds	12.26p2,p3;12.76p2	CONFIRMS_FROZEN	matches key_frozen.tsv (12.34); p3 spelled 'perperinos'
+sontico	surrender	12.26p2	NEW	pencil (x) separator on 12.26 p2 L5 splits 'sontico' + clear English 'of'
+scamnella	present	12.26p2	NEW	
+relazada	interest	12.26p2	INFLECTION_VARIANT	singular inflection of frozen 'relazadas = interests' (12.41)
+schandname	property	12.26p2	NEW	
+pecilgos	balance	12.26p2	NEW	
+naschhaft	National Railroad of Mexico	12.26p2	CONFIRMS_FROZEN	matches key_frozen.tsv (12.41, 12.81)
+marauding	Ladenburg Thalman & Co	12.26p2	NEW	
+proteanly	doubtless	12.26p2	NEW	
+nameplate	Mexican Central Railway Co Ltd.	12.26p2	CONFIRMS_KEY_TSV	matches live key.tsv L20 (12.86)
+persepolis	have bought	12.26p2	NEW	
+plipiavitly	considerably	12.26p2	NEW	
+pappoforor	a large amount	12.26p2	NEW	
+prologize	we do not	12.26p2	NEW	
+ringbolzen	how many	12.26p3	NEW	
+pergamos	first mortgage bonds	12.26p3	NEW	
+repinserit	leave it to	12.26p3	NEW	2x in 12.26p3 (first written 'repuisevit')
+suedsonne	you	12.26p3	NEW	2x in 12.26p3
+outcome	E. N. Brown	12.26p3,p4	NEW	2x in 12.26 (p4 'President Brown')
+prenados	determine	12.26p3	NEW	
+rodentia	matter	12.26p3,p4	NEW	3x in 12.26 (p3 'rodentiaat' = rodentia+at; p4 'rodentias' = matters)
+peewit	should be	12.26p3,p4	CONFIRMS_FROZEN	2x in 12.26; matches key_frozen.tsv (12.17)
+spurned	try	12.26p3	NEW	
+shepster	sell	12.26p3	NEW	
+sauromate	possible	12.26p3	NEW	
+satzglieds	plans	12.26p3	NEW	
+speisewein	with the	12.26p3	NEW	
+recognized	we have not	12.26p3	NEW	12.26 p3 L8-9: 'but recognized given them our parlassi' -> 'but we have not given them our approval'
+parlassi	approval	12.26p3	NEW	
+schaebiger	proceeded	12.26p4	NEW	
+rostendes	you must	12.26p4	NEW	
+senderabas	representations	12.26p4	NEW	
+pietanza	carry	12.26p4	NEW	
+harsos	we are	12.26p4	NEW	
+stagnoso	unable	12.26p4	NEW	
+renvers	judgment	12.26p4	NEW	
+melodozing	George S. Wickersham	12.26p4	NEW	
+rollzunge	Mexico	12.26p4	CLERK_SLIP	CLERK_SLIP: r for s vs key_frozen.tsv 'sollzunge = Mexico' (12.41)
+haystalks	11th March	12.26p4	NEW	date-section h-entry matching hawbuck/heliolatry/helmles/hemigale
+recalzes	could have	12.26p4	NEW	
+plantainss	conferences	12.26p4	NEW	plural -s on 'plantains'
+phrasons	can you	12.76p1	NEW	
+ramicorne	favor	12.76p1	NEW	
+russavate	opinion	12.76p1,p2	NEW	2 occurrences in 12.76
+remozan	issue	12.76p1	NEW	
+anleitung	3,000,000	12.76p1	NEW	
+stereotype	Veracruz	12.76p1	NEW	4 occurrences in 12.76p1 (city/State/port/State Veracruz)
+realwerth	guaranteed by	12.76p1	NEW	
+renativit	issued	12.76p1	NEW	precedes 'for paving etcetera' (translation p3 clerk typo 'paying')
+abendmahl	2%	12.76p1	NEW	
+septifores	revenues	12.76p1	NEW	2 occurrences in 12.76p1
+pejoration	will be	12.76p1	NEW	2 occurrences in 12.76p1
+hipocras	1926	12.76p1	NEW	
+sechssamig	redemption	12.76p1	NEW	
+ridgelet	loan	12.76p1	CONFIRMS_FROZEN	matches key_frozen.tsv (1906.9.9)
+spielhaus	do you think	12.76p1	NEW	
+reasoning	guaranty	12.76p1	NEW	
+shebander	security	12.76p1	NEW	
+poverello	debt	12.76p2	CONFIRMS_FROZEN	matches key_frozen.tsv (1906.9.9)
+subsisto	we would	12.76p2	NEW	
+rotolasse	negotiate	12.76p2	NEW	
+parriga	they are	12.76p2	NEW	
+sesbania	safe	12.76p2	NEW	
+suedspitze	your	12.76p2	NEW	

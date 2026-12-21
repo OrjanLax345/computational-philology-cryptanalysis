@@ -1,0 +1,29 @@
+{
+  "target": "speyer1905_triple_extension_cat1461",
+  "catalogue_id": 1461,
+  "revision": 2,
+  "verdict": "FULL_BREAK_AND_KEY_EXPANSION",
+  "counts": {
+    "telegrams_broken": 3,
+    "declared_words_total": 320,
+    "unique_codes_extracted": 118,
+    "live_key_frozen_entries": 109,
+    "live_key_tsv_entries": 41,
+    "live_union_entries": 147,
+    "status_breakdown": {
+      "NEW": 96,
+      "CONFIRMS_FROZEN": 14,
+      "VARIANT_OF_FROZEN": 1,
+      "CONFIRMS_KEY_TSV": 2,
+      "AMBIGUOUS_SPAN": 2,
+      "INFLECTION_VARIANT": 2,
+      "CLERK_SLIP": 1
+    }
+  },
+  "highlight_12_31": "stralinged = 'refer to our wires of' (12.26 p1 -> p6)",
+  "sha256_manifest": {
+    "clave_speyer_1905_new.tsv": "ae128071076fec5891fa83129f4f4ea3386cdcc0649a31af94abd98fe874ba60",
+    "speyer1905_triple_verified.json": "154da60cac3205e61b97fbef8aceabf5251c80af101a6a795f9acc5646b0c1a6",
+    "renders/speyer1905_triple_verification_plate.png": "a4d95b791ba866c3e5d2cdac5d669812f91e3124b2a6fd05a0064f9d7a516c13"
+  }
+}

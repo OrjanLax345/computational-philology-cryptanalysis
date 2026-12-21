@@ -1,0 +1,92 @@
+{
+  "sortie": "29B",
+  "track": "hunt29b_euro_recon",
+  "date": "2026-12-21",
+  "primary_nomination": {
+    "target_name": "catinat1702",
+    "catalogue_id": 354,
+    "cryptoole_id": "XX1702-1",
+    "title": "Marshal Nicolas de Catinat, 15 Sept 1702, camp of 'Ingleshem' (Lingolsheim), War of the Spanish Succession",
+    "archive": "Aargauer Kantonsbibliothek, Zurlauben archive, Acta Helvetica AH 167 (prob.), f. 238 (marked 'Dup.ta', 'Nr. 93')",
+    "language": "French (early-modern military diplomatic, c. 1702)",
+    "gate1_status": "OPEN — 0 open PRs, 0 solutions (live space-encoded gh api 'catinat1702' = 1 unrelated closed #594 feuquieres verification)",
+    "stats_verified_from_tokens_json": {
+      "N": 591,
+      "S": 185,
+      "N_over_S": 3.19,
+      "IC": 0.00867,
+      "singletons": 63,
+      "le_99_count": 252,
+      "le_99_pct": 42.6,
+      "top_10_tokens": [["50", 18], ["28", 17], ["13", 15], ["22", 14], ["30", 12], ["84", 11], ["393", 10], ["14", 10], ["291", 9], ["277", 9]],
+      "confirmed_repeat_homophones": ["10=17", "22=277", "101=350"],
+      "top_bigrams": [["41 269", 5], ["50 84", 4], ["13 101", 4], ["101 22", 3], ["183 284", 3], ["284 13", 3], ["82 30", 3], ["50 28", 3], ["269 17", 3]],
+      "top_trigrams": [["183 284 13", 3], ["41 269 17", 3], ["85 50 84", 2], ["56 163 106", 2], ["28 183 284", 2], ["137 13 101", 2], ["100 80 78", 2], ["80 78 59", 2]]
+    },
+    "attack_vectors_for_desk2": [
+      "Test luxembourg1710 (targets/luxembourg1710) and torcy/d'Huxelles/Polignac (closed #2665) — NOT yet tested against catinat1702 in NOTES.md.",
+      "Collapse confirmed homophones (10=17, 22=277, 101=350) + mask singletons (N=528, S=122) and probe Rossignol-family two-tier structure (1-99 alphabetical/syllabic run vs 100-464 nomenclator) using emf_24.",
+      "Check context cribs from Vault II (Archive.org mmoiresmilitai02vauluoft, HTTP 200): Landau, Melac, Strasbourg, Eckbolsheim, Ulm, Baviere, Electeur, Luttens, Schaffhausen, Arco, Ricous, Villars, Huningue, Bade, roi des Romains.",
+      "Note: Aargau sent Acta Helvetica AH 52/93 scans on 29 Oct 2026 ('not yet transcribed here' per NOTES.md) — potential sibling key unlock."
+    ],
+    "local_files": [
+      "_ia/catinat1702_ciphertext.txt",
+      "_ia/catinat1702_tokens.json",
+      "_ia/catinat1702_NOTES.md",
+      "_ia/catinat1702_research_found.md"
+    ]
+  },
+  "browser_assist_queue": [
+    {
+      "priority": 1,
+      "id": "catinat1702_google_books",
+      "cat": 354,
+      "url": "https://books.google.com/books?id=BUT_hUwNO3UC",
+      "page_or_section": "Memoires et correspondance de Catinat (1819), t. III — letters dated 14-16 Sept 1702",
+      "reason": "Google Books consent wall blocks scripts; 1 check for a printed clear copy or minute of Catinat's 15 Sept 1702 dispatch could unlock all 591 figures of XX1702-1."
+    },
+    {
+      "priority": 2,
+      "id": "monteleon_1617_gallica",
+      "cat": 2737,
+      "url": "https://gallica.bnf.fr/ark:/12148/btv1b9059321p",
+      "page_or_section": "BnF Francais 3659 (Bethune, Italian embassy 1617), no. 24, fol. 48",
+      "reason": "0 exact GH hits, 0 PRs/solutions. Duke of Monteleon (Spanish ambassador in Paris) to Don Pedro de Toledo, 1617, letter 'avec chiffre'; single full-image JPEG enables transcription and comparison vs 1617 Spanish diplomatic keys."
+    },
+    {
+      "priority": 3,
+      "id": "morgan_1589_bho",
+      "cat": 4014,
+      "url": "https://www.british-history.ac.uk/cal-state-papers/foreign/vol23/pp103-119",
+      "page_or_section": "CSP Foreign vol. 23, Feb 15 1589 entry (Flanders V, ff. 9, 12, 14)",
+      "reason": "0 exact GH hits. Thomas Morgan (Mary Stuart's agent in Brussels) to Mendoza and Cardinal Mauresc.; confirm whether BHO italics print partial deciphers or exact shelfmarks."
+    }
+  ],
+  "gh_api_gate1": {
+    "catinat1702 repo:dbourdeau/cyphersolver": {"raw": 1, "exact_target": 0, "note": "Closed #594 (feuquieres verification)"},
+    "2737 repo:dbourdeau/cyphersolver": {"raw": 3, "exact_target": 0, "note": "Unrelated #2737/#2742"},
+    "monteleon repo:dbourdeau/cyphersolver": {"raw": 1, "exact_target": 0, "note": "Closed #2694 (Cat #2740, different letter)"},
+    "4014 repo:dbourdeau/cyphersolver": {"raw": 2, "exact_target": 0, "note": "Unrelated #2182/#2596"},
+    "2924 repo:dbourdeau/cyphersolver": {"raw": 4, "exact_target": 0, "note": "Unrelated #2924/#2945"},
+    "perwich repo:dbourdeau/cyphersolver": {"raw": 0, "exact_target": 0},
+    "burlamachi repo:dbourdeau/cyphersolver": {"raw": 0, "exact_target": 0}
+  },
+  "excluded_screened": [
+    {"id": "5974, 5871, R0003391", "name": "sperling1678/1679", "reason": "Already solved (#1567, #1569, #2325, #2349)"},
+    {"id": "5348, R0002222", "name": "casimir1631", "reason": "Already solved/glossed (#1574, #2909)"},
+    {"id": "4690, 4691", "name": "lasocki1771", "reason": "Already solved (#1903, #2786)"},
+    {"id": "2570, R0000624", "name": "chemnitz1631", "reason": "In progress PR #1679/#2174 (84/89 = 94.4%)"},
+    {"id": "2313, R0003234", "name": "camerarius1630", "reason": "In progress PR #1769 (mostly glossed)"},
+    {"id": "2241, 2245, 2246", "name": "hopken1735-1740", "reason": "Already in upstream targets/"},
+    {"id": "1702/1710", "name": "villars/polignac/geertruidenberg", "reason": "Closed #2665/#1233"},
+    {"id": "1637", "name": "HStA Darmstadt D 4 Nr. 376/4", "reason": "Closed issue #2329 / 21 raw hits"},
+    {"id": "4707", "name": "Paolo Sarpi 1608", "reason": "CORSAR endpoint returned HTTP 500"},
+    {"id": "4647", "name": "Elementa XV 1966 PDF", "reason": "SSL issuer verification failure (not bypassed)"}
+  ],
+  "sha256_manifest": [
+    {"file": "_ia/catinat1702_ciphertext.txt", "bytes": 2978, "sha256": "5a13ca34f596887986cd74d761560daa4bc3da648a09a74715359c07a9a40590"},
+    {"file": "_ia/catinat1702_tokens.json", "bytes": 2688, "sha256": "5bc1b58b7029108ed65d4fe653ac1383ed395d54f9cc1bbf4ccaa96b68a33b79"},
+    {"file": "_ia/catinat1702_NOTES.md", "bytes": 6457, "sha256": "ac7a5915fa26c19aae9742bf771288e1e29dac65880eff9a07da00ba3dc8c2e0"},
+    {"file": "_ia/catinat1702_research_found.md", "bytes": 8750, "sha256": "a6259fbe790fcc36e268e26241b12d3b2e13712b599567852740b503ce21d5f0"}
+  ]
+}

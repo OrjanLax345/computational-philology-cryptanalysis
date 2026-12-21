@@ -1,0 +1,286 @@
+{
+  "target": "catinat1702",
+  "catalogue_id": 354,
+  "cryptoole_id": "XX1702-1",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "gate1_status": "OPEN_NO_SOLUTIONS",
+  "inventory": {
+    "N": 591,
+    "S_raw": 185,
+    "N_over_S": 3.195,
+    "IC_raw": 0.00867,
+    "range": "3..464",
+    "le50_N": 165,
+    "le50_S": 24,
+    "le50_IC": 0.05876,
+    "le99_N": 252,
+    "le99_S": 49,
+    "le99_IC": 0.03086,
+    "gt99_N": 339,
+    "gt99_S": 136,
+    "unique_le99_even": 26,
+    "unique_le99_odd": 23
+  },
+  "no_self_doubles_law": {
+    "observed_exact_doubles": 0,
+    "expected_exact_doubles": 5.11,
+    "poisson_p_zero": 0.00602,
+    "adjacent_homophone_pairs_10_17_291": [
+      {
+        "pos": "1.01.08",
+        "pair": [
+          291,
+          10
+        ]
+      },
+      {
+        "pos": "1.23.12",
+        "pair": [
+          17,
+          10
+        ]
+      },
+      {
+        "pos": "2.16.05",
+        "pair": [
+          291,
+          17
+        ]
+      },
+      {
+        "pos": "2.23.02",
+        "pair": [
+          17,
+          10
+        ]
+      }
+    ]
+  },
+  "homophone_discovery": {
+    "prior_known_links": [
+      [
+        10,
+        17
+      ],
+      [
+        22,
+        277
+      ],
+      [
+        101,
+        350
+      ]
+    ],
+    "new_context_links": [
+      [
+        24,
+        84
+      ],
+      [
+        97,
+        350
+      ],
+      [
+        17,
+        291
+      ],
+      [
+        20,
+        85
+      ],
+      [
+        30,
+        326
+      ]
+    ],
+    "collapsed_S": 177,
+    "collapsed_IC": 0.01155,
+    "ic_lift_pct": 33.3,
+    "ctx22_obs": 1,
+    "ctx22_mc_p_2000": 0.0,
+    "l2r1_obs": 5,
+    "l2r1_mc_p_2000": 0.0,
+    "fold_cut_resolution_2_12_13": "3 (confirmed over 9 via 5-token match 200 33 [24/84] 3 8)",
+    "null_candidate_50": "1.09.10 (20 78 97 110 327) vs 2.03.14 (20 78 350 110 50 327)"
+  },
+  "key_crosstest_count": 8,
+  "key_crosstest_results": [
+    {
+      "key_path": "targets/luxembourg1710/key.tsv",
+      "key_entries": 196,
+      "key_range": "1..493",
+      "tok_coverage": "227/591",
+      "tok_cov_pct": 38.4,
+      "uniq_coverage": "78/185",
+      "real_emf24_qg": -4.8933,
+      "null_mean": -4.8151,
+      "null_sd": 0.1362,
+      "z_vs_relabel": -0.57,
+      "sample_first24": "e [20] [393] s ns [41] plus n [10] [28] x [257] i [277] po [43] [93] [30] c [106] [61] [296] ment [50]"
+    },
+    {
+      "key_path": "targets/chateauneuf1691/key.tsv",
+      "key_entries": 185,
+      "key_range": "3..364",
+      "tok_coverage": "299/591",
+      "tok_cov_pct": 50.6,
+      "uniq_coverage": "82/185",
+      "real_emf24_qg": -5.0494,
+      "null_mean": -4.7381,
+      "null_sd": 0.141,
+      "z_vs_relabel": -2.21,
+      "sample_first24": "cu n [393] ca qua f [269] [291] l m s [257] i [277] [88] o ou p [271] [106] [61] [296] te t"
+    },
+    {
+      "key_path": "targets/baluze1709/key.tsv",
+      "key_entries": 40,
+      "key_range": "2..97",
+      "tok_coverage": "105/591",
+      "tok_cov_pct": 17.8,
+      "uniq_coverage": "22/185",
+      "real_emf24_qg": -5.4904,
+      "null_mean": -5.2732,
+      "null_sd": 0.3489,
+      "z_vs_relabel": -0.62,
+      "sample_first24": "[137] [20] [393] i [323] p [269] [291] [10] [28] [22] [257] d [277] [88] sion vo [30] [271] [106] [61] [296] [85] [50]"
+    },
+    {
+      "key_path": "targets/geertruidenberg/key_torcy.tsv",
+      "key_entries": 281,
+      "key_range": "1..823",
+      "tok_coverage": "249/591",
+      "tok_cov_pct": 42.1,
+      "uniq_coverage": "68/185",
+      "real_emf24_qg": -4.4341,
+      "null_mean": -4.6106,
+      "null_sd": 0.1869,
+      "z_vs_relabel": 0.94,
+      "sample_first24": "[137] ment [393] [97] [323] te ne [291] [10] [28] tion [257] luy [277] [88] ordinaire [93] cette ver gre [61] pro [85] de"
+    },
+    {
+      "key_path": "targets/feuquieres/key_petit_chiffre_1690.tsv",
+      "key_entries": 163,
+      "key_range": "2..366",
+      "tok_coverage": "242/591",
+      "tok_cov_pct": 40.9,
+      "uniq_coverage": "70/185",
+      "real_emf24_qg": -5.3882,
+      "null_mean": -5.1686,
+      "null_sd": 0.2424,
+      "z_vs_relabel": -0.91,
+      "sample_first24": "[137] [20] [393] [97] [323] e [269] [291] [10] m re so [13] [277] sur l ca [30] [271] ma [61] sieur ment b"
+    },
+    {
+      "key_path": "targets/feuquieres/grand_chiffre_1691.tsv",
+      "key_entries": 479,
+      "key_range": "1..587",
+      "tok_coverage": "482/591",
+      "tok_cov_pct": 81.6,
+      "uniq_coverage": "155/185",
+      "real_emf24_qg": -4.7697,
+      "null_mean": -4.8165,
+      "null_sd": 0.1084,
+      "z_vs_relabel": 0.43,
+      "sample_first24": "Ma Do For De D Cependant No J'ay Da [28] En Bombe R Lors N Camp Re [30] Rest Troupe Vo Bo [85] So"
+    },
+    {
+      "key_path": "targets/feuquieres/herleville_key.txt",
+      "key_entries": 45,
+      "key_range": "2..362",
+      "tok_coverage": "44/591",
+      "tok_cov_pct": 7.4,
+      "uniq_coverage": "18/185",
+      "real_emf24_qg": -4.0564,
+      "null_mean": -4.696,
+      "null_sd": 0.3947,
+      "z_vs_relabel": 1.62,
+      "sample_first24": "[137] [20] [393] [97] [323] [41] [269] [291] [10] [28] [22] [257] [13] [277] p [43] [93] [30] [271] [106] [61] [296] [85] [50]"
+    },
+    {
+      "key_path": "targets/botti1710/key-and-read/key.tsv",
+      "key_entries": 29,
+      "key_range": "0..145",
+      "tok_coverage": "81/591",
+      "tok_cov_pct": 13.7,
+      "uniq_coverage": "13/185",
+      "real_emf24_qg": -5.0061,
+      "null_mean": -5.4082,
+      "null_sd": 0.4909,
+      "z_vs_relabel": 0.82,
+      "sample_first24": "[137] [20] [393] [97] [323] [41] [269] [291] a [28] [22] [257] l [277] [88] [43] Ferrara [30] [271] [106] [61] [296] [85] cardinale"
+    }
+  ],
+  "shift_sweeps_negated": [
+    {
+      "key": "grand_chiffre_1691.tsv",
+      "best_k": -49,
+      "note": "no coherent prose"
+    },
+    {
+      "key": "key_petit_chiffre_1690.tsv",
+      "best_k": 77,
+      "note": "gibberish"
+    },
+    {
+      "key": "luxembourg1710/key.tsv",
+      "best_k": 47,
+      "note": "single-nomenclator-word spike (M. le marechal de Villars)"
+    },
+    {
+      "key": "chateauneuf1691/key.tsv",
+      "best_k": 54,
+      "note": "gibberish"
+    },
+    {
+      "key": "geertruidenberg/key_torcy.tsv",
+      "best_k": -64,
+      "note": "gibberish"
+    }
+  ],
+  "vault_ii_search": {
+    "archive_id": "mmoiresmilitai02vauluoft",
+    "chars_searched": 2060239,
+    "hits_14_15_16_sept": 0,
+    "hits_lingolsheim_ingleshem": 0,
+    "hits_lettres_chiffrees": 0,
+    "hits_zurlauben": 16
+  },
+  "gpu_targeted_test": {
+    "gpu_name": "AMD Radeon RX 5700 XT",
+    "total_gpu_evals": 1916928000,
+    "max_single_dispatch_chunk_ms": 160.5,
+    "parity_max_abs_diff": 4.76837158203125e-07,
+    "views": [
+      {
+        "view": "CAT_LE50",
+        "real_qg": -2.7457,
+        "shuf_mean": -2.901,
+        "shuf_sd": 0.1041,
+        "delta": 0.1553,
+        "z_shuf": 1.49,
+        "kl_log10": 0.042,
+        "pt_sample": "?T???O??UIN?R??D?E?????E??????N???????E?SLE??????R?????E???A??I???DM??F?"
+      },
+      {
+        "view": "CAT_LE99",
+        "real_qg": -3.1072,
+        "shuf_mean": -3.1448,
+        "shuf_sd": 0.063,
+        "delta": 0.0376,
+        "z_shuf": 0.6,
+        "kl_log10": 0.022,
+        "pt_sample": "?E?B?N??NAR?E?OINT??E?ESE?????RML?????T?EUS??????E?????C???D?FA???IT??M?"
+      },
+      {
+        "view": "CAT_COLL_F2",
+        "real_qg": -3.7315,
+        "shuf_mean": -3.8171,
+        "shuf_sd": 0.0035,
+        "delta": 0.0856,
+        "z_shuf": 24.46,
+        "kl_log10": 0.054,
+        "pt_sample": "QREE?AITTSSOUSESAUSESPREN?ARLESDECELESUNEEERI?AEFUR???EN?TAETESM?USESE?E"
+      }
+    ]
+  }
+}
