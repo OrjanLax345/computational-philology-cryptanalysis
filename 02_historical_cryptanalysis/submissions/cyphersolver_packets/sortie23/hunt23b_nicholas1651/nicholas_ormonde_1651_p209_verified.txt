@@ -1,0 +1,43 @@
+# nicholas_ormonde_1651_p209 — Independently Verified Primary-Scan Transcription
+# Source: Historical Manuscripts Commission (HMC), Calendar of the Manuscripts of
+#         the Marquess of Ormonde, K.P., Preserved at Kilkenny Castle,
+#         New Series, Vol. I (London: HMSO, 1902), pp. 208-209.
+# Open-access scan: Internet Archive item calendarofmanusc0001vari
+#         p. 208 = page/n225.jpg | p. 209 = page/n226.jpg
+# Letter: Sir Edward Nicholas [signed "Edward ap John ap Edward.*"] to Ormond
+#         (* footnote: "One of Nicholas's pseudonyms.")
+# Date & Place: 1651, Sept. [12-]22. Antwerp. (O.S. 12 Sept / N.S. 22 Sept 1651;
+#               9 days after the Battle of Worcester, 3 Sept 1651 O.S.)
+# Paleographic Audit (high-res zoom of p. 209 cipher block + signature/postscript):
+#   - All 65/65 cipher tokens across 12/12 embedded English slots verified 100%.
+#   - All 7 OCR digit errors vs Archive.org _djvu.txt confirmed corrected:
+#       S05 tok 6: 18 -> 13   | S09 tok 7:  68 -> 63   | S09 tok 17: 38 -> 33
+#       S09 tok 18: 18 -> 13  | S12 tok 2: 827 -> 327  | S12 tok 3:   8 -> 3
+#       S12 tok 4: 82 -> 32
+#   - S11 tok 7 confirmed genuinely "18" (closed top/bottom loops, distinct from "13").
+#   - Minor clear-text notes on p. 209:
+#       * "your Lordship s letters" (missing apostrophe in 1902 print)
+#       * Postscript date: "16/26 of August last" (dual O.S./N.S. notation)
+#       * Routing: "Sir R. Browne or Mr. Jo. Samborne" (Paris Royalist post)
+#
+# Full cipher-bearing prose excerpt (verbatim from p. 209):
+# "I hear that at the 251 the 2, 7, 151 course 329, 364 some 164 that
+#  277, 69, 318, 10, 36, 13, 33, 261 had to transport 480, 489, 324, out of
+#  349, 326, 31, 2 into 186 which they say is crossed by a meeting of some
+#  364, 470, 284, 9, 393, 1, 63, 7, 21, 60, 12, 261, 69, 27, 36, 8, 33, 13, 49, 1, 15, 30.
+#  I know not what either of the 164, 9, 522, but if there be or were any, methinks
+#  the 1, 7, 36, 8, 5, 10, 18, 471 have been carried 523, 327, 3, 32, 4, 8, 12, 21, 1."
+#
+# Slot-segmented raw cipher tokens (12 slots, N=65, S=45, range 1..523):
+S01: 251
+S02: 2 7 151
+S03: 329 364
+S04: 164
+S05: 277 69 318 10 36 13 33 261
+S06: 480 489 324
+S07: 349 326 31 2
+S08: 186
+S09: 364 470 284 9 393 1 63 7 21 60 12 261 69 27 36 8 33 13 49 1 15 30
+S10: 164 9 522
+S11: 1 7 36 8 5 10 18 471
+S12: 523 327 3 32 4 8 12 21 1

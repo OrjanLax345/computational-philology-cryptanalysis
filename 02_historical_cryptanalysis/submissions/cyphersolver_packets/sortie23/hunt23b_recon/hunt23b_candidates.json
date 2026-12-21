@@ -1,0 +1,120 @@
+{
+  "sortie": "sortie23",
+  "track": "23B_recon",
+  "desk": "desk1-yservice",
+  "date": "2026-12-21",
+  "corpus_volumes_swept": 140,
+  "primary_candidate": {
+    "id": "nicholas_ormonde_1651_p209",
+    "type": "Type B (Archival Key-Linkable)",
+    "date": "1651-09-12/22",
+    "sender": "Sir Edward Nicholas (signed 'Edward ap John ap Edward')",
+    "recipient": "James Butler, Marquess of Ormonde",
+    "place": "Antwerp",
+    "language": "English",
+    "source_citation": "HMC Calendar of the Manuscripts of the Marquess of Ormonde, K.P., Preserved at Kilkenny Castle, New Series, Vol. I (London: HMSO, 1902), pp. 208-209",
+    "archive_org_item": "calendarofmanusc0001vari",
+    "scan_urls": [
+      "https://archive.org/download/calendarofmanusc0001vari/page/n225.jpg",
+      "https://archive.org/download/calendarofmanusc0001vari/page/n226.jpg"
+    ],
+    "http_status": 200,
+    "visual_verification": {
+      "verified": true,
+      "resolution": "high",
+      "ocr_errors_corrected": [
+        "18 -> 13 (slot 5, token 6)",
+        "68 -> 63 (slot 9, token 7)",
+        "38 -> 33 (slot 9, token 17)",
+        "18 -> 13 (slot 9, token 18)",
+        "827 -> 327 (slot 12, token 2)",
+        "8 -> 3 (slot 12, token 3)",
+        "82 -> 32 (slot 12, token 4)"
+      ]
+    },
+    "stats": {
+      "N": 65,
+      "S": 45,
+      "N_over_S": 1.44,
+      "IC": 0.0125,
+      "slots": 12,
+      "min_token": 1,
+      "max_token": 523,
+      "low_tokens_le_75": 41,
+      "low_unique_le_75": 24,
+      "high_tokens_ge_76": 24,
+      "high_unique_ge_76": 21,
+      "repeated_tokens": {
+        "1": 4, "7": 3, "36": 3, "8": 3,
+        "2": 2, "364": 2, "164": 2, "69": 2,
+        "10": 2, "13": 2, "33": 2, "261": 2,
+        "9": 2, "21": 2, "12": 2
+      },
+      "repeated_bigrams": {"36 8": 2}
+    },
+    "gate1": {
+      "upstream_targets_offline_count": 1601,
+      "upstream_targets_exact_hits": 0,
+      "upstream_targets_related_verified_distinct": [
+        "ormonde (1634-1635 Ormonde-Maltravers, pp. 28-29)",
+        "ormond1678 (24 Jan 1677/8 Ormond to Arran, N=20)"
+      ],
+      "gh_api_issue_pr_hits": {
+        "exact_matches_for_p209": 0,
+        "query_encoding_note": "Re-run with proper space encoding in gh api -f q=... (rev-1 used '+' which got percent-encoded as %2B).",
+        "raw_hits_by_query": {
+          "ormonde": {"raw": 5, "exact": 0, "issues": ["#595 (1634-35 Maltravers)", "#526 (1678 Arran)", "#2364 (1678 Arran)", "#1215 (Dudout notes; refs Egerton MS 2550 f. 31)", "#728 (recount)"]},
+          "nicholas 1651": {"raw": 1, "exact": 0, "issues": ["#1651 (Cardinal Albornoz 1648; matched issue number)"]},
+          "bramhall": {"raw": 0, "exact": 0, "issues": []},
+          "hmc ormonde": {"raw": 3, "exact": 0, "issues": ["#595", "#526", "#2364"]},
+          "antwerp 1651": {"raw": 1, "exact": 0, "issues": ["#1651 (Cardinal Albornoz 1648)"]},
+          "Edward ap John": {"raw": 0, "exact": 0, "issues": []},
+          "nicholas ormonde (quoted)": {"raw": 1, "exact": 0, "issues": ["#1215 (Dudout notes)"]},
+          "calendarofmanusc0001vari": {"raw": 0, "exact": 0, "issues": []},
+          "nicholas ormond 1651": {"raw": 1, "exact": 0, "issues": ["#1651 (Cardinal Albornoz 1648)"]}
+        }
+      },
+      "cryptiana_hits": 0,
+      "web_solution_hits": 0
+    },
+    "key_linkage_leads": [
+      "HMC Ormonde n.s. Vol. I p. 293 (check/eliminate)",
+      "The Nicholas Papers (Camden Society, Vols. I-III, cached in _ia_txt)",
+      "Calendar of Clarendon State Papers Vol. IV (59 Samborne mentions, cached in _ia_txt)",
+      "Bodleian Carte MSS & BL Egerton MSS (Nicholas 1650-1652 exile ciphers)"
+    ]
+  },
+  "reference_key_artifacts": [
+    {
+      "id": "maitland_wigton_xlv_key",
+      "source": "Miscellany of the Maitland Club, Vol. II (IA: miscellanyofmait02mait), pp. 491-492, Wigton Papers No. XLV",
+      "note": "Complete printed 1640s-1650s Royalist key table (1..75 homophonic letters/nulls, 76..225+ nomenclator). Does NOT match nicholas_ormonde_1651_p209."
+    }
+  ],
+  "notable_exclusions": [
+    {"id": "digby_1645_portland", "reason": "Documented on cryptiana/code/digby.htm (HMC Portland I pp. 231, 245; III pp. xi-xiii)"},
+    {"id": "mtt_1882_bethlen_gustav", "reason": "Visually verified: interlinear German plaintext printed above every number (MTT 1882 PDF pp. 266-267)"},
+    {"id": "mhh_21_croissy_1645", "reason": "Complete key printed directly below letter (MHH Vol. 21 p. 314)"},
+    {"id": "tmao_iii_alpha_ciphers", "reason": "Plaintext printed inline + key on TMÁO III p. 299"},
+    {"id": "mtt_1881_pazmany_1634", "reason": "Parenthetical Hungarian plaintext printed inline (MTT 1881 PDF p. 661)"},
+    {"id": "teleki4_cken01", "reason": "Visually verified: only 10 tokens (< 60), Teleki IV p. 426"},
+    {"id": "teleki1_cbor01", "reason": "Only 4 tokens (< 60), Teleki I p. 221"},
+    {"id": "teleki8_1678", "reason": "Already solved in upstream targets/teleki1678 (#1487)"},
+    {"id": "ormonde1_p75", "reason": "Printed deciphered (Leicester, Jermyn)"},
+    {"id": "gallica_mdz_folger_loc", "reason": "Blocked by HTTP 403 / anti-bot / Cloudflare Turnstile; stopped immediately, zero bypasses"}
+  ],
+  "sha256_manifest": {
+    "ormonde1_n225_p208.jpg": {
+      "bytes": 724929,
+      "sha256": "65d798d01b6d0059883ff6d80d3374ce4de09ea73d1e42d1a28870204df04fa0"
+    },
+    "ormonde1_n226_p209.jpg": {
+      "bytes": 672892,
+      "sha256": "c5077b1eb5c3514b9664fdbc835ea80bbdb97a6c4f50578cf6c6c0eef3472120"
+    },
+    "nicholas_ormonde_1651_p209.txt": {
+      "bytes": 1554,
+      "sha256": "a52ba9d25b61da27d4f22e58658d751667e1645b3444c8015160a86ee0584f84"
+    }
+  }
+}

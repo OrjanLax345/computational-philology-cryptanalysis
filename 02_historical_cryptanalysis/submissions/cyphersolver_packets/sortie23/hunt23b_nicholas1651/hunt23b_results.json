@@ -1,0 +1,543 @@
+{
+  "target_id": "nicholas_ormonde_1651_p209",
+  "sortie": "23B",
+  "date_utc": "2026-12-21",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "title": "Sir Edward Nicholas ('Edward ap John ap Edward') to Marquess of Ormonde, Antwerp, 12/22 Sept 1651",
+  "primary_source": {
+    "edition": "HMC Calendar of the Manuscripts of the Marquess of Ormonde, K.P., Preserved at Kilkenny Castle, New Series, Vol. I (London: HMSO, 1902), pp. 208-209",
+    "archive_org_id": "calendarofmanusc0001vari",
+    "pages": {
+      "p208": "page/n225.jpg",
+      "p209": "page/n226.jpg"
+    },
+    "ocr_errors_corrected": [
+      {
+        "slot": "S05",
+        "pos": 6,
+        "ocr": 18,
+        "verified": 13
+      },
+      {
+        "slot": "S09",
+        "pos": 7,
+        "ocr": 68,
+        "verified": 63
+      },
+      {
+        "slot": "S09",
+        "pos": 17,
+        "ocr": 38,
+        "verified": 33
+      },
+      {
+        "slot": "S09",
+        "pos": 18,
+        "ocr": 18,
+        "verified": 13
+      },
+      {
+        "slot": "S12",
+        "pos": 2,
+        "ocr": 827,
+        "verified": 327
+      },
+      {
+        "slot": "S12",
+        "pos": 3,
+        "ocr": 8,
+        "verified": 3
+      },
+      {
+        "slot": "S12",
+        "pos": 4,
+        "ocr": 82,
+        "verified": 32
+      }
+    ],
+    "confirmed_non_error": [
+      {
+        "slot": "S11",
+        "pos": 7,
+        "value": 18,
+        "note": "Closed upper and lower loops clearly visible on 2x zoom, distinct from open-left 13."
+      }
+    ],
+    "cleartext_notes": [
+      "p. 209 line 29 prints 'your Lordship s letters' (dropped apostrophe in 1902 edition).",
+      "p. 209 postscript date is dual-dated '16/26 of August last'.",
+      "Routing agents: Sir R. Browne and Mr. Jo. Samborne (Paris)."
+    ]
+  },
+  "gate1_novelty": {
+    "status": "PASS_UNSOLVED_NOT_IN_UPSTREAM_OR_CRYPTIANA",
+    "upstream_repo_hits": 0,
+    "upstream_distinct_neighbours": [
+      "ormonde (1634-35 Maltravers)",
+      "ormond1678 (1678 Arran, +7 shift)",
+      "hyde (1659-60 Barwick nulls)",
+      "hyde1657 (1657 Deane cover names)"
+    ],
+    "cryptiana_hits": 0,
+    "cryptiana_pages_checked": [
+      "unsolved.htm",
+      "charlesi.htm",
+      "charlesii.htm",
+      "charlesii2.htm"
+    ],
+    "open_web_prior_solutions": 0
+  },
+  "slots": [
+    {
+      "id": "S01",
+      "before": "I hear that at the",
+      "tokens": [
+        251
+      ],
+      "after": "the"
+    },
+    {
+      "id": "S02",
+      "before": "the",
+      "tokens": [
+        2,
+        7,
+        151
+      ],
+      "after": "course"
+    },
+    {
+      "id": "S03",
+      "before": "course",
+      "tokens": [
+        329,
+        364
+      ],
+      "after": "some"
+    },
+    {
+      "id": "S04",
+      "before": "some",
+      "tokens": [
+        164
+      ],
+      "after": "that"
+    },
+    {
+      "id": "S05",
+      "before": "that",
+      "tokens": [
+        277,
+        69,
+        318,
+        10,
+        36,
+        13,
+        33,
+        261
+      ],
+      "after": "had to transport"
+    },
+    {
+      "id": "S06",
+      "before": "had to transport",
+      "tokens": [
+        480,
+        489,
+        324
+      ],
+      "after": "out of"
+    },
+    {
+      "id": "S07",
+      "before": "out of",
+      "tokens": [
+        349,
+        326,
+        31,
+        2
+      ],
+      "after": "into"
+    },
+    {
+      "id": "S08",
+      "before": "into",
+      "tokens": [
+        186
+      ],
+      "after": "which they say is crossed by a meeting of some"
+    },
+    {
+      "id": "S09",
+      "before": "a meeting of some",
+      "tokens": [
+        364,
+        470,
+        284,
+        9,
+        393,
+        1,
+        63,
+        7,
+        21,
+        60,
+        12,
+        261,
+        69,
+        27,
+        36,
+        8,
+        33,
+        13,
+        49,
+        1,
+        15,
+        30
+      ],
+      "after": ". I know not what either of the"
+    },
+    {
+      "id": "S10",
+      "before": "either of the",
+      "tokens": [
+        164,
+        9,
+        522
+      ],
+      "after": ", but if there be or were any, methinks the"
+    },
+    {
+      "id": "S11",
+      "before": "methinks the",
+      "tokens": [
+        1,
+        7,
+        36,
+        8,
+        5,
+        10,
+        18,
+        471
+      ],
+      "after": "have been carried"
+    },
+    {
+      "id": "S12",
+      "before": "have been carried",
+      "tokens": [
+        523,
+        327,
+        3,
+        32,
+        4,
+        8,
+        12,
+        21,
+        1
+      ],
+      "after": "."
+    }
+  ],
+  "statistics": {
+    "N_total": 65,
+    "S_unique": 45,
+    "N_over_S": 1.4444,
+    "IC_all": 0.0125,
+    "H_bits": 5.3414,
+    "token_range": [
+      1,
+      523
+    ],
+    "low_tier_le_75": {
+      "N": 41,
+      "S": 24,
+      "IC": 0.02805,
+      "range": [
+        1,
+        69
+      ],
+      "count_1_to_12": 21,
+      "p_unif_1_to_12": 1.919e-07,
+      "count_1_to_36": 36,
+      "p_unif_1_to_36": 1.085e-07,
+      "empty_band_37_to_48": 0,
+      "mod3_ge15_occ": {
+        "k": 15,
+        "n": 18,
+        "frac": 0.8333,
+        "p_binom_one_sided": 1.9e-05,
+        "p_bonferroni_3x": 5.6e-05
+      },
+      "mod3_ge15_unique": {
+        "k": 10,
+        "n": 13,
+        "frac": 0.7692,
+        "p_binom_one_sided": 0.001648,
+        "p_bonferroni_3x": 0.004943
+      },
+      "bucket3_collapse": {
+        "phase_0": {
+          "S": 15,
+          "IC": 0.08537
+        },
+        "phase_1": {
+          "S": 16,
+          "IC": 0.06585
+        },
+        "phase_2": {
+          "S": 16,
+          "IC": 0.06585
+        }
+      }
+    },
+    "high_tier_ge_76": {
+      "N": 24,
+      "S": 21,
+      "IC": 0.01087,
+      "range": [
+        151,
+        523
+      ],
+      "empty_band_76_to_150": 0,
+      "p_empty_76_to_150_unif": 0.01231,
+      "cluster_318_329_unique": 5,
+      "cluster_470_489_unique": 4,
+      "repeated_high_codes": {
+        "164": 2,
+        "261": 2,
+        "364": 2
+      }
+    },
+    "repeated_bigrams": [
+      {
+        "pair": [
+          36,
+          8
+        ],
+        "count": 2
+      }
+    ],
+    "mirrored_bigram_pairs": [
+      {
+        "a": [
+          13,
+          33
+        ],
+        "b": [
+          33,
+          13
+        ]
+      }
+    ],
+    "mc_homophone_model_N41_10k_seed16510922": {
+      "obs_S": 24,
+      "obs_IC": 0.02805,
+      "simple_sub_1_per_letter": {
+        "E_S": 16.1,
+        "p05_p95_S": [
+          14,
+          19
+        ],
+        "E_IC": 0.0662,
+        "p05_p95_IC": [
+          0.0476,
+          0.0902
+        ]
+      },
+      "two_homophones_per_letter": {
+        "E_S": 23.69,
+        "p05_p95_S": [
+          20,
+          27
+        ],
+        "E_IC": 0.033,
+        "p05_p95_IC": [
+          0.022,
+          0.0476
+        ]
+      },
+      "three_homophones_per_letter": {
+        "E_S": 27.82,
+        "p05_p95_S": [
+          24,
+          31
+        ],
+        "E_IC": 0.022,
+        "p05_p95_IC": [
+          0.0134,
+          0.0329
+        ]
+      },
+      "vowels_3_cons_1": {
+        "E_S": 21.01,
+        "p05_p95_S": [
+          18,
+          24
+        ],
+        "E_IC": 0.0428,
+        "p05_p95_IC": [
+          0.0293,
+          0.061
+        ]
+      },
+      "ETAOIN_3_SHRDLCVM_2_rest_1": {
+        "E_S": 25.45,
+        "p05_p95_S": [
+          22,
+          29
+        ],
+        "E_IC": 0.0266,
+        "p05_p95_IC": [
+          0.0183,
+          0.0378
+        ]
+      },
+      "ETAOIN_3_rest_1": {
+        "E_S": 22.59,
+        "p05_p95_S": [
+          19,
+          26
+        ],
+        "E_IC": 0.0355,
+        "p05_p95_IC": [
+          0.0244,
+          0.05
+        ]
+      }
+    }
+  },
+  "archival_key_hunt": {
+    "open_volumes_checked": [
+      "HMC Ormonde N.S. Vol. I (calendarofmanusc0001vari, 1902): p. 293 (1653 Bramhall key), p. 75 (1644 Nicholas-Ormonde), pp. 214-215 (Carte MS parallel context), p. 306",
+      "HMC Ormonde N.S. Vol. II (calendarofmanusc0002vari)",
+      "HMC Ormonde N.S. Vol. III (calendarofmanusc0003vari)",
+      "The Nicholas Papers Vols. I-IV (thenicholaspaper01/02, nicholaspapers03, publications31royauoft, Camden Society 1886-1920)",
+      "Thomas Carte, Collection of Original Letters Vols. I-II (1739, collectionoforig01cart & collectionoforig02cart \u2014 fetched; Vol. II stops Nicholas-Ormonde at July 1651; p. 109 cipher is Thurloe 1656)",
+      "Thomas Carte, Life of James Duke of Ormonde Vol. III (1735, bim_eighteenth-century_an-history-of-the-life-o_carte-thomas_1735_3 \u2014 fetched; 0 hits)",
+      "Calendar of the Clarendon State Papers Vols. I, II (1649-1654, fetched), IV, V (fetched)",
+      "Miscellany of the Maitland Club Vol. II pp. 491-492 (Wigton Papers No. XLV Royalist key)",
+      "Cryptiana charlesi.htm, charlesii.htm (incl. Charles II to Hamilton 27 Sept 1650), charlesii2.htm"
+    ],
+    "negative_key_tests": [
+      {
+        "key": "HMC Ormonde N.S. I p. 293 (Bramhall -> Ormond 1653)",
+        "result": "NEGATIVE",
+        "note": "1-3=k..34-36=w yields gibberish (e.g., S11=kmwmlnp[471], S12=[523][327]kvlmnqk); all 96 cyclic shifts/reversals of 3-tuple alphabet also negative."
+      },
+      {
+        "key": "Maitland Club Vol. II pp. 491-492 (Wigton Royalist key)",
+        "result": "NEGATIVE",
+        "note": "Assigns 7 and 8 as nulls, yet 7 occurs 3x (incl. S02 [2,7,151]) and 8 occurs 3x in p. 209; decoded strings are gibberish."
+      },
+      {
+        "key": "HMC Ormonde N.S. I p. 75 (Nicholas-Ormonde 1644)",
+        "result": "DISTINCT",
+        "note": "High range 115=the, 116=his, 199=earl, 211=Jermyn; non-matching."
+      },
+      {
+        "key": "Charles II -> Duke of Hamilton (27 Sept 1650, Preservation p. 86)",
+        "result": "DISTINCT",
+        "note": "Uses 40, 50, 70, 122, 223, 384 (different low/high tier structure)."
+      },
+      {
+        "key": "Thurloe -> Gen. Montague (10 June 1656, Carte 1739 II p. 109)",
+        "result": "DISTINCT",
+        "note": "Parliamentary cipher with 251=will(?)/be(?) and 19,9,50,36,18,12=October; unrelated."
+      }
+    ],
+    "undigitized_retrieval_targets": [
+      {
+        "shelfmark": "British Library, Egerton MS 2550, f. 31",
+        "catalog_ref": "DECODE Record 3071",
+        "correspondents": "Sir Edward Nicholas <-> James Butler, Marquess of Ormonde (1646-1658)",
+        "access_note": "DECODE database record requires login authentication; respected cleanly with zero bypass."
+      },
+      {
+        "shelfmark": "Bodleian Library, MS Carte 29 & MS Carte 30",
+        "catalog_ref": "1650-1651 Ormonde-Nicholas exile papers",
+        "correspondents": "Ormonde / Nicholas (source of p. 215 Carte MS decipherment)",
+        "access_note": "Physical/on-demand manuscript consultation required."
+      }
+    ],
+    "parallel_context_clue": "HMC Ormonde N.S. I p. 215 (Ormonde, Sept 1651, supplied from Carte MSS decipherment) mentions 'transport great bodies of men out of Ireland [into] France or Flanders', mirroring S06-S08 syntax ('transport [480,489,324] out of [349,326,31,2] into [186]')."
+  },
+  "wsl2_sa_null_controls": {
+    "lm": "en_quad.bin (26^4=456976 float32; sanity THEKINGHATH=-3.7621, XZQJVKWBMFY=-7.3228)",
+    "runs": "5 contiguous low runs totaling 34 letters / 19 quadgrams (S05:4, S09a:6, S09b:10, S11:7, S12:7)",
+    "threads": 24,
+    "results": [
+      {
+        "mode": "B3_phase0_1to1",
+        "S": 15,
+        "n_null": 200,
+        "real_qg": -3.8944,
+        "null_mean": -3.9603,
+        "null_sd": 0.1221,
+        "null_max": -3.6592,
+        "z": 0.54,
+        "p_emp": 0.29,
+        "ge": 58,
+        "verdict": "NOISE"
+      },
+      {
+        "mode": "B3_phase1_1to1",
+        "S": 16,
+        "n_null": 100,
+        "real_qg": -3.902,
+        "null_mean": -4.0089,
+        "null_sd": 0.1178,
+        "null_max": -3.7984,
+        "z": 0.91,
+        "p_emp": 0.2,
+        "ge": 20,
+        "verdict": "NOISE"
+      },
+      {
+        "mode": "B3_phase2_1to1",
+        "S": 16,
+        "n_null": 100,
+        "real_qg": -3.9571,
+        "null_mean": -3.9711,
+        "null_sd": 0.1217,
+        "null_max": -3.7142,
+        "z": 0.12,
+        "p_emp": 0.48,
+        "ge": 48,
+        "verdict": "NOISE"
+      },
+      {
+        "mode": "RAW_low_1to1",
+        "S": 21,
+        "n_null": 100,
+        "real_qg": -4.083,
+        "null_mean": -4.3077,
+        "null_sd": 0.1252,
+        "null_max": -4.0041,
+        "z": 1.8,
+        "p_emp": 0.03,
+        "ge": 3,
+        "verdict": "NOISE"
+      },
+      {
+        "mode": "RAW_low_homophonic",
+        "S": 21,
+        "n_null": 100,
+        "real_qg": -3.2352,
+        "null_mean": -3.3681,
+        "null_sd": 0.1034,
+        "null_max": -3.1428,
+        "z": 1.28,
+        "p_emp": 0.09,
+        "ge": 9,
+        "verdict": "NOISE"
+      }
+    ]
+  },
+  "sha256_manifest": {
+    "nicholas_ormonde_1651_p209_verified.txt": "34809d3345535734455fa865bce9d9a2574200a12a8dc1b492749b8462480fe5",
+    "renders/nicholas1651_verification_plate.png": "48bd77a7ee62710b4b5b50fa1903f955adeac3b0d52d37adaa7dbfb57d7aef68",
+    "nicholas_b3_sa.cpp": "5342ee9dff68713a1e7e0f63e0b3ce26f91157f03d198d9a3423dc5e014a211f",
+    "p209_cipher_full_zoom.png": "25b6c1402a2768e312798e76121d1bef2ab8f3db9944d0c2252fb8243bb7451d",
+    "p209_sig_crop.png": "b93448a629b9ac38a0b30c0c267a05b4a18fc39379f1e132faa13f048592757f"
+  }
+}

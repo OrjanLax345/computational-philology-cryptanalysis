@@ -1,0 +1,728 @@
+{
+  "sortie": "23",
+  "subtask": "Track 23A",
+  "generated_utc": "2026-12-21T01:19:38Z",
+  "desk": "desk2-crypt",
+  "overall_verdict": "TRAFFIC_CARD_ONLY",
+  "manual_plaintext_inspection_passed_break_gate": false,
+  "github_or_email_writes": false,
+  "hardware": {
+    "backend": "Vulkan",
+    "device_hex": "0x731f",
+    "driver_info": "26.12.1 (AMD proprietary shader compiler)",
+    "gpu_name": "AMD Radeon RX 5700 XT",
+    "max_single_dispatch_chunk_ms": 428.4475,
+    "total_s1_sa_evals": 7667712000,
+    "total_s2_polybius_evals": 2000000000,
+    "vendor_hex": "0x1002",
+    "total_cpu_stage3_qg_evals": 718848000
+  },
+  "strike1_copyjam_repair": {
+    "controls": [
+      {
+        "key_day": "key-1918-10-04",
+        "qg_strict": -4.1865
+      },
+      {
+        "key_day": "key-1918-09-19",
+        "qg_strict": -4.1506
+      }
+    ],
+    "p70b_deep": {
+      "hyphen_jitter_top5": [
+        {
+          "qg": -6.549,
+          "dir": "ord",
+          "deltas": [
+            1,
+            2,
+            1,
+            2
+          ],
+          "len": 212,
+          "pt": "NEO?A?1PZGPJUX?NGBI4RUCHA?BZ?QG51UQ?QLQ?HXQBDO?YMU?Y4QB6G?UOP?NRURO8JLK5Q2U7LKKI6TP23XGR90AYTPY62JHS?U?WKJ"
+        },
+        {
+          "qg": -6.603,
+          "dir": "ord",
+          "deltas": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "len": 208,
+          "pt": "NEL?AGSPZGPJUB6NZZI4RUCHTEBQ?QG51UQ?5LU?HXQBDO?JMP?Y4QB6G?WO52NRURO8JEKP22U7LKKUMTPJ3XGR90MNTKJ62JHS?I?W"
+        },
+        {
+          "qg": -6.6037,
+          "dir": "ord",
+          "deltas": [
+            1,
+            2,
+            1,
+            1
+          ],
+          "len": 211,
+          "pt": "NEO?A?LPZGPJUB?NGDI4RUCHAOBZ?QG51UQ?2LQ?HXQBDO?7MU?Y4QB6G?IOP?NRURO8JOK522U7LKKIHTP23XGR90T8TPJ62JHS?R?WK"
+        },
+        {
+          "qg": -6.6115,
+          "dir": "ord",
+          "deltas": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "len": 209,
+          "pt": "NEL?A?SPZGPJUB6N2ZI4RUCHTEBX?QG51UQ?5L5?HXQBDO?JMC?Y4QB6G?WO72NRURO8JEK422U7LKKUMTPJ3XGR90MNTPJ62JHS?I?W"
+        },
+        {
+          "qg": -6.6291,
+          "dir": "ord",
+          "deltas": [
+            2,
+            -1,
+            2,
+            -2
+          ],
+          "len": 207,
+          "pt": "J7L6O?3CEINNEDEAQ1GFGCJUH5JDB6GVSCH?J04?YQ50UQ?WOU2YFWBDO?E9P2QVNI6G?MS4J3U51O88NSPJHW7IKKI?6JJQZGM90T?"
+        }
+      ],
+      "key_oct04_mutations_best": {
+        "op": "swap_6_21",
+        "qg": -6.6543,
+        "pt": "JUL6NZEP2RUCHDEBQ0I45VUQH5LU?OBQADO?JMP?ZQQJ6G?WO52ZCU8O8JEKP2WR7GKKUMTPJEDGR90MNTKJ3QJHS?I?WBJ62QVH?TG"
+      },
+      "alt_read_orders": [
+        {
+          "mode": "enc_sq_ph0",
+          "qg_strict": -6.9872,
+          "pt": "?OSIQVQ?KPP25N013Q5WI56WVYDP8ALIASGCGX?GR2UZOBHKYBX6ODSOBAQN0?IP2TH?Q3PYZDJRVW24MHQ7X6445JKMIQY?RLK95?3"
+        },
+        {
+          "mode": "dec_sq_ph0",
+          "qg_strict": -7.0531,
+          "pt": "JUL6NZEC2R7CHDEBQ0G45RUQH5LU?6BQLDO?JMP?YQQB6G?WO52YCU0O8JEKP2QR7IKKUMTPJ3DG190MNTKJHQJ3S?I?WBJQ2QMH?TG"
+        },
+        {
+          "mode": "rev_ct_ph1",
+          "qg_strict": -7.1012,
+          "pt": "Z??PSE5XNQCENV5KEGL14XNMPP96?J2X1YO8UXL?5O3A2UAQW0ZSG?IN7Q2UYSQ5?QIVWG7TI6EFA4OYIPLAUX5PXH7GJM61?VC52Y"
+        },
+        {
+          "mode": "dec_sqT_ph0",
+          "qg_strict": -7.1478,
+          "pt": "2XVC3786JOZ6PD85ISGABOXIPBVX?C5IVDR?2KH?YII5CG?WRBJY6XSRE28MHJIOZQMMXKFH2NDG19SK3FM2PI2N0?Q?W52IJIKP?FG"
+        },
+        {
+          "mode": "enc_sqT_ph0",
+          "qg_strict": -7.1704,
+          "pt": "?R0QILI?MHHJB3S1NIBWQBCWLYDHE4VQ40G6GU?GOJX7R5PMY5UCRD0R54I3S?QHJFP?INHY7D2OLWJAKPIZUCAAB2MKQIY?OVM9B?N"
+        },
+        {
+          "mode": "dec_sqT_ph1",
+          "qg_strict": -7.2023,
+          "pt": "ISANXE3438U9ZSZGXVG4UR562SI?AXGOBS?JA8?N2QXAQ?IOQ5Y3CD1N8LEP42W8ULKCTM7PIZ5LMFM86SPA2NIE7??WXJGQ26MY?5"
+        },
+        {
+          "mode": "enc_sq_ph1",
+          "qg_strict": -7.2136,
+          "pt": "0RXGILI?HHAJZU1OJIXWGFWIE7ZHKVQ4VBQA53?QLND8U48H75CRU00U4G3U?O2APF?JWYH77ZQLOIJ9KJ3DCIAAZV9OG3Y?1V9A?N"
+        },
+        {
+          "mode": "dec_sq_ph1",
+          "qg_strict": -7.2349,
+          "pt": "Q043U8NANEX9707GULGAXOBCJ0Q?4UGR50?24E?3JIU4I?QRIBYN6D13EV8HAJWEXVM6FKZHQ7BVKTKEC0H4J3Q8Z??WU2GIJCKY?B"
+        },
+        {
+          "mode": "rev_ct_ph0",
+          "qg_strict": -7.2598,
+          "pt": "D?6?M0JD3IWMYIL0MJVVLT3CEH99?2G7RE83ODR?G0WPGNFGWUS8BQ?23BINZ8BIB?WGOI2FX4R79GM3N2M4QDIZTCYB24KRK?OABYP"
+        },
+        {
+          "mode": "enc_sqT_ph1",
+          "qg_strict": -7.2862,
+          "pt": "SOUGQVQ?PP427X1R2QUWGTWQ8Z7PMLIAL5I4BN?IV3DEXAEPZB6OXSSXAGNX?RJ4HT?2WYPZZ7IVRQ29M2ND6Q447L9RGNY?1L94?3"
+        }
+      ]
+    },
+    "all_open_exact_and_shift": [
+      {
+        "slug": "childs-ef-p70b-adfgvx",
+        "best_key": "key-1918-11-24b",
+        "edit": "inv_lp3_tp1",
+        "qg": -6.1173,
+        "pt": "2X6INSC??X?O??RLX?LKRI???A?X?T4IAE?H?FK4CT??XC?ERTDZW?Z???ORZ??G?GG2GI??G??2HP?PUK?6T4?Z?G6??N??Z?HR?I2RW"
+      },
+      {
+        "slug": "childs-ef-p73a-adfgvx",
+        "best_key": "key-1918-11-19",
+        "edit": "inv_lp0_tp4",
+        "qg": -6.0422,
+        "pt": "W972QPV3NB6IELTB?Z2ECV2VA4?EEPHAVGJ1ONA28B2IBENFO0NZ63?BTOI946WU?WV2D7ZWI0?EPV23BER3?VVV4IJ"
+      },
+      {
+        "slug": "childs-ef-p145a-adfgvx",
+        "best_key": "key-1918-11-08",
+        "edit": "inv_lp4_tp0",
+        "qg": -5.252,
+        "pt": "?T??C?M??L???D?G?S?G?CEO??EGA?G????????HT?V?IEBEENN???N?MRZ???R?????NR??HE?T??E??R??RB?W?LU?A?WI?N"
+      },
+      {
+        "slug": "childs-ef-p170a-adfgvx",
+        "best_key": "key-1918-11-16",
+        "edit": "inv_lp7_tp3",
+        "qg": -5.8979,
+        "pt": "?TS?Y?E?U?XT?IYWEI?B?L???K?MS???IESEIAY???L?DTBEM??PQS?FAW"
+      },
+      {
+        "slug": "childs-ef-p194d-adfgvx",
+        "best_key": "key-1918-11-13a",
+        "edit": "ord_ld6",
+        "qg": -5.0816,
+        "pt": "IJPRUC?ZEEINK?PM?MB"
+      },
+      {
+        "slug": "childs-ef-p198d-adfgvx",
+        "best_key": "key-1918-09-19",
+        "edit": "ord_lp8_tp1",
+        "qg": -6.2277,
+        "pt": "YYI?TGWP4PSR0T?HOOMMTI4US?WTFGSJ1SHS?HGM5LU0M8S?TLX36AV0QT?NRIH6V4PVV?CNTAGSA94W?MP3XC?"
+      }
+    ],
+    "all_open_single_indel": [
+      {
+        "slug": "childs-ef-p70b-adfgvx",
+        "best_key": "key-1918-11-13b",
+        "op": "ins2",
+        "pos": 148,
+        "qg": -6.3522,
+        "pt": "?C?LOTOU?C16?X?LJU5XICHON?V?IGHERU??TI0I?0?F?P0SKE?J?HOTNKPV?TNX5M??D?J0JBKXC?RS?G?ROZA??1O5??RI?AFW?EAL"
+      },
+      {
+        "slug": "childs-ef-p73a-adfgvx",
+        "best_key": "key-1918-11-07",
+        "op": "ins2",
+        "pos": 171,
+        "qg": -6.1973,
+        "pt": "GPLA9CBJ?ISO?4A3WL?N?L?AYLL9SCHZCG0KSTDREDACLL1RMPJ99NDN2Y2ULASZJO8MHN2D0GSFY2JALLZNG7B1LA"
+      },
+      {
+        "slug": "childs-ef-p145a-adfgvx",
+        "best_key": "key-1918-11-08",
+        "op": "del1",
+        "pos": 134,
+        "qg": -6.0045,
+        "pt": "?????C?IL??MC?VEM??BTH?RWIS??U??DM??L??V????RI???MV?R?E?VD?BZ?W?O?TNOV?RMRINE???????????A?????I"
+      },
+      {
+        "slug": "childs-ef-p170a-adfgvx",
+        "best_key": "key-1918-11-13b",
+        "op": "ins2",
+        "pos": 9,
+        "qg": -6.2935,
+        "pt": "6WPI?HB1UBANAT6HB?VP6UB??UA?CDN?H?V6SB?RGDACT??6VB6AMN"
+      },
+      {
+        "slug": "childs-ef-p194d-adfgvx",
+        "best_key": "key-1918-11-08",
+        "op": "ins1",
+        "pos": 0,
+        "qg": -5.2836,
+        "pt": "VLI??D?CRHEUEBS?ZC?ED?I"
+      },
+      {
+        "slug": "childs-ef-p198d-adfgvx",
+        "best_key": "key-1918-10-04",
+        "op": "del1",
+        "pos": 3,
+        "qg": -6.1623,
+        "pt": "1ZRBAHIN69XLH1MLM0HSXSY0TKATSM4KJ3IAX8BSAL6CAA5K8F8VV1I4JFK2FH95XO4C8LXV2KEW4G55BL"
+      }
+    ],
+    "p70b_ic36_alignment_summary": {
+      "raw_len_206_key_oct04_ph0_ic36": 0.0311,
+      "raw_len_206_key_oct04_ph0_rank_of_21": 3,
+      "raw_len_206_top3_ph0": [
+        {
+          "key_day": "key-1918-11-19",
+          "ic36": 0.0336
+        },
+        {
+          "key_day": "key-1918-11-10",
+          "ic36": 0.0318
+        },
+        {
+          "key_day": "key-1918-10-04",
+          "ic36": 0.0311
+        }
+      ],
+      "raw_len_206_key_oct04_ph1_ic36": 0.0269,
+      "lead_pad1_len_207_key_oct04_ph0_ic36": 0.0374,
+      "lead_pad1_len_207_key_oct04_ph0_rank_of_21": 1,
+      "lead_pad1_top3_ph0": [
+        {
+          "key_day": "key-1918-10-04",
+          "ic36": 0.0374
+        },
+        {
+          "key_day": "key-1918-11-19",
+          "ic36": 0.0352
+        },
+        {
+          "key_day": "key-1918-11-25",
+          "ic36": 0.0331
+        }
+      ],
+      "best_hyphen_jitter_deltas": [
+        0,
+        -1,
+        -2,
+        -2
+      ],
+      "best_hyphen_jitter_len": 202,
+      "best_hyphen_jitter_ph0_ic36": 0.0406,
+      "positive_control_ic36": {
+        "key-1918-10-04": 0.0481,
+        "key-1918-09-19": 0.0444
+      },
+      "even_odd_symbol_pct_p70b": {
+        "A": 17.6,
+        "D": 19.1,
+        "F": 13.6,
+        "G": 14.1,
+        "V": 13.6,
+        "X": 22.1
+      }
+    }
+  },
+  "strike2_calib_planted_20k": {
+    "exact_key": true,
+    "max_chunk_ms": 325.666,
+    "n_cands": 20000,
+    "poly_eps": 31564846.520826343,
+    "poly_evals": 100000000,
+    "pts": [
+      "DRITTDVAKHNAUSEUEHDUNGBEFFHLDNERBEWERUNGKEINEBASONDERENHAEIGNIXVE",
+      "BAUDIREHTNONUJGEHENDUEBERWELSENZWEISTRASSENEALZFN",
+      "KORPSGEFECHTSSTANDPBOUVROQENNANTERRWP",
+      "KORPSGEFECHTSSTXNDISQMFRAJERVILLEM",
+      "BITTEMSOFORTMSTAODORTMZUMJELDEN"
+    ],
+    "restarts": 4,
+    "sec": 3.1680813,
+    "stage3_qg": -4.960728645324707,
+    "steps": 1250,
+    "top_tg": -4.046701908111572,
+    "true_rank": 1,
+    "true_slot": 13337,
+    "true_tg": -4.046701908111572
+  },
+  "strike2_calib_blind_mar29_20k": {
+    "exact_in_s1_20k": null,
+    "exact_key": false,
+    "min_hamming_to_true": 11,
+    "pts": [
+      "AGFTTLEBTTETEMISSUKOEHNESSMURGWEIVSVRGESOKAELFENLHBIECHSTVUECKUEN",
+      "ZPHENEADELNEHMSARSSTIEGOSSESONKARASKGOBERWEIFREIU",
+      "VIDEINUNGKLNBEZUGNMZAEUTDRITLDXKRBIDA",
+      "NCGTINUNEELLSEZUSNAMDIEUUABASUSSER",
+      "ZBVIEROESILINDMOXNKILTEMESERSPA"
+    ],
+    "s1_evals": 589824000,
+    "s1_max_chunk_ms": 354.97830000000005,
+    "s1_sec": 7.5378366,
+    "s1_uniq": 20000,
+    "s2_eps": 31994757.978852745,
+    "s2_evals": 100000000,
+    "s2_max_chunk_ms": 313.0375,
+    "s2_sec": 3.125512,
+    "stage3_qg": -5.329041481018066,
+    "top_tg": -3.970940351486206
+  },
+  "strike2_live_best": {
+    "target": "T5_MAR29_KEY2",
+    "k": 22,
+    "top_tg": -3.7619740962982178,
+    "stage3_qg": -4.981590270996094,
+    "pt0": "SGUMSTANVEREZNJENIHRAIGEKUZVNHETEINOFUIOBR"
+  },
+  "strike2_live_20k": [
+    {
+      "k": 14,
+      "pts": [
+        "GRZRLLTEDENEHRALTKINDUMFARCCMVORBRWVEISEIN",
+        "PVTAUCHWEANNTERGVOMNRGAZPFHADESDENNERGR",
+        "IPTZUTEEITJA?IZN?C?EITEEMEDOCHWIERIHBRERABBZ?JAAW?",
+        "WAB?AIZNFZ?ATZUEP?JIERUN?WAFNME?GEZMG"
+      ],
+      "s1_evals": 393216000,
+      "s1_max_chunk_ms": 174.6917,
+      "s1_sec": 3.6987557,
+      "s1_uniq": 20000,
+      "s2_eps": 41445056.49582876,
+      "s2_evals": 100000000,
+      "s2_max_chunk_ms": 242.4277,
+      "s2_sec": 2.412833,
+      "stage3_qg": -5.1486358642578125,
+      "target": "T5_MAR29_KEY2",
+      "top_tg": -3.9431354999542236
+    },
+    {
+      "k": 16,
+      "pts": [
+        "MPVKRRWEHTILEANNNGSNTERVERSENKOEMPFEFALIRI",
+        "HSETEMERENEXTRKAVAPNCPCEBTDLNFEINERNSTO",
+        "H?ANNKUHRHATT?VHEG?WSLASSENGEHSTO?BTMETZUNERAJDD?E",
+        "GETOTO?FNNOWOI?BMARSCT?UXEDONN??UANDA"
+      ],
+      "s1_evals": 393216000,
+      "s1_max_chunk_ms": 198.898,
+      "s1_sec": 3.7929074,
+      "s1_uniq": 20000,
+      "s2_eps": 41425242.08186531,
+      "s2_evals": 100000000,
+      "s2_max_chunk_ms": 242.0917,
+      "s2_sec": 2.4139871,
+      "stage3_qg": -5.165072917938232,
+      "target": "T5_MAR29_KEY2",
+      "top_tg": -3.8664636611938477
+    },
+    {
+      "k": 17,
+      "pts": [
+        "SZHOBRASSTVJINUNGDEUEBTRANDESHZEWIEDESDANR",
+        "NNKREGTANESNPLNLEBEIACKEOKWASSEDOCHKEIV",
+        "GVSLEHNEALOVICHHIS?WEL?BD?SELGEWEFFENDAMPDKRAMF??T",
+        "LVH?NETGETOL?NZEHABE?CEILGNZM?HNERCO?"
+      ],
+      "s1_evals": 393216000,
+      "s1_max_chunk_ms": 226.07389999999998,
+      "s1_sec": 3.8636602,
+      "s1_uniq": 20000,
+      "s2_eps": 41448586.6550058,
+      "s2_evals": 100000000,
+      "s2_max_chunk_ms": 241.892,
+      "s2_sec": 2.4126275,
+      "stage3_qg": -5.127999782562256,
+      "target": "T5_MAR29_KEY2",
+      "top_tg": -3.8187999725341797
+    },
+    {
+      "k": 18,
+      "pts": [
+        "HIZTRUSKANDTATTEBIETHNNUNDERHEVORMICHSOJIC",
+        "CIBAJSIRTZWEHNNISSAHLWWIROBLTEERZESENIS",
+        "AT??OFWHEINFUNGEESHONF?NURN?UMRAEF?WINGESAGTBIRGSE",
+        "SANSAN?XRXBERKR?BSBLOSPI?CTOF?NCJ?RNO"
+      ],
+      "s1_evals": 393216000,
+      "s1_max_chunk_ms": 245.507,
+      "s1_sec": 3.9404647,
+      "s1_uniq": 20000,
+      "s2_eps": 41434182.91915586,
+      "s2_evals": 100000000,
+      "s2_max_chunk_ms": 241.87220000000002,
+      "s2_sec": 2.4134662000000002,
+      "stage3_qg": -5.074145317077637,
+      "target": "T5_MAR29_KEY2",
+      "top_tg": -3.8619611263275146
+    },
+    {
+      "k": 19,
+      "pts": [
+        "RUNSZDAILSKRAMGNZODIMARERTRENSBEENWAEHEEKU",
+        "MHAGENUNFTZUNRMANDTIELSMIRHASCHECKHPREZ",
+        "HN?HEPOTDAUENELDEDSISOP?SASGENTLASTDU?EIJSMSSV?TCP",
+        "DTF?ATTENEEIL?JEDEMSLF?DINDIE?FE?UKTS"
+      ],
+      "s1_evals": 393216000,
+      "s1_max_chunk_ms": 269.8757,
+      "s1_sec": 4.0174693,
+      "s1_uniq": 20000,
+      "s2_eps": 41549949.39631663,
+      "s2_evals": 100000000,
+      "s2_max_chunk_ms": 241.2871,
+      "s2_sec": 2.4067418,
+      "stage3_qg": -5.049056053161621,
+      "target": "T5_MAR29_KEY2",
+      "top_tg": -3.7221741676330566
+    },
+    {
+      "k": 20,
+      "pts": [
+        "OILERHARTZUNRUHEFBFUBHRHEIUJLGSEIMEERNHJRD",
+        "EVONTTLFRABRESENRDIEVOMNIRDERICHKTCATLE",
+        "LFTMERWASSGEANTSTED??ECR??RGENRBSGARZMBERNERUNSEHL",
+        "ATEGAR?ESSERFUCI?BESBASSJE?ZCS?UGXKK?"
+      ],
+      "s1_evals": 393216000,
+      "s1_max_chunk_ms": 286.06890000000004,
+      "s1_sec": 4.057824,
+      "s1_uniq": 20000,
+      "s2_eps": 41387980.69863243,
+      "s2_evals": 100000000,
+      "s2_max_chunk_ms": 241.8671,
+      "s2_sec": 2.4161604,
+      "stage3_qg": -5.094204425811768,
+      "target": "T5_MAR29_KEY2",
+      "top_tg": -3.8886890411376953
+    },
+    {
+      "k": 21,
+      "pts": [
+        "HUTALIAIJADMTEAPOLINERICHFRITZTENONEESDRRW",
+        "RTINSENWIESDURGERIGNETTHIDABTESKAMAJORB",
+        "PEREARSEHVVWAOCSVERSIEZ?R?EVVG?ATTI?DTST?LODERDEGE",
+        "OSENEDOL?ZESTAETEP?FTB?LIHNDP?EUQ?WRO"
+      ],
+      "s1_evals": 393216000,
+      "s1_max_chunk_ms": 334.69759999999997,
+      "s1_sec": 4.1811219,
+      "s1_uniq": 20000,
+      "s2_eps": 41529380.91570458,
+      "s2_evals": 100000000,
+      "s2_max_chunk_ms": 241.484,
+      "s2_sec": 2.4079338,
+      "stage3_qg": -5.016567707061768,
+      "target": "T5_MAR29_KEY2",
+      "top_tg": -3.84523606300354
+    },
+    {
+      "k": 22,
+      "pts": [
+        "SGUMSTANVEREZNJENIHRAIGEKUZVNHETEINOFUIOBR",
+        "FNNSDENGRIFINROLITANEUETTENABTGLGRABNIB",
+        "TLEIMENECS?PELEC?APF?ST?RIIR?TASRIICHEZUERSCHTWAES",
+        "F?RETEINERGB?ZHIAREDAHE?TKREGR?ZLI?KZ"
+      ],
+      "s1_evals": 393216000,
+      "s1_max_chunk_ms": 349.2073,
+      "s1_sec": 4.2564946,
+      "s1_uniq": 20000,
+      "s2_eps": 41446456.462673426,
+      "s2_evals": 100000000,
+      "s2_max_chunk_ms": 242.0918,
+      "s2_sec": 2.4127515,
+      "stage3_qg": -4.981590270996094,
+      "target": "T5_MAR29_KEY2",
+      "top_tg": -3.7619740962982178
+    },
+    {
+      "k": 23,
+      "pts": [
+        "RABEDITEININSSTKENEPLATRAGIRESTHDERBODERAG",
+        "BTULSEINSENFZEESTESENRUECKEWBVMOHNTFRRG",
+        "NNLOO?KEMTATTASERPLVEROTUMJE?LOTTIEN?IELAGEO?TKI?J",
+        "HIUF?OERZEIHNB?W?EQLEUEWE?E?MEESEFEFW"
+      ],
+      "s1_evals": 393216000,
+      "s1_max_chunk_ms": 384.8195,
+      "s1_sec": 4.3473341,
+      "s1_uniq": 20000,
+      "s2_eps": 41510428.33282663,
+      "s2_evals": 100000000,
+      "s2_max_chunk_ms": 241.58450000000002,
+      "s2_sec": 2.4090332,
+      "stage3_qg": -5.026968479156494,
+      "target": "T5_MAR29_KEY2",
+      "top_tg": -3.7832937240600586
+    },
+    {
+      "k": 15,
+      "pts": [
+        "WHZABWELTENBIETAMDMHKWANERTHRUHATIMAHUORRORDIRSGMHDHVCDAQESSANOETZUSAVRGALSLZWIGAUCOUCRBEWAA",
+        "ELKOZQPGEGENEISEVOLNHANNERWIEDACH",
+        "EFFENESBFELSJZELEJELOEPRQ",
+        "CEXZORKREDWAEHEFROIDLDTDSMEPTENDESHIMONOL"
+      ],
+      "s1_evals": 393216000,
+      "s1_max_chunk_ms": 207.5966,
+      "s1_sec": 4.1444391,
+      "s1_uniq": 20000,
+      "s2_eps": 35936756.05299852,
+      "s2_evals": 100000000,
+      "s2_max_chunk_ms": 278.7773,
+      "s2_sec": 2.7826663,
+      "stage3_qg": -5.525156497955322,
+      "target": "T6_MAR13_ADFGX",
+      "top_tg": -4.106879234313965
+    },
+    {
+      "k": 16,
+      "pts": [
+        "OWNHSGNASKABENOPELBGONGTENDIQXVLLONEEILINIMVORESZULUQMRLHBPPSROHRZWISZILISIASSENHANKZLWNQGNP",
+        "UTDERUNOFUEANNEDSWESSUCHTGLZREINN",
+        "OCEMGEHACDBERNAMERENETUET",
+        "FESOFQILLDRENGEFANNTWQXWENUEBLULQTJGANPCZ"
+      ],
+      "s1_evals": 393216000,
+      "s1_max_chunk_ms": 226.1653,
+      "s1_sec": 4.2049026,
+      "s1_uniq": 20000,
+      "s2_eps": 36018233.294131085,
+      "s2_evals": 100000000,
+      "s2_max_chunk_ms": 278.4508,
+      "s2_sec": 2.7763716,
+      "stage3_qg": -5.474693775177002,
+      "target": "T6_MAR13_ADFGX",
+      "top_tg": -4.108961582183838
+    },
+    {
+      "k": 17,
+      "pts": [
+        "AVDIGEDMTAGSDESPSXISUNDHIDRPJGKEDOPWNPIFTSTEBXRKOMASVALLGUNDEMOSESZDZDWIDSCKIMDUADENDALNSDDK",
+        "GEHDMAEFEIKELTETUECHLEUGGNAEHRTLR",
+        "EVERGEGERNIEDAEBEHINTCHSF",
+        "IRTELMDDKEINSIEWDHEENDIPSZWROENWIVPMLOLMQ"
+      ],
+      "s1_evals": 393216000,
+      "s1_max_chunk_ms": 262.0361,
+      "s1_sec": 4.3024368,
+      "s1_uniq": 20000,
+      "s2_eps": 35947938.326422885,
+      "s2_evals": 100000000,
+      "s2_max_chunk_ms": 278.4487,
+      "s2_sec": 2.7818007,
+      "stage3_qg": -5.464416027069092,
+      "target": "T6_MAR13_ADFGX",
+      "top_tg": -4.092043876647949
+    },
+    {
+      "k": 18,
+      "pts": [
+        "IFFEJMBKLUGEEMFOOPOTNIRTEEGIZTRESEUEBUMEZWDIEEINGVCDDIIZZOSMARDIGEMETMDHUNGMIXDETRENIOUTZEUQ",
+        "TINUREATRANGOLBEHPURHPWEITERTRUPF",
+        "BTOTIGUNGTANENSNOCHUETKDE",
+        "EQXFEOHNIMSTORNVSKUPDIDEANTELENHENICKINFL"
+      ],
+      "s1_evals": 393216000,
+      "s1_max_chunk_ms": 278.6358,
+      "s1_sec": 4.3584622,
+      "s1_uniq": 20000,
+      "s2_eps": 36081670.57268792,
+      "s2_evals": 100000000,
+      "s2_max_chunk_ms": 278.3309,
+      "s2_sec": 2.7714903,
+      "stage3_qg": -5.4376935958862305,
+      "target": "T6_MAR13_ADFGX",
+      "top_tg": -4.117724418640137
+    },
+    {
+      "k": 19,
+      "pts": [
+        "ANAGRJSNNZIMFZTREITIGININVCRFSCHTEOOERTWOMDGTONTALSMATEIEINEKRRISTEDGABATLAJETERENODMQVNKORN",
+        "SANEVEPPINEBIENDEEHUNDAUFGVOTEKPN",
+        "JSOEGESAESDUIEQDDINFUEBEM",
+        "TJTDTECUFUNSEWAFJOZZFERHSAHTELMEERIGELGRD"
+      ],
+      "s1_evals": 393216000,
+      "s1_max_chunk_ms": 299.9757,
+      "s1_sec": 4.4730401,
+      "s1_uniq": 20000,
+      "s2_eps": 35922364.72903706,
+      "s2_evals": 100000000,
+      "s2_max_chunk_ms": 281.1008,
+      "s2_sec": 2.7837811,
+      "stage3_qg": -5.391471862792969,
+      "target": "T6_MAR13_ADFGX",
+      "top_tg": -4.078249454498291
+    },
+    {
+      "k": 20,
+      "pts": [
+        "ISIIZEUSSDANOEANISSLOSUENAGEITNKTLACGRSHFQLRRRASHEMNERIGUNTLIELSCHICHFERSNEIGEHRERSWITSWAINS",
+        "EHIBISVLKPPMMWOHTTVOLLMUEZUUEBESI",
+        "EUMUGNUGPNOEDEUTENRKXKENE",
+        "WMMUNNAETENISIBEDUMMSOFFDIKIHNEKONGSTAJTN"
+      ],
+      "s1_evals": 393216000,
+      "s1_max_chunk_ms": 350.4934,
+      "s1_sec": 4.5404125,
+      "s1_uniq": 20000,
+      "s2_eps": 36023272.763322204,
+      "s2_evals": 100000000,
+      "s2_max_chunk_ms": 278.28950000000003,
+      "s2_sec": 2.7759831999999998,
+      "stage3_qg": -5.421815395355225,
+      "target": "T6_MAR13_ADFGX",
+      "top_tg": -4.037386417388916
+    },
+    {
+      "k": 21,
+      "pts": [
+        "UPLIESISTWIEDDHARROSIERRMFRUEAMALDVUNCKTRSILPTISRRLOZOSKICOERDEUERGERERFROTTERTAUSGERNRUHNUD",
+        "TRENNIGMSHDGINMIZCICHIVNDESOWLEAT",
+        "DAEUFGEFRENEHIHIHRIEHHLTG",
+        "RMSUDREZUHOFTUMNAENALIZIGEFBEABGEGTHERSDF"
+      ],
+      "s1_evals": 393216000,
+      "s1_max_chunk_ms": 357.379,
+      "s1_sec": 4.6132538,
+      "s1_uniq": 20000,
+      "s2_eps": 35979169.50002626,
+      "s2_evals": 100000000,
+      "s2_max_chunk_ms": 278.3919,
+      "s2_sec": 2.779386,
+      "stage3_qg": -5.390778064727783,
+      "target": "T6_MAR13_ADFGX",
+      "top_tg": -3.9395229816436768
+    },
+    {
+      "k": 22,
+      "pts": [
+        "VSMIUMZPQNXHFTEHERRVHRKDZEREJAOKRETROETEEWIGEISTARRHECZBGEBEERRDETOVAZUIETSCHWEIBURGESBREIZW",
+        "ZEINDENDEBTENDEDAALAEIFEINRGSSSOS",
+        "DAONKDTEDRUHIRADALNALZDVB",
+        "WDPLARATHARGOUIPAXKVSNDVILNNOVERMSIMRTJED"
+      ],
+      "s1_evals": 393216000,
+      "s1_max_chunk_ms": 361.6038,
+      "s1_sec": 4.6497824,
+      "s1_uniq": 20000,
+      "s2_eps": 36019565.68400129,
+      "s2_evals": 100000000,
+      "s2_max_chunk_ms": 278.23609999999996,
+      "s2_sec": 2.7762689,
+      "stage3_qg": -5.398922443389893,
+      "target": "T6_MAR13_ADFGX",
+      "top_tg": -4.0711350440979
+    },
+    {
+      "k": 23,
+      "pts": [
+        "HGCKMMDEIHRNKOENENDEERAZDITFRIKBBMGTIIAZZOWDJWUDGMPLIEICHRINGEWGEMEDIEGVIKGLKSUJAHTUNGELCCEW",
+        "EMGEBERESEEAMIEABKEWICZIERERRSMPF",
+        "UNTENEUECKMISEHEMGZGESTEN",
+        "INBSERAEDORWNMAMTHIELNAUFBEWEIATSIDETDEDO"
+      ],
+      "s1_evals": 393216000,
+      "s1_max_chunk_ms": 428.4475,
+      "s1_sec": 4.8109558,
+      "s1_uniq": 20000,
+      "s2_eps": 36101490.96630587,
+      "s2_evals": 100000000,
+      "s2_max_chunk_ms": 277.9198,
+      "s2_sec": 2.7699686999999997,
+      "stage3_qg": -5.341045379638672,
+      "target": "T6_MAR13_ADFGX",
+      "top_tg": -3.9671988487243652
+    }
+  ],
+  "sha256_manifest": {
+    "Cargo.toml": "38cf28db384ee030feb5a7012128a858c263859ad4b44d0b47035f4ac5fa5bc1",
+    "src/adfgx_s1.wgsl": "d95657b8599d8ebb48643e30a5663918c03aba7860ace1445513dc5156c7c7d1",
+    "src/adfgx_gpu_polybius.wgsl": "36d6a67aa2f0f993dba35ab464bb49c3bcdc8349e579f129ec01293f4850c082",
+    "src/cpu_23a.rs": "8feacd47996f4ede49e15ccc7356998e60d27761e424bc3d7192381e1c890af3",
+    "src/main.rs": "ad1b2b5a96bf8d6321d004c1f0043bc404f9cb4810a1882ee95da3af2e3c1e7a",
+    "strike1_copyjam_repair.py": "3145d247a7e71a8ac9a438bd2aac0c8ad1ee85835ffccfc103493926d4140c6d",
+    "strike1_copyjam_results.json": "7897e0cae811513924125b4c7fbd46bda15f6b764807ca224510fc9d58c7d0f2",
+    "strike2_gpu_polybius.json": "ee27fc645e7fbfe1d5224469b58064ea17488958dcf7af64d2c0dd729b8697c5",
+    "strike2_gpu_polybius.log": "b54daf6bb5e2a4c5495f4c8b23698e225a3484ccc33930df222f59b8b3f5486f",
+    "build_hunt23a_deliverables.py": "df6fc3ae65a07972df2918d97906ea7fa25d2544903afe28a3e993c653a47c6e",
+    "verify_hunt23a.py": "cd5ab101a973f438b58f06cd32d4b1d011ac8344b129670ae0e8b8c36545d95d"
+  }
+}
