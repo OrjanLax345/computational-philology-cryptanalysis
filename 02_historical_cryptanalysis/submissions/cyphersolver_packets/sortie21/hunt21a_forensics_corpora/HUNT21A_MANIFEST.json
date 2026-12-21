@@ -1,0 +1,118 @@
+{
+  "sortie": "21",
+  "hunt": "21A",
+  "desk": "desk1-yservice",
+  "date": "2026-12-21",
+  "key_forensics_summary": {
+    "n_unique_keys": 30,
+    "mc_trials_per_key": 10000,
+    "pooled_by_family": {
+      "abc_1915": {
+        "n_keys": 1,
+        "total_inv_ascents": 17,
+        "total_slots": 23,
+        "inv_frac": 0.7391,
+        "expected_ascents": 11.5,
+        "pooled_inv_z": 3.81,
+        "pooled_dir_z": 1.73
+      },
+      "adfgvx_1918": {
+        "n_keys": 18,
+        "total_inv_ascents": 176,
+        "total_slots": 326,
+        "inv_frac": 0.5399,
+        "expected_ascents": 162.99,
+        "pooled_inv_z": 2.38,
+        "pooled_dir_z": 2.01
+      },
+      "adfgx_1918": {
+        "n_keys": 5,
+        "total_inv_ascents": 44,
+        "total_slots": 89,
+        "inv_frac": 0.4944,
+        "expected_ascents": 44.5,
+        "pooled_inv_z": -0.18,
+        "pooled_dir_z": -0.88
+      },
+      "alachi_1918": {
+        "n_keys": 1,
+        "total_inv_ascents": 8,
+        "total_slots": 21,
+        "inv_frac": 0.381,
+        "expected_ascents": 10.54,
+        "pooled_inv_z": -1.85,
+        "pooled_dir_z": -0.39
+      },
+      "ubchi_dt": {
+        "n_keys": 2,
+        "total_inv_ascents": 16,
+        "total_slots": 34,
+        "inv_frac": 0.4706,
+        "expected_ascents": 16.98,
+        "pooled_inv_z": -0.55,
+        "pooled_dir_z": 0.01
+      },
+      "ubchi_known_phrase": {
+        "n_keys": 3,
+        "total_inv_ascents": 29,
+        "total_slots": 48,
+        "inv_frac": 0.6042,
+        "expected_ascents": 24.0,
+        "pooled_inv_z": 2.38,
+        "pooled_dir_z": 0.0
+      }
+    },
+    "key_finding": "abc_1915 (Z_inv=+3.81), ubchi_known_phrase (Z_inv=+2.38), and adfgvx_1918 (Z_inv=+2.36) carry unmistakable German phrase-key tie-breaking ascent signatures. In stark contrast, ALL 5 solved 1918 ADFGX keys (49.4%, Z_inv=-0.17), Dec 18/21 1914 Ubchi (47.1%, Z_inv=-0.55), and ALACHI_266 (38.1%, Z_inv=-1.81) are indistinguishable from random numerical keys."
+  },
+  "known_adfgx_halfkeys_summary": {
+    "adfgx_1918_complete_pairs": 5,
+    "key_days": [
+      "key-1918-03-29",
+      "key-1918-04-01",
+      "key-1918-04-05",
+      "key-1918-05-28",
+      "key-1918-05-30"
+    ],
+    "all_omit_letter": "J",
+    "pairwise_same_pos_range": "0-2 / 25 (expected 1.0 — independent squares)",
+    "adfgvx_1918_reference_count": 21
+  },
+  "bookstreams": {
+    "wwi_german_bookstream.txt": {
+      "n_gutenberg_books": 113,
+      "includes_ohl_kriegsdepeschen_1914_1915": true,
+      "bytes": 30793024,
+      "words": 4935326,
+      "compact_az_chars": 25857699,
+      "word_aligned_15_24_windows_approx": 14805978,
+      "sha256": "b241cc4ecc930ead9a89abdf2e39c316094f02a27cbdca7c319f7b57d5fb2e96",
+      "contains_EISERNES_KREUZ_organically": true
+    },
+    "wwi_french_bookstream.txt": {
+      "n_gutenberg_books": 18,
+      "bytes": 12655928,
+      "words": 2346503,
+      "compact_az_chars": 10309426,
+      "word_aligned_15_24_windows_approx": 7039509,
+      "sha256": "3643184c067b71bad0037ba56b3977a95b1fa2cd97329b7cd09c5017cf7a686a"
+    }
+  },
+  "files": {
+    "key_forensics.json": {
+      "bytes": 33466,
+      "sha256": "d825a6debefd2f71ef4e2c3b62cb1109089e35a32e388d0c10af1feffa3e6c10"
+    },
+    "known_adfgx_halfkeys.json": {
+      "bytes": 21229,
+      "sha256": "e87a6d693f940160d1b7e7f1ca327f64a8ccb2a4a8207f00d8f2d2b86deed9bf"
+    },
+    "wwi_german_bookstream.txt": {
+      "bytes": 30793024,
+      "sha256": "b241cc4ecc930ead9a89abdf2e39c316094f02a27cbdca7c319f7b57d5fb2e96"
+    },
+    "wwi_french_bookstream.txt": {
+      "bytes": 12655928,
+      "sha256": "3643184c067b71bad0037ba56b3977a95b1fa2cd97329b7cd09c5017cf7a686a"
+    }
+  }
+}
