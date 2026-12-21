@@ -1,0 +1,149 @@
+{
+  "target_cluster": "camacho_hacienda_1900",
+  "catalogue_ids": [
+    10759,
+    10760,
+    10761,
+    10762,
+    10763
+  ],
+  "bonus_corroborators": [
+    "CDLIV.2a.1900.8.17335",
+    "CDLIV.2a.1900.8.17344",
+    "CDLIV.2a.1900.8.17345"
+  ],
+  "sortie": "25A/25C",
+  "date_utc": "2026-12-21",
+  "verdict": "FULL_BREAK",
+  "method": "read from contemporary archival translations (CEHM-Carso companion leaves) + independent held-out key validation against nunez1899 (1899 frozen key)",
+  "gate1_novelty": {
+    "status": "CLEAN_UNPUBLISHED",
+    "gh_queries_checked": 19,
+    "gh_exact_hits": 0,
+    "gh_raw_unrelated_hits": 1,
+    "gh_raw_collision_note": "Query '17337' returned 1 unrelated closed issue (#2492, cat. 4750 Brătianu 1907); 0 exact hits across all 5 cat IDs (10759-10763) and all 14 shelfmarks (17323, 17324, 17325, 17326, 17327, 17333, 17334, 17335, 17337, 17338, 17342, 17343, 17344, 17345).",
+    "catalogue_previous_status": "No aligned decipher on the inspected images. CEHM flags coded material. Its synopsis gives no continuous translation."
+  },
+  "nunez1899_heldout_validation": {
+    "reference_corpus": "targets/nunez1899/ (key_frozen.tsv union key.tsv = 130 Aug 1899 entries)",
+    "strict_key_frozen_90_subset": {
+      "exact_types": 7,
+      "exact_occurrences": 11,
+      "exact_list": [
+        "abrego",
+        "cotorro",
+        "emulsion",
+        "final",
+        "igualo",
+        "indice",
+        "remero"
+      ],
+      "p_binom_10k_vocab": 4.187e-05,
+      "p_binom_50k_vocab": 9.735e-10
+    },
+    "exact_types": 9,
+    "exact_occurrences": 15,
+    "exact_list": [
+      "abrego",
+      "cotorro",
+      "emulsion",
+      "emulsiones",
+      "final",
+      "igualo",
+      "indice",
+      "remero",
+      "remocion"
+    ],
+    "stem_types": 10,
+    "stem_list": [
+      "czarinas",
+      "excusar",
+      "igual",
+      "impulsar",
+      "segregadas",
+      "segregado",
+      "segregar",
+      "sonsacado",
+      "supurante",
+      "varie"
+    ],
+    "slip_types": 1,
+    "slip_list": [
+      "cochado"
+    ],
+    "total_matched_types": 20,
+    "total_matched_occurrences": 26,
+    "contradictions": 0,
+    "unique_1900_coded_units": 102,
+    "conservative_p_binom_10k_vocab": 8.182e-06,
+    "p_binom_50k_vocab": 1e-11,
+    "honest_non_matches": [
+      "coseme=avísame (!= coseo=costo)",
+      "roncha=prudente (!= ronco=proyecto)"
+    ]
+  },
+  "expanded_codebook": {
+    "file": "clave_hacienda_1899_1900.tsv",
+    "nunez1899_frozen_seed": 90,
+    "total_entries": 185,
+    "newly_added_1900_entries": 95
+  },
+  "telegrams_summary": [
+    {
+      "cat_id": 10759,
+      "date": "9 Oct 1900",
+      "cipher_shelfmark": "CEHM-Carso, CDLIV.2a.1900.8.17324",
+      "translation_shelfmarks": [
+        "CEHM-Carso, CDLIV.2a.1900.8.17323 (TRADUCCION.)",
+        "CEHM-Carso, CDLIV.2a.1900.8.17325 (COPIA.)"
+      ],
+      "aligned_units": 20,
+      "uncertain_units": 0
+    },
+    {
+      "cat_id": 10760,
+      "date": "14 Oct 1900",
+      "cipher_shelfmark": "CEHM-Carso, CDLIV.2a.1900.8.17326",
+      "translation_shelfmarks": [
+        "CEHM-Carso, CDLIV.2a.1900.8.17327 (TRADUCCION., 'Empréstito' inserted via caret after 'contrato')"
+      ],
+      "aligned_units": 33,
+      "uncertain_units": 0
+    },
+    {
+      "cat_id": 10761,
+      "date": "29 Oct 1900",
+      "cipher_shelfmark": "CEHM-Carso, CDLIV.2a.1900.8.17334",
+      "translation_shelfmarks": [
+        "CEHM-Carso, CDLIV.2a.1900.8.17333 (TRADUCCION., 'hoy' inserted in ink with caret)"
+      ],
+      "aligned_units": 28,
+      "uncertain_units": 1
+    },
+    {
+      "cat_id": 10762,
+      "date": "13 Nov 1900",
+      "cipher_shelfmark": "CEHM-Carso, CDLIV.2a.1900.8.17337",
+      "translation_shelfmarks": [
+        "CEHM-Carso, CDLIV.2a.1900.8.17338 (TRADUCCION)"
+      ],
+      "aligned_units": 27,
+      "uncertain_units": 0
+    },
+    {
+      "cat_id": 10763,
+      "date": "14 Dec 1900",
+      "cipher_shelfmark": "CEHM-Carso, CDLIV.2a.1900.8.17343",
+      "translation_shelfmarks": [
+        "CEHM-Carso, CDLIV.2a.1900.8.17342 (TRADUCCIÓN.)"
+      ],
+      "aligned_units": 96,
+      "uncertain_units": 0
+    }
+  ],
+  "sha256_manifest": {
+    "camacho1900_verified_transcriptions.json": "655dcfd347c9933d30309c1eb064d2be238eefa0ad5e5962952ea1f0049f8907",
+    "clave_hacienda_1899_1900.tsv": "28ac16b2aa3c80c12a8cf10402e4566538caefaa63c9be1a032aa610e6896b78",
+    "renders/camacho1900_verification_plate.png": "229cca2406c297c80eec4a0c0675160019cfd7bca597fc9e456054e4fab306a6"
+  }
+}

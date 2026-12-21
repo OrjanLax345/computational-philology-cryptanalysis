@@ -1,0 +1,184 @@
+{
+  "sortie": "25A",
+  "track": "hunt25a_archival_haul",
+  "date": "2026-12-21",
+  "primary_nomination": {
+    "catalogue_id": 10763,
+    "cluster_ids": [10759, 10760, 10761, 10762, 10763],
+    "title": "Camacho (London) to Ministro de Hacienda (Mexico), 5-telegram 1900 cipher cluster (lead: No. 67, 14 Dec 1900, Banco Central Mexicano payment)",
+    "date_range": "1900-10-09 to 1900-12-14",
+    "archive": "CEHM-Carso, Fondo CDLIV (Coleccion Jose Y. Limantour)",
+    "shelfmark_lead": "CDLIV.2a.1900.8.17343",
+    "language": "Spanish (clear + code) with English-form commercial/telegraphic codewords",
+    "gate1_status": "OPEN — 0 PRs, 0 solutions, 0 issues matching target IDs or shelfmarks",
+    "gh_api_space_encoded": {
+      "10759 repo:dbourdeau/cyphersolver": {"raw": 0, "exact_target": 0},
+      "10760 repo:dbourdeau/cyphersolver": {"raw": 0, "exact_target": 0},
+      "10761 repo:dbourdeau/cyphersolver": {"raw": 0, "exact_target": 0},
+      "10762 repo:dbourdeau/cyphersolver": {"raw": 0, "exact_target": 0},
+      "10763 repo:dbourdeau/cyphersolver": {"raw": 0, "exact_target": 0},
+      "17324 repo:dbourdeau/cyphersolver": {"raw": 0, "exact_target": 0},
+      "17326 repo:dbourdeau/cyphersolver": {"raw": 0, "exact_target": 0},
+      "17334 repo:dbourdeau/cyphersolver": {"raw": 0, "exact_target": 0},
+      "17337 repo:dbourdeau/cyphersolver": {"raw": 1, "exact_target": 0, "note": "Unrelated numeric collision: closed #2492 (Catalogue 4750, Bratianu to Beldiman)"},
+      "17343 repo:dbourdeau/cyphersolver": {"raw": 0, "exact_target": 0},
+      "CDLIV.2a.1900 repo:dbourdeau/cyphersolver": {"raw": 1, "exact_target": 0, "note": "Unrelated closed PR #2749 (noetzlin1907, Paris 1907)"},
+      "camacho repo:dbourdeau/cyphersolver": {"raw": 2, "exact_target": 0, "note": "Key-bearing predecessor PR #464 (nunez1899, 26 Aug 1899) and closed PR #1564 (limantour1905, 1905 Speyer)"},
+      "10764 repo:dbourdeau/cyphersolver": {"raw": 0, "exact_target": 0}
+    },
+    "key_match_summary": {
+      "primary_key_source": "targets/nunez1899 (key_frozen.tsv from independent 1899 translated siblings 9922/9929/9930 + key.tsv from 9928; 130 unique codes)",
+      "lead_10763_word_tokens": 100,
+      "lead_10763_exact_types": 5,
+      "lead_10763_exact_occurrences": 10,
+      "lead_10763_stem_or_spelling_types": 2,
+      "lead_10763_stem_or_spelling_note": "varie ~ vario (telegrafio/telegrafie); cochado ~ corchado (autorizado, handwritten spelling/omitted r)",
+      "cluster_exact_types": 9,
+      "cluster_exact_occurrences": 16,
+      "cluster_stem_or_spelling_types": 4,
+      "cluster_total_distinct_matched_types": 13,
+      "exact_mappings": [
+        {"code": "abrego", "plain": "Ud.", "source": "key_frozen.tsv (9930)", "seen_in": [10763], "occ": 2},
+        {"code": "cotorro", "plain": "Banco", "source": "key_frozen.tsv (9922, 9929)", "seen_in": [10763], "occ": 2},
+        {"code": "emulsion", "plain": "deposito", "source": "key_frozen.tsv (9929)", "seen_in": [10759, 10762], "occ": 3},
+        {"code": "emulsiones", "plain": "depositos", "source": "key.tsv (frozen-stem)", "seen_in": [10763], "occ": 3},
+        {"code": "final", "plain": "emprestito", "source": "key_frozen.tsv (9922)", "seen_in": [10760], "occ": 1},
+        {"code": "igualo", "plain": "Gobierno", "source": "key_frozen.tsv (9922, 9930)", "seen_in": [10763], "occ": 2},
+        {"code": "indice", "plain": "Hoy", "source": "key_frozen.tsv (9930)", "seen_in": [10759], "occ": 1},
+        {"code": "remero", "plain": "Presidente", "source": "key_frozen.tsv (9922, 9929)", "seen_in": [10761], "occ": 1},
+        {"code": "remocion", "plain": "prestamo", "source": "key.tsv (9928)", "seen_in": [10763], "occ": 1}
+      ],
+      "stem_or_spelling_mappings": [
+        {"observed": "varie", "key_code": "vario", "plain": "telegrafio (verb-ending rule: telegrafie)", "source": "key_frozen.tsv (9930)", "seen_in": [10763]},
+        {"observed": "czarinas", "key_code": "czarina", "plain": "Casa (plural: Casas, 'otras czarinas italianas' = other Italian houses)", "source": "key_frozen.tsv (9922, 9929, 9930)", "seen_in": [10761]},
+        {"observed": "excusar", "key_code": "excuse", "plain": "disponga (infinitive: disponer, 'servase excusar cuanto antes')", "source": "key.tsv (9928)", "seen_in": [10759]},
+        {"observed": "cochado", "key_code": "corchado", "plain": "autorizado (handwritten omitted 'r' candidate; verify on zoomed crop)", "source": "key_frozen.tsv (9930)", "seen_in": [10763]}
+      ],
+      "secondary_codebook_check": {
+        "source": "Archive.org WesternUnionTelegraphicCode (1901)",
+        "line_start_hits": "5/21 (hemlock, harvest, colonial, cabinet, harness)",
+        "inline_hits": "credential (Credential*), carillon, dismember, circus, excursion, helmeted, dynamite, boulingrin",
+        "liebers_1896_overlap": "3/15 (harvest, colonial, dynamite)",
+        "abc_1901_overlap": "4/30 (hemlock, harvest, colonial, harpoon)",
+        "abc_1874_overlap": "3/30 (harvest, colonial, harness)",
+        "assessment": "Hacienda private Spanish code (nunez1899) is clearly confirmed across all 5 telegrams; English-form tokens likely belong either to the same extended Hacienda bilingual dictionary or an additional commercial codebook (Slater, Watkins, Moreing & Neal, or later/variant Western Union edition) — Desk 3 should test both plus neighboring translated CDLIV.1a/2a leaves."
+      }
+    },
+    "visual_ocr_corrections": [
+      "#10759, #10762, #10763: catalogue OCR read 'credencial' — manuscript scans write English 'Credential' on #10759 p.1, #10762 p.1, and #10763 p.1 ('para credencial' also appears twice in Spanish form on #10763 p.1-p.2).",
+      "#10759 p.1: 'Verdea' (not 'Verden') and 'Rebuko' (confirmed visually).",
+      "#10763 p.2: manuscript writes 'cochado' (missing 'r' vs nunez1899 'corchado = autorizado') and 'varie' (imperative/subjunctive stem of 'vario = telegrafio').",
+      "#10763 p.1: header confirms No. 67, London, DIC 14 1900, 107 words, 4:10 PM, Mexican Telegraph Company 'Via Galveston'; faint pencil glosses visible under 'dosel' ('credito'?), 'saquee', 'requiebros'."
+    ],
+    "telegrams": [
+      {
+        "id": 10759,
+        "shelfmark": "CDLIV.2a.1900.8.17324",
+        "date": "1900-10-09",
+        "telegram_no": "73",
+        "pages": ["_ia/cehm_10759_p1.jpg", "_ia/cehm_10759_p2.jpg"],
+        "source_urls": [
+          "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1900/8/17324/CDLIV.2a.1900.8.17324.0001.jpg",
+          "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1900/8/17324/CDLIV.2a.1900.8.17324.0002.jpg"
+        ],
+        "transcript": "Indice Verdea Raton Emulsion L 71693.11 con Credential Rebuko Sosegarlo Zedilla Necios Harpoon Line Harto o Terceto Necios Hassh Servase Excusar cuanto antes. Camacho"
+      },
+      {
+        "id": 10760,
+        "shelfmark": "CDLIV.2a.1900.8.17326",
+        "date": "1900-10-14",
+        "telegram_no": "113",
+        "pages": ["_ia/cehm_10760_p1.jpg"],
+        "source_urls": [
+          "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1900/8/17326/CDLIV.2a.1900.8.17326.0001.jpg"
+        ],
+        "transcript": "Alsberg y consul amsterdam rehuyenme si roncada mason para plagiar faultess y otros fue ya retumbada coruscate donde parease por plagio primero palmeame que helmeted disputo final monterey transitos digirian haber ya filado. Camacho"
+      },
+      {
+        "id": 10761,
+        "shelfmark": "CDLIV.2a.1900.8.17334",
+        "date": "1900-10-29",
+        "telegram_no": "52",
+        "pages": ["_ia/cehm_10761_p1.jpg", "_ia/cehm_10761_p2.jpg"],
+        "source_urls": [
+          "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1900/8/17334/CDLIV.2a.1900.8.17334.0001.jpg",
+          "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1900/8/17334/CDLIV.2a.1900.8.17334.0002.jpg"
+        ],
+        "transcript": "Huge distillery franque ele lagotee y blotted john brown limited clydebank abejeras segregadas centralise casso no hanse segredado otras czarinas italianas imprimen dos meses para remidarlas en senor remero hasta raton roncha. Camacho"
+      },
+      {
+        "id": 10762,
+        "shelfmark": "CDLIV.2a.1900.8.17337",
+        "date": "1900-11-13",
+        "telegram_no": "129",
+        "pages": ["_ia/cehm_10762_p1.jpg"],
+        "source_urls": [
+          "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1900/8/17337/CDLIV.2a.1900.8.17337.0001.jpg"
+        ],
+        "transcript": "Pulsome sepultable cablegrama dismember sobre emulsion con credential aun sin supurante lagoteole que circus emulsion gana harness excursion siete dias jorges meditarance coseme imponer sonsacado a crewe blotted canoneras. Camacho"
+      },
+      {
+        "id": 10763,
+        "shelfmark": "CDLIV.2a.1900.8.17343",
+        "date": "1900-12-14",
+        "telegram_no": "67",
+        "pages": ["_ia/cehm_10763_p1.jpg", "_ia/cehm_10763_p2.jpg"],
+        "source_urls": [
+          "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1900/8/17343/CDLIV.2a.1900.8.17343.0001.jpg",
+          "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1900/8/17343/CDLIV.2a.1900.8.17343.0002.jpg"
+        ],
+        "transcript": "Credential hemlock Impulsar Cardo 120000 a banco central mexicano por terceto necios harvest colonial pero enojan saquee abrego que a acechos emulsiones trasferiran dosel contra cotorro central a Igualo capitoline sus requiebros deduciendo toda sustento para credencial y mediandose remocion y lirios centurion carillon que Insuden emulsiones para confio embojo requierese repizco varie abrego eliquetero a credencial Imponerme cochado con libretes para henchir experto conjurando Emulsiones como hullera cardo hasta acechos febrero feorico que cotorro central corchee deutsche bank su cebador coponente para segregar eter collusory cuenta y pisar dobladura experto que eligira tinglar cabinet orden para zanjarse despues a Igualo. Camacho"
+      }
+    ]
+  },
+  "backup_candidate": {
+    "catalogue_id": 352,
+    "title": "Sir Edward Hyde to 'Mr Milles', intercepted letter with code numbers and 38 cover-name cribs",
+    "date": "1659-11-01",
+    "shelfmark": "BL Add MS 4166 ff. 92-93 (DECODE R4886); Thurloe State Papers Vol. VII pp. 775-776",
+    "gate1_status": "OPEN — 0 PRs, 0 solutions (space-encoded gh api '4886'=0, 'milles'=1 unrelated #86, '352 hyde'=1 unrelated #352 McClellan)",
+    "open_scans": [
+      {"local": "_ia/thur07_n782_w1600.jpg", "url": "https://archive.org/download/collectionofstat07thur/page/n782_w1600.jpg", "printed_page": 775},
+      {"local": "_ia/thur07_n783_w1600.jpg", "url": "https://archive.org/download/collectionofstat07thur/page/n783_w1600.jpg", "printed_page": 776}
+    ],
+    "key_status": "NO open matching key yet. Tested targets/hyde/barwick_key.py (max code 688 vs #352 max 966; 670=Portsmouth, 601=Mazarine Cardinal — no match). BL Add MS 4166 key sheets R4887-R4913 require login (not bypassed). Thurloe Vols. 1-7 and Clarendon/Nicholas/Stuart/HMC bigram scan found 0 sibling occurrences of #352 numeric bigrams. Clarendon IV confirms cover names Edmundson=Charles II and Hancock=Brodrick (Vol. 67 f. 300r). Visual OCR correction: '369 45:' -> '369 451 Mr. Payne.'."
+  },
+  "screened_and_excluded": [
+    {"id": "2258", "name": "ralamb1657", "reason": "Closed PRs #300, #2332, #2406"},
+    {"id": "1563", "name": "Manrique/Bresegno 1554/1548", "reason": "Closed PRs #2198, #232"},
+    {"id": "1338", "name": "biglia1565 (Trotti 22)", "reason": "Open PR #2681 + issues #2538, #2541"},
+    {"id": "11036, 11051-11057", "name": "Mazzini 1863/1870", "reason": "Closed PRs #2626, #2661, issue #2731"},
+    {"id": "2160", "name": "ercole1547", "reason": "Closed PR #933, issue #2432"},
+    {"id": "3770", "name": "Trinity Cambridge MS O.1.1", "reason": "Closed issue #1316"},
+    {"id": "2836", "name": "kronauer1784", "reason": "Closed issue #1738, PR #2593"},
+    {"id": "1245", "name": "barlow1807", "reason": "Closed PR #231, issue #253"},
+    {"id": "840", "name": "Eraso 1549", "reason": "Closed issue #1386"},
+    {"id": "841", "name": "philip1638", "reason": "Closed PR #1024"},
+    {"id": "4135", "name": "onate1648", "reason": "Closed issues #1499, #1506"},
+    {"id": "10747", "name": "reyes1885nov27", "reason": "Closed PR #2774"},
+    {"id": "1446", "name": "reyes1885", "reason": "Open PR #2670"},
+    {"id": "2839, 2838", "name": "Hautefort / Matignon 1584", "reason": "Open #2496/#2839, closed #1720/#2046; Gallica HTTP 403"},
+    {"id": "717", "name": "Mirabeau 1786", "reason": "Closed #2831, #2913"},
+    {"id": "1270", "name": "Juan Manuel 1496", "reason": "Closed #2260, #897"},
+    {"id": "450", "name": "duben1764 (A0073297)", "reason": "Closed/narrowed #477, #1313, #1389, #1594, #2292"},
+    {"id": "8703", "name": "Henrietta Maria -> Argyll 1648", "reason": "Open PR #2500"},
+    {"id": "4703, 4704", "name": "Digby 1645 (HMC Portland)", "reason": "GH #2122, #2637, #2671; Rothwell partial"},
+    {"id": "1567, 4981, 2910", "name": "testi1630, wessel1771, machiavelli1510", "reason": "Prior solved/partial"},
+    {"id": "2477, 2928, 2929, 3907", "name": "MNL OL G 15 Rakoczi", "reason": "access=archive (physical archive only; no open manuscript scans)"},
+    {"id": "749", "name": "PARES Santa Cruz 1626", "reason": "SSL issuer verification failure on PARES (not bypassed)"},
+    {"id": "4509-4520", "name": "Casa Comum 1913 telegrams", "reason": "Viewer JS shell returned 0 direct image URLs"}
+  ],
+  "sha256_manifest": [
+    {"file": "_ia/cehm_10759_p1.jpg", "bytes": 1175539, "sha256": "15a025e0f8322cbde80e780b738f6eea16644740a5339ce16531f70dc98d439e"},
+    {"file": "_ia/cehm_10759_p2.jpg", "bytes": 1133369, "sha256": "2d6a63c644ff64df3cc351730eca42e76a18cf7328a45e5d280632d64d48bec6"},
+    {"file": "_ia/cehm_10760_p1.jpg", "bytes": 1228407, "sha256": "fedd0690d7f6f53a3eee050bb91e22631d94244687ebafd8293adf5d3f93f46b"},
+    {"file": "_ia/cehm_10761_p1.jpg", "bytes": 1199279, "sha256": "c422c178bbda50a57b7f498850a806068d49357b9bfeefb8d606aada0b18e917"},
+    {"file": "_ia/cehm_10761_p2.jpg", "bytes": 985576, "sha256": "359e7857b0547152f7166d209deecdb54dd893398d52c88d9c8c203fae97b31d"},
+    {"file": "_ia/cehm_10762_p1.jpg", "bytes": 1220672, "sha256": "e7d02f93d08ceb351c1899d7376416e96e9d2ae58ba123fa75bec97b4cdf5de3"},
+    {"file": "_ia/cehm_10763_p1.jpg", "bytes": 1635108, "sha256": "269c3cae0bf0cdc9f7baf7ca728abb5ab977b07fa9f1ad8f87e67d4f6942744d"},
+    {"file": "_ia/cehm_10763_p2.jpg", "bytes": 1734665, "sha256": "d0c134f82c3b7a450218fa1d7d6ca94a1034d9218be27b93a02661e2b524c2b3"},
+    {"file": "_ia/cehm_10764_p1.jpg", "bytes": 1252096, "sha256": "39dc27208415ae0e148077bbfd963666a58ab57d2a85f16779eccf90373b71a2"},
+    {"file": "_ia/thur07_n782_w1600.jpg", "bytes": 1601629, "sha256": "c8328e268e0ca934a9d852f751d09cb5b0269a32b849522c54d797799126ea5c"},
+    {"file": "_ia/thur07_n783_w1600.jpg", "bytes": 1470927, "sha256": "48e123e6e174701e8c7c986829de988e553020d25ea923492bf9f13a56d1e4dc"}
+  ]
+}
