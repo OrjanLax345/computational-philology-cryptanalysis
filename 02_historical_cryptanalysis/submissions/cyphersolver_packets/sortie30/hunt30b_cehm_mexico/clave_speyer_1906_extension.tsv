@@ -1,0 +1,211 @@
+# Speyer & Co. Private Cable Code (1905-1906) expansion from CEHM-Carso CDLIV.2a.1906.9 + 1905.12.74/76p5
+# MIT License. Cross-checked against live key_frozen.tsv (109), key.tsv (41), and issue #2985 expansion (118).
+code	plain	witness	codebook_page	status	note
+spinozesm	we think well of it	1906.9.12p2		NEW	phrase
+phaedimus	buying	1906.9.12p2		NEW	
+serenar	road	1906.9.12p2		CONFIRMS_KEY_TSV	matches key.tsv (12.86)
+antappen	6,000,000	1906.9.12p2		AMBIGUOUS_SPAN	additive split with alpentrift (6,250,000); check 1904 table if needed
+alpentrift	250,000	1906.9.12p2		AMBIGUOUS_SPAN	additive split with antappen (6,250,000); note amtsname=250,000 in 12.106 (synonym or currency unit)
+peetlap	shall be	1906.9.12p2		NEW	
+rinceron	make	1906.9.12p2		NEW	
+palmesciss	advances	1906.9.12p2		NEW	
+prematuro	if you desire	1906.9.12p2		NEW	
+plattzange	congratulate you	1906.9.12p6		NEW	
+schlaegel	purchase	1906.9.12p6		CONFIRMS_2985	matches #2985 (12.26p1)
+medikus	James Speyer	1906.9.12p6		CONFIRMS_FROZEN	matches key_frozen.tsv
+sternscher	view	1906.9.12p8		NEW	cf. sternstein='in view of' in 1906.9.13p14
+starocco	unfavorable	1906.9.12p8		NEW	
+rongeurs	money	1906.9.12p8,1906.9.12p10		NEW	4x total (p8 spelled 'rougeurs', p10 3x 'rongeurs')
+spiegelei	think	1906.9.12p8,1906.9.15p1		NEW	2x across 2 telegrams
+pelagonum	would be	1906.9.12p8,1906.9.12p9		NEW	2x in 9.12
+scalisif	preferable if	1906.9.12p8		INFLECTION_OF_FROZEN	inflection of key_frozen scalis='preferable'
+naschhaft	National Railroad of Mexico	1906.9.12p8,1906.9.12p9,1906.9.13p6		CONFIRMS_FROZEN	matches key_frozen.tsv
+ramskin	finance	1906.9.12p8		NEW	
+sassersly	permanently	1906.9.12p8		NEW	
+perpells	borrow	1906.9.12p8		NEW	inflection/variant of perpello='borrow' (9.12p10)
+spanning	temporary	1906.9.12p8		NEW	
+sexennal	scheme	1906.9.12p8		NEW	
+revueles	this refers to letter of	1906.9.12p8		INFLECTION_OF_FROZEN	inflection of key_frozen revuelto='this refers to our letter of'
+hawfinch	February 24th	1906.9.12p8		NEW	date slot: hawbuck (Feb 23) < hawfinch (Feb 24) < headful (Mar 16)
+rognures	meets	1906.9.12p8		NEW	
+subiremor	with your	1906.9.12p8,1906.9.12p9		NEW	2x in 9.12
+pietrone	in which case	1906.9.12p8		NEW	
+pivanes	Company	1906.9.12p8,1906.9.13p11,1906.9.15p1		CONFIRMS_FROZEN	matches key_frozen.tsv
+pallaco	acquire	1906.9.12p8,1906.9.13p11		NEW	cf. pallacios='acquires' (9.13p6)
+remozan	issue	1906.9.12p9,1906.9.13p1		CONFIRMS_2985	matches #2985 (12.76p1)
+armlaenge	3,000,000	1906.9.12p9		AMBIGUOUS_SPAN	2x in 9.12p9; p12 prints '$3,000,000.' (cf. #2985 anleitung='3,000,000')
+schlagwerk	purpose	1906.9.12p9		NEW	2x in 9.12p9
+rollwagen	method	1906.9.12p9		NEW	
+ramulosos	financing	1906.9.12p9		NEW	
+sightsman	selling	1906.9.12p9		NEW	
+leibbursch	National Railroad of Mexico P.L. 4 1/2% Bonds 1926 J. & J.	1906.9.12p9,1906.9.13p6,1906.9.13p11		NEW	3x across 3 telegrams
+pelonies	believe	1906.9.12p9		NEW	
+pedidaros	can be	1906.9.12p9		NEW	cf. pediduras='can be' (9.15p1)
+renatavit	issued	1906.9.12p9,1906.9.13p6		VARIANT_OF_2985	matches #2985 renativit='issued' (12.76p1); confirms overtyped 1904.11.61 p3
+rosigsten	mortgage	1906.9.12p9,1906.9.13p6,1906.9.13p11		NEW	3x across 3 telegrams
+sperrdorn	these	1906.9.12p9		NEW	
+sonnenrads	suggestions	1906.9.12p9		NEW	
+parlassi	approval	1906.9.12p9		CONFIRMS_2985	matches #2985 (12.26p3)
+strainable	please wire	1906.9.12p9		NEW	
+saspires	period	1906.9.12p9		NEW	
+preluzirs	desires	1906.9.12p9		NEW	
+perpello	borrow	1906.9.12p10		NEW	cf. perpells (9.12p8)
+regneront	For your information	1906.9.12p10		CONFIRMS_KEY_TSV	matches key.tsv (12.106)
+postbezirk	six months	1906.9.12p10		NEW	
+pindarical	first class	1906.9.12p10		NEW	
+soplenlos	Stock Exchange	1906.9.12p10		NEW	red-underlined on p10; p12 confirms 'Stock Exchange'
+pintado	collateral	1906.9.12p10		NEW	red-underlined on p10; p12 confirms 'collateral'
+abstersed	5 1/2%	1906.9.12p10		NEW	cf. key_frozen abstand='5%'
+potenzas	one year's	1906.9.12p10		NEW	p11 'one year', p12 'one year's'
+runcario	offered	1906.9.12p10		NEW	
+pectoral	Bank	1906.9.13p1		NEW	3x in 9.13p1
+pilrete	charter	1906.9.13p1		NEW	2x in 9.13p1
+stallratte	we understand	1906.9.13p1		CONFIRMS_2985	matches #2985 (4x)
+pectorals	Bank's	1906.9.13p1		NEW	possessive of pectoral='Bank'
+siseberts	shareholders	1906.9.13p1		NEW	
+recova	will have	1906.9.13p1		NEW	
+pachthorn	absolute	1906.9.13p1		NEW	
+patrullar	authority	1906.9.13p1		NEW	
+utoerungto	when to	1906.9.13p1		AMBIGUOUS_SPAN	likely run-together/slip for 'utoerung to' (code + clear 'to')
+phobetor	call	1906.9.13p1		NEW	
+pecilgos	balance	1906.9.13p1		CONFIRMS_2985	matches #2985 (12.26p2)
+pictural	capital	1906.9.13p1		NEW	
+oberschiff	Deutsche Bank	1906.9.13p1		NEW	matches speyer1904/README.md L62
+senderos	representative	1906.9.13p1		NEW	
+panificems	agrees	1906.9.13p1		INFLECTION_OF_FROZEN	inflection of key_frozen panificem='agree'
+subiratos	with us	1906.9.13p1		NEW	
+schifferin	provision	1906.9.13p1		NEW	
+rompedor	minimum	1906.9.13p1		NEW	
+pappilho	amount	1906.9.13p1		NEW	
+agminating	18	1906.9.13p2		NEW	2x in 9.13p2
+stechgabel	unusual	1906.9.13p2		NEW	
+rupicella	onerous	1906.9.13p2		NEW	
+seeluft	regret	1906.9.13p2		CONFIRMS_FROZEN	matches key_frozen.tsv
+packthier	cannot accept	1906.9.13p2		NEW	
+stortkar	you will	1906.9.13p2		NEW	
+rondreis	modify	1906.9.13p2		NEW	
+melodizing	George S. Wickersham	1906.9.13p6		VARIANT_OF_2985	variant spelling of #2985 melodozing='George S. Wickersham'
+pallacios	acquires	1906.9.13p6		NEW	inflection of pallaco='acquire'
+repudium	at least	1906.9.13p6		NEW	matches speyer1904 S1
+rincaro	majority	1906.9.13p6		NEW	
+pieceless	capital stock	1906.9.13p6		NEW	
+schuttbett	Railroad	1906.9.13p6		NEW	
+pedunde	may be	1906.9.13p6		NEW	
+ageless	1	1906.9.13p6		NEW	Article 1
+perinfame	prior lien bonds	1906.9.13p6		NEW	
+socavar	stock	1906.9.13p6		NEW	
+peperinos	bonds	1906.9.13p6		CONFIRMS_FROZEN	matches key_frozen.tsv
+schlaguhr	purchased	1906.9.13p6		NEW	pixel-verified 'schlaguhr' on 1906.9.13 p6 L8
+streitbar	we shall wire shortly	1906.9.13p6		NEW	
+speckegiss	terms	1906.9.13p6		NEW	
+presumida	difficulty	1906.9.13p11		NEW	
+salbacus	organizing	1906.9.13p11		NEW	
+schandname	property	1906.9.13p11		CONFIRMS_2985	matches #2985 (12.26p2)
+prellarum	depositing	1906.9.13p11		NEW	
+shawling	securities	1906.9.13p11		NEW	resolves CONFLICTS_suite shawling/shebanders
+raperonzo	flat	1906.9.13p14		NEW	2x in 9.13p14
+rigoglio	London	1906.9.13p14		CONFIRMS_KEY_TSV	2x in 9.13p14; matches key.tsv 'in London' (12.106)
+rubellos	New York	1906.9.13p14		CONFIRMS_FROZEN	3x in 9.13p14; matches key_frozen.tsv
+rejetable	and accrued interest	1906.9.13p14		NEW	2x in 9.13p14
+soberano	english stamp	1906.9.13p14		CONFIRMS_FROZEN	matches key_frozen.tsv
+schrank	quotation	1906.9.13p14		CONFIRMS_FROZEN	matches key_frozen.tsv / table_1904.tsv
+ruheposten	offer	1906.9.13p14		NEW	matches speyer1904 S1
+riluceva	too low	1906.9.13p14		NEW	
+sternstein	in view of	1906.9.13p14		NEW	
+rionoro	bond market	1906.9.13p14		NEW	
+regagado	this refers to your letter of	1906.9.15p1		NEW	cf. revuelto='this refers to our letter of'
+headful	March 16th	1906.9.15p1		NEW	date slot: hawfinch (Feb 24) < headful (Mar 16) < heliolatry (Apr 20)
+parsos	We are	1906.9.15p1,1905.12.76p5		NEW	2x across 2 telegrams
+satzglied	plan	1906.9.15p1		VARIANT_OF_2985	singular of #2985 satzglieds='plans'
+reddoren	Holding	1906.9.15p1		VARIANT_OF_2985	note: redderen='holding' in #2985 (12.23p3)
+pediduras	can be	1906.9.15p1		NEW	cf. pedidaros='can be' (9.12p9)
+scalprum	prepared	1906.9.15p1		NEW	
+sombrait	substantially	1906.9.15p1		NEW	
+ricopertos	lines	1906.9.15p1		NEW	
+scheingut	proposed	1906.9.15p1		CONFIRMS_KEY_TSV	matches key.tsv (12.86)
+suedpoles	you	1906.9.15p1		REFINES_FROZEN_BOUNDARY	3x witness w/ 12.53p2 & table_1904; refines key_frozen L94 'written you'
+subsume	we shall write	1906.9.15p1		NEW	
+poscendum	next week	1906.9.15p1		NEW	p2 typo 'next wekk', p3 confirms 'next week.'
+subtenses	we have written	1905.12.74p2		REFINES_FROZEN_BOUNDARY	refines key_frozen L93 'we have' (proved w/ 12.53p2 'Subtenses suedpoles')
+hidebound	June 30th	1905.12.74p2		NEW	date slot: heroical (Jun 10) < hidebound (Jun 30)
+sementero	reply	1905.12.74p2		NEW	
+revincing	letter	1905.12.74p2		NEW	2x w/ 12.53p2 (omitted from key_frozen.tsv); matches table_1904
+heroical	June 10th	1905.12.74p2		NEW	date slot: hemigale (May 6) < heroical (Jun 10) < hidebound (Jun 30)
+rossmarkt	very much	1905.12.76p5		NEW	
+suedsonne	to you	1905.12.76p5		REFINES_2985_BOUNDARY	refines #2985 'you' (repinserit='leave it'); matches table_1904
+stereotype	Veracruz	1905.12.76p5		CONFIRMS_2985	matches #2985 (4x in 12.76p1)
+kirchengut	Change Bethlehem Steel & Shipbuilding Co. Stock to Bethlehem Steel Co. Stock	1906.9.2p2_No9	39	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 9 (12 Jan 1906, eff. 1 Feb 1906)
+lochring	Bethlehem Steel Co. 1st Ext'n Mtge guar. 5% Bonds 1926 J. & J.	1906.9.2p2_No9	72	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 9 (12 Jan 1906, eff. 1 Feb 1906)
+logenliste	Lackawanna Steel Co. 5 Year 5% Notes 1910 M. & S.	1906.9.2p2_No9	74	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 9 (12 Jan 1906, eff. 1 Feb 1906)
+logenrang	Lackawanna Steel Co. 1st Cons. Mtge. 5% Bonds 1935 M & S.	1906.9.2p2_No9	74	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 9 (12 Jan 1906, eff. 1 Feb 1906)
+mastwangen	Read "Charles A. Peabody" instead "Charles H. Peabody"	1906.9.2p2_No9	93	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 9 (12 Jan 1906, eff. 1 Feb 1906)
+mauskoenig	Schuster, Richard	1906.9.2p2_No9	95	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 9 (12 Jan 1906, eff. 1 Feb 1906)
+mendicity	Read "Yerkes Estate" instead "Charles T. Yerkes"	1906.9.2p2_No9	98	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 9 (12 Jan 1906, eff. 1 Feb 1906)
+menecrate	Read "Mrs. Charles T. Yerkes" instead "Charles T. Yerkes"	1906.9.2p2_No9	98	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 9 (12 Jan 1906, eff. 1 Feb 1906)
+mercership	Albany	1906.9.2p2_No9	99	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 9 (12 Jan 1906, eff. 1 Feb 1906)
+merciable	National Commercial Bank	1906.9.2p2_No9	99	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 9 (12 Jan 1906, eff. 1 Feb 1906)
+mercified	Pruyn, Robert C.	1906.9.2p2_No9	99	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 9 (12 Jan 1906, eff. 1 Feb 1906)
+nebelgrau	Change Southern Pacific R. R. of California to Southern Pacific Railroad Company	1906.9.2p2_No9	110	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 9 (12 Jan 1906, eff. 1 Feb 1906)
+necropolis	Bethlehem Steel Company	1906.9.2p2_No9	112	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 9 (12 Jan 1906, eff. 1 Feb 1906)
+obstkuchen	Fould & Co.	1906.9.2p2_No9	122	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 9 (12 Jan 1906, eff. 1 Feb 1906)
+omoplate	Wille, Theodor	1906.9.2p2_No9	127	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 9 (12 Jan 1906, eff. 1 Feb 1906)
+omphalic	Hoepfner	1906.9.2p2_No9	127	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 9 (12 Jan 1906, eff. 1 Feb 1906)
+orchestra	Gibb, Sir George S.	1906.9.2p2_No9	130	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 9 (12 Jan 1906, eff. 1 Feb 1906)
+outdone	Substitute "James Walker" for "J. G. Metcalfe"	1906.9.2p2_No9	135	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 9 (12 Jan 1906, eff. 1 Feb 1906)
+outromance	Société Générale de Crédit Industriel et Commercial	1906.9.2p2_No9	137	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 9 (12 Jan 1906, eff. 1 Feb 1906)
+outrooms	Villars, Lucien	1906.9.2p2_No9	137	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 9 (12 Jan 1906, eff. 1 Feb 1906)
+overtrust	Steel Company	1906.9.2p2_No9	143	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 9 (12 Jan 1906, eff. 1 Feb 1906)
+overtumble	Steel & Iron Company	1906.9.2p2_No9	143	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 9 (12 Jan 1906, eff. 1 Feb 1906)
+overturned	Mining and Smelting Co.	1906.9.2p2_No9	143	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 9 (12 Jan 1906, eff. 1 Feb 1906)
+overvailed	Manufacturing Co.	1906.9.2p2_No9	143	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 9 (12 Jan 1906, eff. 1 Feb 1906)
+parascide	And for	1906.9.2p2_No9	160	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 9 (12 Jan 1906, eff. 1 Feb 1906)
+parcendum	Antofagasta	1906.9.2p2_No9	161	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 9 (12 Jan 1906, eff. 1 Feb 1906)
+pervasive	Budget (s)	1906.9.2p2_No9	196	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 9 (12 Jan 1906, eff. 1 Feb 1906)
+pigolone	Cebu	1906.9.2p2_No9	213	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 9 (12 Jan 1906, eff. 1 Feb 1906)
+pilgerstab	Central America	1906.9.2p2_No9	214	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 9 (12 Jan 1906, eff. 1 Feb 1906)
+porgemmo	In conjunction with	1906.9.2p2_No9	245	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 9 (12 Jan 1906, eff. 1 Feb 1906)
+puzzammo	Ennom	1906.9.2p2_No9	286	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 9 (12 Jan 1906, eff. 1 Feb 1906)
+rastellite	Standard gauge	1906.9.2p2_No9	304	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 9 (12 Jan 1906, eff. 1 Feb 1906)
+rastiammo	Narrow gauge	1906.9.2p2_No9	304	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 9 (12 Jan 1906, eff. 1 Feb 1906)
+reflagito	Iloilo	1906.9.2p2_No9	323	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 9 (12 Jan 1906, eff. 1 Feb 1906)
+rehogo	Insider (s)	1906.9.2p2_No9	329	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 9 (12 Jan 1906, eff. 1 Feb 1906)
+remoroso	It is not	1906.9.2p2_No9	339	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 9 (12 Jan 1906, eff. 1 Feb 1906)
+replumbes	Laoag	1906.9.2p2_No9	347	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 9 (12 Jan 1906, eff. 1 Feb 1906)
+ricreata	Main Line	1906.9.2p2_No9	364	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 9 (12 Jan 1906, eff. 1 Feb 1906)
+rousselet	Negros	1906.9.2p2_No9	392	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 9 (12 Jan 1906, eff. 1 Feb 1906)
+rugriem	Much obliged	1906.9.2p2_No9	398	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 9 (12 Jan 1906, eff. 1 Feb 1906)
+samenkrone	Offer participation in our name	1906.9.2p2_No9	415	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 9 (12 Jan 1906, eff. 1 Feb 1906)
+samenlack	Participants	1906.9.2p2_No9	415	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 9 (12 Jan 1906, eff. 1 Feb 1906)
+scarify	Market price	1906.9.2p2_No9	429	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 9 (12 Jan 1906, eff. 1 Feb 1906)
+sepios	Respectively	1906.9.2p2_No9	465	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 9 (12 Jan 1906, eff. 1 Feb 1906)
+sparrow	Special tax	1906.9.2p2_No9	505	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 9 (12 Jan 1906, eff. 1 Feb 1906)
+subtrifid	We have not written	1906.9.2p2_No9	555	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 9 (12 Jan 1906, eff. 1 Feb 1906)
+subtriple	Have you written	1906.9.2p2_No9	555	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 9 (12 Jan 1906, eff. 1 Feb 1906)
+labefy	Read "Albany & Susquehanna 1. 3 1/2's 1946, A. O." instead "Albany & Susquehanna Cons. 6's 1906 A. O."	1906.9.18p2_No10	45	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 10 (12 Apr 1906, eff. 1 May 1906)
+landleute	Chicago, Rock Island & Pacific Ry Co. 4 1/2's 1908 A. O.	1906.9.18p2_No10	50	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 10 (12 Apr 1906, eff. 1 May 1906)
+lapidarent	Delaware & Hudson Convertible 4's 1916 June 15 - Dec. 15.	1906.9.18p2_No10	52	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 10 (12 Apr 1906, eff. 1 May 1906)
+lehrbild	Missouri, Kansas & Texas Genl 4 1/2's 1936 J. J.	1906.9.18p2_No10	60	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 10 (12 Apr 1906, eff. 1 May 1906)
+lichthell	Rock Island, Arkansas & Louisiana 1. 4's 1956 J. J.	1906.9.18p2_No10	66	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 10 (12 Apr 1906, eff. 1 May 1906)
+localizing	American Tobacco 4's 1951 F. A.	1906.9.18p2_No10	72	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 10 (12 Apr 1906, eff. 1 May 1906)
+madonna	J. S. Bache & Co.	1906.9.18p2_No10	85	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 10 (12 Apr 1906, eff. 1 May 1906)
+meekening	Speyer & Co. and National City Bank	1906.9.18p2_No10	95	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 10 (12 Apr 1906, eff. 1 May 1906)
+merriness	Andrews, Horace E.	1906.9.18p2_No10	100	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 10 (12 Apr 1906, eff. 1 May 1906)
+objurgated	Lücke, S. Roland	1906.9.18p2_No10	120	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 10 (12 Apr 1906, eff. 1 May 1906)
+oblate	Joachimssohn Schoenberger & Co.	1906.9.18p2_No10	120	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 10 (12 Apr 1906, eff. 1 May 1906)
+outblown	Read "Sueddeutsche Disconto Gesellschaft A. G." instead "W. H. Ladenburg & Soehne."	1906.9.18p2_No10	134	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 10 (12 Apr 1906, eff. 1 May 1906)
+parassimo	What shall we answer	1906.9.18p2_No10	160	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 10 (12 Apr 1906, eff. 1 May 1906)
+pasiones	Rearrangement	1906.9.18p2_No10	166	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 10 (12 Apr 1906, eff. 1 May 1906)
+peltifide	Have every reason to believe	1906.9.18p2_No10	181	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 10 (12 Apr 1906, eff. 1 May 1906)
+pisadura	What commission may we allow	1906.9.18p2_No10	220	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 10 (12 Apr 1906, eff. 1 May 1906)
+pochetto	Inconvenient	1906.9.18p2_No10	233	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 10 (12 Apr 1906, eff. 1 May 1906)
+ramitibus	Read "If you are in favor of it" instead "If you are in favor of it you may buy on speculation."	1906.9.18p2_No10	296	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 10 (12 Apr 1906, eff. 1 May 1906)
+rejetons	Interest charges	1906.9.18p2_No10	334	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 10 (12 Apr 1906, eff. 1 May 1906)
+rinderhirt	Co-Managers	1906.9.18p2_No10	371	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 10 (12 Apr 1906, eff. 1 May 1906)
+rosining	General Mortgage	1906.9.18p2_No10	387	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 10 (12 Apr 1906, eff. 1 May 1906)
+rothkopf	In name of	1906.9.18p2_No10	390	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 10 (12 Apr 1906, eff. 1 May 1906)
+ruhrlerche	Offers outstanding	1906.9.18p2_No10	399	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 10 (12 Apr 1906, eff. 1 May 1906)
+ruhrnuss	Have offers outstanding for	1906.9.18p2_No10	399	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 10 (12 Apr 1906, eff. 1 May 1906)
+satepoza	Pesos	1906.9.18p2_No10	422	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 10 (12 Apr 1906, eff. 1 May 1906)
+seesprache	Remain here till	1906.9.18p2_No10	455	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 10 (12 Apr 1906, eff. 1 May 1906)
+shrimper	How may we sell	1906.9.18p2_No10	474	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 10 (12 Apr 1906, eff. 1 May 1906)
+snakeweed	South America	1906.9.18p2_No10	489	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 10 (12 Apr 1906, eff. 1 May 1906)

@@ -1,0 +1,56 @@
+{
+  "pos0_collisions": 2,
+  "pos1_collisions": 4,
+  "pos1_collision_mc_p_100_966": 0.0009,
+  "pos1_collision_mc_p_182_671": 0.0035,
+  "pos1_near2_obs": 13,
+  "pos1_near2_mc_p_100_966": 0.0,
+  "pos1_near2_mc_p_182_671": 0.0004,
+  "pos1_near5_obs": 20,
+  "pos1_near5_mc_p_100_966": 0.0,
+  "pos0_lt_pos1_count": "20/28",
+  "pos0_lt_pos1_binom_p": 0.0178,
+  "pos1_clusters_gap_le_5": [
+    {
+      "band": "332..337",
+      "entries": [
+        "141 332 Flamton.",
+        "194 332 Mr. Bring.",
+        "224 333 Mr. Bright.",
+        "175 336 Mr. Cauton.",
+        "325 337 Mr. Bray."
+      ]
+    },
+    {
+      "band": "406..409",
+      "entries": [
+        "237 406 Mr. Popple.",
+        "207 407 Cotton.",
+        "156 409 Bobley."
+      ]
+    },
+    {
+      "band": "450..451",
+      "entries": [
+        "193 450 Mr. Brave.",
+        "239 451 Mr. Clun.",
+        "369 451 Mr. Payne."
+      ]
+    },
+    {
+      "band": "467..467",
+      "entries": [
+        "394 467 Mr. Switon.",
+        "544 467 Mr. Day."
+      ]
+    },
+    {
+      "band": "491..492",
+      "entries": [
+        "264 491 Mr. Knots.",
+        "280 491 Mr. Suson.",
+        "526 492 Bosrey."
+      ]
+    }
+  ]
+}
