@@ -1,0 +1,41 @@
+{
+  "source_repo": "dbourdeau/cyphersolver",
+  "method": "Live git tree + SOLVED_CATALOGUE.md + parallel live NOTES.md header scan + 4-class cryptographic fingerprint dragnet",
+  "git_tree_entries": 70810,
+  "total_target_dirs": 735,
+  "excluded_by_solved_catalogue": 548,
+  "target_dirs_with_notes": 731,
+  "dirs_not_in_solved_catalogue_with_notes": 483,
+  "truly_open_after_notes_header_filter": 370,
+  "candidate_ct_txt_files_fetched": 655,
+  "class_hits_on_370_open_dirs": {
+    "playfair_dead_giveaway_dup0": 0,
+    "polyalpha_periodic_ic_delta_ge_012": 1,
+    "mono_or_columnar_ic_ge_056": 30,
+    "davison_homophonic_s_le_52_ns_ge_5_5": 3,
+    "expanded_homophonic_s_53_128_ns_ge_5_5": 9
+  },
+  "gate1_excluded_high_unicity_already_read_or_not_cipher": {
+    "cattanei1430": "Read 22 Sept 2026 in NOTES.md",
+    "gramont1529": "Split/read in NOTES.md",
+    "burr1808": "Status: read (period-6 Vigenere, 5 Nov 2026)",
+    "ercole1544": "Read in part (adjacent plaintext)",
+    "gonzaga1549": "Read in part (3 Nov 2026)",
+    "joao1642": "Read in part (27 Oct 2026)",
+    "esp318no93": "In progress / decoded under Rosson Oct 2026 reading",
+    "kauderbach1754": "Nine letters read; R1954 decoded not read",
+    "blackseal1874sep": "Decoded not read (issue #2414 shared Vigenere key)",
+    "bethune": "Read in part (Halphen 1889 print)",
+    "foix1563": "Prior art in CSP Foreign Elizabeth vol. VII (1870)",
+    "goring1645": "Already READ by George Lasry (DECODE R932, 2020-10-23)",
+    "andreae1616": "Not a cipher letter (printed Chymische Hochzeit, 1616)",
+    "chicherin1920no278": "Russian Soviet cipher (no Russian LM in Hunt 24A)"
+  },
+  "selected_for_gpu_assault": [
+    "dacolle1491",
+    "ducroc",
+    "garcilaso1498",
+    "cointet1975",
+    "blume"
+  ]
+}

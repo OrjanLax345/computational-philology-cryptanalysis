@@ -1,0 +1,482 @@
+{
+  "hunt_id": "hunt25b_gpu_haul",
+  "sortie": "sortie25",
+  "hardware": {
+    "backend": "Vulkan",
+    "device_hex": "0x731f",
+    "driver_info": "26.12.1 (AMD proprietary shader compiler)",
+    "gpu_name": "AMD Radeon RX 5700 XT",
+    "max_single_dispatch_chunk_ms": 353.9634,
+    "parity": {
+      "homophonic_max_abs_diff": 4.76837158203125e-07,
+      "playfair_max_abs_diff": 4.76837158203125e-07,
+      "vigenere_max_abs_diff": 4.76837158203125e-07
+    },
+    "total_gpu_evals": 34160640000,
+    "vendor_hex": "0x1002"
+  },
+  "chunk_cap_advisory_status": {
+    "sortie24_max_chunk_ms": 2019.0,
+    "sortie25_max_chunk_ms": 354.0,
+    "target_cap_ms": 500.0,
+    "compliant": true,
+    "fix": "chunk_iters=100, do_polish=false on GPU, 24t CPU Stage 2 quadgram polish over top_n=128 chains"
+  },
+  "wgsl_lds_bytes": {
+    "homophonic.wgsl": {
+      "arrays": [
+        {
+          "name": "wg_map",
+          "u32_count": 1024
+        }
+      ],
+      "total_bytes": 4096
+    },
+    "polygraphic.wgsl": {
+      "arrays": [
+        {
+          "name": "wg_sq",
+          "u32_count": 224
+        },
+        {
+          "name": "wg_inv",
+          "u32_count": 224
+        }
+      ],
+      "total_bytes": 1792
+    },
+    "polyalpha.wgsl": {
+      "arrays": [
+        {
+          "name": "wg_key",
+          "u32_count": 224
+        },
+        {
+          "name": "wg_al",
+          "u32_count": 224
+        }
+      ],
+      "total_bytes": 1792
+    }
+  },
+  "triage_summary": {
+    "source_repo": "dbourdeau/cyphersolver",
+    "method": "Live git tree + SOLVED_CATALOGUE.md + parallel live NOTES.md header scan + 4-class cryptographic fingerprint dragnet",
+    "git_tree_entries": 70810,
+    "total_target_dirs": 735,
+    "excluded_by_solved_catalogue": 548,
+    "target_dirs_with_notes": 731,
+    "dirs_not_in_solved_catalogue_with_notes": 483,
+    "truly_open_after_notes_header_filter": 370,
+    "candidate_ct_txt_files_fetched": 655,
+    "class_hits_on_370_open_dirs": {
+      "playfair_dead_giveaway_dup0": 0,
+      "polyalpha_periodic_ic_delta_ge_012": 1,
+      "mono_or_columnar_ic_ge_056": 30,
+      "davison_homophonic_s_le_52_ns_ge_5_5": 3,
+      "expanded_homophonic_s_53_128_ns_ge_5_5": 9
+    },
+    "gate1_excluded_high_unicity_already_read_or_not_cipher": {
+      "cattanei1430": "Read 22 Sept 2026 in NOTES.md",
+      "gramont1529": "Split/read in NOTES.md",
+      "burr1808": "Status: read (period-6 Vigenere, 5 Nov 2026)",
+      "ercole1544": "Read in part (adjacent plaintext)",
+      "gonzaga1549": "Read in part (3 Nov 2026)",
+      "joao1642": "Read in part (27 Oct 2026)",
+      "esp318no93": "In progress / decoded under Rosson Oct 2026 reading",
+      "kauderbach1754": "Nine letters read; R1954 decoded not read",
+      "blackseal1874sep": "Decoded not read (issue #2414 shared Vigenere key)",
+      "bethune": "Read in part (Halphen 1889 print)",
+      "foix1563": "Prior art in CSP Foreign Elizabeth vol. VII (1870)",
+      "goring1645": "Already READ by George Lasry (DECODE R932, 2020-10-23)",
+      "andreae1616": "Not a cipher letter (printed Chymische Hochzeit, 1616)",
+      "chicherin1920no278": "Russian Soviet cipher (no Russian LM in Hunt 24A)"
+    },
+    "selected_for_gpu_assault": [
+      "dacolle1491",
+      "ducroc",
+      "garcilaso1498",
+      "cointet1975",
+      "blume"
+    ]
+  },
+  "raw_target_sha256": {
+    "targets__blume__ct1.txt": "d442e136d63bfc066c20374e2b454ca5581b164e940b307d5600d0d463df943e",
+    "targets__blume__ct2.txt": "d2cdadbefb0bef2fbcdcf83bf6de1b104583e166f14f0a3d2b545024b3188df0",
+    "targets__cointet1975__grid.txt": "42a3157c6a3663be7b691615afa27c51f53f914350545dc060d32b79d9f19974",
+    "targets__dacolle1491__tokens_c16r.txt": "dce5637087e1867e5abd2dd6645e9ee162853b376ae96e1fd829fcee9c8b7ad1",
+    "targets__dacolle1491__tokens_c40r.txt": "184a475e262cb1515dc543ef24ffa1210be317ae70a4ef42823b2dcd20bea694",
+    "targets__dacolle1491__tokens_c41r.txt": "cc7b839cc5ffe3e60d5cc96c2617222f815e97fb5bb8846416c902c7d1fdd8ec",
+    "targets__ducroc__ct.txt": "379a1231294d7b66f2a54277251300452f0f26b10acf1609652fdae1f18775ed",
+    "targets__garcilaso1498__ct.txt": "33123507525dd7829dd75658e09fbfe860995d5448abd1a5daa25f8f5f8a1366"
+  },
+  "loaded_lms": [
+    "eme_24",
+    "emf_24",
+    "emg_26",
+    "emi_24",
+    "ems_26",
+    "en_26",
+    "fr_26",
+    "it_26",
+    "la_24"
+  ],
+  "peaks_evals_per_sec": {
+    "homophonic": 50226200.3,
+    "polygraphic": 134867467.2,
+    "polyalpha": 156134898.9
+  },
+  "synthetic_calibrations": [
+    {
+      "N": 421,
+      "S": 42,
+      "char_acc": 0.9641025641025641,
+      "eps": 12750398.360453172,
+      "kl_log10": 0.04183613881468773,
+      "label": "CAL_HOM_NULL_RARE",
+      "max_chunk_ms": 80.6383,
+      "mc_beats": 0,
+      "mc_z": 12.290456771850586,
+      "pt": "ITISTHEOPINIONOFTHESECRETAR.TOFTHECOUNCI.LTHATTHE.AUEENSHO.ULDSENDANAME.ASS.ADORT.OFR?ANCEAN.D.FLANDERSWITHOUTDELATTOSECURESU.PPORTFORTHEPR.OTESTANTCAUSEINTHELOWCO.UNTRI?ESANDTOPREUENTA.NTINUASIONFROMTHEROTALFLEE.TITISTHEOPI.NIONOFTHESE.CRETARTOFTH.ECOU?NCILTHATTHEAUEENSHOULDSENDANAMEASSA.DORTOFRANCEANDFRANDERSWITHOUTDELATTOSECURES?UPP.OR.TFORTHE.PROTESTANTCAUSEINTHEROW.CO.UN.TRIES.ANDTOPREUENTANT.INUAS.IONFROMTHEROTA",
+      "qg": -3.878927707672119
+    },
+    {
+      "N": 160,
+      "S": 32,
+      "char_acc": 0.90625,
+      "eps": 29137440.009845268,
+      "kl_log10": 0.0545637384057045,
+      "label": "CAL_ORDERED_wmono_0.00",
+      "max_chunk_ms": 47.459599999999995,
+      "pt": "ETISTHEOPINIONOFTHESECRETARSOFTHECOUNCERTHATTHEIUEENSHOULDSENDANAMEASSADORTOFRANCEANDFRANHERSWITHOUTHERASTOSETURESUPPORTFORTHEPROTESTANTCAUSEENTHEROWTOUNTRIESAN",
+      "qg": -3.8308255672454834,
+      "w_mono": 0.0
+    },
+    {
+      "N": 160,
+      "S": 32,
+      "char_acc": 0.90625,
+      "eps": 28857322.59140166,
+      "kl_log10": 0.0545637384057045,
+      "label": "CAL_ORDERED_wmono_0.60",
+      "max_chunk_ms": 46.6004,
+      "pt": "ETISTHEOPINIONOFTHESECRETARSOFTHECOUNCERTHATTHEIUEENSHOULDSENDANAMEASSADORTOFRANCEANDFRANHERSWITHOUTHERASTOSETURESUPPORTFORTHEPROTESTANTCAUSEENTHEROWTOUNTRIESAN",
+      "qg": -3.8308255672454834,
+      "w_mono": 0.6000000238418579
+    },
+    {
+      "char_acc": 1.0,
+      "eps": 100917998.17225744,
+      "label": "CAL_PLAYFAIR_200",
+      "max_chunk_ms": 111.57849999999999,
+      "pt": "ITISTHEOPINIONOFTHESECRETARYOFTHECOUNCILTHATTHEQUEENSHOULDSENDANAMBASSADORTOFRANCEANDFLANDERSWITHOUTDELAYTOSECURESUPPORTFORTHEPROTESTANTCAUSEINTHELOWCOUNTRIESANDTOPREUENTANYINUASIONFROMTHEROYALFLEET",
+      "qg": -4.0404253005981445
+    },
+    {
+      "char_acc": 1.0,
+      "eps": 75276451.66606121,
+      "label": "CAL_BIFID_P7_200",
+      "max_chunk_ms": 161.89110000000002,
+      "pt": "ITISTHEOPINIONOFTHESECRETARYOFTHECOUNCILTHATTHEQUEENSHOULDSENDANAMBASSADORTOFRANCEANDFLANDERSWITHOUTDELAYTOSECURESUPPORTFORTHEPROTESTANTCAUSEINTHELOWCOUNTRIESANDTOPREUENTANYINUASIONFROMTHEROYALFLEET",
+      "qg": -4.0404253005981445
+    },
+    {
+      "char_acc": 1.0,
+      "eps": 136721553.33842924,
+      "label": "CAL_VIGENERE_L11",
+      "max_chunk_ms": 53.9924,
+      "pt": "ITISTHEOPINIONOFTHESECRETARYOFTHECOUNCILTHATTHEQUEENSHOULDSENDANAMBASSADORTOFRANCEANDFLANDERSWITHOUTDELAYTOSECURESUPPORTFORTHEPROTESTANTCAUSEINTHELOWCOUNTRIESANDTOPREVENTANYINVASIONFROMTHEROYALFLEET",
+      "qg": -3.97761607170105
+    },
+    {
+      "char_acc": 1.0,
+      "eps": 91743941.22653764,
+      "label": "CAL_AUTOKEY_L11",
+      "max_chunk_ms": 81.0912,
+      "pt": "ITISTHEOPINIONOFTHESECRETARYOFTHECOUNCILTHATTHEQUEENSHOULDSENDANAMBASSADORTOFRANCEANDFLANDERSWITHOUTDELAYTOSECURESUPPORTFORTHEPROTESTANTCAUSEINTHELOWCOUNTRIESANDTOPREVENTANYINVASIONFROMTHEROYALFLEET",
+      "qg": -3.97761607170105
+    },
+    {
+      "char_acc": 0.29292929292929293,
+      "eps": 156134898.875398,
+      "label": "CAL_QUAGMIRE3_L11",
+      "max_chunk_ms": 104.6892,
+      "pt": "FENETANDGILFFARFEVONERAISIRYOUTHYRFBACKKTHANIMEBUBNWNHJTQGEEUSLYAZMNDEAWOYTOHANAVEHEQPLIECEUSOFTHOMICESAYIDNERTTEEUSBDOTHOTSHESADTEFINATCHTGRILIMESOORDWNNASEEAUSTIPANGEATHESENSDUNRNLADBTONTUPARCHREN",
+      "qg": -5.36115026473999
+    }
+  ],
+  "blume_shared_ngrams": {
+    "apmoep_positions": {
+      "ct1": [
+        263
+      ],
+      "ct2": [
+        5
+      ]
+    },
+    "shared_5grams": [
+      "APMOE",
+      "PMOEP"
+    ],
+    "shared_4grams_count": 9,
+    "shared_4grams": [
+      "APMO",
+      "ISEE",
+      "LNDN",
+      "MOEP",
+      "NOCU",
+      "OEPM",
+      "PMOE",
+      "RAEA",
+      "TRSP"
+    ],
+    "ct1_raw_ems26_qg": -6.1502,
+    "ct2_raw_ems26_qg": -6.1406,
+    "ct1_best_stride_w10_qg": -5.9923
+  },
+  "live_target_verdicts": {
+    "dacolle1491": {
+      "verdict": "TRAFFIC_CARD_ONLY",
+      "views": {
+        "c40r": {
+          "N": 152,
+          "S": 28,
+          "N_over_S": 5.43,
+          "IC": 0.05281
+        },
+        "c40r_c41r": {
+          "N": 215,
+          "S": 31,
+          "N_over_S": 6.94,
+          "IC": 0.05434
+        },
+        "all3": {
+          "N": 265,
+          "S": 39,
+          "N_over_S": 6.79,
+          "IC": 0.05023
+        }
+      },
+      "entries_tested": 9,
+      "best_homophonic": {
+        "entry_id": "dacolle1491_c40r_la_24",
+        "language": "la_24",
+        "variant": "HOM_AUTONULL",
+        "N": 161,
+        "S": 28,
+        "eps": 31729752.77912114,
+        "qg": -3.8910744190216064,
+        "kl_log10": 0.06371846795082092,
+        "pen_score": -4.050370588898659,
+        "mc_z": 6.4210662841796875,
+        "mc_beats": 0,
+        "pt_head": "INNOTESUMD..ESUIUIA.EN?RETUIT?TIONE.IUORATE.MPROS?TPO?TSENTE.RICIO.?ETIUMAU.STINOSSE.?ETAUIT?NIS"
+      },
+      "best_polygraphic": null,
+      "best_polyalpha": null,
+      "note": "Freshly filed (20 Dec 2026) open Italian cipher family; c40r_c41r (N=215, S=31, N/S=6.94, IC=0.05434) and all3 (N=265, S=39, N/S=6.79) stayed at mc_z=+6.17..+7.86 across emi_24/it_26/la_24 with zero coherent prose; short 3-6-token fragments after clear-text stripping + probable syllabic/ligature tokens (div,pi,sig,ho) defeat pure single-letter homophonic SA."
+    },
+    "ducroc": {
+      "verdict": "TRAFFIC_CARD_ONLY",
+      "views": {
+        "dotbar_as_breaks": {
+          "N": 143,
+          "S": 39,
+          "N_over_S": 3.67,
+          "IC": 0.03339
+        },
+        "dotbar_as_symbols": {
+          "N": 162,
+          "S": 40,
+          "N_over_S": 4.05,
+          "IC": 0.03911
+        }
+      },
+      "entries_tested": 4,
+      "best_homophonic": {
+        "entry_id": "ducroc_brk_emf_24",
+        "language": "emf_24",
+        "variant": "HOM_AUTONULL",
+        "N": 166,
+        "S": 39,
+        "eps": 33233362.34175664,
+        "qg": -3.4143009185791016,
+        "kl_log10": 0.048082415014505386,
+        "pen_score": -3.534506956115365,
+        "mc_z": 7.741626739501953,
+        "mc_beats": 0,
+        "pt_head": ".NE.UO?S?IR.N?CESD.ANSLESSENTEDESON?EIEN.ES?ANSLEURE?M.IENIE.C??RED.ER?S?MENTSU?.STP?LAU.E?SNO.?"
+      },
+      "best_polygraphic": null,
+      "best_polyalpha": null,
+      "note": "Catherine de Medicis -> Philibert du Croc (1567); short N=143..162, S=39..40 (N/S=3.67..4.05) sits deep inside the homophonic overfitting envelope (QG=-3.38..-3.77, no coherent French prose)."
+    },
+    "garcilaso1498": {
+      "verdict": "TRAFFIC_CARD_ONLY",
+      "views": {
+        "raw": {
+          "N": 312,
+          "S": 78,
+          "N_over_S": 4.0,
+          "IC": 0.02657
+        },
+        "mask_le1": {
+          "N": 277,
+          "S": 43,
+          "N_over_S": 6.44,
+          "IC": 0.03372
+        }
+      },
+      "entries_tested": 2,
+      "best_homophonic": {
+        "entry_id": "garcilaso1498_mask1_la_24",
+        "language": "la_24",
+        "variant": "HOM_AUTONULL",
+        "N": 329,
+        "S": 43,
+        "eps": 18191036.97645069,
+        "qg": -3.873901605606079,
+        "kl_log10": 0.07059074193239212,
+        "pen_score": -4.050378460437059,
+        "mc_z": 7.903236389160156,
+        "mc_beats": 0,
+        "pt_head": "P?LDE??TM?SEN?U???TERTI?..TEA??ISTI?ORTIBI?OTE.T..CAUTEST?NER.ISIM?.M??CI.ET?I.UMEORTAMESENU????"
+      },
+      "best_polygraphic": null,
+      "best_polyalpha": null,
+      "note": "Ferdinand II -> Garcilaso de la Vega (1498); mask_le1 (N=277, S=43, N/S=6.44, IC=0.03372) fragmented by rare/gap breaks produced Spanish-like trigrams (QG=-3.85..-4.08, z=+9.19) with zero coherent prose."
+    },
+    "cointet1975": {
+      "verdict": "TRAFFIC_CARD_ONLY",
+      "views": {
+        "rows": {
+          "N": 169,
+          "S": 26,
+          "N_over_S": 6.5,
+          "IC": 0.04544
+        },
+        "cols": {
+          "N": 169,
+          "S": 26,
+          "N_over_S": 6.5,
+          "IC": 0.04544
+        }
+      },
+      "entries_tested": 36,
+      "best_homophonic": {
+        "entry_id": "cointet1975_rows_hom_fr_26",
+        "language": "fr_26",
+        "variant": "HOM_AUTONULL",
+        "N": 169,
+        "S": 26,
+        "eps": 29614626.65639345,
+        "qg": -3.9861061573028564,
+        "kl_log10": 0.08244830369949341,
+        "pen_score": -4.19222691655159,
+        "mc_z": 7.409461975097656,
+        "mc_beats": 0,
+        "pt_head": "E.EIL.EMESCUNEDU.NESURT.AIASIEE.SAITONTMINERTER.E.DENTETES.COEUROSESENOEL.ASINTIO.NESNERE...NEET"
+      },
+      "best_polygraphic": {
+        "entry_id": "cointet1975_boust_bifid_en_26",
+        "language": "en_26",
+        "mode": "bifid",
+        "period": 9,
+        "eps": 94568747.26280072,
+        "qg": -5.520190238952637,
+        "mc_z": 7.849686145782471,
+        "mc_beats": 0,
+        "pt_head": "EAAPERSHLOSIDRQUBTHRPGFPLDNTEEXPERTIFSALCAREWHERASIONCOVGVUMEONEGISADEHEYOWNELOTIHZRBVESORIKPSOS"
+      },
+      "best_polyalpha": {
+        "entry_id": "cointet1975_cols_pa_en_26",
+        "language": "en_26",
+        "mode": 3,
+        "key_len": 19,
+        "key": "QUAVUQALOUBMOTUOGAL",
+        "eps": 37307723.13588901,
+        "qg": -5.1677021980285645,
+        "mc_z": 9.927579879760742,
+        "mc_beats": 0,
+        "pt_head": "HNNEDAVECESDUDXRECHICEVNGMDMRAPRINBLYSORANGESMISOWEDESITANDISVGSMETORRENESPRIDUOOFARRENDRYOFANLL"
+      },
+      "note": "Guy de Cointet 13x13 grid (N=169, S=26, IC=0.04544); rows/cols/boustrophedon tested across en_26/fr_26/ems_26 for homophonic, Playfair, Bifid (P=5..15), and polyalpha (L=3..20) \u2014 zero coherent prose."
+    },
+    "blume": {
+      "verdict": "TRAFFIC_CARD_ONLY",
+      "views": {
+        "ct1": {
+          "N": 615,
+          "S": 25,
+          "N_over_S": 24.6,
+          "IC": 0.06948
+        },
+        "ct2": {
+          "N": 160,
+          "S": 21,
+          "N_over_S": 7.62,
+          "IC": 0.07099
+        }
+      },
+      "entries_tested": 18,
+      "best_homophonic": {
+        "entry_id": "blume_ct2_hom_emg_26",
+        "language": "emg_26",
+        "variant": "HOM_STRICT",
+        "N": 160,
+        "S": 21,
+        "eps": 31604763.5024652,
+        "qg": -4.285104274749756,
+        "kl_log10": 0.14479024708271027,
+        "pen_score": -4.6470798924565315,
+        "mc_z": 6.578171730041504,
+        "mc_beats": 0,
+        "pt_head": "EIHRINNDIENDACHEEILIIESTENEAEHNHAHNESENEREIRNSTERNNENENENSINETEIETEREINSIENNNIRRENISEISTSINESERG"
+      },
+      "best_polygraphic": {
+        "entry_id": "blume_ct2_pf_emg_26",
+        "language": "emg_26",
+        "mode": "playfair",
+        "period": 0,
+        "eps": 133349502.82871214,
+        "qg": -5.125274181365967,
+        "mc_z": 6.511287212371826,
+        "mc_beats": 0,
+        "pt_head": "BILHUSCHISCHWERMSIIHIBLNHNINHRMLKRATERRTRBOSELLTGAETEUESELUSUNOEUNTIBERDEBEESUOLSEEDVAUNDENHEISD"
+      },
+      "best_polyalpha": {
+        "entry_id": "blume_ct2_pa_ems_26",
+        "language": "ems_26",
+        "mode": 3,
+        "key_len": 18,
+        "key": "HATAPTAZEPEHADTPPA",
+        "eps": 39700174.51211965,
+        "qg": -4.867101669311523,
+        "mc_z": 9.875985145568848,
+        "mc_beats": 0,
+        "pt_head": "JOPUESPOLLWTFGPLLODOANOMISACOMADGYAGUNDNSOSIDOSFUNSITIOESRESINOMOENZOMARANSATAUIATVUGENDOSCILESH"
+      },
+      "note": "BLUME SALAMANCA 1937 telegrams (ct1 N=615 S=25 IC=0.06948 missing W; ct2 N=160 S=21 IC=0.07099) share 5-grams APMOE/PMOEP (APMOEP at ct1[263] and ct2[5]) plus 9 shared 4-grams. Substitution/Playfair/polyalpha all failed (HOM_STRICT -4.75..-5.14, PF -5.72..-5.75, PA -5.59..-5.63; raw stride best -5.99), consistent with Spanish telegraphic double-columnar transposition (w1,w2 >= 11) already noted in NOTES.md."
+    }
+  },
+  "live_overall_summary": {
+    "targets_total": 5,
+    "staged_entries": 69,
+    "breaks": 0,
+    "traffic_card_only": 5,
+    "total_gpu_evals": 34160640000
+  },
+  "sha256_manifest": {
+    "build_hunt25b_deliverables.py": "433f4bd4620c045d881e0422fd8ca7a521181eb7bc2cab658e1850662f3e85be",
+    "Cargo.lock": "5a09db433269c86d3a5da461416b42f9531bb0d6c9ea51d9efe5931ac2cc96f9",
+    "Cargo.toml": "6cd482e5d046886283d38514bd757ae37f9e7ca45585fb15200baba8ca9b1648",
+    "src/cpu_24c.rs": "69cbca85c6d788c4ab8557fd9ae3f6eeaed6715cac4e39da820d35a034fc19e7",
+    "src/homophonic.wgsl": "37a7239d321914738df1fa9649fcef6c76e06e1f8908bb82d57da8be1b3d1b5a",
+    "src/main.rs": "ef164cd3efb8838c8cefc5ae5691752e206a00e3b8fb98a1431ffb619f3ead2a",
+    "src/polyalpha.wgsl": "b745fa2695878264b30f869c048ea6f527f43034cc7b4562717f4ca4b0633742",
+    "src/polygraphic.wgsl": "2a4325b9adeef49ed824c1580a8410289dc60144271e7bc50fcc3f08d9a22299",
+    "stage_hunt25b.py": "131f3e75d9d9d82a6773f0bfba6d0f90693a49959957015ce10aacbc0d33f97f",
+    "triage_1601.py": "1a7829f2a17352fc5e3dbf5aaad67aa4de00534fcfd52eff1b5fd3123da65eb4"
+  },
+  "raw_results_sha256": "b90199f22cc4a2788460747ac8de762d0f0e67ae2d2c067e17201e8d1618b2cc"
+}
