@@ -1,0 +1,5153 @@
+{
+  "sortie": "22",
+  "subtask": "Hunt 22B",
+  "generated_utc": "2026-12-21T00:57:25Z",
+  "desk": "desk2-crypt",
+  "overall_verdict": "TRAFFIC_CARD_ONLY",
+  "manual_plaintext_inspection_passed_break_gate": false,
+  "github_or_email_writes": false,
+  "gmail_draft_created": false,
+  "hardware": {
+    "backend": "Vulkan",
+    "device_hex": "0x731f",
+    "driver_info": "26.12.1 (AMD proprietary shader compiler)",
+    "gpu_name": "AMD Radeon RX 5700 XT",
+    "max_single_dispatch_chunk_ms": 410.2117,
+    "parity": {
+      "adfgvx_fsq_max_abs_diff": 9.5367431640625e-07,
+      "adfgvx_ic_max_abs_diff": 1.4901161193847656e-08,
+      "ubchi_open_max_abs_diff": 4.76837158203125e-07
+    },
+    "total_kw_book_gpu_evals": 64169272,
+    "total_sa_gpu_evals": 81461248000,
+    "vendor_hex": "0x1002",
+    "peak_adfgvx_blind_eps": 311452223.1,
+    "peak_ubchi_open_eps": 262937580.7
+  },
+  "adfgvx_calibration": [
+    {
+      "k": 22,
+      "label": "key-1918-10-04",
+      "mode_a_fixed_sq": {
+        "best_qg": -3.5706491470336914,
+        "eps": 109558656.78639363,
+        "evals": 131072000,
+        "exact": false,
+        "max_chunk_ms": 172.2509,
+        "pt0": "ICHT6UB1Q5DN4QCK8Y6M5WIG1KQY5NGP31BNM3F0NEV2S3WTF8PM7KI9ZA0CXP",
+        "sec": 1.1963637
+      },
+      "mode_a_fixed_tr": {
+        "best_qg": -4.238123893737793,
+        "pt0": "HW0TILICHST9OBIN9YESGENSICHOEHUNTERE9LL9IUNSTUNDE9UNE0ABLA6JZF",
+        "sec": 0.0888131
+      },
+      "mode_c_blind_ic": {
+        "best_qg": -3.891986131668091,
+        "eps": 167732455.2677621,
+        "evals": 393216000,
+        "exact": false,
+        "max_chunk_ms": 186.53539999999998,
+        "pt0": "TEDERFO55NDE9OHNERANDERGEH7LICHTESB2NNN7D2EGEBENDESEE3DO7IEHEN",
+        "sec": 2.3443048,
+        "top_ic": 0.08989952504634857
+      },
+      "n_msgs": 1,
+      "total_chars": 124,
+      "true_ic": 0.04812268540263176,
+      "true_pt0": "SOFIAXAUSRINGBAHNVERKEHRAUSGESCHIEDENXXNACHRICHTENCHEF4BX49287",
+      "true_qg": -4.525232791900635,
+      "true_tg": -3.810163974761963
+    },
+    {
+      "k": 22,
+      "label": "key-1918-09-19",
+      "mode_a_fixed_sq": {
+        "best_qg": -4.924230575561523,
+        "eps": 68013578.22345038,
+        "evals": 131072000,
+        "exact": false,
+        "max_chunk_ms": 287.38239999999996,
+        "pt0": "AK2ONACH2XZU9M3RTROE3NR8SS86VERANDENFELANIACH2D6AHTENIG19S0AUSGEUCHENETAUBEUEBRNTWEISEWIR2XQNACHRCHEG7VM4D8460X",
+        "sec": 1.9271446
+      },
+      "mode_a_fixed_tr": {
+        "best_qg": -4.116758346557617,
+        "pt0": "AZ5NACH22OLUD5RTR5E1XNR4S4KVERSANDLIEMANINACHDRAHTENDIG0Q3AUSGESUCHTETAUBENUEBERWEISENWIRDONACHROCHEFR1JD4JPK3O",
+        "sec": 0.1707758
+      },
+      "mode_c_blind_ic": {
+        "best_qg": -4.596687316894531,
+        "eps": 114648171.70285115,
+        "evals": 393216000,
+        "exact": false,
+        "max_chunk_ms": 248.38930000000002,
+        "pt0": "LRU8RT8STER8HENUND5EIH19E119G9NSERE0ESI45S9ENO6NU3N1G6JE90REE2IEGENE7EEE1E9UV1ESW7AE1GWX1INR3ER9IER6LT4AKS1IK1I",
+        "sec": 3.4297625,
+        "top_ic": 0.0687960684299469
+      },
+      "n_msgs": 1,
+      "total_chars": 222,
+      "true_ic": 0.04438984394073486,
+      "true_pt0": "AKONACH22XZUDORTROEM3NR8S86VERSANDZIELANINACHDRAHTENDIG150AUSGESUCHTETAUBENUEBERWEISENWIRDXNACHRXCHEFRM4D84760X",
+      "true_qg": -4.623557090759277,
+      "true_tg": -3.8176965713500977
+    }
+  ],
+  "adfgvx_live_summary": [
+    {
+      "label": "childs-ef-p70b-adfgvx",
+      "n_msgs": 1,
+      "total_chars": 206,
+      "mode_a_best_sq_qg": -3.5433,
+      "mode_a_best_tr_qg": -3.9651,
+      "mode_b_best_k": 23,
+      "mode_b_best_phrase": "BEDUERFENESWOHLSOVIELIC",
+      "mode_b_best_qg": -4.1201,
+      "mode_c_best_k": 22,
+      "mode_c_best_ic": 0.068,
+      "mode_c_best_qg": -4.0844
+    },
+    {
+      "label": "childs-ef-p73a-adfgvx",
+      "n_msgs": 1,
+      "total_chars": 178,
+      "mode_a_best_sq_qg": -3.6163,
+      "mode_a_best_tr_qg": -4.3436,
+      "mode_b_best_k": 19,
+      "mode_b_best_phrase": "ANTEILANIHMBESONDER",
+      "mode_b_best_qg": -4.2285,
+      "mode_c_best_k": 17,
+      "mode_c_best_ic": 0.0912,
+      "mode_c_best_qg": -4.0787
+    },
+    {
+      "label": "childs-ef-p145a-adfgvx",
+      "n_msgs": 1,
+      "total_chars": 192,
+      "mode_a_best_sq_qg": -3.565,
+      "mode_a_best_tr_qg": -4.043,
+      "mode_b_best_k": 17,
+      "mode_b_best_phrase": "BARONHATTEEINKLEI",
+      "mode_b_best_qg": -4.2282,
+      "mode_c_best_k": 17,
+      "mode_c_best_ic": 0.0813,
+      "mode_c_best_qg": -4.1074
+    },
+    {
+      "label": "childs-ef-p170a-adfgvx",
+      "n_msgs": 1,
+      "total_chars": 106,
+      "mode_a_best_sq_qg": -3.4226,
+      "mode_a_best_tr_qg": -4.059,
+      "mode_b_best_k": 20,
+      "mode_b_best_phrase": "BULBULSNACHTLIEDBULB",
+      "mode_b_best_qg": -3.9655,
+      "mode_c_best_k": 16,
+      "mode_c_best_ic": 0.1038,
+      "mode_c_best_qg": -3.6551
+    },
+    {
+      "label": "childs-ef-p194d-adfgvx",
+      "n_msgs": 1,
+      "total_chars": 45,
+      "mode_a_best_sq_qg": -3.245,
+      "mode_a_best_tr_qg": -3.2505,
+      "mode_b_best_k": 19,
+      "mode_b_best_phrase": "SEINBESCHIEDENTEILI",
+      "mode_b_best_qg": -3.3053,
+      "mode_c_best_k": 19,
+      "mode_c_best_ic": 0.1991,
+      "mode_c_best_qg": -3.2083
+    },
+    {
+      "label": "childs-ef-p198d-adfgvx",
+      "n_msgs": 1,
+      "total_chars": 165,
+      "mode_a_best_sq_qg": -3.6447,
+      "mode_a_best_tr_qg": -4.2851,
+      "mode_b_best_k": 19,
+      "mode_b_best_phrase": "EUCHNICHTSELBSTINEU",
+      "mode_b_best_qg": -4.3361,
+      "mode_c_best_k": 23,
+      "mode_c_best_ic": 0.0891,
+      "mode_c_best_qg": -4.1677
+    },
+    {
+      "label": "CLUSTER_NOV15_PAIR",
+      "n_msgs": 2,
+      "total_chars": 210,
+      "mode_a_best_sq_qg": -3.7972,
+      "mode_a_best_tr_qg": -4.3981,
+      "mode_b_best_k": 17,
+      "mode_b_best_phrase": "OKTOBERABENDSNACH",
+      "mode_b_best_qg": -4.5343,
+      "mode_c_best_k": 21,
+      "mode_c_best_ic": 0.0713,
+      "mode_c_best_qg": -4.4395
+    },
+    {
+      "label": "CLUSTER_P145A_P194D",
+      "n_msgs": 2,
+      "total_chars": 237,
+      "mode_a_best_sq_qg": -3.6918,
+      "mode_a_best_tr_qg": -4.4083,
+      "mode_b_best_k": 22,
+      "mode_b_best_phrase": "BRAUNVERSETZTESTELLTNU",
+      "mode_b_best_qg": -4.3866,
+      "mode_c_best_k": 22,
+      "mode_c_best_ic": 0.0698,
+      "mode_c_best_qg": -4.3035
+    }
+  ],
+  "transposition_live_summary": [
+    {
+      "label": "UBCHI_1915_06_03_PRZEMYSL_DBL_n0",
+      "mode": 1,
+      "n_nulls": 0,
+      "n_msgs": 1,
+      "total_chars": 106,
+      "blind_best_k": 21,
+      "blind_best_eps": 103969069.2,
+      "blind_best_qg": -5.1893,
+      "book_best_k": 13,
+      "book_best_phrase": "ANHOERUNGDIES",
+      "book_best_qg": -5.6688,
+      "crib_best": "EROBERT",
+      "crib_best_qg": -5.3515
+    },
+    {
+      "label": "UBCHI_1915_06_03_PRZEMYSL_DBL_n3",
+      "mode": 1,
+      "n_nulls": 3,
+      "n_msgs": 1,
+      "total_chars": 106,
+      "blind_best_k": 20,
+      "blind_best_eps": 106861411.0,
+      "blind_best_qg": -5.1978,
+      "book_best_k": 18,
+      "book_best_phrase": "GOETZWOISTMEINPFER",
+      "book_best_qg": -5.6511,
+      "crib_best": "EROBERT",
+      "crib_best_qg": -5.4246
+    },
+    {
+      "label": "UBCHI_1915_06_03_PRZEMYSL_SGL",
+      "mode": 0,
+      "n_nulls": 0,
+      "n_msgs": 1,
+      "total_chars": 106,
+      "blind_best_k": 19,
+      "blind_best_eps": 166478736.5,
+      "blind_best_qg": -5.1579,
+      "book_best_k": 12,
+      "book_best_phrase": "REIMSUNDMAAS",
+      "book_best_qg": -5.685,
+      "crib_best": "DIVISION",
+      "crib_best_qg": -5.4136
+    },
+    {
+      "label": "UBCHI_1915_03_20_SA_SD_DBL_n0",
+      "mode": 1,
+      "n_nulls": 0,
+      "n_msgs": 1,
+      "total_chars": 67,
+      "blind_best_k": 20,
+      "blind_best_eps": 147100931.4,
+      "blind_best_qg": -4.6094,
+      "book_best_k": 15,
+      "book_best_phrase": "WOHINSIESCHREIT",
+      "book_best_qg": -5.0631,
+      "crib_best": "STELLUNG",
+      "crib_best_qg": -4.7323
+    },
+    {
+      "label": "UBCHI_1915_03_20_SA_SD_SGL",
+      "mode": 0,
+      "n_nulls": 0,
+      "n_msgs": 1,
+      "total_chars": 67,
+      "blind_best_k": 18,
+      "blind_best_eps": 231781189.5,
+      "blind_best_qg": -4.6498,
+      "book_best_k": 10,
+      "book_best_phrase": "LORDBYRONG",
+      "book_best_qg": -5.1971,
+      "crib_best": "BELFORT",
+      "crib_best_qg": -4.7331
+    },
+    {
+      "label": "UBCHI_1915_03_03_04_PAIR_DBL_n0",
+      "mode": 1,
+      "n_nulls": 0,
+      "n_msgs": 2,
+      "total_chars": 163,
+      "blind_best_k": 21,
+      "blind_best_eps": 68319447.0,
+      "blind_best_qg": -5.5594,
+      "book_best_k": 15,
+      "book_best_phrase": "ARMEENDENSTOSSI",
+      "book_best_qg": -5.839,
+      "crib_best": "FEIND",
+      "crib_best_qg": -5.6732
+    }
+  ],
+  "adfgvx_live": [
+    {
+      "label": "childs-ef-p70b-adfgvx",
+      "mode_a_best_sq": {
+        "best_qg": -3.5433366298675537,
+        "k": 23,
+        "pts": [
+          "Z8YVR51O7ISW5VY1SCHE8TZ5IWS?ZRW7RA1N4AYG?XO9MU8SRC6G?3K3?A9RS3C1HSX??YV6V9YQ9PY?6WKH1KVO5D1KHO2QB5F6M6X"
+        ],
+        "sec": 0.9932674,
+        "sq_label": "ADFGVX, key of 28 November \u2013 1 December 1918"
+      },
+      "mode_a_best_tr": {
+        "best_qg": -3.9651474952697754,
+        "k": 23,
+        "pts": [
+          "ZRR5ACA7IM6LICH9TAO4BR22N?RPV0ZXE1POZ?4NSCHEND6BJ?T8FLL0GD?TQC?LXJ5FFA?SMP?BO02QY2A1E40KD8N5KDD2E6C5QYH"
+        ],
+        "tr_label": "ADFGVX, key of 25\u201328 November 1918"
+      },
+      "mode_b_book_kw": [
+        {
+          "best_qg": -4.2225189208984375,
+          "eps": 32164690.986601,
+          "k": 16,
+          "keys_tested": 553802,
+          "pts": [
+            "LGE82GENDE0WY1OJU?IT2P4CH?LTEN?REN6I62?DET7IY2L?H0E0NEN0G39GGN1WJN8YP1N7YL7EE9RJ9EMR3X0P?JNM5IYE?SCHER3"
+          ],
+          "raw_windows": 521880,
+          "sec": 0.0172177,
+          "top_ic_score": -0.11310957372188568,
+          "top_phrase": "EINHUNDICHTRATIH"
+        },
+        {
+          "best_qg": -4.319336891174316,
+          "eps": 32362790.422000945,
+          "k": 17,
+          "keys_tested": 546025,
+          "pts": [
+            "ZRN8KR9ENH6?IRT8PJR?EDA1C8N0RER?C1N2R1KH?SCHEN8E8K7ZWEIT2E6TLIC11WL4I917G1TF4FEM?FJR6ZJ??Z9DE5ERN7FIW8B"
+          ],
+          "raw_windows": 516329,
+          "sec": 0.016872,
+          "top_ic_score": -0.11509846895933151,
+          "top_phrase": "WESTFEINDSCHAFTEN"
+        },
+        {
+          "best_qg": -4.46918249130249,
+          "eps": 32484264.595943764,
+          "k": 18,
+          "keys_tested": 538810,
+          "pts": [
+            "IH6G0M7INP6LP378NUN7U09SF7F?L?HF9N?P?IH3ZB1??BBB4D9SD?U7HU2EICHTEND9ENP0UXF3H3GH9N0HH0N7E1PFM4H5JBB5ZUG"
+          ],
+          "raw_windows": 512492,
+          "sec": 0.0165868,
+          "top_ic_score": -0.11445729434490204,
+          "top_phrase": "SAUERNTRITTEVERSUE"
+        },
+        {
+          "best_qg": -4.358752727508545,
+          "eps": 33910462.038838044,
+          "k": 19,
+          "keys_tested": 531733,
+          "pts": [
+            "?SYY37LEC?GA4ERZ8U0DERU0CR3CA?7LYA7DURC?SP6QLN2EAG86ENH1ADA6?RTR5Q0U7S?G?TKS3A3QD3Q3UKH7W7SCHENA1E4CC7N"
+          ],
+          "raw_windows": 509781,
+          "sec": 0.0156805,
+          "top_ic_score": -0.1162024438381195,
+          "top_phrase": "MSCHWEIFEUMIHMEINIG"
+        },
+        {
+          "best_qg": -4.369399547576904,
+          "eps": 33095926.660996124,
+          "k": 20,
+          "keys_tested": 525282,
+          "pts": [
+            "QEE6G7HJR?HCL0E7UJ4H3CRU9GXC2GQM?R48UPC7VB?C7T?VTC0E5TRE?OHJ0JT2JDR1HTDERED?JQ9IC0TD9?OR0SCR4TSCHA2UECK"
+          ],
+          "raw_windows": 507949,
+          "sec": 0.0158715,
+          "top_ic_score": -0.11357749253511429,
+          "top_phrase": "GEDICHTLESENEINTREFF"
+        },
+        {
+          "best_qg": -4.342354774475098,
+          "eps": 33964202.893817164,
+          "k": 21,
+          "keys_tested": 519941,
+          "pts": [
+            "B6GK0JDD6P09?NR3DGE7DL?B7N?G1KR7NN5NQ??NH6LI5YR?M?9LLN03ONU77BDJ7SWT60G0ND7ULJ5N2EGENDER4E8EFZ3YZQ8LR0L"
+          ],
+          "raw_windows": 506582,
+          "sec": 0.0153085,
+          "top_ic_score": -0.11648187041282654,
+          "top_phrase": "NICHTMEHRSINNEALSEINT"
+        },
+        {
+          "best_qg": -4.2664475440979,
+          "eps": 32549808.09050048,
+          "k": 22,
+          "keys_tested": 515615,
+          "pts": [
+            "FXS5?ENHA375UY5E5L7UC5ENDE?XRX5BQ2UTT?RK?EN2BZS7UNP?4NRL4T7NVI5LSTAN4EG4EN5LX4VST4BIX?BOV9WN2EIN1G?TD2S"
+          ],
+          "raw_windows": 505575,
+          "sec": 0.0158408,
+          "top_ic_score": -0.11523416638374329,
+          "top_phrase": "SEITDEMVERLUSTMARIANEN"
+        },
+        {
+          "best_qg": -4.1200761795043945,
+          "eps": 34523279.6525586,
+          "k": 23,
+          "keys_tested": 511925,
+          "pts": [
+            "AK6ICHT5P0G4IES2VC4N1G71GSK6TF00K4?KKC3KP?SWE0?NHB9USGE5DNW7I?EGD4SNJ7NS??BC4A0UE1KN?KC7D7NWW9SCHEN5PQG"
+          ],
+          "raw_windows": 504772,
+          "sec": 0.0148284,
+          "top_ic_score": -0.11699073016643524,
+          "top_phrase": "BEDUERFENESWOHLSOVIELIC"
+        }
+      ],
+      "mode_c_blind_ic": [
+        {
+          "best_qg": -4.235362529754639,
+          "eps": 128305247.03709982,
+          "evals": 393216000,
+          "k": 16,
+          "max_chunk_ms": 110.7504,
+          "pts": [
+            "ENDIE?DERSE3RE7CA0?RUN45AD?EAU0?Z9SD3UX?UC3ESCHAU1NTERE?RRX7CH2D7F0DR8D2LS3U2URDE0KEL4RR5HUB2D2WLW0?IRD"
+          ],
+          "sec": 3.0646915,
+          "top_ic": 0.05350877344608307
+        },
+        {
+          "best_qg": -4.200870513916016,
+          "eps": 127080761.80588634,
+          "evals": 393216000,
+          "k": 17,
+          "max_chunk_ms": 133.93179999999998,
+          "pts": [
+            "II6OHS6IS4EINDE7DIQ7E2HII?ICI6?AE?LW5HF?3NI5IEL5NII3NSCHE9F6CY2K0CO5S2SEW9IND4?00JWI2MS?V0CC5IIC8QNH6?C"
+          ],
+          "sec": 3.0942213,
+          "top_ic": 0.059429824352264404
+        },
+        {
+          "best_qg": -4.129144668579102,
+          "eps": 125989132.24543004,
+          "evals": 393216000,
+          "k": 18,
+          "max_chunk_ms": 136.5566,
+          "pts": [
+            "OIU2NHG2SES3LICHTEND?IHI?FTM5?IIB?22J??XTX2YJT?TE5SE3IT4S5YI0BAS4ITR8OS22T2SZ22UR5EI2NTT2DGT3A7TY7BD2YH"
+          ],
+          "sec": 3.1210311,
+          "top_ic": 0.05679824575781822
+        },
+        {
+          "best_qg": -4.236083507537842,
+          "eps": 124005907.76436192,
+          "evals": 393216000,
+          "k": 19,
+          "max_chunk_ms": 169.7254,
+          "pts": [
+            "JJE0ZF6UET9EI47GT9BT1P5EBERDE4REK0WE?EXW3CF2I?EDI9D4TWR7T2NZ??TTE2ENE?EA2EWZ04NE9UH8EE?INDE5WVA?E2TE2P9"
+          ],
+          "sec": 3.1709457,
+          "top_ic": 0.06885965168476105
+        },
+        {
+          "best_qg": -4.316525936126709,
+          "eps": 123201853.29155043,
+          "evals": 393216000,
+          "k": 20,
+          "max_chunk_ms": 178.3411,
+          "pts": [
+            "RUESTLM?NEUNDERDIRW6NNNENKR9U6BN?NTSENACHT?NRTL6APN0IR6GDASBE3KE6MANNISTS2TMEEV?IER?RKAUF?V0N?MMS0USEND"
+          ],
+          "sec": 3.1916403,
+          "top_ic": 0.0625
+        },
+        {
+          "best_qg": -4.093984127044678,
+          "eps": 120877401.42606167,
+          "evals": 393216000,
+          "k": 21,
+          "max_chunk_ms": 216.2058,
+          "pts": [
+            "ERDIE?7E8UT?IIE?EMBE8T?MH2EITE9EE?ITT2PE6UO?FR?8FIN5W6T7EMI95XK5ESCH6HE0RDENE6EV6JUE3URF1ENGEN8ICHE8NU5"
+          ],
+          "sec": 3.253015,
+          "top_ic": 0.0706140398979187
+        },
+        {
+          "best_qg": -4.084374904632568,
+          "eps": 120750037.26454931,
+          "evals": 393216000,
+          "k": 22,
+          "max_chunk_ms": 209.7726,
+          "pts": [
+            "DNF0B8NN0C4YXY1XX3BND7N6DIN?BFE3UNGEND?NKD?NAN5U3N0YU?NE3E57Y1BIY95EEE5EINEN5EQ9H5VXF?3U?NFF9VXG5NK?YNE"
+          ],
+          "sec": 3.2564462,
+          "top_ic": 0.06798245757818222
+        },
+        {
+          "best_qg": -4.171974182128906,
+          "eps": 117739765.16423923,
+          "evals": 393216000,
+          "k": 23,
+          "max_chunk_ms": 270.1752,
+          "pts": [
+            "W6E6EJX4TNRB1NWENNTE3R3OENIGEN8SEINDERN?EEP?INI9RGH8LE?UD?JZE5RP0GA?B?EUTR8NNE?NE1DENHEITR9HEBERDEM9HB6"
+          ],
+          "sec": 3.3397043,
+          "top_ic": 0.07631579041481018
+        }
+      ],
+      "n_msgs": 1,
+      "total_chars": 206
+    },
+    {
+      "label": "childs-ef-p73a-adfgvx",
+      "mode_a_best_sq": {
+        "best_qg": -3.61625337600708,
+        "k": 20,
+        "pts": [
+          "NOK3XO9AO6HH34RBX?H2OA9CHU8?3KAE4NWH9R5O5O9BRU5WF3SCHE10NHO0NOA15QVU33KL1HBL3SW9U9CQ3N8OO"
+        ],
+        "sec": 0.7969294,
+        "sq_label": "ADFGVX, key of 28 November \u2013 1 December 1918"
+      },
+      "mode_a_best_tr": {
+        "best_qg": -4.343557357788086,
+        "k": 22,
+        "pts": [
+          "EJ8JTT5BKV6RDEN?Z820YH0ZPP?RRL1ENR4IJ0LWF9RUR5W1ZU4IE1UEI784NICHTENN2LE3ID9REH1E1JUF8PW3J"
+        ],
+        "tr_label": "ADFGVX, key of 22\u201324 November 1918"
+      },
+      "mode_b_book_kw": [
+        {
+          "best_qg": -4.347912311553955,
+          "eps": 35277832.631558836,
+          "k": 16,
+          "keys_tested": 553802,
+          "pts": [
+            "FR2ESSESET1UED?DHV6CEA?TLG8UDS3IEGEB7LO8ENUND3SESSIO6EEH1HNEE6KWE3WERDESB9UG5EGENA3MV8EA6"
+          ],
+          "raw_windows": 521880,
+          "sec": 0.0156983,
+          "top_ic_score": -0.07947243750095367,
+          "top_phrase": "GLOCKUNDDEMLANDM"
+        },
+        {
+          "best_qg": -4.413259029388428,
+          "eps": 36965013.47197963,
+          "k": 17,
+          "keys_tested": 546025,
+          "pts": [
+            "WJE7RDRO7J?NGENDMIT?GW4TTEE5MARMEDEUSSWT8TU7ISINTJU0UGEBEDIEE4TWF2X8P7ZUEINSEEDERSCHEITGU"
+          ],
+          "raw_windows": 516329,
+          "sec": 0.0147714,
+          "top_ic_score": -0.08839158713817596,
+          "top_phrase": "DEROBERSCHLESISCH"
+        },
+        {
+          "best_qg": -4.438591003417969,
+          "eps": 36118596.57590261,
+          "k": 18,
+          "keys_tested": 538810,
+          "pts": [
+            "EA1SG1OLS6SX3X?SI7L5EXL?HEERSI6DL6SSRU8SX0SIDD8ODERF8L1ELCHEREITER9YYK7ST0NSHE2TGENENDASE"
+          ],
+          "raw_windows": 512492,
+          "sec": 0.0149178,
+          "top_ic_score": -0.09157627820968628,
+          "top_phrase": "BEHENDEDENRAUHENWE"
+        },
+        {
+          "best_qg": -4.228450298309326,
+          "eps": 35499275.63807273,
+          "k": 19,
+          "keys_tested": 531733,
+          "pts": [
+            "RERK6U2RR?9NVERGEGE?EWA0RSEINEN1TEENDESST9RSW3WI1AXR5EBERLA2NVK7GLP3RBG9NFUERE0BRA1W7WG4G"
+          ],
+          "raw_windows": 509781,
+          "sec": 0.0149787,
+          "top_ic_score": -0.08697283267974854,
+          "top_phrase": "ANTEILANIHMBESONDER"
+        },
+        {
+          "best_qg": -4.482624053955078,
+          "eps": 35525632.35493034,
+          "k": 20,
+          "keys_tested": 525282,
+          "pts": [
+            "E6ACC8EEG6EEK85?AVON4WUH9?IEE9JBA7TIEGEBERHERSIEST8HCA7VB55ETO7ICHENS0WWI9ELV5RDENETE8CWP"
+          ],
+          "raw_windows": 507949,
+          "sec": 0.014786,
+          "top_ic_score": -0.08709198236465454,
+          "top_phrase": "GOETZSIEERWARTETIHRL"
+        },
+        {
+          "best_qg": -4.435014724731445,
+          "eps": 36216417.65054157,
+          "k": 21,
+          "keys_tested": 519941,
+          "pts": [
+            "IEL3AREIENENERA?EDEMON4NW?A7AANIEGTINUNDSALSZ2RMAG1AML3GP2O5UFANG6SABEB1GENRICHTEV6WAERGE"
+          ],
+          "raw_windows": 506582,
+          "sec": 0.0143565,
+          "top_ic_score": -0.08892039954662323,
+          "top_phrase": "SIENICHTNACHUNDNACHSI"
+        },
+        {
+          "best_qg": -4.434986114501953,
+          "eps": 37207028.43123106,
+          "k": 22,
+          "keys_tested": 515615,
+          "pts": [
+            "Z4O09IKK1DN8T3N?JT1TN8N8TS?N830OFC1D4TCK31CHENDER7NN8ON4T2JSN3NFR0LBF8N3KLI3O4NBN7YR2NJN5"
+          ],
+          "raw_windows": 505575,
+          "sec": 0.013858,
+          "top_ic_score": -0.09237142652273178,
+          "top_phrase": "DENFESTENBODENDEINEREI"
+        },
+        {
+          "best_qg": -4.375877857208252,
+          "eps": 36231704.55510574,
+          "k": 23,
+          "keys_tested": 511925,
+          "pts": [
+            "EE5S10IET7RO1B?GESEI8EFI7K?HEO1RUNDWE1SGENEINSCHEE4AR7IMP9NEJ4IIH2SP4SERIEG6STE1A5OMME4FZ"
+          ],
+          "raw_windows": 504772,
+          "sec": 0.0141292,
+          "top_ic_score": -0.08830288052558899,
+          "top_phrase": "HEUTENACHMITTAGINDEUTSC"
+        }
+      ],
+      "mode_c_blind_ic": [
+        {
+          "best_qg": -4.231304168701172,
+          "eps": 142885616.03378823,
+          "evals": 393216000,
+          "k": 16,
+          "max_chunk_ms": 103.0959,
+          "pts": [
+            "JEC8UUEBESTELE?SWOHL2E?KAS7SZI0DEREGT6HAE8SM8ENE8H9HRHERTENANEK7EEINEUEM0TSTERTENFR2QVE7H"
+          ],
+          "sec": 2.7519635,
+          "top_ic": 0.07912322878837585
+        },
+        {
+          "best_qg": -4.078693866729736,
+          "eps": 141078044.9875704,
+          "evals": 393216000,
+          "k": 17,
+          "max_chunk_ms": 119.23490000000001,
+          "pts": [
+            "INVE3SEV6E6NE3?EZUS3KFH?BET1AFELDERASSAUFERERSEE4EBENDENACHTV9NNS5SIEDES4LEE3FEANGEISSEUC"
+          ],
+          "sec": 2.7872232,
+          "top_ic": 0.09115210175514221
+        },
+        {
+          "best_qg": -4.162955284118652,
+          "eps": 139162405.93515542,
+          "evals": 393216000,
+          "k": 18,
+          "max_chunk_ms": 135.87019999999998,
+          "pts": [
+            "INBEDENTENDESELUE?EBH7EEDE?PFEIFE0GDGELD5GIERSO7UEDERUNN1INY8DC7HD7MUN6ANGENR8ITN8HNACHEI"
+          ],
+          "sec": 2.8255907000000002,
+          "top_ic": 0.07698476314544678
+        },
+        {
+          "best_qg": -4.163361072540283,
+          "eps": 138077340.03915238,
+          "evals": 393216000,
+          "k": 19,
+          "max_chunk_ms": 148.3835,
+          "pts": [
+            "EYO0UWE4EEKOENSTA?ENNEEDESE?NHE7UCHUNDERE7PE5QNN88HC6DEHRTENWIEDESENEMVD4SJT2ONENNERENNSC"
+          ],
+          "sec": 2.8477953,
+          "top_ic": 0.10398289561271667
+        },
+        {
+          "best_qg": -4.156545162200928,
+          "eps": 136553996.60823676,
+          "evals": 393216000,
+          "k": 20,
+          "max_chunk_ms": 158.90619999999998,
+          "pts": [
+            "B9NZEDEREM5E5ADI?RBISBE7EE?ENTA9HL3ELTEEINETENTUNGUET2SSA4HXU6LN5NEHENDN6ESCHTDENENERMEEZ"
+          ],
+          "sec": 2.8795642,
+          "top_ic": 0.09195402264595032
+        },
+        {
+          "best_qg": -4.178812503814697,
+          "eps": 134082336.16211,
+          "evals": 393216000,
+          "k": 21,
+          "max_chunk_ms": 192.5781,
+          "pts": [
+            "NEMP4Y2EEE?LE2BESTENE?ENE4VSC9E2C1EEINENG3WNQ2NUNDDA5SMN9TLIC5JU9EN4EQT3ERER2DESENSEE2EEB"
+          ],
+          "sec": 2.9326458,
+          "top_ic": 0.10157711803913116
+        },
+        {
+          "best_qg": -4.18276309967041,
+          "eps": 133820959.06245829,
+          "evals": 393216000,
+          "k": 22,
+          "max_chunk_ms": 186.4914,
+          "pts": [
+            "ZOESTENREGENAC2ARR?ATBERUNDLD?TTEINNABEN1NRN0NT1A3EKU3NGENEEREG8Y2SEANNTZ2X2KNG7TANLAENGE"
+          ],
+          "sec": 2.9383738,
+          "top_ic": 0.08393477648496628
+        },
+        {
+          "best_qg": -4.217348098754883,
+          "eps": 131138963.92627954,
+          "evals": 393216000,
+          "k": 23,
+          "max_chunk_ms": 225.78719999999998,
+          "pts": [
+            "IEWIEEREGEE5E1VID?TN0EEBESTWE?I1IED8EE1ID4EGT3RODENDEREUTENETET5VSW8ILEICHTV1PEP9ESHAENDE"
+          ],
+          "sec": 2.9984681,
+          "top_ic": 0.11173482984304428
+        }
+      ],
+      "n_msgs": 1,
+      "total_chars": 178
+    },
+    {
+      "label": "childs-ef-p145a-adfgvx",
+      "mode_a_best_sq": {
+        "best_qg": -3.564971446990967,
+        "k": 23,
+        "pts": [
+          "PYR0J29A6PG?8LY1AK0EYT?IQ89JJD0ZYO?BY8T6HJ51Y?IY7CL0P3ULZ?X9SCHE3PZ5HUP9L9PGE80MXA9UEH3O99RKZ9TI"
+        ],
+        "sec": 0.8945769,
+        "sq_label": "ADFGVX, key of 1\u20133 November 1918"
+      },
+      "mode_a_best_tr": {
+        "best_qg": -4.0429911613464355,
+        "k": 22,
+        "pts": [
+          "LICH?ZHB7IC6ZGP?YE2SCHEND3?BN4EDB7SI5?M7XO0U9ZQI?EQI8R3QIW49CR2RHS9F8BAH5ES7BR1ES4Q7NZ3PO4UEBE5F"
+        ],
+        "tr_label": "ADFGVX, key of 22\u201324 November 1918"
+      },
+      "mode_b_book_kw": [
+        {
+          "best_qg": -4.4277496337890625,
+          "eps": 28582296.38155009,
+          "k": 16,
+          "keys_tested": 553802,
+          "pts": [
+            "N?GLT0NGG?TX0G62D?TEQ0SDO?I8GV2TT?1X3NM1RI5EDS2LM4Q6XGQ8EERSCHE1TT5G3TUNDIE1RGES2MM4RDG0SE2R8NEQ"
+          ],
+          "raw_windows": 521880,
+          "sec": 0.0193757,
+          "top_ic_score": -0.10522608458995819,
+          "top_phrase": "NIEANDERNASESPUE"
+        },
+        {
+          "best_qg": -4.228207111358643,
+          "eps": 27818677.399633177,
+          "k": 17,
+          "keys_tested": 546025,
+          "pts": [
+            "?2O1H3FNL?TOH7EVS?6E6EV4RN?KEH5WFE?JIF69HLF6UEBENDEREI3WYK56BRE9SL2EHF8ESCHEF6HSB11E8BV5BA260EDL"
+          ],
+          "raw_windows": 516329,
+          "sec": 0.019628,
+          "top_ic_score": -0.10359223932027817,
+          "top_phrase": "BARONHATTEEINKLEI"
+        },
+        {
+          "best_qg": -4.385258674621582,
+          "eps": 33051367.300119005,
+          "k": 18,
+          "keys_tested": 538810,
+          "pts": [
+            "IZ7CHEND?UPI06IEW?HB838A5E?E5WN6NPF?DNE8STAN?NH1EZE5I8TXC7SDE3JXN6TZEN0IJE3DG7EVN7NE8I5D3RZH3QEO"
+          ],
+          "raw_windows": 512492,
+          "sec": 0.0163022,
+          "top_ic_score": -0.10319099575281143,
+          "top_phrase": "VERGOSSENUNDIHRLEB"
+        },
+        {
+          "best_qg": -4.31630802154541,
+          "eps": 34388997.75583193,
+          "k": 19,
+          "keys_tested": 531733,
+          "pts": [
+            "ERG9GD0?INDES9RG?RGEG99BFR?WC1C3MIE?ENENUNDER?D6RR7ERAN4E0HEF1K6UJ1VKJ10EMN8EOS2GVF7ERED5AK4VFC0"
+          ],
+          "raw_windows": 509781,
+          "sec": 0.0154623,
+          "top_ic_score": -0.10262874513864517,
+          "top_phrase": "UNSERERSEITENICHTNU"
+        },
+        {
+          "best_qg": -4.411663055419922,
+          "eps": 35255008.55733414,
+          "k": 20,
+          "keys_tested": 525282,
+          "pts": [
+            "6?4USE76RCY?QIE10SSL2?EGEN2B7YE?UFZ0EW1AQ?FPU3B7E3EZV7SCM6M0J2IEDERE6EEI6M8CFZ7ZUF9VQV7EEF0DUQ2B"
+          ],
+          "raw_windows": 507949,
+          "sec": 0.0148995,
+          "top_ic_score": -0.10711530596017838,
+          "top_phrase": "FUERSTENWEISHEITGEGE"
+        },
+        {
+          "best_qg": -4.310678482055664,
+          "eps": 35470515.19947607,
+          "k": 21,
+          "keys_tested": 519941,
+          "pts": [
+            "ASB?UQ6ED7NEA?HTAU6IU9I9?ITAEREINT?0AQN2S1SII?AUR8T0NQ1IQ1UQG8HST2CP8W9WHU7TPI6GESTENDENT5SIE4I7"
+          ],
+          "raw_windows": 506582,
+          "sec": 0.0146584,
+          "top_ic_score": -0.10250090807676315,
+          "top_phrase": "EINEUNAUSSPRECHLICHEF"
+        },
+        {
+          "best_qg": -4.322580814361572,
+          "eps": 34832732.08760623,
+          "k": 22,
+          "keys_tested": 515615,
+          "pts": [
+            "QEE1?DI6NWK1XQP?I6VR1WN4EL?UT2XI1E66Q?EGENAN9KEQ?J8IE1EEF5D19IERUNDENST6ABEN3LB4CE2UFS9LTW3IQ2SQ"
+          ],
+          "raw_windows": 505575,
+          "sec": 0.0148026,
+          "top_ic_score": -0.10643935948610306,
+          "top_phrase": "UMUNSGETANENTFLIEHEWER"
+        },
+        {
+          "best_qg": -4.242748737335205,
+          "eps": 34279850.27153351,
+          "k": 23,
+          "keys_tested": 511925,
+          "pts": [
+            "LDU?FE0C9BBH9O?8Z9Y66HB6HS?TELEGERUNG?BLU8VBF2YHU?VR4VMN4IESSB0LEICHEFU8TB6EFH0RLU9IEBERDERENTOD"
+          ],
+          "raw_windows": 504772,
+          "sec": 0.0149337,
+          "top_ic_score": -0.10528336465358734,
+          "top_phrase": "ICHERZAEHLTIHMEINMAERCH"
+        }
+      ],
+      "mode_c_blind_ic": [
+        {
+          "best_qg": -4.196474552154541,
+          "eps": 135512986.41995943,
+          "evals": 393216000,
+          "k": 16,
+          "max_chunk_ms": 103.3398,
+          "pts": [
+            "WE0GC?EGE9GKE?B0GCK1B?EM4G1U7?NEC3GGC?RF4RUU8GFK1O4RER0J2KZU22R7CRE3CCC5GJV2EDENDER8IEC7JN2JB2WP"
+          ],
+          "sec": 2.901685,
+          "top_ic": 0.052503056824207306
+        },
+        {
+          "best_qg": -4.107420444488525,
+          "eps": 133450415.58338775,
+          "evals": 393216000,
+          "k": 17,
+          "max_chunk_ms": 132.5667,
+          "pts": [
+            "?LET2ZOES?BE2ALSS?I2EA6EQR?EUSSESE?IZIE0CU2ZA0RLEGE7EQ2SVERN7ALZ8EFE0TEMB0TE3ADERSTELLENDIENALLI"
+          ],
+          "sec": 2.9465326,
+          "top_ic": 0.0813186839222908
+        },
+        {
+          "best_qg": -4.218719959259033,
+          "eps": 131636985.94367023,
+          "evals": 393216000,
+          "k": 18,
+          "max_chunk_ms": 151.7654,
+          "pts": [
+            "6E4WEE?E2S5F6NW?EEINE2HB?GTN5HE6B?47VAU7EU?DEA9CHDE9EHW6B9HHZ3UEBE4EE6KUD7BGH9ENDE6U9EE8UYI8II0H"
+          ],
+          "sec": 2.987124,
+          "top_ic": 0.07326007634401321
+        },
+        {
+          "best_qg": -4.398130893707275,
+          "eps": 130572113.3687752,
+          "evals": 393216000,
+          "k": 19,
+          "max_chunk_ms": 165.7969,
+          "pts": [
+            "UB?NABE5REI?NNE7E1NNE?RB5ED3X7?JMI9EQR6K?UEBESENDIESEEB5BNN7EING3IEN0EEO0ONINI58EER3UDN1MD6ED8OU"
+          ],
+          "sec": 3.0114853,
+          "top_ic": 0.08473748713731766
+        },
+        {
+          "best_qg": -4.223023891448975,
+          "eps": 129631923.28528784,
+          "evals": 393216000,
+          "k": 20,
+          "max_chunk_ms": 169.1791,
+          "pts": [
+            "YAE9EEY?DENI0NB1E?0EHAB80CC?HHI8NDEMK?AC0NEINSI?INNE78AAJ8BEE8EP6YE4NINF4TLICHERENDAE8WEGENZU9HI"
+          ],
+          "sec": 3.0333269,
+          "top_ic": 0.07301587611436844
+        },
+        {
+          "best_qg": -4.145263195037842,
+          "eps": 126951968.52132545,
+          "evals": 393216000,
+          "k": 21,
+          "max_chunk_ms": 214.3769,
+          "pts": [
+            "?BE7LEG2EZO?V1OQ3DEUT?NSM8VEE6UH?V2QE7HOD3?GN0VE28ENDI6NE1ENDEN89NEM0ENGE6TO2EEE2WJ37NN2EO7TE7EV"
+          ],
+          "sec": 3.0973604,
+          "top_ic": 0.07985348254442215
+        },
+        {
+          "best_qg": -4.179006576538086,
+          "eps": 126284434.99440816,
+          "evals": 393216000,
+          "k": 22,
+          "max_chunk_ms": 210.7427,
+          "pts": [
+            "ILN9E?DNR4E5N3XN?AGI0XNU6AT?GT1E7W5ANR?NEINER2NEA?NN7IN4NIN9EI0MN9IAT4U7AI7ENUN5YNN3NZ5B31WZA11A"
+          ],
+          "sec": 3.1137329,
+          "top_ic": 0.07692307978868484
+        },
+        {
+          "best_qg": -4.195932865142822,
+          "eps": 123564532.06205729,
+          "evals": 393216000,
+          "k": 23,
+          "max_chunk_ms": 266.4054,
+          "pts": [
+            "SE?ZEE53VKU2UE?LEV2RIN9EE?R2BEE3GA2ET?GEMEHR1FFM?NEBENAUSER3V3QGK0GDENGL5ERSEE2EKAEMP5EWEGENDIEE"
+          ],
+          "sec": 3.1822724,
+          "top_ic": 0.0981685072183609
+        }
+      ],
+      "n_msgs": 1,
+      "total_chars": 192
+    },
+    {
+      "label": "childs-ef-p170a-adfgvx",
+      "mode_a_best_sq": {
+        "best_qg": -3.4225966930389404,
+        "k": 22,
+        "pts": [
+          "PZB1KEH7ICHT0FYH2NKE9HNY7ZD5JDD4U2BFA5PYC59JXT8ZZD5TT"
+        ],
+        "sec": 0.561336,
+        "sq_label": "ADFGVX, key of 4\u20136 October 1918"
+      },
+      "mode_a_best_tr": {
+        "best_qg": -4.059048175811768,
+        "k": 22,
+        "pts": [
+          "Y3SCHA2CI8PQE5LICHTE4CXT7AH4M4T5MH6JH9TQG7QY4WT4PP0FM"
+        ],
+        "tr_label": "ADFGVX, key of 19\u201321 September 1918"
+      },
+      "mode_b_book_kw": [
+        {
+          "best_qg": -4.069479465484619,
+          "eps": 40594772.10420606,
+          "k": 16,
+          "keys_tested": 553802,
+          "pts": [
+            "SSA3SVERS9TS0GH5NSW6SEIDE7IL6ENN6NSTENDERST6NOE5CS3DV"
+          ],
+          "raw_windows": 521880,
+          "sec": 0.0136422,
+          "top_ic_score": -0.0646931529045105,
+          "top_phrase": "MANCHERLIEBENUND"
+        },
+        {
+          "best_qg": -4.044902801513672,
+          "eps": 39804413.27627809,
+          "k": 17,
+          "keys_tested": 546025,
+          "pts": [
+            "DSBE7HUNTERDEREISCHREIEUP7ZQQ77NEHREE2FEI1RR8DNUNDENA"
+          ],
+          "raw_windows": 516329,
+          "sec": 0.0137177,
+          "top_ic_score": -0.05874495953321457,
+          "top_phrase": "VERLORENSIEBEIDED"
+        },
+        {
+          "best_qg": -3.981952667236328,
+          "eps": 39431661.836597286,
+          "k": 18,
+          "keys_tested": 538810,
+          "pts": [
+            "HTDEINEER0GMN5EZ8VGU4EDIES4JEN2EVONUNDDENENAUSE2NEMBE"
+          ],
+          "raw_windows": 512492,
+          "sec": 0.0136644,
+          "top_ic_score": -0.04533430188894272,
+          "top_phrase": "TODISTMEINTEILUNDG"
+        },
+        {
+          "best_qg": -3.983301877975464,
+          "eps": 39810207.61116144,
+          "k": 19,
+          "keys_tested": 531733,
+          "pts": [
+            "VKB3EEL8RKT9ITELLEN0RNK2NDENFUERDIENERKREG4FLL3SGEBEF"
+          ],
+          "raw_windows": 509781,
+          "sec": 0.0133567,
+          "top_ic_score": -0.06209923326969147,
+          "top_phrase": "MIRDIEZUKUNFTEGMONT"
+        },
+        {
+          "best_qg": -3.965536117553711,
+          "eps": 42427145.25717239,
+          "k": 20,
+          "keys_tested": 525282,
+          "pts": [
+            "IEERDENISTERB6TILL9RKE3RYR4MU5TAETE7REI2AEG2LTSCHERRE"
+          ],
+          "raw_windows": 507949,
+          "sec": 0.0123808,
+          "top_ic_score": -0.06188373267650604,
+          "top_phrase": "BULBULSNACHTLIEDBULB"
+        },
+        {
+          "best_qg": -4.131753444671631,
+          "eps": 40497632.17746207,
+          "k": 21,
+          "keys_tested": 519941,
+          "pts": [
+            "MABENHEINDES8GGK5EOT2NNVERNA7UNGENEMN2GG6SONNT2NG0DBS"
+          ],
+          "raw_windows": 506582,
+          "sec": 0.0128388,
+          "top_ic_score": -0.06182687729597092,
+          "top_phrase": "MIRLIEBETRAUTDIELAUTR"
+        },
+        {
+          "best_qg": -4.030991077423096,
+          "eps": 42073160.78072981,
+          "k": 22,
+          "keys_tested": 515615,
+          "pts": [
+            "DS8EZUSE2V7RRR0UBESCHEIDE3AESSELUSTANGSEREERDENSO7VRN"
+          ],
+          "raw_windows": 505575,
+          "sec": 0.0122552,
+          "top_ic_score": -0.054717689752578735,
+          "top_phrase": "WIEKOMMSTDUHIEHERGEHWE"
+        },
+        {
+          "best_qg": -3.996870994567871,
+          "eps": 41414194.52961306,
+          "k": 23,
+          "keys_tested": 511925,
+          "pts": [
+            "NTR8LDENNAHMUE5ICG9IENVE8HRERENNANDERR2NDUNGSTEING9HM"
+          ],
+          "raw_windows": 504772,
+          "sec": 0.0123611,
+          "top_ic_score": -0.059927798807621,
+          "top_phrase": "JAPANERUNDENGLAENDERMIT"
+        }
+      ],
+      "mode_c_blind_ic": [
+        {
+          "best_qg": -3.6550581455230713,
+          "eps": 201618791.50142667,
+          "evals": 393216000,
+          "k": 16,
+          "max_chunk_ms": 67.4649,
+          "pts": [
+            "TG7NNENWEII5NGEST4RNB4CHENN3ANGENGEBERENZ1INDEREINUNT"
+          ],
+          "sec": 1.9502944,
+          "top_ic": 0.1037735864520073
+        },
+        {
+          "best_qg": -3.8339929580688477,
+          "eps": 198857676.89875564,
+          "evals": 393216000,
+          "k": 17,
+          "max_chunk_ms": 82.4218,
+          "pts": [
+            "B7ETENANGENENDUNEH8NNR7ERDEE0NIHNENSIEBENDR2EUL1NHERR"
+          ],
+          "sec": 1.977374,
+          "top_ic": 0.11901306360960007
+        },
+        {
+          "best_qg": -3.8712456226348877,
+          "eps": 197074514.79141423,
+          "evals": 393216000,
+          "k": 18,
+          "max_chunk_ms": 78.984,
+          "pts": [
+            "NFEINESTEHAN4BKA9NLI2FN22NGENSEINEINDENIH9HNENN4GT4NB"
+          ],
+          "sec": 1.9952656,
+          "top_ic": 0.10522496700286865
+        },
+        {
+          "best_qg": -3.8259921073913574,
+          "eps": 193296682.85026285,
+          "evals": 393216000,
+          "k": 19,
+          "max_chunk_ms": 102.0701,
+          "pts": [
+            "ESCHENU1EEU9QEE2EE3EEE5DEUT1FER1EE8EEINDERE1IR1RTI1II"
+          ],
+          "sec": 2.0342615,
+          "top_ic": 0.15094339847564697
+        },
+        {
+          "best_qg": -3.8611154556274414,
+          "eps": 192203362.04356065,
+          "evals": 393216000,
+          "k": 20,
+          "max_chunk_ms": 97.98429999999999,
+          "pts": [
+            "EENENE6EEE5OTE2TTENCHENUNDINS6OPEL2BO6EEREINES6TEGENE"
+          ],
+          "sec": 2.0458331,
+          "top_ic": 0.14441218972206116
+        },
+        {
+          "best_qg": -3.911695957183838,
+          "eps": 186298175.1528618,
+          "evals": 393216000,
+          "k": 21,
+          "max_chunk_ms": 139.934,
+          "pts": [
+            "NE3RMENGENENDIM8NHERGESE3EESCHNEEINDENDAN2EEENEUTEDIG"
+          ],
+          "sec": 2.1106809,
+          "top_ic": 0.14368650317192078
+        },
+        {
+          "best_qg": -3.792219638824463,
+          "eps": 185333513.69465613,
+          "evals": 393216000,
+          "k": 22,
+          "max_chunk_ms": 129.5683,
+          "pts": [
+            "UFGEHEE4EEO6NTENA5EEGEGEGESEIN3ZUNGEBENDERGE0ELAG5EHG"
+          ],
+          "sec": 2.121667,
+          "top_ic": 0.14150942862033844
+        },
+        {
+          "best_qg": -3.9723570346832275,
+          "eps": 182197135.76627967,
+          "evals": 393216000,
+          "k": 23,
+          "max_chunk_ms": 149.3401,
+          "pts": [
+            "NE5RVJ1EEDENERSE6NNE5BETEINDEUTENAR2NEENEGENEE8HEEREE"
+          ],
+          "sec": 2.1581898,
+          "top_ic": 0.18505080044269562
+        }
+      ],
+      "n_msgs": 1,
+      "total_chars": 106
+    },
+    {
+      "label": "childs-ef-p194d-adfgvx",
+      "mode_a_best_sq": {
+        "best_qg": -3.2450411319732666,
+        "k": 18,
+        "pts": [
+          "ZEH9SCHE4YL1BT6HUR4LKR"
+        ],
+        "sec": 0.2694382,
+        "sq_label": "ADFGVX, key of 4\u20136 November 1918"
+      },
+      "mode_a_best_tr": {
+        "best_qg": -3.250544548034668,
+        "k": 16,
+        "pts": [
+          "EMB5RSCHER4TLICHENS7UC"
+        ],
+        "tr_label": "ADFGVX, key of 13\u201315 November 1918 (16 columns)"
+      },
+      "mode_b_book_kw": [
+        {
+          "best_qg": -3.424834728240967,
+          "eps": 47423487.3006902,
+          "k": 16,
+          "keys_tested": 553802,
+          "pts": [
+            "GEU5OED7DEE1CHENDERGEG"
+          ],
+          "raw_windows": 521880,
+          "sec": 0.0116778,
+          "top_ic_score": 0.008269719779491425,
+          "top_phrase": "DERTEUFELDERISTA"
+        },
+        {
+          "best_qg": -3.507871389389038,
+          "eps": 48196253.92790312,
+          "k": 17,
+          "keys_tested": 546025,
+          "pts": [
+            "IZIE5SCHI9IEBERENDESET"
+          ],
+          "raw_windows": 516329,
+          "sec": 0.0113292,
+          "top_ic_score": -0.01912761479616165,
+          "top_phrase": "GERNHAETTEWILHELM"
+        },
+        {
+          "best_qg": -3.446648120880127,
+          "eps": 45819904.246001035,
+          "k": 18,
+          "keys_tested": 538810,
+          "pts": [
+            "WSN6INUNDERGENEINN1EIE"
+          ],
+          "raw_windows": 512492,
+          "sec": 0.0117593,
+          "top_ic_score": 0.01687268167734146,
+          "top_phrase": "UNFERANGRIFFBISAUF"
+        },
+        {
+          "best_qg": -3.3053340911865234,
+          "eps": 46175415.74399722,
+          "k": 19,
+          "keys_tested": 531733,
+          "pts": [
+            "UFEINDERSCHENEN0UE8DEN"
+          ],
+          "raw_windows": 509781,
+          "sec": 0.0115155,
+          "top_ic_score": -0.011647932231426239,
+          "top_phrase": "SEINBESCHIEDENTEILI"
+        },
+        {
+          "best_qg": -3.432600736618042,
+          "eps": 48236590.53968429,
+          "k": 20,
+          "keys_tested": 525282,
+          "pts": [
+            "EINESCHENEREGERIGENDAD"
+          ],
+          "raw_windows": 507949,
+          "sec": 0.0108897,
+          "top_ic_score": 0.017710864543914795,
+          "top_phrase": "IHNAUFSEINSCHLOSSZUL"
+        },
+        {
+          "best_qg": -3.436296224594116,
+          "eps": 48229319.33287572,
+          "k": 21,
+          "keys_tested": 519941,
+          "pts": [
+            "LEG9LLA4UEBEREINE4LAGE"
+          ],
+          "raw_windows": 506582,
+          "sec": 0.0107806,
+          "top_ic_score": -0.00416826456785202,
+          "top_phrase": "EBENSCHWEBTEVORSEINER"
+        },
+        {
+          "best_qg": -3.4561328887939453,
+          "eps": 48865122.53833469,
+          "k": 22,
+          "keys_tested": 515615,
+          "pts": [
+            "ESAGENERALLENEUEBENDIN"
+          ],
+          "raw_windows": 505575,
+          "sec": 0.0105518,
+          "top_ic_score": 0.02085067331790924,
+          "top_phrase": "WORTEAUSZUDRUECKENWEIS"
+        },
+        {
+          "best_qg": -3.4484708309173584,
+          "eps": 47107350.55948174,
+          "k": 23,
+          "keys_tested": 511925,
+          "pts": [
+            "DENDIEEI9WEGEBER9RSCHE"
+          ],
+          "raw_windows": 504772,
+          "sec": 0.0108672,
+          "top_ic_score": -0.0027666836977005005,
+          "top_phrase": "DEINNAMEWARSDERMIRINMEI"
+        }
+      ],
+      "mode_c_blind_ic": [
+        {
+          "best_qg": -3.4196455478668213,
+          "eps": 311452223.13740814,
+          "evals": 393216000,
+          "k": 16,
+          "max_chunk_ms": 35.2087,
+          "pts": [
+            "GENENSCHERDENNENNDENNN"
+          ],
+          "sec": 1.2625243,
+          "top_ic": 0.22510822117328644
+        },
+        {
+          "best_qg": -3.3298420906066895,
+          "eps": 306263360.50699943,
+          "evals": 393216000,
+          "k": 17,
+          "max_chunk_ms": 42.503600000000006,
+          "pts": [
+            "DNE8DE5NDN2GENDERENDEN"
+          ],
+          "sec": 1.2839146000000001,
+          "top_ic": 0.17316016554832458
+        },
+        {
+          "best_qg": -3.376235246658325,
+          "eps": 300852022.32886106,
+          "evals": 393216000,
+          "k": 18,
+          "max_chunk_ms": 42.9194,
+          "pts": [
+            "NUNDERREINEANGENNENNEN"
+          ],
+          "sec": 1.307008,
+          "top_ic": 0.22510822117328644
+        },
+        {
+          "best_qg": -3.2083253860473633,
+          "eps": 295311807.8911134,
+          "evals": 393216000,
+          "k": 19,
+          "max_chunk_ms": 48.726600000000005,
+          "pts": [
+            "DENDENGEND7EINENDE0DDD"
+          ],
+          "sec": 1.3315282,
+          "top_ic": 0.1991342008113861
+        },
+        {
+          "best_qg": -3.4934940338134766,
+          "eps": 289440006.4304298,
+          "evals": 393216000,
+          "k": 20,
+          "max_chunk_ms": 56.766799999999996,
+          "pts": [
+            "NENNTENNENSINDETENENER"
+          ],
+          "sec": 1.3585406,
+          "top_ic": 0.25108224153518677
+        },
+        {
+          "best_qg": -3.5731606483459473,
+          "eps": 284503551.3743885,
+          "evals": 393216000,
+          "k": 21,
+          "max_chunk_ms": 58.2676,
+          "pts": [
+            "SESSESSENDERDIEDESSS2D"
+          ],
+          "sec": 1.3821128,
+          "top_ic": 0.21212121844291687
+        },
+        {
+          "best_qg": -3.3526363372802734,
+          "eps": 279364770.82186383,
+          "evals": 393216000,
+          "k": 22,
+          "max_chunk_ms": 61.7997,
+          "pts": [
+            "NABENANGENENENSTENEINN"
+          ],
+          "sec": 1.4075361,
+          "top_ic": 0.22510822117328644
+        },
+        {
+          "best_qg": -3.540616750717163,
+          "eps": 273267442.32915574,
+          "evals": 393216000,
+          "k": 23,
+          "max_chunk_ms": 71.7671,
+          "pts": [
+            "EDDEINENENDENDENGEGN7N"
+          ],
+          "sec": 1.438942,
+          "top_ic": 0.21212121844291687
+        }
+      ],
+      "n_msgs": 1,
+      "total_chars": 45
+    },
+    {
+      "label": "childs-ef-p198d-adfgvx",
+      "mode_a_best_sq": {
+        "best_qg": -3.6447086334228516,
+        "k": 22,
+        "pts": [
+          "L0KMM5B9SCHE96XQS76GTQ3OY8AW9XE1MFL0J3PZB6LBK2G1AGS1HU2EN5T252KA4HE16WQT3YNK2AH5FU"
+        ],
+        "sec": 0.8072437,
+        "sq_label": "ADFGVX, key of 1\u20133 November 1918"
+      },
+      "mode_a_best_tr": {
+        "best_qg": -4.285075664520264,
+        "k": 23,
+        "pts": [
+          "6ZKG5C4NO0VMR55BU7PTE5NY6K98E8EV6AB7HKH6KE4TK3JKN1RTN9Q9HW3LUC1XTW38QNO3TLICHEN0LT"
+        ],
+        "tr_label": "ADFGVX, key of 25\u201328 November 1918"
+      },
+      "mode_b_book_kw": [
+        {
+          "best_qg": -4.384764671325684,
+          "eps": 34164851.90965903,
+          "k": 16,
+          "keys_tested": 553802,
+          "pts": [
+            "GESC5KEC1WF4KQ4JYB4CHH3QW2EEW84ICHTE5CC43MEK1NB8AT4FTC9JT5A58NA4HDK8HICHIH2LICHEND"
+          ],
+          "raw_windows": 521880,
+          "sec": 0.0162097,
+          "top_ic_score": -0.10575513541698456,
+          "top_phrase": "ABGEREDETHAETTEN"
+        },
+        {
+          "best_qg": -4.388668060302734,
+          "eps": 34308828.149544455,
+          "k": 17,
+          "keys_tested": 546025,
+          "pts": [
+            "PG4DTB3EPP3QH4W6XDK5ESCHENDE432DVH2S2EHEN82EG9IEX0GB4ZNN1D7ZE23ZU6EEZ444ELK2TWG7PL"
+          ],
+          "raw_windows": 516329,
+          "sec": 0.015915,
+          "top_ic_score": -0.10721613466739655,
+          "top_phrase": "SICHRUENDETALLHER"
+        },
+        {
+          "best_qg": -4.514669895172119,
+          "eps": 36744728.443219945,
+          "k": 18,
+          "keys_tested": 538810,
+          "pts": [
+            "YZ0JOS9OXM9G0WPC6RI5G5NUND5R55U5NN5DU6DDD7VT9J7NSU5B7VSZ45Y7N7NSK2C2U5SSCHEN55I9ZK"
+          ],
+          "raw_windows": 512492,
+          "sec": 0.0146636,
+          "top_ic_score": -0.105255126953125,
+          "top_phrase": "ERSEINENHAMLETVORD"
+        },
+        {
+          "best_qg": -4.336149215698242,
+          "eps": 35690850.63396495,
+          "k": 19,
+          "keys_tested": 531733,
+          "pts": [
+            "CC8O5UCE8PSH6EEC3TZ8Z2SS5SCHEND3ITAE9HZ8AC0WH1VN9ERES7QV9EST0TE3MAI0NTR5HEER2S5PEP"
+          ],
+          "raw_windows": 509781,
+          "sec": 0.0148983,
+          "top_ic_score": -0.10362420231103897,
+          "top_phrase": "EUCHNICHTSELBSTINEU"
+        },
+        {
+          "best_qg": -4.614922523498535,
+          "eps": 34647608.61965477,
+          "k": 20,
+          "keys_tested": 525282,
+          "pts": [
+            "4G9UH98J32RDR3GG4KEN6NVO6RUNGEND82R8GKQ0UB7ERDERND3HZZ1X2GN0NNZ9AEG4GNX9EA43EG0DJP"
+          ],
+          "raw_windows": 507949,
+          "sec": 0.0151607,
+          "top_ic_score": -0.10391373932361603,
+          "top_phrase": "LENKENVERGEBENSERWID"
+        },
+        {
+          "best_qg": -4.4579973220825195,
+          "eps": 35893150.533626035,
+          "k": 21,
+          "keys_tested": 519941,
+          "pts": [
+            "KEEI8SWH7TY9WAGEN7BZD0ALTENUNGEB5SE4BK7RSCHINH8OWK9EEMA1HNTV6HEER0RESSENDGL9EK0EPY"
+          ],
+          "raw_windows": 506582,
+          "sec": 0.0144858,
+          "top_ic_score": -0.1063612550497055,
+          "top_phrase": "DENDIREKTORDERDEUTSCH"
+        },
+        {
+          "best_qg": -4.549885272979736,
+          "eps": 36318076.80387682,
+          "k": 22,
+          "keys_tested": 515615,
+          "pts": [
+            "TTB3LLDERW5DYU9CHEITIHN6BDD7NTABN33IDK6VERTENSEEBENINGT8UR3YDWIRIMARMANDEUT8SSN5VR"
+          ],
+          "raw_windows": 505575,
+          "sec": 0.0141972,
+          "top_ic_score": -0.10235176980495453,
+          "top_phrase": "DASHERRLICHEFELDDASUEB"
+        },
+        {
+          "best_qg": -4.439077377319336,
+          "eps": 35005572.99252604,
+          "k": 23,
+          "keys_tested": 511925,
+          "pts": [
+            "PPS0MIZ06KR5UD11KR1GIN4NI1Z5GM1OKH6Y0OW4REIN1C5GENDER6NC17R4EIN5U9EC5ZCR8PN1JC7NEI"
+          ],
+          "raw_windows": 504772,
+          "sec": 0.0146241,
+          "top_ic_score": -0.10801159590482712,
+          "top_phrase": "DENSAEBELHIEBIHNNIEDERG"
+        }
+      ],
+      "mode_c_blind_ic": [
+        {
+          "best_qg": -4.326883792877197,
+          "eps": 150992385.1018512,
+          "evals": 393216000,
+          "k": 16,
+          "max_chunk_ms": 96.9392,
+          "pts": [
+            "AQT6CXW9EVV6NT9TF6IME5NVE8VEE2TNIC9SZT7V44CCC7UEA9DEW6D6VVD79VVH6STENGENDENN1VN9VE"
+          ],
+          "sec": 2.6042108,
+          "top_ic": 0.06233062222599983
+        },
+        {
+          "best_qg": -4.357585430145264,
+          "eps": 149034994.09247354,
+          "evals": 393216000,
+          "k": 17,
+          "max_chunk_ms": 112.3219,
+          "pts": [
+            "ANNI1STERGENNUNMEEMA2EYQ4CGG1NEREK1NODEINN9FALLENDESICHAC0MU1B5TMEIEAUSE2EEES2BEEB"
+          ],
+          "sec": 2.6384138999999998,
+          "top_ic": 0.07557964324951172
+        },
+        {
+          "best_qg": -4.241464614868164,
+          "eps": 146911920.88300484,
+          "evals": 393216000,
+          "k": 18,
+          "max_chunk_ms": 134.6676,
+          "pts": [
+            "CEV3BGS86E0GI6K0EZJ8EDER6HGU8EA5EE7UEBE7EM75BG6GWZ4G7EG8CL7LIE0EE5S6EE7ISCHE5FA4US"
+          ],
+          "sec": 2.6765425,
+          "top_ic": 0.07136404514312744
+        },
+        {
+          "best_qg": -4.258720874786377,
+          "eps": 145620556.6382218,
+          "evals": 393216000,
+          "k": 19,
+          "max_chunk_ms": 140.0915,
+          "pts": [
+            "QT7OHN1EOZ2EZUEINDERNUNDENNERAB4EENSE5NNTENANH4US1SP8NNO9NS2GELEG2NNE3ASONISCHREEB"
+          ],
+          "sec": 2.7002781000000002,
+          "top_ic": 0.08581752330064774
+        },
+        {
+          "best_qg": -4.224604606628418,
+          "eps": 144322678.87227648,
+          "evals": 393216000,
+          "k": 20,
+          "max_chunk_ms": 148.87369999999999,
+          "pts": [
+            "TQN8LTENI0NNN5RTN1HTERESTA6QT4YFT6IO6ONDERTRU5BU2TTITIST5IIU7EEK7EEANGEBETENICHENU"
+          ],
+          "sec": 2.7245614,
+          "top_ic": 0.07076181471347809
+        },
+        {
+          "best_qg": -4.1758341789245605,
+          "eps": 140118788.24558106,
+          "evals": 393216000,
+          "k": 21,
+          "max_chunk_ms": 204.10500000000002,
+          "pts": [
+            "EY9DSICHTEDERED3EEINDEEERENEBRA2S2TNK4ZBUR6TAENERHEERTEM0SMBEREDERG5SCQ9PE5NSTURDE"
+          ],
+          "sec": 2.8063046,
+          "top_ic": 0.09123757481575012
+        },
+        {
+          "best_qg": -4.240171909332275,
+          "eps": 140886334.6138587,
+          "evals": 393216000,
+          "k": 22,
+          "max_chunk_ms": 175.3986,
+          "pts": [
+            "YON9SREBENNH3EGRENTN0UUE2YA9DMN4ENOMMERKENNAUSSERENGEHOP9UGHEINENM3JNE6MUNDG5KNNAE"
+          ],
+          "sec": 2.7910159,
+          "top_ic": 0.08310749381780624
+        },
+        {
+          "best_qg": -4.167747497558594,
+          "eps": 137898702.86507618,
+          "evals": 393216000,
+          "k": 23,
+          "max_chunk_ms": 224.10389999999998,
+          "pts": [
+            "EE7NO4IDVONFEINEINERA5EEAN8LCHEBERSTENWE1NUNDEIENURDEDERGN2EBF5SXE5BNM5DEUE55ONDRM"
+          ],
+          "sec": 2.8514844,
+          "top_ic": 0.08912977576255798
+        }
+      ],
+      "n_msgs": 1,
+      "total_chars": 165
+    },
+    {
+      "label": "CLUSTER_NOV15_PAIR",
+      "mode_a_best_sq": {
+        "best_qg": -3.797173500061035,
+        "k": 23,
+        "pts": [
+          "1NN4LICH7VXG52TZ1HH2JU",
+          "G7IN45YGZ4YE4D8UJS8U8RB5I6XCY4UY2V44FI9R8FEI86RL3JCX1BE3E0M2ZD3JT6CCT33XZI87D0JK3D"
+        ],
+        "sec": 1.0704679,
+        "sq_label": "ADFGVX, key of 25\u201328 November 1918"
+      },
+      "mode_a_best_tr": {
+        "best_qg": -4.39807653427124,
+        "k": 19,
+        "pts": [
+          "O3H7D6WT2FEM739RCB4PFF",
+          "E4DH8UB7KAL2Z4ESCHEND33I9QHN5BC5W2B5LMP8G1JPI8CLD9ADL5YB0HZI3JNV6P2HABE2P6EITE7TSB"
+        ],
+        "tr_label": "ADFGVX, key of 1\u20133 November 1918"
+      },
+      "mode_b_book_kw": [
+        {
+          "best_qg": -4.6875200271606445,
+          "eps": 32199101.126208622,
+          "k": 16,
+          "keys_tested": 553802,
+          "pts": [
+            "A8PO5CHTE7PBE7AER24DER",
+            "YHM640X7TCG4H2ENU954IZ45O6EINDER24IB4ZSP02R8TE4PT5WRU9C0FN7EU74HEE0E5DHM8E3ED0LE8G"
+          ],
+          "raw_windows": 521880,
+          "sec": 0.0171993,
+          "top_ic_score": -0.11384284496307373,
+          "top_phrase": "NEIGTENERWARAEUS"
+        },
+        {
+          "best_qg": -4.534316539764404,
+          "eps": 32346111.239462823,
+          "k": 17,
+          "keys_tested": 546025,
+          "pts": [
+            "U6BKB3PG2ET2T6WU9GX1NT",
+            "G40IUE4GWM2RHC110QT5EE2DKE75GENE1HH4EL7EX07TG6ERDE2JP7MBER80ICHTE8LE8L0PEG9YM1L6MH"
+          ],
+          "raw_windows": 516329,
+          "sec": 0.0168807,
+          "top_ic_score": -0.11601235717535019,
+          "top_phrase": "OKTOBERABENDSNACH"
+        },
+        {
+          "best_qg": -4.735271453857422,
+          "eps": 32070305.75742966,
+          "k": 18,
+          "keys_tested": 538810,
+          "pts": [
+            "A80FFAU8GAU5GAL0VTA2MA",
+            "OAH3JI9DQ2LEINGET6RNQ92REST9F1UR2ATE9VERST4FF00FZV9R3UN0FU5TJF0HENDA1XS0ARA21RENGL"
+          ],
+          "raw_windows": 512492,
+          "sec": 0.0168009,
+          "top_ic_score": -0.11453202366828918,
+          "top_phrase": "EINEMSCHARFENGEFEC"
+        },
+        {
+          "best_qg": -4.6325273513793945,
+          "eps": 32062045.886219062,
+          "k": 19,
+          "keys_tested": 531733,
+          "pts": [
+            "E4ONF3KKN0M3MZF2RDENKA",
+            "ELG3KT6N1OG49KGA4TEG1MROESTENER52CGN7MIM3ZWK2GEGEL5OMY8X5KEM1ZP0EOQ6KGD4RZZE7ZX1AI"
+          ],
+          "raw_windows": 509781,
+          "sec": 0.0165845,
+          "top_ic_score": -0.11641694605350494,
+          "top_phrase": "KRAEFTENTHRONTERKAN"
+        },
+        {
+          "best_qg": -4.6565070152282715,
+          "eps": 32564722.51153102,
+          "k": 20,
+          "keys_tested": 525282,
+          "pts": [
+            "C6SE4DA4RQ0VKR4DA41M1A",
+            "U6H2QB7B6B4E6DSA5TB24HEI189LICHE8ENDE8ERSC9UH4MH4EE6MV5R0Q7UM5VMF86UVR1CQ60BBM26R6"
+          ],
+          "raw_windows": 507949,
+          "sec": 0.0161304,
+          "top_ic_score": -0.11546555161476135,
+          "top_phrase": "VOMHAUSEVERTRAULICHG"
+        },
+        {
+          "best_qg": -4.764866352081299,
+          "eps": 32687534.577277068,
+          "k": 21,
+          "keys_tested": 519941,
+          "pts": [
+            "CNN8EERUN4400JA4GNAL1E",
+            "MT7GIEBEN8DIESE9ZR2GL8NETB5EUR31QGH3NIJ29A7EE1OLGENEM0HNVE4HS8GYPT7LICHTENV0RG0WJR"
+          ],
+          "raw_windows": 506582,
+          "sec": 0.0159064,
+          "top_ic_score": -0.11269834637641907,
+          "top_phrase": "WIENAHDIEHOFFNUNGIHRE"
+        },
+        {
+          "best_qg": -4.6550798416137695,
+          "eps": 32521476.416938934,
+          "k": 22,
+          "keys_tested": 515615,
+          "pts": [
+            "Q3TLANDENI6ZE6LSU3RNI5",
+            "IQD4EQV7CO3HTIG5E0AE2NK4KCN0AVI32R2IGESC42HTETTERNA7IQC90DERDU7L0IJ0RWEITENAU5WN73"
+          ],
+          "raw_windows": 505575,
+          "sec": 0.0158546,
+          "top_ic_score": -0.11542052775621414,
+          "top_phrase": "WILHELMUNTERNAHMENZUTA"
+        },
+        {
+          "best_qg": -4.758585453033447,
+          "eps": 33643198.412228994,
+          "k": 23,
+          "keys_tested": 511925,
+          "pts": [
+            "HV8B7AF0G0XF0OXO3MGESC",
+            "IKS6OS4BT1KTN8BBV5AB8MS2QE6JB8OESTABERDEB0TENVOLLERH3UBELL2OESI0EB1ERGR0OYO0V0LR6V"
+          ],
+          "raw_windows": 504772,
+          "sec": 0.0152163,
+          "top_ic_score": -0.11563117057085037,
+          "top_phrase": "DESREGIMENTSDESZWEITENA"
+        }
+      ],
+      "mode_c_blind_ic": [
+        {
+          "best_qg": -4.603198051452637,
+          "eps": 117515993.49408679,
+          "evals": 393216000,
+          "k": 16,
+          "max_chunk_ms": 134.60739999999998,
+          "pts": [
+            "RNE8EIN7PRX4TEN8584GRN",
+            "GOK5DERG3OE9LJ8XE8PPP5ESTER3GG38EE8OPQ460GRE2PNE1O3REIN5DL3OT5RXD6IX9EAE3R5EKH6GGG"
+          ],
+          "sec": 3.3460637,
+          "top_ic": 0.05731889605522156
+        },
+        {
+          "best_qg": -4.510409832000732,
+          "eps": 115701642.32269187,
+          "evals": 393216000,
+          "k": 17,
+          "max_chunk_ms": 154.8564,
+          "pts": [
+            "I0VNF2ET7AEO8A6GME7EDG",
+            "ZT6O2YE4ICHENI5N52EU1GZUEI9HSL1EWEILENS0BEGENEUNTELL6TG3IE0OTWE2GMG8NDIEBERUEC3IEE"
+          ],
+          "sec": 3.3985343,
+          "top_ic": 0.06572068482637405
+        },
+        {
+          "best_qg": -4.53486967086792,
+          "eps": 114395773.1376256,
+          "evals": 393216000,
+          "k": 18,
+          "max_chunk_ms": 167.7971,
+          "pts": [
+            "A6EALSS4ZWEI49NSERW5RS",
+            "KJ5MITR4KQ5RI5ELEGESTESEISSENSOLLESE3ETI5OU5BSO5YMZ0R5F0SGE5O7ISCHWE9EM7RTS7LQ6EER"
+          ],
+          "sec": 3.4373298,
+          "top_ic": 0.06385362148284912
+        },
+        {
+          "best_qg": -4.440380096435547,
+          "eps": 112947359.76757,
+          "evals": 393216000,
+          "k": 19,
+          "max_chunk_ms": 184.7279,
+          "pts": [
+            "RNUNERNINEERRE9TNS5CRH",
+            "RJ7F7IEE9FQS8IVONUNENNO5STGESEEEA2NPD2TT2IBK1LLGEMEILITA4NNUNDESEHENWAEHEE0ETIONOW"
+          ],
+          "sec": 3.4814094,
+          "top_ic": 0.07169529795646667
+        },
+        {
+          "best_qg": -4.596663951873779,
+          "eps": 111727221.18998401,
+          "evals": 393216000,
+          "k": 20,
+          "max_chunk_ms": 198.9184,
+          "pts": [
+            "JHJ3NNTENN11KLI2EJN1YL",
+            "BN5D1GE3E9BRB3IGENDE3BTC7S2JR6EINEI8NEE0EBENERN2ISENIS3N7OIS3CLE7B1CA2OBW8A31F2NLR"
+          ],
+          "sec": 3.5194288,
+          "top_ic": 0.05974607914686203
+        },
+        {
+          "best_qg": -4.439514636993408,
+          "eps": 109148567.83447643,
+          "evals": 393216000,
+          "k": 21,
+          "max_chunk_ms": 240.91099999999997,
+          "pts": [
+            "HNIC9E2YC2EQ3UCT0EEC2Y",
+            "E7FD5HYE3XE4E4GB87HEI3NGENDEM7EYF5UNT9CCE8HEE0ESTENA5Y8Y8ERUNGENWA9FDE8ENR5Y07EGDE"
+          ],
+          "sec": 3.6025759,
+          "top_ic": 0.07132188230752945
+        },
+        {
+          "best_qg": -4.517782688140869,
+          "eps": 108308108.60613659,
+          "evals": 393216000,
+          "k": 22,
+          "max_chunk_ms": 246.4327,
+          "pts": [
+            "7ZWI5III3IEMI5SWAS0KWM",
+            "3O5BIS9SSGENB5RUS8ED8SSTENETIGEA3OSSDIEKAN86ITS54VS4DESCHSENISTED7FUERLASSESTG6EES"
+          ],
+          "sec": 3.6305315,
+          "top_ic": 0.07020164281129837
+        },
+        {
+          "best_qg": -4.470438480377197,
+          "eps": 105687872.6541983,
+          "evals": 393216000,
+          "k": 23,
+          "max_chunk_ms": 303.6207,
+          "pts": [
+            "ND5C6TTE0EBOT6OERDIEEM",
+            "L1IEH7BKN2EK7NEP5STT8CHZW5HEEINACHENSENENGESTEENDAU3E34E4R4ASSN1CVN3ETL1EE4EEE3MLH"
+          ],
+          "sec": 3.7205404,
+          "top_ic": 0.07561613619327545
+        }
+      ],
+      "n_msgs": 2,
+      "total_chars": 210
+    },
+    {
+      "label": "CLUSTER_P145A_P194D",
+      "mode_a_best_sq": {
+        "best_qg": -3.691767692565918,
+        "k": 21,
+        "pts": [
+          "GIA?BGU?O??IWE?AH?W?PGD??OGG?RS?KWO?U?U?IFA?W?EINE??W?SA?ITE???ST??T?AL?W?DWR?ZW?F?AW?EW?IGD??FX",
+          "V?D?L?DUA?GA?OT?L??ZEE"
+        ],
+        "sec": 1.0787609,
+        "sq_label": "ADFGVX, key of 13 November 1918 (CHI, 16 columns)"
+      },
+      "mode_a_best_tr": {
+        "best_qg": -4.4083123207092285,
+        "k": 16,
+        "pts": [
+          "A6666FK?FLL06WM?LSL4FC3?DLICHTE?LUD4ABM?DZG8RQ3JJP8YFN2U3N3W8GR34CDA4SY4WS0RQ3XJ0X6YW8OF18LDK3G3",
+          "A6FT2TYR14Y7VN8YCZ0VV6"
+        ],
+        "tr_label": "ADFGVX, key of 10\u201312 November 1918"
+      },
+      "mode_b_book_kw": [
+        {
+          "best_qg": -4.435312271118164,
+          "eps": 30240756.61684805,
+          "k": 16,
+          "keys_tested": 553802,
+          "pts": [
+            "FD2D9O?EO9TE1G?O9GQ9MO?GCY3WOZ?XEN9ESC?EC57O3S6HKF0CI84OTT3NACHTE54D8EDE9TIT5OCO6OO7AENDI3MR0FTG",
+            "WD7KE3188TJA3IOO91VOE7"
+          ],
+          "raw_windows": 521880,
+          "sec": 0.0183131,
+          "top_ic_score": -0.11332406103610992,
+          "top_phrase": "EINDRUCKEMPFANGE"
+        },
+        {
+          "best_qg": -4.703459739685059,
+          "eps": 29691892.744307958,
+          "k": 17,
+          "keys_tested": 546025,
+          "pts": [
+            "E?77X0AT9?AE0TD1NH?3XT3NGQ?INN1DIX8?LN944CEH4NN5INENUNDD4R0TY3NNE6ETA1XN9EAW1C46E19IL2ED1CHTA4EE",
+            "N2PE0RSTEL5SIG77VF3WBA"
+          ],
+          "raw_windows": 516329,
+          "sec": 0.0183897,
+          "top_ic_score": -0.10934461653232574,
+          "top_phrase": "STADTINFANTERIEUN"
+        },
+        {
+          "best_qg": -4.4791975021362305,
+          "eps": 32066870.20538366,
+          "k": 18,
+          "keys_tested": 538810,
+          "pts": [
+            "Q?NO5WEN3G?Y0FSE9EZ?3E4QQE1O?PS0I7UTK?QPE0X4FTG3ENDE3N0TD3U37OBE0NGEN5TENSI4URU6EE693EV1KL0EZ9PW",
+            "O9BKE8BEE7E2X25HEN36HE"
+          ],
+          "raw_windows": 512492,
+          "sec": 0.0168027,
+          "top_ic_score": -0.10285161435604095,
+          "top_phrase": "UNDMITGROSSEMVERSP"
+        },
+        {
+          "best_qg": -4.604875564575195,
+          "eps": 30679617.812344935,
+          "k": 19,
+          "keys_tested": 531733,
+          "pts": [
+            "14Z?E4ZE5E1ON?Q1RJP2DE?NWG0GENDE?F5LNL1L7?ZZL4GZ27U4E3Z8KLA4G7OJ7MEE6TPM6WK6UEBER4O7RZ56Z85ZGM6E",
+            "7EP01L1JEU762ZLD3IJ1YY"
+          ],
+          "raw_windows": 509781,
+          "sec": 0.0173318,
+          "top_ic_score": -0.112547367811203,
+          "top_phrase": "IHRSUENDEZERSTOERUN"
+        },
+        {
+          "best_qg": -4.4360198974609375,
+          "eps": 30237104.32244806,
+          "k": 20,
+          "keys_tested": 525282,
+          "pts": [
+            "EM1ZZI?ZZ5MMU9DR?TCZ4XRD6S?43RWZ3NIY?MNB2U86RN?I9INGENDE2Z09G2G1R5DN8ZN519ENN0TEC4G8GH3N3UND4NIL",
+            "GZ3DC4BNY5TRL3HIERU4FR"
+          ],
+          "raw_windows": 507949,
+          "sec": 0.0173721,
+          "top_ic_score": -0.11240284889936447,
+          "top_phrase": "ISTWOHLVIELFRAGTEDAS"
+        },
+        {
+          "best_qg": -4.565486907958984,
+          "eps": 31356125.390488364,
+          "k": 21,
+          "keys_tested": 519941,
+          "pts": [
+            "M5N5S?F0NS6ELME?CVM7A7LX5E?INZ8X1XKN?IHIED8ZZE0?LE2EAS2SMF5SK99LSW3NJ0UCHA6HEZ9HMITENBE0EK0BI3EW",
+            "V3CSH9MVN0ENENUNDERESG"
+          ],
+          "raw_windows": 506582,
+          "sec": 0.0165818,
+          "top_ic_score": -0.11201072484254837,
+          "top_phrase": "UNSREGELIEBTENWEDERDU"
+        },
+        {
+          "best_qg": -4.3866095542907715,
+          "eps": 31122452.059176814,
+          "k": 22,
+          "keys_tested": 515615,
+          "pts": [
+            "G?RG3BI9VN6R?NIW9ECV3DA?WEJ10YOL3S?NA1EINGENE?EJN64O6R8VGN6WDI0ORV9DERST8HRH3EAC3GYV86EN9E6S4MAI",
+            "GP47VSE7VLV1N19YS2E4NR"
+          ],
+          "raw_windows": 505575,
+          "sec": 0.0165673,
+          "top_ic_score": -0.11499977111816406,
+          "top_phrase": "BRAUNVERSETZTESTELLTNU"
+        },
+        {
+          "best_qg": -4.591976165771484,
+          "eps": 30128299.44383957,
+          "k": 23,
+          "keys_tested": 511925,
+          "pts": [
+            "6WPP2T?E5SSEN8KUB?KJS6P2STAE5?E3TGO19TYR?9EBER5BBV80?FO9VC2UB8IZE9RM0PSW5E8PO2E6ITTE5AEE5S1O1U0R",
+            "EEH1E2GKW3B9Q5SOA6EWT9"
+          ],
+          "raw_windows": 504772,
+          "sec": 0.0169915,
+          "top_ic_score": -0.11223803460597992,
+          "top_phrase": "RUHIGWORTVONDIRVERNEHME"
+        }
+      ],
+      "mode_c_blind_ic": [
+        {
+          "best_qg": -4.362398147583008,
+          "eps": 107922279.0303715,
+          "evals": 393216000,
+          "k": 16,
+          "max_chunk_ms": 141.0124,
+          "pts": [
+            "E?LL03CEU?C5L0NWW?A0F5EWL?3SRE8AW?6LL1L8EAL55SVH99Z7XSC3HI2IC1LIE468EEU8ILA5HWT53NACH0WEIS5JS9AW",
+            "LVE8TLICHTE6T6I5TLE35F"
+          ],
+          "sec": 3.6435109,
+          "top_ic": 0.05088495463132858
+        },
+        {
+          "best_qg": -4.3045973777771,
+          "eps": 106603703.27605714,
+          "evals": 393216000,
+          "k": 17,
+          "max_chunk_ms": 160.1756,
+          "pts": [
+            "SSER7?58ERDENA?7TYO6EX?IEY1EUTE?DTVO7OH?UCU7IH4EIH0EEY6W5REP6ISIEGEBERE3HEEREIGER4ITELE5GESC5ISO",
+            "IVS7OTY8TG0FE2CRH5SENH"
+          ],
+          "sec": 3.6885773,
+          "top_ic": 0.0696902647614479
+        },
+        {
+          "best_qg": -4.382382392883301,
+          "eps": 105285046.05658482,
+          "evals": 393216000,
+          "k": 18,
+          "max_chunk_ms": 174.43710000000002,
+          "pts": [
+            "NERGENS?ENNICHIE?ESTEN9SC?3ETG3IER?KRL8NERE?G9E1KGS9AEC9UI9KL8MHE4EERLI23AXP9EGEHAENDERF5LI9XU1B",
+            "ECSKE9Q2IEBET2GN1II5EC"
+          ],
+          "sec": 3.7347754,
+          "top_ic": 0.07158659398555756
+        },
+        {
+          "best_qg": -4.423591136932373,
+          "eps": 103332633.52762073,
+          "evals": 393216000,
+          "k": 19,
+          "max_chunk_ms": 224.0172,
+          "pts": [
+            "E?ESSE6EFP?HF0EEN4HE?QE6E5MME?QVE95HHC8?7EEE6EYG2C2EEE5REB45KKB7VPT1FHY1M18IGENDE3EK20NO7O4J3MVE",
+            "EM7C7E2IE2EE1EQ52HR8KY"
+          ],
+          "sec": 3.8053419,
+          "top_ic": 0.08122628927230835
+        },
+        {
+          "best_qg": -4.384334087371826,
+          "eps": 102386863.01890379,
+          "evals": 393216000,
+          "k": 20,
+          "max_chunk_ms": 229.43269999999998,
+          "pts": [
+            "3HR8E2D?2RI1FEM0O?E1DEUT7NY?7DP4E9YED?VE3DR7MMU?FKN7RMEE7G1O51DP1I4VEU1FY1EOD5TEDE5ERW6EE2EG0REE",
+            "PY4E8GE8EGENDER7DJY7HU"
+          ],
+          "sec": 3.8404927,
+          "top_ic": 0.06984829157590866
+        },
+        {
+          "best_qg": -4.326025009155273,
+          "eps": 100699701.27824515,
+          "evals": 393216000,
+          "k": 21,
+          "max_chunk_ms": 264.0366,
+          "pts": [
+            "L?NFG4EII8K?GEHENDEUT6?EFFE5BEID?GM7ZN3DTF1?OG9INENVE6EZ9EISSIGS7TIE9EETESE8ENGLANINK5PTEM5EDERG",
+            "EWIESSDESC6IKG6IAA7EEF"
+          ],
+          "sec": 3.9048378,
+          "top_ic": 0.07695954293012619
+        },
+        {
+          "best_qg": -4.3034820556640625,
+          "eps": 99196956.11944382,
+          "evals": 393216000,
+          "k": 22,
+          "max_chunk_ms": 286.2612,
+          "pts": [
+            "KDH5BD0?EREI8RIE6X?NEK38H1CDE?20HED0EDEN?IIN4YE1MFM?EEL7H0TELL3EI3XYB2DLICHE0EEY5I5E147NCI4TEE4N",
+            "0RIV1ERW7EM1EDER1IEF3S"
+          ],
+          "sec": 3.9639926,
+          "top_ic": 0.06984829157590866
+        },
+        {
+          "best_qg": -4.323221206665039,
+          "eps": 97111610.23811084,
+          "evals": 393216000,
+          "k": 23,
+          "max_chunk_ms": 342.0346,
+          "pts": [
+            "AEO7QEE?EES0L3S3GSS?E3S8GR7OSJ?OX7SSTENDER?EE3SD4SAE4?JEE7XG8J3QSR7ZES7KLR9XJ0ME7DT06EQE14PXE78F",
+            "ES1FSR7R4GENE0DS4W1FES"
+          ],
+          "sec": 4.0491142,
+          "top_ic": 0.07443109899759293
+        }
+      ],
+      "n_msgs": 2,
+      "total_chars": 237
+    }
+  ],
+  "transposition_live": [
+    {
+      "blind": [
+        {
+          "best_qg": -5.5837812423706055,
+          "eps": 114652704.64259538,
+          "evals": 393216000,
+          "k": 12,
+          "max_chunk_ms": 57.556000000000004,
+          "pts": [
+            "OBERSUEMNWAMARETERXFOERXUMZGCENNNUDEGHAEUIHDURDEWEINXUERICHNHABELEUERHKNHTSTESTHESXGRNSTINRVBELOEREPENELBE"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 3.4296269
+        },
+        {
+          "best_qg": -5.525606632232666,
+          "eps": 113505679.44067416,
+          "evals": 393216000,
+          "k": 13,
+          "max_chunk_ms": 64.7853,
+          "pts": [
+            "NESLOBLENEUSCHASSSNWABENAXREGEIXGERIPDEHTEXRENIRGWHMORRUHRZKUENCHRXDERTLETHEEUDEUTENERENBEINHEUFMANOVUEBMT"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 3.4642848
+        },
+        {
+          "best_qg": -5.444990158081055,
+          "eps": 112821394.47307838,
+          "evals": 393216000,
+          "k": 14,
+          "max_chunk_ms": 70.1435,
+          "pts": [
+            "TFEUEHRNDHEWIGREKISREAGERNUUOSERUHTVBENERUNBEXRHERBDETBEURENTMACHTENDENGXAUCHEMLWLPEZEIXLMANOESEXSORSEIHNN"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 3.4852964
+        },
+        {
+          "best_qg": -5.402688026428223,
+          "eps": 111421184.26662016,
+          "evals": 393216000,
+          "k": 15,
+          "max_chunk_ms": 81.0501,
+          "pts": [
+            "UDEREWETETHGEBERUNDUNTENHPTSEIERBRGRAHAHSNIMZONERURUBRACHEXMENXUNTISOXSEGNEEFOCEXENSKLENEMEDRAHLREBIEHULVW"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 3.5290955
+        },
+        {
+          "best_qg": -5.408707141876221,
+          "eps": 110366811.00778256,
+          "evals": 393216000,
+          "k": 16,
+          "max_chunk_ms": 93.83420000000001,
+          "pts": [
+            "WSBARGNERNEHERNSTEHNECHTODVNLEBUUESEMOBEXOBUESTLEIXAUZXPFENERKRERINHDMEUNTERRENDESUCHXHELUENGMWEIITAGEHRAR"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 3.5628102
+        },
+        {
+          "best_qg": -5.399042129516602,
+          "eps": 109062215.99248001,
+          "evals": 393216000,
+          "k": 17,
+          "max_chunk_ms": 111.2847,
+          "pts": [
+            "EICHXUBENERPENXVOSSGEWDBLUEREITSAENDEAESXLENBUNTESWUECHNIRGETERHHHKUHIARNENTMERRMARUEOLMXFENDORRUNGTEEZBEH"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 3.6054283
+        },
+        {
+          "best_qg": -5.364499092102051,
+          "eps": 107997662.26984106,
+          "evals": 393216000,
+          "k": 18,
+          "max_chunk_ms": 127.6941,
+          "pts": [
+            "EGFERTHABERETENDERENNTINXWSRRUNTMEXBEMUERERUEHNVORTILXMACHXSENDPAUGENZSEHHUENLDOLUWEUENKCISIOREBEHRGHEABSE"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 3.6409677
+        },
+        {
+          "best_qg": -5.293254852294922,
+          "eps": 106677744.20585991,
+          "evals": 393216000,
+          "k": 19,
+          "max_chunk_ms": 146.5077,
+          "pts": [
+            "VBKIADEFEICHUSSNXTERRHELAUMMENXWOCHSLUSTERBENNRDONGERERENGUELANNETTXBPNWOEHSEUERTEHEGEBUNERADIRMEXZIHERHEU"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 3.6860172
+        },
+        {
+          "best_qg": -5.267573356628418,
+          "eps": 105513015.90431292,
+          "evals": 393216000,
+          "k": 20,
+          "max_chunk_ms": 160.3777,
+          "pts": [
+            "AILACHUSTERANGEERSTUBERFUUTZBTAMHXNERWONEGNICHERVURXUENTMEEKRIEGEHHERHNWSPORDODENESXLEHRLESINNENEMBEEXDEBU"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 3.7267061
+        },
+        {
+          "best_qg": -5.189284801483154,
+          "eps": 103969069.24420497,
+          "evals": 393216000,
+          "k": 21,
+          "max_chunk_ms": 183.3473,
+          "pts": [
+            "BHINGENSNGFUTERXSMMEHRDENKNUEVOELUNDERITEBEBENXWERESOTERSUEHERWAEHEXZURECRLEUUHELIICHTHADERXGNASTPORANBENM"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 3.7820479000000002
+        },
+        {
+          "best_qg": -5.284765720367432,
+          "eps": 102903355.51518737,
+          "evals": 393216000,
+          "k": 22,
+          "max_chunk_ms": 199.4931,
+          "pts": [
+            "MUNSTGRCEBALEDENNENMERKURERBIENXHRZUGERISTIUHENDSTEHEICHERRESALTERHOPOENFXUEBUENXWEBMAEUVXHENOHESLGARDENWT"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 3.8212165000000002
+        }
+      ],
+      "book_kw": [
+        {
+          "best_qg": -5.746397018432617,
+          "eps": 27526370.262711678,
+          "k": 12,
+          "keys_tested": 500000,
+          "pt0": "ERNEEZPAECHGEGLFRSTOWDRENCXUBAEHUUNHAUINMESHWNERXIMLIEBERIESTEEVHHEBUHXNREXOEUNDERKTOSSERNNBEDLTGEMENTRAUR",
+          "raw_windows": 622463,
+          "sec": 0.0181644,
+          "top_phrase": "UNDESSOLLEIN"
+        },
+        {
+          "best_qg": -5.668768882751465,
+          "eps": 28732575.332687505,
+          "k": 13,
+          "keys_tested": 563532,
+          "pt0": "XZMEETBUIIODXUSALUENXSTIRREXKURHNMHHRSAGENSTEHIENERUNERBUCPAFVERRBLNHOENEREUNBNLDERDECHETHEENEEGEWAESWOTMG",
+          "raw_windows": 570972,
+          "sec": 0.019613,
+          "top_phrase": "ANHOERUNGDIES"
+        },
+        {
+          "best_qg": -5.669646263122559,
+          "eps": 18136917.67595849,
+          "k": 14,
+          "keys_tested": 562609,
+          "pt0": "TNZUAENNWOWHIERXRNPKBHBAUBUGXCERERSIEHNUAMEBRCHDEHOEEULLEEHODERDEMSENENUERXEINXURINTELFERSETSTAERSTNHGVGEM",
+          "raw_windows": 545286,
+          "sec": 0.0310201,
+          "top_phrase": "WEIHENMEPHISTO"
+        },
+        {
+          "best_qg": -5.7610883712768555,
+          "eps": 19391258.257956564,
+          "k": 15,
+          "keys_tested": 559750,
+          "pt0": "RMURCHGDESBWEREENUCHTUBEREINNERGENTSHHZSOBNEBRIFXHEUTVEGAOMXLENUSINHELERUUNDREREXKNOXHSEELINATEEDWMPERATEA",
+          "raw_windows": 530572,
+          "sec": 0.0288661,
+          "top_phrase": "ETWASZUWENIGGES"
+        },
+        {
+          "best_qg": -5.730943202972412,
+          "eps": 40724328.61723094,
+          "k": 16,
+          "keys_tested": 553802,
+          "pt0": "UUHSERNEHXSINCGRNHMEAMERANSTEMENORHZTOWLATUENORGDEUXWENUDESUNXSUEXERTBELGBERBFENHHPERALINDHEREIERECKBVEIET",
+          "raw_windows": 521880,
+          "sec": 0.0135988,
+          "top_phrase": "NORDSEEFOLGENDES"
+        },
+        {
+          "best_qg": -5.7482476234436035,
+          "eps": 42158232.832502045,
+          "k": 17,
+          "keys_tested": 546025,
+          "pt0": "MNEODUOOSXHNTBERDEXXKRGESTGABLAEPTLEUURUNRSVBUENIEZIEHWERBNLEEIEMUSINEXNSTANWAEHEEDERTFUERHCGHRNEHENCHERRM",
+          "raw_windows": 516329,
+          "sec": 0.0129518,
+          "top_phrase": "NICHTWENIGALSWIES"
+        },
+        {
+          "best_qg": -5.804043769836426,
+          "eps": 38859479.575351946,
+          "k": 18,
+          "keys_tested": 538810,
+          "pt0": "XPUGEFHBDRESENGEMARADWUIRBEARZERETCIRMELEUDLESOUREHEUOLKEHNERONENNNXSSWENIESXGECHENXTRBVNHRMATENUBHTEITUHE",
+          "raw_windows": 512492,
+          "sec": 0.0138656,
+          "top_phrase": "UNDWARGANZSTILLERS"
+        },
+        {
+          "best_qg": -5.7010064125061035,
+          "eps": 40189636.14650885,
+          "k": 19,
+          "keys_tested": 531733,
+          "pt0": "OMEXARAURENSSELBRTUNXERKUHEUDBHHNWUSINECHERXEGMNTDTEWVINSLMERGERBEEEUTHANUESELBERIENTXDRENFEEONIHPZERCHAOG",
+          "raw_windows": 509781,
+          "sec": 0.0132306,
+          "top_phrase": "VERLOEREUNDICHSETZE"
+        },
+        {
+          "best_qg": -5.735223293304443,
+          "eps": 41736415.13781514,
+          "k": 20,
+          "keys_tested": 525282,
+          "pt0": "INUHRLINNMORXDUNDISTEINAUHEUWFECELHUEBERAELVDAZEMSEMERXECEPNNNBAUTEHXNOERXERRKGEBENRTEHOSWGTHSERETRSBUGHEE",
+          "raw_windows": 507949,
+          "sec": 0.0125857,
+          "top_phrase": "VOLKZUSAMMENUNDSTEHT"
+        },
+        {
+          "best_qg": -5.783807277679443,
+          "eps": 42104917.926583365,
+          "k": 21,
+          "keys_tested": 519941,
+          "pt0": "MILECWRBHROCHEXREUROTEUENMEVEBEBUSEHERLERENUGSERGXTUSXNESHRIEBHHIUETZDNURNKENNEFSAENIHRLNDEWTGXDEPOMETANAA",
+          "raw_windows": 506582,
+          "sec": 0.0123487,
+          "top_phrase": "POSTTAGIIBUCHKAPITELS"
+        },
+        {
+          "best_qg": -5.799656391143799,
+          "eps": 40871870.88796233,
+          "k": 22,
+          "keys_tested": 515615,
+          "pt0": "XDESRAOPOLDHTFMNAERGAECEIERMUEBUEMRNEIRCHHNSREHERHAENVEXBEZULGUNWNDRENUBHSEEIWERXTSINEBEOTENGLTTESXERHKUNU",
+          "raw_windows": 505575,
+          "sec": 0.0126154,
+          "top_phrase": "ANWTBGESTERNIMALLGEMEI"
+        }
+      ],
+      "crib": [
+        {
+          "best_hits": 7,
+          "best_qg": -5.658700466156006,
+          "crib": "PRZEMYSL",
+          "evals": 98304000,
+          "k": 16,
+          "max_chunk_ms": 187.88379999999998,
+          "pts": [
+            "CBSNHRENUEIENDERNSRHAERUBGALGITEHEINAHMRERETNUROHXLXGNKENSENUSEWPOEBTUFBRESECHORDEUTEXZVMDEWMEHTELEUENXRAI"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 4.5477936
+        },
+        {
+          "best_hits": 7,
+          "best_qg": -5.52116060256958,
+          "crib": "PRZEMYSL",
+          "evals": 98304000,
+          "k": 17,
+          "max_chunk_ms": 236.1093,
+          "pts": [
+            "CGBELERIUHSANIERUSXENHOAEHERRESTGIERXDOWPEHDNMEHMNRXUNBERBETBRFENDEINEENLUEGAHMVTEUTSWKUNTEHERZNESXERLAOCU"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 4.5961191
+        },
+        {
+          "best_hits": 7,
+          "best_qg": -5.4862213134765625,
+          "crib": "PRZEMYSL",
+          "evals": 98304000,
+          "k": 18,
+          "max_chunk_ms": 291.5586,
+          "pts": [
+            "UISEWBBUPBAGMKOERTRENEROSSMEUNETEREHATHEHXANNILOZENDSLURNERTEXDAVCHDEWERGRNENELRHTBIENXSCHIXHEUEREGENUFMEU"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 4.6737362000000005
+        },
+        {
+          "best_hits": 8,
+          "best_qg": -5.619095802307129,
+          "crib": "GEFALLEN",
+          "evals": 98304000,
+          "k": 16,
+          "max_chunk_ms": 189.7654,
+          "pts": [
+            "NNIEDENEEBESUEINXWEMENEHRMARZEROEHRKIRCBSEEREHLUEHUXSBDTHNESEXIHAGEFALEHNLCRWENTUPORUENUNXAUVMTSBEGRRTGODT"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 4.5451804
+        },
+        {
+          "best_hits": 8,
+          "best_qg": -5.5147247314453125,
+          "crib": "GEFALLEN",
+          "evals": 98304000,
+          "k": 17,
+          "max_chunk_ms": 236.2531,
+          "pts": [
+            "UNIEUHRONEBEUTEMLSOZENRSCHIXHINTTEHMGERHARESERXDENERVEWERWEGEFALDHBONEESPRUXUIRBSEENDERTLXBCKENNAHENUTGAMU"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 4.5980012
+        },
+        {
+          "best_hits": 8,
+          "best_qg": -5.390459060668945,
+          "crib": "GEFALLEN",
+          "evals": 98304000,
+          "k": 18,
+          "max_chunk_ms": 289.50550000000004,
+          "pts": [
+            "MIPSERENEUMEEOBCHESUGUBIEHERKBWHTWAHNZISTILUNXGEFALLEXUNHXDEENNETERROEOVNHERERDERNDERENSGSCHAUEUTRENRBMTXA"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 4.6698832
+        },
+        {
+          "best_hits": 7,
+          "best_qg": -5.617900848388672,
+          "crib": "FESTUNG",
+          "evals": 98304000,
+          "k": 16,
+          "max_chunk_ms": 154.16389999999998,
+          "pts": [
+            "UTEDUWORPELEEMOSERHEHXHECHSXBESLANXSERERNEMEFOITUNGEMETBXANRWEHHEGNENECHTAZULVSUIINTEGBERUEBERNDRIARUKNNRD"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 4.1497828
+        },
+        {
+          "best_hits": 7,
+          "best_qg": -5.4889960289001465,
+          "crib": "FESTUNG",
+          "evals": 98304000,
+          "k": 17,
+          "max_chunk_ms": 213.26500000000001,
+          "pts": [
+            "SBECGEHERUNDUNVOELLNARMUERMEEDNANNHOHWEPHIEWEIBERXHEEBNOKARRSMITSAENXDUCUREGEXTERTESTUZEFESTUNRRLGHXHEINBE"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 4.2143679
+        },
+        {
+          "best_hits": 7,
+          "best_qg": -5.501500129699707,
+          "crib": "FESTUNG",
+          "evals": 98304000,
+          "k": 18,
+          "max_chunk_ms": 242.0059,
+          "pts": [
+            "SHRENGERERBESENBEGERHESAUUNTEZEEMITOBEHEHXWAHARUKWERTENTILONFESTUNGLIMPEXDIERXNEVLENXDHMNUBANESEHRUROURCCD"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 4.2625449
+        },
+        {
+          "best_hits": 7,
+          "best_qg": -5.520665645599365,
+          "crib": "EROBERT",
+          "evals": 98304000,
+          "k": 16,
+          "max_chunk_ms": 209.5607,
+          "pts": [
+            "UHRWROBERTEGRWMNHADENXMUNGESUNZIDABTELEIBERIHEXDENERHEREMNUENCGSEHTVHAKEXRBIOTSXAULLUENEHONSERETECURNFESEP"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 4.206203
+        },
+        {
+          "best_hits": 7,
+          "best_qg": -5.4679741859436035,
+          "crib": "EROBERT",
+          "evals": 98304000,
+          "k": 17,
+          "max_chunk_ms": 191.9943,
+          "pts": [
+            "PEROBERTHCERTEINUNSERUVFGLNDISEINXREGSAWERMENUNEWUCMLHGEMAEUSEXHINBUNTERXSETHOBUERNERALRHKBEDTADXENHEEHOZE"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 4.1960476
+        },
+        {
+          "best_hits": 7,
+          "best_qg": -5.3514723777771,
+          "crib": "EROBERT",
+          "evals": 98304000,
+          "k": 18,
+          "max_chunk_ms": 240.0126,
+          "pts": [
+            "ARUEHNXMIERDEERSEAGONECBHNELXLUEHUNDENZPHCBNMERWORNEUTEUSSIETGEHABENSUNGXHEKFSERWEREATTEINLIHMDXRUEROBERTV"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 4.2604645
+        },
+        {
+          "best_hits": 11,
+          "best_qg": -5.657775402069092,
+          "crib": "OESTERREICH",
+          "evals": 98304000,
+          "k": 16,
+          "max_chunk_ms": 235.0382,
+          "pts": [
+            "RREHMEMEVSATZEGEHOBNSHFDTLPNKREIADENRECHEEMAULUEHUNEOXERABNHRRISUERTXNENWUWEBINSGUGUENOTXSTERERICHEXEBLEND"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 5.6216743000000005
+        },
+        {
+          "best_hits": 11,
+          "best_qg": -5.559610843658447,
+          "crib": "OESTERREICH",
+          "evals": 98304000,
+          "k": 17,
+          "max_chunk_ms": 298.9244,
+          "pts": [
+            "ANNNFSTBOESTEXOSICHEUCHERBGUNGENNEONIEEUUXRAEUDEMLNWMHRSERESEREBHBEEWUTTEIRKNRMGIELDEXVEHUNHARREDRATHEXPLZ"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 5.6866806
+        },
+        {
+          "best_hits": 11,
+          "best_qg": -5.432116985321045,
+          "crib": "OESTERREICH",
+          "evals": 98304000,
+          "k": 18,
+          "max_chunk_ms": 396.316,
+          "pts": [
+            "HNTFSSEHRIOENONKDWARUINLEGENRUTEISSENAPHELENXABLTCHTEMMUHMEXDRRUECRNEHENDUBUEBEXNEBRAUZTEREHIGEXERESWVOREG"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 5.8029168
+        },
+        {
+          "best_hits": 8,
+          "best_qg": -5.575828552246094,
+          "crib": "DIVISION",
+          "evals": 98304000,
+          "k": 16,
+          "max_chunk_ms": 188.7928,
+          "pts": [
+            "HNPNSADIVISBOLBENKTXRAUSESUEBENEUMTEREHTAIOREIRUEEWUENADERXTERXERLENXCONWRNDNGGEHERMMGELUEHRTECHHFEBZHNSUE"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 4.5423764
+        },
+        {
+          "best_hits": 8,
+          "best_qg": -5.587188243865967,
+          "crib": "DIVISION",
+          "evals": 98304000,
+          "k": 17,
+          "max_chunk_ms": 214.2784,
+          "pts": [
+            "FRSXEXBERRRENGLDBWUMAENELSENKENTSOILEGREUTVEEUNEUINDINANNTHETHHERADXMEIEMHERUCHSEGTBEOZENUERSACRXBERUHWHOP"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 4.5795924
+        },
+        {
+          "best_hits": 8,
+          "best_qg": -5.58612585067749,
+          "crib": "DIVISION",
+          "evals": 98304000,
+          "k": 18,
+          "max_chunk_ms": 339.3556,
+          "pts": [
+            "EENEGBDXHEUTEHENPGENSURMREUEBESMUEHUHNSENNTEUREXBRAUNZEHANADTGEBEOWMRFKREIRRLWETEXORDIVISIENTLXERAONLHCHSC"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 4.7206867
+        },
+        {
+          "best_hits": 6,
+          "best_qg": -5.56632137298584,
+          "crib": "ANGRIFF",
+          "evals": 98304000,
+          "k": 16,
+          "max_chunk_ms": 191.2979,
+          "pts": [
+            "PMUADLIRZXDASUNIULEHERNURUHEERXSGNICSUDBKOHNCHETWMENTAENBETERHEENXVEROSSENOMTUTLEBEHRWEHEEEEGXRENERANGRIFB"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 4.1889266
+        },
+        {
+          "best_hits": 6,
+          "best_qg": -5.527190208435059,
+          "crib": "ANGRIFF",
+          "evals": 98304000,
+          "k": 17,
+          "max_chunk_ms": 235.2905,
+          "pts": [
+            "OXTENGEHAEUERTVDREHBELAENRNEXHEUEMGUEDERISENOOERCZPRSELSTENWUNXHDREXBENMHRWICHBUSTEHBEULINESTANGRIEFRAKMUN"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 4.2388191
+        },
+        {
+          "best_hits": 6,
+          "best_qg": -5.470178604125977,
+          "crib": "ANGRIFF",
+          "evals": 98304000,
+          "k": 18,
+          "max_chunk_ms": 310.81,
+          "pts": [
+            "UHNCHEBUKAREMXANGRIFGENXBIEHECWTOWDURRHOENEISIHSTNERBUSGAZXREHENTAETLENSRNOETSENEREDENLUMEREHUEXEMDERVPUBL"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 4.3289006
+        },
+        {
+          "best_hits": 6,
+          "best_qg": -5.5679144859313965,
+          "crib": "RUSSEN",
+          "evals": 98304000,
+          "k": 16,
+          "max_chunk_ms": 137.9439,
+          "pts": [
+            "RNVEREPACNDWINMUREIXNSNBAUOLBEBETTZBKEHMXERERUSSENOECENDEUTELIESEDREXLUTEHGWAHERUEMAFIONXRHERHERSTUHNENHGG"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 3.7672696
+        },
+        {
+          "best_hits": 6,
+          "best_qg": -5.458652973175049,
+          "crib": "RUSSEN",
+          "evals": 98304000,
+          "k": 17,
+          "max_chunk_ms": 173.5926,
+          "pts": [
+            "WMEABUORENXDIEDIENXBERRAEHNPEBETOSXNSCURKHEMETRETLFHENXABENUERURTREITEHRUSSENEGEAGNILSOLCVEUNEUEHRGZDWNHHM"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 3.8107886
+        },
+        {
+          "best_hits": 6,
+          "best_qg": -5.442136287689209,
+          "crib": "RUSSEN",
+          "evals": 98304000,
+          "k": 18,
+          "max_chunk_ms": 194.693,
+          "pts": [
+            "SBOEIRANNUZTLGELODORUEHNXMERUSSENXANTERANTIKEWWESHREXENTHEUERMLVEREIHNTDGHRDRENEXBEHUESEBPIGURMENAEUCHCFBE"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 3.8481733
+        },
+        {
+          "best_hits": 10,
+          "best_qg": -5.592871189117432,
+          "crib": "GESCHUETZE",
+          "evals": 98304000,
+          "k": 16,
+          "max_chunk_ms": 243.5628,
+          "pts": [
+            "TRUECHABEWVUWGXENEHETDBEERLLENHEIMXANSEDAROTFEBNIUNUPITENKESERHMENERXSCHUSRNBEUZIEHLOONEHGERESRMUGARRTENDX"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 5.2947437
+        },
+        {
+          "best_hits": 10,
+          "best_qg": -5.537946701049805,
+          "crib": "GESCHUETZE",
+          "evals": 98304000,
+          "k": 17,
+          "max_chunk_ms": 274.0992,
+          "pts": [
+            "UNUWXENESCHOEUZNGPEWENNRBDGNEMRINLORAUBSBINERXEHETREXKLAERDERTHEGTMOCHXEREEIHVHEERTIEREMENFUHUSSBAADUNSTLE"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 5.325949
+        },
+        {
+          "best_hits": 10,
+          "best_qg": -5.493845462799072,
+          "crib": "GESCHUETZE",
+          "evals": 98304000,
+          "k": 18,
+          "max_chunk_ms": 338.5339,
+          "pts": [
+            "ALGEESRDNHAHEEDERUNDENXNIERAERSSEBNCHENGHRITEKNOBENWOWXEFRVIERTMINXTRULULAHESEMPEMXORETUGESCHUETZNHBRUEBEU"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 5.4128347
+        },
+        {
+          "best_hits": 8,
+          "best_qg": -5.5961408615112305,
+          "crib": "GENOMMEN",
+          "evals": 98304000,
+          "k": 16,
+          "max_chunk_ms": 208.34820000000002,
+          "pts": [
+            "UERKAUEHXONADSSXHERFREGPNTHESXINHUBULWUCHUTHSBEERTERVIENUECBRNBENIZOESWTEXDENGDEHIEGENOMMENAEMRRRLLTEREENA"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 4.562559
+        },
+        {
+          "best_hits": 8,
+          "best_qg": -5.451318740844727,
+          "crib": "GENOMMEN",
+          "evals": 98304000,
+          "k": 17,
+          "max_chunk_ms": 213.1249,
+          "pts": [
+            "ETRIMBRAWUIDOIZEHERNDEEGPUATSHUESTISANXBUCEVERENEGENOMMERDSSENHETENHUWEHNXBRFEHRXULORBEREHUNECKLANETRENXGL"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 4.5755796
+        },
+        {
+          "best_hits": 8,
+          "best_qg": -5.432704925537109,
+          "crib": "GENOMMEN",
+          "evals": 98304000,
+          "k": 18,
+          "max_chunk_ms": 286.4495,
+          "pts": [
+            "BTSREUHBREUNEXUNGEXIPAHFVLLDETENIHRMEHNLIHNEUTXSCHOUKDDREGEWENSXBRUEURABENHTICERATESROEGENOMMENERSEEWAERNZ"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 4.6662213999999995
+        }
+      ],
+      "label": "UBCHI_1915_06_03_PRZEMYSL_DBL_n0",
+      "lang": "DE",
+      "mode": 1,
+      "n_msgs": 1,
+      "n_nulls": 0,
+      "total_chars": 106
+    },
+    {
+      "blind": [
+        {
+          "best_qg": -5.443040370941162,
+          "eps": 114705013.1431369,
+          "evals": 393216000,
+          "k": 14,
+          "max_chunk_ms": 69.35860000000001,
+          "pts": [
+            "NHHSCRHEBEWEHIRRPOEBENGEEKRAURMNDEGFNEUIEXVICHENERNXLMXLONAETERETWLORUEBSTXGESBERERAENAUZHUSTEIDENTUHMN"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 3.4280629
+        },
+        {
+          "best_qg": -5.382471561431885,
+          "eps": 113288464.05330727,
+          "evals": 393216000,
+          "k": 15,
+          "max_chunk_ms": 79.967,
+          "pts": [
+            "HTWEEUBIHUNGENDEXAHERUERGSNOEMENEBLIENENGESMVSTEDXWEHRLEKSTZPRODEIRRCNATUERCHENXNAMIERABORBELUHRENSEHUT"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 3.4709271
+        },
+        {
+          "best_qg": -5.333220958709717,
+          "eps": 112126798.2722796,
+          "evals": 393216000,
+          "k": 16,
+          "max_chunk_ms": 90.9636,
+          "pts": [
+            "DETEXRARWEGELSOEISENCHMEOBENTERSEICHEURHWERBLEVSHAENDENHUSTETIMHERNGTPRNEUUEDIERENXUNGRAZMBUOLENXRFNBUX"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 3.5068869
+        },
+        {
+          "best_qg": -5.316539287567139,
+          "eps": 110865330.15660134,
+          "evals": 393216000,
+          "k": 17,
+          "max_chunk_ms": 109.45779999999999,
+          "pts": [
+            "ERECHBGMOAELTHESSEWAVZEHOEHXDRRXBEITXKUERNUEWERGUESLINANNTEARFENBEDMEHRENPINGELTERSUCHERUDXUNOSNEUENTRI"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 3.5467896
+        },
+        {
+          "best_qg": -5.31099271774292,
+          "eps": 109910929.36978374,
+          "evals": 393216000,
+          "k": 18,
+          "max_chunk_ms": 114.37559999999999,
+          "pts": [
+            "MHUEIHUTBWRDERRENXAHREITUNWFTEUENCHENZERRMEAUELONERENTSENENBARLCBEILUBOPEXHERKOHXDESIVGANDESTSHGEXUERNM"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 3.5775878
+        },
+        {
+          "best_qg": -5.301855564117432,
+          "eps": 108359203.0863149,
+          "evals": 393216000,
+          "k": 19,
+          "max_chunk_ms": 138.45489999999998,
+          "pts": [
+            "RENTERETUEHUIMANSEHEURTKONEMZEINEROXSELAEHRBSBBUEHRESENXUGHPINENXOEREMTSADWWEDENERNUENDGEHLTXBRIFCHAVLU"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 3.6288196
+        },
+        {
+          "best_qg": -5.197754859924316,
+          "eps": 106861411.03664424,
+          "evals": 393216000,
+          "k": 20,
+          "max_chunk_ms": 165.89419999999998,
+          "pts": [
+            "ELEFUNESCHRADEWNHENXUNGENAHLURENXSCHOURUENDEGALEBIEHMXBSEINOERUNSTIRESTERVUHIERWAERBXMMZKBPHREDRETETETE"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 3.6796819
+        }
+      ],
+      "book_kw": [
+        {
+          "best_qg": -5.710378646850586,
+          "eps": 45818796.31891848,
+          "k": 14,
+          "keys_tested": 562609,
+          "pt0": "NMFDRTGCHENKXANHNXEBERNSXDELENSVANURAERTENTMERTPWZOHIMHXLARNEHEISEEEODUESEENERREUSBHLUGOUHBTEREBIRWEGUC",
+          "raw_windows": 545286,
+          "sec": 0.012279,
+          "top_phrase": "WIRGEHNHINAUSA"
+        },
+        {
+          "best_qg": -5.72130012512207,
+          "eps": 47600217.69818188,
+          "k": 15,
+          "keys_tested": 559750,
+          "pt0": "GTENDXUMACHEEHITRENNIEURSXERRVRSTREUSENIEERELBCRNAENUEBENDNEHAUUXRODNHEHERIETSGHZSTEELNWEMEWOGFOAKBPXLM",
+          "raw_windows": 530572,
+          "sec": 0.0117594,
+          "top_phrase": "ICHSUCHTEMIRDAD"
+        },
+        {
+          "best_qg": -5.760743618011475,
+          "eps": 42128637.17622,
+          "k": 16,
+          "keys_tested": 553802,
+          "pt0": "TEKRUEBENFIRABENNEURIMAGELDRUELXHGENERXESVINERHECUMWXHUEBERMINHGCAZSTONSOBEWDURLHAETEHESRETTRUSXDHEENNN",
+          "raw_windows": 521880,
+          "sec": 0.0131455,
+          "top_phrase": "ZWEISTUNDENBISOB"
+        },
+        {
+          "best_qg": -5.748425483703613,
+          "eps": 41309512.10101453,
+          "k": 17,
+          "keys_tested": 546025,
+          "pt0": "KREEHURENNUNERWOAGXEGEREMAEBEXTHISREHNDESSOHUTXBEEEPAERENUUHILLINHUEGNERMSWCURDLITDECHMETEXFRNBTSOENVNA",
+          "raw_windows": 516329,
+          "sec": 0.0132179,
+          "top_phrase": "DASSSIEEIFRIGUNDM"
+        },
+        {
+          "best_qg": -5.65109395980835,
+          "eps": 44771741.47873631,
+          "k": 18,
+          "keys_tested": 538810,
+          "pt0": "RNTMUENEUESSERDCSISELERGERENXLEEMBEKEBXRRANDZWERHEILWEUGBUXTUUHNEEDTAVNGAHOOHRPENSTERTRUEFEHNCNAMEHINBH",
+          "raw_windows": 512492,
+          "sec": 0.0120346,
+          "top_phrase": "GOETZWOISTMEINPFER"
+        },
+        {
+          "best_qg": -5.732059001922607,
+          "eps": 41406422.77562335,
+          "k": 19,
+          "keys_tested": 531733,
+          "pt0": "UBEUNONEONXITELACHERNENXHOPWWSUNHHBNESCHEDGUTATXVEREIMREEGIELMURRENLEEZKTRTDMSEBEUEDRSHIERENRAREBUESXAG",
+          "raw_windows": 509781,
+          "sec": 0.0128418,
+          "top_phrase": "VERNICHTUNGDERRUSSI"
+        },
+        {
+          "best_qg": -5.693975448608398,
+          "eps": 44279765.316788614,
+          "k": 20,
+          "keys_tested": 525282,
+          "pt0": "USRBEUEDEAHHUUHTMBNEBERRDELNISTIWEGSRELNCHEUHEEGRENGBLEMXMHFRONERERXSONPESTANIEVERNICHAUAXKZNDTERXWEENT",
+          "raw_windows": 507949,
+          "sec": 0.0118628,
+          "top_phrase": "SCHONVIELZUGEFALLENF"
+        }
+      ],
+      "crib": [
+        {
+          "best_hits": 7,
+          "best_qg": -5.559610366821289,
+          "crib": "PRZEMYSL",
+          "evals": 98304000,
+          "k": 16,
+          "max_chunk_ms": 183.8589,
+          "pts": [
+            "NEUDENRMRHOWAVROGGENDFULRTUSXEBSEIUNZURENGENCOAEHUERIETKREEPUSESCHMSTEMBIEHLAREXNANTEXBERDEXHIEBELHHERW"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 4.4401399999999995
+        },
+        {
+          "best_hits": 7,
+          "best_qg": -5.613222122192383,
+          "crib": "PRZEMYSL",
+          "evals": 98304000,
+          "k": 17,
+          "max_chunk_ms": 249.0895,
+          "pts": [
+            "UPAHLMUSXREABEIDBERBITIERTELEMWOEHESEZUUVCFUEOUITSRLAERGEXKERUNXENHANGONGENEERERNHDNEMXCHTBRWHSNHENNEES"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 4.5054564
+        },
+        {
+          "best_hits": 7,
+          "best_qg": -5.523101329803467,
+          "crib": "PRZEMYSL",
+          "evals": 98304000,
+          "k": 18,
+          "max_chunk_ms": 279.5808,
+          "pts": [
+            "ONLAUMDEUHRNEUENCHINENSHTHBXPRZEMNSTXGEREIERBEGENUFEHERLDTEUENENEOENIDABESEEXABREVKURHWRRSXLROUGSTATMIH"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 4.5557283
+        },
+        {
+          "best_hits": 8,
+          "best_qg": -5.579156398773193,
+          "crib": "GEFALLEN",
+          "evals": 98304000,
+          "k": 16,
+          "max_chunk_ms": 171.8969,
+          "pts": [
+            "UGEFAELTELVESBBRHCHEAROSEGENENHRSCGNEZUEREINIENERWNWHRNDMTBHRHUNXSPEOMARHIEURUSBETAUNXETXDIENERKOLUEDEE"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 4.4141456
+        },
+        {
+          "best_hits": 8,
+          "best_qg": -5.457698345184326,
+          "crib": "GEFALLEN",
+          "evals": 98304000,
+          "k": 17,
+          "max_chunk_ms": 229.4869,
+          "pts": [
+            "OENDELXOBPANRAEERVERBLEITHHERUWDIIRNXDESIEGEFAELENZSTRENSSENMCOWCHUEHEGENUHXMRMXREUEGEHURUESTTKUERNHBAN"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 4.5200002999999995
+        },
+        {
+          "best_hits": 8,
+          "best_qg": -5.495169639587402,
+          "crib": "GEFALLEN",
+          "evals": 98304000,
+          "k": 18,
+          "max_chunk_ms": 304.3401,
+          "pts": [
+            "MHRRENUUDBHUERWEEXIMPEUHESTAROOECHEHUCAENTREDERHNELXSAZHENTEIXGEFALLENTENNINXERUMBERBUEVBOWSGKRRNDESEIN"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 4.5775425
+        },
+        {
+          "best_hits": 7,
+          "best_qg": -5.560420989990234,
+          "crib": "FESTUNG",
+          "evals": 98304000,
+          "k": 16,
+          "max_chunk_ms": 167.7797,
+          "pts": [
+            "UTXWEEINERETGHZEUTENRMTERENERMELENUERXDERXLONEFUNGASTWDAKBSEIHBARUDEUXEHCRSBEHOEHENVLONNRHSHIGRIEAPESMU"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 4.0639956
+        },
+        {
+          "best_hits": 7,
+          "best_qg": -5.4695539474487305,
+          "crib": "FESTUNG",
+          "evals": 98304000,
+          "k": 17,
+          "max_chunk_ms": 210.7417,
+          "pts": [
+            "NIENRUAHRERLUECTAENWARHMVZHHHEBXBILDNUPLESTWEEKXUDEGENBSOOEDINNXGAEMMECHESIRRESTEUFERSUNGENERETERXOHNUT"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 4.1222447
+        },
+        {
+          "best_hits": 7,
+          "best_qg": -5.442217826843262,
+          "crib": "FESTUNG",
+          "evals": 98304000,
+          "k": 18,
+          "max_chunk_ms": 210.78160000000003,
+          "pts": [
+            "BRHEESXDEMPHARSCHXSEFESUGGNHEXZUEAERENUWEINENNEUNTERNEBERXKHEDTIWERNCERLAVISTROERNIEMTLUTAUDEUROOMBEHLG"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 4.1559869
+        },
+        {
+          "best_hits": 7,
+          "best_qg": -5.557901859283447,
+          "crib": "EROBERT",
+          "evals": 98304000,
+          "k": 16,
+          "max_chunk_ms": 187.3402,
+          "pts": [
+            "SCHMEUKEHRIGETRIETNADHOEROBERGESLEROHHXSANESHEBURENXEMUWRTENTFEDINLEXHERUEIRERMNSAUBANLEGTXNCENDEUUENBV"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 4.0947573
+        },
+        {
+          "best_hits": 7,
+          "best_qg": -5.494517803192139,
+          "crib": "EROBERT",
+          "evals": 98304000,
+          "k": 17,
+          "max_chunk_ms": 189.42680000000001,
+          "pts": [
+            "CNENEROBERTREDLXDUXNEIOESETIVOSTENXBUEMXHAEGISCNGFHEUETENERARBWSDZWRMELSHANRENNGRETEHEPERNHIEBUUKAURHHL"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 4.0918619
+        },
+        {
+          "best_hits": 7,
+          "best_qg": -5.424623489379883,
+          "crib": "EROBERT",
+          "evals": 98304000,
+          "k": 18,
+          "max_chunk_ms": 233.04500000000002,
+          "pts": [
+            "MVRREKISWUNMEXERDRELCRBPUWMEEHAGEUEBENHDUETSHUSHUECHENTENDEROBERTRINAHXANEREXFLEINGENNSERXETOBLZEUASNGI"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 4.1905262
+        },
+        {
+          "best_hits": 11,
+          "best_qg": -5.558723449707031,
+          "crib": "OESTERREICH",
+          "evals": 98304000,
+          "k": 16,
+          "max_chunk_ms": 252.58839999999998,
+          "pts": [
+            "UOUUAERNENEREIBPLEDRNOSUKETTUNELDXFERTESSERWOECHTBERRNEHRUMGEHXANGWEXMUIERLHZHENHEXEHEINVBGMAIENANSTDCB"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 5.4879084
+        },
+        {
+          "best_hits": 11,
+          "best_qg": -5.622793197631836,
+          "crib": "OESTERREICH",
+          "evals": 98304000,
+          "k": 17,
+          "max_chunk_ms": 315.46819999999997,
+          "pts": [
+            "USANHWUEOEIRERNDEXDUNFSRBMNUNNEHRHANGEMERENOLRVCTRUEGPELIXSHINBESEIBEROEXWARUMEHAXZUTEESEHTEBENDERCLHEK"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 5.5788942
+        },
+        {
+          "best_hits": 11,
+          "best_qg": -5.465723991394043,
+          "crib": "OESTERREICH",
+          "evals": 98304000,
+          "k": 18,
+          "max_chunk_ms": 410.2117,
+          "pts": [
+            "DLELAGNBUWIRXEUREVNHREXPETEHUNDERNNEESCRNEHWEZAARIAXOSMTGBUODEHHTENGEIBEREREXFESTERREICHOLBEHUENKSTMUUN"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 5.6693328
+        },
+        {
+          "best_hits": 8,
+          "best_qg": -5.611269474029541,
+          "crib": "DIVISION",
+          "evals": 98304000,
+          "k": 16,
+          "max_chunk_ms": 184.9598,
+          "pts": [
+            "TMNDWEHEIXFRELEHRXBEUERLTUERNERAERTEXWDODEBESTERNZRANKUSUEOIBIVMHGPHEMNLENSIHSONGREHNUBENUEGSEANHETXRCE"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 4.4327179
+        },
+        {
+          "best_hits": 8,
+          "best_qg": -5.555914402008057,
+          "crib": "DIVISION",
+          "evals": 98304000,
+          "k": 17,
+          "max_chunk_ms": 229.298,
+          "pts": [
+            "LCHATEUUZOXPCRHRERULERSTAELXSEREEIDENGENEHRDXVISINOMENXEUERBSWRWFHINGENODKERTTAGEUNMUTMEHRHHEBENBSENNAU"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 4.4782877
+        },
+        {
+          "best_hits": 8,
+          "best_qg": -5.499566078186035,
+          "crib": "DIVISION",
+          "evals": 98304000,
+          "k": 18,
+          "max_chunk_ms": 329.8558,
+          "pts": [
+            "LRUTLWLFBKMTRUHENXDIVISIONUTREEERDERENAREGTERBUESHTENNESENEUNZBHIPHONNHAUEWAECHESAMEXUERMXENCGSRBEEDHGE"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 4.6001554
+        }
+      ],
+      "label": "UBCHI_1915_06_03_PRZEMYSL_DBL_n3",
+      "lang": "DE",
+      "mode": 1,
+      "n_msgs": 1,
+      "n_nulls": 3,
+      "total_chars": 106
+    },
+    {
+      "blind": [
+        {
+          "best_qg": -5.788566589355469,
+          "eps": 184905993.09452182,
+          "evals": 393216000,
+          "k": 10,
+          "max_chunk_ms": 30.9545,
+          "pts": [
+            "LGENWOXPAXLSRZIHNMWVDRMATENUERHAUEBERSTHUTXEHEODIEEMENGERENGSEUDFNSAXBERTRINECCREBRRLEHNEEUUENUNTEBIHHOSEK"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 2.1265725
+        },
+        {
+          "best_qg": -5.565237045288086,
+          "eps": 180048407.7903025,
+          "evals": 393216000,
+          "k": 12,
+          "max_chunk_ms": 40.6186,
+          "pts": [
+            "UNGELSMENMXCHEFELDEINUVEANINDERORXRBWKLDHABHOEHGEWURUCUERUESTIERENHESTGRITPNSENEERBANBMSEEZEHERTXHUXERANTO"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 2.183946
+        },
+        {
+          "best_qg": -5.629657745361328,
+          "eps": 178835774.63188598,
+          "evals": 393216000,
+          "k": 13,
+          "max_chunk_ms": 45.858000000000004,
+          "pts": [
+            "WNBTEMNGXHENUENUREURSVGIDETEHERSORRFORSINNOMDRAHIHRENKZLUESTELENEXWALXAEMGUESUCIEDECHEBEEXHETEHUNTRRPENABB"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 2.1987547
+        },
+        {
+          "best_qg": -5.507822036743164,
+          "eps": 176892905.37608838,
+          "evals": 393216000,
+          "k": 14,
+          "max_chunk_ms": 52.3555,
+          "pts": [
+            "BNLANEXENXRPRCHXLTNIVUZERMONGCDMEORHAUNUREFEHENHHAETSSSEIBURKEEWERXDERLGEBWEGENENEHMUSSUIEBTDONATUEREHTERI"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 2.2229043
+        },
+        {
+          "best_qg": -5.4916768074035645,
+          "eps": 174981790.5302213,
+          "evals": 393216000,
+          "k": 15,
+          "max_chunk_ms": 60.072300000000006,
+          "pts": [
+            "TRCIXRRAUSWENTEROELVERWEDIRZMEERBURINESETMAENOSGEHOSTEABUERNLESPEHXIECHXEBELHRMGENNUNGENUNDTAUBENXHEFUDHKH"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 2.2471824
+        },
+        {
+          "best_qg": -5.310983657836914,
+          "eps": 173311174.0300864,
+          "evals": 393216000,
+          "k": 16,
+          "max_chunk_ms": 65.8259,
+          "pts": [
+            "SIEWUURXDENNBESORLEITHEVHESXUEDRAURTRAIRUNXCHNESTEMBEWOHENNENDAEMPUHOEHESENBZRCHEMXGLTEGENRGARNTRUEFLIEBEK"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 2.2688439000000002
+        },
+        {
+          "best_qg": -5.3873724937438965,
+          "eps": 170782448.86507258,
+          "evals": 393216000,
+          "k": 17,
+          "max_chunk_ms": 78.32939999999999,
+          "pts": [
+            "BTERDNERHAREGETEXRIROHKANGEMESPRUVENBRUWCSFEUERMEHRIXUSEINXINXNAUOAHOCHESTENLDENTSLWEHENHEBENURUEMDLEGEBZT"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 2.302438
+        },
+        {
+          "best_qg": -5.347318649291992,
+          "eps": 168582969.45702717,
+          "evals": 393216000,
+          "k": 18,
+          "max_chunk_ms": 86.0674,
+          "pts": [
+            "OBEESORAXLXEBENXBERRENDLAWEUVEUSSCHESENKELTEUEREHEXEGREIDWADMTTPHENENBFMHORICHEIRMENZUNGIUTHRTNURNEUGNAHRS"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 2.3324776
+        },
+        {
+          "best_qg": -5.15786600112915,
+          "eps": 166478736.53030345,
+          "evals": 393216000,
+          "k": 19,
+          "max_chunk_ms": 97.7045,
+          "pts": [
+            "NGROEBRETENIFPCHXDENBARAUMERESTIMEEVHTERTSCHUNEUXBLUBERUINEMENNXDOHNHUSGEHENKIEHEZERLANGEDSEESXWORTEAURLWR"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 2.3619593
+        },
+        {
+          "best_qg": -5.203814506530762,
+          "eps": 164665950.68648082,
+          "evals": 393216000,
+          "k": 20,
+          "max_chunk_ms": 107.0166,
+          "pts": [
+            "OBUNDXWIEHENMHGBOEHERGESEVINNERNENFRLPAUSSSXARTXDEMERZIELMWTERENCHBCREUNBALIDUERHAENNEHEREXKUEUOHSTETTUREG"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 2.3879618000000002
+        }
+      ],
+      "book_kw": [
+        {
+          "best_qg": -5.841529369354248,
+          "eps": 36582867.51148702,
+          "k": 10,
+          "keys_tested": 500000,
+          "pt0": "LSPRWOWNSXDXMMIHEZRVHNUUTETAARUNSXBEIETHERDEHENEMESOEUGEXNEGERATFNCDRBESCRINERBRUENELEBRUEHHEOUNGNHIATELEK",
+          "raw_windows": 1209309,
+          "sec": 0.0136676,
+          "top_phrase": "RUHIGERTRA"
+        },
+        {
+          "best_qg": -5.6850152015686035,
+          "eps": 35139503.83020592,
+          "k": 12,
+          "keys_tested": 500000,
+          "pt0": "CGSMENUNLXIEEFDURNHELVONBIEXBRANDRHDGLAEUOWKHHERSUCUHREWUEERRENTNSTIEGENAPERZEITSBESTMEEAHNBERNXMUROETXHEE",
+          "raw_windows": 622463,
+          "sec": 0.014229,
+          "top_phrase": "REIMSUNDMAAS"
+        },
+        {
+          "best_qg": -5.823526382446289,
+          "eps": 35684198.528387435,
+          "k": 13,
+          "keys_tested": 563532,
+          "pt0": "HXBEINGRUENENGVURORSESTESDFRHMHORODINERIHNUERALENKERLEZXESTLAXWUNUGAEEEMDCCIHSEBEUEHEHNETAXPRETNTRUEBBWNME",
+          "raw_windows": 570972,
+          "sec": 0.0157922,
+          "top_phrase": "DASHATNIEMALS"
+        },
+        {
+          "best_qg": -5.814976215362549,
+          "eps": 48448568.353067815,
+          "k": 14,
+          "keys_tested": 562609,
+          "pt0": "EEBNUNTRELTUXSANURXDIEELBEVRCNHOERNIUDHPRANENRURXOHHGMHTENZSTNCHAUFUEMEKAERSEEWEISGERWEHEXBEESLDBRMIETONGE",
+          "raw_windows": 545286,
+          "sec": 0.0116125,
+          "top_phrase": "GENUGSICHGEFAL"
+        },
+        {
+          "best_qg": -5.709980487823486,
+          "eps": 48320959.94475138,
+          "k": 15,
+          "keys_tested": 559750,
+          "pt0": "TXRIRANCRSWUETERVELOWZERDIERMEERIUREABNETSMENOHOESTEGSABEURNLEHPEIESXCHEXBELGEMHNNRNNGUEUNDBEUTXDANEFHUHKH",
+          "raw_windows": 530572,
+          "sec": 0.011584,
+          "top_phrase": "GABESKOMOEDIENB"
+        },
+        {
+          "best_qg": -5.794488430023193,
+          "eps": 45313008.82855904,
+          "k": 16,
+          "keys_tested": 553802,
+          "pt0": "ERANCTRCGNOXXBMEERWKEMONFZLVERUSENEWBEREIALRUESEESTIGRSELEDHTIDENXITSBERUEHEROEUNNNBRUHMENUGEHAHENXHAHTUPD",
+          "raw_windows": 521880,
+          "sec": 0.0122217,
+          "top_phrase": "EURERRUHESICHDEN"
+        },
+        {
+          "best_qg": -5.698666572570801,
+          "eps": 50767521.43109508,
+          "k": 17,
+          "keys_tested": 546025,
+          "pt0": "BRMNANGESHUREAPRXROUKEXFORAEBECMNVERXWECILAWSUENUSRISEINELLTEEHNESXHOEUTDBUDMTENNEDNEHHTBRGEHEIUZERENGETRH",
+          "raw_windows": 516329,
+          "sec": 0.0107554,
+          "top_phrase": "DUHERMEINKINDGERA"
+        },
+        {
+          "best_qg": -5.812869548797607,
+          "eps": 46842453.010623686,
+          "k": 18,
+          "keys_tested": 538810,
+          "pt0": "BEXOEBENXELSBESRWURECRUHESVELDUNEAEEERESTGEXRNDEHKETTPIMBERFENHDHANWUMIMOUGHEINNERUCZIHENUHXSTOLNRGRENATAR",
+          "raw_windows": 512492,
+          "sec": 0.0115026,
+          "top_phrase": "EINZIGEWASIHREINIG"
+        },
+        {
+          "best_qg": -5.731068134307861,
+          "eps": 50354934.32578577,
+          "k": 19,
+          "keys_tested": 531733,
+          "pt0": "FANSUOWWLXCHRMBAENUITSEHREILVEEMURCNNTLMXENSTTDRBEUSENDERUENUZEIBHHGEXDIERNEERNHAHNHUESEEEOERKOPBRAETXGEGR",
+          "raw_windows": 509781,
+          "sec": 0.0105597,
+          "top_phrase": "ESUNSUNDMANCHEBESCH"
+        },
+        {
+          "best_qg": -5.818772792816162,
+          "eps": 45421152.29967055,
+          "k": 20,
+          "keys_tested": 525282,
+          "pt0": "MBMDXERERDRECCTZXIREURUHVEBNERSTENBANLAUSEXUREUKOREIBEHENUTHDIEEHEHWLNHNGEGEREMAEOUSENNILSTXSRFNOPEWAHTEGN",
+          "raw_windows": 507949,
+          "sec": 0.0115647,
+          "top_phrase": "FEINDESEITVORGESTERN"
+        }
+      ],
+      "crib": [
+        {
+          "best_hits": 7,
+          "best_qg": -5.5137858390808105,
+          "crib": "PRZEMYSL",
+          "evals": 98304000,
+          "k": 16,
+          "max_chunk_ms": 241.80599999999998,
+          "pts": [
+            "MEZPRCHXSXLNERBRETAMONGEEVLKENGERIEUREFUERDWESSIBNESSEITUHHINXROUXNDERLRHEUTNNAHHCDEHMUEAGEBENTENERATUEOWB"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 4.1572181
+        },
+        {
+          "best_hits": 6,
+          "best_qg": -5.599695205688477,
+          "crib": "PRZEMYSL",
+          "evals": 98304000,
+          "k": 17,
+          "max_chunk_ms": 231.1331,
+          "pts": [
+            "IREUEBODEUSENXDBENBUTRHRENERESVHREXUHRMGSAKPAEXRUENCHAEUFECWMTENHEIDENWOXIHNIUMNNESORBZELELTETSENRGEHRGATL"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 4.1501759
+        },
+        {
+          "best_hits": 6,
+          "best_qg": -5.492469310760498,
+          "crib": "PRZEMYSL",
+          "evals": 98304000,
+          "k": 18,
+          "max_chunk_ms": 351.6432,
+          "pts": [
+            "BXTHEEUNDELEBEUERXHVMNEREDENDTRBTESNGREZEMPRAKHIEGRUENFHRAEUMRCWUNISEHHRIEBENXUNNIEXOROATOLGUENESSETSCHALW"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 4.2934035
+        },
+        {
+          "best_hits": 7,
+          "best_qg": -5.463630199432373,
+          "crib": "GEFALLEN",
+          "evals": 98304000,
+          "k": 16,
+          "max_chunk_ms": 206.0763,
+          "pts": [
+            "REKBNOFERSUMENXXOBWRZLIERESETEVERGIEALLENEDRIERUSSTIEDUNSUEBNRHTERBOEHENXHAUXMERHAHHNUPENACHCUGETTGEDEMNNW"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 4.2105254
+        },
+        {
+          "best_hits": 7,
+          "best_qg": -5.5656418800354,
+          "crib": "GEFALLEN",
+          "evals": 98304000,
+          "k": 17,
+          "max_chunk_ms": 233.0879,
+          "pts": [
+            "SBEIHEXDTBENENREORRUNGEVHRUPKASMERAEHXFERUEHMWCXUNSTIACINHEONUINNXDEMOWELNESLZSTENERHEHEBUEGELADBERURTRETG"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 4.2815569
+        },
+        {
+          "best_hits": 7,
+          "best_qg": -5.44298791885376,
+          "crib": "GEFALLEN",
+          "evals": 98304000,
+          "k": 18,
+          "max_chunk_ms": 259.1669,
+          "pts": [
+            "EOROINEXUNBAXGINXHERALLESESSUWCBTNVENSTLUEEUDXHEERBEREDEMDERETENNTBEHNHERHEHPMURANZIGIGKEERTRUMUHECRANSOFW"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 4.5324018
+        },
+        {
+          "best_hits": 6,
+          "best_qg": -5.472612380981445,
+          "crib": "FESTUNG",
+          "evals": 98304000,
+          "k": 16,
+          "max_chunk_ms": 186.0088,
+          "pts": [
+            "OZBENERMGSONEXXBLAGEKTNUFERERVERLESEWISSIESEBRUEDEREINXDLUERUHTIHNANTXNEUHHMHEROUDTNBCNAEATUNGEHERMEHERCPW"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 3.8005435
+        },
+        {
+          "best_hits": 6,
+          "best_qg": -5.4664530754089355,
+          "crib": "FESTUNG",
+          "evals": 98304000,
+          "k": 17,
+          "max_chunk_ms": 210.464,
+          "pts": [
+            "MENGXOBENXBORNXAEUEKFCRUSSERLAEVWESEWIESHEXUELTERENDEILBENENTIDMRHTDENTUGHZUNROHEMEIRANBESTAHREHURUGNRCEHP"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 3.7775465
+        },
+        {
+          "best_hits": 7,
+          "best_qg": -5.5453033447265625,
+          "crib": "FESTUNG",
+          "evals": 98304000,
+          "k": 18,
+          "max_chunk_ms": 253.94489999999996,
+          "pts": [
+            "ROXUEBOHNEINIXAXNBARCSSULESELETEWVERTSEDEHLEXNUEBUERNEMEBEENDENDERHTTHKIEHGAUZHENRPMGRIEWORTSCHAUNRRMUFENG"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 3.8449144
+        },
+        {
+          "best_hits": 7,
+          "best_qg": -5.534128665924072,
+          "crib": "EROBERT",
+          "evals": 98304000,
+          "k": 16,
+          "max_chunk_ms": 185.9366,
+          "pts": [
+            "NEOBERSPRCGEZXXBKTLGEREMONFRAVERWILSENEUREIBERUEINDRESUSSELUEHTITXHANXHDERUHNEROBCUTNNAEHMENDGEHHEEMENWATU"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 3.7862197
+        },
+        {
+          "best_hits": 7,
+          "best_qg": -5.4274420738220215,
+          "crib": "EROBERT",
+          "evals": 98304000,
+          "k": 17,
+          "max_chunk_ms": 208.6641,
+          "pts": [
+            "GATEHEROBERTENXDESEINGEMRRABRUSVHPRENKFEUSECUEHXRUMANXWIEXEINHOANHEUTDCILNEHOENLWNESSMRETUNUTHEZLERGEDERBB"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 3.803935
+        },
+        {
+          "best_hits": 7,
+          "best_qg": -5.483882904052734,
+          "crib": "EROBERT",
+          "evals": 98304000,
+          "k": 18,
+          "max_chunk_ms": 233.4111,
+          "pts": [
+            "ELDENUEBEOBEXUTEHENDERSETRBRHEVTMENNKHAMXPIEGSGERREUZDWUCUNMNISEFEHERHARIENXNUXORHINEOBAERTSEERSCHATLNGLUW"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 3.8263853
+        },
+        {
+          "best_hits": 10,
+          "best_qg": -5.731762409210205,
+          "crib": "OESTERREICH",
+          "evals": 98304000,
+          "k": 16,
+          "max_chunk_ms": 261.45239999999995,
+          "pts": [
+            "MGNIREBENLOENXSEUFKNBURUEDRESVRESIWXUHETEHSEXRANDLICHAIRRUENNHTDEUTENWOEMEHNNEMRAEBBZEHOUSTERGERCPHGATELXE"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 5.2110076
+        },
+        {
+          "best_hits": 10,
+          "best_qg": -5.609447479248047,
+          "crib": "OESTERREICH",
+          "evals": 98304000,
+          "k": 17,
+          "max_chunk_ms": 321.8145,
+          "pts": [
+            "ENGNBROHUEBEUNMCXEKFXUARAXEROESUNVEWICHTSWENELSXSEREILENMEEUDILENDEHNTUBZEHTTRODENERENBEGARTIRRHHURAMGEHPS"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 5.2672833
+        },
+        {
+          "best_hits": 10,
+          "best_qg": -5.426116466522217,
+          "crib": "OESTERREICH",
+          "evals": 98304000,
+          "k": 18,
+          "max_chunk_ms": 357.25190000000003,
+          "pts": [
+            "BBELUEDENXBEORSXWERUELENEUSCHERAEVEREHNDPKATXEGESTERTMINDHMWCRNBFEEMUHIUOZRUUINENGINHEHENXHARESTEORSLNTRAG"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 5.3225904
+        },
+        {
+          "best_hits": 7,
+          "best_qg": -5.7146477699279785,
+          "crib": "DIVISION",
+          "evals": 98304000,
+          "k": 16,
+          "max_chunk_ms": 224.38340000000002,
+          "pts": [
+            "RXFKTLEGUERAEERROVIWIDESSUNEUEBERRLINHERDTSEHRUISHUTXUNAERXNAMHOEEEBCENTAENDWUNHHGPHESEMCONREXZETBMGBENENL"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 4.1405617
+        },
+        {
+          "best_hits": 7,
+          "best_qg": -5.413618087768555,
+          "crib": "DIVISION",
+          "evals": 98304000,
+          "k": 17,
+          "max_chunk_ms": 252.8802,
+          "pts": [
+            "EEEMHAXOREBENXABENPOUGWVRAEUSSCCREKMLXFERSTEHEXENENWULEITHEMENENBEIDISDULIEHENZUNGEORTDHTUNGTRNAHRSRHRBEUR"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 4.1872729
+        },
+        {
+          "best_hits": 6,
+          "best_qg": -5.464943885803223,
+          "crib": "DIVISION",
+          "evals": 98304000,
+          "k": 18,
+          "max_chunk_ms": 281.276,
+          "pts": [
+            "EBUNDXEERXOBSBUELWERTSEVERACRUEHENDENERXAREMTESHEGPKHTDIENCHEUMBENUFMWUIROONNENXEGHZHIUIENRHLREGNERSTAALST"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 4.2564931999999995
+        }
+      ],
+      "label": "UBCHI_1915_06_03_PRZEMYSL_SGL",
+      "lang": "DE",
+      "mode": 0,
+      "n_msgs": 1,
+      "n_nulls": 0,
+      "total_chars": 106
+    },
+    {
+      "blind": [
+        {
+          "best_qg": -5.465670108795166,
+          "eps": 169773220.35727778,
+          "evals": 393216000,
+          "k": 10,
+          "max_chunk_ms": 30.247,
+          "pts": [
+            "AENDSAVRGINERMNLEXENNTXUEFSAUREGTACHEMXTRINDTXKREXEGTEHXNXHENBGIELF"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 2.316125
+        },
+        {
+          "best_qg": -5.095486640930176,
+          "eps": 164338253.0409385,
+          "evals": 393216000,
+          "k": 12,
+          "max_chunk_ms": 38.8653,
+          "pts": [
+            "HKAIINENXNXMENSXERASCHEFTEXGENVTXTEXERRXMAGGHULBELEGARFDINTTENNDERU"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 2.3927235
+        },
+        {
+          "best_qg": -4.911956787109375,
+          "eps": 162783763.98208857,
+          "evals": 393216000,
+          "k": 13,
+          "max_chunk_ms": 44.1881,
+          "pts": [
+            "NNSMIIGCHETENXDELTENGAIMRHFRXKXGERTXASXERENHEEFUNXVATENDENXBURLAGTE"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 2.4155726
+        },
+        {
+          "best_qg": -4.874669075012207,
+          "eps": 160934949.80973858,
+          "evals": 393216000,
+          "k": 14,
+          "max_chunk_ms": 47.984899999999996,
+          "pts": [
+            "VFNUNERETEINGETXRENTEEFLEGHGANTRANKEXINLXDRAHXEDESGESXBRACHXTNXIMMU"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 2.4433226
+        },
+        {
+          "best_qg": -4.744129657745361,
+          "eps": 158965321.7839404,
+          "evals": 393216000,
+          "k": 15,
+          "max_chunk_ms": 55.1252,
+          "pts": [
+            "NTERKEIGENXRXAMFAHMENCHENNGTERXGRETEAUAVDLIFENXINGTERXBUXDENXHESSTL"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 2.4735961
+        },
+        {
+          "best_qg": -4.744153022766113,
+          "eps": 156665209.90949208,
+          "evals": 393216000,
+          "k": 16,
+          "max_chunk_ms": 66.39399999999999,
+          "pts": [
+            "LEXTRGENHANXTEINKAMMHGNUEDSXFUTAINDXGEGNVENXBLEIEREXHERTENXSTERRFAC"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 2.5099127
+        },
+        {
+          "best_qg": -4.692878723144531,
+          "eps": 154554944.28741083,
+          "evals": 393216000,
+          "k": 17,
+          "max_chunk_ms": 76.262,
+          "pts": [
+            "THDXRACHENKREIGENFXERBANNTATSENVERGRNXLIUMXTEHELTXGENMAUESENXDIEGXF"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 2.5441826
+        },
+        {
+          "best_qg": -4.688375473022461,
+          "eps": 152211680.82664147,
+          "evals": 393216000,
+          "k": 18,
+          "max_chunk_ms": 83.9546,
+          "pts": [
+            "EFFAUSBEHENGSCHITENXENXARHEXGLRNENDETXKREUNDXANITTINGMMXVAREXGERTEL"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 2.5833497
+        },
+        {
+          "best_qg": -4.667191028594971,
+          "eps": 149945077.03286478,
+          "evals": 393216000,
+          "k": 19,
+          "max_chunk_ms": 95.63539999999999,
+          "pts": [
+            "INGENXRINEXENTALTENBVGANGSTEXHERMKDUERNEFAHRXMENEUTERXAXSCHETDLXFIG"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 2.6224002
+        },
+        {
+          "best_qg": -4.609411716461182,
+          "eps": 147100931.4491912,
+          "evals": 393216000,
+          "k": 20,
+          "max_chunk_ms": 109.8519,
+          "pts": [
+            "HRDENTSXVXLSTUNGNEXGERENXGEBIENXEHEFANKAUFTRIENGTEXARMEDXNEICHAMRLT"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 2.6731034
+        }
+      ],
+      "book_kw": [
+        {
+          "best_qg": -5.380812644958496,
+          "eps": 35804820.76106727,
+          "k": 10,
+          "keys_tested": 500000,
+          "pt0": "XSENXTXERNANKRVGUEBELFTXEGHNENARXNENDUXTIEMCHIEDTIFRAENXLAGSHGEERTM",
+          "raw_windows": 1209309,
+          "sec": 0.0139646,
+          "top_phrase": "NURNOCHDUN"
+        },
+        {
+          "best_qg": -5.228722095489502,
+          "eps": 35354428.1421248,
+          "k": 12,
+          "keys_tested": 500000,
+          "pt0": "GFLENDEREHEXNNXUNXNENGAGIEXINRACHTAMKXTNEHUERXTATFEVERSDLBSXMITEREG",
+          "raw_windows": 622463,
+          "sec": 0.0141425,
+          "top_phrase": "PHANTASIENEI"
+        },
+        {
+          "best_qg": -5.3837761878967285,
+          "eps": 36018561.12900752,
+          "k": 13,
+          "keys_tested": 563532,
+          "pt0": "EALNFTVEGRMIERUKXTENTERTNHXXDXFRAENBICAELDUNSINGENXMEENGXHTERESGXHA",
+          "raw_windows": 570972,
+          "sec": 0.0156456,
+          "top_phrase": "SERBIENANGREN"
+        },
+        {
+          "best_qg": -5.331169128417969,
+          "eps": 53058801.33918046,
+          "k": 14,
+          "keys_tested": 562609,
+          "pt0": "ILINBRMDERNHCUNXFIVHUTEXERGEGXEETARNXTSTTXAEMSENENGENHADENXGLXKAREF",
+          "raw_windows": 545286,
+          "sec": 0.0106035,
+          "top_phrase": "WENNIHRERSTHER"
+        },
+        {
+          "best_qg": -5.063107967376709,
+          "eps": 52304285.26042348,
+          "k": 15,
+          "keys_tested": 559750,
+          "pt0": "NGENETXMELTKGINXGENXANLTIXNXDERTVDTAEGARXHRNEBERHAEMNEUEXSSHERUFFCI",
+          "raw_windows": 530572,
+          "sec": 0.0107018,
+          "top_phrase": "WOHINSIESCHREIT"
+        },
+        {
+          "best_qg": -5.196279525756836,
+          "eps": 56019947.803920776,
+          "k": 16,
+          "keys_tested": 553802,
+          "pt0": "FUNXFENERHXRIXAGTAVENTERXHANXBEEGSXTXLTSEMENHEREICDMKNGENITDAUERGLN",
+          "raw_windows": 521880,
+          "sec": 0.0098858,
+          "top_phrase": "BRACHTENACHEINIG"
+        },
+        {
+          "best_qg": -5.260951995849609,
+          "eps": 52155868.22171915,
+          "k": 17,
+          "keys_tested": 546025,
+          "pt0": "GHAENGXDEALURENTENXNRRMEINEBESRAENFTICXHTLEXNXHERGMVXSTANKGEEXFUDIT",
+          "raw_windows": 516329,
+          "sec": 0.0104691,
+          "top_phrase": "SEINEZOTTELNFUERW"
+        },
+        {
+          "best_qg": -5.303689479827881,
+          "eps": 48943572.41479544,
+          "k": 18,
+          "keys_tested": 538810,
+          "pt0": "MSXNAEGFRLANDENEUMTENXSHREVXINDERXEXGECRHKEHUITTAXBEGRGETNANNTLIXEF",
+          "raw_windows": 512492,
+          "sec": 0.0110088,
+          "top_phrase": "REINEKETRETETIHRAU"
+        },
+        {
+          "best_qg": -5.290443420410156,
+          "eps": 47544505.94157673,
+          "k": 19,
+          "keys_tested": 531733,
+          "pt0": "HEBELEHTNXANDERRUEGENXRXANSNFAKEXDERTIGERAINXMEENCFTGNTSMGVXUELTHIX",
+          "raw_windows": 509781,
+          "sec": 0.0111839,
+          "top_phrase": "ZURGNUEGESEINHABEBA"
+        },
+        {
+          "best_qg": -5.31008243560791,
+          "eps": 50425942.458888926,
+          "k": 20,
+          "keys_tested": 525282,
+          "pt0": "FEGLANLARUNARFENXEKEXGEXIDEMGETIEXESCHINXDURNAGETXNRMTSBRENTXVTNHEH",
+          "raw_windows": 507949,
+          "sec": 0.0104169,
+          "top_phrase": "DESLEBENSUNDTODESSIN"
+        }
+      ],
+      "crib": [
+        {
+          "best_hits": 6,
+          "best_qg": -5.050642967224121,
+          "crib": "BELFORT",
+          "evals": 98304000,
+          "k": 16,
+          "max_chunk_ms": 120.4789,
+          "pts": [
+            "TTEGANENTEILEGENRXFHFEHERENVAXDEXUNNXGERACMSSITTXERNHUBXMXDERKANGLI"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 2.6925858
+        },
+        {
+          "best_hits": 6,
+          "best_qg": -4.79345178604126,
+          "crib": "BELFORT",
+          "evals": 98304000,
+          "k": 17,
+          "max_chunk_ms": 148.48149999999998,
+          "pts": [
+            "KIXENENXSERANXENXTELTMBTRAGRAMARENUEGENCHELFENEIHTHFXVEGTXDUNGXDIRS"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 2.7350563
+        },
+        {
+          "best_hits": 6,
+          "best_qg": -4.912570476531982,
+          "crib": "BELFORT",
+          "evals": 98304000,
+          "k": 18,
+          "max_chunk_ms": 166.0351,
+          "pts": [
+            "MNUNSNXVTSANDEXGKEIXEHERRENXARTILIFERTBEGDENNTENTXGEFAHRCHEMXAXLUEG"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 2.758263
+        },
+        {
+          "best_hits": 7,
+          "best_qg": -5.221608638763428,
+          "crib": "DIVISION",
+          "evals": 98304000,
+          "k": 16,
+          "max_chunk_ms": 130.81550000000001,
+          "pts": [
+            "BRIVISCGNAHTAUEDLENXDLTTMGEXARTFSGERFAEHREXEHGENENNXENUXNIEXTRXKENM"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 2.9082036
+        },
+        {
+          "best_hits": 7,
+          "best_qg": -4.931404113769531,
+          "crib": "DIVISION",
+          "evals": 98304000,
+          "k": 17,
+          "max_chunk_ms": 147.0505,
+          "pts": [
+            "GNIRSTNRAEMBXLEXGENTMACHENDERHERGENGENFTXDIVISTENFHLEEXUUANXERXATKX"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 2.9388766
+        },
+        {
+          "best_hits": 7,
+          "best_qg": -4.953144550323486,
+          "crib": "DIVISION",
+          "evals": 98304000,
+          "k": 18,
+          "max_chunk_ms": 166.6917,
+          "pts": [
+            "MGADIVISEBITTEXKENDERXGEHANTAXCRNFLTAGXFUERENNGTENSENXRXMEREULHNHXE"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 2.9670805
+        },
+        {
+          "best_hits": 7,
+          "best_qg": -5.042777061462402,
+          "crib": "ANGRIFF",
+          "evals": 98304000,
+          "k": 16,
+          "max_chunk_ms": 119.5536,
+          "pts": [
+            "XENGTENXNEUMKUAHITEREEXVEDANGRIFFSTNXSTNCHLEHRXANRXRABGEXDEMEIENTLG"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 2.6911994999999997
+        },
+        {
+          "best_hits": 7,
+          "best_qg": -4.8873162269592285,
+          "crib": "ANGRIFF",
+          "evals": 98304000,
+          "k": 17,
+          "max_chunk_ms": 134.46630000000002,
+          "pts": [
+            "GTXHERNENXSTAECHRGREINEXTVTSUNDLEMEIGENDHXEAUENXRANEXMANGRIFFEKBLTX"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 2.7210811
+        },
+        {
+          "best_hits": 7,
+          "best_qg": -4.8660359382629395,
+          "crib": "ANGRIFF",
+          "evals": 98304000,
+          "k": 18,
+          "max_chunk_ms": 149.9899,
+          "pts": [
+            "KHNERVBEGENUARDAIENANGRIFFTENESXTINCHXTEMEXGEXMELENXDUXALENXRGTRTSH"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 2.7473521
+        },
+        {
+          "best_hits": 5,
+          "best_qg": -4.967190265655518,
+          "crib": "FEIND",
+          "evals": 98304000,
+          "k": 16,
+          "max_chunk_ms": 69.7073,
+          "pts": [
+            "KGNXDENNTGLAEBEXFRISTEIXDAUTENENLEHSTXRERXVNIXTAGRAENGXUEMHNCHEMERF"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 2.2168044
+        },
+        {
+          "best_hits": 5,
+          "best_qg": -4.856116771697998,
+          "crib": "FEIND",
+          "evals": 98304000,
+          "k": 17,
+          "max_chunk_ms": 98.8029,
+          "pts": [
+            "GENACHXTTXENKERGNEREXUNXENVERFEINDLXESTHEUTXMARGANGIHFEDAILBERNSTXM"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 2.2837716
+        },
+        {
+          "best_hits": 5,
+          "best_qg": -4.832741737365723,
+          "crib": "FEIND",
+          "evals": 98304000,
+          "k": 18,
+          "max_chunk_ms": 112.4637,
+          "pts": [
+            "FSTENNXSXENMANUCEHEXDRIKAAUENXFEINDERLEGITAERTNGXGEGENXHLTRTMBERXVH"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 2.3485964
+        },
+        {
+          "best_hits": 8,
+          "best_qg": -5.152538299560547,
+          "crib": "STELLUNG",
+          "evals": 98304000,
+          "k": 16,
+          "max_chunk_ms": 130.4173,
+          "pts": [
+            "AUXSARTEDKAHTTDEMGEREGRINENEFXISTELLUNHMNERXGEFRANNXVENXGINCEBTXHXE"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 2.9687977
+        },
+        {
+          "best_hits": 8,
+          "best_qg": -4.732278347015381,
+          "crib": "STELLUNG",
+          "evals": 98304000,
+          "k": 17,
+          "max_chunk_ms": 146.6504,
+          "pts": [
+            "ARETSTEHLUGGEMENERXDIUNICHRXNERFENNXGENXAFETXKRAVAMBINDXESTELTENXGH"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 2.9381627
+        },
+        {
+          "best_hits": 8,
+          "best_qg": -4.823486328125,
+          "crib": "STELLUNG",
+          "evals": 98304000,
+          "k": 18,
+          "max_chunk_ms": 211.9307,
+          "pts": [
+            "TFMMCXERXGEERXSAGANXLINDLUNGXFEHHSTXKANDTRHAEBENTEIERURNVENTXEINGEE"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 3.0136756
+        },
+        {
+          "best_hits": 10,
+          "best_qg": -5.102687358856201,
+          "crib": "ARTILLERIE",
+          "evals": 98304000,
+          "k": 16,
+          "max_chunk_ms": 164.3399,
+          "pts": [
+            "GIGEMENSENXHGDXEFERTEUXVERELUIMXDENXBARECKFLSTENANTXNHTNHTAXRINREGA"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 3.3289524999999998
+        },
+        {
+          "best_hits": 10,
+          "best_qg": -5.098546028137207,
+          "crib": "ARTILLERIE",
+          "evals": 98304000,
+          "k": 17,
+          "max_chunk_ms": 184.4769,
+          "pts": [
+            "GVEHANURNDETXDEXHIESAURBMHERTILLERGEGNAEXMENGSRFTTINXENKTEXENXFXCNA"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 3.3645801
+        },
+        {
+          "best_hits": 10,
+          "best_qg": -5.0041656494140625,
+          "crib": "ARTILLERIE",
+          "evals": 98304000,
+          "k": 18,
+          "max_chunk_ms": 207.9264,
+          "pts": [
+            "NMERXAEGESXNENHAENSXBENXUNDCHTIDAHNGFRNXTEXARTILLERIEFUMKETEVGXERTG"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 3.4025843
+        }
+      ],
+      "label": "UBCHI_1915_03_20_SA_SD_DBL_n0",
+      "lang": "DE",
+      "mode": 1,
+      "n_msgs": 1,
+      "n_nulls": 0,
+      "total_chars": 67
+    },
+    {
+      "blind": [
+        {
+          "best_qg": -5.214506149291992,
+          "eps": 262937580.67682678,
+          "evals": 393216000,
+          "k": 10,
+          "max_chunk_ms": 20.596799999999998,
+          "pts": [
+            "RBIEXTENDGEGUEHUNXHALDINFXMANLRANTENXEREICHENXSEFEKVSRNXTEGAEMXTTGR"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 1.4954728
+        },
+        {
+          "best_qg": -5.414928913116455,
+          "eps": 253366848.7349989,
+          "evals": 393216000,
+          "k": 12,
+          "max_chunk_ms": 27.7283,
+          "pts": [
+            "GNENDELTXNUENTEHALERHRXRXENSCREIFFNTAEMXVIAUEGXDENXGMKBINTXHETSAREG"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 1.5519631
+        },
+        {
+          "best_qg": -5.024947166442871,
+          "eps": 250058680.63546658,
+          "evals": 393216000,
+          "k": 13,
+          "max_chunk_ms": 31.401600000000002,
+          "pts": [
+            "XUAGENENSTLICHXBARXERTERNVFNGLTANFREIHMEXDEDEMGINKSRNXAEHEXTUTEXENG"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 1.5724949000000001
+        },
+        {
+          "best_qg": -4.953505039215088,
+          "eps": 247178650.96991044,
+          "evals": 393216000,
+          "k": 14,
+          "max_chunk_ms": 35.9191,
+          "pts": [
+            "NTXVNXHARTBEHRTUGMMHNLIEGESIEXNRXFREURDEXKENXESEFEITAEGENXALTNGANDC"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 1.590817
+        },
+        {
+          "best_qg": -4.742829322814941,
+          "eps": 243410857.03196308,
+          "evals": 393216000,
+          "k": 15,
+          "max_chunk_ms": 41.147499999999994,
+          "pts": [
+            "LLXNTXGESXHGUXVERSTEHTEXANDIXMEITERFUNGERANGRAKRETEXMAEFCHNEBEINDNN"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 1.6154415
+        },
+        {
+          "best_qg": -4.773253917694092,
+          "eps": 239882664.81470793,
+          "evals": 393216000,
+          "k": 16,
+          "max_chunk_ms": 47.2851,
+          "pts": [
+            "XGUESENTERRXANXMXDINTENUNTIGERHRGANTRATXMDKAEFFENCHEIBENXHELEGELXVS"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 1.6392014000000001
+        },
+        {
+          "best_qg": -4.702128887176514,
+          "eps": 236518810.93141612,
+          "evals": 393216000,
+          "k": 17,
+          "max_chunk_ms": 53.606,
+          "pts": [
+            "NENGENNXEHMGRMDREHRXTANXHENXAIRAINSTAUBTXFERSLUECKTXDEXGEGENFTEILVE"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 1.6625147
+        },
+        {
+          "best_qg": -4.649810314178467,
+          "eps": 231781189.5408455,
+          "evals": 393216000,
+          "k": 18,
+          "max_chunk_ms": 59.4373,
+          "pts": [
+            "HSTENXMERGENDINMALNXREXHREITRXANNXBERGIEXFENKUTACHTSGEFAUNGELTEXDEV"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 1.6964966000000001
+        }
+      ],
+      "book_kw": [
+        {
+          "best_qg": -5.197060585021973,
+          "eps": 45788803.72171397,
+          "k": 10,
+          "keys_tested": 500000,
+          "pt0": "TEXEXRBINDUNGEHEGUXHXMANFLDIANNXLTERANERXSEENICHEFXTERNKVSEGGRATTEM",
+          "raw_windows": 1209309,
+          "sec": 0.0109197,
+          "top_phrase": "LORDBYRONG"
+        },
+        {
+          "best_qg": -5.281489372253418,
+          "eps": 43339198.57154002,
+          "k": 12,
+          "keys_tested": 500000,
+          "pt0": "XRXMFTXALEUCHTGXGEXBREIVFDASTEGGIENMEHLTUNNDKEHRNNERXTXAENSENREINEA",
+          "raw_windows": 622463,
+          "sec": 0.0115369,
+          "top_phrase": "BELIEBENSEIN"
+        },
+        {
+          "best_qg": -5.397342205047607,
+          "eps": 42863597.295221,
+          "k": 13,
+          "keys_tested": 563532,
+          "pt0": "XNEXALGISTENCHRENBRANTERXVFFNXGILHRETAMEGMXDKESINDERNTXGAEEXUTHEENU",
+          "raw_windows": 570972,
+          "sec": 0.0131471,
+          "top_phrase": "ADLERVONMACHT"
+        },
+        {
+          "best_qg": -5.233017921447754,
+          "eps": 58985437.35125444,
+          "k": 14,
+          "keys_tested": 562609,
+          "pt0": "LNCXANXNAGTRAHRHVHBTXMETEILNISMFGEGXEURUERKXREDENSEXTIEFEGENANXTEND",
+          "raw_windows": 545286,
+          "sec": 0.0095381,
+          "top_phrase": "UNTEREILIGEMPF"
+        },
+        {
+          "best_qg": -5.245285511016846,
+          "eps": 58768255.168141775,
+          "k": 15,
+          "keys_tested": 559750,
+          "pt0": "XNVDNESGUNGESNRHTMHXEXDITTETXIFERNANGANEUARXKEREREMACHEXBIGENTLFEXL",
+          "raw_windows": 530572,
+          "sec": 0.0095247,
+          "top_phrase": "BEWEGGRUNDESIEW"
+        },
+        {
+          "best_qg": -5.268293380737305,
+          "eps": 57142473.89491931,
+          "k": 16,
+          "keys_tested": 553802,
+          "pt0": "GANXMUERIRTENXNXDERHRXEINTRNMGNGAEFFENAKHDITXNTACEGELXBESHUESXELVET",
+          "raw_windows": 521880,
+          "sec": 0.0096916,
+          "top_phrase": "THEATERUNDICHFAN"
+        },
+        {
+          "best_qg": -5.342713832855225,
+          "eps": 55993949.64877199,
+          "k": 17,
+          "keys_tested": 546025,
+          "pt0": "RAEXEXRINXANXHATIELEHNSTUNXBRASCUKLENFTTDITGGFEXVXEREMEERHNENDGEGMN",
+          "raw_windows": 516329,
+          "sec": 0.0097515,
+          "top_phrase": "VONDENENDIREINSEW"
+        },
+        {
+          "best_qg": -5.232572078704834,
+          "eps": 57054363.70952371,
+          "k": 18,
+          "keys_tested": 538810,
+          "pt0": "BEGSGEECLTHNXNIENIGENXTREVERNMHNKLXNDNXGUTEMEIRXFTERXHATAAXDERAUFSE",
+          "raw_windows": 512492,
+          "sec": 0.0094438,
+          "top_phrase": "SCHLECHTMICHABZUFI"
+        }
+      ],
+      "crib": [
+        {
+          "best_hits": 5,
+          "best_qg": -5.016711235046387,
+          "crib": "BELFORT",
+          "evals": 98304000,
+          "k": 16,
+          "max_chunk_ms": 136.8268,
+          "pts": [
+            "GUNTUERXSXMRAENXDINDXEIGTHRFENTGANTHNAKARFEGEMENCHENXBELIELTEXRXVSE"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 2.4160981
+        },
+        {
+          "best_hits": 6,
+          "best_qg": -5.036745071411133,
+          "crib": "BELFORT",
+          "evals": 98304000,
+          "k": 17,
+          "max_chunk_ms": 130.6899,
+          "pts": [
+            "MRNENGXMHGRENENDEXIHRXTHRNAIANEXANSKSTAUFERLUBTEXCTTEXDEXELFEIGENGV"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 2.4181636
+        },
+        {
+          "best_hits": 6,
+          "best_qg": -4.733071327209473,
+          "crib": "BELFORT",
+          "evals": 98304000,
+          "k": 18,
+          "max_chunk_ms": 157.75400000000002,
+          "pts": [
+            "XGENXRINEHMENGREICHTEXGENNENXRXDINKVFUAAALHTERSTXAUTEMEXBELRSENFTDG"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 2.4519348
+        },
+        {
+          "best_hits": 5,
+          "best_qg": -5.035734176635742,
+          "crib": "DIVISION",
+          "evals": 98304000,
+          "k": 16,
+          "max_chunk_ms": 149.071,
+          "pts": [
+            "XGURTEXMXNXENXERSDITUNGRHRAENXEITANDXTAEFFENTGAKRCHHNELLEGEMENBEIVS"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 2.6338901999999997
+        },
+        {
+          "best_hits": 5,
+          "best_qg": -4.9986443519592285,
+          "crib": "DIVISION",
+          "evals": 98304000,
+          "k": 17,
+          "max_chunk_ms": 168.3913,
+          "pts": [
+            "NRXGNETEXRXMENXDIRISAHNUAATHRENXAUFKTLSTXBEDFENTGCIGEREXENGEHELMENV"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 2.667068
+        },
+        {
+          "best_hits": 6,
+          "best_qg": -5.056103229522705,
+          "crib": "DIVISION",
+          "evals": 98304000,
+          "k": 18,
+          "max_chunk_ms": 174.0197,
+          "pts": [
+            "XNEXNXTERENXGEDIVISHAARHUNTENXALAUMKTSBEFFXTDNTGLRCIRERXGEGENEHMENE"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 2.6785554
+        },
+        {
+          "best_hits": 7,
+          "best_qg": -4.795537948608398,
+          "crib": "ANGRIFF",
+          "evals": 98304000,
+          "k": 16,
+          "max_chunk_ms": 115.1904,
+          "pts": [
+            "SVINXERXTEXGERXNXMURHEISUNXDETANGRIFFAKTXTGANDETAENGEBERNENCMHEELLH"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 2.3909162999999998
+        },
+        {
+          "best_hits": 5,
+          "best_qg": -4.925419330596924,
+          "crib": "ANGRIFF",
+          "evals": 98304000,
+          "k": 17,
+          "max_chunk_ms": 142.6868,
+          "pts": [
+            "INXMERXHXTENXDERAURHREISSAUANXANTLIFFENKTXEXBTGCTDENGELMERGENGENVEH"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 2.4327911
+        },
+        {
+          "best_hits": 6,
+          "best_qg": -4.762228012084961,
+          "crib": "ANGRIFF",
+          "evals": 98304000,
+          "k": 18,
+          "max_chunk_ms": 145.4139,
+          "pts": [
+            "BEENENGXNCRHMIEGENGEEHRXTHXVINXKLAENDENSTAUFXMURSERLATANTXDEXEGRIFT"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 2.4375066
+        },
+        {
+          "best_hits": 5,
+          "best_qg": -4.966856002807617,
+          "crib": "FEIND",
+          "evals": 98304000,
+          "k": 16,
+          "max_chunk_ms": 83.7961,
+          "pts": [
+            "EGSXESXMURAUNTERNDXGETHRXFEINDNITAGNARFENGENTHMKECAXBIELXTEHENXERVL"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 1.9286423
+        },
+        {
+          "best_hits": 5,
+          "best_qg": -4.924988269805908,
+          "crib": "FEIND",
+          "evals": 98304000,
+          "k": 17,
+          "max_chunk_ms": 102.7536,
+          "pts": [
+            "EHEINXARXAXNXTARRESNUNXBISCHRAULTENXTITGGKTVFFEXEDLMGENENDERMEGENEH"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 1.9531705000000001
+        },
+        {
+          "best_hits": 5,
+          "best_qg": -4.759632110595703,
+          "crib": "FEIND",
+          "evals": 98304000,
+          "k": 18,
+          "max_chunk_ms": 114.67049999999999,
+          "pts": [
+            "AMUGFEDNTXSTRAXLTEBRINGEHMENXEICHERNGENXTENXRXGEKVFEINDLHAUERSTXANE"
+          ],
+          "rt_exact": 1,
+          "rt_total": 1,
+          "sec": 1.9834224
+        }
+      ],
+      "label": "UBCHI_1915_03_20_SA_SD_SGL",
+      "lang": "DE",
+      "mode": 0,
+      "n_msgs": 1,
+      "n_nulls": 0,
+      "total_chars": 67
+    },
+    {
+      "blind": [
+        {
+          "best_qg": -5.855263710021973,
+          "eps": 75515040.7856809,
+          "evals": 393216000,
+          "k": 12,
+          "max_chunk_ms": 92.4855,
+          "pts": [
+            "SDSANXTEHIESTLYENDTEXOENMDGIHTSEANTZXGTEIZOTESUMEETYAATSERRTXBEDSSOXMSUWERVT",
+            "THLTXABOMTENBXOBAOTHMLRTINNTEROHNHALANKONSTASSNUXERSTEHRTESTGRUBFEGNISAMRKCXNXMEIKTOTWW"
+          ],
+          "rt_exact": 2,
+          "rt_total": 2,
+          "sec": 5.2071216
+        },
+        {
+          "best_qg": -5.755887508392334,
+          "eps": 74963422.50300461,
+          "evals": 393216000,
+          "k": 13,
+          "max_chunk_ms": 99.6074,
+          "pts": [
+            "TENTOEREXTIOXVLEWSUYEXZTEHABENOERMTDYDIMGAXSGSESSSTSEITNENTATSEHTERXDAUTSZDM",
+            "RXBUKNENAROKBWHEMHXEHWNGALOBNMSTENFOLERRSTXARTANCHANTINMOTKSXHENTXSAMTBSETIGLUTITSTROOT"
+          ],
+          "rt_exact": 2,
+          "rt_total": 2,
+          "sec": 5.2454382
+        },
+        {
+          "best_qg": -5.773044109344482,
+          "eps": 74251986.52332185,
+          "evals": 393216000,
+          "k": 14,
+          "max_chunk_ms": 110.4001,
+          "pts": [
+            "RETTITEVYEGLXSSTORSEWOATGETTENTXDZDESTISSEEYDSXMODAXSENSHNTEMZUAINETEXBRHUMA",
+            "STXNUMMSENHRGNHNIHLITXOORSHXRAOTEKONTBBSKALISAXWOSTBCWRMENTTUBENTENTANFAHTOTEXGETRRKLAM"
+          ],
+          "rt_exact": 2,
+          "rt_total": 2,
+          "sec": 5.2956967
+        },
+        {
+          "best_qg": -5.689600944519043,
+          "eps": 73419576.29068398,
+          "evals": 393216000,
+          "k": 15,
+          "max_chunk_ms": 131.4912,
+          "pts": [
+            "OEXENTSXTSBITHENDEMNDYEUTMOENESSISEREXAGTEZSLAESTSXDEVWYDTTURAHOMAERSTIZTXGT",
+            "NRHLSTOMANEKKSETENWHTXBRXHANSTONXFUEAXBETHIBONTROTXLANMNGMSERGATITLAWSCKORTHBMONURTSTEI"
+          ],
+          "rt_exact": 2,
+          "rt_total": 2,
+          "sec": 5.3557378
+        },
+        {
+          "best_qg": -5.6664323806762695,
+          "eps": 72768707.41274579,
+          "evals": 393216000,
+          "k": 16,
+          "max_chunk_ms": 136.0414,
+          "pts": [
+            "WASMZTENEAODUSOSYNSTETLRZHUROTXADDEXBESIMEYDARMEXSNGXESTGTSTENTETEXISTEHEITV",
+            "SMGRSTANOHNITSGSTRISCONXTARTENNOHNTBEXNAKUMAFNTOELXBITORBLEUEMBOSTTEXANERMTWWKRAXHLHKHT"
+          ],
+          "rt_exact": 2,
+          "rt_total": 2,
+          "sec": 5.4036414
+        },
+        {
+          "best_qg": -5.623912811279297,
+          "eps": 71679197.52898392,
+          "evals": 393216000,
+          "k": 17,
+          "max_chunk_ms": 164.626,
+          "pts": [
+            "SZOMXVGAMTSEINXDEUMATXDESTTEENASTERSTADTYGWIHYEEBETENDEXSOZTSEINELTRRSTSUXHO",
+            "NKXRUIROMSMXSITTSTAGEREOTBWBHABTXRMHNILENKTOWNXAOASKSTUTORFLAMRNAEENTOCHTENNTXSTEHNBLGH"
+          ],
+          "rt_exact": 2,
+          "rt_total": 2,
+          "sec": 5.4857757
+        },
+        {
+          "best_qg": -5.628692150115967,
+          "eps": 71020062.71257064,
+          "evals": 393216000,
+          "k": 18,
+          "max_chunk_ms": 190.1785,
+          "pts": [
+            "TBUYRWHOZNTSTATTESTEOSSEXHATZOMEDTSETIEIVSAXEDGRAUSENDXSTEXDERXLESENENMYMTIG",
+            "MNGNTTHXISCHNREXBASGRUKATOWOMMRLSSXSTRSIRLFNTENOWUNBHARMETTABBATHKNITETEETXKOLONAEHNXTO"
+          ],
+          "rt_exact": 2,
+          "rt_total": 2,
+          "sec": 5.536689
+        },
+        {
+          "best_qg": -5.616625785827637,
+          "eps": 70103350.0977877,
+          "evals": 393216000,
+          "k": 19,
+          "max_chunk_ms": 219.94449999999998,
+          "pts": [
+            "MWUEHETTESTSTIEMEGUAYNDERSYZSTATIODEXNARXDENDSTOVSETROSSXHASTEXMXGENTIZLEBET",
+            "ITNTANNWONRAHLEOOONSTXNOEREGTNTLBHILUTARXANMHKMAGXWCBHUOTESSTEXKFBMASTIRHKEXSSTTENBRTMR"
+          ],
+          "rt_exact": 2,
+          "rt_total": 2,
+          "sec": 5.60909
+        },
+        {
+          "best_qg": -5.572187423706055,
+          "eps": 69162253.00344914,
+          "evals": 393216000,
+          "k": 20,
+          "max_chunk_ms": 251.58380000000002,
+          "pts": [
+            "YYTDEGEGELNSTAESERIEXSTEXDSDXMSOZUSEOSENXTHEMTTATZTHABORDIWESITSTRENUNTEXAMV",
+            "RTMORSATTSXHERXTHUNGENBACHEXFWNXTTLIBLHEONHWGNAEIIKATOMSSRLANNNBONSBTRATETEXTOUSMORTKKM"
+          ],
+          "rt_exact": 2,
+          "rt_total": 2,
+          "sec": 5.6854134
+        },
+        {
+          "best_qg": -5.559440612792969,
+          "eps": 68319446.99777699,
+          "evals": 393216000,
+          "k": 21,
+          "max_chunk_ms": 274.58900000000006,
+          "pts": [
+            "XZULIESSTHADMISSXHETEWESTNOVATEXGEMOTTAATSMBEERTESINDESSTTEXRENDXROETYUYZNGD",
+            "NTSXOTHNROMXANLBERABRINEIAGITTEHEXTXNKTNUMSTHMTOTNHNBOKWLTFASKSARMUTSERLANXBESTOECGHORW"
+          ],
+          "rt_exact": 2,
+          "rt_total": 2,
+          "sec": 5.7555501
+        }
+      ],
+      "book_kw": [
+        {
+          "best_qg": -5.944848537445068,
+          "eps": 23505740.101732843,
+          "k": 12,
+          "keys_tested": 500000,
+          "pt0": "WRTSOMXSSXSDSDOANIEDEEHRENGTTMDMINHLTZIEZOGTAASXESEYARETTSSBETVYEUTTETXEUENX",
+          "raw_windows": 622463,
+          "sec": 0.0212714,
+          "top_phrase": "ZWINGERINDER"
+        },
+        {
+          "best_qg": -5.93404483795166,
+          "eps": 25301240.520991877,
+          "k": 13,
+          "keys_tested": 563532,
+          "pt0": "ZETEEAATSUNSTXDRDMBYTXESTXETNMEISATEZOEHXTVMSEELEXDSTORIRESSIYTODAWTGGUSEHNN",
+          "raw_windows": 570972,
+          "sec": 0.0222729,
+          "top_phrase": "EUCHNICHTHABE"
+        },
+        {
+          "best_qg": -5.888564109802246,
+          "eps": 41075045.08253572,
+          "k": 14,
+          "keys_tested": 562609,
+          "pt0": "EYETABESAISSUTTOEWDIGTENSSERESYNSHINERNMMXESTTEXDAVMXETERZTLZGEDXSUTTXOAHODT",
+          "raw_windows": 545286,
+          "sec": 0.0136971,
+          "top_phrase": "PANZERSCHIFFME"
+        },
+        {
+          "best_qg": -5.838978290557861,
+          "eps": 40643470.17905636,
+          "k": 15,
+          "keys_tested": 559750,
+          "pt0": "OYYDNVTXDEMESGSONSENNEDHOSXTHEIMAERUEDEXSTITEZASGSTUEXRESEXALBSZATTTERWITTMT",
+          "raw_windows": 530572,
+          "sec": 0.0137722,
+          "top_phrase": "ARMEENDENSTOSSI"
+        },
+        {
+          "best_qg": -5.96783447265625,
+          "eps": 36621545.66435,
+          "k": 16,
+          "keys_tested": 553802,
+          "pt0": "MTXXSWHEETSETZEREZINVSESTASTTYRULIGSTEMBURNDETNYEHMOXGEDSTAESXDAETENASXDIOOT",
+          "raw_windows": 521880,
+          "sec": 0.0151223,
+          "top_phrase": "IHNENEINEINZIGES"
+        },
+        {
+          "best_qg": -6.002600193023682,
+          "eps": 38074402.064012274,
+          "k": 17,
+          "keys_tested": 546025,
+          "pt0": "OEDAHNEOSTESTRVTXERENXZEGIEUTESTTXMTSTDLEIMAXTSMESSYEYWZSGADTHNSXIOETARNEUBD",
+          "raw_windows": 516329,
+          "sec": 0.014341,
+          "top_phrase": "AUSDEMNESTEWAGTEN"
+        },
+        {
+          "best_qg": -6.0202484130859375,
+          "eps": 39922497.85127886,
+          "k": 18,
+          "keys_tested": 538810,
+          "pt0": "GTESXTOSADEZIERTHTVTLAXBISYUSENDDAESONDUGETXZTTENOTXSEANTTMMMRXWIEEESSREHYES",
+          "raw_windows": 512492,
+          "sec": 0.0134964,
+          "top_phrase": "ERVERSICHERTEDASSM"
+        },
+        {
+          "best_qg": -5.977063179016113,
+          "eps": 34914901.44063456,
+          "k": 19,
+          "keys_tested": 531733,
+          "pt0": "OVSERHASXSENGNTIMTELTEATZHEDEXSERSXDESUESSNUERDEMOGNETTTIXZAYETYWMTSIDXTTOBA",
+          "raw_windows": 509781,
+          "sec": 0.0152294,
+          "top_phrase": "ADRIAWIENOKTOBERAMT"
+        },
+        {
+          "best_qg": -5.946604251861572,
+          "eps": 31891517.767699398,
+          "k": 20,
+          "keys_tested": 525282,
+          "pt0": "TOTTERETNONSWEXEDVATXDITIGESTSESERSTMXARASEUTSYDXASODZETZLEUMYBIENSNEXGMEHTH",
+          "raw_windows": 507949,
+          "sec": 0.0164709,
+          "top_phrase": "VERRANNTWASNICHTGERA"
+        },
+        {
+          "best_qg": -5.963284969329834,
+          "eps": 12529272.42452064,
+          "k": 21,
+          "keys_tested": 519941,
+          "pt0": "YEXIDDGTTMSTETOWAREDSHTGTATOVONXSXUNSEESEHSTREYEMAENRSETLBITAXNIEEEXTDZZSSUM",
+          "raw_windows": 506582,
+          "sec": 0.0414981,
+          "top_phrase": "ZUVERSCHARFENSINKENBR"
+        }
+      ],
+      "crib": [
+        {
+          "best_hits": 7,
+          "best_qg": -5.787896633148193,
+          "crib": "BELFORT",
+          "evals": 98304000,
+          "k": 16,
+          "max_chunk_ms": 262.4185,
+          "pts": [
+            "TVNSEDIESTERTESTESNISNATTYMHHTDMXMOESXSASERYDABELEGTEUEXNOXZISTGEXWUERATTDOZ",
+            "GWHOTOOHEMXAANNUTAERSHANLKCMOXBELFORTNTBRSSKAAETIGETXTTTWENNSONHEXMXTNTILIURKMRRBNSBHTS"
+          ],
+          "rt_exact": 2,
+          "rt_total": 2,
+          "sec": 6.3077402
+        },
+        {
+          "best_hits": 7,
+          "best_qg": -5.808868885040283,
+          "crib": "BELFORT",
+          "evals": 98304000,
+          "k": 17,
+          "max_chunk_ms": 359.69449999999995,
+          "pts": [
+            "OITTSWSEYYDHOERXGEHTNSMUATEDSXABTEGREANTXNDIALSTOMNTSTSEEEMZTEXVERZIDESTXSUE",
+            "OUBIEXMEWSBCSOTSKORTARTENATSOXERHFIRTETSELXLTNENTTARLUNKBWMXMATTGGKORHANNNSHTBMHIXNONAH"
+          ],
+          "rt_exact": 2,
+          "rt_total": 2,
+          "sec": 6.4157271
+        },
+        {
+          "best_hits": 7,
+          "best_qg": -5.796059608459473,
+          "crib": "BELFORT",
+          "evals": 98304000,
+          "k": 18,
+          "max_chunk_ms": 365.9898,
+          "pts": [
+            "NWETOELTISXAEHXZTUTIZTRXAMNVUTERMENDXOESTERSTOSTGEISSYAATTHESEMEXSYSBEDNDEGD",
+            "HNSREBKAELNXTENTRAOTLATNCWTASTAGSAXIORSERBELFORTXNKXSNMMHTUGTWOTERNKXHOIBSMUTMHINTHEBNO"
+          ],
+          "rt_exact": 2,
+          "rt_total": 2,
+          "sec": 6.4492239
+        },
+        {
+          "best_hits": 8,
+          "best_qg": -5.857379913330078,
+          "crib": "DIVISION",
+          "evals": 98304000,
+          "k": 16,
+          "max_chunk_ms": 286.9104,
+          "pts": [
+            "ONEDYYTTSLTZGERAMXNBERXSETUETDESXAUETSMWGHNESTEOADIVISIONETHTZTESSXETXERSADM",
+            "NTOERHANKRFHRTTNAETBTEXTIOURCTSETNOKMNLNRENXMAKTBHLSAWHOMBWSBEUTIAGREMTXSOLNGNTISXSOXAH"
+          ],
+          "rt_exact": 2,
+          "rt_total": 2,
+          "sec": 6.8687179
+        },
+        {
+          "best_hits": 8,
+          "best_qg": -5.871209144592285,
+          "crib": "DIVISION",
+          "evals": 98304000,
+          "k": 17,
+          "max_chunk_ms": 360.56899999999996,
+          "pts": [
+            "ESOGUNSYHVAMMAZTEOETENXDEXESTEGSASERSETZYTLINSTENIEDSOTIXTTRXBHSTWAERUMDXDET",
+            "BWKOMMIFARNARTXOTWEHHSASOROXBRAGTTNIEURGHTEXTTSXOKELESNSRENMNKMSAELTINCHTBNNHBTXOTANLTU"
+          ],
+          "rt_exact": 2,
+          "rt_total": 2,
+          "sec": 7.0780976
+        },
+        {
+          "best_hits": 8,
+          "best_qg": -5.760702133178711,
+          "crib": "DIVISION",
+          "evals": 98304000,
+          "k": 18,
+          "max_chunk_ms": 400.9586,
+          "pts": [
+            "ORGESENEWVNSIEIUDTTRZEXBSMDHTYTDSAZESTTETENHXAMENYSMIOTESRUEXEDTXSTAGTXOSEAL",
+            "OBSTEHLOTTHERBATTIROCHXTXNORXMIFLAKMUSSTSEBTEEIGURANTWONNBMWANAKRSNELTNSTXKERGOHTNMANXH"
+          ],
+          "rt_exact": 2,
+          "rt_total": 2,
+          "sec": 7.0607976
+        },
+        {
+          "best_hits": 8,
+          "best_qg": -5.7929511070251465,
+          "crib": "REGIMENT",
+          "evals": 98304000,
+          "k": 16,
+          "max_chunk_ms": 316.3682,
+          "pts": [
+            "ZUESTESTDSVERHEIXEXTREDESSXHATXEIYEGMOBMNNIMDTGTDENOTXASTESLORTZYNUSTAESTWAE",
+            "RMENOANIIRETTXERBLONNERKWBEMXXBENNHAHFNURSTUTBNAKTLOTKTWHMOSSHATORXSCHTAGTMXTGLATEOSINS"
+          ],
+          "rt_exact": 2,
+          "rt_total": 2,
+          "sec": 6.9577542
+        },
+        {
+          "best_hits": 8,
+          "best_qg": -5.79150390625,
+          "crib": "REGIMENT",
+          "evals": 98304000,
+          "k": 17,
+          "max_chunk_ms": 356.9196,
+          "pts": [
+            "STTXIVATESXYDMAANZURSTENDEGETUETEXOMELTSTWEMSTEEDDISXGREEOHANSTRHZEBSNYXOSIT",
+            "TKGNIEHOERNKSTOEHNRENNTLHSOSTARAXTRXBERAINXTANLICFWUXSMAMANNTLRBOWBHTSXSOBKEOTGTHMMUETT"
+          ],
+          "rt_exact": 2,
+          "rt_total": 2,
+          "sec": 6.9478659
+        },
+        {
+          "best_hits": 8,
+          "best_qg": -5.729074001312256,
+          "crib": "REGIMENT",
+          "evals": 98304000,
+          "k": 18,
+          "max_chunk_ms": 398.14709999999997,
+          "pts": [
+            "LTHMAEEXISANGUTATYMUSTSTAEGEIDEOVTENXMOZHERTXWSTSXTOEINSSERNDETSSDXZDEREETYB",
+            "OXNWENOETXBENSSOXSTATLKTEHMNWILAMRRSETORXTSAHNTURABLXKONSITTOBERBANRHGGIMENTKFNTTHAMUCH"
+          ],
+          "rt_exact": 2,
+          "rt_total": 2,
+          "sec": 6.9899337
+        },
+        {
+          "best_hits": 6,
+          "best_qg": -5.84326696395874,
+          "crib": "ANGRIFF",
+          "evals": 98304000,
+          "k": 16,
+          "max_chunk_ms": 263.3116,
+          "pts": [
+            "ZZWVTELNINSHDREMMYMSTSOENSXEAUXBETTUTTISTADESEYXAEHXESXDEROTSNODEEISGATTRETG",
+            "OTLTXMSISLEXMUOHNNAEHMESWAKTBWSHKRTEXNURETRANGRIFTLNNTBRHKTACNOSAMSTTRONXOTBGTENXBEHAIO"
+          ],
+          "rt_exact": 2,
+          "rt_total": 2,
+          "sec": 6.2981068
+        },
+        {
+          "best_hits": 6,
+          "best_qg": -5.723926544189453,
+          "crib": "ANGRIFF",
+          "evals": 98304000,
+          "k": 17,
+          "max_chunk_ms": 296.0834,
+          "pts": [
+            "ONZDIADUYYRENTXHOEHERTSAXTESSESXANGSMEEDBTMDVETTXELEINETMRAETXSTZSTSWEITGOSU",
+            "ONTEXEHGARNTEBCKBSRNITSHTHWMRBANGRISFERTTERLXTONMATXLUEASOWNNKATXNOTMHHUBOKIOSSEXALTNTM"
+          ],
+          "rt_exact": 2,
+          "rt_total": 2,
+          "sec": 6.3449211
+        },
+        {
+          "best_hits": 6,
+          "best_qg": -5.7804789543151855,
+          "crib": "ANGRIFF",
+          "evals": 98304000,
+          "k": 18,
+          "max_chunk_ms": 406.0985,
+          "pts": [
+            "OOXSTIENTETTSSERZHYGERUMEEXENTDERSGSEDOASZYXALAMMTHBISTAUXINXSTENDDEEVTTWEST",
+            "OHNXSITXRTXTTTEBANROUTONSBANGRWFEITKEOLSKKRMEBCTTOGWTERXUNTSITERASNAMHMANNEOLLSAHXHMHBN"
+          ],
+          "rt_exact": 2,
+          "rt_total": 2,
+          "sec": 6.4733107
+        },
+        {
+          "best_hits": 4,
+          "best_qg": -5.673186779022217,
+          "crib": "FEIND",
+          "evals": 98304000,
+          "k": 16,
+          "max_chunk_ms": 189.2805,
+          "pts": [
+            "OXETSRAETGNUSSBETAZTTEHTETYXANDSITEMSAMIEDROXVYRGSLEINDEWOTESXEMENZTXDSTHSEU",
+            "ONXBEHAGEONENNSTACHRITKKOBLSITERXHEBHEMXMONTARTXABXTWNATHNSTTETMOOSSNKNFRUSWMRGRTUTALLI"
+          ],
+          "rt_exact": 2,
+          "rt_total": 2,
+          "sec": 5.118391
+        },
+        {
+          "best_hits": 4,
+          "best_qg": -5.728806495666504,
+          "crib": "FEIND",
+          "evals": 98304000,
+          "k": 17,
+          "max_chunk_ms": 238.6,
+          "pts": [
+            "ONTERESXTEINDSTEXERIGEURZTETXAGWMOYTASUEDENDMEHTETESATESSXSTIMABXZNSYDTHSVLO",
+            "OEIBTHBTTUMXONRBROMXNTISHGROKCMANTASTFRWENXENOHEXWSSILTTRGSANHUTTERXBLMTKANEONKALENTASH"
+          ],
+          "rt_exact": 2,
+          "rt_total": 2,
+          "sec": 5.1884915
+        },
+        {
+          "best_hits": 4,
+          "best_qg": -5.686627388000488,
+          "crib": "FEIND",
+          "evals": 98304000,
+          "k": 18,
+          "max_chunk_ms": 294.4666,
+          "pts": [
+            "HEATNIESESOBXSYZYZSEOWERETEVSISTTXESTTAETEXSMTTHERUNGTALINXODERSTDMDXMAENGUD",
+            "LTIMRNNAWTTMEUTRUMWORTEXNTONXTSRANXKANHANLBTACKTFEINGXMESSIKOBHOSSOHTXBOATTNHRERHEEBGSL"
+          ],
+          "rt_exact": 2,
+          "rt_total": 2,
+          "sec": 5.2573446
+        },
+        {
+          "best_hits": 8,
+          "best_qg": -5.8254170417785645,
+          "crib": "STELLUNG",
+          "evals": 98304000,
+          "k": 16,
+          "max_chunk_ms": 290.4198,
+          "pts": [
+            "EVWEMMXNITANNGSDESEITTESXMESERXTZUYTHBOAELTSSTENESEHIGURDXODYZRAADSEXTTETOST",
+            "NMXOOTORNIEROBERXINEXRLEWTTLSTANXOATKNRNIBHMRHNWSTECHSTSTKENXAMTLEOUNGSBHATBTTKGHUAFAMS"
+          ],
+          "rt_exact": 2,
+          "rt_total": 2,
+          "sec": 6.8583472
+        },
+        {
+          "best_hits": 8,
+          "best_qg": -5.82154655456543,
+          "crib": "STELLUNG",
+          "evals": 98304000,
+          "k": 17,
+          "max_chunk_ms": 359.8525,
+          "pts": [
+            "ENITAETOVYYRAMENXWDADMUTDRRAEBEESOSZTESXHEHLGXSETENEITNTSEGOEZTSITSXMXDUSSTT",
+            "CTOGSRANEXMIENTKWTMENTOLKORSTBHFTHNTXESXINBTANNXHERKHXSALASNOORTRWIMRAUSTEBLUTGBOEANHTM"
+          ],
+          "rt_exact": 2,
+          "rt_total": 2,
+          "sec": 6.9396681000000005
+        },
+        {
+          "best_hits": 8,
+          "best_qg": -5.761635780334473,
+          "crib": "STELLUNG",
+          "evals": 98304000,
+          "k": 18,
+          "max_chunk_ms": 400.3893,
+          "pts": [
+            "DRANTNIEDESSSXSTGGSOSEUZEHMLEINEAYTTSTRBTXAEYENUDZAREITETEMXTDWXEOSTHVOMXSTE",
+            "ITOTERXNOFSANTCHTISOXWKNBHLBEMGNESSATROHSXBKREMABSTELLUNGRRHMUNNOHARITTENTKOTXTEXNAWTMA"
+          ],
+          "rt_exact": 2,
+          "rt_total": 2,
+          "sec": 7.0286292
+        }
+      ],
+      "label": "UBCHI_1915_03_03_04_PAIR_DBL_n0",
+      "lang": "DE",
+      "mode": 1,
+      "n_msgs": 2,
+      "n_nulls": 0,
+      "total_chars": 163
+    }
+  ],
+  "sha256_manifest": {
+    "Cargo.toml": "f63bed2bc169ae39d77a22ac08deab7922a5fe60c8b1a883572bbfec343938ca",
+    "src/adfgvx.wgsl": "c05ede4416ed0288370d73d26a52adf50329ea9fc480daac40cb55eb7a16ad1f",
+    "src/ubchi_open.wgsl": "844af42811d0a6cc5e5d70721d6fc09d2110d58db4aa41490a2776e86874650d",
+    "src/cpu_22b.rs": "55c0b7aa8a21ad0b7c4e17b12fe86adf1a4552f69c814951965c38d7db49486d",
+    "src/main.rs": "ca61334b7912a004f6cbb575031938ec5e4d7d186bc06811935da42e328aa259",
+    "stage_hunt22b_input.py": "744497c8af01a07af6059a787fe31432fc0ffaec0363f9152bab7fa7ba6dfafa",
+    "hunt22b_input.json": "beba1465d5a14365ec5fa13ff2d12c8d9606b8aecd700f66420039599fb820f5",
+    "hunt22b_raw.json": "abfe6b51be9cb0900e367eaa33152198ab6fd1707f92803f37e2ebf9cae42f37",
+    "hunt22b_full.log": "3da659df4f728bb16f149e2800f7e26ca785b23f105972828f8ec8a4ea0fa2d2",
+    "inspect_22b.py": "3b788ade56fffd0bbdd7034e0d08379172c03d5314e65e9645654e923179619a",
+    "build_hunt22b_deliverables.py": "7deee805b0ee285f9806984ae0788ac5be7b23cd1254868c0da7d6995438a0b4",
+    "verify_hunt22b.py": "d9a6198f489724379d5aaceb27a58987a7b9f50fcb584a53441d7f00a4881cbb"
+  }
+}

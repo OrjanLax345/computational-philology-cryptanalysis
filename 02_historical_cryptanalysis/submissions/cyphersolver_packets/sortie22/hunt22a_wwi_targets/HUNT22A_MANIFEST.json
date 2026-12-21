@@ -1,0 +1,32 @@
+{
+  "sortie": "22",
+  "hunt": "22A",
+  "desk": "desk1-yservice",
+  "date": "2026-12-21",
+  "open_adfgvx_count": 6,
+  "open_adfgvx_clean_chars": 878,
+  "known_adfgvx_halfkeys_count": 21,
+  "positive_controls_rt_exact": {
+    "key-1918-10-04": 1,
+    "key-1918-09-19": 1
+  },
+  "open_transposition_clusters_count": 7,
+  "unshifted_transposition_clusters": [
+    "UBCHI_1915_06_03_PRZEMYSL",
+    "UBCHI_1915_03_20_SA_SD"
+  ],
+  "files": {
+    "open_adfgvx_clusters.json": {
+      "bytes": 14613,
+      "sha256": "6439134b6f0f796ba76f23aaff82a87211e80ab43082af97fe87759d8d76ce8a"
+    },
+    "known_adfgvx_halfkeys.json": {
+      "bytes": 24402,
+      "sha256": "e10ed982ad0eae6f897398eaa3d08d2d9100c14eef2c9ac2482cf15c2971f059"
+    },
+    "open_transposition_clusters.json": {
+      "bytes": 14063,
+      "sha256": "b7564a8f5abb25a3197764f62c8d5b6584c56b493ffdbbcfca492ef4cf1aa7b6"
+    }
+  }
+}

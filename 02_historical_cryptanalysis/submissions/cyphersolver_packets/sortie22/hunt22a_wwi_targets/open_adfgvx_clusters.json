@@ -1,0 +1,511 @@
+{
+  "n_open_messages": 6,
+  "total_clean_chars": 878,
+  "open_messages": [
+    {
+      "slug": "childs-ef-p70b-adfgvx",
+      "file": "message_childs-ef-p70b-adfgvx.html",
+      "date": "6 October 1918",
+      "not_deciphered_badge": true,
+      "cipher_type_info": "ADFGVX, key of 4\u20136 October 1918",
+      "decryption_line": "Key solved by J. Rives Childs (G.2 A.6, American Expeditionary Forces); copy jammed",
+      "header": "B) COS, POT, ASO v NKJ (9.05 p.m., October 6th); COS F\u00dcR POT 2 TLE; RICHI-206; 1 TL | 1",
+      "raw_ct_with_hyphens": "FGV--ADVDVGFXXFXFAFDVXFXAFGAAADDGVFFVFVAGFVFFVVDFG--XXAAADXVAAXDVXDXXXDAXAXVFXADFVA-XGXDAXAAFGXXGXDDGXXFGDDGGXXDXVGGDDVVGAGADDXFVF--DAGXDAFDDXXGAXXXGFXGAFXDAAXXXADGVGVVVXDXXFDVGGDVXDAADAADAVXDVFGDAADFGGDFDV",
+      "clean_ct": "FGVADVDVGFXXFXFAFDVXFXAFGAAADDGVFFVFVAGFVFFVVDFGXXAAADXVAAXDVXDXXXDAXAXVFXADFVAXGXDAXAAFGXXGXDDGXXFGDDGGXXDXVGGDDVVGAGADDXFVFDAGXDAFDDXXGAXXXGFXGAFXDAAXXXADGVGVVVXDXXFDVGGDVXDAADAADAVXDVFGDAADFGGDFDV",
+      "len_raw": 206,
+      "len_clean": 199,
+      "n_hyphens": 7,
+      "freqs": {
+        "A": 35,
+        "D": 38,
+        "F": 27,
+        "G": 28,
+        "V": 27,
+        "X": 44
+      },
+      "ic_6": 0.16872,
+      "top_3_solved_keyday_chi2": [
+        {
+          "key_day": "key-1918-10-04",
+          "chi2": 3.226,
+          "p_value": 0.6652
+        },
+        {
+          "key_day": "key-1918-11-08",
+          "chi2": 5.189,
+          "p_value": 0.3933
+        },
+        {
+          "key_day": "key-1918-11-10",
+          "chi2": 5.495,
+          "p_value": 0.3585
+        }
+      ]
+    },
+    {
+      "slug": "childs-ef-p73a-adfgvx",
+      "file": "message_childs-ef-p73a-adfgvx.html",
+      "date": "26 October 1918",
+      "not_deciphered_badge": true,
+      "cipher_type_info": "ADFGVX, key not established",
+      "decryption_line": "",
+      "header": "A) POT v NKJ (2.33 a.m., November 8th); F\u00dcR COS GENERAL VON KRESS 0911 (26); RICHI-178 | 2",
+      "raw_ct_with_hyphens": "D--FXGDVDXDGGAAAGFFDDVDXFXFGGDDAVGDDDADGDGFGGDDVVDXDGDAFDDXGXXDGXAVDXXDDGADDFGFAGVDXVFDXFDDFDDDFXDFGXFXVFDDDXXDXGDAGXFDGDDVFXGAXDFVFDVDXVXDFXDDXFDFVDGFDGDADGDGXXFGXFAAAXXXDXAGVXD",
+      "clean_ct": "DFXGDVDXDGGAAAGFFDDVDXFXFGGDDAVGDDDADGDGFGGDDVVDXDGDAFDDXGXXDGXAVDXXDDGADDFGFAGVDXVFDXFDDFDDDFXDFGXFXVFDDDXXDXGDAGXFDGDDVFXGAXDFVFDVDXVXDFXDDXFDFVDGFDGDADGDGXXFGXFAAAXXXDXAGVXD",
+      "len_raw": 178,
+      "len_clean": 176,
+      "n_hyphens": 2,
+      "freqs": {
+        "A": 16,
+        "D": 57,
+        "F": 26,
+        "G": 28,
+        "V": 15,
+        "X": 34
+      },
+      "ic_6": 0.20032,
+      "top_3_solved_keyday_chi2": [
+        {
+          "key_day": "key-1918-11-19",
+          "chi2": 11.867,
+          "p_value": 0.0367
+        },
+        {
+          "key_day": "key-1918-10-04",
+          "chi2": 14.742,
+          "p_value": 0.0115
+        },
+        {
+          "key_day": "key-1918-09-19",
+          "chi2": 17.917,
+          "p_value": 0.0031
+        }
+      ]
+    },
+    {
+      "slug": "childs-ef-p145a-adfgvx",
+      "file": "message_childs-ef-p145a-adfgvx.html",
+      "date": "6 November 1918",
+      "not_deciphered_badge": true,
+      "cipher_type_info": "ADFGVX, key not established",
+      "decryption_line": "Not solvable: the first part was not taken down and no other copy exists",
+      "header": "A) --- v HVC (02.28 a.m., November 7th); (missed first part) | 1",
+      "raw_ct_with_hyphens": "-----FDVXFAVXXFAXAFAXVVGAXXFDDFVDVAXFAFFXFGVXFFVFGVAGVVGAXGDXAXGXAAVXAAXAXAXDGGDXAXFXAADXVAVXAXAFAXDXDFVXXVGAXXFXADDAVFVXADAGXGDGDDAXFAXAXFVXVAVGFVGFVFAADDVAAADFGAFXAXFFVGVFVDVDVAVAVXXXFAXFGAD",
+      "clean_ct": "FDVXFAVXXFAXAFAXVVGAXXFDDFVDVAXFAFFXFGVXFFVFGVAGVVGAXGDXAXGXAAVXAAXAXAXDGGDXAXFXAADXVAVXAXAFAXDXDFVXXVGAXXFXADDAVFVXADAGXGDGDDAXFAXAXFVXVAVGFVGFVFAADDVAAADFGAFXAXFFVGVFVDVDVAVAVXXXFAXFGAD",
+      "len_raw": 192,
+      "len_clean": 187,
+      "n_hyphens": 5,
+      "freqs": {
+        "A": 43,
+        "D": 22,
+        "F": 30,
+        "G": 18,
+        "V": 31,
+        "X": 43
+      },
+      "ic_6": 0.17768,
+      "top_3_solved_keyday_chi2": [
+        {
+          "key_day": "key-1918-11-04",
+          "chi2": 3.157,
+          "p_value": 0.6759
+        },
+        {
+          "key_day": "key-1918-11-08",
+          "chi2": 3.583,
+          "p_value": 0.6109
+        },
+        {
+          "key_day": "key-1918-11-13b",
+          "chi2": 5.349,
+          "p_value": 0.3748
+        }
+      ]
+    },
+    {
+      "slug": "childs-ef-p170a-adfgvx",
+      "file": "message_childs-ef-p170a-adfgvx.html",
+      "date": "9 November 1918",
+      "not_deciphered_badge": true,
+      "cipher_type_info": "ADFGVX, key not established",
+      "decryption_line": "",
+      "header": "A) --- v --- (11.24 p.m., November 9th); RICHI 106 | 1",
+      "raw_ct_with_hyphens": "AAGVGVVDAGGAGAVAGGAAVAXGVAAAXFAAXAFAGVGVVVVVGDADAFGDVGVGVGADXAGAAGXGGAGVFVGXGXAGGGAFAXGFXXAGXVGVFDVXVDFGXV",
+      "clean_ct": "AAGVGVVDAGGAGAVAGGAAVAXGVAAAXFAAXAFAGVGVVVVVGDADAFGDVGVGVGADXAGAAGXGGAGVFVGXGXAGGGAFAXGFXXAGXVGVFDVXVDFGXV",
+      "len_raw": 106,
+      "len_clean": 106,
+      "n_hyphens": 0,
+      "freqs": {
+        "A": 27,
+        "D": 7,
+        "F": 8,
+        "G": 29,
+        "V": 22,
+        "X": 13
+      },
+      "ic_6": 0.20036,
+      "top_3_solved_keyday_chi2": [
+        {
+          "key_day": "key-1918-11-01",
+          "chi2": 7.53,
+          "p_value": 0.1841
+        },
+        {
+          "key_day": "key-1918-11-28",
+          "chi2": 16.076,
+          "p_value": 0.0066
+        },
+        {
+          "key_day": "key-1918-10-04",
+          "chi2": 16.971,
+          "p_value": 0.0046
+        }
+      ]
+    },
+    {
+      "slug": "childs-ef-p194d-adfgvx",
+      "file": "message_childs-ef-p194d-adfgvx.html",
+      "date": "15 November 1918",
+      "not_deciphered_badge": true,
+      "cipher_type_info": "ADFGVX, key not established",
+      "decryption_line": "Not solvable: only 45 of the 214 letters were taken down",
+      "header": "D) LP v WAU (7.47 a.m., November 16th); SSDD 0930 (15) 2 TLE; 1 TL; RICHI-214 | 1",
+      "raw_ct_with_hyphens": "GAFGGAAVAAAFXVXGAXGFAAFGXFDAXXXXVGAAVVVVDXFVV",
+      "clean_ct": "GAFGGAAVAAAFXVXGAXGFAAFGXFDAXXXXVGAAVVVVDXFVV",
+      "len_raw": 45,
+      "len_clean": 45,
+      "n_hyphens": 0,
+      "freqs": {
+        "A": 12,
+        "D": 2,
+        "F": 6,
+        "G": 7,
+        "V": 9,
+        "X": 9
+      },
+      "ic_6": 0.17677,
+      "top_3_solved_keyday_chi2": [
+        {
+          "key_day": "key-1918-11-13b",
+          "chi2": 2.886,
+          "p_value": 0.7175
+        },
+        {
+          "key_day": "key-1918-11-04",
+          "chi2": 3.39,
+          "p_value": 0.6401
+        },
+        {
+          "key_day": "key-1918-11-08",
+          "chi2": 4.195,
+          "p_value": 0.5217
+        }
+      ]
+    },
+    {
+      "slug": "childs-ef-p198d-adfgvx",
+      "file": "message_childs-ef-p198d-adfgvx.html",
+      "date": "15 November 1918",
+      "not_deciphered_badge": true,
+      "cipher_type_info": "ADFGVX, key not established",
+      "decryption_line": "",
+      "header": "D) PZU v CM (18.27 p.m., November 15th); 18.45; CHI-170 | 1",
+      "raw_ct_with_hyphens": "DFVXVXGAXDGXVXDVGVGDVADXFFADVXXXVFVAAXGFDGFFAVXAVVVXVFVGFVFGDGVFGFFFGVVVGGGXVFXFXXFVDVDFDDFXAAXVVXAAFXXXVGXFVDVVXXFFGXGVFGXFGGFAAAFGXVVFXXXFFADXDAFXFVVDGVXFGAGFADDFX",
+      "clean_ct": "DFVXVXGAXDGXVXDVGVGDVADXFFADVXXXVFVAAXGFDGFFAVXAVVVXVFVGFVFGDGVFGFFFGVVVGGGXVFXFXXFVDVDFDDFXAAXVVXAAFXXXVGXFVDVVXXFFGXGVFGXFGGFAAAFGXVVFXXXFFADXDAFXFVVDGVXFGAGFADDFX",
+      "len_raw": 165,
+      "len_clean": 165,
+      "n_hyphens": 0,
+      "freqs": {
+        "A": 18,
+        "D": 18,
+        "F": 35,
+        "G": 24,
+        "V": 35,
+        "X": 35
+      },
+      "ic_6": 0.17494,
+      "top_3_solved_keyday_chi2": [
+        {
+          "key_day": "key-1918-11-13b",
+          "chi2": 7.891,
+          "p_value": 0.1623
+        },
+        {
+          "key_day": "key-1918-10-04",
+          "chi2": 8.259,
+          "p_value": 0.1425
+        },
+        {
+          "key_day": "key-1918-09-19",
+          "chi2": 12.049,
+          "p_value": 0.0341
+        }
+      ]
+    }
+  ],
+  "pairwise_chi2": [
+    {
+      "a": "childs-ef-p145a-adfgvx",
+      "b": "childs-ef-p194d-adfgvx",
+      "chi2": 3.832,
+      "p_value": 0.5739,
+      "homogeneous_p_ge_010": true
+    },
+    {
+      "a": "childs-ef-p170a-adfgvx",
+      "b": "childs-ef-p194d-adfgvx",
+      "chi2": 4.557,
+      "p_value": 0.4722,
+      "homogeneous_p_ge_010": true
+    },
+    {
+      "a": "childs-ef-p70b-adfgvx",
+      "b": "childs-ef-p145a-adfgvx",
+      "chi2": 7.34,
+      "p_value": 0.1965,
+      "homogeneous_p_ge_010": true
+    },
+    {
+      "a": "childs-ef-p70b-adfgvx",
+      "b": "childs-ef-p194d-adfgvx",
+      "chi2": 7.538,
+      "p_value": 0.1836,
+      "homogeneous_p_ge_010": true
+    },
+    {
+      "a": "childs-ef-p194d-adfgvx",
+      "b": "childs-ef-p198d-adfgvx",
+      "chi2": 8.895,
+      "p_value": 0.1133,
+      "homogeneous_p_ge_010": true
+    },
+    {
+      "a": "childs-ef-p145a-adfgvx",
+      "b": "childs-ef-p198d-adfgvx",
+      "chi2": 11.621,
+      "p_value": 0.0404,
+      "homogeneous_p_ge_010": false
+    },
+    {
+      "a": "childs-ef-p70b-adfgvx",
+      "b": "childs-ef-p198d-adfgvx",
+      "chi2": 12.93,
+      "p_value": 0.024,
+      "homogeneous_p_ge_010": false
+    },
+    {
+      "a": "childs-ef-p70b-adfgvx",
+      "b": "childs-ef-p73a-adfgvx",
+      "chi2": 14.251,
+      "p_value": 0.0141,
+      "homogeneous_p_ge_010": false
+    },
+    {
+      "a": "childs-ef-p73a-adfgvx",
+      "b": "childs-ef-p194d-adfgvx",
+      "chi2": 23.628,
+      "p_value": 0.0003,
+      "homogeneous_p_ge_010": false
+    },
+    {
+      "a": "childs-ef-p145a-adfgvx",
+      "b": "childs-ef-p170a-adfgvx",
+      "chi2": 23.749,
+      "p_value": 0.0002,
+      "homogeneous_p_ge_010": false
+    },
+    {
+      "a": "childs-ef-p70b-adfgvx",
+      "b": "childs-ef-p170a-adfgvx",
+      "chi2": 23.96,
+      "p_value": 0.0002,
+      "homogeneous_p_ge_010": false
+    },
+    {
+      "a": "childs-ef-p170a-adfgvx",
+      "b": "childs-ef-p198d-adfgvx",
+      "chi2": 25.476,
+      "p_value": 0.0001,
+      "homogeneous_p_ge_010": false
+    },
+    {
+      "a": "childs-ef-p73a-adfgvx",
+      "b": "childs-ef-p198d-adfgvx",
+      "chi2": 29.724,
+      "p_value": 0.0,
+      "homogeneous_p_ge_010": false
+    },
+    {
+      "a": "childs-ef-p73a-adfgvx",
+      "b": "childs-ef-p145a-adfgvx",
+      "chi2": 36.639,
+      "p_value": 0.0,
+      "homogeneous_p_ge_010": false
+    },
+    {
+      "a": "childs-ef-p73a-adfgvx",
+      "b": "childs-ef-p170a-adfgvx",
+      "chi2": 47.694,
+      "p_value": 0.0,
+      "homogeneous_p_ge_010": false
+    }
+  ],
+  "recommended_clusters": [
+    {
+      "cluster_id": "ADFGVX_NOV15_PAIR",
+      "members": [
+        "childs-ef-p194d-adfgvx",
+        "childs-ef-p198d-adfgvx"
+      ],
+      "date": "15 November 1918",
+      "note": "Same-day pair \u2014 check pairwise chi2 above before assuming shared key!",
+      "total_clean_chars": 210
+    },
+    {
+      "cluster_id": "ADFGVX_OCT06_JAMMED_KNOWN_KEY_OCT04",
+      "members": [
+        "childs-ef-p70b-adfgvx"
+      ],
+      "date": "6 October 1918",
+      "note": "Attributed by Childs to key-1918-10-04 (copy jammed, 7 hyphens). Ideal for jammed-insertion sweep on known OCT04 key!",
+      "total_clean_chars": 199
+    },
+    {
+      "cluster_id": "ADFGVX_OPEN_SINGLETONS",
+      "members": [
+        "childs-ef-p73a-adfgvx",
+        "childs-ef-p145a-adfgvx",
+        "childs-ef-p170a-adfgvx"
+      ],
+      "date": "26 Oct / 6 Nov / 9 Nov 1918",
+      "note": "Each carries its own cipher/length; run Mode A (all 21 squares & keys) and Mode B (25M-phrase sweep) individually + check top_3_solved_keyday_chi2!",
+      "total_clean_chars": 469
+    }
+  ],
+  "positive_controls": {
+    "key-1918-10-04": {
+      "slug": "childs-ef-p62a-adfgvx",
+      "width": 22,
+      "ranks_1based": [
+        4,
+        13,
+        3,
+        14,
+        1,
+        16,
+        9,
+        15,
+        5,
+        19,
+        10,
+        18,
+        6,
+        17,
+        7,
+        20,
+        11,
+        21,
+        8,
+        12,
+        22,
+        2
+      ],
+      "order_0based": [
+        4,
+        21,
+        2,
+        0,
+        8,
+        12,
+        14,
+        18,
+        6,
+        10,
+        16,
+        19,
+        1,
+        3,
+        7,
+        5,
+        13,
+        11,
+        9,
+        15,
+        17,
+        20
+      ],
+      "square_36": "YN87PJ3WRUCIEO1SKLZX0DFBH6MT9A2QV54G",
+      "parts": [
+        {
+          "ct": "GGVFVXXAXFVFXDGDGFAVFDGVVFGFXVXFADADFFVVDFVVGDVDAVVGAXGAAFDDDFFVAAVGDAAXXDXFGVDXXGDGVVXXAAVXFADVGDDXDDFXAGDAAGAGXAGFVVADFDDX",
+          "len": 124,
+          "pt": "SOFIAXAUSRINGBAHNVERKEHRAUSGESCHIEDENXXNACHRICHTENCHEF4BX49287",
+          "round_trip_exact": true,
+          "de_core_frac": 0.484
+        }
+      ]
+    },
+    "key-1918-09-19": {
+      "slug": "childs-ef-p56a-adfgvx",
+      "width": 22,
+      "ranks_1based": [
+        12,
+        2,
+        7,
+        20,
+        10,
+        19,
+        1,
+        13,
+        9,
+        18,
+        3,
+        17,
+        21,
+        8,
+        14,
+        4,
+        6,
+        16,
+        11,
+        22,
+        5,
+        15
+      ],
+      "order_0based": [
+        6,
+        1,
+        10,
+        15,
+        20,
+        16,
+        2,
+        13,
+        8,
+        4,
+        18,
+        0,
+        7,
+        14,
+        21,
+        17,
+        11,
+        9,
+        5,
+        3,
+        12,
+        19
+      ],
+      "square_36": "D5613Q9KBNO0HY8EISJUTZFCW7VPML2ARG4X",
+      "parts": [
+        {
+          "ct": "DXFFXXGVDVDDFAAGAFFGXGXVXGFGFGAAGFVGGGGFVGDDGXGFFFDXVFDAFDDXVDAFGAAGFAGAVGGGGFXAFXGAVFGXFXXDDFFXDFXXXXAXXFGGVGAXGXAFAFDXFXGFFGDDFAGVXFXFDFFFXXGGGXGXGVAXAVXGAXGGXDXFFDFXDVXADFFXADDGDVVVXVFXGFXFDAFGADFGAVFDFDFXDFFFXVDDVDDAXF",
+          "len": 222,
+          "pt": "AKONACH22XZUDORTROEM3NR8S86VERSANDZIELANINACHDRAHTENDIG150AUSGESUCHTETAUBENUEBERWEISENWIRDXNACHRXCHEFRM4D84760X",
+          "round_trip_exact": true,
+          "de_core_frac": 0.477
+        }
+      ]
+    }
+  }
+}

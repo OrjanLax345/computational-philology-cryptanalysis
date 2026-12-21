@@ -1,0 +1,421 @@
+{
+  "n_clusters": 8,
+  "all_10_open_ubchi_1915": [
+    {
+      "slug": "shd-1k686-134-19150109-nz-v-cf-1855-double-transposition",
+      "date": "9 January 1915",
+      "len": 23,
+      "ic": 0.04348,
+      "de_r0": 0.6486,
+      "fr_r0": 0.5884,
+      "ct": "HGVSLTTEUDFARAKXEIXEERG"
+    },
+    {
+      "slug": "shd-1k686-134-19150113-ko-v-ura-1800-double-transposition",
+      "date": "13 January 1915",
+      "len": 34,
+      "ic": 0.07665,
+      "de_r0": 0.6456,
+      "fr_r0": 0.5598,
+      "ct": "WHISENLNTNCZMZETNTTEAEINXTZMEUHSXT"
+    },
+    {
+      "slug": "shd-1k686-134-19150114-gh-v-sa-1900-double-transposition",
+      "date": "14 January 1915",
+      "len": 124,
+      "ic": 0.05612,
+      "de_r0": 0.4308,
+      "fr_r0": 0.5025,
+      "ct": "MTAZSLUIOLUXINBKXCXNNRLTUVEXXANTTOKKSRMBUFOBZZADXOEXEEOHIALGWAESZXEXWIPUXCXPEZSGNIEINOARGNNEXIEUXTKLAXVZORXRAOCMNXSTXSTRSODT"
+    },
+    {
+      "slug": "shd-1k686-134-19150114-sa-v-gh-1930-double-transposition",
+      "date": "14 January 1915",
+      "len": 29,
+      "ic": 0.05911,
+      "de_r0": 0.2191,
+      "fr_r0": 0.3049,
+      "ct": "WSBIELIMXLDAOHXELAMAORLXMWXRS"
+    },
+    {
+      "slug": "shd-1k686-134-19150114-ta-v-yd-1910-double-transposition",
+      "date": "14 January 1915",
+      "len": 28,
+      "ic": 0.07937,
+      "de_r0": 0.5752,
+      "fr_r0": 0.5278,
+      "ct": "VETNSEIEIWETESVSBLXGGYEYLVNV"
+    },
+    {
+      "slug": "shd-1k686-134-19150303-1740-double-transposition",
+      "date": "3 March 1915",
+      "len": 76,
+      "ic": 0.07509,
+      "de_r0": 0.7542,
+      "fr_r0": 0.7461,
+      "ct": "OZMERWTXVYGZRATILSSSEEDNNHGAXREINSXTTASITEDUMTDSDEMONYESUETAXEEHOSEEEXSTTTBT"
+    },
+    {
+      "slug": "shd-1k686-134-19150304-ws-v-bf-1605-double-transposition",
+      "date": "4 March 1915",
+      "len": 87,
+      "ic": 0.06068,
+      "de_r0": 0.6197,
+      "fr_r0": 0.6068,
+      "ct": "OAUBENMKTNRAEMEELXHKUSNOGHWTHXEIXETITGSTSNTTSAXAORLBFKTRROLMEBBNNITOCTHSNHRWOXASTNRTNAM"
+    },
+    {
+      "slug": "shd-1k686-134-19150306-hr-v-hu-1530-double-transposition",
+      "date": "6 March 1915",
+      "len": 40,
+      "ic": 0.06667,
+      "de_r0": 0.6528,
+      "fr_r0": 0.603,
+      "ct": "NFDAMDENAULEDUSWOHLAERAFSRGARGERDIDIFELD"
+    },
+    {
+      "slug": "shd-1k686-134-19150320-sa-v-sd-0230-double-transposition",
+      "date": "20 March 1915",
+      "len": 67,
+      "ic": 0.07191,
+      "de_r0": 0.7981,
+      "fr_r0": 0.6625,
+      "ct": "XHFENNTEENTERTDHNRFGTUXNXXGNXAEEEENMXSTRIUINHSXGALEEABGDACVMRELRIKE"
+    },
+    {
+      "slug": "shd-1k686-134-19150603-wv-ws-v-bf-1045-double-transposition",
+      "date": "3 June 1915",
+      "len": 106,
+      "ic": 0.07619,
+      "de_r0": 0.9081,
+      "fr_r0": 0.7828,
+      "ct": "XVRHEGBREIOHEEEENNENKWITBHGFILUEPMUSDEACNEERMUXEUTREOLLDHUESEEUHAWETINXCEBGSRATMERBUHNZAEENDRRNSXNNRORSEHT"
+    }
+  ],
+  "clusters": [
+    {
+      "cluster_id": "UBCHI_1915_06_03_PRZEMYSL",
+      "family": "ubchi_dt_wf_1915",
+      "date": "3 June 1915",
+      "n_msgs": 1,
+      "total_chars": 106,
+      "ic": 0.07619,
+      "alpha_size": 23,
+      "de_r0": 0.9081,
+      "fr_r0": 0.7828,
+      "likely_language": "DE",
+      "is_unshifted_transposition": true,
+      "suggested_cribs": [
+        "PRZEMYSL",
+        "GEFALLEN",
+        "FESTUNG",
+        "EROBERT",
+        "OESTERREICH",
+        "DIVISION",
+        "ANGRIFF",
+        "RUSSEN",
+        "GESCHUETZE"
+      ],
+      "priority_note": "Clear header says 'PRZEMYSL GEFALLEN !' \u2014 pure German Ubchi (IC=0.0762, DE_r=+0.908) \u2014 #1 live ubchi_crib + book-sweep target!",
+      "members": [
+        {
+          "slug": "shd-1k686-134-19150603-wv-ws-v-bf-1045-double-transposition",
+          "date": "3 June 1915",
+          "len": 106,
+          "ic": 0.07619,
+          "de_r0": 0.9081,
+          "fr_r0": 0.7828,
+          "ct": "XVRHEGBREIOHEEEENNENKWITBHGFILUEPMUSDEACNEERMUXEUTREOLLDHUESEEUHAWETINXCEBGSRATMERBUHNZAEENDRRNSXNNRORSEHT"
+        }
+      ]
+    },
+    {
+      "cluster_id": "UBCHI_1915_03_20_SA_SD",
+      "family": "ubchi_dt_wf_1915",
+      "date": "20 March 1915",
+      "n_msgs": 1,
+      "total_chars": 67,
+      "ic": 0.07191,
+      "alpha_size": 19,
+      "de_r0": 0.7981,
+      "fr_r0": 0.6625,
+      "likely_language": "DE",
+      "is_unshifted_transposition": true,
+      "suggested_cribs": [
+        "BELFORT",
+        "DIVISION",
+        "ANGRIFF",
+        "FEIND",
+        "STELLUNG",
+        "ARTILLERIE"
+      ],
+      "priority_note": "Clean single 1915 Belfort Ubchi intercept.",
+      "members": [
+        {
+          "slug": "shd-1k686-134-19150320-sa-v-sd-0230-double-transposition",
+          "date": "20 March 1915",
+          "len": 67,
+          "ic": 0.07191,
+          "de_r0": 0.7981,
+          "fr_r0": 0.6625,
+          "ct": "XHFENNTEENTERTDHNRFGTUXNXXGNXAEEEENMXSTRIUINHSXGALEEABGDACVMRELRIKE"
+        }
+      ]
+    },
+    {
+      "cluster_id": "SHD_1915_03_17_LF_HL_PR_CLUSTER",
+      "family": "shd_1915_unidentified",
+      "date": "17 March 1915",
+      "n_msgs": 2,
+      "total_chars": 250,
+      "ic": 0.04402,
+      "alpha_size": 25,
+      "de_r0": 0.0628,
+      "fr_r0": 0.0601,
+      "likely_language": "DE",
+      "is_unshifted_transposition": false,
+      "suggested_cribs": [
+        "DIVISION",
+        "REGIMENT",
+        "CHALONS",
+        "ATTACKE",
+        "ARTILLERIE",
+        "BATAILLE",
+        "GENERAL"
+      ],
+      "priority_note": "Highest-depth single-day unidentified 1915 SHD cluster (3 msgs on 17 Mar 1915!).",
+      "members": [
+        {
+          "slug": "shd-1k686-134-19150317-hl-v-pr-no705-unidentified",
+          "family": "shd_1915_unidentified",
+          "date": "17 March 191",
+          "ct": "GKIDAGXAYLAGUQZPGVHAZOGFSWRXXMTOXKAPAAEAHGASWHGEYUMTDFWMQQWABSTBTZURLDTOAUMAVAZOXDGVCXRMYNSMTQWEXISWPFXNFUPBZW",
+          "len": 110,
+          "ic": 0.04454,
+          "alpha_size": 25,
+          "de_r0": -0.0097,
+          "fr_r0": 0.0393,
+          "header_note": "I2 h 27 HL v PR radio PR de LF Nr 705 1  sd for PR radio chiffriert : GKIDA GXAYL AGUQZ PGVHA ZOGFS A\u00d6XU\u00dc NGX\u00dcF WRXXM TOXKA' PAAEA' HGASW HG"
+        },
+        {
+          "slug": "shd-1k686-134-19150317-chalons-1035-unidentified",
+          "family": "shd_1915_unidentified",
+          "date": "17 March 191",
+          "ct": "XRKNDGOQDPPOZRDPKPRGETHGHOKLGDEYYUKAONFESPPHYRUGKWNHFSGMCADDGVYEVQNNLMNKKSUKKLSDLNMVATOORKKTGGFVFKOPBSGKGRLOLLAOGUOFHFOVPPANDSGNXYLKPETFFHNH",
+          "len": 140,
+          "ic": 0.052,
+          "alpha_size": 24,
+          "de_r0": 0.0827,
+          "fr_r0": 0.0466,
+          "header_note": "I7 MARS de CHALONS ( sans indicatifs -) IO h 35 \u2026 IO IO ? o: 85 v 22 XRKND GOQDP POZRD PKPRG ETHGH OKLGD EYYUK AONFE SPPHY RUGKW NHFSG MCADD"
+        }
+      ]
+    },
+    {
+      "cluster_id": "SHD_1915_02_07_NO889",
+      "family": "shd_1915_unidentified",
+      "date": "7 February 1915",
+      "n_msgs": 1,
+      "total_chars": 205,
+      "ic": 0.04419,
+      "alpha_size": 26,
+      "de_r0": 0.2951,
+      "fr_r0": 0.2344,
+      "likely_language": "DE",
+      "is_unshifted_transposition": false,
+      "suggested_cribs": [
+        "DIVISION",
+        "REGIMENT",
+        "ANGRIFF",
+        "BELFORT",
+        "VERDUN",
+        "GENERALE"
+      ],
+      "priority_note": "Massive single 1915 SHD intercept \u2014 check de_r0/fr_r0/IC below for transposition vs codebook!",
+      "members": [
+        {
+          "slug": "shd-1k686-134-19150207-lf-hl-v-pr-no889-unidentified",
+          "family": "shd_1915_unidentified",
+          "date": "7 February 191",
+          "ct": "BIGQKWRHERIPNVFXKBHNBRWEHSRTXAQEEUJXJVJVBYXUSBIGILRMEJHXYKDUFOFJWQEAQQHUTPZPTRJWBRNZOBETGAEENYPOTVTWQAGQVBRWEHQPTRSXEAVBQPGVSEASYJIIHQFQASBEQPNQXBWIDAQAGQSKLLFCBNFMAPTFJSXSGJNAEFQGQBHVNNCTRRXPPIEBGOHNOFDHQ",
+          "len": 205,
+          "ic": 0.04419,
+          "alpha_size": 26,
+          "de_r0": 0.2951,
+          "fr_r0": 0.2344,
+          "header_note": "7 FEVRIER. de FL. I8 h 22. LF de HL radio LF HL de PR Nr889 d 84/77 w 7,11 30 v fuer LF transit HL : KMDT radio LF und HL : OAU\u00dcK IJF?F BIGQ"
+        }
+      ]
+    },
+    {
+      "cluster_id": "SHD_1915_05_12_ZY_ZX_PAIR",
+      "family": "shd_1915_unidentified",
+      "date": "12 May 1915",
+      "n_msgs": 2,
+      "total_chars": 200,
+      "ic": 0.05196,
+      "alpha_size": 23,
+      "de_r0": 0.2558,
+      "fr_r0": 0.402,
+      "likely_language": "FR",
+      "is_unshifted_transposition": false,
+      "suggested_cribs": [
+        "ANGRIFF",
+        "FEIND",
+        "DIVISION",
+        "STELLUNG",
+        "ARTILLERIE"
+      ],
+      "priority_note": "Same-day ZY v ZX pair (0839 + 0911).",
+      "members": [
+        {
+          "slug": "shd-1k686-134-19150512-zy-v-zx-0839-unidentified",
+          "family": "shd_1915_unidentified",
+          "date": "12 May 1915",
+          "ct": "OXQIAOUIORZQCOOALOCZQAZUIIOSNAXXTEQDRIFZKIMEVAISMEOXUFYDIZATXONLWYRLMVHMRFVLAICSAECRCGVIXMMIMIXIUVDXOHDXARA",
+          "len": 107,
+          "ic": 0.05466,
+          "alpha_size": 23,
+          "de_r0": 0.1722,
+          "fr_r0": 0.3356,
+          "header_note": "107 8h39 0?9? zy v zx OXQIA OUIOR ZQCOO ALOCZ QAZUI IOSNA XXTEQ DRIFZ KIMEV AISME OXUFY DIZAT XONLW YRLMV HMRFV LAICS AECRC GVIXM MIMIX IUVD"
+        },
+        {
+          "slug": "shd-1k686-134-19150512-zy-v-zx-0911-unidentified",
+          "family": "shd_1915_unidentified",
+          "date": "12 May 1915",
+          "ct": "IXFLGVZIFLHFDZIAQXRFKOIRWLZOCTVEOQECOFAICNOIRMRAGECIWTADLUUGEIXKUIWWSTUQVDCFRWCAAQCASECYSEOXM",
+          "len": 93,
+          "ic": 0.04535,
+          "alpha_size": 23,
+          "de_r0": 0.3278,
+          "fr_r0": 0.4249,
+          "header_note": "9h11 104? chi 93 4  ZY v ZX IXFLG VZIFL HFDZI AQXRF KOIRW LZOCT VEOQE COFAI CNOIR MRAGE CIWTA DLUUG EIXKU IWWST UQVDC FRWCA AQCAS ECYSE OXM "
+        }
+      ]
+    },
+    {
+      "cluster_id": "UBCHI_1915_03_03_04_PAIR",
+      "family": "ubchi_dt_wf_1915",
+      "date": "3\u20134 March 1915",
+      "n_msgs": 2,
+      "total_chars": 163,
+      "ic": 0.06718,
+      "alpha_size": 23,
+      "de_r0": 0.7424,
+      "fr_r0": 0.7311,
+      "likely_language": "DE",
+      "is_unshifted_transposition": false,
+      "suggested_cribs": [
+        "BELFORT",
+        "DIVISION",
+        "REGIMENT",
+        "ANGRIFF",
+        "FEIND",
+        "STELLUNG"
+      ],
+      "priority_note": "Back-to-back Belfort Ubchi intercepts.",
+      "members": [
+        {
+          "slug": "shd-1k686-134-19150303-1740-double-transposition",
+          "date": "3 March 1915",
+          "len": 76,
+          "ic": 0.07509,
+          "de_r0": 0.7542,
+          "fr_r0": 0.7461,
+          "ct": "OZMERWTXVYGZRATILSSSEEDNNHGAXREINSXTTASITEDUMTDSDEMONYESUETAXEEHOSEEEXSTTTBT"
+        },
+        {
+          "slug": "shd-1k686-134-19150304-ws-v-bf-1605-double-transposition",
+          "date": "4 March 1915",
+          "len": 87,
+          "ic": 0.06068,
+          "de_r0": 0.6197,
+          "fr_r0": 0.6068,
+          "ct": "OAUBENMKTNRAEMEELXHKUSNOGHWTHXEIXETITGSTSNTTSAXAORLBFKTRROLMEBBNNITOCTHSNHRWOXASTNRTNAM"
+        }
+      ]
+    },
+    {
+      "cluster_id": "UBCHI_1915_01_14_CLUSTER",
+      "family": "ubchi_dt_wf_1915",
+      "date": "14 January 1915",
+      "n_msgs": 1,
+      "total_chars": 124,
+      "ic": 0.05612,
+      "alpha_size": 23,
+      "de_r0": 0.4308,
+      "fr_r0": 0.5025,
+      "likely_language": "FR",
+      "is_unshifted_transposition": false,
+      "suggested_cribs": [
+        "ANGRIFF",
+        "DIVISION",
+        "VERBINDUNG",
+        "STELLUNG",
+        "NACHRICHT",
+        "ARTILLERIE",
+        "REGIMENT"
+      ],
+      "priority_note": "Same-day 14 Jan 1915 classic Ubchi intercepts (GH/SA/TA/YD).",
+      "members": [
+        {
+          "slug": "shd-1k686-134-19150114-gh-v-sa-1900-double-transposition",
+          "date": "14 January 1915",
+          "len": 124,
+          "ic": 0.05612,
+          "de_r0": 0.4308,
+          "fr_r0": 0.5025,
+          "ct": "MTAZSLUIOLUXINBKXCXNNRLTUVEXXANTTOKKSRMBUFOBZZADXOEXEEOHIALGWAESZXEXWIPUXCXPEZSGNIEINOARGNNEXIEUXTKLAXVZORXRAOCMNXSTXSTRSODT"
+        }
+      ]
+    },
+    {
+      "cluster_id": "ABC_1915_03_04_HU_HR_PAIR",
+      "family": "abc_1915",
+      "date": "4 March 1915",
+      "n_msgs": 2,
+      "total_chars": 81,
+      "ic": 0.04846,
+      "alpha_size": 23,
+      "de_r0": 0.3342,
+      "fr_r0": 0.3634,
+      "likely_language": "FR",
+      "is_unshifted_transposition": false,
+      "suggested_cribs": [
+        "TOUL",
+        "VERDUN",
+        "DIVISION",
+        "ANGRIFF",
+        "ARTILLERIE"
+      ],
+      "priority_note": "Open ABC pair \u2014 Hunt 21A proved abc_1915 key KONSTANTINOPELWIENBERLIN had Z_inv=+3.81 sigma phrase signal!",
+      "members": [
+        {
+          "slug": "shd-1k686-134-19150304-hu-v-hr-1040-abc",
+          "family": "abc_1915",
+          "date": "4 March 1915",
+          "ct": "RLABXFOELEKZPAUFUAMRLMAFFUMXAZMWUCEKWN",
+          "len": 38,
+          "ic": 0.05548,
+          "alpha_size": 16,
+          "de_r0": 0.1565,
+          "fr_r0": 0.2316,
+          "header_note": "4 MARS ( de TOUL ) 9 h 53 HU v HR I040 CHI 38: RLABX FOELE KZPAU FUAMR LMAFF UMXAZ MWUCE KWN"
+        },
+        {
+          "slug": "shd-1k686-134-19150304-hu-v-hr-1045-abc",
+          "family": "abc_1915",
+          "date": "4 March 1915",
+          "ct": "AXNNBGLOLNXXLNUEGYHNIRKANVZYZDQENEWOILLRPPU",
+          "len": 43,
+          "ic": 0.05094,
+          "alpha_size": 20,
+          "de_r0": 0.3471,
+          "fr_r0": 0.3177,
+          "header_note": "4 MARS ( de VERDUN ) 9 h 45 HU v HR I045 CHI 43: AXNNB GLOLN XXLNU EGYHN IRKAN VZYZD QENEW OILLR PPU"
+        }
+      ]
+    }
+  ]
+}
