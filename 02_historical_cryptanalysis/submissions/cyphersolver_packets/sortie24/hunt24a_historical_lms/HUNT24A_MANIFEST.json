@@ -1,0 +1,763 @@
+{
+  "sortie": "24",
+  "hunt": "24A",
+  "desk": "desk1-yservice",
+  "date": "2026-12-21",
+  "binary_spec": {
+    "alphabet_layout": "26-indexed A..Z (0..25); *_24 profiles fold J->I and V->U",
+    "bg_f32": "26^2 = 676 little-endian f32 log10(P) (2,704 B)",
+    "tg_i8": "26^3 = 17,576 signed i8 (17,576 B); f32_hat = int8(q) * scale + offset",
+    "qg_f32": "26^4 = 456,976 little-endian f32 log10(P) (1,827,904 B)",
+    "noise_smoothing_eps": 0.015,
+    "floor_prob": 1e-07,
+    "max_tg_i8_rmse": 0.005
+  },
+  "anti_leakage": {
+    "davison_1584_probes_checked": 5,
+    "davison_1584_leaks": 0,
+    "language_header_verified": true,
+    "stopword_purity_verified": true
+  },
+  "rejected_books": [
+    {
+      "group": "la",
+      "pg_id": 28233,
+      "author": "Isaac Newton",
+      "title": "Principia Mathematica",
+      "reason": "LOW_PURITY(sw=0.037,en=0.041)"
+    }
+  ],
+  "corpus_groups": {
+    "en_eme": [
+      {
+        "pg_id": 575,
+        "author": "Francis Bacon",
+        "title": "Essays or Counsels, Civil and Moral",
+        "raw_chars": 299360,
+        "verification": "OK(hdr=English,sw=0.257)"
+      },
+      {
+        "pg_id": 1962,
+        "author": "Philip Sidney",
+        "title": "A Defence of Poesie and Poems",
+        "raw_chars": 185190,
+        "verification": "OK(hdr=English,sw=0.209)"
+      },
+      {
+        "pg_id": 2272,
+        "author": "Walter Raleigh",
+        "title": "The Discovery of Guiana",
+        "raw_chars": 190072,
+        "verification": "OK(hdr=English,sw=0.252)"
+      },
+      {
+        "pg_id": 2434,
+        "author": "Francis Bacon",
+        "title": "New Atlantis",
+        "raw_chars": 86461,
+        "verification": "OK(hdr=English,sw=0.247)"
+      },
+      {
+        "pg_id": 3207,
+        "author": "Thomas Hobbes",
+        "title": "Leviathan",
+        "raw_chars": 1212472,
+        "verification": "OK(hdr=English,sw=0.281)"
+      },
+      {
+        "pg_id": 3482,
+        "author": "Richard Hakluyt",
+        "title": "Voyages in Search of the North-West Passage",
+        "raw_chars": 278980,
+        "verification": "OK(hdr=English,sw=0.233)"
+      }
+    ],
+    "en_mod": [
+      {
+        "pg_id": 161,
+        "author": "Jane Austen",
+        "title": "Sense and Sensibility",
+        "raw_chars": 670686,
+        "verification": "OK(hdr=English,sw=0.190)"
+      },
+      {
+        "pg_id": 376,
+        "author": "Daniel Defoe",
+        "title": "A Journal of the Plague Year",
+        "raw_chars": 570346,
+        "verification": "OK(hdr=English,sw=0.238)"
+      },
+      {
+        "pg_id": 521,
+        "author": "Daniel Defoe",
+        "title": "Robinson Crusoe",
+        "raw_chars": 621530,
+        "verification": "OK(hdr=English,sw=0.213)"
+      },
+      {
+        "pg_id": 829,
+        "author": "Jonathan Swift",
+        "title": "Gulliver's Travels",
+        "raw_chars": 582420,
+        "verification": "OK(hdr=English,sw=0.219)"
+      },
+      {
+        "pg_id": 1342,
+        "author": "Jane Austen",
+        "title": "Pride and Prejudice",
+        "raw_chars": 728751,
+        "verification": "OK(hdr=English,sw=0.193)"
+      }
+    ],
+    "fr": [
+      {
+        "pg_id": 4647,
+        "author": "Voltaire",
+        "title": "Zadig",
+        "raw_chars": 159987,
+        "verification": "OK(hdr=French,sw=0.086)"
+      },
+      {
+        "pg_id": 4650,
+        "author": "Voltaire",
+        "title": "Candide",
+        "raw_chars": 201510,
+        "verification": "OK(hdr=French,sw=0.086)"
+      },
+      {
+        "pg_id": 6318,
+        "author": "Moliere",
+        "title": "L'Avare",
+        "raw_chars": 137018,
+        "verification": "OK(hdr=French,sw=0.090)"
+      },
+      {
+        "pg_id": 13846,
+        "author": "Rene Descartes",
+        "title": "Discours de la methode",
+        "raw_chars": 680870,
+        "verification": "OK(hdr=French,sw=0.113)"
+      },
+      {
+        "pg_id": 48529,
+        "author": "Michel de Montaigne",
+        "title": "Essais Vol. I",
+        "raw_chars": 1857526,
+        "verification": "OK(hdr=French,sw=0.093)"
+      },
+      {
+        "pg_id": 49168,
+        "author": "Michel de Montaigne",
+        "title": "Essais Vol. II",
+        "raw_chars": 1898090,
+        "verification": "OK(hdr=French,sw=0.096)"
+      },
+      {
+        "pg_id": 65434,
+        "author": "Jean-Jacques Rousseau",
+        "title": "Les Reveries du Promeneur Solitaire",
+        "raw_chars": 243928,
+        "verification": "OK(hdr=French,sw=0.098)"
+      }
+    ],
+    "la": [
+      {
+        "pg_id": 218,
+        "author": "Julius Caesar",
+        "title": "De Bello Gallico I-IV",
+        "raw_chars": 147463,
+        "verification": "OK(hdr=Latin,sw=0.051)"
+      },
+      {
+        "pg_id": 226,
+        "author": "Marcus Tullius Cicero",
+        "title": "Orations",
+        "raw_chars": 91265,
+        "verification": "OK(hdr=Latin,sw=0.072)"
+      },
+      {
+        "pg_id": 16561,
+        "author": "Desiderius Erasmus",
+        "title": "Encomium artis medicae",
+        "raw_chars": 36114,
+        "verification": "OK(hdr=Latin,sw=0.056)"
+      },
+      {
+        "pg_id": 17859,
+        "author": "Jean Bodin",
+        "title": "Colloquium heptaplomeres",
+        "raw_chars": 1021087,
+        "verification": "OK(hdr=Latin,sw=0.056)"
+      },
+      {
+        "pg_id": 18837,
+        "author": "Julius Caesar",
+        "title": "De Bello Gallico V-VIII",
+        "raw_chars": 231229,
+        "verification": "OK(hdr=Latin,sw=0.047)"
+      },
+      {
+        "pg_id": 23306,
+        "author": "Rene Descartes",
+        "title": "Meditationes de prima philosophia",
+        "raw_chars": 139713,
+        "verification": "OK(hdr=Latin,sw=0.076)"
+      },
+      {
+        "pg_id": 33849,
+        "author": "Augustine",
+        "title": "Confessiones",
+        "raw_chars": 944862,
+        "verification": "OK(hdr=Latin,sw=0.071)"
+      }
+    ],
+    "de": [
+      {
+        "pg_id": 2229,
+        "author": "J. W. von Goethe",
+        "title": "Faust I",
+        "raw_chars": 187758,
+        "verification": "OK(hdr=German,sw=0.131)"
+      },
+      {
+        "pg_id": 2230,
+        "author": "J. W. von Goethe",
+        "title": "Faust II",
+        "raw_chars": 310182,
+        "verification": "OK(hdr=German,sw=0.113)"
+      },
+      {
+        "pg_id": 6518,
+        "author": "Friedrich Schiller",
+        "title": "Wallensteins Lager",
+        "raw_chars": 72566,
+        "verification": "OK(hdr=German,sw=0.139)"
+      },
+      {
+        "pg_id": 6549,
+        "author": "Friedrich Schiller",
+        "title": "Wallensteins Tod",
+        "raw_chars": 221983,
+        "verification": "OK(hdr=German,sw=0.125)"
+      },
+      {
+        "pg_id": 6648,
+        "author": "Heinrich von Kleist",
+        "title": "Penthesilea",
+        "raw_chars": 160156,
+        "verification": "OK(hdr=German,sw=0.128)"
+      },
+      {
+        "pg_id": 6889,
+        "author": "G. E. Lessing",
+        "title": "Laokoon",
+        "raw_chars": 385062,
+        "verification": "OK(hdr=German,sw=0.119)"
+      },
+      {
+        "pg_id": 9108,
+        "author": "G. E. Lessing",
+        "title": "Emilia Galotti",
+        "raw_chars": 130703,
+        "verification": "OK(hdr=German,sw=0.122)"
+      },
+      {
+        "pg_id": 55171,
+        "author": "H. J. C. von Grimmelshausen",
+        "title": "Der abenteuerliche Simplicissimus",
+        "raw_chars": 541680,
+        "verification": "OK(hdr=German,sw=0.114)"
+      }
+    ],
+    "it": [
+      {
+        "pg_id": 3747,
+        "author": "Ludovico Ariosto",
+        "title": "Orlando Furioso",
+        "raw_chars": 1571221,
+        "verification": "OK(hdr=Italian,sw=0.084)"
+      },
+      {
+        "pg_id": 21424,
+        "author": "Giovanni Boccaccio",
+        "title": "Il Comento alla Divina Commedia",
+        "raw_chars": 542446,
+        "verification": "OK(hdr=Italian,sw=0.085)"
+      },
+      {
+        "pg_id": 42846,
+        "author": "Carlo Botta",
+        "title": "Storia della Guerra dell'Indipendenza v.1",
+        "raw_chars": 505959,
+        "verification": "OK(hdr=Italian,sw=0.087)"
+      },
+      {
+        "pg_id": 43689,
+        "author": "J.-C.-L. Sismondi",
+        "title": "Storia delle repubbliche italiane v.1",
+        "raw_chars": 562703,
+        "verification": "OK(hdr=Italian,sw=0.071)"
+      },
+      {
+        "pg_id": 45334,
+        "author": "Alessandro Manzoni",
+        "title": "I promessi sposi Vol. 1",
+        "raw_chars": 1409417,
+        "verification": "OK(hdr=Italian,sw=0.091)"
+      },
+      {
+        "pg_id": 56498,
+        "author": "Niccolo Machiavelli",
+        "title": "La mandragola - La Clizia - Belfagor",
+        "raw_chars": 165395,
+        "verification": "OK(hdr=Italian,sw=0.098)"
+      },
+      {
+        "pg_id": 57780,
+        "author": "Ludovico Ariosto",
+        "title": "Lettere",
+        "raw_chars": 796219,
+        "verification": "OK(hdr=Italian,sw=0.092)"
+      }
+    ],
+    "es": [
+      {
+        "pg_id": 320,
+        "author": "Anonymous",
+        "title": "Lazarillo de Tormes",
+        "raw_chars": 106545,
+        "verification": "OK(hdr=Spanish,sw=0.105)"
+      },
+      {
+        "pg_id": 2000,
+        "author": "Miguel de Cervantes",
+        "title": "Don Quijote",
+        "raw_chars": 2110714,
+        "verification": "OK(hdr=Spanish,sw=0.110)"
+      },
+      {
+        "pg_id": 32315,
+        "author": "Francisco de Quevedo",
+        "title": "El Buscon",
+        "raw_chars": 234760,
+        "verification": "OK(hdr=Spanish,sw=0.111)"
+      },
+      {
+        "pg_id": 61202,
+        "author": "Miguel de Cervantes",
+        "title": "Novelas ejemplares",
+        "raw_chars": 1035149,
+        "verification": "OK(hdr=Spanish,sw=0.124)"
+      },
+      {
+        "pg_id": 62691,
+        "author": "Baltasar Gracian",
+        "title": "El criticon Vol. 1",
+        "raw_chars": 587303,
+        "verification": "OK(hdr=Spanish,sw=0.104)"
+      },
+      {
+        "pg_id": 65999,
+        "author": "Francisco de Quevedo",
+        "title": "Los Suenos Vol. 1",
+        "raw_chars": 422525,
+        "verification": "OK(hdr=Spanish,sw=0.112)"
+      }
+    ]
+  },
+  "profiles": {
+    "eme_24": {
+      "language": "en",
+      "alphabet_size": 24,
+      "fold_j_to_i_v_to_u": true,
+      "source_groups": [
+        "en_eme"
+      ],
+      "book_count": 6,
+      "compact_chars": 1756619,
+      "bg_f32": {
+        "file": "eme_24_bg_f32.bin",
+        "bytes": 2704,
+        "sha256": "ff51c5bf027ca3100cb3f61099ba06e5f2790de1855f3dabcecee86d509eda13",
+        "min": -4.653855,
+        "max": -1.392159
+      },
+      "tg_i8": {
+        "file": "eme_24_tg_i8.bin",
+        "bytes": 17576,
+        "sha256": "43bf91e86772fd40b0a8b62231317bd6122b1f0bce138097e20fe37be432af30",
+        "min_f32": -6.068829,
+        "max_f32": -1.605322,
+        "scale": 0.017503946400261372,
+        "offset": -3.8283236456233167,
+        "max_abs_err": 0.008752,
+        "rmse": 0.003157,
+        "dequant_formula": "f32_hat = int8(q) * scale + offset"
+      },
+      "qg_f32": {
+        "file": "eme_24_qg_f32.bin",
+        "bytes": 1827904,
+        "sha256": "b6739f67ec055d2ad7105b66adafb05a47cc1446425d499294acfcddca4a0132",
+        "min": -7.0,
+        "max": -2.327942
+      }
+    },
+    "en_26": {
+      "language": "en",
+      "alphabet_size": 26,
+      "fold_j_to_i_v_to_u": false,
+      "source_groups": [
+        "en_eme",
+        "en_mod"
+      ],
+      "book_count": 11,
+      "compact_chars": 4188330,
+      "bg_f32": {
+        "file": "en_26_bg_f32.bin",
+        "bytes": 2704,
+        "sha256": "24772cb20f0200feede80a5112b4239fb029d7de3cc59fca718945edd3ba801d",
+        "min": -4.653855,
+        "max": -1.451102
+      },
+      "tg_i8": {
+        "file": "en_26_tg_i8.bin",
+        "bytes": 17576,
+        "sha256": "0a6a8e2991f86095ee07aad5ea7c00dffb7f04f26d84b3ec15fc6a2a8417acda",
+        "min_f32": -6.068829,
+        "max_f32": -1.666199,
+        "scale": 0.017265214882761237,
+        "offset": -3.858881279863334,
+        "max_abs_err": 0.008632,
+        "rmse": 0.003069,
+        "dequant_formula": "f32_hat = int8(q) * scale + offset"
+      },
+      "qg_f32": {
+        "file": "en_26_qg_f32.bin",
+        "bytes": 1827904,
+        "sha256": "093924753efa045ba5c5a1ae91da2748f07d61e3ea53bd5d937b8c9f1856a193",
+        "min": -7.0,
+        "max": -2.392669
+      }
+    },
+    "emf_24": {
+      "language": "fr",
+      "alphabet_size": 24,
+      "fold_j_to_i_v_to_u": true,
+      "source_groups": [
+        "fr"
+      ],
+      "book_count": 7,
+      "compact_chars": 4011132,
+      "bg_f32": {
+        "file": "emf_24_bg_f32.bin",
+        "bytes": 2704,
+        "sha256": "61f43a6474378aba36fc2f83122846c87ff1f53bab94b59a32b77b062b19462c",
+        "min": -4.653855,
+        "max": -1.493368
+      },
+      "tg_i8": {
+        "file": "emf_24_tg_i8.bin",
+        "bytes": 17576,
+        "sha256": "fdf0ec7d72eb0602108af82c37908453831c3e750fa84b6b9e9a2923eeed702d",
+        "min_f32": -6.068829,
+        "max_f32": -2.04827,
+        "scale": 0.01576689598069181,
+        "offset": -4.050666099328221,
+        "max_abs_err": 0.007877,
+        "rmse": 0.002584,
+        "dequant_formula": "f32_hat = int8(q) * scale + offset"
+      },
+      "qg_f32": {
+        "file": "emf_24_qg_f32.bin",
+        "bytes": 1827904,
+        "sha256": "42e5f01f1f71f87680d0e7ffdb7739c8cd5d1fa2624e0674f01915de0876e8c9",
+        "min": -7.0,
+        "max": -2.531804
+      }
+    },
+    "fr_26": {
+      "language": "fr",
+      "alphabet_size": 26,
+      "fold_j_to_i_v_to_u": false,
+      "source_groups": [
+        "fr"
+      ],
+      "book_count": 7,
+      "compact_chars": 4011132,
+      "bg_f32": {
+        "file": "fr_26_bg_f32.bin",
+        "bytes": 2704,
+        "sha256": "faa3c18a76b197b663af177e1f139f730932b8a5c028f9b1558f1e23e324f51f",
+        "min": -4.653855,
+        "max": -1.493368
+      },
+      "tg_i8": {
+        "file": "fr_26_tg_i8.bin",
+        "bytes": 17576,
+        "sha256": "5609a9453efb16868c39f763b216e6183542f8e9ca76069a4660254c6fceff5f",
+        "min_f32": -6.068829,
+        "max_f32": -2.048354,
+        "scale": 0.01576656877285865,
+        "offset": -4.050707981930865,
+        "max_abs_err": 0.007881,
+        "rmse": 0.002802,
+        "dequant_formula": "f32_hat = int8(q) * scale + offset"
+      },
+      "qg_f32": {
+        "file": "fr_26_qg_f32.bin",
+        "bytes": 1827904,
+        "sha256": "720b320433a5a314c0bc179fa183cee1690ac7019d4aa6b23e3812687de600e0",
+        "min": -7.0,
+        "max": -2.531804
+      }
+    },
+    "la_24": {
+      "language": "la",
+      "alphabet_size": 24,
+      "fold_j_to_i_v_to_u": true,
+      "source_groups": [
+        "la"
+      ],
+      "book_count": 7,
+      "compact_chars": 2059405,
+      "bg_f32": {
+        "file": "la_24_bg_f32.bin",
+        "bytes": 2704,
+        "sha256": "e859d1d76edda64e6a1d846b1cef0b4aec14bf3edde944219882cad3611c01c3",
+        "min": -4.653855,
+        "max": -1.705046
+      },
+      "tg_i8": {
+        "file": "la_24_tg_i8.bin",
+        "bytes": 17576,
+        "sha256": "41f203a6d4a347a08510f2eb368629c8c496c5be2c5a1b0406f88c01cf7246e5",
+        "min_f32": -6.068829,
+        "max_f32": -2.311757,
+        "scale": 0.014733616009847818,
+        "offset": -4.182925935596252,
+        "max_abs_err": 0.007365,
+        "rmse": 0.002197,
+        "dequant_formula": "f32_hat = int8(q) * scale + offset"
+      },
+      "qg_f32": {
+        "file": "la_24_qg_f32.bin",
+        "bytes": 1827904,
+        "sha256": "10eeaaf180bdb83690e96966fcdd0aadae759282e102efcbbd6c3fa1a0751acb",
+        "min": -7.0,
+        "max": -2.536611
+      }
+    },
+    "emg_26": {
+      "language": "de",
+      "alphabet_size": 26,
+      "fold_j_to_i_v_to_u": false,
+      "source_groups": [
+        "de"
+      ],
+      "book_count": 8,
+      "compact_chars": 1587511,
+      "bg_f32": {
+        "file": "emg_26_bg_f32.bin",
+        "bytes": 2704,
+        "sha256": "62b4dd946e20a5cbdf3c2c02ac507180ed4b3146b1c3d3254ac1b4a1d9564e76",
+        "min": -4.653855,
+        "max": -1.426382
+      },
+      "tg_i8": {
+        "file": "emg_26_tg_i8.bin",
+        "bytes": 17576,
+        "sha256": "6ad97603f06b561bac99f833ab9bcc743e7f928b7a885dd14a3f4be5b505f01e",
+        "min_f32": -6.068829,
+        "max_f32": -1.839563,
+        "scale": 0.016585355821191885,
+        "offset": -3.945903239744211,
+        "max_abs_err": 0.008288,
+        "rmse": 0.003506,
+        "dequant_formula": "f32_hat = int8(q) * scale + offset"
+      },
+      "qg_f32": {
+        "file": "emg_26_qg_f32.bin",
+        "bytes": 1827904,
+        "sha256": "5c850ea12450eb9784f604ca38df107bfadae7e483d89618667dddcba33b9400",
+        "min": -7.0,
+        "max": -2.311026
+      }
+    },
+    "emi_24": {
+      "language": "it",
+      "alphabet_size": 24,
+      "fold_j_to_i_v_to_u": true,
+      "source_groups": [
+        "it"
+      ],
+      "book_count": 7,
+      "compact_chars": 4245378,
+      "bg_f32": {
+        "file": "emi_24_bg_f32.bin",
+        "bytes": 2704,
+        "sha256": "bbe3bfa17b5891dd9ceebac24b6e401febd89a0bb5bd5b97a01cda77748bbcc0",
+        "min": -4.653855,
+        "max": -1.737499
+      },
+      "tg_i8": {
+        "file": "emi_24_tg_i8.bin",
+        "bytes": 17576,
+        "sha256": "f171330957902b3c0b91c700718668826da98fb94ec7c1b2bdfa16c211f10163",
+        "min_f32": -6.068829,
+        "max_f32": -2.060754,
+        "scale": 0.01571794188043606,
+        "offset": -4.056932224160956,
+        "max_abs_err": 0.007858,
+        "rmse": 0.002608,
+        "dequant_formula": "f32_hat = int8(q) * scale + offset"
+      },
+      "qg_f32": {
+        "file": "emi_24_qg_f32.bin",
+        "bytes": 1827904,
+        "sha256": "977349eb328f2c033bd9fd0c6b6296f1787f51dd21cb0aef7f87516601493a40",
+        "min": -7.0,
+        "max": -2.60839
+      }
+    },
+    "it_26": {
+      "language": "it",
+      "alphabet_size": 26,
+      "fold_j_to_i_v_to_u": false,
+      "source_groups": [
+        "it"
+      ],
+      "book_count": 7,
+      "compact_chars": 4245378,
+      "bg_f32": {
+        "file": "it_26_bg_f32.bin",
+        "bytes": 2704,
+        "sha256": "3175ef42108df54e511593961953129c9d5edf313b03349fcf00ee1e2859d572",
+        "min": -4.653855,
+        "max": -1.737499
+      },
+      "tg_i8": {
+        "file": "it_26_tg_i8.bin",
+        "bytes": 17576,
+        "sha256": "3d4c97658ba68da7f25cb7568504fbd19d3144fb9d7cbe52ec0abb5682c0d9ab",
+        "min_f32": -6.068829,
+        "max_f32": -2.060754,
+        "scale": 0.01571794188043606,
+        "offset": -4.056932224160956,
+        "max_abs_err": 0.007858,
+        "rmse": 0.002869,
+        "dequant_formula": "f32_hat = int8(q) * scale + offset"
+      },
+      "qg_f32": {
+        "file": "it_26_qg_f32.bin",
+        "bytes": 1827904,
+        "sha256": "3617e757c3b9a55c1f2685613f219e94b1d2f5ad938eaa484c495a2266a5605a",
+        "min": -7.0,
+        "max": -2.60839
+      }
+    },
+    "ems_26": {
+      "language": "es",
+      "alphabet_size": 26,
+      "fold_j_to_i_v_to_u": false,
+      "source_groups": [
+        "es"
+      ],
+      "book_count": 6,
+      "compact_chars": 3501331,
+      "bg_f32": {
+        "file": "ems_26_bg_f32.bin",
+        "bytes": 2704,
+        "sha256": "4aa736269985e599927d564bdd684ceb34a06f4eeb39d4cf1f6ac2221633a61f",
+        "min": -4.653855,
+        "max": -1.61839
+      },
+      "tg_i8": {
+        "file": "ems_26_tg_i8.bin",
+        "bytes": 17576,
+        "sha256": "02f8d193c3b6d5fe190eeb162f604f3f9445da4bdcbd375cd9e8a2d8e385792e",
+        "min_f32": -6.068829,
+        "max_f32": -1.819901,
+        "scale": 0.016662461335634773,
+        "offset": -3.9360337338955214,
+        "max_abs_err": 0.008328,
+        "rmse": 0.002814,
+        "dequant_formula": "f32_hat = int8(q) * scale + offset"
+      },
+      "qg_f32": {
+        "file": "ems_26_qg_f32.bin",
+        "bytes": 1827904,
+        "sha256": "be11ef9a4515d897e982337cae5ddda7cb176f0c53b1c06f5a37d6e894150224",
+        "min": -7.0,
+        "max": -2.423105
+      }
+    }
+  },
+  "cross_language_test": {
+    "en_26": {
+      "winner": "en_26",
+      "scores": {
+        "en_26": -4.0016,
+        "fr_26": -4.927,
+        "la_24": -5.267,
+        "emg_26": -4.9824,
+        "it_26": -5.0848,
+        "ems_26": -5.494
+      }
+    },
+    "fr_26": {
+      "winner": "fr_26",
+      "scores": {
+        "en_26": -5.1775,
+        "fr_26": -3.9493,
+        "la_24": -5.229,
+        "emg_26": -5.3299,
+        "it_26": -5.0706,
+        "ems_26": -5.4683
+      }
+    },
+    "la_24": {
+      "winner": "la_24",
+      "scores": {
+        "en_26": -5.1438,
+        "fr_26": -4.9423,
+        "la_24": -4.0313,
+        "emg_26": -5.3297,
+        "it_26": -4.9734,
+        "ems_26": -5.2588
+      }
+    },
+    "emg_26": {
+      "winner": "emg_26",
+      "scores": {
+        "en_26": -5.0049,
+        "fr_26": -5.273,
+        "la_24": -5.3206,
+        "emg_26": -3.9037,
+        "it_26": -5.4234,
+        "ems_26": -5.5221
+      }
+    },
+    "it_26": {
+      "winner": "it_26",
+      "scores": {
+        "en_26": -4.7531,
+        "fr_26": -4.5409,
+        "la_24": -4.4616,
+        "emg_26": -4.9429,
+        "it_26": -3.8753,
+        "ems_26": -4.4926
+      }
+    },
+    "ems_26": {
+      "winner": "ems_26",
+      "scores": {
+        "en_26": -5.3596,
+        "fr_26": -5.2006,
+        "la_24": -4.8864,
+        "emg_26": -5.5162,
+        "it_26": -4.6508,
+        "ems_26": -4.0432
+      }
+    }
+  }
+}

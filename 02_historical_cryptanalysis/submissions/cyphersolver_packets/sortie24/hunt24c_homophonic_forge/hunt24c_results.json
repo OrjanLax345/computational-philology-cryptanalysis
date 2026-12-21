@@ -1,0 +1,473 @@
+{
+  "hunt_id": "hunt24c_homophonic_forge",
+  "sortie": "sortie24",
+  "hardware": {
+    "backend": "Vulkan",
+    "device_hex": "0x731f",
+    "driver_info": "26.12.1 (AMD proprietary shader compiler)",
+    "gpu_name": "AMD Radeon RX 5700 XT",
+    "max_single_dispatch_chunk_ms": 2019.0318,
+    "parity": {
+      "homophonic_max_abs_diff": 4.76837158203125e-07,
+      "playfair_max_abs_diff": 4.76837158203125e-07,
+      "vigenere_max_abs_diff": 4.76837158203125e-07
+    },
+    "total_gpu_evals": 17973248000,
+    "vendor_hex": "0x1002"
+  },
+  "wgsl_lds_bytes": {
+    "homophonic.wgsl": {
+      "arrays": [
+        {
+          "name": "wg_map",
+          "u32_count": 1024
+        }
+      ],
+      "total_bytes": 4096
+    },
+    "polygraphic.wgsl": {
+      "arrays": [
+        {
+          "name": "wg_sq",
+          "u32_count": 224
+        },
+        {
+          "name": "wg_inv",
+          "u32_count": 224
+        }
+      ],
+      "total_bytes": 1792
+    },
+    "polyalpha.wgsl": {
+      "arrays": [
+        {
+          "name": "wg_key",
+          "u32_count": 224
+        },
+        {
+          "name": "wg_al",
+          "u32_count": 224
+        }
+      ],
+      "total_bytes": 1792
+    }
+  },
+  "inputs": {
+    "hunt24a_profiles_loaded": [
+      "eme_24",
+      "emf_24",
+      "emg_26",
+      "emi_24",
+      "ems_26",
+      "en_26",
+      "fr_26",
+      "it_26",
+      "la_24"
+    ],
+    "hunt24a_manifest_profile_count": 9,
+    "hunt24b_source_sha256": "f6fa57c579cffb5c50b3c42d3e84335552e25c8ac32e7f8f938ed22de652a7db",
+    "hunt24c_staged_entries": 38,
+    "hunt24c_raw_sha256": "736bd2ea2ebc20fb3dcf61f12ca0c6eb97fd22ddf6f53303ff73768b2a5d9443"
+  },
+  "peaks_evals_per_sec": {
+    "homophonic": 52889703.7,
+    "polygraphic": 108497437.3,
+    "polyalpha": 161829431.1
+  },
+  "davison1584_calibration": {
+    "verdict": "BLIND_HISTORICAL_BREAK_CONTROL",
+    "N_with_breaks": 388,
+    "N_tokens": 370,
+    "S": 29,
+    "N_over_S": 12.76,
+    "eps": 22639128.1,
+    "max_chunk_ms": 1234.1,
+    "qg": -4.3386,
+    "kl_log10": 0.0418,
+    "mc_z": 12.57,
+    "mc_beats": 0,
+    "lines": [
+      "LICSNSEELETTERTA",
+      "MASTERIOHNEIAHAM",
+      "TOHIM",
+      "TECHAREUDRESALUEDTODISOTSOIT",
+      "ATANDONHIM",
+      "UNDERHANDASUREHERSELFEOF",
+      "THOSEINTHIRRECONSALEMENTWITH",
+      "LTSCLAREEDEPURSEWED",
+      "TEANTAPARTO",
+      "THEFRENDESOFCASSELSMENTETHEOWRO",
+      "FORTESSESFORDWDTHTHOSEATRODEWIL",
+      "FANDENORESISTANCE",
+      "WHOSEPOWERSFELOWEHIPASSA",
+      "EREAT",
+      "TATINDEANHLOTENAFDTTS",
+      "TONECESITOCOMPOUNDTHEFEEDETE",
+      "TWENEWEALENANETATHEADUERSE",
+      "PARTOTHESOMEPRESCRITEDTO",
+      "AREOTE"
+    ]
+  },
+  "synthetic_calibrations": [
+    {
+      "N": 421,
+      "S": 42,
+      "char_acc": 0.9641025641025641,
+      "eps": 10504156.694321372,
+      "kl_log10": 0.04183613881468773,
+      "label": "CAL_HOM_NULL_RARE",
+      "max_chunk_ms": 1721.8451,
+      "mc_beats": 0,
+      "mc_z": 12.142600059509277,
+      "pt": "ITISTHEOPINIONOFTHESECRETAR.TOFTHECOUNCI.LTHATTHE.AUEENSHO.ULDSENDANAME.ASS.ADORT.OFR?ANCEAN.D.FLANDERSWITHOUTDELATTOSECURESU.PPORTFORTHEPR.OTESTANTCAUSEINTHELOWCO.UNTRI?ESANDTOPREUENTA.NTINUASIONFROMTHEROTALFLEE.TITISTHEOPI.NIONOFTHESE.CRETARTOFTH.ECOU?NCILTHATTHEAUEENSHOULDSENDANAMEASSA.DORTOFRANCEANDFRANDERSWITHOUTDELATTOSECURES?UPP.OR.TFORTHE.PROTESTANTCAUSEINTHEROW.CO.UN.TRIES.ANDTOPREUENTANT.INUAS.IONFROMTHEROTA",
+      "qg": -3.878927707672119
+    },
+    {
+      "N": 160,
+      "S": 32,
+      "char_acc": 0.79375,
+      "eps": 25861276.476239447,
+      "kl_log10": 0.05884839594364166,
+      "label": "CAL_ORDERED_wmono_0.00",
+      "max_chunk_ms": 564.9535,
+      "pt": "ITISTHEOPITIONOFTHASAHRATARSOFTHEHOUTHINTHETTHEIUEANSHOULDSANDANALLASSEDORTOFRETHEANDFNATHERSWITHOUTHENESTOSECURESUPPORTFORTHEPROTESTANTHEUSEITTHANOWCOUTTRIESAN",
+      "qg": -3.8999931812286377,
+      "w_mono": 0.0
+    },
+    {
+      "N": 160,
+      "S": 32,
+      "char_acc": 0.9,
+      "eps": 25449777.123390444,
+      "kl_log10": 0.060625337064266205,
+      "label": "CAL_ORDERED_wmono_0.60",
+      "max_chunk_ms": 573.7185000000001,
+      "pt": "ETISTHEOPINIONOFTHESECRETARSOFTHECOUNCERTHATTHEIUEENSHOULDSENDANANDASSADORTOFRANCEANDFRANHERSWITHOUTHERASTOSETURESUPPORTFORTHEPROTESTANTCAUSEENTHEROWTOUNTRIESAN",
+      "qg": -3.819608688354492,
+      "w_mono": 0.6000000238418579
+    },
+    {
+      "char_acc": 1.0,
+      "eps": 103565325.67493822,
+      "label": "CAL_PLAYFAIR_200",
+      "max_chunk_ms": 110.85459999999999,
+      "pt": "ITISTHEOPINIONOFTHESECRETARYOFTHECOUNCILTHATTHEQUEENSHOULDSENDANAMBASSADORTOFRANCEANDFLANDERSWITHOUTDELAYTOSECURESUPPORTFORTHEPROTESTANTCAUSEINTHELOWCOUNTRIESANDTOPREUENTANYINUASIONFROMTHEROYALFLEET",
+      "qg": -4.0404253005981445
+    },
+    {
+      "char_acc": 1.0,
+      "eps": 77703632.5404829,
+      "label": "CAL_BIFID_P7_200",
+      "max_chunk_ms": 160.57489999999999,
+      "pt": "ITISTHEOPINIONOFTHESECRETARYOFTHECOUNCILTHATTHEQUEENSHOULDSENDANAMBASSADORTOFRANCEANDFLANDERSWITHOUTDELAYTOSECURESUPPORTFORTHEPROTESTANTCAUSEINTHELOWCOUNTRIESANDTOPREUENTANYINUASIONFROMTHEROYALFLEET",
+      "qg": -4.0404253005981445
+    },
+    {
+      "char_acc": 1.0,
+      "eps": 142367885.6607918,
+      "label": "CAL_VIGENERE_L11",
+      "max_chunk_ms": 52.7519,
+      "pt": "ITISTHEOPINIONOFTHESECRETARYOFTHECOUNCILTHATTHEQUEENSHOULDSENDANAMBASSADORTOFRANCEANDFLANDERSWITHOUTDELAYTOSECURESUPPORTFORTHEPROTESTANTCAUSEINTHELOWCOUNTRIESANDTOPREVENTANYINVASIONFROMTHEROYALFLEET",
+      "qg": -3.97761607170105
+    },
+    {
+      "char_acc": 1.0,
+      "eps": 95551709.45064183,
+      "label": "CAL_AUTOKEY_L11",
+      "max_chunk_ms": 79.81530000000001,
+      "pt": "ITISTHEOPINIONOFTHESECRETARYOFTHECOUNCILTHATTHEQUEENSHOULDSENDANAMBASSADORTOFRANCEANDFLANDERSWITHOUTDELAYTOSECURESUPPORTFORTHEPROTESTANTCAUSEINTHELOWCOUNTRIESANDTOPREVENTANYINVASIONFROMTHEROYALFLEET",
+      "qg": -3.97761607170105
+    },
+    {
+      "char_acc": 0.29292929292929293,
+      "eps": 161829431.1474244,
+      "label": "CAL_QUAGMIRE3_L11",
+      "max_chunk_ms": 104.0459,
+      "pt": "FENETANDGILFFARFEVONERAISIRYOUTHYRFBACKKTHANIMEBUBNWNHJTQGEEUSLYAZMNDEAWOYTOHANAVEHEQPLIECEUSOFTHOMICESAYIDNERTTEEUSBDOTHOTSHESADTEFINATCHTGRILIMESOORDWNNASEEAUSTIPANGEATHESENSDUNRNLADBTONTUPARCHREN",
+      "qg": -5.36115026473999
+    }
+  ],
+  "periodic_ic_diagnostics": {
+    "r7707_1728_az": {
+      "l1_ic": 0.0419,
+      "top_periods_l2_l20": [
+        {
+          "period": 20,
+          "avg_ic": 0.0504
+        },
+        {
+          "period": 12,
+          "avg_ic": 0.04453
+        },
+        {
+          "period": 18,
+          "avg_ic": 0.04394
+        },
+        {
+          "period": 17,
+          "avg_ic": 0.04385
+        }
+      ]
+    },
+    "mellon29_1525_az": {
+      "l1_ic": 0.07212,
+      "top_periods_l2_l20": [
+        {
+          "period": 15,
+          "avg_ic": 0.08056
+        },
+        {
+          "period": 11,
+          "avg_ic": 0.07875
+        },
+        {
+          "period": 17,
+          "avg_ic": 0.07574
+        },
+        {
+          "period": 5,
+          "avg_ic": 0.07565
+        }
+      ]
+    },
+    "birago_1571_raw": {
+      "l1_ic": 0.11081,
+      "top_periods_l2_l20": [
+        {
+          "period": 16,
+          "avg_ic": 0.11987
+        },
+        {
+          "period": 14,
+          "avg_ic": 0.11817
+        },
+        {
+          "period": 4,
+          "avg_ic": 0.11594
+        },
+        {
+          "period": 20,
+          "avg_ic": 0.11559
+        }
+      ]
+    }
+  },
+  "mellon29_followup_1to1_mono": {
+    "note": "Tested separately across all 9 Hunt 24A LMs (25 restarts x 4,000 SA steps each, 1-to-1 bijection).",
+    "best_lm": "la_24",
+    "best_qg": -5.1364,
+    "range_qg": [
+      -5.404,
+      -5.1364
+    ],
+    "all_failed_coherent_prose": true
+  },
+  "live_target_verdicts": {
+    "mercoeur_1586": {
+      "verdict": "TRAFFIC_CARD_ONLY",
+      "N_raw": 217,
+      "S_raw": 55,
+      "N_over_S_raw": 3.95,
+      "IC_raw": 0.02505,
+      "entries_tested": 2,
+      "best_homophonic": {
+        "entry_id": "mercoeur_1586_emf_24",
+        "language": "emf_24",
+        "variant": "HOM_ORDERED_MONO",
+        "N": 222,
+        "S": 55,
+        "eps": 16395710.472247697,
+        "qg": -3.6717021465301514,
+        "kl_log10": 0.06988503783941269,
+        "pen_score": -3.846414741128683,
+        "mc_z": 9.532480239868164,
+        "mc_beats": 0,
+        "pt_head": "MEPARLES.ER..?GENSENT.E.TENTDIDESEMERENDREUIDEE.ETENT.?PRAI.NESE.TE.ST..USN.ETE.ELENTCER.AINSDEC"
+      },
+      "best_polygraphic": null,
+      "best_polyalpha": null,
+      "note": "N/S=3.95 (217 tokens, 55 symbols) sits in the blind homophonic overfitting envelope; QG=-3.6717 (super-French) with zero coherent prose."
+    },
+    "palm_1727": {
+      "verdict": "TRAFFIC_CARD_ONLY",
+      "N_raw": 185,
+      "S_raw": 57,
+      "N_over_S_raw": 3.25,
+      "IC_raw": 0.02421,
+      "entries_tested": 4,
+      "best_homophonic": {
+        "entry_id": "palm_1727_full_emg26",
+        "language": "emg_26",
+        "variant": "HOM_ORDERED_MONO",
+        "N": 185,
+        "S": 57,
+        "eps": 17758012.35469488,
+        "qg": -3.5803046226501465,
+        "kl_log10": 0.08955511450767517,
+        "pen_score": -3.8041924089193344,
+        "mc_z": 12.79716968536377,
+        "mc_beats": 0,
+        "pt_head": "ASSE.RN.ICHR.E.IN.D.IEEIS..SE.REIESIE.NERNDERTES.SEDIESEENUN.DESGLEIN.E.SPIELTENEI.NEIN..SCHO.RI"
+      },
+      "best_polygraphic": null,
+      "best_polyalpha": null,
+      "note": "N/S=3.25 (185 tokens, 57 symbols); le99 tier N/S=3.45. Certain glosses (33=E,23=N,10=D,15=T,40=S) + 230->DER expansion lowered QG (-3.7332 pinned, -4.0781 mask2) without yielding coherent German prose; blind HOM_ORDERED_MONO reached -3.5803 purely by overfitting 57 degrees of freedom."
+    },
+    "joyeuse_1594": {
+      "verdict": "TRAFFIC_CARD_ONLY",
+      "N_raw": 358,
+      "S_raw": 146,
+      "N_over_S_raw": 2.45,
+      "IC_raw": 0.00898,
+      "entries_tested": 2,
+      "best_homophonic": {
+        "entry_id": "joyeuse_1594_masked_emf_24",
+        "language": "emf_24",
+        "variant": "HOM_AUTONULL",
+        "N": 368,
+        "S": 47,
+        "eps": 16268033.324446682,
+        "qg": -2.9989473819732666,
+        "kl_log10": 0.046608634293079376,
+        "pen_score": -3.115468967705965,
+        "mc_z": 8.473544120788574,
+        "mc_beats": 0,
+        "pt_head": "?I?OL?.?ER?NP?.??RE??UGN???E.FE???SENT??U??A??T.??.??MO??C????NQ.?L.T?LESDE?M?ERA?EU???AI.T???UI"
+      },
+      "best_polygraphic": null,
+      "best_polyalpha": null,
+      "note": "Collapsing 99 rare (<=2x) symbols into '?' breaks dropped active vocab 146->47 (<=128); short unmasked spans between '?' breaks let homophonic_forge overfit QG=-2.9989 with no coherent prose."
+    },
+    "birago_1571": {
+      "verdict": "TRAFFIC_CARD_ONLY",
+      "N_raw": 498,
+      "S_raw": 29,
+      "N_over_S_raw": 17.17,
+      "IC_raw": 0.11081,
+      "entries_tested": 10,
+      "best_homophonic": {
+        "entry_id": "birago_1571_pairs_off0_emf_24",
+        "language": "emf_24",
+        "variant": "HOM_AUTONULL",
+        "N": 241,
+        "S": 68,
+        "eps": 13991671.778471801,
+        "qg": -3.6113028526306152,
+        "kl_log10": 0.07399339228868484,
+        "pen_score": -3.7962863333523273,
+        "mc_z": 12.55067253112793,
+        "mc_beats": 0,
+        "pt_head": "ONESEETETLET.EESQ.UINSE.TLEFAITIO.NTRETTE.ALESAUIE.SESEULE..U.TE.SQ.UEURAITEDIEEST.REMENTDESO.IE"
+      },
+      "best_polygraphic": null,
+      "best_polyalpha": null,
+      "note": "Raw stream (498 tokens, 29 types, IC=0.11081) is dominated by 8 digits (0,1,2,3,4,5,8,9; 471 chars) plus inline letter/diacritic marks (n,f,m,a,c,l,.,+,-,~,:). Neither raw nor fixed 2-digit pair views (all-digit N=241 S=67-68; 8-digit N=235 S=58-59; both offsets) decoded to coherent Italian/French."
+    },
+    "mellon29_1525": {
+      "verdict": "TRAFFIC_CARD_ONLY",
+      "N_raw": 254,
+      "S_raw": 29,
+      "N_over_S_raw": 8.76,
+      "IC_raw": 0.06187,
+      "entries_tested": 8,
+      "best_homophonic": {
+        "entry_id": "mellon29_1525_hom_la_24",
+        "language": "la_24",
+        "variant": "HOM_AUTONULL",
+        "N": 234,
+        "S": 21,
+        "eps": 20995837.816072002,
+        "qg": -4.330999851226807,
+        "kl_log10": 0.08684743940830231,
+        "pen_score": -4.548118449747562,
+        "mc_z": 5.218698501586914,
+        "mc_beats": 0,
+        "pt_head": "IISSISI.QUIISE.U.SAEASAMISUOSIA.N.E.MAMEIU.SNENIMIMU.ISUOM.NINSA.AIUSO.RESI.NEACREEL.II.ISE.S.AE"
+      },
+      "best_polygraphic": {
+        "entry_id": "mellon29_1525_pf_emi_24",
+        "language": "emi_24",
+        "mode": "playfair",
+        "period": 0,
+        "eps": 96050309.16339824,
+        "qg": -5.313566207885742,
+        "mc_z": 5.50769567489624,
+        "mc_beats": 0,
+        "pt_head": "CCTTGEISTSGRIEBENEPANIDARESBERNARBEAADAUCERTILORAMBURPTEGANOCRINANCSIGZEEIPRHEDSUELPRPGNOIEAENPA"
+      },
+      "best_polyalpha": {
+        "entry_id": "mellon29_1525_pa_la_24",
+        "language": "la_24",
+        "mode": 3,
+        "key_len": 9,
+        "key": "SSSSSSSSS",
+        "eps": 34732475.776408836,
+        "qg": -5.146114349365234,
+        "mc_z": 6.7195820808410645,
+        "mc_beats": 0,
+        "pt_head": "RRAAPAICFMPRAESMSANENANURAMBARNSLSESUNUERMCALEORUIUMCRAMBUSORLANSNIMABSDEARCOENKDEEXCRPSIAESASNE"
+      },
+      "note": "az-only stream (N=234, S=21, IC=0.07212) is clearly monoalphabetic-like IC, yet Playfair/Bifid/Polyalpha all scored QG=-5.15 to -5.55 and Q3 mode collapsed toward constant shift (L=9 key=SSSSSSSSS). Follow-up pure 1-to-1 bijective monoalphabetic SA across all 9 Hunt 24A LMs also scored -5.14 to -5.40, pointing to dropped medieval abbreviation glyphs (long-s, 3-glyph), transposition, or unmodeled abbreviated Latin."
+    },
+    "r7707_1728": {
+      "verdict": "TRAFFIC_CARD_ONLY",
+      "N_raw": 205,
+      "S_raw": 27,
+      "N_over_S_raw": 7.59,
+      "IC_raw": 0.04113,
+      "entries_tested": 12,
+      "best_homophonic": null,
+      "best_polygraphic": {
+        "entry_id": "r7707_1728_bifid_en_26",
+        "language": "en_26",
+        "mode": "bifid",
+        "period": 11,
+        "eps": 79057105.05465575,
+        "qg": -5.741098880767822,
+        "mc_z": 8.577505111694336,
+        "mc_beats": 0,
+        "pt_head": "CDCAMEWORLATFOFAUCZYASATGDAGRCAVWLALGXXONSINORTOYBHVSYXHCSRHYULPWTCWVCNHEDPTPENCEOZTZEYADCAPEIKE"
+      },
+      "best_polyalpha": {
+        "entry_id": "r7707_1728_pa_la_24",
+        "language": "la_24",
+        "mode": 3,
+        "key_len": 20,
+        "key": "YVKCKXKCJFKJJMAOYVGI",
+        "eps": 32580719.508123405,
+        "qg": -5.470663070678711,
+        "mc_z": 8.729448318481445,
+        "mc_beats": 0,
+        "pt_head": "LEAEDNIMYDSJRYQBACLOERUSETFCYNPLAELEZTJWBGHULAPUNTETPRISANGOABETDWKGNOUDADEANIPERMEDDUNTBESUBHUI"
+      },
+      "note": "az-only stream (N=203, S=26, IC=0.04190) has flat periodic IC across L=2..20 (max 0.0504 at L=20, 10 chars/col). All 4 polyalpha modes (L=3..20), Playfair, and Bifid (P=5..15) across en_26/fr_26/emg_26/la_24 scored QG=-5.47 to -5.88 with Q3 overfitting at L=19-20."
+    }
+  },
+  "live_overall_summary": {
+    "targets_total": 6,
+    "breaks": 0,
+    "traffic_card_only": 6,
+    "total_gpu_evals": 17973248000
+  },
+  "kl_fix_ablation": {
+    "cause": "Without unigram KL regularization (w_div=0.02 distinct-letter bonus), pure trigram/quadgram scoring mode-collapsed many-to-1 homophonic maps onto {E,S,T,R,H}.",
+    "fix": "Exact log10 unigram D_KL(q || p) penalty (w_kl=2.5) computed from Hunt 24A bg_f32 marginals, enforced identically in homophonic.wgsl Stage 1 and cpu_24c.rs Stage 2.",
+    "cal_hom_null_rare_acc_before": 0.472,
+    "cal_hom_null_rare_acc_after": 0.9641,
+    "cal_ordered_w0_acc_before": 0.462,
+    "cal_ordered_w0_acc_after": 0.7937,
+    "cal_ordered_w060_acc_before": 0.706,
+    "cal_ordered_w060_acc_after": 0.9
+  },
+  "sha256_manifest": {
+    "build_hunt24c_deliverables.py": "4153b84aa1ab8f5e7336e52525a5d88492785426b8ba03f0a240e913c5c3e6c6",
+    "Cargo.lock": "5a09db433269c86d3a5da461416b42f9531bb0d6c9ea51d9efe5931ac2cc96f9",
+    "Cargo.toml": "6cd482e5d046886283d38514bd757ae37f9e7ca45585fb15200baba8ca9b1648",
+    "src/cpu_24c.rs": "69cbca85c6d788c4ab8557fd9ae3f6eeaed6715cac4e39da820d35a034fc19e7",
+    "src/homophonic.wgsl": "37a7239d321914738df1fa9649fcef6c76e06e1f8908bb82d57da8be1b3d1b5a",
+    "src/main.rs": "079db9b4746a63bfca32f521cfb675fab068fd7ff1de1b2158e49afc67c30031",
+    "src/polyalpha.wgsl": "b745fa2695878264b30f869c048ea6f527f43034cc7b4562717f4ca4b0633742",
+    "src/polygraphic.wgsl": "2a4325b9adeef49ed824c1580a8410289dc60144271e7bc50fcc3f08d9a22299",
+    "stage_hunt24c_input.py": "55b0bda3bd6f85968575b3a7a55474b44082cf11065f5aff4e804fadd3e9e630"
+  }
+}
