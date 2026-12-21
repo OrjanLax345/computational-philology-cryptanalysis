@@ -1,0 +1,2720 @@
+{
+  "target": "limantour1905_extension_supplements_and_novdec1906",
+  "catalogue_id": 1461,
+  "verdict": "FULL_BREAK_AND_FIVE_OFFICIAL_SUPPLEMENTS",
+  "license": "MIT",
+  "upstream_credit": {
+    "repo_baseline": "targets/limantour1905/ (Brice Dudout: key_frozen.tsv [109], key.tsv [41], speyer1904/ PR #2762; Craig Vander Galien #2459 for 12.31 translation)",
+    "prior_extensions": "Issue #2985 (12.23/26/76: 118 codes) and Issue #2998 (1906.9.12/13/15 + Lists No. 9 & No. 10: 208 codes)",
+    "archive": "CEHM-Carso, Fondo CDLIV (Colección José Y. Limantour), public viewer JPEGs (NOT redistributed)"
+  },
+  "highlight_12_31_and_2985_resolutions": {
+    "rogueship": "PROVED = 'meeting' by TWO independent 1906 telegrams (1906.9.51 p2 + 1906.9.59 p1), confirming targets/limantour1905/NOTES.md L155! Combined 12.31 codewords now proved across #2985, #2998, and this extension: 3/7 (stralings/stralinged, salzhecht, rogueship).",
+    "highland_honening": "1906.9.51 p1 ('in highland' = 'In 1904') resolves #2985 AMBIGUOUS_SPAN 'honening highland' (12.26 p1) as honening='26 September' + highland='1904', matching the h* year sub-block: highland (1904) < hilarating (1909) < hipocras (1926).",
+    "melodizing_erratum": "Official List No. 12 (1906.9.55 p2, p. 98) prints: Read \"George W. Wickersham\", correcting the earlier typed \"George S. Wickersham\" in 12.26 p6 (#2985) and 1906.9.13 p7 (#2998).",
+    "list_no8_note": "CDLIV.2a.1905.12.98 holds cover letter (13 Oct 1905) and acknowledgement (21 Oct 1905) for List No. 8, but the printed enclosure sheet is absent from folder 12.98."
+  },
+  "official_amendments_list_no12": [
+    {
+      "page": "88",
+      "code": "malerlicht",
+      "amendment": "Reassigned from 'Take out Guthrie, Cravath & Henderson' (List No. 11) to 'St. Goar, F.'"
+    },
+    {
+      "page": "98",
+      "code": "melodizing",
+      "amendment": "Official erratum: Read \"George W. Wickersham\" (corrects 'George S. Wickersham' typed in 1905.12.26 p6 [#2985] & 1906.9.13 p7 [#2998])"
+    },
+    {
+      "page": "102",
+      "code": "metallkalk",
+      "amendment": "Updated from 'Cuyler, C. DeWitt' (List No. 11) to Read \"Cuyler, T. De Witt\""
+    }
+  ],
+  "page_level_alterations_no7_no11": [
+    "No. 7 p. 43: United States Leather Common & Preferred stocks -> Central Leather Common & Preferred stocks",
+    "No. 7 p. 67: Southern Pacific Co. Collateral Trust 4 1/2s of 1905 -> Southern Pacific Company 2-5 Year 4s",
+    "No. 7 p. 75: United States Leather Debenture 6s -> Central Leather First Mortgage 5s, 1925, A & O.",
+    "No. 7 p. 602: Southern Pacific Company 2-5 Year 4 1/2s -> Southern Pacific Company 2-5 Year 4s",
+    "No. 11 p. 622: Use page for transactions in Atchison Convertible 4's",
+    "No. 11 p. 623: Use page for transactions in Pennsylvania Convertible 3 1/2's"
+  ],
+  "counts": {
+    "telegrams_broken": 5,
+    "declared_words_total": 320,
+    "official_supplement_sheets": 5,
+    "supp_1905_12_16": 21,
+    "supp_no6": 7,
+    "supp_no7": 16,
+    "supp_no11": 46,
+    "supp_no12_new_codes": 57,
+    "supp_no12_amendments": 3,
+    "total_unique_codes_extracted": 259,
+    "status_breakdown": {
+      "CONFIRMS_KEY_TSV": 3,
+      "NEW": 79,
+      "CONFIRMS_2985": 5,
+      "CONFIRMS_2998": 3,
+      "CONFIRMS_FROZEN": 9,
+      "VARIANT_OF_2998": 3,
+      "VARIANT_OF_2985": 1,
+      "INFLECTION_OF_2985": 2,
+      "RESOLVES_2985_AMBIGUOUS": 1,
+      "AMBIGUOUS_SPAN": 3,
+      "PROVES_12_31": 1,
+      "INFLECTION_OF_FROZEN": 2,
+      "SUPPLEMENT_OFFICIAL": 147
+    },
+    "strict_new_from_telegrams": 79,
+    "proves_12_31_count": 1,
+    "official_supplement_entries_total": 147,
+    "prior_union_with_2985_2998": 435,
+    "net_additions_to_union": 227,
+    "projected_union_total": 662,
+    "table_1904_overlap_total": 22,
+    "table_1904_overlap_among_new": [
+      "absanden",
+      "mansioned",
+      "packsheet",
+      "pectoroso",
+      "pervisunt",
+      "pietage",
+      "pifferava",
+      "piophila",
+      "poemones",
+      "rafferemo",
+      "readjourn",
+      "saporoger",
+      "sardonal",
+      "scornful"
+    ],
+    "contradictions_against_live": 0
+  },
+  "h_date_and_year_monotonicity": {
+    "result": "11/11 strictly alphabetical (8 calendar dates + 3 years)",
+    "dates": [
+      {
+        "code": "hawbuck",
+        "val": "23 Feb",
+        "src": "key_frozen.tsv (12.17)"
+      },
+      {
+        "code": "hawfinch",
+        "val": "24 Feb",
+        "src": "#2998 (1906.9.12 p8)"
+      },
+      {
+        "code": "headful",
+        "val": "16 Mar",
+        "src": "#2998 (1906.9.15 p1)"
+      },
+      {
+        "code": "heliolatry",
+        "val": "20 Apr",
+        "src": "key_frozen.tsv (12.34)"
+      },
+      {
+        "code": "helmles",
+        "val": "24 Apr",
+        "src": "key_frozen.tsv (12.53)"
+      },
+      {
+        "code": "hemigale",
+        "val": "6 May",
+        "src": "key_frozen.tsv (12.53)"
+      },
+      {
+        "code": "heroical",
+        "val": "10 Jun",
+        "src": "#2998 (1905.12.74 p2)"
+      },
+      {
+        "code": "hidebound",
+        "val": "30 Jun",
+        "src": "#2998 (1905.12.74 p2)"
+      }
+    ],
+    "years": [
+      {
+        "code": "highland",
+        "val": "1904",
+        "src": "1906.9.51 p1 + 1905.12.26 p1"
+      },
+      {
+        "code": "hilarating",
+        "val": "1909",
+        "src": "1906.9.51 p1"
+      },
+      {
+        "code": "hipocras",
+        "val": "1926",
+        "src": "#2985 (1905.12.76 p1)"
+      }
+    ]
+  },
+  "telegrams": [
+    {
+      "id": "CDLIV.2a.1906.9.50p1_p2",
+      "date": "1906-11-14",
+      "no": "301",
+      "words_declared": 64,
+      "route": "New York -> Mexico (Limantour)",
+      "cipher_scans": [
+        "CDLIV.2a.1906.9.50.0001.jpg",
+        "CDLIV.2a.1906.9.50.0002.jpg"
+      ],
+      "translation_scans": [
+        "CDLIV.2a.1906.9.50.0003.jpg"
+      ],
+      "cipher_verbatim": "Regneront after portuosa discussion matchable marauding only ruheposten for Kaufopfer racamasat par in absanden socordia porcile only for abendmahl stop spinnstuhl naschhaft sokmans subspargo packsheet such speckigess rabenlocke medica should scrivello which however poisonable do as spinnstuhl rabaneras least absanden porcile sodadas andsay agilemente dollars pifferava saporoger sargados sendrecht part increased stelzen narcissus holdings and pintado under ruebenbau which becomes piverts free spukhaft patalear",
+      "translation_typed_verbatim": "For your information, after several days discussion Henry Clay Pierce, Ladenburg, Thalmann & Co. only offer for National Railroad preferred stock exchange at par in 4% new preferred stock cumulative only for 2%. We think National Railroad stockholders would not accept such terms, even if Speyer & Co. should recommend, which however we could not do as we think are entitled least 4% cumulative preferred stock and say 10 dollars cash payment per share representing part increased value Mexican International holdings and collateral under 5% notes, which becomes new Company's free treasury asset. ( S P Y. )",
+      "witness_note": "Double witness: telegraph form (p1-p2, 64w) + typed translation (p3). Clerk wrote 'andsay' (run-together 'and say') and 'speckigess' (cf. 'speckegiss' in 1906.9.13 p6)."
+    },
+    {
+      "id": "CDLIV.2a.1906.9.51p1_p2",
+      "date": "1906-11-17",
+      "no": "156",
+      "words_declared": 99,
+      "route": "New York -> Mexico City (Limantour)",
+      "cipher_scans": [
+        "CDLIV.2a.1906.9.51.0001.jpg",
+        "CDLIV.2a.1906.9.51.0002.jpg"
+      ],
+      "translation_scans": [
+        "CDLIV.2a.1906.9.51.0003.jpg"
+      ],
+      "cipher_verbatim": "Plantier in highland when meeresarm attempted seleniate nameplate meeresarm made panxit that selbstlos and all nameplate pervisunt until hilarating peewit palanque meeresarm stop mansioned whom marauding pittorico now pincho under this panxit that if piophila naschhaft pietage through peguntar rapatelle subiratos and get rebufaron medicas share of any pervisunt with combined pivanes stop marauding pincho also peenbed rapatelle and get rebufaron of all pervisunt combined pivanes stop mansioned and marauding intimate that if pansways stopanker proceed selbstlos nameplate and piophila with naschhaft without medica stop view our pachspels recebabas any stutznases stop have rogueship with mansioned marauding monday medikus",
+      "translation_typed_verbatim": "Strictly confidential. In 1904, when Speyer & Co. and Kuhn, Loeb & Co. attempted reorganizing Mexican Central R.R. Co., Speyer & Co. and Kuhn, Loeb & Co. made agreement that reorganization and all Mexican Central Railroad business until 1909 should be joint account Speyer & Co. and Kuhn, Loeb & Co. Kuhn, Loeb & Co., whom Ladenburg, Thalmann & Co. have communicated with now claim under this agreement that if combination National Railroad carried through, they must be fiscal agents with us and get half Speyer & Co.'s share of any business with combined Company. Ladenburg, Thalmann & Co. claim also must be fiscal agents and get half of all business combined Company. Kuhn, Loeb & Co. and Ladenburg, Thalmann & Co. intimate that if Speyer & Co. do not agree they will proceed reorganization Central Railroad and combination with National Railroad without Speyer & Co. View our conversations have you any wishes? Have meeting with Kuhn, Loeb & Co., Ladenburg Thalmann monday. James Speyer.",
+      "witness_note": "Double witness: telegraph form (p1-p2, 99w) + typed translation (p3). PROVES rogueship = 'meeting' (1st witness, matching 12.31!) AND highland = '1904' (resolving #2985 AMBIGUOUS_SPAN 'honening highland' = '26 September 1904'!)."
+    },
+    {
+      "id": "CDLIV.2a.1906.9.54p1_p2",
+      "date": "1906-11-30",
+      "no": "239",
+      "words_declared": 64,
+      "route": "New York -> Mexico (Ministro de Hacienda)",
+      "cipher_scans": [
+        "CDLIV.2a.1906.9.54.0001.jpg",
+        "CDLIV.2a.1906.9.54.0002.jpg"
+      ],
+      "translation_scans": [
+        "CDLIV.2a.1906.9.54.0003.jpg"
+      ],
+      "cipher_verbatim": "plantias asall rafferemo piosoca systems purello after potenzada pejoration least anisapfel dollars sheepfold any hardship for reopposings if socordia made porcile after that period would it rognure your sternzeit if socordia subsolano porcio first four or potiner and then be absanden porcile and special rarezas peille setaside to reinante abendmahl sardonal meanwhile pasteur sokmans also to scornful acutangle or agilement dollars per siromusin pifferava",
+      "translation_typed_verbatim": "CONFIDENTIAL. As all expect combined systems net earnings after two years will be least 1,500,000 dollars, do not see any hardship for junior securities if new preferred stock made cumulative after that period. Would it meet your views if new preferred stock would be non-cumulative first four or five years, and then be 4% cumulative and special fund to be set aside to insure 2% per annum, meanwhile assenting stockholders also to receive 7 1/2 % or 10 dollars per share in cash. S P Y.",
+      "witness_note": "Double witness: telegraph form (p1-p2, 64w) + typed translation (p3). Clerk slips: 'asall' ('as all'), 'setaside' ('set aside'), 'rognure' (cf. 'rognures' = 'meets' in #2998 9.12p8), 'recovar' (cf. 'recova' in #2998 9.13p1)."
+    },
+    {
+      "id": "CDLIV.2a.1906.9.58p1",
+      "date": "1906-12-14",
+      "no": "253",
+      "words_declared": 19,
+      "route": "New York -> Mexico (Limantour)",
+      "cipher_scans": [
+        "CDLIV.2a.1906.9.58.0001.jpg"
+      ],
+      "translation_scans": [
+        "CDLIV.2a.1906.9.58.0002.jpg"
+      ],
+      "cipher_verbatim": "Plantier razago praecepto pastaccia what pectoroso areto pay pokstofs on both rubatori peperino remozans here and pachtest rests subiremo",
+      "translation_typed_verbatim": "Strictly confidential. Take it for granted decision as to what bankers are to pay coupons on both new bond issues here, and abroad rests with you. Spy.",
+      "witness_note": "Double witness: telegraph form (p1, 19w) + typed translation (p2). Clerk wrote run-together 'areto' ('are to')."
+    },
+    {
+      "id": "CDLIV.2a.1906.9.59p1_p2",
+      "date": "1906-12-21",
+      "no": "224",
+      "words_declared": 74,
+      "route": "New York -> Mexico (Limantour)",
+      "cipher_scans": [
+        "CDLIV.2a.1906.9.59.0001.jpg",
+        "CDLIV.2a.1906.9.59.0002.jpg"
+      ],
+      "translation_scans": [
+        "CDLIV.2a.1906.9.59.0003.jpg"
+      ],
+      "cipher_verbatim": "Plastifico please at pectoroso rogueship medica passrecht that pokstofs new periderm saphenous their and rabenkins poemones offices but other pectoroso pannikell and decided pokstofs peewit paid pivanes office stop medica while panolies pitzings till selbstsinn peewit addressed marauding asked that after completion pitzings for pectuntur readjourn peewit addressed medicastop other pectoroso pannikell latters provision and matter was left in abeyance stop this is regneront we rely upon suedspitze rauschkorn reliefles at the proper spongioso medikus",
+      "translation_typed_verbatim": "Strictly confidential. Please note. At Bankers' meeting Speyer & Co. asked that coupons new bonds should be payable their and Berlin Bankers offices, but other Bankers would not agree and decided coupons should be paid Company's office. Speyer & Co. while agreeing communications till reorganization completed should be addressed Ladenburg, Thalmann & Co. asked that after completion communications for Bankers' group should be addressed Speyer & Co. Other Bankers would not agree latter's provision and matter was left in abeyance. This is for your information. We rely upon your good will to protect our interests at the proper time. James Speyer.",
+      "witness_note": "Double witness: telegraph form (p1-p2, 74w) + typed translation (p3). PROVES rogueship = 'meeting' (2nd independent witness, matching 12.31!). Clerk wrote run-together 'medicastop' ('medica stop')."
+    }
+  ],
+  "pairs": [
+    {
+      "code": "regneront",
+      "plain": "For your information",
+      "witness": "1906.9.50p1",
+      "codebook_page": "",
+      "status": "CONFIRMS_KEY_TSV",
+      "note": "",
+      "ref_table_1904": "for your information"
+    },
+    {
+      "code": "portuosa",
+      "plain": "several days",
+      "witness": "1906.9.50p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "matchable",
+      "plain": "Henry Clay Pierce",
+      "witness": "1906.9.50p1",
+      "codebook_page": "",
+      "status": "CONFIRMS_KEY_TSV",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "marauding",
+      "plain": "Ladenburg, Thalmann & Co.",
+      "witness": "1906.9.50p1,1906.9.51p1,1906.9.51p2,1906.9.59p2",
+      "codebook_page": "",
+      "status": "CONFIRMS_2985",
+      "note": "5x across 3 telegrams",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "ruheposten",
+      "plain": "offer",
+      "witness": "1906.9.50p1",
+      "codebook_page": "",
+      "status": "CONFIRMS_2998",
+      "note": "",
+      "ref_table_1904": "offer"
+    },
+    {
+      "code": "kaufopfer",
+      "plain": "National Railroad preferred stock",
+      "witness": "1906.9.50p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "racamasat",
+      "plain": "exchange at",
+      "witness": "1906.9.50p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "absanden",
+      "plain": "4%",
+      "witness": "1906.9.50p1,1906.9.54p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "3x across 2 telegrams",
+      "ref_table_1904": "4%"
+    },
+    {
+      "code": "socordia",
+      "plain": "new preferred stock",
+      "witness": "1906.9.50p1,1906.9.54p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "3x across 2 telegrams",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "porcile",
+      "plain": "cumulative",
+      "witness": "1906.9.50p1,1906.9.54p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "4x across 2 telegrams",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "abendmahl",
+      "plain": "2%",
+      "witness": "1906.9.50p1,1906.9.54p1",
+      "codebook_page": "",
+      "status": "CONFIRMS_2985",
+      "note": "matches #2985 (12.76p1)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "spinnstuhl",
+      "plain": "we think",
+      "witness": "1906.9.50p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "2x in 9.50p1",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "naschhaft",
+      "plain": "National Railroad of Mexico",
+      "witness": "1906.9.50p1,1906.9.51p1,1906.9.51p2",
+      "codebook_page": "",
+      "status": "CONFIRMS_FROZEN",
+      "note": "",
+      "ref_table_1904": "National Railroad"
+    },
+    {
+      "code": "sokmans",
+      "plain": "stockholders",
+      "witness": "1906.9.50p1,1906.9.54p1",
+      "codebook_page": "",
+      "status": "CONFIRMS_FROZEN",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "subspargo",
+      "plain": "would not",
+      "witness": "1906.9.50p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "packsheet",
+      "plain": "accept",
+      "witness": "1906.9.50p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": "accept"
+    },
+    {
+      "code": "speckigess",
+      "plain": "terms",
+      "witness": "1906.9.50p1",
+      "codebook_page": "",
+      "status": "VARIANT_OF_2998",
+      "note": "spelling variant of speckegiss (#2998 9.13p6)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "rabenlocke",
+      "plain": "even if",
+      "witness": "1906.9.50p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "medica",
+      "plain": "Speyer & Co.",
+      "witness": "1906.9.50p1,1906.9.51p1,1906.9.51p2,1906.9.59p1,1906.9.59p2",
+      "codebook_page": "",
+      "status": "CONFIRMS_FROZEN",
+      "note": "",
+      "ref_table_1904": "Speyer & Co."
+    },
+    {
+      "code": "scrivello",
+      "plain": "recommend",
+      "witness": "1906.9.50p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "poisonable",
+      "plain": "we could not",
+      "witness": "1906.9.50p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "rabaneras",
+      "plain": "are entitled",
+      "witness": "1906.9.50p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "sodadas",
+      "plain": "preferred stock",
+      "witness": "1906.9.50p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "agilemente",
+      "plain": "10",
+      "witness": "1906.9.50p1,1906.9.54p2",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "2x across 2 telegrams (p2 of 9.54 writes 'agilement')",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "pifferava",
+      "plain": "cash",
+      "witness": "1906.9.50p1,1906.9.54p2",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "2x across 2 telegrams (matches table_1904.tsv 'cash')",
+      "ref_table_1904": "cash"
+    },
+    {
+      "code": "saporoger",
+      "plain": "payment",
+      "witness": "1906.9.50p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "follows pifferava='cash' (matches table_1904.tsv 'payment')",
+      "ref_table_1904": "payment"
+    },
+    {
+      "code": "sargados",
+      "plain": "per share",
+      "witness": "1906.9.50p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "follows pifferava saporoger='cash payment'",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "sendrecht",
+      "plain": "representing",
+      "witness": "1906.9.50p1",
+      "codebook_page": "",
+      "status": "VARIANT_OF_2985",
+      "note": "matches #2985 sendreche='representing' (12.26p2)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "stelzen",
+      "plain": "value",
+      "witness": "1906.9.50p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "narcissus",
+      "plain": "Mexican International",
+      "witness": "1906.9.50p1",
+      "codebook_page": "",
+      "status": "CONFIRMS_FROZEN",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "pintado",
+      "plain": "collateral",
+      "witness": "1906.9.50p1",
+      "codebook_page": "",
+      "status": "CONFIRMS_2998",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "ruebenbau",
+      "plain": "5% notes",
+      "witness": "1906.9.50p2",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "piverts",
+      "plain": "new Company's",
+      "witness": "1906.9.50p2",
+      "codebook_page": "",
+      "status": "INFLECTION_OF_2985",
+      "note": "cf. pivanes='Company', pivaness='Company's'",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "spukhaft",
+      "plain": "treasury",
+      "witness": "1906.9.50p2",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "matches speyer1904 S1",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "patalear",
+      "plain": "asset",
+      "witness": "1906.9.50p2",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "plantier",
+      "plain": "strictly confidential",
+      "witness": "1906.9.51p1,1906.9.58p1",
+      "codebook_page": "",
+      "status": "CONFIRMS_FROZEN",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "highland",
+      "plain": "1904",
+      "witness": "1906.9.51p1",
+      "codebook_page": "",
+      "status": "RESOLVES_2985_AMBIGUOUS",
+      "note": "RESOLVES #2985 AMBIGUOUS_SPAN: honening='26 September', highland='1904' (year slot: highland 1904 < hilarating 1909 < hipocras 1926!)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "meeresarm",
+      "plain": "Speyer & Co. and Kuhn, Loeb & Co.",
+      "witness": "1906.9.51p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "3x in 9.51p1",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "seleniate",
+      "plain": "reorganizing",
+      "witness": "1906.9.51p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "nameplate",
+      "plain": "Mexican Central Railway Co.",
+      "witness": "1906.9.51p1,1906.9.51p2",
+      "codebook_page": "",
+      "status": "CONFIRMS_KEY_TSV",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "panxit",
+      "plain": "agreement",
+      "witness": "1906.9.51p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "2x in 9.51p1",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "selbstlos",
+      "plain": "reorganization",
+      "witness": "1906.9.51p1,1906.9.51p2",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "2x in 9.51",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "pervisunt",
+      "plain": "business",
+      "witness": "1906.9.51p1,1906.9.51p2",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "3x in 9.51",
+      "ref_table_1904": "business"
+    },
+    {
+      "code": "hilarating",
+      "plain": "1909",
+      "witness": "1906.9.51p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "year slot: highland (1904) < hilarating (1909) < hipocras (1926)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "peewit",
+      "plain": "should be",
+      "witness": "1906.9.51p1,1906.9.59p1,1906.9.59p2",
+      "codebook_page": "",
+      "status": "CONFIRMS_FROZEN",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "palanque",
+      "plain": "joint account",
+      "witness": "1906.9.51p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "mansioned",
+      "plain": "Kuhn, Loeb & Co.",
+      "witness": "1906.9.51p1,1906.9.51p2",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "3x in 9.51",
+      "ref_table_1904": "Kuhn Loeb & Co"
+    },
+    {
+      "code": "pittorico",
+      "plain": "have communicated with",
+      "witness": "1906.9.51p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "pincho",
+      "plain": "claim",
+      "witness": "1906.9.51p1,1906.9.51p2",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "2x in 9.51",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "piophila",
+      "plain": "combination",
+      "witness": "1906.9.51p1,1906.9.51p2",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "2x in 9.51",
+      "ref_table_1904": "combination"
+    },
+    {
+      "code": "pietage",
+      "plain": "carried",
+      "witness": "1906.9.51p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "precedes clear 'through'",
+      "ref_table_1904": "carried"
+    },
+    {
+      "code": "peguntar",
+      "plain": "must be",
+      "witness": "1906.9.51p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "cf. peenbed='must be' in 9.51p2",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "rapatelle",
+      "plain": "fiscal agents",
+      "witness": "1906.9.51p1,1906.9.51p2",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "2x in 9.51",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "subiratos",
+      "plain": "with us",
+      "witness": "1906.9.51p1",
+      "codebook_page": "",
+      "status": "CONFIRMS_2998",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "rebufaron",
+      "plain": "half",
+      "witness": "1906.9.51p1,1906.9.51p2",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "2x in 9.51",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "pivanes",
+      "plain": "Company",
+      "witness": "1906.9.51p2,1906.9.59p1",
+      "codebook_page": "",
+      "status": "CONFIRMS_FROZEN",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "peenbed",
+      "plain": "must be",
+      "witness": "1906.9.51p2",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "cf. peguntar='must be' in 9.51p1",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "pansways",
+      "plain": "Speyer & Co. do not agree",
+      "witness": "1906.9.51p2",
+      "codebook_page": "",
+      "status": "AMBIGUOUS_SPAN",
+      "note": "composite/phrase before stopanker",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "stopanker",
+      "plain": "they will",
+      "witness": "1906.9.51p2",
+      "codebook_page": "",
+      "status": "AMBIGUOUS_SPAN",
+      "note": "p2 writes 'stopanker' (with clerk mark)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "pachspels",
+      "plain": "conversations",
+      "witness": "1906.9.51p2",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "recebabas",
+      "plain": "have you",
+      "witness": "1906.9.51p2",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "stutznases",
+      "plain": "wishes",
+      "witness": "1906.9.51p2",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "rogueship",
+      "plain": "meeting",
+      "witness": "1906.9.51p2,1906.9.59p1",
+      "codebook_page": "",
+      "status": "PROVES_12_31",
+      "note": "PROVES 12.31 CANDIDATE! 2 independent witnesses (9.51p2 + 9.59p1), matching NOTES.md L155!",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "medikus",
+      "plain": "James Speyer",
+      "witness": "1906.9.51p2,1906.9.59p2",
+      "codebook_page": "",
+      "status": "CONFIRMS_FROZEN",
+      "note": "",
+      "ref_table_1904": "James Speyer (depuis 29/8/1904 ; avant : Speyer & Co.)"
+    },
+    {
+      "code": "plantias",
+      "plain": "confidential",
+      "witness": "1906.9.54p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "rafferemo",
+      "plain": "expect",
+      "witness": "1906.9.54p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "matches speyer1904 S1",
+      "ref_table_1904": "expect"
+    },
+    {
+      "code": "piosoca",
+      "plain": "combined",
+      "witness": "1906.9.54p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "purello",
+      "plain": "net earnings",
+      "witness": "1906.9.54p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "potenzada",
+      "plain": "two years",
+      "witness": "1906.9.54p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "cf. potenzas='one year's' in #2998 9.12p10",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "pejoration",
+      "plain": "will be",
+      "witness": "1906.9.54p1",
+      "codebook_page": "",
+      "status": "CONFIRMS_2985",
+      "note": "",
+      "ref_table_1904": "will be"
+    },
+    {
+      "code": "anisapfel",
+      "plain": "1,500,000",
+      "witness": "1906.9.54p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "sheepfold",
+      "plain": "do not see",
+      "witness": "1906.9.54p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "reopposings",
+      "plain": "junior securities",
+      "witness": "1906.9.54p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "rognure",
+      "plain": "meet",
+      "witness": "1906.9.54p1",
+      "codebook_page": "",
+      "status": "VARIANT_OF_2998",
+      "note": "singular of #2998 rognures='meets'",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "sternzeit",
+      "plain": "views",
+      "witness": "1906.9.54p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "subsolano",
+      "plain": "would be",
+      "witness": "1906.9.54p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "porcio",
+      "plain": "non-cumulative",
+      "witness": "1906.9.54p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "cf. porcile='cumulative'",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "potiner",
+      "plain": "five years",
+      "witness": "1906.9.54p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "rarezas",
+      "plain": "fund",
+      "witness": "1906.9.54p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "peille",
+      "plain": "to be",
+      "witness": "1906.9.54p1",
+      "codebook_page": "",
+      "status": "CONFIRMS_2985",
+      "note": "",
+      "ref_table_1904": "to be"
+    },
+    {
+      "code": "reinante",
+      "plain": "insure",
+      "witness": "1906.9.54p1",
+      "codebook_page": "",
+      "status": "CONFIRMS_FROZEN",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "sardonal",
+      "plain": "per annum",
+      "witness": "1906.9.54p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": "per annum"
+    },
+    {
+      "code": "pasteur",
+      "plain": "assenting",
+      "witness": "1906.9.54p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "scornful",
+      "plain": "receive",
+      "witness": "1906.9.54p2",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "matches table_1904.tsv 'receive'",
+      "ref_table_1904": "receive"
+    },
+    {
+      "code": "acutangle",
+      "plain": "7 1/2%",
+      "witness": "1906.9.54p2",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "siromusin",
+      "plain": "share",
+      "witness": "1906.9.54p2",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "follows clear 'per' ('per share')",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "razago",
+      "plain": "take it for granted",
+      "witness": "1906.9.58p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "praecepto",
+      "plain": "decision",
+      "witness": "1906.9.58p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "pastaccia",
+      "plain": "as to",
+      "witness": "1906.9.58p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "pectoroso",
+      "plain": "bankers",
+      "witness": "1906.9.58p1,1906.9.59p1,1906.9.59p2",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "3x across 2 telegrams; cf. pectoral='Bank'",
+      "ref_table_1904": "bankers"
+    },
+    {
+      "code": "pokstofs",
+      "plain": "coupons",
+      "witness": "1906.9.58p1,1906.9.59p1",
+      "codebook_page": "",
+      "status": "INFLECTION_OF_FROZEN",
+      "note": "plural of key_frozen pokstof='coupon'",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "rubatori",
+      "plain": "new",
+      "witness": "1906.9.58p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "peperino",
+      "plain": "bond",
+      "witness": "1906.9.58p1",
+      "codebook_page": "",
+      "status": "INFLECTION_OF_FROZEN",
+      "note": "singular of key_frozen peperinos='bonds'",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "remozans",
+      "plain": "issues",
+      "witness": "1906.9.58p1",
+      "codebook_page": "",
+      "status": "INFLECTION_OF_2985",
+      "note": "plural of #2985 remozan='issue'",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "pachtest",
+      "plain": "abroad",
+      "witness": "1906.9.58p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "subiremo",
+      "plain": "with you",
+      "witness": "1906.9.58p1",
+      "codebook_page": "",
+      "status": "VARIANT_OF_2998",
+      "note": "cf. #2998 subiremor='with your'",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "plastifico",
+      "plain": "strictly confidential please note",
+      "witness": "1906.9.59p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "passrecht",
+      "plain": "asked",
+      "witness": "1906.9.59p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "periderm",
+      "plain": "bonds",
+      "witness": "1906.9.59p1",
+      "codebook_page": "",
+      "status": "AMBIGUOUS_SPAN",
+      "note": "check vs peperinos='bonds' (synonym or 'new bonds'?)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "saphenous",
+      "plain": "should be payable",
+      "witness": "1906.9.59p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "rabenkins",
+      "plain": "Berlin",
+      "witness": "1906.9.59p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "poemones",
+      "plain": "Bankers'",
+      "witness": "1906.9.59p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "9.59 p3 translates 'Berlin Bankers offices'; cf. table_1904.tsv 'correspondent's'",
+      "ref_table_1904": "correspondent's"
+    },
+    {
+      "code": "pannikell",
+      "plain": "would not agree",
+      "witness": "1906.9.59p1,1906.9.59p2",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "2x in 9.59; cf. panificem='agree'",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "panolies",
+      "plain": "agreeing",
+      "witness": "1906.9.59p2",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "pitzings",
+      "plain": "communications",
+      "witness": "1906.9.59p2",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "2x in 9.59p2",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "selbstsinn",
+      "plain": "reorganization completed",
+      "witness": "1906.9.59p2",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "pectuntur",
+      "plain": "Bankers'",
+      "witness": "1906.9.59p2",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "precedes readjourn='group'",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "readjourn",
+      "plain": "group",
+      "witness": "1906.9.59p2",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "matches speyer1904/README.md L62",
+      "ref_table_1904": "group"
+    },
+    {
+      "code": "suedspitze",
+      "plain": "your",
+      "witness": "1906.9.59p2",
+      "codebook_page": "",
+      "status": "CONFIRMS_2985",
+      "note": "",
+      "ref_table_1904": "your"
+    },
+    {
+      "code": "rauschkorn",
+      "plain": "good will",
+      "witness": "1906.9.59p2",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "reliefles",
+      "plain": "to protect our interests",
+      "witness": "1906.9.59p2",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "spongioso",
+      "plain": "time",
+      "witness": "1906.9.59p2",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "matches speyer1904 S1",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "kammerherr",
+      "plain": "Grand Trunk 4% Perpetual Consolidated Debenture Stock",
+      "witness": "1905.12.16p1",
+      "codebook_page": "32",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. list (2 Mar 1905, unnumbered)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "kammertopf",
+      "plain": "Grand Trunk Consolidated Stock",
+      "witness": "1905.12.16p1",
+      "codebook_page": "32",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. list (2 Mar 1905, unnumbered)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "kammfett",
+      "plain": "Grand Trunk Guaranteed 4% Stock",
+      "witness": "1905.12.16p1",
+      "codebook_page": "32",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. list (2 Mar 1905, unnumbered)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "kampflos",
+      "plain": "Grand Trunk 1st. Preferred Stock",
+      "witness": "1905.12.16p1",
+      "codebook_page": "32",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. list (2 Mar 1905, unnumbered)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "kampflust",
+      "plain": "Grand Trunk IInd. Preferred Stock",
+      "witness": "1905.12.16p1",
+      "codebook_page": "32",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. list (2 Mar 1905, unnumbered)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "kampfnoth",
+      "plain": "Grand Trunk IIIrd. Preferred Stock",
+      "witness": "1905.12.16p1",
+      "codebook_page": "32",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. list (2 Mar 1905, unnumbered)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "lustwald",
+      "plain": "San Domingo 4% Bonds",
+      "witness": "1905.12.16p1",
+      "codebook_page": "84",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. list (2 Mar 1905, unnumbered)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "lustwaldes",
+      "plain": "San Domingo 2 3/4% Bonds",
+      "witness": "1905.12.16p1",
+      "codebook_page": "84",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. list (2 Mar 1905, unnumbered)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "maivogel",
+      "plain": "H. C. Frick",
+      "witness": "1905.12.16p1",
+      "codebook_page": "87",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. list (2 Mar 1905, unnumbered)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "malerin",
+      "plain": "Gould",
+      "witness": "1905.12.16p1",
+      "codebook_page": "88",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. list (2 Mar 1905, unnumbered)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "malerisch",
+      "plain": "Wade Gardner",
+      "witness": "1905.12.16p1",
+      "codebook_page": "88",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. list (2 Mar 1905, unnumbered)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "mauersalz",
+      "plain": "H. H. Rogers",
+      "witness": "1905.12.16p1",
+      "codebook_page": "94",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. list (2 Mar 1905, unnumbered)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "mehlsuppe",
+      "plain": "Isaac Untermyer",
+      "witness": "1905.12.16p1",
+      "codebook_page": "97",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. list (2 Mar 1905, unnumbered)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "nadelholz",
+      "plain": "Grand Trunk Pacific Railway",
+      "witness": "1905.12.16p1",
+      "codebook_page": "107",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. list (2 Mar 1905, unnumbered)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "nebenlade",
+      "plain": "Western Pacific Railway",
+      "witness": "1905.12.16p1",
+      "codebook_page": "111",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. list (2 Mar 1905, unnumbered)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "organized",
+      "plain": "Minor C. Keith",
+      "witness": "1905.12.16p1",
+      "codebook_page": "131",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. list (2 Mar 1905, unnumbered)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "ottrelite",
+      "plain": "E. F. Turner & Sons",
+      "witness": "1905.12.16p1",
+      "codebook_page": "134",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. list (2 Mar 1905, unnumbered)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "outdrinks",
+      "plain": "Change Scherer Brothers to H. Scherer & Co.",
+      "witness": "1905.12.16p1",
+      "codebook_page": "135",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. list (2 Mar 1905, unnumbered)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "outerly",
+      "plain": "Banco Central Mexicano",
+      "witness": "1905.12.16p1",
+      "codebook_page": "135",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. list (2 Mar 1905, unnumbered)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "outfacing",
+      "plain": "Banco de Londres y Mexico",
+      "witness": "1905.12.16p1",
+      "codebook_page": "135",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. list (2 Mar 1905, unnumbered)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "reniform",
+      "plain": "Expect (s) issuing.",
+      "witness": "1905.12.16p1",
+      "codebook_page": "341",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. list (2 Mar 1905, unnumbered)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "masico",
+      "plain": "James R. Morse",
+      "witness": "1905.12.77p1_No6",
+      "codebook_page": "92",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 6 (14 Jul 1905)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "masterdom",
+      "plain": "North British Mercantile Insurance Company",
+      "witness": "1905.12.77p1_No6",
+      "codebook_page": "93",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 6 (14 Jul 1905)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "naerrische",
+      "plain": "Japanese Private Railways",
+      "witness": "1905.12.77p1_No6",
+      "codebook_page": "107",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 6 (14 Jul 1905)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "nagleartig",
+      "plain": "Japanese State Railways",
+      "witness": "1905.12.77p1_No6",
+      "codebook_page": "107",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 6 (14 Jul 1905)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "nebulize",
+      "plain": "American Trading Company",
+      "witness": "1905.12.77p1_No6",
+      "codebook_page": "112",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 6 (14 Jul 1905)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "orthodox",
+      "plain": "North British Mercantile Insurance Company",
+      "witness": "1905.12.77p1_No6",
+      "codebook_page": "132",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 6 (14 Jul 1905)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "massloser",
+      "plain": "Change New York Security & Trust Co. to New York Trust Co.",
+      "witness": "1905.12.77p1_No6",
+      "codebook_page": "93",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 6 (14 Jul 1905)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "koeniglich",
+      "plain": "Granby Consolidated Mining, Smelting & Power Co. Stock",
+      "witness": "1905.12.77p2_No7",
+      "codebook_page": "40",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 7 (14 Jul 1905; + 4 page-level alterations pp. 43/67/75/602)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "lehnsherr",
+      "plain": "Missouri, Kansas & Texas First Refunding 4's",
+      "witness": "1905.12.77p2_No7",
+      "codebook_page": "60",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 7 (14 Jul 1905; + 4 page-level alterations pp. 43/67/75/602)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "lehntafel",
+      "plain": "Missouri Pacific 4% Gold Bonds of 1904, M & S.",
+      "witness": "1905.12.77p2_No7",
+      "codebook_page": "60",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 7 (14 Jul 1905; + 4 page-level alterations pp. 43/67/75/602)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "lockmeise",
+      "plain": "Consolidated Indiana Coal 5s, J & D.",
+      "witness": "1905.12.77p2_No7",
+      "codebook_page": "72",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 7 (14 Jul 1905; + 4 page-level alterations pp. 43/67/75/602)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "lumpenvolk",
+      "plain": "Costa Rica Refunding 5% Bonds",
+      "witness": "1905.12.77p2_No7",
+      "codebook_page": "82",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 7 (14 Jul 1905; + 4 page-level alterations pp. 43/67/75/602)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "luskish",
+      "plain": "Guatemala 4% Bonds",
+      "witness": "1905.12.77p2_No7",
+      "codebook_page": "83",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 7 (14 Jul 1905; + 4 page-level alterations pp. 43/67/75/602)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "lustiness",
+      "plain": "Japanese 4 1/2% Loan of 1904, I Series",
+      "witness": "1905.12.77p2_No7",
+      "codebook_page": "83",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 7 (14 Jul 1905; + 4 page-level alterations pp. 43/67/75/602)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "lustlager",
+      "plain": "Japanese 4 1/2% Loan of 1904, II Series",
+      "witness": "1905.12.77p2_No7",
+      "codebook_page": "83",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 7 (14 Jul 1905; + 4 page-level alterations pp. 43/67/75/602)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "lustless",
+      "plain": "Japanese Exchequer 6% Bonds 5th Series",
+      "witness": "1905.12.77p2_No7",
+      "codebook_page": "83",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 7 (14 Jul 1905; + 4 page-level alterations pp. 43/67/75/602)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "marktgast",
+      "plain": "J. G. Metcalfe",
+      "witness": "1905.12.77p2_No7",
+      "codebook_page": "91",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 7 (14 Jul 1905; + 4 page-level alterations pp. 43/67/75/602)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "meisterlos",
+      "plain": "John N. Wallace",
+      "witness": "1905.12.77p2_No7",
+      "codebook_page": "98",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 7 (14 Jul 1905; + 4 page-level alterations pp. 43/67/75/602)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "nipplewort",
+      "plain": "United Fruit Company",
+      "witness": "1905.12.77p2_No7",
+      "codebook_page": "116",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 7 (14 Jul 1905; + 4 page-level alterations pp. 43/67/75/602)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "organizing",
+      "plain": "John M. Keith",
+      "witness": "1905.12.77p2_No7",
+      "codebook_page": "131",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 7 (14 Jul 1905; + 4 page-level alterations pp. 43/67/75/602)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "overtrip",
+      "plain": "Coal Company",
+      "witness": "1905.12.77p2_No7",
+      "codebook_page": "143",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 7 (14 Jul 1905; + 4 page-level alterations pp. 43/67/75/602)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "parafonia",
+      "plain": "A fair amount",
+      "witness": "1905.12.77p2_No7",
+      "codebook_page": "159",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 7 (14 Jul 1905; + 4 page-level alterations pp. 43/67/75/602)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "saepsimus",
+      "plain": "Order good until end of next month",
+      "witness": "1905.12.77p2_No7",
+      "codebook_page": "408",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 7 (14 Jul 1905; + 4 page-level alterations pp. 43/67/75/602)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "korallroth",
+      "plain": "Sears, Roebuck & Co. Preferred Shares",
+      "witness": "1906.9.41p2_No11",
+      "codebook_page": "42",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "lagopede",
+      "plain": "Read Chicago, Burlington & Quincy Illinois Div'n 4's 1949 J & J.",
+      "witness": "1906.9.41p2_No11",
+      "codebook_page": "48",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "lesekranz",
+      "plain": "Read Pennsylvania Company Notes 1907 M & N.",
+      "witness": "1906.9.41p2_No11",
+      "codebook_page": "64",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "lesekunst",
+      "plain": "Pennsylvania Co. 15-25 Year 4's 1931 A & O.",
+      "witness": "1906.9.41p2_No11",
+      "codebook_page": "64",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "lilien",
+      "plain": "Southern Railway General Mtge and Development 4's 1956 A & O.",
+      "witness": "1906.9.41p2_No11",
+      "codebook_page": "68",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "locabit",
+      "plain": "American Telephone & Telegraph Conv. 4's 1936 M & S.",
+      "witness": "1906.9.41p2_No11",
+      "codebook_page": "72",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "lockmittel",
+      "plain": "Cumberland Corporation 5% Notes June 15, 1912",
+      "witness": "1906.9.41p2_No11",
+      "codebook_page": "72",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "lockpfeife",
+      "plain": "Consolidated Gas Company of New York Conv. 6's 1909 J & J.",
+      "witness": "1906.9.41p2_No11",
+      "codebook_page": "72",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "loquacious",
+      "plain": "Westinghouse Conv. 5's 1931 J & J.",
+      "witness": "1906.9.41p2_No11",
+      "codebook_page": "75",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "mahljahr",
+      "plain": "Cravath, Henderson & de Gersdorff",
+      "witness": "1906.9.41p2_No11",
+      "codebook_page": "86",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "maifliege",
+      "plain": "Eyre, Edward",
+      "witness": "1906.9.41p2_No11",
+      "codebook_page": "87",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "malerlicht",
+      "plain": "Take out Guthrie, Cravath & Henderson (reused in List No. 12 as St. Goar, F.)",
+      "witness": "1906.9.41p2_No11",
+      "codebook_page": "88",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "mandarin",
+      "plain": "Henry, Philip W.",
+      "witness": "1906.9.41p2_No11",
+      "codebook_page": "89",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "marktbude",
+      "plain": "Take out Arnold Marcus",
+      "witness": "1906.9.41p2_No11",
+      "codebook_page": "91",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "marktplatz",
+      "plain": "Miller, Roswell P.",
+      "witness": "1906.9.41p2_No11",
+      "codebook_page": "91",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "marterort",
+      "plain": "Take out John A. McCall",
+      "witness": "1906.9.41p2_No11",
+      "codebook_page": "92",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "masita",
+      "plain": "Milburn, John G.",
+      "witness": "1906.9.41p2_No11",
+      "codebook_page": "92",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "meekness",
+      "plain": "Agency the Sovereign Bank of Canada",
+      "witness": "1906.9.41p2_No11",
+      "codebook_page": "95",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "meerkohl",
+      "plain": "Steinhart, F.",
+      "witness": "1906.9.41p2_No11",
+      "codebook_page": "96",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "meister",
+      "plain": "Van Horne, Sir William",
+      "witness": "1906.9.41p2_No11",
+      "codebook_page": "98",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "mericarp",
+      "plain": "Hersh, Grier",
+      "witness": "1906.9.41p2_No11",
+      "codebook_page": "99",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "metallkalk",
+      "plain": "Cuyler, C. DeWitt (updated in List No. 12 to T. De Witt)",
+      "witness": "1906.9.41p2_No11",
+      "codebook_page": "102",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "nadelknopf",
+      "plain": "Havana Central Railway",
+      "witness": "1906.9.41p2_No11",
+      "codebook_page": "107",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "nadelloch",
+      "plain": "Western Railroad of Havana",
+      "witness": "1906.9.41p2_No11",
+      "codebook_page": "107",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "nascent",
+      "plain": "The Manila Railroad Company",
+      "witness": "1906.9.41p2_No11",
+      "codebook_page": "108",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "neidsack",
+      "plain": "Central Railway Company",
+      "witness": "1906.9.41p2_No11",
+      "codebook_page": "113",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "nettlewort",
+      "plain": "The Mohawk Valley Company",
+      "witness": "1906.9.41p2_No11",
+      "codebook_page": "114",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "novations",
+      "plain": "West India Improvement Co.",
+      "witness": "1906.9.41p2_No11",
+      "codebook_page": "117",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "onlooking",
+      "plain": "Greenwood, G. F., Havana",
+      "witness": "1906.9.41p2_No11",
+      "codebook_page": "127",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "onomastic",
+      "plain": "Hanson, Edwin, Havana",
+      "witness": "1906.9.41p2_No11",
+      "codebook_page": "127",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "opalescent",
+      "plain": "Read Morgan, Edwin V.",
+      "witness": "1906.9.41p2_No11",
+      "codebook_page": "128",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "outdazzled",
+      "plain": "Read Scherer, Hugo Jr.",
+      "witness": "1906.9.41p2_No11",
+      "codebook_page": "135",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "outfall",
+      "plain": "Banco Mexicano de Comercio y Industria",
+      "witness": "1906.9.41p2_No11",
+      "codebook_page": "135",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "overacted",
+      "plain": "Gebr. S. & M. Reitzes",
+      "witness": "1906.9.41p2_No11",
+      "codebook_page": "139",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "overview",
+      "plain": "Holding Company",
+      "witness": "1906.9.41p2_No11",
+      "codebook_page": "143",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "palmalium",
+      "plain": "Read, address wires (to) ---------- care of",
+      "witness": "1906.9.41p2_No11",
+      "codebook_page": "150",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "palmamus",
+      "plain": "Read, address letters (to) ---------- do.",
+      "witness": "1906.9.41p2_No11",
+      "codebook_page": "150",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "pasividad",
+      "plain": "Articles of Association",
+      "witness": "1906.9.41p2_No11",
+      "codebook_page": "166",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "pasivo",
+      "plain": "Articles of Incorporation",
+      "witness": "1906.9.41p2_No11",
+      "codebook_page": "166",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "purzeltest",
+      "plain": "Electrification",
+      "witness": "1906.9.41p2_No11",
+      "codebook_page": "284",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "razzolava",
+      "plain": "Chilian Government",
+      "witness": "1906.9.41p2_No11",
+      "codebook_page": "308",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "reachest",
+      "plain": "Argentine Government",
+      "witness": "1906.9.41p2_No11",
+      "codebook_page": "308",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "refolding",
+      "plain": "Read consider very important",
+      "witness": "1906.9.41p2_No11",
+      "codebook_page": "324",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "salgamis",
+      "plain": "Amount outstanding",
+      "witness": "1906.9.41p2_No11",
+      "codebook_page": "410",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "sturmkegel",
+      "plain": "Read, we have wired James Speyer",
+      "witness": "1906.9.41p2_No11",
+      "codebook_page": "550",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "sturmlaerm",
+      "plain": "Read, we have wired Edgar Speyer",
+      "witness": "1906.9.41p2_No11",
+      "codebook_page": "550",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "kirchenuhr",
+      "plain": "Boston Copper & Gold Mining Co. Stock",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "39",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "koeningshof",
+      "plain": "Great Northern Ry Iron Ore Property Stock",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "40",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "leinacker",
+      "plain": "Norfolk & Western Convertible 4% Bonds",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "62",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "liebegluth",
+      "plain": "St. Louis Memphis & South Eastern 4 1/2% Bonds 1909 J. D.",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "67",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "loewenmau",
+      "plain": "Interborough Metropolitan 4 1/2% Bonds 1956 A. O.",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "73",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "luddite",
+      "plain": "New York City 4% Bonds",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "79",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "mannrecht",
+      "plain": "Jones, E. Clarence & Co.",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "90",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "mauerkies",
+      "plain": "Read \"Rouse Estate.\"",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "94",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "matgrass",
+      "plain": "Patterson, Teele & Dennis",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "94",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "maulesel",
+      "plain": "Rosenblatt, Sig. H. & Co.",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "94",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "meersand",
+      "plain": "Sutro Brothers & Co.",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "96",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "mendicant",
+      "plain": "Yerkes' Executor",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "98",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "occupiers",
+      "plain": "Read \"Kjobenhavns Laane-og diskontobank\"",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "123",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "opernwesen",
+      "plain": "Anglo Austrian Bank",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "128",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "osierholt",
+      "plain": "Sergeant, Charles S.",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "133",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "outrooted",
+      "plain": "Kahn, Albert",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "137",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "packhorse",
+      "plain": "Shall be absent from here for",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "144",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "palmarias",
+      "plain": "Read \"Address will be until further notice\"",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "150",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "pannikin",
+      "plain": "You agree",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "155",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "parasites",
+      "plain": "We must answer",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "160",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "pasceva",
+      "plain": "Read \"as arranged per telephone\"",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "166",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "pfadlosen",
+      "plain": "Buy for our account at closing price not above",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "200",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "phoenician",
+      "plain": "Read \"Will call\"",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "208",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "pholerite",
+      "plain": "Read \"Will not call\"",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "208",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "phonascum",
+      "plain": "Call will be made",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "208",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "phonetical",
+      "plain": "Call will not be made",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "208",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "phonetico",
+      "plain": "Call should be made",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "208",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "phonic",
+      "plain": "Call should not be made",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "208",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "pilotavate",
+      "plain": "Shall charge",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "215",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "pilotero",
+      "plain": "Will charge",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "215",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "pilotin",
+      "plain": "Shall not charge",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "215",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "pilotism",
+      "plain": "Will not charge",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "215",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "pisanorum",
+      "plain": "Purchase commission",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "220",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "pisaturas",
+      "plain": "Sales commission",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "220",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "platzfrage",
+      "plain": "In connection with",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "227",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "poemizzo",
+      "plain": "Read \"Please forward copies of private correspondence\"",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "235",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "primatial",
+      "plain": "Discontinue",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "262",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "repurified",
+      "plain": "Leave for Berlin",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "349",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "reputaban",
+      "plain": "Leave for Frankfort",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "349",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "reputalis",
+      "plain": "Leave for Amsterdam",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "349",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "reputado",
+      "plain": "Leave for London",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "349",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "reputamur",
+      "plain": "Leave for Paris",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "349",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "reputant",
+      "plain": "Leave for New York",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "349",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "rondzien",
+      "plain": "Read \"Present moment\"",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "384",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "ropillero",
+      "plain": "Money market",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "385",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "rosmarine",
+      "plain": "Prior Lien Mortgage",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "387",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "rothkohl",
+      "plain": "In what name",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "390",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "rudimented",
+      "plain": "Read \"Promissory Notes\"",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "395",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "sarcling",
+      "plain": "Call payment",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "420",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "sarcobase",
+      "plain": "May we call payment",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "420",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "scalarlo",
+      "plain": "Would prefer",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "427",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "scialbata",
+      "plain": "Read \"Cable Rate\"",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "446",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "scandito",
+      "plain": "Read \"Is there any special reason for\"",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "447",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "senkbaum",
+      "plain": "Read \"Financial requirements\"",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "464",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "siccated",
+      "plain": "Sell for our account at closing price not below",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "475",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "speckmaus",
+      "plain": "Read \"Same terms\"",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "506",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "sporodons",
+      "plain": "Read \"Tomorrow morning\"",
+      "witness": "1906.9.55p2-3_No12",
+      "codebook_page": "514",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)",
+      "ref_table_1904": ""
+    }
+  ],
+  "source_scans_sha256": [
+    {
+      "cehm_filename": "CDLIV.2a.1905.12.16.0001.jpg",
+      "bytes": 1011481,
+      "sha256": "31de094872e137fc74acd6144b51ac073e3a9f20b7b84299a03c115d6989b0d8",
+      "description": "Unnumbered Supplement List (2 Mar 1905, 21 entries, pp. 32-341)"
+    },
+    {
+      "cehm_filename": "CDLIV.2a.1905.12.77.0001.jpg",
+      "bytes": 825832,
+      "sha256": "d146ba8f097eaea3297d587aa2ec4e9e12145616c0a459ef270efc4dbcd5bc88",
+      "description": "Official Supplement List No. 6 (14 Jul 1905, 7 entries, pp. 92-132)"
+    },
+    {
+      "cehm_filename": "CDLIV.2a.1905.12.77.0002.jpg",
+      "bytes": 958428,
+      "sha256": "0b5fea5a133473c34e30b9fa1b8353dc5a6e864bd6883378bd26cf5e8502cce8",
+      "description": "Official Supplement List No. 7 (14 Jul 1905, 16 entries + 4 page alterations)"
+    },
+    {
+      "cehm_filename": "CDLIV.2a.1905.12.98.0001.jpg",
+      "bytes": 813959,
+      "sha256": "8f1f8604b7c18fd172d92359701321262dfbc2b26e2319989359507a1bb5dfa1",
+      "description": "Cover letter for List No. 8 (13 Oct 1905; enclosure sheet absent in folder)"
+    },
+    {
+      "cehm_filename": "CDLIV.2a.1905.12.98.0002.jpg",
+      "bytes": 1043754,
+      "sha256": "7703ab055555e74cbd42fa5a8fd5c67b72b34f48549d992a821ac23d9ba9d4f0",
+      "description": "Acknowledgement of List No. 8 (21 Oct 1905)"
+    },
+    {
+      "cehm_filename": "CDLIV.2a.1906.9.41.0001.jpg",
+      "bytes": 1174731,
+      "sha256": "642f89a1b040486fd3b030cf6734a5514d7d24d1f094fed18d91b824c88eec70",
+      "description": "Cover letter, Supplement List No. 11 (12 Jul 1906)"
+    },
+    {
+      "cehm_filename": "CDLIV.2a.1906.9.41.0002.jpg",
+      "bytes": 1948819,
+      "sha256": "5da8f73fcdad37e73174bf307b746b27d6fab492a2e4935844972d5ce17c5c85",
+      "description": "Official Supplement List No. 11 (eff. 1 Aug 1906, 46 entries + pp. 622-623 notes)"
+    },
+    {
+      "cehm_filename": "CDLIV.2a.1906.9.50.0001.jpg",
+      "bytes": 1566067,
+      "sha256": "3c9ca9e1306ae5b4a145d0222c1ad6be518c77fc333d6b3a276b7f681926d3db",
+      "description": "Cipher telegram No. 301 p1 (14 Nov 1906, 64w)"
+    },
+    {
+      "cehm_filename": "CDLIV.2a.1906.9.50.0002.jpg",
+      "bytes": 1369744,
+      "sha256": "591d2948a9c94b9183695809c6252fb2e2c054b8c195ef27f2a29f34dc424b14",
+      "description": "Cipher telegram No. 301 p2"
+    },
+    {
+      "cehm_filename": "CDLIV.2a.1906.9.50.0003.jpg",
+      "bytes": 1673077,
+      "sha256": "6260146d902a291bdc51ed8ad1a7987bf3efe8b07e45704dd1597d20b29330b2",
+      "description": "Typed translation of No. 301"
+    },
+    {
+      "cehm_filename": "CDLIV.2a.1906.9.51.0001.jpg",
+      "bytes": 1502014,
+      "sha256": "fb9a550eaa92b4d779eade95e5b77d45d2923420a44fac8cb02d958d1a502415",
+      "description": "Cipher telegram No. 156 p1 (17 Nov 1906, 99w; highland=1904)"
+    },
+    {
+      "cehm_filename": "CDLIV.2a.1906.9.51.0002.jpg",
+      "bytes": 1472296,
+      "sha256": "b0d3c9e6932e0796bc037adb664a2bfd9fdf244e102042976b01c7a95c9b90a9",
+      "description": "Cipher telegram No. 156 p2 (rogueship=meeting, 1st witness)"
+    },
+    {
+      "cehm_filename": "CDLIV.2a.1906.9.51.0003.jpg",
+      "bytes": 1759386,
+      "sha256": "7544e7b8f7bf7258f7887eb2c34d6676caa27532227d3ea1461544f9d27a6427",
+      "description": "Typed translation of No. 156"
+    },
+    {
+      "cehm_filename": "CDLIV.2a.1906.9.54.0001.jpg",
+      "bytes": 1506775,
+      "sha256": "18236d862d7f58f106d5ef86b9bfcfb0a9a5222e8e80f2399781fb2e9b00002f",
+      "description": "Cipher telegram No. 239 p1 (30 Nov 1906, 64w)"
+    },
+    {
+      "cehm_filename": "CDLIV.2a.1906.9.54.0002.jpg",
+      "bytes": 1322653,
+      "sha256": "a8c9563732c2eec23e37499fd660c276b370de3ba948ddaabbacc565988c360e",
+      "description": "Cipher telegram No. 239 p2"
+    },
+    {
+      "cehm_filename": "CDLIV.2a.1906.9.54.0003.jpg",
+      "bytes": 1655994,
+      "sha256": "07660484060c453d52cfe29d0ae555560d2c7b03d279a808f49e252a0111e616",
+      "description": "Typed translation of No. 239"
+    },
+    {
+      "cehm_filename": "CDLIV.2a.1906.9.55.0001.jpg",
+      "bytes": 1160009,
+      "sha256": "774caa0686b805b7c1643db97d754b25cfdd3d377652b0e04d31f6af9449ef94",
+      "description": "Cover letter, Supplement List No. 12 (11 Dec 1906)"
+    },
+    {
+      "cehm_filename": "CDLIV.2a.1906.9.55.0002.jpg",
+      "bytes": 1565987,
+      "sha256": "b76fa3937bc9d71a210e273de586652e107b2e0bb05b99337bb63107b31d9586",
+      "description": "Official Supplement List No. 12 p2 (eff. 1 Jan 1907, 43 new + 3 amendments [46 rows])"
+    },
+    {
+      "cehm_filename": "CDLIV.2a.1906.9.55.0003.jpg",
+      "bytes": 1357032,
+      "sha256": "9755aa59be2d488c78ba7ba0394ec3b7c2bd59abc628b1baf25a43f8007f9e28",
+      "description": "Official Supplement List No. 12 p3 (14 entries)"
+    },
+    {
+      "cehm_filename": "CDLIV.2a.1906.9.58.0001.jpg",
+      "bytes": 1408182,
+      "sha256": "0d36db08130625b6bee040a14cf3cce90a1cc8b58b7204eb92bad214847fae9b",
+      "description": "Cipher telegram No. 253 (14 Dec 1906, 19w)"
+    },
+    {
+      "cehm_filename": "CDLIV.2a.1906.9.58.0002.jpg",
+      "bytes": 1573645,
+      "sha256": "da25135aaa348c9410efbd3fea115929812791bff78ec24097a287feeb5d8dae",
+      "description": "Typed translation of No. 253"
+    },
+    {
+      "cehm_filename": "CDLIV.2a.1906.9.59.0001.jpg",
+      "bytes": 1476452,
+      "sha256": "183bd822203f88c27bac1a1f6ca06455d66c82c95dcbeb033f2201c9a39c82dd",
+      "description": "Cipher telegram No. 224 p1 (21 Dec 1906, 74w; rogueship=meeting, 2nd witness)"
+    },
+    {
+      "cehm_filename": "CDLIV.2a.1906.9.59.0002.jpg",
+      "bytes": 1536853,
+      "sha256": "10ed4ab23e41996fb2cc06aa315b72ec76e58f12c89d69acd4fdabb365be75c3",
+      "description": "Cipher telegram No. 224 p2"
+    },
+    {
+      "cehm_filename": "CDLIV.2a.1906.9.59.0003.jpg",
+      "bytes": 1656006,
+      "sha256": "ece3f3a2035e55661d20c3eb62dcc4370421286a05a29fef89959be04b175119",
+      "description": "Typed translation of No. 224"
+    }
+  ]
+}

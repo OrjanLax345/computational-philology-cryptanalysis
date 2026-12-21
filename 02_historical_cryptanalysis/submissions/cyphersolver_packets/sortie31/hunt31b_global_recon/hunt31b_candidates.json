@@ -1,0 +1,522 @@
+{
+  "track": "31B",
+  "generated_utc": "2026-12-21T18:40:44Z",
+  "upstream_baseline": {
+    "repo": "dbourdeau/cyphersolver",
+    "branch": "main",
+    "head_sha": "85e5d6c437d0",
+    "head_date_utc": "2026-12-21T18:30:36Z",
+    "catalogue_entries": 7569,
+    "catalogue_status_as_of": "2026-10-21",
+    "solved_catalogue_chars": 811098,
+    "solved_catalogue_precise_ids": 1123,
+    "clean_open_non_mexican_ww1ciphers": 735,
+    "clean_open_non_mexican_ww1ciphers_solv4": 10,
+    "clean_open_non_mexican_other_online": 235,
+    "clean_open_non_mexican_image_solv4_good_domains": 17,
+    "snapshots": [
+      {
+        "file": "_ia/live_catalogue.json",
+        "bytes": 34051616,
+        "sha256": "adf62618362736a41e1be1a5d44d591d5ae125fdfaccb3b47e9daa786288e2b7",
+        "mirror_excluded": true
+      },
+      {
+        "file": "_ia/live_targets_dirs.json",
+        "bytes": 15535,
+        "sha256": "9d41cf6368b801ab63156cfdbaebcce12cd9240010454882ba435cf676cdffaa",
+        "mirror_excluded": true
+      },
+      {
+        "file": "_ia/SOLVED_CATALOGUE.md",
+        "bytes": 818308,
+        "sha256": "9127c4b97b8c7e51bed4c3d56a27f19bec6f1918ad36e42e84ba56fc73e356fa",
+        "mirror_excluded": true
+      }
+    ]
+  },
+  "rights_and_tdm_policy": {
+    "primary_evidence_source": "U.S. National Archives (NARA), Record Group 242, Microfilm T1022 — public-domain captured German Naval Records (catalog.archives.gov).",
+    "secondary_index_note": "The WWI Cipher Repository (/terms) reserves rights in original editorial text, annotations, translations, and TDM. No editorial prose, annotations, or translations from that site are reproduced or mirrored here; all transcriptions and archival facts come directly from the downloaded public-domain NARA TIFF frames.",
+    "mirror_exclusion": "Do not commit or mirror _ia/ raw downloads into the public archive bundle."
+  },
+  "primary_pick": {
+    "rank": 1,
+    "catalogue_id": 3149,
+    "title": "Chef des Admiralstabes der Marine (Berlin) to GHQ, Hochseestreitkraefte, and Ostseestreitkraefte — Eisenkreuz, 13 September 1915",
+    "year": 1915,
+    "date": "1915-09-13",
+    "language": "German",
+    "region": "Germany",
+    "system": "German Imperial Navy Verkehrsbuch (VB), 5-digit superenciphered codegroups (key of 13 Sept 1915 missing)",
+    "shelfmark": "NARA RG 242, T1022, roll 1109, frame 0444 (enclosure: frame 0445)",
+    "nara_naid": "336860325",
+    "nara_url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-1109/T1022-1109-00444.tif",
+    "nara_http_status": 200,
+    "solvability": 4,
+    "importance": 4,
+    "difficulty": 3,
+    "active_codegroups": 26,
+    "struck_through_groups": 1,
+    "paleographic_note": "Direct scan reading of 4552x7256 TIFF: groups 01[3/5]32 and 01[3/5]36 have an ambiguous middle digit (3 vs 5 in this typewriter face); test both readings. Marginal note initialed 'Boy-Ed 15/3' (14.3.16).",
+    "primary_scan_transcription": "Eisenkreuz. 78260 38791 - 59720 ist 07714 53320 07713 01[3/5]32 90341 01[3/5]36 28205 die 09056 28173 . Sie wird auf dem 53326 09541 02095 des 09084 28406 [struck: 09541] 29528 . Sodann werden mit diesem 09541 02095 die 40345 79654 28450 09552 76857 06507 06838.",
+    "gate1_gh_search": [
+      {
+        "query": "0444 1109 repo:dbourdeau/cyphersolver",
+        "raw_hits": 1,
+        "exact_hits": 0,
+        "note": "Only unrelated PR #1109 (Amidani 1447-48)."
+      },
+      {
+        "query": "78260 38791 repo:dbourdeau/cyphersolver",
+        "raw_hits": 0,
+        "exact_hits": 0,
+        "note": "Clean zero."
+      },
+      {
+        "query": "Eisenkreuz 1915 repo:dbourdeau/cyphersolver",
+        "raw_hits": 1,
+        "exact_hits": 0,
+        "note": "Only unrelated PR #1915 (Piccolomini #2358)."
+      },
+      {
+        "query": "3149 3153 repo:dbourdeau/cyphersolver",
+        "raw_hits": 0,
+        "exact_hits": 0,
+        "note": "Clean zero."
+      }
+    ],
+    "solved_catalogue_hits": 0,
+    "structural_signals": [
+      "Bigram repeat: '09541 02095' occurs twice ('auf dem 53326 09541 02095 des' and 'mit diesem 09541 02095 die') — masculine/neuter singular noun phrase.",
+      "Strong prefix/cluster concentration: 09xxx (09056, 09084, 09541, 09552), 28xxx (28173, 28205, 28406, 28450), 077xx (07713, 07714 consecutive!), 533xx (53320, 53326), 06xxx (06507, 06838), 01xxx (01[3/5]32, 01[3/5]36).",
+      "Companion enclosure T1022-1109-00445.tif (downloaded) contains the warship newbuild list (Bauwerft/Name: Wörth, Bayern, Lützow, Ers. Hertha, Elbing, Wiesbaden, Frankfurt, etc.) with seasonal grouping slip (Frühjahr/Sommer/Herbst/Winter).",
+      "Only 1,000 Default-slider keys (digits 2-4) or 100,000 general 5-digit additive/slider offsets — exhaustive check against German syntax and VB codebook takes <1 s."
+    ],
+    "companion_nara_vb_naids": [
+      {
+        "naid": "336948569",
+        "roll": "1210",
+        "frames": 768
+      },
+      {
+        "naid": "336328948",
+        "roll": "579",
+        "frames": 1147
+      },
+      {
+        "naid": "336403798",
+        "roll": "656",
+        "frames": 1173
+      },
+      {
+        "naid": "336553277",
+        "roll": "800",
+        "frames": 1018
+      },
+      {
+        "naid": "336946977",
+        "roll": "1208",
+        "frames": 625
+      }
+    ]
+  },
+  "backups": [
+    {
+      "rank": 2,
+      "catalogue_id": 3153,
+      "title": "Aus dem Felde (K.Z. 54795 / repeat K.Z. 55844) to Admiral Berlin & Konstantinopel — Caucasus / von Kress / Novorossiysk, 12 August 1918",
+      "year": 1918,
+      "date": "1918-08-12",
+      "language": "German",
+      "region": "Germany / Caucasus",
+      "system": "German Imperial Navy Verkehrsbuch (VB), 5-digit superenciphered codegroups",
+      "shelfmark": "NARA RG 242, T1022, roll 708, frames 0284 (clear copy), 0287 (K.Z. 54795), 0289 (unclipped repeat K.Z. 55844)",
+      "nara_naid": "336459874",
+      "nara_url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0708/T1022-0708-00289.tif",
+      "nara_http_status": 200,
+      "solvability": 4,
+      "importance": 3,
+      "difficulty": 3,
+      "active_codegroups": 32,
+      "blocks": [
+        9,
+        10,
+        8,
+        5
+      ],
+      "primary_scan_transcription_blocks": [
+        "88763 23467 28791 96869 51324 28529 23663 43580 81732",
+        "71521 47810 24436 82211 13123 68769 32512 19466 86583 51613",
+        "45180 80331 21122 23678 83023 67423 92532 31213",
+        "12944 99213 94429 88277 41030"
+      ],
+      "gate1_gh_search": [
+        {
+          "query": "0287 708 repo:dbourdeau/cyphersolver",
+          "raw_hits": 1,
+          "exact_hits": 0,
+          "note": "Only unrelated issue #708 (scipion1585)."
+        },
+        {
+          "query": "54795 repo:dbourdeau/cyphersolver",
+          "raw_hits": 0,
+          "exact_hits": 0,
+          "note": "Clean zero."
+        },
+        {
+          "query": "von Kress 1918 repo:dbourdeau/cyphersolver",
+          "raw_hits": 1,
+          "exact_hits": 0,
+          "note": "Only unrelated issue #1918 (rupert1645)."
+        }
+      ],
+      "solved_catalogue_hits": 0,
+      "note": "Frame 0287 clips 1 left digit on 5 groups; frame 0289 (K.Z. 55844, 16 Aug 1918 repetition) supplies all 32 groups completely unclipped. Frame 0284 gives the clear Chiffrierbureau text marking the 4 block counts (9, 10, 8, 5)."
+    },
+    {
+      "rank": 3,
+      "catalogue_id": 3152,
+      "title": "Buelow (Grosses Hauptquartier) to Admiralstab Berlin — Nr. 2101 Fernspruch on censorship, 28 June 1916",
+      "year": 1916,
+      "date": "1916-06-28",
+      "language": "German",
+      "region": "Germany",
+      "system": "German Imperial Navy Verkehrsbuch (VB), 5-digit superenciphered codegroups (key of 28 June 1916 missing)",
+      "shelfmark": "NARA RG 242, T1022, roll 1109, frame 0916",
+      "nara_naid": "336860325",
+      "nara_url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-1109/T1022-1109-00916.tif",
+      "nara_http_status": 200,
+      "solvability": 4,
+      "importance": 3,
+      "difficulty": 3,
+      "active_codegroups": 6,
+      "primary_scan_transcription": "Chef des Marinekabinetts bittet um Auskunft, wie im Falle der 97223 des 71797 87036 - 53537 Zensur gehandhabt worden ist Punkt Sie hat die Zensur passiert laut Mitteilung von 87036 - 53537 . Buelow.",
+      "gate1_gh_search": [
+        {
+          "query": "0916 1109 repo:dbourdeau/cyphersolver",
+          "raw_hits": 1,
+          "exact_hits": 0,
+          "note": "Only unrelated PR #1109 (Amidani 1447-48)."
+        },
+        {
+          "query": "87036 53537 repo:dbourdeau/cyphersolver",
+          "raw_hits": 0,
+          "exact_hits": 0,
+          "note": "Clean zero."
+        }
+      ],
+      "solved_catalogue_hits": 0,
+      "note": "Repeated bigram '87036 - 53537' (likely a two-group name, vessel, or office). Same roll 1109 as #3149."
+    },
+    {
+      "rank": 4,
+      "catalogue_id": 3141,
+      "title": "PAAA, RAV Genua 68, p. 45, 12 September 1908 (older 10-letter system, 22 groups)",
+      "year": 1908,
+      "date": "1908-09-12",
+      "language": "German",
+      "region": "Germany / Italy",
+      "system": "Pre-VB 10-letter German naval system (companion #3142 p. 51, 4 groups)",
+      "shelfmark": "PAAA, RAV Genua 68, p. 45",
+      "nara_naid": null,
+      "source_http_status": 200,
+      "solvability": 4,
+      "importance": 3,
+      "difficulty": 3,
+      "active_codegroups": 22,
+      "gate1_gh_search": [
+        {
+          "query": "genoa-vb repo:dbourdeau/cyphersolver",
+          "raw_hits": 0,
+          "exact_hits": 0
+        },
+        {
+          "query": "LYRICICHON repo:dbourdeau/cyphersolver",
+          "raw_hits": 0,
+          "exact_hits": 0
+        },
+        {
+          "query": "TREBBARDLY repo:dbourdeau/cyphersolver",
+          "raw_hits": 0,
+          "exact_hits": 0
+        },
+        {
+          "query": "OBVAGAJEMB repo:dbourdeau/cyphersolver",
+          "raw_hits": 0,
+          "exact_hits": 0
+        },
+        {
+          "query": "Genua 68 repo:dbourdeau/cyphersolver",
+          "raw_hits": 1,
+          "exact_hits": 0,
+          "note": "Only unrelated issue #68 (matignon1586)."
+        }
+      ],
+      "solved_catalogue_hits": 0,
+      "note": "No public-domain PAAA image link verified yet; secondary reference page carries a TDM reservation notice. Held strictly as lower-priority backup behind the 3 public-domain NARA targets."
+    }
+  ],
+  "excluded_candidates": [
+    {
+      "id": 3096,
+      "reason": "Already modern-decrypted (Mark Allan, Dec 2026) despite catalogue status lag."
+    },
+    {
+      "id": 3143,
+      "reason": "Already 84% (42/50) decrypted (George Lasry, 2021) despite catalogue status lag."
+    },
+    {
+      "id": 3144,
+      "reason": "Already 61% (14/23) decrypted (George Lasry, 2021) despite catalogue status lag."
+    },
+    {
+      "id": 3148,
+      "reason": "Already 69% (9/13) decrypted (Dec 2026) with 4 groups clipped by binding."
+    },
+    {
+      "id": 3150,
+      "reason": "Already documented decryption walkthrough (Default slider x624x)."
+    },
+    {
+      "id": 2911,
+      "reason": "Active open PRs #2614 & #2986 (Machiavelli V/134)."
+    },
+    {
+      "id": 4981,
+      "reason": "Already solved/open: #2693, #2536, #1643 (Wessel 24 Mar 1771)."
+    },
+    {
+      "id": 4375,
+      "reason": "27 GH hits incl. #2302, #1794 (Castillo 1527)."
+    },
+    {
+      "id": 1563,
+      "reason": "GH hits #2198, #2724 (Manrique 1554)."
+    },
+    {
+      "id": 1565,
+      "reason": "GH hits #497, #226 (Camillo Capilupi 1545-46)."
+    },
+    {
+      "id": 2570,
+      "reason": "GH hits #2174, #1679, #1680 (Chemnitz 1631)."
+    },
+    {
+      "id": 11176,
+      "reason": "19 GH hits for Kopp/Bronski incl. open PR #2928, #2888, #2770."
+    },
+    {
+      "id": 2839,
+      "reason": "10 GH hits incl. open #2999 & open PR #2496 (Hautefort 1584)."
+    },
+    {
+      "id": 1338,
+      "reason": "Open PR #2540 & issues #2538, #2541 (Biglia 1565)."
+    },
+    {
+      "id": 1555,
+      "reason": "GH hits #491, #242 (Capilupi 1544)."
+    },
+    {
+      "id": 4707,
+      "reason": "Wikisource URL HTTP 404; CORSAR HTTP 500."
+    },
+    {
+      "id": 11319,
+      "reason": "DECODE R4945 requires authentication ('Access mode: Authenticated')."
+    },
+    {
+      "id": 11321,
+      "reason": "DECODE R4944 requires authentication ('Access mode: Authenticated')."
+    },
+    {
+      "id": 655,
+      "reason": "Present in SOLVED_CATALOGUE.md."
+    },
+    {
+      "id": 693,
+      "reason": "Present in SOLVED_CATALOGUE.md."
+    },
+    {
+      "id": 706,
+      "reason": "Present in SOLVED_CATALOGUE.md."
+    },
+    {
+      "id": 707,
+      "reason": "Present in SOLVED_CATALOGUE.md."
+    },
+    {
+      "id": 433,
+      "reason": "Present in SOLVED_CATALOGUE.md."
+    },
+    {
+      "id": 4734,
+      "reason": "PR #1647 / issue #1648 already in catalogue prose."
+    },
+    {
+      "id": 1945,
+      "reason": "Issue #542 already in catalogue prose."
+    },
+    {
+      "id": 1639,
+      "reason": "PR #524 already in catalogue prose."
+    },
+    {
+      "id": 4937,
+      "reason": "Open PR #2988 & closed #2165/#2458/#2712/#2786 (Piasecki)."
+    },
+    {
+      "id": 4679,
+      "reason": "Closed #2165/#2458 (Chomentowski)."
+    },
+    {
+      "id": 4751,
+      "reason": "Closed #2492 (Sturdza/Bratianu)."
+    },
+    {
+      "id": 1265,
+      "reason": "Closed #228; BDH HTTP 403."
+    },
+    {
+      "id": 425,
+      "reason": "Closed #1237 (Zablocki)."
+    },
+    {
+      "id": 428,
+      "reason": "Closed #428 (Hennig)."
+    }
+  ],
+  "ia_manifest": [
+    {
+      "file": "_ia/T1022-1109-00444.tif",
+      "bytes": 33030006,
+      "sha256": "fc891a18fd34247a39996ea4e56dbf288083d7f6365bb63594cd567994bd11a8",
+      "role": "primary",
+      "catalogue_id": 3149,
+      "source_url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-1109/T1022-1109-00444.tif",
+      "rights": "public_domain_nara",
+      "mirror_excluded": true
+    },
+    {
+      "file": "_ia/T1022-1109-00445.tif",
+      "bytes": 33146102,
+      "sha256": "3511477ef46a50ec45cdbe1dd4ace848589f33683482589aad5a22d961d4b991",
+      "role": "enclosure_ship_list",
+      "catalogue_id": 3149,
+      "source_url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-1109/T1022-1109-00445.tif",
+      "rights": "public_domain_nara",
+      "mirror_excluded": true
+    },
+    {
+      "file": "_ia/T1022-1109-00916.tif",
+      "bytes": 34375422,
+      "sha256": "0c656d422bc9193c3d8457b8c57503bdecf2343acc1e823ae7baaabdd9f2bd2a",
+      "role": "backup_2",
+      "catalogue_id": 3152,
+      "source_url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-1109/T1022-1109-00916.tif",
+      "rights": "public_domain_nara",
+      "mirror_excluded": true
+    },
+    {
+      "file": "_ia/T1022-0708-00284.tif",
+      "bytes": 29617438,
+      "sha256": "504edda69091d73e7c08b47f76c90a358b975b73f798ddeee1ac82e3c15a4bb2",
+      "role": "backup_1_clear_copy",
+      "catalogue_id": 3153,
+      "source_url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0708/T1022-0708-00284.tif",
+      "rights": "public_domain_nara",
+      "mirror_excluded": true
+    },
+    {
+      "file": "_ia/T1022-0708-00287.tif",
+      "bytes": 30119262,
+      "sha256": "fac7f6a2ec9a0c3a4f258a40eda0c21a8557e96b7d40e46e673b80972e99c3c8",
+      "role": "backup_1_primary_cipher",
+      "catalogue_id": 3153,
+      "source_url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0708/T1022-0708-00287.tif",
+      "rights": "public_domain_nara",
+      "mirror_excluded": true
+    },
+    {
+      "file": "_ia/T1022-0708-00289.tif",
+      "bytes": 30154654,
+      "sha256": "b3770ba1542f425073206d04c5e97b0c83940ee87b7436d714d63ba9429ca4fa",
+      "role": "backup_1_unclipped_repeat",
+      "catalogue_id": 3153,
+      "source_url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0708/T1022-0708-00289.tif",
+      "rights": "public_domain_nara",
+      "mirror_excluded": true
+    },
+    {
+      "file": "_ia/T1022-1109-00444_cipher_crop.png",
+      "bytes": 1333431,
+      "sha256": "91110ce86621d400af0746c87f00f79b5c23396b910e001627b30a8cd0edd123",
+      "role": "inspection_crop",
+      "catalogue_id": 3149,
+      "source_url": "derived_local_crop_from_T1022-1109-00444.tif",
+      "rights": "derived_public_domain_nara",
+      "mirror_excluded": true
+    },
+    {
+      "file": "_ia/T1022-1109-00444_preview.png",
+      "bytes": 773903,
+      "sha256": "373f8dde9ce39fedfae563e962c9045b65d8ada837aadd7d09dc81f07b59d01e",
+      "role": "inspection_preview",
+      "catalogue_id": 3149,
+      "source_url": "derived_local_preview_from_T1022-1109-00444.tif",
+      "rights": "derived_public_domain_nara",
+      "mirror_excluded": true
+    },
+    {
+      "file": "_ia/T1022-1109-00445_preview.png",
+      "bytes": 798840,
+      "sha256": "4221f9252e2cbc4a98bccd4a6c9a8c5cc39e2d9f775f9b96982b10ee735d37f4",
+      "role": "inspection_preview",
+      "catalogue_id": 3149,
+      "source_url": "derived_local_preview_from_T1022-1109-00445.tif",
+      "rights": "derived_public_domain_nara",
+      "mirror_excluded": true
+    },
+    {
+      "file": "_ia/T1022-1109-00916_preview.png",
+      "bytes": 758133,
+      "sha256": "a507a8711730168c8c6c45b5275dc525737abe711c95da23ebaaae8eab89b1d9",
+      "role": "inspection_preview",
+      "catalogue_id": 3152,
+      "source_url": "derived_local_preview_from_T1022-1109-00916.tif",
+      "rights": "derived_public_domain_nara",
+      "mirror_excluded": true
+    },
+    {
+      "file": "_ia/T1022-0708-00284_preview.png",
+      "bytes": 831410,
+      "sha256": "3d0e69420ed05f00c845eb8d5fbe74260651ecbe96751c5810964fb59085e26f",
+      "role": "inspection_preview",
+      "catalogue_id": 3153,
+      "source_url": "derived_local_preview_from_T1022-0708-00284.tif",
+      "rights": "derived_public_domain_nara",
+      "mirror_excluded": true
+    },
+    {
+      "file": "_ia/T1022-0708-00287_preview.png",
+      "bytes": 769026,
+      "sha256": "36f47a1ab1c7fb3d2f3a4bdd8c77e9da1e17eb04f96a6df9b611cadd76303758",
+      "role": "inspection_preview",
+      "catalogue_id": 3153,
+      "source_url": "derived_local_preview_from_T1022-0708-00287.tif",
+      "rights": "derived_public_domain_nara",
+      "mirror_excluded": true
+    },
+    {
+      "file": "_ia/T1022-0708-00289_preview.png",
+      "bytes": 719703,
+      "sha256": "cc5be5540440d51a6c07cf9641526c6b761675e65e3e1947ace821f12d537d33",
+      "role": "inspection_preview",
+      "catalogue_id": 3153,
+      "source_url": "derived_local_preview_from_T1022-0708-00289.tif",
+      "rights": "derived_public_domain_nara",
+      "mirror_excluded": true
+    }
+  ]
+}

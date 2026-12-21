@@ -1,0 +1,262 @@
+# Speyer & Co. Private Cable Code (1905-1906) expansion: 5 Official Supplement Lists + 5 Nov-Dec 1906 Telegrams
+# MIT License. Cross-checked against key_frozen (109), key.tsv (41), #2985 (118), and #2998 (208).
+code	plain	witness	codebook_page	status	note
+regneront	For your information	1906.9.50p1		CONFIRMS_KEY_TSV	
+portuosa	several days	1906.9.50p1		NEW	
+matchable	Henry Clay Pierce	1906.9.50p1		CONFIRMS_KEY_TSV	
+marauding	Ladenburg, Thalmann & Co.	1906.9.50p1,1906.9.51p1,1906.9.51p2,1906.9.59p2		CONFIRMS_2985	5x across 3 telegrams
+ruheposten	offer	1906.9.50p1		CONFIRMS_2998	
+kaufopfer	National Railroad preferred stock	1906.9.50p1		NEW	
+racamasat	exchange at	1906.9.50p1		NEW	
+absanden	4%	1906.9.50p1,1906.9.54p1		NEW	3x across 2 telegrams
+socordia	new preferred stock	1906.9.50p1,1906.9.54p1		NEW	3x across 2 telegrams
+porcile	cumulative	1906.9.50p1,1906.9.54p1		NEW	4x across 2 telegrams
+abendmahl	2%	1906.9.50p1,1906.9.54p1		CONFIRMS_2985	matches #2985 (12.76p1)
+spinnstuhl	we think	1906.9.50p1		NEW	2x in 9.50p1
+naschhaft	National Railroad of Mexico	1906.9.50p1,1906.9.51p1,1906.9.51p2		CONFIRMS_FROZEN	
+sokmans	stockholders	1906.9.50p1,1906.9.54p1		CONFIRMS_FROZEN	
+subspargo	would not	1906.9.50p1		NEW	
+packsheet	accept	1906.9.50p1		NEW	
+speckigess	terms	1906.9.50p1		VARIANT_OF_2998	spelling variant of speckegiss (#2998 9.13p6)
+rabenlocke	even if	1906.9.50p1		NEW	
+medica	Speyer & Co.	1906.9.50p1,1906.9.51p1,1906.9.51p2,1906.9.59p1,1906.9.59p2		CONFIRMS_FROZEN	
+scrivello	recommend	1906.9.50p1		NEW	
+poisonable	we could not	1906.9.50p1		NEW	
+rabaneras	are entitled	1906.9.50p1		NEW	
+sodadas	preferred stock	1906.9.50p1		NEW	
+agilemente	10	1906.9.50p1,1906.9.54p2		NEW	2x across 2 telegrams (p2 of 9.54 writes 'agilement')
+pifferava	cash	1906.9.50p1,1906.9.54p2		NEW	2x across 2 telegrams (matches table_1904.tsv 'cash')
+saporoger	payment	1906.9.50p1		NEW	follows pifferava='cash' (matches table_1904.tsv 'payment')
+sargados	per share	1906.9.50p1		NEW	follows pifferava saporoger='cash payment'
+sendrecht	representing	1906.9.50p1		VARIANT_OF_2985	matches #2985 sendreche='representing' (12.26p2)
+stelzen	value	1906.9.50p1		NEW	
+narcissus	Mexican International	1906.9.50p1		CONFIRMS_FROZEN	
+pintado	collateral	1906.9.50p1		CONFIRMS_2998	
+ruebenbau	5% notes	1906.9.50p2		NEW	
+piverts	new Company's	1906.9.50p2		INFLECTION_OF_2985	cf. pivanes='Company', pivaness='Company's'
+spukhaft	treasury	1906.9.50p2		NEW	matches speyer1904 S1
+patalear	asset	1906.9.50p2		NEW	
+plantier	strictly confidential	1906.9.51p1,1906.9.58p1		CONFIRMS_FROZEN	
+highland	1904	1906.9.51p1		RESOLVES_2985_AMBIGUOUS	RESOLVES #2985 AMBIGUOUS_SPAN: honening='26 September', highland='1904' (year slot: highland 1904 < hilarating 1909 < hipocras 1926!)
+meeresarm	Speyer & Co. and Kuhn, Loeb & Co.	1906.9.51p1		NEW	3x in 9.51p1
+seleniate	reorganizing	1906.9.51p1		NEW	
+nameplate	Mexican Central Railway Co.	1906.9.51p1,1906.9.51p2		CONFIRMS_KEY_TSV	
+panxit	agreement	1906.9.51p1		NEW	2x in 9.51p1
+selbstlos	reorganization	1906.9.51p1,1906.9.51p2		NEW	2x in 9.51
+pervisunt	business	1906.9.51p1,1906.9.51p2		NEW	3x in 9.51
+hilarating	1909	1906.9.51p1		NEW	year slot: highland (1904) < hilarating (1909) < hipocras (1926)
+peewit	should be	1906.9.51p1,1906.9.59p1,1906.9.59p2		CONFIRMS_FROZEN	
+palanque	joint account	1906.9.51p1		NEW	
+mansioned	Kuhn, Loeb & Co.	1906.9.51p1,1906.9.51p2		NEW	3x in 9.51
+pittorico	have communicated with	1906.9.51p1		NEW	
+pincho	claim	1906.9.51p1,1906.9.51p2		NEW	2x in 9.51
+piophila	combination	1906.9.51p1,1906.9.51p2		NEW	2x in 9.51
+pietage	carried	1906.9.51p1		NEW	precedes clear 'through'
+peguntar	must be	1906.9.51p1		NEW	cf. peenbed='must be' in 9.51p2
+rapatelle	fiscal agents	1906.9.51p1,1906.9.51p2		NEW	2x in 9.51
+subiratos	with us	1906.9.51p1		CONFIRMS_2998	
+rebufaron	half	1906.9.51p1,1906.9.51p2		NEW	2x in 9.51
+pivanes	Company	1906.9.51p2,1906.9.59p1		CONFIRMS_FROZEN	
+peenbed	must be	1906.9.51p2		NEW	cf. peguntar='must be' in 9.51p1
+pansways	Speyer & Co. do not agree	1906.9.51p2		AMBIGUOUS_SPAN	composite/phrase before stopanker
+stopanker	they will	1906.9.51p2		AMBIGUOUS_SPAN	p2 writes 'stopanker' (with clerk mark)
+pachspels	conversations	1906.9.51p2		NEW	
+recebabas	have you	1906.9.51p2		NEW	
+stutznases	wishes	1906.9.51p2		NEW	
+rogueship	meeting	1906.9.51p2,1906.9.59p1		PROVES_12_31	PROVES 12.31 CANDIDATE! 2 independent witnesses (9.51p2 + 9.59p1), matching NOTES.md L155!
+medikus	James Speyer	1906.9.51p2,1906.9.59p2		CONFIRMS_FROZEN	
+plantias	confidential	1906.9.54p1		NEW	
+rafferemo	expect	1906.9.54p1		NEW	matches speyer1904 S1
+piosoca	combined	1906.9.54p1		NEW	
+purello	net earnings	1906.9.54p1		NEW	
+potenzada	two years	1906.9.54p1		NEW	cf. potenzas='one year's' in #2998 9.12p10
+pejoration	will be	1906.9.54p1		CONFIRMS_2985	
+anisapfel	1,500,000	1906.9.54p1		NEW	
+sheepfold	do not see	1906.9.54p1		NEW	
+reopposings	junior securities	1906.9.54p1		NEW	
+rognure	meet	1906.9.54p1		VARIANT_OF_2998	singular of #2998 rognures='meets'
+sternzeit	views	1906.9.54p1		NEW	
+subsolano	would be	1906.9.54p1		NEW	
+porcio	non-cumulative	1906.9.54p1		NEW	cf. porcile='cumulative'
+potiner	five years	1906.9.54p1		NEW	
+rarezas	fund	1906.9.54p1		NEW	
+peille	to be	1906.9.54p1		CONFIRMS_2985	
+reinante	insure	1906.9.54p1		CONFIRMS_FROZEN	
+sardonal	per annum	1906.9.54p1		NEW	
+pasteur	assenting	1906.9.54p1		NEW	
+scornful	receive	1906.9.54p2		NEW	matches table_1904.tsv 'receive'
+acutangle	7 1/2%	1906.9.54p2		NEW	
+siromusin	share	1906.9.54p2		NEW	follows clear 'per' ('per share')
+razago	take it for granted	1906.9.58p1		NEW	
+praecepto	decision	1906.9.58p1		NEW	
+pastaccia	as to	1906.9.58p1		NEW	
+pectoroso	bankers	1906.9.58p1,1906.9.59p1,1906.9.59p2		NEW	3x across 2 telegrams; cf. pectoral='Bank'
+pokstofs	coupons	1906.9.58p1,1906.9.59p1		INFLECTION_OF_FROZEN	plural of key_frozen pokstof='coupon'
+rubatori	new	1906.9.58p1		NEW	
+peperino	bond	1906.9.58p1		INFLECTION_OF_FROZEN	singular of key_frozen peperinos='bonds'
+remozans	issues	1906.9.58p1		INFLECTION_OF_2985	plural of #2985 remozan='issue'
+pachtest	abroad	1906.9.58p1		NEW	
+subiremo	with you	1906.9.58p1		VARIANT_OF_2998	cf. #2998 subiremor='with your'
+plastifico	strictly confidential please note	1906.9.59p1		NEW	
+passrecht	asked	1906.9.59p1		NEW	
+periderm	bonds	1906.9.59p1		AMBIGUOUS_SPAN	check vs peperinos='bonds' (synonym or 'new bonds'?)
+saphenous	should be payable	1906.9.59p1		NEW	
+rabenkins	Berlin	1906.9.59p1		NEW	
+poemones	Bankers'	1906.9.59p1		NEW	9.59 p3 translates 'Berlin Bankers offices'; cf. table_1904.tsv 'correspondent's'
+pannikell	would not agree	1906.9.59p1,1906.9.59p2		NEW	2x in 9.59; cf. panificem='agree'
+panolies	agreeing	1906.9.59p2		NEW	
+pitzings	communications	1906.9.59p2		NEW	2x in 9.59p2
+selbstsinn	reorganization completed	1906.9.59p2		NEW	
+pectuntur	Bankers'	1906.9.59p2		NEW	precedes readjourn='group'
+readjourn	group	1906.9.59p2		NEW	matches speyer1904/README.md L62
+suedspitze	your	1906.9.59p2		CONFIRMS_2985	
+rauschkorn	good will	1906.9.59p2		NEW	
+reliefles	to protect our interests	1906.9.59p2		NEW	
+spongioso	time	1906.9.59p2		NEW	matches speyer1904 S1
+kammerherr	Grand Trunk 4% Perpetual Consolidated Debenture Stock	1905.12.16p1	32	SUPPLEMENT_OFFICIAL	Official Speyer & Co. list (2 Mar 1905, unnumbered)
+kammertopf	Grand Trunk Consolidated Stock	1905.12.16p1	32	SUPPLEMENT_OFFICIAL	Official Speyer & Co. list (2 Mar 1905, unnumbered)
+kammfett	Grand Trunk Guaranteed 4% Stock	1905.12.16p1	32	SUPPLEMENT_OFFICIAL	Official Speyer & Co. list (2 Mar 1905, unnumbered)
+kampflos	Grand Trunk 1st. Preferred Stock	1905.12.16p1	32	SUPPLEMENT_OFFICIAL	Official Speyer & Co. list (2 Mar 1905, unnumbered)
+kampflust	Grand Trunk IInd. Preferred Stock	1905.12.16p1	32	SUPPLEMENT_OFFICIAL	Official Speyer & Co. list (2 Mar 1905, unnumbered)
+kampfnoth	Grand Trunk IIIrd. Preferred Stock	1905.12.16p1	32	SUPPLEMENT_OFFICIAL	Official Speyer & Co. list (2 Mar 1905, unnumbered)
+lustwald	San Domingo 4% Bonds	1905.12.16p1	84	SUPPLEMENT_OFFICIAL	Official Speyer & Co. list (2 Mar 1905, unnumbered)
+lustwaldes	San Domingo 2 3/4% Bonds	1905.12.16p1	84	SUPPLEMENT_OFFICIAL	Official Speyer & Co. list (2 Mar 1905, unnumbered)
+maivogel	H. C. Frick	1905.12.16p1	87	SUPPLEMENT_OFFICIAL	Official Speyer & Co. list (2 Mar 1905, unnumbered)
+malerin	Gould	1905.12.16p1	88	SUPPLEMENT_OFFICIAL	Official Speyer & Co. list (2 Mar 1905, unnumbered)
+malerisch	Wade Gardner	1905.12.16p1	88	SUPPLEMENT_OFFICIAL	Official Speyer & Co. list (2 Mar 1905, unnumbered)
+mauersalz	H. H. Rogers	1905.12.16p1	94	SUPPLEMENT_OFFICIAL	Official Speyer & Co. list (2 Mar 1905, unnumbered)
+mehlsuppe	Isaac Untermyer	1905.12.16p1	97	SUPPLEMENT_OFFICIAL	Official Speyer & Co. list (2 Mar 1905, unnumbered)
+nadelholz	Grand Trunk Pacific Railway	1905.12.16p1	107	SUPPLEMENT_OFFICIAL	Official Speyer & Co. list (2 Mar 1905, unnumbered)
+nebenlade	Western Pacific Railway	1905.12.16p1	111	SUPPLEMENT_OFFICIAL	Official Speyer & Co. list (2 Mar 1905, unnumbered)
+organized	Minor C. Keith	1905.12.16p1	131	SUPPLEMENT_OFFICIAL	Official Speyer & Co. list (2 Mar 1905, unnumbered)
+ottrelite	E. F. Turner & Sons	1905.12.16p1	134	SUPPLEMENT_OFFICIAL	Official Speyer & Co. list (2 Mar 1905, unnumbered)
+outdrinks	Change Scherer Brothers to H. Scherer & Co.	1905.12.16p1	135	SUPPLEMENT_OFFICIAL	Official Speyer & Co. list (2 Mar 1905, unnumbered)
+outerly	Banco Central Mexicano	1905.12.16p1	135	SUPPLEMENT_OFFICIAL	Official Speyer & Co. list (2 Mar 1905, unnumbered)
+outfacing	Banco de Londres y Mexico	1905.12.16p1	135	SUPPLEMENT_OFFICIAL	Official Speyer & Co. list (2 Mar 1905, unnumbered)
+reniform	Expect (s) issuing.	1905.12.16p1	341	SUPPLEMENT_OFFICIAL	Official Speyer & Co. list (2 Mar 1905, unnumbered)
+masico	James R. Morse	1905.12.77p1_No6	92	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 6 (14 Jul 1905)
+masterdom	North British Mercantile Insurance Company	1905.12.77p1_No6	93	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 6 (14 Jul 1905)
+naerrische	Japanese Private Railways	1905.12.77p1_No6	107	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 6 (14 Jul 1905)
+nagleartig	Japanese State Railways	1905.12.77p1_No6	107	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 6 (14 Jul 1905)
+nebulize	American Trading Company	1905.12.77p1_No6	112	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 6 (14 Jul 1905)
+orthodox	North British Mercantile Insurance Company	1905.12.77p1_No6	132	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 6 (14 Jul 1905)
+massloser	Change New York Security & Trust Co. to New York Trust Co.	1905.12.77p1_No6	93	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 6 (14 Jul 1905)
+koeniglich	Granby Consolidated Mining, Smelting & Power Co. Stock	1905.12.77p2_No7	40	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 7 (14 Jul 1905; + 4 page-level alterations pp. 43/67/75/602)
+lehnsherr	Missouri, Kansas & Texas First Refunding 4's	1905.12.77p2_No7	60	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 7 (14 Jul 1905; + 4 page-level alterations pp. 43/67/75/602)
+lehntafel	Missouri Pacific 4% Gold Bonds of 1904, M & S.	1905.12.77p2_No7	60	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 7 (14 Jul 1905; + 4 page-level alterations pp. 43/67/75/602)
+lockmeise	Consolidated Indiana Coal 5s, J & D.	1905.12.77p2_No7	72	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 7 (14 Jul 1905; + 4 page-level alterations pp. 43/67/75/602)
+lumpenvolk	Costa Rica Refunding 5% Bonds	1905.12.77p2_No7	82	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 7 (14 Jul 1905; + 4 page-level alterations pp. 43/67/75/602)
+luskish	Guatemala 4% Bonds	1905.12.77p2_No7	83	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 7 (14 Jul 1905; + 4 page-level alterations pp. 43/67/75/602)
+lustiness	Japanese 4 1/2% Loan of 1904, I Series	1905.12.77p2_No7	83	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 7 (14 Jul 1905; + 4 page-level alterations pp. 43/67/75/602)
+lustlager	Japanese 4 1/2% Loan of 1904, II Series	1905.12.77p2_No7	83	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 7 (14 Jul 1905; + 4 page-level alterations pp. 43/67/75/602)
+lustless	Japanese Exchequer 6% Bonds 5th Series	1905.12.77p2_No7	83	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 7 (14 Jul 1905; + 4 page-level alterations pp. 43/67/75/602)
+marktgast	J. G. Metcalfe	1905.12.77p2_No7	91	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 7 (14 Jul 1905; + 4 page-level alterations pp. 43/67/75/602)
+meisterlos	John N. Wallace	1905.12.77p2_No7	98	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 7 (14 Jul 1905; + 4 page-level alterations pp. 43/67/75/602)
+nipplewort	United Fruit Company	1905.12.77p2_No7	116	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 7 (14 Jul 1905; + 4 page-level alterations pp. 43/67/75/602)
+organizing	John M. Keith	1905.12.77p2_No7	131	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 7 (14 Jul 1905; + 4 page-level alterations pp. 43/67/75/602)
+overtrip	Coal Company	1905.12.77p2_No7	143	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 7 (14 Jul 1905; + 4 page-level alterations pp. 43/67/75/602)
+parafonia	A fair amount	1905.12.77p2_No7	159	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 7 (14 Jul 1905; + 4 page-level alterations pp. 43/67/75/602)
+saepsimus	Order good until end of next month	1905.12.77p2_No7	408	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 7 (14 Jul 1905; + 4 page-level alterations pp. 43/67/75/602)
+korallroth	Sears, Roebuck & Co. Preferred Shares	1906.9.41p2_No11	42	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)
+lagopede	Read Chicago, Burlington & Quincy Illinois Div'n 4's 1949 J & J.	1906.9.41p2_No11	48	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)
+lesekranz	Read Pennsylvania Company Notes 1907 M & N.	1906.9.41p2_No11	64	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)
+lesekunst	Pennsylvania Co. 15-25 Year 4's 1931 A & O.	1906.9.41p2_No11	64	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)
+lilien	Southern Railway General Mtge and Development 4's 1956 A & O.	1906.9.41p2_No11	68	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)
+locabit	American Telephone & Telegraph Conv. 4's 1936 M & S.	1906.9.41p2_No11	72	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)
+lockmittel	Cumberland Corporation 5% Notes June 15, 1912	1906.9.41p2_No11	72	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)
+lockpfeife	Consolidated Gas Company of New York Conv. 6's 1909 J & J.	1906.9.41p2_No11	72	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)
+loquacious	Westinghouse Conv. 5's 1931 J & J.	1906.9.41p2_No11	75	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)
+mahljahr	Cravath, Henderson & de Gersdorff	1906.9.41p2_No11	86	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)
+maifliege	Eyre, Edward	1906.9.41p2_No11	87	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)
+malerlicht	Take out Guthrie, Cravath & Henderson (reused in List No. 12 as St. Goar, F.)	1906.9.41p2_No11	88	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)
+mandarin	Henry, Philip W.	1906.9.41p2_No11	89	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)
+marktbude	Take out Arnold Marcus	1906.9.41p2_No11	91	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)
+marktplatz	Miller, Roswell P.	1906.9.41p2_No11	91	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)
+marterort	Take out John A. McCall	1906.9.41p2_No11	92	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)
+masita	Milburn, John G.	1906.9.41p2_No11	92	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)
+meekness	Agency the Sovereign Bank of Canada	1906.9.41p2_No11	95	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)
+meerkohl	Steinhart, F.	1906.9.41p2_No11	96	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)
+meister	Van Horne, Sir William	1906.9.41p2_No11	98	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)
+mericarp	Hersh, Grier	1906.9.41p2_No11	99	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)
+metallkalk	Cuyler, C. DeWitt (updated in List No. 12 to T. De Witt)	1906.9.41p2_No11	102	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)
+nadelknopf	Havana Central Railway	1906.9.41p2_No11	107	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)
+nadelloch	Western Railroad of Havana	1906.9.41p2_No11	107	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)
+nascent	The Manila Railroad Company	1906.9.41p2_No11	108	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)
+neidsack	Central Railway Company	1906.9.41p2_No11	113	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)
+nettlewort	The Mohawk Valley Company	1906.9.41p2_No11	114	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)
+novations	West India Improvement Co.	1906.9.41p2_No11	117	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)
+onlooking	Greenwood, G. F., Havana	1906.9.41p2_No11	127	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)
+onomastic	Hanson, Edwin, Havana	1906.9.41p2_No11	127	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)
+opalescent	Read Morgan, Edwin V.	1906.9.41p2_No11	128	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)
+outdazzled	Read Scherer, Hugo Jr.	1906.9.41p2_No11	135	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)
+outfall	Banco Mexicano de Comercio y Industria	1906.9.41p2_No11	135	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)
+overacted	Gebr. S. & M. Reitzes	1906.9.41p2_No11	139	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)
+overview	Holding Company	1906.9.41p2_No11	143	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)
+palmalium	Read, address wires (to) ---------- care of	1906.9.41p2_No11	150	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)
+palmamus	Read, address letters (to) ---------- do.	1906.9.41p2_No11	150	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)
+pasividad	Articles of Association	1906.9.41p2_No11	166	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)
+pasivo	Articles of Incorporation	1906.9.41p2_No11	166	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)
+purzeltest	Electrification	1906.9.41p2_No11	284	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)
+razzolava	Chilian Government	1906.9.41p2_No11	308	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)
+reachest	Argentine Government	1906.9.41p2_No11	308	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)
+refolding	Read consider very important	1906.9.41p2_No11	324	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)
+salgamis	Amount outstanding	1906.9.41p2_No11	410	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)
+sturmkegel	Read, we have wired James Speyer	1906.9.41p2_No11	550	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)
+sturmlaerm	Read, we have wired Edgar Speyer	1906.9.41p2_No11	550	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes)
+kirchenuhr	Boston Copper & Gold Mining Co. Stock	1906.9.55p2-3_No12	39	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+koeningshof	Great Northern Ry Iron Ore Property Stock	1906.9.55p2-3_No12	40	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+leinacker	Norfolk & Western Convertible 4% Bonds	1906.9.55p2-3_No12	62	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+liebegluth	St. Louis Memphis & South Eastern 4 1/2% Bonds 1909 J. D.	1906.9.55p2-3_No12	67	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+loewenmau	Interborough Metropolitan 4 1/2% Bonds 1956 A. O.	1906.9.55p2-3_No12	73	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+luddite	New York City 4% Bonds	1906.9.55p2-3_No12	79	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+mannrecht	Jones, E. Clarence & Co.	1906.9.55p2-3_No12	90	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+mauerkies	Read "Rouse Estate."	1906.9.55p2-3_No12	94	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+matgrass	Patterson, Teele & Dennis	1906.9.55p2-3_No12	94	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+maulesel	Rosenblatt, Sig. H. & Co.	1906.9.55p2-3_No12	94	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+meersand	Sutro Brothers & Co.	1906.9.55p2-3_No12	96	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+mendicant	Yerkes' Executor	1906.9.55p2-3_No12	98	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+occupiers	Read "Kjobenhavns Laane-og diskontobank"	1906.9.55p2-3_No12	123	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+opernwesen	Anglo Austrian Bank	1906.9.55p2-3_No12	128	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+osierholt	Sergeant, Charles S.	1906.9.55p2-3_No12	133	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+outrooted	Kahn, Albert	1906.9.55p2-3_No12	137	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+packhorse	Shall be absent from here for	1906.9.55p2-3_No12	144	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+palmarias	Read "Address will be until further notice"	1906.9.55p2-3_No12	150	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+pannikin	You agree	1906.9.55p2-3_No12	155	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+parasites	We must answer	1906.9.55p2-3_No12	160	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+pasceva	Read "as arranged per telephone"	1906.9.55p2-3_No12	166	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+pfadlosen	Buy for our account at closing price not above	1906.9.55p2-3_No12	200	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+phoenician	Read "Will call"	1906.9.55p2-3_No12	208	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+pholerite	Read "Will not call"	1906.9.55p2-3_No12	208	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+phonascum	Call will be made	1906.9.55p2-3_No12	208	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+phonetical	Call will not be made	1906.9.55p2-3_No12	208	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+phonetico	Call should be made	1906.9.55p2-3_No12	208	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+phonic	Call should not be made	1906.9.55p2-3_No12	208	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+pilotavate	Shall charge	1906.9.55p2-3_No12	215	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+pilotero	Will charge	1906.9.55p2-3_No12	215	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+pilotin	Shall not charge	1906.9.55p2-3_No12	215	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+pilotism	Will not charge	1906.9.55p2-3_No12	215	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+pisanorum	Purchase commission	1906.9.55p2-3_No12	220	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+pisaturas	Sales commission	1906.9.55p2-3_No12	220	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+platzfrage	In connection with	1906.9.55p2-3_No12	227	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+poemizzo	Read "Please forward copies of private correspondence"	1906.9.55p2-3_No12	235	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+primatial	Discontinue	1906.9.55p2-3_No12	262	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+repurified	Leave for Berlin	1906.9.55p2-3_No12	349	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+reputaban	Leave for Frankfort	1906.9.55p2-3_No12	349	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+reputalis	Leave for Amsterdam	1906.9.55p2-3_No12	349	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+reputado	Leave for London	1906.9.55p2-3_No12	349	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+reputamur	Leave for Paris	1906.9.55p2-3_No12	349	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+reputant	Leave for New York	1906.9.55p2-3_No12	349	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+rondzien	Read "Present moment"	1906.9.55p2-3_No12	384	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+ropillero	Money market	1906.9.55p2-3_No12	385	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+rosmarine	Prior Lien Mortgage	1906.9.55p2-3_No12	387	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+rothkohl	In what name	1906.9.55p2-3_No12	390	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+rudimented	Read "Promissory Notes"	1906.9.55p2-3_No12	395	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+sarcling	Call payment	1906.9.55p2-3_No12	420	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+sarcobase	May we call payment	1906.9.55p2-3_No12	420	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+scalarlo	Would prefer	1906.9.55p2-3_No12	427	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+scialbata	Read "Cable Rate"	1906.9.55p2-3_No12	446	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+scandito	Read "Is there any special reason for"	1906.9.55p2-3_No12	447	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+senkbaum	Read "Financial requirements"	1906.9.55p2-3_No12	464	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+siccated	Sell for our account at closing price not below	1906.9.55p2-3_No12	475	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+speckmaus	Read "Same terms"	1906.9.55p2-3_No12	506	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)
+sporodons	Read "Tomorrow morning"	1906.9.55p2-3_No12	514	SUPPLEMENT_OFFICIAL	Official Speyer & Co. List No. 12 (11 Dec 1906, eff. 1 Jan 1907)

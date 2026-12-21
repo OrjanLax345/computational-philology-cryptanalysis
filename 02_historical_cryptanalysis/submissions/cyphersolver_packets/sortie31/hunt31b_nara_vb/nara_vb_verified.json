@@ -1,0 +1,1045 @@
+{
+  "sortie": "31B",
+  "track": "hunt31b_nara_vb",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "blocker": "No online public-domain copy of the 1908 German Imperial Navy Verkehrsbuch (TNA ADM 137/4374) or its supplement (ADM 137/4314) is available locally or in HTTP 200 public archives; Archive.org and dbourdeau/cyphersolver contain 0 VB codebook tables.",
+  "gate1": {
+    "status": "OPEN_NO_SOLUTIONS",
+    "checked_patterns": {
+      "3149": {
+        "live_targets_dirs_hits": [],
+        "solved_catalogue_hits": 0
+      },
+      "3152": {
+        "live_targets_dirs_hits": [],
+        "solved_catalogue_hits": 0
+      },
+      "3153": {
+        "live_targets_dirs_hits": [],
+        "solved_catalogue_hits": 0
+      },
+      "eisenkreuz": {
+        "live_targets_dirs_hits": [],
+        "solved_catalogue_hits": 0
+      },
+      "00444": {
+        "live_targets_dirs_hits": [],
+        "solved_catalogue_hits": 0
+      },
+      "00916": {
+        "live_targets_dirs_hits": [],
+        "solved_catalogue_hits": 0
+      },
+      "00287": {
+        "live_targets_dirs_hits": [],
+        "solved_catalogue_hits": 0
+      },
+      "54795": {
+        "live_targets_dirs_hits": [],
+        "solved_catalogue_hits": 0
+      },
+      "55844": {
+        "live_targets_dirs_hits": [],
+        "solved_catalogue_hits": 0
+      }
+    },
+    "unrelated_solved_t1022_entries": [
+      "| 424 | **Admiralty Staff telegram K.Z. 2208**, NARA RG 242 T1022 roll 1061 frame 35 (catalogue 3146) | 19 Oct 1914 | 22 Nov 2026 | Schieber",
+      "| 630 | **S.M.S. Dresden \u2192 Admiralstab (\"Pugio Berlin\")**, Verkehrsbuch radio telegram, NARA RG 242 T1022 roll 1126 frame 41 (catalogue 3145",
+      "| 711 | **Admiralstab (Berlin) \u2192 Marine-Division Br\u00fcgge**, telegram B. Nr. 3376, NARA RG 242, T1022 roll 1248, frame 0513 (catalogue 3147; W"
+    ]
+  },
+  "targets": {
+    "3149": {
+      "title": "Chef des Admiralstabes der Marine (Berlin) -> GHQ / Hochseestreitkraefte / Ostseestreitkraefte, Eisenkreuz",
+      "date": "1915-09-13",
+      "archival_ref": "NARA RG 242, T1022, roll 1109, frame 0444 (NAID 336860325)",
+      "margin_note": "14.3.16 - ohne Rufnummer - an C. / Boy-Ed 15/3; signed I. A. [v.] Buelow",
+      "classification": "Ganz geheim",
+      "count_correction": "Exact active count = 27 (5+7+5+3+7), unique = 25, plus 1 struck group (09541); prior intake count was 26.",
+      "pixel_ambiguity_resolved": "01332 and 01336 confirmed as digit '3' (flat top matching 53320/53326/38791/90341/40345/06838), not '5'.",
+      "lines": [
+        [
+          "78260",
+          "38791",
+          "59720",
+          "07714",
+          "53320"
+        ],
+        [
+          "07713",
+          "01332",
+          "90341",
+          "01336",
+          "28205",
+          "09056",
+          "28173"
+        ],
+        [
+          "53326",
+          "09541",
+          "02095",
+          "09084",
+          "28406"
+        ],
+        [
+          "29528",
+          "09541",
+          "02095"
+        ],
+        [
+          "40345",
+          "79654",
+          "28450",
+          "09552",
+          "76857",
+          "06507",
+          "06838"
+        ]
+      ],
+      "active_groups": [
+        "78260",
+        "38791",
+        "59720",
+        "07714",
+        "53320",
+        "07713",
+        "01332",
+        "90341",
+        "01336",
+        "28205",
+        "09056",
+        "28173",
+        "53326",
+        "09541",
+        "02095",
+        "09084",
+        "28406",
+        "29528",
+        "09541",
+        "02095",
+        "40345",
+        "79654",
+        "28450",
+        "09552",
+        "76857",
+        "06507",
+        "06838"
+      ],
+      "struck_groups": [
+        "09541"
+      ],
+      "n_active": 27,
+      "n_unique": 25
+    },
+    "3152": {
+      "title": "Buelow (Grosses Hauptquartier) -> Admiralstab der Marine (Berlin)",
+      "date": "1916-06-28",
+      "archival_ref": "NARA RG 242, T1022, roll 1109, frame 0916",
+      "indicator": "Wex (Wechselschluessel marker ordered by T1022-1109-00442 on 22 Sep 1915)",
+      "active_groups": [
+        "97223",
+        "71797",
+        "87036",
+        "53537",
+        "87036",
+        "53537"
+      ],
+      "n_active": 6,
+      "n_unique": 4
+    },
+    "3153": {
+      "title": "Aus dem Felde (K.Z. 54795, 12 Aug 1918 + repeat K.Z. 55844, 16 Aug 1918) -> Admiral Berlin / Constantinople",
+      "date": "1918-08-12",
+      "archival_ref": "NARA RG 242, T1022, roll 0708, frames 0287 & 0289",
+      "witness_merge_note": "Combined 32/32 unclipped groups across both witnesses (0287 clips 23663, 24436, 31213, 12944; 0289 clips 67423).",
+      "lines": [
+        [
+          "88763",
+          "23467",
+          "28791",
+          "96869",
+          "51324",
+          "28529",
+          "23663",
+          "43580",
+          "81732"
+        ],
+        [
+          "71521",
+          "47810",
+          "24436",
+          "82211",
+          "13123",
+          "68769",
+          "32512",
+          "19466",
+          "86583",
+          "51613"
+        ],
+        [
+          "45180",
+          "80331",
+          "21122",
+          "23678",
+          "83023",
+          "67423",
+          "92532",
+          "31213"
+        ],
+        [
+          "12944",
+          "99213",
+          "94429",
+          "88277",
+          "41030"
+        ]
+      ],
+      "active_groups": [
+        "88763",
+        "23467",
+        "28791",
+        "96869",
+        "51324",
+        "28529",
+        "23663",
+        "43580",
+        "81732",
+        "71521",
+        "47810",
+        "24436",
+        "82211",
+        "13123",
+        "68769",
+        "32512",
+        "19466",
+        "86583",
+        "51613",
+        "45180",
+        "80331",
+        "21122",
+        "23678",
+        "83023",
+        "67423",
+        "92532",
+        "31213",
+        "12944",
+        "99213",
+        "94429",
+        "88277",
+        "41030"
+      ],
+      "n_active": 32,
+      "n_unique": 32
+    }
+  },
+  "adjacent_frame_audit": {
+    "T1022-1109-00442": {
+      "date": "1915-09-22",
+      "ref": "C 3668/15 (penciled 26.9.), Ganz geheim, signed In Vertretung",
+      "finding": "Official Wechselschluessel circular citing C 3081 Ch. vom 25.XI.1914 and C.2007 Ch. vom 12.VI.1915. Orders that the Wechselschluessel be used ONLY for partially enciphered ('teilweise chiffrierte') telegrams and only with the 20 listed commands, and introduces Kennwort 'Wex' at the start of the text (9 days AFTER #3149, and visibly present on #3152 frame 0916)."
+    },
+    "T1022-1109-00443": {
+      "date": "1915-08-14 / 1915-09-16",
+      "ref": "Ganz geheim! Abschrift! (pencil 18/19), gez. Grancy, Mirbach (Athens)",
+      "finding": "SEPARATE CLEAR SHEET \u2014 NOT the decrypt of 00444. Contains Telegram No. 6 (14 Aug 1915, arr. 15 Aug) and No. 58 (16 Sep 1915, arr. 17 Sep, referencing 'Telegramm 6 vom 8. August') regarding Queen Sophia of Greece supplying naval-attache intelligence ('aus sicherer Quelle'). The date 'Berlin, den 13. September 1915' and Eisenkreuz cipher lines visible through the paper are bleed-through from frame 00444 directly behind it."
+    },
+    "T1022-1109-00445_to_00447": {
+      "date": "1915-07-01",
+      "ref": "Eingeg. 26/7 15, M. V. Bl. 1914 Seite 205",
+      "finding": "Enclosed Schiffsneubauten list (shipyard, launch, completion data); NOT a cipher key."
+    },
+    "T1022-1109-00915_and_00917": {
+      "date": "1916-06-28",
+      "ref": "Administrative transmittal notes",
+      "finding": "No decrypt of #3152."
+    },
+    "T1022-0708-00285_00286_00288": {
+      "date": "1918-08",
+      "ref": "Clear inquiry/garble/page-2 continuation sheets",
+      "finding": "No decrypt of #3153 VB codegroups."
+    }
+  },
+  "superencipherment_proof": {
+    "raw_vb_range_cited": "10,000-72,000 (TNA ADM 137/4374, per ww1_code_vb.html)",
+    "c3149_below_10000_active": 13,
+    "c3149_below_10000_active_pct": 48.1,
+    "c3149_above_72000_active": 4,
+    "c3149_below_10000_unique": 11,
+    "c3149_above_72000_unique": 4,
+    "c3149_above_72000_groups": [
+      "78260",
+      "90341",
+      "79654",
+      "76857"
+    ],
+    "c3149_out_of_raw_range_active": 17,
+    "conclusion": "#3149 MUST be superenciphered (not raw 1908 VB): 13/27 (48.1%) active groups (11/25 unique) fall below 10,000 (01332..09552) and 4/27 (4/25 unique) exceed 72,000 (76857, 78260, 79654, 90341) \u2014 17/27 (63.0%) outside 10,000-72,000."
+  },
+  "digit_chi2": {
+    "c3149_active": {
+      "d0": {
+        "counts": {
+          "0": 13,
+          "1": 0,
+          "2": 5,
+          "3": 1,
+          "4": 1,
+          "5": 3,
+          "6": 0,
+          "7": 3,
+          "8": 0,
+          "9": 1
+        },
+        "chi2_df9": 52.6296
+      },
+      "d1": {
+        "counts": {
+          "0": 2,
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 0,
+          "5": 0,
+          "6": 3,
+          "7": 2,
+          "8": 6,
+          "9": 8
+        },
+        "chi2_df9": 20.7778
+      },
+      "d2": {
+        "counts": {
+          "0": 4,
+          "1": 1,
+          "2": 2,
+          "3": 6,
+          "4": 2,
+          "5": 5,
+          "6": 1,
+          "7": 4,
+          "8": 2,
+          "9": 0
+        },
+        "chi2_df9": 12.6296
+      },
+      "d3": {
+        "counts": {
+          "0": 3,
+          "1": 2,
+          "2": 4,
+          "3": 3,
+          "4": 4,
+          "5": 5,
+          "6": 1,
+          "7": 1,
+          "8": 1,
+          "9": 3
+        },
+        "chi2_df9": 6.7037
+      },
+      "d4": {
+        "counts": {
+          "0": 4,
+          "1": 4,
+          "2": 2,
+          "3": 2,
+          "4": 3,
+          "5": 4,
+          "6": 4,
+          "7": 2,
+          "8": 2,
+          "9": 0
+        },
+        "chi2_df9": 5.963
+      }
+    },
+    "c3149_unique": {
+      "d0": {
+        "counts": {
+          "0": 11,
+          "1": 0,
+          "2": 5,
+          "3": 1,
+          "4": 1,
+          "5": 3,
+          "6": 0,
+          "7": 3,
+          "8": 0,
+          "9": 1
+        },
+        "chi2_df9": 41.8
+      },
+      "d1": {
+        "counts": {
+          "0": 2,
+          "1": 2,
+          "2": 1,
+          "3": 2,
+          "4": 0,
+          "5": 0,
+          "6": 3,
+          "7": 2,
+          "8": 6,
+          "9": 7
+        },
+        "chi2_df9": 19.4
+      },
+      "d2": {
+        "counts": {
+          "0": 3,
+          "1": 1,
+          "2": 2,
+          "3": 6,
+          "4": 2,
+          "5": 4,
+          "6": 1,
+          "7": 4,
+          "8": 2,
+          "9": 0
+        },
+        "chi2_df9": 11.4
+      },
+      "d3": {
+        "counts": {
+          "0": 3,
+          "1": 2,
+          "2": 4,
+          "3": 3,
+          "4": 3,
+          "5": 5,
+          "6": 1,
+          "7": 1,
+          "8": 1,
+          "9": 2
+        },
+        "chi2_df9": 6.6
+      },
+      "d4": {
+        "counts": {
+          "0": 4,
+          "1": 3,
+          "2": 2,
+          "3": 2,
+          "4": 3,
+          "5": 3,
+          "6": 4,
+          "7": 2,
+          "8": 2,
+          "9": 0
+        },
+        "chi2_df9": 5.0
+      }
+    },
+    "c3153_unique": {
+      "d0": {
+        "counts": {
+          "0": 0,
+          "1": 3,
+          "2": 7,
+          "3": 2,
+          "4": 4,
+          "5": 2,
+          "6": 2,
+          "7": 1,
+          "8": 7,
+          "9": 4
+        },
+        "chi2_df9": 15.5
+      },
+      "d1": {
+        "counts": {
+          "0": 1,
+          "1": 7,
+          "2": 4,
+          "3": 6,
+          "4": 2,
+          "5": 1,
+          "6": 2,
+          "7": 2,
+          "8": 5,
+          "9": 2
+        },
+        "chi2_df9": 13.0
+      },
+      "d2": {
+        "counts": {
+          "0": 2,
+          "1": 3,
+          "2": 4,
+          "3": 2,
+          "4": 5,
+          "5": 6,
+          "6": 3,
+          "7": 4,
+          "8": 2,
+          "9": 1
+        },
+        "chi2_df9": 6.75
+      },
+      "d3": {
+        "counts": {
+          "0": 0,
+          "1": 6,
+          "2": 8,
+          "3": 5,
+          "4": 1,
+          "5": 0,
+          "6": 6,
+          "7": 2,
+          "8": 3,
+          "9": 1
+        },
+        "chi2_df9": 23.0
+      },
+      "d4": {
+        "counts": {
+          "0": 4,
+          "1": 4,
+          "2": 4,
+          "3": 9,
+          "4": 2,
+          "5": 0,
+          "6": 2,
+          "7": 2,
+          "8": 1,
+          "9": 4
+        },
+        "chi2_df9": 17.375
+      }
+    }
+  },
+  "proximity_mc": {
+    "c3149": {
+      "n_active": 27,
+      "n_unique": 25,
+      "n_mc": 10000,
+      "seed": 3149,
+      "gap_le_10": {
+        "obs": 3,
+        "p_mc": 0.0
+      },
+      "gap_le_100": {
+        "obs": 7,
+        "p_mc": 0.0
+      },
+      "gap_le_1000": {
+        "obs": 12,
+        "p_mc": 0.0005
+      },
+      "p2_col": {
+        "obs": 10,
+        "p_mc": 0.0
+      },
+      "p4_col": {
+        "obs": 3,
+        "p_mc": 0.0
+      },
+      "prefix2_repeats_active": [
+        {
+          "prefix": "09",
+          "count": 5
+        },
+        {
+          "prefix": "28",
+          "count": 4
+        },
+        {
+          "prefix": "07",
+          "count": 2
+        },
+        {
+          "prefix": "53",
+          "count": 2
+        },
+        {
+          "prefix": "01",
+          "count": 2
+        },
+        {
+          "prefix": "02",
+          "count": 2
+        },
+        {
+          "prefix": "06",
+          "count": 2
+        }
+      ],
+      "prefix3_repeats_active": [
+        {
+          "prefix": "095",
+          "count": 3
+        },
+        {
+          "prefix": "077",
+          "count": 2
+        },
+        {
+          "prefix": "533",
+          "count": 2
+        },
+        {
+          "prefix": "013",
+          "count": 2
+        },
+        {
+          "prefix": "090",
+          "count": 2
+        },
+        {
+          "prefix": "020",
+          "count": 2
+        },
+        {
+          "prefix": "284",
+          "count": 2
+        }
+      ],
+      "prefix4_repeats_active": [
+        {
+          "prefix": "0771",
+          "count": 2
+        },
+        {
+          "prefix": "5332",
+          "count": 2
+        },
+        {
+          "prefix": "0133",
+          "count": 2
+        },
+        {
+          "prefix": "0954",
+          "count": 2
+        },
+        {
+          "prefix": "0209",
+          "count": 2
+        }
+      ],
+      "close_pairs_le_1000": [
+        {
+          "a": "01332",
+          "b": "01336",
+          "diff": 4
+        },
+        {
+          "a": "01336",
+          "b": "02095",
+          "diff": 759
+        },
+        {
+          "a": "06507",
+          "b": "06838",
+          "diff": 331
+        },
+        {
+          "a": "06838",
+          "b": "07713",
+          "diff": 875
+        },
+        {
+          "a": "07713",
+          "b": "07714",
+          "diff": 1
+        },
+        {
+          "a": "09056",
+          "b": "09084",
+          "diff": 28
+        },
+        {
+          "a": "09084",
+          "b": "09541",
+          "diff": 457
+        },
+        {
+          "a": "09541",
+          "b": "09552",
+          "diff": 11
+        },
+        {
+          "a": "28173",
+          "b": "28205",
+          "diff": 32
+        },
+        {
+          "a": "28205",
+          "b": "28406",
+          "diff": 201
+        },
+        {
+          "a": "28406",
+          "b": "28450",
+          "diff": 44
+        },
+        {
+          "a": "53320",
+          "b": "53326",
+          "diff": 6
+        }
+      ]
+    },
+    "c3153": {
+      "n_active": 32,
+      "n_unique": 32,
+      "n_mc": 10000,
+      "seed": 3149,
+      "gap_le_10": {
+        "obs": 0,
+        "p_mc": 1.0
+      },
+      "gap_le_100": {
+        "obs": 1,
+        "p_mc": 0.6326
+      },
+      "gap_le_1000": {
+        "obs": 9,
+        "p_mc": 0.4933
+      },
+      "p2_col": {
+        "obs": 5,
+        "p_mc": 0.4794
+      },
+      "p4_col": {
+        "obs": 0,
+        "p_mc": 1.0
+      },
+      "prefix2_repeats_active": [
+        {
+          "prefix": "23",
+          "count": 3
+        },
+        {
+          "prefix": "88",
+          "count": 2
+        },
+        {
+          "prefix": "28",
+          "count": 2
+        },
+        {
+          "prefix": "51",
+          "count": 2
+        }
+      ],
+      "prefix3_repeats_active": [
+        {
+          "prefix": "236",
+          "count": 2
+        }
+      ],
+      "prefix4_repeats_active": [],
+      "close_pairs_le_1000": [
+        {
+          "a": "12944",
+          "b": "13123",
+          "diff": 179
+        },
+        {
+          "a": "23467",
+          "b": "23663",
+          "diff": 196
+        },
+        {
+          "a": "23663",
+          "b": "23678",
+          "diff": 15
+        },
+        {
+          "a": "23678",
+          "b": "24436",
+          "diff": 758
+        },
+        {
+          "a": "28529",
+          "b": "28791",
+          "diff": 262
+        },
+        {
+          "a": "51324",
+          "b": "51613",
+          "diff": 289
+        },
+        {
+          "a": "81732",
+          "b": "82211",
+          "diff": 479
+        },
+        {
+          "a": "82211",
+          "b": "83023",
+          "diff": 812
+        },
+        {
+          "a": "88277",
+          "b": "88763",
+          "diff": 486
+        }
+      ]
+    }
+  },
+  "d3_permutation_test_c3149": {
+    "n_unique": 25,
+    "n_mc": 100000,
+    "seed": 3149,
+    "null_model": "uniform random 10-digit bijection applied to d[3], holding d[0], d[1], d[2], d[4] fixed",
+    "non_same_p4_le_50": {
+      "obs": 4,
+      "pairs": [
+        {
+          "a": "09056",
+          "b": "09084",
+          "diff": 28
+        },
+        {
+          "a": "09541",
+          "b": "09552",
+          "diff": 11
+        },
+        {
+          "a": "28173",
+          "b": "28205",
+          "diff": 32
+        },
+        {
+          "a": "28406",
+          "b": "28450",
+          "diff": 44
+        }
+      ],
+      "hits": 5697,
+      "p_mc": 0.05697
+    },
+    "non_same_p4_le_100": {
+      "obs": 4,
+      "hits": 50224,
+      "p_mc": 0.50224
+    }
+  },
+  "sample_table1_slider_inverses_first10": {
+    "slider_table1": [
+      7,
+      0,
+      9,
+      2,
+      6,
+      3,
+      5,
+      8,
+      1,
+      4
+    ],
+    "note": "Reference Lasry (HistoCrypt 2018) Table 1 inverse outputs; unscorable without ADM 137/4374 codebook.",
+    "raw": [
+      "78260",
+      "38791",
+      "59720",
+      "07714",
+      "53320",
+      "07713",
+      "01332",
+      "90341",
+      "01336",
+      "28205"
+    ],
+    "key_469": [
+      "73750",
+      "33431",
+      "58440",
+      "06494",
+      "51940",
+      "06493",
+      "04962",
+      "97901",
+      "04966",
+      "23725"
+    ],
+    "key_718": [
+      "70260",
+      "30941",
+      "55950",
+      "03904",
+      "58450",
+      "03903",
+      "01472",
+      "94411",
+      "01476",
+      "20235"
+    ],
+    "key_000": [
+      "77340",
+      "37021",
+      "52030",
+      "00084",
+      "55530",
+      "00083",
+      "08552",
+      "91591",
+      "08556",
+      "27315"
+    ]
+  },
+  "local_sha256_manifest": [
+    {
+      "file": "T1022-1109-00444.tif",
+      "local_group": "hunt31b_global_recon/_ia",
+      "bytes": 33030006,
+      "sha256": "fc891a18fd34247a39996ea4e56dbf288083d7f6365bb63594cd567994bd11a8"
+    },
+    {
+      "file": "T1022-1109-00444_preview.png",
+      "local_group": "hunt31b_global_recon/_ia",
+      "bytes": 773903,
+      "sha256": "373f8dde9ce39fedfae563e962c9045b65d8ada837aadd7d09dc81f07b59d01e"
+    },
+    {
+      "file": "T1022-1109-00444_cipher_crop.png",
+      "local_group": "hunt31b_global_recon/_ia",
+      "bytes": 1333431,
+      "sha256": "91110ce86621d400af0746c87f00f79b5c23396b910e001627b30a8cd0edd123"
+    },
+    {
+      "file": "T1022-1109-00445.tif",
+      "local_group": "hunt31b_global_recon/_ia",
+      "bytes": 33146102,
+      "sha256": "3511477ef46a50ec45cdbe1dd4ace848589f33683482589aad5a22d961d4b991"
+    },
+    {
+      "file": "T1022-1109-00445_preview.png",
+      "local_group": "hunt31b_global_recon/_ia",
+      "bytes": 798840,
+      "sha256": "4221f9252e2cbc4a98bccd4a6c9a8c5cc39e2d9f775f9b96982b10ee735d37f4"
+    },
+    {
+      "file": "T1022-1109-00916.tif",
+      "local_group": "hunt31b_global_recon/_ia",
+      "bytes": 34375422,
+      "sha256": "0c656d422bc9193c3d8457b8c57503bdecf2343acc1e823ae7baaabdd9f2bd2a"
+    },
+    {
+      "file": "T1022-1109-00916_preview.png",
+      "local_group": "hunt31b_global_recon/_ia",
+      "bytes": 758133,
+      "sha256": "a507a8711730168c8c6c45b5275dc525737abe711c95da23ebaaae8eab89b1d9"
+    },
+    {
+      "file": "T1022-0708-00284.tif",
+      "local_group": "hunt31b_global_recon/_ia",
+      "bytes": 29617438,
+      "sha256": "504edda69091d73e7c08b47f76c90a358b975b73f798ddeee1ac82e3c15a4bb2"
+    },
+    {
+      "file": "T1022-0708-00284_preview.png",
+      "local_group": "hunt31b_global_recon/_ia",
+      "bytes": 831410,
+      "sha256": "3d0e69420ed05f00c845eb8d5fbe74260651ecbe96751c5810964fb59085e26f"
+    },
+    {
+      "file": "T1022-0708-00287.tif",
+      "local_group": "hunt31b_global_recon/_ia",
+      "bytes": 30119262,
+      "sha256": "fac7f6a2ec9a0c3a4f258a40eda0c21a8557e96b7d40e46e673b80972e99c3c8"
+    },
+    {
+      "file": "T1022-0708-00287_preview.png",
+      "local_group": "hunt31b_global_recon/_ia",
+      "bytes": 769026,
+      "sha256": "36f47a1ab1c7fb3d2f3a4bdd8c77e9da1e17eb04f96a6df9b611cadd76303758"
+    },
+    {
+      "file": "T1022-0708-00289.tif",
+      "local_group": "hunt31b_global_recon/_ia",
+      "bytes": 30154654,
+      "sha256": "b3770ba1542f425073206d04c5e97b0c83940ee87b7436d714d63ba9429ca4fa"
+    },
+    {
+      "file": "T1022-0708-00289_preview.png",
+      "local_group": "hunt31b_global_recon/_ia",
+      "bytes": 719703,
+      "sha256": "cc5be5540440d51a6c07cf9641526c6b761675e65e3e1947ace821f12d537d33"
+    },
+    {
+      "file": "ww1_code_vb.html",
+      "local_group": "hunt31b_global_recon/_ia",
+      "bytes": 32129,
+      "sha256": "2252eb6a1dd156568e6458f9201bde09200e50804f68334f9f4572787e44dc57"
+    },
+    {
+      "file": "lasry_histocrypt2018.pdf",
+      "local_group": "hunt31b_nara_vb/_local_t1022",
+      "bytes": 114364,
+      "sha256": "85b3084bef0e8facc4c7b4d6dd893ea629bcf7ae91ccac241e810ad8b070586d"
+    },
+    {
+      "file": "T1022-1109-00442_prev.png",
+      "local_group": "hunt31b_nara_vb/_local_t1022",
+      "bytes": 1426015,
+      "sha256": "1e82ee98de965837628a67ad25891e1d21fb4ef48b8128dd7d3119e3a4bc6376"
+    },
+    {
+      "file": "T1022-1109-00443_prev.png",
+      "local_group": "hunt31b_nara_vb/_local_t1022",
+      "bytes": 1387507,
+      "sha256": "77e2656064c3992b192ae7788a2e1c4af9e75d9ff0628aeb70bcc0ded3beb53a"
+    },
+    {
+      "file": "T1022-1109-00446_prev.png",
+      "local_group": "hunt31b_nara_vb/_local_t1022",
+      "bytes": 1334031,
+      "sha256": "28dad23e563c604db85af7b8bac991db485b1c83c2d8018d934a62dd8b5c6efb"
+    },
+    {
+      "file": "T1022-1109-00447_prev.png",
+      "local_group": "hunt31b_nara_vb/_local_t1022",
+      "bytes": 1208357,
+      "sha256": "aa28ae6361ce22f07494ec48febf7dd58b9247361e31e3373901b81cef938229"
+    },
+    {
+      "file": "T1022-1109-00915_prev.png",
+      "local_group": "hunt31b_nara_vb/_local_t1022",
+      "bytes": 1622613,
+      "sha256": "a0310a71ecd92ddf8b77b63ff1e8a4af1b892ff46fe9f283451ca93d0266d40f"
+    },
+    {
+      "file": "T1022-1109-00917_prev.png",
+      "local_group": "hunt31b_nara_vb/_local_t1022",
+      "bytes": 1613666,
+      "sha256": "d8ae3e1d34e6a7d2304ea6d7c65ff1ca1fe893e9cc87c71403c8cb49ba88ae9e"
+    },
+    {
+      "file": "T1022-0708-00285_prev.png",
+      "local_group": "hunt31b_nara_vb/_local_t1022",
+      "bytes": 1558875,
+      "sha256": "d402ba555c68fd9b4ce16c31db777d2574e9e5edca8568190ec3a4ea77992d7a"
+    },
+    {
+      "file": "T1022-0708-00286_prev.png",
+      "local_group": "hunt31b_nara_vb/_local_t1022",
+      "bytes": 1561120,
+      "sha256": "6c736b6de6feb09e426faadfabad3103e34e5fa95f002aab7a25c897ec71fb39"
+    },
+    {
+      "file": "T1022-0708-00288_prev.png",
+      "local_group": "hunt31b_nara_vb/_local_t1022",
+      "bytes": 1478276,
+      "sha256": "1b25a2b8264ed4aaf26dd28cf997356c7fc1c82c2bce65f5f991ade9c1b0589e"
+    }
+  ],
+  "mirror_policy": {
+    "include": [
+      "HUNT31B_REPORT.md",
+      "nara_vb_verified.json",
+      "analyze_nara_vb.py",
+      "build_hunt31b_deliverables.py",
+      "verify_hunt31b.py"
+    ],
+    "exclude": [
+      "_local_t1022/",
+      "../hunt31b_global_recon/_ia/",
+      "*.tif",
+      "*.png",
+      "*.pdf"
+    ]
+  }
+}
