@@ -1,0 +1,917 @@
+{
+  "target": "limantour1905_extension_1904_1907_1908",
+  "catalogue_id": 1461,
+  "verdict": "FULL_BREAK_AND_1907_OFFICIAL_SUPPLEMENT",
+  "license": "MIT",
+  "upstream_credit": {
+    "repo_baseline": "targets/limantour1905/ (Brice Dudout: key_frozen [109], key.tsv [41], speyer1904/ PR #2762; Craig Vander Galien #2459)",
+    "prior_extensions": "Issues #2985 (12.23/26/76), #2998 (1906.9.12/13/15 + Lists No. 9-10), #3001 (5 Official Sheets + 1906.9.50/51/54/58/59)",
+    "archive": "CEHM-Carso, Fondo CDLIV, public viewer JPEGs (NOT redistributed)"
+  },
+  "absent_supplement_enclosures_lifecycle": [
+    "List No. 8: CDLIV.2a.1905.12.98 p1-p2 (13 Oct 1905; ack 21 Oct 1905) — enclosure absent from folder",
+    "List No. 13: CDLIV.2a.1907.8.61 p18-p19 (2 Apr 1907, eff. 1 May 1907; ack 15 Apr 1907) — enclosure absent from folder",
+    "List No. 16: CDLIV.2a.1908.9.38 p1-p2 (23 Jun 1908, eff. 1 Jul 1908; ack 30 Jun 1908) — enclosure absent from folder"
+  ],
+  "queued_future_packets": [
+    "CDLIV.2a.1907.8.61 p26-p29 (large 3-page May 1907 cipher telegram + typed translation)",
+    "CDLIV.2a.1907.8.61 p46-p49 (large 3-page Jun 1907 cipher telegram + typed translation)",
+    "CDLIV.2a.1907.8.61 p50-p64 (15 remaining uninspected leaves)",
+    "CDLIV.2a.1904.11.79 p2 (15 Nov 1904, No. 157g, 14w)"
+  ],
+  "counts": {
+    "telegrams_broken": 7,
+    "declared_words_total": 91,
+    "official_supplement_letter_entries": 5,
+    "total_unique_codes_extracted": 62,
+    "status_breakdown": {
+      "NEW": 36,
+      "CONFIRMS_2985": 3,
+      "VARIANT_OF_FROZEN": 2,
+      "RESOLVES_2998_AMBIGUOUS": 1,
+      "CONFIRMS_FROZEN": 3,
+      "CONFIRMS_3001": 5,
+      "CONFIRMS_2998": 3,
+      "CONFIRMS_KEY_TSV": 1,
+      "UNTRANSLATED": 1,
+      "AMBIGUOUS_SPAN": 2,
+      "SUPPLEMENT_OFFICIAL": 5
+    },
+    "strict_new_from_telegrams": 36,
+    "official_entries": 5,
+    "prior_union_total": 673,
+    "net_additions_to_union": 41,
+    "projected_union_total": 714,
+    "table_1904_overlap_total": 14,
+    "table_1904_overlap_among_new": [
+      "highroad",
+      "osteine",
+      "philomele",
+      "ravizzone",
+      "rudinos",
+      "salgadura"
+    ],
+    "contradictions_against_live": 0
+  },
+  "h_date_and_year_monotonicity": {
+    "result": "13/13 strictly alphabetical (9 dates < 4 years)",
+    "dates": [
+      {
+        "code": "hawbuck",
+        "val": "23 Feb",
+        "src": "key_frozen"
+      },
+      {
+        "code": "hawfinch",
+        "val": "24 Feb",
+        "src": "#2998"
+      },
+      {
+        "code": "headful",
+        "val": "16 Mar",
+        "src": "#2998"
+      },
+      {
+        "code": "heliolatry",
+        "val": "20 Apr",
+        "src": "key_frozen"
+      },
+      {
+        "code": "helmles",
+        "val": "24 Apr",
+        "src": "key_frozen"
+      },
+      {
+        "code": "hemigale",
+        "val": "6 May",
+        "src": "key_frozen"
+      },
+      {
+        "code": "herilite",
+        "val": "3 Jun",
+        "src": "1908.9.37 p1 (new)"
+      },
+      {
+        "code": "heroical",
+        "val": "10 Jun",
+        "src": "#2998"
+      },
+      {
+        "code": "hidebound",
+        "val": "30 Jun",
+        "src": "#2998"
+      }
+    ],
+    "years": [
+      {
+        "code": "highland",
+        "val": "1904",
+        "src": "#3001"
+      },
+      {
+        "code": "highroad",
+        "val": "1906",
+        "src": "1907.8.61 p10 (new)"
+      },
+      {
+        "code": "hilarating",
+        "val": "1909",
+        "src": "#3001"
+      },
+      {
+        "code": "hipocras",
+        "val": "1926",
+        "src": "#2985"
+      }
+    ]
+  },
+  "resolutions": {
+    "alpentrift_antappen": "1904.11.102 p1-p2 proves alpentrift = '50,000', resolving #2998 AMBIGUOUS_SPAN 'antappen alpentrift' = '6,250,000' -> antappen = '6,200,000', alpentrift = '50,000'.",
+    "mahljahr_live": "1907.8.61 p15-p16 independently verifies List No. 11 (#3001, p.86) mahljahr = 'Cravath, Henderson & de Gersdorff' in live traffic.",
+    "lionly_live": "1908.9.37 p1-p2 independently verifies 1907.8.61 p42 (p.70) lionly = 'United National Railways of Mexico Prior Lien 4 1/2% 50 Year Sinking Fund redeemable Gold Bonds' in live traffic."
+  },
+  "telegrams": [
+    {
+      "id": "CDLIV.2a.1904.11.79p1",
+      "date": "1904-11-14",
+      "no": "77ga",
+      "words_declared": 8,
+      "route": "New York -> Mexico (Jose Y. Limantour)",
+      "cipher_scans": [
+        "CDLIV.2a.1904.11.79.0001.jpg"
+      ],
+      "translation_scans": [
+        "CDLIV.2a.1904.11.79.0001.jpg"
+      ],
+      "cipher_verbatim": "Singvogel form of ruebol of sechssamig spliseruhr rudinos",
+      "translation_typed_verbatim": "We have sent to-day form of notice of redemption of the Treasury notes",
+      "witness_note": "Single leaf with contemporary pencil decode directly beneath cipher lines; circled 'nosig'."
+    },
+    {
+      "id": "CDLIV.2a.1904.11.102p1",
+      "date": "1904-11-29",
+      "no": "143",
+      "words_declared": 5,
+      "route": "New York -> Mexico (Jose Y. Limantour)",
+      "cipher_scans": [
+        "CDLIV.2a.1904.11.102.0001.jpg"
+      ],
+      "translation_scans": [
+        "CDLIV.2a.1904.11.102.0002.jpg"
+      ],
+      "cipher_verbatim": "Runagate upto alpentrift philomele 48725",
+      "translation_typed_verbatim": "We offer you up to 50,000 cable transfer 48725. Spy.",
+      "witness_note": "Double witness: telegraph form (p1) + typed translation (p2). PROVES alpentrift = '50,000' -> resolves #2998 AMBIGUOUS_SPAN antappen='6,200,000' + alpentrift='50,000' (6,250,000)!"
+    },
+    {
+      "id": "CDLIV.2a.1907.8.61p1",
+      "date": "1907-01-14",
+      "no": "311",
+      "words_declared": 12,
+      "route": "New York -> Mexico (Jose Yves Limantour)",
+      "cipher_scans": [
+        "CDLIV.2a.1907.8.61.0001.jpg"
+      ],
+      "translation_scans": [
+        "CDLIV.2a.1907.8.61.0002.jpg"
+      ],
+      "cipher_verbatim": "Reisewerk to patusco naschhaft penurious praedamus regular abendblume privanca kaufopfer possidebo medica",
+      "translation_typed_verbatim": "Do you intend to authorize National R. R. Co Board declaring regular 1 % dividend National R. R. of Mexico preferred stock this month? Speyer & Co.",
+      "witness_note": "Double witness: telegraph form (p1, 'No Hay firma' noted by clerk) + typed translation (p2). 12 declared tokens = exact 12/12."
+    },
+    {
+      "id": "CDLIV.2a.1907.8.61p4",
+      "date": "1907-01-15",
+      "no": "76",
+      "words_declared": 18,
+      "route": "New York -> Mexico (Jose Yves Limantour)",
+      "cipher_scans": [
+        "CDLIV.2a.1907.8.61.0004.jpg"
+      ],
+      "translation_scans": [
+        "CDLIV.2a.1907.8.61.0005.jpg"
+      ],
+      "cipher_verbatim": "Strammheit ravizzone owns armsgat kaufopfer 93439 kaufswerth 109968 kauftuch sleepily accounting appetizing kaufleute deposited leaving 3591 kaufleute salgadura",
+      "translation_typed_verbatim": "Refers to your yesterday's wire. Mexican Government owns 100,000 shares Nat. R.R. of Mex. preferred stock; 93439 2nd. preferred stock; 109,968 deferred stock since our last accounting 4 shares common stock deposited leaving 3591 common stock outstanding. Spy.",
+      "witness_note": "Double witness: telegraph form (p4, header '15w 3g 15f 30x' = 15 words + 3 figure groups = 18!) + typed translation (p5). Reveals complete Kauf- National R.R. stock family."
+    },
+    {
+      "id": "CDLIV.2a.1907.8.61p10",
+      "date": "1907-01-21",
+      "no": "100",
+      "words_declared": 15,
+      "route": "New York -> Mexico (Limantour)",
+      "cipher_scans": [
+        "CDLIV.2a.1907.8.61.0010.jpg"
+      ],
+      "translation_scans": [
+        "CDLIV.2a.1907.8.61.0011.jpg"
+      ],
+      "cipher_verbatim": "Sommerzeit that overjoyed naschhaft when declaring privanca kaufopfer state probadora salceto purello last postbezirk highroad",
+      "translation_typed_verbatim": "Speyer & Co. suggest that Board of Directors National Railroad when declaring dividend National R.R. preferred stock, state dividend has been declared out of net earnings last six months 1906. SPEYER & CO.",
+      "witness_note": "Double witness: telegraph form (p10, 15w) + typed translation (p11). PROVES highroad = '1906', extending the h* year sub-block to 4/4!"
+    },
+    {
+      "id": "CDLIV.2a.1907.8.61p15",
+      "date": "1907-02-11",
+      "no": "194",
+      "words_declared": 10,
+      "route": "New York -> Mexico (Limantour)",
+      "cipher_scans": [
+        "CDLIV.2a.1907.8.61.0015.jpg"
+      ],
+      "translation_scans": [
+        "CDLIV.2a.1907.8.61.0016.jpg"
+      ],
+      "cipher_verbatim": "Recogites scoundrel mahljahr check ambuling rosenhonig probenadel kaufopfer stofwolk princelet",
+      "translation_typed_verbatim": "We have received from Cravath, Henderson & De Gersdorff check 100,000 dollars dividend on National Railroad preferred stock, which we have placed at your disposal. S P Y.",
+      "witness_note": "Double witness: telegraph form (p15, 10w) + typed translation (p16). LIVE confirmation of List No. 11 (#3001) mahljahr = 'Cravath, Henderson & de Gersdorff'!"
+    },
+    {
+      "id": "CDLIV.2a.1908.9.37p1",
+      "date": "1908-05-29",
+      "no": "320",
+      "words_declared": 23,
+      "route": "New York -> Mexico (Jose Yves Limantour)",
+      "cipher_scans": [
+        "CDLIV.2a.1908.9.37.0001.jpg"
+      ],
+      "translation_scans": [
+        "CDLIV.2a.1908.9.37.0002.jpg"
+      ],
+      "cipher_verbatim": "regneront osmelite osteine oberbolken obdachlos twoswiss pectorals and pectuntur readjourn will offer Tomorrow for sollevar herilite armsweeps armenvogt lionly albrausch rejetable regards medikus",
+      "translation_typed_verbatim": "For your information J. H. Schroeder & Co., Speyer Brothers, Oberbolken Hope & Co., two Swiss Banks and Banking Group will offer to-morrow for subscription June 3rd. 137,500 United National Railways P.L. 4 1/2% 50 year Sinking Fund redeemable gold bonds, 94 and accrued interest. Regards. James Speyer.",
+      "witness_note": "Double witness: telegraph form (p1, 23w) + typed translation (p2). LIVE confirmation of lionly from 1907.8.61 p42! oberbolken underlined & left untranslated on p2 (preserved honestly as UNTRANSLATED). herilite = 'June 3rd' gives 9/9 h* date monotonicity!"
+    }
+  ],
+  "pairs": [
+    {
+      "code": "singvogel",
+      "plain": "we have sent to-day",
+      "witness": "1904.11.79p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "pencil decode on form",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "ruebol",
+      "plain": "notice",
+      "witness": "1904.11.79p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "matches pencil decode",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "sechssamig",
+      "plain": "redemption",
+      "witness": "1904.11.79p1",
+      "codebook_page": "",
+      "status": "CONFIRMS_2985",
+      "note": "matches #2985 (12.76p1)",
+      "ref_table_1904": "redemption"
+    },
+    {
+      "code": "spliseruhr",
+      "plain": "of the",
+      "witness": "1904.11.79p1",
+      "codebook_page": "",
+      "status": "VARIANT_OF_FROZEN",
+      "note": "spelling variant of key_frozen speiseruhr='of the'",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "rudinos",
+      "plain": "Treasury notes",
+      "witness": "1904.11.79p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "informs CONFLICTS_suite rudinos/radesbys",
+      "ref_table_1904": "Treasury Notes"
+    },
+    {
+      "code": "runagate",
+      "plain": "we offer you",
+      "witness": "1904.11.102p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "alpentrift",
+      "plain": "50,000",
+      "witness": "1904.11.102p1",
+      "codebook_page": "",
+      "status": "RESOLVES_2998_AMBIGUOUS",
+      "note": "RESOLVES #2998 AMBIGUOUS_SPAN: antappen='6,200,000' + alpentrift='50,000' (6,250,000)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "philomele",
+      "plain": "cable transfer",
+      "witness": "1904.11.102p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "matches table_1904.tsv",
+      "ref_table_1904": "cable transfer"
+    },
+    {
+      "code": "reisewerk",
+      "plain": "Do you intend",
+      "witness": "1907.8.61p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "patusco",
+      "plain": "authorize",
+      "witness": "1907.8.61p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "naschhaft",
+      "plain": "National Railroad of Mexico",
+      "witness": "1907.8.61p1,1907.8.61p10",
+      "codebook_page": "",
+      "status": "CONFIRMS_FROZEN",
+      "note": "",
+      "ref_table_1904": "National Railroad"
+    },
+    {
+      "code": "penurious",
+      "plain": "Board",
+      "witness": "1907.8.61p1",
+      "codebook_page": "",
+      "status": "VARIANT_OF_FROZEN",
+      "note": "singular of key_frozen penuriouss='Boards'",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "praedamus",
+      "plain": "declaring",
+      "witness": "1907.8.61p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "abendblume",
+      "plain": "1%",
+      "witness": "1907.8.61p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "cf. abendmahl='2%' (#2985/#3001)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "privanca",
+      "plain": "dividend",
+      "witness": "1907.8.61p1,1907.8.61p10",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "2x across 2 telegrams",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "kaufopfer",
+      "plain": "National Railroad preferred stock",
+      "witness": "1907.8.61p1,1907.8.61p4,1907.8.61p10,1907.8.61p15",
+      "codebook_page": "",
+      "status": "CONFIRMS_3001",
+      "note": "4x in 1907.8.61; matches #3001",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "possidebo",
+      "plain": "this month",
+      "witness": "1907.8.61p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "medica",
+      "plain": "Speyer & Co.",
+      "witness": "1907.8.61p1",
+      "codebook_page": "",
+      "status": "CONFIRMS_FROZEN",
+      "note": "",
+      "ref_table_1904": "Speyer & Co."
+    },
+    {
+      "code": "strammheit",
+      "plain": "Refers to your yesterday's wire",
+      "witness": "1907.8.61p4",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "ravizzone",
+      "plain": "Mexican Government",
+      "witness": "1907.8.61p4",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": "Mexican Government"
+    },
+    {
+      "code": "armsgat",
+      "plain": "100,000 shares",
+      "witness": "1907.8.61p4",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "cf. ambuling='100,000'",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "kaufswerth",
+      "plain": "2nd. preferred stock",
+      "witness": "1907.8.61p4",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "Kauf- stock family",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "kauftuch",
+      "plain": "deferred stock",
+      "witness": "1907.8.61p4",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "Kauf- stock family",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "sleepily",
+      "plain": "since our last",
+      "witness": "1907.8.61p4",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "appetizing",
+      "plain": "4 shares",
+      "witness": "1907.8.61p4",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "follows accounting",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "kaufleute",
+      "plain": "common stock",
+      "witness": "1907.8.61p4",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "2x in 1907.8.61p4; Kauf- stock family",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "salgadura",
+      "plain": "outstanding",
+      "witness": "1907.8.61p4",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "cf. List No. 11 salgamis='Amount outstanding'",
+      "ref_table_1904": "outstanding"
+    },
+    {
+      "code": "sommerzeit",
+      "plain": "Speyer & Co. suggest",
+      "witness": "1907.8.61p10",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "overjoyed",
+      "plain": "Board of Directors",
+      "witness": "1907.8.61p10",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "probadora",
+      "plain": "dividend has been declared",
+      "witness": "1907.8.61p10",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "salceto",
+      "plain": "out of",
+      "witness": "1907.8.61p10",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "purello",
+      "plain": "net earnings",
+      "witness": "1907.8.61p10",
+      "codebook_page": "",
+      "status": "CONFIRMS_3001",
+      "note": "matches #3001",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "postbezirk",
+      "plain": "six months",
+      "witness": "1907.8.61p10",
+      "codebook_page": "",
+      "status": "CONFIRMS_2998",
+      "note": "matches #2998",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "highroad",
+      "plain": "1906",
+      "witness": "1907.8.61p10",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "h* year sub-block 4/4: highland(1904)<highroad(1906)<hilarating(1909)<hipocras(1926)",
+      "ref_table_1904": "1906"
+    },
+    {
+      "code": "recogites",
+      "plain": "We have received",
+      "witness": "1907.8.61p15",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "scoundrel",
+      "plain": "from",
+      "witness": "1907.8.61p15",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "mahljahr",
+      "plain": "Cravath, Henderson & de Gersdorff",
+      "witness": "1907.8.61p15",
+      "codebook_page": "",
+      "status": "CONFIRMS_3001",
+      "note": "LIVE confirmation of List No. 11 (#3001, p.86)!",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "ambuling",
+      "plain": "100,000",
+      "witness": "1907.8.61p15",
+      "codebook_page": "",
+      "status": "CONFIRMS_2985",
+      "note": "matches #2985 (12.23p3)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "rosenhonig",
+      "plain": "dollars",
+      "witness": "1907.8.61p15",
+      "codebook_page": "",
+      "status": "CONFIRMS_2985",
+      "note": "matches #2985 (12.26p2)",
+      "ref_table_1904": "dollars"
+    },
+    {
+      "code": "probenadel",
+      "plain": "dividend on",
+      "witness": "1907.8.61p15",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "stofwolk",
+      "plain": "which we have placed",
+      "witness": "1907.8.61p15",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "princelet",
+      "plain": "at your disposal",
+      "witness": "1907.8.61p15",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "regneront",
+      "plain": "For your information",
+      "witness": "1908.9.37p1",
+      "codebook_page": "",
+      "status": "CONFIRMS_KEY_TSV",
+      "note": "",
+      "ref_table_1904": "for your information"
+    },
+    {
+      "code": "osmelite",
+      "plain": "J. H. Schroeder & Co.",
+      "witness": "1908.9.37p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "osteine",
+      "plain": "Speyer Brothers",
+      "witness": "1908.9.37p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": "Speyer Brothers"
+    },
+    {
+      "code": "oberbolken",
+      "plain": "[UNTRANSLATED_BANK_NAME]",
+      "witness": "1908.9.37p1",
+      "codebook_page": "",
+      "status": "UNTRANSLATED",
+      "note": "Underlined & left untranslated in 1908.9.37 p2 (context: European syndicate bank)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "obdachlos",
+      "plain": "Hope & Co.",
+      "witness": "1908.9.37p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "pectorals",
+      "plain": "Banks",
+      "witness": "1908.9.37p1",
+      "codebook_page": "",
+      "status": "CONFIRMS_2998",
+      "note": "plural; note #2998 pectorals='Bank's' in 9.13p1",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "pectuntur",
+      "plain": "Banking",
+      "witness": "1908.9.37p1",
+      "codebook_page": "",
+      "status": "CONFIRMS_3001",
+      "note": "matches #3001",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "readjourn",
+      "plain": "Group",
+      "witness": "1908.9.37p1",
+      "codebook_page": "",
+      "status": "CONFIRMS_3001",
+      "note": "matches #3001",
+      "ref_table_1904": "group"
+    },
+    {
+      "code": "sollevar",
+      "plain": "subscription",
+      "witness": "1908.9.37p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "herilite",
+      "plain": "June 3rd",
+      "witness": "1908.9.37p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "h* date sub-block 9/9: hemigale(May 6)<herilite(Jun 3)<heroical(Jun 10)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "armsweeps",
+      "plain": "137,500_PART_A",
+      "witness": "1908.9.37p1",
+      "codebook_page": "",
+      "status": "AMBIGUOUS_SPAN",
+      "note": "additive split with armenvogt=137,500 (exact split uncertain)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "armenvogt",
+      "plain": "137,500_PART_B",
+      "witness": "1908.9.37p1",
+      "codebook_page": "",
+      "status": "AMBIGUOUS_SPAN",
+      "note": "additive split with armsweeps=137,500 (exact split uncertain)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "albrausch",
+      "plain": "94",
+      "witness": "1908.9.37p1",
+      "codebook_page": "",
+      "status": "NEW",
+      "note": "",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "rejetable",
+      "plain": "and accrued interest",
+      "witness": "1908.9.37p1",
+      "codebook_page": "",
+      "status": "CONFIRMS_2998",
+      "note": "matches #2998",
+      "ref_table_1904": "and accrued interest"
+    },
+    {
+      "code": "medikus",
+      "plain": "James Speyer",
+      "witness": "1908.9.37p1",
+      "codebook_page": "",
+      "status": "CONFIRMS_FROZEN",
+      "note": "",
+      "ref_table_1904": "James Speyer (depuis 29/8/1904 ; avant : Speyer & Co.)"
+    },
+    {
+      "code": "lionly",
+      "plain": "United National Railways of Mexico Prior Lien 4 1/2% 50 Year Sinking Fund redeemable Gold Bonds, Jan 1, July 1",
+      "witness": "1907.8.61p42,1908.9.37p1",
+      "codebook_page": "70",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official letter 1 Jun 1907 (eff. 12 Jun 1907); LIVE in 1908.9.37 p1!",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "lionship",
+      "plain": "United National Railways of Mexico Guaranteed General Mortgage 4% 70 Year Sinking Fund redeemable Gold Bonds, Apl 1, Oct 1",
+      "witness": "1907.8.61p42",
+      "codebook_page": "70",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official letter 1 Jun 1907 (eff. 12 Jun 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "kesselofen",
+      "plain": "United National Railways of Mexico Non-Cumulative 4% First Preferred Stock",
+      "witness": "1907.8.61p42",
+      "codebook_page": "37",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official letter 1 Jun 1907 (eff. 12 Jun 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "kesselring",
+      "plain": "United National Railways of Mexico Non-Cumulative 5% Second Preferred Stock",
+      "witness": "1907.8.61p42",
+      "codebook_page": "37",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official letter 1 Jun 1907 (eff. 12 Jun 1907)",
+      "ref_table_1904": ""
+    },
+    {
+      "code": "kettenbaum",
+      "plain": "United National Railways of Mexico Common Stock",
+      "witness": "1907.8.61p42",
+      "codebook_page": "37",
+      "status": "SUPPLEMENT_OFFICIAL",
+      "note": "Official letter 1 Jun 1907 (eff. 12 Jun 1907)",
+      "ref_table_1904": ""
+    }
+  ],
+  "source_scans_sha256": [
+    {
+      "cehm_filename": "CDLIV.2a.1904.11.79.0001.jpg",
+      "bytes": 1328105,
+      "sha256": "b3516c162a22b2a85aea8f6899d698e17112333d26b5003c11b1db7168184a20",
+      "description": "Cipher telegram No. 77ga + pencil decode (14 Nov 1904, 8w)"
+    },
+    {
+      "cehm_filename": "CDLIV.2a.1904.11.102.0001.jpg",
+      "bytes": 1332848,
+      "sha256": "0a147a51f7b43ce9e98b94f321d5bb34cc7e4bcef8fcb1c5a7b18e437676e03c",
+      "description": "Cipher telegram No. 143 (29 Nov 1904, 4w+1g; alpentrift=50,000)"
+    },
+    {
+      "cehm_filename": "CDLIV.2a.1904.11.102.0002.jpg",
+      "bytes": 1052452,
+      "sha256": "8656a6901c91c9ea0a7f43737c4b5d6ee793cfd669636ef3f3ea9a1d3d614932",
+      "description": "Typed translation of No. 143"
+    },
+    {
+      "cehm_filename": "CDLIV.2a.1907.8.61.0001.jpg",
+      "bytes": 1145016,
+      "sha256": "e96a5c67686d24459039c8320f4e470776d6d6eb21c31f95122014128c673b99",
+      "description": "Cipher telegram No. 311 (14 Jan 1907, 12w)"
+    },
+    {
+      "cehm_filename": "CDLIV.2a.1907.8.61.0002.jpg",
+      "bytes": 1065487,
+      "sha256": "52fb8cb1e14bc2c7576dff232010f8043efbc39e95cf8f7927c4404d971afa3a",
+      "description": "Typed translation of No. 311"
+    },
+    {
+      "cehm_filename": "CDLIV.2a.1907.8.61.0004.jpg",
+      "bytes": 1143636,
+      "sha256": "81ad5117a67c3891072901272b8c667d41f22a35cac12bd5a7e4a3e60e62e648",
+      "description": "Cipher telegram No. 76 (15 Jan 1907, 15w+3g; Kauf- stock family)"
+    },
+    {
+      "cehm_filename": "CDLIV.2a.1907.8.61.0005.jpg",
+      "bytes": 1125867,
+      "sha256": "6da801a816e9ef98c78463b18087224fcb110170d7d501ef48354b6f85ab0679",
+      "description": "Typed translation of No. 76"
+    },
+    {
+      "cehm_filename": "CDLIV.2a.1907.8.61.0010.jpg",
+      "bytes": 1105458,
+      "sha256": "9f1363ad77671795bde64e76b3f3f0f0cc46a89f61eaeeadedb49b800d12b460",
+      "description": "Cipher telegram No. 100 (21 Jan 1907, 15w; highroad=1906)"
+    },
+    {
+      "cehm_filename": "CDLIV.2a.1907.8.61.0011.jpg",
+      "bytes": 1164388,
+      "sha256": "cf5118c52e552b367bb2078502f36d543dee910c5bbf2e1c44be4ca7351b2be0",
+      "description": "Typed translation of No. 100"
+    },
+    {
+      "cehm_filename": "CDLIV.2a.1907.8.61.0015.jpg",
+      "bytes": 1098808,
+      "sha256": "0a15e9cfe22fc61ccee829899b50552473322912223b5bb86b73402b57667848",
+      "description": "Cipher telegram No. 194 (11 Feb 1907, 10w; live mahljahr check)"
+    },
+    {
+      "cehm_filename": "CDLIV.2a.1907.8.61.0016.jpg",
+      "bytes": 1157253,
+      "sha256": "693dfb84eeba04514a49c51840f8963f5b0632f1772069cf9c9e296be29ba535",
+      "description": "Typed translation of No. 194"
+    },
+    {
+      "cehm_filename": "CDLIV.2a.1907.8.61.0018.jpg",
+      "bytes": 899244,
+      "sha256": "f827319dc481120698861887edf7b69615a398362466c62ced10399bd809df13",
+      "description": "Cover letter, List No. 13 (2 Apr 1907, eff. 1 May 1907; enclosure absent)"
+    },
+    {
+      "cehm_filename": "CDLIV.2a.1907.8.61.0019.jpg",
+      "bytes": 1184494,
+      "sha256": "c727ffa209b2a72d2732e10d67e0cee020f4583f51fb806af02b934ebb17df12",
+      "description": "Acknowledgement of List No. 13 (15 Apr 1907)"
+    },
+    {
+      "cehm_filename": "CDLIV.2a.1907.8.61.0042.jpg",
+      "bytes": 997630,
+      "sha256": "ac5bddff0fe9bb3e00ff435a5920a9c0b09874d244d1002d84d1fcf4f7fce2ea",
+      "description": "Signed Speyer & Co. supplement letter (1 Jun 1907, eff. 12 Jun 1907, 5 entries pp. 37/70)"
+    },
+    {
+      "cehm_filename": "CDLIV.2a.1908.9.37.0001.jpg",
+      "bytes": 1155309,
+      "sha256": "2923734a8c50ceb94f0c0bc671a8f8737f097172103301ca65ac00d96bb1e795",
+      "description": "Cipher telegram No. 320 (29 May 1908, 23w; live lionly + herilite=June 3rd)"
+    },
+    {
+      "cehm_filename": "CDLIV.2a.1908.9.37.0002.jpg",
+      "bytes": 1119596,
+      "sha256": "b176125a48452e9b183469f23ac097b327d037cbc9d1ae09f04998c6067989c1",
+      "description": "Typed translation of No. 320 (oberbolken left untranslated)"
+    },
+    {
+      "cehm_filename": "CDLIV.2a.1908.9.38.0001.jpg",
+      "bytes": 902848,
+      "sha256": "eb9afb4c46f009213ed4c1d4e995d622dd4e7d3fe81c2950723ec2b6a33bdb5c",
+      "description": "Cover letter, List No. 16 (23 Jun 1908, eff. 1 Jul 1908; enclosure absent)"
+    },
+    {
+      "cehm_filename": "CDLIV.2a.1908.9.38.0002.jpg",
+      "bytes": 1226663,
+      "sha256": "6b464352a8b73dda60930dd60c9f6f08fe5e30f2477b2fbc16d72cd5eb82cfdb",
+      "description": "Acknowledgement of List No. 16 (30 Jun 1908)"
+    }
+  ]
+}

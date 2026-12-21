@@ -1,0 +1,424 @@
+{
+  "sortie": "32B",
+  "track": "hunt32b_colonial_office_1890",
+  "dispatch_mode": "STAGED_ARCHIVE_ONLY",
+  "verdict": "FULL_BREAK_MULTI_WITNESS_CODEBOOK_RECONSTRUCTION",
+  "primary_catalogue_id": 7271,
+  "code_system": "British Colonial Office dictionary-word telegraph code (c. 1885-1890, max 10-letter words, alphabetical topical sections)",
+  "distinct_cipher_note": "Separate from Foreign Office / British Legation Washington 6-digit numeric cipher (seen on T-201 f0619, 24 Feb 1890: 306774 473557 858955 756050 291849 824681 428230 963544) and from the 4-digit cipher in closed issue #2747 (Cat #5305).",
+  "gate1": {
+    "status": "OPEN_NO_SOLUTIONS",
+    "live_gh_api_exact_hits": 0,
+    "checked_terms": [
+      "7271",
+      "Bering Sea",
+      "Lord Stanley 1890",
+      "Kettlepins",
+      "Anaclastic",
+      "scapolite",
+      "dewworm",
+      "14814",
+      "Knutsford"
+    ]
+  },
+  "telegrams_count": 10,
+  "full_match_telegrams": 9,
+  "partial_telegrams": 1,
+  "telegrams": [
+    {
+      "id": "CO_1888_08_07_N96",
+      "date": "1888-08-07",
+      "sp8b_no": "No. 96",
+      "direction": "Knutsford (London) -> Stanley (Quebec)",
+      "shelfmark": "RG 7, G21, Vol. 50, File 158, Pt. 2c, T-201 f0832 (stamp 0204)",
+      "check_count": "19/10",
+      "cipher_witness_files": [
+        "t201_f0832.jpg"
+      ],
+      "plaintext_source": "Contemporary inline decrypt written on f0832 + SP8b (cihm_14814) No. 96",
+      "status": "FULL_MATCH_INLINE_DECRYPT",
+      "ciphertext": "Pathos backbiting brethren Washington heartiest bacchanals ask shackling postpone preferably vessels misderive overflowen hysterics seizure",
+      "plaintext": "Referring to your telegram of 4th Aug, Min. at Washington instructed 2nd Aug, ask U.S. Govt. postpone sale of vessels pending settlement of question of legality of seizure."
+    },
+    {
+      "id": "CO_1888_08_08_N87_PARTIAL",
+      "date": "1888-08-08",
+      "sp8b_no": "Unpublished in SP8b (Cable No. 87)",
+      "direction": "London -> Stanley (Quebec)",
+      "shelfmark": "RG 7, G21, Vol. 50, File 158, Pt. 2c, T-201 f0837 (stamp 0205)",
+      "check_count": "16",
+      "cipher_witness_files": [
+        "t201_f0837.jpg"
+      ],
+      "plaintext_source": "None online (partial decode via cross-witness matches only)",
+      "status": "PARTIAL_WITNESS_NO_PLAINTEXT",
+      "ciphertext": "Pathos holograph shackling niobium overflowed Close time behring sea somersault Ecthlipsis from kindred [No Sig]",
+      "plaintext": null
+    },
+    {
+      "id": "CO_1888_08_27_N100",
+      "date": "1888-08-27",
+      "sp8b_no": "No. 100",
+      "direction": "Knutsford (London) -> Stanley (Quebec)",
+      "shelfmark": "RG 7, G21, Vol. 50, File 158, Pt. 2c, T-201 f0850 (stamp 0222)",
+      "check_count": "15 Govt",
+      "cipher_witness_files": [
+        "t201_f0850.jpg"
+      ],
+      "plaintext_source": "SP8b (cihm_14814) No. 100",
+      "status": "FULL_MATCH_SP8B",
+      "ciphertext": "Day-peep backbiting marshall absconding bonds for vessels preferably soulless postponed",
+      "plaintext": "Your despatch 4th August, Marshal authorized to accept bonds for vessels, sale of which is postponed."
+    },
+    {
+      "id": "CO_1889_08_18_PR144",
+      "date": "1889-08-18",
+      "sp8b_no": "Quoted in No. 144 (Encl. 1)",
+      "direction": "Knutsford (London) -> Stanley (Canada)",
+      "shelfmark": "RG 7, G21, Vol. 49, File 158, Pt. 2b, T-201 f0489 (stamp 0144)",
+      "check_count": "50 pd 65",
+      "cipher_witness_files": [
+        "t201_f0489.jpg"
+      ],
+      "plaintext_source": "SP8b (cihm_14814) Encl. 1 in No. 144 (16 Sep 1889 Privy Council Minute) + f0511",
+      "status": "FULL_MATCH_SP8B",
+      "ciphertext": "fishery cohesible birchen in stronger position for dealing definitely with behring sea cases if appeals on 1886 seizures were outdazzle bedashed very shiftingly minescore diplomatic partyism a private wrong assets sanguifier a reasonable caressing obtaining it from the tribunate of the country chapelries",
+      "plaintext": "Her Majesty's Government considers that it would be in a stronger position for dealing definitely with Behring Sea cases if appeals in 1886 seizures were pushed on. It is very unusual to press for diplomatic redress for a private wrong as long as there is a reasonable chance of obtaining it from the tribunals of the country. [Secretary of State]"
+    },
+    {
+      "id": "CO_1889_09_06_N137",
+      "date": "1889-09-06",
+      "sp8b_no": "No. 137",
+      "direction": "Knutsford (London) -> Stanley (Quebec)",
+      "shelfmark": "RG 7, G21, Vol. 49, File 158, Pt. 2b, T-201 f0495 (stamp 0150) & f0497 (stamp 0152)",
+      "check_count": "45 pd",
+      "cipher_witness_files": [
+        "t201_f0495.jpg",
+        "t201_f0497.jpg"
+      ],
+      "plaintext_source": "SP8b (cihm_14814) No. 137",
+      "status": "FULL_MATCH_SP8B_2WIT",
+      "ciphertext": "Behring sea fishery chlorates shackling silentiary nonjurors further seizures no authentic and detailed hardfisted associable seizures dilutedly present fishing season appeal camellia 1886 seizures bereft edematous by motion on jeofail corduroy October but case befitted heard till spring chapelries",
+      "plaintext": "Behring Sea: Her Majesty's Government communicating with United States with a view to preventing further seizures. No authentic and detailed information received as to the seizures during the present fishing season. Appeal in case of 1886 seizures might be expedited by motion on meeting of Supreme Court, October, but case could not be heard till spring. Secretary of State."
+    },
+    {
+      "id": "CO_1889_09_12_SEIZURES",
+      "date": "1889-09-12",
+      "sp8b_no": "Same-file clear copy f0501",
+      "direction": "Stanley (Ottawa) -> Knutsford (London)",
+      "shelfmark": "RG 7, G21, Vol. 49, File 158, Pt. 2b, T-201 f0504 (stamp 0159) & f0505 (stamp 0160)",
+      "check_count": "Cable (2-part sent)",
+      "cipher_witness_files": [
+        "t201_f0504.jpg",
+        "t201_f0505.jpg"
+      ],
+      "plaintext_source": "Same-file clear copy T-201 f0501 (stamp 0156) + SP8b contents summary",
+      "status": "FULL_MATCH_CLEAR_COPY_2WIT",
+      "ciphertext": "[Chapelries London] Black Diamond seized hodograph Minnie hogcote Juanita hoisted Pathfinder backworm Triumph warned off saviour seizure hodograph Official hardhanded Minnie Juanita Pathfinder recently received at Ottawa affidavits being forwarded prongs Lily reported Affidavit when received at Ottawa exomphalos Skins ammunition arms and ships papers piccadilly seizing officers",
+      "plaintext": "Black Diamond seized July eleventh; Minnie, fifteenth; Juanita thirty-first; Pathfinder August twenty-seventh; Triumph warned off, threat of seizure, July eleventh. Official information Minnie, Juanita, Pathfinder recently received at Ottawa, affidavits being forwarded. Seizure Lily reported. Affidavit, when received at Ottawa, will be forwarded. Skins, ammunition, arms, and ships papers, removed by seizing officers."
+    },
+    {
+      "id": "CO_1889_11_09_N150",
+      "date": "1889-11-09",
+      "sp8b_no": "No. 150",
+      "direction": "Knutsford (London) -> Deputy Governor W. J. Ritchie (Ottawa)",
+      "shelfmark": "RG 7, G21, Vol. 49, File 158, Pt. 2b, T-201 f0533 (stamp 0188) & f0534 (stamp 0189)",
+      "check_count": "Office copy",
+      "cipher_witness_files": [
+        "t201_f0533.jpg",
+        "t201_f0534.jpg"
+      ],
+      "plaintext_source": "SP8b (cihm_14814) No. 150 (9 Nov 1889)",
+      "status": "FULL_MATCH_SP8B",
+      "ciphertext": "Behring sea your coalplant puckfist with other daughter you protervity brethren who hydrograph headgear manginess demivill with Blaine prodrome will barcarolle gasmeters before remotest further",
+      "plaintext": "Behring Sea: Your despatch of 23rd September, with other despatches, received from [Foreign Office]. You will be sent [note: British] Minister, who, on leaving, has been instructed to take early opportunity to discuss the question with Mr. Blaine. Will await report from him before taking any steps further."
+    },
+    {
+      "id": "CO_1890_01_29_N170",
+      "date": "1890-01-29",
+      "sp8b_no": "No. 170",
+      "direction": "Knutsford (London) -> Stanley (Ottawa)",
+      "shelfmark": "RG 7, G21, Vol. 49, File 158, Pt. 2b, T-201 f0601 (stamp 0256)",
+      "check_count": "29 Govt",
+      "cipher_witness_files": [
+        "t201_f0601.jpg"
+      ],
+      "plaintext_source": "SP8b (cihm_14814) No. 170",
+      "status": "FULL_MATCH_SP8B",
+      "ciphertext": "Kettlepins Pathognomy higgled Washington has connexion magnetizer from shackling scheming archetype admitted & bilobed anhydrite attackable of kindred famegiving grovelling proposed lepers cherubim lithocarp clubmen previously settled",
+      "plaintext": "Referring to my telegram of 4th January, Minister at Washington has sent official communication from United States' Government to you. The arguments are not admitted, and will be answered by post without delay with assistance of your Ministers. In my opinion, proposed negotiations should be commenced, notwithstanding, on the conditions previously settled."
+    },
+    {
+      "id": "CO_1890_02_03_N172",
+      "date": "1890-02-03",
+      "sp8b_no": "No. 172 / No. 191",
+      "direction": "Stanley (Ottawa) -> Knutsford (London)",
+      "shelfmark": "RG 7, G21, Vol. 49, File 158, Pt. 2b, T-201 f0606 (stamp 0261) & f0607 (stamp 0262)",
+      "check_count": "Office copy + cable (Chapples London)",
+      "cipher_witness_files": [
+        "t201_f0606.jpg",
+        "t201_f0607.jpg"
+      ],
+      "plaintext_source": "Contemporary Downing Street interlinear glosses on f0606 (4 Feb 1890, R. G. W. Herbert) + clear copy f0611 + SP8b No. 172",
+      "status": "FULL_MATCH_CONTEMPORARY_GLOSS_2WIT",
+      "ciphertext": "Pathos hillside one additional causeful Minnie sixteen thousand four hundred and sixty dollars reversible causality buckstalls have sent copy Kettlepins Washington for his information",
+      "plaintext": "Referring to your telegram of 30th January, one additional claim for compensation, Minnie, $16,460. Summary of claims by post. Have sent copy to Minister at Washington for his information."
+    },
+    {
+      "id": "CO_1890_02_12_N175_CAT7271",
+      "date": "1890-02-12",
+      "sp8b_no": "No. 175 (Cat #7271)",
+      "direction": "Knutsford (London) -> Stanley (Ottawa)",
+      "shelfmark": "RG 7, G21, Vol. 49, File 158, Pt. 2b, T-201 f0612 (stamp 0267) & f0613 (stamp 0268)",
+      "check_count": "27 Govt (Cable No. 16)",
+      "cipher_witness_files": [
+        "t201_f0612.jpg",
+        "t201_f0613.jpg"
+      ],
+      "plaintext_source": "SP8b (cihm_14814) No. 175 contents summary (p. 66 / p. 307)",
+      "status": "FULL_MATCH_SP8B_2WIT",
+      "ciphertext": "Kettlepins Anaclastic heartiest commence lepers close season and organic assessment Causeway also fieldworks chlorates you associable scapolite dewworm pitfalls beckon at Washington to atmometer him",
+      "plaintext": "Minister at United States received instructions commence negotiations for close season and provisionally for assessment claims for damages; also instructions will be given communicate with you as to fixing time for Dominion Government representative to be at Washington to give assistance to him."
+    }
+  ],
+  "codeword_stats": {
+    "total_mapped": 90,
+    "tier_counts": {
+      "MULTI_WITNESS_VERIFIED": 13,
+      "CONTEMPORARY_GLOSS": 9,
+      "SINGLE_WITNESS_EXACT": 51,
+      "AMBIGUOUS_SPAN": 17
+    },
+    "unpaired_f0837": [
+      "holograph",
+      "niobium",
+      "overflowed",
+      "somersault",
+      "ecthlipsis"
+    ],
+    "max_codeword_length": 10,
+    "pct_le_10_chars": 100.0,
+    "moreing_neal_1891_hits": 40,
+    "moreing_neal_1891_pct": 44.4
+  },
+  "structural_discoveries": {
+    "august_date_block_Ba": {
+      "pairs": [
+        {
+          "codeword": "bacchanals",
+          "date": "1888-08-02"
+        },
+        {
+          "codeword": "backbiting",
+          "date": "1888-08-04"
+        },
+        {
+          "codeword": "backworm",
+          "date": "1889-08-27"
+        }
+      ],
+      "strictly_monotonic": true
+    },
+    "july_date_block_Ho": {
+      "pairs": [
+        {
+          "codeword": "hodograph",
+          "date": "1889-07-11"
+        },
+        {
+          "codeword": "hogcote",
+          "date": "1889-07-15"
+        },
+        {
+          "codeword": "hoisted",
+          "date": "1889-07-31"
+        }
+      ],
+      "strictly_monotonic": true
+    },
+    "prefix_families": {
+      "Path*": [
+        "pathognomy (Ref my tel 4 Jan)",
+        "pathos (Ref your tel of)"
+      ],
+      "Caus*": [
+        "causeful (claim for compensation)",
+        "causality (claim summary)",
+        "causeway (claims for damages)"
+      ],
+      "Hard*": [
+        "hardfisted (information received)",
+        "hardhanded (information)"
+      ],
+      "Over*": [
+        "overflowen (settlement of question of)",
+        "overflowed (f0837 unpaired)"
+      ],
+      "Chap*": [
+        "chapelries (Colonial Office / Secretary of State)"
+      ]
+    },
+    "wordlist_family_note": "40/90 (44.4%) of mapped dictionary words appear in Moreing & Neal (1891) with unrelated mining meanings, proving a shared late-19th-century dictionary/telegraph vocabulary pool obeying the 10-letter International Telegraph Convention limit."
+  },
+  "local_sha256_manifest": [
+    {
+      "file": "t201_f0489.jpg",
+      "source_dir": "hunt32b_colonial_office_1890/_ia",
+      "bytes": 500211,
+      "sha256": "4a1a40aca479bac37760c557267c7d49ba7ee6d29fef50c1872a66e8506b8d19"
+    },
+    {
+      "file": "t201_f0495.jpg",
+      "source_dir": "hunt32b_colonial_office_1890/_ia",
+      "bytes": 360484,
+      "sha256": "e0d0f0fa362a1b236541732cc26f2314b0c733575fbaa0781ae63d23e8379d38"
+    },
+    {
+      "file": "t201_f0497.jpg",
+      "source_dir": "hunt32b_colonial_office_1890/_ia",
+      "bytes": 334592,
+      "sha256": "e5271a491d9ae9d082ff6c52a0400876a7a265ca8ee1408de856f3bf83f0657c"
+    },
+    {
+      "file": "t201_f0501.jpg",
+      "source_dir": "hunt32b_colonial_office_1890/_ia",
+      "bytes": 535539,
+      "sha256": "c0fd52ace6c9e1873bf9aae0935011b1b9cd309b546ce1f1270b5327bef811fb"
+    },
+    {
+      "file": "t201_f0504.jpg",
+      "source_dir": "hunt32b_colonial_office_1890/_ia",
+      "bytes": 442163,
+      "sha256": "2776f8ffc50d1f7ba79c1a6a1a4a79bfe9f342765f9b6a06faa438f3afab1bd7"
+    },
+    {
+      "file": "t201_f0505.jpg",
+      "source_dir": "hunt32b_colonial_office_1890/_ia",
+      "bytes": 418785,
+      "sha256": "eec5a4beeb71c4de50b6f64af4f51273db2f53a520f8ff0a6d286036050f99e1"
+    },
+    {
+      "file": "t201_f0511.jpg",
+      "source_dir": "hunt32b_colonial_office_1890/_ia",
+      "bytes": 492841,
+      "sha256": "463a5686a8b8772b2bcf962ef4290480a05c716759b794bd24a2087068b6ce19"
+    },
+    {
+      "file": "t201_f0533.jpg",
+      "source_dir": "hunt32b_colonial_office_1890/_ia",
+      "bytes": 383690,
+      "sha256": "616891cfc09ce7568fe277b0b76ff3c3919da24091f9b95b1d1cd4c6f6c637eb"
+    },
+    {
+      "file": "t201_f0534.jpg",
+      "source_dir": "hunt32b_colonial_office_1890/_ia",
+      "bytes": 423927,
+      "sha256": "dbc812180a988a2a610582e531a8d44669e7cbdd5bcf1e6add32c5cbd6867374"
+    },
+    {
+      "file": "t201_f0606.jpg",
+      "source_dir": "hunt32b_colonial_office_1890/_ia",
+      "bytes": 433891,
+      "sha256": "553669f83f3edfb7801c877072570a47ec8dc4799acfe566e831108857f94e9b"
+    },
+    {
+      "file": "t201_f0607.jpg",
+      "source_dir": "hunt32b_colonial_office_1890/_ia",
+      "bytes": 215740,
+      "sha256": "51429915787695b655b5ee8c9b599570b334a23294fd783887b3ae78768ddbd9"
+    },
+    {
+      "file": "t201_f0611.jpg",
+      "source_dir": "hunt32b_colonial_office_1890/_ia",
+      "bytes": 523944,
+      "sha256": "907a3dc66e0ac8d4fee74dfd048a995f812ed57888f74c6abe88046a32bfff73"
+    },
+    {
+      "file": "t201_f0619.jpg",
+      "source_dir": "hunt32b_colonial_office_1890/_ia",
+      "bytes": 297544,
+      "sha256": "259d21a9e27dd8611e61fb83eda83c16dac0fdfd89f477c3adf6c966e893b071"
+    },
+    {
+      "file": "t201_f0830.jpg",
+      "source_dir": "hunt32b_colonial_office_1890/_ia",
+      "bytes": 337191,
+      "sha256": "3494cc599fa61131024dde03343854c15640e70873c385775dfa87a680c5518f"
+    },
+    {
+      "file": "t201_f0831.jpg",
+      "source_dir": "hunt32b_colonial_office_1890/_ia",
+      "bytes": 343098,
+      "sha256": "4abef3c3471a6e3db4b5bf3269519b23a3e3c2a43c08191a557b46cdd1813f07"
+    },
+    {
+      "file": "t201_f0832.jpg",
+      "source_dir": "hunt32b_colonial_office_1890/_ia",
+      "bytes": 272924,
+      "sha256": "fe2a4301bc37a3f1a06a8d3ccd1acb7284f8275d89bf1b92aa03d4ba6326f54a"
+    },
+    {
+      "file": "t201_f0837.jpg",
+      "source_dir": "hunt32b_colonial_office_1890/_ia",
+      "bytes": 389374,
+      "sha256": "8e7fa0a97459cced11707ce1e8e2cd954ee308a380fa04b70aac37696b268ae9"
+    },
+    {
+      "file": "t201_f0850.jpg",
+      "source_dir": "hunt32b_colonial_office_1890/_ia",
+      "bytes": 341327,
+      "sha256": "033dc6f89a58a2bfb574aa3f7320bf947e7e271652bfb8c9d8c2be1cdf072ea8"
+    },
+    {
+      "file": "t201_f0601.jpg",
+      "source_dir": "hunt32b_global_solvable/_ia",
+      "bytes": 540258,
+      "sha256": "d1645b205cbe1f235b6900e6252770ccce6b5d1809d03b360d28ae529e1751a4"
+    },
+    {
+      "file": "t201_f0612.jpg",
+      "source_dir": "hunt32b_global_solvable/_ia",
+      "bytes": 426916,
+      "sha256": "34521710d3ca578c767ac0eaf027cf12ae73cb61d76357654ec9f73c0eff0055"
+    },
+    {
+      "file": "t201_f0613.jpg",
+      "source_dir": "hunt32b_global_solvable/_ia",
+      "bytes": 685896,
+      "sha256": "ec70f2fb3971e5b6882048b846ab9a3ec9ba9928e01b6ca589e041a2197ee9fb"
+    },
+    {
+      "file": "cihm_14814_djvu.txt",
+      "source_dir": "hunt32b_global_solvable/_ia",
+      "bytes": 3840227,
+      "sha256": "81f7da50694f63c600003dc476c2207dafdf266ef90f5b26ea04f5c39fd17195"
+    },
+    {
+      "file": "newgeneralmining00morerich_djvu.txt",
+      "source_dir": "hunt32b_global_solvable/_ia",
+      "bytes": 1849348,
+      "sha256": "609d54c616dc64aa930428c3c2fcc128e40762ef31892ceab5484d095661a94f"
+    }
+  ],
+  "mirror_policy": {
+    "include": [
+      "clave_colonial_office_1890.tsv",
+      "colonial_office_1890_verified.json",
+      "replay_colonial_office_1890.py",
+      "HUNT32B_REPORT.md",
+      "STAGED_ISSUE_colonial_office_1890_cat7271.md",
+      "verify_hunt32b.py"
+    ],
+    "exclude": [
+      "_ia/",
+      "renders/",
+      "build_hunt32b.py",
+      "probe_t201_and_ia.py",
+      "sweep_t201_thumbs.py",
+      "sweep_t201_bands.py",
+      "*.jpg",
+      "*.png",
+      "*.txt"
+    ]
+  }
+}

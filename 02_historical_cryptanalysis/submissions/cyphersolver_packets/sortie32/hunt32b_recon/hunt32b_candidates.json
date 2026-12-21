@@ -1,0 +1,368 @@
+{
+  "track": "32B",
+  "generated_utc": "2026-12-21T19:10:15Z",
+  "dispatch_status": "STAGED_ARCHIVE_ONLY_NO_UPSTREAM_WRITE",
+  "upstream_baseline": {
+    "repo": "dbourdeau/cyphersolver",
+    "branch": "main",
+    "head_sha": "85e5d6c437d0",
+    "catalogue_entries": 7569,
+    "solved_catalogue_precise_ids": 1123
+  },
+  "primary_pick": {
+    "rank": 1,
+    "catalogue_id": 7271,
+    "title": "London (Lord Knutsford, Colonial Office) to Lord Stanley of Preston (Ottawa) — Bering Sea code telegram, 12 February 1890 (+ uncatalogued sibling 29 January 1890)",
+    "year": 1890,
+    "date": "1890-02-12",
+    "language": "English (British Colonial Office dictionary-word telegraph code)",
+    "region": "Canada / United Kingdom",
+    "shelfmark": "Library and Archives Canada, Governor General's Office, RG 7, G21, Vol. 49, File 158, Pt. 2b, reel T-201, frames 612-613 (plus sibling frame 601, 29 Jan 1890)",
+    "solvability": 3,
+    "importance": 3,
+    "difficulty": 4,
+    "upgraded_break_status": "DIRECT_ONLINE_FULL_BREAK_PATH_VERIFIED",
+    "primary_urls": [
+      "https://heritage.canadiana.ca/view/oocihm.lac_reel_t201/612",
+      "https://heritage.canadiana.ca/view/oocihm.lac_reel_t201/613",
+      "https://heritage.canadiana.ca/view/oocihm.lac_reel_t201/601",
+      "https://archive.org/details/cihm_14814"
+    ],
+    "gate1_gh_search": [
+      {
+        "query": "7271 repo:dbourdeau/cyphersolver",
+        "raw_hits": 1,
+        "exact_hits": 0,
+        "note": "Only unrelated #2190 (qingwu1909)."
+      },
+      {
+        "query": "Bering Sea repo:dbourdeau/cyphersolver",
+        "raw_hits": 1,
+        "exact_hits": 0,
+        "note": "Only closed #2747 (Cat #5305, Pauncefote 4-digit Washington wire, 13 Apr 1890 — different cipher!)."
+      },
+      {
+        "query": "Lord Stanley 1890 repo:dbourdeau/cyphersolver",
+        "raw_hits": 2,
+        "exact_hits": 0,
+        "note": "Only #1890 (Soviet) and #2747 (Cat #5305)."
+      },
+      {
+        "query": "Kettlepins repo:dbourdeau/cyphersolver",
+        "raw_hits": 0,
+        "exact_hits": 0
+      },
+      {
+        "query": "Anaclastic repo:dbourdeau/cyphersolver",
+        "raw_hits": 0,
+        "exact_hits": 0
+      },
+      {
+        "query": "scapolite repo:dbourdeau/cyphersolver",
+        "raw_hits": 0,
+        "exact_hits": 0
+      },
+      {
+        "query": "dewworm repo:dbourdeau/cyphersolver",
+        "raw_hits": 0,
+        "exact_hits": 0
+      },
+      {
+        "query": "14814 repo:dbourdeau/cyphersolver",
+        "raw_hits": 0,
+        "exact_hits": 0
+      },
+      {
+        "query": "Knutsford repo:dbourdeau/cyphersolver",
+        "raw_hits": 0,
+        "exact_hits": 0
+      }
+    ],
+    "solved_catalogue_hits": 0,
+    "witnesses": [
+      {
+        "id": "no175_1890_02_12",
+        "catalogue_id": 7271,
+        "frames": "oocihm.lac_reel_t201/612 (office copy) & 613 (Cable No. 16, 27 Govt)",
+        "ciphertext": "Kettlepins Anaclastic heartiest commence lepers close season and organic assessment Causeway also fieldworks chlorates you associable scapolite dewworm pitfalls beckon at Washington to atmometer him",
+        "printed_plaintext_source": "Canada Sessional Paper 8b (archive.org/details/cihm_14814), No. 175, Lord Stanley of Preston to Lord Knutsford, Ottawa, 12th February 1890",
+        "printed_plaintext": "Minister at United States received instructions commence negotiations for close season and provisionally for assessment claims for damages; also instructions will be given communicate with you as to fixing time for Dominion Government representative to be at Washington to give assistance to him.",
+        "codeword_count": 13,
+        "preliminary_alignment": [
+          {
+            "codeword": "Kettlepins",
+            "meaning": "[opening/subject indicator — recurs on No. 170; likely Behring Sea / Colonial Office code]",
+            "confirmed_count": 2
+          },
+          {
+            "codeword": "Anaclastic",
+            "meaning": "Minister at United States"
+          },
+          {
+            "codeword": "heartiest",
+            "meaning": "received instructions"
+          },
+          {
+            "codeword": "lepers",
+            "meaning": "negotiations (for)",
+            "confirmed_count": 2
+          },
+          {
+            "codeword": "organic",
+            "meaning": "provisionally for"
+          },
+          {
+            "codeword": "Causeway",
+            "meaning": "claims for damages"
+          },
+          {
+            "codeword": "fieldworks",
+            "meaning": "instructions will be given"
+          },
+          {
+            "codeword": "chlorates",
+            "meaning": "communicate with"
+          },
+          {
+            "codeword": "associable",
+            "meaning": "as to"
+          },
+          {
+            "codeword": "scapolite",
+            "meaning": "fixing"
+          },
+          {
+            "codeword": "dewworm",
+            "meaning": "time for"
+          },
+          {
+            "codeword": "pitfalls",
+            "meaning": "Dominion Government"
+          },
+          {
+            "codeword": "beckon",
+            "meaning": "representative to be"
+          },
+          {
+            "codeword": "atmometer",
+            "meaning": "give assistance to"
+          }
+        ]
+      },
+      {
+        "id": "no170_1890_01_29",
+        "catalogue_id": "uncatalogued_sibling_on_t201_f0601",
+        "frames": "oocihm.lac_reel_t201/601 (Cable, 29 Jan 1890)",
+        "ciphertext": "Kettlepins Pathognomy higgled Washington - has connexion magnetizer from shackling scheming archetype admitted & bilobed anhydrite - attackable of kindred famegiving grovelling proposed lepers cherubim lithocarp clubmen previously settled",
+        "printed_plaintext_source": "Canada Sessional Paper 8b (archive.org/details/cihm_14814), No. 170, Lord Stanley of Preston to Lord Knutsford, Ottawa, 29th January 1890",
+        "printed_plaintext": "Referring to my telegram of 4th January, Minister at Washington has sent official communication from United States' Government to you. The arguments are not admitted, and will be answered by post without delay with assistance of your Ministers. In my opinion, proposed negotiations should be commenced, notwithstanding, on the conditions previously settled.",
+        "codeword_count": 17,
+        "note": "Exact boundary between 'famegiving'/'grovelling' and 'lepers' ('for' vs part of 'negotiations') to be refined across additional reel T-201/T-200 Knutsford wires."
+      }
+    ],
+    "wordlist_family_clue": {
+      "rare_words_tested": 15,
+      "moreing_neal_1891_hits": 7,
+      "matched_words": [
+        "kettlepins",
+        "anaclastic",
+        "scapolite",
+        "dewworm",
+        "pathognomy",
+        "lithocarp",
+        "associable"
+      ],
+      "note": "Meanings in Moreing & Neal (1891) differ completely from the Colonial Office plaintexts, proving a shared 19th-century dictionary wordlist source (e.g., British Colonial Office Telegraph Code / Slater's / Whitelaw / official vocabulary). Also note 'pathognomy' appears in an unrelated 1905 commercial code issue (#2975) — worth a quick edition comparison only, not a collision."
+    },
+    "expansion_hooks": [
+      "Sweep oocihm.lac_reel_t201 (2,076 IIIF frames) and oocihm.lac_reel_t200 for all additional Knutsford <-> Stanley dictionary-word telegrams (1886-1891).",
+      "Cross-align against cihm_14814_djvu.txt (3.84 MB OCR, already cached in _ia/) and other Bering Sea Sessional Papers on Archive.org.",
+      "Identify exact underlying British Colonial Office / Foreign Office dictionary codebook edition (compare shared rare word stock vs Moreing & Neal / Slater / Bentley / A1 / Colonial Office Code).",
+      "Double-check frame 612 vs 613 handwriting and confirm every word boundary of No. 170 and No. 175."
+    ]
+  },
+  "backups": [
+    {
+      "rank": 2,
+      "catalogue_id": 5298,
+      "title": "Colin Robertson to Alexander McDonald, Fort Chipewyan staffing cipher (entry 119), 1819",
+      "year": 1819,
+      "language": "English",
+      "region": "Canada",
+      "shelfmark": "HBCA Microfilm 1M176, B39-B-1, PDF p. 23",
+      "url": "https://pam.minisisinc.com/DIGITALOBJECTS/Access/HBCA%20Microfilm/1M176/B39-B-1.pdf",
+      "http_status": 200,
+      "exact_gh_hits": 0,
+      "solved_catalogue_hits": 0,
+      "note": "12.75 MB PDF downloaded to _ia/; overall staffing plan survives in clear in another entry inside the same volume (built-in crib!)."
+    },
+    {
+      "rank": 3,
+      "catalogue_id": 4494,
+      "title": "Valencia to Moscow radio telegram 15, 29 January 1937 (Spanish Civil War)",
+      "year": 1937,
+      "language": "Unknown (prob. Spanish/Russian)",
+      "region": "Spain",
+      "url": "https://www.ugr.es/~aquiran/cripto/museo/gce/gce001.jpg",
+      "http_status": 200,
+      "exact_gh_hits": 0,
+      "solved_catalogue_hits": 0,
+      "note": "131,055 B JPEG; four lines of 5-letter groups."
+    },
+    {
+      "rank": 4,
+      "catalogue_id": 6153,
+      "title": "Hyde de Neuville to Guillemin, Washington, 9 November 1818 (>10 lines numeric cipher)",
+      "year": 1818,
+      "language": "French",
+      "region": "United States / France",
+      "url": "https://archivesdiplomatiques.diplomatie.gouv.fr/ark:/14366/srmxzk3q8g9c/5dd2daff-c249-41ce-8404-c209e77d743f",
+      "http_status": 200,
+      "exact_gh_hits": 0,
+      "solved_catalogue_hits": 0,
+      "note": "Same correspondent pair as closed #2011 (Cat #6155, 26 Jan 1820, partial key + 169-group contemporary decrypt!). Viewer is a JS SPA."
+    },
+    {
+      "rank": 5,
+      "catalogue_id": 7065,
+      "title": "British Baltic mission cipher traffic repeated via Riga, 18 July 1919",
+      "year": 1919,
+      "language": "English",
+      "region": "Baltic / Russia",
+      "url": "https://www.govinfo.gov/content/pkg/SERIALSET-07610_00_00-018-0105-0000/pdf/SERIALSET-07610_00_00-018-0105-0000.pdf#page=39",
+      "exact_gh_hits": 0,
+      "solved_catalogue_hits": 0,
+      "note": "Public-domain U.S. Serial Set PDF reference."
+    }
+  ],
+  "excluded_candidates": [
+    {
+      "id": "5468-5472",
+      "reason": "Bunker Hill 1899 already solved (PR #1695 Bedford McNeill, #1696, #1775, #1777)."
+    },
+    {
+      "id": 2530,
+      "reason": "Simon de Petkum 1665 already solved (#2628)."
+    },
+    {
+      "id": 1500,
+      "reason": "Benito Varela 1850 already solved (PR #517)."
+    },
+    {
+      "id": 5512,
+      "reason": "French Resistance JFGEU closed (#2404)."
+    },
+    {
+      "id": 7266,
+      "reason": "Le Train de Plaisir postcard claimed/closed (#2720)."
+    },
+    {
+      "id": 7128,
+      "reason": "Dedera 1916 open PR #2574."
+    },
+    {
+      "id": 7139,
+      "reason": "MTCI Alexandria 1942 claimed/closed (#2719, #2761)."
+    },
+    {
+      "id": 11036,
+      "reason": "Mazzini 1870 Salvatori already solved (PR #2595, #2626, #2598)."
+    },
+    {
+      "id": 7063,
+      "reason": "Budapest/Rakovsky family touched (#2182, #2596)."
+    }
+  ],
+  "ia_manifest": [
+    {
+      "file": "_ia/t201_f0612.jpg",
+      "bytes": 426916,
+      "sha256": "34521710d3ca578c767ac0eaf027cf12ae73cb61d76357654ec9f73c0eff0055",
+      "role": "primary_7271_office_copy",
+      "catalogue_id": 7271,
+      "source_url": "https://image-uab.canadiana.ca/iiif/2/69429%2Fc0mc8rd0wp4f/full/1600,/0/default.jpg",
+      "mirror_excluded": true
+    },
+    {
+      "file": "_ia/t201_f0613.jpg",
+      "bytes": 685896,
+      "sha256": "ec70f2fb3971e5b6882048b846ab9a3ec9ba9928e01b6ca589e041a2197ee9fb",
+      "role": "primary_7271_cable_form_no16",
+      "catalogue_id": 7271,
+      "source_url": "https://heritage.canadiana.ca/view/oocihm.lac_reel_t201/613",
+      "mirror_excluded": true
+    },
+    {
+      "file": "_ia/t201_f0601.jpg",
+      "bytes": 540258,
+      "sha256": "d1645b205cbe1f235b6900e6252770ccce6b5d1809d03b360d28ae529e1751a4",
+      "role": "sibling_1890_01_29_no170",
+      "catalogue_id": 7271,
+      "source_url": "https://image-uab.canadiana.ca/iiif/2/69429%2Fc01n7xn25199/full/1600,/0/default.jpg",
+      "mirror_excluded": true
+    },
+    {
+      "file": "_ia/t201_f0614.jpg",
+      "bytes": 353667,
+      "sha256": "3633decb03ee0e4f92de9a3eadc125ab58b1a91b82090ad870e64b0bcc147e8a",
+      "role": "context_pauncefote_1890_02_22_no193",
+      "catalogue_id": 7271,
+      "source_url": "https://image-uab.canadiana.ca/iiif/2/69429%2Fc0bz6168f95b/full/1600,/0/default.jpg",
+      "mirror_excluded": true
+    },
+    {
+      "file": "_ia/t201_f0610.jpg",
+      "bytes": 164891,
+      "sha256": "37c0f5e65321e81ca262b5405566243bf4af307f87de9dce2710ec418fc6e0bf",
+      "role": "context_stanley_1890_02_03_minnie",
+      "catalogue_id": 7271,
+      "source_url": "https://heritage.canadiana.ca/view/oocihm.lac_reel_t201/610",
+      "mirror_excluded": true
+    },
+    {
+      "file": "_ia/cihm_14814_djvu.txt",
+      "bytes": 3840227,
+      "sha256": "81f7da50694f63c600003dc476c2207dafdf266ef90f5b26ea04f5c39fd17195",
+      "role": "printed_plaintext_sessional_paper_8b",
+      "catalogue_id": 7271,
+      "source_url": "https://archive.org/download/cihm_14814/cihm_14814_djvu.txt",
+      "mirror_excluded": true
+    },
+    {
+      "file": "_ia/newgeneralmining00morerich_djvu.txt",
+      "bytes": 1849348,
+      "sha256": "609d54c616dc64aa930428c3c2fcc128e40762ef31892ceab5484d095661a94f",
+      "role": "wordlist_family_match_7of15_moreing_neal_1891",
+      "catalogue_id": 7271,
+      "source_url": "https://archive.org/download/newgeneralmining00morerich/newgeneralmining00morerich_djvu.txt",
+      "mirror_excluded": true
+    },
+    {
+      "file": "_ia/adamscablecodex00cogoog_djvu.txt",
+      "bytes": 332709,
+      "sha256": "efa207f39255a5c4c7048535b6e9b81caff7e196907ac25a878b87d1d18d12cb",
+      "role": "negative_control_adams_1894",
+      "catalogue_id": 7271,
+      "source_url": "https://archive.org/download/adamscablecodex00cogoog/adamscablecodex00cogoog_djvu.txt",
+      "mirror_excluded": true
+    },
+    {
+      "file": "_ia/hbca_B39-B-1.pdf",
+      "bytes": 12751478,
+      "sha256": "e38de6ee8adf4f50ebf72f8f625225a09f286d6cd827bb6fed5fc5b6ed5689f6",
+      "role": "backup_5298_full_pdf",
+      "catalogue_id": 5298,
+      "source_url": "https://pam.minisisinc.com/DIGITALOBJECTS/Access/HBCA%20Microfilm/1M176/B39-B-1.pdf",
+      "mirror_excluded": true
+    },
+    {
+      "file": "_ia/hbca_B39-B-1_p023.png",
+      "bytes": 1257266,
+      "sha256": "782abb6caf558e6b67d9fe4f6da3e584c9b3a8178d834a2bf35c9f9e5c429b30",
+      "role": "backup_5298_cipher_page_preview",
+      "catalogue_id": 5298,
+      "source_url": "derived_local_render_from_hbca_B39-B-1.pdf_p23",
+      "mirror_excluded": true
+    }
+  ]
+}
