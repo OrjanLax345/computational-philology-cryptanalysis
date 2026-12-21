@@ -1,0 +1,144 @@
+{
+  "target": "este1584_colbert338_p435_p504",
+  "catalogue_id": 1572,
+  "revision": 2,
+  "verdict": "ARCHIVAL_TRANSCRIPTION_AND_KEY_AUDIT",
+  "gate1_summary": {
+    "1572": {
+      "total": 17,
+      "top_hits": [
+        [
+          1572,
+          "closed",
+          "Solution: Herman Wrangel to Gustav II Adolf, 20 August 1628 "
+        ],
+        [
+          1127,
+          "closed",
+          "birago1572: Birago to Nevers, 1572 (BnF fr. 3251), nine lett"
+        ],
+        [
+          970,
+          "closed",
+          "Credits: \"new cipher\" on four of our own folders that came f"
+        ]
+      ]
+    },
+    "este1585": {
+      "total": 9,
+      "top_hits": [
+        [
+          1170,
+          "closed",
+          "Review round 3: contributor PRs integrated, results recorded"
+        ],
+        [
+          767,
+          "closed",
+          "este1585: BnF fr. 16041 f. 272 r and f. 272 v (the f. 271 le"
+        ],
+        [
+          970,
+          "closed",
+          "Credits: \"new cipher\" on four of our own folders that came f"
+        ]
+      ]
+    },
+    "Colbert 338": {
+      "total": 10,
+      "top_hits": [
+        [
+          338,
+          "closed",
+          "Site: write-up for the Duke of Guastalla's letter, 24 Septem"
+        ],
+        [
+          2422,
+          "closed",
+          "Verification: bazin1573 (Jean Bazin, Cracow, 15 September 15"
+        ],
+        [
+          1332,
+          "closed",
+          "bazin1573 (new, catalogue 1571): 51-sign French key, p. 189 "
+        ]
+      ]
+    },
+    "435 este": {
+      "total": 7,
+      "top_hits": [
+        [
+          435,
+          "closed",
+          "flak1940 (catalogue 704): message of 4 June 1940, frames 086"
+        ],
+        [
+          933,
+          "closed",
+          "ercole1547: Ercole II d'Este to his secretary Claudio Ariost"
+        ],
+        [
+          2828,
+          "closed",
+          "Read croissy1661b: Colbert de Croissy to J.-B. Colbert, Rome"
+        ]
+      ]
+    },
+    "504 este": {
+      "total": 3,
+      "top_hits": [
+        [
+          504,
+          "closed",
+          "pandolfini1515 (new): Francesco Pandolfini to the Otto di Pr"
+        ],
+        [
+          278,
+          "closed",
+          "este1585 (catalogue 1572): BnF Cinq Cents de Colbert 338 p. "
+        ],
+        [
+          1023,
+          "closed",
+          "Freeze registry: held-out manifests posted before measuremen"
+        ]
+      ]
+    },
+    "Metz este": {
+      "total": 0,
+      "top_hits": []
+    },
+    "Armagnac este": {
+      "total": 0,
+      "top_hits": []
+    },
+    "Villeroi 1584": {
+      "total": 1,
+      "top_hits": [
+        [
+          1584,
+          "closed",
+          "Catalogue 4298, 4316, 4296: cipher passages already decipher"
+        ]
+      ]
+    }
+  },
+  "p504_stats": {
+    "tokens": 172,
+    "transcribed": 163,
+    "illegible_q": 9,
+    "covered_K_C01": 163,
+    "covered_K_C02": 163,
+    "anchor_matched": 110,
+    "anchor_total": 118,
+    "anchor_ratio": 0.932
+  },
+  "p435_L16_stats": {
+    "tokens": 31,
+    "decoded_K_C02": "dechapeauiusquesacequesamaieste"
+  },
+  "sha256_manifest": {
+    "este1584_p435_p504_verified.json": "0abc1ffd72b6fff38e557b56d886b10e6436b240881d313bdf8c2c46cca14faf",
+    "renders/este1584_verification_plate.png": "8dab11a00cfe6ec495e9fcde86334c6e2c85c86097407a87ba86cb8782ae64b5"
+  }
+}

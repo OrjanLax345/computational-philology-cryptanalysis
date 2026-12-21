@@ -1,0 +1,167 @@
+{
+  "catalogue_id": 1572,
+  "revision": 2,
+  "manuscript": "Paris, BnF, Cinq Cents de Colbert 338 (Gallica btv1b10033937d)",
+  "status": "ARCHIVAL_TRANSCRIPTION_AND_KEY_AUDIT (NOT a blind new break: both p.435 and p.504 carry contemporary 1584 marginal decipherments and were previously used in targets/este1585/ to fix shape names and run test V2 on p.504).",
+  "license": "MIT",
+  "upstream_credit": {
+    "key_table": "Satoshi Tomokiyo, 'Cardinal d'Este's Cipher (1584-1586)' (Cryptiana, henryiii.htm)",
+    "repo_baseline": "targets/este1585/ (Brice Dudout — key.tsv [K-C01], key-p517.tsv [K-C02], key-p518-513.tsv [K-C03])",
+    "archive": "Bibliotheque nationale de France, Cinq Cents de Colbert 338 (open Gallica viewer, user-uploaded scans; not redistributed)"
+  },
+  "key_audit_findings": [
+    {
+      "id": "F1_retracted_dl_confirmed",
+      "sign": "dl (circle with tall vertical stem and top bulb)",
+      "status": "RETRACTED_REV1_CLAIM_AND_CONFIRMED_dl",
+      "finding": "Rev-1 claim that sig=d vs sig=m appeared on p.504 L2-L3 is RETRACTED. On p.504 L2 & L3, the glyph is dl (= l), identical to dl at the ends of cardinal (L2), mareschal (L3), and leues (L6). On L3, 'dl zs' reads 'le' (margin: 'que le mar.al d'Ampuille'), NOT 'de' or 'me'. Thus p.504 does NOT contradict K-C02's sig = m."
+    },
+    {
+      "id": "F2_BIGA_pour_confirmed_p504",
+      "sign": "BIGA (large unbarred Lambda)",
+      "status": "CONFIRMED_NEW_WITNESS",
+      "finding": "Rev-1 claim of barred A=[fait] on p.504 L7 is RETRACTED and replaced: the large Lambda between '^ n N tt' ('sont') and 'zs ^ tt 13 zs' ('estre') has NO horizontal crossbar — it is BIGA (= [pour]), NOT A (= [fait]). The 1584 margin literally reads 'sont / pour estre enuoiez', and the next word 'oo N f n k zs ^' decodes to 'enuoies'. Independently confirms BIGA = [pour], currently marked '(doubtful)' in targets/este1585/NOTES.md line 28."
+    },
+    {
+      "id": "F3_Ho_vs_hash_separated",
+      "sign": "Ho (= m, single crossbar) vs # (= i, double crossbar)",
+      "status": "REFINED_DISAMBIGUATION",
+      "finding": "On p.504 L4, the first cross-hatched sign is Ho (two vertical stems, ONE horizontal bar = m) inside 'rho al n Ho n o zs' = 'acomode' (margin: 's'estoit accommodé'; cf. p.435 'Ho s # dl' = 'meil...'). Only the second sign ('#', TWO horizontal bars = i) in '# zs' = 'ie' ('Mais je [voy] bien') and the '#' in p.435 L16 ('iusques') are '# = i'. Loader warning retained: key.tsv L20 and key-p517.tsv L19 start with '#\\t', so naive startswith('#') drops '# = i'."
+    },
+    {
+      "id": "F4_p435_L16_exact_31",
+      "sign": "p.435 last cipher line (31 signs)",
+      "status": "CONFIRMED_EXACT",
+      "finding": "Decodes directly with K-C02 (zero edits) to 'dechapeauiusquesacequesamaieste' ('de chapeau jusques à ce que sa maiesté'), matching the 1584 contemporary decipherment immediately below it."
+    }
+  ],
+  "p504_dec_1584": {
+    "date": "December 1584 (exact day illegible on 1300px spread: 'de Tivoly ce [...] de Decembre 1584', signed 'Luigi Card. d'Este')",
+    "date_correction_note": "The '4. decemb. 1584.' header visible at top-right of the spread belongs to facing p.505 (a separate letter signed D'Ossat, 'De Rome ce 4. Decembre 1584.'), NOT to p.504. Mirrored show-through of p.503's recto header on the top-left of p.504 reads '[4? or 9?]. decemb. 1584.' (day digit blurred through paper; do not overclaim exact day without a full-res p.503 scan).",
+    "word_separator": "explicit slash '/' between words",
+    "token_count_excl_slashes": 172,
+    "transcribed_tokens": 163,
+    "illegible_or_clipped_q": 9,
+    "covered_by_K_C01": 163,
+    "covered_by_K_C02": 163,
+    "anchor_exact_substring_chars": {
+      "matched": 110,
+      "total": 118,
+      "ratio": 0.932,
+      "details": [
+        {
+          "anchor": "Encore que nous",
+          "matched_chars": 6,
+          "total_chars": 13,
+          "exact": false
+        },
+        {
+          "anchor": "du cardinal",
+          "matched_chars": 10,
+          "total_chars": 10,
+          "exact": true
+        },
+        {
+          "anchor": "que le mareschal",
+          "matched_chars": 14,
+          "total_chars": 14,
+          "exact": true
+        },
+        {
+          "anchor": "sestoit acomode mais",
+          "matched_chars": 17,
+          "total_chars": 18,
+          "exact": false
+        },
+        {
+          "anchor": "et que les quatre",
+          "matched_chars": 14,
+          "total_chars": 14,
+          "exact": true
+        },
+        {
+          "anchor": "soldats qui ont este leues a",
+          "matched_chars": 23,
+          "total_chars": 23,
+          "exact": true
+        },
+        {
+          "anchor": "sont pour estre enuoies audict",
+          "matched_chars": 26,
+          "total_chars": 26,
+          "exact": true
+        }
+      ]
+    },
+    "margin_decipherment_excerpt": "Encore que nous ... du Cardinal d'Armaignac ... que le mar.al d'Ampuille ... s'estoit accommodé ... Mais je croy bien ... les quatre mil soldatz qui ont esté leuez à Auignon sont pour estre enuoiez au dit mar.al",
+    "honest_anomalies": [
+      "L1: slashes appear around 'encor / e / s / que / nou?' (possible opening-word spacing slip or null/filler).",
+      "L2: 'N al f zs f rl' ('ncueul') is anomalous/unresolved; 'o f 13 zs ?' ('dure?') at gutter corresponds to 'd'Arm...' in margin.",
+      "L3: '# m N f al' literally carries '+' (f = u) -> 'ignuc' for margin 'Armaignac' (clerk slip for rho = a); 'o eps N 3 k rl ?' -> 'danuil?' for margin 'd'Ampuille' (Damville).",
+      "L4: '# zs f n 14 tri ?' -> 'ieuoib?' ('je voy bien' — v/u = f), vs margin reading 'croy' or 'voy'.",
+      "L6: the dl (= l) stem in 'soldats' is partly obscured by an L5 descender above it.",
+      "L8: faded glyphs before 'rho dl' ('al') marked '?' honestly; followed by nulls M Z."
+    ],
+    "lines_canonical": {
+      "L1": "Z oo N al n 13 / zs / ^ / x f zs / N n f ?",
+      "L2": "N al f zs f rl / dl zs / tt 13 / oo ^ / o f / al rho 13 o k N rho dl / o f 13 zs ?",
+      "L3": "# m N f al / x f zs / dl zs / ss rho 13 zs ^ al 10 rho dl / o eps N 3 k rl ?",
+      "L4": "? zs ^ tt n k ? tt rho al n Ho n o zs / ss rho k ^ / # zs f n 14 tri ?",
+      "L5": "zs N al zs / Z7 / zs N zs ^ tt oo tt / x f zs / rl zs ^ / x f rho tt 13 zs / ss ?",
+      "L6": "^ n dl o rho tt ^ / Z7 / n N tt / zs ^ tt oo / dl oo f zs ^ / rho ?",
+      "L7": "^ n N tt / BIGA / zs ^ tt 13 zs / oo N f n k zs ^ / rho f o k al tt / ss rho",
+      "L8": "? rho dl / M Z"
+    },
+    "decoded_K_C01": {
+      "L1": "encor e s que nou?",
+      "L2": "ncueul le tr es du cardinal dure?",
+      "L3": "ignuc que le mareschal danuil?",
+      "L4": "?estoi?tacomode mais ieuoib?",
+      "L5": "ence [qui] enestet que les quatre m?",
+      "L6": "soldats [qui] ont este leues a?",
+      "L7": "sont [pour] estre enuoies audict ma",
+      "L8": "?al"
+    },
+    "decoded_K_C02": {
+      "L1": "encor e s que nou?",
+      "L2": "ncueul le tr es du cardinal dure?",
+      "L3": "ignuc que le mareschal danuil?",
+      "L4": "?estoi?tacomode mais ieuoib?",
+      "L5": "ence [qui] enestet que les quatre m?",
+      "L6": "soldats [qui] ont este leues a?",
+      "L7": "sont [pour] estre enuoies audict ma",
+      "L8": "?al"
+    }
+  },
+  "p435_7_sept_1584": {
+    "date": "7 Sept 1584 (right page, header '435')",
+    "opening_clear": "Monsieur de Villeroi. Je vous avois desja escript ce que j'avois negotie avec mond. S.r pour un [?]audict que je scy de Sa S.te Mais le dixhuict me de ce mois ...",
+    "margin_decipherment_excerpt": "pour la promotion de M.r de Metz ... qu'il a pleu au Roy escrire des lettres a Sa S.te ... qu'il differe a envoyer aud. S.r de Metz le chapeau ... le Pape de differer a promouvoir led. S.r de Metz ...",
+    "verified_last_cipher_line_L16": "o zs al 10 rho sq zs rho f # f ^ x f zs ^ rho al zs x f zs ^ rho S rho k zs ^ tt zs",
+    "decoded_L16_K_C02": "dechapeauiusquesacequesamaieste",
+    "decoded_L16_gloss": "de chapeau jusques à ce que sa maiesté",
+    "token_count_L16": 31
+  },
+  "local_scans_sha256_not_redistributed": {
+    "p433_1584_07_28.jpg": {
+      "bytes": 241050,
+      "sha256": "8535b03f4d97193924a58258756407c93c78a81af5781556d72a2bff16dba8f6"
+    },
+    "p435_1584_09_07.jpg": {
+      "bytes": 321768,
+      "sha256": "30cc31968db547f4aa9a4b42b3a7c3b8ff773f8327811e97cedca5db73352d38"
+    },
+    "p461_blank.jpg": {
+      "bytes": 196834,
+      "sha256": "2ce4c8a1d571130c3c0f5b5d096bf8427c31f000dfe4bedfed0cf4a461088e09"
+    },
+    "p492_493_1584_11_25.jpg": {
+      "bytes": 233353,
+      "sha256": "467145cd228694f06cc471c59175bf653ceecf53510f90e61b9e52bba216f60a"
+    },
+    "p504_1584_12.jpg": {
+      "bytes": 341614,
+      "sha256": "c0190bf99c6d4b93ca4bdc9b5c8f7e84845a4e195eef56f7eebccc6477920edd"
+    }
+  }
+}

@@ -1,0 +1,342 @@
+{
+  "catalogue_id": 3995,
+  "shelfmark": "Paris, BnF, ms. francais 4687, fol. 89r",
+  "gallica_views": {
+    "f96_fol87v_88r": {
+      "file": "_local_scans/f96_4k.jpg",
+      "size": [
+        1379,
+        1054
+      ],
+      "sha256": "b366abcf57aec61fd037886f4233a44da996ea7732b0800e1f893380110dd580",
+      "content": "Tommaso Bozio covering letter (p.2, fol. 87v; fol. 88r blank), dated 'Di Roma alli 20 di feb.o 1593', signed 'Tomaso Bozzi'."
+    },
+    "f97_fol88v_89r": {
+      "file": "_local_scans/f97_4k.jpg",
+      "size": [
+        1378,
+        1053
+      ],
+      "sha256": "b8b05f3839b8ab7aca7550440bbeb89a41f88e456e21e56c7fb34f16617c2703",
+      "content": "Address/endorsement on fol. 88v ('Tomaso Bozio 1593 / De il p.o Maggio'); full cipher enclosure on fol. 89r."
+    },
+    "f98_fol89v_90r_downloaded_as_99": {
+      "file": "_local_scans/f98_4k.jpg",
+      "size": [
+        1365,
+        1054
+      ],
+      "sha256": "d02e90c675240f8c5a795d9fb41b9d20a2af4e3f31d8bd70580c9a7a24280eaf",
+      "content": "fol. 89v blank; fol. 90r is a separate May 1593 letter mentioning Mons. Legato & Nevers."
+    }
+  },
+  "gate1_archival_status": {
+    "verdict": "CONFIRMED_UNSOLVED",
+    "note": "#1360 marks 3995 unvetted; badalocchio-1593.html states fr. 4687 f. 89r has no published reading. Distinct from fr. 4700 badalocchio-1593/nevers-1593 (digits 3-9, 1xy/2xy) and gonzaga-1590 (10-99, 14 dot/bar lists)."
+  },
+  "covering_letter_fol87v_excerpt": "...che si dia a laici, cognosciuto, et amato da S. S.ta et ... suoi ... Del qual prometto a V. E. Ill.ma ogni fidelta, e diligenza al par di qualunque possa trovare, atto et intendente d'ogni ... sia ultimam.te sua Beat.ne ne ha pigliati due soggetti, l'uno d[el] Francesco Maria Tarugi creatolo Arcives.o d'Avignone; l'altro P. Gionfrancesco Bordini Ves.o di Cavaiglione. Aspettarà ... comandi V. E. Ill.ma quanto ordini della cifare di cio ... Di Roma alli 20 di feb.o 1593 / Di V. Ecc.tia Ill.ma / Devot.mo et ...mo Ser.re / Tomaso Bozzi",
+  "historical_cribs": [
+    "Bozio",
+    "Bozzi",
+    "Badalocchio",
+    "Tarugi",
+    "Avignone",
+    "Bordini",
+    "Cavaiglione",
+    "Roma",
+    "Papa",
+    "Beatitudine",
+    "Santita",
+    "Clemente",
+    "Nivers",
+    "Duca",
+    "Francia",
+    "Navarra",
+    "Re",
+    "Cardinale",
+    "Legato",
+    "ambasciatore",
+    "assoluzione",
+    "lettere",
+    "cifra"
+  ],
+  "left_leaf_endorsement": {
+    "address": "All'Ill.mo et Ecc.mo mio Sig.re e Pad.n Sep.re / C.mo [Col.mo?] il Duca de Nivers.",
+    "vertical_endorsement": "Tomaso Bozio 1593 / De il p.o Maggio"
+  },
+  "cleartext_prose_fol89r_4k_corrected": {
+    "top_stub": "[?]upp.a",
+    "folio_number": "89",
+    "after_C1_before_C2": "di modo che se questo è vero siamo sicuri. Egli se ne stà qui poco contento, et dice non havere parlato se non",
+    "after_C2_before_C3": ", e presto se ne vuole andare à casa, soggiungendo che non hà potuto fare di manco",
+    "after_C3_before_C4": "perche hà ritrovato",
+    "after_C4_end": "il che hà caro ch'ella sappia, et io non hò voluto mancare di scriverle.",
+    "correction_vs_screenshot": "Line 4 right edge after C2 reads ', e presto' (NOT ', e anche'!)."
+  },
+  "restored_right_margin_tokens_vs_screenshot": [
+    "C1_L1 end: + '20'",
+    "C1_L2 end: + '25'",
+    "C1_L3 end: '4' -> '42'",
+    "C1_L4 end: + '30 6^'",
+    "C1_L5 end: '4=' -> '47= 42*'",
+    "C1_L6 end: + 'A 3 45'",
+    "C4 start (end of prose line 4): + '1 0^ 4^s 30 4 6 4^3'"
+  ],
+  "glyph_equivalence_notes_for_solver": [
+    "Test 'g' as cursive digit '9' (e.g. g 1 g 2^, s g 12, s g 13, s g 49, 4 g=).",
+    "Test 'B' as ornate double-long-s 'ss'/'beta' OR as distinct list prefix.",
+    "Test 's', 'ss', 'B', 'G', 'R', 'D', 'A', 'L', 'M' as LIST-SELECTORS over 2-digit numbers (cf. gonzaga-1590).",
+    "Test '00' as ligatured null/oo symbol; '100' and '200' as 3-digit codes OR '1 00' / '2 00'.",
+    "Test single-digit circumflexes (0^, 2^, 4^, 6^) and superscript digits (2,3,4,5,7) as vowel/consonant/syllable banks."
+  ],
+  "segments_4k": {
+    "C1_L1": "0 s 31 ▽ 24 30= 4 6 y G 52 4^ G 16 23 0^ 52 q ss 52 s 43 s 31 M g 1 g 2^ s 2 g A 3 s 13 B 15 □+ a 20",
+    "C1_L2": "47^2 m 12 40 4 g= ξ 6 50= 4 24 4 34 30 5* 2 4 3 2^ B 31 s ss 29 0+ 0^ L y_vec 42 14 0^ 4 g 2^ 00 s 7 B 25",
+    "C1_L3": "A 65 g ρ 22^4 10 4+ 3 00^ 27 32^2 21 k? 23 30^7 s g 12 21 52 4# g G 31 R 26 s g 13 00 10 43 16 21 42",
+    "C1_L4": "2^ 15^3 30= 24 44^2 43 52# 36 19^4 2^ 27 44- s 31 R 26 s 100 17 6^ 4^ 5^5 34 g 0^ 30 24 ρ 37 4+ y s 30 6^",
+    "C1_L5": "23 36 00^ 45 q 14^2 23 39^4 15 4^ 45 ξ 20 2^ 37^3 50 6^ 15^s y 34 45 ▽ k? A 64 ss 200 ≠ 0^ 20 2^ 47= 42*",
+    "C1_L6": "□ 15^4 14 16 B 32 21 41 12 2^ 20= 6^ 36 31 a^7 52 46 20 43 B 26 G 52 G 53 37^7 27* 22 2^ 20 A 3 45",
+    "C1_L7": "4^ 12 D 20 23 16 34 s 46 2^ 43 30 4# g ss 53 53 a= 12 s 43 s 31",
+    "C2": "14 24 43 B 26 30 36 00^ 28 D 17 D 34^ s g 49 24 42",
+    "C3": "s 17 B 32 32 16 23 6^7 27 s 52",
+    "C4": "L 2 1 0^ 4^s 30 4 6 4^3 32 4^ 00 15 20 B 29 12 s 50 B 30 s 6 14^2 50+ 17^2 44 2^ 23 45^7 0^ 12 23#"
+  },
+  "stats": {
+    "N_tokens": 300,
+    "S_unique_clean": 110,
+    "N_over_S": 2.727,
+    "IC": 0.0153,
+    "uncertain_marked_q": 2,
+    "diacritic_tokens": 72,
+    "prefix_and_letter_counts": {
+      "s": 20,
+      "g": 11,
+      "B": 9,
+      "G": 5,
+      "ss": 4,
+      "A": 4,
+      "y": 3,
+      "D": 3,
+      "q": 2,
+      "ξ": 2,
+      "L": 2,
+      "ρ": 2,
+      "k": 2,
+      "R": 2,
+      "M": 1,
+      "a": 1,
+      "m": 1,
+      "y_vec": 1
+    },
+    "geometric_counts": {
+      "▽": 2,
+      "□+": 1,
+      "≠": 1,
+      "□": 1
+    },
+    "top_25_tokens": [
+      [
+        "s",
+        20
+      ],
+      [
+        "g",
+        11
+      ],
+      [
+        "2^",
+        11
+      ],
+      [
+        "B",
+        9
+      ],
+      [
+        "31",
+        7
+      ],
+      [
+        "4",
+        7
+      ],
+      [
+        "52",
+        7
+      ],
+      [
+        "23",
+        7
+      ],
+      [
+        "0^",
+        7
+      ],
+      [
+        "43",
+        7
+      ],
+      [
+        "20",
+        7
+      ],
+      [
+        "12",
+        7
+      ],
+      [
+        "30",
+        7
+      ],
+      [
+        "24",
+        6
+      ],
+      [
+        "G",
+        5
+      ],
+      [
+        "4^",
+        5
+      ],
+      [
+        "16",
+        5
+      ],
+      [
+        "6",
+        4
+      ],
+      [
+        "ss",
+        4
+      ],
+      [
+        "A",
+        4
+      ],
+      [
+        "3",
+        4
+      ],
+      [
+        "34",
+        4
+      ],
+      [
+        "21",
+        4
+      ],
+      [
+        "26",
+        4
+      ],
+      [
+        "36",
+        4
+      ]
+    ],
+    "prefix_bigrams_sample": [
+      [
+        "s+31",
+        4
+      ],
+      [
+        "s+g",
+        3
+      ],
+      [
+        "G+52",
+        2
+      ],
+      [
+        "s+43",
+        2
+      ],
+      [
+        "A+3",
+        2
+      ],
+      [
+        "R+26",
+        2
+      ],
+      [
+        "B+32",
+        2
+      ],
+      [
+        "B+26",
+        2
+      ],
+      [
+        "G+16",
+        1
+      ],
+      [
+        "ss+52",
+        1
+      ],
+      [
+        "M+g",
+        1
+      ],
+      [
+        "s+2",
+        1
+      ],
+      [
+        "s+13",
+        1
+      ],
+      [
+        "B+15",
+        1
+      ],
+      [
+        "B+31",
+        1
+      ],
+      [
+        "s+ss",
+        1
+      ],
+      [
+        "ss+29",
+        1
+      ],
+      [
+        "L+y_vec",
+        1
+      ],
+      [
+        "s+7",
+        1
+      ],
+      [
+        "B+25",
+        1
+      ],
+      [
+        "A+65",
+        1
+      ],
+      [
+        "G+31",
+        1
+      ],
+      [
+        "s+100",
+        1
+      ],
+      [
+        "s+30",
+        1
+      ],
+      [
+        "A+64",
+        1
+      ]
+    ]
+  }
+}

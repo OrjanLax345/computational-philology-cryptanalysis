@@ -1,0 +1,348 @@
+{
+  "catalogue_id": 3995,
+  "shelfmark": "Paris, BnF, ms. francais 4687, fol. 89r",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "gate1_status": "CONFIRMED_UNSOLVED",
+  "scan_hashes_local_only": {
+    "f96_4k.jpg": "b366abcf57aec61fd037886f4233a44da996ea7732b0800e1f893380110dd580",
+    "f97_4k.jpg": "b8b05f3839b8ab7aca7550440bbeb89a41f88e456e21e56c7fb34f16617c2703",
+    "f98_4k.jpg": "d02e90c675240f8c5a795d9fb41b9d20a2af4e3f31d8bd70580c9a7a24280eaf"
+  },
+  "transcription_stats_4k": {
+    "N_tokens": 300,
+    "S_atomic_clean": 110,
+    "S_base_no_diac": 70,
+    "S_caret_distinct": 76,
+    "IC_atomic": 0.0153,
+    "IC_base_no_diac": 0.02234,
+    "IC_caret_distinct": 0.01911,
+    "uncertain_marked_q": 2,
+    "prose_correction": ", e presto se ne vuole andare a casa (not , e anche)"
+  },
+  "law1_cap_prefix_register": {
+    "cap_total": 50,
+    "cap_followed_by_num_or_g": 48,
+    "adj_cap_cap": 1,
+    "n_after_cap_2digit": 36,
+    "n_standalone_2digit": 120,
+    "mean_after_cap": 34.8,
+    "mean_standalone": 27.7,
+    "g_stat": 85.75,
+    "mc_p_5000": 0.0,
+    "after_cap_only": [
+      "25",
+      "26",
+      "29",
+      "64",
+      "65"
+    ],
+    "both": [
+      "13",
+      "15",
+      "16",
+      "17",
+      "20",
+      "30",
+      "31",
+      "32",
+      "34",
+      "43",
+      "46",
+      "50",
+      "52",
+      "53"
+    ],
+    "standalone_only": [
+      "00",
+      "10",
+      "12",
+      "14",
+      "19",
+      "21",
+      "22",
+      "23",
+      "24",
+      "27",
+      "28",
+      "36",
+      "37",
+      "39",
+      "40",
+      "41",
+      "42",
+      "44",
+      "45",
+      "47",
+      "49"
+    ],
+    "diacritics_after_cap": 1,
+    "diacritics_standalone": 67
+  },
+  "law2_even_parity_caret": {
+    "caret_all_even": 31,
+    "caret_all_odd": 0,
+    "plain_all_even": 92,
+    "plain_all_odd": 57,
+    "caret_1dig_even": 27,
+    "caret_1dig_odd": 0,
+    "plain_1dig_even": 15,
+    "plain_1dig_odd": 7,
+    "plus_even": 4,
+    "plus_odd": 0,
+    "double_digits": {
+      "00": 6,
+      "22": 2,
+      "44": 3
+    },
+    "binom_p_31_0_fair": 4.656612873077393e-10,
+    "fisher_p_all_caret_vs_plain": 1.8514410005804827e-06,
+    "fisher_p_1dig_caret_vs_plain": 0.001985364849207517,
+    "binom_p_dd_even": 0.00048828125
+  },
+  "law3_single_key_and_motifs": {
+    "c1_overlap": {
+      "C2": {
+        "shared": 16,
+        "total": 18
+      },
+      "C3": {
+        "shared": 11,
+        "total": 11
+      },
+      "C4": {
+        "shared": 33,
+        "total": 33
+      }
+    },
+    "c1_overlap_total": "60/62",
+    "class_pres_bg_rep": 32,
+    "class_pres_bg_exp_mean": 19.11,
+    "class_pres_bg_exp_sd": 3.55,
+    "class_pres_bg_z": 3.63,
+    "class_pres_bg_p": 0.0004,
+    "class_pres_tg_rep": 6,
+    "class_pres_tg_exp_mean": 0.72,
+    "class_pres_tg_exp_sd": 0.86,
+    "class_pres_tg_z": 6.14,
+    "class_pres_tg_p": 0.0,
+    "key_motifs": [
+      "s 43 s 31 (C1_L1 & C1_L7 end)",
+      "31 R 26 s (C1_L3 & C1_L4)",
+      "43 B 26 (C1_L6 & C2)",
+      "G 52 (2x)",
+      "B 32 (2x)",
+      "A 3 (2x)",
+      "s g (3x)",
+      "16 23 (2x)",
+      "36 00^ (2x)",
+      "20 2^ (2x)"
+    ]
+  },
+  "gpu_summary": {
+    "gpu_name": "AMD Radeon RX 5700 XT",
+    "total_gpu_evals": 12484608000,
+    "max_single_dispatch_chunk_ms": 161.0,
+    "max_parity_abs_diff": 4.76837158203125e-07,
+    "view_shootout_emi24": [
+      {
+        "view": "base_no_diac",
+        "N": 300,
+        "S": 70,
+        "real_strict_qg": -4.0768,
+        "real_strict_kl": 0.032,
+        "real_auto_qg": -4.0473,
+        "shuf_mean": -4.147,
+        "shuf_sd": 0.0267,
+        "delta": 0.0702,
+        "z_shuf": 2.63
+      },
+      {
+        "view": "base_nd_Bss",
+        "N": 300,
+        "S": 69,
+        "real_strict_qg": -4.1087,
+        "real_strict_kl": 0.036,
+        "real_auto_qg": -4.0633,
+        "shuf_mean": -4.155,
+        "shuf_sd": 0.0144,
+        "delta": 0.0463,
+        "z_shuf": 3.23
+      },
+      {
+        "view": "caret_distinct",
+        "N": 300,
+        "S": 76,
+        "real_strict_qg": -4.0484,
+        "real_strict_kl": 0.023,
+        "real_auto_qg": -3.9755,
+        "shuf_mean": -4.126,
+        "shuf_sd": 0.0073,
+        "delta": 0.0776,
+        "z_shuf": 10.69
+      },
+      {
+        "view": "base_nd_drop_caret",
+        "N": 269,
+        "S": 70,
+        "real_strict_qg": -4.0114,
+        "real_strict_kl": 0.034,
+        "real_auto_qg": -3.9408,
+        "shuf_mean": -4.0697,
+        "shuf_sd": 0.0381,
+        "delta": 0.0583,
+        "z_shuf": 1.53
+      },
+      {
+        "view": "merged_prefix_nd",
+        "N": 256,
+        "S": 91,
+        "real_strict_qg": -3.8993,
+        "real_strict_kl": 0.031,
+        "real_auto_qg": -3.8348,
+        "shuf_mean": -3.9633,
+        "shuf_sd": 0.0578,
+        "delta": 0.064,
+        "z_shuf": 1.11
+      },
+      {
+        "view": "merged_prefix_nd_Bss",
+        "N": 256,
+        "S": 90,
+        "real_strict_qg": -3.9161,
+        "real_strict_kl": 0.038,
+        "real_auto_qg": -3.8364,
+        "shuf_mean": -3.9514,
+        "shuf_sd": 0.039,
+        "delta": 0.0353,
+        "z_shuf": 0.9
+      },
+      {
+        "view": "pairs_cap_reset",
+        "N": 199,
+        "S": 61,
+        "real_strict_qg": -3.9559,
+        "real_strict_kl": 0.045,
+        "real_auto_qg": -3.9155,
+        "shuf_mean": -3.982,
+        "shuf_sd": 0.0461,
+        "delta": 0.0261,
+        "z_shuf": 0.57
+      },
+      {
+        "view": "atomic_raw",
+        "N": 300,
+        "S": 110,
+        "real_strict_qg": -3.8996,
+        "real_strict_kl": 0.025,
+        "real_auto_qg": -3.8333,
+        "shuf_mean": -3.9326,
+        "shuf_sd": 0.0199,
+        "delta": 0.0331,
+        "z_shuf": 1.66
+      },
+      {
+        "view": "C1_base_no_diac",
+        "N": 238,
+        "S": 68,
+        "real_strict_qg": -4.0104,
+        "real_strict_kl": 0.033,
+        "real_auto_qg": -3.9585,
+        "shuf_mean": -4.0438,
+        "shuf_sd": 0.0568,
+        "delta": 0.0334,
+        "z_shuf": 0.59
+      },
+      {
+        "view": "C1_caret_distinct",
+        "N": 238,
+        "S": 73,
+        "real_strict_qg": -3.9865,
+        "real_strict_kl": 0.024,
+        "real_auto_qg": -3.9143,
+        "shuf_mean": -4.038,
+        "shuf_sd": 0.0211,
+        "delta": 0.0514,
+        "z_shuf": 2.44
+      }
+    ],
+    "language_shootout_base_no_diac": [
+      {
+        "language": "emi_24",
+        "real_qg": -4.0768,
+        "shuf_mean": -4.147,
+        "delta": 0.0702,
+        "kl_log10": 0.032,
+        "pt_sample": "EINOILASTEDAEREEDIEDIAINONUNOIONERIOAIBENDOCHANOSOAIAALLOAROANIEREEITUTE"
+      },
+      {
+        "language": "it_26",
+        "real_qg": -4.121,
+        "shuf_mean": -4.1641,
+        "delta": 0.0432,
+        "kl_log10": 0.051,
+        "pt_sample": "EAMIALITOESIEREESUOSAEAMENONEAENONATAREORAESTINATTIAIOLTEINEAMAOSEESOVIE"
+      },
+      {
+        "language": "la_24",
+        "real_qg": -4.0181,
+        "shuf_mean": -4.0211,
+        "delta": 0.003,
+        "kl_log10": 0.043,
+        "pt_sample": "SEREMUISTATIARESTCOTEPERININTETNISEDEINIUMFAMINISSIMIAUCTISTEREORSSATUOS"
+      },
+      {
+        "language": "emf_24",
+        "real_qg": -3.8626,
+        "shuf_mean": -3.8593,
+        "delta": -0.0033,
+        "kl_log10": 0.064,
+        "pt_sample": "UEMIERELNEREEREURSURETEMESASSESSONETEAUEIOUTCESALLEEETRESENSEMEUNUUENUIU"
+      },
+      {
+        "language": "ems_26",
+        "real_qg": -4.1037,
+        "shuf_mean": -4.2103,
+        "delta": 0.1066,
+        "kl_log10": 0.07,
+        "pt_sample": "OENOILALRESAERAOSIESEAENOSYSEEESESEUEAMERCEDIASELAAIAALMEASEENEENOOTRADO"
+      },
+      {
+        "language": "eme_24",
+        "real_qg": -4.2265,
+        "shuf_mean": -4.1891,
+        "delta": -0.0373,
+        "kl_log10": 0.057,
+        "pt_sample": "EISEASOTHESOEHEESTASITISANDNEIENERIGATOARDITIONOTHOAOESLEOREASIACEETHTHE"
+      }
+    ],
+    "class_preserving_control": {
+      "cp_real_qg": -4.0041,
+      "cp_shuf_qgs": [
+        -4.0548,
+        -4.0809,
+        -4.0743,
+        -4.0555,
+        -4.0586
+      ],
+      "cp_shuf_mean": -4.0648,
+      "cp_shuf_sd": 0.012,
+      "cons10_real_qgs": [
+        -4.0203,
+        -4.0734,
+        -4.0377,
+        -4.0869,
+        -4.0507,
+        -4.0273,
+        -4.048,
+        -4.0769,
+        -4.036,
+        -4.0468
+      ],
+      "all_real_n11_mean": -4.0462,
+      "all_real_n11_sd": 0.0252,
+      "welch_t_n11_vs_n5": 2.0,
+      "pairwise_key_agreement": "687/3420",
+      "pairwise_key_agreement_pct": 20.1
+    }
+  }
+}
