@@ -1,0 +1,428 @@
+{
+  "cluster_id": "noetzlin_1900_1903",
+  "catalogue_ids": [
+    10764,
+    10773,
+    10774,
+    10775
+  ],
+  "reference_key": "targets/noetzlin1907/key_1908.tsv (2,857 entries, CEHM-Carso CDLIV.2a.1908.18.2) + CDLIV.2a.1901.11.24246 (1901 CLAVE.)",
+  "decoder_1901_24246_crossval": [
+    [
+      "calendes",
+      "J'ai votre depeche de",
+      "exact"
+    ],
+    [
+      "Cloitzage",
+      "hier.",
+      "slip_1908"
+    ],
+    [
+      "stride",
+      "Suppose",
+      "exact"
+    ],
+    [
+      "magdaleon",
+      "vous",
+      "exact"
+    ],
+    [
+      "arquer",
+      "avoir",
+      "exact"
+    ],
+    [
+      "greffe",
+      "informe",
+      "exact"
+    ],
+    [
+      "heresie",
+      "de sa",
+      "exact"
+    ],
+    [
+      "cahotement",
+      "demarche",
+      "exact"
+    ],
+    [
+      "capuchon",
+      "dont je",
+      "exact"
+    ],
+    [
+      "branchage",
+      "courant.",
+      "exact"
+    ]
+  ],
+  "telegrams": [
+    {
+      "cat_id": 10764,
+      "date": "25 Sept 1900",
+      "shelfmark": "CEHM-Carso, CDLIV.2a.1900.8.17322",
+      "header": "Noetzlin, 72 Boulevard Haussmann, Paris.",
+      "signature": "Limantour.",
+      "ciphertext_verbatim": "Foliaces grillees aiguille dynamite petrissent argile declorees fulminique ceinture. Boulingrin magdaleon debrutiez halali fulminique discuter avec eux.",
+      "units": [
+        [
+          "Foliaces",
+          "ces personnes",
+          "stem",
+          "foliace = cette personne (plural)"
+        ],
+        [
+          "grillees",
+          "intéressées,",
+          "exact-code",
+          "key_1908"
+        ],
+        [
+          "aiguille",
+          "affaire",
+          "exact-code",
+          "key_1908"
+        ],
+        [
+          "dynamite",
+          "[dynamite?]",
+          "open",
+          "no hit in key_1908 / hacienda"
+        ],
+        [
+          "petrissent",
+          "paraissent",
+          "exact-code",
+          "key_1908"
+        ],
+        [
+          "argile",
+          "bien",
+          "exact-code",
+          "key_1908"
+        ],
+        [
+          "declorees",
+          "disposées",
+          "stem",
+          "declorera = disposera (fem. pl. pp.)"
+        ],
+        [
+          "fulminique",
+          "pour",
+          "exact-code",
+          "key_1908"
+        ],
+        [
+          "ceinture",
+          "entente.",
+          "exact-code",
+          "key_1908"
+        ],
+        [
+          "Boulingrin",
+          "[Boulingrin?]",
+          "open",
+          "no hit in key_1908 / hacienda"
+        ],
+        [
+          "magdaleon",
+          "vous",
+          "exact-code",
+          "key_1908 + 1901.24246"
+        ],
+        [
+          "debrutiez",
+          "désigniez",
+          "stem",
+          "debrutir = désigner (-iez)"
+        ],
+        [
+          "halali",
+          "[halali?]",
+          "open",
+          "open; adjacent to halant/halee/haliez=jug* (grammar favors noun/person, not infinitive)"
+        ],
+        [
+          "fulminique",
+          "pour",
+          "exact-code",
+          "key_1908"
+        ],
+        [
+          "discuter",
+          "discuter",
+          "clear-french",
+          "clear French verb"
+        ],
+        [
+          "avec",
+          "avec",
+          "exact-plain",
+          "key_1908 (plain)"
+        ],
+        [
+          "eux",
+          "eux.",
+          "clear-french",
+          "clear French pronoun"
+        ]
+      ]
+    },
+    {
+      "cat_id": 10773,
+      "date": "15 Dec 1903",
+      "shelfmark": "CEHM-Carso, CDLIV.2a.1903.11.129",
+      "header": "Noetzlin, Haussmann 73, Paris (Secretaría de Hacienda letterhead).",
+      "signature": "Absalon",
+      "ciphertext_verbatim": "Verdissez vous accoler beable rancidite",
+      "units": [
+        [
+          "Verdissez",
+          "Veuillez",
+          "exact-code",
+          "key_1908"
+        ],
+        [
+          "vous",
+          "vous",
+          "exact-plain",
+          "key_1908 (plain)"
+        ],
+        [
+          "accoler",
+          "[accoler?]",
+          "open",
+          "no hit in key_1908"
+        ],
+        [
+          "beable",
+          "[beable?]",
+          "open",
+          "no hit in key_1908"
+        ],
+        [
+          "rancidite",
+          "action B. N.",
+          "stem",
+          "rancidites = actions B. N. (singular)"
+        ]
+      ]
+    },
+    {
+      "cat_id": 10774,
+      "date": "17 Dec 1903",
+      "shelfmark": "CEHM-Carso, CDLIV.2a.1903.11.130",
+      "header": "Noeztlin. 73 Haussmann. París. (México, Diciembre 17 de 1903.)",
+      "signature": "Limantour.",
+      "ciphertext_verbatim": "Espingole feerie elevation caparacon Clane duram ganelon ne doit depasser que peu ours cerveau gerbage ovine Tissez si decagez empan.",
+      "units": [
+        [
+          "Espingole",
+          "motif",
+          "exact-code",
+          "key_1908"
+        ],
+        [
+          "feerie",
+          "opération",
+          "exact-code",
+          "key_1908"
+        ],
+        [
+          "elevation",
+          "[elevation?]",
+          "open",
+          "no hit in key_1908"
+        ],
+        [
+          "caparacon",
+          "dividende",
+          "exact-code",
+          "key_1908"
+        ],
+        [
+          "Clane",
+          "[Clane?]",
+          "open",
+          "no hit in key_1908"
+        ],
+        [
+          "duram",
+          "limite",
+          "exact-code",
+          "key_1908"
+        ],
+        [
+          "ganelon",
+          "prix",
+          "exact-code",
+          "key_1908"
+        ],
+        [
+          "ne",
+          "ne",
+          "exact-plain",
+          "key_1908 (plain)"
+        ],
+        [
+          "doit",
+          "doit",
+          "exact-plain",
+          "key_1908 (plain)"
+        ],
+        [
+          "depasser",
+          "dépasser",
+          "exact-plain",
+          "key_1908 (plain)"
+        ],
+        [
+          "que",
+          "que",
+          "exact-plain",
+          "key_1908 (plain)"
+        ],
+        [
+          "peu",
+          "peu",
+          "exact-plain",
+          "key_1908 (plain)"
+        ],
+        [
+          "ours",
+          "[500 <= ours < 800]",
+          "open",
+          "monotonic number bracket: ouistiti=500 (p.45), oustiti=500 (p.0269 typo var.), outrage=800 (p.0246)"
+        ],
+        [
+          "cerveau",
+          "et",
+          "exact-code",
+          "key_1908"
+        ],
+        [
+          "gerbage",
+          "une quantité actions",
+          "exact-code",
+          "key_1908"
+        ],
+        [
+          "ovine",
+          "[800 < ovine < 7,500]",
+          "open",
+          "monotonic number bracket: outrage=800, paganini=7,500"
+        ],
+        [
+          "Tissez",
+          "télégraphiez",
+          "stem",
+          "tisser = télégraphier (-ez)"
+        ],
+        [
+          "si",
+          "si",
+          "exact-plain",
+          "key_1908 (plain)"
+        ],
+        [
+          "decagez",
+          "décidez",
+          "exact-code",
+          "key_1908"
+        ],
+        [
+          "empan",
+          "[empan?]",
+          "open",
+          "no hit in key_1908"
+        ]
+      ]
+    },
+    {
+      "cat_id": 10775,
+      "date": "19 Dec 1903",
+      "shelfmark": "CEHM-Carso, CDLIV.2a.1903.11.131",
+      "header": "Noetzlin, Paris (Dic 19/903).",
+      "signature": "(unsigned)",
+      "ciphertext_verbatim": "Agrafez librement jonquille ganelon cerveau gerbages Stridais chevaliez intention donner carapacon pekin",
+      "units": [
+        [
+          "Agrafez",
+          "Agissez",
+          "exact-code",
+          "key_1908"
+        ],
+        [
+          "librement",
+          "librement",
+          "clear-french",
+          "clear French adverb"
+        ],
+        [
+          "jonquille",
+          "au sujet de",
+          "exact-code",
+          "key_1908"
+        ],
+        [
+          "ganelon",
+          "prix",
+          "exact-code",
+          "key_1908"
+        ],
+        [
+          "cerveau",
+          "et",
+          "exact-code",
+          "key_1908"
+        ],
+        [
+          "gerbages",
+          "quantités",
+          "exact-code",
+          "key_1908"
+        ],
+        [
+          "Stridais",
+          "supposais",
+          "stem",
+          "stride = suppose, stridant = supposant"
+        ],
+        [
+          "chevaliez",
+          "connaissiez",
+          "stem",
+          "chevale = connaît, chevalees = connues"
+        ],
+        [
+          "intention",
+          "intention",
+          "clear-french",
+          "clear French noun (note: dagobert=intention in raw 1908)"
+        ],
+        [
+          "donner",
+          "donner",
+          "exact-plain",
+          "key_1908 (plain; multi 'titres a donner' in 1908)"
+        ],
+        [
+          "carapacon",
+          "dividende",
+          "slip",
+          "metathesis of caparacon = dividende (#10774)"
+        ],
+        [
+          "pekin",
+          "[pekin?]",
+          "open",
+          "no hit in key_1908"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "sortie": "26",
+  "track": "hunt26_recon",
+  "date": "2026-12-21",
+  "primary_nomination": {
+    "cluster_ids": [10764, 10773, 10774, 10775],
+    "title": "Limantour / Absalon <-> Edouard Noetzlin (Paris), 4-telegram French code cluster (1900 & 1903)",
+    "archive": "CEHM-Carso, Fondo CDLIV (Coleccion Jose Y. Limantour)",
+    "date_range": "1900-09-25 to 1903-12-19",
+    "language": "French (code words from the Noetzlin-Limantour 1900-1908 French codebook)",
+    "gate1_status": "OPEN — 0 PRs, 0 solutions, 0 issues matching target IDs or shelfmarks; explicitly noted as 'not applied, listed as next step' in targets/noetzlin1907/NOTES.md",
+    "key_source": "targets/noetzlin1907/key_1908.tsv (2,857 entries from 1908 contemporary decode lists; credit upstream repo + CEHM Fondo CDLIV)",
+    "gh_api_space_encoded": {
+      "10764 repo:dbourdeau/cyphersolver": {"raw": 0, "exact_target": 0},
+      "10773 repo:dbourdeau/cyphersolver": {"raw": 0, "exact_target": 0},
+      "10774 repo:dbourdeau/cyphersolver": {"raw": 0, "exact_target": 0},
+      "10775 repo:dbourdeau/cyphersolver": {"raw": 0, "exact_target": 0},
+      "17322 repo:dbourdeau/cyphersolver": {"raw": 0, "exact_target": 0},
+      "220704 repo:dbourdeau/cyphersolver": {"raw": 0, "exact_target": 0},
+      "220705 repo:dbourdeau/cyphersolver": {"raw": 0, "exact_target": 0},
+      "220706 repo:dbourdeau/cyphersolver": {"raw": 0, "exact_target": 0},
+      "CDLIV.2a.1903.11 repo:dbourdeau/cyphersolver": {"raw": 0, "exact_target": 0},
+      "espingole repo:dbourdeau/cyphersolver": {"raw": 0, "exact_target": 0},
+      "verdissez repo:dbourdeau/cyphersolver": {"raw": 0, "exact_target": 0},
+      "foliaces repo:dbourdeau/cyphersolver": {"raw": 0, "exact_target": 0},
+      "agrafez repo:dbourdeau/cyphersolver": {"raw": 0, "exact_target": 0},
+      "noetzlin 1903 repo:dbourdeau/cyphersolver": {"raw": 2, "exact_target": 0, "note": "Closed #1903 (lasocki1771, unrelated numeric) and closed PR #2749 (noetzlin1907, cat. 1457 — explicitly lists 10764/10773-10775 as unapplied next step)"}
+    },
+    "key_match_summary": {
+      "total_tokens": 54,
+      "exact_hits": 31,
+      "exact_rate": 0.5741,
+      "stem_hits": 4,
+      "combined_hits": 35,
+      "combined_rate": 0.6481,
+      "note": "Tested strictly against primary key_1908.tsv top glosses before checking 1901 Noetzlin decoder (CEHM 218504), Jan 1903 annotated cable, or neighboring CDLIV.2a.1900.8 / 1903.11 leaves."
+    },
+    "visual_ocr_corrections": [
+      "#10775: catalogue OCR read 'Agrafer librement' -> manuscript clearly writes 'Agrafez librement jonquille' ('Agissez librement au sujet de').",
+      "#10775: manuscript writes 'carapacon' (probable transposed spelling of #10774's 'caparacon = dividende') and 'pekin' after 'donner'.",
+      "#10774: confirmed 'peu' (not 'pue') and exact sequence 'Clane duram ganelon ne doit depasser que peu ours cerveau gerbage ovine / Tissez si decagez empan'.",
+      "#10773: confirmed header 'Secretaria de Estado y del Despacho de Hacienda y Credito Publico / Mexico', 'Noetzlin Haussmann 73 Paris', 'Verdissez vous accoler beable rancidite', 'Absalon', 'Dic 15/903'."
+    ],
+    "telegrams": [
+      {
+        "id": 10764,
+        "shelfmark": "CDLIV.2a.1900.8.17322",
+        "date": "1900-09-25",
+        "tokens": 17,
+        "exact_hits": 9,
+        "stem_hits": 2,
+        "transcript": "Foliaces grillees aiguille dynamite petrissent argile declorees fulminique ceinture. Boulingrin magdaleon debrutiez halali fulminique discuter avec eux.",
+        "decoded_preview": "Foliaces **interessées,** **affaire** dynamite **paraissent** **bien** declorees~(disposera) **pour** **entente**. Boulingrin **vous** debrutiez halali~(Jugeant) **pour** discuter **avec** eux.",
+        "local_scan": "_ia/cehm_10764_p1.jpg",
+        "source_url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1900/8/17322/CDLIV.2a.1900.8.17322.0001.jpg"
+      },
+      {
+        "id": 10773,
+        "shelfmark": "CDLIV.2a.1903.11.129",
+        "date": "1903-12-15",
+        "tokens": 5,
+        "exact_hits": 2,
+        "stem_hits": 0,
+        "transcript": "Verdissez vous accoler beable rancidite",
+        "decoded_preview": "**Veuillez** **vous** accoler beable rancidite",
+        "local_scan": "_ia/cehm_10773_p1.jpg",
+        "source_url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1903/11/129/CDLIV.2a.1903.11.129.0001.jpg"
+      },
+      {
+        "id": 10774,
+        "shelfmark": "CDLIV.2a.1903.11.130",
+        "date": "1903-12-17",
+        "tokens": 20,
+        "exact_hits": 14,
+        "stem_hits": 1,
+        "transcript": "Espingole feerie elevation caparacon Clane duram ganelon ne doit depasser que peu ours cerveau gerbage ovine Tissez si decagez empan.",
+        "decoded_preview": "**motif** **opération** elevation **dividende** Clane **limite** **prix** **ne doit depasser que peu** ours **et** **une quantité actions** ovine Tissez~(télégraphier) **si** **décidez** empan.",
+        "local_scan": "_ia/cehm_10774_p1.jpg",
+        "source_url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1903/11/130/CDLIV.2a.1903.11.130.0001.jpg"
+      },
+      {
+        "id": 10775,
+        "shelfmark": "CDLIV.2a.1903.11.131",
+        "date": "1903-12-19",
+        "tokens": 12,
+        "exact_hits": 6,
+        "stem_hits": 1,
+        "transcript": "Agrafez librement jonquille ganelon cerveau gerbages Stridais chevaliez intention donner carapacon pekin",
+        "decoded_preview": "**Agissez** librement **au sujet de** **prix** **et** **quantités**. Stridais~(supposant) chevaliez intention **donner** carapacon [cf. caparacon=dividende] pekin.",
+        "local_scan": "_ia/cehm_10775_p1.jpg",
+        "source_url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1903/11/131/CDLIV.2a.1903.11.131.0001.jpg"
+      }
+    ],
+    "neighbor_probes": {
+      "1903_11_128": "Carte pneumatique to Limantour (Elysée Palace Hotel, Paris); 470,462 B HTTP 200",
+      "1903_11_132": "Calling card of J. C. Edouard Noetzlin (43 Avenue d'Iéna) closing dossier; 143,052 B HTTP 200",
+      "1903_11_133": "Start of next dossier (Juan González Asúnsolo, 1903); 912,590 B HTTP 200",
+      "1903_11_126_127": "HTTP 200 (not yet downloaded — recommended for Desk 3 inspection)"
+    }
+  },
+  "remaining_open_cdliv_backlog": [
+    {"cluster": "A_Copiadores_1893_1895", "ids": [10820, 10821, 10822, 10823, 10824, 10825, 10828, 10829], "gh_hits": 0, "note": "8 press-copy letterbook telegrams; #10823 has desvario=conducto and #10824 has tornaguia=situacion in nunez1899; neighbors 28/28 HTTP 200"},
+    {"cluster": "C_Scherer_1905", "ids": [10826, 10827], "gh_hits": 0, "note": "2 Marienbad/Paris drafts (CDLIV.2a.1905.9.44); compare CEHM 232610 table; neighbors 8/8 HTTP 200"},
+    {"cluster": "D_1910_1913", "ids": [10756, 10758, 10776], "gh_hits": 0, "note": "3 Paris/Cordoba cables; #10757 EXCLUDED (open PR #2782 ernestomadero1911)"}
+  ],
+  "excluded_cehm": [
+    {"ids": [10759, 10760, 10761, 10762, 10763], "reason": "Filed live at dbourdeau/cyphersolver#2942 (Sortie 25)"},
+    {"ids": [10757], "reason": "Open PR #2782 (ernestomadero1911)"},
+    {"ids": [10747], "reason": "Closed PR #2774 (reyes1885nov27)"},
+    {"ids": [1446], "reason": "Open PR #2670 (reyes1885)"},
+    {"ids": [1457], "reason": "Closed PR #2749 (noetzlin1907 — source of key_1908.tsv)"}
+  ],
+  "sha256_manifest": [
+    {"file": "_ia/cehm_10764_p1.jpg", "bytes": 1252096, "sha256": "39dc27208415ae0e148077bbfd963666a58ab57d2a85f16779eccf90373b71a2"},
+    {"file": "_ia/cehm_10773_p1.jpg", "bytes": 848378, "sha256": "33401848b77bbd942eed6a8c0503ec3ff00d07a99418f23931f39d5018ec5c7b"},
+    {"file": "_ia/cehm_10774_p1.jpg", "bytes": 1045483, "sha256": "cc6cf7d978cc3f9f78b5933f314ee7f455294f2f5d14d620362b1afc6d015423"},
+    {"file": "_ia/cehm_10775_p1.jpg", "bytes": 582363, "sha256": "6862f638e3e83fdb70056e85c6d6c4517db72a2af91a10f59efc9bbd84ec0397"}
+  ]
+}

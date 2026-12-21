@@ -1,0 +1,520 @@
+{
+  "hunt_id": "hunt26b_codebook_dragnet",
+  "sortie": "sortie26",
+  "mode": "ZERO_GPU_PURE_CPU_ARCHIVAL_DRAGNET",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "breaks": 0,
+  "open_targets_swept": {
+    "total_truly_open_dirs": 370,
+    "open_ct_txt_files_checked": 655,
+    "hacienda_1899_1900_codewords_loaded": 188,
+    "hacienda_overlap_hits_ge3_words": 0,
+    "five_digit_open_txt_targets": 0,
+    "five_letter_open_txt_targets": 3,
+    "word_code_open_txt_targets_stop_lt_6pct": 6,
+    "catalogue_json_1850_1940_codebook_mentions": 211,
+    "catalogue_json_online_code_word_mentions": 85
+  },
+  "gate1_checked_and_excluded": {
+    "cat_4556_carrasco_closas": "open PR/issue #2490 (Solution: catalogue 4556)",
+    "cat_4663_thun1904": "closed #2528 (thun1904)",
+    "cat_720_horstmar1918": "closed as NOT a cipher (Fisher 1917 Egyptian architecture vocabulary list, issue #2203)",
+    "cat_5470_bunkerhill1899": "closed #1695/#1696 (Bedford McNeill 1895, 48/59 = 81.4%)",
+    "cat_1437_sinclair1923": "closed #592/#1778 (transcribed; 23 codebooks previously ruled out; +36 NEW screened here = 59 total)"
+  },
+  "sinclair1923_extended_screening": {
+    "new_archive_org_codebooks_screened": 36,
+    "total_cumulative_with_prior_23": 59,
+    "best_1923_24_match": "4/55 core words (privatetelegraph00irvi, liebersstandard01liebgoog, liebersstandard02liebgoog)",
+    "best_1922_match": "8/12 forms (telegraphiccodet00slatuoft = Slater's 1888; verified BLAMEFUL, GLADSOMELY, HYGIENIC, SUZERAIN absent \u2014 fuzzy stems only Blamefully, Gladsome, Hygieine)",
+    "all_books_screened": [
+      {
+        "id": "privatetelegraph00irvi",
+        "year": 1919,
+        "sinclair23_hits": 4,
+        "sinclair22_hits": 1,
+        "hacienda_hits": 14,
+        "size_kb": 7901
+      },
+      {
+        "id": "liebersstandard01liebgoog",
+        "year": 1896,
+        "sinclair23_hits": 4,
+        "sinclair22_hits": 1,
+        "hacienda_hits": 9,
+        "size_kb": 3259
+      },
+      {
+        "id": "liebersstandard02liebgoog",
+        "year": 1898,
+        "sinclair23_hits": 4,
+        "sinclair22_hits": 1,
+        "hacienda_hits": 7,
+        "size_kb": 3286
+      },
+      {
+        "id": "telegraphiccodet00slatuoft",
+        "year": 1888,
+        "sinclair23_hits": 2,
+        "sinclair22_hits": 8,
+        "hacienda_hits": 16,
+        "size_kb": 670
+      },
+      {
+        "id": "commercialteleg01meyegoog",
+        "year": 1880,
+        "sinclair23_hits": 2,
+        "sinclair22_hits": 2,
+        "hacienda_hits": 9,
+        "size_kb": 441
+      },
+      {
+        "id": "angloamericante00yorkgoog",
+        "year": null,
+        "sinclair23_hits": 1,
+        "sinclair22_hits": 6,
+        "hacienda_hits": 13,
+        "size_kb": 1313
+      },
+      {
+        "id": "ciphercodeofwor00shea",
+        "year": 1892,
+        "sinclair23_hits": 1,
+        "sinclair22_hits": 5,
+        "hacienda_hits": 9,
+        "size_kb": 247
+      },
+      {
+        "id": "newgeneralmining00morerich",
+        "year": 1891,
+        "sinclair23_hits": 1,
+        "sinclair22_hits": 5,
+        "hacienda_hits": 7,
+        "size_kb": 1803
+      },
+      {
+        "id": "privatetelegraph00willrich",
+        "year": 1891,
+        "sinclair23_hits": 1,
+        "sinclair22_hits": 3,
+        "hacienda_hits": 8,
+        "size_kb": 246
+      },
+      {
+        "id": "internationalcab1912inte",
+        "year": 1912,
+        "sinclair23_hits": 1,
+        "sinclair22_hits": 2,
+        "hacienda_hits": 17,
+        "size_kb": 6835
+      },
+      {
+        "id": "internationalcab1911inte",
+        "year": 1911,
+        "sinclair23_hits": 1,
+        "sinclair22_hits": 2,
+        "hacienda_hits": 13,
+        "size_kb": 5482
+      },
+      {
+        "id": "cihm_32853",
+        "year": 1895,
+        "sinclair23_hits": 1,
+        "sinclair22_hits": 1,
+        "hacienda_hits": 6,
+        "size_kb": 104
+      },
+      {
+        "id": "hunting-talking-telegraphic-code",
+        "year": 1898,
+        "sinclair23_hits": 1,
+        "sinclair22_hits": 0,
+        "hacienda_hits": 9,
+        "size_kb": 422
+      },
+      {
+        "id": "coffeeprivatecip00castrich",
+        "year": 1894,
+        "sinclair23_hits": 0,
+        "sinclair22_hits": 3,
+        "hacienda_hits": 6,
+        "size_kb": 95
+      },
+      {
+        "id": "pockethandbookof00mars",
+        "year": 1897,
+        "sinclair23_hits": 0,
+        "sinclair22_hits": 3,
+        "hacienda_hits": 6,
+        "size_kb": 592
+      },
+      {
+        "id": "lowspocketcablec00lowe",
+        "year": 1894,
+        "sinclair23_hits": 0,
+        "sinclair22_hits": 2,
+        "hacienda_hits": 9,
+        "size_kb": 402
+      },
+      {
+        "id": "pockethandbooku00marsgoog",
+        "year": 1897,
+        "sinclair23_hits": 0,
+        "sinclair22_hits": 2,
+        "hacienda_hits": 2,
+        "size_kb": 384
+      },
+      {
+        "id": "standardcipherc00assogoog",
+        "year": 1906,
+        "sinclair23_hits": 0,
+        "sinclair22_hits": 1,
+        "hacienda_hits": 10,
+        "size_kb": 1887
+      },
+      {
+        "id": "bentleyscomplete00bentrich",
+        "year": 1909,
+        "sinclair23_hits": 0,
+        "sinclair22_hits": 1,
+        "hacienda_hits": 8,
+        "size_kb": 1030
+      },
+      {
+        "id": "privatetelegraph00libb",
+        "year": 1923,
+        "sinclair23_hits": 0,
+        "sinclair22_hits": 1,
+        "hacienda_hits": 7,
+        "size_kb": 1420
+      },
+      {
+        "id": "privatetelegraph00newy",
+        "year": 1897,
+        "sinclair23_hits": 0,
+        "sinclair22_hits": 1,
+        "hacienda_hits": 2,
+        "size_kb": 68
+      },
+      {
+        "id": "liverpoolcotton00meyegoog",
+        "year": 1882,
+        "sinclair23_hits": 0,
+        "sinclair22_hits": 0,
+        "hacienda_hits": 10,
+        "size_kb": 978
+      },
+      {
+        "id": "automobiletelegr00pyer",
+        "year": null,
+        "sinclair23_hits": 0,
+        "sinclair22_hits": 0,
+        "hacienda_hits": 7,
+        "size_kb": 2166
+      },
+      {
+        "id": "lowspocketcable00lowgoog",
+        "year": 1900,
+        "sinclair23_hits": 0,
+        "sinclair22_hits": 0,
+        "hacienda_hits": 5,
+        "size_kb": 209
+      },
+      {
+        "id": "emigrepccablecod00blakuoft",
+        "year": 1912,
+        "sinclair23_hits": 0,
+        "sinclair22_hits": 0,
+        "hacienda_hits": 3,
+        "size_kb": 126
+      },
+      {
+        "id": "pricelisttelegra00nels",
+        "year": 1905,
+        "sinclair23_hits": 0,
+        "sinclair22_hits": 0,
+        "hacienda_hits": 3,
+        "size_kb": 39
+      },
+      {
+        "id": "cu31924023286838",
+        "year": 1913,
+        "sinclair23_hits": 0,
+        "sinclair22_hits": 0,
+        "hacienda_hits": 3,
+        "size_kb": 661
+      },
+      {
+        "id": "governmentbonds00yorkgoog",
+        "year": 1903,
+        "sinclair23_hits": 0,
+        "sinclair22_hits": 0,
+        "hacienda_hits": 3,
+        "size_kb": 134
+      },
+      {
+        "id": "domestictelegrap00hunt",
+        "year": null,
+        "sinclair23_hits": 0,
+        "sinclair22_hits": 0,
+        "hacienda_hits": 2,
+        "size_kb": 152
+      },
+      {
+        "id": "seedsinbulkwhole1924dmfe",
+        "year": 1924,
+        "sinclair23_hits": 0,
+        "sinclair22_hits": 0,
+        "hacienda_hits": 2,
+        "size_kb": 73
+      },
+      {
+        "id": "seedsinbulkwhole1925dmfe",
+        "year": 1925,
+        "sinclair23_hits": 0,
+        "sinclair22_hits": 0,
+        "hacienda_hits": 2,
+        "size_kb": 71
+      },
+      {
+        "id": "telegraphicciph00gerrgoog",
+        "year": 1906,
+        "sinclair23_hits": 0,
+        "sinclair22_hits": 0,
+        "hacienda_hits": 1,
+        "size_kb": 25
+      },
+      {
+        "id": "dli.ministry.06642",
+        "year": 1896,
+        "sinclair23_hits": 0,
+        "sinclair22_hits": 0,
+        "hacienda_hits": 1,
+        "size_kb": 352
+      },
+      {
+        "id": "newminttelegraphcode18940616",
+        "year": 1894,
+        "sinclair23_hits": 0,
+        "sinclair22_hits": 0,
+        "hacienda_hits": 1,
+        "size_kb": 2
+      },
+      {
+        "id": "testwordsfortelegraphiccode18951202",
+        "year": 1895,
+        "sinclair23_hits": 0,
+        "sinclair22_hits": 0,
+        "hacienda_hits": 1,
+        "size_kb": 2
+      },
+      {
+        "id": "passingonasmetho00russ",
+        "year": 1911,
+        "sinclair23_hits": 0,
+        "sinclair22_hits": 0,
+        "hacienda_hits": 1,
+        "size_kb": 37
+      }
+    ]
+  },
+  "new_structural_discovery": {
+    "catalogue_id": 356,
+    "cryptoole_id": "XX1911-1",
+    "date_note": "9 XI 1911 (47 W. 1911)",
+    "header": "Prodrome London (British Foreign Office telegraphic address) \u2014 signed British Consul.",
+    "origin_stamp": "Luderitzbucht, Deutsch-Suedwestafrika",
+    "gate1_gh_hits": 0,
+    "group_count": 43,
+    "groups": [
+      "68195",
+      "71235",
+      "37455",
+      "79752",
+      "50442",
+      "69500",
+      "99569",
+      "04638",
+      "56144",
+      "32255",
+      "24885",
+      "76989",
+      "62569",
+      "79309",
+      "15755",
+      "31685",
+      "29408",
+      "21951",
+      "75802",
+      "61155",
+      "00152",
+      "08903",
+      "65655",
+      "84035",
+      "77429",
+      "03173",
+      "90569",
+      "00915",
+      "75534",
+      "86201",
+      "54269",
+      "55049",
+      "25780",
+      "99251",
+      "56367",
+      "60154",
+      "49014",
+      "63858",
+      "29039",
+      "33951",
+      "63227",
+      "42068",
+      "42341"
+    ],
+    "unique_prefix_3digit": 43,
+    "unique_suffix_2digit": 31,
+    "position_digit_stats": [
+      {
+        "pos": 0,
+        "counts": [
+          5,
+          1,
+          5,
+          4,
+          3,
+          5,
+          8,
+          7,
+          2,
+          3
+        ],
+        "chi2": 9.79
+      },
+      {
+        "pos": 1,
+        "counts": [
+          5,
+          4,
+          4,
+          4,
+          4,
+          6,
+          4,
+          2,
+          2,
+          8
+        ],
+        "chi2": 6.53
+      },
+      {
+        "pos": 2,
+        "counts": [
+          5,
+          6,
+          6,
+          3,
+          4,
+          5,
+          3,
+          3,
+          3,
+          5
+        ],
+        "chi2": 3.28
+      },
+      {
+        "pos": 3,
+        "counts": [
+          6,
+          2,
+          2,
+          5,
+          4,
+          12,
+          6,
+          1,
+          4,
+          1
+        ],
+        "chi2": 22.81
+      },
+      {
+        "pos": 4,
+        "counts": [
+          2,
+          5,
+          4,
+          2,
+          4,
+          11,
+          0,
+          2,
+          4,
+          9
+        ],
+        "chi2": 23.74
+      }
+    ],
+    "top_suffix_2digit": [
+      [
+        "55",
+        5
+      ],
+      [
+        "69",
+        4
+      ],
+      [
+        "51",
+        3
+      ],
+      [
+        "35",
+        2
+      ],
+      [
+        "52",
+        2
+      ],
+      [
+        "85",
+        2
+      ]
+    ],
+    "suffix_clusters": {
+      "55": [
+        "37455",
+        "32255",
+        "15755",
+        "61155",
+        "65655"
+      ],
+      "69": [
+        "99569",
+        "62569",
+        "90569",
+        "54269"
+      ],
+      "51": [
+        "21951",
+        "99251",
+        "33951"
+      ]
+    },
+    "mc_trials": 50000,
+    "mc_pos4_chi2_p": 0.00492,
+    "mc_suffix_max5_p": 0.0067,
+    "mc_suffix_ge5_and_ge4_p": 0.00032,
+    "commercial_codebook_check": {
+      "abc_5th_probe_12": 0,
+      "abc_4th_probe_12": 4,
+      "liebers_1896_probe_12": 7,
+      "western_union_1901_probe_12": 9,
+      "verdict": "NOT_COMMERCIAL_PLAIN_CODE (sequential 00001-99999 numbers in WU 1901 decode to unrelated commercial phrases; pos 3/4 skew points to structured 5-figure FO/consular code or suffix-indexed table)"
+    },
+    "image_local_sha256": "45a595ea8f314ddcd173ba00f2b27717c00913ff9803e92cde4e789367919fb5"
+  },
+  "sha256_manifest": {
+    "build_hunt26b_deliverables.py": "d6eec22fb42fef24a9c45d097db116d307ce07ea7785abc9a896133cf983c535"
+  }
+}

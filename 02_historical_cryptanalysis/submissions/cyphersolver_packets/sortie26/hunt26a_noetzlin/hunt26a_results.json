@@ -1,0 +1,106 @@
+{
+  "target_cluster": "noetzlin_1900_1903",
+  "catalogue_ids": [
+    10764,
+    10773,
+    10774,
+    10775
+  ],
+  "bonus_1901_decoder": "CEHM-Carso, CDLIV.2a.1901.11.24246 (9/10 exact match to key_1908.tsv + 1/10 typist slip: Cloitzage [z->r] = cloitrage = hier., p. 0294)",
+  "sortie": "26A",
+  "date_utc": "2026-12-21",
+  "verdict": "PARTIAL_BREAK",
+  "method": "key applied from external archival source (targets/noetzlin1907/key_1908.tsv, 2,857 entries from 1908 contemporary decode lists) + 1901 CLAVE cross-validation (CDLIV.2a.1901.11.24246)",
+  "gate1_novelty": {
+    "status": "CLEAN_UNPUBLISHED",
+    "queries_checked": 11,
+    "raw_hits_by_query": {
+      "10764": 0,
+      "10773": 0,
+      "10774": 0,
+      "10775": 0,
+      "17322": 0,
+      "24246": 0,
+      "CDLIV.2a.1903.11": 0,
+      "espingole": 0,
+      "verdissez": 0,
+      "foliaces": 0,
+      "agrafez": 0
+    },
+    "exact_hits_total": 0,
+    "upstream_reference_note": "targets/noetzlin1907/NOTES.md L54 explicitly lists cat. 10764, 10773-10775 as 'not applied, listed as next step'."
+  },
+  "coverage_summary": {
+    "total_tokens": 54,
+    "exact_key_1908_total": 31,
+    "exact_key_1908_code_only": 22,
+    "exact_key_1908_plain": 9,
+    "clear_french_passthrough": 4,
+    "exact_plus_clear": 35,
+    "exact_plus_clear_frac": 0.6481,
+    "attested_stem_matches": 7,
+    "copy_slip_metathesis": 1,
+    "total_attested_incl_stem_slip": 43,
+    "total_attested_frac": 0.7963,
+    "open_tokens": 11,
+    "unique_exact_code_types": 19,
+    "unique_nonplain_code_types": 38,
+    "key_1908_total_entries": 2857,
+    "key_1908_code_bearing_entries": 1586,
+    "key_1908_non_plain_entries": 1782,
+    "p_binom_10k_vocab": 0.004256,
+    "p_binom_50k_vocab": 2.953e-14,
+    "p_binom_10k_code_only": 1.03e-06,
+    "p_binom_50k_code_only": 6.628e-19
+  },
+  "per_telegram": [
+    {
+      "cat_id": 10764,
+      "date": "25 Sept 1900",
+      "shelfmark": "CEHM-Carso, CDLIV.2a.1900.8.17322",
+      "N": 17,
+      "exact_k1908": 9,
+      "clear_fr": 2,
+      "stem": 3,
+      "slip": 0,
+      "open": 3
+    },
+    {
+      "cat_id": 10773,
+      "date": "15 Dec 1903",
+      "shelfmark": "CEHM-Carso, CDLIV.2a.1903.11.129",
+      "N": 5,
+      "exact_k1908": 2,
+      "clear_fr": 0,
+      "stem": 1,
+      "slip": 0,
+      "open": 2
+    },
+    {
+      "cat_id": 10774,
+      "date": "17 Dec 1903",
+      "shelfmark": "CEHM-Carso, CDLIV.2a.1903.11.130",
+      "N": 20,
+      "exact_k1908": 14,
+      "clear_fr": 0,
+      "stem": 1,
+      "slip": 0,
+      "open": 5
+    },
+    {
+      "cat_id": 10775,
+      "date": "19 Dec 1903",
+      "shelfmark": "CEHM-Carso, CDLIV.2a.1903.11.131",
+      "N": 12,
+      "exact_k1908": 6,
+      "clear_fr": 2,
+      "stem": 2,
+      "slip": 1,
+      "open": 1
+    }
+  ],
+  "sha256_manifest": {
+    "noetzlin_1900_1903_verified.json": "3c7b04c96d3b38ba63c6e8d459ee60fe69679aee4c6c48b22136a020927a19d3",
+    "renders/noetzlin_1900_1903_verification_plate.png": "291a72b48730b52a8942f33e977677ab34e20b42ce9a80e1fbf1f64a0b3fad63"
+  }
+}
