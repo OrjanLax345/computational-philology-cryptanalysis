@@ -1,0 +1,113 @@
+{
+  "sortie": "27A",
+  "track": "hunt27a_cdliv_recon",
+  "date": "2026-12-21",
+  "primary_nomination": {
+    "cluster": "A_Copiadores_1893_1895",
+    "cluster_ids": [10820, 10821, 10822, 10823, 10824, 10825, 10828, 10829],
+    "title": "Limantour Copiadores (Aug 1893 & Nov 1895): 8 coded outgoing telegrams to Camacho, Agente Financiero (London), Caslob (London), and Borthwick (London)",
+    "archive": "CEHM-Carso, Fondo CDLIV (Coleccion Jose Y. Limantour), Copiadores Ministro-I.1.Libro2 & Ministro-II.3.Libro5",
+    "gate1_status": "OPEN — 0 raw hits, 0 exact hits on ALL 8 IDs and ALL 8 shelfmarks (live space-encoded gh api)",
+    "subclusters": [
+      {
+        "name": "A1_Hacienda_Spanish_1893_1895",
+        "ids": [10820, 10823, 10824, 10825],
+        "key_match_source": "clave_hacienda_1899_1900.tsv (185 entries, live #2942) + targets/nunez1899/key_frozen.tsv",
+        "exact_matches": [
+          {"code": "abrego", "plain": "Ud.", "seen_in": [10820], "occ": 2},
+          {"code": "desvario", "plain": "conducto", "seen_in": [10823], "occ": 1},
+          {"code": "consulto", "plain": "asunto", "seen_in": [10823], "occ": 1},
+          {"code": "impulsar", "plain": "hacer", "seen_in": [10823], "occ": 1},
+          {"code": "baba", "plain": "a", "seen_in": [10825], "occ": 1}
+        ],
+        "stem_matches": [
+          {"observed": "cocen", "key_code": "cocer", "plain": "aludir", "seen_in": [10823]},
+          {"observed": "emaneme", "key_code": "emanarle", "plain": "in nunez1899 key_frozen/sources (9922)", "seen_in": [10823]},
+          {"observed": "divaga", "key_code": "divagaria", "plain": "in nunez1899 key_frozen/sources (9922)", "seen_in": [10823]}
+        ],
+        "cross_telegram_tokens": ["ropilla (10823, 10824)", "Crossing (10820, 10823)", "harvest (10825 — also in #10763 / #2942)"],
+        "note": "Proves 8-year continuity of the Mexican Hacienda private code (1893 -> 1895 -> 1899 -> 1900). Note tornaguia is NOT in nunez1899 key_frozen/sources/hac locally despite catalogue verify note — Desk 3 should check nunez1899/key.tsv or 9922-9930 images."
+      },
+      {
+        "name": "A2_Caslob_London_1893_ABC_Codebook",
+        "ids": [10821, 10822],
+        "key_match_source": "Archive.org ABC Universal Commercial Electric Telegraphic Code (abcuniversalcom02thuegoog 1901 & abcuniversalcom04thuegoog 1874)",
+        "abc_1901_overlap": "9/15 sampled English codewords (60.0%): adventurer, anthem, militated, sunlit, incursion, alecost, lacerating, swingingly, paroxysm",
+        "abc_1874_overlap": "7/15 sampled English codewords (46.7%): anthem, tithable, militated, sunlit, alecost, paroxysm, weepingly",
+        "western_union_overlap": "1/15 (tithable)",
+        "liebers_1896_overlap": "1/15 (anthem)",
+        "action": "Pull exact Archive.org page scans of ABC 4th Ed. (1883) / 5th Ed. (1901) for every codeword in #10821 and #10822 to verify definitions visually — high probability of FULL 2/2 BREAK!"
+      },
+      {
+        "name": "A3_Borthwick_London_1893",
+        "ids": [10828, 10829],
+        "key_match_source": "Archive.org WesternUnionTelegraphicCode (1901) + ABC 1901 (abcuniversalcom02thuegoog)",
+        "wu_1901_overlap": "5/11 sampled words: patchwork, votaries, quandary, unexplored, patented",
+        "abc_1901_overlap": "3/11: patchwork, sibilant, quandary",
+        "shared_internal": "hackney (10828, 10829); twaddle (2x in 10829)"
+      }
+    ],
+    "telegrams": [
+      {"id": 10820, "date": "1893-08-11", "shelfmark": "CDLIV.Copiadores.Ministro-I.1.Libro2.387", "local": "_ia/c10820_p1.jpg", "transcript": "Gastando aun procintos omisiones embajadas imprima abrego con Crossing y detengo en majestad de abrego para roturar ni nansa del desinfect o el del disparity o impedir tomador teoria convenga."},
+      {"id": 10821, "date": "1893-08-12", "shelfmark": "CDLIV.Copiadores.Ministro-I.1.Libro2.420", "local": "_ia/c10821_p1.jpg", "transcript": "Henry adventurer cendre anthem to me a breach at most tithable militated may be sunlit diverse wardens notwithstanding would be incursion friendly jaspear between you and cendre were I previously alecost about probabilities constant accrue governments wardens transmitted by noetz lacerating."},
+      {"id": 10822, "date": "1893-08-14", "shelfmark": "CDLIV.Copiadores.Ministro-I.1.Libro2.426", "local": "_ia/c10822_p1.jpg", "transcript": "Alfred swingingly and will viceregent Constants verminates warn you offset am strongly solicited on all sides lurid aloud paroxysm sixes initiative Camacho weepingly confer with you."},
+      {"id": 10823, "date": "1893-08-14", "shelfmark": "CDLIV.Copiadores.Ministro-I.1.Libro2.427", "local": "_ia/c10823_p1.jpg", "transcript": "Si Crossing gasta coracha imprimale recreo desvario triaste tenso pues pendiendo consulto el Berlin divaga penar su pesario colo de impulsar ropilla. Emaneme si dibuja verdugos informe boomerang cravat cadet cocen pulgosos."},
+      {"id": 10824, "date": "1893-08-15", "shelfmark": "CDLIV.Copiadores.Ministro-I.1.Libro2.441", "local": "_ia/c10824_p1.jpg", "transcript": "Suspenda ropilla nigua reconto en claro embreadura tornaguia. Puede Ud. obrar con nuevos dedicados de craunch como con anteriores."},
+      {"id": 10825, "date": "1895-11-19", "shelfmark": "CDLIV.Copiadores.Ministro-II.3.Libro5.516", "local": "_ia/c10825_p1.jpg", "transcript": "Fattiness son diversos baba defensor estimulo relajo engraso harvest."},
+      {"id": 10828, "date": "1893-08-08", "shelfmark": "CDLIV.Copiadores.Ministro-I.1.Libro2.342", "local": "_ia/c10828_p1.jpg", "transcript": "Deliver next underverse patchwork hackney against payment making up price a biedermann company. votaries."},
+      {"id": 10829, "date": "1893-08-08", "shelfmark": "CDLIV.Copiadores.Ministro-I.1.Libro2.343", "local": "_ia/c10829_p1.jpg", "transcript": "Government lets reward twaddle concerning payment feasibly in historical or reduction sibilant believed here twaddle emanating from quandary unexplored patented hackney canhook."}
+    ]
+  },
+  "bonus_runner_up": {
+    "cluster": "C_Scherer_1905",
+    "cluster_ids": [10826, 10827],
+    "shelfmark": "CDLIV.2a.1905.9.44 (pages 1-2 Marienbad, page 3 Paris)",
+    "gate1_status": "OPEN — 0 raw hits, 0 exact hits on 10826, 10827, CDLIV.2a.1905.9.44, 232610, KOPFPUTZ",
+    "key_sheet_downloaded": {
+      "cehm_id": 232610,
+      "shelfmark": "CDLIV.2a.1906.8.149",
+      "date": "1905-11-27 (filed in 1906 folder)",
+      "local_pages": ["_ia/key_232610_p1.jpg", "_ia/key_232610_p2.jpg", "_ia/key_232610_p3.jpg"],
+      "extracted_pairs": 30,
+      "matches_in_10826_10827": "alma=Mexican Government (10826, 10827), kopfputz=Mexican Dollars (2x in 10826), kneading~kneaded=silver (2x in 10826)"
+    },
+    "wu_1901_codeword_hits": "8/23 (34.8%): staalboek, spraak (137829), subumbonal, treibstock (145378), volksspiel (156193), spaltungen (136591), vorblasen (156569), kneaded (77340) — confirms Scherer Jr.'s private 1905 code draws its codeword list from Berne 1894 / Western Union Official Vocabulary.",
+    "local_scans": ["_ia/c10826_p1.jpg", "_ia/c10826_p2.jpg", "_ia/c10827_p1.jpg", "_ia/n_1905_9_43_p1.jpg", "_ia/n_1905_9_45_p1.jpg", "_ia/n_1905_9_45_p2.jpg"]
+  },
+  "cluster_d_status": {
+    "ids": [10756, 10758, 10776],
+    "excluded": {"id": 10757, "reason": "Open PR #2782 (ernestomadero1911)"},
+    "gate1": {"10756": 0, "10758": 0, "10776": "1 raw (closed #2445 catalogue corrections), 0 solutions/PRs"},
+    "assessment": "Lowest immediate key-match yield (0 hits in all 5 local codebooks on #10758; #10776 is 3-digit hyphenated numeric e.g. 59-100-82 / 266-266-199). Primary & neighbor scans archived in _ia/ for future reference."
+  },
+  "gh_api_summary": {
+    "total_queries": 29,
+    "cluster_a_all_16_queries": "0 raw, 0 exact",
+    "cluster_c_all_5_queries": "0 raw, 0 exact",
+    "cluster_d_8_queries": "7 queries = 0 raw; 10776 = 1 raw (closed #2445 catalogue corrections), 0 solutions/PRs",
+    "raw_log": "_ia/gh_gate1_27a.json"
+  },
+  "sha256_manifest": [
+    {"file": "_ia/c10820_p1.jpg", "bytes": 1171739, "sha256": "e34606e5c1b97538903f075129180ebf011ef958b6783dc1a18d0158862810c2"},
+    {"file": "_ia/c10821_p1.jpg", "bytes": 1194035, "sha256": "d365bc3101a8e362d49921cbac5c59bdd3ad2a79e08b26b8b1719f19170dca71"},
+    {"file": "_ia/c10822_p1.jpg", "bytes": 1191515, "sha256": "4aa0afa9531557a98d29fd02ae8311987b15f4e69565ef1123788389c19c6ff4"},
+    {"file": "_ia/c10823_p1.jpg", "bytes": 1071309, "sha256": "813f87a7f1fdcab92289eb0f5292ef7df0e9338be78542c9e783b80543c3bbaf"},
+    {"file": "_ia/c10824_p1.jpg", "bytes": 1113706, "sha256": "8334f459180c901b389f4e7c1ff105f6e72cb0a8d21956e72f10d4cd19aba7da"},
+    {"file": "_ia/c10825_p1.jpg", "bytes": 1199441, "sha256": "f8a9ec44012d7c817cee9a68404e62daa6363b283e4c4a921df02278138c7ab2"},
+    {"file": "_ia/c10828_p1.jpg", "bytes": 1058678, "sha256": "454b97345f8289ae7e69d0ea1e8bbadd733e3675e9ea69b753d2816407222dc8"},
+    {"file": "_ia/c10829_p1.jpg", "bytes": 1058075, "sha256": "eb7faade778174202ed775da8c19d1532f0ec386bd66423a7bd7360aece6f3e6"},
+    {"file": "_ia/c10826_p1.jpg", "bytes": 1211509, "sha256": "5e91ca675d225eec779c16c61dc8e12f9861fe2102e0a83f37cc0e07319b9679"},
+    {"file": "_ia/c10826_p2.jpg", "bytes": 1187050, "sha256": "7af2ebaf8f29ff05e41a839c3f84c9f3909bf505f84aad6bb7d201b0116fc57b"},
+    {"file": "_ia/c10827_p1.jpg", "bytes": 1249151, "sha256": "3c7b25c3381648cb4fddfc309b0a536c8d9f1452ed7799e727736f6535a74ecd"},
+    {"file": "_ia/key_232610_p1.jpg", "bytes": 846274, "sha256": "1fa5f33c73fbc037565bea21b03fc8b701c45a850c7ed1c8f951f9580f4beb55"},
+    {"file": "_ia/key_232610_p2.jpg", "bytes": 869987, "sha256": "0fd56a0a1d79d5b455a9f27d85b2aa91be8cb1b04bc202bb9165efed44ae7d9b"},
+    {"file": "_ia/key_232610_p3.jpg", "bytes": 770930, "sha256": "a9deb2598e28209e6a2dc514a497d9561cd644311f7820dcc45111559d5b45f9"},
+    {"file": "_ia/c10756_p1.jpg", "bytes": 912482, "sha256": "de9ca659f018b80976324eccd285315ec509d3eb29110141d3186a70d22beea5"},
+    {"file": "_ia/c10756_p2.jpg", "bytes": 1036246, "sha256": "b68d7d2f35347cb2990c5a8b92029f4e07a76b6b3d6f81422e090d94ced45503"},
+    {"file": "_ia/c10758_p1.jpg", "bytes": 1045528, "sha256": "f3036f03404fada0442b1b2e9b79f247b7979852baace2b653e04077b74344c8"},
+    {"file": "_ia/c10758_p2.jpg", "bytes": 847871, "sha256": "42ac56fa3d28b810b9d9b87de86c806470bb3264b0a2691f14aef0c093d93541"},
+    {"file": "_ia/c10776_p1.jpg", "bytes": 1011809, "sha256": "cf5efbe5fb05fa0077c11587f3b82103463369a88bdda1daa1d7a276d6ebb8a2"},
+    {"file": "_ia/c10776_p2.jpg", "bytes": 1022989, "sha256": "b474b743353d676910fd5b5bd47c52a88b7cfc4169b6ddbf7a4042f4c0701056"},
+    {"file": "_ia/c10776_p3.jpg", "bytes": 939240, "sha256": "656b19ca1977160197e228bec1be91b90f94257e802adaf12eda8d414802a5f2"}
+  ]
+}

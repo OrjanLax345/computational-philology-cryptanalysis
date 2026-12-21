@@ -1,0 +1,217 @@
+{
+  "cluster_id": "scherer1905_10826_10827",
+  "license": "MIT",
+  "catalogue_ids": [
+    10826,
+    10827
+  ],
+  "shelfmark": "CEHM-Carso, CDLIV.2a.1905.9.44 (pp. 1-2 = #10826, p. 3 = #10827)",
+  "contemporary_key_and_translation_sheets": [
+    "CEHM-Carso, CDLIV.2a.1906.8.149 (pp. 1-3, Nov 27, 1905 — 30 unique pairs, cat. 232610)",
+    "CEHM-Carso, CDLIV.2a.1906.8.150 (p. 1 = typed translation Oct 30, 1905; p. 2 = original Spanish draft signed 'Ring')"
+  ],
+  "source_image_sha256_not_redistributed": {
+    "10826_p1": "5e91ca675d225eec779c16c61dc8e12f9861fe2102e0a83f37cc0e07319b9679",
+    "10826_p2": "7af2ebaf8f29ff05e41a839c3f84c9f3909bf505f84aad6bb7d201b0116fc57b",
+    "10827_p1": "3c7b25c3381648cb4fddfc309b0a536c8d9f1452ed7799e727736f6535a74ecd",
+    "1906_8_149_p1": "1fa5f33c73fbc037565bea21b03fc8b701c45a850c7ed1c8f951f9580f4beb55",
+    "1906_8_149_p2": "0fd56a0a1d79d5b455a9f27d85b2aa91be8cb1b04bc202bb9165efed44ae7d9b",
+    "1906_8_149_p3": "a9deb2598e28209e6a2dc514a497d9561cd644311f7820dcc45111559d5b45f9",
+    "1906_8_150_p1": "56ac8c845c9d9cf3aec0c6413591ce041aa1b090b83edd241146dc1c068f6e42",
+    "1906_8_150_p2": "789d374c9c3610150d2eb313ddad5a005ddc768f0d90fb26d87346ffaf1faa8b"
+  },
+  "telegrams": [
+    {
+      "cat_id": 10827,
+      "shelfmark": "CDLIV.2a.1905.9.44 p.3",
+      "date": "Oct 1905 (translation dated Oct 30, 1905; draft references Oct 15 letter & Oct 27 departure)",
+      "recipient": "SCHERER, Hotel Mercedes, PARIS.",
+      "signature": "Ring.",
+      "status": "FULL_BREAK (archival key/translation leaf recovered — 14/14 code occurrences)",
+      "ciphertext_verbatim": "ACCLAMIEZ SPULRAD IF TREIBSTOCK POUR PARLERS BETWEEN GROUPE VOLKSSPIEL AND ZOBELMAUS SOBRE FUSION RAILROADS BECAUSE SPALTUNGEN THAT ZOBELMAUS OCULTANDOME SOMETHING STOP STEINBLUME [caret: SINGLENESS] VERY FOMENTAR IRRIGACION ENTERPRISES AS ALMA UMSTIMMUNG TO TARAMBANA THEM AND WILL SPELBOEK SUBVENTION RIBON LEFT PETIOLARY KIND REGARDS.",
+      "contemporary_spanish_draft_1906_8_150_p2": "Recibí su carta 15 de Octubre. Ruégole procure informarse si hay pour parlers entre grupo del Ferrocarril Central y Speyer sobre fusion ferrocarriles porque temo Sepeyer me esté ocultando algo. stop. Conviene fomentar empresas sobre irrigacion porque Gobierno está resuelto protegerlas y subvencionarlas. Ribon salió hace cuatro dias. Saludos afectuosos. Ring.",
+      "coded_units": [
+        [
+          "ACCLAMIEZ",
+          "Refer to your letter of the 15th.",
+          "exact",
+          "1906.8.150 p.1"
+        ],
+        [
+          "SPULRAD",
+          "can you inform us",
+          "exact",
+          "1906.8.150 p.1 (clerk typed 'Spultad')"
+        ],
+        [
+          "TREIBSTOCK",
+          "there are",
+          "exact",
+          "1906.8.150 p.1"
+        ],
+        [
+          "VOLKSSPIEL",
+          "Mexican Central",
+          "exact",
+          "1906.8.150 p.1"
+        ],
+        [
+          "ZOBELMAUS",
+          "Speyer and Co.",
+          "exact",
+          "1906.8.150 p.1"
+        ],
+        [
+          "SPALTUNGEN",
+          "fear",
+          "exact",
+          "1906.8.150 p.1"
+        ],
+        [
+          "ZOBELMAUS",
+          "Speyer & Co.",
+          "exact",
+          "1906.8.150 p.1"
+        ],
+        [
+          "STEINBLUME",
+          "it is",
+          "exact",
+          "1906.8.150 p.1 (clerk typed 'Steimblume')"
+        ],
+        [
+          "SINGLENESS",
+          "convenient",
+          "exact",
+          "1906.8.150 p.1 (caret insertion on #10827)"
+        ],
+        [
+          "ALMA",
+          "Gobierno Mexicano",
+          "exact",
+          "1906.8.150 p.1 + 1906.8.149 p.2,p.3"
+        ],
+        [
+          "UMSTIMMUNG",
+          "are willing",
+          "exact",
+          "1906.8.150 p.1"
+        ],
+        [
+          "TARAMBANA",
+          "protect",
+          "exact",
+          "1906.8.150 p.1 (clerk typed 'Taranbana')"
+        ],
+        [
+          "SPELBOEK",
+          "give",
+          "exact",
+          "1906.8.150 p.1"
+        ],
+        [
+          "PETIOLARY",
+          "October 27th.",
+          "exact",
+          "1906.8.150 p.1"
+        ]
+      ]
+    },
+    {
+      "cat_id": 10826,
+      "shelfmark": "CDLIV.2a.1905.9.44 pp.1-2",
+      "date": "Summer 1905 (context: CDLIV.2a.1905.9.43 dated 22 July 1905 concerns 'compra-venta de barras de plata')",
+      "recipient": "SCHERER, SCHLOSS WINDSOR, MARIENBAD.",
+      "signature": "Ring (named inside body: 'RING ...')",
+      "status": "PARTIAL_BREAK (5/14 coded occurrences matched via 1906.8.149 + 3 clear German/Spanish technical terms)",
+      "ciphertext_verbatim": "TERRONTERA [del] RING STAALBOEK IF RUSSIAN GOVERNMENT STUTZBART KNEADING FOR PRAEGUNGSZWECKE AND SPRAAK SO SITZGELD NOT BETTER TRUCIDANDO KOPFPUTZ SO SAVING COSTO AFINACION AND CONSEQUENTLY ALLOWING ALMA AND RUSSIAN GOVERNMENT TO DIVIDE ECONOMIES WHICH WOULD RESULT BY AVOIDING ABOVE FEES SPOTTNAME IS AS RUSSIAN DOLLARS OSTEOCOLLA FINE KOPFPUTZ 902 FINE ONLY SMELTING IS NEEDED RUSSIA SAVING MISCHUNGSZUSATZ AND REFINING BY BUYING KOPFPUTZ INSTEAD KNEADING. SUBUMBONAL.",
+      "coded_units": [
+        [
+          "TERRONTERA",
+          "[opening/date?]",
+          "open",
+          "absent from 1906.8.149/150"
+        ],
+        [
+          "STAALBOEK",
+          "[ask/inquire?]",
+          "open",
+          "absent from 1906.8.149/150"
+        ],
+        [
+          "STUTZBART",
+          "[wants/needs/buys?]",
+          "open",
+          "absent from 1906.8.149/150"
+        ],
+        [
+          "KNEADING",
+          "silver",
+          "stem",
+          "kneaded = silver (1906.8.149 p.2)"
+        ],
+        [
+          "SPRAAK",
+          "[if?]",
+          "open",
+          "absent from 1906.8.149/150"
+        ],
+        [
+          "SITZGELD",
+          "[would be?]",
+          "open",
+          "absent from 1906.8.149/150"
+        ],
+        [
+          "TRUCIDANDO",
+          "[to buy?]",
+          "open",
+          "absent from 1906.8.149/150"
+        ],
+        [
+          "KOPFPUTZ",
+          "Mexican Dollars",
+          "exact",
+          "1906.8.149 p.2"
+        ],
+        [
+          "ALMA",
+          "Mexican Government",
+          "exact",
+          "1906.8.149 p.2,p.3 + 1906.8.150 p.1"
+        ],
+        [
+          "SPOTTNAME",
+          "[reason/fact?]",
+          "open",
+          "absent from 1906.8.149/150"
+        ],
+        [
+          "OSTEOCOLLA",
+          "[fineness number, e.g. 900?]",
+          "open",
+          "absent from 1906.8.149/150"
+        ],
+        [
+          "KOPFPUTZ",
+          "Mexican Dollars",
+          "exact",
+          "1906.8.149 p.2"
+        ],
+        [
+          "KNEADING",
+          "silver",
+          "stem",
+          "kneaded = silver (1906.8.149 p.2)"
+        ],
+        [
+          "SUBUMBONAL",
+          "[closing/regards?]",
+          "open",
+          "absent from 1906.8.149/150"
+        ]
+      ],
+      "note_count": "14 coded occurrences listed above (3 exact + 2 stem = 5/14 matched; 9 open). Clear German/Spanish technical words: PRAEGUNGSZWECKE ('minting purposes'), COSTO AFINACION ('refining cost'), MISCHUNGSZUSATZ ('alloying additive')."
+    }
+  ]
+}

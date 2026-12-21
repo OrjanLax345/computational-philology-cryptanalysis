@@ -1,0 +1,109 @@
+{
+  "sortie": "27A",
+  "date_utc": "2026-12-21",
+  "gate1_live_gh_api": {
+    "10826": {
+      "total": 0,
+      "items": []
+    },
+    "10827": {
+      "total": 0,
+      "items": []
+    },
+    "CDLIV.2a.1905.9.44": {
+      "total": 0,
+      "items": []
+    },
+    "CDLIV.2a.1906.8.149": {
+      "total": 0,
+      "items": []
+    },
+    "CDLIV.2a.1906.8.150": {
+      "total": 0,
+      "items": []
+    },
+    "232610": {
+      "total": 0,
+      "items": []
+    },
+    "KOPFPUTZ": {
+      "total": 0,
+      "items": []
+    },
+    "Zobelmaus": {
+      "total": 0,
+      "items": []
+    },
+    "Volksspiel": {
+      "total": 0,
+      "items": []
+    },
+    "Acclamiez": {
+      "total": 0,
+      "items": []
+    },
+    "10820": {
+      "total": 0,
+      "items": []
+    },
+    "10823": {
+      "total": 0,
+      "items": []
+    },
+    "10824": {
+      "total": 0,
+      "items": []
+    },
+    "10825": {
+      "total": 0,
+      "items": []
+    },
+    "tornaguia": {
+      "total": 0,
+      "items": []
+    },
+    "abrego": {
+      "total": 1,
+      "items": [
+        2942
+      ]
+    }
+  },
+  "scherer_1905": {
+    "catalogue_ids": [
+      10826,
+      10827
+    ],
+    "verdict_10827": "FULL_BREAK (14/14 = 100.0% via contemporary typed translation 1906.8.150 p.1 + original 'Ring' Spanish draft p.2)",
+    "verdict_10826": "PARTIAL_BREAK (5/14 coded occurrences via 1906.8.149 [key_232610] + 3 clear German/Spanish banking terms)",
+    "clave_scherer_1905_unique_entries": 42,
+    "overlap_1906_8_149_and_150": "alma = Mexican Government / Gobierno Mexicano"
+  },
+  "copiadores_1893_1895_a1": {
+    "catalogue_ids": [
+      10820,
+      10823,
+      10824,
+      10825
+    ],
+    "verdict": "ARCHIVAL_CONTINUITY_PARTIAL_BREAK",
+    "combined_key_count": 225,
+    "exact_occurrences": 7,
+    "unique_exact_types": 6,
+    "stem_occurrences": 5,
+    "unique_coded_types_tested": 52,
+    "p_binom_10k": 0.001088,
+    "p_binom_50k": 1.416e-07
+  },
+  "a2_a3_negative_check": {
+    "caslob_10821_10822": "LEXICAL_OVERLAP_ONLY_NOT_RAW_ABC_4TH_OR_5TH",
+    "borthwick_10828_10829": "LEXICAL_OVERLAP_ONLY_NOT_RAW_ABC_OR_WU"
+  },
+  "sha256_manifest": {
+    "clave_scherer_1905.tsv": "d346d830045083cf0e8c7c4dd175846b6b7be75b824a48f9a452447742835558",
+    "scherer1905_verified.json": "d2b2dfa09bedb3d8a45d55a3880b0c87a76609b4f7129344a48587f77d753e34",
+    "copiadores1893_verified.json": "ee6145286c9d70fe7b9544fc056e1c3c5655c72646231834cf532e8b48ec67bf",
+    "renders/scherer1905_verification_plate.png": "c90e507fc3acc2f65693444e265d139d67caa9a093ccaaccdefc4e8ffa53749d",
+    "renders/copiadores1893_a1_verification_plate.png": "545fc496421645445efe9d7a360433e85d6109313288ffb8b7834cba75b79983"
+  }
+}

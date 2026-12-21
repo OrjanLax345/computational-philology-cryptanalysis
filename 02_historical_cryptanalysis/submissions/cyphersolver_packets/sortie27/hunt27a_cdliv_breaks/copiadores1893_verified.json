@@ -1,0 +1,218 @@
+{
+  "cluster_id": "copiadores_1893_1895_A1_A2_A3",
+  "license": "MIT",
+  "a1_hacienda_continuity": {
+    "catalogue_ids": [
+      10820,
+      10823,
+      10824,
+      10825
+    ],
+    "span": "1893-08-11 to 1895-11-19 (extends nunez1899 + camacho1900 6 years backward: 1893 -> 1895 -> 1899 -> 1900)",
+    "combined_reference_key_count": 225,
+    "exact_occurrences": 7,
+    "unique_exact_types": 6,
+    "unique_exact_list": [
+      "abrego",
+      "baba",
+      "consulto",
+      "desvario",
+      "impulsar",
+      "tornaguia"
+    ],
+    "stem_occurrences": 5,
+    "unique_coded_types_tested": 52,
+    "p_binom_10k": 0.001088,
+    "p_binom_50k": 1.416e-07,
+    "telegrams": [
+      {
+        "cat_id": 10820,
+        "date": "1893-08-11",
+        "shelfmark": "CDLIV.Copiadores.Ministro-I.1.Libro2.387",
+        "verbatim": "Gastando aun procintos-omisiones embajadas imprima abrego con Crossing, y detengo en majestad de abrego para roturar ni nansa del desinfect ó el del disparity ó impedir tomador teoria convenga.",
+        "matches": [
+          [
+            "imprima",
+            "hable",
+            "stem",
+            "imprimen = hablan (camacho1900 10761)"
+          ],
+          [
+            "abrego",
+            "Ud.",
+            "exact",
+            "nunez1899 key_frozen (9930)"
+          ],
+          [
+            "abrego",
+            "Ud.",
+            "exact",
+            "nunez1899 key_frozen (9930)"
+          ]
+        ],
+        "non_clear_types": [
+          "gastando",
+          "procintos",
+          "omisiones",
+          "embajadas",
+          "imprima",
+          "abrego",
+          "crossing",
+          "detengo",
+          "majestad",
+          "roturar",
+          "nansa",
+          "desinfect",
+          "disparity",
+          "impedir",
+          "tomador",
+          "teoria"
+        ]
+      },
+      {
+        "cat_id": 10823,
+        "date": "1893-08-14",
+        "shelfmark": "CDLIV.Copiadores.Ministro-I.1.Libro2.427",
+        "verbatim": "Si Crossing gasta coracha imprimale recreo desvario triaste tenso pues pendiendo consulto el Berlin divaga penar su pesario colo de impulsar ropilla. Emáneme si dibuja verdugos informe boomerang cravat cadet cocen pulgosos.",
+        "matches": [
+          [
+            "imprimale",
+            "háblele",
+            "stem",
+            "imprimen = hablan (camacho1900 10761)"
+          ],
+          [
+            "desvario",
+            "conducto",
+            "exact",
+            "nunez1899 key_frozen (9922)"
+          ],
+          [
+            "consulto",
+            "asunto",
+            "exact",
+            "nunez1899 key_frozen (9929)"
+          ],
+          [
+            "divaga",
+            "conviene",
+            "stem",
+            "divagaria = convendria (nunez1899 9922)"
+          ],
+          [
+            "impulsar",
+            "hacer",
+            "exact",
+            "clave_hacienda (10763; stem impulsarlo/impulsese in nunez1899)"
+          ],
+          [
+            "emaneme",
+            "dígame",
+            "stem",
+            "emanarle = decirle (nunez1899 9922)"
+          ],
+          [
+            "cocen",
+            "aluden",
+            "stem",
+            "cocer = aludir (nunez1899 9930)"
+          ]
+        ],
+        "non_clear_types": [
+          "crossing",
+          "gasta",
+          "coracha",
+          "imprimale",
+          "recreo",
+          "desvario",
+          "triaste",
+          "tenso",
+          "pendiendo",
+          "consulto",
+          "divaga",
+          "penar",
+          "pesario",
+          "colo",
+          "impulsar",
+          "ropilla",
+          "emaneme",
+          "dibuja",
+          "verdugos",
+          "boomerang",
+          "cravat",
+          "cadet",
+          "cocen",
+          "pulgosos"
+        ]
+      },
+      {
+        "cat_id": 10824,
+        "date": "1893-08-15",
+        "shelfmark": "CDLIV.Copiadores.Ministro-I.1.Libro2.441",
+        "verbatim": "Suspenda ropilla nigua reconto en claro embreadura tornaguia. Puede Ud. obrar con nuevos dedicados de craunch como con anteriores.",
+        "matches": [
+          [
+            "tornaguia",
+            "situacion",
+            "exact",
+            "nunez1899 key.tsv (9928)"
+          ]
+        ],
+        "non_clear_types": [
+          "ropilla",
+          "nigua",
+          "reconto",
+          "embreadura",
+          "tornaguia",
+          "dedicados",
+          "craunch"
+        ]
+      },
+      {
+        "cat_id": 10825,
+        "date": "1895-11-19",
+        "shelfmark": "CDLIV.Copiadores.Ministro-II.3.Libro5.516",
+        "verbatim": "Fattiness son diversos baba defensor estímulo relajo engraso harvest.",
+        "matches": [
+          [
+            "baba",
+            "a",
+            "exact",
+            "nunez1899 key_frozen (9930)"
+          ]
+        ],
+        "non_clear_types": [
+          "fattiness",
+          "baba",
+          "defensor",
+          "estimulo",
+          "relajo",
+          "engraso",
+          "harvest"
+        ]
+      }
+    ]
+  },
+  "a2_a3_negative_commercial_check": {
+    "a2_caslob_10821_10822": {
+      "codebook_tested": "ABC Universal Commercial Electric Telegraphic Code 4th Ed. (1881, abcuniversalco00clau) & 5th Ed. (1901, abcuniversalcom02thuegoog)",
+      "result": "LEXICAL_OVERLAP_ONLY_NOT_RAW_ABC",
+      "detail": "ABC 4th Ed. (1881) contains dictionary words from #10821/#10822 (e.g. anthem, jaspear, aloud, sunlit, tithable, lurid, incursion, alecost, lacerating, swingingly, paroxysm), but raw ABC meanings fail English grammar in context (e.g. jaspear='If you will not join' inside 'friendly jaspear between you and cendre'; anthem='Shall I (we) submit the matter to arbitration' before 'to me a breach at most'; aloud='I (we) will allow you'). Indicates a custom/private substitution code drawing vocabulary from ABC or a separate 1893 banking code."
+    },
+    "a3_borthwick_10828_10829": {
+      "codebook_tested": "ABC 4th/5th Ed. (1881/1901) & Western Union (1901)",
+      "result": "LEXICAL_OVERLAP_ONLY_NOT_RAW_ABC",
+      "detail": "Words like sibilant ('I (we) sent it (them) on board and were refused') and quandary ('Quality cannot be guaranteed') fail London Stock Exchange 'making up price' context; likely a custom/private brokerage code."
+    }
+  },
+  "source_image_sha256_not_redistributed": {
+    "10820_p1": "e34606e5c1b97538903f075129180ebf011ef958b6783dc1a18d0158862810c2",
+    "10821_p1": "d365bc3101a8e362d49921cbac5c59bdd3ad2a79e08b26b8b1719f19170dca71",
+    "10822_p1": "4aa0afa9531557a98d29fd02ae8311987b15f4e69565ef1123788389c19c6ff4",
+    "10823_p1": "813f87a7f1fdcab92289eb0f5292ef7df0e9338be78542c9e783b80543c3bbaf",
+    "10824_p1": "8334f459180c901b389f4e7c1ff105f6e72cb0a8d21956e72f10d4cd19aba7da",
+    "10825_p1": "f8a9ec44012d7c817cee9a68404e62daa6363b283e4c4a921df02278138c7ab2",
+    "10828_p1": "454b97345f8289ae7e69d0ea1e8bbadd733e3675e9ea69b753d2816407222dc8",
+    "10829_p1": "eb7faade778174202ed775da8c19d1532f0ec386bd66423a7bd7360aece6f3e6"
+  }
+}
