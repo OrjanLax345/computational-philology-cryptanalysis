@@ -1,0 +1,403 @@
+{
+  "catalogue_id": 11860,
+  "title": "Full page of recipes in cipher and a two-line cipher note, Kassel alchemical miscellany, c. 1600",
+  "shelfmark": "Kassel, Universitätsbibliothek, 4° Ms. chem. 60[9,2, ff. 46r and 52v (also checked ff. 46v and 52r)",
+  "date": "c. 1585-1625 (heading on f. 39r dated 1604)",
+  "language": "Early New High German (f. 52v Hebrew-script passages confirmed German); f. 46r German/Latin likely",
+  "verdict": "PARTIAL_BREAK",
+  "extent": "partial (f. 52v identified & partially read as Ashkenazi Hebrew-script Early New High German — NOT a substitution cipher; f. 46r remains UNSOLVED with draft 500-token transcription, statistical profile, and negative German SA results)",
+  "method": "Script identification & right-to-left reading (f. 52v) + blind draft transcription, statistical profiling, and negative German quadgram SA testing (f. 46r)",
+  "prior_art_status": "Existing project note in docs/solve/11860.html (dated 2026-12-21) confirmed cipher signs on f. 46r (with 'a b c' above the heading and clear phrases such as 'Nota ich hab auss dem') and 'small Hebrew-like signs' on f. 52v, with no reading on either page. This pass resolves the f. 52v script as right-to-left Ashkenazi Hebrew cursive Early New High German (e.g., 'halben untz golden dran bringen') and provides a draft 18-span transcription, IC analysis, and negative SA benchmark for f. 46r.",
+  "f52v_findings": [
+    {
+      "id": "52v.H1",
+      "location": "heading line 1 (RTL)",
+      "hebrew_script": "או[?] זילבר אינס פפונ' [אליר?] [עאלת?] איין",
+      "german_translit": "[...] silber eins pfun[d] [?] [?] ein",
+      "notes": "Complete 3-letter rightmost word (wide blank margin on full scan); 'זילבר' (Silber), 'אינס' (eins), 'פפונ'' (Pfund), double-yod 'איין' (ein). Word 5 bears a tall 'ל' ascender with two subscript dots (distinct from x-height 'ד'), left uncertain."
+    },
+    {
+      "id": "52v.H2",
+      "location": "heading line 2 (RTL)",
+      "hebrew_script": "האלבן אונץ גולדן דראן ברינגן",
+      "german_translit": "halben untz golden dran bringen",
+      "notes": "Clear Ashkenazi Hebrew cursive German: 'bring half an ounce of gold onto it' (gilding/silvering recipe)."
+    },
+    {
+      "id": "52v.R4",
+      "location": "recipe L4 (RTL)",
+      "hebrew_script": "[Kurrent: gantz] א[...]",
+      "german_translit": "gantz [deferred RTL Hebrew word]",
+      "notes": "Ordinary German Kurrent 'gantz' precedes a comma-terminated RTL Hebrew-script word starting with initial Alef ('א'); reading deferred."
+    },
+    {
+      "id": "52v.R9",
+      "location": "recipe L9 (RTL)",
+      "hebrew_script": "פליסן",
+      "german_translit": "fließen[?]",
+      "notes": "After Kurrent 'allermal' ('und laß das [heb] / allermal פליסן. darnach [heb] es in das aqua / fort ...'), Hebrew-script German infinitive 'fließen' (flow) / 'flicken'[?]."
+    },
+    {
+      "id": "52v.Rx",
+      "location": "recipe L1-L10",
+      "hebrew_script": "other Hebrew-script words",
+      "german_translit": "[deferred]",
+      "notes": "Repeated alchemical ingredient words across recipe L1-L10 after 'Rp.' require dedicated Hebrew-paleography transcription."
+    }
+  ],
+  "f46r_metrics": {
+    "spans_transcribed": 18,
+    "draft_words": 109,
+    "draft_tokens": 500,
+    "distinct_glyphs_raw": 19,
+    "distinct_glyphs_merged": 16,
+    "ic_raw": 0.0817,
+    "ic_merged": 0.0839,
+    "sa_best_avg_quad_merged": -5.727,
+    "sa_best_avg_quad_raw18": -5.809,
+    "german_control_avg_quad": -4.268,
+    "repeated_words": [
+      {
+        "word": "Erb",
+        "count": 5
+      },
+      {
+        "word": "gVb",
+        "count": 5
+      },
+      {
+        "word": "m+nEh",
+        "count": 4
+      },
+      {
+        "word": "Tm+4T",
+        "count": 2
+      },
+      {
+        "word": "un4+",
+        "count": 2
+      },
+      {
+        "word": "Tm",
+        "count": 2
+      },
+      {
+        "word": "ngr",
+        "count": 2
+      },
+      {
+        "word": "bm+b",
+        "count": 2
+      }
+    ],
+    "top_endings_2": [
+      {
+        "ending": "nO",
+        "count": 9
+      },
+      {
+        "ending": "rb",
+        "count": 6
+      },
+      {
+        "ending": "4T",
+        "count": 5
+      },
+      {
+        "ending": "Og",
+        "count": 5
+      },
+      {
+        "ending": "Vb",
+        "count": 5
+      },
+      {
+        "ending": "bg",
+        "count": 5
+      },
+      {
+        "ending": "Eh",
+        "count": 4
+      },
+      {
+        "ending": "gr",
+        "count": 4
+      },
+      {
+        "ending": "4+",
+        "count": 3
+      },
+      {
+        "ending": "4n",
+        "count": 3
+      }
+    ],
+    "top_endings_3": [
+      {
+        "ending": "Erb",
+        "count": 5
+      },
+      {
+        "ending": "gVb",
+        "count": 5
+      },
+      {
+        "ending": "Ebg",
+        "count": 5
+      },
+      {
+        "ending": "nEh",
+        "count": 4
+      },
+      {
+        "ending": "4Og",
+        "count": 4
+      },
+      {
+        "ending": "+4T",
+        "count": 3
+      },
+      {
+        "ending": "4nO",
+        "count": 3
+      },
+      {
+        "ending": "bnO",
+        "count": 2
+      }
+    ],
+    "top_bigrams": [
+      {
+        "bigram": "bg",
+        "count": 13
+      },
+      {
+        "bigram": "nO",
+        "count": 13
+      },
+      {
+        "bigram": "m+",
+        "count": 11
+      },
+      {
+        "bigram": "Eb",
+        "count": 10
+      },
+      {
+        "bigram": "gV",
+        "count": 10
+      },
+      {
+        "bigram": "4O",
+        "count": 9
+      },
+      {
+        "bigram": "g4",
+        "count": 8
+      },
+      {
+        "bigram": "+4",
+        "count": 8
+      },
+      {
+        "bigram": "bn",
+        "count": 8
+      },
+      {
+        "bigram": "n4",
+        "count": 8
+      }
+    ],
+    "self_bigrams": [
+      {
+        "bigram": "nn",
+        "count": 6
+      },
+      {
+        "bigram": "gg",
+        "count": 2
+      },
+      {
+        "bigram": "bb",
+        "count": 2
+      },
+      {
+        "bigram": "44",
+        "count": 1
+      }
+    ]
+  },
+  "f46r_draft_spans": [
+    {
+      "span_id": "46r.L1",
+      "draft_tokens": "VLWg ngb b94^ +hrm C4OT uEm gb",
+      "word_count": 7,
+      "char_count": 24,
+      "context": "Heading below faint 'A . b . c .'"
+    },
+    {
+      "span_id": "46r.L2",
+      "draft_tokens": "+Tnrg4Oh Tm+4T OE ngmOb94Or Tm+4T",
+      "word_count": 5,
+      "char_count": 29,
+      "context": "After colon: 1 skipped tall ligature 'K u V' before final word."
+    },
+    {
+      "span_id": "46r.L3",
+      "draft_tokens": "94r4 bm+ Erb E4nO nu4+ E4gO4 9r4hmr4",
+      "word_count": 7,
+      "char_count": 30,
+      "context": "Followed by clear German: 'Laß mit einander fließen, geuß auß, Zerstos zu einem klei-'"
+    },
+    {
+      "span_id": "46r.L5",
+      "draft_tokens": "TEbnO grbn m+nEh bOV4b",
+      "word_count": 4,
+      "char_count": 19,
+      "context": "Between clear German 'nen puluer' and ', so gemacht ist'"
+    },
+    {
+      "span_id": "46r.L6",
+      "draft_tokens": "Vg+ n4Onh un4+ E4CO4m+4 EV+E 4VC4 Eb",
+      "word_count": 7,
+      "char_count": 30,
+      "context": "Full cipher line."
+    },
+    {
+      "span_id": "46r.L7",
+      "draft_tokens": "n4h un4+ TV+4b h4n n4VbnO nnTun+4Og",
+      "word_count": 6,
+      "char_count": 30,
+      "context": "Precedes clear German 'Nota ich'"
+    },
+    {
+      "span_id": "46r.L8",
+      "draft_tokens": "WgV4n hTmOgE gVb TV+",
+      "word_count": 4,
+      "char_count": 17,
+      "context": "Between clear German 'hab auß dem' and 'extrahirt'"
+    },
+    {
+      "span_id": "46r.L9",
+      "draft_tokens": "bgnb VL Erb bTbgg",
+      "word_count": 4,
+      "char_count": 14,
+      "context": "Between clear German '... schütten.' and 'ein ander'"
+    },
+    {
+      "span_id": "46r.b2L1",
+      "draft_tokens": "m+nEh TV+4T gVOELnO gVb 4gn Tm ngLET",
+      "word_count": 7,
+      "char_count": 30,
+      "context": "Middle block line 1."
+    },
+    {
+      "span_id": "46r.b2L2",
+      "draft_tokens": "n+ r4Wbgg hnObO ngmObbg4Og gVr gVb m+nEh",
+      "word_count": 7,
+      "char_count": 34,
+      "context": "Middle block line 2 (repeats 10-char stem ngmO...g4Og)."
+    },
+    {
+      "span_id": "46r.b2L3",
+      "draft_tokens": "nu+4Ebg hV+ EbV Erb VE bnbnbnr Tm Lnmn",
+      "word_count": 8,
+      "char_count": 31,
+      "context": "Middle block line 3 (contains contested 'bnbnbnr' — high-res zoom suggests δn6n≈δnr)."
+    },
+    {
+      "span_id": "46r.b2L4",
+      "draft_tokens": "ngr CE+gnO gVbg4nnr gVb Tm+E4Og b4Ebg",
+      "word_count": 6,
+      "char_count": 32,
+      "context": "Middle block line 4."
+    },
+    {
+      "span_id": "46r.b2L5",
+      "draft_tokens": "VEO T4Ebg Tn+Egn gr ngr m+nEh",
+      "word_count": 6,
+      "char_count": 24,
+      "context": "Middle block line 5."
+    },
+    {
+      "span_id": "46r.b2L6",
+      "draft_tokens": "r4T m44nO ngrEVbE+4Og",
+      "word_count": 3,
+      "char_count": 19,
+      "context": "Precedes clear German 'thu hinzu j quint'"
+    },
+    {
+      "span_id": "46r.b3L4",
+      "draft_tokens": "VLnO gVb bm+b gVEmrb g4n n4 nr4gO +ETE",
+      "word_count": 8,
+      "char_count": 31,
+      "context": "Lower block line 4."
+    },
+    {
+      "span_id": "46r.b3L5",
+      "draft_tokens": "nnbEbnr mEOg bVO L+VEbg Erb unn4+nEbg",
+      "word_count": 6,
+      "char_count": 32,
+      "context": "Lower block line 5."
+    },
+    {
+      "span_id": "46r.b3L6",
+      "draft_tokens": "rV+ TEbhn+O h4E brnnn4h bm+b Erb bOg4nO",
+      "word_count": 7,
+      "char_count": 33,
+      "context": "Lower block line 6."
+    },
+    {
+      "span_id": "46r.CC",
+      "draft_tokens": "LnOb64rmEnO bnOnWbgr Er4Wm OrE WnOrE W4OE4 ET4W",
+      "word_count": 7,
+      "char_count": 41,
+      "context": "Bottom recipe 'Contra Caducum et Epilepsiam': 'Rp. zu [4 cipher words] und / [3 cipher words] ana ʒj fiat pulvis' (clear German 'und' sits between OrE and WnOrE)."
+    }
+  ],
+  "rejected_attempts": [
+    "German quadgram SA on f. 46r (1st pass, 458 chars, 18 symbols, 30 restarts x 14,000 steps): best avg=-5.832/quad vs German control -4.268 (no readable text).",
+    "German quadgram SA on f. 46r (symbol-merge sweeps: W==E 17 sym avg=-5.817; u==n & v==r 16 sym avg=-5.754; raw_18 avg=-5.809): no readable text.",
+    "German quadgram SA on f. 46r (2nd pass incl. Contra Caducum, 500 chars, 16 merged sym, 35 restarts x 15,000 steps): best avg=-5.727/quad (no readable text).",
+    "Anchor pair sweep for 3-letter words Erb (5x) & gVb (5x) over 20 common German words: produced no simultaneous readable pattern on m+nEh (4x), 4Og (4x end), and Ebg (5x end)."
+  ],
+  "open_items": [
+    "f. 46r remains UNSOLVED. High IC (0.0817 raw, 0.0839 merged) strongly indicates a monoalphabetic substitution cipher (not random), so failure to lock onto German quadgrams (-5.727 vs -4.268 control) points to either (a) conflated fine-stroke glyphs (↑ vs † vs ♁, 6 vs b vs δ, 9 vs g — e.g., contested 'bnbnbnr' in b2L3 zoomed to δn6n≈δnr) or (b) non-German/Latin/Italian plaintext or homophonic/null elements.",
+    "f. 46r cipher differs in symbol inventory from Kassel 4° Ms. chem. 60[8,1 & [8,2 (Alexander Bülbeck) — the key from catalogue 11859 does not apply directly.",
+    "f. 52v embedded Hebrew-script recipe words after 'Rp.' (lines 1-10) are only sampled ('פליסן' on L9; L4 post-Kurrent-'gantz' RTL word beginning with 'א' left deferred); full word-by-word Hebrew-paleography transcription remains deferred.",
+    "Neighboring folios 46v (clear German + mottos) and 52r (clear Italian) hold zero cipher runs."
+  ],
+  "archive_sources": [
+    {
+      "file": "ms60_9_2_46r_091.jpg",
+      "bytes": 718604,
+      "sha256": "df5dad90c9b94594acd9d78ef28c8d9ea117c4efedfed6d3fe72c6afeca2641c",
+      "description": "4° Ms. chem. 60[9,2 f. 46r (img 091) — Full page of planetary/invented-sign cipher recipes (UNSOLVED)"
+    },
+    {
+      "file": "ms60_9_2_46v_092.jpg",
+      "bytes": 550854,
+      "sha256": "d74314c4cbd3cf4084d8ad64bf8f2e65e1c3e04d15c4746e386df44af00a06f0",
+      "description": "4° Ms. chem. 60[9,2 f. 46v (img 092) — Clear German continuation + devotional mottos (0 cipher runs)"
+    },
+    {
+      "file": "ms60_9_2_52r_103.jpg",
+      "bytes": 670721,
+      "sha256": "dcbc68550a5f1ad95dc6ce6d5688d998f3937fbd9656fe342e2ce5816748050d",
+      "description": "4° Ms. chem. 60[9,2 f. 52r (img 103) — Clear Italian alchemical text (0 cipher runs)"
+    },
+    {
+      "file": "ms60_9_2_52v_104.jpg",
+      "bytes": 604622,
+      "sha256": "131cfde0a18e79e232ed2920ef4ece7b5f7d541bb01eeb96455e2de17f65b8e4",
+      "description": "4° Ms. chem. 60[9,2 f. 52v (img 104) — Italian text followed by Ashkenazi Hebrew-script Early New High German (NOT a cipher)"
+    }
+  ],
+  "source_urls": [
+    "https://orka.bibliothek.uni-kassel.de/viewer/image/1549892393676/91/",
+    "https://orka.bibliothek.uni-kassel.de/viewer/image/1549892393676/104/",
+    "https://orka.bibliothek.uni-kassel.de/viewer/api/v1/records/1549892393676/manifest/",
+    "https://resolver.staatsbibliothek-berlin.de/HSP0003C06200000000"
+  ],
+  "license": "MIT"
+}
