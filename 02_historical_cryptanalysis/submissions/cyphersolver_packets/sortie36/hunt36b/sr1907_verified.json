@@ -1,0 +1,408 @@
+{
+  "catalogue_id": 11849,
+  "title": "Slips in Cyrillic letter substitution, \"В Рабочем Домѣ\" · Socialist Revolutionary Party, December 1907",
+  "shelfmark": "International Institute of Social History (IISG), Amsterdam, ARCH01038, inv. 743, images 92-97, 99-110 and 130-139",
+  "handle": "https://hdl.handle.net/10622/ARCH01038.743",
+  "verdict": "PARTIAL_BREAK",
+  "verdict_rationale": "Primary Cyrillic alphabetic cipher (14-pair symmetric involution + orthographic signs + γ/ʒ nulls) is fully recovered and verified across all 28 target images (26 unique slips plus rescan img108/img110 and inverted view img101). Secondary numeric/Greek-symbol layer (enciphered Arabic digits 0–9 + 6 auxiliary symbols {ω, x, ξ, r, v, λ} across 39 tokens on 6 slips) is fully catalogued and statistically characterized, but remains open because no key exists in ARCH01038.743 and the 39 tokens are underdetermined without external 1907 directory ground truth.",
+  "gate1_live_check": {
+    "repo": "dbourdeau/cyphersolver",
+    "issues_ARCH01038": 0,
+    "issues_11849": 0,
+    "code_hits_ARCH01038": 11,
+    "code_hits_note": "Catalogue stub page docs/solve/11849.html (which records an initial two-name test: Активистъ and Карл(у) Риттеру), sibling stubs 11846-11853, and intake vetting files research/hunt_2026-12-21/movements/{README.md,held.json,ready.json}; zero prior solution PRs, issues, or targets/ directories."
+  },
+  "adjacent_canvases_checked": {
+    "total_in_manifest": 187,
+    "checked_canvases": [
+      2,
+      3,
+      4,
+      5,
+      91,
+      98,
+      111,
+      117,
+      118,
+      128,
+      129,
+      140,
+      141,
+      142
+    ],
+    "finding": "None of the adjacent keys in ARCH01038.743 matches Cat #11849 (canvases 2–5, 117–118, 128, 140–142 are 2-digit homophonic/codebook keys; 91 and 111 are fractionated numeric ciphers; 98 is a blank envelope; 129 is a clear-text telegram)."
+  },
+  "cipher_primary": {
+    "type": "14-pair symmetric Cyrillic involution (28 letters) + orthographic signs + nulls",
+    "strictly_self_inverse": true,
+    "pairs": [
+      [
+        "а",
+        "я"
+      ],
+      [
+        "б",
+        "в"
+      ],
+      [
+        "г",
+        "х"
+      ],
+      [
+        "д",
+        "т"
+      ],
+      [
+        "е",
+        "о"
+      ],
+      [
+        "ж",
+        "з"
+      ],
+      [
+        "и",
+        "ы"
+      ],
+      [
+        "к",
+        "с"
+      ],
+      [
+        "л",
+        "м"
+      ],
+      [
+        "н",
+        "п"
+      ],
+      [
+        "р",
+        "ф"
+      ],
+      [
+        "у",
+        "ю"
+      ],
+      [
+        "ц",
+        "ч"
+      ],
+      [
+        "ш",
+        "щ"
+      ]
+    ],
+    "special_signs": {
+      "ß": "ъ",
+      "'": "й"
+    },
+    "comma_soft_sign_note": "Comma-like glyph functions as soft sign ь in Дюфям,ксы (Туральски), Япдын,об (Антипов/Антипьев), Вγюд,апебß (Будьяновъ).",
+    "nulls_and_exceptions": {
+      "gamma": "Primary null/dummy descending-loop glyph (40+ pure nulls, e.g. Ав[γ]рора, Всад[γ]ник, Кронш[γ]тадте, Пехот[γ]а, Росс[γ]ія, ср[γ]еда, еш[γ]е, ег[γ]о); also observed in ~9 plain ц/х/у/ч positions (юмыγя/юмыγяß=улица, Юккюфыоγ=Уссуріец, едγоγ=отец, кбеыγ=своих, ыγ=их, немсγ=полку, Фыддофγ=Риттеру, Сяγдксы=Каутски, поγды=почты).",
+      "ezh": "Secondary curved hard-sign/null glyph (ʒ): word-final ъ (епʒ, едʒ, бʒ, Себямцюсʒ) and mid-word null (цодʒбофх, Кдаʒсыʒп, Сяпʒищеб, Хяфпʒющыγ, Вюмʒхясебß).",
+      "unenciphered_ts_img105": "Хедебцобß on img105 leaves plain ц unchanged, whereas img134 properly enciphers ч in Хедебчобß (Готовцевъ)."
+    }
+  },
+  "cipher_secondary_numeric_greek": {
+    "status": "OPEN",
+    "token_count": 39,
+    "slips_with_greek_tokens": [
+      "001_img092.jpg",
+      "005_img096.jpg",
+      "017_img109.jpg",
+      "018_img110.jpg",
+      "027_img138.jpg",
+      "028_img139.jpg"
+    ],
+    "arabic_digit_counts": {
+      "0": 3,
+      "1": 5,
+      "2": 2,
+      "3": 12,
+      "4": 8,
+      "5": 7,
+      "6": 3,
+      "7": 13,
+      "8": 2,
+      "9": 14
+    },
+    "greek_base_counts": {
+      "ω": 19,
+      "x": 15,
+      "ξ": 15,
+      "r": 14,
+      "v": 13,
+      "λ": 3
+    },
+    "greek_variant_counts": {
+      "ω": 18,
+      "ξ": 15,
+      "r̲̄": 14,
+      "x̲̄": 14,
+      "v̲̄": 11,
+      "λ̲̄": 3,
+      "v": 2,
+      "x": 1,
+      "ω̄": 1
+    },
+    "total_greek_occurrences": 79,
+    "adjacent_same_base_repeats": 0,
+    "evidence_digits_enciphered": [
+      "img132: company '0 \"' (no 0th company exists in the Imperial Russian Army)",
+      "img135: company '0 \"' alongside '3 р., 4 \", 1 \"'",
+      "img100: platoon '90 в.' (plausible for enciphered 10 or similar)",
+      "Frequency skew: digits 9 (14×), 7 (13×), 3 (12×), 4 (8×), 5 (7×) dominate 0 (3×), 1 (5×), 6 (3×), 2 (2×), 8 (2×) across the 39 tokens."
+    ]
+  },
+  "counts": {
+    "target_images": 28,
+    "slip_entries_tsv": 106,
+    "key_rows_tsv": 41,
+    "greek_tokens_tsv": 39,
+    "distinct_extra_canvases_checked": 14
+  },
+  "primary_hashes": {
+    "iiif_manifest.json": {
+      "file": "iiif_manifest.json",
+      "bytes": 281146,
+      "sha256": "ec99724d621eaeadd92ee90578130a91fedf078dc0d8b4ec1ada400aa6c1acdc"
+    },
+    "target_pages": [
+      {
+        "file": "pages/001_img092.jpg",
+        "bytes": 164542,
+        "sha256": "f3489fc6815a073fb48418947c4040547008dba9e19f91f9b497a5457c1a846b"
+      },
+      {
+        "file": "pages/002_img093.jpg",
+        "bytes": 161470,
+        "sha256": "c3f0e37ae3c31b0c1fe34c57fbfd7d43310a803f12f0bb8b125e202838352148"
+      },
+      {
+        "file": "pages/003_img094.jpg",
+        "bytes": 140623,
+        "sha256": "1e568d49233600d5736c05c585851fbf5c8b9ee7e3fdf6f658bc3b2f860ac394"
+      },
+      {
+        "file": "pages/004_img095.jpg",
+        "bytes": 153108,
+        "sha256": "d9efe8fefe6b083cbae9b0ff05f312abd22437367e746bd5733ae079297f0857"
+      },
+      {
+        "file": "pages/005_img096.jpg",
+        "bytes": 172777,
+        "sha256": "b9ef47beb7a89bb4b187bfcfc205484d108d2b29f1890bf02d33763e071caa7a"
+      },
+      {
+        "file": "pages/006_img097.jpg",
+        "bytes": 163704,
+        "sha256": "72e9037975b10eee361b2ddb72a2f7e19ff11d310be506d53095887f667f7466"
+      },
+      {
+        "file": "pages/007_img099.jpg",
+        "bytes": 122425,
+        "sha256": "5af823a9fdf9c32e7ddee928833e0ac793d091c60a28c9642d9e91f1768fa7b6"
+      },
+      {
+        "file": "pages/008_img100.jpg",
+        "bytes": 123692,
+        "sha256": "343276183563a50b4f91caae5da2434e2e90dc2496669737ab9fe2d0e0b16598"
+      },
+      {
+        "file": "pages/009_img101.jpg",
+        "bytes": 120970,
+        "sha256": "efa4b690e37bc1b3c928506a95e3f8376cade9a92fbd7ea96f347a97c8ddec93"
+      },
+      {
+        "file": "pages/010_img102.jpg",
+        "bytes": 111533,
+        "sha256": "a9d5ba94b34e0261f83b06a262c0cd6968bb9e8c91456d4c44b9cbba6fd1cea1"
+      },
+      {
+        "file": "pages/011_img103.jpg",
+        "bytes": 124018,
+        "sha256": "78a764529f3687021b653a1b91267e7caaa1c3a2cdd44f1b24c7df97048a3421"
+      },
+      {
+        "file": "pages/012_img104.jpg",
+        "bytes": 110370,
+        "sha256": "d788025c9d94edf4d23a32cfb1410be10e9e25469e989509885d906777b5b586"
+      },
+      {
+        "file": "pages/013_img105.jpg",
+        "bytes": 125767,
+        "sha256": "aa685a4876aa258b1b526c807007c70fb3fe5582c3a2e38c2d6504c7dbecd3eb"
+      },
+      {
+        "file": "pages/014_img106.jpg",
+        "bytes": 108540,
+        "sha256": "e0c002c56af97538cdfd2a383b372f94da158a5bbaa644c6756c5138f0d3387c"
+      },
+      {
+        "file": "pages/015_img107.jpg",
+        "bytes": 105963,
+        "sha256": "95081d487107233cde85222b17d22fab08b866b0ca7bc65968bf2d22b03255ac"
+      },
+      {
+        "file": "pages/016_img108.jpg",
+        "bytes": 121487,
+        "sha256": "8d04ff3ab523130b43e79b108c5be4f5e013daf7d126b12296477cd3d2468361"
+      },
+      {
+        "file": "pages/017_img109.jpg",
+        "bytes": 115046,
+        "sha256": "a74f76c766ca7d515c46c517114977b76881982f1dfc15e21370d760e1a3955d"
+      },
+      {
+        "file": "pages/018_img110.jpg",
+        "bytes": 126291,
+        "sha256": "7c00b9c19802c26287d3bf8e76d1aed4c6f7103054699a8fd4c14c3555cea122"
+      },
+      {
+        "file": "pages/019_img130.jpg",
+        "bytes": 61608,
+        "sha256": "198dd07dc57ad1b09e533cf8c2fd1dbd704a0bbd4f88310f22f0df9ecfb2ad2c"
+      },
+      {
+        "file": "pages/020_img131.jpg",
+        "bytes": 89460,
+        "sha256": "746464cfe4cc22ebd60ebaaeedce0b6a5946ba7b6edab489e10271e300501c41"
+      },
+      {
+        "file": "pages/021_img132.jpg",
+        "bytes": 61974,
+        "sha256": "c5229e30016870d9d41baaf6a840140b2ea35b97a0d2c24315d424ecb9fc143c"
+      },
+      {
+        "file": "pages/022_img133.jpg",
+        "bytes": 77240,
+        "sha256": "efdbdaa4f8a623697aa6663377bc496aa9f6b8a4c140d7e6af32baa1654ed883"
+      },
+      {
+        "file": "pages/023_img134.jpg",
+        "bytes": 73238,
+        "sha256": "4a817110500981494a6ea8693bde149729677abeaf9a0abca41f35b4a16db917"
+      },
+      {
+        "file": "pages/024_img135.jpg",
+        "bytes": 75732,
+        "sha256": "bcc3f1ffa3878fe1d7b599be3260839f073e41e894268c29470314882c7e24d6"
+      },
+      {
+        "file": "pages/025_img136.jpg",
+        "bytes": 65015,
+        "sha256": "405c306dfb73d0fd90284232f87daf98725932d019bde4b99af46e6f9ea424cd"
+      },
+      {
+        "file": "pages/026_img137.jpg",
+        "bytes": 63072,
+        "sha256": "1fd6be2b5b1e13c62de1713435a2124d9aa89b288fbeb990c57d1a3b16cc35b0"
+      },
+      {
+        "file": "pages/027_img138.jpg",
+        "bytes": 192231,
+        "sha256": "6b4fd28f614f3ecf2b1de0781d03fbad34dba54f77954b46464b88ce4ec7cd0b"
+      },
+      {
+        "file": "pages/028_img139.jpg",
+        "bytes": 190505,
+        "sha256": "e2daf3996bf7df7b45fa44023d92881a9598d10da0a4efc9ca68910c659995ca"
+      }
+    ],
+    "extra_canvases_checked": [
+      {
+        "file": "extra/canvas_002.jpg",
+        "bytes": 123331,
+        "sha256": "5ddd104022e6659a5004667a5f281062e1c7c9d429cf9a00bd1f581949518224"
+      },
+      {
+        "file": "extra/canvas_003.jpg",
+        "bytes": 111616,
+        "sha256": "10b30c52266bbfab3f8a33aadcc126693bc5aae8de3b5102e43fd39d0a7fb4dc"
+      },
+      {
+        "file": "extra/canvas_004.jpg",
+        "bytes": 99169,
+        "sha256": "97c87326eefc89e511320632d7bfeb62ff7cb5a702bacf309401873682b6ef5e"
+      },
+      {
+        "file": "extra/canvas_005.jpg",
+        "bytes": 122549,
+        "sha256": "61daaadfcc82bf9e5393e26f2587a4e502ea40748695e438b193d0348588f9fb"
+      },
+      {
+        "file": "extra/canvas_091.jpg",
+        "bytes": 312441,
+        "sha256": "03268775e3e95f9df70e31158ee3bad539554dd2b614dd07736fe613a9c93e4b"
+      },
+      {
+        "file": "extra/canvas_098.jpg",
+        "bytes": 210324,
+        "sha256": "2f4763efe141cce34a49aa8db3da936acb20067718ae965cbdcb3aaa682e18c0"
+      },
+      {
+        "file": "extra/canvas_111.jpg",
+        "bytes": 299360,
+        "sha256": "b1561ff17ae9960d43b118e76b3c287011d2ac2dc916d0011f9560aa21a9a2da"
+      },
+      {
+        "file": "extra/canvas_117.jpg",
+        "bytes": 269425,
+        "sha256": "f2a0531e99b691386e71fc18abbecdf6783bf0b0a10b47acf58012a4e81bf419"
+      },
+      {
+        "file": "extra/canvas_118.jpg",
+        "bytes": 252608,
+        "sha256": "8fd280416de9bc8c24887c178ec8180c1cc171ece4b165800b67c7728ba1d551"
+      },
+      {
+        "file": "extra/canvas_128.jpg",
+        "bytes": 101289,
+        "sha256": "132648b762f9e2e8eebb45a78beb18a324994e5bd8e4532466fde6c99d249361"
+      },
+      {
+        "file": "extra/canvas_129.jpg",
+        "bytes": 119362,
+        "sha256": "4fe3757dbfd5cbd4c7f011beac63611d916dd15ec53d934603ec5389abf57206"
+      },
+      {
+        "file": "extra/canvas_140.jpg",
+        "bytes": 221850,
+        "sha256": "a330349dc6f9fe41ae3eac1a040992356c3c71da5e69d9b78387c6ac07d68214"
+      },
+      {
+        "file": "extra/canvas_141.jpg",
+        "bytes": 106638,
+        "sha256": "fe9c1dcf6c7c89f48b9dabee1e68c29f06561356bba6e09f6a02674ce93b4b47"
+      },
+      {
+        "file": "extra/canvas_142.jpg",
+        "bytes": 198883,
+        "sha256": "50af32dc4fff6502401781e4a5ea1fa7a125bdc48819daa8ec775160d7ef8bb5"
+      }
+    ]
+  },
+  "deliverable_hashes": {
+    "LICENSE": {
+      "bytes": 1109,
+      "sha256": "4f88afc62deda330ff77caeee8efd6dc888820f349e662d5d5101f5b57c4df94"
+    },
+    "sr1907_key.tsv": {
+      "bytes": 4900,
+      "sha256": "088719132dd78c7b76daecb3da3131cd18229bd83b1258c0199861fc3e3020e0"
+    },
+    "sr1907_slips.tsv": {
+      "bytes": 35380,
+      "sha256": "4e1886e2aa8b2f289bab601ebc7893fa3a8412367ee873af386c8296587d5216"
+    },
+    "sr1907_greek_tokens.tsv": {
+      "bytes": 2296,
+      "sha256": "4e91bc7802f5ace6fcf6fed48db7044ad1416d2cc331184e24d1df0767d97e48"
+    },
+    "replay_sr1907.py": {
+      "bytes": 5954,
+      "sha256": "8a4d4d4c89d24486855c9bec81bcb37e6c7271c4f54c3196e5eccfde194f17f6"
+    }
+  }
+}

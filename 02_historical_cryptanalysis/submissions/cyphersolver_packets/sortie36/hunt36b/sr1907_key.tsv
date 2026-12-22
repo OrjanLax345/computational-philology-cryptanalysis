@@ -1,0 +1,42 @@
+glyph_id	cipher_glyph	plain_value	layer	status	notes
+pair_а_я_fwd	а	я	involution_primary	CONFIRMED	Symmetric involution pair а <-> я (self-inverse).
+pair_а_я_rev	я	а	involution_primary	CONFIRMED	Symmetric involution pair а <-> я (self-inverse).
+pair_б_в_fwd	б	в	involution_primary	CONFIRMED	Symmetric involution pair б <-> в (self-inverse).
+pair_б_в_rev	в	б	involution_primary	CONFIRMED	Symmetric involution pair б <-> в (self-inverse).
+pair_г_х_fwd	г	х	involution_primary	CONFIRMED	Symmetric involution pair г <-> х (self-inverse).
+pair_г_х_rev	х	г	involution_primary	CONFIRMED	Symmetric involution pair г <-> х (self-inverse).
+pair_д_т_fwd	д	т	involution_primary	CONFIRMED	Symmetric involution pair д <-> т (self-inverse).
+pair_д_т_rev	т	д	involution_primary	CONFIRMED	Symmetric involution pair д <-> т (self-inverse).
+pair_е_о_fwd	е	о	involution_primary	CONFIRMED	Symmetric involution pair е <-> о (self-inverse).
+pair_е_о_rev	о	е	involution_primary	CONFIRMED	Symmetric involution pair е <-> о (self-inverse).
+pair_ж_з_fwd	ж	з	involution_primary	CONFIRMED	Symmetric involution pair ж <-> з (self-inverse).
+pair_ж_з_rev	з	ж	involution_primary	CONFIRMED	Symmetric involution pair ж <-> з (self-inverse).
+pair_и_ы_fwd	и	ы	involution_primary	CONFIRMED	Symmetric involution pair и <-> ы (self-inverse).
+pair_и_ы_rev	ы	и	involution_primary	CONFIRMED	Symmetric involution pair и <-> ы (self-inverse).
+pair_к_с_fwd	к	с	involution_primary	CONFIRMED	Symmetric involution pair к <-> с (self-inverse).
+pair_к_с_rev	с	к	involution_primary	CONFIRMED	Symmetric involution pair к <-> с (self-inverse).
+pair_л_м_fwd	л	м	involution_primary	CONFIRMED	Symmetric involution pair л <-> м (self-inverse).
+pair_л_м_rev	м	л	involution_primary	CONFIRMED	Symmetric involution pair л <-> м (self-inverse).
+pair_н_п_fwd	н	п	involution_primary	CONFIRMED	Symmetric involution pair н <-> п (self-inverse).
+pair_н_п_rev	п	н	involution_primary	CONFIRMED	Symmetric involution pair н <-> п (self-inverse).
+pair_р_ф_fwd	р	ф	involution_primary	CONFIRMED	Symmetric involution pair р <-> ф (self-inverse).
+pair_р_ф_rev	ф	р	involution_primary	CONFIRMED	Symmetric involution pair р <-> ф (self-inverse).
+pair_у_ю_fwd	у	ю	involution_primary	CONFIRMED	Symmetric involution pair у <-> ю (self-inverse).
+pair_у_ю_rev	ю	у	involution_primary	CONFIRMED	Symmetric involution pair у <-> ю (self-inverse).
+pair_ц_ч_fwd	ц	ч	involution_primary	CONFIRMED	Symmetric involution pair ц <-> ч (self-inverse).
+pair_ц_ч_rev	ч	ц	involution_primary	CONFIRMED	Symmetric involution pair ц <-> ч (self-inverse).
+pair_ш_щ_fwd	ш	щ	involution_primary	CONFIRMED	Symmetric involution pair ш <-> щ (self-inverse).
+pair_ш_щ_rev	щ	ш	involution_primary	CONFIRMED	Symmetric involution pair ш <-> щ (self-inverse).
+spec_beta	ß	ъ	orthographic_sign	CONFIRMED	Tall final beta-like stroke for pre-1918 hard sign ъ.
+spec_apos	'	й	orthographic_sign	CONFIRMED	Apostrophe/tick for short i (й); e.g. Няфды'пі', Ляддбо'.
+spec_comma	,	ь	orthographic_sign	PROBABLE	Low comma-like stroke for soft sign ь in Дюфям,ксы, Япдын,об, Вγюд,апебß.
+spec_i_pre1918	і	і	orthographic_sign	CONFIRMED	Pre-1918 decimal і left clear/unenciphered (Няфды'пі', федіß, Пебі').
+spec_gamma	γ	NULL (primary); occasional ц/х/у/ч	null_or_escape	CONFIRMED_PRIMARY_NULL	Descending cursive loop: 40+ pure null attestations (Ав[γ]рора, Всад[γ]ник, Кронш[γ]тадте, Пехот[γ]а, Росс[γ]ія, ср[γ]еда, еш[γ]е, ег[γ]о); also observed in ~9 ц/х/у/ч slots (юмыγя, Юккюфыоγ, едγоγ, кбеыγ, ыγ, 7 немсγ, Фыддофγ, Сяγдксы, поγды).
+spec_ezh	ʒ	NULL / ъ	null_or_orthographic	CONFIRMED_PRIMARY_NULL	Curved hard-sign-like stroke: word-final ъ (епʒ, едʒ, бʒ, Себямцюсʒ) and mid-word null (цодʒбофх, Кдаʒсыʒп, Сяпʒищеб, Хяфпʒющыγ, Вюмʒхясебß).
+num_arabic	0-9	UNKNOWN_ENCIPHERED	numeric_layer	OPEN	"Company numbers '0 ""' (img132, img135) and platoon '90 в.' (img100) show digits 0–9 are enciphered; 9/7/3 dominate frequencies."
+sym_omega	ω	UNKNOWN	greek_aux_layer	OPEN	19 occurrences (18× ω, 1× ω̄) inside numeric tokens.
+sym_x	x	UNKNOWN	greek_aux_layer	OPEN	15 occurrences (14× x̲̄, 1× x) inside numeric tokens.
+sym_xi	ξ	UNKNOWN	greek_aux_layer	OPEN	15 occurrences (15× ξ) inside numeric tokens.
+sym_r	r	UNKNOWN	greek_aux_layer	OPEN	14 occurrences (14× r̲̄) inside numeric tokens.
+sym_v	v	UNKNOWN	greek_aux_layer	OPEN	13 occurrences (11× v̲̄, 2× v) inside numeric tokens.
+sym_lambda	λ	UNKNOWN	greek_aux_layer	OPEN	3 occurrences (3× λ̲̄) inside numeric tokens.

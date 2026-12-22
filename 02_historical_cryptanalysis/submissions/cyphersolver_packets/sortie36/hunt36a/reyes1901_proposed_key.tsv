@@ -1,0 +1,16 @@
+# Proposed/tentative partial assignments only — NO blind holdout yet; NOT a full alphabet
+code	proposed_letter	row_family	col_mod10	source_runs	confidence	note
+10	J	F1={1,2,?}	0	R16967_B	proposed_high_plausibility	NARANJO pos6 (swaps with 20 in R16965_C)
+13	A	F1={1,2,?}	3	R16965_C,R16967_B	proposed_high_plausibility	NARANJO pos4/pos2 (swaps with 23)
+17	E	F1={1,2,?}	7	R16965_B	tentative_hypothesis	TREVIÑO pos3 (pending 16992_A tension)
+20	J	F1={1,2,?}	0	R16965_C	proposed_high_plausibility	NARANJO pos6 (swaps with 10 in R16967_B); conflicts w/ R16968_A ending
+23	A	F1={1,2,?}	3	R16965_C,R16967_B	proposed_high_plausibility	NARANJO pos2/pos4 (swaps with 13)
+32	I	F3={3,7,?}	2	R16965_B	tentative_hypothesis	TREVIÑO pos5 (pending 16992_A tension)
+38	V	F3={3,7,?}	8	R16965_B	tentative_hypothesis	TREVIÑO pos4 (pending 16992_A tension)
+40	R	F2={4,5?,6}	0	R16965_B	tentative_hypothesis	TREVIÑO pos2 (forces row 5 into F2 with 50=R)
+41	O	F2={4,5?,6}	1	R16965_C,R16965_B	proposed_high_plausibility	NARANJO pos7 (swaps with 61); also TREVIÑO pos7
+50	R	F2={4,5?,6}	0	R16965_C,R16967_B	proposed_high_plausibility	NARANJO pos3 (row 5 placement unresolved vs 16992_A)
+61	O	F2={4,5?,6}	1	R16967_B	proposed_high_plausibility	NARANJO pos7 (swaps with 41 in R16965_C)
+65	Ñ	F2={4,5?,6}	5	R16965_B	tentative_hypothesis	TREVIÑO pos6 (creates N-Ñ-N-A tension in R16992_A if 5 in F2)
+67	N	F2={4,5?,6}	7	R16965_C,R16967_B	proposed_high_plausibility	NARANJO pos1 and pos5
+74	T	F3={3,7,?}	4	R16965_B	tentative_hypothesis	TREVIÑO pos1 (pending 16992_A tension)
