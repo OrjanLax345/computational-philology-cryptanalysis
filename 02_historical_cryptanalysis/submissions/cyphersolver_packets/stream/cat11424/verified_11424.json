@@ -1,0 +1,360 @@
+{
+  "schema_version": 1,
+  "license": "MIT",
+  "catalogue_id": 11424,
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "method": "external_key_matched",
+  "archive": "CEHM-Carso",
+  "fondo": "CDLIV (Colección José Y. Limantour)",
+  "shelfmark": "CDLIV.Copiadores.Ministro-I.3.Libro7.54",
+  "cehm_ficha_id": 250327,
+  "date": "1894-02-26",
+  "place": "México",
+  "sender": "José Y. Limantour",
+  "recipient": "Luis Camacho (London)",
+  "language": "Spanish",
+  "header_lines": [
+    "México, Febrero 26 de 1894.",
+    "Cablegrama.",
+    "Camacho",
+    "Londres."
+  ],
+  "signature": "Limantour",
+  "raw_body_verbatim": "Injustice tiro Italia ha supurado sigilar sestil carols estampa.",
+  "strict_decoded_body": "[Injustice: UNDECODED] [tiro: UNDECODED] [Italia: UNDECODED] ha [supurado ~ supurar: resuelto] [sigilar ~ sigile: reducir] [sestil: UNDECODED] [carols: UNDECODED] [estampa: UNDECODED].",
+  "counts": {
+    "total_body_tokens": 9,
+    "clear_spanish_tokens": 1,
+    "exact_decoded_codeword_tokens": 0,
+    "stem5_decoded_codeword_tokens": 2,
+    "open_codeword_tokens": 6,
+    "coded_total": 8,
+    "read_body_tokens_incl_stem": 3,
+    "read_body_pct_incl_stem": 33.3,
+    "exact_decoded_code_pct": 0.0,
+    "stem5_decoded_code_pct": 25.0,
+    "ficha_corrections": 3
+  },
+  "ficha_corrections": [
+    {
+      "ficha_text": "superado",
+      "pixel_verified": "supurado",
+      "note": "Hyphenated supu-/rado across L1-L2; restores Hacienda stem 'supur-' = resolver."
+    },
+    {
+      "ficha_text": "vigilar",
+      "pixel_verified": "sigilar",
+      "note": "Initial cursive 's' (not 'v'); restores Hacienda stem 'sigil-' = reducir."
+    },
+    {
+      "ficha_text": "(omitted)",
+      "pixel_verified": "sestil",
+      "note": "Token between 'sigilar' and 'carols' omitted from FichaBasica 250327."
+    }
+  ],
+  "codebook_family": {
+    "name": "Secretaría de Hacienda dual-tier Spanish/English word code (nunez1899 / clave_hacienda)",
+    "temporal_span": "1893-08 (Libro 2) -> 1894-02-23 (#11423) -> 1894-02-26 (#11424, Libro 7) -> 1895-11 (Libro 5) -> 1899-08 (nunez1899) -> 1900-12 (Camacho 1900)",
+    "combined_reference_entries": 222,
+    "tier1_monotonic_core_size": 179,
+    "tier1_monotonic_breaks": 18,
+    "tier1_monotonic_adjacent_pct": 89.9,
+    "phrase_chain": "ha [supurado -> resuelto] [sigilar -> reducir] (3-word consecutive Spanish verb phrase)"
+  },
+  "binomial_checks": {
+    "stem5_k88_n10000": {
+      "unique_prefixes_frozen": 88,
+      "vocab_size": 10000,
+      "trials": 8,
+      "hits": 2,
+      "p_ge2": 0.0020932
+    },
+    "stem5_k88_n50000": {
+      "unique_prefixes_frozen": 88,
+      "vocab_size": 50000,
+      "trials": 8,
+      "hits": 2,
+      "p_ge2": 8.61e-05
+    }
+  },
+  "prior_work": {
+    "upstream_solve_note": "docs/solve/11424.html (class B, open, 'not yet attempted by the project'; already carries verbatim transcription 'Injustice tiro Italia ha supurado sigilar sestil carols estampa', checked 2026-12-21)",
+    "upstream_nunez_notes": "targets/nunez1899/NOTES.md (0 prior mentions of 11424, Libro7, supurado, sigilar, sestil, carols, Injustice, estampa, tiro, or Italia)",
+    "live_gate1_hits": 0,
+    "reused_stems": [
+      {
+        "token": "supurado",
+        "stem": "supur-",
+        "anchor": "targets/nunez1899/key_frozen.tsv L89 ('supurar\\tresolver\\t9929')",
+        "related": "clave_hacienda_1899_1900.tsv L171 ('supurante\\tresolución\\t10762')"
+      },
+      {
+        "token": "sigilar",
+        "stem": "sigil-",
+        "anchor": "targets/nunez1899/key_frozen.tsv L87 ('sigile\\treduzca\\t9930')",
+        "related": "none"
+      }
+    ]
+  },
+  "source_scans": [
+    {
+      "file": "CDLIV.Copiadores.Ministro-I.3.Libro7.54.0001.jpg",
+      "catalogue_id": 11424,
+      "shelfmark": "CDLIV.Copiadores.Ministro-I.3.Libro7.54",
+      "cehm_ficha_id": 250327,
+      "role": "Primary tissue-paper press-copy cablegram leaf (single page; .0002.jpg HTTP 404)",
+      "bytes": 1999455,
+      "sha256": "eaeac58cb0bf6ed181fac99bcbc07f7bb2d73bf65b9439d363a987cc3770643e"
+    }
+  ],
+  "tokens": [
+    {
+      "idx": 1,
+      "line": "L1",
+      "raw": "Injustice",
+      "canonical": "Injustice",
+      "kind": "codeword_open",
+      "tier": "Tier-2 English candidate",
+      "strict_reading": "[Injustice: UNDECODED]",
+      "note": "Capitalized English codeword; present in Western Union (1901, #70007), Slater (1888), Moreing (1888); no semantic match"
+    },
+    {
+      "idx": 2,
+      "line": "L1",
+      "raw": "tiro",
+      "canonical": "tiro",
+      "kind": "codeword_open",
+      "tier": "Tier-1 Spanish",
+      "strict_reading": "[tiro: UNDECODED]",
+      "note": "Open Spanish codeword; bracket [tinglar=ser, tornaguia=situacion]"
+    },
+    {
+      "idx": 3,
+      "line": "L1",
+      "raw": "Italia",
+      "canonical": "Italia",
+      "kind": "codeword_open",
+      "tier": "Ambiguous proper noun or Tier-1",
+      "strict_reading": "[Italia: UNDECODED]",
+      "note": "Capitalized; either clear proper noun or Tier-1 codeword in [intitularse=se impriman, jirpee=indique]"
+    },
+    {
+      "idx": 4,
+      "line": "L1",
+      "raw": "ha",
+      "canonical": "ha",
+      "kind": "clear_spanish",
+      "tier": "Clear Spanish",
+      "strict_reading": "ha",
+      "note": "Clear Spanish auxiliary verb (3rd sg present perfect)"
+    },
+    {
+      "idx": 5,
+      "line": "L1-L2",
+      "raw": "supu- / rado",
+      "canonical": "supurado",
+      "kind": "codeword_stem_decoded",
+      "tier": "Tier-1 Spanish (stem-5)",
+      "strict_reading": "[supurado ~ supurar: resuelto]",
+      "note": "Hyphenated across L1-L2; FichaBasica misread 'superado'; 5-char stem 'supur-' matches targets/nunez1899/key_frozen.tsv L89 ('supurar\\tresolver\\t9929') and clave_hacienda_1899_1900.tsv L171 ('supurante\\tresolución\\t10762'); participle -ado matches auxiliary 'ha'"
+    },
+    {
+      "idx": 6,
+      "line": "L2",
+      "raw": "sigilar",
+      "canonical": "sigilar",
+      "kind": "codeword_stem_decoded",
+      "tier": "Tier-1 Spanish (stem-5)",
+      "strict_reading": "[sigilar ~ sigile: reducir]",
+      "note": "FichaBasica misread 'vigilar'; 5-char stem 'sigil-' matches targets/nunez1899/key_frozen.tsv L87 ('sigile\\treduzca\\t9930'); infinitive -ar complements 'ha resuelto'"
+    },
+    {
+      "idx": 7,
+      "line": "L2",
+      "raw": "sestil",
+      "canonical": "sestil",
+      "kind": "codeword_open",
+      "tier": "Tier-1 Spanish",
+      "strict_reading": "[sestil: UNDECODED]",
+      "note": "Completely omitted by FichaBasica 250327 (confirmed in ink and upstream docs/solve/11424.html); bracket [segregarte=recibir, sifon=reduccion]"
+    },
+    {
+      "idx": 8,
+      "line": "L2",
+      "raw": "carols",
+      "canonical": "carols",
+      "kind": "codeword_open",
+      "tier": "Tier-2 English candidate",
+      "strict_reading": "[carols: UNDECODED]",
+      "note": "English word (cf. Tier-2 phrase/rate words like 'harness', 'hassh', 'blotted' in clave_hacienda_1899_1900.tsv); absent as plural from WU 1901/Slater 1888"
+    },
+    {
+      "idx": 9,
+      "line": "L2",
+      "raw": "estampa.",
+      "canonical": "estampa",
+      "kind": "codeword_open",
+      "tier": "Tier-1 Spanish",
+      "strict_reading": "[estampa: UNDECODED]",
+      "note": "Terminal Spanish codeword; bracket [enojaria=Desearía, estorbos=dificultades]"
+    }
+  ],
+  "codeword_brackets": [
+    {
+      "codeword": "Injustice",
+      "strict_gloss": "UNDECODED",
+      "status": "OPEN_UNDECODED",
+      "tier": "Tier-2 English candidate",
+      "occ_11424": 1,
+      "tier1_lo_code": "indice",
+      "tier1_lo_plain": "Hoy",
+      "tier1_hi_code": "insuden",
+      "tier1_hi_plain": "importen",
+      "witness": "none"
+    },
+    {
+      "codeword": "tiro",
+      "strict_gloss": "UNDECODED",
+      "status": "OPEN_UNDECODED",
+      "tier": "Tier-1 Spanish",
+      "occ_11424": 1,
+      "tier1_lo_code": "tinglar",
+      "tier1_lo_plain": "ser",
+      "tier1_hi_code": "tornaguia",
+      "tier1_hi_plain": "situacion",
+      "witness": "none"
+    },
+    {
+      "codeword": "Italia",
+      "strict_gloss": "UNDECODED",
+      "status": "OPEN_UNDECODED",
+      "tier": "Ambiguous proper noun or Tier-1",
+      "occ_11424": 1,
+      "tier1_lo_code": "intitularse",
+      "tier1_lo_plain": "se impriman",
+      "tier1_hi_code": "jirpee",
+      "tier1_hi_plain": "indique",
+      "witness": "none"
+    },
+    {
+      "codeword": "supurado",
+      "strict_gloss": "resuelto (stem: supurar = resolver)",
+      "status": "DECODED_STEM5",
+      "tier": "Tier-1 Spanish (stem-5)",
+      "occ_11424": 1,
+      "tier1_lo_code": "sosegarlo",
+      "tier1_lo_plain": "renovarlo",
+      "tier1_hi_code": "supurante",
+      "tier1_hi_plain": "resolución",
+      "witness": "targets/nunez1899/key_frozen.tsv L89 (9929); clave_hacienda_1899_1900.tsv L171 (10762)"
+    },
+    {
+      "codeword": "sigilar",
+      "strict_gloss": "reducir (stem: sigile = reduzca)",
+      "status": "DECODED_STEM5",
+      "tier": "Tier-1 Spanish (stem-5)",
+      "occ_11424": 1,
+      "tier1_lo_code": "sifon",
+      "tier1_lo_plain": "reduccion",
+      "tier1_hi_code": "sigile",
+      "tier1_hi_plain": "reduzca",
+      "witness": "targets/nunez1899/key_frozen.tsv L87 (9930)"
+    },
+    {
+      "codeword": "sestil",
+      "strict_gloss": "UNDECODED",
+      "status": "OPEN_UNDECODED",
+      "tier": "Tier-1 Spanish",
+      "occ_11424": 1,
+      "tier1_lo_code": "segregarte",
+      "tier1_lo_plain": "recibir",
+      "tier1_hi_code": "sifon",
+      "tier1_hi_plain": "reduccion",
+      "witness": "none"
+    },
+    {
+      "codeword": "carols",
+      "strict_gloss": "UNDECODED",
+      "status": "OPEN_UNDECODED",
+      "tier": "Tier-2 English candidate",
+      "occ_11424": 1,
+      "tier1_lo_code": "cardo",
+      "tier1_lo_plain": "adelanto",
+      "tier1_hi_code": "cebador",
+      "tier1_hi_plain": "Agente",
+      "witness": "none"
+    },
+    {
+      "codeword": "estampa",
+      "strict_gloss": "UNDECODED",
+      "status": "OPEN_UNDECODED",
+      "tier": "Tier-1 Spanish",
+      "occ_11424": 1,
+      "tier1_lo_code": "enojaria",
+      "tier1_lo_plain": "Desearía",
+      "tier1_hi_code": "estorbos",
+      "tier1_hi_plain": "dificultades",
+      "witness": "none"
+    }
+  ],
+  "commercial_codebook_negative_check": [
+    {
+      "source": "WesternUnionTelegraphicCode (1901)",
+      "exact_hits": 3,
+      "hits": [
+        "injustice",
+        "tiro",
+        "italia"
+      ],
+      "verdict": "NEGATIVE_LEXICAL_OVERLAP_ONLY"
+    },
+    {
+      "source": "Slater (1888, telegraphiccodet00slatuoft)",
+      "exact_hits": 1,
+      "hits": [
+        "injustice"
+      ],
+      "verdict": "NEGATIVE"
+    },
+    {
+      "source": "Anglo-American (1891, angloamericante00yorkgoog)",
+      "exact_hits": 1,
+      "hits": [
+        "tiro"
+      ],
+      "verdict": "NEGATIVE"
+    },
+    {
+      "source": "Moreing (1888, telegraphicminin00morerich)",
+      "exact_hits": 1,
+      "hits": [
+        "injustice"
+      ],
+      "verdict": "NEGATIVE"
+    },
+    {
+      "source": "ABC 4th Ed. (1881, abcuniversalco00clau)",
+      "exact_hits": 0,
+      "hits": [],
+      "verdict": "NEGATIVE"
+    },
+    {
+      "source": "ABC 5th Ed. (1901, abcuniversalcom00clau)",
+      "exact_hits": 0,
+      "hits": [],
+      "verdict": "NEGATIVE"
+    },
+    {
+      "source": "Lieber's (1896, liebers01)",
+      "exact_hits": 0,
+      "hits": [],
+      "verdict": "NEGATIVE"
+    },
+    {
+      "source": "McNeill (1895, mcneillscodearra00mcnerich)",
+      "exact_hits": 0,
+      "hits": [],
+      "verdict": "NEGATIVE"
+    }
+  ]
+}
