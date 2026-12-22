@@ -1,0 +1,665 @@
+{
+  "schema_version": 1,
+  "license": "MIT",
+  "catalogue_id": 11445,
+  "ficha_id": 281079,
+  "shelfmark": "CEHM-Carso, CDLIV.2a.1910.28.13",
+  "shelfmark_cluster": "cehm:cdliv.2a.1910.28",
+  "verdict": "PARTIAL_BREAK",
+  "codebook_family": "Limantour / Docena 'VANGLO' private cable code (1912-1913, Berne Official Vocabulary words)",
+  "date": "20 June 1913",
+  "origin_header": "-+- LONDON 0120 57 20/6 11.4,=",
+  "postmarks": {
+    "page1": "PARIS 75 / 12 30 / 20 JU 6 / 13 / R. LA PEROUSE",
+    "page2": "BOURSE / T 20 JUIN 13 / PARIS"
+  },
+  "service_note_page2": "Indications de service (handwritten): 3. A [or S. A, uncertain reading]",
+  "sender": "Hugo Scherer (London)",
+  "recipient": "Jose Y. Limantour, Hotel Mercedes, Paris",
+  "word_count_header": 57,
+  "word_count_verified": 57,
+  "address_line": "= LIMANTOUR HOTEL MERCEDES PARIS",
+  "body_lines_verbatim": [
+    ",= GRACIAS TELEGRAMA  ESTA MANANA TELEGRAFIE SCHROEDER SENTIDO",
+    "INDICADO RECIBI HOY SIGUENTE OFFULSIT ZWAARDER MATRONLY GETULOAND PERJURIO",
+    "SUCEDERA BEFORE MOLLIGO NAKLAND REPROCH BUT PENANZAQUE",
+    "ZUMBELIN HELP ZWAARDERTO INSUME SHROUD OTHERWISE MESMERIC MYSIARUM",
+    "STOP ZWAARDERS TANIPEZA MONKEYER  THAN HYDRIDAE STOP ZARPABA",
+    "TIMISTSHOY IN THIS SENSE TO JUSTICIA STOP VIERON MARUJA",
+    "GEWASCH PEDAMEN MICYLLUS RECUERDOS HUGO +"
+  ],
+  "address_tokens": [
+    "LIMANTOUR",
+    "HOTEL",
+    "MERCEDES",
+    "PARIS"
+  ],
+  "body_tokens_raw": [
+    "GRACIAS",
+    "TELEGRAMA",
+    "ESTA",
+    "MANANA",
+    "TELEGRAFIE",
+    "SCHROEDER",
+    "SENTIDO",
+    "INDICADO",
+    "RECIBI",
+    "HOY",
+    "SIGUENTE",
+    "OFFULSIT",
+    "ZWAARDER",
+    "MATRONLY",
+    "GETULOAND",
+    "PERJURIO",
+    "SUCEDERA",
+    "BEFORE",
+    "MOLLIGO",
+    "NAKLAND",
+    "REPROCH",
+    "BUT",
+    "PENANZAQUE",
+    "ZUMBELIN",
+    "HELP",
+    "ZWAARDERTO",
+    "INSUME",
+    "SHROUD",
+    "OTHERWISE",
+    "MESMERIC",
+    "MYSIARUM",
+    "STOP",
+    "ZWAARDERS",
+    "TANIPEZA",
+    "MONKEYER",
+    "THAN",
+    "HYDRIDAE",
+    "STOP",
+    "ZARPABA",
+    "TIMISTSHOY",
+    "IN",
+    "THIS",
+    "SENSE",
+    "TO",
+    "JUSTICIA",
+    "STOP",
+    "VIERON",
+    "MARUJA",
+    "GEWASCH",
+    "PEDAMEN",
+    "MICYLLUS",
+    "RECUERDOS",
+    "HUGO"
+  ],
+  "forwarded_tokens_split": [
+    {
+      "raw_token": "OFFULSIT",
+      "token": "OFFULSIT",
+      "fused": false,
+      "kind": "code"
+    },
+    {
+      "raw_token": "ZWAARDER",
+      "token": "ZWAARDER",
+      "fused": false,
+      "kind": "code"
+    },
+    {
+      "raw_token": "MATRONLY",
+      "token": "MATRONLY",
+      "fused": false,
+      "kind": "code"
+    },
+    {
+      "raw_token": "GETULOAND",
+      "token": "GETULO",
+      "fused": true,
+      "kind": "code"
+    },
+    {
+      "raw_token": "GETULOAND",
+      "token": "AND",
+      "fused": true,
+      "kind": "plain_en"
+    },
+    {
+      "raw_token": "PERJURIO",
+      "token": "PERJURIO",
+      "fused": false,
+      "kind": "code"
+    },
+    {
+      "raw_token": "SUCEDERA",
+      "token": "SUCEDERA",
+      "fused": false,
+      "kind": "plain_es"
+    },
+    {
+      "raw_token": "BEFORE",
+      "token": "BEFORE",
+      "fused": false,
+      "kind": "plain_en"
+    },
+    {
+      "raw_token": "MOLLIGO",
+      "token": "MOLLIGO",
+      "fused": false,
+      "kind": "code"
+    },
+    {
+      "raw_token": "NAKLAND",
+      "token": "NAKLAND",
+      "fused": false,
+      "kind": "code"
+    },
+    {
+      "raw_token": "REPROCH",
+      "token": "REPROCH",
+      "fused": false,
+      "kind": "code"
+    },
+    {
+      "raw_token": "BUT",
+      "token": "BUT",
+      "fused": false,
+      "kind": "plain_en"
+    },
+    {
+      "raw_token": "PENANZAQUE",
+      "token": "PENANZA",
+      "fused": true,
+      "kind": "code"
+    },
+    {
+      "raw_token": "PENANZAQUE",
+      "token": "QUE",
+      "fused": true,
+      "kind": "plain_es"
+    },
+    {
+      "raw_token": "ZUMBELIN",
+      "token": "ZUMBELIN",
+      "fused": false,
+      "kind": "code"
+    },
+    {
+      "raw_token": "HELP",
+      "token": "HELP",
+      "fused": false,
+      "kind": "plain_en"
+    },
+    {
+      "raw_token": "ZWAARDERTO",
+      "token": "ZWAARDER",
+      "fused": true,
+      "kind": "code"
+    },
+    {
+      "raw_token": "ZWAARDERTO",
+      "token": "TO",
+      "fused": true,
+      "kind": "plain_en"
+    },
+    {
+      "raw_token": "INSUME",
+      "token": "INSUME",
+      "fused": false,
+      "kind": "code"
+    },
+    {
+      "raw_token": "SHROUD",
+      "token": "SHROUD",
+      "fused": false,
+      "kind": "code"
+    },
+    {
+      "raw_token": "OTHERWISE",
+      "token": "OTHERWISE",
+      "fused": false,
+      "kind": "plain_en"
+    },
+    {
+      "raw_token": "MESMERIC",
+      "token": "MESMERIC",
+      "fused": false,
+      "kind": "code"
+    },
+    {
+      "raw_token": "MYSIARUM",
+      "token": "MYSIARUM",
+      "fused": false,
+      "kind": "code"
+    },
+    {
+      "raw_token": "STOP",
+      "token": "STOP",
+      "fused": false,
+      "kind": "punct"
+    },
+    {
+      "raw_token": "ZWAARDERS",
+      "token": "ZWAARDER",
+      "fused": true,
+      "kind": "code"
+    },
+    {
+      "raw_token": "ZWAARDERS",
+      "token": "'S",
+      "fused": true,
+      "kind": "plain_en_suffix"
+    },
+    {
+      "raw_token": "TANIPEZA",
+      "token": "TANIPEZA",
+      "fused": false,
+      "kind": "code"
+    },
+    {
+      "raw_token": "MONKEYER",
+      "token": "MONKEYER",
+      "fused": false,
+      "kind": "code"
+    },
+    {
+      "raw_token": "THAN",
+      "token": "THAN",
+      "fused": false,
+      "kind": "plain_en"
+    },
+    {
+      "raw_token": "HYDRIDAE",
+      "token": "HYDRIDAE",
+      "fused": false,
+      "kind": "code"
+    },
+    {
+      "raw_token": "STOP",
+      "token": "STOP",
+      "fused": false,
+      "kind": "punct"
+    },
+    {
+      "raw_token": "ZARPABA",
+      "token": "ZARPABA",
+      "fused": false,
+      "kind": "code"
+    },
+    {
+      "raw_token": "TIMISTSHOY",
+      "token": "TIMISTS",
+      "fused": true,
+      "kind": "code"
+    },
+    {
+      "raw_token": "TIMISTSHOY",
+      "token": "HOY",
+      "fused": true,
+      "kind": "plain_es"
+    },
+    {
+      "raw_token": "IN",
+      "token": "IN",
+      "fused": false,
+      "kind": "plain_en"
+    },
+    {
+      "raw_token": "THIS",
+      "token": "THIS",
+      "fused": false,
+      "kind": "plain_en"
+    },
+    {
+      "raw_token": "SENSE",
+      "token": "SENSE",
+      "fused": false,
+      "kind": "plain_en"
+    },
+    {
+      "raw_token": "TO",
+      "token": "TO",
+      "fused": false,
+      "kind": "plain_en"
+    },
+    {
+      "raw_token": "JUSTICIA",
+      "token": "JUSTICIA",
+      "fused": false,
+      "kind": "plain_es_proper"
+    },
+    {
+      "raw_token": "STOP",
+      "token": "STOP",
+      "fused": false,
+      "kind": "punct"
+    },
+    {
+      "raw_token": "VIERON",
+      "token": "VIERON",
+      "fused": false,
+      "kind": "code"
+    },
+    {
+      "raw_token": "MARUJA",
+      "token": "MARUJA",
+      "fused": false,
+      "kind": "code"
+    },
+    {
+      "raw_token": "GEWASCH",
+      "token": "GEWASCH",
+      "fused": false,
+      "kind": "code"
+    },
+    {
+      "raw_token": "PEDAMEN",
+      "token": "PEDAMEN",
+      "fused": false,
+      "kind": "code"
+    },
+    {
+      "raw_token": "MICYLLUS",
+      "token": "MICYLLUS",
+      "fused": false,
+      "kind": "code"
+    }
+  ],
+  "fused_telegraph_packing": [
+    {
+      "raw": "GETULOAND",
+      "length": 9,
+      "parts": [
+        "GETULO",
+        "AND"
+      ]
+    },
+    {
+      "raw": "PENANZAQUE",
+      "length": 10,
+      "parts": [
+        "PENANZA",
+        "QUE"
+      ]
+    },
+    {
+      "raw": "ZWAARDERTO",
+      "length": 10,
+      "parts": [
+        "ZWAARDER",
+        "TO"
+      ]
+    },
+    {
+      "raw": "ZWAARDERS",
+      "length": 9,
+      "parts": [
+        "ZWAARDER",
+        "'S"
+      ]
+    },
+    {
+      "raw": "TIMISTSHOY",
+      "length": 10,
+      "parts": [
+        "TIMISTS",
+        "HOY"
+      ]
+    }
+  ],
+  "primary_scans": [
+    {
+      "file": "CDLIV.2a.1910.28.13.0001.jpg",
+      "role": "Envelope / address leaf (Paris 75, R. La Perouse, 20 June 1913 12:30)",
+      "bytes": 1361666,
+      "sha256": "c6a4055f0c816f1741e282c290594651e12ca0f65370bfc98d4ed037def2ed4e",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1910/28/13/CDLIV.2a.1910.28.13.0001.jpg"
+    },
+    {
+      "file": "CDLIV.2a.1910.28.13.0002.jpg",
+      "role": "Telegram body leaf (LONDON 0120 57 20/6 11.4, BOURSE T 20 JUIN 13 PARIS)",
+      "bytes": 1462752,
+      "sha256": "90622a195f7fdfe157a635ccadc7bf407428d9391b22ac1f7743e3e758af6a88",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1910/28/13/CDLIV.2a.1910.28.13.0002.jpg"
+    }
+  ],
+  "neighbor_witness_scans": [
+    {
+      "file": "28.6.0002.jpg",
+      "source_dir": "_ia/neighbors",
+      "shelfmark": "CDLIV.2a.1910.28.6",
+      "role": "Coded telegram 23 June 1913 (ZIMBELLO, ZWAAIEN, TIMIDOUS, MEERTON, MELLACEI, TANZORT, NADEGUDO)",
+      "bytes": 938462,
+      "sha256": "e829618a6bd78dc4fa45a83e6f180b78c1984902c60d6a2e5f811db73ea971e7"
+    },
+    {
+      "file": "28.6.0003.jpg",
+      "source_dir": "_ia/neighbors",
+      "shelfmark": "CDLIV.2a.1910.28.6",
+      "role": "Handwritten English decode of 28.6 (Laz. Br. / Bco de Londres / Government / loan)",
+      "bytes": 2124926,
+      "sha256": "263d103c1f3c99d7148ecb240725e2e7faf07e2c89a2972676eb7898e1236eaa"
+    },
+    {
+      "file": "28.9.0002.jpg",
+      "source_dir": "_ia/neighbors",
+      "shelfmark": "CDLIV.2a.1910.28.9",
+      "role": "Coded telegram 19 June 1913 (ZWAARD, ZWAARDER, TANIPEZA, MESMERIC, MYSIARUM, MELLACEI, TANZORT, NADEGUDO)",
+      "bytes": 1653472,
+      "sha256": "5f574f657ac91aaf6510ed7789446017149af2cbf5e169dde76667a0edb4572b"
+    },
+    {
+      "file": "28.10.0002.jpg",
+      "source_dir": "_ia/neighbors",
+      "shelfmark": "CDLIV.2a.1910.28.10",
+      "role": "Coded telegram 24 June 1913 with interlinear pencil decodes (ZWAARD=B.N., VIERON=Simon, TANZEN=so that, TENIFUGO=subscribe to new bonds)",
+      "bytes": 1337392,
+      "sha256": "522a1ca07e564f2cc611b0715f5ea81b5abff3b18a9da9b5dcebcbdf812fad7d"
+    },
+    {
+      "file": "28.11.0002.jpg",
+      "source_dir": "_ia/neighbors",
+      "shelfmark": "CDLIV.2a.1910.28.11",
+      "role": "Coded telegram 26 June 1913 (ZARPABA, ZARPARON, ZARPAIS, ZARPADA, TANZEN, TENIFUGO, KLASSE)",
+      "bytes": 1475112,
+      "sha256": "fd5a467e805531ccd5c2d548694d26874aae5a116d9371d0146a32c9224b528c"
+    },
+    {
+      "file": "28.12.0001.jpg",
+      "source_dir": "_ia/neighbors",
+      "shelfmark": "CDLIV.2a.1910.28.12",
+      "role": "Handwritten English decode of 28.11 (ZARPABA=Elguero, SEEMSHOY=seems today)",
+      "bytes": 940611,
+      "sha256": "688eefcb90aa51b62b3b70f84295e2c718a0a8d0ecd0792a2c6b757d8f3523d5"
+    },
+    {
+      "file": "28.14.0002.jpg",
+      "source_dir": "_ia/neighbors",
+      "shelfmark": "CDLIV.2a.1910.28.14",
+      "role": "Second coded telegram 20 June 1913 11:05 (shares PEDAMEN with #11445)",
+      "bytes": 1490151,
+      "sha256": "c53c688127c7b0be7d33cf0972294b40afe1319404b3574c6e2c3512a77eda2e"
+    },
+    {
+      "file": "28.16.0001.jpg",
+      "source_dir": "_ia/neighbors",
+      "shelfmark": "CDLIV.2a.1910.28.16",
+      "role": "Handwritten English decode p.1 of 28.9 (refer to tel 18th; Bco Central liquidation; situation)",
+      "bytes": 1839604,
+      "sha256": "1394625cb0b9cd14c0591ad9548ed14505daa2882d26cd6f1a3b43af7711d4ce"
+    },
+    {
+      "file": "28.16.0002.jpg",
+      "source_dir": "_ia/neighbors",
+      "shelfmark": "CDLIV.2a.1910.28.16",
+      "role": "Handwritten English decode p.2 of 28.9 (750,000 real values)",
+      "bytes": 1615333,
+      "sha256": "7828ed8189f3b467b20aa40024ddca62abdcdbfbbcd17aea228f858841130e61"
+    },
+    {
+      "file": "28.21.0001.jpg",
+      "source_dir": "_ia/neighbors",
+      "shelfmark": "CDLIV.2a.1910.28.21",
+      "role": "Schroeder telegram notes 21 June 1913 (context for Elguero telegraphing 'hoy justicia')",
+      "bytes": 1677408,
+      "sha256": "2a2847201b6f37ffc7c404d2511c5140b28a39e1c047310024cd82e65fb9e34e"
+    },
+    {
+      "file": "28.22.0001.jpg",
+      "source_dir": "_ia/neighbors",
+      "shelfmark": "CDLIV.2a.1910.28.22",
+      "role": "Sent telegram 21 June 1913 to Hugonior, Mexico (mentions Justitia and Zarpada)",
+      "bytes": 786979,
+      "sha256": "d3882a9acee4fab69cf3aecf9d8af67c8581d1936444fae1945a37834d7c7a34"
+    }
+  ],
+  "codebook_elimination": [
+    {
+      "codebook": "Western Union Telegraphic Code (1900)",
+      "hits_11445_codewords": 9,
+      "total_tested": 24,
+      "verdict": "ELIMINATED_AS_PHRASEBOOK",
+      "disproof": "KLASSE='Water level from surface is', TANZEN='1 1/8 x 9 3/4', VIGNAGE='RM/', OFFULSIT='Henderson Bridge Co. 1st sk fd g 6e 1931' (hits: gewasch, insume, matronly, mesmeric, molligo, mysiarum, offulsit, pedamen, vieron)"
+    },
+    {
+      "codebook": "Westinghouse Code (1902)",
+      "hits_11445_codewords": 7,
+      "total_tested": 24,
+      "verdict": "ELIMINATED_AS_PHRASEBOOK",
+      "disproof": "Shared Berne Official Vocabulary words only; commercial/industrial phrase mismatch (hits: maruja, matronly, micyllus, molligo, mysiarum, pedamen, shroud)"
+    },
+    {
+      "codebook": "ABC Telegraphic Code 5th Ed. (1901)",
+      "hits_11445_codewords": 6,
+      "total_tested": 24,
+      "verdict": "ELIMINATED_AS_PHRASEBOOK",
+      "disproof": "Missing 18/24 #11445 stems; Z* bank/person assignments absent (hits: maruja, matronly, offulsit, pedamen, penanza, perjurio)"
+    },
+    {
+      "codebook": "Bedford McNeill Mining & General Code (1908)",
+      "hits_11445_codewords": 5,
+      "total_tested": 24,
+      "verdict": "ELIMINATED_AS_PHRASEBOOK",
+      "disproof": "ZWAARDER/ZARPABA/TANIPEZA appear only inside blank Berne cipher-word tables (hits: micyllus, shroud, tanipeza, zarpaba, zwaarder)"
+    },
+    {
+      "codebook": "Lieber's Standard Telegraphic Code",
+      "hits_11445_codewords": 0,
+      "total_tested": 24,
+      "verdict": "ELIMINATED",
+      "disproof": "0/24 exact hits on #11445 stems"
+    },
+    {
+      "codebook": "Limantour/Docena VANGLO private codebook (1912-1913)",
+      "hits_11445_codewords": 3,
+      "total_tested": 24,
+      "verdict": "CONFIRMED_MATCH",
+      "disproof": "Exact match on OFFULSIT, MATRONLY, PENANZA in #11445 plus 9 more overlaps across CDLIV.2a.1910.28 (ZWAARD, NADEGUDO, MELLACEIL, MELLACEIS, UNKISSED, PROMOVER, ZAROLHO, SYCHAEUS, GALBUIS)"
+    }
+  ],
+  "strict_lexicon_11445": {
+    "OFFULSIT": {
+      "gloss": "quite satisfactory",
+      "status": "AMBIGUOUS_SPAN_VANGLO",
+      "source": "VANGLO lexicon (CDLIV.2a.1910.27.149 p.2)",
+      "note": "Aligned around clear EVERYTHING and MATRONLY on 27.149p2."
+    },
+    "ZWAARDER": {
+      "gloss": "Banco Central",
+      "status": "EXACT_NEIGHBOR",
+      "source": "CDLIV.2a.1910.28.9 p.2 + CDLIV.2a.1910.28.16 p.1",
+      "note": "Bco Central in 28.16p1 corresponds directly to ZWAARDER in 28.9p2; contrasts with ZWAARD=Banco Nacional de Mexico."
+    },
+    "MATRONLY": {
+      "gloss": "so far",
+      "status": "MULTI_WITNESS_VANGLO",
+      "source": "VANGLO lexicon (CDLIV.2a.1910.27.149 p.2, 2x)",
+      "note": "Attested twice on 27.149p2 ('so far' / 'so far Mex Gov.')."
+    },
+    "PENANZA": {
+      "gloss": "think is quite necessary",
+      "status": "EXACT_VANGLO",
+      "source": "VANGLO lexicon (CDLIV.2a.1910.18.104_107 p.1)",
+      "note": "Fused with plaintext Spanish QUE -> PENANZAQUE (10 chars)."
+    },
+    "MESMERIC": {
+      "gloss": "will have to go into liquidation [span: MESMERIC MYSIARUM]",
+      "status": "AMBIGUOUS_SPAN_NEIGHBOR",
+      "source": "CDLIV.2a.1910.28.9 p.2 + CDLIV.2a.1910.28.16 p.1",
+      "note": "Paired 2-word span covering 'will have to go into liquidation' in 28.16p1; individual boundary unverified."
+    },
+    "MYSIARUM": {
+      "gloss": "will have to go into liquidation [span: MESMERIC MYSIARUM]",
+      "status": "AMBIGUOUS_SPAN_NEIGHBOR",
+      "source": "CDLIV.2a.1910.28.9 p.2 + CDLIV.2a.1910.28.16 p.1",
+      "note": "Paired 2-word span covering 'will have to go into liquidation' in 28.16p1; individual boundary unverified."
+    },
+    "TANIPEZA": {
+      "gloss": "situation",
+      "status": "EXACT_NEIGHBOR",
+      "source": "CDLIV.2a.1910.28.9 p.2 + CDLIV.2a.1910.28.16 p.1",
+      "note": "1-to-1 slot match: 'AVAILABLE TANIPEZA WILL BECOME AGAIN NORMAL' = 'available situation will become again normal'."
+    },
+    "ZARPABA": {
+      "gloss": "Elguero",
+      "status": "EXACT_NEIGHBOR",
+      "source": "CDLIV.2a.1910.28.11 p.2 + CDLIV.2a.1910.28.12 p.1 (2x)",
+      "note": "Luis Elguero; attested twice in 28.11/28.12."
+    },
+    "VIERON": {
+      "gloss": "Simon",
+      "status": "EXACT_NEIGHBOR",
+      "source": "CDLIV.2a.1910.28.10 p.2 (interlinear pencil decode)",
+      "note": "Interlinear pencil beneath VIERONWILL reads 'Simon will'."
+    }
+  },
+  "strict_decode_text": "[OFFULSIT: quite satisfactory] [ZWAARDER: Banco Central] [MATRONLY: so far] [GETULO: UNDECODED] and [PERJURIO: UNDECODED] sucedera before [MOLLIGO: UNDECODED] [NAKLAND: UNDECODED] [REPROCH: UNDECODED] but [PENANZA: think is quite necessary] que [ZUMBELIN: UNDECODED] help [ZWAARDER: Banco Central] to [INSUME: UNDECODED] [SHROUD: UNDECODED] otherwise [MESMERIC MYSIARUM: will have to go into liquidation]. [ZWAARDER: Banco Central]'s [TANIPEZA: situation] [MONKEYER: UNDECODED] than [HYDRIDAE: UNDECODED]. [ZARPABA: Elguero] [TIMISTS: UNDECODED] hoy in this sense to Justicia. [VIERON: Simon] [MARUJA: UNDECODED] [GEWASCH: UNDECODED] [PEDAMEN: UNDECODED] [MICYLLUS: UNDECODED]",
+  "editorial_context_gloss_not_strict": "Thank you for your telegram. This morning I telegraphed Schroeder in the sense indicated; I received today the following: '[quite satisfactory] Banco Central so far [GETULO] and [PERJURIO] will happen before [MOLLIGO NAKLAND REPROCH] but think is quite necessary that [ZUMBELIN] help Banco Central to [INSUME SHROUD] otherwise will have to go into liquidation. Banco Central's situation [MONKEYER: likely comparative] than [HYDRIDAE]. Elguero [TIMISTS: editorial candidate 'telegraphed', cf. 28.21p1] today in this sense to Justicia. Simon [MARUJA GEWASCH PEDAMEN MICYLLUS].' Regards, Hugo.",
+  "stats": {
+    "total_header_words": 57,
+    "total_body_words_raw": 53,
+    "forwarded_raw_tokens": 40,
+    "forwarded_split_tokens": 45,
+    "fused_tokens_count": 5,
+    "code_occurrences_total": 26,
+    "code_occurrences_decoded_strict": 11,
+    "code_occurrences_undecoded": 15,
+    "code_occurrence_coverage_pct": 42.3,
+    "unique_codewords_total": 24,
+    "unique_codewords_decoded_strict": 9,
+    "unique_codewords_undecoded": 15,
+    "unique_codeword_coverage_pct": 37.5,
+    "vanglo_existing_overlaps": 3,
+    "vanglo_contradictions": 0,
+    "new_delta_entries_in_tsv": 18,
+    "tsv_total_rows": 36
+  },
+  "unique_codewords_decoded_strict": [
+    "MATRONLY",
+    "MESMERIC",
+    "MYSIARUM",
+    "OFFULSIT",
+    "PENANZA",
+    "TANIPEZA",
+    "VIERON",
+    "ZARPABA",
+    "ZWAARDER"
+  ],
+  "unique_codewords_undecoded": [
+    "GETULO",
+    "GEWASCH",
+    "HYDRIDAE",
+    "INSUME",
+    "MARUJA",
+    "MICYLLUS",
+    "MOLLIGO",
+    "MONKEYER",
+    "NAKLAND",
+    "PEDAMEN",
+    "PERJURIO",
+    "REPROCH",
+    "SHROUD",
+    "TIMISTS",
+    "ZUMBELIN"
+  ],
+  "prior_notes_check": {
+    "cyphersolver_docs_solve": "No prior solve or issue found for catalogue #11445 or CDLIV.2a.1910.28.13 in live Gate-1 check.",
+    "prior_vanglo_work": "Reuses 3 attested entries (OFFULSIT, MATRONLY, PENANZA) from previously reconstructed VANGLO 1912-1913 lexicon (open upstream issue #3110 covering #10756/#10758, 0 coverage of #11445/28.13; local TSV 102 entries); 0 contradictions."
+  }
+}

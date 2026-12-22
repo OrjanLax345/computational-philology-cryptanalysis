@@ -1,0 +1,38 @@
+# MIT License. VANGLO (1912-1913) codebook delta and #11445 codeword status table.
+code	plain	witness	status	note
+offulsit	quite satisfactory	CDLIV.2a.1910.27.149 p.2; CDLIV.2a.1910.28.13 p.2	AMBIGUOUS_SPAN	VANGLO overlap; aligned around EVERYTHING & MATRONLY
+matronly	so far	CDLIV.2a.1910.27.149 p.2 (2x); CDLIV.2a.1910.28.13 p.2	MULTI_WITNESS_VERIFIED	VANGLO overlap; exact match
+penanza	think is quite necessary	CDLIV.2a.1910.18.104_107 p.1; CDLIV.2a.1910.28.13 p.2	SINGLE_WITNESS_EXACT	VANGLO overlap; fused with clear QUE -> PENANZAQUE
+zwaarder	Banco Central	CDLIV.2a.1910.28.9 p.2; CDLIV.2a.1910.28.16 p.1; CDLIV.2a.1910.28.13 p.2 (3x)	MULTI_WITNESS_VERIFIED	New delta; fused ZWAARDERTO/ZWAARDERS in #11445
+tanipeza	situation	CDLIV.2a.1910.28.9 p.2; CDLIV.2a.1910.28.16 p.1; CDLIV.2a.1910.28.13 p.2	EXACT_NEIGHBOR	New delta; 1-to-1 slot match
+mesmeric	will have to go into liquidation [span]	CDLIV.2a.1910.28.9 p.2; CDLIV.2a.1910.28.16 p.1; CDLIV.2a.1910.28.13 p.2	AMBIGUOUS_SPAN	New delta; 2-word span with MYSIARUM
+mysiarum	will have to go into liquidation [span]	CDLIV.2a.1910.28.9 p.2; CDLIV.2a.1910.28.16 p.1; CDLIV.2a.1910.28.13 p.2	AMBIGUOUS_SPAN	New delta; 2-word span with MESMERIC
+zarpaba	Elguero	CDLIV.2a.1910.28.11 p.2 (2x); CDLIV.2a.1910.28.12 p.1; CDLIV.2a.1910.28.13 p.2	MULTI_WITNESS_VERIFIED	New delta; Luis Elguero
+vieron	Simon	CDLIV.2a.1910.28.10 p.2; CDLIV.2a.1910.28.13 p.2	EXACT_NEIGHBOR	New delta; interlinear pencil VIERONWILL='Simon will'
+zimbello	Lazard Brothers	CDLIV.2a.1910.28.6 p.2; CDLIV.2a.1910.28.6 p.3	EXACT_NEIGHBOR	Neighbor delta ('Laz. Br.'); Z* proper-name block
+zwaaien	Banco de Londres	CDLIV.2a.1910.28.6 p.2; CDLIV.2a.1910.28.6 p.3	EXACT_NEIGHBOR	Neighbor delta ('Bco de Londres'); Z* bank block
+timidous	have received telegram from	CDLIV.2a.1910.28.6 p.2; CDLIV.2a.1910.28.6 p.3	EXACT_NEIGHBOR	Neighbor delta; compare TIMISTS in #11445
+meerton	as follows	CDLIV.2a.1910.28.6 p.2; CDLIV.2a.1910.28.6 p.3	EXACT_NEIGHBOR	Neighbor delta
+tanzort	as soon as	CDLIV.2a.1910.28.6 p.2/p.3; CDLIV.2a.1910.28.9 p.2/28.16 p.1	MULTI_WITNESS_VERIFIED	Neighbor delta (2x across 28.6 and 28.9)
+tanzen	so that	CDLIV.2a.1910.28.10 p.2; CDLIV.2a.1910.28.11 p.2/28.12 p.1	MULTI_WITNESS_VERIFIED	Neighbor delta (2x)
+zuccato	Speyer and Co	CDLIV.2a.1910.28.10 p.2	EXACT_NEIGHBOR	Neighbor delta; interlinear pencil
+tenifugo	subscribe to new bonds	CDLIV.2a.1910.28.10 p.2; CDLIV.2a.1910.28.11 p.2/28.12 p.1	MULTI_WITNESS_VERIFIED	Neighbor delta (2x)
+klasse	nothing can be done	CDLIV.2a.1910.28.11 p.2; CDLIV.2a.1910.28.12 p.1	EXACT_NEIGHBOR	Neighbor delta
+vignage	Brown	CDLIV.2a.1910.28.11 p.2; CDLIV.2a.1910.28.12 p.1	EXACT_NEIGHBOR	Neighbor delta
+silvosa	resignation	CDLIV.2a.1910.28.11 p.2; CDLIV.2a.1910.28.12 p.1	EXACT_NEIGHBOR	Neighbor delta
+resvalar	possible	CDLIV.2a.1910.28.11 p.2; CDLIV.2a.1910.28.12 p.1	EXACT_NEIGHBOR	Neighbor delta
+getulo	UNDECODED	CDLIV.2a.1910.28.13 p.2	UNDECODED	Unattested in 28.1-28.29 or VANGLO
+gewasch	UNDECODED	CDLIV.2a.1910.28.13 p.2	UNDECODED	Unattested in 28.1-28.29 or VANGLO
+hydridae	UNDECODED	CDLIV.2a.1910.28.13 p.2	UNDECODED	Unattested in 28.1-28.29 or VANGLO
+insume	UNDECODED	CDLIV.2a.1910.28.13 p.2	UNDECODED	Unattested in 28.1-28.29 or VANGLO
+maruja	UNDECODED	CDLIV.2a.1910.28.13 p.2	UNDECODED	Spanish-looking proper name; treated as undecoded (possible cover word)
+micyllus	UNDECODED	CDLIV.2a.1910.28.13 p.2	UNDECODED	Unattested in 28.1-28.29 or VANGLO
+molligo	UNDECODED	CDLIV.2a.1910.28.13 p.2	UNDECODED	Unattested in 28.1-28.29 or VANGLO
+monkeyer	UNDECODED	CDLIV.2a.1910.28.13 p.2	UNDECODED	Unattested in 28.1-28.29 or VANGLO
+nakland	UNDECODED	CDLIV.2a.1910.28.13 p.2	UNDECODED	Unattested in 28.1-28.29 or VANGLO
+pedamen	UNDECODED	CDLIV.2a.1910.28.13 p.2	UNDECODED	Also attested in CDLIV.2a.1910.28.14 p.2 (same day, 11:05)
+perjurio	UNDECODED	CDLIV.2a.1910.28.13 p.2	UNDECODED	Unattested in 28.1-28.29 or VANGLO
+reproch	UNDECODED	CDLIV.2a.1910.28.13 p.2	UNDECODED	Unattested in 28.1-28.29 or VANGLO
+shroud	UNDECODED	CDLIV.2a.1910.28.13 p.2	UNDECODED	Unattested in 28.1-28.29 or VANGLO
+timists	UNDECODED	CDLIV.2a.1910.28.13 p.2	UNDECODED	Editorial candidate: 'telegraphed' (cf. 28.21p1, 28.6 TIMIDOUS); uncounted
+zumbelin	UNDECODED	CDLIV.2a.1910.28.13 p.2	UNDECODED	Z* proper-name/bank block
