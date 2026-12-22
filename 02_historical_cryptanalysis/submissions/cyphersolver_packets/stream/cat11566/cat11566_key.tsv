@@ -1,0 +1,33 @@
+# Catalogue 11566 (WVO nr. 57) key table — MIT License
+glyph_id	value	glyph	count	pct	class	note
+G01	E	1	54	17.3	core	standard vowel E
+G02	N	7	38	12.2	core	standard consonant N
+G03	U	x	28	9.0	core	x-glyph for U/V (doubled xx = W/UU)
+G04	I	ε	21	6.7	core	standard vowel I
+G05	H	5	19	6.1	core	standard consonant H (14x in CH, 5x standalone/initial)
+G06	S	T	18	5.8	core	capital-T glyph for S
+G07	R	v	15	4.8	core	standard consonant R
+G08	A	3	14	4.5	core	standard vowel A
+G09	C	4	14	4.5	core	standard consonant C (14/14 followed by 5=H -> CH)
+G10	T	λ	14	4.5	core	left-hooked lambda glyph for T
+G11	L	6	13	4.2	core	standard consonant L
+G12	D	z	12	3.8	core	angular D (allograph of rounded '2'; also second glyph of Zz digraph = ZU)
+G13	G	0	8	2.6	core	standard consonant G
+G14	O	Δ	7	2.2	core	triangle glyph for O
+G15	M	ω	7	2.2	core	flat-topped omega/m-like glyph for M
+G16	B	8	6	1.9	core	standard consonant B
+G17	F	9	4	1.3	core	standard consonant F (L1 AUFF, FREUNDTLICH; L2 FUR)
+G18	D	2	3	1.0	allograph	rounded D (allograph of angular 'z'; also second glyph of Z2 digraph = ZU)
+G19	ZU-prefix	Z	3	1.0	digraph_part	slashed-z; always paired with z (L4, L5) or 2 (L7) as 2-sign token for 'ZU'
+G20	[Ω=KÖNIG]	Ω	2	0.6	logogram_contextual	looped double-arch sign; 'König' (Maximilian II), inflected with 1='e' in L5 (L3, L5)
+G21	ß	π	2	0.6	core	pi-shaped glyph for ß/ss (L3 LAßEN, L7 UUIßENN)
+G22	[♁=KAISER]	♁	2	0.6	logogram_contextual	orb-with-cross sign; 'Kaiser' (Emperor Ferdinand I), inflected with T='s' in L4 (L2, L4)
+G23	[王=E.L.]	王	2	0.6	logogram_contextual	triple-barred I sign; honorific 'E.L.' (Euer Liebden), matches clear-text letter address (L1, L7)
+G24	N	%	1	0.3	variant	1x dot-slash-dot graphical variant for N (L4 EINEM)
+G25	E	:	1	0.3	variant	1x colon graphical variant for E (L7 HALTEN)
+G26	K	K	1	0.3	core	1x back-to-back double-curve ligature (resembles joined 3+ε) for K (L5 KONNEN)
+G27	[Q=WIR]	Q	1	0.3	logogram_contextual	spiral-Q sign; grammatically forced 1st pl. 'wir' ('wollen wir E.L. nitt bergen', cf. 'bei uns' L3)
+G28	X	Λ	1	0.3	core	1x pointed chevron with inner center mark for X (L3 MAXIMILIANUM)
+G29	[□]	□	1	0.3	logogram_unresolved	hollow square before TEN (L6); contextual gloss 'Churfürs-' (Electors) or 'Fürs-' (Princes); unverified against Dresden minute
+D01	ZU	Z+z/Z+2	3	0.0	digraph	slashed-z (Z) followed by z (L4, L5) or 2 (L7) -> word/syllable 'zu'
+P01	[sep]	.	8	0.0	punctuation	word/syllable separator dot (7 word boundaries + 1 mid-word UERT.RAUUEN)
