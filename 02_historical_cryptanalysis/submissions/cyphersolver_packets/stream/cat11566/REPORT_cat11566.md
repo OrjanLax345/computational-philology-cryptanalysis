@@ -35,6 +35,10 @@ Uninspected parallel witnesses recorded in the WVO metadata:
 - Hessisches Hauptstaatsarchiv Wiesbaden, Abt. 171 M, nr. 319-321, f. 4 and 40 (excerpt, not viewed)
 - Demandt, Nassau-oranische Korrespondenzen I, 78 nr. 113 (excerpt, not viewed)
 
+## Peer Corroboration & Contemporary Witnesses
+
+Following publication of issue `#3182`, Andrew Beling (`ajbeling`, `#3182#issuecomment-7970830290`, 2026-12-22) reported an independent reading that agrees with our German text throughout, concurred with the contextual `Churfürs-` gloss on the hollow-square logogram `[□]` before `-ten`, and pointed to two contemporary deciphered witnesses in the same 1561–1562 key: **WVO nr. 58** (31 December 1561, decipherment on f. 272) and **WVO nr. 74** (13 August 1562, cipher postscript on f. 18–18v and decipherment on f. 19, confirming `E.L.`, `König`, and the barred double-z for `zu`), noting that the remaining four signs (`wir`, `Kaiser`, `x` in *Maximilianum*, and `[□]`) do not occur in either witness and rest on context. All programmatic decode tables and key files in this packet remain unchanged.
+
 ## Cipher System & Key Table
 
 The system is an Early New High German **monoalphabetic substitution cipher with 5 nomenclator logograms, 1 two-sign digraph (`ZU`), 1 allograph pair (`2`/`z` = `D`), 2 single-occurrence graphical variants (`%` = `N`, `:` = `E`), and separator dots (`.`)**. Standard 16th-century orthographic conventions apply: `x` encodes `U`/`V` (`xx` = `W`/`UU`), `π` encodes `ß`/`ss`.
