@@ -1,0 +1,99 @@
+# Token-by-token raw glyph transcription of Casa Comum 04504.004.030 (catalogue 11660)
+# MIT License: Copyright (c) 2026.
+token_id	line_id	word_id	pos	raw_symbol	ink_layer	clarity	strict_char	contextual_char	note
+T001	1	1	1	┐	violet_stamp	clear	O	O	x788-823
+T002	1	1	2	⊓·	violet_stamp	clear	R	R	x828-864; center dot clear
+T003	1	1	3	⊔·	violet_stamp	faint_dot	D	D	x868-912; center dot very faint/worn (C/D shape)
+T004	1	1	4	□	violet_stamp	clear	I	I	x916-956; no dot
+T005	1	1	5	⊏·	violet_stamp	clear	N	N	x960-1002; center dot clear
+T006	1	1	6	┘	violet_stamp	clear	A	A	x1006-1040
+T007	1	1	7	⊓·	violet_stamp	clear	R	R	x1044-1082; center dot clear
+T008	1	1	8	□	violet_stamp	clear	I	I	x1086-1126; no dot
+T009	1	1	9	┘	violet_stamp	clear	A	A	x1130-1168
+T010	2	1	1	⊔·	violet_stamp	clear	D	D	x353-400; center dot visible
+T011	2	1	2	└	violet_stamp	clear	E	E	x406-445
+T012	2	1	3	?	violet_stamp	faint_ambiguous	?	Z	x448-480; faint top/left trace; compatible with < (Z) or ┌ (S)
+T013	2	1	4	?	violet_stamp	faint_ambiguous	?	O	x485-520; faint right stroke; very worn
+T014	2	1	5	□	violet_stamp	faint_dot	I	I	x522-560; 4-sided box outline visible
+T015	2	1	6	┌·	violet_stamp	faint_dot	T	T	x565-602; left+top clear, dot faint
+T016	2	1	7	?	violet_stamp	faint_ambiguous	?	O	x605-635; very faint top trace
+T017	2	2	1	⊔	violet_stamp	clear	C	C	x710-750; no dot
+T018	2	2	2	┐	violet_stamp	faint_dot	O	O	x760-792; top+right faint
+T019	2	2	3	⊓·	violet_stamp	faint_dot	R	R	x795-833; dot faint
+T020	2	2	4	⊓·	violet_stamp	faint_dot	R	R	x835-872; dot faint
+T021	2	2	5	└	violet_stamp	faint_dot	E	E	x875-912
+T022	2	2	6	⊏·	violet_stamp	faint_dot	N	N	x915-955; dot faint
+T023	2	2	7	┌·	violet_stamp	faint_dot	T	T	x960-995; dot faint
+T024	2	2	8	└	violet_stamp	faint_dot	E	E	x998-1038
+T025	3	1	1	∨	violet_stamp	faint_ambiguous	?	V	x125-165; very faint V-shape (looks downward ∨, likely worn/inverted V)
+T026	3	1	2	□	violet_stamp	faint_dot	I	I	x168-208; 4-sided outline faint
+T027	3	1	3	⊏·	violet_stamp	faint_dot	N	N	x212-245; faint dot
+T028	3	1	4	┌·	violet_stamp	faint_dot	T	T	x248-295; faint dot
+T029	3	1	5	└	violet_stamp	faint_dot	E	E	x298-330; very faint
+T030	3	2	1	?	violet_stamp	illegible	?	?	x330-525; extremely faint ink trace between VINTE and HORAS (possibly E [UM/UMA])
+T031	3	3	1	⊐·	violet_stamp	faint_dot	H	H	x535-575; right+top+bottom visible, dot faint
+T032	3	3	2	┐	violet_stamp	faint_dot	O	O	x588-622; top+right faint
+T033	3	3	3	⊓·	violet_stamp	faint_dot	R	R	x628-668; faint dot
+T034	3	3	4	┘	violet_stamp	faint_dot	A	A	x672-708; bottom+right faint
+T035	3	3	5	┌	violet_stamp	faint_dot	S	S	x712-750; top+left clear
+T036	4	1	1	┌·	violet_plus_black_retrace	repaired_retraced	T	T	x222-278; retraced in black over violet
+T037	4	1	2	⊓·	violet_plus_black_retrace	repaired_retraced	R	R	x287-342; violet center dot + stray black dot upper-right
+T038	4	1	3	□	violet_stamp	clear	I	I	x350-398; no dot
+T039	4	1	4	┘	violet_stamp	clear	A	A	x406-443
+T040	4	1	5	⊏·	violet_plus_black_retrace	repaired_retraced	N	N	x451-500; bottom edge faint in violet, left+top+dot retraced in black
+T041	4	1	6	⊐	violet_plus_black_retrace	repaired_retraced	G	G	x502-542; retraced in black
+T042	4	1	7	∨	violet_stamp	clear	U	U	x546-586
+T043	4	1	8	□·	violet_plus_black_retrace	repaired_retraced	L	L	x596-648; left/top violet, bottom/dot/right retraced
+T044	4	1	9	┘	violet_stamp	clear	A	A	x655-688
+T045	4	1	10	⊔¸	violet_plus_black_retrace	repaired_retraced	Ç	Ç	x702-750; cedilla dot below clearly visible in violet
+T046	4	1	11	┘̃	violet_plus_black_retrace	repaired_retraced	Ã	Ã	x756-795; tilde bar above retraced in black
+T047	4	1	12	┐	violet_plus_black_retrace	repaired_retraced	O	O	x798-835
+T048	5	1	1	⊓	violet_stamp	clear	Q	Q	x212-260; no dot
+T049	5	1	2	∨	violet_stamp	clear	U	U	x279-316
+T050	5	1	3	└	violet_stamp	clear	E	E	x331-367
+T051	5	1	4	┌	violet_stamp	clear	S	S	x385-429; no dot
+T052	5	1	5	┌·	violet_stamp	clear	T	T	x439-480; dot clear
+T053	5	1	6	┘̃	violet_stamp	clear	Ã	Ã	x485-531; tilde bar visible
+T054	5	1	7	┐	violet_stamp	clear	O	O	x539-572
+T055	5	2	1	⊓·	violet_stamp	clear	R	R	x615-668; dot clear
+T056	5	2	2	└	violet_stamp	clear	E	E	x680-718
+T057	5	2	3	□·	violet_stamp	clear	L	L	x725-775; dot clear
+T058	5	2	4	□	violet_stamp	clear	I	I	x778-828; no dot
+T059	5	2	5	⊐	violet_stamp	clear	G	G	x832-870; top+right+bottom
+T060	5	2	6	□	violet_stamp	clear	I	I	x872-925; no dot
+T061	5	2	7	┐	violet_stamp	clear	O	O	x928-972
+T062	5	2	8	┌	violet_stamp	clear	S	S	x974-1008
+T063	5	2	9	┘	violet_stamp	clear	A	A	x1008-1040; verified at 6x zoom
+T064	6	1	1	┘	violet_stamp	clear	A	A	x212-250
+T065	6	2	1	┌	violet_stamp	clear	S	S	x288-330; no dot
+T066	6	2	2	└	violet_plus_black_retrace	repaired_retraced	E	E	x335-372; corner retraced in black
+T067	6	2	3	⊐	violet_plus_black_retrace	repaired_retraced	G	G	x372-408; right edge retraced
+T068	6	2	4	∨	violet_plus_black_retrace	repaired_retraced	U	U	x417-462; retraced in black
+T069	6	2	5	⊓·	violet_plus_black_retrace	repaired_retraced	R	R	x468-519; dot+left+top retraced
+T070	6	2	6	┘	violet_plus_black_retrace	repaired_retraced	A	A	x536-570; corner retraced
+T071	6	2	7	⊏·	violet_stamp	clear	N	N	x575-618; center dot visible in violet
+T072	6	2	8	⊔¸	violet_plus_black_retrace	repaired_retraced	Ç	Ç	x622-674; cedilla dot below retraced in black
+T073	6	2	9	┘	violet_plus_black_retrace	repaired_retraced	A	A	x680-713; corner retraced
+T074	6	3	1	⊔·	violet_plus_black_retrace	repaired_retraced	D	D	x764-816; violet dot clearly centered
+T075	6	3	2	┘	violet_stamp	faint_dot	A	A	x822-858; pale violet bottom+right
+T076	6	4	1	⊓·	violet_plus_black_retrace	repaired_retraced	R	R	x898-949; left+top+right retraced, violet dot inside
+T077	6	4	2	└	violet_plus_black_retrace	repaired_retraced	E	E	x958-993; retraced in black
+T078	6	4	3	┐·	violet_stamp	faint_dot	P	P	x1002-1044; top+right with faint violet dot/smudge
+T079	6	4	4	∨	violet_stamp	clear	U	U	x1054-1092
+T080	6	4	5	┘·	violet_stamp	faint_dot	B	B	x1100-1140; bottom+right with dot
+T081	6	4	6	□·	violet_stamp	clear	L	L	x1142-1185; center dot visible
+T082	6	4	7	□	violet_stamp	clear	I	I	x1189-1238; no dot
+T083	6	4	8	⊔	violet_plus_black_retrace	repaired_retraced	C	C	x1248-1296; no dot; right edge retraced
+T084	6	4	9	┘	violet_plus_black_retrace	repaired_retraced	A	A	x1304-1342; retraced in black
+T085	7	1	1	?	violet_stamp	faint_ambiguous	?	?	x265-308; bottom horizontal trace slanting up-right; unresolved
+T086	7	1	2	∧	violet_stamp	clear	V	V	x308-348; clear up-pointing V
+T087	7	1	3	┘·	violet_stamp	faint_dot	B	B	x346-378; bottom+right+left-interior blob matching B (unresolved day prefix)
+T088	7	1	4	┌	violet_stamp	clear	S	S	x378-416; top+left clear
+T089	7	1	5	└	violet_stamp	clear	E	E	x416-454; bottom+left clear
+T090	7	1	6	□	violet_stamp	clear	I	I	x454-500; 4-sided box, no dot
+T091	7	1	7	┌	violet_stamp	clear	S	S	x500-546; top+left clear
+T092	7	2	1	□	violet_stamp	clear	I	J	x580-632; 4-sided box, no dot (J shares I cell)
+T093	7	2	2	∨	violet_stamp	clear	U	U	x632-674; down-pointing V
+T094	7	2	3	⊏·	violet_stamp	faint_dot	N	N	x676-718; left+top+bottom+dot
+T095	7	2	4	⊐·	violet_stamp	faint_dot	H	H	x716-758; right+top+bottom+dot
+T096	7	2	5	┐	violet_stamp	clear	O	O	x758-792; top+right

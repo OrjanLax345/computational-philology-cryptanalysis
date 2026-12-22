@@ -1,0 +1,24 @@
+# Active attested cipher symbols for Casa Comum 04504.004.030 (catalogue 11660)
+# Unattested standard grid slots (F=└·, M=⊏, X=>, Z=<) are excluded from active key (0 occurrences).
+# MIT License: Copyright (c) 2026.
+cipher_symbol	plaintext_letter	grid_cell	geometry	attestation_count	attestation_class
+┘	A	grid_r1c1_nodot	bottom+right	11	multi_ge2
+┘·	B	grid_r1c1_dot	bottom+right+dot	2	multi_ge2
+⊔	C	grid_r1c2_nodot	left+bottom+right	2	multi_ge2
+⊔·	D	grid_r1c2_dot	left+bottom+right+dot	3	multi_ge2
+└	E	grid_r1c3_nodot	left+bottom	9	multi_ge2
+⊐	G	grid_r2c1_nodot	top+right+bottom	3	multi_ge2
+⊐·	H	grid_r2c1_dot	top+right+bottom+dot	2	multi_ge2
+□	I	grid_r2c2_nodot	all_4_sides_(also_J)	10	multi_ge2
+□·	L	grid_r2c2_dot	all_4_sides+dot	3	multi_ge2
+⊏·	N	grid_r2c3_dot	left+top+bottom+dot	6	multi_ge2
+┐	O	grid_r3c1_nodot	top+right	7	multi_ge2
+┐·	P	grid_r3c1_dot	top+right+dot	1	singleton_1x
+⊓	Q	grid_r3c2_nodot	left+top+right	1	singleton_1x
+⊓·	R	grid_r3c2_dot	left+top+right+dot	9	multi_ge2
+┌	S	grid_r3c3_nodot	left+top	6	multi_ge2
+┌·	T	grid_r3c3_dot	left+top+dot	5	multi_ge2
+∨	U	x_top	down_pointing_V	6	multi_ge2
+∧	V	x_bottom	up_pointing_V	1	singleton_1x
+┘̃	Ã	grid_r1c1_tilde	bottom+right+tilde_above	2	multi_ge2
+⊔¸	Ç	grid_r1c2_cedilla	left+bottom+right+cedilla_below	2	multi_ge2

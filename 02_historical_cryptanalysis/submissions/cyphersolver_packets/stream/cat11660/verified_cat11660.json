@@ -1,0 +1,82 @@
+{
+  "schema_version": 2,
+  "catalogue_id": 11660,
+  "cota": "04504.004.030",
+  "handle": "http://hdl.handle.net/11002/fms_dc_147363",
+  "archive": "Fundação Mário Soares e Maria Barroso, Casa Comum (Fundo Jaime Carvalhão Duarte, 07. Maçonaria, 1913)",
+  "title": "Aviso do Grupo Beneficente Solidariedade",
+  "date_archive": "c. junho de 1913",
+  "verdict": "FULL_BREAK",
+  "reading_grade": "key_broken_core_read_faint_date_caveats",
+  "cipher_system": "Classic 2-letter-per-cell Portuguese Masonic Pigpen (J=I, K/W/Y omitted; diacritics Ç = C + cedilla dot below, Ã = A + tilde bar above)",
+  "prior_work_status": "docs/solve/11660.html lists target as open and unattempted; no open or closed issues reference 04504.004.030; research/hunt_2026-12-21/iberia_latam/README.md mentions it as an open lead",
+  "attestation_summary": {
+    "active_entries": 20,
+    "multi_ge2": 17,
+    "singletons_1x": 3,
+    "zero_occurrence_entries": [],
+    "total_tokens": 96,
+    "unattested_standard_grid_slots": [
+      "F=└·",
+      "M=⊏",
+      "X=>",
+      "Z=<"
+    ]
+  },
+  "strict_decoded_lines": {
+    "1": "ORDINARIA",
+    "2": "DE??IT? CORRENTE",
+    "3": "?INTE ? HORAS",
+    "4": "TRIANGULAÇÃO",
+    "5": "QUESTÃO RELIGIOSA",
+    "6": "A SEGURANÇA DA REPUBLICA",
+    "7": "?VBSEIS IUNHO"
+  },
+  "contextual_reading_lines": {
+    "1": "ORDINARIA",
+    "2": "DEZOITO CORRENTE",
+    "3": "VINTE ? HORAS",
+    "4": "TRIANGULAÇÃO",
+    "5": "QUESTÃO RELIGIOSA",
+    "6": "A SEGURANÇA DA REPUBLICA",
+    "7": "?VBSEIS JUNHO"
+  },
+  "english_summary": {
+    "line_1": "ordinary [session]",
+    "line_2_3": "[tentative faint ink: 18th?] current [month] [at] twenty [?] hours [i.e., 21:00]",
+    "line_4": "Triangulation [masonic recruitment/triangle organization]",
+    "line_5": "Religious question",
+    "line_6": "The security of the Republic",
+    "line_7": "[unresolved 3-glyph prefix + SEIS] June 1913"
+  },
+  "source_scans": [
+    {
+      "file": "04504.004.030_p1.jpg",
+      "cota": "04504.004.030",
+      "role": "primary_cipher_notice",
+      "url": "https://casacomum.org/visualizador?cota=04504.004.030",
+      "bytes": 154001,
+      "sha256": "706ee8002dbcb93483ac7a6ade03be6b66aec8755263d24ff8b5049577cbf11b",
+      "sha1": "38159ee9b102e3b050bad8c226d0d5ab135cf25f"
+    },
+    {
+      "file": "neighbor_04504.004.026_p1.jpg",
+      "cota": "04504.004.026",
+      "role": "neighbor_clear_1913_06_01",
+      "url": "https://casacomum.org/visualizador?cota=04504.004.026",
+      "bytes": 160073,
+      "sha256": "6860cd19ee027d0ca3cc3ef64901f7e9f8dadee3cac07ed163d137dddb1ed143",
+      "sha1": "6d077550008a6a02a0bc65e60762425b8b5bf775"
+    },
+    {
+      "file": "neighbor_04504.004.033_p1.jpg",
+      "cota": "04504.004.033",
+      "role": "neighbor_clear_1913_07_06",
+      "url": "https://casacomum.org/visualizador?cota=04504.004.033",
+      "bytes": 160760,
+      "sha256": "35524389ccc7a8c26a23106b848cae7333f31aa4e5242b84831205accdd17df3",
+      "sha1": "5297a3a8bb2a939c295502a22156a4fad8606665"
+    }
+  ],
+  "upstream_action": "archive_mirror_only"
+}
