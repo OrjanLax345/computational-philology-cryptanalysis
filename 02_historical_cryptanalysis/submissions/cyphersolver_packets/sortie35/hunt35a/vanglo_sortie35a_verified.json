@@ -1,0 +1,717 @@
+{
+  "schema_version": 1,
+  "license": "MIT",
+  "cluster_id": "docena_vanglo_cat10758_full_break_and_angloval_1912",
+  "catalogue_ids": [
+    10758
+  ],
+  "verdict": "FULL_BREAK_CAT10758_AND_ANGLOVAL_1910_27_136",
+  "upstream_action": "archive_mirror_only",
+  "archive": "CEHM-Carso, Fondo CDLIV (Coleccion Jose Y. Limantour), Seccion 2a, 1910.18 & 1910.27 (1912-1914)",
+  "gate1_github_check": {
+    "repo": "dbourdeau/cyphersolver",
+    "queries": {
+      "VANGLO": 0,
+      "WIPPLANK": 0,
+      "VLASBOER": 0,
+      "10758": 0,
+      "1910.18": 0,
+      "1910.27": 0,
+      "1906.8": 0,
+      "Scherer 1906": 3
+    },
+    "note": "Zero prior hits for VANGLO, WIPPLANK, VLASBOER, 10758, 1910.18, 1910.27, or 1906.8. 'Scherer 1906' matched #2975 (1905 channel), #3001 (Speyer supplements), and unrelated closed #1906 (lombard1944)."
+  },
+  "counts": {
+    "rows_in_tsv": 31,
+    "new_unique_codewords": 25,
+    "reverified_existing_cat10758": 6,
+    "prior_vanglo_unique_codewords": 102,
+    "union_vanglo_unique_codewords": 127,
+    "new_from_cat10758_150p1": 21,
+    "new_from_1910_27_136p1": 4,
+    "multi_witness_verified_new": 3,
+    "single_witness_exact_new": 14,
+    "ambiguous_span_new": 8,
+    "divergent_multi_witness": 1,
+    "non_vanglo_project_tsv_collisions": 0
+  },
+  "date_correction_cat10758": {
+    "cehm_catalogue_date": "1912-10-08",
+    "earlier_estimate_from_clipped_inverted_stamp": "1912-10-24",
+    "verified_sent_date": "1912-10-17 (JUEVES = Thursday)",
+    "verified_paris_postmark": "PARIS 75 / R. LA PEROUSE, 8:35, 18 du 10 12 (Friday 18 Oct 1912; clipped left digit '1' visible on 1910.27.145.0002.jpg)",
+    "corroborating_letter": "CDLIV.2a.1910.27.148 p1 (Hugo Scherer Jr., 'Hugonior', Mexico, 18 Oct 1912) describing Felix Diaz's Veracruz seizure and severed telegraph lines"
+  },
+  "documents": [
+    {
+      "id": "CDLIV.2a.1910.27.145_cat10758",
+      "catalogue_id": 10758,
+      "status": "FULL_BREAK",
+      "sent_date": "1912-10-17",
+      "received_stamp": "1912-10-18 08:35 PARIS 75 R. LA PEROUSE",
+      "header": "PARIS MEXICO 195 47 VANGLO",
+      "words_declared": 47,
+      "body_tokens_space_separated": 45,
+      "body_tokens_decoded": 45,
+      "decode_witness": "CDLIV.2a.1910.27.150.0001.jpg (complete contemporary handwritten decode, recovered 5 folders away)",
+      "cipher_verbatim": "JUEVES MELLACEIL ONLY ADMITS ORTUEUD PULTIBUS WIPPLANK VLASBOERIS TURABULA NEVEU GENNADE WIPPLANK GLUTINAR STANIUM RECOVER VLASBOER WIRKUNG VLASBOER PERNOCHA TRIGGER ORTONA IMMORIOR VLASBOR ENTIRELY MERLOTTA NEVEU TURNAGRA SLIGHTEST TROWSERS FIRING STOP ENORMOUS NIVELABA RISOGNI PHYSIS IMMERSAO PELAMIDE GENNADE SIMILAR PELAMIDES MARSOUINED OTHER MEASAHAB REPNCERS MINIMANT",
+      "decode_verbatim": "Govern. only admits part of federal army of Veracruz is with neveu and federal army has been sent recover V. C. telegraphic communications interrupted V. C. Notwithstanding up to the present moment it is certain V. C. entirely in the hands neveu without slightest war firing. Enormous excitement continues public opinion caused by movement and similar movements expected other places Will keep you informed",
+      "token_alignment": [
+        [
+          "JUEVES",
+          "Thursday",
+          "clear"
+        ],
+        [
+          "MELLACEIL",
+          "Govern.",
+          "code:mellaceil"
+        ],
+        [
+          "ONLY",
+          "only",
+          "clear"
+        ],
+        [
+          "ADMITS",
+          "admits",
+          "clear"
+        ],
+        [
+          "ORTUEUD",
+          "part",
+          "code:ortueud"
+        ],
+        [
+          "PULTIBUS",
+          "of",
+          "code:pultibus"
+        ],
+        [
+          "WIPPLANK",
+          "federal army",
+          "code:wipplank"
+        ],
+        [
+          "VLASBOERIS",
+          "of Veracruz is",
+          "join:vlasboer+is"
+        ],
+        [
+          "TURABULA",
+          "with",
+          "code:turabula"
+        ],
+        [
+          "NEVEU",
+          "neveu",
+          "clear_fr"
+        ],
+        [
+          "GENNADE",
+          "and",
+          "code:gennade"
+        ],
+        [
+          "WIPPLANK",
+          "federal army",
+          "code:wipplank"
+        ],
+        [
+          "GLUTINAR",
+          "has been",
+          "code:glutinar"
+        ],
+        [
+          "STANIUM",
+          "sent",
+          "code:stanium"
+        ],
+        [
+          "RECOVER",
+          "recover",
+          "clear"
+        ],
+        [
+          "VLASBOER",
+          "V. C.",
+          "code:vlasboer"
+        ],
+        [
+          "WIRKUNG",
+          "telegraphic communications interrupted",
+          "code:wirkung"
+        ],
+        [
+          "VLASBOER",
+          "V. C.",
+          "code:vlasboer"
+        ],
+        [
+          "PERNOCHA",
+          "Notwithstanding",
+          "code:pernocha"
+        ],
+        [
+          "TRIGGER",
+          "up to the present moment",
+          "code:trigger"
+        ],
+        [
+          "ORTONA",
+          "it is",
+          "code:ortona"
+        ],
+        [
+          "IMMORIOR",
+          "certain",
+          "code:immorior"
+        ],
+        [
+          "VLASBOR",
+          "V. C.",
+          "typo:vlasboer"
+        ],
+        [
+          "ENTIRELY",
+          "entirely",
+          "clear"
+        ],
+        [
+          "MERLOTTA",
+          "in the hands",
+          "code:merlotta"
+        ],
+        [
+          "NEVEU",
+          "neveu",
+          "clear_fr"
+        ],
+        [
+          "TURNAGRA",
+          "without",
+          "code:turnagra"
+        ],
+        [
+          "SLIGHTEST",
+          "slightest",
+          "clear"
+        ],
+        [
+          "TROWSERS",
+          "war",
+          "divergent:trowsers"
+        ],
+        [
+          "FIRING",
+          "firing.",
+          "clear"
+        ],
+        [
+          "STOP",
+          ".",
+          "punct"
+        ],
+        [
+          "ENORMOUS",
+          "Enormous",
+          "clear"
+        ],
+        [
+          "NIVELABA",
+          "excitement continues",
+          "code:nivelaba"
+        ],
+        [
+          "RISOGNI",
+          "public",
+          "code:risogni"
+        ],
+        [
+          "PHYSIS",
+          "opinion",
+          "code:physis"
+        ],
+        [
+          "IMMERSAO",
+          "caused by",
+          "code:immersao"
+        ],
+        [
+          "PELAMIDE",
+          "movement",
+          "code:pelamide"
+        ],
+        [
+          "GENNADE",
+          "and",
+          "code:gennade"
+        ],
+        [
+          "SIMILAR",
+          "similar",
+          "clear"
+        ],
+        [
+          "PELAMIDES",
+          "movements",
+          "code:pelamides"
+        ],
+        [
+          "MARSOUINED",
+          "expected",
+          "suffix:marsouined"
+        ],
+        [
+          "OTHER",
+          "other",
+          "clear"
+        ],
+        [
+          "MEASAHAB",
+          "places",
+          "code:measahab"
+        ],
+        [
+          "REPNCERS",
+          "Will keep you",
+          "code:repncers"
+        ],
+        [
+          "MINIMANT",
+          "informed",
+          "code:minimant"
+        ]
+      ],
+      "notes": "Upgrades Cat #10758 from PARTIAL_BREAK (23/47) to FULL_BREAK (45/45 space-separated tape tokens; header declares 47 cable words). Billing join VLASBOERIS (10 letters = VLASBOER + IS), typo VLASBOR (= VLASBOER), and English -ed suffix MARSOUINED. TROWSERS is honestly flagged MULTI_WITNESS_DIVERGENT ('war' on 150p1 vs 'warships' on 147p2)."
+    },
+    {
+      "id": "CDLIV.2a.1910.27.136p1",
+      "catalogue_id": null,
+      "status": "FULL_BREAK",
+      "sent_date": "1912-09-13 (VENDREDI = Friday)",
+      "received_stamp": "1912-09-14 BIARRITZ",
+      "header": "MEXICO 169 9 = VIA ANGLOVAL",
+      "words_declared": 9,
+      "body_tokens_space_separated": 5,
+      "body_tokens_decoded": 5,
+      "decode_witness": "CDLIV.2a.1910.27.136.0001.jpg (handwritten decode directly below cipher tape)",
+      "cipher_verbatim": "VENDREDI MISELLAE SICELIA TAMUGE SITEMOS",
+      "decode_verbatim": "Will follow instructions. Report was signed satisfactory to us.",
+      "token_alignment": [
+        [
+          "VENDREDI",
+          "Friday",
+          "clear_fr"
+        ],
+        [
+          "MISELLAE",
+          "Will follow instructions.",
+          "code:misellae"
+        ],
+        [
+          "SICELIA",
+          "Report",
+          "code:sicelia"
+        ],
+        [
+          "TAMUGE",
+          "was signed",
+          "code:tamuge"
+        ],
+        [
+          "SITEMOS",
+          "satisfactory to us.",
+          "code:sitemos"
+        ]
+      ],
+      "notes": "4 codewords encode the 2-sentence English message; exact split boundaries conservatively flagged NEW_AMBIGUOUS_SPAN pending a second witness."
+    }
+  ],
+  "neighbor_sweep_summary": {
+    "p1_folders_probed_http200": 59,
+    "breakdown": {
+      "CDLIV.2a.1910.18 (90-120 excl. 104,105,107,108)": 27,
+      "CDLIV.2a.1910.27 (130-158 excl. 143,145,147,149)": 25,
+      "CDLIV.2a.1906.8 (148, 151-156)": 7
+    },
+    "vein2_1906_8_result": "All 7 pages are clear English/French letters (Speyer Brothers, Edgar Speyer, Limantour); zero new Scherer cipher/key sheets in 148, 151-156.",
+    "negative_control_cables": [
+      "1910.18.99 p2 (MEXICO 76 6 = WESTUNION, 21 Feb 1913): clear Spanish 'TODOS AMIGOS SIN NOVEDAD +'",
+      "1910.18.118 p2 (PARIS MEXICO 83 10 ANGLO, 18 Jun 1914): clear Spanish '+ CORTE NEGO AYER AMPARO BARROS + LUENGAS +'",
+      "1910.27.151 p1 (22 Oct 1912, Hugonior, Mexico): clear English telegram to Hugo Scherer Jr.",
+      "1910.27.155 p1 (undated, Hugonior): clear English typed decode/draft referencing E. M., M. M., and Carlitos (no cipher sheet attached)."
+    ],
+    "extra_context_note": "1910.27.148 p1 letterhead identifies telegraphic address 'Hugonior' as Hugo Scherer Junior y Cia., 2a Capuchinas 44, Mexico."
+  },
+  "col0_crosscheck_10_prior_tsvs": {
+    "clave_docena_vanglo_1912_1913.tsv": {
+      "col0_keys": 102,
+      "hits": [
+        "glutinar",
+        "mellaceil",
+        "risogni",
+        "trowsers",
+        "vlasboer",
+        "wipplank"
+      ]
+    },
+    "clave_scherer_1905.tsv": {
+      "col0_keys": 42,
+      "hits": []
+    },
+    "nunez1899/key.tsv": {
+      "col0_keys": 54,
+      "hits": []
+    },
+    "nunez1899/key_frozen.tsv": {
+      "col0_keys": 90,
+      "hits": []
+    },
+    "clave_hacienda_1899_1900.tsv": {
+      "col0_keys": 185,
+      "hits": []
+    },
+    "limantour1905/key.tsv": {
+      "col0_keys": 41,
+      "hits": []
+    },
+    "limantour1905/key_frozen.tsv": {
+      "col0_keys": 109,
+      "hits": []
+    },
+    "clave_speyer_1904_1907_1908.tsv": {
+      "col0_keys": 62,
+      "hits": []
+    },
+    "noetzlin1907/key_1908.tsv": {
+      "col0_keys": 2857,
+      "hits": []
+    },
+    "bunkerhill1899/key.tsv": {
+      "col0_keys": 49,
+      "hits": []
+    }
+  },
+  "entries": [
+    {
+      "code": "mellaceil",
+      "plain": "Government",
+      "witness": "1910.27.145_cat10758+1910.27.150p1",
+      "status": "UPGRADED_33A_MULTI_WITNESS",
+      "note": "150p1 reads 'Govern.'; confirms stem of #10756 mellaceis='Government's'"
+    },
+    {
+      "code": "wipplank",
+      "plain": "federal army",
+      "witness": "1910.27.147p2,1910.27.145_cat10758+1910.27.150p1",
+      "status": "CONFIRMED_33A_MULTI_WITNESS",
+      "note": "2x in #10758 + 1x in 147p2 (3x total)"
+    },
+    {
+      "code": "vlasboer",
+      "plain": "Veracruz",
+      "witness": "1910.27.147p2,1910.27.145_cat10758+1910.27.150p1",
+      "status": "CONFIRMED_33A_MULTI_WITNESS",
+      "note": "4x in #10758 (vlasboeris=Veracruz+is 10-letter billing join, 1x vlasboer, 1x typo vlasbor) + 2x noise variants in 147p2"
+    },
+    {
+      "code": "glutinar",
+      "plain": "has been",
+      "witness": "1910.18.105p2,1910.27.145_cat10758+1910.27.150p1",
+      "status": "CONFIRMED_33A_MULTI_WITNESS",
+      "note": "2x independent witnesses across 1912 & 1913"
+    },
+    {
+      "code": "risogni",
+      "plain": "public",
+      "witness": "1910.18.104_107p1,1910.27.145_cat10758+1910.27.150p1",
+      "status": "CONFIRMED_33A_MULTI_WITNESS",
+      "note": "2x independent witnesses across 1912 & 1913"
+    },
+    {
+      "code": "trowsers",
+      "plain": "war (150p1) / warships (147p2)",
+      "witness": "1910.27.147p2,1910.27.145_cat10758+1910.27.150p1",
+      "status": "MULTI_WITNESS_DIVERGENT",
+      "note": "Conservatively flagged: 147p2 'ABERMALS TROWSERS'='3 warships', while 150p1 'SLIGHTEST TROWSERS FIRING'='slightest war firing.'"
+    },
+    {
+      "code": "ortueud",
+      "plain": "part",
+      "witness": "1910.27.145_cat10758+1910.27.150p1",
+      "status": "NEW_AMBIGUOUS_SPAN",
+      "note": "paired with pultibus='of' -> 'part of' (exact 2-word split boundary unconfirmed by 2nd witness)"
+    },
+    {
+      "code": "pultibus",
+      "plain": "of",
+      "witness": "1910.27.145_cat10758+1910.27.150p1",
+      "status": "NEW_AMBIGUOUS_SPAN",
+      "note": "paired with ortueud='part' -> 'part of' (exact 2-word split boundary unconfirmed by 2nd witness)"
+    },
+    {
+      "code": "turabula",
+      "plain": "with",
+      "witness": "1910.27.145_cat10758+1910.27.150p1",
+      "status": "NEW_SINGLE_WITNESS_EXACT",
+      "note": "150p1: 'is with neveu'"
+    },
+    {
+      "code": "gennade",
+      "plain": "and",
+      "witness": "1910.27.145_cat10758+1910.27.150p1",
+      "status": "NEW_MULTI_WITNESS_VERIFIED",
+      "note": "2x inside #10758: 'and federal army', 'and similar movements'"
+    },
+    {
+      "code": "stanium",
+      "plain": "sent",
+      "witness": "1910.27.145_cat10758+1910.27.150p1",
+      "status": "NEW_SINGLE_WITNESS_EXACT",
+      "note": "150p1: 'has been sent recover V. C.'"
+    },
+    {
+      "code": "wirkung",
+      "plain": "telegraphic communications interrupted",
+      "witness": "1910.27.145_cat10758+1910.27.150p1",
+      "status": "NEW_SINGLE_WITNESS_EXACT",
+      "note": "sits between two VLASBOER ('V. C.') occurrences in #10758"
+    },
+    {
+      "code": "pernocha",
+      "plain": "Notwithstanding",
+      "witness": "1910.27.145_cat10758+1910.27.150p1",
+      "status": "NEW_SINGLE_WITNESS_EXACT",
+      "note": "150p1 line 5"
+    },
+    {
+      "code": "trigger",
+      "plain": "up to the present moment",
+      "witness": "1910.27.145_cat10758+1910.27.150p1",
+      "status": "NEW_SINGLE_WITNESS_EXACT",
+      "note": "150p1 line 5"
+    },
+    {
+      "code": "ortona",
+      "plain": "it is",
+      "witness": "1910.27.145_cat10758+1910.27.150p1",
+      "status": "NEW_SINGLE_WITNESS_EXACT",
+      "note": "150p1 line 5"
+    },
+    {
+      "code": "immorior",
+      "plain": "certain",
+      "witness": "1910.27.145_cat10758+1910.27.150p1",
+      "status": "NEW_SINGLE_WITNESS_EXACT",
+      "note": "150p1 line 6"
+    },
+    {
+      "code": "merlotta",
+      "plain": "in the hands",
+      "witness": "1910.27.145_cat10758+1910.27.150p1",
+      "status": "NEW_SINGLE_WITNESS_EXACT",
+      "note": "150p1 line 6: 'entirely in the hands neveu'"
+    },
+    {
+      "code": "turnagra",
+      "plain": "without",
+      "witness": "1910.27.145_cat10758+1910.27.150p1",
+      "status": "NEW_SINGLE_WITNESS_EXACT",
+      "note": "150p1 line 6: 'without slightest war firing.'"
+    },
+    {
+      "code": "nivelaba",
+      "plain": "excitement continues",
+      "witness": "1910.27.145_cat10758+1910.27.150p1",
+      "status": "NEW_SINGLE_WITNESS_EXACT",
+      "note": "150p1 lines 7-8: 'Enormous excitement continues public'"
+    },
+    {
+      "code": "physis",
+      "plain": "opinion",
+      "witness": "1910.27.145_cat10758+1910.27.150p1",
+      "status": "NEW_SINGLE_WITNESS_EXACT",
+      "note": "150p1 line 8: 'public opinion'"
+    },
+    {
+      "code": "immersao",
+      "plain": "caused by",
+      "witness": "1910.27.145_cat10758+1910.27.150p1",
+      "status": "NEW_SINGLE_WITNESS_EXACT",
+      "note": "150p1 line 8"
+    },
+    {
+      "code": "pelamide",
+      "plain": "movement",
+      "witness": "1910.27.145_cat10758+1910.27.150p1",
+      "status": "NEW_MULTI_WITNESS_VERIFIED",
+      "note": "base/plural pair with pelamides='movements' inside #10758"
+    },
+    {
+      "code": "pelamides",
+      "plain": "movements",
+      "witness": "1910.27.145_cat10758+1910.27.150p1",
+      "status": "NEW_MULTI_WITNESS_VERIFIED",
+      "note": "plural -s suffix on pelamide='movement' inside #10758"
+    },
+    {
+      "code": "marsouined",
+      "plain": "expected",
+      "witness": "1910.27.145_cat10758+1910.27.150p1",
+      "status": "NEW_SINGLE_WITNESS_EXACT",
+      "note": "English -ed suffix applied to codebook root marsouin"
+    },
+    {
+      "code": "measahab",
+      "plain": "places",
+      "witness": "1910.27.145_cat10758+1910.27.150p1",
+      "status": "NEW_SINGLE_WITNESS_EXACT",
+      "note": "150p1 line 10"
+    },
+    {
+      "code": "repncers",
+      "plain": "Will keep you",
+      "witness": "1910.27.145_cat10758+1910.27.150p1",
+      "status": "NEW_AMBIGUOUS_SPAN",
+      "note": "paired with minimant='informed' -> 'Will keep you informed' (split boundary unconfirmed by 2nd witness)"
+    },
+    {
+      "code": "minimant",
+      "plain": "informed",
+      "witness": "1910.27.145_cat10758+1910.27.150p1",
+      "status": "NEW_AMBIGUOUS_SPAN",
+      "note": "paired with repncers='Will keep you' -> 'Will keep you informed' (split boundary unconfirmed by 2nd witness)"
+    },
+    {
+      "code": "misellae",
+      "plain": "Will follow instructions.",
+      "witness": "1910.27.136p1",
+      "status": "NEW_AMBIGUOUS_SPAN",
+      "note": "4 codewords encode 'Will follow instructions. Report was signed satisfactory to us.'; split unconfirmed by 2nd witness"
+    },
+    {
+      "code": "sicelia",
+      "plain": "Report",
+      "witness": "1910.27.136p1",
+      "status": "NEW_AMBIGUOUS_SPAN",
+      "note": "4 codewords encode 'Will follow instructions. Report was signed satisfactory to us.'; split unconfirmed by 2nd witness"
+    },
+    {
+      "code": "tamuge",
+      "plain": "was signed",
+      "witness": "1910.27.136p1",
+      "status": "NEW_AMBIGUOUS_SPAN",
+      "note": "4 codewords encode 'Will follow instructions. Report was signed satisfactory to us.'; split unconfirmed by 2nd witness"
+    },
+    {
+      "code": "sitemos",
+      "plain": "satisfactory to us.",
+      "witness": "1910.27.136p1",
+      "status": "NEW_AMBIGUOUS_SPAN",
+      "note": "4 codewords encode 'Will follow instructions. Report was signed satisfactory to us.'; split unconfirmed by 2nd witness"
+    }
+  ],
+  "source_scans_sha256_not_redistributed": [
+    {
+      "file": "1910_27_145_p1.jpg",
+      "source_dir": "hunt35a_mexico_expansion/_ia/extras",
+      "cehm_filename": "CDLIV.2a.1910.27.145.0001.jpg",
+      "cat_id": 10758,
+      "role": "Cat #10758 cipher telegram (PARIS MEXICO 195 47 VANGLO, Jueves 17 Oct 1912)",
+      "bytes": 1045528,
+      "sha256": "f3036f03404fada0442b1b2e9b79f247b7979852baace2b653e04077b74344c8"
+    },
+    {
+      "file": "1910_27_145_p2.jpg",
+      "source_dir": "hunt35a_mexico_expansion/_ia/extras",
+      "cehm_filename": "CDLIV.2a.1910.27.145.0002.jpg",
+      "cat_id": 10758,
+      "role": "Cat #10758 envelope (PARIS 75 R. LA PEROUSE 8:35, 18 du 10 12)",
+      "bytes": 847871,
+      "sha256": "42ac56fa3d28b810b9d9b87de86c806470bb3264b0a2691f14aef0c093d93541"
+    },
+    {
+      "file": "1910_27_150_p1.jpg",
+      "source_dir": "hunt35a_mexico_expansion/_ia/extras",
+      "cehm_filename": "CDLIV.2a.1910.27.150.0001.jpg",
+      "cat_id": null,
+      "role": "COMPLETE contemporary handwritten decode of Cat #10758 (45/45 tape tokens)",
+      "bytes": 703900,
+      "sha256": "719810b35c0b25fd5586973aa23d70fdce291a9fd369d9ad5fb3ac17583db9d4"
+    },
+    {
+      "file": "1910_27_136_p1.jpg",
+      "source_dir": "hunt35a_mexico_expansion/_ia/extras",
+      "cehm_filename": "CDLIV.2a.1910.27.136.0001.jpg",
+      "cat_id": null,
+      "role": "Cipher telegram + handwritten decode (MEXICO 169 9 = VIA ANGLOVAL, Biarritz 14 Sep 1912)",
+      "bytes": 1193363,
+      "sha256": "8e79a3e75e738cc7f9b16ca3d6a52a9a2a24487a272655205baacc5a33ac7a85"
+    },
+    {
+      "file": "1910_27_136_p2.jpg",
+      "source_dir": "hunt35a_mexico_expansion/_ia/extras",
+      "cehm_filename": "CDLIV.2a.1910.27.136.0002.jpg",
+      "cat_id": null,
+      "role": "Envelope of 1910.27.136 (Biarritz 14-9-12)",
+      "bytes": 1061753,
+      "sha256": "4089ac905e07df60d1ea8ef8012826deb871d46a8de7a8700354298ddb91d006"
+    },
+    {
+      "file": "1910_27_147_p2.jpg",
+      "source_dir": "hunt35a_mexico_expansion/_ia/extras",
+      "cehm_filename": "CDLIV.2a.1910.27.147.0002.jpg",
+      "cat_id": null,
+      "role": "17 Oct 1912 cipher+decode confirming wipplank, vlasboer, and divergent trowsers='warships'",
+      "bytes": 1196239,
+      "sha256": "0683d6bbd8e295d1c47be67d41fce5dc30c3d7c7dd3833b9d4983fe6d0a9529a"
+    },
+    {
+      "file": "1910_27_148_p1.jpg",
+      "source_dir": "hunt35a_mexico_expansion/_ia/v27",
+      "cehm_filename": "CDLIV.2a.1910.27.148.0001.jpg",
+      "cat_id": null,
+      "role": "Hugo Scherer Jr. ('Hugonior') letter of 18 Oct 1912 confirming Felix Diaz Veracruz revolt timeline",
+      "bytes": 1557955,
+      "sha256": "f5c8cba6dec7f65a4b619c159d45ed9b369f638cb0a6c8d516435168a06fd7f8"
+    },
+    {
+      "file": "1910_27_151_p1.jpg",
+      "source_dir": "hunt35a_mexico_expansion/_ia/extras",
+      "cehm_filename": "CDLIV.2a.1910.27.151.0001.jpg",
+      "cat_id": null,
+      "role": "Clear English telegram 22 Oct 1912 (Limantour to Hugonior, Mexico)",
+      "bytes": 1448254,
+      "sha256": "b515ecd9ea3f4ca81172f529595cc5b0f4bfc27bafd35d18a6516fa3344b7f06"
+    },
+    {
+      "file": "1910_27_155_p1.jpg",
+      "source_dir": "hunt35a_mexico_expansion/_ia/extras",
+      "cehm_filename": "CDLIV.2a.1910.27.155.0001.jpg",
+      "cat_id": null,
+      "role": "Clear English typed decode/draft (Hugonior; E. M., M. M., Carlitos; no cipher sheet in folder)",
+      "bytes": 853667,
+      "sha256": "476f41fc52a89f9e3571e7e77569d5ff8211a7012393b272019f02f687b6d33e"
+    },
+    {
+      "file": "1910_18_099_p2.jpg",
+      "source_dir": "hunt35a_mexico_expansion/_ia/extras",
+      "cehm_filename": "CDLIV.2a.1910.18.99.0002.jpg",
+      "cat_id": null,
+      "role": "Negative control: clear Spanish cable (WESTUNION, 21 Feb 1913)",
+      "bytes": 1033674,
+      "sha256": "0127efe6196f31827df88451e90ea0012fb06db2332162c5139afaeedee00f8e"
+    },
+    {
+      "file": "1910_18_118_p2.jpg",
+      "source_dir": "hunt35a_mexico_expansion/_ia/extras",
+      "cehm_filename": "CDLIV.2a.1910.18.118.0002.jpg",
+      "cat_id": null,
+      "role": "Negative control: clear Spanish cable (ANGLO, 18 Jun 1914)",
+      "bytes": 1073520,
+      "sha256": "50293472a9a4ef480a26a0c0f16479adfc94e48b8168a6da300fd9722c652f2d"
+    }
+  ]
+}

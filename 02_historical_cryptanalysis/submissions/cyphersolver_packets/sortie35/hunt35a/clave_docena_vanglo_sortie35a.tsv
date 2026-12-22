@@ -1,0 +1,34 @@
+# Limantour / Docena 'VANGLO' ('via Anglo') & 'ANGLOVAL' cable code additions (CEHM-Carso CDLIV.2a.1910.27)
+# MIT License. 25 NEW codewords + 6 re-verified #10758 codewords = 31 rows (union with prior 102-word TSV = 127 unique codewords).
+code	plain	witness	status	note
+mellaceil	Government	1910.27.145_cat10758+1910.27.150p1	UPGRADED_33A_MULTI_WITNESS	150p1 reads 'Govern.'; confirms stem of #10756 mellaceis='Government's'
+wipplank	federal army	1910.27.147p2,1910.27.145_cat10758+1910.27.150p1	CONFIRMED_33A_MULTI_WITNESS	2x in #10758 + 1x in 147p2 (3x total)
+vlasboer	Veracruz	1910.27.147p2,1910.27.145_cat10758+1910.27.150p1	CONFIRMED_33A_MULTI_WITNESS	4x in #10758 (vlasboeris=Veracruz+is 10-letter billing join, 1x vlasboer, 1x typo vlasbor) + 2x noise variants in 147p2
+glutinar	has been	1910.18.105p2,1910.27.145_cat10758+1910.27.150p1	CONFIRMED_33A_MULTI_WITNESS	2x independent witnesses across 1912 & 1913
+risogni	public	1910.18.104_107p1,1910.27.145_cat10758+1910.27.150p1	CONFIRMED_33A_MULTI_WITNESS	2x independent witnesses across 1912 & 1913
+trowsers	war (150p1) / warships (147p2)	1910.27.147p2,1910.27.145_cat10758+1910.27.150p1	MULTI_WITNESS_DIVERGENT	Conservatively flagged: 147p2 'ABERMALS TROWSERS'='3 warships', while 150p1 'SLIGHTEST TROWSERS FIRING'='slightest war firing.'
+ortueud	part	1910.27.145_cat10758+1910.27.150p1	NEW_AMBIGUOUS_SPAN	paired with pultibus='of' -> 'part of' (exact 2-word split boundary unconfirmed by 2nd witness)
+pultibus	of	1910.27.145_cat10758+1910.27.150p1	NEW_AMBIGUOUS_SPAN	paired with ortueud='part' -> 'part of' (exact 2-word split boundary unconfirmed by 2nd witness)
+turabula	with	1910.27.145_cat10758+1910.27.150p1	NEW_SINGLE_WITNESS_EXACT	150p1: 'is with neveu'
+gennade	and	1910.27.145_cat10758+1910.27.150p1	NEW_MULTI_WITNESS_VERIFIED	2x inside #10758: 'and federal army', 'and similar movements'
+stanium	sent	1910.27.145_cat10758+1910.27.150p1	NEW_SINGLE_WITNESS_EXACT	150p1: 'has been sent recover V. C.'
+wirkung	telegraphic communications interrupted	1910.27.145_cat10758+1910.27.150p1	NEW_SINGLE_WITNESS_EXACT	sits between two VLASBOER ('V. C.') occurrences in #10758
+pernocha	Notwithstanding	1910.27.145_cat10758+1910.27.150p1	NEW_SINGLE_WITNESS_EXACT	150p1 line 5
+trigger	up to the present moment	1910.27.145_cat10758+1910.27.150p1	NEW_SINGLE_WITNESS_EXACT	150p1 line 5
+ortona	it is	1910.27.145_cat10758+1910.27.150p1	NEW_SINGLE_WITNESS_EXACT	150p1 line 5
+immorior	certain	1910.27.145_cat10758+1910.27.150p1	NEW_SINGLE_WITNESS_EXACT	150p1 line 6
+merlotta	in the hands	1910.27.145_cat10758+1910.27.150p1	NEW_SINGLE_WITNESS_EXACT	150p1 line 6: 'entirely in the hands neveu'
+turnagra	without	1910.27.145_cat10758+1910.27.150p1	NEW_SINGLE_WITNESS_EXACT	150p1 line 6: 'without slightest war firing.'
+nivelaba	excitement continues	1910.27.145_cat10758+1910.27.150p1	NEW_SINGLE_WITNESS_EXACT	150p1 lines 7-8: 'Enormous excitement continues public'
+physis	opinion	1910.27.145_cat10758+1910.27.150p1	NEW_SINGLE_WITNESS_EXACT	150p1 line 8: 'public opinion'
+immersao	caused by	1910.27.145_cat10758+1910.27.150p1	NEW_SINGLE_WITNESS_EXACT	150p1 line 8
+pelamide	movement	1910.27.145_cat10758+1910.27.150p1	NEW_MULTI_WITNESS_VERIFIED	base/plural pair with pelamides='movements' inside #10758
+pelamides	movements	1910.27.145_cat10758+1910.27.150p1	NEW_MULTI_WITNESS_VERIFIED	plural -s suffix on pelamide='movement' inside #10758
+marsouined	expected	1910.27.145_cat10758+1910.27.150p1	NEW_SINGLE_WITNESS_EXACT	English -ed suffix applied to codebook root marsouin
+measahab	places	1910.27.145_cat10758+1910.27.150p1	NEW_SINGLE_WITNESS_EXACT	150p1 line 10
+repncers	Will keep you	1910.27.145_cat10758+1910.27.150p1	NEW_AMBIGUOUS_SPAN	paired with minimant='informed' -> 'Will keep you informed' (split boundary unconfirmed by 2nd witness)
+minimant	informed	1910.27.145_cat10758+1910.27.150p1	NEW_AMBIGUOUS_SPAN	paired with repncers='Will keep you' -> 'Will keep you informed' (split boundary unconfirmed by 2nd witness)
+misellae	Will follow instructions.	1910.27.136p1	NEW_AMBIGUOUS_SPAN	4 codewords encode 'Will follow instructions. Report was signed satisfactory to us.'; split unconfirmed by 2nd witness
+sicelia	Report	1910.27.136p1	NEW_AMBIGUOUS_SPAN	4 codewords encode 'Will follow instructions. Report was signed satisfactory to us.'; split unconfirmed by 2nd witness
+tamuge	was signed	1910.27.136p1	NEW_AMBIGUOUS_SPAN	4 codewords encode 'Will follow instructions. Report was signed satisfactory to us.'; split unconfirmed by 2nd witness
+sitemos	satisfactory to us.	1910.27.136p1	NEW_AMBIGUOUS_SPAN	4 codewords encode 'Will follow instructions. Report was signed satisfactory to us.'; split unconfirmed by 2nd witness
