@@ -1,4 +1,6 @@
-# Catalogue 11875: Hermann Rech Cipher Postcards (1913–1916) — Key Recovery & Partial Break
+# Catalogue 11875: Hermann Rech Cipher Postcards (1913–1916) — RETIRED / Archive Metadata Only
+
+> **RETIRED FOR ARCHIVE HONESTY (`TRAFFIC_CARD_ONLY`):** Upstream PR `#3173` (`bdudout`, `2026-12-22T19:01:06Z`) solved **6/6 cards at `94.1%` (`399/424` sure words)** using the true **20-sign 1-to-1 key** and exposed that this earlier draft erroneously collapsed 7 distinct ink signs into **3 fake polyphonic classes** (`i = {c/i/o}`, `T = {s/t}`, `K = {k/w}`), inflating `IC` to `0.0928` and stalling at `65.0%` on only 2/6 cards. This packet is retired to `TRAFFIC_CARD_ONLY` as provenance/metadata record only and must **not** be submitted upstream.
 
 **License:** MIT License (see `LICENSE`).
 
@@ -9,7 +11,7 @@
 - **Object Description:** Six illustrated postcards with ciphered messages to the travelling musician **Hermann Rech** of Etschberg (described by the museum as *"Postkarten mit Geheimschrift im Dienste 'verschwiegener Liebe'"*), signed `Luis` / `Luiß` (paired with *deine*).
 - **Dates & Postmarks:** 1913–1916 (see Section 2)
 - **Language:** German (Palatinate regional usage)
-- **Verdict:** **`PARTIAL_BREAK`** — **Key recovered** via ciphertext-only break (repeated greeting crib `Mein lieber Hermann`, word-boundary dots, and frequency/pattern alignment). Two cards (`pc_02` and `pc_12`) are transcribed line-by-line (`16` lines, `100` words, `467` cipher tokens, `19` canonical glyph classes, `IC = 0.0928`); the remaining four cards (`pc_04`, `pc_06`, `pc_08`, `pc_10`) are spot-verified under the same key and remain open for full word-by-word transcription.
+- **Verdict:** **`TRAFFIC_CARD_ONLY`** (**RETIRED**; previously misclassified `PARTIAL_BREAK` — superseded by `bdudout` PR `#3173`, `399/424 = 94.1%` across 6/6 cards with true 20-sign key). The archived draft below documents the superseded attempt (`2/6` cards transcribed, `16` lines, `100` words, `467` tokens, `19` conflated glyph classes, `IC = 0.0928`, `65.0%` resolved).
 
 ## 2. Inventory of All Six Postcards
 

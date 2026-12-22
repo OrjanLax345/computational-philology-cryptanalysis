@@ -5,10 +5,11 @@
   "shelfmark": "Burg Lichtenberg (Thallichtenberg), Pfalzer Musikantenland-Museum, inv. 1984-1195",
   "dates": "1913-1916",
   "language": "German",
-  "verdict": "PARTIAL_BREAK",
-  "extent": "partial (key recovered; 2/6 cards transcribed line-by-line, 4/6 spot-verified)",
-  "method": "ciphertext-only break (repeated greeting crib 'Mein lieber Hermann', word dots, and frequency/pattern alignment across 6 cards)",
-  "prior_art_status": "No decipherment published by the museum or in project notes prior to this reading.",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "extent": "RETIRED / TRAFFIC_CARD_ONLY — superseded by upstream PR #3173 (bdudout), which solved 6/6 cards (399/424 = 94.1% sure words) with the true 20-sign 1-to-1 key and exposed collapsed polyphones {c/i/o}, {s/t}, {k/w} in this earlier draft.",
+  "retirement_notice": "RETIRED FOR ARCHIVE HONESTY: Upstream PR #3173 (bdudout, 2026-12-22T19:01:06Z) solved all 6 postcards at 94.1% (399/424 words) using the true 20-sign 1-to-1 key, demonstrating that this packet erroneously collapsed 7 distinct ink signs into 3 fake polyphone classes ({c/i/o}, {s/t}, {k/w}), artificially inflating IC to 0.0928 and stalling at 65.0% on only 2/6 cards. Retained as provenance/metadata record only; do not submit upstream.",
+  "method": "ciphertext-only break (repeated greeting crib 'Mein lieber Hermann', word dots, and frequency/pattern alignment across 6 cards) — SUPERSEDED",
+  "prior_art_status": "Superseded by open upstream PR #3173 (bdudout, 2026-12-22T19:01:06Z): rech1913, 6/6 cards read in part (399/424 = 94.1% sure words) with true 20-sign 1-to-1 key.",
   "diaries_checked": {
     "object_3114569_inv_1984_1048": "28-page thumbnail contact sheet inspected; contains musical notation, accounts, and correspondence drafts; no cipher key table or 8 Dec 1913 postcard visible.",
     "object_3114568_inv_1984_1049": "145-page JSON metadata archived; museum record notes inclusion of the 8 Dec 1913 cipher postcard; full 145-page visual sweep left for follow-on work."

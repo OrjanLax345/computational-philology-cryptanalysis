@@ -17,7 +17,6 @@ HERE = Path(__file__).resolve().parent
 STATIC_WHITELIST = [
     "LICENSE",
     "REPORT_cat11875.md",
-    "STAGED_ISSUE_cat11875.md",
     "cat11875_verified.json",
     "cat11875_key.tsv",
     "cat11875_lines.tsv",
@@ -88,7 +87,7 @@ def main() -> int:
 
     data = json.loads((HERE / "cat11875_verified.json").read_text(encoding="utf-8"))
     assert data["catalogue_id"] == 11875
-    assert data["verdict"] == "PARTIAL_BREAK"
+    assert data["verdict"] == "TRAFFIC_CARD_ONLY"
     assert len(data["archive_images"]) == 12
     assert data["metrics"]["distinct_glyphs"] == 19
 
