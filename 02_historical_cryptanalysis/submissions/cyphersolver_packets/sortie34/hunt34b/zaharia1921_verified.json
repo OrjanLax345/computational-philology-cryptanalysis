@@ -1,0 +1,1090 @@
+{
+  "schema_version": 1,
+  "track_id": "sortie34_hunt34b_zaharia1921",
+  "verdict": "UNSOLVED_NEGATIVE_RESULT_WITH_STRUCTURAL_PROOF",
+  "plaintext_break_claimed": false,
+  "archive_source": {
+    "collection": "CAW-WBH, Division II NDWP, I.301.8.655 part 5",
+    "url": "https://web.archive.org/web/20200704035623id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_655_5.pdf",
+    "pdf_pages_total": 94,
+    "pdf_sha256": "b95b736adb01ee7a68d736ddb3ae73ced40a9ff9b1395ba2ad62951a26527d56",
+    "pdf_bytes": 111643685
+  },
+  "gate1_check": {
+    "repository": "dbourdeau/cyphersolver",
+    "queries": [
+      "Zaharia",
+      "Vaslui",
+      "7071",
+      "7072",
+      "7073",
+      "7074",
+      "6345",
+      "I_301_8_655_5"
+    ],
+    "solution_issues_or_prs": 0,
+    "existing_catalogue_entries": [
+      6345,
+      7071,
+      7072,
+      7073,
+      7074
+    ],
+    "prior_repo_sweep": "research/sweep_2026-12-08_scans1000_wbh655p5_vaslui/ (README.md & candidates.json)",
+    "note": "All 5 catalogue entries are open/unsolved. Prior repo sweep already documented p. 88 as a witness of sibling #6345 (CAW I.301.8.653/4 p. 32) and noted that p. 86 carries two messages ('Scope starts at the second message on p. 86')."
+  },
+  "archival_discoveries": [
+    "NEW — Third witness of Catalogue #7071 (No. 350) located on I_301_8_655_5.pdf p. 84 (written folio 563, Hughes tape-strip copy; absent from prior sweep candidates.json), confirming handwritten pp. 82 and 90.",
+    "NEW — Full transcription and cluster integration of the uncatalogued top message on PDF p. 86 (7073a_hdr19, header '---19', blue crayon 'Dyplom'; prior sweep already noted two messages on p. 86 and scoped #7073 to the second message nr 372), proving shared closing formula '06405 29077' and shared trigram '02804 24014 putem'.",
+    "Prior repo sweep credit: research/sweep_2026-12-08_scans1000_wbh655p5_vaslui/ already identified p. 88 (f. 567) as a witness of open sibling #6345 and flagged the two-message boundary on p. 86.",
+    "All 6 messages belong to a single unsuperenciphered (or minimally offset), sequentially numbered ~30,000-entry codebook system spanning 00101..29811 (one 30249 outlier), NOT a polyalphabetic/homophonic/transposition cipher."
+  ],
+  "key_crib_contexts": [
+    "7073a: 'pot obtzine 00240' vs 7073b: 'obtine 00225' (both 002xx).",
+    "7073a: '02804 24014 putem 27582 12559' vs 7073b: '02804 24014 putem 12558 22053' (exact trigram repeat + adjacent 12558/12559).",
+    "7072: '12355 cateva zile vetzi' ('[in] a few days you will'; 12355 = 41.2% of 00101-30000, matching Romanian 'I/in' alphabetical position).",
+    "7073b: '26064 00101 putea' (00101 = minimum code in entire corpus, 9x, consistent with Romanian infinitive marker 'a').",
+    "7073a/7073b/7074: '24014' precedes 'cunoastem', 'putem' (2x), 'o duca', 'intalnit' (24014 = 80.0% of 00101-30000, consistent with Romanian 'sa'/'s'a'/'se').",
+    "Closing formula '06405 29077' ends 5 of 6 messages (7071, 7072, 7073a, 7073b, 7074); 6345 ends '00505 29077'."
+  ],
+  "statistics": {
+    "total_clean_5digit_lt_31000": 388,
+    "unique_clean_5digit": 224,
+    "min_clean_code": "00101",
+    "max_clean_code": "30249",
+    "count_00101": 9,
+    "count_below_00101": 0,
+    "count_ending_00": 0,
+    "token_ic": 0.0081,
+    "token_ic_vs_uniform_30000": 242.95,
+    "position_ic": {
+      "pos_0": 0.34517,
+      "pos_1": 0.10684,
+      "pos_2": 0.11155,
+      "pos_3": 0.10536,
+      "pos_4": 0.10678
+    },
+    "diff1_pair_count": 15,
+    "diff1_expected_uniform_30000": 1.665,
+    "diff1_enrichment": 9.01,
+    "diff1_poisson_p": 3.382e-10,
+    "diff1_pairs": [
+      [
+        "01355",
+        "01356"
+      ],
+      [
+        "02096",
+        "02097"
+      ],
+      [
+        "02803",
+        "02804"
+      ],
+      [
+        "03526",
+        "03527"
+      ],
+      [
+        "05027",
+        "05028"
+      ],
+      [
+        "07598",
+        "07599"
+      ],
+      [
+        "08264",
+        "08265"
+      ],
+      [
+        "12354",
+        "12355"
+      ],
+      [
+        "12539",
+        "12540"
+      ],
+      [
+        "12558",
+        "12559"
+      ],
+      [
+        "17935",
+        "17936"
+      ],
+      [
+        "18757",
+        "18758"
+      ],
+      [
+        "25827",
+        "25828"
+      ],
+      [
+        "29077",
+        "29078"
+      ],
+      [
+        "29734",
+        "29735"
+      ]
+    ],
+    "unique_per_1000_bins_00_to_29": [
+      22,
+      11,
+      6,
+      7,
+      4,
+      7,
+      9,
+      6,
+      10,
+      7,
+      1,
+      1,
+      9,
+      2,
+      5,
+      10,
+      11,
+      3,
+      12,
+      6,
+      7,
+      7,
+      5,
+      8,
+      6,
+      8,
+      6,
+      6,
+      12,
+      9
+    ],
+    "unique_per_1000_chi2_df29": 63.14,
+    "top_15_codes": [
+      [
+        "25245",
+        22
+      ],
+      [
+        "06573",
+        11
+      ],
+      [
+        "24014",
+        10
+      ],
+      [
+        "06034",
+        9
+      ],
+      [
+        "00101",
+        9
+      ],
+      [
+        "14867",
+        8
+      ],
+      [
+        "07599",
+        7
+      ],
+      [
+        "29077",
+        7
+      ],
+      [
+        "03277",
+        5
+      ],
+      [
+        "06405",
+        5
+      ],
+      [
+        "20282",
+        5
+      ],
+      [
+        "25926",
+        4
+      ],
+      [
+        "24178",
+        4
+      ],
+      [
+        "23593",
+        4
+      ],
+      [
+        "23953",
+        4
+      ]
+    ],
+    "repeated_bigrams": [
+      [
+        "06405 29077",
+        5
+      ],
+      [
+        "24178 06405",
+        2
+      ],
+      [
+        "14867 23593",
+        2
+      ],
+      [
+        "02804 24014",
+        2
+      ],
+      [
+        "24014 putem",
+        2
+      ],
+      [
+        "24178 25245",
+        2
+      ],
+      [
+        "08264 18551",
+        2
+      ]
+    ],
+    "outliers_ge_31000": [
+      {
+        "message_id": "7073b_no372",
+        "token": "99772"
+      },
+      {
+        "message_id": "7074_rowne71",
+        "token": "99990"
+      }
+    ],
+    "damaged_tokens": [
+      {
+        "message_id": "7073b_no372",
+        "token": "0?421"
+      },
+      {
+        "message_id": "6345_no97",
+        "token": "162??"
+      }
+    ],
+    "clear_word_count": 33
+  },
+  "messages": [
+    {
+      "message_id": "7071_no350",
+      "catalogue_id": 7071,
+      "date": "1921-02-22",
+      "relay_id": "No. 350 (gr. 52, Field Radio Station No. 24; nr. dz. 354)",
+      "pdf_pages": [
+        82,
+        84,
+        90
+      ],
+      "written_folios": [
+        "561",
+        "563",
+        "569"
+      ],
+      "header_clear": "sew do sbl = vci vailu de odesa da nr 350 gr.52. 22/2 = urgen radiograficavaslua zaharia =",
+      "footer_clear": "pse qsl = stop. dn. 22/II o godz. 21.38 stop. Polowa 24. stop. Kapral Dudek. stop.",
+      "witness_notes": "Three witnesses in I_301_8_655_5.pdf: handwritten p. 82 (f. 561, L.dz. 3709 23/II 17:00), newly linked Hughes tape-strip copy p. 84 (f. 563, reading 24138 for 24178, 0156 for 01576, 21757 for 21858, and garbled 20 :: 06405 29077), and second handwritten copy p. 90 (f. 569, received 23.2.921).",
+      "tokens": [
+        "22107",
+        "07960",
+        "27476",
+        "STOP",
+        "01587",
+        "25828",
+        "02097",
+        "STOP",
+        "16705",
+        "29735",
+        "15675",
+        "05351",
+        "23123",
+        "06034",
+        "21925",
+        "03504",
+        "07599",
+        "27964",
+        "23984",
+        "03277",
+        "00115",
+        "01576",
+        "29078",
+        "25896",
+        "25245",
+        "25943",
+        "00101",
+        "22803",
+        "12539",
+        "23123",
+        "00101",
+        "21858",
+        "STOP",
+        "18016",
+        "25926",
+        "01084",
+        "28863",
+        "00534",
+        "STOP",
+        "00430",
+        "24178",
+        "06405",
+        "29077"
+      ]
+    },
+    {
+      "message_id": "7072_no381",
+      "catalogue_id": 7072,
+      "date": "1921-03-14",
+      "relay_id": "Odessa nr 381 (w 51, le 14/3 a 1630; Lwow relay Nr 423)",
+      "pdf_pages": [
+        85
+      ],
+      "written_folios": [
+        "564"
+      ],
+      "header_clear": "vsL de sew- rd ok bsr mrs pour vous un rd ss de Odessa nr 381 w 51 le 14/3, a 1630 - extra urgenta cuprecadere radiostation vaslui pentru ingenir zaharia",
+      "footer_clear": "- qsl - pse donner votre - vsL de sew- stop Nr 423. Stala Stacja Lwow dnia 14. godz 21,40. st.m. Krzysztalowski stop.",
+      "witness_notes": "Single typed Hughes copy on p. 85 (f. 564). Clear Romanian words mixed directly into the 5-digit stream.",
+      "tokens": [
+        "01355",
+        "12559",
+        "25245",
+        "15202",
+        "14867",
+        "16866",
+        "06573",
+        "08939",
+        "05450",
+        "10281",
+        "05118",
+        "01550",
+        "15216",
+        "25727",
+        "25245",
+        "28209",
+        "si",
+        "18801",
+        "04883",
+        "09290",
+        "si",
+        "23123",
+        "STOP",
+        "inceputul",
+        "este",
+        "15210",
+        "06573",
+        "schimbulide",
+        "06790",
+        "STOP",
+        "12355",
+        "cateva",
+        "zile",
+        "vetzi",
+        "01556",
+        "19389",
+        "05450",
+        "25245",
+        "04883",
+        "STOP",
+        "14867",
+        "23593",
+        "06279",
+        "06405",
+        "29077"
+      ]
+    },
+    {
+      "message_id": "7073a_hdr19",
+      "catalogue_id": 7073,
+      "date": "1921-03-11",
+      "relay_id": "First message on p. 86 (header ---19, extra gen; distinct from no. 372 below)",
+      "pdf_pages": [
+        86
+      ],
+      "written_folios": [
+        "565"
+      ],
+      "header_clear": "vsL de sew- ---19, extra gen - radiotation vasL u pentru nuemeringenir zaharia -",
+      "footer_clear": "STOP 06405 29077 (followed immediately on p. 86 by separate message ss vsL de Odessa nr 372)",
+      "witness_notes": "Top two-thirds of typed Hughes page p. 86 (f. 565, blue crayon 'Dyplom'). Ends cleanly with 06405 29077, proving it is a separate transmission preceding nr 372 on the same sheet.",
+      "tokens": [
+        "21559",
+        "12354",
+        "07867",
+        "24424",
+        "28351",
+        "zile",
+        "25245",
+        "vom",
+        "00985",
+        "25827",
+        "STOP",
+        "08264",
+        "26550",
+        "18014",
+        "28944",
+        "01576",
+        "24424",
+        "16705",
+        "24014",
+        "cunoastem",
+        "18666",
+        "21944",
+        "03277",
+        "24879",
+        "pot",
+        "obtzine",
+        "00240",
+        "20212",
+        "16839",
+        "07599",
+        "19072",
+        "25245",
+        "antracit",
+        "28577",
+        "19845",
+        "06573",
+        "29428",
+        "04018",
+        "20608",
+        "20261",
+        "25245",
+        "15444",
+        "25245",
+        "23953",
+        "24014",
+        "18566",
+        "15141",
+        "consnicatri",
+        "27473",
+        "11959",
+        "02821",
+        "15141",
+        "01356",
+        "02804",
+        "24014",
+        "putem",
+        "27582",
+        "12559",
+        "STOP",
+        "24178",
+        "25245",
+        "12354",
+        "06279",
+        "14867",
+        "23593",
+        "23593",
+        "STOP",
+        "06405",
+        "29077"
+      ]
+    },
+    {
+      "message_id": "7073b_no372",
+      "catalogue_id": 7073,
+      "date": "1921-03-11",
+      "relay_id": "Odessa nr 372 (w 123, le 11/3, 15; Lwow relay Nr 406)",
+      "pdf_pages": [
+        86,
+        87
+      ],
+      "written_folios": [
+        "565",
+        "566"
+      ],
+      "header_clear": "ss vsL de Odessa nr 372, w 123, le 11/3, 15 - extra urgent radiostation vaslui pour igenier zaharia -",
+      "footer_clear": "qsl apres idg vsL de sew- stop Nr 406. Stala Stacja Lwow dnia 12. godz 06,58. st.m. Krzysztalowski stop.",
+      "witness_notes": "Starts near bottom of p. 86 (f. 565) and continues across p. 87 (f. 566). Outliers: 99772 after 'carol' (likely transmission error for 29772), 30249 on p. 87 line 3 (likely 20249 or slightly >30000 tail), and damaged digit '0?421' on p. 87 line 10 (overstruck caret/check mark).",
+      "tokens": [
+        "05118",
+        "25402",
+        "qna",
+        "nom",
+        "03526",
+        "17935",
+        "este",
+        "12336",
+        "12355",
+        "05450",
+        "20282",
+        "12540",
+        "08349",
+        "00101",
+        "19379",
+        "carol",
+        "99772",
+        "08265",
+        "00355",
+        "14044",
+        "12355",
+        "27327",
+        "00101",
+        "28831",
+        "06788",
+        "06573",
+        "05482",
+        "03277",
+        "01089",
+        "26114",
+        "14867",
+        "18666",
+        "26663",
+        "20397",
+        "18709",
+        "00245",
+        "STOP",
+        "09257",
+        "rugan",
+        "kendler",
+        "24014",
+        "29478",
+        "20433",
+        "14867",
+        "cretzulescu",
+        "11959",
+        "anuntandu",
+        "17936",
+        "27473",
+        "30249",
+        "25827",
+        "00242",
+        "26064",
+        "00101",
+        "putea",
+        "05024",
+        "07640",
+        "06034",
+        "08392",
+        "STOP",
+        "23953",
+        "05027",
+        "22113",
+        "kendler",
+        "06411",
+        "24879",
+        "21951",
+        "obtine",
+        "00225",
+        "01532",
+        "25245",
+        "18758",
+        "20431",
+        "00351",
+        "20282",
+        "02804",
+        "24014",
+        "putem",
+        "12558",
+        "22053",
+        "00424",
+        "STOP",
+        "25245",
+        "08392",
+        "24014",
+        "o",
+        "duca",
+        "19721",
+        "25245",
+        "03527",
+        "03526",
+        "00101",
+        "00404",
+        "04014",
+        "24014",
+        "intalnit",
+        "28771",
+        "18806",
+        "06034",
+        "29077",
+        "21767",
+        "25245",
+        "28117",
+        "23366",
+        "07331",
+        "0?421",
+        "18714",
+        "20433",
+        "20212",
+        "03277",
+        "08956",
+        "14141",
+        "06211",
+        "24178",
+        "25245",
+        "23593",
+        "STOP",
+        "06405",
+        "29077"
+      ]
+    },
+    {
+      "message_id": "6345_no97",
+      "catalogue_id": 6345,
+      "date": "1921-02-27",
+      "relay_id": "Odessa nr 367 / no. 97 (le 27/II 1320; stacja 96)",
+      "pdf_pages": [
+        88
+      ],
+      "written_folios": [
+        "567"
+      ],
+      "header_clear": "vsL de sew z bukarest de odessa nr 367 w 97 le 27/II 1320 = urventa statia radio grafica vaslui pentruingener zaharia =",
+      "footer_clear": "stop stacja 96 stop dnia 27/II/921 roku, godz. 16.05 stop grup 97 stop, telegrafista kpt. Marciniak.",
+      "witness_notes": "Handwritten Hughes intercept copy on p. 88 (f. 567, blue crayon 'Dyplom'), sibling witness to catalogue #6345 (CAW I.301.8.653/4 p. 32). Opens 28321 (compare 29321 on #6345 card), overwritten group '162??' (possibly 16277) on line 6, and closes 00505 29077.",
+      "tokens": [
+        "28321",
+        "16513",
+        "03039",
+        "12549",
+        "07599",
+        "03499",
+        "06573",
+        "15539",
+        "06573",
+        "25926",
+        "06034",
+        "00749",
+        "25245",
+        "17412",
+        "12715",
+        "STOP",
+        "23953",
+        "06034",
+        "26162",
+        "00101",
+        "17935",
+        "28259",
+        "28944",
+        "27473",
+        "00760",
+        "25926",
+        "07331",
+        "16134",
+        "06573",
+        "08958",
+        "25245",
+        "21944",
+        "19379",
+        "01434",
+        "14867",
+        "28863",
+        "25245",
+        "162??",
+        "00534",
+        "04326",
+        "25245",
+        "14867",
+        "00995",
+        "08310",
+        "07598",
+        "00902",
+        "18757",
+        "19204",
+        "15550",
+        "02803",
+        "14865",
+        "STOP",
+        "16146",
+        "18018",
+        "25245",
+        "03648",
+        "00228",
+        "20282",
+        "00225",
+        "07960",
+        "09226",
+        "06573",
+        "16152",
+        "01305",
+        "25245",
+        "28863",
+        "00995",
+        "25245",
+        "16277",
+        "20282",
+        "13111",
+        "16863",
+        "STOP",
+        "16152",
+        "07599",
+        "29198",
+        "05028",
+        "02089",
+        "09350",
+        "11959",
+        "00211",
+        "06411",
+        "00734",
+        "25926",
+        "06573",
+        "15976",
+        "27041",
+        "STOP",
+        "00505",
+        "29077"
+      ]
+    },
+    {
+      "message_id": "7074_rowne71",
+      "catalogue_id": 7074,
+      "date": "1921-03-01",
+      "relay_id": "Rowne 71 (1/3 16:40; prior L.dz. 361 28/2 21:20)",
+      "pdf_pages": [
+        92
+      ],
+      "written_folios": [
+        "571"
+      ],
+      "header_clear": "rowno 71 1/3 16'40= 4 sl de sew = nr ? 1921. - g urgent stancja radio frafica 4 sl de uginer saharia",
+      "footer_clear": "stop 4 sl de sew stop pluton rdt / nr 2 Ldz 361 28/2 2120 kaprl nonas +",
+      "witness_notes": "Typed Hughes tape-strip pasteup on p. 92 (f. 571; catalogue note mentions written mark 574 on folder/backing). Contains transmission/parse anomalies '99990' (likely 29990), 'a 9960' (likely 29960), and '2426. 3.' (merged as 24263).",
+      "tokens": [
+        "20282",
+        "00101",
+        "22703",
+        "24014",
+        "29341",
+        "18666",
+        "11959",
+        "00242",
+        "06034",
+        "23336",
+        "08264",
+        "18551",
+        "06573",
+        "05027",
+        "07599",
+        "99990",
+        "29811",
+        "14867",
+        "28771",
+        "18709",
+        "a",
+        "9960",
+        "27476",
+        "STOP",
+        "15976",
+        "23953",
+        "23429",
+        "06778",
+        "00101",
+        "28351",
+        "09830",
+        "27476",
+        "06573",
+        "08631",
+        "03277",
+        "08740",
+        "24884",
+        "13877",
+        "STOP",
+        "08264",
+        "18551",
+        "28944",
+        "24014",
+        "05024",
+        "29734",
+        "23641",
+        "28406",
+        "16409",
+        "19072",
+        "07599",
+        "24263",
+        "09201",
+        "06034",
+        "17412",
+        "28458",
+        "STOP",
+        "12354",
+        "15919",
+        "26845",
+        "25245",
+        "16326",
+        "STOP",
+        "06034",
+        "00225",
+        "14972",
+        "21755",
+        "29735",
+        "27582",
+        "06034",
+        "02096",
+        "09088",
+        "24014",
+        "15976",
+        "00734",
+        "18551",
+        "07599",
+        "00701",
+        "14972",
+        "STOP",
+        "24178",
+        "06405",
+        "29077"
+      ]
+    }
+  ],
+  "codebooks_tested": [
+    {
+      "ia_identifier": "CompletePhraseCode1921",
+      "title": "Bentley's Complete Phrase Code",
+      "year": 1921,
+      "code_range": "5-letter (unnumbered)",
+      "bytes": 1114887,
+      "sha256": "3dffb9e67c20b4127b5b77c10230e81f917b0fd6262f998d2476b7d1475282a2",
+      "mismatch_evidence": "No 5-digit index column in this edition; 0/18 hits.",
+      "status": "REJECTED"
+    },
+    {
+      "ia_identifier": "bentleyscomplete00bent",
+      "title": "Bentley's Complete Phrase Code (numbered)",
+      "year": 1918,
+      "code_range": "00001-29999+",
+      "bytes": 1315927,
+      "sha256": "43f3d994e36e3d06aa716ebae534a6668abd10c84cdeb12e888877708416cc0a",
+      "mismatch_evidence": "00101='They (he) accept(s)', 24014=numeric table, 24178='10 5 0' sterling, 29077='Works' (fail as signature/syntax). Shift -100 also fails.",
+      "status": "REJECTED"
+    },
+    {
+      "ia_identifier": "telegraphiccodet00slatuoft",
+      "title": "Slater's Telegraphic Code",
+      "year": 1888,
+      "code_range": "00101-25000",
+      "bytes": 689875,
+      "sha256": "4f8caee4e087a86ac992b152ce22bd0049ebfb6e8ddb88a70c01a74db8b80933",
+      "mismatch_evidence": "Max vocabulary 25000 (<25245, 29077); 06573='Dented', 24014='Gabriel', 06405='Deluded', 24178='Rupert'.",
+      "status": "REJECTED"
+    },
+    {
+      "ia_identifier": "abcuniversalco00clau",
+      "title": "ABC Universal Commercial Electric Telegraphic Code, 4th ed.",
+      "year": 1881,
+      "code_range": "00001-24999+",
+      "bytes": 1152627,
+      "sha256": "ed84d2d5f5a1206718fe85dc133a17a8b8839f0445ab25734f8adf9c01c68222",
+      "mismatch_evidence": "07599='Last July', 14867='Vernacular', 24014='Scartameno'. Shift -100 fails.",
+      "status": "REJECTED"
+    },
+    {
+      "ia_identifier": "abcuniversalcom00clau",
+      "title": "ABC Universal Commercial Electric Telegraphic Code, 5th ed.",
+      "year": 1901,
+      "code_range": "00001-100000+",
+      "bytes": 4798095,
+      "sha256": "4a9f51ef8b70353035f05fcc07e2610820c02c564384813c47f326a195bf22e8",
+      "mismatch_evidence": "25245='The machinery is out of order', 06573='Free of brokerage'. Shift -100 fails.",
+      "status": "REJECTED"
+    },
+    {
+      "ia_identifier": "generalminingnew00morerich",
+      "title": "Moreing & Neal New General and Mining Telegraph Code",
+      "year": 1905,
+      "code_range": "1-30000+",
+      "bytes": 1795715,
+      "sha256": "da58d460ee46cfa34810d11c0014647485284bfbfe7e716d6aa7fa87c9e44e88",
+      "mismatch_evidence": "Comma-formatted; 6573='Concentric', 6034='Clocktower', 7599='Cutlasses', 29077='Sighing'.",
+      "status": "REJECTED"
+    },
+    {
+      "ia_identifier": "mcneillscodearra00mcnerich",
+      "title": "Bedford McNeill's Mining & Metallurgical Code",
+      "year": 1895,
+      "code_range": "00001-40000+",
+      "bytes": 2736340,
+      "sha256": "85c551f6aa58ebcbe2723f7481ee422c534fd23cf17af7c254a4c64b4481f660",
+      "mismatch_evidence": "00101='Will abide by your decision', 06573='Bittersuss', 25245='crustar'. Shift -100 fails.",
+      "status": "REJECTED"
+    },
+    {
+      "ia_identifier": "mcneillscode190800mcnerich",
+      "title": "Bedford McNeill's Code (1908 edition)",
+      "year": 1908,
+      "code_range": "00001-100000+",
+      "bytes": 8062679,
+      "sha256": "8d35ebc1b9f2433a47881fdf1b1d605d59d32caf3565cad3c554cb5a32bec2a6",
+      "mismatch_evidence": "25245='Is a mere dropper from the main lode', 06573='Has it arrived', 06405='All necessary arrangements'.",
+      "status": "REJECTED"
+    },
+    {
+      "ia_identifier": "liebersstandard00liebgoog",
+      "title": "Lieber's Standard Telegraphic Code",
+      "year": 1896,
+      "code_range": "00001-75000",
+      "bytes": 3377726,
+      "sha256": "f55f1de4ecd00ee713eb64cd579560bab9b90f6773da95198a3b98b0fda4e86f",
+      "mismatch_evidence": "06573='Are chartering', 24014='hauling and milling', 29077='Will finish plans'. Shift -100 fails.",
+      "status": "REJECTED"
+    },
+    {
+      "ia_identifier": "WesternUnionTelegraphicCode",
+      "title": "Western Union Telegraphic Code (Universal Edition)",
+      "year": 1900,
+      "code_range": "00001-175000+",
+      "bytes": 7112675,
+      "sha256": "e95812d07067761893d0ee650e5c3a837e1fcc5e0888c0dbf36bd6a2e66997ff",
+      "mismatch_evidence": "25245='Depraoa', 06405='Brood water', 29077='Why do they not exclude?'.",
+      "status": "REJECTED"
+    },
+    {
+      "ia_identifier": "angloamericante00yorkgoog",
+      "title": "Anglo-American Telegraph Code",
+      "year": 1891,
+      "code_range": "5-digit",
+      "bytes": 1350234,
+      "sha256": "fd9eab0fdf65301932a41b684291febb400fd5acad0d84760d5a066f5c31ce1c",
+      "mismatch_evidence": "Only 2/6 key codes matched; 24014 in WAGES block.",
+      "status": "REJECTED"
+    },
+    {
+      "ia_identifier": "abcuniversalcom01thuegoog",
+      "title": "ABC Universal Commercial Electric Telegraphic Code, 1st ed. (Thue)",
+      "year": 1873,
+      "code_range": "5-digit",
+      "bytes": 550118,
+      "sha256": "4ce62e4cf66e5e7161dba1026bde2e7bee8cfc8e13d24031a642bac304426c26",
+      "mismatch_evidence": "Only 2/6 key codes matched.",
+      "status": "REJECTED"
+    },
+    {
+      "ia_identifier": "abcuniversalcom02thuegoog",
+      "title": "ABC Universal Commercial Electric Telegraphic Code, 4th ed. (Thue)",
+      "year": 1880,
+      "code_range": "5-digit",
+      "bytes": 1403223,
+      "sha256": "d901ff8fff8153eae560a94887c6b4f1e5406f7d4cc36fbb640111716824695e",
+      "mismatch_evidence": "25245='Vertagus', 24014='Scartameno'.",
+      "status": "REJECTED"
+    },
+    {
+      "ia_identifier": "abcuniversalcom03thuegoog",
+      "title": "ABC Universal Commercial Electric Telegraphic Code, 3rd ed. (Thue)",
+      "year": 1878,
+      "code_range": "5-digit",
+      "bytes": 835580,
+      "sha256": "d56a886146f9181b45f6e50d262c5c5b0748b2b1b97d8f789d85da218ed9d9cd",
+      "mismatch_evidence": "Only 2/6 key codes matched.",
+      "status": "REJECTED"
+    },
+    {
+      "ia_identifier": "internationalcab1912inte",
+      "title": "International Cable Directory / Code",
+      "year": 1912,
+      "code_range": "alpha/code",
+      "bytes": 7129437,
+      "sha256": "3bf5391b79abd4d58acac4f39a47131aed4018e51afc70344984b32906f9959b",
+      "mismatch_evidence": "0/6 key 5-digit codes matched.",
+      "status": "REJECTED"
+    },
+    {
+      "ia_identifier": "moderneconomyte00peycgoog",
+      "title": "Modern Economy Telegraph Code (Peycke)",
+      "year": 1908,
+      "code_range": "codewords",
+      "bytes": 656106,
+      "sha256": "aec2259fb880ce9274cb5779fe60b8103b9e8f2af3b3c3a8e713a50a7fcdd336",
+      "mismatch_evidence": "0/6 key 5-digit codes matched.",
+      "status": "REJECTED"
+    },
+    {
+      "ia_identifier": "telegramcodecon00unkngoog",
+      "title": "Ager's Telegram Code, 3rd ed.",
+      "year": 1880,
+      "code_range": "codewords",
+      "bytes": 1458491,
+      "sha256": "229902475e3cb5406b369b0cc34d4c81b59791e81eb4af6c6a1d5e1f749348df",
+      "mismatch_evidence": "0/6 key 5-digit codes matched.",
+      "status": "REJECTED"
+    },
+    {
+      "ia_identifier": "telegraphicminin00morerich",
+      "title": "Moreing & Neal Mining Code (early)",
+      "year": 1888,
+      "code_range": "codewords",
+      "bytes": 914069,
+      "sha256": "32bf3c166bbae0d9224fc6dfbae7fa941d80dd9988b3f321796c015e9a746036",
+      "mismatch_evidence": "0/6 key 5-digit codes matched.",
+      "status": "REJECTED"
+    },
+    {
+      "ia_identifier": "unicodeuniversa00unkngoog",
+      "title": "Unicode Universal Telegraph Code",
+      "year": 1889,
+      "code_range": "codewords",
+      "bytes": 240454,
+      "sha256": "15b36bb66c8a2b802592dd9020cf0d4399f6c82576c1296bcfcaa778042aa88a",
+      "mismatch_evidence": "0/6 key 5-digit codes matched.",
+      "status": "REJECTED"
+    },
+    {
+      "ia_identifier": "privatetelegraph00willrich",
+      "title": "Private Telegraph Code (Williams, Brown & Co.), 1st ed.",
+      "year": 1891,
+      "code_range": "codewords",
+      "bytes": 252376,
+      "sha256": "5cbe5edb0a79f0d44e9e54f4d1c963e079389032e27d7e17cbd3932eef1d201f",
+      "mismatch_evidence": "0/6 key 5-digit codes matched.",
+      "status": "REJECTED"
+    }
+  ],
+  "primary_file_hashes": {
+    "_ia/I_301_8_655_5.pdf": {
+      "bytes": 111643685,
+      "sha256": "b95b736adb01ee7a68d736ddb3ae73ced40a9ff9b1395ba2ad62951a26527d56"
+    },
+    "_ia/grajek_histocrypt.pdf": {
+      "bytes": 912196,
+      "sha256": "ccdeba8950f11766465940d8cbc56b2edf1ad987b9f6eca22c424e2d790acac6"
+    },
+    "renders/p80_95/p081.png": {
+      "bytes": 28071849,
+      "sha256": "97ffc51966c8749ff322e77e47962e857fb068f818845c424b94e454ff04d515"
+    },
+    "renders/p80_95/p082.png": {
+      "bytes": 34864613,
+      "sha256": "5d444d36033d098c6c67c4d10eff54d47ab6deb225126eccb83ee3973bd01d2c"
+    },
+    "renders/p80_95/p084.png": {
+      "bytes": 17951025,
+      "sha256": "0bcdd3640389eb0794dc353af1370c826cf5bcf52cb3c3b823eab1c0ba7b45fd"
+    },
+    "renders/p80_95/p085.png": {
+      "bytes": 36107595,
+      "sha256": "cb915baba4979697a741b123c0514fa4a7b22191562ccc31dc60303dde88427a"
+    },
+    "renders/p80_95/p086.png": {
+      "bytes": 44514760,
+      "sha256": "8400c97facdecc97b5549ed58ac27fedbb8b4b2b618be74aef2f25a7d38fe692"
+    },
+    "renders/p80_95/p087.png": {
+      "bytes": 35804762,
+      "sha256": "24104c64e496a482826bf4b710cd1b23d9b4d495d3390b08534ecf6137e987ac"
+    },
+    "renders/p80_95/p088.png": {
+      "bytes": 44918981,
+      "sha256": "11290e31478546e595f7cf853c20f6b9b656d9f4897a2798d627502bcd2cbb67"
+    },
+    "renders/p80_95/p090.png": {
+      "bytes": 41645402,
+      "sha256": "72f079ef96834a7a2882b81beedbb8026a0f346756a1b1c8925aef0a066db4b6"
+    },
+    "renders/p80_95/p092.png": {
+      "bytes": 31694579,
+      "sha256": "4d983ecadaff5381f37b35469fca8191d925fc7fdb44d79d5e86ffa2f9b99aae"
+    },
+    "renders/sheet_p80_95.png": {
+      "bytes": 3406125,
+      "sha256": "af6dab96462742aa1820d15a89f9c2a64015775472404ae462ea8bd796e9be20"
+    }
+  }
+}
