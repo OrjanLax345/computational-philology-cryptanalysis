@@ -1,0 +1,643 @@
+{
+  "schema_version": 1,
+  "license": "MIT",
+  "cat_id": 11422,
+  "cehm_record": 250139,
+  "cluster_id": "cdliv_libro6_1894_caslob",
+  "verdict": "UNSOLVED_NEGATIVE_RESULT_WITH_CODEBOOK_FAMILY_ID",
+  "queue_verdict": "TRAFFIC_CARD_ONLY",
+  "upstream_action": "archive_mirror_only",
+  "archive": "CEHM-Carso, Fondo CDLIV (Coleccion Jose Y. Limantour), Copiadores Ministro-I.2, Libro 6 (Feb 1894)",
+  "gate1_check": {
+    "repo": "dbourdeau/cyphersolver",
+    "query": "11422",
+    "hits": 0,
+    "status": "clean"
+  },
+  "primary_transcript": {
+    "cat_id": 11422,
+    "cehm_record": 250139,
+    "date": "1894-02-04",
+    "header": "Mexico Febrero 4/94",
+    "addressee_on_scan": "Caslob. London",
+    "addressee_in_cehm_ficha": "Camacho",
+    "clearance_and_signature": "Pase / Limantour",
+    "shelfmark": "CDLIV.Copiadores.Ministro-I.2.Libro6.412",
+    "verso_check": "CDLIV.Copiadores.Ministro-I.2.Libro6.412.0002.jpg returned HTTP 404 (single-sided wet-transfer press-copy; catalog note 'Texto al reverso' reflects mirrored bleed-through visible on recto).",
+    "verbatim_transcription": "Charles incentive from calomnie confirming unlikelihood american government to swarming initiative may [illegible ~2-3 letters] escapement soundable from Germany",
+    "line_breaks": [
+      "Charles incentive from calomnie",
+      "confirming unlikelihood american",
+      "government to swarming initiative may",
+      "[illegible ~2-3 letters] escapement soundable from Germany"
+    ],
+    "opening_indicator": "Charles",
+    "shared_codeword_with_1893_caslob": [
+      "initiative"
+    ],
+    "french_terms": [
+      "calomnie"
+    ],
+    "illegible_tokens": [
+      "Line 4 col 1 (~2-3 faint letters preceding 'escapement'; withheld, not guessed)"
+    ]
+  },
+  "continuity_with_1893_caslob": {
+    "prior_records": [
+      {
+        "cat_id": 10821,
+        "date": "1893-08-12",
+        "shelfmark": "CDLIV.Copiadores.Ministro-I.1.Libro2.420",
+        "opening_indicator": "Henry",
+        "addressee": "Caslob, London",
+        "clearance": "Pase / Limantour",
+        "french_term": "cendre"
+      },
+      {
+        "cat_id": 10822,
+        "date": "1893-08-14",
+        "shelfmark": "CDLIV.Copiadores.Ministro-I.1.Libro2.426",
+        "opening_indicator": "Alfred",
+        "addressee": "Caslob, London",
+        "clearance": "Pase / Limantour",
+        "shared_word": "initiative"
+      }
+    ],
+    "time_span_days": 176,
+    "note": "Consistent Caslob London telegram template across Aug 1893 and Feb 1894: given-name opening indicator (Henry / Alfred / Charles), Pase / Limantour clearance mark, ABC 4th Ed. (1880/1881) codeword vocabulary mixed with French words (cendre / calomnie), and shared codeword 'initiative'."
+  },
+  "rare_test_sets": {
+    "cat11422_7": [
+      "incentive",
+      "calomnie",
+      "unlikelihood",
+      "swarming",
+      "initiative",
+      "escapement",
+      "soundable"
+    ],
+    "prior_caslob_19_from_10821_10822": [
+      "adventurer",
+      "cendre",
+      "anthem",
+      "tithable",
+      "militated",
+      "sunlit",
+      "incursion",
+      "jaspear",
+      "alecost",
+      "lacerating",
+      "swingingly",
+      "viceregent",
+      "verminates",
+      "offset",
+      "lurid",
+      "aloud",
+      "paroxysm",
+      "initiative",
+      "weepingly"
+    ],
+    "combined_caslob_25_unique": [
+      "adventurer",
+      "cendre",
+      "anthem",
+      "tithable",
+      "militated",
+      "sunlit",
+      "incursion",
+      "jaspear",
+      "alecost",
+      "lacerating",
+      "swingingly",
+      "viceregent",
+      "verminates",
+      "offset",
+      "lurid",
+      "aloud",
+      "paroxysm",
+      "initiative",
+      "weepingly",
+      "incentive",
+      "calomnie",
+      "unlikelihood",
+      "swarming",
+      "escapement",
+      "soundable"
+    ]
+  },
+  "abc4_1881_sample_entries": [
+    {
+      "codeword": "escapement",
+      "code_number_ocr": "05574",
+      "section": "Exchange",
+      "raw_meaning_note": "In 05571-05600 Exchange block (Code Word line L34541); index 3 after Escabeau (05571) corresponds to 'Present rate of exchange too high' (OCR columns misaligned; raw commercial exchange sense fails diplomatic context)."
+    },
+    {
+      "codeword": "soundable",
+      "code_number_ocr": "13412",
+      "section": "Sold",
+      "raw_meaning_note": "Inline OCR pair L74979-L74983: 13412 Soundable = 'Could not be sold' (fails context with 'from Germany')."
+    },
+    {
+      "codeword": "incentive",
+      "code_number_ocr": "unparsed_column",
+      "section": "Inclined/Inclusive",
+      "raw_meaning_note": "Present in Code Word column (L42330, between Incensor and Incerative); surrounding phrases are Inclined/Inclusive/Inconsistent commercial clauses."
+    },
+    {
+      "codeword": "swarming",
+      "code_number_ocr": "unparsed_column",
+      "section": "Supply",
+      "raw_meaning_note": "Present in Code Word column (L78271, between Swansdown and Swart/iily); surrounding phrases are Supply (ex ship / ex quay / FOB) clauses."
+    },
+    {
+      "codeword": "initiative",
+      "code_number_ocr": "07406_approx",
+      "section": "Insurance",
+      "raw_meaning_note": "Present in Code Word column (L43091, between Initiated and Injection); also appears in #10822 (1893-08-14). Surrounding phrases are marine Insurance clauses."
+    }
+  ],
+  "codebook_matrix": [
+    {
+      "source_id": "ABC_4ed_1881",
+      "ia_id": "abcuniversalco00clau",
+      "year": 1881,
+      "description": "A.B.C. Universal Commercial Electric Telegraphic Code, 4th Ed. (1881)",
+      "unique_4_16_tokens": 28946,
+      "cat11422_hits": 5,
+      "cat11422_total": 7,
+      "cat11422_rate": 0.7143,
+      "cat11422_matched": [
+        "incentive",
+        "swarming",
+        "initiative",
+        "escapement",
+        "soundable"
+      ],
+      "combined_caslob_hits": 19,
+      "combined_caslob_total": 25,
+      "combined_caslob_rate": 0.76,
+      "combined_caslob_matched": [
+        "adventurer",
+        "anthem",
+        "tithable",
+        "militated",
+        "sunlit",
+        "incursion",
+        "jaspear",
+        "alecost",
+        "lacerating",
+        "swingingly",
+        "offset",
+        "lurid",
+        "aloud",
+        "paroxysm",
+        "initiative",
+        "incentive",
+        "swarming",
+        "escapement",
+        "soundable"
+      ]
+    },
+    {
+      "source_id": "ABC_4ed_1880_02",
+      "ia_id": "abcuniversalcom02thuegoog",
+      "year": 1880,
+      "description": "A.B.C. 4th Ed. reprint (1880; IA metadata misdated 1901)",
+      "unique_4_16_tokens": 34854,
+      "cat11422_hits": 4,
+      "cat11422_total": 7,
+      "cat11422_rate": 0.5714,
+      "cat11422_matched": [
+        "incentive",
+        "swarming",
+        "initiative",
+        "escapement"
+      ],
+      "combined_caslob_hits": 16,
+      "combined_caslob_total": 25,
+      "combined_caslob_rate": 0.64,
+      "combined_caslob_matched": [
+        "adventurer",
+        "anthem",
+        "militated",
+        "sunlit",
+        "incursion",
+        "alecost",
+        "lacerating",
+        "swingingly",
+        "offset",
+        "lurid",
+        "aloud",
+        "paroxysm",
+        "initiative",
+        "incentive",
+        "swarming",
+        "escapement"
+      ]
+    },
+    {
+      "source_id": "Slater_1888",
+      "ia_id": "telegraphiccodet00slatuoft",
+      "year": 1888,
+      "description": "Slater Telegraphic Code (1888, dictionary list)",
+      "unique_4_16_tokens": 24623,
+      "cat11422_hits": 4,
+      "cat11422_total": 7,
+      "cat11422_rate": 0.5714,
+      "cat11422_matched": [
+        "incentive",
+        "swarming",
+        "initiative",
+        "escapement"
+      ],
+      "combined_caslob_hits": 13,
+      "combined_caslob_total": 25,
+      "combined_caslob_rate": 0.52,
+      "combined_caslob_matched": [
+        "adventurer",
+        "anthem",
+        "militated",
+        "incursion",
+        "lacerating",
+        "offset",
+        "lurid",
+        "aloud",
+        "paroxysm",
+        "initiative",
+        "incentive",
+        "swarming",
+        "escapement"
+      ]
+    },
+    {
+      "source_id": "ABC_3ed_1876",
+      "ia_id": "abcuniversalcom03thuegoog",
+      "year": 1876,
+      "description": "A.B.C. 3rd Ed. (1876)",
+      "unique_4_16_tokens": 23211,
+      "cat11422_hits": 2,
+      "cat11422_total": 7,
+      "cat11422_rate": 0.2857,
+      "cat11422_matched": [
+        "incentive",
+        "swarming"
+      ],
+      "combined_caslob_hits": 9,
+      "combined_caslob_total": 25,
+      "combined_caslob_rate": 0.36,
+      "combined_caslob_matched": [
+        "anthem",
+        "militated",
+        "alecost",
+        "lurid",
+        "aloud",
+        "paroxysm",
+        "weepingly",
+        "incentive",
+        "swarming"
+      ]
+    },
+    {
+      "source_id": "McNeill_1895",
+      "ia_id": "mcneillscodearra00mcnerich",
+      "year": 1895,
+      "description": "McNeill Code (1895)",
+      "unique_4_16_tokens": 58419,
+      "cat11422_hits": 2,
+      "cat11422_total": 7,
+      "cat11422_rate": 0.2857,
+      "cat11422_matched": [
+        "incentive",
+        "escapement"
+      ],
+      "combined_caslob_hits": 6,
+      "combined_caslob_total": 25,
+      "combined_caslob_rate": 0.24,
+      "combined_caslob_matched": [
+        "adventurer",
+        "tithable",
+        "offset",
+        "weepingly",
+        "incentive",
+        "escapement"
+      ]
+    },
+    {
+      "source_id": "TelCode_unk",
+      "ia_id": "telegramcodecon00unkngoog",
+      "year": 1890,
+      "description": "Condensed Telegram Code (unknown date)",
+      "unique_4_16_tokens": 59264,
+      "cat11422_hits": 1,
+      "cat11422_total": 7,
+      "cat11422_rate": 0.1429,
+      "cat11422_matched": [
+        "swarming"
+      ],
+      "combined_caslob_hits": 7,
+      "combined_caslob_total": 25,
+      "combined_caslob_rate": 0.28,
+      "combined_caslob_matched": [
+        "anthem",
+        "tithable",
+        "jaspear",
+        "offset",
+        "aloud",
+        "paroxysm",
+        "swarming"
+      ]
+    },
+    {
+      "source_id": "ABC_2ed_1874_01",
+      "ia_id": "abcuniversalcom01thuegoog",
+      "year": 1874,
+      "description": "A.B.C. early edition (abcuniversalcom01thuegoog)",
+      "unique_4_16_tokens": 18054,
+      "cat11422_hits": 1,
+      "cat11422_total": 7,
+      "cat11422_rate": 0.1429,
+      "cat11422_matched": [
+        "incentive"
+      ],
+      "combined_caslob_hits": 5,
+      "combined_caslob_total": 25,
+      "combined_caslob_rate": 0.2,
+      "combined_caslob_matched": [
+        "anthem",
+        "lurid",
+        "aloud",
+        "paroxysm",
+        "incentive"
+      ]
+    },
+    {
+      "source_id": "AngloAm_1891",
+      "ia_id": "angloamericante00yorkgoog",
+      "year": 1891,
+      "description": "Anglo-American Telegraphic Code (1891)",
+      "unique_4_16_tokens": 32082,
+      "cat11422_hits": 1,
+      "cat11422_total": 7,
+      "cat11422_rate": 0.1429,
+      "cat11422_matched": [
+        "escapement"
+      ],
+      "combined_caslob_hits": 5,
+      "combined_caslob_total": 25,
+      "combined_caslob_rate": 0.2,
+      "combined_caslob_matched": [
+        "incursion",
+        "offset",
+        "aloud",
+        "weepingly",
+        "escapement"
+      ]
+    },
+    {
+      "source_id": "CIHM_32853",
+      "ia_id": "cihm_32853",
+      "year": 1880,
+      "description": "CIHM 32853 telegraphic code",
+      "unique_4_16_tokens": 4535,
+      "cat11422_hits": 1,
+      "cat11422_total": 7,
+      "cat11422_rate": 0.1429,
+      "cat11422_matched": [
+        "incentive"
+      ],
+      "combined_caslob_hits": 2,
+      "combined_caslob_total": 25,
+      "combined_caslob_rate": 0.08,
+      "combined_caslob_matched": [
+        "incursion",
+        "incentive"
+      ]
+    },
+    {
+      "source_id": "ModEcon_1880s",
+      "ia_id": "moderneconomyte00peycgoog",
+      "year": 1880,
+      "description": "Modern Economy Telegraphic Code",
+      "unique_4_16_tokens": 24645,
+      "cat11422_hits": 1,
+      "cat11422_total": 7,
+      "cat11422_rate": 0.1429,
+      "cat11422_matched": [
+        "incentive"
+      ],
+      "combined_caslob_hits": 2,
+      "combined_caslob_total": 25,
+      "combined_caslob_rate": 0.08,
+      "combined_caslob_matched": [
+        "offset",
+        "incentive"
+      ]
+    },
+    {
+      "source_id": "IntCable_1912",
+      "ia_id": "internationalcab1912inte",
+      "year": 1912,
+      "description": "International Cable Directory (1912)",
+      "unique_4_16_tokens": 82555,
+      "cat11422_hits": 1,
+      "cat11422_total": 7,
+      "cat11422_rate": 0.1429,
+      "cat11422_matched": [
+        "initiative"
+      ],
+      "combined_caslob_hits": 1,
+      "combined_caslob_total": 25,
+      "combined_caslob_rate": 0.04,
+      "combined_caslob_matched": [
+        "initiative"
+      ]
+    },
+    {
+      "source_id": "Moreing_1888",
+      "ia_id": "telegraphicminin00morerich",
+      "year": 1888,
+      "description": "Moreing Telegraphic Mining Code (1888)",
+      "unique_4_16_tokens": 21174,
+      "cat11422_hits": 0,
+      "cat11422_total": 7,
+      "cat11422_rate": 0.0,
+      "cat11422_matched": [],
+      "combined_caslob_hits": 6,
+      "combined_caslob_total": 25,
+      "combined_caslob_rate": 0.24,
+      "combined_caslob_matched": [
+        "tithable",
+        "incursion",
+        "jaspear",
+        "lacerating",
+        "paroxysm",
+        "weepingly"
+      ]
+    },
+    {
+      "source_id": "PrivTel_will",
+      "ia_id": "privatetelegraph00willrich",
+      "year": 1880,
+      "description": "Williams Private Telegraphic Code",
+      "unique_4_16_tokens": 8956,
+      "cat11422_hits": 0,
+      "cat11422_total": 7,
+      "cat11422_rate": 0.0,
+      "cat11422_matched": [],
+      "combined_caslob_hits": 4,
+      "combined_caslob_total": 25,
+      "combined_caslob_rate": 0.16,
+      "combined_caslob_matched": [
+        "anthem",
+        "offset",
+        "lurid",
+        "aloud"
+      ]
+    },
+    {
+      "source_id": "ABC_5ed_1901",
+      "ia_id": "abcuniversalcom00clau",
+      "year": 1901,
+      "description": "A.B.C. Universal Commercial Electric Telegraphic Code, 5th Ed. (1901)",
+      "unique_4_16_tokens": 98825,
+      "cat11422_hits": 0,
+      "cat11422_total": 7,
+      "cat11422_rate": 0.0,
+      "cat11422_matched": [],
+      "combined_caslob_hits": 1,
+      "combined_caslob_total": 25,
+      "combined_caslob_rate": 0.04,
+      "combined_caslob_matched": [
+        "aloud"
+      ]
+    },
+    {
+      "source_id": "Unicode_unk",
+      "ia_id": "unicodeuniversa00unkngoog",
+      "year": 1890,
+      "description": "Unicode Universal Telegraphic Phrase Book",
+      "unique_4_16_tokens": 8027,
+      "cat11422_hits": 0,
+      "cat11422_total": 7,
+      "cat11422_rate": 0.0,
+      "cat11422_matched": [],
+      "combined_caslob_hits": 0,
+      "combined_caslob_total": 25,
+      "combined_caslob_rate": 0.0,
+      "combined_caslob_matched": []
+    }
+  ],
+  "binomial_significance": {
+    "cat11422_k": 5,
+    "cat11422_n": 7,
+    "cat11422_vs_p0_05": 6.027344e-06,
+    "cat11422_vs_wu1901_p0_105": 0.0002232264,
+    "cat11422_vs_p0_25": 0.01287842,
+    "cat11422_vs_mcneill_rate": 0.02327504,
+    "combined_k": 19,
+    "combined_n": 25,
+    "combined_vs_wu1901_p0_105": 2.3834e-14,
+    "combined_vs_p0_25": 1.271037e-07,
+    "note": "p0=0.105 is the Western Union 1901 hit rate (2/19) recorded in prior #10821-#10822 analysis; p0=0.05 is a conservative floor for ABC 5th Ed. (0/7 on #11422)."
+  },
+  "neighbor_sweep_summary": {
+    "pages_checked": 8,
+    "all_http_200": true,
+    "range": "Libro6.408-411, 413-416",
+    "additional_cipher_leaves": 0,
+    "clear_parallels_found": 0
+  },
+  "source_scans": [
+    {
+      "file": "CDLIV.Copiadores.Ministro-I.2.Libro6.412.0001.jpg",
+      "cat_id": 11422,
+      "cehm_record": 250139,
+      "shelfmark": "CDLIV.Copiadores.Ministro-I.2.Libro6.412",
+      "date": "1894-02-04",
+      "role": "primary_cipher_telegram",
+      "bytes": 1346571,
+      "sha256": "91efb6675218277b8070c82915e21c7a460078fc0fefb77865abfd81c6d9611f"
+    },
+    {
+      "file": "CDLIV.Copiadores.Ministro-I.2.Libro6.408.0001.jpg",
+      "source_dir": "stream_20261222_cat11422_solver-8/_ia/neighbors",
+      "shelfmark": "CDLIV.Copiadores.Ministro-I.2.Libro6.408",
+      "date": "1894-02-03",
+      "role": "clear_spanish_telegram",
+      "note": "To Gov. Teodoro A. Dehesa, Veracruz (signed Limantour)",
+      "bytes": 1299974,
+      "sha256": "7968af709b6f978e1e72a66992a7c983efb17e1f75ae02dfcb1fdf68563d6c5b"
+    },
+    {
+      "file": "CDLIV.Copiadores.Ministro-I.2.Libro6.409.0001.jpg",
+      "source_dir": "stream_20261222_cat11422_solver-8/_ia/neighbors",
+      "shelfmark": "CDLIV.Copiadores.Ministro-I.2.Libro6.409",
+      "date": "1894-02-03",
+      "role": "clear_spanish_letter",
+      "note": "To Francisco D. Macin",
+      "bytes": 1456339,
+      "sha256": "0aa4deaac4d24cc51a458628a80f9fd8b87300e2df0774dcfe1202e8726b89a7"
+    },
+    {
+      "file": "CDLIV.Copiadores.Ministro-I.2.Libro6.410.0001.jpg",
+      "source_dir": "stream_20261222_cat11422_solver-8/_ia/neighbors",
+      "shelfmark": "CDLIV.Copiadores.Ministro-I.2.Libro6.410",
+      "date": "1894-02-03",
+      "role": "clear_spanish_letter",
+      "note": "To Manuel Gonzalez Cosio",
+      "bytes": 1359164,
+      "sha256": "1c1e2f4d1fedeafb1ca7bb5703b9eca6fc940034c9309c3f41c6c77171a7d1f3"
+    },
+    {
+      "file": "CDLIV.Copiadores.Ministro-I.2.Libro6.411.0001.jpg",
+      "source_dir": "stream_20261222_cat11422_solver-8/_ia/neighbors",
+      "shelfmark": "CDLIV.Copiadores.Ministro-I.2.Libro6.411",
+      "date": "1894-02-03",
+      "role": "clear_spanish_letter",
+      "note": "To Tomas T. Crittenden, US Consul General",
+      "bytes": 1364804,
+      "sha256": "f915ce26686fec5162fea67c2340b2cc5810ab754cc270543a60e4f9159e9ebb"
+    },
+    {
+      "file": "CDLIV.Copiadores.Ministro-I.2.Libro6.413.0001.jpg",
+      "source_dir": "stream_20261222_cat11422_solver-8/_ia/neighbors",
+      "shelfmark": "CDLIV.Copiadores.Ministro-I.2.Libro6.413",
+      "date": "",
+      "role": "missing_leaf_placeholder",
+      "note": "DOCUMENTO FALTANTE DE ORIGEN DE PROCEDENCIA",
+      "bytes": 1160927,
+      "sha256": "d6cbadc25add87cfc47e3d29e39f623b3937cfed83128348153f80678128bd87"
+    },
+    {
+      "file": "CDLIV.Copiadores.Ministro-I.2.Libro6.414.0001.jpg",
+      "source_dir": "stream_20261222_cat11422_solver-8/_ia/neighbors",
+      "shelfmark": "CDLIV.Copiadores.Ministro-I.2.Libro6.414",
+      "date": "1894-02-07",
+      "role": "clear_spanish_letter",
+      "note": "To Lorenz y Compania, Nuremberg",
+      "bytes": 1478703,
+      "sha256": "8567e58d5a8b88008d79920305dbf89f576acf98bc529590bf167d1e4c5c3ba4"
+    },
+    {
+      "file": "CDLIV.Copiadores.Ministro-I.2.Libro6.415.0001.jpg",
+      "source_dir": "stream_20261222_cat11422_solver-8/_ia/neighbors",
+      "shelfmark": "CDLIV.Copiadores.Ministro-I.2.Libro6.415",
+      "date": "1894-02-07",
+      "role": "clear_spanish_letter",
+      "note": "To Jose Saluto",
+      "bytes": 1380549,
+      "sha256": "a271769c34ada8eec437be7bbe9d0565a174fbf7dfefa88138f1ce47fc0d447d"
+    },
+    {
+      "file": "CDLIV.Copiadores.Ministro-I.2.Libro6.416.0001.jpg",
+      "source_dir": "stream_20261222_cat11422_solver-8/_ia/neighbors",
+      "shelfmark": "CDLIV.Copiadores.Ministro-I.2.Libro6.416",
+      "date": "1894-02-07",
+      "role": "clear_spanish_letter",
+      "note": "To Adolfo G. Brito",
+      "bytes": 1333335,
+      "sha256": "9a913b59ff4709e0b78bf6edc927fc5f1825014b612ae01d73336636edf7ce69"
+    }
+  ]
+}
