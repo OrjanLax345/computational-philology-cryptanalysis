@@ -1,0 +1,33 @@
+entry_id	doc	leaf	line	group	digits	suffix	legibility	context
+G01	0077	1	2	8534	4		clear	Urgente 99 [8534] 784.
+G02	0077	1	3	10699	5		clear	Vexca [10699] 18890 2040
+G03	0077	1	3	18890	5		clear	10699 [18890] 2040
+G04	0077	1	3	2040	4		clear	18890 [2040] [wm-occluded]
+G05	0077	1	4	15635	5		clear	[15635] comigo ponto
+G06	0077	1	5	40362S	5	S	clear	autoridades [40362S] 34755S
+G07	0077	1	5	34755S	5	S	clear	40362S [34755S] sempre
+G08	0077	1	6	6421	4		clear	sempre [6421] 15856 1050 5889
+G09	0077	1	6	15856	5		clear	6421 [15856] 1050 5889
+G10	0077	1	6	1050	4		clear	15856 [1050] 5889 tocando aqui
+G11	0077	1	6	5889	4		clear	1050 [5889] tocando aqui sem
+G12	0077	2	1	8164	4		clear	aproveitai [8164] e quando tivesse
+G13	0077	2	1	1906	4		clear	quando tivesse [1906] poder
+G14	0077	2	2	41761	5		clear	poder [41761] 1050 avisaria Vexca
+G15	0077	2	2	1050	4		clear	41761 [1050] avisaria Vexca Sanvicente
+G16	0077	2	3	[8870?]	4		partial_wm_bars	ficariamos [8870?] 1050
+G17	0077	2	3	1050	4		clear	[8870?] [1050] e [wm-occluded]
+G18	0077	2	3	[wm-1]	0		occluded_wm	1050 e [wm-1] [wm-2] deixaria ser
+G19	0077	2	3	[wm-2]	0		occluded_wm	[wm-1] [wm-2] deixaria ser
+G20	0077	2	4	41761	5		clear	aqui preciso [41761] 14737 tambem
+G21	0077	2	4	14737	5		clear	41761 [14737] tambem aguardo
+S01	0076	1	2	36158	5		clear	informo VExa que [36158] 13838 10963
+S02	0076	1	2	13838	5		clear	36158 [13838] 10963 Antas
+S03	0076	1	2	10963	5		clear	13838 [10963] Antas chefado
+S04	0076	1	4	28018	5		clear	de [28018] Precisa [35478?]
+S05	0076	1	4	[35478?]	5		partial_wm_text	Precisa [35478?] Companhia
+S06	0076	1	7	36953	5		clear	no qual foi [36953] 46222 40394
+S07	0076	1	7	46222	5		clear	36953 [46222] 40394
+S08	0076	1	8	40394	5		clear	46222 [40394] que 1531
+S09	0076	1	8	1531	4		clear	que [1531] podera ser Colocado
+S10	0076	2	1	5419	4		clear	Caso possua [5419] faltou 10963
+S11	0076	2	2	10963	5		clear	faltou [10963] Ambas
