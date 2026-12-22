@@ -1,0 +1,103 @@
+{
+  "catalogue_id": 11497,
+  "title": "Minister of War Ogazon to General Francisco Tolentino, Tepic, code telegram on orders of the President, 9 July 1877",
+  "shelfmark": "AHSEDENA, Fondo Operaciones Militares, exp. XI/481.4/11826, PDF p. 107",
+  "date": "1877-07-09",
+  "sender": "Pedro Ogazon, Minister of War",
+  "recipient": "General Francisco Tolentino, Tepic",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "method": "not solved",
+  "blocker": "needs-codebook (1877 printed Mexican War Ministry dictionary / Clave del C. Presidente not digitized online; zero exact word-code overlap with sibling glosses on 11826 p.109 or 9920 p.30)",
+  "license": "MIT",
+  "source_scans": [
+    {
+      "file": "sedena_11826.pdf",
+      "bytes": 96042640,
+      "sha256": "1c3d54793b6bfbd086150a7d86de6bb43c112376cc739097af7f0a912983988c",
+      "url": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11826.pdf",
+      "role": "primary_target_pdf_p107_and_p109_gloss"
+    },
+    {
+      "file": "sedena_9920.pdf",
+      "bytes": 10073020,
+      "sha256": "51c94668f51116acd7c3755711539f36231de2c03974db8091e4fe6757ad6cfc",
+      "url": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9920.pdf",
+      "role": "sibling_dossier_naming_Clave_del_C_Presidente_and_p30_clear_pair"
+    }
+  ],
+  "cipher_system_identified": {
+    "name": "Clave del C. Presidente (Mexican War Ministry 3-tier numbered codebook)",
+    "named_in_witness": "AHSEDENA XI/481.4/9920 PDF pp. 14 & 46 (April-June 1878)",
+    "probable_printed_relation": "Diccionario telegrafico (Mexico: Imprenta del Gobierno, en Palacio, a cargo de Manuel Rivera, 1877; 8o marquilla, 256 pp.; un-digitized)",
+    "tiers": [
+      "low_numeric (<1000): spelling/syllabary/function words (e.g. 202, 33, 175?, 203, 217, 223, 224, 167, 113, 168, 42)",
+      "word_4digit (~1000-8500): numbered dictionary words",
+      "grammar modifiers: N^c conjugation markers (3^c, 18^c?, 43^c, 85^c on p.107) and q / q^s plural/grammatical markers"
+    ]
+  },
+  "metrics": {
+    "lines": 12,
+    "total_tokens": 51,
+    "distinct_normalized_tokens": 38,
+    "tier_low_numeric_lt1000": 13,
+    "tier_low_numeric_distinct": 12,
+    "tier_word_4digit_ge1000": 22,
+    "tier_word_4digit_distinct": 20,
+    "tier_grammar_c": 5,
+    "tier_grammar_c_distinct": 4,
+    "tier_grammar_q_qs": 11,
+    "uncertain_5_or_8_count": 13,
+    "witness_rows": 21,
+    "witness_numeric_overlap": [],
+    "top_tokens": [
+      [
+        "q^s",
+        9
+      ],
+      [
+        "175",
+        2
+      ],
+      [
+        "3918",
+        2
+      ],
+      [
+        "q",
+        2
+      ],
+      [
+        "2218",
+        2
+      ],
+      [
+        "85^c",
+        2
+      ],
+      [
+        "6833",
+        1
+      ],
+      [
+        "2774",
+        1
+      ],
+      [
+        "3^c",
+        1
+      ],
+      [
+        "3969",
+        1
+      ],
+      [
+        "326",
+        1
+      ],
+      [
+        "6855",
+        1
+      ]
+    ]
+  }
+}

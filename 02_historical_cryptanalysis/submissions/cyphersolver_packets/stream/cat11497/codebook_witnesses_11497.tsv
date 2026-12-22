@@ -1,0 +1,25 @@
+# Partial Rosetta-stone codebook witnesses from sibling archival leaves (zero exact word overlap with cat 11497 body)
+# Sources: AHSEDENA XI/481.4/11826 p. 109 (Tolentino, 14 July 1877, pencil glosses) and XI/481.4/9920 p. 30 (Flores, 17 May 1878, signed clear text)
+# System: Mexican War Ministry 'Clave del C. Presidente' (explicitly named in exp. 9920 pp. 14 & 46)
+code	gloss	witness_source	tier	overlap_with_11497
+2389	comandte (comandante)	XI/481.4/11826 p.109 pencil	word_4digit	none
+3349	Embarcar (cf. 5349 on p.108)	XI/481.4/11826 p.109 pencil	word_4digit	none (cf. p.108)
+3399	energia	XI/481.4/11826 p.109 pencil	word_4digit	none
+4581	lealtad	XI/481.4/11826 p.109 pencil	word_4digit	none
+5872	pruebas	XI/481.4/11826 p.109 pencil	word_4digit	none
+6024	reclutaje (reclutas)	XI/481.4/11826 p.109 pencil	word_4digit	none
+1177	Ciudad (tentative positional alignment)	XI/481.4/9920 p.30 clear text	word_4digit	none
+1582	cumplir[e] (with 25^c)	XI/481.4/9920 p.30 clear text	word_4digit	none
+1622	de (tentative positional alignment)	XI/481.4/9920 p.30 clear text	word_4digit	none
+2065	disposiciones (with q^s q^s)	XI/481.4/9920 p.30 clear text	word_4digit	none
+2460	Estar / estoy (with 1^c)	XI/481.4/9920 p.30 clear text	word_4digit	none
+2575	explorar	XI/481.4/9920 p.30 clear text	word_4digit	none
+3563	las (tentative positional alignment)	XI/481.4/9920 p.30 clear text	word_4digit	none
+3809	Mando	XI/481.4/9920 p.30 clear text	word_4digit	none
+4250	observacion	XI/481.4/9920 p.30 clear text	word_4digit	none
+6396	V. E. (tentative positional alignment)	XI/481.4/9920 p.30 clear text	word_4digit	none
+6554	Victoria (Ciudad Victoria)	XI/481.4/9920 p.30 clear text	word_4digit	none
+96	en (tentative positional alignment)	XI/481.4/9920 p.30 clear text	low_numeric	none
+1^c	conjugation marker (with 2460 -> estoy)	XI/481.4/9920 p.30 clear text	grammar_c	structural_only
+25^c	conjugation marker (with 1582 -> cumplire)	XI/481.4/9920 p.30 clear text	grammar_c	structural_only
+q^s	plural/grammatical marker (cf. pruebas, disposiciones)	XI/481.4/11826 p.109 & 9920 p.30	grammar_qs	structural_only
