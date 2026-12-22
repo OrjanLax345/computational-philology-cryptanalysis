@@ -1,0 +1,838 @@
+{
+  "schema_version": 1,
+  "license": "MIT",
+  "cluster_id": "cdliv_libro2_1893_borthwick_caslob",
+  "verdict": "UNSOLVED_NEGATIVE_RESULT_WITH_CODEBOOK_FAMILY_ID",
+  "upstream_action": "archive_mirror_only",
+  "archive": "CEHM-Carso, Fondo CDLIV (Coleccion Jose Y. Limantour), Copiadores Ministro-I.1, Libro 2 (Aug 1893)",
+  "gate1_github_check": {
+    "repo": "dbourdeau/cyphersolver",
+    "queries": [
+      "Borthwick",
+      "Caslob",
+      "Libro2",
+      "10821",
+      "10822",
+      "10828",
+      "10829"
+    ],
+    "result_each_total_count": 1,
+    "sole_hit_issue": 2976,
+    "sole_hit_note": "Issue #2976 only recorded a negative raw ABC 4th/5th & WU check for #10821/#10822/#10828/#10829; zero extraction or decode PRs/issues exist."
+  },
+  "primary_transcripts": [
+    {
+      "cat_id": 10828,
+      "cehm_record": 248572,
+      "date": "1893-08-08",
+      "addressee": "Borthwick, London",
+      "shelfmark": "CDLIV.Copiadores.Ministro-I.1.Libro2.342",
+      "language": "English (commercial/private code)",
+      "verbatim": "Deliver next underverse patchwork hackney against payment making up-price a biedermann company. votaries.",
+      "contextual_notes": "Contains London Stock Exchange settlement term 'making up-price'; 'Borthwick' likely refers to Borthwick, Wark & Co. (Bartholomew House / Copthall Court, London)."
+    },
+    {
+      "cat_id": 10829,
+      "cehm_record": 248571,
+      "date": "1893-08-08",
+      "addressee": "Borthwick, London",
+      "shelfmark": "CDLIV.Copiadores.Ministro-I.1.Libro2.343",
+      "language": "English (commercial/private code)",
+      "verbatim": "Government lets reward twaddle concerning payment feasibly in historical or reduction sibilant believed here twaddle emanating from quandary unexplored patented hackney canhook.",
+      "contextual_notes": "Same-day structural parallel to clear Spanish telegram Libro2.320 (Limantour to Camacho, 8 Aug 1893). Repeats 'twaddle' (2x, aligns structurally to 'rumores') and shares 'hackney' with #10828."
+    },
+    {
+      "cat_id": 10821,
+      "cehm_record": 248629,
+      "date": "1893-08-12",
+      "addressee": "Caslob, London",
+      "shelfmark": "CDLIV.Copiadores.Ministro-I.1.Libro2.420",
+      "language": "English (ABC 4th Ed. 1880/1881 wordlist family; not raw edition)",
+      "verbatim": "Henry adventurer cendre anthem to me a breach at most tithable militated may be sunlit diverse wardens notwithstanding would be incursion friendly jaspear between you and cendre were I previously alecost about probabilities constant accrue governments wardens transmitted by noetz lacerating.",
+      "contextual_notes": "Opening 'Henry' parallels 'Alfred' in #10822 (possible serial/indicator). Repeats 'cendre' (2x) and 'wardens' (2x). Names 'noetz' (Edouard Noetzlin, Banamex / Paribas)."
+    },
+    {
+      "cat_id": 10822,
+      "cehm_record": 248636,
+      "date": "1893-08-14",
+      "addressee": "Caslob, London",
+      "shelfmark": "CDLIV.Copiadores.Ministro-I.1.Libro2.426",
+      "language": "English (ABC 4th Ed. 1880/1881 wordlist family; not raw edition)",
+      "verbatim": "Alfred swingingly and will viceregent Constants verminates warn you offset am strongly solicited on all sides lurid aloud paroxysm sixes initiative Camacho weepingly confer with you.",
+      "contextual_notes": "Opening 'Alfred' parallels 'Henry' in #10821. Names Simon Camacho (Mexico's financial agent in London). Capitalized 'Constants' may denote a proper name or capitalized codeword."
+    }
+  ],
+  "neighbor_parallels": [
+    {
+      "shelfmark": "CDLIV.Copiadores.Ministro-I.1.Libro2.320",
+      "cehm_record": 248551,
+      "date": "1893-08-08",
+      "addressee": "Camacho, Agente financiero, Londres",
+      "language": "Spanish (clear)",
+      "verbatim": "Rumores de que Gobierno ha resuelto pagar proximo cupon en plata o reduciendo redito son falsos. -- Puede publicar lo anterior si no teme inconvenientes.",
+      "alignment_note": "Same-day clear-Spanish parallel to #10829 (Borthwick): 'Gobierno' <-> 'Government', 'Rumores' <-> 'twaddle' (2x), 'pago ... en plata o reduciendo redito' <-> 'payment feasibly in historical or reduction sibilant'. Note: structural alignment only, not a confirmed codebook key table."
+    },
+    {
+      "shelfmark": "CDLIV.Copiadores.Ministro-I.1.Libro2.369",
+      "date": "1893-08-10",
+      "addressee": "Agente financiero de Mexico en Londres",
+      "language": "Spanish (clear)",
+      "verbatim": "Limitese Ud. a publicar, que el Gobierno Mexicano en vista de tan diversos y fantasticos rumores que en estos dias han circulado sobre supuestas determinaciones suyas, concernientes al servicio de la Deuda nacional, no cree necesario, por ahora, desmentirlos ni hacer rectificacion alguna.",
+      "alignment_note": "Clear follow-up two days after #10829 / Libro2.320 instructing Camacho not to issue further denials of debt-service rumours."
+    }
+  ],
+  "neighbor_sweep_summary": {
+    "pages_probed": 26,
+    "all_http_200": true,
+    "ranges": [
+      "Libro2.320",
+      "Libro2.338-341",
+      "Libro2.344-348",
+      "Libro2.369",
+      "Libro2.416-419",
+      "Libro2.421-425",
+      "Libro2.427-432"
+    ],
+    "verso_0002_check": "HTTP 404 for 342, 343, 420, 426 (.0002.jpg and .0003.jpg); single-sided wet-transfer press-copy leaves."
+  },
+  "rare_test_sets": {
+    "borthwick_12": [
+      "underverse",
+      "patchwork",
+      "hackney",
+      "biedermann",
+      "votaries",
+      "twaddle",
+      "feasibly",
+      "sibilant",
+      "quandary",
+      "unexplored",
+      "patented",
+      "canhook"
+    ],
+    "caslob_19": [
+      "adventurer",
+      "cendre",
+      "anthem",
+      "tithable",
+      "militated",
+      "sunlit",
+      "incursion",
+      "jaspear",
+      "alecost",
+      "lacerating",
+      "swingingly",
+      "viceregent",
+      "verminates",
+      "offset",
+      "lurid",
+      "aloud",
+      "paroxysm",
+      "initiative",
+      "weepingly"
+    ]
+  },
+  "caslob_abc4ed_statistical_proof": {
+    "finding": "CODEBOOK_WORDLIST_FAMILY_IDENTIFIED_NOT_RAW_DECODED",
+    "abc4ed_1881_exact": 15,
+    "abc4ed_1881_total": 19,
+    "abc4ed_1880_1881_union_exact_incl_ocr": 16,
+    "abc4ed_1880_1881_union_incl_verminate_stem": 17,
+    "abc4ed_missing_after_union_stem": [
+      "cendre",
+      "viceregent"
+    ],
+    "abc4ed_1881_p_binom_vs_wu1901_p0_105": 5.325e-12,
+    "abc4ed_1881_p_binom_vs_mcneill_p0_211": 1.176e-07,
+    "abc4ed_1881_p_binom_vs_conservative_p0_250": 1.243e-06,
+    "union_stem_p_binom_vs_wu1901_p0_105": 3.181e-15,
+    "union_stem_p_binom_vs_mcneill_p0_211": 3.571e-10,
+    "union_stem_p_binom_vs_conservative_p0_250": 5.81e-09,
+    "abc5ed_1901_contrast": "Only 1/19 (5.3%) despite 98,825 unique alpha4-16 tokens, because Clauson-Thue replaced the 4th-edition vocabulary in the 1901 5th edition.",
+    "raw_decode_status": "NEGATIVE — raw ABC 4th Ed. meanings fail English grammar in context (e.g. jaspear #07576='If you will not join' inside 'friendly jaspear between you and cendre'; anthem #01048='Shall I (we) submit the matter to arbitration').",
+    "cyclic_shift_check": "Tested small shifts K in +/-1..10, round banker shifts (+/-50, +/-100, +/-500, +/-1000, +/-2000, +3000, +5000), complements, and crib-derived deltas (+7722, +6375, +4148, -2517, -6896, -6426) on the subset of cleanly OCR-parsed ABC 4th Ed. (1881) entries (2,680-5,219 of ~15,500): no consistent constant shift recovered. Full negative result remains bounded by OCR column separation and unavailability of open-access Clauson-Thue A1 Code (1888).",
+    "ocr_notes": [
+      "abcuniversalcom02thuegoog (IA metadata year 1901) is a reprint/scan whose title page reads FOURTH EDITION, London, 1880.",
+      "abcuniversalcom02thuegoog OCR contains 'Weepin^y' (weepingly), 'TithabU' (tithable), and 'Verminate' (stem of verminates).",
+      "cendre occurs 2x in #10821 and appears in noetzlin1907/key_1908.tsv, but not in ABC 4th Ed. (only Cendreux/Cendrille)."
+    ]
+  },
+  "borthwick_negative_summary": {
+    "finding": "DISTINCT_WORDLIST_UNSOLVED",
+    "max_hits_any_source": 6,
+    "total_rare": 12,
+    "top_sources": [
+      "AngloAm_1891 (6/12)",
+      "MoreingNeal_1893 (6/12)",
+      "McNeill_1895 (6/12)",
+      "WU_1901 (5/12)"
+    ],
+    "abc4ed_1881_hits": 3,
+    "project_key_tsvs_hits": "0/12 across all 9 project TSVs (Nunez1899, Hacienda 1899-1900, Limantour1905, Scherer1905, Speyer 1904-1908, BunkerHill1899, Noetzlin1908).",
+    "conclusion": "Borthwick (#10828-#10829) uses a different commercial or private brokerage codebook from Caslob (#10821-#10822) and from the Secretaria de Hacienda Spanish codebook (#2976)."
+  },
+  "codebook_matrix_28sources": [
+    {
+      "source_id": "ABC_1ed_1873",
+      "category": "commercial_codebook",
+      "year": 1873,
+      "ref_id": "abcuniversalcom01thuegoog",
+      "uniq_alpha4_16": 18054,
+      "borthwick_exact": 3,
+      "borthwick_total": 12,
+      "borthwick_hits": [
+        "patchwork",
+        "quandary",
+        "sibilant"
+      ],
+      "caslob_exact": 4,
+      "caslob_ocr_or_exact": 4,
+      "caslob_total": 19,
+      "caslob_hits": [
+        "aloud",
+        "anthem",
+        "lurid",
+        "paroxysm"
+      ]
+    },
+    {
+      "source_id": "ABC_2ed_1874",
+      "category": "commercial_codebook",
+      "year": 1874,
+      "ref_id": "abcuniversalcom04thuegoog",
+      "uniq_alpha4_16": 22893,
+      "borthwick_exact": 2,
+      "borthwick_total": 12,
+      "borthwick_hits": [
+        "patchwork",
+        "sibilant"
+      ],
+      "caslob_exact": 9,
+      "caslob_ocr_or_exact": 9,
+      "caslob_total": 19,
+      "caslob_hits": [
+        "alecost",
+        "aloud",
+        "anthem",
+        "lurid",
+        "militated",
+        "paroxysm",
+        "sunlit",
+        "tithable",
+        "weepingly"
+      ]
+    },
+    {
+      "source_id": "ABC_3ed_1876",
+      "category": "commercial_codebook",
+      "year": 1876,
+      "ref_id": "abcuniversalcom03thuegoog",
+      "uniq_alpha4_16": 23211,
+      "borthwick_exact": 3,
+      "borthwick_total": 12,
+      "borthwick_hits": [
+        "patchwork",
+        "quandary",
+        "sibilant"
+      ],
+      "caslob_exact": 7,
+      "caslob_ocr_or_exact": 7,
+      "caslob_total": 19,
+      "caslob_hits": [
+        "alecost",
+        "aloud",
+        "anthem",
+        "lurid",
+        "militated",
+        "paroxysm",
+        "weepingly"
+      ]
+    },
+    {
+      "source_id": "ABC_4ed_1881",
+      "category": "commercial_codebook",
+      "year": 1881,
+      "ref_id": "abcuniversalco00clau",
+      "uniq_alpha4_16": 28946,
+      "borthwick_exact": 3,
+      "borthwick_total": 12,
+      "borthwick_hits": [
+        "patchwork",
+        "quandary",
+        "sibilant"
+      ],
+      "caslob_exact": 15,
+      "caslob_ocr_or_exact": 15,
+      "caslob_total": 19,
+      "caslob_hits": [
+        "adventurer",
+        "alecost",
+        "aloud",
+        "anthem",
+        "incursion",
+        "initiative",
+        "jaspear",
+        "lacerating",
+        "lurid",
+        "militated",
+        "offset",
+        "paroxysm",
+        "sunlit",
+        "swingingly",
+        "tithable"
+      ]
+    },
+    {
+      "source_id": "ABC_4ed_1880_02",
+      "category": "commercial_codebook",
+      "year": 1880,
+      "ref_id": "abcuniversalcom02thuegoog",
+      "uniq_alpha4_16": 34854,
+      "borthwick_exact": 3,
+      "borthwick_total": 12,
+      "borthwick_hits": [
+        "patchwork",
+        "quandary",
+        "sibilant"
+      ],
+      "caslob_exact": 13,
+      "caslob_ocr_or_exact": 15,
+      "caslob_total": 19,
+      "caslob_hits": [
+        "adventurer",
+        "alecost",
+        "aloud",
+        "anthem",
+        "incursion",
+        "initiative",
+        "lacerating",
+        "lurid",
+        "militated",
+        "offset",
+        "paroxysm",
+        "sunlit",
+        "swingingly",
+        "tithable",
+        "weepingly"
+      ]
+    },
+    {
+      "source_id": "ABC_5ed_1901",
+      "category": "commercial_codebook",
+      "year": 1901,
+      "ref_id": "abcuniversalcom00clau",
+      "uniq_alpha4_16": 98825,
+      "borthwick_exact": 3,
+      "borthwick_total": 12,
+      "borthwick_hits": [
+        "patchwork",
+        "patented",
+        "quandary"
+      ],
+      "caslob_exact": 1,
+      "caslob_ocr_or_exact": 1,
+      "caslob_total": 19,
+      "caslob_hits": [
+        "aloud"
+      ]
+    },
+    {
+      "source_id": "TelegramCode_1880",
+      "category": "commercial_codebook",
+      "year": 1880,
+      "ref_id": "telegramcodecon00unkngoog",
+      "uniq_alpha4_16": 59264,
+      "borthwick_exact": 4,
+      "borthwick_total": 12,
+      "borthwick_hits": [
+        "hackney",
+        "quandary",
+        "sibilant",
+        "unexplored"
+      ],
+      "caslob_exact": 6,
+      "caslob_ocr_or_exact": 6,
+      "caslob_total": 19,
+      "caslob_hits": [
+        "aloud",
+        "anthem",
+        "jaspear",
+        "offset",
+        "paroxysm",
+        "tithable"
+      ]
+    },
+    {
+      "source_id": "Moreing_1888",
+      "category": "commercial_codebook",
+      "year": 1888,
+      "ref_id": "telegraphicminin00morerich",
+      "uniq_alpha4_16": 21174,
+      "borthwick_exact": 4,
+      "borthwick_total": 12,
+      "borthwick_hits": [
+        "patchwork",
+        "patented",
+        "quandary",
+        "sibilant"
+      ],
+      "caslob_exact": 6,
+      "caslob_ocr_or_exact": 6,
+      "caslob_total": 19,
+      "caslob_hits": [
+        "incursion",
+        "jaspear",
+        "lacerating",
+        "paroxysm",
+        "tithable",
+        "weepingly"
+      ]
+    },
+    {
+      "source_id": "Slater_1888",
+      "category": "commercial_codebook",
+      "year": 1888,
+      "ref_id": "telegraphiccodet00slatuoft",
+      "uniq_alpha4_16": 24623,
+      "borthwick_exact": 4,
+      "borthwick_total": 12,
+      "borthwick_hits": [
+        "feasibly",
+        "patented",
+        "quandary",
+        "sibilant"
+      ],
+      "caslob_exact": 10,
+      "caslob_ocr_or_exact": 10,
+      "caslob_total": 19,
+      "caslob_hits": [
+        "adventurer",
+        "aloud",
+        "anthem",
+        "incursion",
+        "initiative",
+        "lacerating",
+        "lurid",
+        "militated",
+        "offset",
+        "paroxysm"
+      ]
+    },
+    {
+      "source_id": "Unicode_1889",
+      "category": "commercial_codebook",
+      "year": 1889,
+      "ref_id": "unicodeuniversa00unkngoog",
+      "uniq_alpha4_16": 8027,
+      "borthwick_exact": 0,
+      "borthwick_total": 12,
+      "borthwick_hits": [],
+      "caslob_exact": 0,
+      "caslob_ocr_or_exact": 0,
+      "caslob_total": 19,
+      "caslob_hits": []
+    },
+    {
+      "source_id": "AngloAm_1891",
+      "category": "commercial_codebook",
+      "year": 1891,
+      "ref_id": "angloamericante00yorkgoog",
+      "uniq_alpha4_16": 32082,
+      "borthwick_exact": 6,
+      "borthwick_total": 12,
+      "borthwick_hits": [
+        "feasibly",
+        "hackney",
+        "patchwork",
+        "patented",
+        "sibilant",
+        "twaddle"
+      ],
+      "caslob_exact": 4,
+      "caslob_ocr_or_exact": 4,
+      "caslob_total": 19,
+      "caslob_hits": [
+        "aloud",
+        "incursion",
+        "offset",
+        "weepingly"
+      ]
+    },
+    {
+      "source_id": "WilliamsBrown_1891",
+      "category": "commercial_codebook",
+      "year": 1891,
+      "ref_id": "privatetelegraph00willrich",
+      "uniq_alpha4_16": 8956,
+      "borthwick_exact": 2,
+      "borthwick_total": 12,
+      "borthwick_hits": [
+        "patchwork",
+        "patented"
+      ],
+      "caslob_exact": 4,
+      "caslob_ocr_or_exact": 4,
+      "caslob_total": 19,
+      "caslob_hits": [
+        "aloud",
+        "anthem",
+        "lurid",
+        "offset"
+      ]
+    },
+    {
+      "source_id": "MoreingNeal_1893",
+      "category": "commercial_codebook",
+      "year": 1893,
+      "ref_id": "newgeneralmining00morerich",
+      "uniq_alpha4_16": 42285,
+      "borthwick_exact": 6,
+      "borthwick_total": 12,
+      "borthwick_hits": [
+        "patchwork",
+        "patented",
+        "quandary",
+        "sibilant",
+        "underverse",
+        "unexplored"
+      ],
+      "caslob_exact": 6,
+      "caslob_ocr_or_exact": 6,
+      "caslob_total": 19,
+      "caslob_hits": [
+        "aloud",
+        "anthem",
+        "lacerating",
+        "paroxysm",
+        "sunlit",
+        "tithable"
+      ]
+    },
+    {
+      "source_id": "Barnard_1895",
+      "category": "commercial_codebook",
+      "year": 1895,
+      "ref_id": "cihm_32853",
+      "uniq_alpha4_16": 4535,
+      "borthwick_exact": 2,
+      "borthwick_total": 12,
+      "borthwick_hits": [
+        "hackney",
+        "quandary"
+      ],
+      "caslob_exact": 1,
+      "caslob_ocr_or_exact": 1,
+      "caslob_total": 19,
+      "caslob_hits": [
+        "incursion"
+      ]
+    },
+    {
+      "source_id": "McNeill_1895",
+      "category": "commercial_codebook",
+      "year": 1895,
+      "ref_id": "mcneillscodearra00mcnerich",
+      "uniq_alpha4_16": 58419,
+      "borthwick_exact": 6,
+      "borthwick_total": 12,
+      "borthwick_hits": [
+        "biedermann",
+        "patchwork",
+        "patented",
+        "quandary",
+        "sibilant",
+        "unexplored"
+      ],
+      "caslob_exact": 4,
+      "caslob_ocr_or_exact": 4,
+      "caslob_total": 19,
+      "caslob_hits": [
+        "adventurer",
+        "offset",
+        "tithable",
+        "weepingly"
+      ]
+    },
+    {
+      "source_id": "Liebers_1896",
+      "category": "commercial_codebook",
+      "year": 1896,
+      "ref_id": "liebers01",
+      "uniq_alpha4_16": 80923,
+      "borthwick_exact": 2,
+      "borthwick_total": 12,
+      "borthwick_hits": [
+        "biedermann",
+        "patented"
+      ],
+      "caslob_exact": 2,
+      "caslob_ocr_or_exact": 2,
+      "caslob_total": 19,
+      "caslob_hits": [
+        "anthem",
+        "offset"
+      ]
+    },
+    {
+      "source_id": "WU_1901",
+      "category": "commercial_codebook",
+      "year": 1901,
+      "ref_id": "WesternUnionTelegraphicCode",
+      "uniq_alpha4_16": 172290,
+      "borthwick_exact": 5,
+      "borthwick_total": 12,
+      "borthwick_hits": [
+        "patchwork",
+        "patented",
+        "quandary",
+        "unexplored",
+        "votaries"
+      ],
+      "caslob_exact": 2,
+      "caslob_ocr_or_exact": 2,
+      "caslob_total": 19,
+      "caslob_hits": [
+        "offset",
+        "tithable"
+      ]
+    },
+    {
+      "source_id": "ModernEcon_1908",
+      "category": "commercial_codebook",
+      "year": 1908,
+      "ref_id": "moderneconomyte00peycgoog",
+      "uniq_alpha4_16": 24645,
+      "borthwick_exact": 1,
+      "borthwick_total": 12,
+      "borthwick_hits": [
+        "patented"
+      ],
+      "caslob_exact": 1,
+      "caslob_ocr_or_exact": 1,
+      "caslob_total": 19,
+      "caslob_hits": [
+        "offset"
+      ]
+    },
+    {
+      "source_id": "AdamsCable",
+      "category": "commercial_codebook",
+      "year": 1894,
+      "ref_id": "adamscablecodex00cogoog",
+      "uniq_alpha4_16": 11317,
+      "borthwick_exact": 1,
+      "borthwick_total": 12,
+      "borthwick_hits": [
+        "hackney"
+      ],
+      "caslob_exact": 3,
+      "caslob_ocr_or_exact": 3,
+      "caslob_total": 19,
+      "caslob_hits": [
+        "anthem",
+        "incursion",
+        "lurid"
+      ]
+    },
+    {
+      "source_id": "Noetzlin1908",
+      "category": "project_key_tsv",
+      "year": 1908,
+      "ref_id": "targets/noetzlin1907/key_1908.tsv",
+      "uniq_alpha4_16": 2770,
+      "borthwick_exact": 0,
+      "borthwick_total": 12,
+      "borthwick_hits": [],
+      "caslob_exact": 1,
+      "caslob_ocr_or_exact": 1,
+      "caslob_total": 19,
+      "caslob_hits": [
+        "cendre"
+      ]
+    },
+    {
+      "source_id": "BunkerHill1899",
+      "category": "project_key_tsv",
+      "year": 1899,
+      "ref_id": "targets/bunkerhill1899/key.tsv",
+      "uniq_alpha4_16": 49,
+      "borthwick_exact": 0,
+      "borthwick_total": 12,
+      "borthwick_hits": [],
+      "caslob_exact": 0,
+      "caslob_ocr_or_exact": 0,
+      "caslob_total": 19,
+      "caslob_hits": []
+    },
+    {
+      "source_id": "Nunez1899_key",
+      "category": "project_key_tsv",
+      "year": 1899,
+      "ref_id": "targets/nunez1899/key.tsv",
+      "uniq_alpha4_16": 52,
+      "borthwick_exact": 0,
+      "borthwick_total": 12,
+      "borthwick_hits": [],
+      "caslob_exact": 0,
+      "caslob_ocr_or_exact": 0,
+      "caslob_total": 19,
+      "caslob_hits": []
+    },
+    {
+      "source_id": "Nunez1899_frozen",
+      "category": "project_key_tsv",
+      "year": 1899,
+      "ref_id": "targets/nunez1899/key_frozen.tsv",
+      "uniq_alpha4_16": 87,
+      "borthwick_exact": 0,
+      "borthwick_total": 12,
+      "borthwick_hits": [],
+      "caslob_exact": 0,
+      "caslob_ocr_or_exact": 0,
+      "caslob_total": 19,
+      "caslob_hits": []
+    },
+    {
+      "source_id": "Hacienda_1899_1900",
+      "category": "project_key_tsv",
+      "year": 1900,
+      "ref_id": "clave_hacienda_1899_1900.tsv",
+      "uniq_alpha4_16": 177,
+      "borthwick_exact": 0,
+      "borthwick_total": 12,
+      "borthwick_hits": [],
+      "caslob_exact": 0,
+      "caslob_ocr_or_exact": 0,
+      "caslob_total": 19,
+      "caslob_hits": []
+    },
+    {
+      "source_id": "Limantour1905",
+      "category": "project_key_tsv",
+      "year": 1905,
+      "ref_id": "targets/limantour1905/key.tsv",
+      "uniq_alpha4_16": 41,
+      "borthwick_exact": 0,
+      "borthwick_total": 12,
+      "borthwick_hits": [],
+      "caslob_exact": 0,
+      "caslob_ocr_or_exact": 0,
+      "caslob_total": 19,
+      "caslob_hits": []
+    },
+    {
+      "source_id": "Limantour1905_frz",
+      "category": "project_key_tsv",
+      "year": 1905,
+      "ref_id": "targets/limantour1905/key_frozen.tsv",
+      "uniq_alpha4_16": 109,
+      "borthwick_exact": 0,
+      "borthwick_total": 12,
+      "borthwick_hits": [],
+      "caslob_exact": 0,
+      "caslob_ocr_or_exact": 0,
+      "caslob_total": 19,
+      "caslob_hits": []
+    },
+    {
+      "source_id": "Scherer1905",
+      "category": "project_key_tsv",
+      "year": 1905,
+      "ref_id": "clave_scherer_1905.tsv",
+      "uniq_alpha4_16": 42,
+      "borthwick_exact": 0,
+      "borthwick_total": 12,
+      "borthwick_hits": [],
+      "caslob_exact": 0,
+      "caslob_ocr_or_exact": 0,
+      "caslob_total": 19,
+      "caslob_hits": []
+    },
+    {
+      "source_id": "Speyer_04_08",
+      "category": "project_key_tsv",
+      "year": 1908,
+      "ref_id": "clave_speyer_1904_1907_1908.tsv",
+      "uniq_alpha4_16": 62,
+      "borthwick_exact": 0,
+      "borthwick_total": 12,
+      "borthwick_hits": [],
+      "caslob_exact": 0,
+      "caslob_ocr_or_exact": 0,
+      "caslob_total": 19,
+      "caslob_hits": []
+    }
+  ],
+  "source_scans_sha256_not_redistributed": [
+    {
+      "file": "c10828_p1.jpg",
+      "source_dir": "hunt34a_limantour1893/_ia",
+      "cat_id": 10828,
+      "shelfmark": "CDLIV.Copiadores.Ministro-I.1.Libro2.342",
+      "date": "1893-08-08",
+      "role": "Limantour to Borthwick (coded English)",
+      "bytes": 1058678,
+      "sha256": "454b97345f8289ae7e69d0ea1e8bbadd733e3675e9ea69b753d2816407222dc8"
+    },
+    {
+      "file": "c10829_p1.jpg",
+      "source_dir": "hunt34a_limantour1893/_ia",
+      "cat_id": 10829,
+      "shelfmark": "CDLIV.Copiadores.Ministro-I.1.Libro2.343",
+      "date": "1893-08-08",
+      "role": "Limantour to Borthwick (coded English)",
+      "bytes": 1058075,
+      "sha256": "eb7faade778174202ed775da8c19d1532f0ec386bd66423a7bd7360aece6f3e6"
+    },
+    {
+      "file": "c10821_p1.jpg",
+      "source_dir": "hunt34a_limantour1893/_ia",
+      "cat_id": 10821,
+      "shelfmark": "CDLIV.Copiadores.Ministro-I.1.Libro2.420",
+      "date": "1893-08-12",
+      "role": "Limantour to Caslob (coded English)",
+      "bytes": 1194035,
+      "sha256": "d365bc3101a8e362d49921cbac5c59bdd3ad2a79e08b26b8b1719f19170dca71"
+    },
+    {
+      "file": "c10822_p1.jpg",
+      "source_dir": "hunt34a_limantour1893/_ia",
+      "cat_id": 10822,
+      "shelfmark": "CDLIV.Copiadores.Ministro-I.1.Libro2.426",
+      "date": "1893-08-14",
+      "role": "Limantour to Caslob (coded English)",
+      "bytes": 1191515,
+      "sha256": "4aa0afa9531557a98d29fd02ae8311987b15f4e69565ef1123788389c19c6ff4"
+    },
+    {
+      "file": "libro2_320.jpg",
+      "source_dir": "hunt34a_limantour1893/_ia/neighbors",
+      "cat_id": null,
+      "shelfmark": "CDLIV.Copiadores.Ministro-I.1.Libro2.320",
+      "date": "1893-08-08",
+      "role": "Limantour to Camacho (clear Spanish parallel to #10829)",
+      "bytes": 1147380,
+      "sha256": "0e4e845b3a2305306c12dc5e884a2777d5f7cc5e182d935d50db9ec573abf5e6"
+    },
+    {
+      "file": "libro2_369.jpg",
+      "source_dir": "hunt34a_limantour1893/_ia/neighbors",
+      "cat_id": null,
+      "shelfmark": "CDLIV.Copiadores.Ministro-I.1.Libro2.369",
+      "date": "1893-08-10",
+      "role": "Limantour to Agente financiero (clear Spanish follow-up)",
+      "bytes": 1186159,
+      "sha256": "9bfa97abb818ffea5f0423911760f362caf746f6323102256ed624393c99d66f"
+    },
+    {
+      "file": "libro2_427.jpg",
+      "source_dir": "hunt34a_limantour1893/_ia/neighbors",
+      "cat_id": 10823,
+      "shelfmark": "CDLIV.Copiadores.Ministro-I.1.Libro2.427",
+      "date": "1893-08-14",
+      "role": "Limantour to Agente financiero (coded Spanish sibling)",
+      "bytes": 1071309,
+      "sha256": "813f87a7f1fdcab92289eb0f5292ef7df0e9338be78542c9e783b80543c3bbaf"
+    }
+  ]
+}
