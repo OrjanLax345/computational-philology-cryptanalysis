@@ -1,0 +1,78 @@
+{
+  "catalogue_id": 11828,
+  "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inv. 71, fol. 20; UNM item 5852, PDF p. 20",
+  "date": "1921-07-29",
+  "sender": "Consul Manuel Otálora (Barcelona)",
+  "recipient": "President Álvaro Obregón (Mexico City)",
+  "verdict": "FULL_BREAK",
+  "method": "Keyed Quagmire III polyalphabetic alphabet (Clave Relaciones) uniquely recovered from outgoing worksheet p. 18 (141/141 = 100.0%, keyword BURLA, indicator UNO) and applied held-out to target incoming cable p. 20 (period 5, keyword LUCIR, indicator DOCE).",
+  "prior_status_in_repo": "docs/solve/11828.html states 'The file holds the key and clear text of Obregón's outgoing cable (fols. 17-19) but no reading of this answer.' and 'Not yet attempted by the project.' Upstream repo has 0 hits for FABULIVEROS.",
+  "cipher_system": {
+    "family": "Quagmire III (keyed 26-letter polyalphabetic table, Clave Relaciones)",
+    "alphabet": "FABULIVEROSCDGHJKMNPQTWXYZ",
+    "encrypt_formula": "C = alpha[(alpha.index(P) + alpha.index(K)) % 26]",
+    "decrypt_formula": "P = alpha[(alpha.index(C) - alpha.index(K)) % 26]",
+    "equivalent_shifted_representation": "A-based alphabet ABULIVEROSCDGHJKMNPQTWXYZF with C = a2[(a2.index(P) + a2.index(K) + 1) % 26]",
+    "training_key_p18": "BURLA (indicator UNO)",
+    "target_key_p20": "LUCIR (indicator DOCE)",
+    "period": 5
+  },
+  "metrics": {
+    "p18_length": 141,
+    "p18_exact_reenc": 141,
+    "p18_exact_pct": 100.0,
+    "p20_groups": 32,
+    "p20_length": 161,
+    "p20_exact_letters": 159,
+    "p20_exact_pct": 98.8,
+    "p20_clerk_slips": 2,
+    "p20_ic_period1": 0.0443,
+    "p20_ic_period5_mean": 0.067,
+    "p20_ic_period5_cols": [
+      0.0568,
+      0.0706,
+      0.0625,
+      0.0565,
+      0.0887
+    ],
+    "alphabet_letters_covered_p18": 26
+  },
+  "p20_ciphertext_raw": "XCKWJDTHWJDDPDHOGVVNIEXGOIKQJUGONSFZSDUCKLQFMDKDMOJRUKMTRJYJHSVVNBHQWADLPOJTRJDXCQLOODSTWJWGHVDCGDMMHWNJJZLTKOKIHXMXDPRFITQWGJLPFOYVKXPCLWFCIEWHFKSVVDRSTDFJLDSFG",
+  "p20_plaintext_strict": "PRIMERNUMEROREVISTASALDRAAGOSTOVEINTEAYUDAOTORGADACINCOMILPESETASYCOMPRARLEMILEJEMPLARESMENSUALESADOSPESETASCADBUNOPORUNANOMICARTAQUINCEACTUALCONDETALLESENCAAINO",
+  "p20_plaintext_edited": "Primer número revista saldrá agosto veinte. Ayuda otorgada cinco mil pesetas y comprarle mil ejemplares mensuales a dos pesetas cad[b→a] uno por un año. Mi carta quince actual con detalles en ca[a→m]ino.",
+  "p20_english": "First issue of the review will come out August twenty. Aid granted: five thousand pesetas, and purchasing one thousand copies monthly at two pesetas each for one year. My letter of the fifteenth instant with details is on the way.",
+  "clerk_slips_p20": [
+    {
+      "pos_0idx": 111,
+      "pos_1idx": 112,
+      "col_mod5": 1,
+      "key_letter": "U",
+      "raw_cipher": "I",
+      "strict_plain": "B",
+      "expected_plain": "A",
+      "expected_cipher": "L",
+      "note": "raw ink 'I' yields 'B' instead of 'A' (would encipher as 'L')"
+    },
+    {
+      "pos_0idx": 157,
+      "pos_1idx": 158,
+      "col_mod5": 2,
+      "key_letter": "C",
+      "raw_cipher": "D",
+      "strict_plain": "A",
+      "expected_plain": "M",
+      "expected_cipher": "B",
+      "note": "raw ink 'D' yields 'A' instead of 'M' (would encipher as 'B')"
+    }
+  ],
+  "archival_confirmation_p21": "Oficio 6405 / Acuerdo 6382 (5 Aug 1921, Palacio Nacional) confirms 'cinco mil pesetas, y en lo sucesivo dos mil pesetas mensuales' (= 1,000 copies x 2 pesetas/month).",
+  "source_scans": [
+    {
+      "file": "fapecft_5852.pdf",
+      "role": "FAPECFT Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inv. 71 (UNM item 5852; PDF pp. 17–21)",
+      "url": "https://econtent.unm.edu/digital/api/collection/fapecft/id/5852/download",
+      "bytes": 11639871,
+      "sha256": "5d84ef0c2b70198b23c90a78bec376eaecb346058596e24b37555d375ea3715a"
+    }
+  ]
+}
