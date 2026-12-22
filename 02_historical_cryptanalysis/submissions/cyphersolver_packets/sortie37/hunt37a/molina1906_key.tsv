@@ -1,0 +1,48 @@
+# Olegario Molina -> Jose Yves Limantour (Mar-Apr 1906, CEHM CDLIV.2a.1906.3.98-101) partial alphabetical syllabary
+code	value	section	tier	evidence
+21	a	syllabary	proven_crib	mol_100: deseoaUd. / viaje (2x)
+41	au	syllabary	tentative_context	mol_101: 41-198-353 aumento (41<46=ba)
+46	ba	syllabary	verified_cross_doc	mol_101: 46-204-65 banco
+62	ca	syllabary	verified_cross_doc	mol_101: capital (62-242-276-186), indicacion, yucate..
+63	ce	syllabary	verified_cross_doc	mol_101: 152-63-258 hacer (+1 after 62=ca)
+64	ci	syllabary	tentative_context	mol_99_p1: 64-353 ciento (+1 after 63=ce, -1 before 65=co)
+65	co	syllabary	verified_cross_doc	mol_101: 46-204-65 banco (+3 after 62=ca)
+85	de	syllabary	proven_crib	mol_100: 85-271-216 deseo
+86	di	syllabary	verified_cross_doc	mol_101: indicacion; mol_98: dispuesto (+1 after 85=de)
+105	en	syllabary	verified_cross_doc	mol_98: 64-105 ci-en (105<110=es<119=fe)
+110	es	syllabary	verified_cross_doc	mol_98: 86-269-244-110-279 dispuesto
+119	fe	syllabary	proven_crib	mol_100: 119-186-179 feliz; mol_99_p1: oferta
+134	ga	syllabary	verified_cross_doc	mol_98, mol_99_p1: 240-134-258 pagar
+137	go	syllabary	verified_cross_doc	mol_99_p2: 240-137-269 pagos; mol_101: tengo (+3 after 134=ga)
+152	ha	syllabary	verified_cross_doc	mol_101: 152-63-258 hacer
+169	in	syllabary	verified_cross_doc	mol_98, mol_99_p1: veinte; mol_101: indicacion
+179	iz	syllabary	proven_crib	mol_100: 119-186-179 feliz (179<182=je<186=l)
+182	je	syllabary	proven_crib	mol_100: 316-21-182 viaje
+186	l	syllabary	proven_crib	mol_100: feliz; mol_98/99: mil (3x); mol_101: capital
+198	m	syllabary	verified_cross_doc	mol_101: 41-198-353 aumento (186<198<200=me)
+200	me	syllabary	verified_cross_doc	mol_98, mol_99_p1: mensuales (+2 after 198=m)
+201	mi	syllabary	verified_cross_doc	mol_98/99: mil pesos (3x); mol_99_p1: mi oferta (+1 after 200=me)
+204	n	syllabary	verified_cross_doc	mol_98: vender; mol_99_p1: mensuales; mol_101: tengo, banco
+208	no	syllabary	verified_cross_doc	mol_101: 208-277-204-137 no tengo (+4 after 204=n)
+216	o	syllabary	proven_crib	mol_100: 85-271-216 deseo; mol_99_p1: mi oferta
+240	pa	syllabary	proven_crib	mol_100: 240-261-269 Paris; mol_98/99: pagar, pagos
+241	pe	syllabary	verified_cross_doc	mol_98, mol_99_p1: 241-273-269 pesos (3x, +1 after 240=pa)
+242	pi	syllabary	verified_cross_doc	mol_101: 62-242-276-186 capital (+1 after 241=pe)
+244	pu	syllabary	verified_cross_doc	mol_98: 86-269-244-110-279 dispuesto (+2 after 242=pi)
+258	r	syllabary	verified_cross_doc	mol_98/99: pagar, vender, oferta; mol_101: hacer
+261	ri	syllabary	proven_crib	mol_100: 240-261-269 Paris
+269	s	syllabary	proven_crib	mol_100: Paris; mol_98/99: pesos (3x), pagos, dispuesto
+271	se	syllabary	proven_crib	mol_100: 85-271-216 deseo
+272	si	syllabary	verified_cross_doc	mol_98: 272-557 si Ud. (+1 after 271=se)
+273	so	syllabary	verified_cross_doc	mol_98, mol_99_p1: 241-273-269 pesos (3x, +1 after 272=si)
+274	su	syllabary	verified_cross_doc	mol_98, mol_99_p1: mensuales (+1 after 273=so)
+276	ta	syllabary	verified_cross_doc	mol_98: esta; mol_99_p1: oferta; mol_101: capital
+277	te	syllabary	verified_cross_doc	mol_98/99: veinte; mol_101: tengo, yucate.. (+1 after 276=ta)
+279	to	syllabary	verified_cross_doc	mol_98: dispuesto (+2 after 277=te)
+303	un	syllabary	proven_crib	mol_100: 303 un
+315	ve	syllabary	verified_cross_doc	mol_98/99: veinte, vender (-1 before 316=vi)
+316	vi	syllabary	proven_crib	mol_100: 316-21-182 viaje
+331	yu	syllabary	verified_cross_doc	mol_101: 331-62-277-35 yucate..
+347	cion	suffix	verified_cross_doc	mol_101: 169-86-62-347 indicacion (suffix table >332)
+353	ento	suffix	verified_cross_doc	mol_99_p1: 64-353 ciento; mol_101: 41-198-353 aumento
+557	Ud.	word_500plus	proven_crib	mol_100: 557 Ud.; mol_98: 272-557 si Ud.

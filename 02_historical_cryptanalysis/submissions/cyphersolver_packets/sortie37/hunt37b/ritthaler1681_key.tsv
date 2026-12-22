@@ -1,0 +1,36 @@
+glyph_id	cipher_glyph	plain_value	layer	status	notes
+pair_a_e_fwd	a	e	involution_primary	CONFIRMED	Symmetric involution pair a <-> e (self-inverse).
+pair_a_e_rev	e	a	involution_primary	CONFIRMED	Symmetric involution pair a <-> e (self-inverse).
+pair_b_p_fwd	b	p	involution_primary	CONFIRMED	Symmetric involution pair b <-> p (self-inverse).
+pair_b_p_rev	p	b	involution_primary	CONFIRMED	Symmetric involution pair b <-> p (self-inverse).
+pair_c_g_fwd	c	g	involution_primary	CONFIRMED	Symmetric involution pair c <-> g (self-inverse).
+pair_c_g_rev	g	c	involution_primary	CONFIRMED	Symmetric involution pair c <-> g (self-inverse).
+pair_d_t_fwd	d	t	involution_primary	CONFIRMED	Symmetric involution pair d <-> t (self-inverse).
+pair_d_t_rev	t	d	involution_primary	CONFIRMED	Symmetric involution pair d <-> t (self-inverse).
+pair_f_s_fwd	f	s	involution_primary	CONFIRMED	Symmetric involution pair f <-> s (self-inverse).
+pair_f_s_rev	s	f	involution_primary	CONFIRMED	Symmetric involution pair f <-> s (self-inverse).
+pair_i_y_fwd	i	y	involution_primary	CONFIRMED	Symmetric involution pair i <-> y (self-inverse).
+pair_i_y_rev	y	i	involution_primary	CONFIRMED	Symmetric involution pair i <-> y (self-inverse).
+pair_k_q_fwd	k	q	involution_primary	CONFIRMED	Symmetric involution pair k <-> q (self-inverse).
+pair_k_q_rev	q	k	involution_primary	CONFIRMED	Symmetric involution pair k <-> q (self-inverse).
+pair_l_r_fwd	l	r	involution_primary	CONFIRMED	Symmetric involution pair l <-> r (self-inverse).
+pair_l_r_rev	r	l	involution_primary	CONFIRMED	Symmetric involution pair l <-> r (self-inverse).
+pair_m_n_fwd	m	n	involution_primary	CONFIRMED	Symmetric involution pair m <-> n (self-inverse).
+pair_m_n_rev	n	m	involution_primary	CONFIRMED	Symmetric involution pair m <-> n (self-inverse).
+pair_o_u_fwd	o	u	involution_primary	CONFIRMED	Symmetric involution pair o <-> u (self-inverse).
+pair_o_u_rev	u	o	involution_primary	CONFIRMED	Symmetric involution pair o <-> u (self-inverse).
+pair_v_w_fwd	v	w	involution_primary	CONFIRMED	Symmetric involution pair v <-> w (self-inverse).
+pair_v_w_rev	w	v	involution_primary	CONFIRMED	Symmetric involution pair v <-> w (self-inverse).
+pair_x_z_fwd	x	z	involution_primary	CONFIRMED	Symmetric involution pair x <-> z (self-inverse).
+pair_x_z_rev	z	x	involution_primary	CONFIRMED	Symmetric involution pair x <-> z (self-inverse).
+fixed_h	h	h	involution_fixed	CONFIRMED	Fixed point (honyrryne -> humillima; Henpolca -> Hamburgo).
+ortho_long_s	ſ	f	orthographic_variant	CONFIRMED	17th-century long-s encodes plain f (ſaryz-Kwa -> felix-Qve; ſarygydéda -> felicitate).
+ortho_j	j	i	orthographic_variant	CONFIRMED	Consonant-i preserved/decoded as i (ajof -> eius; jegdo -> iactu; jofdydyea -> iustitiae).
+ortho_K_hardC	K	Q (also hard C before a/o/u)	phonetic_convention	CONFIRMED	Phonetic use of K for Q (Koudytya -> quotidie) and hard C (Kederucon -> Catalogum; Ker. -> Cal.).
+accent_acute_a	á	e	prosodic_accent	CONFIRMED	Acute-marked cipher vowel; follows a <-> e (nylépyraf -> mirabiles).
+accent_acute_e	é	a	prosodic_accent	CONFIRMED	Acute-marked cipher vowel; follows a <-> e (rydálea -> litarae).
+accent_grave_e	è	a	prosodic_accent	CONFIRMED	Grave-marked preposition (è Toga -> a Duce).
+accent_acute_i	í	y	prosodic_accent	CONFIRMED	Follows i <-> y.
+accent_acute_y	ý	i	prosodic_accent	CONFIRMED	Follows i <-> y (Gýdyof -> Citius; Filyégen -> Syriacam).
+accent_acute_o	ó	u	prosodic_accent	CONFIRMED	Follows o <-> u (fdótyon -> studium; Werydólof -> Valiturus).
+accent_acute_u	ú	o	prosodic_accent	CONFIRMED	Follows o <-> u (búdoy -> potui [strict: potoy]; f. 147v).

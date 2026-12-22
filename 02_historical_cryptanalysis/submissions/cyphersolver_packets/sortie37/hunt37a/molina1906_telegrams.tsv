@@ -1,0 +1,25 @@
+# Literal pixel transcriptions and strict deterministic decodes for CDLIV.2a.1906.3.{98,99,100,101}
+line_id	catalogue_id	shelfmark	date	mode	raw_cipher	token_count	decoded_count	decoded_strict	note
+M98_L1	11441	CDLIV.2a.1906.3.98	1906-03-19	cipher	272.557.130.276.86.	5	4	si Ud. [130] ta di	note: 130 literal on scan (likely slip for 110=es in esta)
+M98_L2	11441	CDLIV.2a.1906.3.98	1906-03-19	cipher	269.244.110.279.21.315.204.	7	7	s pu es to a ve n	dispuesto a vender
+M98_L3	11441	CDLIV.2a.1906.3.98	1906-03-19	cipher	85.258.330.222.260.332.	6	2	de r [330] [222] [260] [332]	de r [330.222.260.332]
+M98_L4	11441	CDLIV.2a.1906.3.98	1906-03-19	cipher	65.64.105.29.315.169.277.201.	8	7	co ci en [29] ve in te mi	co ci en [29] veinte mi-
+M98_L5	11441	CDLIV.2a.1906.3.98	1906-03-19	cipher	186.515.240.134.258.86.116.	7	5	l [515] pa ga r di [116]	-l [515] pagar di [116]
+M98_L6	11441	CDLIV.2a.1906.3.98	1906-03-19	cipher	201.186.241.273.269.200.24.	7	6	mi l pe so s me [24]	mil pesos me [24 literal; cf. 204=n in M99_L4]
+M98_L7	11441	CDLIV.2a.1906.3.98	1906-03-19	cipher	274.21.88.269	4	3	su a [88] s	su a [88 literal; small caret s above 269] s
+M99_L1	11442	CDLIV.2a.1906.3.99 p.1	1906-03-31	cipher	201.216.119.258.276.518.66.	7	5	mi o fe r ta [518] [66]	mi oferta [518] [66] (216 confirmed on 2.5x crop)
+M99_L2	11442	CDLIV.2a.1906.3.99 p.1	1906-03-31	cipher	38.277.186.89.137.206.269	7	4	[38] te l [89] go [206] s	[38] te l [89] go [206] s
+M99_L3	11442	CDLIV.2a.1906.3.99 p.1	1906-03-31	mixed_prefix_fue	64.353.315.169.277.201.186.	7	7	ci ento ve in te mi l	clear prefix 'fué' + ciento veinte mi-
+M99_L4	11442	CDLIV.2a.1906.3.99 p.1	1906-03-31	cipher	241.273.269.515.240.134.258	7	6	pe so s [515] pa ga r	pesos [515] pagar (note: 134 faint under cross-out)
+M99_L5	11442	CDLIV.2a.1906.3.99 p.1	1906-03-31	mixed_prefix_diez	201.186.241.273.269.200.	6	6	mi l pe so s me	clear prefix 'diez' + mil pesos me-
+M99_L6	11442	CDLIV.2a.1906.3.99 p.1	1906-03-31	cipher	204.274.32.40	4	2	n su [32] [40]	-n su [32] [40 literal on scan]; followed by clear 'Si V. está conforme puede sría mandar 234.'
+M99_P2_L1	11442	CDLIV.2a.1906.3.99 p.2	1906-03-31	cipher	232.134.258.40.44.280.	6	2	[232] ga r [40] [44] [280]	[232] gar [40.44.280]
+M99_P2_L2	11442	CDLIV.2a.1906.3.99 p.2	1906-03-31	cipher	259.315.204.276.190.269.	6	4	[259] ve n ta [190] s	[259] venta [190] s
+M99_P2_L3	11442	CDLIV.2a.1906.3.99 p.2	1906-03-31	cipher	240.137.269	3	3	pa go s	pagos; followed by clear 'haríanse mérida 583 ='
+M100_L1	unlisted_crib	CDLIV.2a.1906.3.100	1906-04-04	cipher	85.271.216.21.557.	5	5	de se o a Ud.	crib: 'Deseo á Ud.' (preceded by clear 'Refiérome á su telegráma de ayer')
+M100_L2	unlisted_crib	CDLIV.2a.1906.3.100	1906-04-04	cipher	303.119.186.179.316.21.182	7	7	un fe l iz vi a je	crib: 'un feliz viaje.' (followed by clear 'complacerame saludarle')
+M100_L3	unlisted_crib	CDLIV.2a.1906.3.100	1906-04-04	cipher	240.261.269.	3	3	pa ri s	crib: 'París.' (followed by clear 'Salud')
+M101_L1	11443	CDLIV.2a.1906.3.101	1906-04-05	cipher	208-277-204-137-169-86-62-347	8	8	no te n go in di ca cion	no tengo indicacion (preceded by clear 'Refierome a su mensaje de ayer')
+M101_L2	11443	CDLIV.2a.1906.3.101	1906-04-05	cipher	152-63-258-543-41-198-353-62-	8	7	ha ce r [543] au m ento ca	hacer [543] aumento ca- (preceded by clear 'que')
+M101_L3	11443	CDLIV.2a.1906.3.101	1906-04-05	cipher	242-276-186-46-204-65-331-62-	8	8	pi ta l ba n co yu ca	-pital banco yuca-
+M101_L4	11443	CDLIV.2a.1906.3.101	1906-04-05	cipher	277-35	2	1	te [35]	-te [35 literal on 2.5x crop; possibly slip for 65=co in Yucateco]; followed by clear 'muy agradecido por su atencion'

@@ -1,0 +1,1255 @@
+{
+  "schema_version": 2,
+  "packet_id": "molina1906_and_carranza1913",
+  "verdict": "PARTIAL_BREAK_MOLINA1906_SYLLABARY_PLUS_CARRANZA1913_RECON",
+  "license": "MIT",
+  "part2_molina1906": {
+    "catalogue_ids": [
+      "11441",
+      "11442",
+      "11443",
+      "unlisted_crib_100"
+    ],
+    "archive": "CEHM-Carso, Fondo CDLIV, CDLIV.2a.1906.3.{98,99,100,101}",
+    "gate1_hits": 0,
+    "cipher_system": "Alphabetical Spanish syllabary (1..~332) + suffix section (347=-cion, 353=-ento) + word/phrase section (500+, 557=Ud.)",
+    "neighbor_sweep": {
+      "range": "CDLIV.2a.1906.3.{85..97,102..104}",
+      "neighbors_checked_http200": 16,
+      "extra_cipher_telegrams_found": 0
+    },
+    "statistics": {
+      "key_entries_total": 46,
+      "key_entries_crib_proven": 14,
+      "key_entries_cross_doc": 30,
+      "key_entries_tentative": 2,
+      "alphabetical_violations": 0,
+      "total_tokens": 138,
+      "decoded_tokens": 112,
+      "coverage_pct": 81.2,
+      "distinct_tokens_in_corpus": 70,
+      "overlap_with_limantour1909_col0": 10,
+      "per_doc_coverage": {
+        "CDLIV.2a.1906.3.98": {
+          "decoded": 34,
+          "total": 44,
+          "pct": 77.3
+        },
+        "CDLIV.2a.1906.3.99 p.1": {
+          "decoded": 30,
+          "total": 38,
+          "pct": 78.9
+        },
+        "CDLIV.2a.1906.3.99 p.2": {
+          "decoded": 9,
+          "total": 15,
+          "pct": 60.0
+        },
+        "CDLIV.2a.1906.3.100": {
+          "decoded": 15,
+          "total": 15,
+          "pct": 100.0
+        },
+        "CDLIV.2a.1906.3.101": {
+          "decoded": 24,
+          "total": 26,
+          "pct": 92.3
+        }
+      }
+    },
+    "open_codes_unassigned": [
+      "116",
+      "130",
+      "190",
+      "206",
+      "222",
+      "232",
+      "24",
+      "259",
+      "260",
+      "280",
+      "29",
+      "32",
+      "330",
+      "332",
+      "35",
+      "38",
+      "40",
+      "44",
+      "515",
+      "518",
+      "543",
+      "66",
+      "88",
+      "89"
+    ],
+    "key": [
+      {
+        "code": "21",
+        "value": "a",
+        "section": "syllabary",
+        "tier": "proven_crib",
+        "evidence": "mol_100: deseoaUd. / viaje (2x)"
+      },
+      {
+        "code": "41",
+        "value": "au",
+        "section": "syllabary",
+        "tier": "tentative_context",
+        "evidence": "mol_101: 41-198-353 aumento (41<46=ba)"
+      },
+      {
+        "code": "46",
+        "value": "ba",
+        "section": "syllabary",
+        "tier": "verified_cross_doc",
+        "evidence": "mol_101: 46-204-65 banco"
+      },
+      {
+        "code": "62",
+        "value": "ca",
+        "section": "syllabary",
+        "tier": "verified_cross_doc",
+        "evidence": "mol_101: capital (62-242-276-186), indicacion, yucate.."
+      },
+      {
+        "code": "63",
+        "value": "ce",
+        "section": "syllabary",
+        "tier": "verified_cross_doc",
+        "evidence": "mol_101: 152-63-258 hacer (+1 after 62=ca)"
+      },
+      {
+        "code": "64",
+        "value": "ci",
+        "section": "syllabary",
+        "tier": "tentative_context",
+        "evidence": "mol_99_p1: 64-353 ciento (+1 after 63=ce, -1 before 65=co)"
+      },
+      {
+        "code": "65",
+        "value": "co",
+        "section": "syllabary",
+        "tier": "verified_cross_doc",
+        "evidence": "mol_101: 46-204-65 banco (+3 after 62=ca)"
+      },
+      {
+        "code": "85",
+        "value": "de",
+        "section": "syllabary",
+        "tier": "proven_crib",
+        "evidence": "mol_100: 85-271-216 deseo"
+      },
+      {
+        "code": "86",
+        "value": "di",
+        "section": "syllabary",
+        "tier": "verified_cross_doc",
+        "evidence": "mol_101: indicacion; mol_98: dispuesto (+1 after 85=de)"
+      },
+      {
+        "code": "105",
+        "value": "en",
+        "section": "syllabary",
+        "tier": "verified_cross_doc",
+        "evidence": "mol_98: 64-105 ci-en (105<110=es<119=fe)"
+      },
+      {
+        "code": "110",
+        "value": "es",
+        "section": "syllabary",
+        "tier": "verified_cross_doc",
+        "evidence": "mol_98: 86-269-244-110-279 dispuesto"
+      },
+      {
+        "code": "119",
+        "value": "fe",
+        "section": "syllabary",
+        "tier": "proven_crib",
+        "evidence": "mol_100: 119-186-179 feliz; mol_99_p1: oferta"
+      },
+      {
+        "code": "134",
+        "value": "ga",
+        "section": "syllabary",
+        "tier": "verified_cross_doc",
+        "evidence": "mol_98, mol_99_p1: 240-134-258 pagar"
+      },
+      {
+        "code": "137",
+        "value": "go",
+        "section": "syllabary",
+        "tier": "verified_cross_doc",
+        "evidence": "mol_99_p2: 240-137-269 pagos; mol_101: tengo (+3 after 134=ga)"
+      },
+      {
+        "code": "152",
+        "value": "ha",
+        "section": "syllabary",
+        "tier": "verified_cross_doc",
+        "evidence": "mol_101: 152-63-258 hacer"
+      },
+      {
+        "code": "169",
+        "value": "in",
+        "section": "syllabary",
+        "tier": "verified_cross_doc",
+        "evidence": "mol_98, mol_99_p1: veinte; mol_101: indicacion"
+      },
+      {
+        "code": "179",
+        "value": "iz",
+        "section": "syllabary",
+        "tier": "proven_crib",
+        "evidence": "mol_100: 119-186-179 feliz (179<182=je<186=l)"
+      },
+      {
+        "code": "182",
+        "value": "je",
+        "section": "syllabary",
+        "tier": "proven_crib",
+        "evidence": "mol_100: 316-21-182 viaje"
+      },
+      {
+        "code": "186",
+        "value": "l",
+        "section": "syllabary",
+        "tier": "proven_crib",
+        "evidence": "mol_100: feliz; mol_98/99: mil (3x); mol_101: capital"
+      },
+      {
+        "code": "198",
+        "value": "m",
+        "section": "syllabary",
+        "tier": "verified_cross_doc",
+        "evidence": "mol_101: 41-198-353 aumento (186<198<200=me)"
+      },
+      {
+        "code": "200",
+        "value": "me",
+        "section": "syllabary",
+        "tier": "verified_cross_doc",
+        "evidence": "mol_98, mol_99_p1: mensuales (+2 after 198=m)"
+      },
+      {
+        "code": "201",
+        "value": "mi",
+        "section": "syllabary",
+        "tier": "verified_cross_doc",
+        "evidence": "mol_98/99: mil pesos (3x); mol_99_p1: mi oferta (+1 after 200=me)"
+      },
+      {
+        "code": "204",
+        "value": "n",
+        "section": "syllabary",
+        "tier": "verified_cross_doc",
+        "evidence": "mol_98: vender; mol_99_p1: mensuales; mol_101: tengo, banco"
+      },
+      {
+        "code": "208",
+        "value": "no",
+        "section": "syllabary",
+        "tier": "verified_cross_doc",
+        "evidence": "mol_101: 208-277-204-137 no tengo (+4 after 204=n)"
+      },
+      {
+        "code": "216",
+        "value": "o",
+        "section": "syllabary",
+        "tier": "proven_crib",
+        "evidence": "mol_100: 85-271-216 deseo; mol_99_p1: mi oferta"
+      },
+      {
+        "code": "240",
+        "value": "pa",
+        "section": "syllabary",
+        "tier": "proven_crib",
+        "evidence": "mol_100: 240-261-269 Paris; mol_98/99: pagar, pagos"
+      },
+      {
+        "code": "241",
+        "value": "pe",
+        "section": "syllabary",
+        "tier": "verified_cross_doc",
+        "evidence": "mol_98, mol_99_p1: 241-273-269 pesos (3x, +1 after 240=pa)"
+      },
+      {
+        "code": "242",
+        "value": "pi",
+        "section": "syllabary",
+        "tier": "verified_cross_doc",
+        "evidence": "mol_101: 62-242-276-186 capital (+1 after 241=pe)"
+      },
+      {
+        "code": "244",
+        "value": "pu",
+        "section": "syllabary",
+        "tier": "verified_cross_doc",
+        "evidence": "mol_98: 86-269-244-110-279 dispuesto (+2 after 242=pi)"
+      },
+      {
+        "code": "258",
+        "value": "r",
+        "section": "syllabary",
+        "tier": "verified_cross_doc",
+        "evidence": "mol_98/99: pagar, vender, oferta; mol_101: hacer"
+      },
+      {
+        "code": "261",
+        "value": "ri",
+        "section": "syllabary",
+        "tier": "proven_crib",
+        "evidence": "mol_100: 240-261-269 Paris"
+      },
+      {
+        "code": "269",
+        "value": "s",
+        "section": "syllabary",
+        "tier": "proven_crib",
+        "evidence": "mol_100: Paris; mol_98/99: pesos (3x), pagos, dispuesto"
+      },
+      {
+        "code": "271",
+        "value": "se",
+        "section": "syllabary",
+        "tier": "proven_crib",
+        "evidence": "mol_100: 85-271-216 deseo"
+      },
+      {
+        "code": "272",
+        "value": "si",
+        "section": "syllabary",
+        "tier": "verified_cross_doc",
+        "evidence": "mol_98: 272-557 si Ud. (+1 after 271=se)"
+      },
+      {
+        "code": "273",
+        "value": "so",
+        "section": "syllabary",
+        "tier": "verified_cross_doc",
+        "evidence": "mol_98, mol_99_p1: 241-273-269 pesos (3x, +1 after 272=si)"
+      },
+      {
+        "code": "274",
+        "value": "su",
+        "section": "syllabary",
+        "tier": "verified_cross_doc",
+        "evidence": "mol_98, mol_99_p1: mensuales (+1 after 273=so)"
+      },
+      {
+        "code": "276",
+        "value": "ta",
+        "section": "syllabary",
+        "tier": "verified_cross_doc",
+        "evidence": "mol_98: esta; mol_99_p1: oferta; mol_101: capital"
+      },
+      {
+        "code": "277",
+        "value": "te",
+        "section": "syllabary",
+        "tier": "verified_cross_doc",
+        "evidence": "mol_98/99: veinte; mol_101: tengo, yucate.. (+1 after 276=ta)"
+      },
+      {
+        "code": "279",
+        "value": "to",
+        "section": "syllabary",
+        "tier": "verified_cross_doc",
+        "evidence": "mol_98: dispuesto (+2 after 277=te)"
+      },
+      {
+        "code": "303",
+        "value": "un",
+        "section": "syllabary",
+        "tier": "proven_crib",
+        "evidence": "mol_100: 303 un"
+      },
+      {
+        "code": "315",
+        "value": "ve",
+        "section": "syllabary",
+        "tier": "verified_cross_doc",
+        "evidence": "mol_98/99: veinte, vender (-1 before 316=vi)"
+      },
+      {
+        "code": "316",
+        "value": "vi",
+        "section": "syllabary",
+        "tier": "proven_crib",
+        "evidence": "mol_100: 316-21-182 viaje"
+      },
+      {
+        "code": "331",
+        "value": "yu",
+        "section": "syllabary",
+        "tier": "verified_cross_doc",
+        "evidence": "mol_101: 331-62-277-35 yucate.."
+      },
+      {
+        "code": "347",
+        "value": "cion",
+        "section": "suffix",
+        "tier": "verified_cross_doc",
+        "evidence": "mol_101: 169-86-62-347 indicacion (suffix table >332)"
+      },
+      {
+        "code": "353",
+        "value": "ento",
+        "section": "suffix",
+        "tier": "verified_cross_doc",
+        "evidence": "mol_99_p1: 64-353 ciento; mol_101: 41-198-353 aumento"
+      },
+      {
+        "code": "557",
+        "value": "Ud.",
+        "section": "word_500plus",
+        "tier": "proven_crib",
+        "evidence": "mol_100: 557 Ud.; mol_98: 272-557 si Ud."
+      }
+    ],
+    "lines": [
+      {
+        "line_id": "M98_L1",
+        "catalogue_id": "11441",
+        "shelfmark": "CDLIV.2a.1906.3.98",
+        "date": "1906-03-19",
+        "mode": "cipher",
+        "raw_cipher": "272.557.130.276.86.",
+        "tokens": [
+          "272",
+          "557",
+          "130",
+          "276",
+          "86"
+        ],
+        "token_count": 5,
+        "decoded_count": 4,
+        "decoded_strict": "si Ud. [130] ta di",
+        "note": "note: 130 literal on scan (likely slip for 110=es in esta)"
+      },
+      {
+        "line_id": "M98_L2",
+        "catalogue_id": "11441",
+        "shelfmark": "CDLIV.2a.1906.3.98",
+        "date": "1906-03-19",
+        "mode": "cipher",
+        "raw_cipher": "269.244.110.279.21.315.204.",
+        "tokens": [
+          "269",
+          "244",
+          "110",
+          "279",
+          "21",
+          "315",
+          "204"
+        ],
+        "token_count": 7,
+        "decoded_count": 7,
+        "decoded_strict": "s pu es to a ve n",
+        "note": "dispuesto a vender"
+      },
+      {
+        "line_id": "M98_L3",
+        "catalogue_id": "11441",
+        "shelfmark": "CDLIV.2a.1906.3.98",
+        "date": "1906-03-19",
+        "mode": "cipher",
+        "raw_cipher": "85.258.330.222.260.332.",
+        "tokens": [
+          "85",
+          "258",
+          "330",
+          "222",
+          "260",
+          "332"
+        ],
+        "token_count": 6,
+        "decoded_count": 2,
+        "decoded_strict": "de r [330] [222] [260] [332]",
+        "note": "de r [330.222.260.332]"
+      },
+      {
+        "line_id": "M98_L4",
+        "catalogue_id": "11441",
+        "shelfmark": "CDLIV.2a.1906.3.98",
+        "date": "1906-03-19",
+        "mode": "cipher",
+        "raw_cipher": "65.64.105.29.315.169.277.201.",
+        "tokens": [
+          "65",
+          "64",
+          "105",
+          "29",
+          "315",
+          "169",
+          "277",
+          "201"
+        ],
+        "token_count": 8,
+        "decoded_count": 7,
+        "decoded_strict": "co ci en [29] ve in te mi",
+        "note": "co ci en [29] veinte mi-"
+      },
+      {
+        "line_id": "M98_L5",
+        "catalogue_id": "11441",
+        "shelfmark": "CDLIV.2a.1906.3.98",
+        "date": "1906-03-19",
+        "mode": "cipher",
+        "raw_cipher": "186.515.240.134.258.86.116.",
+        "tokens": [
+          "186",
+          "515",
+          "240",
+          "134",
+          "258",
+          "86",
+          "116"
+        ],
+        "token_count": 7,
+        "decoded_count": 5,
+        "decoded_strict": "l [515] pa ga r di [116]",
+        "note": "-l [515] pagar di [116]"
+      },
+      {
+        "line_id": "M98_L6",
+        "catalogue_id": "11441",
+        "shelfmark": "CDLIV.2a.1906.3.98",
+        "date": "1906-03-19",
+        "mode": "cipher",
+        "raw_cipher": "201.186.241.273.269.200.24.",
+        "tokens": [
+          "201",
+          "186",
+          "241",
+          "273",
+          "269",
+          "200",
+          "24"
+        ],
+        "token_count": 7,
+        "decoded_count": 6,
+        "decoded_strict": "mi l pe so s me [24]",
+        "note": "mil pesos me [24 literal; cf. 204=n in M99_L4]"
+      },
+      {
+        "line_id": "M98_L7",
+        "catalogue_id": "11441",
+        "shelfmark": "CDLIV.2a.1906.3.98",
+        "date": "1906-03-19",
+        "mode": "cipher",
+        "raw_cipher": "274.21.88.269",
+        "tokens": [
+          "274",
+          "21",
+          "88",
+          "269"
+        ],
+        "token_count": 4,
+        "decoded_count": 3,
+        "decoded_strict": "su a [88] s",
+        "note": "su a [88 literal; small caret s above 269] s"
+      },
+      {
+        "line_id": "M99_L1",
+        "catalogue_id": "11442",
+        "shelfmark": "CDLIV.2a.1906.3.99 p.1",
+        "date": "1906-03-31",
+        "mode": "cipher",
+        "raw_cipher": "201.216.119.258.276.518.66.",
+        "tokens": [
+          "201",
+          "216",
+          "119",
+          "258",
+          "276",
+          "518",
+          "66"
+        ],
+        "token_count": 7,
+        "decoded_count": 5,
+        "decoded_strict": "mi o fe r ta [518] [66]",
+        "note": "mi oferta [518] [66] (216 confirmed on 2.5x crop)"
+      },
+      {
+        "line_id": "M99_L2",
+        "catalogue_id": "11442",
+        "shelfmark": "CDLIV.2a.1906.3.99 p.1",
+        "date": "1906-03-31",
+        "mode": "cipher",
+        "raw_cipher": "38.277.186.89.137.206.269",
+        "tokens": [
+          "38",
+          "277",
+          "186",
+          "89",
+          "137",
+          "206",
+          "269"
+        ],
+        "token_count": 7,
+        "decoded_count": 4,
+        "decoded_strict": "[38] te l [89] go [206] s",
+        "note": "[38] te l [89] go [206] s"
+      },
+      {
+        "line_id": "M99_L3",
+        "catalogue_id": "11442",
+        "shelfmark": "CDLIV.2a.1906.3.99 p.1",
+        "date": "1906-03-31",
+        "mode": "mixed_prefix_fue",
+        "raw_cipher": "64.353.315.169.277.201.186.",
+        "tokens": [
+          "64",
+          "353",
+          "315",
+          "169",
+          "277",
+          "201",
+          "186"
+        ],
+        "token_count": 7,
+        "decoded_count": 7,
+        "decoded_strict": "ci ento ve in te mi l",
+        "note": "clear prefix 'fué' + ciento veinte mi-"
+      },
+      {
+        "line_id": "M99_L4",
+        "catalogue_id": "11442",
+        "shelfmark": "CDLIV.2a.1906.3.99 p.1",
+        "date": "1906-03-31",
+        "mode": "cipher",
+        "raw_cipher": "241.273.269.515.240.134.258",
+        "tokens": [
+          "241",
+          "273",
+          "269",
+          "515",
+          "240",
+          "134",
+          "258"
+        ],
+        "token_count": 7,
+        "decoded_count": 6,
+        "decoded_strict": "pe so s [515] pa ga r",
+        "note": "pesos [515] pagar (note: 134 faint under cross-out)"
+      },
+      {
+        "line_id": "M99_L5",
+        "catalogue_id": "11442",
+        "shelfmark": "CDLIV.2a.1906.3.99 p.1",
+        "date": "1906-03-31",
+        "mode": "mixed_prefix_diez",
+        "raw_cipher": "201.186.241.273.269.200.",
+        "tokens": [
+          "201",
+          "186",
+          "241",
+          "273",
+          "269",
+          "200"
+        ],
+        "token_count": 6,
+        "decoded_count": 6,
+        "decoded_strict": "mi l pe so s me",
+        "note": "clear prefix 'diez' + mil pesos me-"
+      },
+      {
+        "line_id": "M99_L6",
+        "catalogue_id": "11442",
+        "shelfmark": "CDLIV.2a.1906.3.99 p.1",
+        "date": "1906-03-31",
+        "mode": "cipher",
+        "raw_cipher": "204.274.32.40",
+        "tokens": [
+          "204",
+          "274",
+          "32",
+          "40"
+        ],
+        "token_count": 4,
+        "decoded_count": 2,
+        "decoded_strict": "n su [32] [40]",
+        "note": "-n su [32] [40 literal on scan]; followed by clear 'Si V. está conforme puede sría mandar 234.'"
+      },
+      {
+        "line_id": "M99_P2_L1",
+        "catalogue_id": "11442",
+        "shelfmark": "CDLIV.2a.1906.3.99 p.2",
+        "date": "1906-03-31",
+        "mode": "cipher",
+        "raw_cipher": "232.134.258.40.44.280.",
+        "tokens": [
+          "232",
+          "134",
+          "258",
+          "40",
+          "44",
+          "280"
+        ],
+        "token_count": 6,
+        "decoded_count": 2,
+        "decoded_strict": "[232] ga r [40] [44] [280]",
+        "note": "[232] gar [40.44.280]"
+      },
+      {
+        "line_id": "M99_P2_L2",
+        "catalogue_id": "11442",
+        "shelfmark": "CDLIV.2a.1906.3.99 p.2",
+        "date": "1906-03-31",
+        "mode": "cipher",
+        "raw_cipher": "259.315.204.276.190.269.",
+        "tokens": [
+          "259",
+          "315",
+          "204",
+          "276",
+          "190",
+          "269"
+        ],
+        "token_count": 6,
+        "decoded_count": 4,
+        "decoded_strict": "[259] ve n ta [190] s",
+        "note": "[259] venta [190] s"
+      },
+      {
+        "line_id": "M99_P2_L3",
+        "catalogue_id": "11442",
+        "shelfmark": "CDLIV.2a.1906.3.99 p.2",
+        "date": "1906-03-31",
+        "mode": "cipher",
+        "raw_cipher": "240.137.269",
+        "tokens": [
+          "240",
+          "137",
+          "269"
+        ],
+        "token_count": 3,
+        "decoded_count": 3,
+        "decoded_strict": "pa go s",
+        "note": "pagos; followed by clear 'haríanse mérida 583 ='"
+      },
+      {
+        "line_id": "M100_L1",
+        "catalogue_id": "unlisted_crib",
+        "shelfmark": "CDLIV.2a.1906.3.100",
+        "date": "1906-04-04",
+        "mode": "cipher",
+        "raw_cipher": "85.271.216.21.557.",
+        "tokens": [
+          "85",
+          "271",
+          "216",
+          "21",
+          "557"
+        ],
+        "token_count": 5,
+        "decoded_count": 5,
+        "decoded_strict": "de se o a Ud.",
+        "note": "crib: 'Deseo á Ud.' (preceded by clear 'Refiérome á su telegráma de ayer')"
+      },
+      {
+        "line_id": "M100_L2",
+        "catalogue_id": "unlisted_crib",
+        "shelfmark": "CDLIV.2a.1906.3.100",
+        "date": "1906-04-04",
+        "mode": "cipher",
+        "raw_cipher": "303.119.186.179.316.21.182",
+        "tokens": [
+          "303",
+          "119",
+          "186",
+          "179",
+          "316",
+          "21",
+          "182"
+        ],
+        "token_count": 7,
+        "decoded_count": 7,
+        "decoded_strict": "un fe l iz vi a je",
+        "note": "crib: 'un feliz viaje.' (followed by clear 'complacerame saludarle')"
+      },
+      {
+        "line_id": "M100_L3",
+        "catalogue_id": "unlisted_crib",
+        "shelfmark": "CDLIV.2a.1906.3.100",
+        "date": "1906-04-04",
+        "mode": "cipher",
+        "raw_cipher": "240.261.269.",
+        "tokens": [
+          "240",
+          "261",
+          "269"
+        ],
+        "token_count": 3,
+        "decoded_count": 3,
+        "decoded_strict": "pa ri s",
+        "note": "crib: 'París.' (followed by clear 'Salud')"
+      },
+      {
+        "line_id": "M101_L1",
+        "catalogue_id": "11443",
+        "shelfmark": "CDLIV.2a.1906.3.101",
+        "date": "1906-04-05",
+        "mode": "cipher",
+        "raw_cipher": "208-277-204-137-169-86-62-347",
+        "tokens": [
+          "208",
+          "277",
+          "204",
+          "137",
+          "169",
+          "86",
+          "62",
+          "347"
+        ],
+        "token_count": 8,
+        "decoded_count": 8,
+        "decoded_strict": "no te n go in di ca cion",
+        "note": "no tengo indicacion (preceded by clear 'Refierome a su mensaje de ayer')"
+      },
+      {
+        "line_id": "M101_L2",
+        "catalogue_id": "11443",
+        "shelfmark": "CDLIV.2a.1906.3.101",
+        "date": "1906-04-05",
+        "mode": "cipher",
+        "raw_cipher": "152-63-258-543-41-198-353-62-",
+        "tokens": [
+          "152",
+          "63",
+          "258",
+          "543",
+          "41",
+          "198",
+          "353",
+          "62"
+        ],
+        "token_count": 8,
+        "decoded_count": 7,
+        "decoded_strict": "ha ce r [543] au m ento ca",
+        "note": "hacer [543] aumento ca- (preceded by clear 'que')"
+      },
+      {
+        "line_id": "M101_L3",
+        "catalogue_id": "11443",
+        "shelfmark": "CDLIV.2a.1906.3.101",
+        "date": "1906-04-05",
+        "mode": "cipher",
+        "raw_cipher": "242-276-186-46-204-65-331-62-",
+        "tokens": [
+          "242",
+          "276",
+          "186",
+          "46",
+          "204",
+          "65",
+          "331",
+          "62"
+        ],
+        "token_count": 8,
+        "decoded_count": 8,
+        "decoded_strict": "pi ta l ba n co yu ca",
+        "note": "-pital banco yuca-"
+      },
+      {
+        "line_id": "M101_L4",
+        "catalogue_id": "11443",
+        "shelfmark": "CDLIV.2a.1906.3.101",
+        "date": "1906-04-05",
+        "mode": "cipher",
+        "raw_cipher": "277-35",
+        "tokens": [
+          "277",
+          "35"
+        ],
+        "token_count": 2,
+        "decoded_count": 1,
+        "decoded_strict": "te [35]",
+        "note": "-te [35 literal on 2.5x crop; possibly slip for 65=co in Yucateco]; followed by clear 'muy agradecido por su atencion'"
+      }
+    ]
+  },
+  "part1_carranza1913": {
+    "catalogue_id": "10743",
+    "shelfmark": "XXI.1.112.1",
+    "date": "1913-04-21",
+    "sender": "J. A. de la Garza (Rancho La Purísima)",
+    "recipient": "Venustiano Carranza (Piedras Negras)",
+    "pages": 4,
+    "gate1_hits": 0,
+    "neighbor_sweep": "XXI.1.{109,110,111,113,114,115,116}.1 checked (0 extra cipher letters)",
+    "total_tokens": 18,
+    "distinct_codes": 13,
+    "runs": [
+      {
+        "run_id": "C112_P1_A",
+        "catalogue_id": "10743",
+        "shelfmark": "XXI.1.112.1 p.1",
+        "tokens": [
+          "51",
+          "96",
+          "53",
+          "99"
+        ],
+        "spacing_raw": "51-96-53-99",
+        "context_before": "Conforme con su indicación el día 12 del actual",
+        "context_after": "- el"
+      },
+      {
+        "run_id": "C112_P1_B",
+        "catalogue_id": "10743",
+        "shelfmark": "XXI.1.112.1 p.1",
+        "tokens": [
+          "91",
+          "58",
+          "66",
+          "61",
+          "87"
+        ],
+        "spacing_raw": "91-58-66-61-87",
+        "context_before": "el",
+        "context_after": "con nueve partidarios y dos caballos"
+      },
+      {
+        "run_id": "C112_P2_A",
+        "catalogue_id": "10743",
+        "shelfmark": "XXI.1.112.1 p.2",
+        "tokens": [
+          "98",
+          "93",
+          "53",
+          "96",
+          "91",
+          "97",
+          "81",
+          "66",
+          "53"
+        ],
+        "spacing_raw": "98-93-53-96-91-97-81-66-53",
+        "context_before": "Sigo mi marcha por el Rio",
+        "context_after": ". y al estar medio organizado"
+      }
+    ],
+    "cross_checks_col0_only": [
+      {
+        "project_key": "carranza1914 (Clave Extra 3)",
+        "n_key_entries_col0": 60,
+        "overlap_of_14": 7,
+        "decode_C112_P1_A": "mente-de-z-que",
+        "decode_C112_P1_B": "la-u-?-?-para",
+        "decode_C112_P2_A": "?-?-z-de-la-?-?-?-z",
+        "coherent_spanish": false
+      },
+      {
+        "project_key": "gonzalez1913",
+        "n_key_entries_col0": 23,
+        "overlap_of_14": 1,
+        "decode_C112_P1_A": "?-?-?-?",
+        "decode_C112_P1_B": "?-q-?-?-?",
+        "decode_C112_P2_A": "?-?-?-?-?-?-?-?-?",
+        "coherent_spanish": false
+      }
+    ],
+    "status": "unsolved_recon_only"
+  },
+  "source_scans": [
+    {
+      "file": "002_mol_98_p1.jpg",
+      "source_dir": "hunt37a_carranza1913/_ia/molina1906",
+      "shelfmark": "CDLIV.2a.1906.3.98 p.1 (Cat #11441)",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1906/3/98/CDLIV.2a.1906.3.98.0001.jpg",
+      "role": "molina_primary_cipher",
+      "bytes": 920495,
+      "sha256": "870ff9832bc2b183224d4e0eb97a7f81f2ca22ca9c6ff86e124582c633d1a640"
+    },
+    {
+      "file": "003_mol_99_p1.jpg",
+      "source_dir": "hunt37a_carranza1913/_ia/molina1906",
+      "shelfmark": "CDLIV.2a.1906.3.99 p.1 (Cat #11442)",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1906/3/99/CDLIV.2a.1906.3.99.0001.jpg",
+      "role": "molina_primary_cipher",
+      "bytes": 754043,
+      "sha256": "7b00035d8d27b5e94cbaf2d2e900111cd8cabe5fa3d4ab3dc6ed940630b5d35c"
+    },
+    {
+      "file": "004_mol_99_p2.jpg",
+      "source_dir": "hunt37a_carranza1913/_ia/molina1906",
+      "shelfmark": "CDLIV.2a.1906.3.99 p.2 (Cat #11442)",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1906/3/99/CDLIV.2a.1906.3.99.0002.jpg",
+      "role": "molina_primary_cipher",
+      "bytes": 702239,
+      "sha256": "a74198dc54f1ddd8c5c2e876f69bf8f4e65df27650daf8734b0097da30e88700"
+    },
+    {
+      "file": "005_mol_100_p1.jpg",
+      "source_dir": "hunt37a_carranza1913/_ia/molina1906",
+      "shelfmark": "CDLIV.2a.1906.3.100 p.1 (unlisted crib)",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1906/3/100/CDLIV.2a.1906.3.100.0001.jpg",
+      "role": "molina_plaintext_crib",
+      "bytes": 735467,
+      "sha256": "f5f413d8d9318694717f9ee2228492e536a961aafa47bccc05961a510e04a18d"
+    },
+    {
+      "file": "006_mol_101_p1.jpg",
+      "source_dir": "hunt37a_carranza1913/_ia/molina1906",
+      "shelfmark": "CDLIV.2a.1906.3.101 p.1 (Cat #11443)",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1906/3/101/CDLIV.2a.1906.3.101.0001.jpg",
+      "role": "molina_primary_cipher",
+      "bytes": 750348,
+      "sha256": "b19f855dfc9d018ceebef86669380770fd6f95861b10a9966e94ad0128fac62e"
+    },
+    {
+      "file": "001_mol_97_p1.jpg",
+      "source_dir": "hunt37a_carranza1913/_ia/molina1906",
+      "shelfmark": "CDLIV.2a.1906.3.97 p.1",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1906/3/97/CDLIV.2a.1906.3.97.0001.jpg",
+      "role": "molina_neighbor_clear",
+      "bytes": 1324506,
+      "sha256": "ad1651c19872352cce19837d7b89cea8d2880b604e48205b93bcd61247e56604"
+    },
+    {
+      "file": "007_mol_102_p1.jpg",
+      "source_dir": "hunt37a_carranza1913/_ia/molina1906",
+      "shelfmark": "CDLIV.2a.1906.3.102 p.1",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1906/3/102/CDLIV.2a.1906.3.102.0001.jpg",
+      "role": "molina_neighbor_clear_cable",
+      "bytes": 847515,
+      "sha256": "661befb37746a3d449e9e5a1118e9782481334962ad50903e2e5977a38e3d9d5"
+    },
+    {
+      "file": "008_mol_102_p2.jpg",
+      "source_dir": "hunt37a_carranza1913/_ia/molina1906",
+      "shelfmark": "CDLIV.2a.1906.3.102 p.2",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1906/3/102/CDLIV.2a.1906.3.102.0002.jpg",
+      "role": "molina_neighbor_clear",
+      "bytes": 822892,
+      "sha256": "37bbdadd7108756b14cb93ceee6b3f2c6cea488b463839c39a15fe1d43781712"
+    },
+    {
+      "file": "001_112_1_p1.jpg",
+      "source_dir": "hunt37a_carranza1913/_ia/pages",
+      "shelfmark": "XXI.1.112.1 p.1 (Cat #10743)",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/XXI/1/112/1/XXI.1.112.1.0001.jpg",
+      "role": "carranza_primary_cipher",
+      "bytes": 2359891,
+      "sha256": "82138d11c0a9d18472b6b69438dceb1b41254518afa68887c24edd3da3d4a9ee"
+    },
+    {
+      "file": "002_112_1_p2.jpg",
+      "source_dir": "hunt37a_carranza1913/_ia/pages",
+      "shelfmark": "XXI.1.112.1 p.2 (Cat #10743)",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/XXI/1/112/1/XXI.1.112.1.0002.jpg",
+      "role": "carranza_primary_cipher",
+      "bytes": 2344900,
+      "sha256": "6385903e52ba96db8580ac7e27b7f533b824918d43bbc097e61310411edf00b4"
+    },
+    {
+      "file": "003_112_1_p3.jpg",
+      "source_dir": "hunt37a_carranza1913/_ia/pages",
+      "shelfmark": "XXI.1.112.1 p.3 (Cat #10743)",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/XXI/1/112/1/XXI.1.112.1.0003.jpg",
+      "role": "carranza_primary_clear",
+      "bytes": 2252999,
+      "sha256": "408e59b8cc46946d35e883245b1c404eaca28625b1c458b48b0e0c3a28dcf0e5"
+    },
+    {
+      "file": "004_112_1_p4.jpg",
+      "source_dir": "hunt37a_carranza1913/_ia/pages",
+      "shelfmark": "XXI.1.112.1 p.4 (Cat #10743)",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/XXI/1/112/1/XXI.1.112.1.0004.jpg",
+      "role": "carranza_primary_clear_sig",
+      "bytes": 2232989,
+      "sha256": "0f7756f8d945125f9df9975e02d511a4dedbae7890f552a286b3df0944c9da5b"
+    },
+    {
+      "file": "005_109_1_p1.jpg",
+      "source_dir": "hunt37a_carranza1913/_ia/pages",
+      "shelfmark": "XXI.1.109.1 p.1",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/XXI/1/109/1/XXI.1.109.1.0001.jpg",
+      "role": "carranza_neighbor_clear",
+      "bytes": 1131322,
+      "sha256": "419c4486d5f1875e36535859ab887c9a57a9c4a85d9b1c3f938203520eced2b3"
+    },
+    {
+      "file": "006_110_1_p1.jpg",
+      "source_dir": "hunt37a_carranza1913/_ia/pages",
+      "shelfmark": "XXI.1.110.1 p.1",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/XXI/1/110/1/XXI.1.110.1.0001.jpg",
+      "role": "carranza_neighbor_clear",
+      "bytes": 2594066,
+      "sha256": "2a4bac02a2a0be5cf3b928b24c403ef365950c7372d0823894322fd0f8b36b12"
+    },
+    {
+      "file": "007_111_1_p1.jpg",
+      "source_dir": "hunt37a_carranza1913/_ia/pages",
+      "shelfmark": "XXI.1.111.1 p.1",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/XXI/1/111/1/XXI.1.111.1.0001.jpg",
+      "role": "carranza_neighbor_clear",
+      "bytes": 1870090,
+      "sha256": "dd2c6b21cc7b03647fde02aba1424980a96851abb608cf3402ea5b4a3fb73b16"
+    },
+    {
+      "file": "008_113_1_p1.jpg",
+      "source_dir": "hunt37a_carranza1913/_ia/pages",
+      "shelfmark": "XXI.1.113.1 p.1",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/XXI/1/113/1/XXI.1.113.1.0001.jpg",
+      "role": "carranza_neighbor_clear",
+      "bytes": 2312268,
+      "sha256": "2ffa7e76e741600e6ddaadd6129f048998bf3cad54d6a05d3a756064f495bf23"
+    },
+    {
+      "file": "009_114_1_p1.jpg",
+      "source_dir": "hunt37a_carranza1913/_ia/pages",
+      "shelfmark": "XXI.1.114.1 p.1",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/XXI/1/114/1/XXI.1.114.1.0001.jpg",
+      "role": "carranza_neighbor_clear",
+      "bytes": 2269055,
+      "sha256": "27176158f9babe141d5f718e062c57b33b3111bbf56078f044539bd175409576"
+    },
+    {
+      "file": "010_115_1_p1.jpg",
+      "source_dir": "hunt37a_carranza1913/_ia/pages",
+      "shelfmark": "XXI.1.115.1 p.1",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/XXI/1/115/1/XXI.1.115.1.0001.jpg",
+      "role": "carranza_neighbor_clear",
+      "bytes": 2349112,
+      "sha256": "e313cfffcfd649baf2bc83b93dfb5a5f364a81d245c96f4d4589fbdad48321dd"
+    },
+    {
+      "file": "011_116_1_p1.jpg",
+      "source_dir": "hunt37a_carranza1913/_ia/pages",
+      "shelfmark": "XXI.1.116.1 p.1",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/XXI/1/116/1/XXI.1.116.1.0001.jpg",
+      "role": "carranza_neighbor_clear",
+      "bytes": 2260950,
+      "sha256": "b8c9819a1fd11bbf96e3139ef9b9abb2944704bd9d8f7255ccf2f05ae8d9bf67"
+    },
+    {
+      "file": "mol_85_p1.jpg",
+      "source_dir": "hunt37a_carranza1913/_ia/molina_neighbors",
+      "shelfmark": "CDLIV.2a.1906.3.85 p.1",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1906/3/85/CDLIV.2a.1906.3.85.0001.jpg",
+      "role": "molina_neighbor_clear",
+      "bytes": 1362820,
+      "sha256": "ccb05d8d3d258bb49298e05f5986c3e5031ee81a456272500b592beabf53a631"
+    },
+    {
+      "file": "mol_86_p1.jpg",
+      "source_dir": "hunt37a_carranza1913/_ia/molina_neighbors",
+      "shelfmark": "CDLIV.2a.1906.3.86 p.1",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1906/3/86/CDLIV.2a.1906.3.86.0001.jpg",
+      "role": "molina_neighbor_clear",
+      "bytes": 1324632,
+      "sha256": "760f97bc6d4f76b54e84b6226ae590aa9f80bfa8430f91bce91436bcaccfaa49"
+    },
+    {
+      "file": "mol_87_p1.jpg",
+      "source_dir": "hunt37a_carranza1913/_ia/molina_neighbors",
+      "shelfmark": "CDLIV.2a.1906.3.87 p.1",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1906/3/87/CDLIV.2a.1906.3.87.0001.jpg",
+      "role": "molina_neighbor_clear",
+      "bytes": 767432,
+      "sha256": "6a1ce45c2a95a5eece275305bac3a9c89655fddbb6e1b99549e291775d06302b"
+    },
+    {
+      "file": "mol_88_p1.jpg",
+      "source_dir": "hunt37a_carranza1913/_ia/molina_neighbors",
+      "shelfmark": "CDLIV.2a.1906.3.88 p.1",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1906/3/88/CDLIV.2a.1906.3.88.0001.jpg",
+      "role": "molina_neighbor_clear",
+      "bytes": 1288344,
+      "sha256": "688b547c52a5f6dc436a35223e754a02702b3b596b530719852b575a04b86276"
+    },
+    {
+      "file": "mol_89_p1.jpg",
+      "source_dir": "hunt37a_carranza1913/_ia/molina_neighbors",
+      "shelfmark": "CDLIV.2a.1906.3.89 p.1",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1906/3/89/CDLIV.2a.1906.3.89.0001.jpg",
+      "role": "molina_neighbor_clear",
+      "bytes": 1277077,
+      "sha256": "df9c924f5d6c7aee3f884413c78029a862fd989e62917e72e975872216d63255"
+    },
+    {
+      "file": "mol_90_p1.jpg",
+      "source_dir": "hunt37a_carranza1913/_ia/molina_neighbors",
+      "shelfmark": "CDLIV.2a.1906.3.90 p.1",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1906/3/90/CDLIV.2a.1906.3.90.0001.jpg",
+      "role": "molina_neighbor_clear",
+      "bytes": 1004839,
+      "sha256": "b50ea8641e9b6e5d9c5f8f34ff0272b485a88bc63b11695e75e7554d0a18e3c4"
+    },
+    {
+      "file": "mol_91_p1.jpg",
+      "source_dir": "hunt37a_carranza1913/_ia/molina_neighbors",
+      "shelfmark": "CDLIV.2a.1906.3.91 p.1",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1906/3/91/CDLIV.2a.1906.3.91.0001.jpg",
+      "role": "molina_neighbor_clear",
+      "bytes": 1270573,
+      "sha256": "44ae763125a47fa159a96a86cdc21d93b5d29c817961be6e2a0f1cf7da6b4a79"
+    },
+    {
+      "file": "mol_92_p1.jpg",
+      "source_dir": "hunt37a_carranza1913/_ia/molina_neighbors",
+      "shelfmark": "CDLIV.2a.1906.3.92 p.1",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1906/3/92/CDLIV.2a.1906.3.92.0001.jpg",
+      "role": "molina_neighbor_clear",
+      "bytes": 708956,
+      "sha256": "7d9e902142aebf57b19ab4a71d9ed06b2f17d70df69f9d8fc802a9ae831c4b2c"
+    },
+    {
+      "file": "mol_93_p1.jpg",
+      "source_dir": "hunt37a_carranza1913/_ia/molina_neighbors",
+      "shelfmark": "CDLIV.2a.1906.3.93 p.1",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1906/3/93/CDLIV.2a.1906.3.93.0001.jpg",
+      "role": "molina_neighbor_clear",
+      "bytes": 1123711,
+      "sha256": "d1fcfb7522e1c4b8dffee0310090c0beb092e24e120606513ca3ed7bc7c415bb"
+    },
+    {
+      "file": "mol_94_p1.jpg",
+      "source_dir": "hunt37a_carranza1913/_ia/molina_neighbors",
+      "shelfmark": "CDLIV.2a.1906.3.94 p.1",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1906/3/94/CDLIV.2a.1906.3.94.0001.jpg",
+      "role": "molina_neighbor_clear",
+      "bytes": 1061119,
+      "sha256": "0300744b2d84ffccf5d6b08c2538139ef42865e6cdd08139e2758cef296ff003"
+    },
+    {
+      "file": "mol_95_p1.jpg",
+      "source_dir": "hunt37a_carranza1913/_ia/molina_neighbors",
+      "shelfmark": "CDLIV.2a.1906.3.95 p.1",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1906/3/95/CDLIV.2a.1906.3.95.0001.jpg",
+      "role": "molina_neighbor_clear",
+      "bytes": 1008329,
+      "sha256": "c3c73746f5cd3deee7bb273703b777505055b6db9d040542e610d25a265321e2"
+    },
+    {
+      "file": "mol_96_p1.jpg",
+      "source_dir": "hunt37a_carranza1913/_ia/molina_neighbors",
+      "shelfmark": "CDLIV.2a.1906.3.96 p.1",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1906/3/96/CDLIV.2a.1906.3.96.0001.jpg",
+      "role": "molina_neighbor_clear",
+      "bytes": 745039,
+      "sha256": "6ec1da917cd5c422418e804739e85c0d26df87aefc69e5762355b1c850864c61"
+    },
+    {
+      "file": "mol_103_p1.jpg",
+      "source_dir": "hunt37a_carranza1913/_ia/molina_neighbors",
+      "shelfmark": "CDLIV.2a.1906.3.103 p.1",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1906/3/103/CDLIV.2a.1906.3.103.0001.jpg",
+      "role": "molina_neighbor_clear",
+      "bytes": 183881,
+      "sha256": "fc7158e95aea4f42460cbc83c877be17d5d2bd9706e2c12743746ccd57955dcd"
+    },
+    {
+      "file": "mol_104_p1.jpg",
+      "source_dir": "hunt37a_carranza1913/_ia/molina_neighbors",
+      "shelfmark": "CDLIV.2a.1906.3.104 p.1",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1906/3/104/CDLIV.2a.1906.3.104.0001.jpg",
+      "role": "molina_neighbor_clear",
+      "bytes": 821802,
+      "sha256": "6fe32b00abf8bc5bbb58062cc6d1d3eeb74ce1be7f087bdbfd2eb6fd56c32ff7"
+    }
+  ]
+}

@@ -1,0 +1,259 @@
+{
+  "catalogue_id": 11857,
+  "title": "Michael Ritthaler, Wolfenbüttel librarian, to Duke Rudolf August: drafts in an artificial cipher language, 1681-1682 (group)",
+  "shelfmark": "Herzog August Bibliothek (HAB) Wolfenbüttel, Cod. Guelf. 252.2 Extrav., ff. 120v, 147r, 147v, 148r, 154r, 154v, 158v, 163v, 164r",
+  "verdict": "FULL_BREAK",
+  "verdict_rationale": "Complete 12-pair symmetric Latin involution (24 paired letters + h fixed; prosodic accents, long-s, j->i, phonetic K->Q/C) recovered directly from the interlinear witnesses on f. 163v and newly discovered continuation f. 164r, and applied strictly to ALL 9 cipher-bearing folios across the entire 128-folio sweep (ff. 103r–166v): the 4 unread drafts listed in Cat #11857 (f. 120v, f. 148r, f. 154r, f. 158v), the listed interlinear sibling (f. 163v), and 4 newly discovered/unlisted cipher folios (f. 147r, f. 147v, f. 154v, f. 164r). Both 1681 chronograms verify arithmetically to 1681.",
+  "gate1_live_check": {
+    "repo": "dbourdeau/cyphersolver",
+    "issues_Ritthaler": 0,
+    "issues_11857": 0,
+    "code_hits_Ritthaler": 3,
+    "code_hits_note": "Strictly catalogue stub docs/solve/11857.html and intake records research/hunt_2026-12-21/mss_museums/{README.md,ready.json}. Zero prior solves, PRs, or targets/ directories."
+  },
+  "cipher_key": {
+    "type": "12-pair symmetric Latin involution (24 letters) + h fixed + phonetic K->Q/C + long-s/j + prosodic accents",
+    "strictly_self_inverse": true,
+    "pairs": [
+      [
+        "a",
+        "e"
+      ],
+      [
+        "b",
+        "p"
+      ],
+      [
+        "c",
+        "g"
+      ],
+      [
+        "d",
+        "t"
+      ],
+      [
+        "f",
+        "s"
+      ],
+      [
+        "i",
+        "y"
+      ],
+      [
+        "k",
+        "q"
+      ],
+      [
+        "l",
+        "r"
+      ],
+      [
+        "m",
+        "n"
+      ],
+      [
+        "o",
+        "u"
+      ],
+      [
+        "v",
+        "w"
+      ],
+      [
+        "x",
+        "z"
+      ]
+    ],
+    "fixed_letters": [
+      "h"
+    ],
+    "orthographic_extensions": {
+      "ſ": "f",
+      "j": "i",
+      "J": "I",
+      "é": "a",
+      "è": "a",
+      "á": "e",
+      "ó": "u",
+      "ú": "o",
+      "í": "y",
+      "ý": "i"
+    }
+  },
+  "chronograms_verified": {
+    "f147v": {
+      "cipher": "Namf Te GRele fumuf! am elZ da féZae daZYd.",
+      "latin": "Mens Da CLara sonos! en arX te saXea teXIt.",
+      "roman_numerals": "M+D+C+L+X+X+X+I",
+      "sum": 1681
+    },
+    "f148r": {
+      "cipher": "NUtu GeRul aZ eZa aZYd",
+      "latin": "MoDo CaLor eX aXe eXIt",
+      "roman_numerals": "M+D+C+L+X+X+X+I",
+      "sum": 1681
+    },
+    "f164r_clear_1682": {
+      "cipher": "N/A (clear Latin beneath f. 164r)",
+      "latin": "Non soLo pane VICtVrVs est hoMo, seD VIVô Verbô",
+      "roman_numerals": "L+V+I+C+V+V+M+D+V+I+V+V",
+      "sum": 1682
+    }
+  },
+  "sweep_summary": {
+    "range": "ff. 103r–166v",
+    "total_folios_swept": 128,
+    "cipher_folios_found": [
+      "120v",
+      "147r",
+      "147v",
+      "148r",
+      "154r",
+      "154v",
+      "158v",
+      "163v",
+      "164r"
+    ],
+    "newly_discovered_unlisted": [
+      "147r",
+      "147v",
+      "154v",
+      "164r"
+    ]
+  },
+  "counts": {
+    "folio_entries_tsv": 39,
+    "key_rows_tsv": 35,
+    "sweep_rows_tsv": 128,
+    "maxres_pages_hashed": 15,
+    "extra_max_pages_hashed": 4
+  },
+  "primary_hashes": {
+    "facsimile.xml": {
+      "file": "facsimile.xml",
+      "bytes": 39667,
+      "sha256": "89c162ed6a681fd91a6c4a0fa6da73990b35e2d60ef2ef8702ceec44a9e7adb4"
+    },
+    "pages": [
+      {
+        "file": "pages/001_00245_f120r.jpg",
+        "bytes": 398445,
+        "sha256": "8fa709657b5a2a02623fa4fc4fe11516b65908a18fbdc38d4216cd6d0e5043aa"
+      },
+      {
+        "file": "pages/002_00246_f120v.jpg",
+        "bytes": 414242,
+        "sha256": "1dc80e9c642bf052c529872486caff919f07bd68c4880e16358c3111c39e82a6"
+      },
+      {
+        "file": "pages/003_00247_f121r.jpg",
+        "bytes": 483425,
+        "sha256": "65271c9487c64525c32662f44cdaa0b033005fc4acb660924064f73a2cfd5c05"
+      },
+      {
+        "file": "pages/004_00302_f147v.jpg",
+        "bytes": 506203,
+        "sha256": "86640252098255e691d0052850800d6986d0b903c0d8ef8985eec8d340603a06"
+      },
+      {
+        "file": "pages/005_00303_f148r.jpg",
+        "bytes": 466765,
+        "sha256": "3644cfa05eec678071e058389a9179e9c5bea1f5dffdb2fc375f5b5b4a734a56"
+      },
+      {
+        "file": "pages/006_00304_f148v.jpg",
+        "bytes": 406940,
+        "sha256": "5bac64ca6ece7a573059de322f5253f51329e3ea62867b92d05a53bd7b1b98fd"
+      },
+      {
+        "file": "pages/007_00314_f153v.jpg",
+        "bytes": 537266,
+        "sha256": "b94610a4a88e3bd0f893ec285fe2b075ba607f39eb1c09ac43ed62326d49beb9"
+      },
+      {
+        "file": "pages/008_00315_f154r.jpg",
+        "bytes": 416044,
+        "sha256": "29577e9efff40dda38f09445c8fd639187fa3e73e96dca9cf31dace7e101132c"
+      },
+      {
+        "file": "pages/009_00316_f154v.jpg",
+        "bytes": 496015,
+        "sha256": "1f327280bc65b260072916610cc95835f7fac9ae2af051eb3a27147f4b922a34"
+      },
+      {
+        "file": "pages/010_00323_f158r.jpg",
+        "bytes": 436942,
+        "sha256": "8e290c522a81615cd311bfee55c8d73c070408444df2b36bc2fd752b30b8baf1"
+      },
+      {
+        "file": "pages/011_00324_f158v.jpg",
+        "bytes": 504951,
+        "sha256": "7000a331c7cc000bc58afdde199eda867aa043986294f861a967812baf2e4157"
+      },
+      {
+        "file": "pages/012_00325_f159r.jpg",
+        "bytes": 576457,
+        "sha256": "82fc16f439c04423f0fcd2472a21280445878bb4ada0daee349c4525e23a3c06"
+      },
+      {
+        "file": "pages/013_00333_f163r.jpg",
+        "bytes": 490212,
+        "sha256": "3de1c4f37c326f70ea456870abd4799ba84a4bed7c43d88f4dde908e66b20cb8"
+      },
+      {
+        "file": "pages/014_00334_f163v.jpg",
+        "bytes": 508386,
+        "sha256": "6c7d85462f68f4ef5f5ac0a393accec8cc41c70fe78ce506dce731ff973ecf88"
+      },
+      {
+        "file": "pages/015_00335_f164r.jpg",
+        "bytes": 468117,
+        "sha256": "9baff7f0b4b6cce44e3e813dd20f60ec17d787b186c08c509a3a2d09807d9196"
+      }
+    ],
+    "extra_max": [
+      {
+        "file": "extra_max/00301_f147r.jpg",
+        "bytes": 477138,
+        "sha256": "99f830e72d842feb699a4515d5de4816c5fece19a3d777103f25f1589a511847"
+      },
+      {
+        "file": "extra_max/00317_f155r.jpg",
+        "bytes": 469665,
+        "sha256": "8acf31cf693f6d60c4283c088811cec77a846fd41246dadee1cc06aeb8116444"
+      },
+      {
+        "file": "extra_max/00332_f162v.jpg",
+        "bytes": 522896,
+        "sha256": "1e6976bf3fdd4f4ab03cf2e2dabe195dc69bebd70af1072a17d79effeccfd574"
+      },
+      {
+        "file": "extra_max/00336_f164v.jpg",
+        "bytes": 461352,
+        "sha256": "a9c4f67533fa247f2f16efe71b4376a7a237c2d3ccb5f3e035eefe0e7459979a"
+      }
+    ]
+  },
+  "deliverable_hashes": {
+    "LICENSE": {
+      "bytes": 1109,
+      "sha256": "4f88afc62deda330ff77caeee8efd6dc888820f349e662d5d5101f5b57c4df94"
+    },
+    "ritthaler1681_key.tsv": {
+      "bytes": 3644,
+      "sha256": "cff404e802c3daa0b1b49f7aff4240ea9b0342574d833db96e252cac9fa66fd1"
+    },
+    "ritthaler1681_folios.tsv": {
+      "bytes": 17201,
+      "sha256": "f880783455f3a86db9288b4ba5fc446d1d4d667703b1bdb79b6bb0afa71bfefe"
+    },
+    "ritthaler1681_sweep.tsv": {
+      "bytes": 13100,
+      "sha256": "e262543c7a0426cca287f767c74df8931247c8593bc4f1241ee41a7d3df3945a"
+    },
+    "replay_ritthaler1681.py": {
+      "bytes": 4140,
+      "sha256": "a2b9b4e80aa92445b8c8c34e23ad9cb05d832565dc165ecf002d87a3969aa286"
+    }
+  }
+}
