@@ -1,0 +1,11 @@
+# Exhaustive negative-result cipher-family checks for catalogue 11856
+test_id	family	result	key_metric
+T01	Caesar shift (1..25)	NEGATIVE	shift-0 DE chi2=37.1 vs min nonzero=1102.6
+T02	Ritthaler involution swap (PR #3174)	NEGATIVE	top-20 DE bigrams 8/223 vs raw 33/223
+T03	Vigenere chi-square (periods 1..12)	NEGATIVE	optimal keys all 'a'/'aa'...; no periodic IC spike above 0.0574 for p<=12
+T04	Rail Fence (2..10 rails)	NEGATIVE	max score 2530 vs raw 2461; unreadable output
+T05	Exact columnar transposition (w=2..7, both conventions)	NEGATIVE	no permutation exceeded German coherence threshold (w=7 max <=340 log-score)
+T06	SA columnar transposition (w=8..16)	NEGATIVE	no readable German plaintext recovered
+T07	Exact block transposition (k=4..7)	NEGATIVE	max log-score 297.7 vs raw 243.8; unreadable
+T08	Affine/skip decimations & reversals	NEGATIVE	max log-score 245.4; line/word reversals <=1380 vs raw 1496
+T09	SA general monoalphabetic & involution swap (25 restarts each)	NEGATIVE	overfits short bigrams without coherent German words

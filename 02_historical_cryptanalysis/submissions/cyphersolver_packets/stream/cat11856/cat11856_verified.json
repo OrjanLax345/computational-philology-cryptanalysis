@@ -1,0 +1,381 @@
+{
+  "schema_version": 1,
+  "catalogue_id": 11856,
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "classification": "UNSOLVED_NEGATIVE_RESULT_WITH_TRANSCRIPTION",
+  "catalogue_title": "Duke Rudolf August of Brunswick-Wolfenbüttel to Frandorff at Quedlinburg, slip in cipher, Hedwigsburg, May 1683",
+  "shelfmark": "Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 236.10 Extrav., f. 55r",
+  "date_read": "23 May 1683 (underlined '4, 7.' beneath year; RA monogram; Hedwigsburg)",
+  "address_verso": "An H. Frandorffen itzo zu Quedlingberg. (f. 55v, image 00130)",
+  "upstream_action": "archive_mirror_only",
+  "prior_notes_cited": {
+    "docs_solve_url": "https://raw.githubusercontent.com/dbourdeau/cyphersolver/main/docs/solve/11856.html",
+    "upstream_status": "not yet attempted by the project; suggests testing columnar transpositions of German text first",
+    "live_gate1_11856_hits": 0,
+    "live_gate1_shelfmark_hits": 0
+  },
+  "neighbor_sweep": [
+    {
+      "image": "00127.jpg",
+      "folio": "f. 54r",
+      "content": "Clear German theological prose (section 21)."
+    },
+    {
+      "image": "00128_max.jpg",
+      "folio": "f. 54v",
+      "content": "Clear German theological prose (section 22, ends with flourish)."
+    },
+    {
+      "image": "00129_max.jpg",
+      "folio": "f. 55r",
+      "content": "Inserted cipher slip (8 lines, 224 chars, RA monogram, Hedwigsburg, d 23t Maj. A° 1683., underlined 4, 7.)."
+    },
+    {
+      "image": "00130_max.jpg",
+      "folio": "f. 55v",
+      "content": "Address panel: 'An H. Frandorffen itzo zu Quedlingberg.'"
+    },
+    {
+      "image": "00131.jpg",
+      "folio": "f. 56r",
+      "content": "Clear German military list ('Guarde du Corps', 67 Mann)."
+    },
+    {
+      "image": "00132.jpg",
+      "folio": "f. 56v",
+      "content": "Clear German military list ('Trabanten', 1./2. Bataillon)."
+    },
+    {
+      "image": "00133.jpg",
+      "folio": "f. 57r",
+      "content": "Clear German military list ('Leib Regiment')."
+    },
+    {
+      "image": "00134.jpg",
+      "folio": "f. 57v",
+      "content": "Clear German military list ('Beverische Regiment')."
+    },
+    {
+      "image": "00135.jpg",
+      "folio": "f. 58r",
+      "content": "Clear German military list ('Prinz Carls Regiment')."
+    }
+  ],
+  "archive_sources": [
+    {
+      "file": "00129_max.jpg",
+      "role": "primary_highres_scan",
+      "page_label": "f. 55r (cipher slip)",
+      "url": "https://diglib.hab.de/mss/236-10-extrav/max/00129.jpg",
+      "bytes": 1131841,
+      "sha256": "811b2e160bc53bfdb421abd4153862f13eaf34bff6cbe3a9e273ba8b7e00d066",
+      "width": 2569,
+      "height": 2962
+    },
+    {
+      "file": "00130_max.jpg",
+      "role": "primary_verso_scan",
+      "page_label": "f. 55v (address panel)",
+      "url": "https://diglib.hab.de/mss/236-10-extrav/max/00130.jpg",
+      "bytes": 1552468,
+      "sha256": "ba447193fb90782b1bedc82055cb0dd0a93b6c6a577b2e2e34aa7bd6c72c937c",
+      "width": 3091,
+      "height": 4072
+    },
+    {
+      "file": "00127.jpg",
+      "role": "neighbor_scan",
+      "page_label": "f. 54r",
+      "url": "https://diglib.hab.de/mss/236-10-extrav/00127.jpg",
+      "bytes": 159532,
+      "sha256": "8f1c16ebeda23c466fd611bc019157851e11cef6b4fe72a7e4cd9b974b081894",
+      "width": 1024,
+      "height": 1205
+    },
+    {
+      "file": "00128_max.jpg",
+      "role": "neighbor_scan",
+      "page_label": "f. 54v",
+      "url": "https://diglib.hab.de/mss/236-10-extrav/max/00128.jpg",
+      "bytes": 1506186,
+      "sha256": "a0703e99c78015d3fb73daf9ce41286b6c01b70c7bd7242770b2556695570c3c",
+      "width": 2570,
+      "height": 2962
+    },
+    {
+      "file": "00131.jpg",
+      "role": "neighbor_scan",
+      "page_label": "f. 56r",
+      "url": "https://diglib.hab.de/mss/236-10-extrav/00131.jpg",
+      "bytes": 109969,
+      "sha256": "9cd2ecf7452ae9062ee0d9136a28a48200b5089c9f56163399157b7723aa268f",
+      "width": 1024,
+      "height": 1631
+    },
+    {
+      "file": "00132.jpg",
+      "role": "neighbor_scan",
+      "page_label": "f. 56v",
+      "url": "https://diglib.hab.de/mss/236-10-extrav/00132.jpg",
+      "bytes": 108746,
+      "sha256": "d8802c26bafc30780974c07fa68c4fc94856f759fcf1abefa6463c4761ef1abf",
+      "width": 1024,
+      "height": 1554
+    },
+    {
+      "file": "00133.jpg",
+      "role": "neighbor_scan",
+      "page_label": "f. 57r",
+      "url": "https://diglib.hab.de/mss/236-10-extrav/00133.jpg",
+      "bytes": 113078,
+      "sha256": "fef4960099c266e473acfe624802ff6cc235cb868ab9be51c6c5828b71f2f999",
+      "width": 1024,
+      "height": 1630
+    },
+    {
+      "file": "00134.jpg",
+      "role": "neighbor_scan",
+      "page_label": "f. 57v",
+      "url": "https://diglib.hab.de/mss/236-10-extrav/00134.jpg",
+      "bytes": 111337,
+      "sha256": "550039734f9454251cb2bf3fd14adb64b76e3ae12a7ef7cb45449c7b684512cf",
+      "width": 1024,
+      "height": 1554
+    },
+    {
+      "file": "00135.jpg",
+      "role": "neighbor_scan",
+      "page_label": "f. 58r",
+      "url": "https://diglib.hab.de/mss/236-10-extrav/00135.jpg",
+      "bytes": 92592,
+      "sha256": "9eb629bab73bb50f45f92576e25d8643ff4dac7317fc6771312c0e44ef67267e",
+      "width": 1024,
+      "height": 1630
+    },
+    {
+      "file": "facsimile.xml",
+      "role": "hab_facsimile_manifest",
+      "page_label": "142 graphics",
+      "url": "https://diglib.hab.de/mss/236-10-extrav/facsimile.xml",
+      "bytes": 14633,
+      "sha256": "b38fa197b4090cb102928876acd69de167f609ba9e2c0cecd1c174f351fe5449"
+    }
+  ],
+  "metrics": {
+    "line_count": 8,
+    "upper_block_chars": 140,
+    "lower_block_chars": 84,
+    "total_chars": 224,
+    "unique_normalized_letters": 24,
+    "word_groups": 41,
+    "ic_raw_norm": 0.05545,
+    "ic_merge_ij": 0.05725,
+    "ic_drop_z": 0.05792,
+    "ic_merge_ij_uv_drop_z": 0.06067,
+    "entropy_bits": 4.289,
+    "de_mc_mean_ic": 0.076,
+    "de_mc_sd_ic": 0.0069,
+    "ic_z_vs_german": -3.0,
+    "de_mc_samples_le_obs": 0,
+    "chi2_by_lang": {
+      "German": 37.1,
+      "Dutch": 67.2,
+      "English": 199.1,
+      "French": 736.6,
+      "Latin": 3234.1
+    },
+    "min_nonzero_caesar_de_chi2": 1102.6,
+    "de_top20_bigram_hits": 33,
+    "doubles_count": 9,
+    "cluster_counts": {
+      "ch": 0,
+      "ck": 0,
+      "ei": 0,
+      "ie": 3,
+      "nd": 0,
+      "st": 0,
+      "ts": 1,
+      "kc": 1
+    },
+    "crossed_z_count": 6,
+    "umlaut_count": 4,
+    "negative_tests_run": 9
+  },
+  "lines": [
+    {
+      "line_id": "L01",
+      "block": "upper",
+      "raw_spaced": "ddeskccrnoc sünörnebeü gainsfhicbsn",
+      "uncertainty_notes": "umlauts ü, ö, ü clear; final group b vs t checked against nebeü"
+    },
+    {
+      "line_id": "L02",
+      "block": "upper",
+      "raw_spaced": "osesr lien oeja oddhklreenlehbure dcudhkr",
+      "uncertainty_notes": "dotless i/j descender in oeja; b in lehbure checked vs nebeü"
+    },
+    {
+      "line_id": "L03",
+      "block": "upper",
+      "raw_spaced": "ihje nibten emml atagrdcupoariwe z mituhtÿ",
+      "uncertainty_notes": "crossed 4-like z standalone; ÿ = y/ij with two dots; t in mituhtÿ clear crossbar"
+    },
+    {
+      "line_id": "L04",
+      "block": "upper",
+      "raw_spaced": "mr z tiaser z assdann hdcloe gawuvsfiub",
+      "uncertainty_notes": "two crossed 4-like z glyphs; s/i cursive ambiguity in tiaser and assdann; final b/l slightly open"
+    },
+    {
+      "line_id": "L05",
+      "block": "lower",
+      "raw_spaced": "tdeg dagsae uwte mizn",
+      "uncertainty_notes": "u vs n ambiguity in uwte; crossed 4-like z in mizn"
+    },
+    {
+      "line_id": "L06",
+      "block": "lower",
+      "raw_spaced": "ehe wsehersftt snln kbr tu",
+      "uncertainty_notes": "k in kbr confirmed against k in L01 ddeskccrnoc and L07 gclsegpbk"
+    },
+    {
+      "line_id": "L07",
+      "block": "lower",
+      "raw_spaced": "gr ies z ioc iis z die gclsegpbk",
+      "uncertainty_notes": "two standalone crossed 4-like z glyphs; dotless i in ies/ioc/iis"
+    },
+    {
+      "line_id": "L08",
+      "block": "lower",
+      "raw_spaced": "egfor jwnenoa eadmvnh",
+      "uncertainty_notes": "j vs i in jwnenoa; v vs u in eadmvnh"
+    }
+  ],
+  "glyph_notes": [
+    {
+      "note_id": "GN01",
+      "line_id": "L01",
+      "token": "sünörnebeü",
+      "feature": "umlauts",
+      "detail": "All 3 umlauted vowels in the entire slip (two ü, one ö) cluster inside this single 10-character group."
+    },
+    {
+      "note_id": "GN02",
+      "line_id": "L03",
+      "token": "z",
+      "feature": "special_glyph_4z",
+      "detail": "Crossed tailed 4-like German z/ʒ glyph (distinct from Arabic numeral '4' in the underlined '4, 7.' under 1683.); 6 total occurrences across L03, L04 (2x), L05, L07 (2x), 3 standalone."
+    },
+    {
+      "note_id": "GN03",
+      "line_id": "L03",
+      "token": "mituhtÿ",
+      "feature": "dotted_y",
+      "detail": "Single descender with two superscript dots (Early Modern German ÿ / ij)."
+    },
+    {
+      "note_id": "GN04",
+      "line_id": "L04",
+      "token": "assdann",
+      "feature": "cursive_i_s_ambiguity",
+      "detail": "Medial double curved stroke could also be read as ii/ij; raw transcript uses s without asserting plaintext."
+    },
+    {
+      "note_id": "GN05",
+      "line_id": "L06",
+      "token": "kbr",
+      "feature": "tall_loop_k",
+      "detail": "Tall looped initial matches k in L01 ddeskccrnoc and L07 gclsegpbk (not f as in L06 sftt)."
+    },
+    {
+      "note_id": "GN06",
+      "line_id": "L01",
+      "token": "gainsfhicbsn",
+      "feature": "loop_b_vs_t",
+      "detail": "Closed ascender loop matches b in nebeü, lehbure (L02), nibten (L03), kbr (L06), and gclsegpbk (L07)."
+    }
+  ],
+  "tests_run": [
+    {
+      "test_id": "T01",
+      "family": "Caesar shift (1..25)",
+      "result": "NEGATIVE",
+      "key_metric": "shift-0 DE chi2=37.1 vs min nonzero=1102.6"
+    },
+    {
+      "test_id": "T02",
+      "family": "Ritthaler involution swap (PR #3174)",
+      "result": "NEGATIVE",
+      "key_metric": "top-20 DE bigrams 8/223 vs raw 33/223"
+    },
+    {
+      "test_id": "T03",
+      "family": "Vigenere chi-square (periods 1..12)",
+      "result": "NEGATIVE",
+      "key_metric": "optimal keys all 'a'/'aa'...; no periodic IC spike above 0.0574 for p<=12"
+    },
+    {
+      "test_id": "T04",
+      "family": "Rail Fence (2..10 rails)",
+      "result": "NEGATIVE",
+      "key_metric": "max score 2530 vs raw 2461; unreadable output"
+    },
+    {
+      "test_id": "T05",
+      "family": "Exact columnar transposition (w=2..7, both conventions)",
+      "result": "NEGATIVE",
+      "key_metric": "no permutation exceeded German coherence threshold (w=7 max <=340 log-score)"
+    },
+    {
+      "test_id": "T06",
+      "family": "SA columnar transposition (w=8..16)",
+      "result": "NEGATIVE",
+      "key_metric": "no readable German plaintext recovered"
+    },
+    {
+      "test_id": "T07",
+      "family": "Exact block transposition (k=4..7)",
+      "result": "NEGATIVE",
+      "key_metric": "max log-score 297.7 vs raw 243.8; unreadable"
+    },
+    {
+      "test_id": "T08",
+      "family": "Affine/skip decimations & reversals",
+      "result": "NEGATIVE",
+      "key_metric": "max log-score 245.4; line/word reversals <=1380 vs raw 1496"
+    },
+    {
+      "test_id": "T09",
+      "family": "SA general monoalphabetic & involution swap (25 restarts each)",
+      "result": "NEGATIVE",
+      "key_metric": "overfits short bigrams without coherent German words"
+    }
+  ],
+  "key_finding": "Strongly locked to shift-0 German letter frequencies (chi2=45.4 vs >=1147.1 for nonzero shifts), yet IC=0.05493 is z=-3.08 (0/1000 German MC samples) below pure German 0.0760, and ch/ck/ei/nd/st are all 0. Rules out simple unpadded transposition of plain German; consistent with German transposition plus ~25-30% nulls/padding or a frequency-preserving partial substitution/grille.",
+  "repeated_trigrams": [
+    {
+      "trigram": "dcu",
+      "positions": [
+        63,
+        89
+      ],
+      "diff": 26
+    },
+    {
+      "trigram": "dhk",
+      "positions": [
+        48,
+        66
+      ],
+      "diff": 18
+    },
+    {
+      "trigram": "ehe",
+      "positions": [
+        158,
+        163
+      ],
+      "diff": 5
+    }
+  ]
+}

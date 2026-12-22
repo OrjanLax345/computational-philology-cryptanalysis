@@ -1,0 +1,8 @@
+# Notable glyphs and cursive ambiguities on f. 55r (image 00129_max.jpg)
+note_id	line_id	token	feature	detail
+GN01	L01	sünörnebeü	umlauts	All 3 umlauted vowels in the entire slip (two ü, one ö) cluster inside this single 10-character group.
+GN02	L03	z	special_glyph_4z	Crossed tailed 4-like German z/ʒ glyph (distinct from Arabic numeral '4' in the underlined '4, 7.' under 1683.); 6 total occurrences across L03, L04 (2x), L05, L07 (2x), 3 standalone.
+GN03	L03	mituhtÿ	dotted_y	Single descender with two superscript dots (Early Modern German ÿ / ij).
+GN04	L04	assdann	cursive_i_s_ambiguity	Medial double curved stroke could also be read as ii/ij; raw transcript uses s without asserting plaintext.
+GN05	L06	kbr	tall_loop_k	Tall looped initial matches k in L01 ddeskccrnoc and L07 gclsegpbk (not f as in L06 sftt).
+GN06	L01	gainsfhicbsn	loop_b_vs_t	Closed ascender loop matches b in nebeü, lehbure (L02), nibten (L03), kbr (L06), and gclsegpbk (L07).
