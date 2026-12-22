@@ -158,7 +158,7 @@
   "counts": {
     "target_images": 28,
     "slip_entries_tsv": 106,
-    "key_rows_tsv": 41,
+    "key_rows_tsv": 40,
     "greek_tokens_tsv": 39,
     "distinct_extra_canvases_checked": 14
   },
@@ -389,8 +389,8 @@
       "sha256": "4f88afc62deda330ff77caeee8efd6dc888820f349e662d5d5101f5b57c4df94"
     },
     "sr1907_key.tsv": {
-      "bytes": 4900,
-      "sha256": "088719132dd78c7b76daecb3da3131cd18229bd83b1258c0199861fc3e3020e0"
+      "bytes": 4712,
+      "sha256": "3b4127c8257d16a51750828806c20ab03fa0322ca0eeb3dec0e3f275725a7f8b"
     },
     "sr1907_slips.tsv": {
       "bytes": 35380,

@@ -18,14 +18,14 @@ Special signs: `ß → ъ`, `' → й`, `, → ь` (probable), `і` clear, `γ` 
 
 ## Sample Verified Plaintexts (Strict Outputs Match `replay_sr1907.py`)
 
-- `img092`: `Ясдыбыкдß` → `Активистъ`, Helsinki contact `Skatudden / Kronbergsgatan 5`, journal *Framtid* (`Рфялдытß` → `Фрамтидъ`), editor Tideman (`Дытофляп` → `Тидерман`), dated `Дек. 1907`.
+- `img092`: `Ясдыбыкдß` → `Активистъ`, Helsinki contact `Skatudden / Kronbergsgatan 5`, journal *Framtid* (`Рфялдытß` → `Фрамтидъ`), editor Tiderman (`Дытофляп` → `Тидерман`), dated `Дек. 1907`.
 - `img095` (`10/VIII`): Baltic Fleet ships — **Гайдамак**, **Уссуріецъ**, **Финнъ**, **Внимательный**, **Всадникъ**, **Крейсер**, **Аврора**.
 - `img096`: Includes `[П]редставитель` (`7 r̲̄ x̲̄, 71 v̲̄ x̲̄ ω`) and 3 right-side surnames (`Булгаковъ`, `Серг[ей] Гу...`, `Пивановъ`).
 - `img105`–`img106`: `О. Подождите немножко.` parole reply; `Партійный парол`: **Михаил Александрович / Бакунин; Иван Сергеевич / Аксаков**.
 - `img107`: Complete Q&A — `Печерин` / `Раз[с]ве онъ еще живъ?` / `Ба[γ]каровъ` / `Как поживает его отец.`
 - `img110` (rescan of `img108`): **Партіяъ / Михайловская 95 ω ξ / ? "Дофф..." / 93 ω (четверг) / 57 r̲̄ (среда) / 7 ω v (четверг)**.
 - `img134`–`img135`: `Хедебчобß` → `Готовцевъ`; `Подпоручик Беркис заведующий буфетом и хлебопекарн.`; `Пулеметная команда / каптенармус Павловъ [из псков. губ]`.
-- `img136`–`img137`: `Сяжяпγ.` (Казан.) `Московская улица дом Апанаева квартира 92`; clear-text `В Выборг / Почта (до востреб) / на` + `Фыддофγ.` (`Карл Риттер[у]`).
+- `img136`–`img137`: `Сяжяпγ.` (Казан.) `Московская улица дом Апанаева квартира 92`; clear-text `В Выборг / Почта (до востреб) / на` + `Сяфм Фыддофγ.` (`Карл Риттер[у]`).
 
 ## Verification & Reproducibility
 
@@ -36,11 +36,11 @@ Run `python replay_sr1907.py` (Python stdlib, MIT License) to reproduce all dete
 | File | Bytes | SHA-256 |
 |---|---:|---|
 | `LICENSE` | 1109 | `4f88afc62deda330ff77caeee8efd6dc888820f349e662d5d5101f5b57c4df94` |
-| `sr1907_key.tsv` | 4900 | `088719132dd78c7b76daecb3da3131cd18229bd83b1258c0199861fc3e3020e0` |
+| `sr1907_key.tsv` | 4712 | `3b4127c8257d16a51750828806c20ab03fa0322ca0eeb3dec0e3f275725a7f8b` |
 | `sr1907_slips.tsv` | 35380 | `4e1886e2aa8b2f289bab601ebc7893fa3a8412367ee873af386c8296587d5216` |
 | `sr1907_greek_tokens.tsv` | 2296 | `4e91bc7802f5ace6fcf6fed48db7044ad1416d2cc331184e24d1df0767d97e48` |
 | `replay_sr1907.py` | 5954 | `8a4d4d4c89d24486855c9bec81bcb37e6c7271c4f54c3196e5eccfde194f17f6` |
-| `sr1907_verified.json` | 13382 | `c07280af381cf2c9033b5fe2c1867dc89a270412875d1631ef729ea4c9f61582` |
+| `sr1907_verified.json` | 13791 | `fe2658497de7d297c7a70839f63baafd8ea87bd0c4d1fd050952c78e98761824` |
 
 ### Primary Source Scan Checksums (Local Verification Only, Not Mirrored)
 

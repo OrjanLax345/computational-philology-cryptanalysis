@@ -33,7 +33,6 @@ spec_comma	,	ь	orthographic_sign	PROBABLE	Low comma-like stroke for soft sign �
 spec_i_pre1918	і	і	orthographic_sign	CONFIRMED	Pre-1918 decimal і left clear/unenciphered (Няфды'пі', федіß, Пебі').
 spec_gamma	γ	NULL (primary); occasional ц/х/у/ч	null_or_escape	CONFIRMED_PRIMARY_NULL	Descending cursive loop: 40+ pure null attestations (Ав[γ]рора, Всад[γ]ник, Кронш[γ]тадте, Пехот[γ]а, Росс[γ]ія, ср[γ]еда, еш[γ]е, ег[γ]о); also observed in ~9 ц/х/у/ч slots (юмыγя, Юккюфыоγ, едγоγ, кбеыγ, ыγ, 7 немсγ, Фыддофγ, Сяγдксы, поγды).
 spec_ezh	ʒ	NULL / ъ	null_or_orthographic	CONFIRMED_PRIMARY_NULL	Curved hard-sign-like stroke: word-final ъ (епʒ, едʒ, бʒ, Себямцюсʒ) and mid-word null (цодʒбофх, Кдаʒсыʒп, Сяпʒищеб, Хяфпʒющыγ, Вюмʒхясебß).
-num_arabic	0-9	UNKNOWN_ENCIPHERED	numeric_layer	OPEN	"Company numbers '0 ""' (img132, img135) and platoon '90 в.' (img100) show digits 0–9 are enciphered; 9/7/3 dominate frequencies."
 sym_omega	ω	UNKNOWN	greek_aux_layer	OPEN	19 occurrences (18× ω, 1× ω̄) inside numeric tokens.
 sym_x	x	UNKNOWN	greek_aux_layer	OPEN	15 occurrences (14× x̲̄, 1× x) inside numeric tokens.
 sym_xi	ξ	UNKNOWN	greek_aux_layer	OPEN	15 occurrences (15× ξ) inside numeric tokens.

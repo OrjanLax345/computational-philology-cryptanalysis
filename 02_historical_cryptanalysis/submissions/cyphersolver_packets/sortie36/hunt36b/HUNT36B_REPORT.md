@@ -9,7 +9,7 @@
 
 All 28 target images of Catalogue No. 11849 have been inspected directly from the IISG IIIF scans, together with 14 adjacent canvases from the 187-canvas folder manifest (`2–5, 91, 98, 111, 117–118, 128–129, 140–142`) to verify whether an explicit key exists elsewhere in inv. 743. No matching key exists in the folder: the adjacent keys are two-digit homophonic tables, fractionated numeric ciphers (`91`, `111`), a blank envelope (`img098`), and a clear-text telegram (`img129`).
 
-The primary alphabetic cipher is **fully broken**: it is a **14-pair symmetric Cyrillic involution** (28 letters, strictly self-inverse, `f(f(x)) = x`) combined with orthographic signs (`ß = ъ`, `' = й`, `, = ь`, clear pre-1918 `і`) and two padding/null glyphs (`γ` and `ʒ`). It recovers complete names, party paroles, **a Helsinki journal editor's contact slip** (*Framtid*, *Skatudden / Kronbergsgatan 5*, Tideman), street addresses, military unit rosters, and **six named Imperial Russian Baltic Fleet warships** (`Гайдамак`, `Уссуріецъ`, `Финнъ`, `Внимательный`, `Всадникъ`, `Аврора`) on `img095`, dated `10/VIII`.
+The primary alphabetic cipher is **fully broken**: it is a **14-pair symmetric Cyrillic involution** (28 letters, strictly self-inverse, `f(f(x)) = x`) combined with orthographic signs (`ß = ъ`, `' = й`, `, = ь`, clear pre-1918 `і`) and two padding/null glyphs (`γ` and `ʒ`). It recovers complete names, party paroles, **a Helsinki journal editor's contact slip** (*Framtid*, *Skatudden / Kronbergsgatan 5*, Tiderman), street addresses, military unit rosters, and **six named Imperial Russian Baltic Fleet warships** (`Гайдамак`, `Уссуріецъ`, `Финнъ`, `Внимательный`, `Всадникъ`, `Аврора`) on `img095`, dated `10/VIII`.
 
 A **secondary numeric and Greek-symbol layer** remains **open** — hence the honest verdict `PARTIAL_BREAK`. Arabic digits `0–9` are evidently enciphered (e.g., company `0 "` appears on both `img132` and `img135`, and platoon `90 в.` on `img100`), and **39 short tokens** across 6 slips combine digits with 6 single/double-barred or plain symbols (`ω, x, ξ, r, v, λ`).
 
@@ -95,11 +95,11 @@ Run `python replay_sr1907.py` (stdlib only, MIT License) to verify the 14-pair i
 | File | Bytes | SHA-256 |
 |---|---:|---|
 | `LICENSE` | 1109 | `4f88afc62deda330ff77caeee8efd6dc888820f349e662d5d5101f5b57c4df94` |
-| `sr1907_key.tsv` | 4900 | `088719132dd78c7b76daecb3da3131cd18229bd83b1258c0199861fc3e3020e0` |
+| `sr1907_key.tsv` | 4712 | `3b4127c8257d16a51750828806c20ab03fa0322ca0eeb3dec0e3f275725a7f8b` |
 | `sr1907_slips.tsv` | 35380 | `4e1886e2aa8b2f289bab601ebc7893fa3a8412367ee873af386c8296587d5216` |
 | `sr1907_greek_tokens.tsv` | 2296 | `4e91bc7802f5ace6fcf6fed48db7044ad1416d2cc331184e24d1df0767d97e48` |
 | `replay_sr1907.py` | 5954 | `8a4d4d4c89d24486855c9bec81bcb37e6c7271c4f54c3196e5eccfde194f17f6` |
-| `sr1907_verified.json` | 13382 | `c07280af381cf2c9033b5fe2c1867dc89a270412875d1631ef729ea4c9f61582` |
+| `sr1907_verified.json` | 13791 | `fe2658497de7d297c7a70839f63baafd8ea87bd0c4d1fd050952c78e98761824` |
 
 ### Primary Source Scan Checksums (Local Verification Only, Not Mirrored)
 
