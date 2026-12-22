@@ -1,0 +1,557 @@
+{
+  "schema_version": 1,
+  "license": "MIT",
+  "catalogue_id": 11425,
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "method": "external_key_matched",
+  "archive": "CEHM-Carso",
+  "fondo": "CDLIV (Colección José Y. Limantour)",
+  "shelfmark": "CDLIV.Copiadores.Ministro-I.3.Libro7.71",
+  "cehm_ficha_id": 250344,
+  "date": "1894-02-27",
+  "place": "México",
+  "sender": "José Y. Limantour",
+  "recipient": "Luis Camacho (London)",
+  "language": "Spanish",
+  "header_lines": [
+    "Cablegrama.",
+    "Mexico Febrero 27/94",
+    "Camacho.",
+    "Londres"
+  ],
+  "signature": "Limantour",
+  "raw_body_verbatim": "Compito su resollar. Sírvase mollar mi quejido agradecimiento á Reuter Diario Oficial olvidó enjulio- el descendant vina solidaridad dictador infamas emir Nacional y pistas pulgosos.",
+  "strict_decoded_body": "[Compito: UNDECODED] su [resollar: UNDECODED]. Sírvase [mollar: UNDECODED] mi [quejido: UNDECODED] agradecimiento á Reuter Diario Oficial [olvidó: UNDECODED] [enjulio-: UNDECODED] el [descendant: UNDECODED] [vina: UNDECODED] [solidaridad: UNDECODED] con [infamas: UNDECODED] [emir: UNDECODED] Nacional y [pistas: UNDECODED] [pulgosos: UNDECODED].",
+  "counts": {
+    "total_body_tokens": 25,
+    "clear_spanish_tokens": 11,
+    "decoded_codeword_tokens": 1,
+    "open_codeword_tokens": 13,
+    "coded_total": 14,
+    "strict_read_body_tokens": 12,
+    "strict_read_body_pct": 48.0,
+    "strict_decoded_code_pct": 7.1,
+    "ficha_corrections": 4,
+    "extra_tokens_beyond_upstream_preview": 15
+  },
+  "ficha_corrections": [
+    {
+      "ficha_text": "querido",
+      "pixel_verified": "quejido",
+      "note": "Clear descender 'j' + dot over 'i'; agrees with docs/solve/11425.html preview."
+    },
+    {
+      "ficha_text": "informas",
+      "pixel_verified": "infamas",
+      "note": "Clear 'f-a-m-a-s', no 'r'."
+    },
+    {
+      "ficha_text": "Macional",
+      "pixel_verified": "Nacional",
+      "note": "Capital cursive 'N' (clear Spanish 'Nacional')."
+    },
+    {
+      "ficha_text": "pulgasos",
+      "pixel_verified": "pulgosos",
+      "note": "Clear 'o' in '-osos' ending."
+    }
+  ],
+  "same_day_parallel": {
+    "shelfmark": "CDLIV.Copiadores.Ministro-I.3.Libro7.75",
+    "cehm_ficha_id": 250348,
+    "date": "1894-02-27",
+    "recipient": "Caslob, Londres",
+    "clear_text": "Diario Oficial denied two days ago",
+    "signature": "Limantour",
+    "structural_alignment": "Aligns directly with '#11425' clause 'Diario Oficial olvidó enjulio- el ...'. Notably, 'olvidó' lies in Tier-1 bracket [oda=mucho, opio=no], matching the alphabetical slot of Spanish 'negó' (kept UNDECODED in strict count)."
+  },
+  "codebook_family": {
+    "name": "Secretaría de Hacienda dual-tier Spanish/English word code (nunez1899 / clave_hacienda)",
+    "temporal_span": "1893-08 (Libro 2) -> 1894-02-23 (#11423) -> 1894-02-26 (#11424) -> 1894-02-27 (#11425, Libro 7) -> 1895-11 (Libro 5) -> 1899-08 (nunez1899) -> 1900-12 (Camacho 1900)",
+    "combined_reference_entries": 222,
+    "tier1_monotonic_core_size": 179,
+    "tier1_monotonic_breaks": 18,
+    "tier1_monotonic_adjacent_pct": 89.9
+  },
+  "binomial_checks": {
+    "k90_n10000": {
+      "reference_keys": 90,
+      "reference_label": "nunez_key_frozen_90",
+      "vocab_size": 10000,
+      "trials": 14,
+      "p_ge1": 0.118888
+    },
+    "k90_n50000": {
+      "reference_keys": 90,
+      "reference_label": "nunez_key_frozen_90",
+      "vocab_size": 50000,
+      "trials": 14,
+      "p_ge1": 0.024907
+    },
+    "k222_n10000": {
+      "reference_keys": 222,
+      "reference_label": "combined_222",
+      "vocab_size": 10000,
+      "trials": 14,
+      "p_ge1": 0.269701
+    },
+    "k222_n50000": {
+      "reference_keys": 222,
+      "reference_label": "combined_222",
+      "vocab_size": 50000,
+      "trials": 14,
+      "p_ge1": 0.060398
+    }
+  },
+  "prior_work": {
+    "upstream_solve_note": "docs/solve/11425.html (class B, open, 'not yet attempted by the project'; carries only 10-word preview 'Compito su resollar Sirvase mollar mi quejido agradecimiento a')",
+    "upstream_nunez_notes": "targets/nunez1899/NOTES.md (0 prior mentions of 11425 or Libro7)",
+    "live_gate1_hits": 0,
+    "reused_entry": {
+      "codeword": "dictador",
+      "plain": "con",
+      "source": "targets/nunez1899/key_frozen.tsv L32 ('dictador\\tcon\\t9929') and clave_hacienda_1899_1900.tsv L52"
+    }
+  },
+  "source_scans": [
+    {
+      "file": "CDLIV.Copiadores.Ministro-I.3.Libro7.71.0001.jpg",
+      "catalogue_id": 11425,
+      "shelfmark": "CDLIV.Copiadores.Ministro-I.3.Libro7.71",
+      "cehm_ficha_id": 250344,
+      "role": "Primary press-copy cablegram leaf (single page; .0002.jpg HTTP 404)",
+      "bytes": 2163710,
+      "sha256": "687983e9b8226f6cc73f379084ca446f360f89260bacce6dd0086a55d94d404e"
+    },
+    {
+      "file": "Libro7.75.0001.jpg",
+      "catalogue_id": null,
+      "shelfmark": "CDLIV.Copiadores.Ministro-I.3.Libro7.75",
+      "cehm_ficha_id": 250348,
+      "role": "Same-day clear-English parallel cablegram to Caslob, Londres ('Diario Oficial denied two days ago')",
+      "bytes": 2000448,
+      "sha256": "ab6ab1f35ece282f425cc896b9bd2a1f19dddb88fc4f45d66416cd3ba6ab205c"
+    }
+  ],
+  "tokens": [
+    {
+      "idx": 1,
+      "line": "L1",
+      "raw": "Compito",
+      "canonical": "Compito",
+      "kind": "codeword_open",
+      "strict_reading": "[Compito: UNDECODED]",
+      "note": "Opening codeword (sentence-initial verb/noun); bracket [ano, arreglo]"
+    },
+    {
+      "idx": 2,
+      "line": "L1",
+      "raw": "su",
+      "canonical": "su",
+      "kind": "clear_spanish",
+      "strict_reading": "su",
+      "note": "Clear Spanish possessive"
+    },
+    {
+      "idx": 3,
+      "line": "L1",
+      "raw": "resollar.",
+      "canonical": "resollar",
+      "kind": "codeword_open",
+      "strict_reading": "[resollar: UNDECODED]",
+      "note": "Open Spanish codeword; bracket [primero, proceso]"
+    },
+    {
+      "idx": 4,
+      "line": "L1",
+      "raw": "Sírvase",
+      "canonical": "Sírvase",
+      "kind": "clear_spanish",
+      "strict_reading": "Sírvase",
+      "note": "Clear Spanish polite imperative"
+    },
+    {
+      "idx": 5,
+      "line": "L2",
+      "raw": "mollar",
+      "canonical": "mollar",
+      "kind": "codeword_open",
+      "strict_reading": "[mollar: UNDECODED]",
+      "note": "Infinitive following 'Sírvase'; bracket [llama, mas]"
+    },
+    {
+      "idx": 6,
+      "line": "L2",
+      "raw": "mi",
+      "canonical": "mi",
+      "kind": "clear_spanish",
+      "strict_reading": "mi",
+      "note": "Clear Spanish possessive"
+    },
+    {
+      "idx": 7,
+      "line": "L2",
+      "raw": "quejido",
+      "canonical": "quejido",
+      "kind": "codeword_open",
+      "strict_reading": "[quejido: UNDECODED]",
+      "note": "Pixel-verified 'quejido' (corrects FichaBasica 'querido'; matches docs/solve/11425.html preview); bracket [pero, plazo]"
+    },
+    {
+      "idx": 8,
+      "line": "L2",
+      "raw": "agradecimiento",
+      "canonical": "agradecimiento",
+      "kind": "clear_spanish",
+      "strict_reading": "agradecimiento",
+      "note": "Clear Spanish noun ('thanks/gratitude')"
+    },
+    {
+      "idx": 9,
+      "line": "L2",
+      "raw": "á",
+      "canonical": "á",
+      "kind": "clear_spanish",
+      "strict_reading": "á",
+      "note": "Clear Spanish preposition (19th-century accented orthography)"
+    },
+    {
+      "idx": 10,
+      "line": "L2",
+      "raw": "Reuter",
+      "canonical": "Reuter",
+      "kind": "clear_spanish",
+      "strict_reading": "Reuter",
+      "note": "Clear proper noun (Reuters news agency); no trailing period in ink"
+    },
+    {
+      "idx": 11,
+      "line": "L3",
+      "raw": "Diario",
+      "canonical": "Diario",
+      "kind": "clear_spanish",
+      "strict_reading": "Diario",
+      "note": "Clear proper title ('Diario Oficial'); matches same-day Libro7.75 'Diario Oficial denied two days ago'"
+    },
+    {
+      "idx": 12,
+      "line": "L3",
+      "raw": "Oficial",
+      "canonical": "Oficial",
+      "kind": "clear_spanish",
+      "strict_reading": "Oficial",
+      "note": "Clear proper title ('Diario Oficial')"
+    },
+    {
+      "idx": 13,
+      "line": "L3",
+      "raw": "olvidó",
+      "canonical": "olvidó",
+      "kind": "codeword_open",
+      "strict_reading": "[olvidó: UNDECODED]",
+      "note": "Strong same-day Libro7.75 parallel candidate ('denied'); bracket [opio=no, oda=mucho] -> [mucho, no] (kept UNDECODED in strict count)"
+    },
+    {
+      "idx": 14,
+      "line": "L3",
+      "raw": "enjulio-",
+      "canonical": "enjulio",
+      "kind": "codeword_open",
+      "strict_reading": "[enjulio-: UNDECODED]",
+      "note": "Line-end stroke after 'o' (possible filler/hyphen; FichaBasica prints 'enjulioel' joined with L4 'el'); bracket [depositos, desean]"
+    },
+    {
+      "idx": 15,
+      "line": "L4",
+      "raw": "el",
+      "canonical": "el",
+      "kind": "clear_spanish",
+      "strict_reading": "el",
+      "note": "Clear Spanish article (note: FichaBasica joins with L3 'enjulio-' as 'enjulioel')"
+    },
+    {
+      "idx": 16,
+      "line": "L4",
+      "raw": "descendant",
+      "canonical": "descendant",
+      "kind": "codeword_open",
+      "strict_reading": "[descendant: UNDECODED]",
+      "note": "English Tier-2 candidate (present in WU 1901, ABC 4th Ed. 1881, Slater 1888) or Tier-1 slot [como, competencia]"
+    },
+    {
+      "idx": 17,
+      "line": "L4",
+      "raw": "vina",
+      "canonical": "vina",
+      "kind": "codeword_open",
+      "strict_reading": "[vina: UNDECODED]",
+      "note": "No tilde in ink; bracket [Titulos, tomar]"
+    },
+    {
+      "idx": 18,
+      "line": "L4",
+      "raw": "solidaridad",
+      "canonical": "solidaridad",
+      "kind": "codeword_open",
+      "strict_reading": "[solidaridad: UNDECODED]",
+      "note": "Open Spanish codeword; bracket [reduzca, remitido]"
+    },
+    {
+      "idx": 19,
+      "line": "L4",
+      "raw": "dictador",
+      "canonical": "dictador",
+      "kind": "codeword_decoded",
+      "strict_reading": "con",
+      "note": "EXACT match to targets/nunez1899/key_frozen.tsv L32 ('dictador\\tcon\\t9929') and clave_hacienda_1899_1900.tsv L52"
+    },
+    {
+      "idx": 20,
+      "line": "L5",
+      "raw": "infamas",
+      "canonical": "infamas",
+      "kind": "codeword_open",
+      "strict_reading": "[infamas: UNDECODED]",
+      "note": "Pixel-verified 'infamas' (corrects FichaBasica 'informas'); bracket [Hoy, importen]"
+    },
+    {
+      "idx": 21,
+      "line": "L5",
+      "raw": "emir",
+      "canonical": "emir",
+      "kind": "codeword_open",
+      "strict_reading": "[emir: UNDECODED]",
+      "note": "Open Spanish codeword; bracket [definitivo, deposito]"
+    },
+    {
+      "idx": 22,
+      "line": "L5",
+      "raw": "Nacional",
+      "canonical": "Nacional",
+      "kind": "clear_spanish",
+      "strict_reading": "Nacional",
+      "note": "Pixel-verified capital 'N' (corrects FichaBasica 'Macional'); clear Spanish modifier"
+    },
+    {
+      "idx": 23,
+      "line": "L5",
+      "raw": "y",
+      "canonical": "y",
+      "kind": "clear_spanish",
+      "strict_reading": "y",
+      "note": "Clear Spanish conjunction"
+    },
+    {
+      "idx": 24,
+      "line": "L5",
+      "raw": "pistas",
+      "canonical": "pistas",
+      "kind": "codeword_open",
+      "strict_reading": "[pistas: UNDECODED]",
+      "note": "Pixel-verified 'pistas' (clear p + i-dot); bracket [otorgar, pacten]"
+    },
+    {
+      "idx": 25,
+      "line": "L5",
+      "raw": "pulgosos.",
+      "canonical": "pulgosos",
+      "kind": "codeword_open",
+      "strict_reading": "[pulgosos: UNDECODED]",
+      "note": "Pixel-verified 'pulgosos' (corrects FichaBasica 'pulgasos'); bracket [pide, pero]"
+    }
+  ],
+  "codeword_brackets": [
+    {
+      "codeword": "Compito",
+      "strict_gloss": "UNDECODED",
+      "status": "OPEN_UNDECODED",
+      "occ_11425": 1,
+      "tier1_lo_code": "columna",
+      "tier1_lo_plain": "ano",
+      "tier1_hi_code": "confio",
+      "tier1_hi_plain": "arreglo",
+      "witness": "none"
+    },
+    {
+      "codeword": "resollar",
+      "strict_gloss": "UNDECODED",
+      "status": "OPEN_UNDECODED",
+      "occ_11425": 1,
+      "tier1_lo_code": "repizco",
+      "tier1_lo_plain": "primero",
+      "tier1_hi_code": "resonante",
+      "tier1_hi_plain": "proceso",
+      "witness": "none"
+    },
+    {
+      "codeword": "mollar",
+      "strict_gloss": "UNDECODED",
+      "status": "OPEN_UNDECODED",
+      "occ_11425": 1,
+      "tier1_lo_code": "mete",
+      "tier1_lo_plain": "llama",
+      "tier1_hi_code": "morillo",
+      "tier1_hi_plain": "mas",
+      "witness": "none"
+    },
+    {
+      "codeword": "quejido",
+      "strict_gloss": "UNDECODED",
+      "status": "OPEN_UNDECODED",
+      "occ_11425": 1,
+      "tier1_lo_code": "punal",
+      "tier1_lo_plain": "pero",
+      "tier1_hi_code": "raton",
+      "tier1_hi_plain": "plazo",
+      "witness": "none"
+    },
+    {
+      "codeword": "olvidó",
+      "strict_gloss": "UNDECODED",
+      "status": "OPEN_PARALLEL_CANDIDATE",
+      "occ_11425": 1,
+      "tier1_lo_code": "oda",
+      "tier1_lo_plain": "mucho",
+      "tier1_hi_code": "opio",
+      "tier1_hi_plain": "no",
+      "witness": "Libro7.75 (250348, same-day Caslob parallel: 'Diario Oficial denied two days ago')"
+    },
+    {
+      "codeword": "enjulio",
+      "strict_gloss": "UNDECODED",
+      "status": "OPEN_UNDECODED",
+      "occ_11425": 1,
+      "tier1_lo_code": "emulsiones",
+      "tier1_lo_plain": "depositos",
+      "tier1_hi_code": "enojan",
+      "tier1_hi_plain": "desean",
+      "witness": "none"
+    },
+    {
+      "codeword": "descendant",
+      "strict_gloss": "UNDECODED",
+      "status": "OPEN_UNDECODED",
+      "occ_11425": 1,
+      "tier1_lo_code": "desalado",
+      "tier1_lo_plain": "como",
+      "tier1_hi_code": "desgracia",
+      "tier1_hi_plain": "competencia",
+      "witness": "none"
+    },
+    {
+      "codeword": "vina",
+      "strict_gloss": "UNDECODED",
+      "status": "OPEN_UNDECODED",
+      "occ_11425": 1,
+      "tier1_lo_code": "villanos",
+      "tier1_lo_plain": "Titulos",
+      "tier1_hi_code": "virar",
+      "tier1_hi_plain": "tomar",
+      "witness": "none"
+    },
+    {
+      "codeword": "solidaridad",
+      "strict_gloss": "UNDECODED",
+      "status": "OPEN_UNDECODED",
+      "occ_11425": 1,
+      "tier1_lo_code": "sigile",
+      "tier1_lo_plain": "reduzca",
+      "tier1_hi_code": "sonsacado",
+      "tier1_hi_plain": "remitido",
+      "witness": "none"
+    },
+    {
+      "codeword": "dictador",
+      "strict_gloss": "con",
+      "status": "DECODED_EXACT",
+      "occ_11425": 1,
+      "tier1_lo_code": "desvario",
+      "tier1_lo_plain": "conducto",
+      "tier1_hi_code": "digirian",
+      "tier1_hi_plain": "consideraban",
+      "witness": "targets/nunez1899/key_frozen.tsv L32 (9929); clave_hacienda_1899_1900.tsv L52"
+    },
+    {
+      "codeword": "infamas",
+      "strict_gloss": "UNDECODED",
+      "status": "OPEN_UNDECODED",
+      "occ_11425": 1,
+      "tier1_lo_code": "indice",
+      "tier1_lo_plain": "Hoy",
+      "tier1_hi_code": "insuden",
+      "tier1_hi_plain": "importen",
+      "witness": "none"
+    },
+    {
+      "codeword": "emir",
+      "strict_gloss": "UNDECODED",
+      "status": "OPEN_UNDECODED",
+      "occ_11425": 1,
+      "tier1_lo_code": "embojo",
+      "tier1_lo_plain": "definitivo",
+      "tier1_hi_code": "emulsion",
+      "tier1_hi_plain": "deposito",
+      "witness": "none"
+    },
+    {
+      "codeword": "pistas",
+      "strict_gloss": "UNDECODED",
+      "status": "OPEN_UNDECODED",
+      "occ_11425": 1,
+      "tier1_lo_code": "pisar",
+      "tier1_lo_plain": "otorgar",
+      "tier1_hi_code": "pizquen",
+      "tier1_hi_plain": "pacten",
+      "witness": "none"
+    },
+    {
+      "codeword": "pulgosos",
+      "strict_gloss": "UNDECODED",
+      "status": "OPEN_UNDECODED",
+      "occ_11425": 1,
+      "tier1_lo_code": "presta",
+      "tier1_lo_plain": "pide",
+      "tier1_hi_code": "punal",
+      "tier1_hi_plain": "pero",
+      "witness": "none"
+    }
+  ],
+  "commercial_codebook_negative_check": [
+    {
+      "source": "WesternUnionTelegraphicCode (1901)",
+      "exact_hits": 1,
+      "hits": [
+        "descendant"
+      ],
+      "verdict": "NEGATIVE"
+    },
+    {
+      "source": "ABC 4th Ed. (1881, abcuniversalco00clau)",
+      "exact_hits": 1,
+      "hits": [
+        "descendant"
+      ],
+      "verdict": "NEGATIVE"
+    },
+    {
+      "source": "Slater (1888, telegraphiccodet00slatuoft)",
+      "exact_hits": 1,
+      "hits": [
+        "descendant"
+      ],
+      "verdict": "NEGATIVE"
+    },
+    {
+      "source": "ABC 5th Ed. (1901, abcuniversalcom00clau)",
+      "exact_hits": 0,
+      "hits": [],
+      "verdict": "NEGATIVE"
+    },
+    {
+      "source": "Lieber's (1896, liebers01)",
+      "exact_hits": 0,
+      "hits": [],
+      "verdict": "NEGATIVE"
+    }
+  ]
+}
