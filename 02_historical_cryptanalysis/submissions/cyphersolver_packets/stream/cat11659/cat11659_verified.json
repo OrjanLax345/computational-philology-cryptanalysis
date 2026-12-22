@@ -1,0 +1,1749 @@
+{
+  "schema_version": 1,
+  "catalogue_id": 11659,
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "classification": "UNSOLVED_CODEBOOK_STRUCTURAL_TRAFFIC_CARD",
+  "catalogue_title": "Civil governor of Évora to the Minister of the Interior, coded telegram of 12 August 1927",
+  "shelfmark": "Museu da Presidência da República, PT/MPR/AOC/CX081/007 (record ID 98876)",
+  "date_stamped": "12 AGO 27 (EST. G. DOS TEL. DE LISBOA / 1ª SECÇÃO)",
+  "header_tape": "---- s l evora 64,-126,-12,-17/25,=",
+  "signature_tape": "civil ,= joze paias",
+  "verso_address": "= exmo ministro interior Lsboa (stamped 844, Porte gratuito)",
+  "upstream_action": "archive_mirror_only",
+  "prior_notes_cited": {
+    "docs_solve_url": "https://raw.githubusercontent.com/dbourdeau/cyphersolver/main/docs/solve/11659.html",
+    "upstream_issue_2503_note": "Issue #2503 notes that the Évora/Beja/Santarém lot (catalogue 4509-4520) has its 4th digit in {2..5} for every group, unlike the 1913 Porto lot (44%). Here in cat 11659 (Évora 1927), the 2nd digit d2 is in {2..5} for 70/70 (100.0%) of groups while d4 is uniform across 0..9 — pointing to a digit-reordered or sibling Interior Ministry 5-digit codebook edition.",
+    "live_gate1_11659_hits": 0,
+    "upstream_group_hits": {
+      "03850": 0,
+      "44755": 0,
+      "23107": 0,
+      "53901": 0,
+      "63901": 0,
+      "34901": 0,
+      "93904": 0,
+      "53808": 0
+    }
+  },
+  "neighbor_sweep": [
+    {
+      "record_id": 98874,
+      "unit_id": "PT/MPR/AOC/CX081/005",
+      "date": "undated",
+      "content": "Copy of petition by Justino de Montalvão Coelho to Foreign Minister (unrelated)."
+    },
+    {
+      "record_id": 98875,
+      "unit_id": "PT/MPR/AOC/CX081/006",
+      "date": "1927-08-21",
+      "content": "Telegram from Eduardo Cotching (Sociedade Rural Brasileira) to President Óscar Carmona (clear)."
+    },
+    {
+      "record_id": 98876,
+      "unit_id": "PT/MPR/AOC/CX081/007",
+      "date": "1927-08-12",
+      "content": "Target coded telegram from Civil Governor José Paias (Évora) to Minister of the Interior."
+    },
+    {
+      "record_id": 98877,
+      "unit_id": "PT/MPR/AOC/CX081/008",
+      "date": "undated",
+      "content": "Telegram from Associação de Lojistas da Covilhã to President Carmona (clear)."
+    },
+    {
+      "record_id": 98878,
+      "unit_id": "PT/MPR/AOC/CX081/009",
+      "date": "1926-05",
+      "content": "Telegram from Modesto Coelho Barreto to General Carmona (clear)."
+    }
+  ],
+  "archive_sources": [
+    {
+      "file": "mpr_98876_p2_289059.jpg",
+      "role": "primary_recto_scan",
+      "page_label": "doc007_001.tif (recto telegram)",
+      "url": "https://www.arquivo.museu.presidencia.pt/storage/?id=6E584FBA74EF3C88AED041DAC25E4A41&a=false&proto=vault",
+      "bytes": 569821,
+      "sha256": "6f355dddeefa7d5c053e8946d534a10f1bc3d928719331505d78abddc80416d6",
+      "width": 2048,
+      "height": 1840
+    },
+    {
+      "file": "mpr_98876_p1_289058.jpg",
+      "role": "primary_verso_scan",
+      "page_label": "doc007_002.tif (verso address)",
+      "url": "https://www.arquivo.museu.presidencia.pt/storage/?id=7AB3F936F5131C8010680D9DAF8A8513&a=false&proto=vault",
+      "bytes": 470957,
+      "sha256": "40d9b46ddf7161cb346b414629e219642e5abd7c10b7cd441fb762faaad914df",
+      "width": 2048,
+      "height": 1819
+    },
+    {
+      "file": "desc_98876.json",
+      "role": "archeevo_description_json",
+      "page_label": "PT/MPR/AOC/CX081/007",
+      "url": "https://www.arquivo.museu.presidencia.pt/PublicRestServices/Description/98876",
+      "bytes": 5008,
+      "sha256": "c32bbda3ccde52c2e1c8d1cee6f1e4caa4b44e3cfd20221a0a85874f5d394f8a"
+    },
+    {
+      "file": "rep_55742.json",
+      "role": "archeevo_representation_json",
+      "page_label": "Representation 55742",
+      "url": "https://www.arquivo.museu.presidencia.pt/PublicRestServices/Representation/55742",
+      "bytes": 739,
+      "sha256": "6c93f972a31beaac4ca494f4fa5487337e4cd7835090ed7c38537b068d9965eb"
+    }
+  ],
+  "metrics": {
+    "line_count": 9,
+    "total_tokens": 120,
+    "clear_tokens": 49,
+    "tape_marks": 1,
+    "code_groups_total": 70,
+    "code_groups_unique": 61,
+    "repeated_group_types": 6,
+    "ticked_groups": 61,
+    "unticked_groups": 9,
+    "d2_in_2_5_count": 70,
+    "d2_in_2_5_pct": 100.0,
+    "d2d3_min": 29,
+    "d2d3_max": 52,
+    "d2d3_distinct": 20,
+    "d2d3_missing_in_span": [
+      "32",
+      "41",
+      "42",
+      "43"
+    ],
+    "block1_29_40_count": 39,
+    "block2_44_52_count": 31,
+    "p_d2_in_2_5": 1.394e-28,
+    "p_gap_41_43": 8.721e-05,
+    "suffix_bearing_occurrences": 9,
+    "shared_d3d4d5_count": 4
+  },
+  "digit_distributions": {
+    "d1": {
+      "0": 7,
+      "1": 9,
+      "2": 8,
+      "3": 8,
+      "4": 6,
+      "5": 6,
+      "6": 11,
+      "7": 5,
+      "8": 7,
+      "9": 3
+    },
+    "d2": {
+      "2": 2,
+      "3": 35,
+      "4": 29,
+      "5": 4
+    },
+    "d3": {
+      "0": 6,
+      "1": 5,
+      "2": 2,
+      "3": 5,
+      "4": 7,
+      "5": 6,
+      "6": 7,
+      "7": 10,
+      "8": 11,
+      "9": 11
+    },
+    "d4": {
+      "0": 9,
+      "1": 7,
+      "2": 6,
+      "3": 8,
+      "4": 10,
+      "5": 12,
+      "6": 5,
+      "7": 2,
+      "8": 6,
+      "9": 5
+    },
+    "d5": {
+      "0": 10,
+      "1": 6,
+      "2": 5,
+      "3": 8,
+      "4": 6,
+      "5": 12,
+      "6": 6,
+      "7": 5,
+      "8": 7,
+      "9": 5
+    }
+  },
+  "d2d3_counts": {
+    "29": 2,
+    "30": 3,
+    "31": 4,
+    "33": 5,
+    "34": 2,
+    "35": 1,
+    "36": 2,
+    "37": 4,
+    "38": 10,
+    "39": 4,
+    "40": 2,
+    "44": 5,
+    "45": 5,
+    "46": 5,
+    "47": 6,
+    "48": 1,
+    "49": 5,
+    "50": 1,
+    "51": 1,
+    "52": 2
+  },
+  "repeats": [
+    {
+      "group": "03850",
+      "count": 3
+    },
+    {
+      "group": "23107",
+      "count": 3
+    },
+    {
+      "group": "44755",
+      "count": 3
+    },
+    {
+      "group": "13816",
+      "count": 2
+    },
+    {
+      "group": "63849",
+      "count": 2
+    },
+    {
+      "group": "64520",
+      "count": 2
+    }
+  ],
+  "shared_d3d4d5": [
+    {
+      "d3d4d5": "614",
+      "groups": [
+        "24614",
+        "34614"
+      ]
+    },
+    {
+      "d3d4d5": "755",
+      "groups": [
+        "44755",
+        "63755"
+      ]
+    },
+    {
+      "d3d4d5": "850",
+      "groups": [
+        "03850",
+        "73850"
+      ]
+    },
+    {
+      "d3d4d5": "901",
+      "groups": [
+        "34901",
+        "53901",
+        "63901"
+      ]
+    }
+  ],
+  "suffix_bearing_groups": [
+    {
+      "line_id": "L02",
+      "group": "84430",
+      "suffix": "s"
+    },
+    {
+      "line_id": "L03",
+      "group": "93904",
+      "suffix": "am"
+    },
+    {
+      "line_id": "L04",
+      "group": "34901",
+      "suffix": "es"
+    },
+    {
+      "line_id": "L04",
+      "group": "53808",
+      "suffix": "s"
+    },
+    {
+      "line_id": "L06",
+      "group": "63901",
+      "suffix": "oes"
+    },
+    {
+      "line_id": "L08",
+      "group": "73850",
+      "suffix": "es"
+    },
+    {
+      "line_id": "L08",
+      "group": "74719",
+      "suffix": "s"
+    },
+    {
+      "line_id": "L09",
+      "group": "03799",
+      "suffix": "am"
+    },
+    {
+      "line_id": "L09",
+      "group": "84440",
+      "suffix": "s"
+    }
+  ],
+  "lines": [
+    {
+      "line_id": "L01",
+      "text": "34542 75213 pelo 03850 93391 44658 ter 13816 45067 34452 54970 84575",
+      "unticked_groups": "34542,75213,03850,93391,44658,45067"
+    },
+    {
+      "line_id": "L02",
+      "text": "23107 63466 23348 03850 44755 tendo 23665 53683 84430 s que por 53901",
+      "unticked_groups": ""
+    },
+    {
+      "line_id": "L03",
+      "text": "nao 93904 am 63849 ponto 33032 13816 04938 ser por 73725 apenas 63445",
+      "unticked_groups": ""
+    },
+    {
+      "line_id": "L04",
+      "text": "a muito 24652 64924 34901 es 34005 e 83993 34614 53808 s por 64968",
+      "unticked_groups": ""
+    },
+    {
+      "line_id": "L05",
+      "text": "15145 tao 04636 23107 ponto rogo v excia 43893 83045 03850 44755 minhas",
+      "unticked_groups": "15145"
+    },
+    {
+      "line_id": "L06",
+      "text": "64520 as 63901 oes por 74582 14051 23107 24614 e 85218 ponto 32949 [::] 04837",
+      "unticked_groups": ""
+    },
+    {
+      "line_id": "L07",
+      "text": "qualquer 13783 que v excia 63755 a 54793 23533 me para 14428 14785",
+      "unticked_groups": ""
+    },
+    {
+      "line_id": "L08",
+      "text": "esta 33344 virgula 64520 a 12923 a 73850 es 74719 s 63849 44755 virgula",
+      "unticked_groups": "63849,44755"
+    },
+    {
+      "line_id": "L09",
+      "text": "pois 53036 83331 63386 94460 03799 am se 13184 84440 s ponto governador",
+      "unticked_groups": ""
+    }
+  ],
+  "tokens": [
+    {
+      "token_idx": 1,
+      "line_id": "L01",
+      "token": "34542",
+      "kind": "code5",
+      "ticked": "false"
+    },
+    {
+      "token_idx": 2,
+      "line_id": "L01",
+      "token": "75213",
+      "kind": "code5",
+      "ticked": "false"
+    },
+    {
+      "token_idx": 3,
+      "line_id": "L01",
+      "token": "pelo",
+      "kind": "clear",
+      "ticked": ""
+    },
+    {
+      "token_idx": 4,
+      "line_id": "L01",
+      "token": "03850",
+      "kind": "code5",
+      "ticked": "false"
+    },
+    {
+      "token_idx": 5,
+      "line_id": "L01",
+      "token": "93391",
+      "kind": "code5",
+      "ticked": "false"
+    },
+    {
+      "token_idx": 6,
+      "line_id": "L01",
+      "token": "44658",
+      "kind": "code5",
+      "ticked": "false"
+    },
+    {
+      "token_idx": 7,
+      "line_id": "L01",
+      "token": "ter",
+      "kind": "clear",
+      "ticked": ""
+    },
+    {
+      "token_idx": 8,
+      "line_id": "L01",
+      "token": "13816",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 9,
+      "line_id": "L01",
+      "token": "45067",
+      "kind": "code5",
+      "ticked": "false"
+    },
+    {
+      "token_idx": 10,
+      "line_id": "L01",
+      "token": "34452",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 11,
+      "line_id": "L01",
+      "token": "54970",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 12,
+      "line_id": "L01",
+      "token": "84575",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 13,
+      "line_id": "L02",
+      "token": "23107",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 14,
+      "line_id": "L02",
+      "token": "63466",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 15,
+      "line_id": "L02",
+      "token": "23348",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 16,
+      "line_id": "L02",
+      "token": "03850",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 17,
+      "line_id": "L02",
+      "token": "44755",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 18,
+      "line_id": "L02",
+      "token": "tendo",
+      "kind": "clear",
+      "ticked": ""
+    },
+    {
+      "token_idx": 19,
+      "line_id": "L02",
+      "token": "23665",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 20,
+      "line_id": "L02",
+      "token": "53683",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 21,
+      "line_id": "L02",
+      "token": "84430",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 22,
+      "line_id": "L02",
+      "token": "s",
+      "kind": "clear",
+      "ticked": ""
+    },
+    {
+      "token_idx": 23,
+      "line_id": "L02",
+      "token": "que",
+      "kind": "clear",
+      "ticked": ""
+    },
+    {
+      "token_idx": 24,
+      "line_id": "L02",
+      "token": "por",
+      "kind": "clear",
+      "ticked": ""
+    },
+    {
+      "token_idx": 25,
+      "line_id": "L02",
+      "token": "53901",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 26,
+      "line_id": "L03",
+      "token": "nao",
+      "kind": "clear",
+      "ticked": ""
+    },
+    {
+      "token_idx": 27,
+      "line_id": "L03",
+      "token": "93904",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 28,
+      "line_id": "L03",
+      "token": "am",
+      "kind": "clear",
+      "ticked": ""
+    },
+    {
+      "token_idx": 29,
+      "line_id": "L03",
+      "token": "63849",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 30,
+      "line_id": "L03",
+      "token": "ponto",
+      "kind": "clear",
+      "ticked": ""
+    },
+    {
+      "token_idx": 31,
+      "line_id": "L03",
+      "token": "33032",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 32,
+      "line_id": "L03",
+      "token": "13816",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 33,
+      "line_id": "L03",
+      "token": "04938",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 34,
+      "line_id": "L03",
+      "token": "ser",
+      "kind": "clear",
+      "ticked": ""
+    },
+    {
+      "token_idx": 35,
+      "line_id": "L03",
+      "token": "por",
+      "kind": "clear",
+      "ticked": ""
+    },
+    {
+      "token_idx": 36,
+      "line_id": "L03",
+      "token": "73725",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 37,
+      "line_id": "L03",
+      "token": "apenas",
+      "kind": "clear",
+      "ticked": ""
+    },
+    {
+      "token_idx": 38,
+      "line_id": "L03",
+      "token": "63445",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 39,
+      "line_id": "L04",
+      "token": "a",
+      "kind": "clear",
+      "ticked": ""
+    },
+    {
+      "token_idx": 40,
+      "line_id": "L04",
+      "token": "muito",
+      "kind": "clear",
+      "ticked": ""
+    },
+    {
+      "token_idx": 41,
+      "line_id": "L04",
+      "token": "24652",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 42,
+      "line_id": "L04",
+      "token": "64924",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 43,
+      "line_id": "L04",
+      "token": "34901",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 44,
+      "line_id": "L04",
+      "token": "es",
+      "kind": "clear",
+      "ticked": ""
+    },
+    {
+      "token_idx": 45,
+      "line_id": "L04",
+      "token": "34005",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 46,
+      "line_id": "L04",
+      "token": "e",
+      "kind": "clear",
+      "ticked": ""
+    },
+    {
+      "token_idx": 47,
+      "line_id": "L04",
+      "token": "83993",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 48,
+      "line_id": "L04",
+      "token": "34614",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 49,
+      "line_id": "L04",
+      "token": "53808",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 50,
+      "line_id": "L04",
+      "token": "s",
+      "kind": "clear",
+      "ticked": ""
+    },
+    {
+      "token_idx": 51,
+      "line_id": "L04",
+      "token": "por",
+      "kind": "clear",
+      "ticked": ""
+    },
+    {
+      "token_idx": 52,
+      "line_id": "L04",
+      "token": "64968",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 53,
+      "line_id": "L05",
+      "token": "15145",
+      "kind": "code5",
+      "ticked": "false"
+    },
+    {
+      "token_idx": 54,
+      "line_id": "L05",
+      "token": "tao",
+      "kind": "clear",
+      "ticked": ""
+    },
+    {
+      "token_idx": 55,
+      "line_id": "L05",
+      "token": "04636",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 56,
+      "line_id": "L05",
+      "token": "23107",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 57,
+      "line_id": "L05",
+      "token": "ponto",
+      "kind": "clear",
+      "ticked": ""
+    },
+    {
+      "token_idx": 58,
+      "line_id": "L05",
+      "token": "rogo",
+      "kind": "clear",
+      "ticked": ""
+    },
+    {
+      "token_idx": 59,
+      "line_id": "L05",
+      "token": "v",
+      "kind": "clear",
+      "ticked": ""
+    },
+    {
+      "token_idx": 60,
+      "line_id": "L05",
+      "token": "excia",
+      "kind": "clear",
+      "ticked": ""
+    },
+    {
+      "token_idx": 61,
+      "line_id": "L05",
+      "token": "43893",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 62,
+      "line_id": "L05",
+      "token": "83045",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 63,
+      "line_id": "L05",
+      "token": "03850",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 64,
+      "line_id": "L05",
+      "token": "44755",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 65,
+      "line_id": "L05",
+      "token": "minhas",
+      "kind": "clear",
+      "ticked": ""
+    },
+    {
+      "token_idx": 66,
+      "line_id": "L06",
+      "token": "64520",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 67,
+      "line_id": "L06",
+      "token": "as",
+      "kind": "clear",
+      "ticked": ""
+    },
+    {
+      "token_idx": 68,
+      "line_id": "L06",
+      "token": "63901",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 69,
+      "line_id": "L06",
+      "token": "oes",
+      "kind": "clear",
+      "ticked": ""
+    },
+    {
+      "token_idx": 70,
+      "line_id": "L06",
+      "token": "por",
+      "kind": "clear",
+      "ticked": ""
+    },
+    {
+      "token_idx": 71,
+      "line_id": "L06",
+      "token": "74582",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 72,
+      "line_id": "L06",
+      "token": "14051",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 73,
+      "line_id": "L06",
+      "token": "23107",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 74,
+      "line_id": "L06",
+      "token": "24614",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 75,
+      "line_id": "L06",
+      "token": "e",
+      "kind": "clear",
+      "ticked": ""
+    },
+    {
+      "token_idx": 76,
+      "line_id": "L06",
+      "token": "85218",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 77,
+      "line_id": "L06",
+      "token": "ponto",
+      "kind": "clear",
+      "ticked": ""
+    },
+    {
+      "token_idx": 78,
+      "line_id": "L06",
+      "token": "32949",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 79,
+      "line_id": "L06",
+      "token": "[::]",
+      "kind": "tape_mark",
+      "ticked": ""
+    },
+    {
+      "token_idx": 80,
+      "line_id": "L06",
+      "token": "04837",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 81,
+      "line_id": "L07",
+      "token": "qualquer",
+      "kind": "clear",
+      "ticked": ""
+    },
+    {
+      "token_idx": 82,
+      "line_id": "L07",
+      "token": "13783",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 83,
+      "line_id": "L07",
+      "token": "que",
+      "kind": "clear",
+      "ticked": ""
+    },
+    {
+      "token_idx": 84,
+      "line_id": "L07",
+      "token": "v",
+      "kind": "clear",
+      "ticked": ""
+    },
+    {
+      "token_idx": 85,
+      "line_id": "L07",
+      "token": "excia",
+      "kind": "clear",
+      "ticked": ""
+    },
+    {
+      "token_idx": 86,
+      "line_id": "L07",
+      "token": "63755",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 87,
+      "line_id": "L07",
+      "token": "a",
+      "kind": "clear",
+      "ticked": ""
+    },
+    {
+      "token_idx": 88,
+      "line_id": "L07",
+      "token": "54793",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 89,
+      "line_id": "L07",
+      "token": "23533",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 90,
+      "line_id": "L07",
+      "token": "me",
+      "kind": "clear",
+      "ticked": ""
+    },
+    {
+      "token_idx": 91,
+      "line_id": "L07",
+      "token": "para",
+      "kind": "clear",
+      "ticked": ""
+    },
+    {
+      "token_idx": 92,
+      "line_id": "L07",
+      "token": "14428",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 93,
+      "line_id": "L07",
+      "token": "14785",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 94,
+      "line_id": "L08",
+      "token": "esta",
+      "kind": "clear",
+      "ticked": ""
+    },
+    {
+      "token_idx": 95,
+      "line_id": "L08",
+      "token": "33344",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 96,
+      "line_id": "L08",
+      "token": "virgula",
+      "kind": "clear",
+      "ticked": ""
+    },
+    {
+      "token_idx": 97,
+      "line_id": "L08",
+      "token": "64520",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 98,
+      "line_id": "L08",
+      "token": "a",
+      "kind": "clear",
+      "ticked": ""
+    },
+    {
+      "token_idx": 99,
+      "line_id": "L08",
+      "token": "12923",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 100,
+      "line_id": "L08",
+      "token": "a",
+      "kind": "clear",
+      "ticked": ""
+    },
+    {
+      "token_idx": 101,
+      "line_id": "L08",
+      "token": "73850",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 102,
+      "line_id": "L08",
+      "token": "es",
+      "kind": "clear",
+      "ticked": ""
+    },
+    {
+      "token_idx": 103,
+      "line_id": "L08",
+      "token": "74719",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 104,
+      "line_id": "L08",
+      "token": "s",
+      "kind": "clear",
+      "ticked": ""
+    },
+    {
+      "token_idx": 105,
+      "line_id": "L08",
+      "token": "63849",
+      "kind": "code5",
+      "ticked": "false"
+    },
+    {
+      "token_idx": 106,
+      "line_id": "L08",
+      "token": "44755",
+      "kind": "code5",
+      "ticked": "false"
+    },
+    {
+      "token_idx": 107,
+      "line_id": "L08",
+      "token": "virgula",
+      "kind": "clear",
+      "ticked": ""
+    },
+    {
+      "token_idx": 108,
+      "line_id": "L09",
+      "token": "pois",
+      "kind": "clear",
+      "ticked": ""
+    },
+    {
+      "token_idx": 109,
+      "line_id": "L09",
+      "token": "53036",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 110,
+      "line_id": "L09",
+      "token": "83331",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 111,
+      "line_id": "L09",
+      "token": "63386",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 112,
+      "line_id": "L09",
+      "token": "94460",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 113,
+      "line_id": "L09",
+      "token": "03799",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 114,
+      "line_id": "L09",
+      "token": "am",
+      "kind": "clear",
+      "ticked": ""
+    },
+    {
+      "token_idx": 115,
+      "line_id": "L09",
+      "token": "se",
+      "kind": "clear",
+      "ticked": ""
+    },
+    {
+      "token_idx": 116,
+      "line_id": "L09",
+      "token": "13184",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 117,
+      "line_id": "L09",
+      "token": "84440",
+      "kind": "code5",
+      "ticked": "true"
+    },
+    {
+      "token_idx": 118,
+      "line_id": "L09",
+      "token": "s",
+      "kind": "clear",
+      "ticked": ""
+    },
+    {
+      "token_idx": 119,
+      "line_id": "L09",
+      "token": "ponto",
+      "kind": "clear",
+      "ticked": ""
+    },
+    {
+      "token_idx": 120,
+      "line_id": "L09",
+      "token": "governador",
+      "kind": "clear",
+      "ticked": ""
+    }
+  ],
+  "unique_groups": [
+    {
+      "group": "03799",
+      "count": 1,
+      "d1": "0",
+      "d2d3": "37",
+      "d4d5": "99",
+      "lines": "L09",
+      "suffixes_after": "am"
+    },
+    {
+      "group": "03850",
+      "count": 3,
+      "d1": "0",
+      "d2d3": "38",
+      "d4d5": "50",
+      "lines": "L01,L02,L05",
+      "suffixes_after": ""
+    },
+    {
+      "group": "04636",
+      "count": 1,
+      "d1": "0",
+      "d2d3": "46",
+      "d4d5": "36",
+      "lines": "L05",
+      "suffixes_after": ""
+    },
+    {
+      "group": "04837",
+      "count": 1,
+      "d1": "0",
+      "d2d3": "48",
+      "d4d5": "37",
+      "lines": "L06",
+      "suffixes_after": ""
+    },
+    {
+      "group": "04938",
+      "count": 1,
+      "d1": "0",
+      "d2d3": "49",
+      "d4d5": "38",
+      "lines": "L03",
+      "suffixes_after": ""
+    },
+    {
+      "group": "12923",
+      "count": 1,
+      "d1": "1",
+      "d2d3": "29",
+      "d4d5": "23",
+      "lines": "L08",
+      "suffixes_after": ""
+    },
+    {
+      "group": "13184",
+      "count": 1,
+      "d1": "1",
+      "d2d3": "31",
+      "d4d5": "84",
+      "lines": "L09",
+      "suffixes_after": ""
+    },
+    {
+      "group": "13783",
+      "count": 1,
+      "d1": "1",
+      "d2d3": "37",
+      "d4d5": "83",
+      "lines": "L07",
+      "suffixes_after": ""
+    },
+    {
+      "group": "13816",
+      "count": 2,
+      "d1": "1",
+      "d2d3": "38",
+      "d4d5": "16",
+      "lines": "L01,L03",
+      "suffixes_after": ""
+    },
+    {
+      "group": "14051",
+      "count": 1,
+      "d1": "1",
+      "d2d3": "40",
+      "d4d5": "51",
+      "lines": "L06",
+      "suffixes_after": ""
+    },
+    {
+      "group": "14428",
+      "count": 1,
+      "d1": "1",
+      "d2d3": "44",
+      "d4d5": "28",
+      "lines": "L07",
+      "suffixes_after": ""
+    },
+    {
+      "group": "14785",
+      "count": 1,
+      "d1": "1",
+      "d2d3": "47",
+      "d4d5": "85",
+      "lines": "L07",
+      "suffixes_after": ""
+    },
+    {
+      "group": "15145",
+      "count": 1,
+      "d1": "1",
+      "d2d3": "51",
+      "d4d5": "45",
+      "lines": "L05",
+      "suffixes_after": ""
+    },
+    {
+      "group": "23107",
+      "count": 3,
+      "d1": "2",
+      "d2d3": "31",
+      "d4d5": "07",
+      "lines": "L02,L05,L06",
+      "suffixes_after": ""
+    },
+    {
+      "group": "23348",
+      "count": 1,
+      "d1": "2",
+      "d2d3": "33",
+      "d4d5": "48",
+      "lines": "L02",
+      "suffixes_after": ""
+    },
+    {
+      "group": "23533",
+      "count": 1,
+      "d1": "2",
+      "d2d3": "35",
+      "d4d5": "33",
+      "lines": "L07",
+      "suffixes_after": ""
+    },
+    {
+      "group": "23665",
+      "count": 1,
+      "d1": "2",
+      "d2d3": "36",
+      "d4d5": "65",
+      "lines": "L02",
+      "suffixes_after": ""
+    },
+    {
+      "group": "24614",
+      "count": 1,
+      "d1": "2",
+      "d2d3": "46",
+      "d4d5": "14",
+      "lines": "L06",
+      "suffixes_after": ""
+    },
+    {
+      "group": "24652",
+      "count": 1,
+      "d1": "2",
+      "d2d3": "46",
+      "d4d5": "52",
+      "lines": "L04",
+      "suffixes_after": ""
+    },
+    {
+      "group": "32949",
+      "count": 1,
+      "d1": "3",
+      "d2d3": "29",
+      "d4d5": "49",
+      "lines": "L06",
+      "suffixes_after": ""
+    },
+    {
+      "group": "33032",
+      "count": 1,
+      "d1": "3",
+      "d2d3": "30",
+      "d4d5": "32",
+      "lines": "L03",
+      "suffixes_after": ""
+    },
+    {
+      "group": "33344",
+      "count": 1,
+      "d1": "3",
+      "d2d3": "33",
+      "d4d5": "44",
+      "lines": "L08",
+      "suffixes_after": ""
+    },
+    {
+      "group": "34005",
+      "count": 1,
+      "d1": "3",
+      "d2d3": "40",
+      "d4d5": "05",
+      "lines": "L04",
+      "suffixes_after": ""
+    },
+    {
+      "group": "34452",
+      "count": 1,
+      "d1": "3",
+      "d2d3": "44",
+      "d4d5": "52",
+      "lines": "L01",
+      "suffixes_after": ""
+    },
+    {
+      "group": "34542",
+      "count": 1,
+      "d1": "3",
+      "d2d3": "45",
+      "d4d5": "42",
+      "lines": "L01",
+      "suffixes_after": ""
+    },
+    {
+      "group": "34614",
+      "count": 1,
+      "d1": "3",
+      "d2d3": "46",
+      "d4d5": "14",
+      "lines": "L04",
+      "suffixes_after": ""
+    },
+    {
+      "group": "34901",
+      "count": 1,
+      "d1": "3",
+      "d2d3": "49",
+      "d4d5": "01",
+      "lines": "L04",
+      "suffixes_after": "es"
+    },
+    {
+      "group": "43893",
+      "count": 1,
+      "d1": "4",
+      "d2d3": "38",
+      "d4d5": "93",
+      "lines": "L05",
+      "suffixes_after": ""
+    },
+    {
+      "group": "44658",
+      "count": 1,
+      "d1": "4",
+      "d2d3": "46",
+      "d4d5": "58",
+      "lines": "L01",
+      "suffixes_after": ""
+    },
+    {
+      "group": "44755",
+      "count": 3,
+      "d1": "4",
+      "d2d3": "47",
+      "d4d5": "55",
+      "lines": "L02,L05,L08",
+      "suffixes_after": ""
+    },
+    {
+      "group": "45067",
+      "count": 1,
+      "d1": "4",
+      "d2d3": "50",
+      "d4d5": "67",
+      "lines": "L01",
+      "suffixes_after": ""
+    },
+    {
+      "group": "53036",
+      "count": 1,
+      "d1": "5",
+      "d2d3": "30",
+      "d4d5": "36",
+      "lines": "L09",
+      "suffixes_after": ""
+    },
+    {
+      "group": "53683",
+      "count": 1,
+      "d1": "5",
+      "d2d3": "36",
+      "d4d5": "83",
+      "lines": "L02",
+      "suffixes_after": ""
+    },
+    {
+      "group": "53808",
+      "count": 1,
+      "d1": "5",
+      "d2d3": "38",
+      "d4d5": "08",
+      "lines": "L04",
+      "suffixes_after": "s"
+    },
+    {
+      "group": "53901",
+      "count": 1,
+      "d1": "5",
+      "d2d3": "39",
+      "d4d5": "01",
+      "lines": "L02",
+      "suffixes_after": ""
+    },
+    {
+      "group": "54793",
+      "count": 1,
+      "d1": "5",
+      "d2d3": "47",
+      "d4d5": "93",
+      "lines": "L07",
+      "suffixes_after": ""
+    },
+    {
+      "group": "54970",
+      "count": 1,
+      "d1": "5",
+      "d2d3": "49",
+      "d4d5": "70",
+      "lines": "L01",
+      "suffixes_after": ""
+    },
+    {
+      "group": "63386",
+      "count": 1,
+      "d1": "6",
+      "d2d3": "33",
+      "d4d5": "86",
+      "lines": "L09",
+      "suffixes_after": ""
+    },
+    {
+      "group": "63445",
+      "count": 1,
+      "d1": "6",
+      "d2d3": "34",
+      "d4d5": "45",
+      "lines": "L03",
+      "suffixes_after": ""
+    },
+    {
+      "group": "63466",
+      "count": 1,
+      "d1": "6",
+      "d2d3": "34",
+      "d4d5": "66",
+      "lines": "L02",
+      "suffixes_after": ""
+    },
+    {
+      "group": "63755",
+      "count": 1,
+      "d1": "6",
+      "d2d3": "37",
+      "d4d5": "55",
+      "lines": "L07",
+      "suffixes_after": ""
+    },
+    {
+      "group": "63849",
+      "count": 2,
+      "d1": "6",
+      "d2d3": "38",
+      "d4d5": "49",
+      "lines": "L03,L08",
+      "suffixes_after": ""
+    },
+    {
+      "group": "63901",
+      "count": 1,
+      "d1": "6",
+      "d2d3": "39",
+      "d4d5": "01",
+      "lines": "L06",
+      "suffixes_after": "oes"
+    },
+    {
+      "group": "64520",
+      "count": 2,
+      "d1": "6",
+      "d2d3": "45",
+      "d4d5": "20",
+      "lines": "L06,L08",
+      "suffixes_after": ""
+    },
+    {
+      "group": "64924",
+      "count": 1,
+      "d1": "6",
+      "d2d3": "49",
+      "d4d5": "24",
+      "lines": "L04",
+      "suffixes_after": ""
+    },
+    {
+      "group": "64968",
+      "count": 1,
+      "d1": "6",
+      "d2d3": "49",
+      "d4d5": "68",
+      "lines": "L04",
+      "suffixes_after": ""
+    },
+    {
+      "group": "73725",
+      "count": 1,
+      "d1": "7",
+      "d2d3": "37",
+      "d4d5": "25",
+      "lines": "L03",
+      "suffixes_after": ""
+    },
+    {
+      "group": "73850",
+      "count": 1,
+      "d1": "7",
+      "d2d3": "38",
+      "d4d5": "50",
+      "lines": "L08",
+      "suffixes_after": "es"
+    },
+    {
+      "group": "74582",
+      "count": 1,
+      "d1": "7",
+      "d2d3": "45",
+      "d4d5": "82",
+      "lines": "L06",
+      "suffixes_after": ""
+    },
+    {
+      "group": "74719",
+      "count": 1,
+      "d1": "7",
+      "d2d3": "47",
+      "d4d5": "19",
+      "lines": "L08",
+      "suffixes_after": "s"
+    },
+    {
+      "group": "75213",
+      "count": 1,
+      "d1": "7",
+      "d2d3": "52",
+      "d4d5": "13",
+      "lines": "L01",
+      "suffixes_after": ""
+    },
+    {
+      "group": "83045",
+      "count": 1,
+      "d1": "8",
+      "d2d3": "30",
+      "d4d5": "45",
+      "lines": "L05",
+      "suffixes_after": ""
+    },
+    {
+      "group": "83331",
+      "count": 1,
+      "d1": "8",
+      "d2d3": "33",
+      "d4d5": "31",
+      "lines": "L09",
+      "suffixes_after": ""
+    },
+    {
+      "group": "83993",
+      "count": 1,
+      "d1": "8",
+      "d2d3": "39",
+      "d4d5": "93",
+      "lines": "L04",
+      "suffixes_after": ""
+    },
+    {
+      "group": "84430",
+      "count": 1,
+      "d1": "8",
+      "d2d3": "44",
+      "d4d5": "30",
+      "lines": "L02",
+      "suffixes_after": "s"
+    },
+    {
+      "group": "84440",
+      "count": 1,
+      "d1": "8",
+      "d2d3": "44",
+      "d4d5": "40",
+      "lines": "L09",
+      "suffixes_after": "s"
+    },
+    {
+      "group": "84575",
+      "count": 1,
+      "d1": "8",
+      "d2d3": "45",
+      "d4d5": "75",
+      "lines": "L01",
+      "suffixes_after": ""
+    },
+    {
+      "group": "85218",
+      "count": 1,
+      "d1": "8",
+      "d2d3": "52",
+      "d4d5": "18",
+      "lines": "L06",
+      "suffixes_after": ""
+    },
+    {
+      "group": "93391",
+      "count": 1,
+      "d1": "9",
+      "d2d3": "33",
+      "d4d5": "91",
+      "lines": "L01",
+      "suffixes_after": ""
+    },
+    {
+      "group": "93904",
+      "count": 1,
+      "d1": "9",
+      "d2d3": "39",
+      "d4d5": "04",
+      "lines": "L03",
+      "suffixes_after": "am"
+    },
+    {
+      "group": "94460",
+      "count": 1,
+      "d1": "9",
+      "d2d3": "44",
+      "d4d5": "60",
+      "lines": "L09",
+      "suffixes_after": ""
+    }
+  ],
+  "key_finding": "Verbatim transcription of all 70 five-digit code groups (61 unique; 6 repeated types; 61/70 ticked in pen above tape, 9 unticked). Every single group (70/70, p=1.39e-28) has d2 in {2,3,4,5} and d2d3 in {29..40} U {44..52} (0/70 in 41-43, p=8.46e-05), while d1, d4, and d5 span 0..9 nearly uniformly. Clear morphological suffixes mark verb/noun classes (-am: 93904, 03799; -oes: 63901; -es: 34901, 73850; -s: 84430, 53808, 74719, 84440). Also exhibits 4 shared d3d4d5 tails among unique groups (901: 3x; 850, 614, 755: 2x). No codebook copy or plaintext survives in CX081 neighbors; classified strictly as TRAFFIC_CARD_ONLY."
+}
