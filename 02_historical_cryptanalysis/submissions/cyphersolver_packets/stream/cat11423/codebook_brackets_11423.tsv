@@ -1,0 +1,12 @@
+# MIT License. Coded/ambiguous tokens of catalogue #11423 (CEHM-Carso CDLIV.Copiadores.Ministro-I.3.Libro7.33). Brackets are structural alphabetical constraints ONLY, not decoded meanings.
+codeword	strict_gloss	status	occ_11423	tier1_lo_code	tier1_lo_plain	tier1_hi_code	tier1_hi_plain	cross_witness	editorial_note
+ormesi	UNDECODED	OPEN_UNDECODED	1	opio	no	ovejuno	nuevo	none	Pixel-verified 'ormesi' (corrects FichaBasica 'ornesi'); real Spanish noun (silk taffeta)
+Guatemala	UNDECODED	OPEN_AMBIGUOUS_CODE_OR_PLAIN	1	gamela	especial	hartase	fijase	none	Capitalized; either clear proper noun 'Guatemala' or Tier-1 codeword
+ladró	UNDECODED	OPEN_UNDECODED	1	jirpeo	indico	lagotee	informe	none	Preterite ending -ó preserved on Spanish codeword
+baja	UNDECODED	OPEN_AMBIGUOUS_CODE_OR_PLAIN	1	baba	a	baldearia	abarataria	none	Either clear Spanish ('drop/fall') or Tier-1 codeword before comma
+dota	UNDECODED	OPEN_UNDECODED	1	dosel	crédito	ducado	cuando	none	3rd sg verb form preceding clear 'Usted'
+faldón	UNDECODED	OPEN_UNDECODED	1	falange	efectivo	fausta	ella	none	Precedes comma and clause 'haga ropilla'
+ropilla	UNDECODED	OPEN_UNDECODED	1	ronco	proyecto	sabio	que	Libro2 #10823 (14 Aug 1893, 'impulsar ropilla'), Libro2 #10824 (15 Aug 1893, 'Suspenda ropilla')	Cross-telegram repeat (3x): #10823 'impulsar ropilla' (hacer ropilla), #10824 'Suspenda ropilla', #11423 'haga ropilla'
+hilazas	fondos	DECODED_EXACT	1	henchir	firmar	hullera	garantía	nunez1899/9922 (exact), nunez1899/9928 ('hilajas'), clave_hacienda_1899_1900	EXACT match to nunez1899/key_frozen.tsv (9922) & clave_hacienda_1899_1900.tsv (z/j variant 'hilajas' in 9928); corrects FichaBasica 'luilarzas'; masculine plural gloss 'fondos' explains clear masculine plural 'listos'
+roncador	UNDECODED	OPEN_UNDECODED	1	roncada	próxima	roncha	prudente	none	Bracketed strictly between 'roncada = próxima' and 'roncha = prudente'
+eficacia	UNDECODED	OPEN_UNDECODED	1	ducado	cuando	eligira	deberá	none	Terminal noun following 'para roncador'

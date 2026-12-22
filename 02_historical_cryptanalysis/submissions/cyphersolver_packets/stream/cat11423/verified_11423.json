@@ -1,0 +1,488 @@
+{
+  "schema_version": 1,
+  "license": "MIT",
+  "catalogue_id": 11423,
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "method": "external_key_matched",
+  "archive": "CEHM-Carso",
+  "fondo": "CDLIV (Colección José Y. Limantour)",
+  "shelfmark": "CDLIV.Copiadores.Ministro-I.3.Libro7.33",
+  "cehm_ficha_id": 250305,
+  "date": "1894-02-23",
+  "place": "México",
+  "sender": "José Y. Limantour",
+  "recipient": "Luis Camacho (London)",
+  "language": "Spanish",
+  "header_lines": [
+    "México, Febrero 23 de 1894.",
+    "Sr. Camacho.",
+    "Lóndres."
+  ],
+  "signature": "Limantour",
+  "raw_body_verbatim": "Si ormesi Guatemala ladró baja, y dota Usted faldón, haga ropilla limitándose avisar hilazas listos para roncador eficacia.",
+  "strict_decoded_body": "Si [ormesi: UNDECODED] [Guatemala: OPEN/AMBIGUOUS] [ladró: UNDECODED] [baja: OPEN/AMBIGUOUS], y [dota: UNDECODED] Usted [faldón: UNDECODED], haga [ropilla: UNDECODED] limitándose avisar fondos listos para [roncador: UNDECODED] [eficacia: UNDECODED].",
+  "counts": {
+    "total_body_tokens": 18,
+    "clear_spanish_tokens": 8,
+    "decoded_codeword_tokens": 1,
+    "open_codeword_tokens": 7,
+    "ambiguous_code_or_plain_tokens": 2,
+    "coded_or_ambiguous_total": 10,
+    "strict_read_body_tokens": 9,
+    "strict_read_body_pct": 50.0,
+    "strict_decoded_code_pct_conservative": 10.0,
+    "strict_decoded_code_pct_if_amb_plain": 12.5,
+    "ficha_corrections": 2,
+    "cross_telegram_codewords": 2
+  },
+  "ficha_corrections": [
+    {
+      "ficha_text": "ornesi",
+      "pixel_verified": "ormesi",
+      "reason": "Three distinct minim strokes for 'm' matching 'Guatemala' and 'limitándose'; valid Spanish noun (silk taffeta/moiré)."
+    },
+    {
+      "ficha_text": "luilarzas",
+      "pixel_verified": "hilazas",
+      "reason": "Leading ascender 'h' + Spanish cursive 'z' (not 'lui...r...'); matches exact attested codeword 'hilazas = fondos' (9922)."
+    }
+  ],
+  "codebook_family": {
+    "name": "Secretaría de Hacienda 1-part alphabetical Spanish diplomatic/financial word code (nunez1899 / clave_hacienda)",
+    "temporal_span_extended": "1893-08 (Libro 2) -> 1894-02-23 (#11423, Libro 7) -> 1895-11 (Libro 5) -> 1899-08 (nunez1899) -> 1900-12 (Camacho 1900)",
+    "combined_reference_entries": 222,
+    "tier1_monotonic_core_size": 179,
+    "tier1_monotonic_breaks": 18,
+    "tier1_monotonic_adjacent_pct": 89.9,
+    "grammatical_corroboration": "Plain Spanish masculine plural adjective 'listos' modifies coded feminine plural cover word 'hilazas', matching masculine plural plaintext 'fondos'."
+  },
+  "binomial_checks": {
+    "k90_n10000": {
+      "reference_keys": 90,
+      "reference_label": "nunez_key_frozen_90",
+      "vocab_size": 10000,
+      "trials": 10,
+      "p_ge1": 0.086441
+    },
+    "k90_n50000": {
+      "reference_keys": 90,
+      "reference_label": "nunez_key_frozen_90",
+      "vocab_size": 50000,
+      "trials": 10,
+      "p_ge1": 0.017855
+    },
+    "k185_n10000": {
+      "reference_keys": 185,
+      "reference_label": "clave_hacienda_185",
+      "vocab_size": 10000,
+      "trials": 10,
+      "p_ge1": 0.170334
+    },
+    "k185_n50000": {
+      "reference_keys": 185,
+      "reference_label": "clave_hacienda_185",
+      "vocab_size": 50000,
+      "trials": 10,
+      "p_ge1": 0.03639
+    },
+    "k222_n10000": {
+      "reference_keys": 222,
+      "reference_label": "combined_222",
+      "vocab_size": 10000,
+      "trials": 10,
+      "p_ge1": 0.201085
+    },
+    "k222_n50000": {
+      "reference_keys": 222,
+      "reference_label": "combined_222",
+      "vocab_size": 50000,
+      "trials": 10,
+      "p_ge1": 0.043523
+    }
+  },
+  "prior_work": {
+    "upstream_solve_note": "docs/solve/11423.html (class B, open; 'not yet attempted by the project')",
+    "upstream_nunez_notes": "targets/nunez1899/NOTES.md (0 prior mentions of 11423, ormesi, ladró, dota, faldón, ropilla, roncador, eficacia, or Libro7)",
+    "live_gate1_hits": 0,
+    "related_1893_witnesses": [
+      {
+        "catalogue_id": 10823,
+        "date": "1893-08-14",
+        "shelfmark": "CDLIV.Copiadores.Ministro-I.1.Libro2.427",
+        "shared_codeword": "ropilla",
+        "context": "...de impulsar ropilla. (impulsar = hacer)"
+      },
+      {
+        "catalogue_id": 10824,
+        "date": "1893-08-15",
+        "shelfmark": "CDLIV.Copiadores.Ministro-I.1.Libro2.441",
+        "shared_codeword": "ropilla",
+        "context": "Suspenda ropilla nigua reconto en claro embreadura tornaguia. (tornaguia = situacion)"
+      }
+    ],
+    "reused_entry": {
+      "codeword": "hilazas",
+      "plain": "fondos",
+      "source": "targets/nunez1899/key_frozen.tsv L50 ('hilazas\\tfondos\\t9922'), targets/nunez1899/key.tsv L27 ('hilajas\\tfondos\\t9928', noting z/j spelling of 9922 'hilazas = fondos'), and clave_hacienda_1899_1900.tsv L96"
+    }
+  },
+  "source_scans": [
+    {
+      "file": "CDLIV.Copiadores.Ministro-I.3.Libro7.33.0001.jpg",
+      "catalogue_id": 11423,
+      "shelfmark": "CDLIV.Copiadores.Ministro-I.3.Libro7.33",
+      "cehm_ficha_id": 250305,
+      "role": "Primary tissue-paper press-copy telegram leaf (single page; .0002.jpg HTTP 404)",
+      "bytes": 2137422,
+      "sha256": "a8a0d79e444757e0c78621526860cdd70865ea197841fd2d04bd27c4305ecedd"
+    }
+  ],
+  "tokens": [
+    {
+      "idx": 1,
+      "line": "L1",
+      "raw": "Si",
+      "canonical": "Si",
+      "kind": "clear_spanish",
+      "strict_reading": "Si",
+      "note": "Clear Spanish conjunction"
+    },
+    {
+      "idx": 2,
+      "line": "L1",
+      "raw": "ormesi",
+      "canonical": "ormesi",
+      "kind": "codeword_open",
+      "strict_reading": "[ormesi: UNDECODED]",
+      "note": "Pixel-verified 'ormesi' (corrects FichaBasica 'ornesi'); real Spanish noun (silk taffeta)"
+    },
+    {
+      "idx": 3,
+      "line": "L1",
+      "raw": "Guatemala",
+      "canonical": "Guatemala",
+      "kind": "ambiguous_code_or_plain",
+      "strict_reading": "[Guatemala: OPEN/AMBIGUOUS]",
+      "note": "Capitalized; either clear proper noun 'Guatemala' or Tier-1 codeword"
+    },
+    {
+      "idx": 4,
+      "line": "L1",
+      "raw": "ladró",
+      "canonical": "ladró",
+      "kind": "codeword_open",
+      "strict_reading": "[ladró: UNDECODED]",
+      "note": "Preterite ending -ó preserved on Spanish codeword"
+    },
+    {
+      "idx": 5,
+      "line": "L2",
+      "raw": "baja,",
+      "canonical": "baja",
+      "kind": "ambiguous_code_or_plain",
+      "strict_reading": "[baja: OPEN/AMBIGUOUS]",
+      "note": "Either clear Spanish ('drop/fall') or Tier-1 codeword before comma"
+    },
+    {
+      "idx": 6,
+      "line": "L2",
+      "raw": "y",
+      "canonical": "y",
+      "kind": "clear_spanish",
+      "strict_reading": "y",
+      "note": "Clear Spanish conjunction"
+    },
+    {
+      "idx": 7,
+      "line": "L2",
+      "raw": "dota",
+      "canonical": "dota",
+      "kind": "codeword_open",
+      "strict_reading": "[dota: UNDECODED]",
+      "note": "3rd sg verb form preceding clear 'Usted'"
+    },
+    {
+      "idx": 8,
+      "line": "L2",
+      "raw": "Usted",
+      "canonical": "Usted",
+      "kind": "clear_spanish",
+      "strict_reading": "Usted",
+      "note": "Clear Spanish pronoun"
+    },
+    {
+      "idx": 9,
+      "line": "L2",
+      "raw": "faldón,",
+      "canonical": "faldón",
+      "kind": "codeword_open",
+      "strict_reading": "[faldón: UNDECODED]",
+      "note": "Precedes comma and clause 'haga ropilla'"
+    },
+    {
+      "idx": 10,
+      "line": "L2",
+      "raw": "haga",
+      "canonical": "haga",
+      "kind": "clear_spanish",
+      "strict_reading": "haga",
+      "note": "Clear Spanish imperative ('do/make')"
+    },
+    {
+      "idx": 11,
+      "line": "L3",
+      "raw": "ropilla",
+      "canonical": "ropilla",
+      "kind": "codeword_open",
+      "strict_reading": "[ropilla: UNDECODED]",
+      "note": "Cross-telegram repeat (3x): #10823 'impulsar ropilla' (hacer ropilla), #10824 'Suspenda ropilla', #11423 'haga ropilla'"
+    },
+    {
+      "idx": 12,
+      "line": "L3",
+      "raw": "limitándose",
+      "canonical": "limitándose",
+      "kind": "clear_spanish",
+      "strict_reading": "limitándose",
+      "note": "Clear Spanish gerund ('limiting yourself')"
+    },
+    {
+      "idx": 13,
+      "line": "L3",
+      "raw": "avisar",
+      "canonical": "avisar",
+      "kind": "clear_spanish",
+      "strict_reading": "avisar",
+      "note": "Clear Spanish infinitive ('to advise/notify')"
+    },
+    {
+      "idx": 14,
+      "line": "L4",
+      "raw": "hilazas",
+      "canonical": "hilazas",
+      "kind": "codeword_decoded",
+      "strict_reading": "fondos",
+      "note": "EXACT match to nunez1899/key_frozen.tsv (9922) & clave_hacienda_1899_1900.tsv (z/j variant 'hilajas' in 9928); corrects FichaBasica 'luilarzas'; masculine plural gloss 'fondos' explains clear masculine plural 'listos'"
+    },
+    {
+      "idx": 15,
+      "line": "L4",
+      "raw": "listos",
+      "canonical": "listos",
+      "kind": "clear_spanish",
+      "strict_reading": "listos",
+      "note": "Clear Spanish masculine plural adjective agreeing with decoded 'fondos' (NOT feminine 'hilazas')"
+    },
+    {
+      "idx": 16,
+      "line": "L4",
+      "raw": "para",
+      "canonical": "para",
+      "kind": "clear_spanish",
+      "strict_reading": "para",
+      "note": "Clear Spanish preposition"
+    },
+    {
+      "idx": 17,
+      "line": "L4",
+      "raw": "roncador",
+      "canonical": "roncador",
+      "kind": "codeword_open",
+      "strict_reading": "[roncador: UNDECODED]",
+      "note": "Bracketed strictly between 'roncada = próxima' and 'roncha = prudente'"
+    },
+    {
+      "idx": 18,
+      "line": "L5",
+      "raw": "eficacia.",
+      "canonical": "eficacia",
+      "kind": "codeword_open",
+      "strict_reading": "[eficacia: UNDECODED]",
+      "note": "Terminal noun following 'para roncador'"
+    }
+  ],
+  "codeword_brackets": [
+    {
+      "codeword": "ormesi",
+      "strict_gloss": "UNDECODED",
+      "status": "OPEN_UNDECODED",
+      "occ_11423": 1,
+      "tier1_lo_code": "opio",
+      "tier1_lo_plain": "no",
+      "tier1_hi_code": "ovejuno",
+      "tier1_hi_plain": "nuevo",
+      "cross_witness": "none",
+      "editorial_note": "Pixel-verified 'ormesi' (corrects FichaBasica 'ornesi'); real Spanish noun (silk taffeta)"
+    },
+    {
+      "codeword": "Guatemala",
+      "strict_gloss": "UNDECODED",
+      "status": "OPEN_AMBIGUOUS_CODE_OR_PLAIN",
+      "occ_11423": 1,
+      "tier1_lo_code": "gamela",
+      "tier1_lo_plain": "especial",
+      "tier1_hi_code": "hartase",
+      "tier1_hi_plain": "fijase",
+      "cross_witness": "none",
+      "editorial_note": "Capitalized; either clear proper noun 'Guatemala' or Tier-1 codeword"
+    },
+    {
+      "codeword": "ladró",
+      "strict_gloss": "UNDECODED",
+      "status": "OPEN_UNDECODED",
+      "occ_11423": 1,
+      "tier1_lo_code": "jirpeo",
+      "tier1_lo_plain": "indico",
+      "tier1_hi_code": "lagotee",
+      "tier1_hi_plain": "informe",
+      "cross_witness": "none",
+      "editorial_note": "Preterite ending -ó preserved on Spanish codeword"
+    },
+    {
+      "codeword": "baja",
+      "strict_gloss": "UNDECODED",
+      "status": "OPEN_AMBIGUOUS_CODE_OR_PLAIN",
+      "occ_11423": 1,
+      "tier1_lo_code": "baba",
+      "tier1_lo_plain": "a",
+      "tier1_hi_code": "baldearia",
+      "tier1_hi_plain": "abarataria",
+      "cross_witness": "none",
+      "editorial_note": "Either clear Spanish ('drop/fall') or Tier-1 codeword before comma"
+    },
+    {
+      "codeword": "dota",
+      "strict_gloss": "UNDECODED",
+      "status": "OPEN_UNDECODED",
+      "occ_11423": 1,
+      "tier1_lo_code": "dosel",
+      "tier1_lo_plain": "crédito",
+      "tier1_hi_code": "ducado",
+      "tier1_hi_plain": "cuando",
+      "cross_witness": "none",
+      "editorial_note": "3rd sg verb form preceding clear 'Usted'"
+    },
+    {
+      "codeword": "faldón",
+      "strict_gloss": "UNDECODED",
+      "status": "OPEN_UNDECODED",
+      "occ_11423": 1,
+      "tier1_lo_code": "falange",
+      "tier1_lo_plain": "efectivo",
+      "tier1_hi_code": "fausta",
+      "tier1_hi_plain": "ella",
+      "cross_witness": "none",
+      "editorial_note": "Precedes comma and clause 'haga ropilla'"
+    },
+    {
+      "codeword": "ropilla",
+      "strict_gloss": "UNDECODED",
+      "status": "OPEN_UNDECODED",
+      "occ_11423": 1,
+      "tier1_lo_code": "ronco",
+      "tier1_lo_plain": "proyecto",
+      "tier1_hi_code": "sabio",
+      "tier1_hi_plain": "que",
+      "cross_witness": "Libro2 #10823 (14 Aug 1893, 'impulsar ropilla'), Libro2 #10824 (15 Aug 1893, 'Suspenda ropilla')",
+      "editorial_note": "Cross-telegram repeat (3x): #10823 'impulsar ropilla' (hacer ropilla), #10824 'Suspenda ropilla', #11423 'haga ropilla'"
+    },
+    {
+      "codeword": "hilazas",
+      "strict_gloss": "fondos",
+      "status": "DECODED_EXACT",
+      "occ_11423": 1,
+      "tier1_lo_code": "henchir",
+      "tier1_lo_plain": "firmar",
+      "tier1_hi_code": "hullera",
+      "tier1_hi_plain": "garantía",
+      "cross_witness": "nunez1899/9922 (exact), nunez1899/9928 ('hilajas'), clave_hacienda_1899_1900",
+      "editorial_note": "EXACT match to nunez1899/key_frozen.tsv (9922) & clave_hacienda_1899_1900.tsv (z/j variant 'hilajas' in 9928); corrects FichaBasica 'luilarzas'; masculine plural gloss 'fondos' explains clear masculine plural 'listos'"
+    },
+    {
+      "codeword": "roncador",
+      "strict_gloss": "UNDECODED",
+      "status": "OPEN_UNDECODED",
+      "occ_11423": 1,
+      "tier1_lo_code": "roncada",
+      "tier1_lo_plain": "próxima",
+      "tier1_hi_code": "roncha",
+      "tier1_hi_plain": "prudente",
+      "cross_witness": "none",
+      "editorial_note": "Bracketed strictly between 'roncada = próxima' and 'roncha = prudente'"
+    },
+    {
+      "codeword": "eficacia",
+      "strict_gloss": "UNDECODED",
+      "status": "OPEN_UNDECODED",
+      "occ_11423": 1,
+      "tier1_lo_code": "ducado",
+      "tier1_lo_plain": "cuando",
+      "tier1_hi_code": "eligira",
+      "tier1_hi_plain": "deberá",
+      "cross_witness": "none",
+      "editorial_note": "Terminal noun following 'para roncador'"
+    }
+  ],
+  "commercial_codebook_negative_check": [
+    {
+      "source": "WesternUnionTelegraphicCode (1901)",
+      "exact_hits": 3,
+      "hits": [
+        "guatemala",
+        "ropilla",
+        "hilazas"
+      ],
+      "verdict": "NEGATIVE_LEXICAL_OVERLAP_ONLY"
+    },
+    {
+      "source": "ABC 5th Ed. (1901, abcuniversalcom00clau)",
+      "exact_hits": 2,
+      "hits": [
+        "guatemala",
+        "ropilla"
+      ],
+      "verdict": "NEGATIVE"
+    },
+    {
+      "source": "McNeill (1895, mcneillscodearra00mcnerich)",
+      "exact_hits": 2,
+      "hits": [
+        "guatemala",
+        "eficacia"
+      ],
+      "verdict": "NEGATIVE"
+    },
+    {
+      "source": "ABC 4th Ed. (1881, abcuniversalco00clau)",
+      "exact_hits": 1,
+      "hits": [
+        "guatemala"
+      ],
+      "verdict": "NEGATIVE"
+    },
+    {
+      "source": "Slater (1888, telegraphiccodet00slatuoft)",
+      "exact_hits": 1,
+      "hits": [
+        "guatemala"
+      ],
+      "verdict": "NEGATIVE"
+    },
+    {
+      "source": "Lieber's (1896, liebers01)",
+      "exact_hits": 1,
+      "hits": [
+        "guatemala"
+      ],
+      "verdict": "NEGATIVE"
+    },
+    {
+      "source": "Anglo-American (1891, angloamericante00yorkgoog)",
+      "exact_hits": 1,
+      "hits": [
+        "dota"
+      ],
+      "verdict": "NEGATIVE"
+    }
+  ]
+}
