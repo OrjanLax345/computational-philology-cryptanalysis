@@ -17,7 +17,6 @@ HERE = Path(__file__).resolve().parent
 STATIC_WHITELIST = [
     "LICENSE",
     "REPORT_cat11860.md",
-    "STAGED_ISSUE_cat11860.md",
     "cat11860_verified.json",
     "cat11860_f52v.tsv",
     "cat11860_f46r_draft.tsv",
@@ -71,6 +70,7 @@ def main() -> int:
     assert proc.returncode == 0, f"replay_cat11860.py failed: {proc.stdout}\n{proc.stderr}"
 
     data = json.loads((HERE / "cat11860_verified.json").read_text(encoding="utf-8"))
+    assert data["verdict"] == "TRAFFIC_CARD_ONLY", f"Unexpected verdict: {data['verdict']}"
     f52_lines = [ln for ln in (HERE / "cat11860_f52v.tsv").read_text(encoding="utf-8").splitlines() if ln.strip() and not ln.startswith("#")]
     f52_map = {r["entry_id"]: r["german_translit"] for r in csv.DictReader(f52_lines, delimiter="\t")}
     for r in data["f52v_findings"]:

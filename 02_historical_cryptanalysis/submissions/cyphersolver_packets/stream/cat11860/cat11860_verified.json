@@ -4,8 +4,8 @@
   "shelfmark": "Kassel, Universitätsbibliothek, 4° Ms. chem. 60[9,2, ff. 46r and 52v (also checked ff. 46v and 52r)",
   "date": "c. 1585-1625 (heading on f. 39r dated 1604)",
   "language": "Early New High German (f. 52v Hebrew-script passages confirmed German); f. 46r German/Latin likely",
-  "verdict": "PARTIAL_BREAK",
-  "extent": "partial (f. 52v identified & partially read as Ashkenazi Hebrew-script Early New High German — NOT a substitution cipher; f. 46r remains UNSOLVED with draft 500-token transcription, statistical profile, and negative German SA results)",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "extent": "SCRIPT_ID_ONLY on f. 52v (non-cipher Ashkenazi Hebrew-script Early New High German; 1.5 heading lines + 1 uncertain word read, 10 recipe lines deferred); f. 46r cipher is 100% UNSOLVED (0 key recovered; draft 500-token transcription, IC profile, and negative German SA results only).",
   "method": "Script identification & right-to-left reading (f. 52v) + blind draft transcription, statistical profiling, and negative German quadgram SA testing (f. 46r)",
   "prior_art_status": "Existing project note in docs/solve/11860.html (dated 2026-12-21) confirmed cipher signs on f. 46r (with 'a b c' above the heading and clear phrases such as 'Nota ich hab auss dem') and 'small Hebrew-like signs' on f. 52v, with no reading on either page. This pass resolves the f. 52v script as right-to-left Ashkenazi Hebrew cursive Early New High German (e.g., 'halben untz golden dran bringen') and provides a draft 18-span transcription, IC analysis, and negative SA benchmark for f. 46r.",
   "f52v_findings": [

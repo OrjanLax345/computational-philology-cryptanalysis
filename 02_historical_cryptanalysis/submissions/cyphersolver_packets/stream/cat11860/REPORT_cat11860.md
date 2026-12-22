@@ -1,7 +1,7 @@
 # Catalogue 11860 — Kassel Alchemical Miscellany (`4° Ms. chem. 60[9,2`, ff. 46r & 52v)
 
 **License:** MIT License  
-**Verdict:** `PARTIAL_BREAK` (**`f. 52v` resolved as Ashkenazi Hebrew-script Early New High German, NOT a secret cipher**; **`f. 46r` remains UNSOLVED**, documented with draft transcription, IC profile, and negative SA results)  
+**Verdict:** `TRAFFIC_CARD_ONLY` (**downgraded from `PARTIAL_BREAK`**: `f. 52v` is **not a cipher** — Ashkenazi Hebrew-script Early New High German, `SCRIPT_ID_ONLY` with 1.5 heading lines + 1 uncertain word read and 10 recipe lines deferred; **`f. 46r` cipher is 100% UNSOLVED**, 0 key recovered, documented with draft transcription, IC profile, and negative SA results only)  
 **Target:** Unsolved Catalogue no. 11860  
 **Shelfmark:** Kassel, Universitätsbibliothek, 4° Ms. chem. 60[9,2, ff. 46r and 52v (also checked ff. 46v and 52r)  
 **Date:** c. 1585-1625 (heading on f. 39r dated 1604)  
