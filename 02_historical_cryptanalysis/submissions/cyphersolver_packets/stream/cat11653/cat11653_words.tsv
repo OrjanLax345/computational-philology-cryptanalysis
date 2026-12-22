@@ -1,0 +1,32 @@
+word_id	line	word_index	glyph_count	strict_decode	editorial_gloss	trailing_punct	glyphs
+L1W1	1	1	4	CUTE	CUTE	,	C_vbar U_vbard T_z E_sq
+L1W2	1	2	3	KID	KID	,	K_ud I_archd D_x
+L1W3	1	3	3	YOU	YOU	,	Y_trid O_down U_vbard
+L1W4	1	4	3	ARE	ARE	,	A_sq R_tri E_sq
+L2W1	2	1	3	YES	YES	,	Y_trid E_sq S_dots
+L2W2	2	2	3	KID	KID	,	K_ud I_archd D_x
+L2W3	2	3	3	BUT	BUT	,	B_bar U_vbard T_z
+L2W4	2	4	4	WHAT	WHAT		W_bar H_boxd A_sq T_z
+L3W1	3	1	4	GOOD	GOOD	,	G_box O_down O_down D_x
+L3W2	3	2	4	DOES	DOES	,	D_x O_down E_sq S_dots
+L3W3	3	3	2	IT	IT	,	I_archd T_z
+L3W4	3	4	2	DO	DO		D_x O_down
+L4W1	4	1	2	ME	ME	,	M_eq E_sq
+L4W2	4	2	3	IFI	if I	,	I_archd F_open I_archd
+L4W3	4	3	3	WAS	WAS	,	W_rot A_sq S_dots
+L5W1	5	1	8	SITUATED	SITUATED	,	S_bar I_archd T_z U_vbard A_sq T_z E_sq D_x
+L5W2	5	2	6	DIFFER	DIFFER		D_x I_archd F_open F_loop E_sq R_tri
+L6W1	6	1	5	ENTLY	ENTLY	,	E_sq N_sqd T_z L_plus Y_trid
+L6W2	6	2	1	I	I	,	I_arch
+L6W3	6	3	5	WOULD	WOULD		W_bar O_left U_vbard L_plus D_x
+L7W1	7	1	4	HAVE	HAVE	,	H_boxd A_sq V_t E_sq
+L7W2	7	2	4	SAID	SAID	,	S_bar A_sq I_archd D_x
+L7W3	7	3	2	SO	SO	,	S_dots O_left
+L7W4	7	4	4	LONG	LONG	,	L_plus O_left N_sqd G_box
+L8W1	8	1	3	AGO	AGO	,	A_sq G_box O_left
+L8W2	8	2	3	NOW	NOW	,	N_sqd O_left W_bar
+L8W3	8	3	4	DONT	DONT	,	D_x O_left N_sqd T_z
+L9W1	9	1	5	LAUGH	LAUGH	,	L_plus A_sq U_vbard G_box H_boxd
+L9W2	9	2	3	YOU	YOU	,	Y_trid O_left U_vbard
+L9W3	9	3	1	R	R	,	R_tri
+L9W4	9	4	3	PAL	PAL	.	P_dots A_sq L_plus

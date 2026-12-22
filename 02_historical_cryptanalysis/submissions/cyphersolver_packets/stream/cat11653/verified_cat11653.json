@@ -1,0 +1,551 @@
+{
+  "catalogue_id": 11653,
+  "verdict": "FULL_BREAK",
+  "title": "Sign-alphabet cipher postcard to Kittie Breen, Monroe, New York, 1907",
+  "shelfmark": "HCPortal collection, HCPortal 1515, pc_hcp_196",
+  "archive_url": "https://crypto.hcportal.eu/dashboard/cryptograms/1515",
+  "addressee": "Miss Kittie Breen, Monroe, N.Y.",
+  "postmark": "MONROE / OCT 1 / 1907 / N.Y. (1-cent green Franklin stamp)",
+  "printer_credit": "W. P. Doremus, Photographer, Monroe, N.Y. and Eustis, Fla.",
+  "source_files": [
+    {
+      "file": "pc_hcp_196_adr-large.jpg",
+      "bytes": 122605,
+      "sha256": "754fb9893ce3ae4f25a1d2e5af4b4fe9ff44b8317fc445a880538cb2a124b9cc",
+      "role": "HCPortal 1515 (pc_hcp_196) address side with cipher message and Monroe NY Oct 1 1907 postmark"
+    },
+    {
+      "file": "pc_hcp_196_pic-large.jpg",
+      "bytes": 102948,
+      "sha256": "6a3b27ad9bcb08857ae2e40184d07217442790753c8cd3a7699d1ec4ec8f2ad4",
+      "role": "HCPortal 1515 (pc_hcp_196) picture side (Monroe N.Y.)"
+    },
+    {
+      "file": "hcportal_1515.html",
+      "bytes": 690,
+      "sha256": "afbc44d396c91b92624ff561385603e62459fb1a79ba807010463891706b8e15",
+      "role": "HCPortal 1515 landing page shell"
+    }
+  ],
+  "stats": {
+    "line_count": 9,
+    "word_count": 31,
+    "glyph_count": 107,
+    "distinct_glyph_forms": 27,
+    "mapped_plaintext_letters": 22,
+    "mapped_letter_list": "ABCDEFGHIKLMNOPRSTUVWY",
+    "letters_ge_2x_count": 17,
+    "letters_ge_2x_list": "ADEFGHIKLNORSTUWY",
+    "letters_1x_count": 5,
+    "letters_1x_list": "BCMPV",
+    "strict_decoded_glyphs": 107,
+    "strict_decoded_glyph_pct": 100.0,
+    "strict_complete_words": 31,
+    "strict_complete_word_pct": 100.0,
+    "unmapped_glyph_count": 0
+  },
+  "strict_lines": [
+    "CUTE, KID, YOU, ARE,",
+    "YES, KID, BUT, WHAT",
+    "GOOD, DOES, IT, DO",
+    "ME, IFI, WAS,",
+    "SITUATED, DIFFER",
+    "ENTLY, I, WOULD",
+    "HAVE, SAID, SO, LONG,",
+    "AGO, NOW, DONT,",
+    "LAUGH, YOU, R, PAL."
+  ],
+  "editorial_gloss_lines": [
+    "CUTE, KID, YOU, ARE,",
+    "YES, KID, BUT, WHAT",
+    "GOOD, DOES, IT, DO",
+    "ME, if I, WAS,",
+    "SITUATED, DIFFER",
+    "ENTLY, I, WOULD",
+    "HAVE, SAID, SO, LONG,",
+    "AGO, NOW, DONT,",
+    "LAUGH, YOU, R, PAL."
+  ],
+  "editorial_continuous_text": "Cute, kid, you are, yes, kid, but what good does it do me, if I was situated differently, I would have said so long ago, now don't laugh, you r pal.",
+  "variant_and_caveat_notes": [
+    "Systematic undotted vs. dotted pair architecture across the key: A/O, E/N, G/H, R/Y, C/U, D/S, and F/P.",
+    "M_eq (plain empty double horizontal bar, 1x ME at L4W1#1) is visually distinct from W_bar (I-beam with vertical center bar, 3x: L2W4#1 WHAT, L6W3#1 WOULD, L8W2#3 NOW) and W_rot (90-degree-rotated I-beam / H shape, 1x: L4W3#1 WAS).",
+    "P_dots (L9W4#1 PAL) carries two distinct pencil dots (inside the left curve and right trough), contrasting with undotted F_open (L4W2#2 IFI, L5W2#3 DIFFER) and F_loop (L5W2#4 DIFFER) — the dotted pair of F.",
+    "O_down (lines 1-3, 5x) and O_left (lines 6-9, 7x) are the same dotted open square rotated 90 degrees (L1W3 YOU == L9W2 YOU).",
+    "S_dots (4x: YES, DOES, WAS, SO) and S_bar (2x: SITUATED, SAID) are visually distinct drawn X-variants both decoding to S; SITUATED (unique English match for ^.I.U.TED$) rules out P for S_bar.",
+    "Spacing/punctuation quirks preserved verbatim: L4W2 runs IFI together without a space; L9W2-L9W3 splits YOUR across a comma as YOU, R; L8W3 omits the apostrophe in DONT.",
+    "L6W2 (I_arch) lacks a clear center dot under the watermark line; L5W1#5 (A_sq in SITUATED) and L8W1#2 (G_box in AGO) are slightly slanted."
+  ],
+  "glyph_key": [
+    {
+      "glyph_id": "A_sq",
+      "plaintext": "A",
+      "occurrences": 9,
+      "description": "open-bottom square (no dot)",
+      "note": "canonical; slanted in L5W1#5"
+    },
+    {
+      "glyph_id": "B_bar",
+      "plaintext": "B",
+      "occurrences": 1,
+      "description": "single horizontal bar",
+      "note": "canonical"
+    },
+    {
+      "glyph_id": "C_vbar",
+      "plaintext": "C",
+      "occurrences": 1,
+      "description": "single vertical bar",
+      "note": "canonical"
+    },
+    {
+      "glyph_id": "D_x",
+      "plaintext": "D",
+      "occurrences": 10,
+      "description": "plain X",
+      "note": "canonical"
+    },
+    {
+      "glyph_id": "E_sq",
+      "plaintext": "E",
+      "occurrences": 9,
+      "description": "open-top square (no dot)",
+      "note": "canonical"
+    },
+    {
+      "glyph_id": "F_loop",
+      "plaintext": "F",
+      "occurrences": 1,
+      "description": "horizontal S-curve (closed left curl, undotted)",
+      "note": "variant in L5W2#4 (DIFFER)"
+    },
+    {
+      "glyph_id": "F_open",
+      "plaintext": "F",
+      "occurrences": 2,
+      "description": "horizontal S-curve / tilde (undotted)",
+      "note": "canonical (L4W2#2 IFI, L5W2#3 DIFFER)"
+    },
+    {
+      "glyph_id": "G_box",
+      "plaintext": "G",
+      "occurrences": 4,
+      "description": "closed square (no dot)",
+      "note": "canonical; slanted in L8W1#2 (AGO)"
+    },
+    {
+      "glyph_id": "H_boxd",
+      "plaintext": "H",
+      "occurrences": 3,
+      "description": "closed square with center dot",
+      "note": "canonical"
+    },
+    {
+      "glyph_id": "I_arch",
+      "plaintext": "I",
+      "occurrences": 1,
+      "description": "small open arch (faint/missing dot)",
+      "note": "variant in L6W2 under watermark"
+    },
+    {
+      "glyph_id": "I_archd",
+      "plaintext": "I",
+      "occurrences": 8,
+      "description": "rounded arch with dot inside",
+      "note": "canonical"
+    },
+    {
+      "glyph_id": "K_ud",
+      "plaintext": "K",
+      "occurrences": 2,
+      "description": "rounded U with dot inside",
+      "note": "canonical"
+    },
+    {
+      "glyph_id": "L_plus",
+      "plaintext": "L",
+      "occurrences": 5,
+      "description": "plain plus / cross",
+      "note": "canonical"
+    },
+    {
+      "glyph_id": "M_eq",
+      "plaintext": "M",
+      "occurrences": 1,
+      "description": "plain double horizontal bar (no center bar)",
+      "note": "canonical (L4W1#1 ME); distinct from W_bar"
+    },
+    {
+      "glyph_id": "N_sqd",
+      "plaintext": "N",
+      "occurrences": 4,
+      "description": "open-top square with dot inside",
+      "note": "canonical"
+    },
+    {
+      "glyph_id": "O_down",
+      "plaintext": "O",
+      "occurrences": 5,
+      "description": "open-bottom square with dot inside",
+      "note": "lines 1-3 (5x); same letter as O_left"
+    },
+    {
+      "glyph_id": "O_left",
+      "plaintext": "O",
+      "occurrences": 7,
+      "description": "open-left square with dot inside",
+      "note": "lines 6-9 (7x); L9W2 matches L1W3 YOU"
+    },
+    {
+      "glyph_id": "P_dots",
+      "plaintext": "P",
+      "occurrences": 1,
+      "description": "horizontal S-curve with two dots (left curve + right trough)",
+      "note": "canonical (L9W4#1 PAL); dotted pair of F"
+    },
+    {
+      "glyph_id": "R_tri",
+      "plaintext": "R",
+      "occurrences": 3,
+      "description": "plain triangle (no dot)",
+      "note": "canonical"
+    },
+    {
+      "glyph_id": "S_bar",
+      "plaintext": "S",
+      "occurrences": 2,
+      "description": "X with vertical bar through center",
+      "note": "variant in L5W1#1 (SITUATED) and L7W2#1 (SAID)"
+    },
+    {
+      "glyph_id": "S_dots",
+      "plaintext": "S",
+      "occurrences": 4,
+      "description": "X with dots above and below",
+      "note": "canonical (YES, DOES, WAS, SO)"
+    },
+    {
+      "glyph_id": "T_z",
+      "plaintext": "T",
+      "occurrences": 8,
+      "description": "Z / tilted-N stroke",
+      "note": "canonical"
+    },
+    {
+      "glyph_id": "U_vbard",
+      "plaintext": "U",
+      "occurrences": 7,
+      "description": "vertical bar with dots left and right",
+      "note": "canonical"
+    },
+    {
+      "glyph_id": "V_t",
+      "plaintext": "V",
+      "occurrences": 1,
+      "description": "capital T stroke",
+      "note": "canonical (HAVE)"
+    },
+    {
+      "glyph_id": "W_bar",
+      "plaintext": "W",
+      "occurrences": 3,
+      "description": "double horizontal bar with vertical center bar (I-beam)",
+      "note": "canonical (L2W4#1 WHAT, L6W3#1 WOULD, L8W2#3 NOW)"
+    },
+    {
+      "glyph_id": "W_rot",
+      "plaintext": "W",
+      "occurrences": 1,
+      "description": "90-degree-rotated I-beam (H shape)",
+      "note": "rotated variant in L4W3#1 (WAS)"
+    },
+    {
+      "glyph_id": "Y_trid",
+      "plaintext": "Y",
+      "occurrences": 4,
+      "description": "triangle with dot inside",
+      "note": "canonical"
+    }
+  ],
+  "words": [
+    {
+      "line": 1,
+      "word_index": 1,
+      "glyphs": "C_vbar U_vbard T_z E_sq",
+      "glyph_count": 4,
+      "strict_decode": "CUTE",
+      "editorial_gloss": "CUTE",
+      "trailing_punct": ","
+    },
+    {
+      "line": 1,
+      "word_index": 2,
+      "glyphs": "K_ud I_archd D_x",
+      "glyph_count": 3,
+      "strict_decode": "KID",
+      "editorial_gloss": "KID",
+      "trailing_punct": ","
+    },
+    {
+      "line": 1,
+      "word_index": 3,
+      "glyphs": "Y_trid O_down U_vbard",
+      "glyph_count": 3,
+      "strict_decode": "YOU",
+      "editorial_gloss": "YOU",
+      "trailing_punct": ","
+    },
+    {
+      "line": 1,
+      "word_index": 4,
+      "glyphs": "A_sq R_tri E_sq",
+      "glyph_count": 3,
+      "strict_decode": "ARE",
+      "editorial_gloss": "ARE",
+      "trailing_punct": ","
+    },
+    {
+      "line": 2,
+      "word_index": 1,
+      "glyphs": "Y_trid E_sq S_dots",
+      "glyph_count": 3,
+      "strict_decode": "YES",
+      "editorial_gloss": "YES",
+      "trailing_punct": ","
+    },
+    {
+      "line": 2,
+      "word_index": 2,
+      "glyphs": "K_ud I_archd D_x",
+      "glyph_count": 3,
+      "strict_decode": "KID",
+      "editorial_gloss": "KID",
+      "trailing_punct": ","
+    },
+    {
+      "line": 2,
+      "word_index": 3,
+      "glyphs": "B_bar U_vbard T_z",
+      "glyph_count": 3,
+      "strict_decode": "BUT",
+      "editorial_gloss": "BUT",
+      "trailing_punct": ","
+    },
+    {
+      "line": 2,
+      "word_index": 4,
+      "glyphs": "W_bar H_boxd A_sq T_z",
+      "glyph_count": 4,
+      "strict_decode": "WHAT",
+      "editorial_gloss": "WHAT",
+      "trailing_punct": ""
+    },
+    {
+      "line": 3,
+      "word_index": 1,
+      "glyphs": "G_box O_down O_down D_x",
+      "glyph_count": 4,
+      "strict_decode": "GOOD",
+      "editorial_gloss": "GOOD",
+      "trailing_punct": ","
+    },
+    {
+      "line": 3,
+      "word_index": 2,
+      "glyphs": "D_x O_down E_sq S_dots",
+      "glyph_count": 4,
+      "strict_decode": "DOES",
+      "editorial_gloss": "DOES",
+      "trailing_punct": ","
+    },
+    {
+      "line": 3,
+      "word_index": 3,
+      "glyphs": "I_archd T_z",
+      "glyph_count": 2,
+      "strict_decode": "IT",
+      "editorial_gloss": "IT",
+      "trailing_punct": ","
+    },
+    {
+      "line": 3,
+      "word_index": 4,
+      "glyphs": "D_x O_down",
+      "glyph_count": 2,
+      "strict_decode": "DO",
+      "editorial_gloss": "DO",
+      "trailing_punct": ""
+    },
+    {
+      "line": 4,
+      "word_index": 1,
+      "glyphs": "M_eq E_sq",
+      "glyph_count": 2,
+      "strict_decode": "ME",
+      "editorial_gloss": "ME",
+      "trailing_punct": ","
+    },
+    {
+      "line": 4,
+      "word_index": 2,
+      "glyphs": "I_archd F_open I_archd",
+      "glyph_count": 3,
+      "strict_decode": "IFI",
+      "editorial_gloss": "if I",
+      "trailing_punct": ","
+    },
+    {
+      "line": 4,
+      "word_index": 3,
+      "glyphs": "W_rot A_sq S_dots",
+      "glyph_count": 3,
+      "strict_decode": "WAS",
+      "editorial_gloss": "WAS",
+      "trailing_punct": ","
+    },
+    {
+      "line": 5,
+      "word_index": 1,
+      "glyphs": "S_bar I_archd T_z U_vbard A_sq T_z E_sq D_x",
+      "glyph_count": 8,
+      "strict_decode": "SITUATED",
+      "editorial_gloss": "SITUATED",
+      "trailing_punct": ","
+    },
+    {
+      "line": 5,
+      "word_index": 2,
+      "glyphs": "D_x I_archd F_open F_loop E_sq R_tri",
+      "glyph_count": 6,
+      "strict_decode": "DIFFER",
+      "editorial_gloss": "DIFFER",
+      "trailing_punct": ""
+    },
+    {
+      "line": 6,
+      "word_index": 1,
+      "glyphs": "E_sq N_sqd T_z L_plus Y_trid",
+      "glyph_count": 5,
+      "strict_decode": "ENTLY",
+      "editorial_gloss": "ENTLY",
+      "trailing_punct": ","
+    },
+    {
+      "line": 6,
+      "word_index": 2,
+      "glyphs": "I_arch",
+      "glyph_count": 1,
+      "strict_decode": "I",
+      "editorial_gloss": "I",
+      "trailing_punct": ","
+    },
+    {
+      "line": 6,
+      "word_index": 3,
+      "glyphs": "W_bar O_left U_vbard L_plus D_x",
+      "glyph_count": 5,
+      "strict_decode": "WOULD",
+      "editorial_gloss": "WOULD",
+      "trailing_punct": ""
+    },
+    {
+      "line": 7,
+      "word_index": 1,
+      "glyphs": "H_boxd A_sq V_t E_sq",
+      "glyph_count": 4,
+      "strict_decode": "HAVE",
+      "editorial_gloss": "HAVE",
+      "trailing_punct": ","
+    },
+    {
+      "line": 7,
+      "word_index": 2,
+      "glyphs": "S_bar A_sq I_archd D_x",
+      "glyph_count": 4,
+      "strict_decode": "SAID",
+      "editorial_gloss": "SAID",
+      "trailing_punct": ","
+    },
+    {
+      "line": 7,
+      "word_index": 3,
+      "glyphs": "S_dots O_left",
+      "glyph_count": 2,
+      "strict_decode": "SO",
+      "editorial_gloss": "SO",
+      "trailing_punct": ","
+    },
+    {
+      "line": 7,
+      "word_index": 4,
+      "glyphs": "L_plus O_left N_sqd G_box",
+      "glyph_count": 4,
+      "strict_decode": "LONG",
+      "editorial_gloss": "LONG",
+      "trailing_punct": ","
+    },
+    {
+      "line": 8,
+      "word_index": 1,
+      "glyphs": "A_sq G_box O_left",
+      "glyph_count": 3,
+      "strict_decode": "AGO",
+      "editorial_gloss": "AGO",
+      "trailing_punct": ","
+    },
+    {
+      "line": 8,
+      "word_index": 2,
+      "glyphs": "N_sqd O_left W_bar",
+      "glyph_count": 3,
+      "strict_decode": "NOW",
+      "editorial_gloss": "NOW",
+      "trailing_punct": ","
+    },
+    {
+      "line": 8,
+      "word_index": 3,
+      "glyphs": "D_x O_left N_sqd T_z",
+      "glyph_count": 4,
+      "strict_decode": "DONT",
+      "editorial_gloss": "DONT",
+      "trailing_punct": ","
+    },
+    {
+      "line": 9,
+      "word_index": 1,
+      "glyphs": "L_plus A_sq U_vbard G_box H_boxd",
+      "glyph_count": 5,
+      "strict_decode": "LAUGH",
+      "editorial_gloss": "LAUGH",
+      "trailing_punct": ","
+    },
+    {
+      "line": 9,
+      "word_index": 2,
+      "glyphs": "Y_trid O_left U_vbard",
+      "glyph_count": 3,
+      "strict_decode": "YOU",
+      "editorial_gloss": "YOU",
+      "trailing_punct": ","
+    },
+    {
+      "line": 9,
+      "word_index": 3,
+      "glyphs": "R_tri",
+      "glyph_count": 1,
+      "strict_decode": "R",
+      "editorial_gloss": "R",
+      "trailing_punct": ","
+    },
+    {
+      "line": 9,
+      "word_index": 4,
+      "glyphs": "P_dots A_sq L_plus",
+      "glyph_count": 3,
+      "strict_decode": "PAL",
+      "editorial_gloss": "PAL",
+      "trailing_punct": "."
+    }
+  ]
+}
