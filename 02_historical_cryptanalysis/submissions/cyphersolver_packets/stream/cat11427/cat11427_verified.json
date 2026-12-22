@@ -1,0 +1,556 @@
+{
+  "schema_version": 1,
+  "license": "MIT",
+  "cat_id": 11427,
+  "cehm_record": 254132,
+  "cluster_id": "cdliv_libro4_1895_camacho",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "internal_classification": "EXTERNAL_KEY_SUBPARTIAL_MATCH_TRAFFIC_CARD",
+  "upstream_action": "archive_mirror_only",
+  "archive": "CEHM-Carso, Fondo CDLIV (Coleccion Jose Y. Limantour), Copiadores Ministro-II.2, Libro 4 (Aug 1895)",
+  "prior_project_refs": [
+    "docs/solve/11427.html (previewed first 9 words only: 'Sirvase emanar Marcador en esa sabio igualo no castra')",
+    "targets/nunez1899/key_frozen.tsv (90 entries; sabio=que, igualo=Gobierno, emanarle=decirle)",
+    "targets/nunez1899/key.tsv (130 entries)",
+    "clave_hacienda_1899_1900.tsv (combined 225-entry Hacienda key; insuden=importen)"
+  ],
+  "gate1_check": {
+    "repo": "dbourdeau/cyphersolver",
+    "query": "11427",
+    "hits": 0,
+    "status": "clean"
+  },
+  "primary_transcript": {
+    "header": "Agosto 14.",
+    "addressee": "Camacho / Londres.",
+    "signature": "Limantour",
+    "shelfmark": "CDLIV.Copiadores.Ministro-II.2.Libro4.244",
+    "verso_check": "CDLIV.Copiadores.Ministro-II.2.Libro4.244.0002.jpg returned HTTP 404 (single-sided wet-transfer press copy).",
+    "verbatim_lines": [
+      "Sírvase emanar Marcador",
+      "en esa sabio igualo no castra",
+      "emplaza de James Ford sino peinándole",
+      "mas polemista sabio saltadora parte",
+      "tose insudo proceres al hacerse efectivas",
+      "teoria prescribe picaporte catarros"
+    ],
+    "strict_decode_lines": [
+      "Sírvase [emanar] [Marcador]",
+      "en esa que Gobierno no [castra]",
+      "[emplaza] de James Ford sino [peinándole]",
+      "mas [polemista] que [saltadora] parte",
+      "[tose] [insudo] [proceres] al hacerse efectivas",
+      "[teoria] [prescribe] [picaporte] [catarros]"
+    ]
+  },
+  "exact_key_matches": [
+    {
+      "code": "sabio",
+      "plain": "que",
+      "occurrences": 2,
+      "lines": [
+        2,
+        4
+      ],
+      "source": "targets/nunez1899/key_frozen.tsv (9922, 9929, 9930)"
+    },
+    {
+      "code": "igualo",
+      "plain": "Gobierno",
+      "occurrences": 1,
+      "lines": [
+        2
+      ],
+      "source": "targets/nunez1899/key_frozen.tsv (9922, 9930)"
+    }
+  ],
+  "stem_candidates_excluded_from_strict": [
+    {
+      "token": "emanar",
+      "line": 1,
+      "adjacent_key": "emanarle",
+      "adjacent_plain": "decirle",
+      "source": "targets/nunez1899/key_frozen.tsv (9922)",
+      "note": "Uninflected/related lemma; kept open in strict count."
+    },
+    {
+      "token": "insudo",
+      "line": 5,
+      "adjacent_key": "insuden",
+      "adjacent_plain": "importen",
+      "source": "clave_hacienda_1899_1900.tsv (10763)",
+      "note": "Adjacent verb form; kept open in strict count."
+    }
+  ],
+  "stats": {
+    "total_body_tokens": 30,
+    "clear_tokens": 13,
+    "exact_key_occurrences": 3,
+    "exact_key_unique_types": 2,
+    "open_codeword_occurrences": 14,
+    "total_code_occurrences": 17,
+    "total_code_unique_types": 16,
+    "stem_candidate_occurrences": 2,
+    "strict_body_decoded_count": 16,
+    "strict_body_decoded_pct": 53.3,
+    "strict_code_occ_decoded_pct": 17.6,
+    "strict_code_unique_decoded_pct": 12.5,
+    "combined_hacienda_key_entries": 225,
+    "binomial_occ_3_of_17_p_10k": 0.006114582,
+    "binomial_occ_3_of_17_p_20k": 0.0008602803,
+    "binomial_occ_3_of_17_p_50k": 5.910465e-05,
+    "binomial_uniq_2_of_16_p_10k": 0.04929609,
+    "binomial_uniq_2_of_16_p_20k": 0.0136772,
+    "binomial_uniq_2_of_16_p_50k": 0.002330147
+  },
+  "tokens": [
+    {
+      "pos": 1,
+      "line": 1,
+      "token": "Sírvase",
+      "token_norm": "sirvase",
+      "classification": "clear_spanish_or_name",
+      "strict_decode": "Sírvase",
+      "key_source": "",
+      "stem_note": "",
+      "bracket_lo": "",
+      "bracket_hi": ""
+    },
+    {
+      "pos": 2,
+      "line": 1,
+      "token": "emanar",
+      "token_norm": "emanar",
+      "classification": "open_codeword",
+      "strict_decode": "",
+      "key_source": "targets/nunez1899/key_frozen.tsv (9922)",
+      "stem_note": "adjacent_stem:emanarle=decirle [targets/nunez1899/key_frozen.tsv (9922)]",
+      "bracket_lo": "eligira=deberá",
+      "bracket_hi": "emanarle=decirle"
+    },
+    {
+      "pos": 3,
+      "line": 1,
+      "token": "Marcador",
+      "token_norm": "marcador",
+      "classification": "open_codeword",
+      "strict_decode": "",
+      "key_source": "",
+      "stem_note": "",
+      "bracket_lo": "litiandose=interesandose",
+      "bracket_hi": "mason=Ley"
+    },
+    {
+      "pos": 4,
+      "line": 2,
+      "token": "en",
+      "token_norm": "en",
+      "classification": "clear_spanish_or_name",
+      "strict_decode": "en",
+      "key_source": "",
+      "stem_note": "",
+      "bracket_lo": "",
+      "bracket_hi": ""
+    },
+    {
+      "pos": 5,
+      "line": 2,
+      "token": "esa",
+      "token_norm": "esa",
+      "classification": "clear_spanish_or_name",
+      "strict_decode": "esa",
+      "key_source": "",
+      "stem_note": "",
+      "bracket_lo": "",
+      "bracket_hi": ""
+    },
+    {
+      "pos": 6,
+      "line": 2,
+      "token": "sabio",
+      "token_norm": "sabio",
+      "classification": "exact_key_decode",
+      "strict_decode": "que",
+      "key_source": "targets/nunez1899/key_frozen.tsv (9922,9929,9930)",
+      "stem_note": "",
+      "bracket_lo": "",
+      "bracket_hi": ""
+    },
+    {
+      "pos": 7,
+      "line": 2,
+      "token": "igualo",
+      "token_norm": "igualo",
+      "classification": "exact_key_decode",
+      "strict_decode": "Gobierno",
+      "key_source": "targets/nunez1899/key_frozen.tsv (9922,9930)",
+      "stem_note": "",
+      "bracket_lo": "",
+      "bracket_hi": ""
+    },
+    {
+      "pos": 8,
+      "line": 2,
+      "token": "no",
+      "token_norm": "no",
+      "classification": "clear_spanish_or_name",
+      "strict_decode": "no",
+      "key_source": "",
+      "stem_note": "",
+      "bracket_lo": "",
+      "bracket_hi": ""
+    },
+    {
+      "pos": 9,
+      "line": 2,
+      "token": "castra",
+      "token_norm": "castra",
+      "classification": "open_codeword",
+      "strict_decode": "",
+      "key_source": "",
+      "stem_note": "",
+      "bracket_lo": "cardo=adelanto",
+      "bracket_hi": "cebador=Agente"
+    },
+    {
+      "pos": 10,
+      "line": 3,
+      "token": "emplaza",
+      "token_norm": "emplaza",
+      "classification": "open_codeword",
+      "strict_decode": "",
+      "key_source": "",
+      "stem_note": "",
+      "bracket_lo": "embojo=definitivo",
+      "bracket_hi": "emulsion=deposito"
+    },
+    {
+      "pos": 11,
+      "line": 3,
+      "token": "de",
+      "token_norm": "de",
+      "classification": "clear_spanish_or_name",
+      "strict_decode": "de",
+      "key_source": "",
+      "stem_note": "",
+      "bracket_lo": "",
+      "bracket_hi": ""
+    },
+    {
+      "pos": 12,
+      "line": 3,
+      "token": "James",
+      "token_norm": "james",
+      "classification": "clear_spanish_or_name",
+      "strict_decode": "James",
+      "key_source": "",
+      "stem_note": "",
+      "bracket_lo": "",
+      "bracket_hi": ""
+    },
+    {
+      "pos": 13,
+      "line": 3,
+      "token": "Ford",
+      "token_norm": "ford",
+      "classification": "clear_spanish_or_name",
+      "strict_decode": "Ford",
+      "key_source": "",
+      "stem_note": "",
+      "bracket_lo": "",
+      "bracket_hi": ""
+    },
+    {
+      "pos": 14,
+      "line": 3,
+      "token": "sino",
+      "token_norm": "sino",
+      "classification": "clear_spanish_or_name",
+      "strict_decode": "sino",
+      "key_source": "",
+      "stem_note": "",
+      "bracket_lo": "",
+      "bracket_hi": ""
+    },
+    {
+      "pos": 15,
+      "line": 3,
+      "token": "peinándole",
+      "token_norm": "peinandole",
+      "classification": "open_codeword",
+      "strict_decode": "",
+      "key_source": "",
+      "stem_note": "",
+      "bracket_lo": "pareciendo..=ocasionandonos",
+      "bracket_hi": "pinche=origine"
+    },
+    {
+      "pos": 16,
+      "line": 4,
+      "token": "mas",
+      "token_norm": "mas",
+      "classification": "clear_spanish_or_name",
+      "strict_decode": "mas",
+      "key_source": "",
+      "stem_note": "",
+      "bracket_lo": "",
+      "bracket_hi": ""
+    },
+    {
+      "pos": 17,
+      "line": 4,
+      "token": "polemista",
+      "token_norm": "polemista",
+      "classification": "open_codeword",
+      "strict_decode": "",
+      "key_source": "",
+      "stem_note": "",
+      "bracket_lo": "pleno=para",
+      "bracket_hi": "portado=Pasado"
+    },
+    {
+      "pos": 18,
+      "line": 4,
+      "token": "sabio",
+      "token_norm": "sabio",
+      "classification": "exact_key_decode",
+      "strict_decode": "que",
+      "key_source": "targets/nunez1899/key_frozen.tsv (9922,9929,9930)",
+      "stem_note": "",
+      "bracket_lo": "",
+      "bracket_hi": ""
+    },
+    {
+      "pos": 19,
+      "line": 4,
+      "token": "saltadora",
+      "token_norm": "saltadora",
+      "classification": "open_codeword",
+      "strict_decode": "",
+      "key_source": "",
+      "stem_note": "",
+      "bracket_lo": "sabio=que",
+      "bracket_hi": "saquee=ratifique"
+    },
+    {
+      "pos": 20,
+      "line": 4,
+      "token": "parte",
+      "token_norm": "parte",
+      "classification": "clear_spanish_or_name",
+      "strict_decode": "parte",
+      "key_source": "",
+      "stem_note": "",
+      "bracket_lo": "",
+      "bracket_hi": ""
+    },
+    {
+      "pos": 21,
+      "line": 5,
+      "token": "tose",
+      "token_norm": "tose",
+      "classification": "open_codeword",
+      "strict_decode": "",
+      "key_source": "",
+      "stem_note": "",
+      "bracket_lo": "torrejones=sobrantes",
+      "bracket_hi": "transitos=sorteos"
+    },
+    {
+      "pos": 22,
+      "line": 5,
+      "token": "insudo",
+      "token_norm": "insudo",
+      "classification": "open_codeword",
+      "strict_decode": "",
+      "key_source": "clave_hacienda_1899_1900.tsv (10763)",
+      "stem_note": "adjacent_stem:insuden=importen [clave_hacienda_1899_1900.tsv (10763)]",
+      "bracket_lo": "insuden=importen",
+      "bracket_hi": "interino=imposible"
+    },
+    {
+      "pos": 23,
+      "line": 5,
+      "token": "proceres",
+      "token_norm": "proceres",
+      "classification": "open_codeword",
+      "strict_decode": "",
+      "key_source": "",
+      "stem_note": "",
+      "bracket_lo": "presta=pide",
+      "bracket_hi": "pulsome sepultable=Me permito recordarle"
+    },
+    {
+      "pos": 24,
+      "line": 5,
+      "token": "al",
+      "token_norm": "al",
+      "classification": "clear_spanish_or_name",
+      "strict_decode": "al",
+      "key_source": "",
+      "stem_note": "",
+      "bracket_lo": "",
+      "bracket_hi": ""
+    },
+    {
+      "pos": 25,
+      "line": 5,
+      "token": "hacerse",
+      "token_norm": "hacerse",
+      "classification": "clear_spanish_or_name",
+      "strict_decode": "hacerse",
+      "key_source": "",
+      "stem_note": "",
+      "bracket_lo": "",
+      "bracket_hi": ""
+    },
+    {
+      "pos": 26,
+      "line": 5,
+      "token": "efectivas",
+      "token_norm": "efectivas",
+      "classification": "clear_spanish_or_name",
+      "strict_decode": "efectivas",
+      "key_source": "",
+      "stem_note": "",
+      "bracket_lo": "",
+      "bracket_hi": ""
+    },
+    {
+      "pos": 27,
+      "line": 6,
+      "token": "teoria",
+      "token_norm": "teoria",
+      "classification": "open_codeword",
+      "strict_decode": "",
+      "key_source": "",
+      "stem_note": "",
+      "bracket_lo": "sustento=responsabilidad",
+      "bracket_hi": "teorico=Segundo"
+    },
+    {
+      "pos": 28,
+      "line": 6,
+      "token": "prescribe",
+      "token_norm": "prescribe",
+      "classification": "open_codeword",
+      "strict_decode": "",
+      "key_source": "",
+      "stem_note": "",
+      "bracket_lo": "portado=Pasado",
+      "bracket_hi": "presta=pide"
+    },
+    {
+      "pos": 29,
+      "line": 6,
+      "token": "picaporte",
+      "token_norm": "picaporte",
+      "classification": "open_codeword",
+      "strict_decode": "",
+      "key_source": "",
+      "stem_note": "",
+      "bracket_lo": "pareciendo..=ocasionandonos",
+      "bracket_hi": "pinche=origine"
+    },
+    {
+      "pos": 30,
+      "line": 6,
+      "token": "catarros",
+      "token_norm": "catarros",
+      "classification": "open_codeword",
+      "strict_decode": "",
+      "key_source": "",
+      "stem_note": "",
+      "bracket_lo": "cardo=adelanto",
+      "bracket_hi": "cebador=Agente"
+    }
+  ],
+  "neighbor_sweep_summary": {
+    "range": "Libro4.240-243, 245, 247-248 (246 HTTP 404)",
+    "pages_http_200": 7,
+    "additional_cipher_leaves": 0,
+    "clear_parallels_found": 0
+  },
+  "source_scans": [
+    {
+      "file": "CDLIV.Copiadores.Ministro-II.2.Libro4.244.0001.jpg",
+      "cat_id": 11427,
+      "cehm_record": 254132,
+      "shelfmark": "CDLIV.Copiadores.Ministro-II.2.Libro4.244",
+      "date": "1895-08-14",
+      "role": "primary_cipher_telegram",
+      "bytes": 1975116,
+      "sha256": "98a16c9aafd5cee405276a2a1196797310920aa06adcc551973af291b3fb0b44"
+    },
+    {
+      "file": "CDLIV.Copiadores.Ministro-II.2.Libro4.240.0001.jpg",
+      "source_dir": "stream_20261222_cat11427_solver-8/_ia/neighbors",
+      "shelfmark": "CDLIV.Copiadores.Ministro-II.2.Libro4.240",
+      "date": "1895-08-13",
+      "role": "clear_spanish_letter",
+      "note": "To Fernando Venero",
+      "bytes": 1954473,
+      "sha256": "5eb541e5ab8bb0375fa737bec5bbd903cedc98bc440e23862b038ce620ed44c7"
+    },
+    {
+      "file": "CDLIV.Copiadores.Ministro-II.2.Libro4.241.0001.jpg",
+      "source_dir": "stream_20261222_cat11427_solver-8/_ia/neighbors",
+      "shelfmark": "CDLIV.Copiadores.Ministro-II.2.Libro4.241",
+      "date": "",
+      "role": "faded_copy_leaf",
+      "note": "Very faint wet-transfer press copy",
+      "bytes": 2367468,
+      "sha256": "8c065890d20fa8418c65a8650ad2afaa4cd7a5483ba99a66ce57bc02bc0c4bbc"
+    },
+    {
+      "file": "CDLIV.Copiadores.Ministro-II.2.Libro4.242.0001.jpg",
+      "source_dir": "stream_20261222_cat11427_solver-8/_ia/neighbors",
+      "shelfmark": "CDLIV.Copiadores.Ministro-II.2.Libro4.242",
+      "date": "1895-08-13",
+      "role": "clear_spanish_letter",
+      "note": "To Lic. Rafael G. Linares",
+      "bytes": 1805126,
+      "sha256": "6a4c2e307e17e914ec04adb81b00e9b1d6de9b48cea72a46cd09bc182517bf2f"
+    },
+    {
+      "file": "CDLIV.Copiadores.Ministro-II.2.Libro4.243.0001.jpg",
+      "source_dir": "stream_20261222_cat11427_solver-8/_ia/neighbors",
+      "shelfmark": "CDLIV.Copiadores.Ministro-II.2.Libro4.243",
+      "date": "1895-08-13",
+      "role": "clear_spanish_letter",
+      "note": "To Eugenio Rinietti",
+      "bytes": 1935044,
+      "sha256": "81e38d971350dbe4d235125c0e643887281560bea91162a85d08c8797794fcb7"
+    },
+    {
+      "file": "CDLIV.Copiadores.Ministro-II.2.Libro4.245.0001.jpg",
+      "source_dir": "stream_20261222_cat11427_solver-8/_ia/neighbors",
+      "shelfmark": "CDLIV.Copiadores.Ministro-II.2.Libro4.245",
+      "date": "1895-08-14",
+      "role": "clear_spanish_letter",
+      "note": "To Gen. Manuel Gonzalez Cosio (Tampico docks/railroad)",
+      "bytes": 2078627,
+      "sha256": "b12e5130c72b1fa7df88f3293ab854b04a9f0763783e54325eb23485703c597f"
+    },
+    {
+      "file": "CDLIV.Copiadores.Ministro-II.2.Libro4.247.0001.jpg",
+      "source_dir": "stream_20261222_cat11427_solver-8/_ia/neighbors",
+      "shelfmark": "CDLIV.Copiadores.Ministro-II.2.Libro4.247",
+      "date": "1895-08-13",
+      "role": "clear_spanish_letter",
+      "note": "To H. T. Roberts (customs duties)",
+      "bytes": 1852270,
+      "sha256": "d8d8faa808668563419a2d6a9ae4b68989588dd67b93866bff44c2ed982b6fcf"
+    },
+    {
+      "file": "CDLIV.Copiadores.Ministro-II.2.Libro4.248.0001.jpg",
+      "source_dir": "stream_20261222_cat11427_solver-8/_ia/neighbors",
+      "shelfmark": "CDLIV.Copiadores.Ministro-II.2.Libro4.248",
+      "date": "1895-08-14",
+      "role": "clear_spanish_letter",
+      "note": "To Juan Candas Robles (Mint/Assay offices)",
+      "bytes": 2084778,
+      "sha256": "f6d1b502dc7b2d43792f1d7af4e8e26a8795a58e8520aad8ccb38ec7f1a85610"
+    }
+  ]
+}

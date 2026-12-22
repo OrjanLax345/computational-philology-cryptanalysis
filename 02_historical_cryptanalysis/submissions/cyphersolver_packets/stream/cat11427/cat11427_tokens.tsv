@@ -1,0 +1,31 @@
+pos	line	token	classification	strict_decode	key_source	stem_note	bracket_lo	bracket_hi
+1	1	Sírvase	clear_spanish_or_name	Sírvase				
+2	1	emanar	open_codeword		targets/nunez1899/key_frozen.tsv (9922)	adjacent_stem:emanarle=decirle [targets/nunez1899/key_frozen.tsv (9922)]	eligira=deberá	emanarle=decirle
+3	1	Marcador	open_codeword				litiandose=interesandose	mason=Ley
+4	2	en	clear_spanish_or_name	en				
+5	2	esa	clear_spanish_or_name	esa				
+6	2	sabio	exact_key_decode	que	targets/nunez1899/key_frozen.tsv (9922,9929,9930)			
+7	2	igualo	exact_key_decode	Gobierno	targets/nunez1899/key_frozen.tsv (9922,9930)			
+8	2	no	clear_spanish_or_name	no				
+9	2	castra	open_codeword				cardo=adelanto	cebador=Agente
+10	3	emplaza	open_codeword				embojo=definitivo	emulsion=deposito
+11	3	de	clear_spanish_or_name	de				
+12	3	James	clear_spanish_or_name	James				
+13	3	Ford	clear_spanish_or_name	Ford				
+14	3	sino	clear_spanish_or_name	sino				
+15	3	peinándole	open_codeword				pareciendo..=ocasionandonos	pinche=origine
+16	4	mas	clear_spanish_or_name	mas				
+17	4	polemista	open_codeword				pleno=para	portado=Pasado
+18	4	sabio	exact_key_decode	que	targets/nunez1899/key_frozen.tsv (9922,9929,9930)			
+19	4	saltadora	open_codeword				sabio=que	saquee=ratifique
+20	4	parte	clear_spanish_or_name	parte				
+21	5	tose	open_codeword				torrejones=sobrantes	transitos=sorteos
+22	5	insudo	open_codeword		clave_hacienda_1899_1900.tsv (10763)	adjacent_stem:insuden=importen [clave_hacienda_1899_1900.tsv (10763)]	insuden=importen	interino=imposible
+23	5	proceres	open_codeword				presta=pide	pulsome sepultable=Me permito recordarle
+24	5	al	clear_spanish_or_name	al				
+25	5	hacerse	clear_spanish_or_name	hacerse				
+26	5	efectivas	clear_spanish_or_name	efectivas				
+27	6	teoria	open_codeword				sustento=responsabilidad	teorico=Segundo
+28	6	prescribe	open_codeword				portado=Pasado	presta=pide
+29	6	picaporte	open_codeword				pareciendo..=ocasionandonos	pinche=origine
+30	6	catarros	open_codeword				cardo=adelanto	cebador=Agente
