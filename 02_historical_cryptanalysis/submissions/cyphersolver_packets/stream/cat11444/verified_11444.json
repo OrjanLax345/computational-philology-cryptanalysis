@@ -1,0 +1,128 @@
+{
+  "catalogue_id": 11444,
+  "shelfmark": "CEHM-Carso, CDLIV.2a.1910.23.218",
+  "translation_shelfmark": "CEHM-Carso, CDLIV.2a.1910.23.223",
+  "ficha_id": "279878",
+  "date": "1911-05-29",
+  "sender": "Henry Clay Pierce ('Wingquill')",
+  "recipient": "José Yves Limantour",
+  "header_check_count": 54,
+  "verdict": "FULL_BREAK",
+  "method": "Contemporary archival translation recovered in same folder (CDLIV.2a.1910.23.223.0001.jpg), aligned 1:1 with all 54 wire tokens on CDLIV.2a.1910.23.218.0001.jpg; 20 commercial codebooks screened on archive.org to characterize code family.",
+  "prior_status_in_repo": "docs/solve/11444.html states 'Unread as far as checked. No decipherment on the scan of 2a.1910.23.218.' and 'Not yet attempted by the project.' Item 2a.1910.23.223 has 0 search hits in the upstream repo.",
+  "code_family_finding": "Private commercial/personal code ('Wingquill' code) drawing non-name words from the 1894 Berne / Western Union Telegraphic Code vocabulary (14/20 exact + 2 OCR variants in WU 1901, 0/16 semantic match) plus 3 W-prefixed proper-name codewords (WHIPTOP, WINGQUILL, WISTFUL) absent from all 20 screened books.",
+  "metrics": {
+    "total_wire_tokens": 54,
+    "header_check_match": true,
+    "code_token_occurrences": 22,
+    "plain_token_occurrences": 32,
+    "active_unique_code_words": 20,
+    "code_words_attested_2plus": 2,
+    "code_words_singleton_1x": 18,
+    "aligned_tokens_explained": 54,
+    "explained_pct": 100.0,
+    "codebooks_screened": 20,
+    "wu_1901_exact_hits": 14,
+    "wu_1901_ocr_variant_hits": 2,
+    "wu_1901_semantic_matches": 0,
+    "repeated_code_words": [
+      "UNDERPROP",
+      "WINGQUILL"
+    ]
+  },
+  "clerk_slips_and_truncations": [
+    {
+      "idx": 12,
+      "line": 2,
+      "raw_ink": "BLINDFOLB",
+      "editorial_note": "B overstruck with contemporary pencil 'd' above -> BLINDFOLD"
+    },
+    {
+      "idx": 19,
+      "line": 3,
+      "raw_ink": "DIRECTORAT",
+      "editorial_note": "10-character telegraph word-length truncation of 'directorate'"
+    },
+    {
+      "idx": 24,
+      "line": 3,
+      "raw_ink": "AVCID",
+      "editorial_note": "probable clerk/wire slip for AVOID"
+    },
+    {
+      "idx": 44,
+      "line": 5,
+      "raw_ink": "REMENBRANCES",
+      "editorial_note": "N for M clerk typo for 'remembrances'"
+    }
+  ],
+  "wire_body_raw": "PLAINTFUL FOR PIEMAN HELMSCHILD REQUESTED WISTFUL ORINGUE ENDLONG UNDERPROP SO CAN BLINDFOLB WHIPTOP AND HAVE FULL ORGANSIN IN DIRECTORAT STOP WITH WHOM SHOULD AVCID DISRUPT JARVEYS AND OTHERS RELATING TO UNDERPROP PLEASE KOORDISH WITH DEEPEST SYMPATHY AND ALWAYS BLAVELLE SERVE SAVABLE AND KINDEST REMENBRANCES FROM MRS WINGQUILL VIRGINIA AND MANGROVE PROFUSELY AND SCORCHING WINGQUILL",
+  "wire_body_canonical": "PLAINTFUL FOR PIEMAN HELMSCHILD REQUESTED WISTFUL ORINGUE ENDLONG UNDERPROP SO CAN BLINDFOLD WHIPTOP AND HAVE FULL ORGANSIN IN DIRECTORAT STOP WITH WHOM SHOULD AVCID DISRUPT JARVEYS AND OTHERS RELATING TO UNDERPROP PLEASE KOORDISH WITH DEEPEST SYMPATHY AND ALWAYS BLAVELLE SERVE SAVABLE AND KINDEST REMENBRANCES FROM MRS WINGQUILL VIRGINIA AND MANGROVE PROFUSELY AND SCORCHING WINGQUILL",
+  "translation_223": "Thanks for telegram — I have requested M G Ribon's resignation as director National Rys of Mexico so I can appoint J N Galbraith and have full representation in directorate Stop. With whom should I communicate in the matter, and others relating to National Railways? Please keep me advised regarding your movements — with deepest sympathy and always anxious to serve you and kindest remembrances from Mrs Pierce Virginia and myself to you and yours. H C Pierce",
+  "source_scans": [
+    {
+      "file": "CDLIV.2a.1910.23.218.0001.jpg",
+      "role": "CEHM-Carso, CDLIV.2a.1910.23.218 (target telegram, 29 May 1911)",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1910/23/218/CDLIV.2a.1910.23.218.0001.jpg",
+      "bytes": 1046978,
+      "sha256": "8cb44270cdee53935fb5e226664d94bbbe3936ee3d1581b689c2a68851a47cb2"
+    },
+    {
+      "file": "CDLIV.2a.1910.23.223.0001.jpg",
+      "role": "CEHM-Carso, CDLIV.2a.1910.23.223 (contemporary handwritten 'Translation Personal' by H. C. Pierce)",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1910/23/223/CDLIV.2a.1910.23.223.0001.jpg",
+      "bytes": 649953,
+      "sha256": "c447b0607cf5757e68bab1031a5726b0e1a2dafb0a2a9ae261cfa16e4a9364e5"
+    }
+  ],
+  "archival_neighbors_checked": [
+    {
+      "doc": "CDLIV.2a.1910.23.214",
+      "note": "H. C. Pierce to C. A. Pierce, 20 Apr 1911, plain English confirmation re: J. N. Galbraith & Waters-Pierce Oil Co."
+    },
+    {
+      "doc": "CDLIV.2a.1910.23.215",
+      "note": "H. C. Pierce to J. N. Galbraith, 24 Apr 1911, plain English letter re: Waters-Pierce & Limantour."
+    },
+    {
+      "doc": "CDLIV.2a.1910.23.216",
+      "note": "Ernst Thalmann to Limantour, 26 May 1911, separate interlined coded telegram (different codebook)."
+    },
+    {
+      "doc": "CDLIV.2a.1910.23.217",
+      "note": "Limantour to H. C. Pierce, 27 May 1911, plain English reply ('Your telegram received. I will meet your wishes with pleasure.')."
+    },
+    {
+      "doc": "CDLIV.2a.1910.23.219",
+      "note": "H. C. Pierce to Limantour, Paris, 8 Mar 1913, plain English letter."
+    },
+    {
+      "doc": "CDLIV.2a.1910.23.220",
+      "note": "French telegraph envelope to Limantour at Deauville."
+    },
+    {
+      "doc": "CDLIV.2a.1910.23.221",
+      "note": "H. C. Pierce to Limantour, Paris, 23 Jul 1913, plain English letter re: National Railways of Mexico."
+    },
+    {
+      "doc": "CDLIV.2a.1910.23.222",
+      "note": "James H. Robertson to H. Clay Pierce, 14 Mar (year omitted), Night Letter, Austin TX."
+    },
+    {
+      "doc": "CDLIV.2a.1910.23.223",
+      "note": "H. C. Pierce, 'Translation Personal' — contemporary handwritten translation of item 218."
+    },
+    {
+      "doc": "CDLIV.2a.1910.23.224",
+      "note": "Limantour draft to H. Clay Pierce, Ritz Hotel Paris, plain English social note."
+    },
+    {
+      "doc": "CDLIV.2a.1910.23.225",
+      "note": "Unrelated French letter dated 14 Nov 1910 (correspondent boundary)."
+    },
+    {
+      "doc": "CDLIV.2a.1910.23.226",
+      "note": "Unrelated French letter dated 3 Dec 1910."
+    }
+  ]
+}
