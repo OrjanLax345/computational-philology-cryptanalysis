@@ -1,0 +1,761 @@
+{
+  "catalogue_id": 11843,
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "plaintext_status": "UNSOLVED",
+  "title": "Stanislaus Hosius to Pius IV, cipher passage that two cipher offices could not read, Vienna, 2 May 1560",
+  "shelfmark": "Vatican Archives, Nunziatura di Germania 64, fol. 117; printed in Nuntiaturberichte aus Deutschland II,1 (ed. Samuel Steinherz, Vienna 1897), no. 4b, p. 22",
+  "archive_url": "https://archive.org/details/nuntiaturberich00kommgoog/page/n136",
+  "meister_1906_url": "https://archive.org/details/diegeheimschrift00meis",
+  "meister_1906_notes": {
+    "hosius_hits": 0,
+    "steinherz_hits": 1,
+    "delfino_hits": 4,
+    "cardinale_varmiense_hits": 1,
+    "section_iv_shelfmark": "Vat. Arch. Arm. 44, tom. 7 (1560-1570)",
+    "comparable_keys": [
+      "Nr. 16 (p. 244-245): Con mons. vescovo Delfino [vor 1564] (1-digit vowels + 2-digit consonants, Nulla 6/8)",
+      "Nr. 19 (p. 247): Visconti (Nulla 6, 'Avvertire di mettere i punti dove vanno')",
+      "Nr. 20 (p. 247-248): Vescovo di Viterbo, May 1560 - Autumn 1561 (mixed 1-digit + 2-digit pairs)",
+      "Section V Nr. 8 (p. 259): Crivelli 1561; Section IV Nr. 4 (p. 231): Simonetta 1561; Section IV Nr. 5 (p. 232): Ceneda (mixed digit papal ciphers)"
+    ]
+  },
+  "source_files": [
+    {
+      "file": "djvu.txt",
+      "bytes": 1615546,
+      "sha256": "1f64ff63b62f48fd5778f08d987d89037473a80e2f00ea9b74520e8d909ceaf2",
+      "role": "Internet Archive nuntiaturberich00kommgoog OCR text (Steinherz 1897, NbD II,1)"
+    },
+    {
+      "file": "meister1906_djvu.txt",
+      "bytes": 1110039,
+      "sha256": "d743c05e2a2b6b50665a8da02ac18f241dbad30e6b3863edfcb8d72a3d06387e",
+      "role": "Internet Archive diegeheimschrift00meis OCR text (Meister 1906, papal cipher keys)"
+    },
+    {
+      "file": "metadata.json",
+      "bytes": 134933,
+      "sha256": "9aff2132c47271f04e8d40d81d1104e0230bb3840235771a0bdebcccd5c0ee76",
+      "role": "Internet Archive item metadata for nuntiaturberich00kommgoog"
+    },
+    {
+      "file": "page_numbers.json",
+      "bytes": 125537,
+      "sha256": "b18c3826549ca3595dd31f305c2b763d1f62c8b7f8b6b94d90219e39788c33aa",
+      "role": "Internet Archive leaf-to-printed-page map for nuntiaturberich00kommgoog"
+    }
+  ],
+  "passages": [
+    {
+      "passage_id": "NbD_II_1_Nr4b",
+      "leaf": "n136",
+      "printed_page": 22,
+      "date": "1560-05-02",
+      "correspondents": "Stanislaus Hosius to Pius IV (Vienna)",
+      "language": "Latin",
+      "shelfmark": "Arch. Vat. Nunziatura di Germania 64, fol. 117 (orig. autograph)",
+      "raw_transcription": "6T0T8286308426:09283848713176283011.39.76.87.28T2.83.026.723487150.82830612644190T4.67.36.T8.363963·06283013.83.1162.48177263066.83.61.T8T6.630346628252022878776098T8.07683.481910726768630.",
+      "symbol_length": 165,
+      "punctuation_note": "colon (:), period (.), and raised dot (\\u00b7) separators; 8 occurrences of literal capital T",
+      "ocr_discrepancy": "djvu.txt reads 713117 in line 1; high-res scan (n136_w2400.jpg) clearly reads 71317",
+      "status": "UNSOLVED_NO_KEY"
+    },
+    {
+      "passage_id": "NbD_II_1_Nr40",
+      "leaf": "n301",
+      "printed_page": 187,
+      "date": "1561-01-13",
+      "correspondents": "Rome (Borromeo) to Hosius",
+      "language": "Latin",
+      "shelfmark": "Printed in NbD II,1, no. 40, p. 187, footnote a",
+      "raw_transcription": "62670445̇25873034785̇83̇69356021",
+      "symbol_length": 29,
+      "punctuation_note": "3 overdots at 1-indexed positions 8 (5), 19 (5), and 21 (3)",
+      "ocr_discrepancy": "djvu.txt drops all 3 overdots; verified visually on n301_w2400.jpg",
+      "status": "UNSOLVED_NO_KEY"
+    },
+    {
+      "passage_id": "NbD_II_1_AnhI",
+      "leaf": "n457",
+      "printed_page": 343,
+      "date": "1561-03-06",
+      "correspondents": "Rome to Zaccaria Delfino",
+      "language": "Italian",
+      "shelfmark": "Printed in NbD II,1, I. Anhang Nr. I, p. 343, footnote a",
+      "raw_transcription": "32369613531116351365",
+      "symbol_length": 20,
+      "punctuation_note": "no dots or T; uses only 6 digits {1,2,3,5,6,9}",
+      "ocr_discrepancy": "matches djvu.txt on n457_w2400.jpg",
+      "status": "UNSOLVED_NO_KEY"
+    }
+  ],
+  "parse_a_chunks": [
+    [
+      "6",
+      "T0",
+      "T8",
+      "28",
+      "63",
+      "0",
+      "84",
+      "26"
+    ],
+    [
+      "0",
+      "92",
+      "83",
+      "84",
+      "87",
+      "13",
+      "17",
+      "62",
+      "83",
+      "0",
+      "11"
+    ],
+    [
+      "39"
+    ],
+    [
+      "76"
+    ],
+    [
+      "87"
+    ],
+    [
+      "28",
+      "T2"
+    ],
+    [
+      "83"
+    ],
+    [
+      "0",
+      "26"
+    ],
+    [
+      "72",
+      "34",
+      "87",
+      "15",
+      "0"
+    ],
+    [
+      "82",
+      "83",
+      "0",
+      "61",
+      "26",
+      "44",
+      "19",
+      "0",
+      "T4"
+    ],
+    [
+      "67"
+    ],
+    [
+      "36"
+    ],
+    [
+      "T8"
+    ],
+    [
+      "36",
+      "39",
+      "63"
+    ],
+    [
+      "0",
+      "62",
+      "83",
+      "0",
+      "13"
+    ],
+    [
+      "83"
+    ],
+    [
+      "11",
+      "62"
+    ],
+    [
+      "48",
+      "17",
+      "72",
+      "63",
+      "0",
+      "66"
+    ],
+    [
+      "83"
+    ],
+    [
+      "61"
+    ],
+    [
+      "T8",
+      "T6"
+    ],
+    [
+      "63",
+      "0",
+      "34",
+      "66",
+      "28",
+      "25",
+      "20",
+      "22",
+      "87",
+      "87",
+      "76",
+      "0",
+      "98",
+      "T8"
+    ],
+    [
+      "0",
+      "76",
+      "83"
+    ],
+    [
+      "48",
+      "19",
+      "10",
+      "72",
+      "67",
+      "68",
+      "63",
+      "0"
+    ]
+  ],
+  "parse_a_tokens": [
+    {
+      "token": "0",
+      "count": 14,
+      "token_length": 1,
+      "row_group": "1-digit",
+      "col_parity": "even",
+      "followed_by_0": 0,
+      "isolated_between_dots": 0
+    },
+    {
+      "token": "83",
+      "count": 8,
+      "token_length": 2,
+      "row_group": "8",
+      "col_parity": "odd",
+      "followed_by_0": 4,
+      "isolated_between_dots": 3
+    },
+    {
+      "token": "63",
+      "count": 5,
+      "token_length": 2,
+      "row_group": "6",
+      "col_parity": "odd",
+      "followed_by_0": 5,
+      "isolated_between_dots": 0
+    },
+    {
+      "token": "87",
+      "count": 5,
+      "token_length": 2,
+      "row_group": "8",
+      "col_parity": "odd",
+      "followed_by_0": 0,
+      "isolated_between_dots": 1
+    },
+    {
+      "token": "T8",
+      "count": 4,
+      "token_length": 2,
+      "row_group": "T",
+      "col_parity": "even",
+      "followed_by_0": 1,
+      "isolated_between_dots": 1
+    },
+    {
+      "token": "26",
+      "count": 3,
+      "token_length": 2,
+      "row_group": "2",
+      "col_parity": "even",
+      "followed_by_0": 1,
+      "isolated_between_dots": 0
+    },
+    {
+      "token": "28",
+      "count": 3,
+      "token_length": 2,
+      "row_group": "2",
+      "col_parity": "even",
+      "followed_by_0": 0,
+      "isolated_between_dots": 0
+    },
+    {
+      "token": "62",
+      "count": 3,
+      "token_length": 2,
+      "row_group": "6",
+      "col_parity": "even",
+      "followed_by_0": 0,
+      "isolated_between_dots": 0
+    },
+    {
+      "token": "72",
+      "count": 3,
+      "token_length": 2,
+      "row_group": "7",
+      "col_parity": "even",
+      "followed_by_0": 0,
+      "isolated_between_dots": 0
+    },
+    {
+      "token": "76",
+      "count": 3,
+      "token_length": 2,
+      "row_group": "7",
+      "col_parity": "even",
+      "followed_by_0": 1,
+      "isolated_between_dots": 1
+    },
+    {
+      "token": "11",
+      "count": 2,
+      "token_length": 2,
+      "row_group": "1",
+      "col_parity": "odd",
+      "followed_by_0": 0,
+      "isolated_between_dots": 0
+    },
+    {
+      "token": "13",
+      "count": 2,
+      "token_length": 2,
+      "row_group": "1",
+      "col_parity": "odd",
+      "followed_by_0": 0,
+      "isolated_between_dots": 0
+    },
+    {
+      "token": "17",
+      "count": 2,
+      "token_length": 2,
+      "row_group": "1",
+      "col_parity": "odd",
+      "followed_by_0": 0,
+      "isolated_between_dots": 0
+    },
+    {
+      "token": "19",
+      "count": 2,
+      "token_length": 2,
+      "row_group": "1",
+      "col_parity": "odd",
+      "followed_by_0": 1,
+      "isolated_between_dots": 0
+    },
+    {
+      "token": "34",
+      "count": 2,
+      "token_length": 2,
+      "row_group": "3",
+      "col_parity": "even",
+      "followed_by_0": 0,
+      "isolated_between_dots": 0
+    },
+    {
+      "token": "36",
+      "count": 2,
+      "token_length": 2,
+      "row_group": "3",
+      "col_parity": "even",
+      "followed_by_0": 0,
+      "isolated_between_dots": 1
+    },
+    {
+      "token": "39",
+      "count": 2,
+      "token_length": 2,
+      "row_group": "3",
+      "col_parity": "odd",
+      "followed_by_0": 0,
+      "isolated_between_dots": 1
+    },
+    {
+      "token": "48",
+      "count": 2,
+      "token_length": 2,
+      "row_group": "4",
+      "col_parity": "even",
+      "followed_by_0": 0,
+      "isolated_between_dots": 0
+    },
+    {
+      "token": "61",
+      "count": 2,
+      "token_length": 2,
+      "row_group": "6",
+      "col_parity": "odd",
+      "followed_by_0": 0,
+      "isolated_between_dots": 1
+    },
+    {
+      "token": "66",
+      "count": 2,
+      "token_length": 2,
+      "row_group": "6",
+      "col_parity": "even",
+      "followed_by_0": 0,
+      "isolated_between_dots": 0
+    },
+    {
+      "token": "67",
+      "count": 2,
+      "token_length": 2,
+      "row_group": "6",
+      "col_parity": "odd",
+      "followed_by_0": 0,
+      "isolated_between_dots": 1
+    },
+    {
+      "token": "84",
+      "count": 2,
+      "token_length": 2,
+      "row_group": "8",
+      "col_parity": "even",
+      "followed_by_0": 0,
+      "isolated_between_dots": 0
+    },
+    {
+      "token": "10",
+      "count": 1,
+      "token_length": 2,
+      "row_group": "1",
+      "col_parity": "even",
+      "followed_by_0": 0,
+      "isolated_between_dots": 0
+    },
+    {
+      "token": "15",
+      "count": 1,
+      "token_length": 2,
+      "row_group": "1",
+      "col_parity": "odd",
+      "followed_by_0": 1,
+      "isolated_between_dots": 0
+    },
+    {
+      "token": "20",
+      "count": 1,
+      "token_length": 2,
+      "row_group": "2",
+      "col_parity": "even",
+      "followed_by_0": 0,
+      "isolated_between_dots": 0
+    },
+    {
+      "token": "22",
+      "count": 1,
+      "token_length": 2,
+      "row_group": "2",
+      "col_parity": "even",
+      "followed_by_0": 0,
+      "isolated_between_dots": 0
+    },
+    {
+      "token": "25",
+      "count": 1,
+      "token_length": 2,
+      "row_group": "2",
+      "col_parity": "odd",
+      "followed_by_0": 0,
+      "isolated_between_dots": 0
+    },
+    {
+      "token": "44",
+      "count": 1,
+      "token_length": 2,
+      "row_group": "4",
+      "col_parity": "even",
+      "followed_by_0": 0,
+      "isolated_between_dots": 0
+    },
+    {
+      "token": "6",
+      "count": 1,
+      "token_length": 1,
+      "row_group": "1-digit",
+      "col_parity": "even",
+      "followed_by_0": 0,
+      "isolated_between_dots": 0
+    },
+    {
+      "token": "68",
+      "count": 1,
+      "token_length": 2,
+      "row_group": "6",
+      "col_parity": "even",
+      "followed_by_0": 0,
+      "isolated_between_dots": 0
+    },
+    {
+      "token": "82",
+      "count": 1,
+      "token_length": 2,
+      "row_group": "8",
+      "col_parity": "even",
+      "followed_by_0": 0,
+      "isolated_between_dots": 0
+    },
+    {
+      "token": "92",
+      "count": 1,
+      "token_length": 2,
+      "row_group": "9",
+      "col_parity": "even",
+      "followed_by_0": 0,
+      "isolated_between_dots": 0
+    },
+    {
+      "token": "98",
+      "count": 1,
+      "token_length": 2,
+      "row_group": "9",
+      "col_parity": "even",
+      "followed_by_0": 0,
+      "isolated_between_dots": 0
+    },
+    {
+      "token": "T0",
+      "count": 1,
+      "token_length": 2,
+      "row_group": "T",
+      "col_parity": "even",
+      "followed_by_0": 0,
+      "isolated_between_dots": 0
+    },
+    {
+      "token": "T2",
+      "count": 1,
+      "token_length": 2,
+      "row_group": "T",
+      "col_parity": "even",
+      "followed_by_0": 0,
+      "isolated_between_dots": 0
+    },
+    {
+      "token": "T4",
+      "count": 1,
+      "token_length": 2,
+      "row_group": "T",
+      "col_parity": "even",
+      "followed_by_0": 0,
+      "isolated_between_dots": 0
+    },
+    {
+      "token": "T6",
+      "count": 1,
+      "token_length": 2,
+      "row_group": "T",
+      "col_parity": "even",
+      "followed_by_0": 0,
+      "isolated_between_dots": 0
+    }
+  ],
+  "stats": {
+    "nr4b_total_chars_with_punct": 189,
+    "nr4b_symbol_count": 165,
+    "nr4b_chunk_count": 24,
+    "nr4b_even_chunk_count": 19,
+    "nr4b_odd_chunk_count": 5,
+    "nr4b_digit_even_count": 99,
+    "nr4b_digit_odd_count": 58,
+    "nr4b_digit_even_pct": 63.1,
+    "nr4b_char_counts": {
+      "0": 17,
+      "1": 14,
+      "2": 19,
+      "3": 21,
+      "4": 9,
+      "5": 2,
+      "6": 27,
+      "7": 15,
+      "8": 27,
+      "9": 6,
+      "T": 8
+    },
+    "nr4b_1char_ioc": 0.1105,
+    "nr4b_pairs_off0_ioc": 0.0175,
+    "nr4b_pairs_off1_ioc": 0.0163,
+    "nr4b_pairs_off0_unique": 47,
+    "parse_a_token_count": 90,
+    "parse_a_2digit_count": 75,
+    "parse_a_unique_tokens": 37,
+    "parse_a_unique_2digit": 35,
+    "parse_a_ioc": 0.0429,
+    "parse_a_no0_count": 76,
+    "parse_a_no0_ioc": 0.0284,
+    "chunk_parity_vs_0": {
+      "odd_len_odd_0": 4,
+      "even_len_odd_0": 1,
+      "odd_len_even_0": 1,
+      "even_len_even_0": 18,
+      "fisher_p_one_sided": 0.002259
+    },
+    "t_followed_by_even": {
+      "t_even": 8,
+      "t_odd": 0,
+      "non_t_even": 90,
+      "non_t_odd": 66,
+      "fisher_p_one_sided": 0.01442
+    },
+    "tokens_63_83_before_0": {
+      "c63_to_0": 5,
+      "c63_not_0": 0,
+      "c83_to_0": 4,
+      "c83_not_0": 4,
+      "other_2d_to_0": 5,
+      "other_2d_not_0": 57,
+      "fisher_p_63_83_vs_other": 9e-06,
+      "fisher_p_63_vs_rest": 0.000116
+    },
+    "row_parity_mc": {
+      "seed": 42,
+      "trials": 20000,
+      "parse_a_all_chi2": 38.04,
+      "parse_a_all_mc_exceed": 0,
+      "parse_a_all_mc_p": 0.0,
+      "parse_a_unique_chi2": 13.7,
+      "parse_a_unique_mc_exceed": 1417,
+      "parse_a_unique_mc_p": 0.07085,
+      "raw_even_chunks_chi2": 13.99,
+      "raw_even_chunks_mc_exceed": 3149,
+      "raw_even_chunks_mc_p": 0.15745
+    },
+    "row_stats": [
+      {
+        "row": "1",
+        "count": 10,
+        "even_col_count": 1,
+        "odd_col_count": 9,
+        "unique_tokens": [
+          "10",
+          "11",
+          "13",
+          "15",
+          "17",
+          "19"
+        ]
+      },
+      {
+        "row": "2",
+        "count": 9,
+        "even_col_count": 8,
+        "odd_col_count": 1,
+        "unique_tokens": [
+          "20",
+          "22",
+          "25",
+          "26",
+          "28"
+        ]
+      },
+      {
+        "row": "3",
+        "count": 6,
+        "even_col_count": 4,
+        "odd_col_count": 2,
+        "unique_tokens": [
+          "34",
+          "36",
+          "39"
+        ]
+      },
+      {
+        "row": "4",
+        "count": 3,
+        "even_col_count": 3,
+        "odd_col_count": 0,
+        "unique_tokens": [
+          "44",
+          "48"
+        ]
+      },
+      {
+        "row": "6",
+        "count": 15,
+        "even_col_count": 6,
+        "odd_col_count": 9,
+        "unique_tokens": [
+          "61",
+          "62",
+          "63",
+          "66",
+          "67",
+          "68"
+        ]
+      },
+      {
+        "row": "7",
+        "count": 6,
+        "even_col_count": 6,
+        "odd_col_count": 0,
+        "unique_tokens": [
+          "72",
+          "76"
+        ]
+      },
+      {
+        "row": "8",
+        "count": 16,
+        "even_col_count": 3,
+        "odd_col_count": 13,
+        "unique_tokens": [
+          "82",
+          "83",
+          "84",
+          "87"
+        ]
+      },
+      {
+        "row": "9",
+        "count": 2,
+        "even_col_count": 2,
+        "odd_col_count": 0,
+        "unique_tokens": [
+          "92",
+          "98"
+        ]
+      },
+      {
+        "row": "T",
+        "count": 8,
+        "even_col_count": 8,
+        "odd_col_count": 0,
+        "unique_tokens": [
+          "T0",
+          "T2",
+          "T4",
+          "T6",
+          "T8"
+        ]
+      }
+    ],
+    "anh1_unique_digits": [
+      "1",
+      "2",
+      "3",
+      "5",
+      "6",
+      "9"
+    ],
+    "anh1_subset_union_bound_p": 0.00768,
+    "nr40_overdots_1indexed": [
+      8,
+      19,
+      21
+    ]
+  }
+}
