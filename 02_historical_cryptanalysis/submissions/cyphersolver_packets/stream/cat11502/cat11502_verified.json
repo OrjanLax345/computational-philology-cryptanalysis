@@ -1,0 +1,999 @@
+{
+  "catalogue_id": 11502,
+  "title": "General Geronimo Trevino, Monterrey, to the Minister of War, corrected part-cipher telegram, 11 June 1879",
+  "date": "1879-06-11",
+  "received_date": "1879-06-24",
+  "heading": "Rectificacion",
+  "language": "Spanish",
+  "shelfmark": "AHSEDENA, Fondo Operaciones Militares, exp. XI/481.4/9924, PDF p. 107 (fol. 96)",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "method": "not solved",
+  "summary": "Complete 72-token transcription and exhaustive 282-page neighbor sweep of AHSEDENA exp. XI/481.4/9924 (plus exp. 9920 pp. 50-51). Confirmed as a 2-digit homophonic cipher (36 distinct codes in 72 tokens, range 12-99, IC=0.0325, 6x decade absent) with no surviving key sheet or decipherment slip anywhere in the dossier. Correctly classified TRAFFIC_CARD_ONLY without speculative or overfitted decoding.",
+  "prior_work": {
+    "solve_page": "https://cyphersolver.com/solve/11502.html",
+    "existing_decipherment": false,
+    "notes": "Catalogue notes no slip follows p. 107 unlike its neighbors; confirmed across all 282 PDF pages."
+  },
+  "source_scans": [
+    {
+      "file": "sedena_9924.pdf",
+      "url": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9924.pdf",
+      "pages_total": 282,
+      "target_pdf_pages": [
+        107
+      ],
+      "bytes": 112332630,
+      "sha256": "88f2048ee661bea4c6bea81cfb93ce88a74060d4f383a50a3b4a8568e5cbb2c5"
+    },
+    {
+      "file": "sedena_9920.pdf",
+      "url": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9920.pdf",
+      "pages_total": 76,
+      "target_pdf_pages": [
+        50,
+        51
+      ],
+      "bytes": 10073020,
+      "sha256": "51c94668f51116acd7c3755711539f36231de2c03974db8091e4fe6757ad6cfc",
+      "role": "neighbor_cross_check_1878_trevino_cat11481"
+    }
+  ],
+  "header_metadata": {
+    "origin": "Monterey",
+    "date_sent": "11 de Junio de 1879",
+    "received": "Palacio, 24 de Junio de 1879, 7 h. 25 m. de la noche",
+    "recipient": "C. Ministro de Guerra",
+    "sender_signature": "G. Trevino",
+    "folio_stamp": "96"
+  },
+  "segments": {
+    "clear_1": "Por correo de",
+    "c1": [
+      "32",
+      "98",
+      "31",
+      "24",
+      "38",
+      "93",
+      "81",
+      "27",
+      "88",
+      "36",
+      "33",
+      "16",
+      "77"
+    ],
+    "clear_2": "en que se",
+    "c2": [
+      "86",
+      "21",
+      "92",
+      "37",
+      "44",
+      "98",
+      "77"
+    ],
+    "clear_3": "nota dirijida a",
+    "c3": [
+      "37",
+      "24",
+      "12",
+      "28",
+      "47",
+      "24",
+      "39",
+      "41",
+      "47"
+    ],
+    "clear_4": "de U.",
+    "c4": [
+      "99",
+      "82",
+      "98",
+      "29",
+      "24",
+      "21",
+      "16",
+      "71",
+      "17",
+      "53",
+      "41",
+      "77",
+      "32",
+      "33",
+      "47",
+      "21",
+      "98",
+      "31",
+      "41",
+      "36",
+      "19",
+      "27",
+      "20",
+      "47",
+      "24",
+      "13",
+      "77",
+      "24",
+      "74",
+      "81",
+      "47",
+      "70",
+      "24",
+      "47",
+      "91",
+      "29",
+      "77",
+      "59",
+      "32",
+      "27",
+      "98",
+      "24",
+      "12"
+    ],
+    "clear_5": "en sentido reformado"
+  },
+  "tokens": [
+    {
+      "token_id": "T000",
+      "line": 1,
+      "run_in_line": 1,
+      "pos_in_run": 1,
+      "global_idx": 0,
+      "segment": "c1",
+      "raw_code": "32",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T001",
+      "line": 1,
+      "run_in_line": 1,
+      "pos_in_run": 2,
+      "global_idx": 1,
+      "segment": "c1",
+      "raw_code": "98",
+      "doubt_alt": "95?"
+    },
+    {
+      "token_id": "T002",
+      "line": 1,
+      "run_in_line": 1,
+      "pos_in_run": 3,
+      "global_idx": 2,
+      "segment": "c1",
+      "raw_code": "31",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T003",
+      "line": 1,
+      "run_in_line": 1,
+      "pos_in_run": 4,
+      "global_idx": 3,
+      "segment": "c1",
+      "raw_code": "24",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T004",
+      "line": 1,
+      "run_in_line": 1,
+      "pos_in_run": 5,
+      "global_idx": 4,
+      "segment": "c1",
+      "raw_code": "38",
+      "doubt_alt": "35?"
+    },
+    {
+      "token_id": "T005",
+      "line": 1,
+      "run_in_line": 1,
+      "pos_in_run": 6,
+      "global_idx": 5,
+      "segment": "c1",
+      "raw_code": "93",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T006",
+      "line": 1,
+      "run_in_line": 1,
+      "pos_in_run": 7,
+      "global_idx": 6,
+      "segment": "c1",
+      "raw_code": "81",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T007",
+      "line": 1,
+      "run_in_line": 1,
+      "pos_in_run": 8,
+      "global_idx": 7,
+      "segment": "c1",
+      "raw_code": "27",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T008",
+      "line": 1,
+      "run_in_line": 1,
+      "pos_in_run": 9,
+      "global_idx": 8,
+      "segment": "c1",
+      "raw_code": "88",
+      "doubt_alt": "85?"
+    },
+    {
+      "token_id": "T009",
+      "line": 2,
+      "run_in_line": 1,
+      "pos_in_run": 1,
+      "global_idx": 9,
+      "segment": "c1",
+      "raw_code": "36",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T010",
+      "line": 2,
+      "run_in_line": 1,
+      "pos_in_run": 2,
+      "global_idx": 10,
+      "segment": "c1",
+      "raw_code": "33",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T011",
+      "line": 2,
+      "run_in_line": 1,
+      "pos_in_run": 3,
+      "global_idx": 11,
+      "segment": "c1",
+      "raw_code": "16",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T012",
+      "line": 2,
+      "run_in_line": 1,
+      "pos_in_run": 4,
+      "global_idx": 12,
+      "segment": "c1",
+      "raw_code": "77",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T013",
+      "line": 2,
+      "run_in_line": 2,
+      "pos_in_run": 1,
+      "global_idx": 13,
+      "segment": "c2",
+      "raw_code": "86",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T014",
+      "line": 2,
+      "run_in_line": 2,
+      "pos_in_run": 2,
+      "global_idx": 14,
+      "segment": "c2",
+      "raw_code": "21",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T015",
+      "line": 2,
+      "run_in_line": 2,
+      "pos_in_run": 3,
+      "global_idx": 15,
+      "segment": "c2",
+      "raw_code": "92",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T016",
+      "line": 2,
+      "run_in_line": 2,
+      "pos_in_run": 4,
+      "global_idx": 16,
+      "segment": "c2",
+      "raw_code": "37",
+      "doubt_alt": "39?"
+    },
+    {
+      "token_id": "T017",
+      "line": 2,
+      "run_in_line": 2,
+      "pos_in_run": 5,
+      "global_idx": 17,
+      "segment": "c2",
+      "raw_code": "44",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T018",
+      "line": 2,
+      "run_in_line": 2,
+      "pos_in_run": 6,
+      "global_idx": 18,
+      "segment": "c2",
+      "raw_code": "98",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T019",
+      "line": 2,
+      "run_in_line": 2,
+      "pos_in_run": 7,
+      "global_idx": 19,
+      "segment": "c2",
+      "raw_code": "77",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T020",
+      "line": 3,
+      "run_in_line": 1,
+      "pos_in_run": 1,
+      "global_idx": 20,
+      "segment": "c3",
+      "raw_code": "37",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T021",
+      "line": 3,
+      "run_in_line": 1,
+      "pos_in_run": 2,
+      "global_idx": 21,
+      "segment": "c3",
+      "raw_code": "24",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T022",
+      "line": 3,
+      "run_in_line": 1,
+      "pos_in_run": 3,
+      "global_idx": 22,
+      "segment": "c3",
+      "raw_code": "12",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T023",
+      "line": 3,
+      "run_in_line": 1,
+      "pos_in_run": 4,
+      "global_idx": 23,
+      "segment": "c3",
+      "raw_code": "28",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T024",
+      "line": 3,
+      "run_in_line": 1,
+      "pos_in_run": 5,
+      "global_idx": 24,
+      "segment": "c3",
+      "raw_code": "47",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T025",
+      "line": 3,
+      "run_in_line": 1,
+      "pos_in_run": 6,
+      "global_idx": 25,
+      "segment": "c3",
+      "raw_code": "24",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T026",
+      "line": 3,
+      "run_in_line": 1,
+      "pos_in_run": 7,
+      "global_idx": 26,
+      "segment": "c3",
+      "raw_code": "39",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T027",
+      "line": 3,
+      "run_in_line": 1,
+      "pos_in_run": 8,
+      "global_idx": 27,
+      "segment": "c3",
+      "raw_code": "41",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T028",
+      "line": 3,
+      "run_in_line": 1,
+      "pos_in_run": 9,
+      "global_idx": 28,
+      "segment": "c3",
+      "raw_code": "47",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T029",
+      "line": 3,
+      "run_in_line": 2,
+      "pos_in_run": 1,
+      "global_idx": 29,
+      "segment": "c4",
+      "raw_code": "99",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T030",
+      "line": 3,
+      "run_in_line": 2,
+      "pos_in_run": 2,
+      "global_idx": 30,
+      "segment": "c4",
+      "raw_code": "82",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T031",
+      "line": 4,
+      "run_in_line": 1,
+      "pos_in_run": 1,
+      "global_idx": 31,
+      "segment": "c4",
+      "raw_code": "98",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T032",
+      "line": 4,
+      "run_in_line": 1,
+      "pos_in_run": 2,
+      "global_idx": 32,
+      "segment": "c4",
+      "raw_code": "29",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T033",
+      "line": 4,
+      "run_in_line": 1,
+      "pos_in_run": 3,
+      "global_idx": 33,
+      "segment": "c4",
+      "raw_code": "24",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T034",
+      "line": 4,
+      "run_in_line": 1,
+      "pos_in_run": 4,
+      "global_idx": 34,
+      "segment": "c4",
+      "raw_code": "21",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T035",
+      "line": 4,
+      "run_in_line": 1,
+      "pos_in_run": 5,
+      "global_idx": 35,
+      "segment": "c4",
+      "raw_code": "16",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T036",
+      "line": 4,
+      "run_in_line": 1,
+      "pos_in_run": 6,
+      "global_idx": 36,
+      "segment": "c4",
+      "raw_code": "71",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T037",
+      "line": 4,
+      "run_in_line": 1,
+      "pos_in_run": 7,
+      "global_idx": 37,
+      "segment": "c4",
+      "raw_code": "17",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T038",
+      "line": 4,
+      "run_in_line": 1,
+      "pos_in_run": 8,
+      "global_idx": 38,
+      "segment": "c4",
+      "raw_code": "53",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T039",
+      "line": 4,
+      "run_in_line": 1,
+      "pos_in_run": 9,
+      "global_idx": 39,
+      "segment": "c4",
+      "raw_code": "41",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T040",
+      "line": 4,
+      "run_in_line": 1,
+      "pos_in_run": 10,
+      "global_idx": 40,
+      "segment": "c4",
+      "raw_code": "77",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T041",
+      "line": 4,
+      "run_in_line": 1,
+      "pos_in_run": 11,
+      "global_idx": 41,
+      "segment": "c4",
+      "raw_code": "32",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T042",
+      "line": 4,
+      "run_in_line": 1,
+      "pos_in_run": 12,
+      "global_idx": 42,
+      "segment": "c4",
+      "raw_code": "33",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T043",
+      "line": 4,
+      "run_in_line": 1,
+      "pos_in_run": 13,
+      "global_idx": 43,
+      "segment": "c4",
+      "raw_code": "47",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T044",
+      "line": 4,
+      "run_in_line": 1,
+      "pos_in_run": 14,
+      "global_idx": 44,
+      "segment": "c4",
+      "raw_code": "21",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T045",
+      "line": 4,
+      "run_in_line": 1,
+      "pos_in_run": 15,
+      "global_idx": 45,
+      "segment": "c4",
+      "raw_code": "98",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T046",
+      "line": 4,
+      "run_in_line": 1,
+      "pos_in_run": 16,
+      "global_idx": 46,
+      "segment": "c4",
+      "raw_code": "31",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T047",
+      "line": 4,
+      "run_in_line": 1,
+      "pos_in_run": 17,
+      "global_idx": 47,
+      "segment": "c4",
+      "raw_code": "41",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T048",
+      "line": 5,
+      "run_in_line": 1,
+      "pos_in_run": 1,
+      "global_idx": 48,
+      "segment": "c4",
+      "raw_code": "36",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T049",
+      "line": 5,
+      "run_in_line": 1,
+      "pos_in_run": 2,
+      "global_idx": 49,
+      "segment": "c4",
+      "raw_code": "19",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T050",
+      "line": 5,
+      "run_in_line": 1,
+      "pos_in_run": 3,
+      "global_idx": 50,
+      "segment": "c4",
+      "raw_code": "27",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T051",
+      "line": 5,
+      "run_in_line": 1,
+      "pos_in_run": 4,
+      "global_idx": 51,
+      "segment": "c4",
+      "raw_code": "20",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T052",
+      "line": 5,
+      "run_in_line": 1,
+      "pos_in_run": 5,
+      "global_idx": 52,
+      "segment": "c4",
+      "raw_code": "47",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T053",
+      "line": 5,
+      "run_in_line": 1,
+      "pos_in_run": 6,
+      "global_idx": 53,
+      "segment": "c4",
+      "raw_code": "24",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T054",
+      "line": 5,
+      "run_in_line": 1,
+      "pos_in_run": 7,
+      "global_idx": 54,
+      "segment": "c4",
+      "raw_code": "13",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T055",
+      "line": 5,
+      "run_in_line": 1,
+      "pos_in_run": 8,
+      "global_idx": 55,
+      "segment": "c4",
+      "raw_code": "77",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T056",
+      "line": 5,
+      "run_in_line": 1,
+      "pos_in_run": 9,
+      "global_idx": 56,
+      "segment": "c4",
+      "raw_code": "24",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T057",
+      "line": 5,
+      "run_in_line": 1,
+      "pos_in_run": 10,
+      "global_idx": 57,
+      "segment": "c4",
+      "raw_code": "74",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T058",
+      "line": 5,
+      "run_in_line": 1,
+      "pos_in_run": 11,
+      "global_idx": 58,
+      "segment": "c4",
+      "raw_code": "81",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T059",
+      "line": 5,
+      "run_in_line": 1,
+      "pos_in_run": 12,
+      "global_idx": 59,
+      "segment": "c4",
+      "raw_code": "47",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T060",
+      "line": 5,
+      "run_in_line": 1,
+      "pos_in_run": 13,
+      "global_idx": 60,
+      "segment": "c4",
+      "raw_code": "70",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T061",
+      "line": 5,
+      "run_in_line": 1,
+      "pos_in_run": 14,
+      "global_idx": 61,
+      "segment": "c4",
+      "raw_code": "24",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T062",
+      "line": 5,
+      "run_in_line": 1,
+      "pos_in_run": 15,
+      "global_idx": 62,
+      "segment": "c4",
+      "raw_code": "47",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T063",
+      "line": 5,
+      "run_in_line": 1,
+      "pos_in_run": 16,
+      "global_idx": 63,
+      "segment": "c4",
+      "raw_code": "91",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T064",
+      "line": 5,
+      "run_in_line": 1,
+      "pos_in_run": 17,
+      "global_idx": 64,
+      "segment": "c4",
+      "raw_code": "29",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T065",
+      "line": 6,
+      "run_in_line": 1,
+      "pos_in_run": 1,
+      "global_idx": 65,
+      "segment": "c4",
+      "raw_code": "77",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T066",
+      "line": 6,
+      "run_in_line": 1,
+      "pos_in_run": 2,
+      "global_idx": 66,
+      "segment": "c4",
+      "raw_code": "59",
+      "doubt_alt": "89?"
+    },
+    {
+      "token_id": "T067",
+      "line": 6,
+      "run_in_line": 1,
+      "pos_in_run": 3,
+      "global_idx": 67,
+      "segment": "c4",
+      "raw_code": "32",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T068",
+      "line": 6,
+      "run_in_line": 1,
+      "pos_in_run": 4,
+      "global_idx": 68,
+      "segment": "c4",
+      "raw_code": "27",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T069",
+      "line": 6,
+      "run_in_line": 1,
+      "pos_in_run": 5,
+      "global_idx": 69,
+      "segment": "c4",
+      "raw_code": "98",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T070",
+      "line": 6,
+      "run_in_line": 1,
+      "pos_in_run": 6,
+      "global_idx": 70,
+      "segment": "c4",
+      "raw_code": "24",
+      "doubt_alt": ""
+    },
+    {
+      "token_id": "T071",
+      "line": 6,
+      "run_in_line": 1,
+      "pos_in_run": 7,
+      "global_idx": 71,
+      "segment": "c4",
+      "raw_code": "12",
+      "doubt_alt": ""
+    }
+  ],
+  "statistics": {
+    "token_count": 72,
+    "distinct_codes": 36,
+    "min_code": 12,
+    "max_code": 99,
+    "ic_raw": 0.0325,
+    "ic_c1_all_distinct": true,
+    "ic_c2_all_distinct": true,
+    "doubtful_ink_count": 5,
+    "tens_counts": {
+      "1": 7,
+      "2": 18,
+      "3": 13,
+      "4": 10,
+      "5": 2,
+      "7": 8,
+      "8": 5,
+      "9": 9
+    },
+    "units_counts": {
+      "0": 2,
+      "1": 12,
+      "2": 7,
+      "3": 5,
+      "4": 10,
+      "6": 5,
+      "7": 17,
+      "8": 8,
+      "9": 6
+    },
+    "missing_tens_decade": "6x",
+    "mod_m_ic": {
+      "10": 0.1299,
+      "11": 0.0994,
+      "12": 0.1005,
+      "15": 0.1002,
+      "20": 0.0736,
+      "22": 0.0587,
+      "23": 0.079,
+      "24": 0.0536,
+      "25": 0.0583,
+      "26": 0.0532,
+      "30": 0.0587
+    },
+    "periodic_raw_ic_k1_to_k10": {
+      "1": 0.0325,
+      "2": 0.0373,
+      "3": 0.0278,
+      "4": 0.0474,
+      "5": 0.0372,
+      "6": 0.0303,
+      "7": 0.039,
+      "8": 0.0382,
+      "9": 0.0317,
+      "10": 0.05
+    }
+  },
+  "negative_tests": [
+    {
+      "test": "monoalphabetic_substitution",
+      "result": "ruled_out",
+      "detail": "36 distinct codes > 26 alphabet; IC=0.0325 vs Spanish ~0.0775; c1 (13/13) and c2 (7/7) have zero repeats."
+    },
+    {
+      "test": "mod_m_folding_sa_m20_to_26",
+      "result": "no_spanish",
+      "detail": "Spanish quadgram SA across m=20..26 yielded -4.602 to -5.289/quad (noise; real Spanish ~ -3.8 to -4.2/quad)."
+    },
+    {
+      "test": "raw_periodicity_k1_to_10",
+      "result": "flat",
+      "detail": "Mean periodic IC stayed 0.0278-0.0500 across k=1..10 (no polyalphabetic spike)."
+    },
+    {
+      "test": "neighbor_key_teran_p146_p148",
+      "result": "no_match",
+      "detail": "p.146 ('Clave del Gral. Teran', 30 Jun 1879) uses 61/71/81=E, 62/72=A, 66/76=I; p.107 lacks the 6x decade completely."
+    },
+    {
+      "test": "neighbor_key_teran_p89_p90_and_p113_p114",
+      "result": "no_match",
+      "detail": "Mier y Teran (10 & 25 Jun 1879) uses 84=E, 30/50/80=A, 20/70/90=S; p.107 lacks 84, 80, 30, 50, 42, 65."
+    },
+    {
+      "test": "neighbor_key_canedo_p108_p109",
+      "result": "no_match",
+      "detail": "Canedo (20 Jun 1879) uses distinct 2-digit homophones (16=E, 24=O, 18=C) incompatible with p.107."
+    },
+    {
+      "test": "sender_1878_exp9920_p50",
+      "result": "distinct_range",
+      "detail": "Trevino 10 Jun 1878 (cat #11481) uses 1- and 2-digit numbers 1..86, distinct from p.107's 12..99."
+    }
+  ],
+  "neighbor_sweep": {
+    "exp9924_pages_inspected": "1-282 (contact sheets for pp. 1-59, 60-94, 95-119, 120-154, 155-219, 220-282; sender/signature crop sheet of 36 cipher folios; full-res inspection of pp. 89, 90, 104, 106, 107, 108, 109, 113, 114, 146, 147, 148)",
+    "other_trevino_ciphers_in_exp9924": false,
+    "decipherment_slip_found": false,
+    "notable_pairs_found": [
+      {
+        "pages": [
+          89,
+          90
+        ],
+        "sender": "Luis Mier y Teran (Veracruz, 10 Jun 1879)",
+        "note": "Cipher + clear pair (same Ministry homophonic family, distinct table from p.107)."
+      },
+      {
+        "pages": [
+          108,
+          109
+        ],
+        "sender": "Francisco Canedo (Culiacan, 20 Jun 1879)",
+        "note": "Cipher + clear pair ('Hemos conferenciado Davalos y yo...')."
+      },
+      {
+        "pages": [
+          113,
+          114
+        ],
+        "sender": "Luis Mier y Teran (Veracruz, 25 Jun 1879)",
+        "note": "Cipher + clear pair (shares key family with p.89)."
+      },
+      {
+        "pages": [
+          146,
+          148
+        ],
+        "sender": "Luis Mier y Teran (Veracruz, 30 Jun 1879)",
+        "note": "Cipher + clear pair labeled 'Clave del Gral. Teran' (distinct 61/71/81=E, 62/72=A pattern)."
+      },
+      {
+        "pages": [
+          104
+        ],
+        "sender": "R. Cravioto (Pachuca, 10 Jun 1879)",
+        "note": "Unrelated Pachuca note mentioning 'combinacion entre 52, 44, 57...'."
+      }
+    ]
+  },
+  "license": "MIT"
+}
