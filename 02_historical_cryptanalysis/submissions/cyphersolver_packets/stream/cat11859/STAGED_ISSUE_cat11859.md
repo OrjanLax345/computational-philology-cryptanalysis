@@ -29,7 +29,7 @@
 ## Summary of Findings
 
 - **Folios inspected:** 10 (all 5 previously unopened folios opened: `114v`, `115v`, `118r` carry the same Bülbeck cipher; `vol. 2 f. 117v` is clear text; `vol. 1 f. 212r` carries a distinct 2-line specimen left open).
-- **Flagship `f. 115r`:** 11 lines, 294 tokens (59 words), 24 distinct glyphs, IC `0.0690`, `293/294` (`99.7%`) mapped by recovered key.
+- **Flagship `f. 115r`:** 11 lines, 294 tokens (59 words), 25 distinct glyphs, IC `0.0687`, `293/294` (`99.7%`) mapped by recovered key (`24` mapped single-glyph entries: `22 >=2x + 2 1x`, `0` zero-occ across `115r` + 19 anchors = `557` tokens).
 - **Cross-folio verification:** 19 anchor runs (263 tokens) across 7 additional folios.
 - **Method:** Blind pixel transcription + German quadgram SA attack + cross-folio crib confirmation across 8 folios (key recovered from ciphertext + adjacent clear-text recipe context).
 - **Prior art:** Existing project note in docs/solve/11859.html (dated 2026-12-21) confirmed ciphertext on vol. 1 ff. 105r, 114r, 115r, 191r and vol. 2 f. 117r, leaving ff. 114v, 115v, 117v, 118r, and 212r unopened, with no decipherment noted. This pass opens all 5 previously unopened folios (confirming vol. 2 f. 117v is clear text and vol. 1 f. 212r holds a distinct 2-line cipher specimen), recovers Bülbeck's substitution key, and demonstrates clean multi-folio decryption across all 8 ciphered recipe folios.
@@ -44,7 +44,7 @@
 - **`115r.L6`** (30 tokens): `DAS REIN UOM UNREINEN LOG DAS REIN IN` — *das rein vom unreinen, [log] das rein in*
 - **`115r.L7`** (29 tokens): `EINGLASMIT SARE SORRUTO MACHES ZU` — *einglasmit ['ein glas mit'] [sare sorruto] maches zu*
 - **`115r.L8`** (31 tokens): `ULD LAS ANDER SONNEN STEUEN EIN MOLAT` — *u[n]d las an der sonnen ste[h]en ein mo[n]at*
-- **`115r.L9`** (30 tokens): `SOFINSTU AM BODEN EIN LIQUORUM SMIS` — *so finstu am boden ein liquorum [smis]*
+- **`115r.L9`** (30 tokens): `SOFINSTU AM BODEN EIN LIQUORUM SPIS` — *so finstu am boden ein liquorum [spis]*
 - **`115r.L10`** (29 tokens): `SULI UND DAS SARTZ DARAUF SCHWBEN` — *[suli] und das sa[l]tz darauf schw[e]ben*
 - **`115r.L11`** (21 tokens): `DAS SCHEIDT UON EINANDER` — *das scheidt von einander*
 

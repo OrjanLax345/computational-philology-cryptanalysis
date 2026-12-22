@@ -17,8 +17,9 @@
     "flagship_115r_lines": 11,
     "flagship_115r_words": 59,
     "flagship_115r_tokens": 294,
-    "flagship_115r_distinct_glyphs": 24,
-    "flagship_115r_ic": 0.069,
+    "flagship_115r_distinct_glyphs": 25,
+    "flagship_115r_ic": 0.0687,
+    "key_attestation_split": "24 mapped single-glyph entries (K01..K24): 22 >=2x, 2 singletons (b, s), 0 zero-occ across 115r+19 anchors (557 tokens)",
     "flagship_115r_decoded_tokens": 293,
     "flagship_115r_decoded_pct": 99.7,
     "flagship_115r_illegible_tokens": 1,
@@ -143,7 +144,7 @@
       "glyph": "♀",
       "value": "M",
       "class": "core",
-      "count_115r": 15,
+      "count_115r": 14,
       "note": "Venus glyph; EINEM, MUS, MIT, MONAT, VOM, AM, MACHES, MON, DEM, MONDE"
     },
     {
@@ -167,8 +168,8 @@
       "glyph": "q",
       "value": "P",
       "class": "core",
-      "count_115r": 0,
-      "note": "descending q-loop (distinct from ascending d=Q); PUTRIFICIRS (105r L4), APORATECO (114r L5)"
+      "count_115r": 1,
+      "note": "descending q-loop (no crossbar; distinct from ascending d=Q and barred ♀=M); SPIS (115r L9), PUTRIFICIRS (105r L4), APORATECO (114r L5)"
     },
     {
       "glyph_id": "K19",
@@ -311,12 +312,12 @@
     {
       "line": "115r.L9",
       "clear_context": "",
-      "raw_cipher": "8☽5278[⊖ ħ♀ †☽aʒ7 ʒ27 42d⊖☽9⊖♀ 8♀28",
+      "raw_cipher": "8☽5278[⊖ ħ♀ †☽aʒ7 ʒ27 42d⊖☽9⊖♀ 8q28",
       "tokens": 30,
       "words": 6,
-      "strict_decode": "SOFINSTU AM BODEN EIN LIQUORUM SMIS",
-      "editorial_reading": "so finstu am boden ein liquorum [smis]",
-      "notes": "5=F in SOFINSTU; 4=L & ascending d=Q in LIQUORUM."
+      "strict_decode": "SOFINSTU AM BODEN EIN LIQUORUM SPIS",
+      "editorial_reading": "so finstu am boden ein liquorum [spis]",
+      "notes": "5=F in SOFINSTU; 4=L & ascending d=Q in LIQUORUM; unbarred descending q=P in SPIS."
     },
     {
       "line": "115r.L10",

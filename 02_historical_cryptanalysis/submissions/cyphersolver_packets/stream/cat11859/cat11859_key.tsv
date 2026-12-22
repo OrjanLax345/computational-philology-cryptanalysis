@@ -1,29 +1,29 @@
 # Catalogue 11859 (Kassel 4° Ms. chem. 60[8,1 & [8,2) key table — MIT License
-glyph_id	value	glyph	class	count_115r	note
-K01	A	h	core	9	plain h-shape (allograph of barred ħ); DAS, DARNACH, MACHES, SAFRAN
-K02	A	ħ	allograph	14	barred h-shape (allograph of plain h); MONAT, AUF, AN, AM, SALORMONIACA
-K03	B	†	core	2	plain cross glyph; AM BODEN (115r L9), SCHW[E]BEN (115r L10), GEBRAN[U]TEN (191r L2/L6)
-K04	C	ε	core	6	epsilon glyph; DARNACH, SCHEIDT, MACHES, PUTRIFICIRS, SALORMONIACA
-K05	D	a	core	15	circle with right horizontal tail (o-); DAS, DIGERIREN, DARNACH, BODEN, DEM, DER
-K06	E	ʒ	core	34	reverse-epsilon/script-3 glyph; EIN, ZERSTOS, DIGERIREN, WASSER, SONNEN, STEHEN
-K07	F	5	core	1	digit-5 glyph; SAFRAN (114r), SOFINSTU (115r L9), PUTRIFICIRS (105r), AUFGANG (117r)
-K08	F	r	allograph	2	small r/hook glyph; AUF (115r L4), DARAUF (115r L10)
-K09	G	♁	core	5	orb with cross above; DIGERIREN (114v/115r/115v), DIGESTIONN (115v), AUFGANG (117r), GEBRAN[U]TEN (191r)
-K10	G	b	allograph	1	closed-loop variant of ♁; SIGILLO (115r L3)
-K11	H	o	polyphone	8	open circle: H (DARNACH, MACHES, SCHEIDT); doubled oo = W (WASSER, WEIN); occasionally U (117r AUFGANG)
-K12	H	s	variant	1	dotted circle (⊙); HIRMETIS [Hermetis] (115r L3, 1x attested)
-K13	I	2	core	31	curved digit-2 glyph; EIN, SIGILLO, MIT, DIGERIREN, LIQUOR, WEIN, REIN
-K14	L	4	core	11	digit-4 glyph; LIQUOR (114v), SIGILLO (115r), SALORMONIACA (114v), RESOLUTE (115v), LEIMEN (117r), VOLLEN (118r)
-K15	M	♀	core	15	Venus glyph; EINEM, MUS, MIT, MONAT, VOM, AM, MACHES, MON, DEM, MONDE
-K16	N	7	core	28	barred digit-7 glyph; EIN, MONAT, REIN, UNREINEN, SONNEN, STEHEN, DIGERIREN, VON
-K17	O	☽	core	15	reverse-C/crescent glyph; SONNEN, MONAT, VOM, VON, LIQUOR, BODEN, ROSMIST, RESOLUTE, MON
-K18	P	q	core	0	descending q-loop (distinct from ascending d=Q); PUTRIFICIRS (105r L4), APORATECO (114r L5)
-K19	Q	d	core	1	tall ascending d-loop (distinct from descending q=P); LIQUOR (114v L8), LIQUORUM (115r L9)
-K20	R	9	core	26	curved digit-9 glyph; ZERSTOS, DIGERIREN, WASSER, LIQUOR, REIN, UNREINEN, DARNACH, DARAUF, SAFRAN
-K21	S	8	core	29	figure-8 glyph; DAS, SONNEN, STEHEN, SCHEIDT, WASSER, SALTZ, SIGILLO, ROSMIST, ZERSTOS
-K22	T	[	core	15	square open-right C glyph; MIT, MONAT, STEHEN, SCHEIDT, ZERSTOS, SALTZ, RESOLUTE, PUTRIFICIRS
-K23	U	⊖	polyphone	19	barred circle: U/V (ZU, MUS, VOM, VON, AUF, UNREINEN, LIQUOR, VOLLEN); also stands for H in 115r STEHEN (L8)
-K24	Z	E	core	5	barred C (€) glyph; ZERSTOS (115r L1), ZU (115r L1/L3/L7), ZUNEMENDEN (117r L7), SALTZ (115r L10)
-K25	?	?	illegible	1	smudged/obscured single glyph (115r L5 second char of ħ?⊖εo)
-DG01	CH	εo	digraph	0	matched before oo=W (resolves 115r L10 8εooo†ʒ7 -> SCHWBEN)
-DG02	W	oo	digraph	0	doubled open circle encodes W (WASSER 114v/117r, WEIN 191r, SCHWBEN 115r)
+glyph_id	value	glyph	class	count_115r	count_total	note
+K01	A	h	core	9	11	plain h-shape (allograph of barred ħ); DAS, DARNACH, MACHES, SAFRAN
+K02	A	ħ	allograph	14	35	barred h-shape (allograph of plain h); MONAT, AUF, AN, AM, SALORMONIACA
+K03	B	†	core	2	4	plain cross glyph; AM BODEN (115r L9), SCHW[E]BEN (115r L10), GEBRAN[U]TEN (191r L2/L6)
+K04	C	ε	core	6	10	epsilon glyph; DARNACH, SCHEIDT, MACHES, PUTRIFICIRS, SALORMONIACA
+K05	D	a	core	15	25	circle with right horizontal tail (o-); DAS, DIGERIREN, DARNACH, BODEN, DEM, DER
+K06	E	ʒ	core	34	77	reverse-epsilon/script-3 glyph; EIN, ZERSTOS, DIGERIREN, WASSER, SONNEN, STEHEN
+K07	F	5	core	1	5	digit-5 glyph; SAFRAN (114r), SOFINSTU (115r L9), PUTRIFICIRS (105r), AUFGANG (117r)
+K08	F	r	allograph	2	3	small r/hook glyph; AUF (115r L4), DARAUF (115r L10)
+K09	G	♁	core	5	15	orb with cross above; DIGERIREN (114v/115r/115v), DIGESTIONN (115v), AUFGANG (117r), GEBRAN[U]TEN (191r)
+K10	G	b	allograph	1	1	closed-loop variant of ♁; SIGILLO (115r L3)
+K11	H	o	polyphone	8	20	open circle: H (DARNACH, MACHES, SCHEIDT); doubled oo = W (WASSER, WEIN); occasionally U (117r AUFGANG)
+K12	H	s	variant	1	1	dotted circle (⊙); HIRMETIS [Hermetis] (115r L3, 1x attested)
+K13	I	2	core	31	49	curved digit-2 glyph; EIN, SIGILLO, MIT, DIGERIREN, LIQUOR, WEIN, REIN
+K14	L	4	core	11	19	digit-4 glyph; LIQUOR (114v), SIGILLO (115r), SALORMONIACA (114v), RESOLUTE (115v), LEIMEN (117r), VOLLEN (118r)
+K15	M	♀	core	14	23	Venus glyph; EINEM, MUS, MIT, MONAT, VOM, AM, MACHES, MON, DEM, MONDE
+K16	N	7	core	28	68	barred digit-7 glyph; EIN, MONAT, REIN, UNREINEN, SONNEN, STEHEN, DIGERIREN, VON
+K17	O	☽	core	15	34	reverse-C/crescent glyph; SONNEN, MONAT, VOM, VON, LIQUOR, BODEN, ROSMIST, RESOLUTE, MON
+K18	P	q	core	1	3	descending q-loop (no crossbar; distinct from ascending d=Q and barred ♀=M); SPIS (115r L9), PUTRIFICIRS (105r L4), APORATECO (114r L5)
+K19	Q	d	core	1	2	tall ascending d-loop (distinct from descending q=P); LIQUOR (114v L8), LIQUORUM (115r L9)
+K20	R	9	core	26	51	curved digit-9 glyph; ZERSTOS, DIGERIREN, WASSER, LIQUOR, REIN, UNREINEN, DARNACH, DARAUF, SAFRAN
+K21	S	8	core	29	42	figure-8 glyph; DAS, SONNEN, STEHEN, SCHEIDT, WASSER, SALTZ, SIGILLO, ROSMIST, ZERSTOS
+K22	T	[	core	15	24	square open-right C glyph; MIT, MONAT, STEHEN, SCHEIDT, ZERSTOS, SALTZ, RESOLUTE, PUTRIFICIRS
+K23	U	⊖	polyphone	19	28	barred circle: U/V (ZU, MUS, VOM, VON, AUF, UNREINEN, LIQUOR, VOLLEN); also stands for H in 115r STEHEN (L8)
+K24	Z	E	core	5	6	barred C (€) glyph; ZERSTOS (115r L1), ZU (115r L1/L3/L7), ZUNEMENDEN (117r L7), SALTZ (115r L10)
+K25	?	?	illegible	1	1	smudged/obscured single glyph (115r L5 second char of ħ?⊖εo)
+DG01	CH	εo	digraph	6	6	matched before oo=W (6x on 115r; resolves 115r L10 8εooo†ʒ7 -> SCHWBEN)
+DG02	W	oo	digraph	1	5	doubled open circle encodes W (1x on 115r SCHWBEN; 4x in anchors: WASSER 114v/117r, WEIN 191r)

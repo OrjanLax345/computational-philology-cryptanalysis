@@ -1,7 +1,7 @@
 # Catalogue 11859 — Alexander Bülbeck's Alchemical & Medical Cipher Recipes (Kassel, 4° Ms. chem. 60[8,1 & [8,2)
 
 **License:** MIT License  
-**Verdict:** `PARTIAL_BREAK` (unified key recovered and verified across 8 ciphered folios; flagship `f. 115r` decoded in full; blacked-out lines, secondary folio full transcriptions, and distinct `f. 212r` specimen remain open)  
+**Verdict:** `PARTIAL_BREAK` (unified key recovered and verified across 8 ciphered folios; flagship `f. 115r` decoded in part — 293/294 mapped, with unresolved/garbled words and scribal slips noted; blacked-out lines, secondary folio full transcriptions, and distinct `f. 212r` specimen remain open)  
 **Target:** Unsolved Catalogue no. 11859  
 **Shelfmark:** Kassel, Universitätsbibliothek, 4° Ms. chem. 60[8,1, ff. 105r, 114r-115v, 191r, 212r; and 4° Ms. chem. 60[8,2, ff. 117r-118r  
 **Date:** c. 1600 (volumes span 1552 to c. 1620)  
@@ -18,8 +18,8 @@ We inspected **all 10 target folios** across both ORKA Kassel volumes (`15493616
   - Lines: 11
   - Words: 59
   - Cipher tokens: 294
-  - Distinct glyphs (incl. `1` smudged `?`): 24
-  - Index of coincidence: `0.0690`
+  - Distinct glyphs (incl. `1` smudged `?`): 25
+  - Index of coincidence: `0.0687`
   - Mapped tokens (excl. `1` smudged `?`): 293/294 (`99.7%`)
 - **Cross-folio verification anchors:** 19 anchor runs (263 tokens) across the other 7 ciphered folios
 
@@ -45,10 +45,10 @@ Existing project note in docs/solve/11859.html (dated 2026-12-21) confirmed ciph
 | `K12` | `s` | `H` | variant | 1 | dotted circle (⊙); HIRMETIS [Hermetis] (115r L3, 1x attested) |
 | `K13` | `2` | `I` | core | 31 | curved digit-2 glyph; EIN, SIGILLO, MIT, DIGERIREN, LIQUOR, WEIN, REIN |
 | `K14` | `4` | `L` | core | 11 | digit-4 glyph; LIQUOR (114v), SIGILLO (115r), SALORMONIACA (114v), RESOLUTE (115v), LEIMEN (117r), VOLLEN (118r) |
-| `K15` | `♀` | `M` | core | 15 | Venus glyph; EINEM, MUS, MIT, MONAT, VOM, AM, MACHES, MON, DEM, MONDE |
+| `K15` | `♀` | `M` | core | 14 | Venus glyph; EINEM, MUS, MIT, MONAT, VOM, AM, MACHES, MON, DEM, MONDE |
 | `K16` | `7` | `N` | core | 28 | barred digit-7 glyph; EIN, MONAT, REIN, UNREINEN, SONNEN, STEHEN, DIGERIREN, VON |
 | `K17` | `☽` | `O` | core | 15 | reverse-C/crescent glyph; SONNEN, MONAT, VOM, VON, LIQUOR, BODEN, ROSMIST, RESOLUTE, MON |
-| `K18` | `q` | `P` | core | 0 | descending q-loop (distinct from ascending d=Q); PUTRIFICIRS (105r L4), APORATECO (114r L5) |
+| `K18` | `q` | `P` | core | 1 | descending q-loop (no crossbar; distinct from ascending d=Q and barred ♀=M); SPIS (115r L9), PUTRIFICIRS (105r L4), APORATECO (114r L5) |
 | `K19` | `d` | `Q` | core | 1 | tall ascending d-loop (distinct from descending q=P); LIQUOR (114v L8), LIQUORUM (115r L9) |
 | `K20` | `9` | `R` | core | 26 | curved digit-9 glyph; ZERSTOS, DIGERIREN, WASSER, LIQUOR, REIN, UNREINEN, DARNACH, DARAUF, SAFRAN |
 | `K21` | `8` | `S` | core | 29 | figure-8 glyph; DAS, SONNEN, STEHEN, SCHEIDT, WASSER, SALTZ, SIGILLO, ROSMIST, ZERSTOS |
@@ -56,8 +56,8 @@ Existing project note in docs/solve/11859.html (dated 2026-12-21) confirmed ciph
 | `K23` | `⊖` | `U` | polyphone | 19 | barred circle: U/V (ZU, MUS, VOM, VON, AUF, UNREINEN, LIQUOR, VOLLEN); also stands for H in 115r STEHEN (L8) |
 | `K24` | `E` | `Z` | core | 5 | barred C (€) glyph; ZERSTOS (115r L1), ZU (115r L1/L3/L7), ZUNEMENDEN (117r L7), SALTZ (115r L10) |
 | `K25` | `?` | `?` | illegible | 1 | smudged/obscured single glyph (115r L5 second char of ħ?⊖εo) |
-| `DG01` | `εo` | `CH` | digraph | — | matched before `oo`=`W` (resolves `115r L10` `8εooo†ʒ7` → `SCHWBEN`) |
-| `DG02` | `oo` | `W` | digraph | — | doubled open circle encodes `W` (`WASSER`, `WEIN`, `SCHWBEN`) |
+| `DG01` | `εo` | `CH` | digraph | 6 | matched before `oo`=`W` (6x on 115r; resolves `115r L10` `8εooo†ʒ7` → `SCHWBEN`) |
+| `DG02` | `oo` | `W` | digraph | 1 | doubled open circle encodes `W` (1x on 115r `SCHWBEN`, 4x in anchors: `WASSER`, `WEIN`) |
 
 ## Flagship Folio — `4° Ms. chem. 60[8,1 f. 115r` (*Primum ens ex herbis*)
 
@@ -73,7 +73,7 @@ The Paracelsian *Primum ens melissae* recipe instructs: crush celandine or lemon
 | `115r.L6` | 30 | `DAS REIN UOM UNREINEN LOG DAS REIN IN` | das rein vom unreinen, [log] das rein in | 4☽♁ glossed tentatively (possibly 'leg' / 'zog' or 'thu'). |
 | `115r.L7` | 29 | `EINGLASMIT SARE SORRUTO MACHES ZU` | einglasmit ['ein glas mit'] [sare sorruto] maches zu | One short cipher word crossed out before E⊖; 4=L in EINGLASMIT. |
 | `115r.L8` | 31 | `ULD LAS ANDER SONNEN STEUEN EIN MOLAT` | u[n]d las an der sonnen ste[h]en ein mo[n]at | 4h8=LAS (cf. 115v L1); a=D in ANDER; scribal slips: 4 for 7 in ULD/MOLAT, ⊖ for H in STEHEN. |
-| `115r.L9` | 30 | `SOFINSTU AM BODEN EIN LIQUORUM SMIS` | so finstu am boden ein liquorum [smis] | 5=F in SOFINSTU; 4=L & ascending d=Q in LIQUORUM. |
+| `115r.L9` | 30 | `SOFINSTU AM BODEN EIN LIQUORUM SPIS` | so finstu am boden ein liquorum [spis] | 5=F in SOFINSTU; 4=L & ascending d=Q in LIQUORUM; unbarred descending q=P in SPIS. |
 | `115r.L10` | 29 | `SULI UND DAS SARTZ DARAUF SCHWBEN` | [suli] und das sa[l]tz darauf schw[e]ben | a=D in UND; 9 for 4 slip in SARTZ (Saltz); εo=CH matched before oo=W in SCHWBEN. |
 | `115r.L11` | 21 | `DAS SCHEIDT UON EINANDER` | das scheidt von einander | a=D (right-tail o-) in SCHEIDT and EINANDER; clear-text conclusion follows. |
 
