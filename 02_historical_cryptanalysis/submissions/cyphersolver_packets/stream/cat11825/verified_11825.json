@@ -1,0 +1,92 @@
+{
+  "catalogue_id": 11825,
+  "title": "Juan Barragan to Fortunato Maycotte, telegram 115 in Clave uno veinte, Mexico City, 15 April 1920",
+  "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Alvaro Obregon, movimiento revolucionario de 1920, fols. 15-17; UNM item 5841, PDF pp. 15-17",
+  "date": "1920-04-15",
+  "place_from": "Mexico City (Palacio Nacional)",
+  "place_to": "Ciudad Bravos (Chilpancingo), Guerrero",
+  "sender": "General Juan Barragan",
+  "recipient": "General Fortunato Maycotte",
+  "cipher_name_on_form": "Clave uno veinte",
+  "verdict": "FULL_BREAK",
+  "cyphersolver_extent": "partial",
+  "method": "ciphertext-only break",
+  "license": "MIT",
+  "source_scans": [
+    {
+      "file": "unm_fapecft_5841.pdf",
+      "url": "https://econtent.unm.edu/digital/api/collection/fapecft/id/5841/download",
+      "pages_used": "15-17 (fols. 15-17); all 83 pp. checked on contact sheets",
+      "bytes": 15309139,
+      "sha256": "b0576c05409f73aa95dbfeee82270b43188efa364de8592055ec13acf6e016ec"
+    }
+  ],
+  "key": {
+    "system": "4-row x 26 cyclic numeric substitution (A-Z, wraparound, 00=100)",
+    "row_starts": [
+      1,
+      27,
+      53,
+      79
+    ],
+    "row_key_letters": "MCIE",
+    "total_table_size": 100,
+    "active_codes_attested": 54,
+    "attested_ge2": 40,
+    "singletons_1x": 14,
+    "row_counts": {
+      "row_1_01_26_M": {
+        "tokens": 196,
+        "distinct_codes": 22
+      },
+      "row_2_27_52_C": {
+        "tokens": 138,
+        "distinct_codes": 17
+      },
+      "row_3_53_78_I": {
+        "tokens": 28,
+        "distinct_codes": 9
+      },
+      "row_4_79_00_E": {
+        "tokens": 10,
+        "distinct_codes": 6
+      }
+    },
+    "prior_art_check": "No prior MCIE table or decipherment of cat. 11825 found in repository, issues, DECODE, or web search; distinct from Maycotte-Obregon modulo-20 table (cat. 5521, 24 April 1920) and sibling 4-row tables DTOR/COEN."
+  },
+  "metrics": {
+    "total_tokens": 372,
+    "distinct_codes": 54,
+    "forward_reencryption_exact": "372/372",
+    "cipher_words_total": 72,
+    "cipher_words_read": 58,
+    "cipher_words_holes": 14,
+    "word_read_fraction": 0.8056,
+    "clear_punctuation_markers": 2
+  },
+  "controls": {
+    "corpus": "Spanish quadgram LM built from Project Gutenberg Don Quixote (pg2000.txt, 1,651,361 letters, A-Z normalized)",
+    "train_only_p15_tokens": 160,
+    "train_only_p15_recovered_key": "MCIE",
+    "train_only_p15_score_per_quad": -4.445,
+    "full_text_recovered_key": "MCIE",
+    "full_text_score_per_quad": -4.49,
+    "best_1row_alt_key": "MCIU",
+    "margin_over_best_1row_alt_nats": 131.9,
+    "held_out_p16_p17_tokens": 212,
+    "held_out_mcie_score": -941.07,
+    "held_out_mcie_per_quad": -4.503,
+    "held_out_vs_1000_random_4row_keys_max": -1083.73,
+    "held_out_vs_1000_random_4row_keys_ge": 0,
+    "held_out_vs_1000_shuffles_max": -1307.16,
+    "held_out_vs_1000_shuffles_ge": 0,
+    "planted_synthetic_control_len": 192,
+    "planted_synthetic_true_key": "QVRB",
+    "planted_synthetic_recovered_key": "QVRB",
+    "planted_synthetic_match": true
+  },
+  "strict_decoded": "NUEVOSINFORMTOMADAPOROBREGONYDEMASACOMPANANTESCONFIRMANFUEPARAESEESTADOENDONDESESQPONECUENTACONELCORONELALFREDOMAPTINEZQUVTIENESUSFUERZASENCOYUCADECATALANPARADIRIJIRSEDESPUESAPUNGARADATOPUESPARECELOACOMPANAQAMBIENELGWALCIPRIANOJAIMASSEDICETAMBIENQUEOTRADELASCORPORACIONESDELGNERALROMULOFIGEEROAECTACOMPROMETIDACONOBREGONTDCOMUNICOESTESTOSDATOSPARAQUETOMESLASMODIDASDELCASO",
+  "editorial_reading_es": "Nuevos inform[es] tomada por Obregón y demás acompañantes confirman fue para ese estado en donde se s[u]pone cuenta con el coronel Alfredo Ma[r]tínez qu[e] tiene sus fuerzas en Coyuca de Catalán para dirijirse después a Pungara[b]ato, pues parece lo acompaña [t]ambién el G[r]al. Cipriano Jaim[e]s. [punto] Se dice también que otra de las corporaciones del g[e]neral Rómulo Fig[u]eroa e[s]tá comprometida con Obregón. [punto] T[e] comunico [est]estos datos para que tomes las m[e]didas del caso.",
+  "translation_en": "New reports [regarding the route] taken by Obregon and the rest of his companions confirm that he went to that state [Guerrero], where it is supposed he is counting on Colonel Alfredo Martinez, who has his forces in Coyuca de Catalan, in order to proceed afterward to Pungarabato, since it appears General Cipriano Jaimes also accompanies him. [period] It is also said that another of General Romulo Figueroa's units is committed to Obregon. [period] I communicate these details to you so that you may take the appropriate measures.",
+  "slips_count": 14
+}
