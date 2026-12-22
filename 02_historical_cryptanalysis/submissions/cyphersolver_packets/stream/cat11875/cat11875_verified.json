@@ -1,0 +1,636 @@
+{
+  "catalogue_id": 11875,
+  "museum_object_id": 3162289,
+  "title": "Six cipher postcards to the travelling musician Hermann Rech of Etschberg (1913-1916)",
+  "shelfmark": "Burg Lichtenberg (Thallichtenberg), Pfalzer Musikantenland-Museum, inv. 1984-1195",
+  "dates": "1913-1916",
+  "language": "German",
+  "verdict": "PARTIAL_BREAK",
+  "extent": "partial (key recovered; 2/6 cards transcribed line-by-line, 4/6 spot-verified)",
+  "method": "ciphertext-only break (repeated greeting crib 'Mein lieber Hermann', word dots, and frequency/pattern alignment across 6 cards)",
+  "prior_art_status": "No decipherment published by the museum or in project notes prior to this reading.",
+  "diaries_checked": {
+    "object_3114569_inv_1984_1048": "28-page thumbnail contact sheet inspected; contains musical notation, accounts, and correspondence drafts; no cipher key table or 8 Dec 1913 postcard visible.",
+    "object_3114568_inv_1984_1049": "145-page JSON metadata archived; museum record notes inclusion of the 8 Dec 1913 cipher postcard; full 145-page visual sweep left for follow-on work."
+  },
+  "metrics": {
+    "cards_total": 6,
+    "cards_fully_transcribed": 2,
+    "cards_spot_verified": 4,
+    "transcribed_lines": 16,
+    "transcribed_words": 100,
+    "resolved_line_words": 65,
+    "resolved_line_word_pct": 65.0,
+    "transcribed_tokens": 467,
+    "distinct_glyphs": 19,
+    "index_of_coincidence": 0.0928,
+    "mapped_tokens": 467,
+    "mapped_pct": 100.0
+  },
+  "key_table": [
+    {
+      "glyph": "e",
+      "strict_value": "e",
+      "count": 78,
+      "pct": 16.7,
+      "category": "letter",
+      "note": "Short double stroke quote-mark (e)"
+    },
+    {
+      "glyph": "i",
+      "strict_value": "{c/i/o}",
+      "count": 73,
+      "pct": 15.63,
+      "category": "polyphone",
+      "note": "Short vertical stroke | (c in ch/ck [beglückt = i K], i, and o [Sonntag, Montag, versprochnen]; cf. pc_12 L8 i v = [ja?])"
+    },
+    {
+      "glyph": "T",
+      "strict_value": "{s/t}",
+      "count": 44,
+      "pct": 9.42,
+      "category": "polyphone",
+      "note": "Tall crossed stroke (shared/merged s, t, ss/ß; slant varies without hard separator)"
+    },
+    {
+      "glyph": "n",
+      "strict_value": "n",
+      "count": 44,
+      "pct": 9.42,
+      "category": "letter",
+      "note": "Numeral 2 (n; sometimes looped tail)"
+    },
+    {
+      "glyph": "r",
+      "strict_value": "r",
+      "count": 40,
+      "pct": 8.57,
+      "category": "letter",
+      "note": "Short curved r-hook (r)"
+    },
+    {
+      "glyph": "h",
+      "strict_value": "h",
+      "count": 37,
+      "pct": 7.92,
+      "category": "letter",
+      "note": "Tall diagonal slash / (pure h; ch written i h, sch written T i h or T h)"
+    },
+    {
+      "glyph": "D",
+      "strict_value": "d",
+      "count": 25,
+      "pct": 5.35,
+      "category": "letter",
+      "note": "v with tall right-up stem (d)"
+    },
+    {
+      "glyph": "v",
+      "strict_value": "a",
+      "count": 24,
+      "pct": 5.14,
+      "category": "letter",
+      "note": "Plain small v (a)"
+    },
+    {
+      "glyph": "L",
+      "strict_value": "l",
+      "count": 17,
+      "pct": 3.64,
+      "category": "letter",
+      "note": "Tall stroke with curved top-left hook (l)"
+    },
+    {
+      "glyph": "B",
+      "strict_value": "b",
+      "count": 16,
+      "pct": 3.43,
+      "category": "letter",
+      "note": "Tall V with flat/hooked left top (b)"
+    },
+    {
+      "glyph": "K",
+      "strict_value": "{k/w}",
+      "count": 13,
+      "pct": 2.78,
+      "category": "polyphone",
+      "note": "Slashed oval/loop Q (shared for k and w: Karte, dank, küsst, beglückt vs will, wieder, erwarte)"
+    },
+    {
+      "glyph": "M",
+      "strict_value": "m",
+      "count": 12,
+      "pct": 2.57,
+      "category": "letter",
+      "note": "Numeral 3 (m)"
+    },
+    {
+      "glyph": "u",
+      "strict_value": "u",
+      "count": 12,
+      "pct": 2.57,
+      "category": "letter",
+      "note": "Numeral 2 with macron bar above (u; also in pc_02 L6 'küsst' without umlaut dots)"
+    },
+    {
+      "glyph": "G",
+      "strict_value": "g",
+      "count": 9,
+      "pct": 1.93,
+      "category": "letter",
+      "note": "v/2 with dot below (g; Sonntag, Montag, Samstag, grüßt, beglückt)"
+    },
+    {
+      "glyph": "F",
+      "strict_value": "f",
+      "count": 7,
+      "pct": 1.5,
+      "category": "letter",
+      "note": "Double-crossed tall vertical stroke (f)"
+    },
+    {
+      "glyph": "ü",
+      "strict_value": "ü",
+      "count": 6,
+      "pct": 1.28,
+      "category": "letter",
+      "note": "Numeral 2 with macron bar and umlaut dots (ü; für, dafür, grüßt, beglückt, pc_12 küsst)"
+    },
+    {
+      "glyph": "z",
+      "strict_value": "z",
+      "count": 5,
+      "pct": 1.07,
+      "category": "letter",
+      "note": "Cursive z with descender (herz, herzlich)"
+    },
+    {
+      "glyph": "w",
+      "strict_value": "v",
+      "count": 3,
+      "pct": 0.64,
+      "category": "letter",
+      "note": "Cursive 6-hook without dot (v in viel, versprochnen, vielleicht)"
+    },
+    {
+      "glyph": "p",
+      "strict_value": "p",
+      "count": 2,
+      "pct": 0.43,
+      "category": "letter",
+      "note": "Cursive y/p descender (versprochnen)"
+    }
+  ],
+  "transcribed_cards": [
+    {
+      "card_id": "pc_02",
+      "image_pair": [
+        "pc_01.jpg",
+        "pc_02.jpg"
+      ],
+      "date_written": "1916-02-03",
+      "place_written": "Lauterecken",
+      "postmark": "LAUTERECKEN",
+      "recipient": "Herrn Hermann Rech II, Etschberg, Post Theisbergstegen",
+      "clear_german_header": "Lauterecken, den 3. II. 1916.",
+      "clear_german_signature": "Luis [under 0357 stamp]",
+      "orthography_notes": [
+        "pc_02 L3/L5 omit the c-stroke in 'schreiben'/'schreibst' (T h r...) and 'ich' (i h), contrasting with explicit i i h / T i h on pc_12 (1913) and pc_04 (1915); pc_02 L1 'herzlichen', L2 'auch', L4 'versprochnen', and L6 'dich'/'herzlich' retain explicit c-stroke (i h = ch).",
+        "pc_02 L6 'küsst' carries macron-only 'u' (no umlaut dots), unlike 'grüßt' (ü) on the same line and 'küsst' (ü) on pc_12 L9.",
+        "pc_02 L6 final cipher word 'L i e B e' (liebe) sits partially behind the vertical '0357' stamp after 'deine.'"
+      ],
+      "lines": [
+        {
+          "line": 0,
+          "cipher_words": "M e i n . L i e B e r . h e r M v n n",
+          "editorial_de": "Mein lieber Hermann!",
+          "status": "resolved"
+        },
+        {
+          "line": 1,
+          "cipher_words": "F ü r . D e i n e . L i e B e . K v r T e . h e r z L i i h e n",
+          "editorial_de": "Für deine liebe Karte herzlichen",
+          "status": "resolved"
+        },
+        {
+          "line": 2,
+          "cipher_words": "D v n K . K i L L . D i r . v u i h . G L e i n . K i e D e r",
+          "editorial_de": "Dank. Will dir auch [gleich?] wieder",
+          "status": "resolved_with_1_provisional"
+        },
+        {
+          "line": 3,
+          "cipher_words": "T h r e i B e n . L i e B e T . h e r z . G e r r . D u . T h r e i B T T",
+          "editorial_de": "schreiben, liebes Herz, [gern/wenn?] du schreibst.",
+          "status": "resolved_with_1_provisional"
+        },
+        {
+          "line": 4,
+          "cipher_words": "M i r . D e n . T i n n T v G . D e n . w e r T p r i i h n e n . B r i e F",
+          "editorial_de": "Mir den Sonntag den versprochnen Brief,",
+          "status": "resolved"
+        },
+        {
+          "line": 5,
+          "cipher_words": "D v T . i i h . i h n . v M . M i n T v G . e r h v L T e",
+          "editorial_de": "das[s] ich ihn am Montag erhalte.",
+          "status": "resolved"
+        },
+        {
+          "line": 6,
+          "cipher_words": "e T . G r ü T T . u n D . K u T T . D i i h . h e r z L i i h . D e i n e . L i e B e",
+          "editorial_de": "Es grüßt und küsst dich herzlich deine liebe [Luis].",
+          "status": "resolved"
+        }
+      ]
+    },
+    {
+      "card_id": "pc_12",
+      "image_pair": [
+        "pc_11.jpg",
+        "pc_12.jpg"
+      ],
+      "date_written": "1913 (postmark '13', stamp peeled)",
+      "place_written": "unclear (top-left clear word illegible/overwritten)",
+      "postmark": "13",
+      "recipient": "Herrn Hermann Rech, Musiker, b. Cirkus Stark, z. Z. in Dudweiler bei Saarbrücken",
+      "clear_german_header": "[overwritten greeting]",
+      "clear_german_signature": "Luiß. Schreibe mir den Brief aber bald.",
+      "orthography_notes": [
+        "Explicit c-stroke ('i') confirmed across pc_12: 'ck' = i K ('beglückt', L8), 'ch' = i h ('nicht', 'nichts', 'versprochnen', 'noch', 'auch', 'mich', 'dich', 'herzlich'), 'sch' = T i h ('schreiben', L3).",
+        "pc_12 L4 word 6 ('i B h') is a tight scribal ligature contextually representing 'ich' (i i h).",
+        "pc_12 L8 word 1 ('i v') tentatively read '[ja?]' (regional/colloquial), noting 'i' may also represent j/i in initial position."
+      ],
+      "lines": [
+        {
+          "line": 1,
+          "cipher_words": "L i e B e r . h e r M v n n",
+          "editorial_de": "Lieber Hermann!",
+          "status": "resolved"
+        },
+        {
+          "line": 2,
+          "cipher_words": "D e i n e . K v r T e . e r h v L T e n . B e T T e n . D v n K . D v F ü r",
+          "editorial_de": "Deine Karte erhalten, besten Dank dafür,",
+          "status": "resolved"
+        },
+        {
+          "line": 3,
+          "cipher_words": "v B e r . w i e L . K v n n . i i h . D i r . h e u T e . n i i h T . T i h r e i B e n",
+          "editorial_de": "aber viel kann ich dir heute nicht schreiben,",
+          "status": "resolved"
+        },
+        {
+          "line": 4,
+          "cipher_words": "D e n n . i i h . K e i T . h e u T e . n i i h T T . i B h . F r e u e",
+          "editorial_de": "denn ich [weiß/weit?] heute nichts [ich?] freue",
+          "status": "resolved_with_provisional"
+        },
+        {
+          "line": 5,
+          "cipher_words": "M i i h . T e h r . v u F . D e i n e n . w e r T p r i i h n e n . B r i e F",
+          "editorial_de": "mich sehr auf deinen versprochnen Brief",
+          "status": "resolved"
+        },
+        {
+          "line": 6,
+          "cipher_words": "u n D . e r K v r T e . i h n . B v L D . e T . G e h T . M i r",
+          "editorial_de": "und erwarte ihn bald. Es geht mir",
+          "status": "resolved"
+        },
+        {
+          "line": 7,
+          "cipher_words": "n i i h . G u T . K v T . F v e i . D i r . M e i n . L i e B e T . h e r z",
+          "editorial_de": "noch gut [was?] [?] dir mein liebes Herz",
+          "status": "partial_line"
+        },
+        {
+          "line": 8,
+          "cipher_words": "i v . v u i h . n i i h . i T . D e n n . D v T . B e G L ü i K T . M i i h",
+          "editorial_de": "[ja?] auch noch ist denn das beglückt mich",
+          "status": "resolved_with_1_provisional"
+        },
+        {
+          "line": 9,
+          "cipher_words": "i M M e r . e T . G r ü T T . u n D . K ü T T . D i i h . h e r z L i i h . D e i n e",
+          "editorial_de": "immer es grüßt und küsst dich herzlich deine [Luiß].",
+          "status": "resolved"
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "card_id": "pc_02",
+      "line": 0,
+      "token_count": 17,
+      "word_count": 3,
+      "cipher_words": "M e i n . L i e B e r . h e r M v n n",
+      "strict_decode": "me{c/i/o}n l{c/i/o}eber hermann",
+      "editorial_de": "Mein lieber Hermann!",
+      "status": "resolved"
+    },
+    {
+      "card_id": "pc_02",
+      "line": 1,
+      "token_count": 28,
+      "word_count": 5,
+      "cipher_words": "F ü r . D e i n e . L i e B e . K v r T e . h e r z L i i h e n",
+      "strict_decode": "für de{c/i/o}ne l{c/i/o}ebe {k/w}ar{s/t}e herzl{c/i/o}{c/i/o}hen",
+      "editorial_de": "Für deine liebe Karte herzlichen",
+      "status": "resolved"
+    },
+    {
+      "card_id": "pc_02",
+      "line": 2,
+      "token_count": 26,
+      "word_count": 6,
+      "cipher_words": "D v n K . K i L L . D i r . v u i h . G L e i n . K i e D e r",
+      "strict_decode": "dan{k/w} {k/w}{c/i/o}ll d{c/i/o}r au{c/i/o}h gle{c/i/o}n {k/w}{c/i/o}eder",
+      "editorial_de": "Dank. Will dir auch [gleich?] wieder",
+      "status": "resolved_with_1_provisional"
+    },
+    {
+      "card_id": "pc_02",
+      "line": 3,
+      "token_count": 32,
+      "word_count": 6,
+      "cipher_words": "T h r e i B e n . L i e B e T . h e r z . G e r r . D u . T h r e i B T T",
+      "strict_decode": "{s/t}hre{c/i/o}ben l{c/i/o}ebe{s/t} herz gerr du {s/t}hre{c/i/o}b{s/t}{s/t}",
+      "editorial_de": "schreiben, liebes Herz, [gern/wenn?] du schreibst.",
+      "status": "resolved_with_1_provisional"
+    },
+    {
+      "card_id": "pc_02",
+      "line": 4,
+      "token_count": 33,
+      "word_count": 6,
+      "cipher_words": "M i r . D e n . T i n n T v G . D e n . w e r T p r i i h n e n . B r i e F",
+      "strict_decode": "m{c/i/o}r den {s/t}{c/i/o}nn{s/t}ag den ver{s/t}pr{c/i/o}{c/i/o}hnen br{c/i/o}ef",
+      "editorial_de": "Mir den Sonntag den versprochnen Brief,",
+      "status": "resolved"
+    },
+    {
+      "card_id": "pc_02",
+      "line": 5,
+      "token_count": 24,
+      "word_count": 6,
+      "cipher_words": "D v T . i i h . i h n . v M . M i n T v G . e r h v L T e",
+      "strict_decode": "da{s/t} {c/i/o}{c/i/o}h {c/i/o}hn am m{c/i/o}n{s/t}ag erhal{s/t}e",
+      "editorial_de": "das[s] ich ihn am Montag erhalte.",
+      "status": "resolved"
+    },
+    {
+      "card_id": "pc_02",
+      "line": 6,
+      "token_count": 36,
+      "word_count": 8,
+      "cipher_words": "e T . G r ü T T . u n D . K u T T . D i i h . h e r z L i i h . D e i n e . L i e B e",
+      "strict_decode": "e{s/t} grü{s/t}{s/t} und {k/w}u{s/t}{s/t} d{c/i/o}{c/i/o}h herzl{c/i/o}{c/i/o}h de{c/i/o}ne l{c/i/o}ebe",
+      "editorial_de": "Es grüßt und küsst dich herzlich deine liebe [Luis].",
+      "status": "resolved"
+    },
+    {
+      "card_id": "pc_12",
+      "line": 1,
+      "token_count": 13,
+      "word_count": 2,
+      "cipher_words": "L i e B e r . h e r M v n n",
+      "strict_decode": "l{c/i/o}eber hermann",
+      "editorial_de": "Lieber Hermann!",
+      "status": "resolved"
+    },
+    {
+      "card_id": "pc_12",
+      "line": 2,
+      "token_count": 33,
+      "word_count": 6,
+      "cipher_words": "D e i n e . K v r T e . e r h v L T e n . B e T T e n . D v n K . D v F ü r",
+      "strict_decode": "de{c/i/o}ne {k/w}ar{s/t}e erhal{s/t}en be{s/t}{s/t}en dan{k/w} dafür",
+      "editorial_de": "Deine Karte erhalten, besten Dank dafür,",
+      "status": "resolved"
+    },
+    {
+      "card_id": "pc_12",
+      "line": 3,
+      "token_count": 37,
+      "word_count": 8,
+      "cipher_words": "v B e r . w i e L . K v n n . i i h . D i r . h e u T e . n i i h T . T i h r e i B e n",
+      "strict_decode": "aber v{c/i/o}el {k/w}ann {c/i/o}{c/i/o}h d{c/i/o}r heu{s/t}e n{c/i/o}{c/i/o}h{s/t} {s/t}{c/i/o}hre{c/i/o}ben",
+      "editorial_de": "aber viel kann ich dir heute nicht schreiben,",
+      "status": "resolved"
+    },
+    {
+      "card_id": "pc_12",
+      "line": 4,
+      "token_count": 30,
+      "word_count": 7,
+      "cipher_words": "D e n n . i i h . K e i T . h e u T e . n i i h T T . i B h . F r e u e",
+      "strict_decode": "denn {c/i/o}{c/i/o}h {k/w}e{c/i/o}{s/t} heu{s/t}e n{c/i/o}{c/i/o}h{s/t}{s/t} {c/i/o}bh freue",
+      "editorial_de": "denn ich [weiß/weit?] heute nichts [ich?] freue",
+      "status": "resolved_with_provisional"
+    },
+    {
+      "card_id": "pc_12",
+      "line": 5,
+      "token_count": 34,
+      "word_count": 6,
+      "cipher_words": "M i i h . T e h r . v u F . D e i n e n . w e r T p r i i h n e n . B r i e F",
+      "strict_decode": "m{c/i/o}{c/i/o}h {s/t}ehr auf de{c/i/o}nen ver{s/t}pr{c/i/o}{c/i/o}hnen br{c/i/o}ef",
+      "editorial_de": "mich sehr auf deinen versprochnen Brief",
+      "status": "resolved"
+    },
+    {
+      "card_id": "pc_12",
+      "line": 6,
+      "token_count": 26,
+      "word_count": 7,
+      "cipher_words": "u n D . e r K v r T e . i h n . B v L D . e T . G e h T . M i r",
+      "strict_decode": "und er{k/w}ar{s/t}e {c/i/o}hn bald e{s/t} geh{s/t} m{c/i/o}r",
+      "editorial_de": "und erwarte ihn bald. Es geht mir",
+      "status": "resolved"
+    },
+    {
+      "card_id": "pc_12",
+      "line": 7,
+      "token_count": 31,
+      "word_count": 8,
+      "cipher_words": "n i i h . G u T . K v T . F v e i . D i r . M e i n . L i e B e T . h e r z",
+      "strict_decode": "n{c/i/o}{c/i/o}h gu{s/t} {k/w}a{s/t} fae{c/i/o} d{c/i/o}r me{c/i/o}n l{c/i/o}ebe{s/t} herz",
+      "editorial_de": "noch gut [was?] [?] dir mein liebes Herz",
+      "status": "partial_line"
+    },
+    {
+      "card_id": "pc_12",
+      "line": 8,
+      "token_count": 31,
+      "word_count": 8,
+      "cipher_words": "i v . v u i h . n i i h . i T . D e n n . D v T . B e G L ü i K T . M i i h",
+      "strict_decode": "{c/i/o}a au{c/i/o}h n{c/i/o}{c/i/o}h {c/i/o}{s/t} denn da{s/t} beglü{c/i/o}{k/w}{s/t} m{c/i/o}{c/i/o}h",
+      "editorial_de": "[ja?] auch noch ist denn das beglückt mich",
+      "status": "resolved_with_1_provisional"
+    },
+    {
+      "card_id": "pc_12",
+      "line": 9,
+      "token_count": 36,
+      "word_count": 8,
+      "cipher_words": "i M M e r . e T . G r ü T T . u n D . K ü T T . D i i h . h e r z L i i h . D e i n e",
+      "strict_decode": "{c/i/o}mmer e{s/t} grü{s/t}{s/t} und {k/w}ü{s/t}{s/t} d{c/i/o}{c/i/o}h herzl{c/i/o}{c/i/o}h de{c/i/o}ne",
+      "editorial_de": "immer es grüßt und küsst dich herzlich deine [Luiß].",
+      "status": "resolved"
+    }
+  ],
+  "additional_cards": [
+    {
+      "card_id": "pc_04",
+      "image_pair": [
+        "pc_03.jpg",
+        "pc_04.jpg"
+      ],
+      "date_written": "1915-07-13",
+      "place_written": "Kusel",
+      "postmark": "KUSEL",
+      "recipient": "Herrn Hermann Rech, Musiker, bei Cirkus Stark, z. Z. in Remscheid, Rheinland",
+      "verified_openings_and_clear_text": "Greeting: 'Mein lieber Hermann.' L1: 'Deine Karte habe ich erhalten, danke dir herzlich dafür.' (explicit 'c'-stroke in 'ich'/'herzlich' and explicit 'sch' = T i h on L3). L2: 'ich werde am Donnerstag [?]' L3: '[vielleicht?] schreiben [das?] ich bis Samstag [?]' Clear German note in body: 'Gretchen ist heute heim zur Beerdigung denn seinem ältesten Bruder sein Frau ist gestorben.' (and place name 'Spittel').",
+      "transcription_status": "spot_verified_open_for_full_transcription"
+    },
+    {
+      "card_id": "pc_06",
+      "image_pair": [
+        "pc_05.jpg",
+        "pc_06.jpg"
+      ],
+      "date_written": "1915 (postmark year '15')",
+      "place_written": "Lauterecken",
+      "postmark": "LAUTERECKEN 15",
+      "recipient": "Etschberg (Post Theisbergstegen); address partly lost to tear",
+      "verified_openings_and_clear_text": "Same cipher system; left/top/bottom edges partially torn. Clear German fragments: 'Fräulein Ritz', 'Ich sende dir ... mit den herzlichsten ...'.",
+      "transcription_status": "damaged_open_for_full_transcription"
+    },
+    {
+      "card_id": "pc_08",
+      "image_pair": [
+        "pc_07.jpg",
+        "pc_08.jpg"
+      ],
+      "date_written": "1915-09-19",
+      "place_written": "Lauterecken (faint, torn left)",
+      "postmark": "LAUTERECKEN 15",
+      "recipient": "Hermann Rech (address partly lost to tear)",
+      "verified_openings_and_clear_text": "Greeting: 'Mein lieber Hermann!' Same cipher system; body repeats 'lieber Hermann' twice on lines 4-5 and closes 'deine'.",
+      "transcription_status": "spot_verified_open_for_full_transcription"
+    },
+    {
+      "card_id": "pc_10",
+      "image_pair": [
+        "pc_09.jpg",
+        "pc_10.jpg"
+      ],
+      "date_written": "1914-07-16",
+      "place_written": "Erdesbach (postmark ULMET 16.7.14 6-7 Nm.)",
+      "postmark": "ULMET 16 7 14",
+      "recipient": "Herrn Hermann Rech, beim 23. Inf. Regt. 3. Komp., in Landau, Pfalz (Soldatenkarte)",
+      "verified_openings_and_clear_text": "Greeting: 'Mein lieber Hermann,' — 21 dense dark-ink cipher lines (longest card in set). Clear German marginal note: 'Schreibe mir aber wieder' [provisional last word].",
+      "transcription_status": "spot_verified_open_for_full_transcription"
+    }
+  ],
+  "archive_images": [
+    {
+      "file": "pc_01.jpg",
+      "bytes": 1597501,
+      "sha256": "aa76618b7842f093303cc5fe89710daef3e4d24379965f23e439df0413f93f92",
+      "card": "pc_01/02 front",
+      "size": "2060x3269",
+      "local_disk_verified": true
+    },
+    {
+      "file": "pc_02.jpg",
+      "bytes": 732190,
+      "sha256": "6d56f271a0f60ad164d447eb4b5496269543c8cc53fb8611dc5b77abcc8443c4",
+      "card": "pc_02 cipher back (3 Feb 1916)",
+      "size": "2101x3283",
+      "local_disk_verified": true
+    },
+    {
+      "file": "pc_03.jpg",
+      "bytes": 1806544,
+      "sha256": "f327ff618b4242197ca5626a56a56a108de133eebaac82880bd38add4b1e53b2",
+      "card": "pc_03/04 front",
+      "size": "2156x3324",
+      "local_disk_verified": true
+    },
+    {
+      "file": "pc_04.jpg",
+      "bytes": 848178,
+      "sha256": "798f846d1e9f276a3e1d880809bad64c9ccc2319e0b2e96e914e657343a9628d",
+      "card": "pc_04 cipher back (13 Jul 1915)",
+      "size": "2111x3357",
+      "local_disk_verified": true
+    },
+    {
+      "file": "pc_05.jpg",
+      "bytes": 1614597,
+      "sha256": "b5e8b76615e8f56aed6fe5a863748bbf51e48be1e0551d3ea980094d894fedaf",
+      "card": "pc_05/06 front",
+      "size": "2074x3296",
+      "local_disk_verified": true
+    },
+    {
+      "file": "pc_06.jpg",
+      "bytes": 746052,
+      "sha256": "d0b1668563b38bf90df6865e51c0f58174f3cf70ea2fb44420ba0d06eec76606",
+      "card": "pc_06 cipher back (1915, torn)",
+      "size": "2111x3288",
+      "local_disk_verified": true
+    },
+    {
+      "file": "pc_07.jpg",
+      "bytes": 1477716,
+      "sha256": "1b3ad3b93d2dd142b545832cb6bf1a4b7bd80d66f1a878c58f4625d15879d201",
+      "card": "pc_07/08 front",
+      "size": "2101x3283",
+      "local_disk_verified": true
+    },
+    {
+      "file": "pc_08.jpg",
+      "bytes": 760701,
+      "sha256": "6e9a715ef2658ef88f6966a2bf8e5590cbe8f73c3351dcf6f9a4a6a0dabaf4de",
+      "card": "pc_08 cipher back (19 Sep 1915)",
+      "size": "2128x3337",
+      "local_disk_verified": true
+    },
+    {
+      "file": "pc_09.jpg",
+      "bytes": 1140645,
+      "sha256": "2b0f88e1b67324029602c1c9cc1eb368329b414ddf7549929c172c384fa5cbf5",
+      "card": "pc_09/10 front",
+      "size": "2224x3405",
+      "local_disk_verified": true
+    },
+    {
+      "file": "pc_10.jpg",
+      "bytes": 856405,
+      "sha256": "1ea6c33da76db6080f6830e375315f85019ce70b2cb1fec67bb543bd28136258",
+      "card": "pc_10 cipher back (16 Jul 1914)",
+      "size": "2251x3446",
+      "local_disk_verified": true
+    },
+    {
+      "file": "pc_11.jpg",
+      "bytes": 531502,
+      "sha256": "f6f9f533b5bf3622c29c409dce872725f3312cfeb4a3e113b10d4ee498f36774",
+      "card": "pc_11/12 front",
+      "size": "2128x3269",
+      "local_disk_verified": true
+    },
+    {
+      "file": "pc_12.jpg",
+      "bytes": 739411,
+      "sha256": "cdab3bbe44a915c850b417313c74c4da07161ee02824de5793e3a8b445d8fc83",
+      "card": "pc_12 cipher back (1913)",
+      "size": "2179x3329",
+      "local_disk_verified": true
+    }
+  ]
+}
