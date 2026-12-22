@@ -1,0 +1,437 @@
+{
+  "schema_version": 1,
+  "catalogue_id": 11855,
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "classification": "SCRIPT_ID_AND_PRIOR_PUBLICATION",
+  "catalogue_title": "Cipher text by the young Duke August of Brunswick-Lüneburg, later author of the Cryptomenytices, in his 1592 commonplace book",
+  "catalogue_language_label": "Unknown (the notebook is Latin with some German and French)",
+  "actual_script": "Old Hungarian / Székely-Hungarian rovás script (16 right-aligned RTL lines), below upright Romanian/Wallachian Cyrillic ('Alphabetum Valach:')",
+  "actual_language": "Hungarian (Early Modern Protestant verse compilation)",
+  "shelfmark": "Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 22 Noviss. 8°, p. 438",
+  "date_note": "Commonplace book (florilegium) begun 1592 by Duke August of Brunswick-Lüneburg (1579-1666); p. 438 additions undated (post-1592).",
+  "upstream_action": "archive_mirror_only",
+  "upstream_checks": {
+    "repo": "dbourdeau/cyphersolver",
+    "query_11855_hits": 0,
+    "query_22_noviss_hits": 0,
+    "note": "Checked open and closed issues/PRs; zero references to catalogue 11855 or Cod. Guelf. 22 Noviss. 8°."
+  },
+  "prior_publication": {
+    "authors": "Gábor Förköli and Tiziano Tubay",
+    "year": 2015,
+    "title": "Székely írásos verskompiláció magyar nyelven Ágost wolfenbütteli herceg florilegiumából",
+    "journal": "Magyar Könyvszemle",
+    "volume": 131,
+    "issue": 4,
+    "pages": "443-459",
+    "doi": "10.17167/MKSZ.2015.4.443",
+    "open_access_url": "https://real.mtak.hu/34336/1/Forkoli_Tubay_MKsz_2015_4_u.pdf",
+    "internal_rpha_note": "In FT 2015, the Hungarian body text (p. 458) cites RPHA 952 + RPHA 253, whereas the English abstract (p. 459) cites RPHA 170 + RPHA 253 for 'Minden állat dicsér, Úristen, tégedet'."
+  },
+  "neighbor_sweep": [
+    {
+      "image": "00219.jpg",
+      "pages": "434 / 435",
+      "content": "Latin florilegium entries #2876-#2895; no cipher or exotic script."
+    },
+    {
+      "image": "00220.jpg",
+      "pages": "436 / 437",
+      "content": "Latin florilegium entries #2896-#2915 (final numbered sentence #2915 on p. 437)."
+    },
+    {
+      "image": "00221_max.jpg",
+      "pages": "438 / 439",
+      "content": "p. 438: 'Alphabetum Valach:' (4 rows Romanian Cyrillic + 'valor' + 5 lines Latin letter names), horizontal ink rule, 16 RTL lines Old Hungarian rovás script, circular black 'BIBLIOTHEK ZU WOLFENBÜTTEL' stamp over middle of L15. p. 439: blank."
+    },
+    {
+      "image": "00222.jpg",
+      "pages": "440 / 441",
+      "content": "Blank opening."
+    },
+    {
+      "image": "00223.jpg",
+      "pages": "442 / 443",
+      "content": "Blank opening."
+    },
+    {
+      "image": "00224.jpg",
+      "pages": "444 / 445",
+      "content": "Blank opening."
+    }
+  ],
+  "archive_sources": [
+    {
+      "file": "00221_max.jpg",
+      "role": "primary_highres_scan",
+      "page_label": "pp. 438 / 439",
+      "url": "https://diglib.hab.de/mss/22-noviss-8f/max/00221.jpg",
+      "bytes": 1456512,
+      "sha256": "1c0e73b7769756e904b1698d45864a405c698846703f284857d62d98e534798b",
+      "width": 2630,
+      "height": 2299
+    },
+    {
+      "file": "00221.jpg",
+      "role": "primary_standard_scan",
+      "page_label": "pp. 438 / 439",
+      "url": "https://diglib.hab.de/mss/22-noviss-8f/00221.jpg",
+      "bytes": 120127,
+      "sha256": "681c92b5d03fe38e44d5934ea5f359d924459bfe0d61f0a793352fd92a7085ed",
+      "width": 1024,
+      "height": 920
+    },
+    {
+      "file": "00219.jpg",
+      "role": "neighbor_scan",
+      "page_label": "pp. 434 / 435",
+      "url": "https://diglib.hab.de/mss/22-noviss-8f/00219.jpg",
+      "bytes": 156542,
+      "sha256": "199c8925bea188502bb5d28140abb7015f974be5ec870ac8529942190a16c3ad",
+      "width": 1024,
+      "height": 920
+    },
+    {
+      "file": "00220.jpg",
+      "role": "neighbor_scan",
+      "page_label": "pp. 436 / 437",
+      "url": "https://diglib.hab.de/mss/22-noviss-8f/00220.jpg",
+      "bytes": 155531,
+      "sha256": "0f892dc815d912141609fab2b43e4021d9a2178d20e5f7da4c87df64b4e21973",
+      "width": 1024,
+      "height": 920
+    },
+    {
+      "file": "00222.jpg",
+      "role": "neighbor_scan",
+      "page_label": "pp. 440 / 441",
+      "url": "https://diglib.hab.de/mss/22-noviss-8f/00222.jpg",
+      "bytes": 92160,
+      "sha256": "bd1f722a88304b6fd735402a9e7e2a7265ec04693c3a460b63bb0781bcaa178f",
+      "width": 1024,
+      "height": 920
+    },
+    {
+      "file": "00223.jpg",
+      "role": "neighbor_scan",
+      "page_label": "pp. 442 / 443",
+      "url": "https://diglib.hab.de/mss/22-noviss-8f/00223.jpg",
+      "bytes": 92999,
+      "sha256": "85198889e3bf48b69999519f63a4bc65736e33c11d029d518c2a5720b6e68dc8",
+      "width": 1024,
+      "height": 920
+    },
+    {
+      "file": "00224.jpg",
+      "role": "neighbor_scan",
+      "page_label": "pp. 444 / 445",
+      "url": "https://diglib.hab.de/mss/22-noviss-8f/00224.jpg",
+      "bytes": 93586,
+      "sha256": "d0f88901d4a7791a11121d0bd0bdadb69403f6613bd821cf0d6ef0f1b4a6454e",
+      "width": 1024,
+      "height": 920
+    },
+    {
+      "file": "facsimile.xml",
+      "role": "hab_facsimile_manifest",
+      "page_label": "299 graphics, VD..HD + 4 edges",
+      "url": "https://diglib.hab.de/mss/22-noviss-8f/facsimile.xml",
+      "bytes": 33216,
+      "sha256": "29509ef178c8fb5797dddf3c4f3210806e8b112c57b0fa62c559ea08de2d1bda"
+    },
+    {
+      "file": "forkoli_tubay_2015.pdf",
+      "role": "prior_publication_pdf",
+      "page_label": "MKSz 131(4):443-459",
+      "url": "https://real.mtak.hu/34336/1/Forkoli_Tubay_MKsz_2015_4_u.pdf",
+      "bytes": 1108123,
+      "sha256": "85e317827ea3c89a97d8072f0c8274df5886a473a0e1c134a4b46ceb034dd3de"
+    }
+  ],
+  "metrics": {
+    "physical_lines": 16,
+    "full_width_lines": 14,
+    "half_width_lines": 2,
+    "stamp_occluded_lines": 1,
+    "verse_lines": 8,
+    "diplomatic_letters_with_superscripts": 250,
+    "diplomatic_letters_base_only": 243,
+    "ft2015_superscript_insertions": 7,
+    "scribal_footnote_count": 13,
+    "scribal_n_for_e_count": 7,
+    "scribal_n_for_o_notes_count": 3,
+    "scribal_category_counts": {
+      "n_for_e": 7,
+      "ligature": 1,
+      "consonant_sub": 1,
+      "vowel_sub": 1,
+      "n_for_o_plus_uncertain": 2,
+      "n_for_o_plus_cons": 1
+    }
+  },
+  "ft2015_lines": [
+    {
+      "line_id": "L01",
+      "width": "full",
+      "stamp_occluded": false,
+      "ft2015_diplomatic": "mindnn allat dizir ur –",
+      "footnotes": "fn49,fn50,fn51",
+      "ink_check": "verified_16line_rtl_start_under_rule"
+    },
+    {
+      "line_id": "L02",
+      "width": "full",
+      "stamp_occluded": false,
+      "ft2015_diplomatic": "istnn teged^{e}t. mnrt ö",
+      "footnotes": "fn52,fn53",
+      "ink_check": "verified_tegedet_and_mnrt_on_L02"
+    },
+    {
+      "line_id": "L03",
+      "width": "full",
+      "stamp_occluded": false,
+      "ft2015_diplomatic": "mng hal^{l}gatot^{t} en köni -",
+      "footnotes": "fn54",
+      "ink_check": "cited_ft2015_p455"
+    },
+    {
+      "line_id": "L04",
+      "width": "full",
+      "stamp_occluded": false,
+      "ft2015_diplomatic": "örgesnmb^{e}n: bünömmeg",
+      "footnotes": "fn56",
+      "ink_check": "verified_mm_double_glyph_bünömmeg"
+    },
+    {
+      "line_id": "L05",
+      "width": "full",
+      "stamp_occluded": false,
+      "ft2015_diplomatic": "bocsatta nagi kegies -",
+      "footnotes": "",
+      "ink_check": "cited_ft2015_p455"
+    },
+    {
+      "line_id": "L06",
+      "width": "full",
+      "stamp_occluded": false,
+      "ft2015_diplomatic": "segeböl: kit miel",
+      "footnotes": "",
+      "ink_check": "cited_ft2015_p455"
+    },
+    {
+      "line_id": "L07",
+      "width": "full",
+      "stamp_occluded": false,
+      "ft2015_diplomatic": "tem valaengyiar gn",
+      "footnotes": "fn59",
+      "ink_check": "cited_ft2015_p455"
+    },
+    {
+      "line_id": "L08",
+      "width": "half",
+      "stamp_occluded": false,
+      "ft2015_diplomatic": "testemm^{ö}l.",
+      "footnotes": "",
+      "ink_check": "verified_half_width_right_aligned"
+    },
+    {
+      "line_id": "L09",
+      "width": "full",
+      "stamp_occluded": false,
+      "ft2015_diplomatic": "snkror en szüvemet",
+      "footnotes": "fn61",
+      "ink_check": "cited_ft2015_p455"
+    },
+    {
+      "line_id": "L10",
+      "width": "full",
+      "stamp_occluded": false,
+      "ft2015_diplomatic": "hozzaja forditom",
+      "footnotes": "",
+      "ink_check": "cited_ft2015_p455"
+    },
+    {
+      "line_id": "L11",
+      "width": "full",
+      "stamp_occluded": false,
+      "ft2015_diplomatic": "mikor szük·segemet",
+      "footnotes": "",
+      "ink_check": "cited_ft2015_p455"
+    },
+    {
+      "line_id": "L12",
+      "width": "full",
+      "stamp_occluded": false,
+      "ft2015_diplomatic": "valami ben latemot",
+      "footnotes": "fn55",
+      "ink_check": "cited_ft2015_p455"
+    },
+    {
+      "line_id": "L13",
+      "width": "full",
+      "stamp_occluded": false,
+      "ft2015_diplomatic": "tan hal^{l}gat engemaz",
+      "footnotes": "",
+      "ink_check": "cited_ft2015_p455"
+    },
+    {
+      "line_id": "L14",
+      "width": "full",
+      "stamp_occluded": false,
+      "ft2015_diplomatic": "enüdvezitöm: snmmi",
+      "footnotes": "fn57",
+      "ink_check": "verified_colon_and_snmmi_on_L14"
+    },
+    {
+      "line_id": "L15",
+      "width": "full",
+      "stamp_occluded": true,
+      "ft2015_diplomatic": "bennemkesik en edns",
+      "footnotes": "fn58",
+      "ink_check": "verified_stamp_occludes_middle_glyphs"
+    },
+    {
+      "line_id": "L16",
+      "width": "half",
+      "stamp_occluded": false,
+      "ft2015_diplomatic": "tapla^{l}nm.",
+      "footnotes": "fn60",
+      "ink_check": "verified_half_width_right_of_stamp_7_shapes"
+    }
+  ],
+  "ft2015_scribal_notes": [
+    {
+      "note_id": "fn49",
+      "line_id": "L01",
+      "form": "mindnn",
+      "category": "n_for_e",
+      "ft2015_note": "e helyett n (n written for expected e)"
+    },
+    {
+      "note_id": "fn50",
+      "line_id": "L01",
+      "form": "allat",
+      "category": "ligature",
+      "ft2015_note": "ligatúra (sole ligature noted in the inscription)"
+    },
+    {
+      "note_id": "fn51",
+      "line_id": "L01",
+      "form": "dizir",
+      "category": "consonant_sub",
+      "ft2015_note": "cs helyett z (z written for expected cs)"
+    },
+    {
+      "note_id": "fn52",
+      "line_id": "L02",
+      "form": "istnn",
+      "category": "n_for_e",
+      "ft2015_note": "e helyett n (n written for expected e)"
+    },
+    {
+      "note_id": "fn53",
+      "line_id": "L02",
+      "form": "mnrt",
+      "category": "n_for_e",
+      "ft2015_note": "e helyett n (n written for expected e)"
+    },
+    {
+      "note_id": "fn54",
+      "line_id": "L03",
+      "form": "mng",
+      "category": "n_for_e",
+      "ft2015_note": "e helyett n (n written for expected e)"
+    },
+    {
+      "note_id": "fn55",
+      "line_id": "L12",
+      "form": "latem-",
+      "category": "vowel_sub",
+      "ft2015_note": "o helyett e (e written for expected o)"
+    },
+    {
+      "note_id": "fn56",
+      "line_id": "L04",
+      "form": "köniörgesnmben",
+      "category": "n_for_e",
+      "ft2015_note": "e helyett n (n written for expected e)"
+    },
+    {
+      "note_id": "fn57",
+      "line_id": "L14",
+      "form": "snmmiben",
+      "category": "n_for_e",
+      "ft2015_note": "e helyett n (n written for expected e)"
+    },
+    {
+      "note_id": "fn58",
+      "line_id": "L15",
+      "form": "edns",
+      "category": "n_for_e",
+      "ft2015_note": "e helyett n (n written for expected e)"
+    },
+    {
+      "note_id": "fn59",
+      "line_id": "L07",
+      "form": "gyiar gn",
+      "category": "n_for_o_plus_uncertain",
+      "ft2015_note": "a nehezen kiolvasható; l helyett g; o helyett n (a hard to read; g for l; n for o)"
+    },
+    {
+      "note_id": "fn60",
+      "line_id": "L16",
+      "form": "tapla^{l}nm",
+      "category": "n_for_o_plus_uncertain",
+      "ft2015_note": "a nehezen kiolvasható, hasonlóan a 7. sor 12. karakteréhez; o helyett n (a hard to read; n for o)"
+    },
+    {
+      "note_id": "fn61",
+      "line_id": "L09",
+      "form": "snkror",
+      "category": "n_for_o_plus_cons",
+      "ft2015_note": "n helyett o; sz helyett r (o for n [note: intended meaning n for o, matching text]; sz->r)"
+    }
+  ],
+  "ft2015_verse_lines": [
+    {
+      "verse_no": 1,
+      "hungarian": "Minden állat dicsír Úristen tégedet.",
+      "source_song": "RPHA 170 (p. 459 abstract; p. 458 Hungarian text cites RPHA 952)"
+    },
+    {
+      "verse_no": 2,
+      "hungarian": "Mert ő meghallgatott én könyörgésemben:",
+      "source_song": "RPHA 253"
+    },
+    {
+      "verse_no": 3,
+      "hungarian": "Bűnöm megbocsátta nagy kegyességéből:",
+      "source_song": "RPHA 253"
+    },
+    {
+      "verse_no": 4,
+      "hungarian": "Kit míeltem vala én gyarló testemmöl.",
+      "source_song": "RPHA 253"
+    },
+    {
+      "verse_no": 5,
+      "hungarian": "Sokszor én szüvemet hozzája fordítom",
+      "source_song": "RPHA 253"
+    },
+    {
+      "verse_no": 6,
+      "hungarian": "Mikor szükségemet valamiben látom",
+      "source_song": "RPHA 253"
+    },
+    {
+      "verse_no": 7,
+      "hungarian": "Ottan hallgat engem az én üdvezítőm:",
+      "source_song": "RPHA 253"
+    },
+    {
+      "verse_no": 8,
+      "hungarian": "Semmiben nem késik én édes táplálóm.",
+      "source_song": "RPHA 253"
+    }
+  ]
+}
