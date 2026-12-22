@@ -1,0 +1,531 @@
+{
+  "catalogue_id": 11826,
+  "title": "A. Martinez, Teloloapan, to Alvaro Obregon and Trinidad Mastache, two near-parallel cipher telegrams, 22 April 1920",
+  "date": "1920-04-22",
+  "language": "Spanish",
+  "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Alvaro Obregon, inv. 66 (2), fols. 127-128; UNM item 5842, PDF pp. 47-48",
+  "verdict": "FULL_BREAK",
+  "method": "ciphertext-only break",
+  "prior_work": {
+    "solve_page": "https://cyphersolver.com/solve/11826.html",
+    "prior_scout": "research/hunt_2026-12-21/latam_spain2/ready.json (checked 2026-12-21; noted ~190 groups, 21 values, untested by this table)",
+    "existing_decipherment": false,
+    "notes": "Catalogue #5842 is an unrelated closed 1879 Le Figaro entry; UNM Digital Collections item 5842 is the archival PDF holding catalogue #11826 (pp. 47-48) and #11827 (p. 49)."
+  },
+  "source_scans": [
+    {
+      "file": "unm_5842.pdf",
+      "url": "https://econtent.unm.edu/digital/api/collection/fapecft/id/5842/download",
+      "item_url": "https://econtent.unm.edu/digital/collection/fapecft/id/5842",
+      "pages_total": 81,
+      "target_pdf_pages": [
+        47,
+        48
+      ],
+      "bytes": 15074616,
+      "sha256": "cc9ab9681e083810bb963e0f45c1db0e70f860926844af37206ba584a01a9c10"
+    }
+  ],
+  "cipher_system": {
+    "name": "3x9 column-major regular-alphabet Polybius substitution (A-Z, 26 letters, excl. N-tilde)",
+    "encoding_formula": "for k in 0..25 (A=0..Z=25): code = str((k % 3) + 1) + str((k // 3) + 1)",
+    "key_table": {
+      "11": "A",
+      "21": "B",
+      "31": "C",
+      "12": "D",
+      "22": "E",
+      "32": "F",
+      "13": "G",
+      "23": "H",
+      "33": "I",
+      "14": "J",
+      "24": "K",
+      "34": "L",
+      "15": "M",
+      "25": "N",
+      "35": "O",
+      "16": "P",
+      "26": "Q",
+      "36": "R",
+      "17": "S",
+      "27": "T",
+      "37": "U",
+      "18": "V",
+      "28": "W",
+      "38": "X",
+      "19": "Y",
+      "29": "Z"
+    },
+    "attestation_split": {
+      "grid_total_entries": 26,
+      "active_grid_entries_seen": 19,
+      "attested_ge_2x": 17,
+      "attested_1x": 2,
+      "attested_1x_codes": [
+        "14",
+        "38"
+      ],
+      "algebraic_unattested": 7,
+      "algebraic_unattested_codes": [
+        "13",
+        "18",
+        "19",
+        "23",
+        "24",
+        "28",
+        "29"
+      ],
+      "out_of_table_raw_slips": [
+        "41",
+        "77"
+      ]
+    }
+  },
+  "forms": {
+    "A": {
+      "folio": "127",
+      "pdf_page": 47,
+      "telegram_no": "3",
+      "recipient": "Gral. Alvaro Obregon",
+      "origin": "Teloloapan",
+      "destination": "Ciudad Bravos, Gro. (Chilpancingo)",
+      "hd": "9.45",
+      "hr": "12.10",
+      "passed_by": "El Cap. 1o. E. Corella",
+      "signed": "A. Martinez",
+      "raw_lines": [
+        [
+          "27",
+          "35",
+          "12",
+          "41",
+          "12",
+          "33",
+          "77",
+          "27",
+          "36",
+          "33",
+          "27"
+        ],
+        [
+          "35",
+          "12",
+          "22",
+          "11",
+          "31",
+          "37",
+          "22",
+          "36",
+          "12",
+          "35",
+          "36",
+          "27",
+          "36"
+        ],
+        [
+          "11",
+          "25",
+          "26",
+          "37",
+          "33",
+          "34",
+          "33",
+          "12",
+          "11",
+          "12",
+          "33",
+          "25",
+          "11",
+          "34"
+        ],
+        [
+          "27",
+          "22",
+          "36",
+          "11",
+          "21",
+          "34",
+          "22",
+          "22",
+          "17",
+          "16",
+          "22",
+          "36",
+          "11",
+          "15",
+          "35"
+        ],
+        [
+          "17",
+          "17",
+          "37",
+          "17",
+          "35",
+          "36",
+          "12",
+          "22",
+          "25",
+          "22",
+          "17",
+          "16",
+          "11",
+          "36"
+        ],
+        [
+          "11",
+          "27",
+          "35",
+          "12",
+          "35",
+          "11",
+          "26",
+          "37",
+          "22",
+          "34",
+          "34",
+          "35",
+          "35",
+          "37"
+        ],
+        [
+          "22",
+          "17",
+          "22",
+          "35",
+          "32",
+          "36",
+          "22",
+          "17",
+          "31",
+          "11"
+        ]
+      ],
+      "token_count": 91,
+      "strict_decoded": "TOD[41]DI[77]TRITODEACUERDORTRANQUILIDADINALTERABLEESPERAMOSSUSORDENESPARATODOAQUELLOOUESEOFRESCA",
+      "normalized_decoded": "TODODISTRITODEACUERDORTRANQUILIDADINALTERABLEESPERAMOSSUSORDENESPARATODOAQUELLOQUESEOFRESCA",
+      "editorial_reading": "TODO DISTRITO DE ACUERDO. TRANQUILIDAD INALTERABLE. ESPERAMOS SUS ORDENES PARA TODO AQUELLO QUE SE OFRESCA.",
+      "strict_exact_tokens": 87,
+      "strict_exact_pct": 95.6,
+      "strict_incl_stop_tokens": 88,
+      "strict_incl_stop_pct": 96.7
+    },
+    "B": {
+      "folio": "128",
+      "pdf_page": 48,
+      "telegram_no": "21",
+      "recipient": "Lic. Don Trinidad Mastache",
+      "origin": "Teloloapan",
+      "destination": "Ciudad Bravos, Gro. (Chilpancingo)",
+      "hd": "9.45",
+      "hr": "11.14",
+      "passed_by": "El Cap. 1o. E. Corella",
+      "signed": "A. Martinez",
+      "raw_lines": [
+        [
+          "27",
+          "35",
+          "12",
+          "35",
+          "12"
+        ],
+        [
+          "33",
+          "17",
+          "27",
+          "36",
+          "33",
+          "27",
+          "35",
+          "12",
+          "22",
+          "11",
+          "31",
+          "37",
+          "22"
+        ],
+        [
+          "36",
+          "12",
+          "35",
+          "38",
+          "27",
+          "36",
+          "11",
+          "17",
+          "26",
+          "37",
+          "33",
+          "34",
+          "33"
+        ],
+        [
+          "12",
+          "11",
+          "12",
+          "33",
+          "15",
+          "11",
+          "34",
+          "27",
+          "22",
+          "36",
+          "11",
+          "21",
+          "34",
+          "22"
+        ],
+        [
+          "22",
+          "17",
+          "16",
+          "22",
+          "36",
+          "11",
+          "25",
+          "35",
+          "14",
+          "17",
+          "37",
+          "17",
+          "35",
+          "36"
+        ],
+        [
+          "12",
+          "22",
+          "15",
+          "22",
+          "17",
+          "16",
+          "11",
+          "36",
+          "11",
+          "27",
+          "35",
+          "12",
+          "35",
+          "34"
+        ],
+        [
+          "35",
+          "35",
+          "37",
+          "22",
+          "17",
+          "22",
+          "35",
+          "32",
+          "36",
+          "22",
+          "17",
+          "31"
+        ],
+        [
+          "11",
+          "15",
+          "35",
+          "17",
+          "32",
+          "11",
+          "34",
+          "27",
+          "11",
+          "16",
+          "11",
+          "36",
+          "36",
+          "37"
+        ],
+        [
+          "22"
+        ]
+      ],
+      "token_count": 100,
+      "strict_decoded": "TODODISTRITODEACUERDOXTRASQUILIDADIMALTERABLEESPERANOJSUSORDEMESPARATODOLOOUESEOFRESCAMOSFALTAPARRUE",
+      "normalized_decoded": "TODODISTRITODEACUERDOXTRANQUILIDADINALTERABLEESPERAMOSSUSORDENESPARATODOLOQUESEOFRESCANOSFALTAPARQUE",
+      "editorial_reading": "TODO DISTRITO DE ACUERDO. TRANQUILIDAD INALTERABLE. ESPERAMOS SUS ORDENES PARA TODO LO QUE SE OFRESCA. NOS FALTA PARQUE.",
+      "strict_exact_tokens": 91,
+      "strict_exact_pct": 91.0,
+      "strict_incl_stop_tokens": 92,
+      "strict_incl_stop_pct": 92.0
+    }
+  },
+  "combined_stats": {
+    "total_tokens": 191,
+    "strict_exact_tokens": 178,
+    "strict_exact_pct": 93.2,
+    "strict_incl_stop_tokens": 180,
+    "strict_incl_stop_pct": 94.2,
+    "distinct_raw_tokens": 21,
+    "ic_form_a": 0.0713,
+    "ic_form_b": 0.0739,
+    "ic_combined": 0.077,
+    "spanish_word_completeness": "100% (0 unread gaps; editorial orthography note: OFRESCA = Mexican Spanish seseo for ofrezca)"
+  },
+  "slips": [
+    {
+      "form": "A",
+      "global_idx": 3,
+      "line": 1,
+      "tok_in_line": 4,
+      "raw_code": "41",
+      "expected_code": "35",
+      "category": "out_of_table_slip",
+      "note": "p.47 L1: clear ink '41' (out of 1-3 x 1-9 grid) for '35' (O in 'todo'); compare p.48 L1 '35'"
+    },
+    {
+      "form": "A",
+      "global_idx": 6,
+      "line": 1,
+      "tok_in_line": 7,
+      "raw_code": "77",
+      "expected_code": "17",
+      "category": "out_of_table_slip",
+      "note": "p.47 L1: clear ink '77' (crossed 7s, out of grid) for '17' (S in DISTRITO); compare p.48 L2 '17'"
+    },
+    {
+      "form": "A",
+      "global_idx": 21,
+      "line": 2,
+      "tok_in_line": 11,
+      "raw_code": "36",
+      "expected_code": "36",
+      "category": "stop_marker",
+      "note": "p.47 L2 end: '36' (R, overwritten in pencil over earlier digit) acting as sentence-stop separator before TRANQUILIDAD; parallel to Form B '38' (X)"
+    },
+    {
+      "form": "A",
+      "global_idx": 79,
+      "line": 6,
+      "tok_in_line": 13,
+      "raw_code": "35",
+      "expected_code": "26",
+      "category": "shared_enc_slip",
+      "note": "p.47 L6: '35' (O) for '26' (Q in QUE); shared identically with Form B L7 ('35-37-22' = 'OUE' for 'QUE') \u2014 likely original Teloloapan encipherment slip"
+    },
+    {
+      "form": "B",
+      "global_idx": 21,
+      "line": 3,
+      "tok_in_line": 4,
+      "raw_code": "38",
+      "expected_code": "38",
+      "category": "stop_marker",
+      "note": "p.48 L3: '38' (X) as standard telegraph full-stop separator between sentences (ACUERDO X TRANQUILIDAD)"
+    },
+    {
+      "form": "B",
+      "global_idx": 25,
+      "line": 3,
+      "tok_in_line": 8,
+      "raw_code": "17",
+      "expected_code": "25",
+      "category": "clerk_slip",
+      "note": "p.48 L3: clear ink '17' (S) for '25' (N in TRANQUILIDAD); compare p.47 L3 '25'"
+    },
+    {
+      "form": "B",
+      "global_idx": 35,
+      "line": 4,
+      "tok_in_line": 5,
+      "raw_code": "15",
+      "expected_code": "25",
+      "category": "clerk_slip",
+      "note": "p.48 L4: clear ink '15' (M) for '25' (N in INALTERABLE); compare p.47 L3 '25'"
+    },
+    {
+      "form": "B",
+      "global_idx": 51,
+      "line": 5,
+      "tok_in_line": 7,
+      "raw_code": "25",
+      "expected_code": "15",
+      "category": "clerk_slip",
+      "note": "p.48 L5: clear ink '25' (N) for '15' (M in ESPERAMOS); compare p.47 L4 '15'"
+    },
+    {
+      "form": "B",
+      "global_idx": 53,
+      "line": 5,
+      "tok_in_line": 9,
+      "raw_code": "14",
+      "expected_code": "17",
+      "category": "clerk_slip",
+      "note": "p.48 L5: clear ink '14' (J) for '17' (S in SUS); compare p.47 L5 '17'"
+    },
+    {
+      "form": "B",
+      "global_idx": 61,
+      "line": 6,
+      "tok_in_line": 3,
+      "raw_code": "15",
+      "expected_code": "25",
+      "category": "clerk_slip",
+      "note": "p.48 L6: clear ink '15' (M) for '25' (N in ORDENES); compare p.47 L5 '25'"
+    },
+    {
+      "form": "B",
+      "global_idx": 74,
+      "line": 7,
+      "tok_in_line": 2,
+      "raw_code": "35",
+      "expected_code": "26",
+      "category": "shared_enc_slip",
+      "note": "p.48 L7: '35' (O) for '26' (Q in QUE); shared identically with Form A L6"
+    },
+    {
+      "form": "B",
+      "global_idx": 86,
+      "line": 8,
+      "tok_in_line": 2,
+      "raw_code": "15",
+      "expected_code": "25",
+      "category": "clerk_slip",
+      "note": "p.48 L8: clear ink '15' (M) for '25' (N in NOS); M/N confusion (4th 15/25 swap in Form B)"
+    },
+    {
+      "form": "B",
+      "global_idx": 97,
+      "line": 8,
+      "tok_in_line": 12,
+      "raw_code": "36",
+      "expected_code": "26",
+      "category": "clerk_slip",
+      "note": "p.48 L8: clear ink '36' (R) for '26' (Q in PARQUE = ammunition); single-digit row slip 2->3"
+    }
+  ],
+  "neighbor_sweep": {
+    "pdf_pages_inspected": "1-81 (contact sheets for pp. 1-40, 41-55, 56-81; full-res inspection of pp. 47, 48, 54, 76, 77)",
+    "decipherment_found_in_dossier": false,
+    "notable_neighbors": [
+      {
+        "pdf_page": 49,
+        "folio": "129",
+        "note": "Catalogue #11827 (Col. Geronimo G. Alvarez to Trinidad Mastache, 22 April 1920) \u2014 different cipher system; not transcribed here."
+      },
+      {
+        "pdf_page": 50,
+        "folio": "130",
+        "note": "Clear reply from Chilpancingo to Alvarez ('Puede Ud. esperarme esa Ciudad')."
+      },
+      {
+        "pdf_page": 54,
+        "folio": "134",
+        "note": "Yellow Servicio de Escala slip by Mayor M. Bourges: 'No tengo clave aqui voy a descifrarlo y en seguida mandare la contestacion o regresare yo='."
+      },
+      {
+        "pdf_pages": [
+          76,
+          77
+        ],
+        "folios": [
+          "155",
+          "156"
+        ],
+        "note": "Yellow Servicio de Escala pair dated 23 April 1920 ('Clave Mayor Estrada', Benito Ramirez to Gen. Maycotte) \u2014 cipher+clear pair of a distinct mod-20 homophonic table (25-97-21-58-11-56-39 = cuantos), unrelated to #11826."
+      }
+    ]
+  },
+  "license": "MIT"
+}
