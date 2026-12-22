@@ -1,0 +1,82 @@
+#!/usr/bin/env python3
+"""Reproducible replay script for catalogue #11448 (CDLIV.2a.1910.36.105).
+
+MIT License: Copyright (c) 2026. Free to use, modify, and distribute with attribution.
+"""
+from __future__ import annotations
+
+import csv
+import json
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+
+
+def main() -> int:
+    data = json.loads((HERE / "verified_11448.json").read_text(encoding="utf-8"))
+    body = data["body_tokens_raw"]
+    st = data["stats"]
+    assert len(body) == st["body_raw_tokens"] == 30
+
+    lex = data["strict_lexicon_11448"]
+    tokens = data["split_tokens"]
+    code_occs = [t for t in tokens if t["kind"] == "code"]
+    dec_occs = [t for t in code_occs if t["token"] in lex]
+    undec_occs = [t for t in code_occs if t["token"] not in lex]
+
+    assert len(code_occs) == st["code_occurrences_total"]
+    assert len(dec_occs) == st["code_occurrences_decoded_strict"]
+    assert len(undec_occs) == st["code_occurrences_undecoded"]
+
+    uniq_codes = sorted({t["token"] for t in code_occs})
+    uniq_dec = sorted({t["token"] for t in dec_occs})
+    uniq_undec = sorted({t["token"] for t in undec_occs})
+    assert uniq_codes == sorted(uniq_dec + uniq_undec)
+    assert len(uniq_codes) == st["unique_codewords_total"]
+    assert len(uniq_dec) == st["unique_codewords_decoded_strict"]
+    assert len(uniq_undec) == st["unique_codewords_undecoded"]
+
+    parts = []
+    for t in tokens:
+        tok = t["token"]
+        k = t["kind"]
+        if k == "code":
+            if tok in lex:
+                parts.append(f"[{tok}: {lex[tok]['gloss']}]")
+            else:
+                parts.append(f"[{tok}: UNDECODED]")
+        elif k == "punct":
+            parts.append(".")
+        elif k == "plain_en_suffix":
+            parts[-1] = parts[-1] + ("+ing" if tok == "ING" else "'s")
+        elif k == "signature":
+            parts.append("= Z [Manuel Zamacona] =")
+        elif k == "plain_proper":
+            parts.append(tok.title() if tok != "KEYWEST" else "Key West")
+        else:
+            parts.append(tok.lower() if tok != "I" else "I")
+    rebuilt = " ".join(parts).replace(" .", ".")
+    assert rebuilt == data["strict_decode_text"], "Strict decode mismatch"
+
+    tsv_lines = [
+        ln for ln in (HERE / "codebook_delta_11448.tsv").read_text(encoding="utf-8").splitlines()
+        if ln.strip() and not ln.lstrip().startswith("#")
+    ]
+    rows = list(csv.DictReader(tsv_lines, delimiter="\t"))
+    assert len(rows) == st["tsv_total_rows"]
+    tsv_map = {r["code"].lower(): r for r in rows}
+    for c in uniq_dec:
+        assert c.lower() in tsv_map and tsv_map[c.lower()]["plain"] != "UNDECODED"
+    for c in uniq_undec:
+        assert c.lower() in tsv_map and tsv_map[c.lower()]["plain"] == "UNDECODED"
+
+    print(f"REPLAY OK: cat #11448 | {len(body)} body raw tokens (header 38) | "
+          f"occ {len(dec_occs)}/{len(code_occs)} ({st['code_occurrence_coverage_pct']}%) | "
+          f"uniq {len(uniq_dec)}/{len(uniq_codes)} ({st['unique_codeword_coverage_pct']}%)")
+    print("STRICT_DECODE:", rebuilt)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
