@@ -6,7 +6,7 @@
 - **Target:** catalogue 11825 — Juan Barragán to Fortunato Maycotte, Telegram No. 115 in *"Clave uno veinte"*, Mexico City to Ciudad Bravos (Chilpancingo), Guerrero, 15 April 1920.
 - **Shelfmark:** FAPECFT, *Archivo Fernando Torreblanca, Fondo Álvaro Obregón, movimiento revolucionario de 1920*, fols. 15–17; UNM item `5841`, PDF pp. 15–17.
 - **Method:** `ciphertext-only break` (with respect to key material; sender, recipient, place, and date appear in clear on the form header).
-- **Extent:** Key break complete (`MCIE`); unedited word audit `58/72 = 80.6%` exact (`14` logged single-digit telegraph/clerk slips, omissions, or dittography), so **`partial`** under the strict 95% unedited-word bar, though 100% of the message meaning reads unambiguously.
+- **Extent:** **`PARTIAL_BREAK`** — key break complete (`MCIE`); unedited word audit `58/72 = 80.6%` exact (`14` verified single-digit telegraph/clerk slips, omissions, or dittography), so **`partial`** under the strict 95% unedited-word bar, though 100% of the message meaning reads unambiguously.
 - **Prior publication:** None found in the target repository, open/closed issues, DECODE, or web search. Distinct from Maycotte–Obregón modulo-20 (cat. 5521, 24 April 1920) and sibling 4-row tables `DTOR` and `COEN`.
 
 ## Source Scan Verification (SHA-256)

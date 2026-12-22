@@ -5,6 +5,7 @@ MIT License: Copyright (c) 2026 Contributors.
 """
 from __future__ import annotations
 
+import argparse
 import csv
 import json
 import math
@@ -139,7 +140,7 @@ def load_tokens() -> tuple[list[dict], list[int]]:
     return lines_out, flat
 
 
-def write_outputs(write_files: bool = True) -> dict:
+def write_outputs(write_files: bool = False) -> dict:
     lines_out, toks = load_tokens()
     counts = Counter(toks)
     assert len(toks) == 372, f"expected 372 tokens, got {len(toks)}"
@@ -223,8 +224,11 @@ def write_outputs(write_files: bool = True) -> dict:
     }
 
 
-def main() -> int:
-    res = write_outputs(write_files=True)
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description="Replay MCIE decode for catalogue 11825 (read-only by default).")
+    parser.add_argument("--write", action="store_true", help="Write TSV outputs to disk (default: read-only verify).")
+    args = parser.parse_args(argv)
+    res = write_outputs(write_files=args.write)
     print(f"KEY: {res['key']} (starts {res['starts']})")
     print(f"TOKENS: {res['total_tokens']} ({res['distinct_codes']} distinct = {res['attested_ge2']} >=2x + {res['singletons_1x']} singletons)")
     print(f"FORWARD_REENC: {res['forward_reencryption_exact']} (100% deterministic table check on transcribed ink tokens)")

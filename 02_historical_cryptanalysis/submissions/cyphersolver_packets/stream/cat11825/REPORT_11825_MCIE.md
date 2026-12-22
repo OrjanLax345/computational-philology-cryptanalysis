@@ -1,7 +1,7 @@
 # Catalogue 11825 — Juan Barragán to Fortunato Maycotte, Telegram No. 115 (`MCIE`, 15 April 1920)
 
 - **License:** MIT License
-- **Verdict:** **First ciphertext-only key break (`MCIE`)** — 4-row × 26 cyclic numeric substitution (`01=M, 27=C, 53=I, 79=E`, `00=100=Z`).
+- **Verdict:** **`PARTIAL_BREAK`** — key break complete (`MCIE`, 4-row × 26 cyclic numeric substitution: `01=M, 27=C, 53=I, 79=E`, `00=100=Z`), word-bar partial (**`58/72 = 80.6%`** exact unedited words, **`14`** verified ink slips/omissions).
 - **Word-audit extent:** **58 / 72 cipher words read unedited (80.6%), 14 logged slip/omission holes** (below the 95% strict unedited-word bar, so classified honestly as `partial` in word-bar terms; every single hole is a 1–2 letter telegraph/clerk slip, omission, or dittography, and 100% of the message meaning is clear).
 - **Method:** `ciphertext-only break` (with respect to key material; sender, recipient, place, and date appear in clear on the telegram header).
 
