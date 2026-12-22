@@ -1,0 +1,588 @@
+{
+  "schema_version": 1,
+  "license": "MIT",
+  "cat_id": 11428,
+  "cehm_record": 254252,
+  "cluster_id": "cdliv_libro4_1895_camacho",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "internal_classification": "EXTERNAL_KEY_SUBPARTIAL_MATCH_TRAFFIC_CARD",
+  "upstream_action": "archive_mirror_only",
+  "archive": "CEHM-Carso, Fondo CDLIV (Coleccion Jose Y. Limantour), Copiadores Ministro-II.2, Libro 4 (Aug 1895)",
+  "prior_project_refs": [
+    "docs/solve/11428.html (previewed first 9 words only: 'Segregue roncos transmision horambre monjiles pero entupo hacer pedido')",
+    "targets/nunez1899/key_frozen.tsv (90 entries; mostrenco=mayor, ronco=proyecto, segregarte=recibir)",
+    "clave_hacienda_1899_1900.tsv (225 combined entries; lagotee=informe, tinglar=ser, zedilla=[tres?], segregar=recibir)"
+  ],
+  "gate1_check": {
+    "repo": "dbourdeau/cyphersolver",
+    "query": "11428",
+    "hits": 0,
+    "status": "clean"
+  },
+  "primary_transcript": {
+    "header": "Agosto 27.",
+    "addressee": "Camacho / Londres",
+    "signature": "Limantour",
+    "shelfmark": "CDLIV.Copiadores.Ministro-II.2.Libro4.366",
+    "verso_check": "CDLIV.Copiadores.Ministro-II.2.Libro4.366.0002.jpg returned HTTP 404 (single-sided wet-transfer press copy).",
+    "verbatim_lines": [
+      "Segregué roncos transmisión",
+      "horambre monjiles pero entupo",
+      "hacer pedido recreo dictar vino",
+      "aquí. Headwork pruebas monjiles",
+      "Voiring y si segregó placa-",
+      "grabado. Lagotee maño si",
+      "impávido placas rebujara tinglar",
+      "mostrenco zedilla nitrosos"
+    ],
+    "strict_decode_lines": [
+      "[Segregué] [roncos] [transmisión]",
+      "[horambre] [monjiles] pero [entupo]",
+      "hacer pedido [recreo] [dictar] [vino]",
+      "aquí. [Headwork] pruebas [monjiles]",
+      "[Voiring] y si [segregó] placa-grabado.",
+      "informe [maño] si",
+      "[impávido] placas [rebujara] ser",
+      "mayor [tres?] [nitrosos]"
+    ],
+    "note_hyphenation": "Line-break compound 'placa- / grabado.' spans lines 5-6 and is counted as 1 token ('placa-grabado.') on line 5."
+  },
+  "exact_key_matches": [
+    {
+      "code": "Lagotee",
+      "plain": "informe",
+      "status": "confirmed",
+      "line": 6,
+      "source": "clave_hacienda_1899_1900.tsv (camacho1900-cross 10761)"
+    },
+    {
+      "code": "tinglar",
+      "plain": "ser",
+      "status": "confirmed",
+      "line": 7,
+      "source": "clave_hacienda_1899_1900.tsv (camacho1900-single 10763)"
+    },
+    {
+      "code": "mostrenco",
+      "plain": "mayor",
+      "status": "confirmed",
+      "line": 8,
+      "source": "targets/nunez1899/key_frozen.tsv (9929)"
+    },
+    {
+      "code": "zedilla",
+      "plain": "[tres?]",
+      "status": "provisional",
+      "line": 8,
+      "source": "clave_hacienda_1899_1900.tsv (camacho1900-phrase 10759)"
+    }
+  ],
+  "stem_candidates_excluded_from_strict": [
+    {
+      "token": "Segregué",
+      "line": 1,
+      "lemma": "segregar",
+      "plain": "recibir",
+      "source": "clave_hacienda_1899_1900.tsv (10763) / key_frozen.tsv segregarte (9930)"
+    },
+    {
+      "token": "segregó",
+      "line": 5,
+      "lemma": "segregar",
+      "plain": "recibir",
+      "source": "clave_hacienda_1899_1900.tsv (10763) / key_frozen.tsv segregarte (9930)"
+    },
+    {
+      "token": "roncos",
+      "line": 1,
+      "lemma": "ronco",
+      "plain": "proyecto",
+      "source": "targets/nunez1899/key_frozen.tsv (9930)"
+    }
+  ],
+  "stats": {
+    "total_body_tokens": 31,
+    "clear_tokens": 10,
+    "exact_key_confirmed_count": 3,
+    "exact_key_provisional_count": 1,
+    "exact_key_total_count": 4,
+    "open_codeword_count": 17,
+    "total_code_occurrences": 21,
+    "stem_candidate_occurrences": 3,
+    "strict_body_decoded_incl_prov": 14,
+    "strict_body_decoded_incl_prov_pct": 45.2,
+    "strict_body_decoded_conf_only": 13,
+    "strict_body_decoded_conf_only_pct": 41.9,
+    "strict_code_exact_incl_prov_pct": 19.0,
+    "strict_code_exact_conf_only_pct": 14.3,
+    "combined_hacienda_key_entries": 225,
+    "binomial_4_of_21_p_10k": 0.001128581,
+    "binomial_4_of_21_p_20k": 8.224913e-05,
+    "binomial_4_of_21_p_50k": 2.308446e-06,
+    "binomial_3_of_21_p_10k": 0.01118633,
+    "binomial_3_of_21_p_20k": 0.001627027,
+    "binomial_3_of_21_p_50k": 0.0001140544
+  },
+  "tokens": [
+    {
+      "pos": 1,
+      "line": 1,
+      "token": "Segregué",
+      "token_norm": "segregue",
+      "classification": "open_codeword",
+      "strict_decode": "",
+      "key_source": "clave_hacienda_1899_1900.tsv (10763); also segregado/segregadas (10761), segregarte (9930)",
+      "stem_note": "adjacent_stem:segregar=recibir [clave_hacienda_1899_1900.tsv (10763); also segregado/segregadas (10761), segregarte (9930)]",
+      "bracket_lo": "segregarte=recibir",
+      "bracket_hi": "sifon=reduccion"
+    },
+    {
+      "pos": 2,
+      "line": 1,
+      "token": "roncos",
+      "token_norm": "roncos",
+      "classification": "open_codeword",
+      "strict_decode": "",
+      "key_source": "targets/nunez1899/key_frozen.tsv (9930)",
+      "stem_note": "adjacent_stem:ronco=proyecto [targets/nunez1899/key_frozen.tsv (9930)]",
+      "bracket_lo": "ronco=proyecto",
+      "bracket_hi": "sabio=que"
+    },
+    {
+      "pos": 3,
+      "line": 1,
+      "token": "transmisión",
+      "token_norm": "transmision",
+      "classification": "open_codeword",
+      "strict_decode": "",
+      "key_source": "",
+      "stem_note": "",
+      "bracket_lo": "transitos=sorteos",
+      "bracket_hi": "turbamos=suprimimos"
+    },
+    {
+      "pos": 4,
+      "line": 2,
+      "token": "horambre",
+      "token_norm": "horambre",
+      "classification": "open_codeword",
+      "strict_decode": "",
+      "key_source": "",
+      "stem_note": "",
+      "bracket_lo": "hilazas=fondos",
+      "bracket_hi": "huge distillery=Por correo del 13 de Octubre"
+    },
+    {
+      "pos": 5,
+      "line": 2,
+      "token": "monjiles",
+      "token_norm": "monjiles",
+      "classification": "open_codeword",
+      "strict_decode": "",
+      "key_source": "",
+      "stem_note": "",
+      "bracket_lo": "mete=llama",
+      "bracket_hi": "morillo=mas"
+    },
+    {
+      "pos": 6,
+      "line": 2,
+      "token": "pero",
+      "token_norm": "pero",
+      "classification": "clear_spanish",
+      "strict_decode": "pero",
+      "key_source": "",
+      "stem_note": "",
+      "bracket_lo": "",
+      "bracket_hi": ""
+    },
+    {
+      "pos": 7,
+      "line": 2,
+      "token": "entupo",
+      "token_norm": "entupo",
+      "classification": "open_codeword",
+      "strict_decode": "",
+      "key_source": "",
+      "stem_note": "",
+      "bracket_lo": "enojaria=Desearía",
+      "bracket_hi": "estorbos=dificultades"
+    },
+    {
+      "pos": 8,
+      "line": 3,
+      "token": "hacer",
+      "token_norm": "hacer",
+      "classification": "clear_spanish",
+      "strict_decode": "hacer",
+      "key_source": "",
+      "stem_note": "",
+      "bracket_lo": "",
+      "bracket_hi": ""
+    },
+    {
+      "pos": 9,
+      "line": 3,
+      "token": "pedido",
+      "token_norm": "pedido",
+      "classification": "clear_spanish",
+      "strict_decode": "pedido",
+      "key_source": "",
+      "stem_note": "",
+      "bracket_lo": "",
+      "bracket_hi": ""
+    },
+    {
+      "pos": 10,
+      "line": 3,
+      "token": "recreo",
+      "token_norm": "recreo",
+      "classification": "open_codeword",
+      "strict_decode": "",
+      "key_source": "",
+      "stem_note": "",
+      "bracket_lo": "rebuko=Puedo",
+      "bracket_hi": "redigamo=posible"
+    },
+    {
+      "pos": 11,
+      "line": 3,
+      "token": "dictar",
+      "token_norm": "dictar",
+      "classification": "open_codeword",
+      "strict_decode": "",
+      "key_source": "",
+      "stem_note": "",
+      "bracket_lo": "dictador=con",
+      "bracket_hi": "digirian=consideraban"
+    },
+    {
+      "pos": 12,
+      "line": 3,
+      "token": "vino",
+      "token_norm": "vino",
+      "classification": "open_codeword",
+      "strict_decode": "",
+      "key_source": "",
+      "stem_note": "",
+      "bracket_lo": "villanos=Titulos",
+      "bracket_hi": "virar=tomar"
+    },
+    {
+      "pos": 13,
+      "line": 4,
+      "token": "aquí.",
+      "token_norm": "aqui",
+      "classification": "clear_spanish",
+      "strict_decode": "aquí",
+      "key_source": "",
+      "stem_note": "",
+      "bracket_lo": "",
+      "bracket_hi": ""
+    },
+    {
+      "pos": 14,
+      "line": 4,
+      "token": "Headwork",
+      "token_norm": "headwork",
+      "classification": "open_codeword",
+      "strict_decode": "",
+      "key_source": "",
+      "stem_note": "",
+      "bracket_lo": "hassh=3 1/2 por ciento",
+      "bracket_hi": "hechizo=final"
+    },
+    {
+      "pos": 15,
+      "line": 4,
+      "token": "pruebas",
+      "token_norm": "pruebas",
+      "classification": "clear_spanish",
+      "strict_decode": "pruebas",
+      "key_source": "",
+      "stem_note": "",
+      "bracket_lo": "",
+      "bracket_hi": ""
+    },
+    {
+      "pos": 16,
+      "line": 4,
+      "token": "monjiles",
+      "token_norm": "monjiles",
+      "classification": "open_codeword",
+      "strict_decode": "",
+      "key_source": "",
+      "stem_note": "",
+      "bracket_lo": "mete=llama",
+      "bracket_hi": "morillo=mas"
+    },
+    {
+      "pos": 17,
+      "line": 5,
+      "token": "Voiring",
+      "token_norm": "voiring",
+      "classification": "open_codeword",
+      "strict_decode": "",
+      "key_source": "",
+      "stem_note": "",
+      "bracket_lo": "virar=tomar",
+      "bracket_hi": "zanjarse=traspasarse"
+    },
+    {
+      "pos": 18,
+      "line": 5,
+      "token": "y",
+      "token_norm": "y",
+      "classification": "clear_spanish",
+      "strict_decode": "y",
+      "key_source": "",
+      "stem_note": "",
+      "bracket_lo": "",
+      "bracket_hi": ""
+    },
+    {
+      "pos": 19,
+      "line": 5,
+      "token": "si",
+      "token_norm": "si",
+      "classification": "clear_spanish",
+      "strict_decode": "si",
+      "key_source": "",
+      "stem_note": "",
+      "bracket_lo": "",
+      "bracket_hi": ""
+    },
+    {
+      "pos": 20,
+      "line": 5,
+      "token": "segregó",
+      "token_norm": "segrego",
+      "classification": "open_codeword",
+      "strict_decode": "",
+      "key_source": "clave_hacienda_1899_1900.tsv (10763); also segregado/segregadas (10761), segregarte (9930)",
+      "stem_note": "adjacent_stem:segregar=recibir [clave_hacienda_1899_1900.tsv (10763); also segregado/segregadas (10761), segregarte (9930)]",
+      "bracket_lo": "segregarte=recibir",
+      "bracket_hi": "sifon=reduccion"
+    },
+    {
+      "pos": 21,
+      "line": 5,
+      "token": "placa-grabado.",
+      "token_norm": "placa-grabado",
+      "classification": "clear_spanish",
+      "strict_decode": "placa-grabado",
+      "key_source": "",
+      "stem_note": "",
+      "bracket_lo": "",
+      "bracket_hi": ""
+    },
+    {
+      "pos": 22,
+      "line": 6,
+      "token": "Lagotee",
+      "token_norm": "lagotee",
+      "classification": "exact_key_decode",
+      "strict_decode": "informe",
+      "key_source": "clave_hacienda_1899_1900.tsv (camacho1900-cross 10761)",
+      "stem_note": "",
+      "bracket_lo": "",
+      "bracket_hi": ""
+    },
+    {
+      "pos": 23,
+      "line": 6,
+      "token": "maño",
+      "token_norm": "mano",
+      "classification": "open_codeword",
+      "strict_decode": "",
+      "key_source": "",
+      "stem_note": "",
+      "bracket_lo": "litiandose=interesandose",
+      "bracket_hi": "mason=Ley"
+    },
+    {
+      "pos": 24,
+      "line": 6,
+      "token": "si",
+      "token_norm": "si",
+      "classification": "clear_spanish",
+      "strict_decode": "si",
+      "key_source": "",
+      "stem_note": "",
+      "bracket_lo": "",
+      "bracket_hi": ""
+    },
+    {
+      "pos": 25,
+      "line": 7,
+      "token": "impávido",
+      "token_norm": "impavido",
+      "classification": "open_codeword",
+      "strict_decode": "",
+      "key_source": "",
+      "stem_note": "",
+      "bracket_lo": "igualo=Gobierno",
+      "bracket_hi": "impida=guarda"
+    },
+    {
+      "pos": 26,
+      "line": 7,
+      "token": "placas",
+      "token_norm": "placas",
+      "classification": "clear_spanish",
+      "strict_decode": "placas",
+      "key_source": "",
+      "stem_note": "",
+      "bracket_lo": "",
+      "bracket_hi": ""
+    },
+    {
+      "pos": 27,
+      "line": 7,
+      "token": "rebujara",
+      "token_norm": "rebujara",
+      "classification": "open_codeword",
+      "strict_decode": "",
+      "key_source": "",
+      "stem_note": "",
+      "bracket_lo": "rebajara=podria",
+      "bracket_hi": "rebuko=Puedo"
+    },
+    {
+      "pos": 28,
+      "line": 7,
+      "token": "tinglar",
+      "token_norm": "tinglar",
+      "classification": "exact_key_decode",
+      "strict_decode": "ser",
+      "key_source": "clave_hacienda_1899_1900.tsv (camacho1900-single 10763)",
+      "stem_note": "",
+      "bracket_lo": "",
+      "bracket_hi": ""
+    },
+    {
+      "pos": 29,
+      "line": 8,
+      "token": "mostrenco",
+      "token_norm": "mostrenco",
+      "classification": "exact_key_decode",
+      "strict_decode": "mayor",
+      "key_source": "targets/nunez1899/key_frozen.tsv (9929)",
+      "stem_note": "",
+      "bracket_lo": "",
+      "bracket_hi": ""
+    },
+    {
+      "pos": 30,
+      "line": 8,
+      "token": "zedilla",
+      "token_norm": "zedilla",
+      "classification": "exact_key_provisional",
+      "strict_decode": "[tres?]",
+      "key_source": "clave_hacienda_1899_1900.tsv (camacho1900-phrase 10759)",
+      "stem_note": "",
+      "bracket_lo": "",
+      "bracket_hi": ""
+    },
+    {
+      "pos": 31,
+      "line": 8,
+      "token": "nitrosos",
+      "token_norm": "nitrosos",
+      "classification": "open_codeword",
+      "strict_decode": "",
+      "key_source": "",
+      "stem_note": "",
+      "bracket_lo": "ninos=millones",
+      "bracket_hi": "oasis=modo"
+    }
+  ],
+  "neighbor_sweep_summary": {
+    "range": "Libro4.362-365, 367, 369-370 (368 HTTP 404)",
+    "pages_http_200": 7,
+    "additional_cipher_leaves": 0,
+    "clear_parallels_found": 0
+  },
+  "source_scans": [
+    {
+      "file": "CDLIV.Copiadores.Ministro-II.2.Libro4.366.0001.jpg",
+      "cat_id": 11428,
+      "cehm_record": 254252,
+      "shelfmark": "CDLIV.Copiadores.Ministro-II.2.Libro4.366",
+      "date": "1895-08-27",
+      "role": "primary_cipher_letter",
+      "bytes": 2002727,
+      "sha256": "1127488fcb52209b82f44a09abf2701572f197fb385ddb1e7e68e43e845c5e6b"
+    },
+    {
+      "file": "CDLIV.Copiadores.Ministro-II.2.Libro4.362.0001.jpg",
+      "source_dir": "stream_20261222_cat11428_solver-8/_ia/neighbors",
+      "shelfmark": "CDLIV.Copiadores.Ministro-II.2.Libro4.362",
+      "date": "1895-08-26",
+      "role": "clear_spanish_letter",
+      "note": "To Manuel Valle, Camargo",
+      "bytes": 1909048,
+      "sha256": "2492b37a2cff7e22384a1d3407ca3b03eb5c2f30c616aca4f437b79d068786bc"
+    },
+    {
+      "file": "CDLIV.Copiadores.Ministro-II.2.Libro4.363.0001.jpg",
+      "source_dir": "stream_20261222_cat11428_solver-8/_ia/neighbors",
+      "shelfmark": "CDLIV.Copiadores.Ministro-II.2.Libro4.363",
+      "date": "1895-08-26",
+      "role": "clear_spanish_letter",
+      "note": "To B. L. Tidball & Guillermo Obregon (fianzas)",
+      "bytes": 1871961,
+      "sha256": "c01afeaf0a14a42db1279d7093ed3cb27655bd4da06ef55b9142597afbf578f2"
+    },
+    {
+      "file": "CDLIV.Copiadores.Ministro-II.2.Libro4.364.0001.jpg",
+      "source_dir": "stream_20261222_cat11428_solver-8/_ia/neighbors",
+      "shelfmark": "CDLIV.Copiadores.Ministro-II.2.Libro4.364",
+      "date": "1895-08-26",
+      "role": "clear_spanish_letter",
+      "note": "To Rodolfo Ogarrio, Aduana de Nogales",
+      "bytes": 1940602,
+      "sha256": "644c2827da26fe5ef6d4db81192418235e043c29f72f7ecf376affc598283c22"
+    },
+    {
+      "file": "CDLIV.Copiadores.Ministro-II.2.Libro4.365.0001.jpg",
+      "source_dir": "stream_20261222_cat11428_solver-8/_ia/neighbors",
+      "shelfmark": "CDLIV.Copiadores.Ministro-II.2.Libro4.365",
+      "date": "1895-08-23",
+      "role": "clear_spanish_letter",
+      "note": "To M. Winninghoff, International Mining Co.",
+      "bytes": 1944571,
+      "sha256": "31ed95a61f5c316e3277406f7ba1bd6d68d66309f4ae4d1668c22c7ec877753c"
+    },
+    {
+      "file": "CDLIV.Copiadores.Ministro-II.2.Libro4.367.0001.jpg",
+      "source_dir": "stream_20261222_cat11428_solver-8/_ia/neighbors",
+      "shelfmark": "CDLIV.Copiadores.Ministro-II.2.Libro4.367",
+      "date": "1895-08-27",
+      "role": "clear_spanish_letter",
+      "note": "To Javier Arrangoiz, Aduana de Veracruz",
+      "bytes": 2062174,
+      "sha256": "482b9a3d8e150059e78641b3669878fbaff87cbb4f933c07a3879ab33260fe04"
+    },
+    {
+      "file": "CDLIV.Copiadores.Ministro-II.2.Libro4.369.0001.jpg",
+      "source_dir": "stream_20261222_cat11428_solver-8/_ia/neighbors",
+      "shelfmark": "CDLIV.Copiadores.Ministro-II.2.Libro4.369",
+      "date": "1895-08-27",
+      "role": "clear_spanish_letter",
+      "note": "To Manuel Romero Rubio, Secretario de Gobernacion",
+      "bytes": 2166352,
+      "sha256": "55b7a024de4da368e61c7de6fc824437a5e15363230f7809179b1b4ab7985b95"
+    },
+    {
+      "file": "CDLIV.Copiadores.Ministro-II.2.Libro4.370.0001.jpg",
+      "source_dir": "stream_20261222_cat11428_solver-8/_ia/neighbors",
+      "shelfmark": "CDLIV.Copiadores.Ministro-II.2.Libro4.370",
+      "date": "1895-08-27",
+      "role": "clear_spanish_letter",
+      "note": "To Manuel Fernandez Leal, Secretario de Fomento",
+      "bytes": 2039997,
+      "sha256": "21179f2681656c70f7cdd4d283280c02fe2ded77c3f2ecafb8b8a82b05a73b4b"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+pos	line	token	classification	strict_decode	key_source	stem_note	bracket_lo	bracket_hi
+1	1	Segregué	open_codeword		clave_hacienda_1899_1900.tsv (10763); also segregado/segregadas (10761), segregarte (9930)	adjacent_stem:segregar=recibir [clave_hacienda_1899_1900.tsv (10763); also segregado/segregadas (10761), segregarte (9930)]	segregarte=recibir	sifon=reduccion
+2	1	roncos	open_codeword		targets/nunez1899/key_frozen.tsv (9930)	adjacent_stem:ronco=proyecto [targets/nunez1899/key_frozen.tsv (9930)]	ronco=proyecto	sabio=que
+3	1	transmisión	open_codeword				transitos=sorteos	turbamos=suprimimos
+4	2	horambre	open_codeword				hilazas=fondos	huge distillery=Por correo del 13 de Octubre
+5	2	monjiles	open_codeword				mete=llama	morillo=mas
+6	2	pero	clear_spanish	pero				
+7	2	entupo	open_codeword				enojaria=Desearía	estorbos=dificultades
+8	3	hacer	clear_spanish	hacer				
+9	3	pedido	clear_spanish	pedido				
+10	3	recreo	open_codeword				rebuko=Puedo	redigamo=posible
+11	3	dictar	open_codeword				dictador=con	digirian=consideraban
+12	3	vino	open_codeword				villanos=Titulos	virar=tomar
+13	4	aquí.	clear_spanish	aquí				
+14	4	Headwork	open_codeword				hassh=3 1/2 por ciento	hechizo=final
+15	4	pruebas	clear_spanish	pruebas				
+16	4	monjiles	open_codeword				mete=llama	morillo=mas
+17	5	Voiring	open_codeword				virar=tomar	zanjarse=traspasarse
+18	5	y	clear_spanish	y				
+19	5	si	clear_spanish	si				
+20	5	segregó	open_codeword		clave_hacienda_1899_1900.tsv (10763); also segregado/segregadas (10761), segregarte (9930)	adjacent_stem:segregar=recibir [clave_hacienda_1899_1900.tsv (10763); also segregado/segregadas (10761), segregarte (9930)]	segregarte=recibir	sifon=reduccion
+21	5	placa-grabado.	clear_spanish	placa-grabado				
+22	6	Lagotee	exact_key_decode	informe	clave_hacienda_1899_1900.tsv (camacho1900-cross 10761)			
+23	6	maño	open_codeword				litiandose=interesandose	mason=Ley
+24	6	si	clear_spanish	si				
+25	7	impávido	open_codeword				igualo=Gobierno	impida=guarda
+26	7	placas	clear_spanish	placas				
+27	7	rebujara	open_codeword				rebajara=podria	rebuko=Puedo
+28	7	tinglar	exact_key_decode	ser	clave_hacienda_1899_1900.tsv (camacho1900-single 10763)			
+29	8	mostrenco	exact_key_decode	mayor	targets/nunez1899/key_frozen.tsv (9929)			
+30	8	zedilla	exact_key_provisional	[tres?]	clave_hacienda_1899_1900.tsv (camacho1900-phrase 10759)			
+31	8	nitrosos	open_codeword				ninos=millones	oasis=modo
