@@ -1,0 +1,610 @@
+{
+  "schema_version": 1,
+  "track_id": "sortie35_hunt35b_mrozowicki1864",
+  "catalogue_id": 4646,
+  "verdict": "UNSOLVED_NEGATIVE_RESULT_WITH_CORPUS_EXPANSION",
+  "plaintext_break_claimed": false,
+  "gate1_check": {
+    "repository": "dbourdeau/cyphersolver",
+    "queries": [
+      "Mrozowicki",
+      "4646",
+      "17909",
+      "Tekli",
+      "16915"
+    ],
+    "solution_issues_or_prs": 0,
+    "prior_repo_sweep": "research/sweep_2026-12-07_500_poland_uprising/ (README.md & candidates.json)",
+    "note": "Cat #4646 is open/unsolved and scopes only items N. 64 (p. 13) and N. 117 (p. 49). Six additional cipher strings in the same 2024 Part II edition (N. 74 p. 19, N. 81 p. 24, N. 96 p. 36, N. 105 p. 44 [editors' intro p. 1647 cites '106'], N. 177a/b p. 80) are inventoried here for the first time."
+  },
+  "archival_discoveries": [
+    "Expanded Cat #4646 from 2 documents / 3 strings (N. 64 + N. 117a/b) to 7 documents / 9 strings spanning 80-84 tokens across Res Historica 57 (2024).",
+    "Identified two structurally distinct cipher systems: System A (Roman-numeral 4-table/4-line cipher I-IV, range 1..32, N=41) and System B (plain dot-delimited numeric cipher, range 1..60+ with 3 likely missing-dot groups in N. 64, N=39 raw / 43 split).",
+    "NEW crib link: Part II PDF p. 78 (18 Apr 1864) mentions 'Pan Mikołaj Br.', linking to N. 177b (p. 80, 29 May 1864) 'Mikołaj (II)18.(I)15.23.6.4(II)21.3.11' -> candidate prefix 'BR' ((II)18='B', (I)15='R').",
+    "System B cross-document bigram linkage: '46.15' repeats verbatim in N. 74 (p. 19) and N. 96 (p. 36), and '9.5' repeats verbatim in N. 64 (p. 13) and N. 74 (p. 19), supporting '746' -> '7.46' in N. 64 (split IC=0.02990, Monte Carlo p=0.0064 vs uniform 1..60).",
+    "Part I audit: Res Historica 56 (2023, 68 pp.) contains 0 numeric cipher strings; Krawczyk (2026) c. 1850 Czartoryski plus-pair, dictionary, and graphic homophonic specimens do not match either System A or System B."
+  ],
+  "negative_tests": [
+    "9 classic 19th-century Polish/Latin book-cipher texts (Pan Tadeusz ll. 1-4 & 5-8, Mazurek Dabrowskiego, Boze cos Polske, Choral/Ujejski, Ojcze nasz PL, Pater Noster LA, Imitatio Christi I.1 LA, Kempis PL, plus spaced prayers incl. Zdrowas Maryjo & Bogurodzica): 0 hits on System A (4-line) or System B (continuous).",
+    "Shifted and Atbash Polish/Latin alphabets (PL23, PL24, PL26, PL32, PL35) constrained by (II)18='B', (I)15='R': 0 readable hits (also rules out shared unshifted Caesar alphabet across (I) and (II) since R-B != -3 mod 26/32).",
+    "All shared-multiplier affine maps (a*x + b) mod L (L in {24, 26, 32, 35}) constrained by (II)18='B', (I)15='R': 0 readable hits.",
+    "Direct mod-26/mod-32 Caesar shifts ignoring Roman markers (System A) and on System B: 0 readable hits."
+  ],
+  "statistics": {
+    "monte_carlo_seed": 20261222,
+    "monte_carlo_trials": 10000,
+    "system_a": {
+      "total_tokens": 41,
+      "unique_pairs": 33,
+      "combined_ic": 0.00976,
+      "combined_ic_mc_p_vs_93_slots": 0.6376,
+      "roman_i_ic_mc_p_vs_1_to_25": 0.7385,
+      "by_roman": {
+        "I": {
+          "count": 18,
+          "unique": 13,
+          "min": 1,
+          "max": 25,
+          "ic": 0.03268,
+          "values_sorted": [
+            1,
+            1,
+            2,
+            4,
+            5,
+            6,
+            6,
+            8,
+            9,
+            11,
+            15,
+            15,
+            19,
+            19,
+            23,
+            24,
+            25,
+            25
+          ]
+        },
+        "II": {
+          "count": 9,
+          "unique": 8,
+          "min": 1,
+          "max": 22,
+          "ic": 0.02778,
+          "values_sorted": [
+            1,
+            3,
+            3,
+            5,
+            10,
+            11,
+            18,
+            21,
+            22
+          ]
+        },
+        "III": {
+          "count": 6,
+          "unique": 6,
+          "min": 1,
+          "max": 14,
+          "ic": 0.0,
+          "values_sorted": [
+            1,
+            2,
+            3,
+            4,
+            10,
+            14
+          ]
+        },
+        "IV": {
+          "count": 8,
+          "unique": 6,
+          "min": 9,
+          "max": 32,
+          "ic": 0.07143,
+          "values_sorted": [
+            9,
+            9,
+            10,
+            13,
+            13,
+            30,
+            31,
+            32
+          ]
+        }
+      },
+      "repeated_roman_num_pairs": [
+        {
+          "roman": "I",
+          "num": 15,
+          "count": 2,
+          "strings": [
+            "N105_p44",
+            "N177b_p80"
+          ]
+        },
+        {
+          "roman": "I",
+          "num": 25,
+          "count": 2,
+          "strings": [
+            "N105_p44",
+            "N117b_p49"
+          ]
+        },
+        {
+          "roman": "I",
+          "num": 19,
+          "count": 2,
+          "strings": [
+            "N105_p44"
+          ]
+        },
+        {
+          "roman": "I",
+          "num": 1,
+          "count": 2,
+          "strings": [
+            "N105_p44",
+            "N117a_p49"
+          ]
+        },
+        {
+          "roman": "I",
+          "num": 6,
+          "count": 2,
+          "strings": [
+            "N117a_p49",
+            "N177b_p80"
+          ]
+        },
+        {
+          "roman": "IV",
+          "num": 13,
+          "count": 2,
+          "strings": [
+            "N117a_p49",
+            "N177a_p80"
+          ]
+        },
+        {
+          "roman": "IV",
+          "num": 9,
+          "count": 2,
+          "strings": [
+            "N117a_p49",
+            "N177a_p80"
+          ]
+        },
+        {
+          "roman": "II",
+          "num": 3,
+          "count": 2,
+          "strings": [
+            "N117a_p49",
+            "N177b_p80"
+          ]
+        }
+      ]
+    },
+    "system_b": {
+      "total_raw_ints": 39,
+      "unique_raw_ints": 23,
+      "raw_ic": 0.02834,
+      "total_split_tokens": 43,
+      "unique_split_tokens": 23,
+      "split_ic": 0.0299,
+      "split_ic_mc_p_vs_1_to_60": 0.0064,
+      "repeated_bigrams_split": [
+        [
+          "9.5",
+          2
+        ],
+        [
+          "46.15",
+          2
+        ]
+      ]
+    }
+  },
+  "system_a_strings": [
+    {
+      "string_id": "N105_p44",
+      "doc_ref": "N. 105 (printed p. 1680, PDF p. 44)",
+      "date": "1864-04-03",
+      "in_cat_4646": false,
+      "raw_printed": "(I) 24.15.25.19.1.2.19.11. (II) 22.10",
+      "context": "Obywatela [cipher] osobiście nie znam, lecz po projektach w Michalenach podczas mej nieobecności sądzę, że jest energiczny Młodzieniec",
+      "tokens": [
+        [
+          "I",
+          24
+        ],
+        [
+          "I",
+          15
+        ],
+        [
+          "I",
+          25
+        ],
+        [
+          "I",
+          19
+        ],
+        [
+          "I",
+          1
+        ],
+        [
+          "I",
+          2
+        ],
+        [
+          "I",
+          19
+        ],
+        [
+          "I",
+          11
+        ],
+        [
+          "II",
+          22
+        ],
+        [
+          "II",
+          10
+        ]
+      ]
+    },
+    {
+      "string_id": "N117a_p49",
+      "doc_ref": "N. 117 Do Panny Tekli (ms. p. 94, printed p. 1685, PDF p. 49)",
+      "date": "1863-12-10 [?]",
+      "in_cat_4646": true,
+      "raw_printed": "9.5.6(II)1.5.(IV)13.9(II)3.(I)1",
+      "context": "najstarszy Dragoman Jego [cipher] na żądanie moje il a fait malade de deux?",
+      "note": "Leading 9.5.6 has no explicit Roman prefix; modeled as implicit (I).",
+      "tokens": [
+        [
+          "I",
+          9
+        ],
+        [
+          "I",
+          5
+        ],
+        [
+          "I",
+          6
+        ],
+        [
+          "II",
+          1
+        ],
+        [
+          "II",
+          5
+        ],
+        [
+          "IV",
+          13
+        ],
+        [
+          "IV",
+          9
+        ],
+        [
+          "II",
+          3
+        ],
+        [
+          "I",
+          1
+        ]
+      ]
+    },
+    {
+      "string_id": "N117b_p49",
+      "doc_ref": "N. 117 Do Panny Tekli (ms. p. 94, printed p. 1685, PDF p. 49)",
+      "date": "1863-12-10 [?]",
+      "in_cat_4646": true,
+      "raw_printed": "(I)8.25.(III)1.2.3(IV)30.31(III)10",
+      "context": "il a fait malade de deux? [cipher] i tych słabych oddał do mojego domu.",
+      "tokens": [
+        [
+          "I",
+          8
+        ],
+        [
+          "I",
+          25
+        ],
+        [
+          "III",
+          1
+        ],
+        [
+          "III",
+          2
+        ],
+        [
+          "III",
+          3
+        ],
+        [
+          "IV",
+          30
+        ],
+        [
+          "IV",
+          31
+        ],
+        [
+          "III",
+          10
+        ]
+      ]
+    },
+    {
+      "string_id": "N177a_p80",
+      "doc_ref": "N. 177 Do Agencyi na Wschodzie (printed p. 1716, PDF p. 80)",
+      "date": "1864-05-29 [inferred from N. 178]",
+      "in_cat_4646": false,
+      "raw_printed": "(III)4.14 (IV)9.13.10.32",
+      "context": "żądany agent w mieście [cipher] jest już umieszczony",
+      "tokens": [
+        [
+          "III",
+          4
+        ],
+        [
+          "III",
+          14
+        ],
+        [
+          "IV",
+          9
+        ],
+        [
+          "IV",
+          13
+        ],
+        [
+          "IV",
+          10
+        ],
+        [
+          "IV",
+          32
+        ]
+      ]
+    },
+    {
+      "string_id": "N177b_p80",
+      "doc_ref": "N. 177 Do Agencyi na Wschodzie (printed p. 1716, PDF p. 80)",
+      "date": "1864-05-29 [inferred from N. 178]",
+      "in_cat_4646": false,
+      "raw_printed": "(II)18.(I)15.23.6.4(II)21.3.11",
+      "context": "gdyż ani ja ani Mikołaj [cipher] niewiemy z kim i w jakim miejscu w été ma się on znosić",
+      "note": "New crib link: PDF p. 78 (18 Apr 1864) refers to 'Pan Mikołaj Br.', yielding candidate opening 'BR' => (II)18='B', (I)15='R'.",
+      "tokens": [
+        [
+          "II",
+          18
+        ],
+        [
+          "I",
+          15
+        ],
+        [
+          "I",
+          23
+        ],
+        [
+          "I",
+          6
+        ],
+        [
+          "I",
+          4
+        ],
+        [
+          "II",
+          21
+        ],
+        [
+          "II",
+          3
+        ],
+        [
+          "II",
+          11
+        ]
+      ]
+    }
+  ],
+  "system_b_strings": [
+    {
+      "string_id": "N64_p13",
+      "doc_ref": "N. 64 (printed p. 1649, PDF p. 13)",
+      "date": "1864-02-20",
+      "in_cat_4646": true,
+      "raw_printed": "9.746.2.11-24.1.23.27.12- 8.9.5.57.11.19. 116.31.83",
+      "context": "podejmował się Pannie Teresie [cipher]",
+      "tokens_raw": [
+        9,
+        746,
+        2,
+        11,
+        24,
+        1,
+        23,
+        27,
+        12,
+        8,
+        9,
+        5,
+        57,
+        11,
+        19,
+        116,
+        31,
+        83
+      ],
+      "tokens_split_hypothesis": [
+        9,
+        7,
+        46,
+        2,
+        11,
+        24,
+        1,
+        23,
+        27,
+        12,
+        8,
+        9,
+        5,
+        57,
+        11,
+        19,
+        11,
+        6,
+        31,
+        8,
+        3
+      ],
+      "note": "Split hypothesis parses likely omitted dots: 746 -> 7.46 (matches 46.15 in p19 & N96!), 116 -> 11.6, 83 -> 8.3."
+    },
+    {
+      "string_id": "N74_p19",
+      "doc_ref": "N. 74 Raport Xty do Nacz. Wodza Ziem Ruskich, signed Isaak (printed p. 1655, PDF p. 19)",
+      "date": "1864-08-05 [?]",
+      "in_cat_4646": false,
+      "raw_printed": "24.23.46.15.9.5.4.13.60.2.",
+      "context": "w Bordeaux pod adresem [cipher] employé du telegraphe",
+      "tokens_raw": [
+        24,
+        23,
+        46,
+        15,
+        9,
+        5,
+        4,
+        13,
+        60,
+        2
+      ],
+      "tokens_split_hypothesis": [
+        24,
+        23,
+        46,
+        15,
+        9,
+        5,
+        4,
+        13,
+        60,
+        2
+      ]
+    },
+    {
+      "string_id": "N81_p24",
+      "doc_ref": "N. 81 Raport XII, Dodatek do Stambułu (printed p. 1660, PDF p. 24)",
+      "date": "1864-03-11",
+      "in_cat_4646": false,
+      "raw_printed": "31.29.19.9.1",
+      "context": "Polecenia względem [cipher] do dzieci Emilii qui demeurent en été",
+      "tokens_raw": [
+        31,
+        29,
+        19,
+        9,
+        1
+      ],
+      "tokens_split_hypothesis": [
+        31,
+        29,
+        19,
+        9,
+        1
+      ]
+    },
+    {
+      "string_id": "N96_p36",
+      "doc_ref": "N. 96 (printed p. 1672, PDF p. 36)",
+      "date": "1864-03-26",
+      "in_cat_4646": false,
+      "raw_printed": "46.15.31.b.4.50.23.iski",
+      "context": "Z été niezawiązywałem do tej pory stosunków, bo Obywatel [cipher] skompromitowany i wartami otoczony",
+      "tokens_raw": [
+        46,
+        15,
+        31,
+        "b",
+        4,
+        50,
+        23
+      ],
+      "tokens_split_hypothesis": [
+        46,
+        15,
+        31,
+        6,
+        4,
+        50,
+        23
+      ],
+      "note": "Clear printed 'b' (likely cursive '6' misreading, or unenciphered letter); '-iski' surname suffix printed in clear."
+    }
+  ],
+  "primary_file_hashes": {
+    "_ia/mrozowicki_article.pdf": {
+      "bytes": 808845,
+      "sha256": "7a18c373b2f004d8d324290afdeea39bf92451e971f54f58dca7d0383e9ce6c7"
+    },
+    "_ia/mrozowicki_part1.pdf": {
+      "bytes": 679496,
+      "sha256": "5f402ba8785f0b8025a44c0ac0b32ac1faa263858a126080402907e9ee491d67"
+    },
+    "_ia/krawczyk_szyfry.pdf": {
+      "bytes": 625300,
+      "sha256": "c5fb2dc27c7d4152a5c6c8b0ec6764d66779984104e625b84e152fc242c9dea5"
+    },
+    "renders/part2_ciphers/p13.png": {
+      "bytes": 379908,
+      "sha256": "8ddd150b80338006deebcf2c56f81b9a91c6e7c5de20c93f9b6c797c5ea83695"
+    },
+    "renders/part2_ciphers/p19.png": {
+      "bytes": 389831,
+      "sha256": "73c26fdc63edac75217bc7e96b8919ad6d1d79bc758ea43350b0d63fb9fe0bb8"
+    },
+    "renders/part2_ciphers/p24.png": {
+      "bytes": 375374,
+      "sha256": "e83a2f228dfbbad0be6af98ca7d8f31831c35aca7fbc92ee37e473325d1a0b00"
+    },
+    "renders/part2_ciphers/p36.png": {
+      "bytes": 312056,
+      "sha256": "0f170e6802cad17fe0e358009c4f692c40cf6e9dc0652ce2e0b72010dac03964"
+    },
+    "renders/part2_ciphers/p44.png": {
+      "bytes": 360531,
+      "sha256": "0c2bbd5799263c0f7c17075be16a3e91942984cabccb8e4389607d9cb8a22dc5"
+    },
+    "renders/part2_ciphers/p49.png": {
+      "bytes": 343092,
+      "sha256": "e71030427d7add61812ee316ad1eda8c1a3c3205d7ee2539c8a3d383625a67e9"
+    },
+    "renders/part2_ciphers/p80.png": {
+      "bytes": 312537,
+      "sha256": "41457fbb5708d8ffc1d9d5c9e878594d4a1882088084e5b35045464bb50a59e9"
+    }
+  }
+}
