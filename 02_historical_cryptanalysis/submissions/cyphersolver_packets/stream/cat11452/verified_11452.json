@@ -1,0 +1,140 @@
+{
+  "catalogue_id": 11452,
+  "shelfmark": "CEHM-Carso, XXI.33.3538.1",
+  "ficha_id": "16318",
+  "date": "1915-03-29",
+  "sender": "Tte. Coronel M. E. Domínguez [?]",
+  "recipient": "Coronel Carlos Tejada (Tehuacán, Pue.)",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "method": "not solved",
+  "prior_status_in_repo": "docs/solve/11452.html notes unread status and records only the 8-group preview '38 84 32 94 60 64 / 55 64'; points to targets/murguia1914/NOTES.md. No key sheet or reading in repo.",
+  "diagnosis": "48-token sample (28 distinct two-digit groups, 18..97, IC=0.0293) is consistent with a ~3-homophone-per-letter two-digit number cipher (Monte Carlo E[uniq]=29.2, E[IC]=0.0252) and is information-theoretically underdetermined without additional letters or a Veracruz key sheet.",
+  "metrics": {
+    "segments": 8,
+    "total_tokens": 48,
+    "unique_tokens": 28,
+    "min_token": 18,
+    "max_token": 97,
+    "contested_stroke_tokens": 6,
+    "ic_full": 0.0293,
+    "ic_units": 0.1241,
+    "ic_tens": 0.1702,
+    "row_1_01_26_unique": 1,
+    "row_2_27_52_unique": 10,
+    "row_3_53_78_unique": 10,
+    "row_4_79_99_unique": 7,
+    "repeated_bigrams": [
+      "38-84 (S1[1-2], S7[1-2])",
+      "50-57 (S7[5-6], S8[4-5])"
+    ]
+  },
+  "monte_carlo_multiplicity": [
+    {
+      "homophones_per_letter": 1,
+      "approx_table_cells": 26,
+      "expected_unique": 15.8,
+      "expected_ic": 0.0755
+    },
+    {
+      "homophones_per_letter": 2,
+      "approx_table_cells": 52,
+      "expected_unique": 24.2,
+      "expected_ic": 0.0379
+    },
+    {
+      "homophones_per_letter": 3,
+      "approx_table_cells": 78,
+      "expected_unique": 29.2,
+      "expected_ic": 0.0252
+    },
+    {
+      "homophones_per_letter": 4,
+      "approx_table_cells": 104,
+      "expected_unique": 32.5,
+      "expected_ic": 0.0192
+    }
+  ],
+  "hypotheses_tested": [
+    {
+      "family": "Known Constitutionalist 4-row keys (carranza1915: YUAQ, QGQK, WGEM)",
+      "tested": 3,
+      "result": "REJECTED (garble on all 8 spans)"
+    },
+    {
+      "family": "Known 1916 4-row keys (pablogonzalez1916 JKGM, pesqueira1916 CEED)",
+      "tested": 2,
+      "result": "REJECTED (garble on all 8 spans)"
+    },
+    {
+      "family": "4-row A-Z / Z-A Caesar tables (base 0,1,2; W=26)",
+      "tested": 6,
+      "result": "REJECTED (no Spanish word on pure Row-3 S2 [55,64,53,59,57])"
+    },
+    {
+      "family": "Spanish 25/27/30-letter shifts on pure Row-3 S2",
+      "tested": 164,
+      "result": "REJECTED (0 exact Spanish military/supply words)"
+    },
+    {
+      "family": "Constitutionalist keyword-mixed alphabets (24 keywords x 26 shifts on S2)",
+      "tested": 624,
+      "result": "REJECTED (0 exact Spanish word hits)"
+    },
+    {
+      "family": "Simple monoalphabetic / mod-25,26,27 / column-interleaved (x//3, x//4)",
+      "tested": 130,
+      "result": "REJECTED (IC=0.0293 far below Spanish monoalphabetic ~0.0755)"
+    },
+    {
+      "family": "Periodic Vigenere check (periods 2..8)",
+      "tested": 7,
+      "result": "REJECTED (flat mean IC 0.0222-0.0389)"
+    }
+  ],
+  "source_scans": [
+    {
+      "file": "XXI.33.3538.1.0001.jpg",
+      "role": "CEHM-Carso, XXI.33.3538.1 recto (pencil letter with 8 coded number-group spans, 29 March 1915)",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/XXI/33/3538/1/XXI.33.3538.1.0001.jpg",
+      "bytes": 1961526,
+      "sha256": "3ec5b7a89fc32b2380caf4f1c9248721f6b026326c5e2857154595bcde9b8067"
+    },
+    {
+      "file": "XXI.33.3538.1.0002.jpg",
+      "role": "CEHM-Carso, XXI.33.3538.1 verso (pencil routing endorsement 'B / M E R / 5 40 pm')",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/XXI/33/3538/1/XXI.33.3538.1.0002.jpg",
+      "bytes": 1779771,
+      "sha256": "6db50327cf52c5adbe5991a7d8c33e7cd2ba01767aabcbe4c93e472dde439cbf"
+    }
+  ],
+  "archival_neighbors_checked": [
+    {
+      "doc": "XXI.33.3535.1",
+      "note": "Veracruz police report #1425, plain Spanish typescript"
+    },
+    {
+      "doc": "XXI.33.3536.1",
+      "note": "Veracruz, 29 Mar 1915, khaki wool cloth request to Gen. Cándido Aguilar, plain Spanish"
+    },
+    {
+      "doc": "XXI.33.3537.1",
+      "note": "Veracruz, 29 Mar 1915, railway locomotive request to V. Carranza, plain Spanish"
+    },
+    {
+      "doc": "XXI.33.3539.1",
+      "note": "Summary slip re: Isidro Pérez & 22 prisoners, plain Spanish"
+    },
+    {
+      "doc": "XXI.33.3540.1",
+      "note": "Summary slip re: J. G. Nava political directory, plain Spanish"
+    },
+    {
+      "doc": "XXI.33.3541.1",
+      "note": "San Juan del Río, Qro., 29 Mar 1915, Gen. B. G. Hill to Carranza, plain Spanish"
+    },
+    {
+      "doc": "XXI.33.3542.1",
+      "note": "Summary slip re: Enrique Hernández L., plain Spanish"
+    }
+  ]
+}

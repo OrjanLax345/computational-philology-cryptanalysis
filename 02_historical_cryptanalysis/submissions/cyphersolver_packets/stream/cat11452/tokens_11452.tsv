@@ -1,0 +1,49 @@
+idx	segment	pos	token	alt_reading	separator_after	note
+1	S1	1	38		-	
+2	S1	2	84		 	shared opening bigram 38-84 with S7
+3	S1	3	32		-	
+4	S1	4	94		-	
+5	S1	5	60		-	
+6	S1	6	64		.	
+7	S2	1	55		-	pure Row-3 (53-64) span
+8	S2	2	64		-	pure Row-3 (53-64) span
+9	S2	3	53		-	pure Row-3 (53-64) span
+10	S2	4	59		 	pure Row-3 (53-64) span
+11	S2	5	57		.	pure Row-3 (53-64) span
+12	S3	1	89		-	
+13	S3	2	18		=	middle token of 3-group; repeats S4[2], S5[8]
+14	S3	3	40		.	
+15	S4	1	93		-	
+16	S4	2	18		=	middle token of 3-group; repeats S3[2], S5[8]
+17	S4	3	97			end of sentence before Conveniente
+18	S5	1	39		-	
+19	S5	2	52		-	
+20	S5	3	36		=	
+21	S5	4	64		=	
+22	S5	5	87		-	
+23	S5	6	57		 	
+24	S5	7	32		-	
+25	S5	8	18		=	middle token of 3-group; repeats S3[2], S4[2]
+26	S5	9	43	13?	.	open-top/diagonal stroke; 43 preferred, 13 possible
+27	S6	1	53		.	
+28	S6	2	78	48?	.	crossed 7-shape preferred; 48 possible
+29	S6	3	87	84?	 	crossed 7-shape preferred; 84 possible
+30	S6	4	77	44?	 	double crossed 7-shape preferred; 44 possible
+31	S6	5	30		 	
+32	S6	6	83		=	
+33	S6	7	78	48?	:	crossed 7-shape preferred; 48 possible
+34	S7	1	38		 	shared opening bigram 38-84 with S1
+35	S7	2	84		 	shared opening bigram 38-84 with S1
+36	S7	3	53		 	
+37	S7	4	56		 	
+38	S7	5	50		.	shared bigram 50-57 with S8
+39	S7	6	57		.	shared bigram 50-57 with S8
+40	S7	7	64			end of line before pidiendole
+41	S8	1	53		 	repeats at S8[6]
+42	S8	2	77	44?	 	double crossed 7-shape preferred; 44 possible
+43	S8	3	89		 	
+44	S8	4	50		 	shared bigram 50-57 with S7
+45	S8	5	57		.	shared bigram 50-57 with S7
+46	S8	6	53		 	repeats S8[1]
+47	S8	7	34		=	
+48	S8	8	58		.	end of cipher before Respetuosamente
