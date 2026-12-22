@@ -1,0 +1,386 @@
+{
+  "catalogue_id": 11499,
+  "title": "Abraham Plata, Morelia, to the Secretary of War, short telegram in letters, numbers and code words, 13 February 1879",
+  "date": "1879-02-13",
+  "received_date": "1879-02-14",
+  "marking": "Duplicado",
+  "language": "Spanish",
+  "shelfmark": "AHSEDENA, Fondo Operaciones Militares, exp. XI/481.4/11959, PDF p. 21 (fol. 19)",
+  "verdict": "PARTIAL_BREAK",
+  "method": "key from adjacent plaintext",
+  "prior_work": {
+    "solve_page": "https://cyphersolver.com/solve/11499.html",
+    "existing_decipherment": false,
+    "notes": "Catalogue describes p. 21 as the only cipher telegram in exp. 11959 without a slip; sibling cipher/clear pairs in the same folder yield both substitution alphabets and 'cimbra = Coronel'."
+  },
+  "source_scans": [
+    {
+      "file": "sedena_11959.pdf",
+      "url": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11959.pdf",
+      "pages_total": 179,
+      "target_pdf_pages": [
+        21
+      ],
+      "witness_pdf_pages": [
+        53,
+        55,
+        77,
+        78,
+        100,
+        101,
+        120,
+        121,
+        124,
+        125,
+        143,
+        144
+      ],
+      "bytes": 30897307,
+      "sha256": "d184b602a6804ac62b35de374f165eb12091eb53dc496e2ab98e240921925b48"
+    }
+  ],
+  "header_metadata": {
+    "origin": "Morelia",
+    "date_sent": "13 de Febrero de 1879",
+    "received": "Palacio, 14 de Febrero de 1879, 1 h. ? m. de la tarde",
+    "recipient": "Sr. Srio. de Guerra",
+    "signed": "Abraham Plata",
+    "folio_stamp": "19 (pencil 37)"
+  },
+  "cipher_layers": {
+    "layer1_numeric": "Numeric alphabet (132-160), 17 letters recovered from exp. 11959 pairs (p53/55, p77/78, p100/101, p124/125, p144); note 154 serves as V (p77, p124) and Y (p100), absent from p.21.",
+    "layer2_lowercase_letters": "Lowercase letter substitution (a-z + ch, ll, n-tilde), 14 letters recovered from p53/55, p77/78, and p144.",
+    "layer3_codebook": "Mexican War Ministry codebook words/numbers (1877/1879 dictionary family); 'cimbra = Coronel' confirmed by 2 independent witnesses (p100/101 and p144). Remaining 9 codebook items left unresolved honestly."
+  },
+  "strict_decoded_segments": {
+    "T07_T13": "REMITIO",
+    "T14": "Coronel",
+    "T18": "S",
+    "T19_T26": "RECORRIO"
+  },
+  "partial_reading": "Dignese U decirme [1706] [1941] [1568] [15 centavos] [aldama] [quintar] REMITIO Coronel [801] de hacer [linage] [507]S que RECORRIO.",
+  "tokens": [
+    {
+      "token_id": "T01",
+      "line": 1,
+      "layer": "codebook_num",
+      "raw_token": "1706",
+      "decoded_val": "[1706]",
+      "status": "unresolved_codebook",
+      "witness_note": "No match in exp. 11959 clear slips"
+    },
+    {
+      "token_id": "T02",
+      "line": 1,
+      "layer": "codebook_num",
+      "raw_token": "1941",
+      "decoded_val": "[1941]",
+      "status": "unresolved_codebook",
+      "witness_note": "No match in exp. 11959 clear slips"
+    },
+    {
+      "token_id": "T03",
+      "line": 1,
+      "layer": "codebook_num",
+      "raw_token": "1568",
+      "decoded_val": "[1568]",
+      "status": "unresolved_codebook",
+      "witness_note": "No match in exp. 11959 clear slips"
+    },
+    {
+      "token_id": "T04",
+      "line": 1,
+      "layer": "codebook_phrase",
+      "raw_token": "15 centavos",
+      "decoded_val": "[15 centavos]",
+      "status": "unresolved_codebook",
+      "witness_note": "Same pattern '15 centavos' appears on p.120 L1 ('370. 15 centavos azul'); cf. '6 centavos' p.121, '3 centavos' p.143/144"
+    },
+    {
+      "token_id": "T05",
+      "line": 2,
+      "layer": "codebook_word",
+      "raw_token": "aldama",
+      "decoded_val": "[aldama]",
+      "status": "unresolved_codebook",
+      "witness_note": "No match in exp. 11959 clear slips"
+    },
+    {
+      "token_id": "T06",
+      "line": 2,
+      "layer": "codebook_word",
+      "raw_token": "quintar",
+      "decoded_val": "[quintar]",
+      "status": "unresolved_codebook",
+      "witness_note": "Co-occurs with 'linage' on p.77 L6 ('del 1720. linage, quintar ='); exact 1-to-1 gloss not uniquely isolated from p.78"
+    },
+    {
+      "token_id": "T07",
+      "line": 2,
+      "layer": "num_cipher",
+      "raw_token": "150",
+      "decoded_val": "R",
+      "status": "solved_sibling_key",
+      "witness_note": "p77,p100,p124 (REMITIO)"
+    },
+    {
+      "token_id": "T08",
+      "line": 2,
+      "layer": "num_cipher",
+      "raw_token": "160",
+      "decoded_val": "E",
+      "status": "solved_sibling_key",
+      "witness_note": "p53,p77,p100,p124,p144 (REMITIO)"
+    },
+    {
+      "token_id": "T09",
+      "line": 2,
+      "layer": "num_cipher",
+      "raw_token": "144",
+      "decoded_val": "M",
+      "status": "solved_sibling_key",
+      "witness_note": "p77 COMPLETO (REMITIO)"
+    },
+    {
+      "token_id": "T10",
+      "line": 2,
+      "layer": "num_cipher",
+      "raw_token": "139",
+      "decoded_val": "I",
+      "status": "solved_sibling_key",
+      "witness_note": "p77,p100 (REMITIO)"
+    },
+    {
+      "token_id": "T11",
+      "line": 2,
+      "layer": "num_cipher",
+      "raw_token": "152",
+      "decoded_val": "T",
+      "status": "solved_sibling_key",
+      "witness_note": "p77,p100,p144 (REMITIO)"
+    },
+    {
+      "token_id": "T12",
+      "line": 2,
+      "layer": "num_cipher",
+      "raw_token": "139",
+      "decoded_val": "I",
+      "status": "solved_sibling_key",
+      "witness_note": "p77,p100; confirmed 139 (not 159) by 4x ink check against T10 and T24"
+    },
+    {
+      "token_id": "T13",
+      "line": 2,
+      "layer": "num_cipher",
+      "raw_token": "147",
+      "decoded_val": "O",
+      "status": "solved_sibling_key",
+      "witness_note": "p53,p77,p100,p124 (REMITIO)"
+    },
+    {
+      "token_id": "T14",
+      "line": 3,
+      "layer": "codebook_word",
+      "raw_token": "cimbra",
+      "decoded_val": "Coronel",
+      "status": "solved_sibling_key",
+      "witness_note": "p100/p101 ('cimbra, galon' = 'Coronel Jesus Garibay') + p144 ('cimbra, c,ch,ll,o,w,o,d,e' = 'Coronel Fernandez')"
+    },
+    {
+      "token_id": "T15",
+      "line": 3,
+      "layer": "codebook_num",
+      "raw_token": "801",
+      "decoded_val": "[801]",
+      "status": "unresolved_codebook",
+      "witness_note": "No match in exp. 11959 clear slips"
+    },
+    {
+      "token_id": "T16",
+      "line": 3,
+      "layer": "codebook_word",
+      "raw_token": "linage",
+      "decoded_val": "[linage]",
+      "status": "unresolved_codebook",
+      "witness_note": "Co-occurs with 'quintar' on p.77 L6 and on p.94 L11; exact 1-to-1 gloss not uniquely isolated"
+    },
+    {
+      "token_id": "T17",
+      "line": 3,
+      "layer": "codebook_num",
+      "raw_token": "507",
+      "decoded_val": "[507]",
+      "status": "unresolved_codebook",
+      "witness_note": "Co-occurs on p.144 L2 ('en el 507, 159, 160' = 'en el [507] de')"
+    },
+    {
+      "token_id": "T18",
+      "line": 3,
+      "layer": "num_cipher",
+      "raw_token": "151",
+      "decoded_val": "S",
+      "status": "solved_sibling_key",
+      "witness_note": "p53,p77,p100,p124 (plural suffix -S after codebook noun 507)"
+    },
+    {
+      "token_id": "T19",
+      "line": 3,
+      "layer": "let_cipher",
+      "raw_token": "ll",
+      "decoded_val": "R",
+      "status": "solved_sibling_key",
+      "witness_note": "p53,p77,p144 (RECORRIO)"
+    },
+    {
+      "token_id": "T20",
+      "line": 4,
+      "layer": "let_cipher",
+      "raw_token": "ch",
+      "decoded_val": "E",
+      "status": "solved_sibling_key",
+      "witness_note": "p53,p77,p144 (RECORRIO)"
+    },
+    {
+      "token_id": "T21",
+      "line": 4,
+      "layer": "let_cipher",
+      "raw_token": "y",
+      "decoded_val": "C",
+      "status": "solved_sibling_key",
+      "witness_note": "p53,p77 (RECORRIO)"
+    },
+    {
+      "token_id": "T22",
+      "line": 4,
+      "layer": "num_cipher",
+      "raw_token": "147",
+      "decoded_val": "O",
+      "status": "solved_sibling_key",
+      "witness_note": "p53,p77,p100,p124 (RECORRIO)"
+    },
+    {
+      "token_id": "T23",
+      "line": 4,
+      "layer": "num_cipher",
+      "raw_token": "150",
+      "decoded_val": "R",
+      "status": "solved_sibling_key",
+      "witness_note": "p77,p100,p124 (RECORRIO)"
+    },
+    {
+      "token_id": "T24",
+      "line": 4,
+      "layer": "num_cipher",
+      "raw_token": "150",
+      "decoded_val": "R",
+      "status": "solved_sibling_key",
+      "witness_note": "p77,p100,p124 (RECORRIO)"
+    },
+    {
+      "token_id": "T25",
+      "line": 4,
+      "layer": "num_cipher",
+      "raw_token": "139",
+      "decoded_val": "I",
+      "status": "solved_sibling_key",
+      "witness_note": "p77,p100 (RECORRIO)"
+    },
+    {
+      "token_id": "T26",
+      "line": 4,
+      "layer": "num_cipher",
+      "raw_token": "147",
+      "decoded_val": "O",
+      "status": "solved_sibling_key",
+      "witness_note": "p53,p77,p100,p124 (RECORRIO)"
+    }
+  ],
+  "stats": {
+    "total_cipher_tokens": 26,
+    "solved_tokens": 17,
+    "solved_pct": 65.4,
+    "unresolved_codebook_tokens": 9,
+    "letter_layer_tokens": 16,
+    "letter_layer_solved_pct": 100.0,
+    "distinct_target_symbols": 20,
+    "active_resolved_keys": 11,
+    "active_resolved_ge_2x": 3,
+    "active_resolved_1x": 8,
+    "unresolved_distinct_codebook": 9,
+    "witness_num_letters_recovered": 17,
+    "witness_let_letters_recovered": 14
+  },
+  "witness_cross_checks": [
+    {
+      "pages": [
+        53,
+        55
+      ],
+      "date": "1879-04-23",
+      "checks": [
+        "142.134.151=LAS",
+        "159.160.142=DEL",
+        "151.147.145=SON",
+        "l.w.s.ch=SALE",
+        "ch.s=EL",
+        "y.w.z.\u00f1=CABO",
+        "c.ll.w.o.y.v.l.\u00f1=FRANCISO",
+        "ll.w.g.\u00f1.l=RAXOS"
+      ]
+    },
+    {
+      "pages": [
+        77,
+        78
+      ],
+      "date": "1879-05-29",
+      "checks": [
+        "159.160=DE",
+        "142.160.154.134.145.152.134.159.134.151=LEVANTADAS",
+        "138.134.145.151.139.159.147=HANSIDO",
+        "132.134.148.152.153.150.134.159.147.151=CAPTURADOS",
+        "160.145.152.150.160.137.134.159.147.151=ENTREGADOS",
+        "132.147.144.148.142.160.152.147=COMPLETO",
+        "142.134.159.147=LADO"
+      ]
+    },
+    {
+      "pages": [
+        100,
+        101
+      ],
+      "date": "1879-08-14",
+      "checks": [
+        "134.154.160.150=AYER(154=Y)",
+        "148.134.150.134.160.151.134.132.134.148.139.152.134.142.160.142=PARAESACAPITALEL",
+        "138.147.154.142.147.138.134.132.160.160.142=HOYLOHACEEL",
+        "cimbra=Coronel"
+      ]
+    },
+    {
+      "pages": [
+        124,
+        125
+      ],
+      "date": "1879-09-22",
+      "checks": [
+        "150.160.142.160.154.147=RELEVO",
+        "150.153.150.134.142.160.151=RURALES"
+      ]
+    },
+    {
+      "pages": [
+        144
+      ],
+      "date": "1879-10-02",
+      "checks": [
+        "160.145.152.160=ENTE",
+        "159.160=DE",
+        "142.134=LA",
+        "cimbra=Coronel (before c,ch,ll,o,w,o,d,e=FERNANDEZ)",
+        "507 appears in 'en el 507, 159, 160'"
+      ]
+    }
+  ],
+  "license": "MIT"
+}

@@ -1,0 +1,21 @@
+symbol	value	layer	count_in_target	status	witness_pages
+1706	[1706]	codebook_num	1	unresolved_codebook	unresolved_needs_codebook
+1941	[1941]	codebook_num	1	unresolved_codebook	unresolved_needs_codebook
+1568	[1568]	codebook_num	1	unresolved_codebook	unresolved_needs_codebook
+15 centavos	[15 centavos]	codebook_phrase	1	unresolved_codebook	unresolved_needs_codebook
+aldama	[aldama]	codebook_word	1	unresolved_codebook	unresolved_needs_codebook
+quintar	[quintar]	codebook_word	1	unresolved_codebook	unresolved_needs_codebook
+150	R	num_cipher	3	active_multi	p77,p100,p124
+160	E	num_cipher	1	active_singleton	p53,p77,p100,p124,p144
+144	M	num_cipher	1	active_singleton	p77
+139	I	num_cipher	3	active_multi	p77,p100
+152	T	num_cipher	1	active_singleton	p77,p100,p144
+147	O	num_cipher	3	active_multi	p53,p77,p100,p124
+cimbra	Coronel	codebook_word	1	active_singleton	p100/p101 + p144 (2 independent witnesses)
+801	[801]	codebook_num	1	unresolved_codebook	unresolved_needs_codebook
+linage	[linage]	codebook_word	1	unresolved_codebook	unresolved_needs_codebook
+507	[507]	codebook_num	1	unresolved_codebook	unresolved_needs_codebook
+151	S	num_cipher	1	active_singleton	p53,p77,p100,p124
+ll	R	let_cipher	1	active_singleton	p53,p77,p144
+ch	E	let_cipher	1	active_singleton	p53,p77,p144
+y	C	let_cipher	1	active_singleton	p53,p77

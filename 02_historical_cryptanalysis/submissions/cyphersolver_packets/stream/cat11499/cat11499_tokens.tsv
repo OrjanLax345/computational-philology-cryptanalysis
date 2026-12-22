@@ -1,0 +1,27 @@
+token_id	line	layer	raw_token	decoded_val	status	count_in_target	witness_note
+T01	1	codebook_num	1706	[1706]	unresolved_codebook	1	No match in exp. 11959 clear slips
+T02	1	codebook_num	1941	[1941]	unresolved_codebook	1	No match in exp. 11959 clear slips
+T03	1	codebook_num	1568	[1568]	unresolved_codebook	1	No match in exp. 11959 clear slips
+T04	1	codebook_phrase	15 centavos	[15 centavos]	unresolved_codebook	1	Same pattern '15 centavos' appears on p.120 L1 ('370. 15 centavos azul'); cf. '6 centavos' p.121, '3 centavos' p.143/144
+T05	2	codebook_word	aldama	[aldama]	unresolved_codebook	1	No match in exp. 11959 clear slips
+T06	2	codebook_word	quintar	[quintar]	unresolved_codebook	1	Co-occurs with 'linage' on p.77 L6 ('del 1720. linage, quintar ='); exact 1-to-1 gloss not uniquely isolated from p.78
+T07	2	num_cipher	150	R	solved_sibling_key	3	p77,p100,p124 (REMITIO)
+T08	2	num_cipher	160	E	solved_sibling_key	1	p53,p77,p100,p124,p144 (REMITIO)
+T09	2	num_cipher	144	M	solved_sibling_key	1	p77 COMPLETO (REMITIO)
+T10	2	num_cipher	139	I	solved_sibling_key	3	p77,p100 (REMITIO)
+T11	2	num_cipher	152	T	solved_sibling_key	1	p77,p100,p144 (REMITIO)
+T12	2	num_cipher	139	I	solved_sibling_key	3	p77,p100; confirmed 139 (not 159) by 4x ink check against T10 and T24
+T13	2	num_cipher	147	O	solved_sibling_key	3	p53,p77,p100,p124 (REMITIO)
+T14	3	codebook_word	cimbra	Coronel	solved_sibling_key	1	p100/p101 ('cimbra, galon' = 'Coronel Jesus Garibay') + p144 ('cimbra, c,ch,ll,o,w,o,d,e' = 'Coronel Fernandez')
+T15	3	codebook_num	801	[801]	unresolved_codebook	1	No match in exp. 11959 clear slips
+T16	3	codebook_word	linage	[linage]	unresolved_codebook	1	Co-occurs with 'quintar' on p.77 L6 and on p.94 L11; exact 1-to-1 gloss not uniquely isolated
+T17	3	codebook_num	507	[507]	unresolved_codebook	1	Co-occurs on p.144 L2 ('en el 507, 159, 160' = 'en el [507] de')
+T18	3	num_cipher	151	S	solved_sibling_key	1	p53,p77,p100,p124 (plural suffix -S after codebook noun 507)
+T19	3	let_cipher	ll	R	solved_sibling_key	1	p53,p77,p144 (RECORRIO)
+T20	4	let_cipher	ch	E	solved_sibling_key	1	p53,p77,p144 (RECORRIO)
+T21	4	let_cipher	y	C	solved_sibling_key	1	p53,p77 (RECORRIO)
+T22	4	num_cipher	147	O	solved_sibling_key	3	p53,p77,p100,p124 (RECORRIO)
+T23	4	num_cipher	150	R	solved_sibling_key	3	p77,p100,p124 (RECORRIO)
+T24	4	num_cipher	150	R	solved_sibling_key	3	p77,p100,p124 (RECORRIO)
+T25	4	num_cipher	139	I	solved_sibling_key	3	p77,p100 (RECORRIO)
+T26	4	num_cipher	147	O	solved_sibling_key	3	p53,p77,p100,p124 (RECORRIO)
