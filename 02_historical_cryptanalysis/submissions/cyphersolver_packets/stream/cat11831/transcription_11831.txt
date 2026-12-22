@@ -1,0 +1,96 @@
+# Verbatim Transcriptions — UNM Digital Repository, FAPECFT Item 7084 (Cat #11831 + Sibling CLAVE RELACIONES Witnesses)
+# Source PDF: unm_fapecft_7084.pdf (66 pages, 13,385,763 bytes)
+# SHA-256: 6a8c511165e97d61962549dcb48e6fd3bda5d8a445333c6157d48c2becdbc754
+# All cipher groups verified visually on 200-300 DPI native renders.
+
+## [TARGET] PDF p. 21 — Stamped 11732 (overwritten 1732), pencil 32, (MINUTA) — Cat #11831
+Date: ENERO 29 1927
+To: ARTURO M. ELIAS / CONSULMEX / NEWYORK
+From: PRESIDENTE CALLES (typist initials: ff)
+Header: SPA-1027.
+Ciphertext (25 five-letter groups = 121 CT + XXXX trailing pad):
+  MTPWT PHAMT MLSJK YEFLG KCHRW VFHZW PSSJT LGEKD
+  DFUAA PGFWE GLSRF GFTHO TFIHJ XENHJ VENQX RLWML PZAIL YJAZY
+  WFRYR NEQRW YEJWS DEJKX HCDWL YQHJR PXXXX
+Trailer: CLAVE RELACIONES TOKAXI TOKAXI AFECTUOSAMENTE
+Signature: PRESIDENTE CALLES
+Status: UNSOLVED (0 plaintext words recovered)
+
+## [SIBLING 1 — CIPHER] PDF p. 34 — Folio 181 / 334, Forma M. 3
+Header: NU 26 NUM 79 22/6.60 | NEWYORK NY 138P VIA LAREDO TAMPS | Stamp: ENE 31 1927
+To: SR GRAL PLUTARCO ELIAS CALLES / PRESIDENTE DE LA REPUBLICA MEXICO DF
+From: ARTURO M ELIAS CONSUL GENERAL.
+Ciphertext (15 five-letter groups + final 6-letter group VDIMDO = 81 CT chars matching p.35 81-char plaintext):
+  YMUOU ULIMO LWUZQ VDKSU HEXRU VMGAN VOCWM UXSYX VWKXN DAVOM HXVYP
+  LWUKE JHFNU PUEYZ HVCKI VDIMDO
+Trailer: LIROKE LIROKE AFECTUOSAMENTE
+
+## [SIBLING 1 — CLEAR] PDF p. 35 — Folio 180 / 335, (ORIGINAL)
+Header: 26 - 79 - 31 enero 1927.- NUEVA YORK, N.Y.- | typist: fai.
+To: PRESIDENTE DE LA REPUBLICA.- MEXICO.-
+Text:
+  Tu atento cifrado antier. Frueauff sale manana martes
+  y estara San Francisco el cuatro en la noche. Afectuo-
+  samente.
+  Arturo Elias, Consul General.
+Normalized A-Z (81 chars; exact 81/81 alignment with p.34 CT, final O = E at col=0 mode_k=21):
+  TUATENTOCIFRADOANTIERFRUEAUFFSALEMANANAMARTESYESTARASANFRANCISCOELCUATROENLANOCHE
+
+## [SIBLING 2 — CIPHER] PDF p. 36 — Folio 183 / 336, Forma M. 3
+Header: NU -11 NUM 45 23/6.90 | NEWYORK NY 1109 AM | Stamp: FEB 1 1927
+To: GRAL P ELIAS CALLES / PRESIDENTE DE LA REPUBLICA MEXICO DF
+From: ELIAS CONSUL GENERAL.
+Ciphertext (18 five-letter groups = 90 chars; first 89 align with p.42 clear copy, 90th CT letter U decrypts to trailing X pad at col=4 mode_k=16):
+  JFCHA BMIRC ZJTQK TPOJC JECAA LVZSO KLFYN LNPMT GGPRQ XEQYQ LVOCF
+  TQCHR ZNPBC XZSBT GLEYO AEEHM TVYYD LMURU
+Trailer: AFECTUOSAMENTE RALITO RALITO
+
+## [SIBLING 2 — CLEAR] PDF p. 42 — Folio 182 / 342, (MINUTA)
+Header: 11 45 NUEVA YORK? N.Y.- 1 febrero 1927.- | typist: fai.
+To: PRESIDENTE DE LA REPUBLICA, MEXICO.
+Text:
+  Senor Frueauff llegara San Francisco sabado cinco en la
+  manana, pues no pudo salir sino hasta hoy en la tarde.
+  Afectuosamente.-
+  Elias, Consul General.
+Normalized A-Z (89 chars):
+  SENORFRUEAUFFLLEGARASANFRANCISCOSABADOCINCOENLAMANANAPUESNOPUDOSALIRSINOHASTAHOYENLATARDE
+
+## [SIBLING 3 — CIPHER] PDF p. 37 — Folio 175 / 337, (MINUTA)
+Header: FEBRERO 1/o/927. | SP. B. 35.- RELACIONES RELOXI RELOXI | typist: AGB.
+To: ARTURO M. ELIAS. / CONSULMEX. / NEWYORK.
+Text (mixed plain + 3 encrypted spans totaling 70 cipher chars):
+  POR TU MENSAJE AYER QUEDO ENTERADO QUE
+  [UHZYO HLPUI CHFWT VEKVS USZAD UMCIO SJAFC FZOPP]
+  PUNTO SUPLICOTE DARME
+  [VCSKS CGJKP SFQIO SJAFC FZOPP]
+  PARA COMUNICARNOS
+  [FLQJY]
+Signature: PRESIDENTE CALLES.
+
+## [SIBLING 3 — CLEAR] PDF p. 38 — Folio 176 / 338, (ORIGINAL)
+Header: Febrero 1o de 1927. (pencil gloss: "darme su direccion")
+To: Arturo M. Elias. / Consulmex. / NEWYORK.
+Plain spans corresponding to p.37 ciphertext (70 chars total):
+  Span 1 (40 chars): ABOGADOFRUEAUFFSALDRAHOYPARASANFRANCISCO
+  Span 2 (25 chars): SUDIRECCIONENSANFRANCISCO
+  Span 3 ( 5 chars): CONEL
+
+## [SIBLING 4 — CIPHER] PDF p. 43 — Folio 185 / 343, Forma M. 3
+Header: NU-22 NUM 178 23/6.90 | NEWYORK NY 1202P | Stamp: FEB 2 1927
+To: SR GRAL P ELIAS CALLES / PRESIDENTE DE LA REPUBLICA / MEXICO D F
+From: ELIAS, CONSUL GENERAL.
+Ciphertext (18 five-letter groups = 90 chars):
+  HUVII BYMSW IDDOH GLPWI WHNOT TODEU EHUFG GZKCS MOIZU ZDWPS
+  TZKFN NHWIT TEMAT BVMCS XYNLS EAHWR VDUKN PHLOC
+Trailer: CARINOSAMENTE ARLETO ARLETO
+
+## [SIBLING 4 — CLEAR] PDF p. 44 — Folio 184 / 344, (ORIGINAL)
+Header: 178 NEWYORK NY Via N. Laredo, Tam. 2 Febrero 1927.
+To: SR. GRAL. P. ELIAS CALLES. / PRESIDENTE DE LA REPUBLICA. / MEXICO, D. F.
+Text:
+  DIJE SENOR FRUEAUFF HOSPEDARASE HOTEL ST. FRANCIS Y COMUNICARASE
+  GENERAL OBREGON CONDUCTO CONSUL GENERAL.
+  ELIAS, CONSUL GENERAL.
+Normalized A-Z (90 chars):
+  DIJESENORFRUEAUFFHOSPEDARASEHOTELSTFRANCISYCOMUNICARASEGENERALOBREGONCONDUCTOCONSULGENERAL
