@@ -3,7 +3,7 @@
 # Solution: catalogue 11565 (WVO nr. 126, 16 September 1564)
 
 **License:** MIT License (all transcription, key tables, scripts, and text in this packet are released under MIT; no archival scan images are redistributed).  
-**Revision Note (2026-12-22):** Amended following peer review by `gustavfagerlind-bump` (issue `#3181`, comment `#7968650037`): split `l` (`Λ`, `8×`) vs. `m` (`μ`, `9×`), split `s` (`6`, `14×`) vs. `b` (`ō`, `2×`), and corrected `L8#17` to `Q` (`g` → clean *erlediget*), eliminating all polyphones and reducing ink slips from 4 to 3 (`237/240 = 98.8%` exact). Both `l`/`m` and `s`/`b` stroke distinctions were also verified on sibling scans WVO nr. 98 (`f. 66`) and WVO nr. 153 (`f. 4`).
+**Revision Note (2026-12-22):** Amended following peer reviews by `gustavfagerlind-bump` (issue `#3181`, comment `#7968650037`: split `l`/`m` and `s`/`b`, corrected `L8#17` to `Q`=`g`) and Andrew Beling (`ajbeling`, issue `#3182`, comment `#7970830290`: split `L6#15` tall hooked-loop trigraph `ʃ`=`sch` → clean **`schlagen`**, verified directly on `f. 139` and in WVO nr. 153 `f. 4` *verschonen*; WVO nr. 124 `f. 134–135` cited per `ajbeling`). Result: `28` distinct glyphs (`IC = 0.0687`), zero polyphones, `237/240 (98.8%)` exact literal tokens, and `3` slips remaining.
 
 - **Target:** catalogue 11565 (`WVO nr. 126`)
 - **Archive & Shelfmark:** Sächsisches Hauptstaatsarchiv Dresden, Geheimer Rat (Geheimes Archiv), Loc. 8510/5, Schreiben, f. 138r–140v; cipher postscript on **f. 139** (PDF page 4)
@@ -13,9 +13,10 @@
 
 ## Summary of Cipher Key (1563–1566 Orange–Saxony System — Pure 1-to-1, Zero Polyphones)
 
-- **Index of Coincidence:** `0.0692` (`240` tokens, `27` distinct glyphs, `8` lines)
-- **Attestation split:** **`27` active entries = `24` attested `>= 2×` + `3` singletons (`1×`: `M=[und]`, `R=[E.L.]`, `↓=k` variant)**, `0` zero-occurrence entries, **`0` polyphones**.
-- **Single-letter signs (`21` letters across `22` glyphs):** `0=a`, `ō=b` (flat-topped oval, `2×`: L3 *bekommen*, L4 *haben*), `d=c`, `T=d`, `3=e`, `P=f` (straight stem, distinct from `9`), `Q=g` (closed-loop top + crossbarred descender, `6×`, incl. L8#17 *erlediget*), `1=h`, `2=i`, `ψ=k` (`4×`), `↓=k` (inverted trident in *kranck*, `L5#14`), `Λ=l` (2-stroke inverted-V, `8×`), `μ=m` (3-stroke inverted-V with inner middle vertical leg, `9×`), `v=n`, `4=o`, `Φ=p`, `θ=r`, `6=s` (open rising 6-hook, `14×`), `9=t` (curved hook), `5=u` (incl. ENHG `v`), `8=w`, `Y=z` (open V-fork top + crossbarred descender, `3×`).
+- **Index of Coincidence:** `0.0687` (`240` tokens, `28` distinct glyphs, `8` lines)
+- **Attestation split:** **`28` active entries = `24` attested `>= 2×` + `4` singletons (`1×`: `M=[und]`, `R=[E.L.]`, `↓=k` variant, `ʃ=sch` trigraph)**, `0` zero-occurrence entries, **`0` polyphones**.
+- **Single-letter signs (`21` letters across `22` glyphs):** `0=a`, `ō=b` (flat-topped oval, `2×`: L3 *bekommen*, L4 *haben*), `d=c`, `T=d`, `3=e`, `P=f` (straight stem, distinct from `9`), `Q=g` (closed-loop top + crossbarred descender, `6×`, incl. L8#17 *erlediget*), `1=h`, `2=i`, `ψ=k` (`4×`), `↓=k` (inverted trident in *kranck*, `L5#14`), `Λ=l` (2-stroke inverted-V, `8×`), `μ=m` (3-stroke inverted-V with inner middle vertical leg, `9×`), `v=n`, `4=o`, `Φ=p`, `θ=r`, `6=s` (open rising 6-hook, `13×`), `9=t` (curved hook), `5=u` (incl. ENHG `v`), `8=w`, `Y=z` (open V-fork top + crossbarred descender, `3×`).
+- **Trigraph sign (`1` in f. 139):** `ʃ=sch` (tall rising stroke ending in a closed top loop/hook, `1×` at `L6#15` *schlagen*; corroborated in WVO 153 f. 4 *verschonen* and WVO 124 per `ajbeling`).
 - **Nomenclator word/title codes (`5` in f. 139):** `N=[wir]`, `R=[E.L.]` (*Euer Liebden*), `w=[das]`, `K=[die]`, `M=[und]` (`R`, `w`, `K`, `M` independently attested in WVO 153; sibling-only `B=[der]` does not appear in f. 139).
 
 ## Line-by-Line Decipherment
@@ -27,7 +28,7 @@
 | 3 | `1 2 6 Φ 0 v 2 3 v 0 v T 3 θ 3 Y 3 2 9 5 v Q ō 3 ψ 4 μ μ 3 v` | `hispanienanderezeitungbekommen` | `hispanien andere zeitung bekommen` |
 | 4 | `1 0 ō 3 v 8 3 Λ d 1 3 5 3 θ μ 3 Λ T 3 v w K ψ 4 v v 2 Q 2 v` | `habenwelcheuermelden[das][die]konnigin` | `haben, welche uermelden, [das] [die] konnigin` |
 | 5 | `6 4 1 3 P 9 2 Q ψ θ 0 v d ↓ 8 4 θ T 3 v 6 3 2 w μ 0 v 1 θ` | `soheftigkranckwordensei[das]manhr` | `so heftig kranck worden sei, [das] man <h>r` |
-| 6 | `K 0 T 3 6 v Y 8 3 1 μ 0 1 Λ 6 Λ 0 Q 3 v M 0 5 d 1 Y 8 3 2 μ 0 1 Λ` | `[die]adesnzwehmahlslagen[und]auchzweimahl` | `[die] ade<s>n zwe<h> mahl slagen [und] auch zwei mahl` |
+| 6 | `K 0 T 3 6 v Y 8 3 1 μ 0 1 Λ ʃ Λ 0 Q 3 v M 0 5 d 1 Y 8 3 2 μ 0 1 Λ` | `[die]adesnzwehmahlschlagen[und]auchzweimahl` | `[die] ade<s>n zwe<h> mahl schlagen [und] auch zwei mahl` |
 | 7 | `Φ 5 θ Q 2 3 θ 3 v μ 5 6 6 3 v T 3 θ μ 0 6 6 3 v w 6 2 3` | `purgierenmussendermassen[das]sie` | `purgieren mussen, dermassen [das] sie` |
 | 8 | `2 θ 3 θ P θ 5 d 1 9 3 θ Λ 3 T 2 Q 3 9 8 4 θ T 3 v 6 3 2` | `irerfruchterledigetwordensei` | `irer frucht erlediget worden sei.` |
 

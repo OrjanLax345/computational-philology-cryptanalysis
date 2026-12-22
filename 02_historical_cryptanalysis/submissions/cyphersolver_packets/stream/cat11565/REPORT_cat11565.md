@@ -1,13 +1,13 @@
 # Catalogue 11565 (WVO nr. 126): Complete Decipherment Report
 
 **License:** MIT License (see `LICENSE`).  
-**Revision Note (2026-12-22):** Amended with thanks to `gustavfagerlind-bump` (issue `#3181`, comment `#7968650037`) after re-verifying all three paleographic catches directly on `f. 139` (`renders/p04_cipher_block.png`) and sibling witnesses WVO nr. 98 (`f. 66`) and WVO nr. 153 (`f. 4`): `l` (`Λ`, 2-stroke) vs. `m` (`μ`, 3-stroke with inner middle vertical leg), `s` (`6`, open rising hook) vs. `b` (`ō`, closed oval with flat horizontal top bar), and `L8#17` `Q` (`g` → clean *erlediget*, not `Y`=`z`). The letter signs are a **pure 1-to-1 substitution with zero polyphones**, and only **3** ink slips remain (`237/240 = 98.8%` clean literal sense).
+**Revision Note (2026-12-22):** Amended with thanks to `gustavfagerlind-bump` (issue `#3181`, comment `#7968650037`) and Andrew Beling (`ajbeling`, issue `#3182`, comment `#7970830290`) after re-verifying all paleographic catches directly on `f. 139` (`renders/p04_cipher_block.png`) and sibling witnesses WVO nr. 98 (`f. 66`) and WVO nr. 153 (`f. 4`): `l` (`Λ`, 2-stroke) vs. `m` (`μ`, 3-stroke with inner middle vertical leg), `s` (`6`, open rising hook, `13×`) vs. `b` (`ō`, closed oval with flat horizontal top bar, `2×`), `L8#17` `Q` (`g` → clean *erlediget*, not `Y`=`z`), and `L6#15` `ʃ` (`sch` trigraph, tall rising diagonal stroke ending in a closed top loop/hook, `1×` → clean **`schlagen`**, also verified on bare ink in WVO nr. 153 f. 4 *verschonen*; WVO nr. 124 f. 134–135 cited per `ajbeling`). The cipher has **zero polyphones**, `28` distinct glyphs (`IC = 0.0687`), and only **3** ink slips (`237/240 = 98.8%` clean literal sense).
 
 ## 1. Identification & Archival Metadata
 
 - **Catalogue ID:** 11565 (`WVO nr. 126`)
 - **Archive & Shelfmark:** Sächsisches Hauptstaatsarchiv Dresden, Geheimer Rat (Geheimes Archiv), Loc. 8510/5, Schreiben, f. 138r–140v
-- **Cipher Location:** Postscript on **f. 139** (PDF page 4 of `00126.pdf`), 8 crisp lines totaling **240 cipher tokens** across **27 distinct glyphs**, closing `Datum ut in lit. — Wilhelm printz zu Uranien`
+- **Cipher Location:** Postscript on **f. 139** (PDF page 4 of `00126.pdf`), 8 crisp lines totaling **240 cipher tokens** across **28 distinct glyphs**, closing `Datum ut in lit. — Wilhelm printz zu Uranien`
 - **Sender / Recipient:** William of Orange to Elector August of Saxony
 - **Date / Place:** 16 September 1564, Brussels (main letter f. 138r–140v responds to rumours of a hunting accident; cipher postscript carries confidential news from Spain)
 - **Language:** Early New High German (ENHG)
@@ -21,20 +21,22 @@
   - **WVO 71** (25 July 1562): clear letter from August to William; no cipher.
   - **WVO 74** (13 August 1562, f. 17–21v; printed summary in `00074_ed.pdf`): cipher postscript on f. 18 with contemporary decipherment on f. 19. Uses an **earlier, distinct 1562 cipher alphabet**.
   - **WVO 98** (13 March 1563, f. 65–69v): cipher postscript on f. 66 with contemporary decipherment on f. 67. **Same 1563–1566 Orange–Saxony 1-to-1 cipher system**: high-resolution inspection of f. 66 directly confirms the exact same `l`/`m` (`Λ` in *wiLhalm*, *zwoLff* vs. 3-stroke `μ` in *wilhalM*, *gruMbach*) and `s`/`b` (`6` in *eS*, *gewiSS*, *geSagt* vs. flat-topped `ō` in *Beij*, *GrumBach*) distinctions.
-  - **WVO 153** (1 September 1566, Loc. 9819/5, f. 1–7v): 16-line cipher postscript on f. 4 with two contemporary decipherments (f. 5, f. 7). **Same 1563–1566 Orange–Saxony 1-to-1 cipher system**: high-resolution inspection of f. 4 confirms both `l`/`m` (`Λ` in *caLuinismus*, *aLLen*, *Landen* vs. 3-stroke `μ` in *erbarMen*, *caluinisMus*) and `s`/`b` (`6` in *eS*, *einreiSSet*, *confeSSion* vs. flat-topped `ō` in *aBer*, *erBarmen*, *uBer*), plus nomenclator word/title signs **`K=[die]`**, **`M=[und]`**, **`w=[das]`**, **`R=[E. L.]`** (*Euer Liebden*), and sibling-only **`B=[der]`**.
+  - **WVO 153** (1 September 1566, Loc. 9819/5, f. 1–7v): 16-line cipher postscript on f. 4 with two contemporary decipherments (f. 5, f. 7). **Same 1563–1566 Orange–Saxony 1-to-1 cipher system**: high-resolution inspection of f. 4 confirms `l`/`m` (`Λ` in *caLuinismus*, *aLLen*, *Landen* vs. 3-stroke `μ` in *erbarMen*, *caluinisMus*), `s`/`b` (`6` in *eS*, *einreiSSet*, *confeSSion* vs. flat-topped `ō` in *aBer*, *erBarmen*, *uBer*), the dedicated hooked-loop trigraph **`ʃ=[sch]`** (line 6 of f. 4 in *uer[sch]onen* = *verschonen*), plus nomenclator word/title signs **`K=[die]`**, **`M=[und]`**, **`w=[das]`**, **`R=[E. L.]`** (*Euer Liebden*), and sibling-only **`B=[der]`**.
+  - **WVO 124** (16 April 1564, cipher enclosure on f. 134, German text on f. 135; cited per Andrew Beling / `ajbeling`, `#3182#issuecomment-7970830290`, not independently downloaded here): additional contemporary witness confirming separate `l`/`m`, separate `s`/`b`, and the hooked-loop `sch` trigraph.
 
 ## 3. Cipher Statistics & Key Table (Pure 1-to-1, Zero Polyphones)
 
 - **Total tokens:** `240` across `8` lines (`34, 28, 30, 30, 29, 33, 28, 28`)
-- **Distinct glyphs:** **`27`** (`24` attested `>= 2×` + `3` singletons `1×`: `M=[und]`, `R=[E.L.]`, `↓=k` variant; `0` zero-occurrence entries; **`0` polyphones**):
-  - **21 letters across 22 single-letter glyphs:** `0=a`, `ō=b` (`2×`), `d=c`, `T=d`, `3=e`, `P=f`, `Q=g` (`6×`), `1=h`, `2=i`, `ψ=k` (`4×`) + `↓=k` (`1×`, inverted trident after `c` in *kranck*), `Λ=l` (`8×`), `μ=m` (`9×`), `v=n`, `4=o`, `Φ=p`, `θ=r`, `6=s` (`14×`), `9=t`, `5=u` (ENHG `u/v`), `8=w`, `Y=z` (`3×`).
+- **Distinct glyphs:** **`28`** (`24` attested `>= 2×` + `4` singletons `1×`: `M=[und]`, `R=[E.L.]`, `↓=k` variant, `ʃ=sch` trigraph; `0` zero-occurrence entries; **`0` polyphones**):
+  - **21 letters across 22 single-letter glyphs:** `0=a`, `ō=b` (`2×`), `d=c`, `T=d`, `3=e`, `P=f`, `Q=g` (`6×`), `1=h`, `2=i`, `ψ=k` (`4×`) + `↓=k` (`1×`, inverted trident after `c` in *kranck*), `Λ=l` (`8×`), `μ=m` (`9×`), `v=n`, `4=o`, `Φ=p`, `θ=r`, `6=s` (`13×`), `9=t`, `5=u` (ENHG `u/v`), `8=w`, `Y=z` (`3×`).
+  - **1 trigraph glyph:** `ʃ=sch` (`1×`, `L6#15` *schlagen*, tall rising stroke ending in a closed top loop/hook; also verified in WVO nr. 153 f. 4 *verschonen*).
   - **5 nomenclator word/title codes:** `N=[wir]`, `R=[E.L.]`, `w=[das]`, `K=[die]`, `M=[und]`.
-- **Index of Coincidence (IC):** `0.0692`
+- **Index of Coincidence (IC):** `0.0687`
 - **Top bigrams:** `3 v` (`13`, `en`), `3 θ` (`9`, `er`), `3 2` (`6`, `ei`), `T 3` (`6`, `de`), `d 1` (`5`, `ch`), `6 3` (`5`, `se`)
 
 Key visual distinctions confirmed directly on `f. 139`:
 - **`l` (`Λ`, `8×`) vs. `m` (`μ`, `9×`):** `l` is a clean 2-stroke inverted-V, whereas `m` carries a distinct inner middle vertical leg (compare `L1` *freundtLicheM*, `L4` *weLche uerMeLden*, `L6` *MahL*).
-- **`s` (`6`, `14×`) vs. `b` (`ō`, `2×`):** `s` is an open rising `6`-hook (including the `L6#5` slip *adesn*), whereas `b` is a closed oval topped by a flat horizontal bar (`L3#23` *Bekommen*, `L4#3` *haBen*).
+- **`s` (`6`, `13×`) vs. `sch` (`ʃ`, `1×`) vs. `b` (`ō`, `2×`):** `s` is a compact open rising `6`-hook (including the `L6#5` slip *adesn*), `sch` (`L6#15` *schlagen*) has a distinct tall diagonal rising stroke ending in a closed top loop/hook, and `b` is a closed oval topped by a flat horizontal bar (`L3#23` *Bekommen*, `L4#3` *haBen*).
 - **`g` (`Q`, `6×`) vs. `z` (`Y`, `3×`):** `g` has a closed oval/loop top above a crossbarred descender (`L4#27` *konniGin*, `L8#17` *erlediGet*), whereas `z` has an open V-fork top (`L3#16` *Zeitung*, `L6#7` *Zweh*, `L6#26` *Zwei*).
 - **`f` (`P`, `3×`) vs. `t` (`9`, `8×`):** straight-stemmed `P` (`L5#5` *heFtig*) vs. curved-hook `9` (`L5#6` *hefTig*).
 
@@ -51,7 +53,7 @@ The table below keeps the **strict mechanical key output** strictly separate fro
 | 3 | 30 | `hispanienanderezeitungbekommen` | `hispanien andere zeitung bekommen` |
 | 4 | 30 | `habenwelcheuermelden[das][die]konnigin` | `haben, welche uermelden, [das] [die] konnigin` |
 | 5 | 29 | `soheftigkranckwordensei[das]manhr` | `so heftig kranck worden sei, [das] man <h>r` |
-| 6 | 33 | `[die]adesnzwehmahlslagen[und]auchzweimahl` | `[die] ade<s>n zwe<h> mahl slagen [und] auch zwei mahl` |
+| 6 | 33 | `[die]adesnzwehmahlschlagen[und]auchzweimahl` | `[die] ade<s>n zwe<h> mahl schlagen [und] auch zwei mahl` |
 | 7 | 28 | `purgierenmussendermassen[das]sie` | `purgieren mussen, dermassen [das] sie` |
 | 8 | 28 | `irerfruchterledigetwordensei` | `irer frucht erlediget worden sei.` |
 

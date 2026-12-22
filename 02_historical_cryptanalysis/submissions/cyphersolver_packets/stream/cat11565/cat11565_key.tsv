@@ -6,7 +6,7 @@ v	n	27	11.25	letter	WVO 98, 126, 153	Curved u/hook glyph; n
 2	i	17	7.08	letter	WVO 98, 126, 153	Unambiguous vowel i
 0	a	15	6.25	letter	WVO 98, 126, 153	Unambiguous vowel a
 1	h	14	5.83	letter	WVO 98, 126, 153	Vertical stroke; h (also at L5#28 and L6#10 where i is expected)
-6	s	14	5.83	letter	WVO 98, 126, 153	Open rising 6-hook; s (distinct from flat-topped oval b; also slip at L6#5 ade<s>n)
+6	s	13	5.42	letter	WVO 98, 126, 153	Open rising 6-hook; s (distinct from flat-topped oval b and hooked-loop trigraph sch; also slip at L6#5 ade<s>n)
 5	u	12	5.00	letter	WVO 98, 126, 153	ENHG u/v (used for consonantal v in vertrauen, verhalten, vermelden)
 T	d	9	3.75	letter	WVO 98, 126, 153	Tall crossed d-loop; d
 μ	m	9	3.75	letter	WVO 98, 126, 153	Three-stroke inverted V with inner middle vertical leg; m (compare freundtlicheM, MahL, bekoMMen; also WVO 98 wilhalM/gruMbach and WVO 153 erbarMen/caluinisMus)
@@ -26,4 +26,5 @@ N	[wir]	2	0.83	nomenclator	WVO 126	Capital N; word code for wir (L1#1, L2#16)
 Φ	p	2	0.83	letter	WVO 98, 126, 153	Vertical-barred oval (Greek phi); p
 M	[und]	1	0.42	nomenclator	WVO 126, 153	Cursive M; word code for und
 R	[E.L.]	1	0.42	nomenclator	WVO 126, 153	Capital R; title code for E. L. (Euer Liebden)
+ʃ	sch	1	0.42	trigraph	WVO 126, 153 (and WVO 124 per ajbeling #3182)	Tall rising diagonal stroke ending in a closed top loop/hook; sch (L6#15 schlagen; verified on pixels in WVO 153 f. 4 verschonen)
 ↓	k	1	0.42	letter_variant	WVO 126 (L5#14)	Inverted trident variant of psi used after d (c) in kranck

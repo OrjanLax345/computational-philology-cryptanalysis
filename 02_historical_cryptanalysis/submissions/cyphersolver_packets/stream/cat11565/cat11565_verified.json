@@ -9,13 +9,13 @@
   "verdict": "FULL_BREAK",
   "extent": "complete",
   "method": "Matched to triple-witnessed 1563-1566 Orange-Saxony 1-to-1 monoalphabetic nomenclator key (zero polyphones; contemporary decipherments in WVO 98 f. 67 and WVO 153 f. 5 & f. 7)",
-  "revision_note": "Amended 2026-12-22 following external peer review by gustavfagerlind-bump (issue #3181 comment #7968650037): split l (Lambda, 2-stroke) vs m (mu, 3-stroke with middle vertical leg), split s (6, open rising hook) vs b (o-macron, flat-topped oval), and corrected L8#17 from Y(z) to Q(g) (erlediget clean, 3 slips remaining, 237/240 = 98.8% exact, 0 polyphones). Independent visual check also confirms both l/m and s/b distinctions in sibling witnesses WVO nr. 98 (1563, f. 66) and WVO nr. 153 (1566, f. 4).",
+  "revision_note": "Amended 2026-12-22 following external peer reviews by gustavfagerlind-bump (issue #3181 comment #7968650037: split l/m and s/b, fixed L8#17 Q=g) and Andrew Beling / ajbeling (issue #3182 comment #7970830290: split L6#15 hooked-loop trigraph sch -> schlagen, verified on bare ink on f. 139 and in WVO nr. 153 f. 4 verschonen; WVO nr. 124 f. 134-135 cited per ajbeling). Result: 28 distinct glyphs, 0 polyphones, 237/240 (98.8%) clean literal tokens, 3 slips remaining.",
   "prior_art_status": "No decipherment noted in WVO or project notes prior to this reading; later faint pencil annotation 'e e r e' (and 'e') above L1#4-7 and L1#14 stops after 5 letters (incorrect guess v=e, 3=r).",
   "metrics": {
     "total_tokens": 240,
-    "distinct_glyphs": 27,
+    "distinct_glyphs": 28,
     "line_count": 8,
-    "index_of_coincidence": 0.0692,
+    "index_of_coincidence": 0.0687,
     "tokens_mapped_by_key": 240,
     "mapped_pct": 100.0,
     "clean_literal_tokens": 237,
@@ -146,9 +146,9 @@
     {
       "line": 6,
       "token_count": 33,
-      "cipher_tokens": "K 0 T 3 6 v Y 8 3 1 μ 0 1 Λ 6 Λ 0 Q 3 v M 0 5 d 1 Y 8 3 2 μ 0 1 Λ",
-      "strict_decode": "[die]adesnzwehmahlslagen[und]auchzweimahl",
-      "editorial_enhg": "[die] ade<s>n zwe<h> mahl slagen [und] auch zwei mahl"
+      "cipher_tokens": "K 0 T 3 6 v Y 8 3 1 μ 0 1 Λ ʃ Λ 0 Q 3 v M 0 5 d 1 Y 8 3 2 μ 0 1 Λ",
+      "strict_decode": "[die]adesnzwehmahlschlagen[und]auchzweimahl",
+      "editorial_enhg": "[die] ade<s>n zwe<h> mahl schlagen [und] auch zwei mahl"
     },
     {
       "line": 7,
@@ -223,11 +223,11 @@
     {
       "glyph": "6",
       "strict_value": "s",
-      "count": 14,
-      "pct": 5.83,
+      "count": 13,
+      "pct": 5.42,
       "category": "letter",
       "witnesses": "WVO 98, 126, 153",
-      "note": "Open rising 6-hook; s (distinct from flat-topped oval b; also slip at L6#5 ade<s>n)"
+      "note": "Open rising 6-hook; s (distinct from flat-topped oval b and hooked-loop trigraph sch; also slip at L6#5 ade<s>n)"
     },
     {
       "glyph": "5",
@@ -399,6 +399,15 @@
       "category": "nomenclator",
       "witnesses": "WVO 126, 153",
       "note": "Capital R; title code for E. L. (Euer Liebden)"
+    },
+    {
+      "glyph": "ʃ",
+      "strict_value": "sch",
+      "count": 1,
+      "pct": 0.42,
+      "category": "trigraph",
+      "witnesses": "WVO 126, 153 (and WVO 124 per ajbeling #3182)",
+      "note": "Tall rising diagonal stroke ending in a closed top loop/hook; sch (L6#15 schlagen; verified on pixels in WVO 153 f. 4 verschonen)"
     },
     {
       "glyph": "↓",

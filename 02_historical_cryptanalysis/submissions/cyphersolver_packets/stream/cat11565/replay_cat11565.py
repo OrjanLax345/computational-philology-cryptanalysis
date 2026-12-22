@@ -20,11 +20,12 @@ from typing import Any
 
 HERE = Path(__file__).resolve().parent
 
-# Verbatim glyph-by-glyph transcription of f. 139 (8 lines, 240 tokens, 27 distinct glyphs).
-# Glyph legend (pure 1-to-1 letter substitution + 5 nomenclator word/title signs; 0 polyphones):
+# Verbatim glyph-by-glyph transcription of f. 139 (8 lines, 240 tokens, 28 distinct glyphs).
+# Glyph legend (pure 1-to-1 letter substitution + 1 trigraph + 5 nomenclator signs; 0 polyphones):
 #   N, K, M, R, w  -> nomenclator word/title signs (wir, die, und, E. L., das)
 #   0,1,2,3,4,5,8,9 -> numeral-like cipher signs (a, h, i, e, o, u/v, w, t)
-#   6 -> open rising 6-hook (s)          ō -> closed oval with flat top bar (b)
+#   6 -> open rising 6-hook (s)          ʃ -> tall rising stroke with closed top loop/hook (sch, L6#15)
+#   ō -> closed oval with flat top bar (b)
 #   d -> tall uncrossed d-loop (c)       T -> tall crossed d-loop (d)
 #   P -> straight-stemmed p/q-like (f)   Q -> closed-loop top + crossbarred descender (g)
 #   Y -> open V-fork + crossbarred descender (z)   theta -> barred oval (r)
@@ -37,14 +38,15 @@ RAW_LINES: list[str] = [
     "1 2 6 Φ 0 v 2 3 v 0 v T 3 θ 3 Y 3 2 9 5 v Q ō 3 ψ 4 μ μ 3 v",
     "1 0 ō 3 v 8 3 Λ d 1 3 5 3 θ μ 3 Λ T 3 v w K ψ 4 v v 2 Q 2 v",
     "6 4 1 3 P 9 2 Q ψ θ 0 v d ↓ 8 4 θ T 3 v 6 3 2 w μ 0 v 1 θ",
-    "K 0 T 3 6 v Y 8 3 1 μ 0 1 Λ 6 Λ 0 Q 3 v M 0 5 d 1 Y 8 3 2 μ 0 1 Λ",
+    "K 0 T 3 6 v Y 8 3 1 μ 0 1 Λ ʃ Λ 0 Q 3 v M 0 5 d 1 Y 8 3 2 μ 0 1 Λ",
     "Φ 5 θ Q 2 3 θ 3 v μ 5 6 6 3 v T 3 θ μ 0 6 6 3 v w 6 2 3",
     "2 θ 3 θ P θ 5 d 1 9 3 θ Λ 3 T 2 Q 3 9 8 4 θ T 3 v 6 3 2",
 ]
 
-# Key table for the 1563-1566 Orange-Saxony cipher (witnessed in WVO 98, 126, 153).
-# Amended per peer review by gustavfagerlind-bump (issue #3181 comment #7968650037):
-# pure 1-to-1 letter substitution with zero polyphones (l/m and s/b distinct; L8#17 is Q=g).
+# Key table for the 1563-1566 Orange-Saxony cipher (witnessed in WVO 98, 124, 126, 153).
+# Amended per peer review by gustavfagerlind-bump (issue #3181 comment #7968650037)
+# and Andrew Beling / ajbeling (issue #3182 comment #7970830290):
+# pure 1-to-1 letter substitution + dedicated sch trigraph + 5 nomenclator signs (zero polyphones).
 KEY_TABLE: dict[str, dict[str, Any]] = {
     "0": {"strict": "a", "category": "letter", "witnesses": "WVO 98, 126, 153", "note": "Unambiguous vowel a"},
     "ō": {"strict": "b", "category": "letter", "witnesses": "WVO 98, 126, 153", "note": "Closed oval with flat horizontal bar on top; b (L3 bekommen, L4 haben; also WVO 98 beij/Grumbach and WVO 153 aber/erbarmen/uber)"},
@@ -63,7 +65,8 @@ KEY_TABLE: dict[str, dict[str, Any]] = {
     "4": {"strict": "o", "category": "letter", "witnesses": "WVO 98, 126, 153", "note": "Unambiguous vowel o"},
     "Φ": {"strict": "p", "category": "letter", "witnesses": "WVO 98, 126, 153", "note": "Vertical-barred oval (Greek phi); p"},
     "θ": {"strict": "r", "category": "letter", "witnesses": "WVO 98, 126, 153", "note": "Horizontal-barred oval (Greek theta); r"},
-    "6": {"strict": "s", "category": "letter", "witnesses": "WVO 98, 126, 153", "note": "Open rising 6-hook; s (distinct from flat-topped oval b; also slip at L6#5 ade<s>n)"},
+    "6": {"strict": "s", "category": "letter", "witnesses": "WVO 98, 126, 153", "note": "Open rising 6-hook; s (distinct from flat-topped oval b and hooked-loop trigraph sch; also slip at L6#5 ade<s>n)"},
+    "ʃ": {"strict": "sch", "category": "trigraph", "witnesses": "WVO 126, 153 (and WVO 124 per ajbeling #3182)", "note": "Tall rising diagonal stroke ending in a closed top loop/hook; sch (L6#15 schlagen; verified on pixels in WVO 153 f. 4 verschonen)"},
     "9": {"strict": "t", "category": "letter", "witnesses": "WVO 98, 126, 153", "note": "Curved 9-like hook; distinct from straight-stemmed P (f)"},
     "5": {"strict": "u", "category": "letter", "witnesses": "WVO 98, 126, 153", "note": "ENHG u/v (used for consonantal v in vertrauen, verhalten, vermelden)"},
     "8": {"strict": "w", "category": "letter", "witnesses": "WVO 98, 126, 153", "note": "Numeral 8-like glyph; w"},
@@ -87,7 +90,7 @@ EDITORIAL_LINES: list[str] = [
     "hispanien andere zeitung bekommen",
     "haben, welche uermelden, [das] [die] konnigin",
     "so heftig kranck worden sei, [das] man <h>r",
-    "[die] ade<s>n zwe<h> mahl slagen [und] auch zwei mahl",
+    "[die] ade<s>n zwe<h> mahl schlagen [und] auch zwei mahl",
     "purgieren mussen, dermassen [das] sie",
     "irer frucht erlediget worden sei.",
 ]
@@ -274,7 +277,7 @@ def build_data() -> tuple[dict[str, Any], list[dict[str, Any]], list[dict[str, A
         "verdict": "FULL_BREAK",
         "extent": "complete",
         "method": "Matched to triple-witnessed 1563-1566 Orange-Saxony 1-to-1 monoalphabetic nomenclator key (zero polyphones; contemporary decipherments in WVO 98 f. 67 and WVO 153 f. 5 & f. 7)",
-        "revision_note": "Amended 2026-12-22 following external peer review by gustavfagerlind-bump (issue #3181 comment #7968650037): split l (Lambda, 2-stroke) vs m (mu, 3-stroke with middle vertical leg), split s (6, open rising hook) vs b (o-macron, flat-topped oval), and corrected L8#17 from Y(z) to Q(g) (erlediget clean, 3 slips remaining, 237/240 = 98.8% exact, 0 polyphones). Independent visual check also confirms both l/m and s/b distinctions in sibling witnesses WVO nr. 98 (1563, f. 66) and WVO nr. 153 (1566, f. 4).",
+        "revision_note": "Amended 2026-12-22 following external peer reviews by gustavfagerlind-bump (issue #3181 comment #7968650037: split l/m and s/b, fixed L8#17 Q=g) and Andrew Beling / ajbeling (issue #3182 comment #7970830290: split L6#15 hooked-loop trigraph sch -> schlagen, verified on bare ink on f. 139 and in WVO nr. 153 f. 4 verschonen; WVO nr. 124 f. 134-135 cited per ajbeling). Result: 28 distinct glyphs, 0 polyphones, 237/240 (98.8%) clean literal tokens, 3 slips remaining.",
         "prior_art_status": "No decipherment noted in WVO or project notes prior to this reading; later faint pencil annotation 'e e r e' (and 'e') above L1#4-7 and L1#14 stops after 5 letters (incorrect guess v=e, 3=r).",
         "metrics": {
             "total_tokens": n,
