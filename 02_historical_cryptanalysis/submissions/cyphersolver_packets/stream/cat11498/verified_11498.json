@@ -1,0 +1,236 @@
+{
+  "schema_version": 1,
+  "license": "MIT",
+  "catalogue_id": 11498,
+  "title": "Minister of War Ogazon to General Francisco Tolentino, Tepic, second code telegram, 9 July 1877",
+  "shelfmark": "AHSEDENA, Fondo Operaciones Militares, exp. XI/481.4/11826, PDF p. 108",
+  "shelfmark_cluster": "ahsedena:xi.481.4.11826",
+  "date": "1877-07-09",
+  "sender": "Pedro Ogazon, Minister of War and Marine",
+  "recipient": "General Francisco Tolentino, Tepic",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "method": "not solved",
+  "blocker": "needs-codebook (un-digitized 1877 printed Mexican War Ministry dictionary / Clave del C. Presidente; 0 exact word-code overlaps with sibling glosses on 11826 p.109 or 9920 p.30, though p.108 5349 vs p.109 3349='Embarcar' is a near-hit 5/3 digit discrepancy)",
+  "cipher_system_identified": {
+    "name": "Clave del C. Presidente (Mexican War Ministry 3-tier numbered codebook)",
+    "named_in_witness": "AHSEDENA XI/481.4/9920 PDF pp. 14 & 46 (April-June 1878)",
+    "probable_printed_relation": "Diccionario telegrafico (Mexico: Imprenta del Gobierno, en Palacio, a cargo de Manuel Rivera, 1877; 256 pp.; un-digitized)"
+  },
+  "source_scans": [
+    {
+      "file": "sedena_11826.pdf",
+      "bytes": 96042640,
+      "sha256": "1c3d54793b6bfbd086150a7d86de6bb43c112376cc739097af7f0a912983988c",
+      "url": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11826.pdf",
+      "role": "primary_target_pdf_p108_and_p109_reply_gloss"
+    },
+    {
+      "file": "sedena_9920.pdf",
+      "bytes": 10073020,
+      "sha256": "51c94668f51116acd7c3755711539f36231de2c03974db8091e4fe6757ad6cfc",
+      "url": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9920.pdf",
+      "role": "sibling_dossier_naming_Clave_del_C_Presidente_p14_syllabary_and_p30_clear_pair"
+    }
+  ],
+  "transcription_verbatim_lines": [
+    "Julio 9. de 1877.",
+    "C. Gral Tolentino",
+    "Tepic",
+    "Dispone el C. Presidente que",
+    "5,028? [5/6?], 38^c Ud el 5,349, de los —",
+    "7,207, q^s. q^s con el 5,693, de 15. 115.",
+    "72. 20. 151? [5/8?]. 223. no lo, 132. 167. 48",
+    "187. 43 mas que 1,465. = 6,935 q^s q^s",
+    "por 5,516.",
+    "Ogazon [rubric]"
+  ],
+  "encoded_tokens": [
+    {
+      "raw": "5,028?",
+      "norm": "5028",
+      "tier": "word_4digit",
+      "uncertain": true,
+      "note": "first digit 5/6 cursive ambiguity"
+    },
+    {
+      "raw": "38^c",
+      "norm": "38^c",
+      "tier": "grammar_c",
+      "uncertain": false,
+      "note": "conjugation/tense/person marker"
+    },
+    {
+      "raw": "5,349",
+      "norm": "5349",
+      "tier": "word_4digit",
+      "uncertain": false,
+      "note": "clear 5 crossbar; cf. 3349='Embarcar' [pencil] on p.109 reply"
+    },
+    {
+      "raw": "7,207",
+      "norm": "7207",
+      "tier": "word_4digit",
+      "uncertain": false,
+      "note": "4-digit word"
+    },
+    {
+      "raw": "q^s",
+      "norm": "q^s",
+      "tier": "grammar_qs",
+      "uncertain": false,
+      "note": "plural/nominal marker"
+    },
+    {
+      "raw": "q^s",
+      "norm": "q^s",
+      "tier": "grammar_qs",
+      "uncertain": false,
+      "note": "plural/nominal marker (doubled)"
+    },
+    {
+      "raw": "5,693",
+      "norm": "5693",
+      "tier": "word_4digit",
+      "uncertain": false,
+      "note": "4-digit word"
+    },
+    {
+      "raw": "15",
+      "norm": "15",
+      "tier": "low_numeric",
+      "uncertain": false,
+      "note": "spell-out span 1 (after 'de')"
+    },
+    {
+      "raw": "115",
+      "norm": "115",
+      "tier": "low_numeric",
+      "uncertain": false,
+      "note": "spell-out span 1"
+    },
+    {
+      "raw": "72",
+      "norm": "72",
+      "tier": "low_numeric",
+      "uncertain": false,
+      "note": "spell-out span 1"
+    },
+    {
+      "raw": "20",
+      "norm": "20",
+      "tier": "low_numeric",
+      "uncertain": false,
+      "note": "spell-out span 1; ALSO recurs 3x on 9920 p.14 (L1, L5, and L5-L6 before repeated 4-token span 59-230-252-238)"
+    },
+    {
+      "raw": "151?",
+      "norm": "151",
+      "tier": "low_numeric",
+      "uncertain": true,
+      "note": "spell-out span 1; middle digit 5/8 ambiguity"
+    },
+    {
+      "raw": "223",
+      "norm": "223",
+      "tier": "low_numeric",
+      "uncertain": false,
+      "note": "spell-out span 1; ALSO recurs in 11826 p.107 (#11497)"
+    },
+    {
+      "raw": "132",
+      "norm": "132",
+      "tier": "low_numeric",
+      "uncertain": false,
+      "note": "spell-out span 2 (after 'no lo,')"
+    },
+    {
+      "raw": "167",
+      "norm": "167",
+      "tier": "low_numeric",
+      "uncertain": false,
+      "note": "spell-out span 2; ALSO recurs in 11826 p.107 (#11497)"
+    },
+    {
+      "raw": "48",
+      "norm": "48",
+      "tier": "low_numeric",
+      "uncertain": false,
+      "note": "spell-out span 2"
+    },
+    {
+      "raw": "187",
+      "norm": "187",
+      "tier": "low_numeric",
+      "uncertain": false,
+      "note": "spell-out span 2 (cf. curved 7 in 7207, 72)"
+    },
+    {
+      "raw": "43",
+      "norm": "43",
+      "tier": "low_numeric",
+      "uncertain": false,
+      "note": "spell-out span 2"
+    },
+    {
+      "raw": "1,465",
+      "norm": "1465",
+      "tier": "word_4digit",
+      "uncertain": false,
+      "note": "4-digit word"
+    },
+    {
+      "raw": "6,935",
+      "norm": "6935",
+      "tier": "word_4digit",
+      "uncertain": false,
+      "note": "4-digit word"
+    },
+    {
+      "raw": "q^s",
+      "norm": "q^s",
+      "tier": "grammar_qs",
+      "uncertain": false,
+      "note": "plural/nominal marker"
+    },
+    {
+      "raw": "q^s",
+      "norm": "q^s",
+      "tier": "grammar_qs",
+      "uncertain": false,
+      "note": "plural/nominal marker (doubled)"
+    },
+    {
+      "raw": "5,516",
+      "norm": "5516",
+      "tier": "word_4digit",
+      "uncertain": false,
+      "note": "4-digit word"
+    }
+  ],
+  "metrics": {
+    "encoded_tokens_total": 23,
+    "distinct_normalized_tokens": 20,
+    "tier_word_4digit_occ": 7,
+    "tier_word_4digit_distinct": 7,
+    "tier_low_numeric_occ": 11,
+    "tier_low_numeric_distinct": 11,
+    "tier_grammar_c_occ": 1,
+    "tier_grammar_qs_occ": 4,
+    "uncertain_digits_count": 2,
+    "exact_witness_overlap_count": 0,
+    "exact_witness_overlap": [],
+    "cross_doc_low_tier_overlaps": [
+      "20",
+      "167",
+      "223"
+    ],
+    "cross_doc_low_tier_overlap_count": 3,
+    "near_hit_pair": "p.108 5349 vs p.109 reply 3349 ('Embarcar' pencil; 5/3 leading-digit discrepancy)",
+    "crosswalk_tsv_rows": 20
+  },
+  "sibling_relation": {
+    "cat_11497": "Preceding telegram on PDF p. 107 (9 July 1877) in the exact same codebook; shares low-tier tokens 167 and 223 plus q^s grammar markers.",
+    "p109_reply": "Tolentino reply (14 July 1877) mentions 6024 ('reclutaje') and 3349 ('Embarcar' vapores); 270-215-50 low-tier sequence also carries faint pencil notes.",
+    "exp_9920_p14": "Veracruz telegram (22 April 1878, L. M. y Teran) explicitly signed 'Clave del Sr. Presidente'; repeats 4-token low-tier sequence 59-230-252-238 twice (L2-L3 & L6) and contains token 20 three times (L1, L5, L5-L6)."
+  }
+}

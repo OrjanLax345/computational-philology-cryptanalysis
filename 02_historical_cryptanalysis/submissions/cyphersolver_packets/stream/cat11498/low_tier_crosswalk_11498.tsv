@@ -1,0 +1,22 @@
+# MIT License. AHSEDENA XI/481.4/11826 p.108 (#11498) token inventory and cross-document overlap crosswalk.
+code	tier	witnesses	cross_doc_match	note
+15	low_numeric	11826_p108	none	Span 1 token 1 after 'de'
+115	low_numeric	11826_p108	none	Span 1 token 2
+72	low_numeric	11826_p108	none	Span 1 token 3
+20	low_numeric	11826_p108; 9920_p14 (3x)	9920_p14	Recurs 3x on 9920 p.14 (L1, L5, and L5-L6 preceding repeated 59-230-252-238)
+151	low_numeric	11826_p108	none	Span 1 token 5 (middle digit 5/8 ambiguity)
+223	low_numeric	11826_p108; 11826_p107	11826_p107	Cross-message overlap with #11497 (203-217-223)
+132	low_numeric	11826_p108	none	Span 2 token 1 after 'no lo,'
+167	low_numeric	11826_p108; 11826_p107	11826_p107	Cross-message overlap with #11497 (224-167-113-168-42-175)
+48	low_numeric	11826_p108	none	Span 2 token 3
+187	low_numeric	11826_p108	none	Span 2 token 4
+43	low_numeric	11826_p108	none	Span 2 token 5
+5028	word_4digit	11826_p108	none	Uncertain leading digit 5/6; precedes 38^c
+5349	word_4digit	11826_p108	near_hit:3349_p109	Clear 5 crossbar on p.108; reply p.109 cites 3349 ('Embarcar' pencil, possible 5/3 slip)
+7207	word_4digit	11826_p108	none	Followed by doubled q^s q^s plural marker
+5693	word_4digit	11826_p108	none	Preceded by 'con el' and followed by 'de' + span 1
+1465	word_4digit	11826_p108	none	Follows 'mas que'
+6935	word_4digit	11826_p108	none	Followed by doubled q^s q^s plural marker
+5516	word_4digit	11826_p108	none	Final token after 'por'
+38^c	grammar_c	11826_p108	structural_only	Verb conjugation marker after 5028?
+q^s	grammar_qs	11826_p108; 11826_p107; 11826_p109; 9920_p30	multi_witness	Plural/nominal marker (4x on p.108 in two doubled pairs)
