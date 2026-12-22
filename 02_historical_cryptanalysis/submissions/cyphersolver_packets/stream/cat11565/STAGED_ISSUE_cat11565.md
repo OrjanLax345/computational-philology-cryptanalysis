@@ -2,35 +2,36 @@
 
 # Solution: catalogue 11565 (WVO nr. 126, 16 September 1564)
 
-**License:** MIT License (all transcription, key tables, scripts, and text in this packet are released under MIT; no archival scan images are redistributed).
+**License:** MIT License (all transcription, key tables, scripts, and text in this packet are released under MIT; no archival scan images are redistributed).  
+**Revision Note (2026-12-22):** Amended following peer review by `gustavfagerlind-bump` (issue `#3181`, comment `#7968650037`): split `l` (`Λ`, `8×`) vs. `m` (`μ`, `9×`), split `s` (`6`, `14×`) vs. `b` (`ō`, `2×`), and corrected `L8#17` to `Q` (`g` → clean *erlediget*), eliminating all polyphones and reducing ink slips from 4 to 3 (`237/240 = 98.8%` exact). Both `l`/`m` and `s`/`b` stroke distinctions were also verified on sibling scans WVO nr. 98 (`f. 66`) and WVO nr. 153 (`f. 4`).
 
 - **Target:** catalogue 11565 (`WVO nr. 126`)
 - **Archive & Shelfmark:** Sächsisches Hauptstaatsarchiv Dresden, Geheimer Rat (Geheimes Archiv), Loc. 8510/5, Schreiben, f. 138r–140v; cipher postscript on **f. 139** (PDF page 4)
-- **Method:** Key recovery / sibling matching against the triple-witnessed 1563–1566 Orange–Saxony monoalphabetic-polyphonic nomenclator (contemporary decipherments in WVO nr. 98 f. 67 and WVO nr. 153 f. 5 & f. 7). Earlier sibling WVO nr. 74 (1562) uses a distinct cipher alphabet.
-- **Extent:** **complete** (`FULL_BREAK`) — **240/240 (100.0%)** tokens mapped deterministically by the key; **236/240 (98.3%)** clean literal letter sense; **4/240 (1.7%)** flagged as apparent copyist/encoding slips (`L5#28`, `L6#5`, `L6#10`, `L8#17`).
+- **Method:** Key recovery / sibling matching against the triple-witnessed 1563–1566 Orange–Saxony 1-to-1 monoalphabetic nomenclator (zero polyphones; contemporary decipherments in WVO nr. 98 f. 67 and WVO nr. 153 f. 5 & f. 7). Earlier sibling WVO nr. 74 (1562) uses a distinct cipher alphabet.
+- **Extent:** **complete** (`FULL_BREAK`) — **240/240 (100.0%)** tokens mapped deterministically by the key; **237/240 (98.8%)** clean literal letter sense; **3/240 (1.25%)** flagged as apparent copyist/encoding slips (`L5#28`, `L6#5`, `L6#10`).
 - **Prior art:** No decipherment was noted in WVO or existing project notes. A faint later pencil annotation `e e r e` (and `e`) above `L1#4–7` and `L1#14` reflects an unsuccessful guess (`v=e, 3=r`) and stops after five letters.
 
-## Summary of Cipher Key (1563–1566 Orange–Saxony System)
+## Summary of Cipher Key (1563–1566 Orange–Saxony System — Pure 1-to-1, Zero Polyphones)
 
-- **Index of Coincidence:** `0.0726` (240 tokens, 25 distinct glyphs, 8 lines)
-- **Single-letter signs (17):** `0=a`, `d=c`, `T=d`, `3=e`, `P=f` (straight stem, distinct from `9`), `Q=g`, `1=h`, `2=i`, `ψ=k`, `↓=k` (inverted trident in `kranck`, `L5#14`), `v=n`, `4=o`, `Φ=p`, `θ=r`, `9=t` (curved hook), `5=u` (incl. ENHG `v`), `8=w`, `Y=z` *(note: 18 entries if counting `ψ` and `↓` separately; 17 letters plus `↓` variant)*
-- **Dual-value polyphones (2):** `Λ={l/m}`, `6={s/b}` (both attested identically in WVO 98 and WVO 153)
-- **Nomenclator word/title codes (5 in f. 139):** `N=[wir]`, `R=[E.L.]` (*Euer Liebden*), `w=[das]`, `K=[die]`, `M=[und]` (`R`, `w`, `K`, `M` independently attested in WVO 153; sibling-only `B=[der]` does not appear in f. 139)
+- **Index of Coincidence:** `0.0692` (`240` tokens, `27` distinct glyphs, `8` lines)
+- **Attestation split:** **`27` active entries = `24` attested `>= 2×` + `3` singletons (`1×`: `M=[und]`, `R=[E.L.]`, `↓=k` variant)**, `0` zero-occurrence entries, **`0` polyphones**.
+- **Single-letter signs (`21` letters across `22` glyphs):** `0=a`, `ō=b` (flat-topped oval, `2×`: L3 *bekommen*, L4 *haben*), `d=c`, `T=d`, `3=e`, `P=f` (straight stem, distinct from `9`), `Q=g` (closed-loop top + crossbarred descender, `6×`, incl. L8#17 *erlediget*), `1=h`, `2=i`, `ψ=k` (`4×`), `↓=k` (inverted trident in *kranck*, `L5#14`), `Λ=l` (2-stroke inverted-V, `8×`), `μ=m` (3-stroke inverted-V with inner middle vertical leg, `9×`), `v=n`, `4=o`, `Φ=p`, `θ=r`, `6=s` (open rising 6-hook, `14×`), `9=t` (curved hook), `5=u` (incl. ENHG `v`), `8=w`, `Y=z` (open V-fork top + crossbarred descender, `3×`).
+- **Nomenclator word/title codes (`5` in f. 139):** `N=[wir]`, `R=[E.L.]` (*Euer Liebden*), `w=[das]`, `K=[die]`, `M=[und]` (`R`, `w`, `K`, `M` independently attested in WVO 153; sibling-only `B=[der]` does not appear in f. 139).
 
 ## Line-by-Line Decipherment
 
 | Line | Cipher Tokens | Strict Programmatic Decode | Editorial ENHG Reading |
 |---:|---|---|---|
-| 1 | `N ψ 4 v v 3 v 0 5 d 1 R 2 v P θ 3 5 v T 9 Λ 2 d 1 3 Λ 5 3 θ 9 θ 0 5` | `[wir]konnenauch[E.L.]infreundt{l/m}iche{l/m}uertrau` | `[wir] konnen auch [E. L.] in freundtlichem uertrau-` |
-| 2 | `3 v v 2 9 5 3 θ 1 0 Λ 9 3 v w N 6 3 2 T 1 3 θ 4 0 5 6 6` | `ennituerha{l/m}ten[das][wir]{s/b}eidheroau{s/b}{s/b}` | `en nit uerhalten, [das] [wir] seidhero auss` |
-| 3 | `1 2 6 Φ 0 v 2 3 v 0 v T 3 θ 3 Y 3 2 9 5 v Q 6 3 ψ 4 Λ Λ 3 v` | `hi{s/b}panienanderezeitung{s/b}eko{l/m}{l/m}en` | `hispanien andere zeitung bekommen` |
-| 4 | `1 0 6 3 v 8 3 Λ d 1 3 5 3 θ Λ 3 Λ T 3 v w K ψ 4 v v 2 Q 2 v` | `ha{s/b}enwe{l/m}cheuer{l/m}e{l/m}den[das][die]konnigin` | `haben, welche uermelden, [das] [die] konnigin` |
-| 5 | `6 4 1 3 P 9 2 Q ψ θ 0 v d ↓ 8 4 θ T 3 v 6 3 2 w Λ 0 v 1 θ` | `{s/b}oheftigkranckworden{s/b}ei[das]{l/m}anhr` | `so heftig kranck worden sei, [das] man <h>r` |
-| 6 | `K 0 T 3 6 v Y 8 3 1 Λ 0 1 Λ 6 Λ 0 Q 3 v M 0 5 d 1 Y 8 3 2 Λ 0 1 Λ` | `[die]ade{s/b}nzweh{l/m}ah{l/m}{s/b}{l/m}agen[und]auchzwei{l/m}ah{l/m}` | `[die] ade<s/b>n zwe<h> mahl slagen [und] auch zwei mahl` |
-| 7 | `Φ 5 θ Q 2 3 θ 3 v Λ 5 6 6 3 v T 3 θ Λ 0 6 6 3 v w 6 2 3` | `purgieren{l/m}u{s/b}{s/b}ender{l/m}a{s/b}{s/b}en[das]{s/b}ie` | `purgieren mussen, dermassen [das] sie` |
-| 8 | `2 θ 3 θ P θ 5 d 1 9 3 θ Λ 3 T 2 Y 3 9 8 4 θ T 3 v 6 3 2` | `irerfruchter{l/m}edizetworden{s/b}ei` | `irer frucht erledi<z>et worden sei.` |
+| 1 | `N ψ 4 v v 3 v 0 5 d 1 R 2 v P θ 3 5 v T 9 Λ 2 d 1 3 μ 5 3 θ 9 θ 0 5` | `[wir]konnenauch[E.L.]infreundtlichemuertrau` | `[wir] konnen auch [E. L.] in freundtlichem uertrau-` |
+| 2 | `3 v v 2 9 5 3 θ 1 0 Λ 9 3 v w N 6 3 2 T 1 3 θ 4 0 5 6 6` | `ennituerhalten[das][wir]seidheroauss` | `en nit uerhalten, [das] [wir] seidhero auss` |
+| 3 | `1 2 6 Φ 0 v 2 3 v 0 v T 3 θ 3 Y 3 2 9 5 v Q ō 3 ψ 4 μ μ 3 v` | `hispanienanderezeitungbekommen` | `hispanien andere zeitung bekommen` |
+| 4 | `1 0 ō 3 v 8 3 Λ d 1 3 5 3 θ μ 3 Λ T 3 v w K ψ 4 v v 2 Q 2 v` | `habenwelcheuermelden[das][die]konnigin` | `haben, welche uermelden, [das] [die] konnigin` |
+| 5 | `6 4 1 3 P 9 2 Q ψ θ 0 v d ↓ 8 4 θ T 3 v 6 3 2 w μ 0 v 1 θ` | `soheftigkranckwordensei[das]manhr` | `so heftig kranck worden sei, [das] man <h>r` |
+| 6 | `K 0 T 3 6 v Y 8 3 1 μ 0 1 Λ 6 Λ 0 Q 3 v M 0 5 d 1 Y 8 3 2 μ 0 1 Λ` | `[die]adesnzwehmahlslagen[und]auchzweimahl` | `[die] ade<s>n zwe<h> mahl slagen [und] auch zwei mahl` |
+| 7 | `Φ 5 θ Q 2 3 θ 3 v μ 5 6 6 3 v T 3 θ μ 0 6 6 3 v w 6 2 3` | `purgierenmussendermassen[das]sie` | `purgieren mussen, dermassen [das] sie` |
+| 8 | `2 θ 3 θ P θ 5 d 1 9 3 θ Λ 3 T 2 Q 3 9 8 4 θ T 3 v 6 3 2` | `irerfruchterledigetwordensei` | `irer frucht erlediget worden sei.` |
 
-**Explicit anomalies (no silent edits):** `L5#28` `1` (`h` where `i`/`ih` expected for *ihr*); `L6#5` `6` (`{s/b}` where `θ`/`r` expected for *adern*); `L6#10` `1` (`h` where `2`/`i` expected for *zwei*; cf. correct `Y 8 3 2` at `L6#26–29`); `L8#17` `Y` (`z` where `Q`/`g` expected for *erlediget*, slip or palatalization). Variant `L5#14` `↓` is an inverted trident mirror of `ψ` (`k`) in *kranck*.
+**Explicit anomalies (no silent edits):** `L5#28` `1` (`h` where `i`/`ih` expected for *ihr*); `L6#5` `6` (`s` where `θ`/`r` expected for *adern*); `L6#10` `1` (`h` where `2`/`i` expected for *zwei*; cf. correct `Y 8 3 2` at `L6#26–29`). Variant `L5#14` `↓` is an inverted trident mirror of `ψ` (`k`) in *kranck*.
 
 ## English Translation
 
@@ -48,4 +49,4 @@
 
 ## Verification
 
-Run `python replay_cat11565.py --check` and `python verify_cat11565.py`. Both pass with zero external dependencies beyond the Python standard library.
+Run `python -B replay_cat11565.py --check` and `python -B verify_cat11565.py`. Both pass with zero external dependencies beyond the Python standard library.

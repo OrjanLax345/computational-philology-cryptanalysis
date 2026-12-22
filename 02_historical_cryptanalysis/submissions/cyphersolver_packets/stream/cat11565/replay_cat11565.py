@@ -20,49 +20,54 @@ from typing import Any
 
 HERE = Path(__file__).resolve().parent
 
-# Verbatim glyph-by-glyph transcription of f. 139 (8 lines, 240 tokens, 25 distinct glyphs).
-# Glyph legend:
+# Verbatim glyph-by-glyph transcription of f. 139 (8 lines, 240 tokens, 27 distinct glyphs).
+# Glyph legend (pure 1-to-1 letter substitution + 5 nomenclator word/title signs; 0 polyphones):
 #   N, K, M, R, w  -> nomenclator word/title signs (wir, die, und, E. L., das)
-#   0,1,2,3,4,5,6,8,9 -> numeral-like cipher signs
+#   0,1,2,3,4,5,8,9 -> numeral-like cipher signs (a, h, i, e, o, u/v, w, t)
+#   6 -> open rising 6-hook (s)          ō -> closed oval with flat top bar (b)
 #   d -> tall uncrossed d-loop (c)       T -> tall crossed d-loop (d)
-#   P -> straight-stemmed p/q-like (f)   Q -> crossbarred descender (g)
-#   Y -> crossbarred Y-like (z)          theta -> barred oval (r)
+#   P -> straight-stemmed p/q-like (f)   Q -> closed-loop top + crossbarred descender (g)
+#   Y -> open V-fork + crossbarred descender (z)   theta -> barred oval (r)
 #   Phi -> vertical-barred oval (p)      psi -> upright trident (k)
-#   arrow -> inverted trident (k, L5#14) Lambda -> inverted V (l/m polyphone)
-#   v -> curved u/hook (n)
+#   arrow -> inverted trident (k, L5#14) v -> curved u/hook (n)
+#   Lambda -> 2-stroke inverted V (l)    mu -> 3-stroke inverted V with inner middle leg (m)
 RAW_LINES: list[str] = [
-    "N ψ 4 v v 3 v 0 5 d 1 R 2 v P θ 3 5 v T 9 Λ 2 d 1 3 Λ 5 3 θ 9 θ 0 5",
+    "N ψ 4 v v 3 v 0 5 d 1 R 2 v P θ 3 5 v T 9 Λ 2 d 1 3 μ 5 3 θ 9 θ 0 5",
     "3 v v 2 9 5 3 θ 1 0 Λ 9 3 v w N 6 3 2 T 1 3 θ 4 0 5 6 6",
-    "1 2 6 Φ 0 v 2 3 v 0 v T 3 θ 3 Y 3 2 9 5 v Q 6 3 ψ 4 Λ Λ 3 v",
-    "1 0 6 3 v 8 3 Λ d 1 3 5 3 θ Λ 3 Λ T 3 v w K ψ 4 v v 2 Q 2 v",
-    "6 4 1 3 P 9 2 Q ψ θ 0 v d ↓ 8 4 θ T 3 v 6 3 2 w Λ 0 v 1 θ",
-    "K 0 T 3 6 v Y 8 3 1 Λ 0 1 Λ 6 Λ 0 Q 3 v M 0 5 d 1 Y 8 3 2 Λ 0 1 Λ",
-    "Φ 5 θ Q 2 3 θ 3 v Λ 5 6 6 3 v T 3 θ Λ 0 6 6 3 v w 6 2 3",
-    "2 θ 3 θ P θ 5 d 1 9 3 θ Λ 3 T 2 Y 3 9 8 4 θ T 3 v 6 3 2",
+    "1 2 6 Φ 0 v 2 3 v 0 v T 3 θ 3 Y 3 2 9 5 v Q ō 3 ψ 4 μ μ 3 v",
+    "1 0 ō 3 v 8 3 Λ d 1 3 5 3 θ μ 3 Λ T 3 v w K ψ 4 v v 2 Q 2 v",
+    "6 4 1 3 P 9 2 Q ψ θ 0 v d ↓ 8 4 θ T 3 v 6 3 2 w μ 0 v 1 θ",
+    "K 0 T 3 6 v Y 8 3 1 μ 0 1 Λ 6 Λ 0 Q 3 v M 0 5 d 1 Y 8 3 2 μ 0 1 Λ",
+    "Φ 5 θ Q 2 3 θ 3 v μ 5 6 6 3 v T 3 θ μ 0 6 6 3 v w 6 2 3",
+    "2 θ 3 θ P θ 5 d 1 9 3 θ Λ 3 T 2 Q 3 9 8 4 θ T 3 v 6 3 2",
 ]
 
 # Key table for the 1563-1566 Orange-Saxony cipher (witnessed in WVO 98, 126, 153).
+# Amended per peer review by gustavfagerlind-bump (issue #3181 comment #7968650037):
+# pure 1-to-1 letter substitution with zero polyphones (l/m and s/b distinct; L8#17 is Q=g).
 KEY_TABLE: dict[str, dict[str, Any]] = {
     "0": {"strict": "a", "category": "letter", "witnesses": "WVO 98, 126, 153", "note": "Unambiguous vowel a"},
+    "ō": {"strict": "b", "category": "letter", "witnesses": "WVO 98, 126, 153", "note": "Closed oval with flat horizontal bar on top; b (L3 bekommen, L4 haben; also WVO 98 beij/Grumbach and WVO 153 aber/erbarmen/uber)"},
     "d": {"strict": "c", "category": "letter", "witnesses": "WVO 98, 126, 153", "note": "Tall uncrossed d-loop; c (in ch, ck)"},
     "T": {"strict": "d", "category": "letter", "witnesses": "WVO 98, 126, 153", "note": "Tall crossed d-loop; d"},
     "3": {"strict": "e", "category": "letter", "witnesses": "WVO 98, 126, 153", "note": "Unambiguous vowel e (most frequent glyph)"},
-    "P": {"strict": "f", "category": "letter", "witnesses": "WVO 126 (also f in WVO 98/153)", "note": "Straight-stemmed p/q-like glyph; distinct from curved 9 (t)"},
-    "Q": {"strict": "g", "category": "letter", "witnesses": "WVO 98, 126, 153", "note": "Oval with crossbarred descender; g"},
+    "P": {"strict": "f", "category": "letter", "witnesses": "WVO 98, 126, 153", "note": "Straight-stemmed p/q-like glyph; distinct from curved 9 (t)"},
+    "Q": {"strict": "g", "category": "letter", "witnesses": "WVO 98, 126, 153", "note": "Closed oval/loop top with crossbarred descender; g (incl. L8#17 erlediget)"},
     "1": {"strict": "h", "category": "letter", "witnesses": "WVO 98, 126, 153", "note": "Vertical stroke; h (also at L5#28 and L6#10 where i is expected)"},
     "2": {"strict": "i", "category": "letter", "witnesses": "WVO 98, 126, 153", "note": "Unambiguous vowel i"},
     "ψ": {"strict": "k", "category": "letter", "witnesses": "WVO 126", "note": "Upright trident; k"},
     "↓": {"strict": "k", "category": "letter_variant", "witnesses": "WVO 126 (L5#14)", "note": "Inverted trident variant of psi used after d (c) in kranck"},
-    "Λ": {"strict": "{l/m}", "category": "polyphone", "witnesses": "WVO 98, 126, 153", "note": "Inverted V; shared polyphone for l and m"},
+    "Λ": {"strict": "l", "category": "letter", "witnesses": "WVO 98, 126, 153", "note": "Two-stroke inverted V (no middle leg); l (compare freundtLichem, mahL; also WVO 98 wiLhalm/zwoLff and WVO 153 caLuinismus/aLLen)"},
+    "μ": {"strict": "m", "category": "letter", "witnesses": "WVO 98, 126, 153", "note": "Three-stroke inverted V with inner middle vertical leg; m (compare freundtlicheM, MahL, bekoMMen; also WVO 98 wilhalM/gruMbach and WVO 153 erbarMen/caluinisMus)"},
     "v": {"strict": "n", "category": "letter", "witnesses": "WVO 98, 126, 153", "note": "Curved u/hook glyph; n"},
     "4": {"strict": "o", "category": "letter", "witnesses": "WVO 98, 126, 153", "note": "Unambiguous vowel o"},
     "Φ": {"strict": "p", "category": "letter", "witnesses": "WVO 98, 126, 153", "note": "Vertical-barred oval (Greek phi); p"},
     "θ": {"strict": "r", "category": "letter", "witnesses": "WVO 98, 126, 153", "note": "Horizontal-barred oval (Greek theta); r"},
-    "6": {"strict": "{s/b}", "category": "polyphone", "witnesses": "WVO 98, 126, 153", "note": "Open 6-hook; shared polyphone for s and b"},
+    "6": {"strict": "s", "category": "letter", "witnesses": "WVO 98, 126, 153", "note": "Open rising 6-hook; s (distinct from flat-topped oval b; also slip at L6#5 ade<s>n)"},
     "9": {"strict": "t", "category": "letter", "witnesses": "WVO 98, 126, 153", "note": "Curved 9-like hook; distinct from straight-stemmed P (f)"},
     "5": {"strict": "u", "category": "letter", "witnesses": "WVO 98, 126, 153", "note": "ENHG u/v (used for consonantal v in vertrauen, verhalten, vermelden)"},
     "8": {"strict": "w", "category": "letter", "witnesses": "WVO 98, 126, 153", "note": "Numeral 8-like glyph; w"},
-    "Y": {"strict": "z", "category": "letter", "witnesses": "WVO 98, 126, 153", "note": "Crossbarred Y-like glyph; z (also at L8#17 where g is expected)"},
+    "Y": {"strict": "z", "category": "letter", "witnesses": "WVO 98, 126, 153", "note": "Open V-fork top with crossbarred descender; z (distinct from closed-loop Q=g)"},
     "w": {"strict": "[das]", "category": "nomenclator", "witnesses": "WVO 98, 126, 153", "note": "Cursive loop-tail sign; word code for das"},
     "K": {"strict": "[die]", "category": "nomenclator", "witnesses": "WVO 126, 153", "note": "Capital K; word code for die"},
     "R": {"strict": "[E.L.]", "category": "nomenclator", "witnesses": "WVO 126, 153", "note": "Capital R; title code for E. L. (Euer Liebden)"},
@@ -82,9 +87,9 @@ EDITORIAL_LINES: list[str] = [
     "hispanien andere zeitung bekommen",
     "haben, welche uermelden, [das] [die] konnigin",
     "so heftig kranck worden sei, [das] man <h>r",
-    "[die] ade<s/b>n zwe<h> mahl slagen [und] auch zwei mahl",
+    "[die] ade<s>n zwe<h> mahl slagen [und] auch zwei mahl",
     "purgieren mussen, dermassen [das] sie",
-    "irer frucht erledi<z>et worden sei.",
+    "irer frucht erlediget worden sei.",
 ]
 
 # Explicit 1-indexed token anomalies (no silent corrections).
@@ -103,7 +108,7 @@ ANOMALIES: list[dict[str, Any]] = [
         "pos": 28,
         "glyph": "1",
         "strict_value": "h",
-        "context_strict": "{l/m}anhr",
+        "context_strict": "manhr",
         "expected": "ihr",
         "note": "Glyph 1 (h) appears where 2 (i) or 2 1 (ih) is expected (man ihr).",
         "is_error": True,
@@ -112,10 +117,10 @@ ANOMALIES: list[dict[str, Any]] = [
         "line": 6,
         "pos": 5,
         "glyph": "6",
-        "strict_value": "{s/b}",
-        "context_strict": "[die]ade{s/b}n",
+        "strict_value": "s",
+        "context_strict": "[die]adesn",
         "expected": "adern",
-        "note": "Glyph 6 ({s/b}) appears where theta (r) is expected (die adern = veins).",
+        "note": "Glyph 6 (s) appears where theta (r) is expected (die adern = veins).",
         "is_error": True,
     },
     {
@@ -126,16 +131,6 @@ ANOMALIES: list[dict[str, Any]] = [
         "context_strict": "zwe1->zweh",
         "expected": "zwei",
         "note": "Glyph 1 (h) appears where 2 (i) is expected; compare correct Y 8 3 2 (zwei) at L6#26-29.",
-        "is_error": True,
-    },
-    {
-        "line": 8,
-        "pos": 17,
-        "glyph": "Y",
-        "strict_value": "z",
-        "context_strict": "er{l/m}edizet",
-        "expected": "erlediget",
-        "note": "Glyph Y (z) appears where Q (g) is expected (encoding slip or palatalized spelling).",
         "is_error": True,
     },
 ]
@@ -278,7 +273,8 @@ def build_data() -> tuple[dict[str, Any], list[dict[str, Any]], list[dict[str, A
         "language": "Early New High German",
         "verdict": "FULL_BREAK",
         "extent": "complete",
-        "method": "Matched to triple-witnessed 1563-1566 Orange-Saxony monoalphabetic-polyphonic nomenclator key (contemporary decipherments in WVO 98 f. 67 and WVO 153 f. 5 & f. 7)",
+        "method": "Matched to triple-witnessed 1563-1566 Orange-Saxony 1-to-1 monoalphabetic nomenclator key (zero polyphones; contemporary decipherments in WVO 98 f. 67 and WVO 153 f. 5 & f. 7)",
+        "revision_note": "Amended 2026-12-22 following external peer review by gustavfagerlind-bump (issue #3181 comment #7968650037): split l (Lambda, 2-stroke) vs m (mu, 3-stroke with middle vertical leg), split s (6, open rising hook) vs b (o-macron, flat-topped oval), and corrected L8#17 from Y(z) to Q(g) (erlediget clean, 3 slips remaining, 237/240 = 98.8% exact, 0 polyphones). Independent visual check also confirms both l/m and s/b distinctions in sibling witnesses WVO nr. 98 (1563, f. 66) and WVO nr. 153 (1566, f. 4).",
         "prior_art_status": "No decipherment noted in WVO or project notes prior to this reading; later faint pencil annotation 'e e r e' (and 'e') above L1#4-7 and L1#14 stops after 5 letters (incorrect guess v=e, 3=r).",
         "metrics": {
             "total_tokens": n,

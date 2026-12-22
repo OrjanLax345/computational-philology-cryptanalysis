@@ -79,7 +79,7 @@ def main() -> int:
 
     # 2. Deterministic replay check.
     proc = subprocess.run(
-        [sys.executable, str(HERE / "replay_cat11565.py"), "--check"],
+        [sys.executable, "-B", str(HERE / "replay_cat11565.py"), "--check"],
         capture_output=True,
         text=True,
         cwd=str(HERE),
@@ -94,8 +94,11 @@ def main() -> int:
     assert data["catalogue_id"] == 11565
     assert data["verdict"] == "FULL_BREAK"
     assert data["metrics"]["total_tokens"] == 240
-    assert data["metrics"]["distinct_glyphs"] == 25
+    assert data["metrics"]["distinct_glyphs"] == 27
+    assert data["metrics"]["clean_literal_tokens"] == 237
+    assert data["metrics"]["flagged_anomaly_tokens"] == 3
     assert data["metrics"]["line_count"] == 8
+    assert not any(r["category"] == "polyphone" for r in data["key_table"]), "Unexpected polyphone entry"
     assert len(data["archive_pdfs"]) == 5
 
     ia_dir = HERE / "_ia"

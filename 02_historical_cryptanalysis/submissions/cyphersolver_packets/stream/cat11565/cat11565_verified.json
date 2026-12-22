@@ -8,18 +8,19 @@
   "language": "Early New High German",
   "verdict": "FULL_BREAK",
   "extent": "complete",
-  "method": "Matched to triple-witnessed 1563-1566 Orange-Saxony monoalphabetic-polyphonic nomenclator key (contemporary decipherments in WVO 98 f. 67 and WVO 153 f. 5 & f. 7)",
+  "method": "Matched to triple-witnessed 1563-1566 Orange-Saxony 1-to-1 monoalphabetic nomenclator key (zero polyphones; contemporary decipherments in WVO 98 f. 67 and WVO 153 f. 5 & f. 7)",
+  "revision_note": "Amended 2026-12-22 following external peer review by gustavfagerlind-bump (issue #3181 comment #7968650037): split l (Lambda, 2-stroke) vs m (mu, 3-stroke with middle vertical leg), split s (6, open rising hook) vs b (o-macron, flat-topped oval), and corrected L8#17 from Y(z) to Q(g) (erlediget clean, 3 slips remaining, 237/240 = 98.8% exact, 0 polyphones). Independent visual check also confirms both l/m and s/b distinctions in sibling witnesses WVO nr. 98 (1563, f. 66) and WVO nr. 153 (1566, f. 4).",
   "prior_art_status": "No decipherment noted in WVO or project notes prior to this reading; later faint pencil annotation 'e e r e' (and 'e') above L1#4-7 and L1#14 stops after 5 letters (incorrect guess v=e, 3=r).",
   "metrics": {
     "total_tokens": 240,
-    "distinct_glyphs": 25,
+    "distinct_glyphs": 27,
     "line_count": 8,
-    "index_of_coincidence": 0.0726,
+    "index_of_coincidence": 0.0692,
     "tokens_mapped_by_key": 240,
     "mapped_pct": 100.0,
-    "clean_literal_tokens": 236,
-    "clean_literal_pct": 98.33,
-    "flagged_anomaly_tokens": 4,
+    "clean_literal_tokens": 237,
+    "clean_literal_pct": 98.75,
+    "flagged_anomaly_tokens": 3,
     "variant_tokens": 1,
     "top_bigrams": [
       {
@@ -29,10 +30,6 @@
       {
         "bigram": "3 θ",
         "count": 9
-      },
-      {
-        "bigram": "6 3",
-        "count": 7
       },
       {
         "bigram": "3 2",
@@ -47,7 +44,7 @@
         "count": 5
       },
       {
-        "bigram": "Λ 0",
+        "bigram": "6 3",
         "count": 5
       },
       {
@@ -60,6 +57,10 @@
       },
       {
         "bigram": "1 3",
+        "count": 4
+      },
+      {
+        "bigram": "5 3",
         "count": 4
       }
     ],
@@ -81,14 +82,6 @@
         "count": 3
       },
       {
-        "trigram": "6 3 v",
-        "count": 3
-      },
-      {
-        "trigram": "3 θ Λ",
-        "count": 3
-      },
-      {
         "trigram": "T 3 v",
         "count": 3
       },
@@ -103,6 +96,14 @@
       {
         "trigram": "3 v 0",
         "count": 2
+      },
+      {
+        "trigram": "0 5 d",
+        "count": 2
+      },
+      {
+        "trigram": "d 1 3",
+        "count": 2
       }
     ]
   },
@@ -110,58 +111,58 @@
     {
       "line": 1,
       "token_count": 34,
-      "cipher_tokens": "N ψ 4 v v 3 v 0 5 d 1 R 2 v P θ 3 5 v T 9 Λ 2 d 1 3 Λ 5 3 θ 9 θ 0 5",
-      "strict_decode": "[wir]konnenauch[E.L.]infreundt{l/m}iche{l/m}uertrau",
+      "cipher_tokens": "N ψ 4 v v 3 v 0 5 d 1 R 2 v P θ 3 5 v T 9 Λ 2 d 1 3 μ 5 3 θ 9 θ 0 5",
+      "strict_decode": "[wir]konnenauch[E.L.]infreundtlichemuertrau",
       "editorial_enhg": "[wir] konnen auch [E. L.] in freundtlichem uertrau-"
     },
     {
       "line": 2,
       "token_count": 28,
       "cipher_tokens": "3 v v 2 9 5 3 θ 1 0 Λ 9 3 v w N 6 3 2 T 1 3 θ 4 0 5 6 6",
-      "strict_decode": "ennituerha{l/m}ten[das][wir]{s/b}eidheroau{s/b}{s/b}",
+      "strict_decode": "ennituerhalten[das][wir]seidheroauss",
       "editorial_enhg": "en nit uerhalten, [das] [wir] seidhero auss"
     },
     {
       "line": 3,
       "token_count": 30,
-      "cipher_tokens": "1 2 6 Φ 0 v 2 3 v 0 v T 3 θ 3 Y 3 2 9 5 v Q 6 3 ψ 4 Λ Λ 3 v",
-      "strict_decode": "hi{s/b}panienanderezeitung{s/b}eko{l/m}{l/m}en",
+      "cipher_tokens": "1 2 6 Φ 0 v 2 3 v 0 v T 3 θ 3 Y 3 2 9 5 v Q ō 3 ψ 4 μ μ 3 v",
+      "strict_decode": "hispanienanderezeitungbekommen",
       "editorial_enhg": "hispanien andere zeitung bekommen"
     },
     {
       "line": 4,
       "token_count": 30,
-      "cipher_tokens": "1 0 6 3 v 8 3 Λ d 1 3 5 3 θ Λ 3 Λ T 3 v w K ψ 4 v v 2 Q 2 v",
-      "strict_decode": "ha{s/b}enwe{l/m}cheuer{l/m}e{l/m}den[das][die]konnigin",
+      "cipher_tokens": "1 0 ō 3 v 8 3 Λ d 1 3 5 3 θ μ 3 Λ T 3 v w K ψ 4 v v 2 Q 2 v",
+      "strict_decode": "habenwelcheuermelden[das][die]konnigin",
       "editorial_enhg": "haben, welche uermelden, [das] [die] konnigin"
     },
     {
       "line": 5,
       "token_count": 29,
-      "cipher_tokens": "6 4 1 3 P 9 2 Q ψ θ 0 v d ↓ 8 4 θ T 3 v 6 3 2 w Λ 0 v 1 θ",
-      "strict_decode": "{s/b}oheftigkranckworden{s/b}ei[das]{l/m}anhr",
+      "cipher_tokens": "6 4 1 3 P 9 2 Q ψ θ 0 v d ↓ 8 4 θ T 3 v 6 3 2 w μ 0 v 1 θ",
+      "strict_decode": "soheftigkranckwordensei[das]manhr",
       "editorial_enhg": "so heftig kranck worden sei, [das] man <h>r"
     },
     {
       "line": 6,
       "token_count": 33,
-      "cipher_tokens": "K 0 T 3 6 v Y 8 3 1 Λ 0 1 Λ 6 Λ 0 Q 3 v M 0 5 d 1 Y 8 3 2 Λ 0 1 Λ",
-      "strict_decode": "[die]ade{s/b}nzweh{l/m}ah{l/m}{s/b}{l/m}agen[und]auchzwei{l/m}ah{l/m}",
-      "editorial_enhg": "[die] ade<s/b>n zwe<h> mahl slagen [und] auch zwei mahl"
+      "cipher_tokens": "K 0 T 3 6 v Y 8 3 1 μ 0 1 Λ 6 Λ 0 Q 3 v M 0 5 d 1 Y 8 3 2 μ 0 1 Λ",
+      "strict_decode": "[die]adesnzwehmahlslagen[und]auchzweimahl",
+      "editorial_enhg": "[die] ade<s>n zwe<h> mahl slagen [und] auch zwei mahl"
     },
     {
       "line": 7,
       "token_count": 28,
-      "cipher_tokens": "Φ 5 θ Q 2 3 θ 3 v Λ 5 6 6 3 v T 3 θ Λ 0 6 6 3 v w 6 2 3",
-      "strict_decode": "purgieren{l/m}u{s/b}{s/b}ender{l/m}a{s/b}{s/b}en[das]{s/b}ie",
+      "cipher_tokens": "Φ 5 θ Q 2 3 θ 3 v μ 5 6 6 3 v T 3 θ μ 0 6 6 3 v w 6 2 3",
+      "strict_decode": "purgierenmussendermassen[das]sie",
       "editorial_enhg": "purgieren mussen, dermassen [das] sie"
     },
     {
       "line": 8,
       "token_count": 28,
-      "cipher_tokens": "2 θ 3 θ P θ 5 d 1 9 3 θ Λ 3 T 2 Y 3 9 8 4 θ T 3 v 6 3 2",
-      "strict_decode": "irerfruchter{l/m}edizetworden{s/b}ei",
-      "editorial_enhg": "irer frucht erledi<z>et worden sei."
+      "cipher_tokens": "2 θ 3 θ P θ 5 d 1 9 3 θ Λ 3 T 2 Q 3 9 8 4 θ T 3 v 6 3 2",
+      "strict_decode": "irerfruchterledigetwordensei",
+      "editorial_enhg": "irer frucht erlediget worden sei."
     }
   ],
   "key_table": [
@@ -202,24 +203,6 @@
       "note": "Unambiguous vowel i"
     },
     {
-      "glyph": "Λ",
-      "strict_value": "{l/m}",
-      "count": 17,
-      "pct": 7.08,
-      "category": "polyphone",
-      "witnesses": "WVO 98, 126, 153",
-      "note": "Inverted V; shared polyphone for l and m"
-    },
-    {
-      "glyph": "6",
-      "strict_value": "{s/b}",
-      "count": 16,
-      "pct": 6.67,
-      "category": "polyphone",
-      "witnesses": "WVO 98, 126, 153",
-      "note": "Open 6-hook; shared polyphone for s and b"
-    },
-    {
       "glyph": "0",
       "strict_value": "a",
       "count": 15,
@@ -236,6 +219,15 @@
       "category": "letter",
       "witnesses": "WVO 98, 126, 153",
       "note": "Vertical stroke; h (also at L5#28 and L6#10 where i is expected)"
+    },
+    {
+      "glyph": "6",
+      "strict_value": "s",
+      "count": 14,
+      "pct": 5.83,
+      "category": "letter",
+      "witnesses": "WVO 98, 126, 153",
+      "note": "Open rising 6-hook; s (distinct from flat-topped oval b; also slip at L6#5 ade<s>n)"
     },
     {
       "glyph": "5",
@@ -256,6 +248,15 @@
       "note": "Tall crossed d-loop; d"
     },
     {
+      "glyph": "μ",
+      "strict_value": "m",
+      "count": 9,
+      "pct": 3.75,
+      "category": "letter",
+      "witnesses": "WVO 98, 126, 153",
+      "note": "Three-stroke inverted V with inner middle vertical leg; m (compare freundtlicheM, MahL, bekoMMen; also WVO 98 wilhalM/gruMbach and WVO 153 erbarMen/caluinisMus)"
+    },
+    {
       "glyph": "9",
       "strict_value": "t",
       "count": 8,
@@ -265,6 +266,15 @@
       "note": "Curved 9-like hook; distinct from straight-stemmed P (f)"
     },
     {
+      "glyph": "Λ",
+      "strict_value": "l",
+      "count": 8,
+      "pct": 3.33,
+      "category": "letter",
+      "witnesses": "WVO 98, 126, 153",
+      "note": "Two-stroke inverted V (no middle leg); l (compare freundtLichem, mahL; also WVO 98 wiLhalm/zwoLff and WVO 153 caLuinismus/aLLen)"
+    },
+    {
       "glyph": "4",
       "strict_value": "o",
       "count": 7,
@@ -272,6 +282,15 @@
       "category": "letter",
       "witnesses": "WVO 98, 126, 153",
       "note": "Unambiguous vowel o"
+    },
+    {
+      "glyph": "Q",
+      "strict_value": "g",
+      "count": 6,
+      "pct": 2.5,
+      "category": "letter",
+      "witnesses": "WVO 98, 126, 153",
+      "note": "Closed oval/loop top with crossbarred descender; g (incl. L8#17 erlediget)"
     },
     {
       "glyph": "d",
@@ -290,24 +309,6 @@
       "category": "letter",
       "witnesses": "WVO 98, 126, 153",
       "note": "Numeral 8-like glyph; w"
-    },
-    {
-      "glyph": "Q",
-      "strict_value": "g",
-      "count": 5,
-      "pct": 2.08,
-      "category": "letter",
-      "witnesses": "WVO 98, 126, 153",
-      "note": "Oval with crossbarred descender; g"
-    },
-    {
-      "glyph": "Y",
-      "strict_value": "z",
-      "count": 4,
-      "pct": 1.67,
-      "category": "letter",
-      "witnesses": "WVO 98, 126, 153",
-      "note": "Crossbarred Y-like glyph; z (also at L8#17 where g is expected)"
     },
     {
       "glyph": "w",
@@ -333,8 +334,17 @@
       "count": 3,
       "pct": 1.25,
       "category": "letter",
-      "witnesses": "WVO 126 (also f in WVO 98/153)",
+      "witnesses": "WVO 98, 126, 153",
       "note": "Straight-stemmed p/q-like glyph; distinct from curved 9 (t)"
+    },
+    {
+      "glyph": "Y",
+      "strict_value": "z",
+      "count": 3,
+      "pct": 1.25,
+      "category": "letter",
+      "witnesses": "WVO 98, 126, 153",
+      "note": "Open V-fork top with crossbarred descender; z (distinct from closed-loop Q=g)"
     },
     {
       "glyph": "K",
@@ -353,6 +363,15 @@
       "category": "nomenclator",
       "witnesses": "WVO 126",
       "note": "Capital N; word code for wir (L1#1, L2#16)"
+    },
+    {
+      "glyph": "ō",
+      "strict_value": "b",
+      "count": 2,
+      "pct": 0.83,
+      "category": "letter",
+      "witnesses": "WVO 98, 126, 153",
+      "note": "Closed oval with flat horizontal bar on top; b (L3 bekommen, L4 haben; also WVO 98 beij/Grumbach and WVO 153 aber/erbarmen/uber)"
     },
     {
       "glyph": "Φ",
@@ -409,7 +428,7 @@
       "pos": 28,
       "glyph": "1",
       "strict_value": "h",
-      "context_strict": "{l/m}anhr",
+      "context_strict": "manhr",
       "expected": "ihr",
       "note": "Glyph 1 (h) appears where 2 (i) or 2 1 (ih) is expected (man ihr).",
       "is_error": true
@@ -418,10 +437,10 @@
       "line": 6,
       "pos": 5,
       "glyph": "6",
-      "strict_value": "{s/b}",
-      "context_strict": "[die]ade{s/b}n",
+      "strict_value": "s",
+      "context_strict": "[die]adesn",
       "expected": "adern",
-      "note": "Glyph 6 ({s/b}) appears where theta (r) is expected (die adern = veins).",
+      "note": "Glyph 6 (s) appears where theta (r) is expected (die adern = veins).",
       "is_error": true
     },
     {
@@ -432,16 +451,6 @@
       "context_strict": "zwe1->zweh",
       "expected": "zwei",
       "note": "Glyph 1 (h) appears where 2 (i) is expected; compare correct Y 8 3 2 (zwei) at L6#26-29.",
-      "is_error": true
-    },
-    {
-      "line": 8,
-      "pos": 17,
-      "glyph": "Y",
-      "strict_value": "z",
-      "context_strict": "er{l/m}edizet",
-      "expected": "erlediget",
-      "note": "Glyph Y (z) appears where Q (g) is expected (encoding slip or palatalized spelling).",
       "is_error": true
     }
   ],
