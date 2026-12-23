@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "catalogue_id": 5474,
+  "hcportal_id": 1064,
+  "collection": "Historic Ciphers Portal 1064, Tobias Schrödel cryptographic postcard collection",
+  "verdict": "FULL_BREAK",
+  "classification": "German digit-and-symbol homographic/partially-collapsed substitution cipher (63/63 forward re-encryption: 62/63 base FORWARD_ENC matches + 1 explicitly logged visual allograph C8#4 l -> l_bent; {t,h,l} share V/checkmark glyph v)",
+  "ai_credit": "Google Gemini (via Google Antigravity)",
+  "license": "MIT",
+  "prior_work_note": "Target link hcsolve/hcp-1064/SOLUTION.md (2026-11-03) lists this card as PARTIAL (not solved) with no key found. This packet recovers all 9 cipher groups independently from the unconverted 3469x2298 scans and supersedes that partial status.",
+  "postal_metadata": {
+    "route": "Weiden (Oberpfalz) -> Mitterteich, Bavaria",
+    "handwritten_date": "20/5-18. (written directly on adr-orig.jpg left message block)",
+    "postmark": "WEIDEN (Opf.) 2, 20 May 1918 (green Bayern stamp)",
+    "addressee": "Fräulein Betty Kögner, bei Herrn Zehendner, in Mitterteich, Bahnhofstraße",
+    "stock_number_note": "Printed '255' at bottom-right of adr-orig.jpg is postcard stock numbering (same grey print as 'HWB', 'SER. 1469', 'Import'), NOT a handwritten house number.",
+    "salutation": "Liebe Babet",
+    "plaintext_context": [
+      "Picture side (180 deg): Daß mir gehn hoffentlich wird Der Krieg bald aus Dan machen wir miteinander ... in Die ...",
+      "Picture side (180 deg cipher block): [C1] [C2] [C3] Viele [C4] [C5] . -> mit ihrer besseren Hälfste, e[...] Viele Grüse an sie.",
+      "Picture side (upright bottom + 90 deg CW right margin): Dan laßen wir [C6a] : und [C6b] . [! C8] -> Dan laßen wir Mitterteig: und Weiden. hogleben!",
+      "Address side (180 deg upper-left): Von [C7] habe ich auch eine Karte bekommen -> Von Anton habe ich auch eine Karte bekommen"
+    ]
+  },
+  "metrics": {
+    "group_count": 9,
+    "total_cipher_chars": 63,
+    "forward_reencrypt_matches": 63,
+    "forward_reencrypt_pct": 100.0,
+    "distinct_plaintext_letters_attested": 18,
+    "distinct_raw_symbols_attested": 17,
+    "key_rows": 19,
+    "multi_attested_rows": 12,
+    "singleton_1x_rows": 7,
+    "zero_occurrence_rows": 0
+  },
+  "caveats_and_ambiguities": [
+    "Many-to-one collapse: sharp V/checkmark glyph v encodes t (6x), h (3x), and l (1x at C3#3); C8#4 (l in hogleben) uses a visually distinct bent/u-shaped stroke (l_bent).",
+    "Phonetic Oberpfalz spellings: Mitterteig (Mitterteich), hogleben (hochleben), Grüse (Grüße), and dialectal/slip Hälfste (Hälfte).",
+    "C3 tail: comma/tick followed by trailing 2 (e) sits over the green clover leaf at the glued envelope edge; subsequent text (if any) is obscured by the envelope.",
+    "Singletons (1x attested, zero 0-occurrence entries): C3#3 (v->l), C8#4 (l_bent->l), C3#2 (6̈->ä), C4#3 (ẍ->ü), C3#4 (ɔ̇->f), C6b#4 (⊙->d), C6b#1 (w_loop->w).",
+    "C6b leading glyph w_loop visually resembles a cursive German e, functioning here as cipher w in Weiden (origin postmark town)."
+  ],
+  "source_scans": [
+    {
+      "file": "pic-orig.jpg",
+      "bytes": 1158594,
+      "width": 3469,
+      "height": 2298,
+      "sha256": "c6b8652a454f76f301450ca966f0276c7b7dbc03310871a0b0ce9131d38042cc",
+      "url": "https://api.hcportal.eu/media/3252/cpc_1918--_DE_Weiden-in-der-Oberpfalz_DE_Mitterteich__pic.jpg"
+    },
+    {
+      "file": "adr-orig.jpg",
+      "bytes": 1062844,
+      "width": 3469,
+      "height": 2298,
+      "sha256": "cc51dfe467f656dcf6f3bb05ab2005325bea26c4544202447c896059c5e3672e",
+      "url": "https://api.hcportal.eu/media/3253/cpc_1918--_DE_Weiden-in-der-Oberpfalz_DE_Mitterteich__adr.jpg"
+    },
+    {
+      "file": "pic-large.jpg",
+      "bytes": 166921,
+      "width": 1024,
+      "height": 678,
+      "sha256": "c98d3fa19983979a103e59bcf4a83b5ef14a140b8a8a456432e21da80d321f91",
+      "url": "https://api.hcportal.eu/media/3252/conversions/cpc_1918--_DE_Weiden-in-der-Oberpfalz_DE_Mitterteich__pic-large.jpg"
+    },
+    {
+      "file": "adr-large.jpg",
+      "bytes": 143870,
+      "width": 1024,
+      "height": 678,
+      "sha256": "a7089541f942f249bd01e15fd3b375affd16ff580118ad687632951cb7927391",
+      "url": "https://api.hcportal.eu/media/3253/conversions/cpc_1918--_DE_Weiden-in-der-Oberpfalz_DE_Mitterteich__adr-large.jpg"
+    }
+  ]
+}

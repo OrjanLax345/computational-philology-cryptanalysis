@@ -1,0 +1,10 @@
+group_id	side_and_orientation	plaintext_context	raw_ink_tokens	char_count	plaintext_raw	editorial_german	notes
+C1	pic_rot180	[below covered line]	3 + v . + v 4 2 4	8	mit ihrer	mit ihrer	Period/dot sits after first v (between words mit and ihrer).
+C2	pic_rot180	[line below C1]	1_b 2 5 5 2 4 2 -	8	besseren	besseren	Leading glyph drawn as vertical stem + right horizontal wave/hook (1_b = b).
+C3	pic_rot180	[line below C2]	v 6̈ v ɔ̇ 5 v 2 , 2	8	Hälfste,e	Hälfste, e[...]	Dialectal/slip Hälfste (standard Hälfte); comma/tick precedes trailing 2 (e), overlapping green clover leaf at glued envelope edge.
+C4	pic_rot180	Viele _____	8 4 ẍ 5 2	5	Grüse	Grüße	Phonetic single-s spelling Grüse; ẍ carries clear umlaut dots.
+C5	pic_rot180	[line below C4]	6 - 5 + 2 .	5	ansie	an sie.	Two words run together without space; completes idiom Viele Grüse an sie.
+C6a	pic_upright_bottom	Dan laßen wir _____ :	3 + v v 2 4 v 2 + 8	10	Mitterteig	Mitterteich:	Oberpfalz phonetic -g for -ch; matches destination postmark Mitterteich.
+C6b	pic_upright_bottom	und _____ .	w_loop 2 + ⊙ 2 -	6	Weiden	Weiden.	Leading cursive loop (w_loop = w); 4th glyph is dotted circle ⊙ (d), sharply contrasting empty oval 0 (o).
+C8	pic_rot90cw_right_margin	[after C6b, vertical margin]	! v 0 8 l_bent 2 1_b 2 -	8	hogleben	hochleben!	Oberpfalz phonetic g for ch; leading ! precedes C8#1 in raw ink; C8#4 (l_bent) is hooked/u-shaped allograph of l, C8#6 (1_b) matches C2#1 stem+right-hook b.
+C7	adr_rot180_upper_left	Von _____ habe ich auch eine Karte bekommen	6 - v 0 -	5	Anton	Anton	Written upside-down (180 deg) mid-sentence on address side (not signature, not 90 deg CW); 0 is empty oval (o).
