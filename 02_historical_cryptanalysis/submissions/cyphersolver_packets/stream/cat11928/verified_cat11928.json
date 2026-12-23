@@ -1,0 +1,299 @@
+{
+  "schema_version": 2,
+  "target_id": 11928,
+  "source_title": "Nikolai Ernestovich Bauman (collection, 1937), pp. 55-56",
+  "source_url": "https://archive.org/details/nikolajernestovichbauman86/page/56/mode/1up",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "license": "MIT",
+  "historical_context": {
+    "date_received": "5 February 1902 (new style)",
+    "origin": "Munich (chemical-ink letter)",
+    "sender_alias": "Katya (attributed by police handwriting comparison to N. E. Bauman)",
+    "recipient": "Mikhail Markov Meerson, bank clerk, Moscow",
+    "police_annotation": "(шифр не разобран) — cipher undeciphered on all 3 groups",
+    "ocr_corrections_from_scan": [
+      "G1: djvu OCR read colon '9.5.5.5:2.53.1.15.5.'; high-res scan clearly prints period '9.5.5.5.2.53.1.15.5.'",
+      "p.56 closing: djvu OCR dropped letters before 'о ли книги'; scan prints 'Получены ли книги. Привет от друзей».'",
+      "p.56 foreign phrase: printed in Latin type as 'ein Brief' ('пишу ему ein Brief')."
+    ]
+  },
+  "archive_files": [
+    {
+      "file": "p55_leaf0062.jpg",
+      "bytes": 999603,
+      "sha256": "e1d6bd0b27f3ccbdf64a4a235e47a7f67e1db782ac4871d3b56cf55be9e5a2cf",
+      "description": "Internet Archive Bauman (1937) printed p. 55 (leaf 0062, 1600x2521)"
+    },
+    {
+      "file": "p56_leaf0063.jpg",
+      "bytes": 954204,
+      "sha256": "21063ff48660623c42baa2848c2fbf8d0d21488563c74fa9606e486b7d326893",
+      "description": "Internet Archive Bauman (1937) printed p. 56 (leaf 0063, 1600x2521) — contains all 3 cipher groups"
+    },
+    {
+      "file": "p57_leaf0064.jpg",
+      "bytes": 991529,
+      "sha256": "1b6f05c09ea86b2648fbd2ce01d278df43bc3ce5aff6d812ca77f7c3395d1454",
+      "description": "Internet Archive Bauman (1937) printed p. 57 (leaf 0064, 1600x2521)"
+    }
+  ],
+  "stats": {
+    "total_groups": 3,
+    "total_tokens": 29,
+    "unique_tokens": 17,
+    "min_value": 1,
+    "max_value": 53,
+    "tokens_gt_35": 4,
+    "ic_all_29": 0.0517,
+    "ic_g3_14": 0.0769,
+    "overlap_g1_g2": [
+      1
+    ],
+    "overlap_g1_g3": [
+      1,
+      15
+    ],
+    "overlap_g2_g3": [
+      1,
+      4
+    ],
+    "group_lengths": [
+      9,
+      6,
+      14
+    ],
+    "group_ranges": {
+      "G1": [
+        1,
+        53
+      ],
+      "G2": [
+        1,
+        48
+      ],
+      "G3": [
+        1,
+        18
+      ]
+    }
+  },
+  "groups": [
+    {
+      "group_id": "G1",
+      "page": "p56",
+      "length": 9,
+      "min_val": 1,
+      "max_val": 53,
+      "printed_literal": "9.5.5.5.2.53.1.15.5.",
+      "tokens": "9 5 5 5 2 53 1 15 5",
+      "pattern": "ABBBCDEFB",
+      "preposition": "от",
+      "expected_case": "genitive",
+      "notes": "OCR printed colon after the 3rd '5' (4th token) ('9.5.5.5:2.53.1.15.5.'); high-res scan clearly shows period '.'. Triple '5.5.5' and value '53' rule out simple 1-to-1 Russian alphabet substitution. Alt missing-dot split: [9,5,5,5,2,5,3,1,15,5] (10 tokens, still triple '5')."
+    },
+    {
+      "group_id": "G2",
+      "page": "p56",
+      "length": 6,
+      "min_val": 1,
+      "max_val": 48,
+      "printed_literal": "4.17.45.41.48.1",
+      "tokens": "4 17 45 41 48 1",
+      "pattern": "ABCDEF",
+      "preposition": "с",
+      "expected_case": "instrumental",
+      "notes": "No trailing period before '(шифр не разобран)'. Values 45, 41, 48 exceed all Russian alphabets (31-35). Alt missing-dot split: [4,17,4,5,4,1,4,8,1] (9 tokens, '4' at positions 0,2,4,6)."
+    },
+    {
+      "group_id": "G3",
+      "page": "p56",
+      "length": 14,
+      "min_val": 1,
+      "max_val": 18,
+      "printed_literal": "15.4.6.3.16.6.4.18.15.1.4.13.14.6",
+      "tokens": "15 4 6 3 16 6 4 18 15 1 4 13 14 6",
+      "pattern": "ABCDECBFAGBHIC",
+      "preposition": "с",
+      "expected_case": "instrumental",
+      "notes": "No trailing period before '(шифр не разобран)'. All 14 integers lie strictly in 1..18; pattern ABCDECBFAGBHIC (pos 0==8, 1==6==10, 2==5==13)."
+    }
+  ],
+  "token_inventory": [
+    {
+      "token": "n1",
+      "value": 1,
+      "count": 3,
+      "pct": 10.3,
+      "groups": "G1,G2,G3",
+      "gt_35_russian": "no"
+    },
+    {
+      "token": "n2",
+      "value": 2,
+      "count": 1,
+      "pct": 3.4,
+      "groups": "G1",
+      "gt_35_russian": "no"
+    },
+    {
+      "token": "n3",
+      "value": 3,
+      "count": 1,
+      "pct": 3.4,
+      "groups": "G3",
+      "gt_35_russian": "no"
+    },
+    {
+      "token": "n4",
+      "value": 4,
+      "count": 4,
+      "pct": 13.8,
+      "groups": "G2,G3",
+      "gt_35_russian": "no"
+    },
+    {
+      "token": "n5",
+      "value": 5,
+      "count": 4,
+      "pct": 13.8,
+      "groups": "G1",
+      "gt_35_russian": "no"
+    },
+    {
+      "token": "n6",
+      "value": 6,
+      "count": 3,
+      "pct": 10.3,
+      "groups": "G3",
+      "gt_35_russian": "no"
+    },
+    {
+      "token": "n9",
+      "value": 9,
+      "count": 1,
+      "pct": 3.4,
+      "groups": "G1",
+      "gt_35_russian": "no"
+    },
+    {
+      "token": "n13",
+      "value": 13,
+      "count": 1,
+      "pct": 3.4,
+      "groups": "G3",
+      "gt_35_russian": "no"
+    },
+    {
+      "token": "n14",
+      "value": 14,
+      "count": 1,
+      "pct": 3.4,
+      "groups": "G3",
+      "gt_35_russian": "no"
+    },
+    {
+      "token": "n15",
+      "value": 15,
+      "count": 3,
+      "pct": 10.3,
+      "groups": "G1,G3",
+      "gt_35_russian": "no"
+    },
+    {
+      "token": "n16",
+      "value": 16,
+      "count": 1,
+      "pct": 3.4,
+      "groups": "G3",
+      "gt_35_russian": "no"
+    },
+    {
+      "token": "n17",
+      "value": 17,
+      "count": 1,
+      "pct": 3.4,
+      "groups": "G2",
+      "gt_35_russian": "no"
+    },
+    {
+      "token": "n18",
+      "value": 18,
+      "count": 1,
+      "pct": 3.4,
+      "groups": "G3",
+      "gt_35_russian": "no"
+    },
+    {
+      "token": "n41",
+      "value": 41,
+      "count": 1,
+      "pct": 3.4,
+      "groups": "G2",
+      "gt_35_russian": "yes"
+    },
+    {
+      "token": "n45",
+      "value": 45,
+      "count": 1,
+      "pct": 3.4,
+      "groups": "G2",
+      "gt_35_russian": "yes"
+    },
+    {
+      "token": "n48",
+      "value": 48,
+      "count": 1,
+      "pct": 3.4,
+      "groups": "G2",
+      "gt_35_russian": "yes"
+    },
+    {
+      "token": "n53",
+      "value": 53,
+      "count": 1,
+      "pct": 3.4,
+      "groups": "G1",
+      "gt_35_russian": "yes"
+    }
+  ],
+  "negative_sweeps": [
+    {
+      "test": "Caesar forward shifts (ru32, 32 shifts) on G3",
+      "tested": 32,
+      "hits_ge_6": 0,
+      "note": "0 plausible Russian instrumental strings"
+    },
+    {
+      "test": "Caesar reversed/Atbash shifts (ru32, 32 shifts) on G3",
+      "tested": 32,
+      "hits_ge_6": 0,
+      "note": "0 plausible Russian instrumental strings"
+    },
+    {
+      "test": "Affine (a*x+b) mod N on G3 across ru31, ru32, ru33, ru35",
+      "tested": 2942,
+      "hits_ge_6": 0,
+      "note": "0 hits >= 6.0 across all 4 Cyrillic alphabet sizes"
+    },
+    {
+      "test": "Progressive linear shift (x + k*i + b) mod 32 on G3 (k in {-3,-2,-1,1,2,3})",
+      "tested": 192,
+      "hits_vowel_and_instr": 0,
+      "note": "0 strings with Russian vowel ratio 0.32-0.55 and instrumental ending"
+    },
+    {
+      "test": "Cumulative sum & first difference mod 32 on G3 (ru32)",
+      "tested": 2,
+      "outputs": {
+        "cumsum": "пущьмтцичшьйчэ",
+        "diff": "хвэнцюоэтгйбш"
+      },
+      "note": "Non-Russian gibberish"
+    },
+    {
+      "test": "Structural 1-to-1 alphabet impossibility check (G1, G2)",
+      "tested": 2,
+      "note": "G1 contains triple '5.5.5' and value '53'; G2 contains '45, 41, 48' (> max Russian alphabet size 35). Points to external book/key-position/homophonic encoding or ink-copy distortion without the shared key."
+    }
+  ]
+}

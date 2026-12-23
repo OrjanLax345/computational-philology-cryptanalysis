@@ -1,0 +1,4 @@
+group_id	page	length	min_val	max_val	printed_literal	tokens	pattern	preposition	expected_case	notes
+G1	p56	9	1	53	9.5.5.5.2.53.1.15.5.	9 5 5 5 2 53 1 15 5	ABBBCDEFB	от	genitive	OCR printed colon after the 3rd '5' (4th token) ('9.5.5.5:2.53.1.15.5.'); high-res scan clearly shows period '.'. Triple '5.5.5' and value '53' rule out simple 1-to-1 Russian alphabet substitution. Alt missing-dot split: [9,5,5,5,2,5,3,1,15,5] (10 tokens, still triple '5').
+G2	p56	6	1	48	4.17.45.41.48.1	4 17 45 41 48 1	ABCDEF	с	instrumental	No trailing period before '(шифр не разобран)'. Values 45, 41, 48 exceed all Russian alphabets (31-35). Alt missing-dot split: [4,17,4,5,4,1,4,8,1] (9 tokens, '4' at positions 0,2,4,6).
+G3	p56	14	1	18	15.4.6.3.16.6.4.18.15.1.4.13.14.6	15 4 6 3 16 6 4 18 15 1 4 13 14 6	ABCDECBFAGBHIC	с	instrumental	No trailing period before '(шифр не разобран)'. All 14 integers lie strictly in 1..18; pattern ABCDECBFAGBHIC (pos 0==8, 1==6==10, 2==5==13).
