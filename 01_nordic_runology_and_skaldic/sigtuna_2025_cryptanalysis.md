@@ -5,13 +5,16 @@
 
 ---
 
-## 1. Tier 1 — Verified Solutions & Strong Philological Breakthroughs
+## 1. Tier 1 — Philological Proposals & Peer-Review Status (Updated 2026-12-23)
 
-| Find | Date & Object | Carved Runes | Verified Solution / Best Reading | Why It Holds Up |
+> [!WARNING]
+> **Peer-Review Audit (2026-12-23, Assoc. Prof. Magnus Källström, Riksantikvarieämbetet):** Following direct review of our `Sl 72` and `Sl 82` proposals by Magnus Källström (`2026-12-23`), we have **retracted** `týja` (*týði* / *týddi*) on `Sl 82`, **qualified** `dytta` (*dytti*) on `Sl 82` as formally viable but semantically unconfirmed, and **downgraded** the `6-6-6` `tblmRy` model on `Sl 72` from *"Verified Solution"* to **Unproven Speculative Hypothesis**.
+
+| Find | Date & Object | Carved Runes | Current Status & Best Reading | Peer-Review Audit Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| **`Sl 72`** *(Apr 2025 PDF)* | c. 1090–1105, rib bone (`Kv. Professorn 1`) | `3:6 1:6 2:5 1:4 3:6` | **`k y s m k`** → ***Kyss mik!*** (**"Kiss me!"**) | Zero-error match under Sigtuna’s attested `6-6-6` `tblmRy` *ætt* using dotted **`y`** (attested in the exact same layer on `Sl 76` & `Sl 82`), resolving all 3 objections in RAÄ’s 2025 edition. |
-| **`Sl 82`** *(Feb 2025 PDF)* | c. 1075–1090, antler comb plate (`Kv. Professorn 1`) | `kuþrikr ; o ; kufri ; tyti` *(100% intact!)* | ***Guðrīkʀ ā. Kofri dytti / tȳði*** (**"Gudrik owns [this]. Kofri fitted/fashioned [it]."**) | Gustavson (2025) left `tyti` unsolved while noting it should be a 3rd sg. pret. verb meaning *"made"*. Both Old Norse/Swedish **`dytta`** (*dytti* = "fitted tightly / fastened / riveted", literally comb-plate assembly!) and **`tȳja`** (*tȳði/tȳddi* = "equipped / furnished / made") match dotted **`y`** 100%. |
-| **`Sl 74`** *(Runråd 103)* | c. 1072–1092, rib bone (`Kv. Professorn 1`) | A: `...|a|þRu|r|u|n|a|r :`<br>B *(pricked)*: `...[k-/?t]nes : eke · runar` | A: ***[R]āð þū rūnaʀ!***<br>B: ***Kunnes ekki rūnaʀ!*** (**"The runes cannot be known/read!"**) | Plugging `u` into Nordby’s `k + ? + n` reading gives mediopassive **`kunnes`** (*kunna/kenna* + `-s`) + Runic Swedish **`eke`** (*ekki*, "not") + **`runar`** — a cheeky 1080s Sigtuna retort mocking Side A’s *"Decipher the runes!"* |
+| **`Sl 72`** *(Apr 2025 PDF)* | c. 1090–1105, rib bone (`Kv. Professorn 1`) | `3:6 1:6 2:5 1:4 3:6` | **UNPROVEN HYPOTHESIS** *(downgraded)*: `6-6-6` `tblmRy` → `k y s m k` (*Kyss mik!*) | Källström confirmed our critique of East Norse `ʀ = /y/` around 1100 CE (strictly West Norse, though the carver's origin is unknown), **but rightly rejected** our `6-6-6` dotted-rune *ætt* base: no attested *ætt* cipher system incorporates dotted runes (`e`, `y`), their placement at `2:6`/`1:6` is unmotivated, and `m`/`l` transposition is chiefly associated with *gyllentalsrunor* (though Seim 1998, pp. 118 ff., cited in RAÄ's `Sl 71`, notes `lm/ml` variation in West Norse futharks; the occurrence of `1:6` on both `Sl 72` and `Sl 89` Side B in `fas 11a` remains an open puzzle). |
+| **`Sl 82`** *(Feb 2025 PDF)* | c. 1075–1090, antler comb plate (`Kv. Professorn 1`) | `kuþrikr ; o ; kufri ; tyti` *(100% intact!)* | **TENTATIVE FORMAL MATCH ONLY**: *Guðrīkʀ ā. Kofri dytti(?)* — **`týja` RETRACTED** | **Retracted:** Old Norse `týja` (*týði*) is **orthographically impossible** because `/ð/` strictly requires `þ` (`*tyþi`), never `t` (and our earlier *týddi* was an error for *týða/þýða*). **Qualified:** Källström is more positive toward linking `tyti` formally to Old Norse **`dytta`** (*dytti*), which fits `/d/ + /y/ + /tt/ + /i/`, but rightly notes it is sparsely attested in ONP and neither ONP nor *Norsk Ordbok* (`nno/no/234555`, senses *"stop up / plug / tinker"*) provides a direct semantic parallel for comb-plate assembly. |
+| **`Sl 74`** *(Runråd 103)* | c. 1072–1092, rib bone (`Kv. Professorn 1`) | A: `...|a|þRu|r|u|n|a|r :`<br>B *(pricked)*: `...[k-/?t]nes : eke · runar` | **PROPOSAL (UNREVIEWED)**: A: ***[R]āð þū rūnaʀ!***<br>B: ***Kunnes ekki rūnaʀ!*** (**"The runes cannot be known/read!"**) | Plugging `u` into Nordby’s `k + ? + n` reading gives mediopassive **`kunnes`** (*kunna/kenna* + `-s`) + Runic Swedish **`eke`** (*ekki*, "not") + **`runar`** — pending specialist review. |
 
 ---
 

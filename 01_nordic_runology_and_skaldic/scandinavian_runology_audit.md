@@ -5,7 +5,7 @@
 
 ---
 
-## 1. Sigtuna Rib `Sl 72` (c. 1090–1105 CE, Sweden) — Zero-Error Resolution of *Kyss mik!*
+## 1. Sigtuna Rib `Sl 72` (c. 1090–1105 CE, Sweden) — Unproven `6-6-6` Speculative Hypothesis *(Downgraded 2026-12-23)*
 
 - **Find:** Sigtuna, Kv. Professorn 1, Phase 11a (`U NOR2000;24`, Sigtuna Museum inv. 62447; April 2025 RAÄ edition `Sl72_Sigtuna.pdf`).
 - **Cipher strokes:**
@@ -18,20 +18,11 @@ Jonas Nordby (2018, p. 396) proposed reading Side A as Old Norse ***Kyss mik*** 
 2. **Anachronistic East Norse `R = /y/`:** Around 1100 CE in eastern Sweden (Sigtuna), the `R`-rune (*ýr*) was not yet used for the vowel `/y/` (unlike West Norse).
 3. **`1:4` gives `l`, not `m`**, forcing a **second** carving error (`4 → 3`) to get `mik`!
 
-### Our Zero-Error 18-Rune (`6-6-6`) Counter-Hypothesis (`t b l m R y`)
-Running an exhaustive coordinate sweep across all *ætt* permutations and futhark/futhork layouts (`runology_deep_check.py`) revealed a striking zero-error alignment:
-- **Archaeological cross-check from the exact same excavation layer:** On the Sigtuna harp tuning key **`Sl 76`** (found in the **exact same Phase 11a, c. 1090–1105 CE layer of Kv. Professorn 1!**), dotted **`y`** (`hayr`, rune 3) and dotted **`e`** (`huer`, `eri`) are **already explicitly in active use**.
-- Under a **6-6-6 expanded futhork** (`3 = fuþork`, `2 = hnias[e/æ]`, `1 = tblmRy` — using the attested Scandinavian **`l`-before-`m`** variant plus dotted **`y`** in slot 6 of Ætt 1):
-  - `3:6` = **`k`**
-  - `1:6` = **`y`** *(ZERO carving error — explains all 6 strokes AND eliminates the East Norse `R = /y/` anachronism!)*
-  - `2:5` = **`s`**
-  - `1:4` = **`m`** *(ZERO carving error!)*
-  - `3:6` = **`k`**
-  - **Side A:** **`k y s m k`** → ***Kyss mik!*** ("Kiss me!", with only the predictable medial `i` omitted).
-  - **Side B (`1:2(?), 3:6/3:5, 1:4`):** yields **`b k m`** or **`b r m`** (or `k m` at the intact end = abbreviated *k[yss] m[ik]* / *k[o]m* "come!").
+### Speculative 18-Rune (`6-6-6`) Counter-Hypothesis (`t b l m R y`) & Specialist Peer Review (2026-12-23)
+Running an exhaustive coordinate sweep across *ætt* permutations (`runology_deep_check.py`) noted a formal alignment under an expanded 6-6-6 futhork (`3 = fuþork`, `2 = hnias[e/æ]`, `1 = tblmRy`), mapping `3:6=k`, `1:6=y`, `2:5=s`, `1:4=m`, `3:6=k` (`kysmk`), motivated by the contemporary presence of dotted `y` and `e` in Phase 11a (`Sl 76`).
 
-> [!CAUTION]
-> **Honest runological caveat:** While `t b l m R y` cleanly eliminates all three objections in the 2025 edition simultaneously, no surviving ~1100 Sigtuna futhork-stick explicitly documents `y` in slot 1:6 with `l` before `m`; it remains a testable hypothesis rather than an epigraphically proven key.
+> [!WARNING]
+> **Specialist Peer Review (Assoc. Prof. Magnus Källström, Riksantikvarieämbetet, 2026-12-23):** Källström confirmed that our critique of East Norse `ʀ = /y/` around 1100 CE is entirely correct (while noting the carver's origin is unknown), **but rightly rejected** the `6-6-6` `tblmRy` solution as unlikely: (1) there is **no epigraphic evidence** that dotted runes (`e`, `y`) were ever included in the base futhark of *ætt*-based cipher-rune systems, (2) even if they were, nothing independently justifies placing `e` at `2:6` and `y` at `1:6`, and (3) `m`/`l` transposition belongs primarily to *gyllentalsrunor* (though Karin Fjellhammer Seim 1998, pp. 118 ff., cited in RAÄ's `Sl 71`, notes `lm/ml` variation in West Norse futharks). Accordingly, `Sl 72` is **downgraded to an unproven speculative hypothesis** rather than a verified resolution; the occurrence of `1:6` on both `Sl 72` and `Sl 89` Side B (`fas 11a`) remains an open epigraphic puzzle.
 
 ---
 
