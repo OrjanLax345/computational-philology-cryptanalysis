@@ -1,0 +1,33 @@
+# Epigraphic inventory of Sö NOR1997;26 (Edeby, Ludgo sn, Rönö hd, Södermanland; RuneS 6228)
+# Compiled from first-hand inspection of Ivar Schnell's 1957 museum photographs (RuneS 16627-16629),
+# Gustavson 1998a (Nytt om runer 12, p. 26), Bianchi 2010 (p. 126), Nordby 2018 (pp. 181, 385),
+# RuneS 6228, and Riksantikvarieämbetet/Uppsala Runor (256c463b-57fa-414d-9dc5-75c87856e34f).
+# Orientation for Face B follows Nordby 2018 p. 385 and Gustavson 1998a p. 26 (left-to-right reading, twigs pointing downward).
+# Format: sign_id, face, script_class, snel_1957_photo_obs, gustavson_1998a_p26, bianchi_2010_p126, nordby_2018_p385, s1_321_lr_value, certainty, orthographic_note
+sign_id	face	script_class	schnell_1957_photo_obs	gustavson_1998a_p26	bianchi_2010_p126	nordby_2018_p385	s1_321_lr_value	certainty	orthographic_note
+a:01	A	long_branch_clear	vertical_stave_at_left_break	i	i	i	i	impaired_left_edge	Preceded by break in [r]aeispi
+a:02	A	long_branch_clear	zigzag_s_rune_complete	s	s	s	s	clear	Matches angular s on Face B (b:06)
+a:03	A	long_branch_clear	stave_with_right_mid_bow	þ	þ	þ	þ	clear	Clear-text anchor: þ = /theta, eth/ (never t)
+a:04	A	long_branch_clear	vertical_stave_complete	i	i	i	i	clear	End of [r]aeispi
+a:04a	A	divider_colon	two_dots_between_staves	:	:	:	:	clear	Double-dot word divider (colon)
+a:05	A	long_branch_clear	lower_part_of_zigzag_s	s	s	s	s	impaired_top	Initial s of s[t]ae[in]
+a:06	A	long_branch_clear	vertical_stave_no_clear_branch	?	-	?	t?	damaged_branch	Gustavson notes no branch traces; restored [t] from formula
+a:07	A	long_branch_clear	stave_with_descending_branch_at_break	a	a	a	a	partial_right_edge	Ends row 1 at right break; restored s[t]ae[in]
+a:08	A	long_branch_clear	right_bow_fragment_at_left_break	þ	þ	þ	þ	partial_left_edge	Start of preserved row 2
+a:09	A	long_branch_clear	vertical_stave_complete	i	i	i	i	clear	Initial i of iftiR (Runic Swedish aeftiR)
+a:10	A	long_branch_clear	stave_two_upward_right_branches	f	f	f	f	clear	Complete long-branch f
+a:11	A	long_branch_clear	stave_two_downward_branches_top	t	t	t	t	clear	Clear-text anchor: t = /t, d/ (never þ)
+a:12	A	long_branch_clear	vertical_stave_complete	i	i	i	i	clear	Medial i of iftiR
+a:13	A	long_branch_clear	inverted_y_basal_branches	R	R	R	R	clear	Palatal/final R (yr) in iftiR
+a:13a	A	divider_colon	two_dots_clear_above_and_below	:	:	:	:	clear	Double-dot word divider (colon)
+a:14	A	long_branch_clear	stave_two_upward_right_branches	f	f	f	f	clear	Complete long-branch f starting personal name fragment fr-
+a:15	A	long_branch_clear	stave_upper_bow_and_leg_right	r	r	r	r	clear	Clear-text anchor: r = /r/; no rune traces follow (Gustavson p. 26)
+b:01	B	kvistrune_t_mid	complete_stave_3L_2R_downward	3:2 (u)	3/2 u	3/2 (u)	u	clear	Left=aett(3:fupark), Right=pos(2:u) in standard Soedermanland 3-2-1
+b:02	B	kvistrune_t_mid	complete_stave_2L_2R_downward_intact_top	2:2 (n)	2/2 n	2/2 (n)	n	clear	Intact stone above upper-left branch excludes 3rd twig on left
+b:03	B	kvistrune_t_mid	2_clear_L_plus_diffuse_upper_L_at_spall_2_clear_R	3:2 (u) or 2:2 (n)	3/2 u (uncertain)	3-underdot/2 (u)	u|n (or lost upper)	uncertain_damaged	Key contested sign: top-left & top-right approach chipped upper rim; Gustavson dashed upper-L, Bianchi allows more lost twigs, Nordby prefers 3/2
+b:04	B	kvistrune_t_mid	complete_stave_3L_2R_downward	3:2 (u)	3/2 u	3/2 (u)	u	clear	Unanimous 3/2 (u) in all three first-hand examinations
+b:05	B	long_branch_clear	stave_rounded_bow_diagonal_leg_right	r	r	r	r	clear	Unambiguous long-branch r matching a:15
+b:06	B	long_branch_clear	angular_zigzag_s_complete	s	s	s	s	clear	Unambiguous angular s matching a:02
+b:06a	B	divider_possible	small_dark_pit_high_between_s_and_b	not_marked	not_marked	(dot)	(·)	very_uncertain	Nordby p. 385 notes weak dot possibly interpunct; Face A uses colons (:); pitted gneiss surface
+b:07	B	long_branch_clear	stave_lower_bow_clear_upper_bow_faint_at_rim	b	b	b	b	clear	Long-branch b = /b, p/ (never þ); unanimous across all three examinations
+b:08	B	fragmentary_stave	lower_vertical_stave_clipped_by_right_break	?	- (main stave)	?	[any_16]	fragmentary_edge	Oblique right fracture truncates upper and right portions; no branches confirmable

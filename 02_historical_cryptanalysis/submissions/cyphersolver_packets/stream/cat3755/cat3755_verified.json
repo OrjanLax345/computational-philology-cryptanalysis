@@ -1,0 +1,380 @@
+{
+  "track_id": "cat3755",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "siglum": "Sö NOR1997;26",
+  "object": {
+    "name": "Edeby memorial stone fragment",
+    "parish": "Ludgo socken",
+    "hundred": "Rönö härad",
+    "province": "Södermanland",
+    "country": "Sweden",
+    "material": "Dark grey fine-grained gneiss with quartz and mica inclusions",
+    "dimensions_cm": {
+      "length": 58,
+      "width": 29,
+      "thickness": 18,
+      "rune_height": 18
+    },
+    "discovery_year": 1957,
+    "runverket_inspection": "1996-08",
+    "bianchi_inspection": "2008-08-08",
+    "first_publication": "Gustavson 1998a, Nytt om runer 12 (1997, publ. 1998), p. 26",
+    "note_on_bianchi_p126_date_slip": "Bianchi (2010, p. 126) writes 'tjugo år senare' (twenty years later), whereas 1957 to 1997/1998 is actually forty years.",
+    "dating": {
+      "runes_broad_range": "725-1100",
+      "period": "Late Viking Age",
+      "stylistic_estimate": "Gräslund RAK? (Bianchi 2010, p. 152, based on two horizontal text bands)"
+    },
+    "cross_catalogue_ids": {
+      "runes_findno": 6228,
+      "runor_uuid": "256c463b-57fa-414d-9dc5-75c87856e34f",
+      "srdb_uri": "http://kulturarvsdata.se/uu/srdb/2ed77761-7ee1-47aa-a032-8c3537693275",
+      "fmis_id": "10034801880001",
+      "raa_number": "Ludgo 188",
+      "ata_protocol": "ATA 4856/57 (Ivar Schnell, cited by Bianchi 2010, p. 126)",
+      "wgs84": [
+        58.9213,
+        17.05
+      ]
+    }
+  },
+  "transliterations": {
+    "face_A_clear": "... ...isþi : s-a... ...þ iftiR : fr...",
+    "face_A_normalized_runic_swedish": "... [r]æisþi s[t]æ[in] ... æftiR ...",
+    "face_A_english": "... raised the stone ... in memory of ...",
+    "face_B_runes_srdb": "...<un(u)u>rsb-...",
+    "face_B_nordby_2018_p385": "— 3/2 2/2 3̣/2 3/2 rs(·)b?— (‘unuu’rs(·)b?—)",
+    "face_B_gustavson_1998a_p26": "— 3:2 2:2 3:2/2:2 3:2 rsb?— (— u n u/n u rsb?—)",
+    "face_B_bianchi_2010_p126": "... 3/2u 2/2n 3/2ụ 3/2u lkvrsb-...",
+    "face_B_nordby_typology": "Kvistruner, t-form, midten; UT (uninterpreted), 4 examples (Nordby 2018, Fig. 74 p. 214, App. C p. 258)"
+  },
+  "orthography_r1_checks": {
+    "face_A_clear_t_anchor": "a:11 t in iftiR = /t, d/",
+    "face_A_clear_þ_anchor": "a:03 þ in [r]æisþi and a:08 þ = /θ, ð/",
+    "face_B_b_anchor": "b:07 b in rs(·)b?- = /b, p/ (never þ)",
+    "r1_t_þ_distinct": true
+  },
+  "primary_sources_local_ia": [
+    {
+      "file": "runesdb_6228.html",
+      "source_label": "RuneS database entry 6228 (Sö NOR1997;26, Edeby)",
+      "url": "https://www.runesdb.de/en/find/6228",
+      "bytes": 75929,
+      "sha256": "7955868950df87030edd17f2f4c0eab0b7e853c377cb0f9b48247994bd678c28"
+    },
+    {
+      "file": "NoR12-1997.pdf",
+      "source_label": "Gustavson 1998a, Nytt om runer 12 (1997, publ. 1998), p. 26",
+      "url": "https://www.arild-hauge.com/Nytt_om_Runer/NoR12-1997.pdf",
+      "bytes": 10846925,
+      "sha256": "ab2413e4308323a29f3e83eaf263ce478f8afda9db97af5bceaf3fef79ad5ad1"
+    },
+    {
+      "file": "Bianchi_2010_FULLTEXT03.pdf",
+      "source_label": "Bianchi 2010, Runor som resurs, pp. 20, 126, 141, 152, 154, 155, 157, 253",
+      "url": "https://uu.diva-portal.org/smash/get/diva2%3A311050/FULLTEXT03.pdf",
+      "bytes": 5293932,
+      "sha256": "46d59cff3fe943a6828b5ab7716bc76d3ba62658920601de5ce8b1556c98e83e"
+    },
+    {
+      "file": "runes_16627_sideA.jpg",
+      "source_label": "Sörmlands museum photo by Ivar Schnell (1957), full view side A (CC BY)",
+      "url": "https://www.runesdb.de/image-service/16627/full/max/0/default.jpg",
+      "bytes": 520478,
+      "sha256": "fe04118c884ca15124ea8a915320a43f6abf56b83848d00757a2ac6c5b280552"
+    },
+    {
+      "file": "runes_16628_sideB.jpg",
+      "source_label": "Sörmlands museum photo by Ivar Schnell (1957), full view side B (CC BY)",
+      "url": "https://www.runesdb.de/image-service/16628/full/max/0/default.jpg",
+      "bytes": 432856,
+      "sha256": "e511ba827f67c6a19b4dd59dcb2fa12794c6121b79d567e2f6f7b9951317fc75"
+    },
+    {
+      "file": "runes_16629_sideAB.jpg",
+      "source_label": "Sörmlands museum photo by Ivar Schnell (1957), full view sides A and B (CC BY)",
+      "url": "https://www.runesdb.de/image-service/16629/full/max/0/default.jpg",
+      "bytes": 475085,
+      "sha256": "9dba3f9750533211ce4d857af6b94c85a34b8b0aa09b0014685a9c5d569c2ca6"
+    }
+  ],
+  "shared_reference_monograph": {
+    "file": "Nordby_2018_Lonnruner.pdf",
+    "source_label": "Nordby 2018, Lønnruner (PhD diss., Univ. of Oslo), pp. 9, 180, 181 Fig. 59, 214 Fig. 74, 258 App. C, 269, 385",
+    "url": "https://www.arild-hauge.com/PDF/Lonnruner-Kryptografi_i_runeinnskrifter_fra_vikingtid_og_middelalder-K.Jonas_Nordby.pdf",
+    "bytes": 29412566,
+    "reference_sha256": "bdcd3f4acdcb4fd7619bfdbd49dc336ce2908fe095aa7e7394fd896a03e48cb0"
+  },
+  "analysis": {
+    "ground_truth_controls": {
+      "so167_landshammar_coords": [
+        "1/1",
+        "3/6",
+        "3/2",
+        "3/3"
+      ],
+      "so167_decoded_s1": "tkuþ",
+      "so167_expected": "tkuþ",
+      "so167_pass": true,
+      "tbmlR_vs_tblmR_identical_on_all_b1_b4_and_b3_damaged": true
+    },
+    "observed_branch_counts": {
+      "b01": "3/2",
+      "b02": "2/2",
+      "b03_core_range": [
+        "3/2",
+        "2/2"
+      ],
+      "b03_damaged_upper_s1_count": 9,
+      "b03_low_control_1_2_s1": "1/2 -> unbu",
+      "b04": "3/2",
+      "ordinary_tail": "rsb",
+      "possible_interpunct_after_s": "b:06a (·)",
+      "b08_fragmentary_stave_yf_count": 16
+    },
+    "systems_tested_count": 6,
+    "systems": [
+      {
+        "system_id": "S1_STD_321_LR_tbmlR",
+        "aett_order": "3-2-1",
+        "side_mode": "L=aett,R=pos",
+        "t_aett_order": "tbmlR",
+        "retrograde": false,
+        "epigraphic_status": "attested_Soedermanland_standard",
+        "core_readings_b3_32_vs_22": [
+          {
+            "b3_counts": "3/2",
+            "branch_4": "unuu",
+            "full_7": "unuursb"
+          },
+          {
+            "b3_counts": "2/2",
+            "branch_4": "unnu",
+            "full_7": "unnursb"
+          }
+        ],
+        "b3_damaged_upper_9_readings": [
+          {
+            "b3_counts": "2/2",
+            "branch_4": "unnu",
+            "full_7": "unnursb",
+            "matches_attested_4gram_prefix": true
+          },
+          {
+            "b3_counts": "2/3",
+            "branch_4": "uniu",
+            "full_7": "uniursb",
+            "matches_attested_4gram_prefix": false
+          },
+          {
+            "b3_counts": "2/4",
+            "branch_4": "unau",
+            "full_7": "unaursb",
+            "matches_attested_4gram_prefix": false
+          },
+          {
+            "b3_counts": "2/5",
+            "branch_4": "unsu",
+            "full_7": "unsursb",
+            "matches_attested_4gram_prefix": false
+          },
+          {
+            "b3_counts": "3/2",
+            "branch_4": "unuu",
+            "full_7": "unuursb",
+            "matches_attested_4gram_prefix": false
+          },
+          {
+            "b3_counts": "3/3",
+            "branch_4": "unþu",
+            "full_7": "unþursb",
+            "matches_attested_4gram_prefix": false
+          },
+          {
+            "b3_counts": "3/4",
+            "branch_4": "unou",
+            "full_7": "unoursb",
+            "matches_attested_4gram_prefix": false
+          },
+          {
+            "b3_counts": "3/5",
+            "branch_4": "unru",
+            "full_7": "unrursb",
+            "matches_attested_4gram_prefix": false
+          },
+          {
+            "b3_counts": "3/6",
+            "branch_4": "unku",
+            "full_7": "unkursb",
+            "matches_attested_4gram_prefix": false
+          }
+        ]
+      },
+      {
+        "system_id": "S1b_STD_321_LR_tblmR",
+        "aett_order": "3-2-1",
+        "side_mode": "L=aett,R=pos",
+        "t_aett_order": "tblmR",
+        "retrograde": false,
+        "epigraphic_status": "attested_variant_aett1_3_4_swap",
+        "core_readings_b3_32_vs_22": [
+          {
+            "b3_counts": "3/2",
+            "branch_4": "unuu",
+            "full_7": "unuursb"
+          },
+          {
+            "b3_counts": "2/2",
+            "branch_4": "unnu",
+            "full_7": "unnursb"
+          }
+        ]
+      },
+      {
+        "system_id": "S2_ASC_123_LR_tbmlR",
+        "aett_order": "1-2-3",
+        "side_mode": "L=aett,R=pos",
+        "t_aett_order": "tbmlR",
+        "retrograde": false,
+        "epigraphic_status": "attested_later_Icelandic_Isruna_not_Soedermanland",
+        "core_readings_b3_32_vs_22": [
+          {
+            "b3_counts": "3/2",
+            "branch_4": "bnbb",
+            "full_7": "bnbbrsb"
+          },
+          {
+            "b3_counts": "2/2",
+            "branch_4": "bnnb",
+            "full_7": "bnnbrsb"
+          }
+        ]
+      },
+      {
+        "system_id": "S3_STD_321_RL_tbmlR",
+        "aett_order": "3-2-1",
+        "side_mode": "R=aett,L=pos",
+        "t_aett_order": "tbmlR",
+        "retrograde": false,
+        "epigraphic_status": "sensitivity_swapped_sides_cf_A216a2",
+        "core_readings_b3_32_vs_22": [
+          {
+            "b3_counts": "3/2",
+            "branch_4": "inii",
+            "full_7": "iniirsb"
+          },
+          {
+            "b3_counts": "2/2",
+            "branch_4": "inni",
+            "full_7": "innirsb"
+          }
+        ]
+      },
+      {
+        "system_id": "S4_ASC_123_RL_tbmlR",
+        "aett_order": "1-2-3",
+        "side_mode": "R=aett,L=pos",
+        "t_aett_order": "tbmlR",
+        "retrograde": false,
+        "epigraphic_status": "sensitivity_ascending_plus_swapped_sides",
+        "core_readings_b3_32_vs_22": [
+          {
+            "b3_counts": "3/2",
+            "branch_4": "inii",
+            "full_7": "iniirsb"
+          },
+          {
+            "b3_counts": "2/2",
+            "branch_4": "inni",
+            "full_7": "innirsb"
+          }
+        ]
+      },
+      {
+        "system_id": "S5_STD_321_LR_retrograde",
+        "aett_order": "3-2-1",
+        "side_mode": "L=aett,R=pos",
+        "t_aett_order": "tbmlR",
+        "retrograde": true,
+        "epigraphic_status": "negative_control_retrograde_branch_order",
+        "core_readings_b3_32_vs_22": [
+          {
+            "b3_counts": "3/2",
+            "branch_4": "uunu",
+            "full_7": "uunursb"
+          },
+          {
+            "b3_counts": "2/2",
+            "branch_4": "unnu",
+            "full_7": "unnursb"
+          }
+        ]
+      }
+    ],
+    "core_s1_audit": [
+      {
+        "b3": "3/2",
+        "branch_4": "unuu",
+        "full_7": "unuursb",
+        "full_7_with_dot": "unuurs·b",
+        "in_attested_4grams": false,
+        "attested_3grams_found": [
+          "unu"
+        ],
+        "notes": "Nordby (2018:385) preferred; unuu is NOT a standalone Runic Swedish word; possible fragment splits (e.g. [s]unu u-, [s]un u[a]r) require supplying lost letters or omitted 'a'."
+      },
+      {
+        "b3": "2/2",
+        "branch_4": "unnu",
+        "full_7": "unnursb",
+        "full_7_with_dot": "unnurs·b",
+        "in_attested_4grams": true,
+        "attested_3grams_found": [
+          "unn"
+        ],
+        "notes": "Gustavson (1998a:26) / Bianchi (2010:126) alternative; unnu matches OESw vinna 3pl pret. 'won/worked' or obl. of PN Unna / [k]unnu 'knew' / [G]unnu, or [G]unnur with b:05 r, yet trailing rs(·)b- yields no complete connected phrase."
+      }
+    ],
+    "combinatorial_counts": {
+      "unique_4rune_branch_strings_s1_s6_core": 7,
+      "unique_4rune_branch_strings_list": [
+        "bnbb",
+        "bnnb",
+        "inii",
+        "inni",
+        "unnu",
+        "unuu",
+        "uunu"
+      ],
+      "unique_7rune_strings_s1_s6_core": 7,
+      "unique_8rune_strings_s1_s6_core_with_b8": 112,
+      "unique_8rune_strings_s1_b3_damaged_upper_9_with_b8": 144,
+      "unique_8rune_strings_s1_b3_full_yf_16_with_b8": 256,
+      "binary_segmentations_per_8rune_string": 128,
+      "total_yf_4rune_space": 65536,
+      "total_yf_8rune_space": 4294967296,
+      "shannon_bits_observed_fixed_7runes_only": 28,
+      "shannon_bits_b3_damaged_upper_loss_uncertainty": 3.17
+    },
+    "look_elsewhere_quantification": {
+      "attested_4gram_set_size": 5,
+      "attested_3gram_set_size": 44,
+      "exact_4gram_hits_in_65536": 5,
+      "exact_p_single_4gram": 7.6e-05,
+      "exact_3gram_hits_in_65536": 1310,
+      "exact_p_single_3gram": 0.019989,
+      "exact_either_hits_in_65536": 1310,
+      "exact_p_single_either_3_or_4gram": 0.019989,
+      "exact_p_with_single_a_insertion": 0.052338,
+      "family_wise_p_either_k2_core": 0.0396,
+      "family_wise_p_either_k9_b3_upper_loss": 0.1662,
+      "family_wise_p_either_k16_b3_full_yf": 0.2761,
+      "family_wise_p_a_ins_k9_b3_upper_loss": 0.3836,
+      "monte_carlo_seed": 3755,
+      "monte_carlo_trials": 50000,
+      "monte_carlo_p_single_either": 0.02006,
+      "monte_carlo_p_batch9_either": 0.16578
+    }
+  },
+  "conclusion": "TRAFFIC_CARD_ONLY. Direct inspection of Ivar Schnell's 1957 museum photographs aligned against Gustavson (1998a, p. 26), Bianchi (2010, p. 126), and Nordby (2018, p. 385) confirms all four branch runes and three complete ordinary runes plus a clipped final stave on Face B, with b:03 visibly affected by a spalled/chipped upper edge leaving an eroded diffuse upper-left twig (2/2 n vs. 3/2 u, with possible additional twig loss above). Under the attested Södermanland 3-2-1 coordinate grid (verified on Sö 167 Landshammar), neither 'unuurs(·)b?-' nor 'unnurs(·)b?-' forms a uniquely defensible connected Runic Swedish phrase, and look-elsewhere quantification shows a 16.6% family-wise false-positive hit rate across just 44 attested 3-grams and 5 attested 4-grams under K=9 damaged-upper candidates (2.0% single-draw exact, 2.0% MC N=50,000, seed=3755). No connected interpretation can be established without recovering missing stone fragments."
+}
