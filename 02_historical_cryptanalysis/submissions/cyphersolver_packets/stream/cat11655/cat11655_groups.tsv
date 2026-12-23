@@ -1,0 +1,14 @@
+tok_id	line	col	section	raw_ink	canonical_ascii	len	is_cipher	following_punct	stream_start	stream_end	mod6_cols	is_isogram	variant_readings	notes
+L1:1	1	1	body_cipher	abc	abc	3	1	—	0	2	0,1,2	1	none	Consecutive +1 alpha run a-b-c
+L1:2	1	2	body_cipher	ly	ly	2	1	, —	3	4	3,4	1	none	Looped cursive l distinct from straight digit 1 in L2:2 and L4:1; comma precedes em-dash
+L1:3	1	3	body_cipher	xuder	xuder	5	1	none	5	9	5,0,1,2,3	1	xnder|kuder|knder	Initial x matches L5:1 x; u/n cursive minim ambiguity; contains +1 pair de
+L2:1	2	1	body_cipher	comde	comde	5	1	-	10	14	4,5,0,1,2	1	coude|conde|cvnde	Open-top o vs v/u; 3-stroke m vs u+n/n+u; contains +1 pair de at phase 1,2 (diff 6 from L1:3)
+L2:2	2	2	body_cipher	13guf	13guf	5	1	. ?	15	19	3,4,5,0,1	1	l3guf|13gof|13gvf|13g4f	Shares 13g prefix with L4:1 at exact diff 12 (mod6 3,4,5); unlooped straight / read as digit 1; 4th glyph narrow u/v/o/4
+L3:1	3	1	body_cipher	h	h	1	1	-	20	20	2	1	none	Single-letter token; matches h in Knight address
+L3:2	3	2	body_cipher	lz	lz	2	1	-	21	22	3,4	1	l2	Looped cursive l at col 3 (diff 18 from L1:2); second glyph flat cursive z vs numeral 2
+L3:3	3	3	body_cipher	kncv	kncv	4	1	-	23	26	5,0,1,2	1	kucv|kncr	Looped k matches Knight address; n/u minim ambiguity; terminal v vs r
+L4:1	4	1	body_cipher	13g4h5	13g4h5	6	1	-	27	32	3,4,5,0,1,2	1	l3g4h5	Contains strictly increasing digits 1,3,4,5 interleaved with consecutive letters g,h; shares 13g prefix with L2:2 (diff 12)
+L4:2	4	2	body_cipher	pnē	pne	3	1	.	33	35	3,4,5	1	pnc̄|pme|pne	Horizontal macron bar written distinctly above terminal e (or c); n has 1 arch matching Edna/Knight
+L5:1	5	1	body_cipher	pmvrxcn	pmvrxcn	7	1	—	36	42	0,1,2,3,4,5,0	1	pmvrxcu|pnvrxcn	Spaced individual letters; m has 2 arches matching Wyoming; x matches L1:3; final n/u minim ambiguity; trailing em-dash
+L6:1	6	1	plaintext_closing	Sincerely,	Sincerely,	10	0	,	-	-	-	0	none	Unencrypted English complimentary closing
+L7:1	7	1	signature_cipher	mn'yo	mnyo	4	1	.	43	46	1,2,3,4	1	mm'yo|mu'yo|mniyo|mn'yv	Apostrophe-like vertical stroke between n and y (larger than i-dot in Sincerely); contains +1 pair mn; excluded apostrophe from 47-char symbol stream

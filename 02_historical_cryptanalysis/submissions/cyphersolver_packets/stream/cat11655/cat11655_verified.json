@@ -1,0 +1,145 @@
+{
+  "schema_version": 2,
+  "catalogue_id": 11655,
+  "track_id": "cat11655",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "classification": "MIXED_ALPHANUMERIC_SHORT_POSTCARD_UNSOLVED",
+  "catalogue_title": "Letter-cipher postcard to Edna Knight, Attica to Wyoming, New York, 1909",
+  "shelfmark": "HCPortal collection, HCPortal 1500, pc_hcp_181",
+  "date": "2 September 1909 (postmark day; year from portal metadata, last digit partially obscured on cancel)",
+  "origin": "Attica, New York, USA",
+  "destination": "Miss Edna Knight, Wyoming, New York (Wyoming County), USA",
+  "front_caption": "On the Tonawanda Creek, Attica, N. Y. (No. C 6544 Published by Geo. Bey, Jr., Attica, N. Y.; Made in Germany; Litho-Chrome Trade Mark)",
+  "presumed_language": "English",
+  "attribution": "Google Gemini (via Google Antigravity)",
+  "license": "MIT",
+  "source_scans": [
+    {
+      "filename": "pc_hcp_181_adr-large.jpg",
+      "url": "https://api.hcportal.eu/media/4561/conversions/pc_hcp_181_adr-large.jpg",
+      "bytes": 131062,
+      "sha256": "41b7af45b3a5c5084aa9b65fd2f7abbad4febf7fddae82bf2bddda429dfd6a3c",
+      "dimensions": "1024x674",
+      "role": "address_and_cipher_side"
+    },
+    {
+      "filename": "pc_hcp_181_pic-large.jpg",
+      "url": "https://api.hcportal.eu/media/4560/conversions/pc_hcp_181_pic-large.jpg",
+      "bytes": 153307,
+      "sha256": "c79dd2ae9b0da6ba0aceae233513f3ad18f8035213426abf9663c21d9ae47470",
+      "dimensions": "1024x674",
+      "role": "picture_side_no_cipher_text"
+    }
+  ],
+  "transcription": {
+    "lines_raw_ink": [
+      "abc — ly, — xuder",
+      "comde - 13guf . ?",
+      "h - lz - kncv -",
+      "13g4h5 - pnē .",
+      "pmvrxcn —",
+      "Sincerely,",
+      "mn'yo ."
+    ],
+    "cipher_tokens": [
+      "abc",
+      "ly",
+      "xuder",
+      "comde",
+      "13guf",
+      "h",
+      "lz",
+      "kncv",
+      "13g4h5",
+      "pne",
+      "pmvrxcn",
+      "mnyo"
+    ],
+    "cipher_stream_canonical": "abclyxudercomde13gufhlzkncv13g4h5pnepmvrxcnmnyo",
+    "plaintext_framing": [
+      "Sincerely,"
+    ],
+    "handwriting_reference_words": [
+      "Miss",
+      "Edna",
+      "Knight",
+      "Wyoming",
+      "N.Y.",
+      "Wyo. Co.",
+      "Sincerely"
+    ],
+    "non_ascii_and_marks": [
+      "L4:2 terminal letter carries a distinct horizontal macron bar (pnē / pnc̄).",
+      "L7:1 carries a thick teardrop apostrophe-like mark between n and y (mn'yo), larger than the i-dot in Sincerely.",
+      "L2:2 ends with both a period and a question mark (. ?)."
+    ]
+  },
+  "statistics": {
+    "cipher_token_count": 12,
+    "cipher_token_lengths": [3, 2, 5, 5, 5, 1, 2, 4, 6, 3, 7, 4],
+    "total_chars": 47,
+    "alpha_chars": 41,
+    "digit_chars": 6,
+    "unique_symbols": 24,
+    "unique_alpha": 20,
+    "present_alpha": "abcdefghklmnopruvxyz",
+    "missing_alpha": "ijqstw",
+    "digits_present": ["1", "3", "4", "5"],
+    "symbol_counts": {
+      "c": 4, "n": 4, "e": 3, "m": 3,
+      "l": 2, "y": 2, "x": 2, "u": 2, "d": 2, "r": 2, "o": 2,
+      "1": 2, "3": 2, "g": 2, "h": 2, "v": 2, "p": 2,
+      "a": 1, "b": 1, "f": 1, "z": 1, "k": 1, "4": 1, "5": 1
+    },
+    "ic_full_47": 0.028677,
+    "ic_alpha_41": 0.035366,
+    "isogram_tokens": 12,
+    "isogram_ratio": 1.0,
+    "alpha_bigrams_within_words": 28,
+    "plus_one_alpha_bigrams": ["ab", "bc", "de", "de", "mn"],
+    "plus_one_count": 5,
+    "minus_one_count": 0,
+    "poisson_p_ge5_plus_one": 0.00498,
+    "digit_clustering_prob_6_of_6_in_11_of_47": 0.000164,
+    "digit_clustering_prob_4_of_4_in_11_of_47": 0.003,
+    "kasiski_repeats": {
+      "13g": {"positions": [15, 27], "diffs": [12], "mod6": [3, 3]},
+      "de": {"positions": [7, 13], "diffs": [6], "mod6": [1, 1]},
+      "l": {"positions": [3, 21], "diffs": [18], "mod6": [3, 3]},
+      "r": {"positions": [9, 39], "diffs": [30], "mod6": [3, 3]},
+      "u": {"positions": [6, 18], "diffs": [12], "mod6": [0, 0]},
+      "v": {"positions": [26, 38], "diffs": [12], "mod6": [2, 2]}
+    },
+    "periodic_ic_full_47": {
+      "2": 0.0338, "3": 0.0468, "4": 0.0348, "5": 0.0411,
+      "6": 0.0675, "7": 0.0231, "8": 0.025, "9": 0.0333,
+      "10": 0.0467, "11": 0.0152, "12": 0.0694
+    },
+    "permutation_p_value_p6_ic": 0.0052,
+    "monte_carlo_english_47_ic_mean": 0.0627,
+    "monte_carlo_english_47_ic_min_20k": 0.0361,
+    "monte_carlo_english_47_unique_mean": 17.35,
+    "monte_carlo_english_47_unique_max_20k": 23
+  },
+  "reproduced_in_replay": [
+    "All token counts, stream canonicalization, alphabet/missing-letter sets, and symbol frequencies from cat11655_groups.tsv",
+    "ic_full_47 (0.028677) and ic_alpha_41 (0.035366), plus IC invariance under all 25 Caesar shifts and Atbash",
+    "isogram_tokens (12/12), plus_one_alpha_bigrams (ab, bc, de, de, mn; 5/28), minus_one_count (0), Poisson p=0.00498",
+    "Digit clustering probabilities (11/47)^6 = 0.000164 and (11/47)^4 = 0.0030",
+    "Exact Kasiski positions/diffs/mod-6 phases for 13g, de, l, r, u, v",
+    "Periodic IC profile p=2..12 and fixed-seed (42) 10,000-shuffle permutation p-value for p=6 IC"
+  ],
+  "additional_exploratory_sweeps": [
+    {"family": "Monoalphabetic substitution (exact)", "method": "IC/unique exclusion (0/20000 EN samples <=0.0287 or >=24 unique) + indexed English isogram CSP (top-800/len, <=1 miss) + quadgram/word-bonus SA across raw & glyph variants", "result": "NEGATIVE (0 valid English readings)"},
+    {"family": "Caesar / Atbash / Affine", "method": "Exhaustive shifts across EN/DE/FR/LA quadgrams + line-by-line Caesar/Atbash + word-reversed Caesar", "result": "NEGATIVE (best EN Caesar -6.47, Affine -5.97 vs English benchmark -4.54)"},
+    {"family": "Alphanumeric Caesar (L=31, 35, 36)", "method": "Exhaustive shifts on a-z0-9, a-z1-5, 1-5a-z", "result": "NEGATIVE"},
+    {"family": "Vigenere / Beaufort / Variant Beaufort / Porta", "method": "12,000 English dictionary keys (alpha-only, digits-hold-position, reset-per-word) + 1,264 6-letter dictionary keys + 500-restart SA p=6 + coordinate ascent p=2..6 across EN/DE/FR/LA", "result": "NEGATIVE (best p=6 -5.13 Beau / -5.24 Vig, inside random-41 baseline mean -5.83 max -5.27)"},
+    {"family": "Alphanumeric period-6 Vigenere / Beaufort (L=31, 32, 35, 36)", "method": "Top-3 per column Cartesian product scored with EN quadgrams", "result": "NEGATIVE (best -5.69 on az12345 Beau; impossible for L=35,36)"},
+    {"family": "Gronsfeld (2-digit exhaustive + 21 date/pattern keys)", "method": "All 100 2-digit keys + 1909/1234/12345/181/1500 variants", "result": "NEGATIVE (best -6.50)"},
+    {"family": "Progressive Caesar & Autokey", "method": "Steps 1..25 (s0=0..25) both continuous & alpha-only + single-letter primer autokey (Vig/Beau/VarBeau PT & CT)", "result": "NEGATIVE (best -6.17 progressive, -6.30 autokey)"},
+    {"family": "Transposition (Rail fence r=2..7, Columnar w=2..8, exhaustive w=5 & w=6)", "method": "All 120 width-5 and all 720 width-6 permutations; ruled out standalone by IC=0.0287", "result": "NEGATIVE (best -6.28 col-6)"},
+    {"family": "QWERTY keyboard shifts", "method": "Row/column offsets dr in [-1..1], dc in [-2..2]", "result": "NEGATIVE"},
+    {"family": "Vowel-to-digit / missing-alpha-to-digit mapping", "method": "Checking 13g4h5 digit positions (0,1,3,5) against {a,e,i,o,u} and {i,j,q,s,t,w}", "result": "NEGATIVE (0/812..704 isograms match either set)"}
+  ],
+  "assessment": "High-resolution transcription and structural forensics establish that cat11655 is NOT a simple monoalphabetic substitution or pure transposition of English (IC=0.0287, unique=24/47, 0/20000 English control hits). Five strong structural anomalies remain unexplained without the sender's key: (1) all 6 digit occurrences (1,3,4,5) cluster inside just 2 of 12 tokens (13guf and 13g4h5), (2) all 12 tokens are isograms, (3) five +1-step alphabetical bigrams (ab, bc, de, de, mn; Poisson p=0.00498) and zero -1-step pairs appear, (4) period-6 IC peaks at 0.0675 (permutation p=0.0052, anchored by Kasiski repeats 13g at diff=12 and de at diff=6), and (5) two non-standard diacritical/punctuation ink marks appear (pnē macron and mn'yo apostrophe-mark). Consistent with either a short homophonic cipher (using digits 1,3,4,5 as supplementary homophones) or a non-standard/mixed polyalphabetic scheme below the unicity distance at N=47."
+}
