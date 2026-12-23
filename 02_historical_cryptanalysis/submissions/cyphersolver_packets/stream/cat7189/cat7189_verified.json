@@ -1,0 +1,98 @@
+{
+  "catalogue_id": 7189,
+  "hcportal_id": 1434,
+  "shelfmark": "Historical Cryptology Portal 1434, pc_hcp_115",
+  "title": "Cipher postcard to Deane, 1902-10-15",
+  "date": "1902-10-15",
+  "region": "England",
+  "language": "English (probable, based on address/postmark; ciphertext unrecovered)",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "analysis_credit": "Google Gemini (via Google Antigravity)",
+  "license": "MIT",
+  "source_scans": [
+    {
+      "filename": "pc_hcp_115_pic-large.jpg",
+      "url": "https://api.hcportal.eu/media/4362/conversions/pc_hcp_115_pic-large.jpg",
+      "bytes": 110295,
+      "sha256": "25bc87ab0dfb9ae7d1b420dfb514eb820ee998d36b1c690732efab8756e00dcc",
+      "dimensions": "1024x674",
+      "role": "picture_side_with_cipher_strip"
+    },
+    {
+      "filename": "pc_hcp_115_adr-large.jpg",
+      "url": "https://api.hcportal.eu/media/4363/conversions/pc_hcp_115_adr-large.jpg",
+      "bytes": 113879,
+      "sha256": "40100fca4626f8e24279117afff08a851629e86c0ebda6a94be6bf156c71587b",
+      "dimensions": "1024x674",
+      "role": "address_side"
+    }
+  ],
+  "card_metadata": {
+    "addressee": "Miss Deane, 17 Grove Road, Wanstead.",
+    "routing_note": "Local.",
+    "postmark": "LEYTONSTONE / 9.AM / OC 15 / 02 / E",
+    "publisher_imprint": "Raphael Tuck & Sons' \"FAIR WOMEN\" Postcard Series 627. Phototyped in Berlin",
+    "photo_credit": "SCHLOSS N.Y.",
+    "signature_monogram": "B (stylized monogram / possible FB, HB, or TB below inked-out line)",
+    "redaction_note": "A horizontal line beneath line 2 is obliterated with thick dark brown ink and is illegible."
+  },
+  "transcription": {
+    "raw_groups": ["PHS", "T", "NAA", "HSEHH", "GGTOG", "AAA", "AFNYUA", "SFCEAN"],
+    "line_1_raw": "PHS T NAA HSEHH GGTOG",
+    "line_2_raw": "AAA AFNYUA SFCEAN",
+    "concatenated_ciphertext": "PHSTNAAHSEHHGGTOGAAAAFNYUASFCEAN",
+    "clerk_slips_or_ambiguities": [
+      "L1/G5 terminal G is close to the right card edge; inward crossbar remains visible.",
+      "L2/G7 letter 5 is rounded (U, distinct from sharp V or hooked J).",
+      "L1 spacing between PHS, T, and NAA is narrower than gaps before HSEHH and GGTOG."
+    ]
+  },
+  "metrics": {
+    "transcribed_letters": 32,
+    "distinct_letters": 13,
+    "group_count": 8,
+    "line_count": 2,
+    "index_of_coincidence": 0.0927,
+    "index_of_coincidence_no_aaaa": 0.0635,
+    "index_of_coincidence_no_a": 0.0652,
+    "tokens_in_mod13_0_to_7": 31,
+    "p_mod13_cluster_raw": 3.758e-06,
+    "p_mod13_cluster_bonferroni_13": 4.885e-05,
+    "p_pure_transposition_no_ilrdm": 0.0001778,
+    "letter_counts": {
+      "A": 8, "C": 1, "E": 2, "F": 2, "G": 3, "H": 4,
+      "N": 3, "O": 1, "P": 1, "S": 3, "T": 2, "U": 1, "Y": 1
+    }
+  },
+  "structural_findings": [
+    "31 of 32 tokens (17/17 on line 1, 14/15 on line 2) fall in {A..H} U {N..U} (mod 13 in {0..7}; only Y at L2/G7 pos 4 lies outside). Binomial p = 3.8e-6 raw, 4.9e-5 Bonferroni across 13 arcs.",
+    "AAAA run spans indices 17-20 across G6 and G7 (G6 AAA continues directly into G7 initial A); a separate AA occurs at the end of G3 (indices 5-6).",
+    "Word-boundary-preserving monoalphabetic substitution over English is structurally contradicted by AAA (G6), HSEHH (ABCAA), and GGTOG (AABCA).",
+    "Standard Playfair is structurally excluded by identical-letter digraphs at even-odd positions (10-11 HH, 12-13 GG, 18-19 AA).",
+    "Pure English transposition is strongly rejected by absence of I, L, R, D, and M (p = 0.000178 in 32 characters)."
+  ],
+  "cryptanalysis_summary": {
+    "reproduced_in_replay": [
+      "Caesar (26 shifts) and Atbash+Caesar (26 shifts) on concatenated ciphertext",
+      "Affine (312 coprime pairs, fwd and rev)",
+      "Progressive/Trithemius (start 0..25, step 1..25) and differential/running-sum (diff_fwd, diff_rev, pair_sum + Caesar)",
+      "Half-alphabet reversals and swaps (A..M, N..Z; 1,352 combinations)",
+      "Vigenere p=2 exhaustive (676 keys), p=4 hill-climb (15 deterministic restarts, seed 123), 59 contextual keywords, and 17 Gronsfeld date/address keys (+/-)",
+      "Porta p=2 exhaustive (169 keys)",
+      "Autokey 1-char primers (vig_pt, vig_ct, beau_pt, var_pt)",
+      "Rail fence (2..10) + Caesar and columnar transposition (w=2..5, all permutations)",
+      "QWERTY keyboard shift (+ Caesar) and 59 contextual keyword-mixed alphabets (kw->std x 26 shifts)"
+    ],
+    "additional_exploratory_sweeps": [
+      "Boustrophedon, line-swapped, interleaved, word-reversed, and no-A Caesar/Atbash variants",
+      "Word-by-word Caesar, lag-2 differential, interleaved A/N alphabet, alternating even/odd Caesar+Atbash, and reverse keyword-mixed alphabets (std->kw)",
+      "Exhaustive p=3 Vigenere/Beaufort, hill-climb p=1..8 Vigenere/Beaufort and p=1..6 Variant Beaufort, word-reset Vigenere p=2..6",
+      "Porta p=1, p=3 exhaustive and p=4..6 hill-climb",
+      "Autokey 2-char primers, ct-autokey L=1..15 (fwd/rev), pt-autokey L=1..12, and running-key tests from postcard metadata",
+      "Columnar w=6 (720 perms), 4x8 and 8x4 routes (+ Caesar), decimation/skip",
+      "FR/DE/LA/ES Caesar and Atbash, and simulated-annealing monoalphabetic substitution (full and no-A; overfit at 13 symbols / 32 chars)"
+    ],
+    "plaintext_recovered": false,
+    "honest_assessment": "No classical cipher tested yielded coherent English or foreign plaintext. The 32-character ciphertext exhibits highly non-random mod-13 clustering (31/32 in {A..H} U {N..U}) and an AAAA run, indicating a structured but unrecovered encipherment or private scheme. Recorded strictly as TRAFFIC_CARD_ONLY."
+  }
+}

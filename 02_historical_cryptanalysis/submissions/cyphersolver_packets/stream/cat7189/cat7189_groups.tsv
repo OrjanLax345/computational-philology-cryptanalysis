@@ -1,0 +1,9 @@
+group_id	line	col_index	raw_ink_group	letter_count	mod13_vals	upper_half_mask	pattern	notes
+G1	1	1	PHS	3	2,7,5	1,0,1	ABC	Left margin start of line 1; faint gap before T
+G2	1	2	T	1	6	1	A	Isolated T with flat top crossbar between PHS and NAA
+G3	1	3	NAA	3	0,0,0	1,0,0	ABB	Double A ending first visual cluster
+G4	1	4	HSEHH	5	7,5,4,7,7	0,1,0,0,0	ABCAA	Second cluster; no common English word fits ABCAA
+G5	1	5	GGTOG	5	6,6,6,1,6	0,0,1,1,0	AABCA	Third cluster; terminal G near right edge retains inward crossbar
+G6	2	1	AAA	3	0,0,0	0,0,0	AAA	Starts line 2; continues directly into G7 initial A to form AAAA run (indices 17-20)
+G7	2	2	AFNYUA	6	0,5,0,11,7,0	0,0,1,1,1,0	ABCDEA	Contains sole letter Y (mod 13 = 11) outside {0..7}; clear rounded U
+G8	2	3	SFCEAN	6	5,5,2,4,0,0	1,0,0,0,0,1	ABCDEF	Terminal cluster above inked-out line and monogram B
