@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "catalogue_id": 7183,
+  "hcportal_id": 1072,
+  "collection": "Tobias Schrödel collection, HCPortal 1072, cpc_1903-09-16_JP__DE_Wiesbaden_",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "classification": "Pitman-family geometric phonetic shorthand (idiosyncratic/heavily vocalized; unbroken)",
+  "ai_credit": "Google Gemini (via Google Antigravity)",
+  "license": "MIT",
+  "postal_metadata": {
+    "card_origin": "Japanese 1-sen postcard ('SHINKYO AT NIKKO')",
+    "written_date": "1903-09-15 (plain English longhand: 'September 15 . 1903')",
+    "postmark": "WIESBADEN 16 9 03 8-9V (Deutsches Reich 5 Pf. stamp over Japanese 1-sen imprint)",
+    "addressee_archive_label": "Mrs. Jasbell",
+    "addressee_diplomatic": "Mrs. Gasbett / Garbett / Jasbell (cursive G/J, s/r, terminal tt crossbar or ll)",
+    "street_diplomatic": "Nerotal 55 (historical spelling Nerothal; handwritten shows ambiguous medial letters), Wiesbaden.",
+    "orientation_note": "Shorthand block is written sideways (rotated 90 degrees clockwise relative to the picture); all transcription and angle measurements use the 90-degree counterclockwise upright orientation."
+  },
+  "metrics": {
+    "total_tsv_rows": 37,
+    "total_shorthand_and_punct_tokens": 36,
+    "outline_and_signoff_tokens": 33,
+    "punct_tokens": 3,
+    "plaintext_rows": 1,
+    "distinct_shape_classes_strict": 32,
+    "singletons_strict": 28,
+    "ioc_strict_36": 0.0063,
+    "ioc_outlines_33": 0.0057,
+    "vertical_cluster_tokens": [
+      "L1-05",
+      "L1-08",
+      "L3-01",
+      "L3-02",
+      "L3-08"
+    ],
+    "vertical_cluster_mean_deg": 102.26,
+    "vertical_cluster_sd_deg": 0.9,
+    "inferred_ccw_hand_slant_deg": 12.26
+  },
+  "pitman_diagnostic_evidence": [
+    "Sentence-ending slanted X crosses at L1-10 and L3-10 match Isaac Pitman full-stop punctuation.",
+    "Double short curved ticks underneath both identical sign-off outlines (L5-01, L5-02) match Pitman initial-capitalization marks.",
+    "Small upward-opening V immediately after the L1-10 full stop (L1-11) matches Pitman diphthong 'I'.",
+    "Standalone small closed ovals (L2-04, L3-03; plus nib-cleft variant L4-02) match Pitman small-circle grammalogues (is/his/as/has).",
+    "Left-bowed vertical curves closing clockwise into bottom-right circles (L1-08 with dot, L3-08 with dash) match Pitman TH+S demonstratives (this/these/those/thus) with distinct vocalization.",
+    "Five straight/vertical-axis outlines (L1-05, L1-08, L3-01, L3-02, L3-08) cluster tightly at 102.26 deg +/- 0.90 deg, consistent with a +12.3 deg counterclockwise hand slant.",
+    "English longhand salutation 'Mrs.' and date 'September 15 . 1903' place the sender in an English-speaking milieu."
+  ],
+  "unsolved_or_idiosyncratic_features": [
+    "L2-06: compact 3-arch wavy squiggle (80.5 px span at 177.6 deg, single-stroke width) does not match textbook English Pitman M-M-M.",
+    "L1-07 and L3-09: small n/h-shaped sub-/in-marks paired with an upper arch (L1-07) and deep cup (L3-09).",
+    "L1-04: full vertical downstroke crossed near base by a horizontal wave (possible Pitman intersection or pen slip).",
+    "L2-08: narrow vertical loop beneath a tiny inverted-v caret at end of L2.",
+    "L1-02, L2-03, L2-07, L3-06: complex heavily vocalized multi-stroke outlines with detached ticks/dots whose exact ruled-line position (above/on/through) cannot be recovered on unruled postcard stock.",
+    "L5-01/L5-02: identical capitalized sign-off outlines (steep stem + thick arch + two dots) remain ambiguous between CH/J+M and upward-ray R+M variants and cannot be uniquely resolved without external corroboration."
+  ],
+  "falsification_summary": {
+    "monoalphabetic_substitution": "Rejected: 36 shorthand+punct tokens yield 32 strict distinct shape classes (28 singletons, IoC 0.0063), with punctuation crosses strictly at sentence ends and capitalization ticks strictly beneath the repeated sign-off.",
+    "deterministic_full_plaintext": "Not claimed: unruled line positions, ambiguous nib-pressure shading vs Pitman voicing, and non-textbook idiosyncratic outlines prevent reliable deterministic transcription."
+  },
+  "source_scans": [
+    {
+      "file": "pic-orig.jpg",
+      "bytes": 881587,
+      "width": 3468,
+      "height": 2298,
+      "sha256": "201e40d3764e06c75263e6b08500884a152acfc89edb0124285d20466693dfff",
+      "url": "https://api.hcportal.eu/media/3276/cpc_1903-09-16_JP__DE_Wiesbaden__pic.jpg"
+    },
+    {
+      "file": "adr-orig.jpg",
+      "bytes": 966001,
+      "width": 3468,
+      "height": 2298,
+      "sha256": "fa5f806b136fc384eec08e49fd0ae1801e0bfaa0a1f6f1d9f0bc55a0a8767e52",
+      "url": "https://api.hcportal.eu/media/3277/cpc_1903-09-16_JP__DE_Wiesbaden__adr.jpg"
+    },
+    {
+      "file": "pic-large.jpg",
+      "bytes": 125737,
+      "width": 1024,
+      "height": 679,
+      "sha256": "f476360fb1d3db037f0dd15284e2276f418a41a8e9ff752400356da5659ddf51",
+      "url": "https://api.hcportal.eu/media/3276/conversions/cpc_1903-09-16_JP__DE_Wiesbaden__pic-large.jpg"
+    },
+    {
+      "file": "adr-large.jpg",
+      "bytes": 134729,
+      "width": 1024,
+      "height": 679,
+      "sha256": "5cacb8fd8cef3eb3bf26f9aa55a9c85907d4c44f303cd77ea7179b8d41336474",
+      "url": "https://api.hcportal.eu/media/3277/conversions/cpc_1903-09-16_JP__DE_Wiesbaden__adr-large.jpg"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+token_id	line	seq	shape_class	category	diacritics	pitman_feature	angle_deg	notes
+L1-01	L1	1	arch_hook_tick	outline	sub_tick_v	arch_M_candidate	none	Horizontal arch curving down-right with separate small v/r tick beneath right tip.
+L1-02	L1	2	vert_rise_arch_dash	outline	supra_dash	multi_stroke	none	Complex ligature: steep downstroke meeting rising curve into thick top arch; short horizontal dash above middle.
+L1-03	L1	3	dot_hook_cup_dot	outline	supra_dot,right_dot	multi_part	none	Small wedge/hook with high dot above, followed by curved cup with dot to upper-right.
+L1-04	L1	4	vert_crossed_wave	outline	crossing_wave	intersection_candidate	110.0	Full vertical downstroke crossed near base by gentle horizontal wave (possible Pitman intersection or repair).
+L1-05	L1	5	vert_full	outline	none	T_D_stroke	102.3	Full-length straight vertical downstroke (76.1 px span on 3468x2298 orig); no vowel mark.
+L1-06	L1	6	arch_small	outline	none	half_arch_candidate	none	Small half-width upper arch/semicircle with no detached marks.
+L1-07	L1	7	arch_over_n	outline	sub_n_mark	idiosyncratic	none	Wide arch (M-like) floating directly above a small n/h-shaped mark; kept unmerged.
+L1-08	L1	8	curve_L_loop_dot	outline	upper_right_dot	TH_S_candidate	103.3	Left-bowed vertical curve closing clockwise into bottom-right circle with upper-right heavy dot (contrast L3-08).
+L1-09	L1	9	cup_curl	outline	none	cup_hook_candidate	none	Deep bowl/cup curving up-right with small inward top-right curl; thick on left-bottom curve.
+L1-10	L1	10	cross_stop	punct	none	full_stop_cross	101.7	Slanted X cross marking sentence-1 end (classic Pitman full stop).
+L1-11	L1	11	diphthong_V	outline	none	I_diphthong_candidate	110.2	Small upward-opening sharp v immediately following L1-10 full stop (classic Pitman pronoun I position).
+L2-01	L2	1	arch_dot	outline	upper_right_dot	M_stroke_dot	15.5	Horizontal upper arch with heavy dot above right (M-like outline).
+L2-02	L2	2	loop_rise_tick_dot	outline	supra_tick,right_dot	S_R_or_H_candidate	none	Bottom-left oval loop exiting up-right in straight stroke; vertical tick above and dot to right.
+L2-03	L2	3	dot_horiz_peak_dot_tick	outline	left_dot,supra_dot,supra_tick	multi_stroke	none	Left dot + horizontal + rising diagonal + descending peak, with dot and vertical tick above peak.
+L2-04	L2	4	circle_o	outline	none	s_circle_grammalogue	none	Small clean closed oval standing alone (classic Pitman is/his/as/has grammalogue class).
+L2-05	L2	5	vee_big_tick_dot	outline	upper_left_tick,lower_right_dot	T_R_or_D_R_candidate	none	Large sharp V (steep downstroke + rising stroke); slanted tick above-left and dot lower-right.
+L2-06	L2	6	wave_3arch	outline	none	idiosyncratic_wave	177.6	Compact 3-arch wavy squiggle spanning 80.5 px (single-stroke total width); non-textbook Pitman shape.
+L2-07	L2	7	multi_B_ray_cup	outline	lower_left_tick,supra_dash	multi_stroke	none	Large complex outline: curved descent + thick diagonal + rising stroke + dash + detached right cup.
+L2-08	L2	8	loop_caret_punct	punct	supra_caret	idiosyncratic_punct	none	Small narrow vertical loop beneath a tiny inverted-v caret at end of L2 (clause mark or vocalized sign).
+L3-01	L3	1	vert_halved	outline	none	T_D_halved_candidate	100.6	Short vertical straight downstroke (32.7 px span on orig), clearly shorter than L1-05 and L3-02.
+L3-02	L3	2	vert_full	outline	none	T_D_stroke	102.7	Full-length straight vertical downstroke parallel to L3-01 (bottom extends lower than L3-01).
+L3-03	L3	3	circle_o	outline	none	s_circle_grammalogue	none	Small clean closed oval standing alone (same class as L2-04).
+L3-04	L3	4	tick_tiny	outline	none	brief_tick_candidate	none	Tiny standalone vertical tick/short dash between L3-03 and L3-05.
+L3-05	L3	5	loop_diag_dot	outline	upper_right_dot	diag_loop_candidate	none	Diagonal down-right stroke returning in narrow teardrop loop; dot to upper-right.
+L3-06	L3	6	multi_loop_K_tick_c_ray	outline	supra_tick,sub_c_semicircle	multi_stroke	none	Large complex outline: left loop + horizontal + rising diagonal + descending hook; tick above, small c below.
+L3-07	L3	7	bowl_shallow	outline	none	N_stroke_candidate	none	Shallow horizontal bowl curve (N-like), slightly thicker on left end.
+L3-08	L3	8	curve_L_loop_dash	outline	upper_right_dash	TH_S_candidate	102.4	Left-bowed vertical curve closing clockwise into bottom-right circle with upper-right short dash (contrast L1-08).
+L3-09	L3	9	cup_n_inside	outline	inner_n_mark	idiosyncratic	none	Deep L/U-shaped cup with small n-shaped mark floating inside; kept unmerged.
+L3-10	L3	10	cross_stop	punct	none	full_stop_cross	none	Slanted X cross marking sentence-2 end (same class as L1-10).
+L4-01	L4	1	arch_loop_end	outline	none	M_S_or_R_S_candidate	none	Thick horizontal arch sweeping down-right and closing clockwise into small bottom loop.
+L4-02	L4	2	circle_o_cleft	outline	none	s_circle_variant	none	Small closed oval with slight top cleft (probable nib split); kept separate from L2-04 and L3-03.
+L4-03	L4	3	dash_cup	outline	left_dash_dot	cup_dot_candidate	none	Short left dot/dash followed by curved cup rising slightly right.
+L4-04	L4	4	cup_plain	outline	none	cup_candidate	none	Plain curved cup, steeper on left than right; no detached mark.
+L4-05	L4	5	dot_loop_cup_curl	outline	left_dot	S_N_or_S_L_candidate	none	Left dot + tall narrow top-left loop sweeping into curved cup with small right curl.
+L5-01	L5	1	stem_arch_dots_cap	signoff	upper_right_mark,sub_dot,double_cap_tick	proper_noun_cap	80.8	Centered sign-off outline 1: steep stem + thick arch + upper-right mark (nib flick) + lower dot + double tick underneath.
+L5-02	L5	2	stem_arch_dots_cap	signoff	upper_right_dot,sub_dot,double_cap_tick	proper_noun_cap	none	Centered sign-off outline 2: repeat of L5-01 with clean upper-right dot + lower dot + double tick underneath.
+L6-01	L6	1	plaintext_date	plaintext	none	longhand_english	none	Plain English longhand date line: September 15 . 1903.
