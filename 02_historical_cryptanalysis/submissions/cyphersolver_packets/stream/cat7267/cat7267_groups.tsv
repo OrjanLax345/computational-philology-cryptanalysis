@@ -1,0 +1,54 @@
+group_id	line	word_idx	tok_idx	raw_ink_pair	sep_after	d1	d2	confidence	alternates	deskew_x_range	notes
+L1_W1_T1	L1	1	1	22	.	2	2	LOW	21,12,24	105-116	faint blue ink on cyan sky
+L1_W1_T2	L1	1	2	16	.	1	6	LOW	14,18,15	120-131	second digit closed loop ambiguous
+L1_W1_T3	L1	1	3	92	.	9	2	MED	42,72,9x	136-151	tall loop left; cursive 2 or x right
+L1_W1_T4	L1	1	4	90	x	9	0	LOW	40,99,80	154-168	word separator x at x=171-177
+L1_W2_T1	L1	2	1	11	.	1	1	LOW	17,14,18	185-196	two vertical strokes
+L1_W2_T2	L1	2	2	00	x	0	0	LOW	20,02,22,52,05	199-214	word separator x at x=218-224
+L1_W3_T1	L1	3	1	42	.	4	2	LOW	62,4x	229-241	cursive 4 + 2/x; possibly 6 tokens or 7 with split blob at x=244-256
+L1_W3_T2	L1	3	2	54	.	5	4	LOW	24,59,34	261-273	prominent descender on second digit
+L1_W3_T3	L1	3	3	42	.	4	2	LOW	12,72,11	279-291	blurred ink near cloud tint
+L1_W3_T4	L1	3	4	11	.	1	1	LOW	17,71,14	298-311	two angled strokes
+L1_W3_T5	L1	3	5	32	.	3	2	LOW	22,52,12	315-328	faint lower curve
+L1_W3_T6	L1	3	6	22	x!	2	2	LOW	42,12	331-341	word separator x at x=342-352 followed by exclamation mark at x=361-366
+L2_W1_T1	L2	1	1	42	.	4	2	MED	4x	174-188	matches L2_W4_T1 and L3_W1_T1 closely
+L2_W1_T2	L2	1	2	05	.	0	5	MED	08,03	193-205	matches L2_W4_T2 closely
+L2_W1_T3	L2	1	3	12	x	1	2	MED	1x	211-223	word separator x at x=229-236 (narrow); matches L2_W4_T3
+L2_W2_T1	L2	2	1	56	.	5	6	LOW	55,65,62,66	243-258	two looped glyphs
+L2_W2_T2	L2	2	2	21	.	2	1	LOW	22,27,31,24	261-274	curved first digit; vertical second
+L2_W2_T3	L2	2	3	92	x	9	2	MED	9x,4x,94	277-290	word separator x at x=294-303
+L2_W3_T1	L2	3	1	15	.	1	5	MED	75,13,18	310-321	sharp vertical 1 followed by curved 5/3/8
+L2_W3_T2	L2	3	2	92	x	9	2	MED	12,42,72	326-338	word separator x at x=344-352
+L2_W4_T1	L2	4	1	42	.	4	2	MED	4x	355-368	repeat prefix matching L2_W1_T1
+L2_W4_T2	L2	4	2	05	.	0	5	MED	03,08,25	375-389	repeat prefix matching L2_W1_T2
+L2_W4_T3	L2	4	3	12	.	1	2	MED	18,19	393-406	repeat prefix matching L2_W1_T3
+L2_W4_T4	L2	4	4	69	.	6	9	LOW	29,89,49	413-428	descender on second digit
+L2_W4_T5	L2	4	5	12	.	1	2	MED	18,19	433-447	matches L2_W4_T3
+L2_W4_T6	L2	4	6	23	.	2	3	LOW	83,13,25,15	454-468	second digit 3/5
+L2_W4_T7	L2	4	7	94	x.	9	4	MED	99,44,49	474-487	crisp dot before; word separator x at x=490-498 then period at x=500
+L3_W1_T1	L3	1	1	42	.	4	2	MED	4x	185-198	matches L2_W1_T1 and L2_W4_T1
+L3_W1_T2	L3	1	2	22	.	2	2	LOW	32,21,24	201-214	two curved glyphs
+L3_W1_T3	L3	1	3	14	x	1	4	LOW	19,79,12	216-228	word separator x at x=232-239
+L3_W2_T1	L3	2	1	12	.	1	2	MED	16,18	244-256	tall 1 + curved 2
+L3_W2_T2	L3	2	2	62	x	6	2	LOW	65,52,55	259-271	word separator x at x=274-282
+L3_W3_T1	L3	3	1	15	.	1	5	LOW	13,18	285-296	sharp vertical 1
+L3_W3_T2	L3	3	2	16	x	1	6	LOW	14,19	299-311	word separator x at x=314-322
+L3_W4_T1	L3	4	1	90	.	9	0	LOW	80,60,00	325-337	closed loop + zero-like stroke
+L3_W4_T2	L3	4	2	05	x	0	5	LOW	08,25	340-352	word separator x at x=355-363
+L3_W5_T1	L3	5	1	10	.	1	0	LOW	70,12	366-378	vertical + round loop
+L3_W5_T2	L3	5	2	62	x	6	2	LOW	69,61,67	381-392	word separator x at x=395-404 overlapped by church spire
+L3_W6_T1	L3	6	1	02	.	0	2	LOW	52,32,82	408-420	rounded top on first digit
+L3_W6_T2	L3	6	2	52	x	5	2	LOW	92,32	423-436	flat top on first digit; word separator x at x=439-448
+L3_W7_T1	L3	7	1	12	.	1	2	MED	1x	451-464	tall 1 + curved 2
+L3_W7_T2	L3	7	2	11	.	1	1	LOW	16,18	467-479	two narrow vertical strokes
+L3_W7_T3	L3	7	3	34	.	3	4	LOW	39,89,29	482-495	curved first + descender second
+L3_W7_T4	L3	7	4	22	x	2	2	LOW	29,32,20	498-510	word separator x at x=514-524
+L4_W1_T1	L4	1	1	57	.	5	7	LOW	52,67,37	252-262	diagonal second stroke
+L4_W1_T2	L4	1	2	12	.	1	2	LOW	1x,18,14	265-276	tall 1 + curved 2/x
+L4_W1_T3	L4	1	3	22	.	2	2	LOW	10,62,42,02	280-290	rounded blob
+L4_W1_T4	L4	1	4	22	.	2	2	LOW	32,92	293-305	curved pair
+L4_W1_T5	L4	1	5	42	.	4	2	LOW	12,92	307-319	open-top 4 + curved 2
+L4_W1_T6	L4	1	6	62	x	6	2	LOW	52,92	321-331	word separator x at x=335-344
+L4_W2_T1	L4	2	1	52	.	5	2	LOW	85,65,15	351-362	faint ink on cyan sky
+L4_W2_T2	L4	2	2	11	.	1	1	LOW	16,14,17	366-378	two narrow vertical strokes
+L4_W2_T3	L4	2	3	42	x.	4	2	LOW	92,12	381-396	church spire bisects first digit; word separator x at x=402-412 then period

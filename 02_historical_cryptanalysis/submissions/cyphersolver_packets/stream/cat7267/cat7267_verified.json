@@ -1,0 +1,197 @@
+{
+  "catalogue_id": 7267,
+  "title": "Numerical cipher on Imst in Tirol postcard to Maria in Hirschbach, 1904",
+  "shelfmark": "Private original, Willhaben listing 949834949; Purger & Co. 2804, Imst in Tirol",
+  "listing_status": "expired (redirects to generic category page; only archived CDN images available)",
+  "date_on_card": "Imst am 18/9 [9/8] 1904 (front sky, top right); postmark HIRSCHBACH 20 [?]/9/04 (back)",
+  "language": "German (presumed from cleartext and Austrian address)",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "plaintext_recovered": false,
+  "ai_credit": "Google Gemini (via Google Antigravity)",
+  "license": "MIT",
+  "cleartext": {
+    "front_printed": "Imst in Tirol.",
+    "front_handwritten_date": "Imst am 18/9 [9/8] 1904",
+    "front_handwritten_bottom": "Viele Grüße an dich und Eltern und Geschwister [?] von Deinem Bruder Josef.",
+    "back_printed_header": "Correspondenz-Karte.",
+    "back_printed_footer": "Purger & Co., München, Photochromiekarte 2804",
+    "back_stamp": "Austrian 5 heller turquoise Kaiser Franz Joseph",
+    "back_postmark": "HIRSCHBACH / 20 [?] / 9 / 04",
+    "back_address": "An Fräulein Maria Zuschrott / bedienstet beim Bürgermeister / in Hirschbach / bei Freistadt Ob. Öst."
+  },
+  "transcription": {
+    "status": "tentative_raw_ink_only",
+    "notes": "Deskewed +0.99 deg and read at 10x red-channel zoom. Each digit measures roughly 3-5 x 6-8 px in the 768x1024 lossy WebP scan; church spire overlaps L3_W5 separator x and bisects L4_W2_T3 first digit.",
+    "lines": {
+      "L1": "22.16.92.90x11.00x42.54.42.11.32.22x!",
+      "L2": "42.05.12x56.21.92x15.92x42.05.12.69.12.23.94x.",
+      "L3": "42.22.14x12.62x15.16x90.05x10.62x02.52x12.11.34.22x",
+      "L4": "57.12.22.22.42.62x52.11.42x."
+    }
+  },
+  "metrics": {
+    "token_count": 53,
+    "distinct_tokens": 24,
+    "word_count": 16,
+    "line_word_lengths": {
+      "L1": [
+        4,
+        2,
+        6
+      ],
+      "L2": [
+        3,
+        3,
+        2,
+        7
+      ],
+      "L3": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        4
+      ],
+      "L4": [
+        6,
+        3
+      ]
+    },
+    "l2_prefix_repeat": {
+      "w1": [
+        "42",
+        "05",
+        "12"
+      ],
+      "w4_prefix": [
+        "42",
+        "05",
+        "12"
+      ],
+      "exact_match": true
+    },
+    "ioc_pairs": 0.0508,
+    "ioc_d1": 0.1531,
+    "ioc_d2": 0.32,
+    "d1_counts": {
+      "0": 5,
+      "1": 16,
+      "2": 8,
+      "3": 2,
+      "4": 7,
+      "5": 5,
+      "6": 4,
+      "9": 6
+    },
+    "d2_counts": {
+      "0": 4,
+      "1": 5,
+      "2": 29,
+      "3": 1,
+      "4": 4,
+      "5": 5,
+      "6": 3,
+      "7": 1,
+      "9": 1
+    },
+    "d2_eq_2_count": 29,
+    "d2_eq_2_pct": 54.7,
+    "token_counts": {
+      "00": 1,
+      "02": 1,
+      "05": 3,
+      "10": 1,
+      "11": 4,
+      "12": 6,
+      "14": 1,
+      "15": 2,
+      "16": 2,
+      "21": 1,
+      "22": 6,
+      "23": 1,
+      "32": 1,
+      "34": 1,
+      "42": 7,
+      "52": 2,
+      "54": 1,
+      "56": 1,
+      "57": 1,
+      "62": 3,
+      "69": 1,
+      "90": 2,
+      "92": 3,
+      "94": 1
+    },
+    "confidence_counts": {
+      "LOW": 38,
+      "MED": 15
+    }
+  },
+  "negative_tests": {
+    "affine_mod100": {
+      "forward": {
+        "to_1_26": 0,
+        "to_0_30": 0
+      },
+      "reversed": {
+        "to_1_26": 0,
+        "to_0_30": 0
+      }
+    },
+    "caesar_atbash_mod26": {
+      "int_mod26": {
+        "best_score": 0.83,
+        "config": "shift=3,atbash=True",
+        "sample": "AGIK LW GUGLQA GRK SBI HI GRKFKZG GAI KM HG KR MM UW KLOA RKAAGM WLG"
+      },
+      "rev_mod26": {
+        "best_score": 3.53,
+        "config": "shift=8,atbash=True",
+        "sample": "VIOI GR TYTGUV TTW EFO SO TTWZWLU TVC WR SI IT QR XS WGAV UWVVTR SGT"
+      },
+      "dsum_mod26": {
+        "best_score": 1.89,
+        "config": "shift=25,atbash=False",
+        "sample": "DGKI BZ FIFBED FEC KCK FK FECOCEM FDE CH FG IE AH BG CBGD LCDDFH GBF"
+      },
+      "dprod_mod26": {
+        "best_score": 7.91,
+        "config": "shift=0,atbash=False",
+        "sample": "EGSA BA IUIBGE IAC ECS FS IACCCGK IEE CM FG AA AM AK CBME JCEEIM KBI"
+      }
+    },
+    "contextual_polyalphabetic": {
+      "trials": 96,
+      "best_score": -2.04,
+      "best_config": "fwd_mod26,BRUDER,beau",
+      "sample": "FBGR TR LPESYV LMI ZJD MD EYSAPUE NID PH FN SM RH SD SGTV PRIVLH USO"
+    }
+  },
+  "extra_attacks_run": {
+    "german_word_pattern_csp": "2 partial overlaps under strict W2/W3 sets, both failed full-line coherence (L1/L2/L3/L4 unintelligible)",
+    "x2_enisrat_permutation_search": "5040 permutations over {42,12,22,62,52,92,32} -> top bigram score 21.5 yielded non-words (TEENAR, STTENA)",
+    "simulated_annealing_monoalphabetic": "250 restarts each on Version A (20 distinct) and Version B (24 distinct) with German unigram/bigram/trigram/word scoring -> no coherent German text"
+  },
+  "sources": [
+    {
+      "file": "img1.jpg",
+      "role": "front (picture side, 4-line sky cipher + bottom cleartext)",
+      "url": "https://cache.willhaben.at/mmo/9/949/834/949_588913544.jpg",
+      "format": "WEBP",
+      "dimensions": "768x1024",
+      "bytes": 66722,
+      "sha256": "5fb03a9d21cefc53cd614868ec9e7db8c0a4f44fe87287a5ac3dfa3a810d66e3"
+    },
+    {
+      "file": "img2.jpg",
+      "role": "back (address side, postmark + stamp + printer line)",
+      "url": "https://cache.willhaben.at/mmo/9/949/834/949_-1036326029.jpg",
+      "format": "WEBP",
+      "dimensions": "768x1024",
+      "bytes": 49466,
+      "sha256": "5e996a314427a456990d6787e50b0ffd40b643fd074401d514e7d13cca014949"
+    }
+  ]
+}
