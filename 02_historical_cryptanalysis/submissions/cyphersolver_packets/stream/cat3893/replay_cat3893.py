@@ -35,11 +35,11 @@ JV_MEIRI: dict[str, list[str]] = {
     "l": ["h", "s"],
 }
 
-# Exact Nordby (2018: 137, Fig. 40) jotunvillur minni inverse mapping.
+# Exact Nordby (2018: 137 Fig. 40, 139 Fig. 42) jotunvillur minni inverse mapping.
 JV_MINNI: dict[str, list[str]] = {
-    "s": ["f", "r", "i"],
+    "s": ["f", "r", "n"],
     "þ": ["u", "k", "a", "t", "b", "m", "l", "R"],
-    "l": ["þ", "o"],
+    "l": ["þ", "o", "i"],
     "r": ["h", "s"],
 }
 

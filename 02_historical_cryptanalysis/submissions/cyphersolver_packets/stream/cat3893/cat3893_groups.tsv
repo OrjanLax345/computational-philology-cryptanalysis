@@ -1,19 +1,19 @@
 rune_pos	glyph_nordby_p311	glyph_nordby_p146	glyph_runor	damage_or_correction	jv_meiri_plaintext	jv_minni_plaintext	note
-r01	s	s	s	short-twig s, upper half	þ, o, i	f, r, i	stops above longitudinal furrow
-r02	s	s	s	short-twig s, upper half	þ, o, i	f, r, i	stops above longitudinal furrow
+r01	s	s	s	short-twig s, upper half	þ, o, i	f, r, n	stops above longitudinal furrow
+r02	s	s	s	short-twig s, upper half	þ, o, i	f, r, n	stops above longitudinal furrow
 r03	þ	þ	þ	intact full-height	r, n	u, k, a, t, b, m, l, R	bow mid-upper right
-r04	l	l	l	intact full-height	h, s	þ, o	short upper-right twig
+r04	l	l	l	intact full-height	h, s	þ, o, i	short upper-right twig
 r05	r	r	r	open angular r (detached mid-stave)	u, a, t, m, l, R	h, s	open r type shared with r08, r12
 r06	þ	þ	þ	intact full-height	r, n	u, k, a, t, b, m, l, R	bow mid-upper right
 r07	n	n	n	intact full-height	k, b	INVALID (n not in minni)	single diagonal crossing stave
 r08	r[<m]	r[<m]	mr	overwritten bind/correction m͡r	m (locked if m->r) / u,a,t,m,l,R	INVALID (m not in minni)	Nordby: m (maðr) corrected to j-v meiri r
-r09	þ[<r]	r[<þ]	r	overwritten r+þ bow & lower diagonal leg	r (p.311 þ[<r]) / u,a,t,m,l,R (p.146 r[<þ])	f, r, i (if r) / u..R (if þ)	INTERNAL DISCREPANCY: p.146 vs p.311 reverse correction direction
-r10	s	s	(s)	short-twig s, ~2/3 height	þ, o, i	f, r, i	Runor parentheses mark uncertainty
-r11	s	s	s	short-twig s, ~2/3 height	þ, o, i	f, r, i	stops above damaged lower edge
+r09	þ[<r]	r[<þ]	r	overwritten r+þ bow & lower diagonal leg	r (p.311 þ[<r]) / u,a,t,m,l,R (p.146 r[<þ])	h, s (if r) / u..R (if þ)	INTERNAL DISCREPANCY: p.146 vs p.311 reverse correction direction
+r10	s	s	(s)	short-twig s, ~2/3 height	þ, o, i	f, r, n	Runor parentheses mark uncertainty
+r11	s	s	s	short-twig s, ~2/3 height	þ, o, i	f, r, n	stops above damaged lower edge
 r12	ṛ	r	r	open r twig detached far right	u, a, t, m, l, R	h, s	Nordby p.311: relatively certain r
 r13	æ	æ	æ	full-height crossing twig	INVALID (clear-text æ)	INVALID (æ not in minni)	outside j-v meiri & minni output alphabets
 r14	n	n	n	full-height crossing twig	k, b	INVALID (n not in minni)	standard medieval n
 r15	i	i	i	plain full-height stave (undotted)	f (if undotted e) / clear i	INVALID (i not in minni)	casual vertical scratch above between r15 and r16
-r16	s	s	(s)	short-twig s, upper half	þ, o, i	f, r, i	Runor parentheses mark uncertainty
-r17	s	s	(s)	short-twig s, upper half	þ, o, i	f, r, i	casual diagonal tick above between r17 and r18
+r16	s	s	(s)	short-twig s, upper half	þ, o, i	f, r, n	Runor parentheses mark uncertainty
+r17	s	s	(s)	short-twig s, upper half	þ, o, i	f, r, n	casual diagonal tick above between r17 and r18
 r18	k	k	k	full-height single upper-right twig	INVALID (clear-text k)	INVALID (k not in minni)	outside j-v meiri & minni output alphabets
