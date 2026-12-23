@@ -1,0 +1,11 @@
+seg_id	line	x_start	x_end	y_center	raw_tokens	token_count	occlusion_note
+S1	L1	775	965	200	BPDCOKO	7	Clean right of ring; preceded by C and occluded token under watermark E; followed by semicolon
+S2	L2	525	675	248	VP3O1	5	Starts after wide right-angle > ; V carries two umlaut dots above; 3-bar stroke at x~620
+S3	L2	765	920	248	BC2SUK	6	Clean right of outer ring; follows occluded F-letter and faint ring tokens
+S4	L3	560	665	298	3P3SKD	6	Starts right of temple pediment; clear 3-bar strokes and diamond D
+S5	L3	795	975	298	1ICSHAI2	8	Right of watermark G; faint central strokes enhanced via background subtraction
+S6	L4	620	970	346	1A1ICAHAPDCOKO	14	Right of faint left tokens OCRKI; reproduces PDCOKO tail matching S1
+S7	L5	570	975	392	O2BA2SR1AC1DCB3I	16	Strictly excludes 5-glyph portal watermark logo text (x=460..560) sitting on L5 baseline
+S8	L6	805	975	438	BPBVOA	6	Clearer right tail only; left portion heavily faded and crossed by ring/spokes
+S9	L7	820	890	482	DCR	3	Short legible fragment right of ring; diamond D and C match S1/S6/S7
+S10	L8	715	940	528	SO1ORA1	7	Right of watermark K; followed by faint mark and horizontal dash H

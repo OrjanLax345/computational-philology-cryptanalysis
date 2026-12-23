@@ -1,0 +1,75 @@
+{
+  "catalogue_id": 11656,
+  "hcportal_id": 1493,
+  "shelfmark": "HCPortal collection, HCPortal 1493, pc_hcp_174",
+  "title": "Sign-cipher postcard \"Gruss aus Kiautschau\" to Wojnović junior, Indija, c. 1899",
+  "catalogue_date_original": "c. 1901 (Austrian 2-heller stamp; the postmark year is not legible)",
+  "corrected_date_note": "Stamp explicitly reads 2 KREUZER (brown 1890-1899 Austrian issue, prior to the 1900 heller reform). Departure/arrival postmarks show 1/1 / 11-12 and January 99 (2?.1.99, possibly 22.1.99 or 27.1.99), dating the card to January 1899 rather than c. 1901.",
+  "region": "Central Europe (Austro-Hungarian Empire / Syrmia, Slavonia)",
+  "language": "German or Croatian/Serbian (unrecovered)",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "analysis_credit": "Google Gemini (via Google Antigravity)",
+  "license": "MIT",
+  "source_scans": [
+    {
+      "filename": "pc_hcp_174_pic-large.jpg",
+      "url": "https://api.hcportal.eu/media/4539/conversions/pc_hcp_174_pic-large.jpg",
+      "bytes": 135535,
+      "sha256": "240b763740dfbf7725e3f848c10c9d9cf45a31f539471cdd7c61c2a43d78297b",
+      "dimensions": "1024x674",
+      "role": "picture_side_with_pencil_sign_cipher"
+    },
+    {
+      "filename": "pc_hcp_174_adr-large.jpg",
+      "url": "https://api.hcportal.eu/media/4540/conversions/pc_hcp_174_adr-large.jpg",
+      "bytes": 119943,
+      "sha256": "74e99d6463e6acccb956772d7d2a69c19e5539a92adaefe9a8f75173c914300a",
+      "dimensions": "1024x674",
+      "role": "address_side"
+    }
+  ],
+  "card_metadata": {
+    "front_caption": "Gruss aus Kiautschau.",
+    "address_header": "Correspondenz-Karte / Postkarte",
+    "addressee": "Hochwohlgeboren dem Herrn / Herrn [...] Wojnović jun. / Gymnasial[...] / in India b. Syrmien, Slawonien",
+    "stamp_verified": "2 KREUZER (KAIS. KOENIGL. OESTERR. POST, brown)",
+    "postmark_departure": "1/1 / 11-12 / 2?.1.99 (bar-cancel over 2-kreuzer stamp)",
+    "postmark_arrival": "Partial circular cancel showing 2? / 1 / 99 (day possibly 22 or 28)",
+    "watermark_separation_note": "The circular portal wheel watermark (E-K outer letters, radial spokes, temple icon) overlaps L1-L8. Specifically, the 5-glyph horizontal logo row (b, theta, Pi, F, double-barred yen/female symbol) at x=460..560 sits directly on the L5 baseline and was verified against pc_hcp_115 to be watermark, NOT pencil ciphertext."
+  },
+  "metrics": {
+    "segment_count": 10,
+    "transcribed_tokens": 78,
+    "distinct_classes": 16,
+    "index_of_coincidence": 0.0646,
+    "repeated_6gram_count": 1,
+    "repeated_4gram_count": 3,
+    "repeated_3gram_count": 5,
+    "repeated_2gram_count": 14,
+    "token_counts": {
+      "1": 8, "2": 4, "3": 4, "A": 8, "B": 6, "C": 8, "D": 5, "H": 2,
+      "I": 4, "K": 4, "O": 9, "P": 5, "R": 3, "S": 5, "U": 1, "V": 2
+    }
+  },
+  "structural_findings": [
+    "Exact 6-symbol repeat PDCOKO occurs verbatim at the end of L1 (S1:1..6, followed by semicolon) and L4 (S6:8..13), with DC recurring in L5 (S7:11) and L7 (S9:0).",
+    "V-shaped glyph in L2 (S2:1) carries two umlaut dots above it (V-umlaut), consistent with German orthography (or German-educated Austro-Hungarian sender).",
+    "System features a counted-stroke base-bar sub-family: 1-stroke (1), 2-stroke (2), and 3-stroke (3) vertical bars on a flat horizontal baseline.",
+    "L9 vertical left margin carries ~13-14 very faint additional pencil signs (including angles >, <, carets, circles, and possible triangles) excluded from the core solver due to low contrast.",
+    "Direct probes for higher-resolution unconverted originals (pic-orig.jpg, adr-orig.jpg, pic.jpg, adr.jpg) all returned HTTP 404; only 1024x674 large conversions are published."
+  ],
+  "cryptanalysis_summary": {
+    "reproduced_in_replay": [
+      "Deterministic bigram-log simulated annealing (20 restarts x 2,500 steps) for German with P as letter (seed 7)",
+      "Deterministic bigram-log simulated annealing for German with P as word separator (seed 13)",
+      "Deterministic bigram-log simulated annealing for Croatian/Serbian with P as letter (seed 19)",
+      "Deterministic bigram-log simulated annealing for Croatian/Serbian with P as word separator (seed 23)"
+    ],
+    "additional_exploratory_sweeps": [
+      "50-restart German and Croatian/Serbian SA on preliminary expanded segment set including occluded left-margin hints",
+      "Pinned-crib German SA testing V-umlaut=U, >=F, +=R (FUR) paired with DCOKO in {LIEBE, DIESE, VIELE, DEINE, SIEHE}; all yielded non-lexical overfitting fragments"
+    ],
+    "plaintext_recovered": false,
+    "honest_assessment": "Although strong monoalphabetic signal is present (IC=0.0646, exact 6-symbol repeat PDCOKO, umlaut marker), heavy portal watermark overlap, red-umbrella/boat illustration occlusion, ultra-faint graphite at 1024x674 (no orig scans available), absence of word spaces, and ~35-40% missing/ambiguous tokens across ~130 estimated total signs prevent reliable unseeded plaintext recovery. Recorded honestly as TRAFFIC_CARD_ONLY."
+  }
+}
