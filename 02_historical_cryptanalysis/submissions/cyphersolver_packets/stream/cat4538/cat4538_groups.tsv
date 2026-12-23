@@ -1,0 +1,43 @@
+occ_id	block	page	side	code_group	suffix	d0d2d4	d1d3	d0d2d4_mod3	val_mod33	context_pt	structural_or_historical_note
+A01	A	p1	left	19445		145	94	1	8	que temos em 19445 sobre os preços fixos	d0=1 exception (d2+d4=9 ≡ 0 mod 3); place/jurisdiction (hyp. Lisboa)
+A02	A	p1	left	85921		891	52	0	22	para a venda do 85921 ao publico.	historical crib: açúcar (Decreto 6:911, 8 Sep 1920, Chinde 18k t)
+A03	A	p1	left	44563		453	46	0	13	que fixou o 44563 desse 85921	masc. sg. noun (a 60 centavos o kilo; hyp. preço/valor/taxa)
+A04	A	p1	left	85921		891	52	0	22	desse 85921 a 60 centavos o kilo	repeat of A02
+A05	A	p1	left	80855		885	05	0	5	As 80855 em 19445 dizem	fem. pl. noun (hyp. autoridades/repartições/companhias)
+A06	A	p1	left	19445		145	94	1	8	em 19445 dizem	repeat of A01; d0=1 exception (d2+d4=9 ≡ 0 mod 3)
+A07	A	p1	left	85921		891	52	0	22	o 85921 é produzido e vendido	repeat of A02
+A08	A	p1	left	30547		357	04	0	22	produzido e vendido em 30547 - 42526	shares d0d2d4=357 with 36507 (d1d3=04 vs 60)
+A09	A	p1	left	42526		456	22	0	22	produzido e vendido em 30547 - 42526	paired with A08 (place/currency/territory phrase)
+A10	A	p1	left	85921		891	52	0	22	sobre embarques de 85921 de 18.000 toneladas	repeat of A02 (Chinde £37,000 gold duty)
+A11	A	p1	left	71632		762	13	0	22	O meu 71632 - 36507 anda tratando	paired personal ref (first part of name/title)
+A12	A	p1	left	36507		357	60	0	9	O meu 71632 - 36507 anda tratando	shares d0d2d4=357 with 30547 (d1d3=60 vs 04)
+A13	A	p1	left	51262	s	522	16	0	13	com os 51262 s e	masc. pl. entity; shares d0d2d4=522 with 52232 (d1d3=16 vs 23)
+A14	A	p3	full	86081		801	68	0	17	86081 dos 93544 s, mas custa muito	masc. sg. title/entity paired with 93544 s
+A15	A	p3	full	93544	s	954	34	0	22	86081 dos 93544 s,	masc. pl. entity (explicit plural suffix s)
+A16	A	p3	full	71632		762	13	0	22	o 71632 - 36507.-	repeat of A11
+A17	A	p3	full	36507		357	60	0	9	o 71632 - 36507.-	repeat of A12 (underlined in ink)
+A18	A	p3	full	51262	s	522	16	0	13	aquelas entidades - 51262 s - e 86081 -	repeat of A13 (explicit plural suffix s)
+A19	A	p3	full	86081		801	68	0	17	e 86081 - dos - 93544 s	repeat of A14
+A20	A	p3	full	93544	s	954	34	0	22	dos - 93544 s, pois o caso	repeat of A15 (explicit plural suffix s)
+B01	B	p2	right	52736		576	23	0	2	É a nossa cifra: "52736 -	telegram quote 1, group 1
+B02	B	p2	right	75757		777	55	0	22	75757 -	telegram quote 1, group 2
+B03	B	p2	right	32673		363	27	0	3	32673 -	telegram quote 1, group 3
+B04	B	p2	right	59812		582	91	0	16	59812 -	telegram quote 1, group 4
+B05	B	p2	right	62689	s	669	28	0	22	62689 - s - para - como - nosso -	telegram quote 1, group 5 (explicit plural suffix s)
+B06	B	p2	right	44104		414	40	0	16	nosso - 44104 -	telegram quote 1, group 6
+B07	B	p2	right	61758		678	15	0	15	61758 - tratares -	telegram quote 1, group 7
+B08	B	p2	right	11432		142	13	1	14	tratares - 11432 -	d0=1 exception (d2+d4=6 ≡ 0 mod 3); telegram quote 1, group 8
+B09	B	p2	right	52617		567	21	0	15	52617 -	telegram quote 1, group 9
+B10	B	p2	right	60261		621	06	0	3	60261 -	telegram quote 1, group 10
+B11	B	p2	right	55888		588	58	0	19	55888 - e - outras -	telegram quote 1, group 11
+B12	B	p2	right	67943		693	74	0	29	outras - 67943 -	telegram quote 1, group 12
+B13	B	p2	right	42912		492	21	0	12	42912 -	telegram quote 1, group 13
+B14	B	p2	right	66465		645	66	0	3	66465 - ;"	telegram quote 1, group 14 (followed by dash and semicolon/quote)
+B15	B	p2	right	52232		522	23	0	26	Este telegrama é do [del.] 52232 que acrescenta:	sender code; shares d0d2d4=522 with 51262 (d1d3=23 vs 16)
+B16	B	p2	right	80773		873	07	0	22	"80773 -	telegram quote 2, group 1
+B17	B	p2	right	58403		543	80	0	26	58403 -	telegram quote 2, group 2
+B18	B	p2	right	52585		555	28	0	16	52585 - meu -	telegram quote 2, group 3
+B19	B	p2	right	43589		459	38	0	29	meu - 43589 - de -	telegram quote 2, group 4
+B20	B	p2	right	31291		321	19	0	7	de - 31291 - que -	telegram quote 2, group 5
+B21	B	p2	right	95128		918	52	0	22	que - 95128 -	telegram quote 2, group 6
+B22	B	p2	right	84914		894	41	0	5	84914 -"	telegram quote 2, group 7 (closes quotation)

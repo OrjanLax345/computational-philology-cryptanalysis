@@ -1,0 +1,122 @@
+{
+  "schema_version": 2,
+  "catalogue_id": 4538,
+  "track_id": "cat4538",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "internal_status": "interleaved_mod3_5digit_codebook_absent",
+  "archive": "Fundacao Mario Soares e Maria Barroso / Casa Comum, Fundo Afonso Costa",
+  "shelfmark": "07218.135",
+  "handle": "http://hdl.handle.net/11002/fms_dc_45276",
+  "date": "1921-03-27",
+  "date_on_document": "Paris, 27. Março. 1921.",
+  "place": "Paris",
+  "sender": "Afonso Costa",
+  "recipient": "Maria Emilia (daughter)",
+  "language": "Portuguese",
+  "sources": [
+    {
+      "filename": "07218_135_p1.jpg",
+      "bytes": 217675,
+      "dimensions": "2000x1178",
+      "sha256": "e893f1d85b76be20e9910bd840467be9f3e20ccf6ce6ef714e88ddc3cb676326",
+      "casacomum_master_sha1": "2cc0a0df894e8e83e31b711273001f250d0f9070",
+      "role": "Page 1 (left: Block A coded sugar/Chinde business letter; right: family opening)"
+    },
+    {
+      "filename": "07218_135_p2.jpg",
+      "bytes": 214290,
+      "dimensions": "2000x1178",
+      "sha256": "c9b14dc0e4527d29836ef14b02d13ac3c879da8c0ec0c21f4d67df396afb2941",
+      "casacomum_master_sha1": "0f131fafe28f44b1314536147a4db39f52eeda70",
+      "role": "Page 2 (left: theatre/Cerveira de Albuquerque; right: Block B 'a nossa cifra' telegram)"
+    },
+    {
+      "filename": "07218_135_p3.jpg",
+      "bytes": 231827,
+      "dimensions": "1672x2000",
+      "sha256": "122e19378ff3a4e0c3a53baf74224023b1f680864c894457e8f5350960541f92",
+      "casacomum_master_sha1": "2133563a9a4938808bf33e3d5acd9f522e9823cf",
+      "role": "Page 3 (continuation of Block A)"
+    },
+    {
+      "filename": "07218_135_p4.jpg",
+      "bytes": 202564,
+      "dimensions": "1672x2000",
+      "sha256": "c9f91e95626b34bf33916b1bfcce5a0e44faf813616271de351ceae50a236310",
+      "casacomum_master_sha1": "8c0f1898eb949bca7e13569caf95f2a0f2c795e6",
+      "role": "Page 4 (plain Portuguese family closing, signed Affonso)"
+    },
+    {
+      "filename": "record_07218_135.html",
+      "bytes": 14309,
+      "sha256": "f544a9af0c9f2570d5faa0211fca36796ce143e9f209a97dae1ffea568f4e390",
+      "role": "Casa Comum catalogue record page"
+    }
+  ],
+  "historical_crib_candidate": {
+    "code_group": "85921",
+    "proposed_meaning": "açúcar (sugar)",
+    "basis": "Decreto n.o 6:911 of 8 September 1920 regulated Portuguese colonial sugar prices; Afonso Costa's London client references Chinde (Zambezi delta port for Sena Sugar Estates), 18,000-ton shipments ('embarques'), £37,000 gold export duty, and 60 centavos/kg fixed price. Flagged strictly as contextual hypothesis (codebook absent)."
+  },
+  "neighbor_records_checked": [
+    "07218.128..145 catalogue metadata checked (07218.130, 137, 138, 139 discuss London/Paris diplomacy & missions; no key sheet or matching 5-digit citation in descriptions)."
+  ],
+  "reproduced_in_replay": {
+    "script": "replay_cat4538.py",
+    "stdlib_only": true,
+    "block_a_occurrences": 20,
+    "block_a_distinct": 11,
+    "block_b_occurrences": 22,
+    "block_b_distinct": 22,
+    "block_overlap": [],
+    "total_occurrences": 42,
+    "total_distinct": 33,
+    "min_group": "11432",
+    "max_group": "95128",
+    "mod3_d0d2d4": {
+      "count_all": 31,
+      "of_all": 33,
+      "p_all": 3.92e-13,
+      "p_bonf_93": 3.645e-11,
+      "block_a": "10/11",
+      "p_block_a": 0.0001298,
+      "block_b": "21/22",
+      "p_block_b": 1.434e-09,
+      "d0_ge3_exact": "31/31",
+      "p_d0_ge3": 1.619e-15,
+      "d0_eq1_groups": ["11432", "19445"],
+      "d0_eq1_d2_plus_d4_mod3_eq0": "2/2",
+      "p_combined_31_and_2": 1.799e-16
+    },
+    "secondary_signals": {
+      "d0_ge3_val_mod11_count": "9/31",
+      "d0_ge3_alt_sum_eq11_count": "9/31",
+      "p_mod11_cond_on_d0_ge3": 0.00133,
+      "p_mod11_cond_bonf_x11": 0.01467,
+      "d1_plus_d3_mod3": {"0": 7, "1": 18, "2": 8},
+      "p_d1_plus_d3_mod3_eq1": 0.00973
+    },
+    "d0d2d4_collisions": {
+      "357": ["30547", "36507"],
+      "522": ["51262", "52232"]
+    },
+    "zeros_by_pos": {"d0": 0, "d1": 4, "d2": 1, "d3": 3, "d4": 0},
+    "zeros_in_024": "1/99",
+    "zeros_in_13": "7/66",
+    "d0_counts": {"1": 2, "3": 4, "4": 5, "5": 8, "6": 5, "7": 2, "8": 5, "9": 2},
+    "digit_uniform_chi2": 14.33,
+    "prefix2_ge2": {"42": 2, "44": 2, "52": 4, "80": 2}
+  },
+  "additional_exploratory_sweeps": {
+    "note": "Executed locally outside stdlib-only replay_cat4538.py; all negative for full plaintext recovery.",
+    "checks": [
+      "Linear mod-10 check-digit search (all 10,000 weight vectors a*d0+b*d1+c*d2+d*d3==d4 mod 10): max 13/33 (no single check-digit equation)",
+      "All 243 ternary weight vectors in {0,1,2}^5 mod 3: ONLY (1,0,1,0,1)==0 mod 3 exceeds 20/33 (31/33)",
+      "Look-elsewhere Monte Carlo (1,000 random 33x5-digit sets, max across all moduli 2..200): val%33==22 (9/33, bonf_p=0.00001) occurs in 1/1,000 trials; conditional on d0+d2+d4==0 mod 3, val%11==0 is 9/31 (bonf x11 p=0.01467)",
+      "Reversed 5-digit moduli 2..200: reproduces exact same mod-33 symmetry (since 10^4, 10^2, 1 are invariant under reversal mod 11 and mod 3)",
+      "Pairwise differences mod 9/11/99: 65/528 divisible by 11 (exp 48.0), 13/528 by 99 (exp 5.3)",
+      "Two-digit prefix clustering: 52xxx appears 4/22 in Block B (MC P=0.01040)"
+    ]
+  },
+  "ai_attribution": "Google Gemini (via Google Antigravity)"
+}
