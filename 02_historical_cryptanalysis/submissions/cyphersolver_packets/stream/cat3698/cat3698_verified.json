@@ -1,0 +1,355 @@
+{
+  "target_id": 3698,
+  "inscription": "N B660 (BRM 237/12219, runes 20-29), Bryggen, Bergen",
+  "excluded_opening": "r.01-19: aspiørg:hitpæstaparn: (Ásbjǫrg, hit bezta barn)",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "counts": {
+    "physical_positions_r20_r29": 10,
+    "transliterated_values_nordby": 12,
+    "bind_runes": [
+      "P25 (a͡t / t͡A)",
+      "P29 (þ͡þ / φ)"
+    ],
+    "lacuna_between": "P23-P24 (with photo-verified dot before P24 per Nordby 2018: 98)"
+  },
+  "formula_containment_full_12": {
+    "æinar": {
+      "gloss": "Einarr (m. pers. name, runic spelling æinar)",
+      "contained": false,
+      "missing": {
+        "i": 1
+      },
+      "leftover_count": 8,
+      "leftover": {
+        "a": 2,
+        "r": 2,
+        "t": 1,
+        "u": 1,
+        "þ": 2
+      }
+    },
+    "raþþat": {
+      "gloss": "ráð þat ('interpret/read that!')",
+      "contained": true,
+      "missing": {},
+      "leftover_count": 6,
+      "leftover": {
+        "æ": 1,
+        "n": 1,
+        "a": 1,
+        "r": 2,
+        "u": 1
+      }
+    },
+    "raþrunar": {
+      "gloss": "ráð rúnar ('interpret runes!')",
+      "contained": true,
+      "missing": {},
+      "leftover_count": 4,
+      "leftover": {
+        "æ": 1,
+        "a": 1,
+        "t": 1,
+        "þ": 1
+      }
+    },
+    "raþþuþat": {
+      "gloss": "ráð þú þat ('interpret you that!')",
+      "contained": false,
+      "missing": {
+        "þ": 1
+      },
+      "leftover_count": 5,
+      "leftover": {
+        "æ": 1,
+        "n": 1,
+        "a": 1,
+        "r": 2
+      }
+    },
+    "runar": {
+      "gloss": "rúnar (f. pl. 'runes')",
+      "contained": true,
+      "missing": {},
+      "leftover_count": 7,
+      "leftover": {
+        "æ": 1,
+        "a": 2,
+        "r": 1,
+        "t": 1,
+        "þ": 2
+      }
+    }
+  },
+  "formula_containment_segA_20_23": {
+    "æinar": {
+      "gloss": "Einarr (m. pers. name, runic spelling æinar)",
+      "contained": false,
+      "missing": {
+        "i": 1
+      },
+      "leftover_count": 0,
+      "leftover": {}
+    },
+    "raþþat": {
+      "gloss": "ráð þat ('interpret/read that!')",
+      "contained": false,
+      "missing": {
+        "a": 1,
+        "þ": 2,
+        "t": 1
+      },
+      "leftover_count": 2,
+      "leftover": {
+        "æ": 1,
+        "n": 1
+      }
+    },
+    "raþrunar": {
+      "gloss": "ráð rúnar ('interpret runes!')",
+      "contained": false,
+      "missing": {
+        "r": 2,
+        "a": 1,
+        "þ": 1,
+        "u": 1
+      },
+      "leftover_count": 1,
+      "leftover": {
+        "æ": 1
+      }
+    },
+    "raþþuþat": {
+      "gloss": "ráð þú þat ('interpret you that!')",
+      "contained": false,
+      "missing": {
+        "a": 1,
+        "þ": 3,
+        "u": 1,
+        "t": 1
+      },
+      "leftover_count": 2,
+      "leftover": {
+        "æ": 1,
+        "n": 1
+      }
+    },
+    "runar": {
+      "gloss": "rúnar (f. pl. 'runes')",
+      "contained": false,
+      "missing": {
+        "r": 1,
+        "u": 1
+      },
+      "leftover_count": 1,
+      "leftover": {
+        "æ": 1
+      }
+    }
+  },
+  "formula_containment_segB_24_29": {
+    "æinar": {
+      "gloss": "Einarr (m. pers. name, runic spelling æinar)",
+      "contained": false,
+      "missing": {
+        "æ": 1,
+        "i": 1,
+        "n": 1
+      },
+      "leftover_count": 6,
+      "leftover": {
+        "r": 1,
+        "a": 1,
+        "t": 1,
+        "u": 1,
+        "þ": 2
+      }
+    },
+    "raþþat": {
+      "gloss": "ráð þat ('interpret/read that!')",
+      "contained": true,
+      "missing": {},
+      "leftover_count": 2,
+      "leftover": {
+        "r": 1,
+        "u": 1
+      }
+    },
+    "raþrunar": {
+      "gloss": "ráð rúnar ('interpret runes!')",
+      "contained": false,
+      "missing": {
+        "r": 1,
+        "n": 1
+      },
+      "leftover_count": 2,
+      "leftover": {
+        "t": 1,
+        "þ": 1
+      }
+    },
+    "raþþuþat": {
+      "gloss": "ráð þú þat ('interpret you that!')",
+      "contained": false,
+      "missing": {
+        "þ": 1
+      },
+      "leftover_count": 1,
+      "leftover": {
+        "r": 1
+      }
+    },
+    "runar": {
+      "gloss": "rúnar (f. pl. 'runes')",
+      "contained": false,
+      "missing": {
+        "n": 1
+      },
+      "leftover_count": 4,
+      "leftover": {
+        "a": 1,
+        "t": 1,
+        "þ": 2
+      }
+    }
+  },
+  "orientation_and_interleaving": {
+    "candidate_count": 22,
+    "candidates": {
+      "full_nordby_LR": "ænarrataruþþ",
+      "full_nordby_RL": "þþuratarranæ",
+      "full_P20h_LR": "hnarrataruþþ",
+      "full_P20h_RL": "þþuratarranh",
+      "full_P29single_LR": "ænarrataruþ",
+      "full_P29single_RL": "þuratarranæ",
+      "segA_20_23_LR": "ænar",
+      "segA_20_23_RL": "ranæ",
+      "segA_20_23_P20h_LR": "hnar",
+      "segA_20_23_P20h_RL": "ranh",
+      "segB_24_29_LR": "rataruþþ",
+      "segB_24_29_RL": "þþuratar",
+      "upright_only_LR": "araþ",
+      "upright_only_RL": "þara",
+      "inverted_only_LR": "ænrtaruþ",
+      "inverted_only_RL": "þuratrnæ",
+      "even_expanded_LR": "æartrþ",
+      "even_expanded_RL": "þrtraæ",
+      "odd_expanded_LR": "nraauþ",
+      "odd_expanded_RL": "þuaarn",
+      "even_positions_LR": "æarau",
+      "odd_positions_LR": "nratrþþ"
+    },
+    "lexicon_4_hits": {
+      "full_nordby_RL": [
+        "þura"
+      ],
+      "full_P20h_RL": [
+        "þura"
+      ],
+      "full_P29single_RL": [
+        "þura"
+      ],
+      "segB_24_29_RL": [
+        "þura"
+      ],
+      "inverted_only_RL": [
+        "þura"
+      ]
+    },
+    "lexicon_3_hits": {
+      "full_nordby_LR": [
+        "nar",
+        "tar"
+      ],
+      "full_nordby_RL": [
+        "tar",
+        "þur"
+      ],
+      "full_P20h_LR": [
+        "nar",
+        "tar"
+      ],
+      "full_P20h_RL": [
+        "tar",
+        "þur"
+      ],
+      "full_P29single_LR": [
+        "nar",
+        "tar"
+      ],
+      "full_P29single_RL": [
+        "tar",
+        "þur"
+      ],
+      "segA_20_23_LR": [
+        "nar"
+      ],
+      "segA_20_23_P20h_LR": [
+        "nar"
+      ],
+      "segB_24_29_LR": [
+        "tar"
+      ],
+      "segB_24_29_RL": [
+        "tar",
+        "þur"
+      ],
+      "upright_only_LR": [
+        "raþ"
+      ],
+      "upright_only_RL": [
+        "þar"
+      ],
+      "inverted_only_LR": [
+        "tar"
+      ],
+      "inverted_only_RL": [
+        "þur"
+      ]
+    }
+  },
+  "segment_anagrams": {
+    "segA_ae_nar_perm_count": 24,
+    "segA_ae_nar_exact_hits": [],
+    "segA_h_nar_perm_count": 24,
+    "segA_h_nar_exact_hits": [],
+    "segB_rataruþþ_perm_count": 5040,
+    "segB_ratarþþ_perm_count": 630,
+    "segB_perms_containing_raþþat": 6,
+    "segB_perms_containing_raþ_and_þat": 48,
+    "segB_perms_containing_any_lex4": 904,
+    "segB_perms_containing_any_lex4_pct": 17.9,
+    "segB_perms_containing_any_lex3": 2384,
+    "segB_perms_containing_any_lex3_pct": 47.3
+  },
+  "look_elsewhere": {
+    "alphabet_size_b660_subset": 7,
+    "lexicon_4_size": 14,
+    "lexicon_3_size": 10,
+    "total_4gram_windows_across_22_candidates": 96,
+    "expected_4gram_hits_alpha7": 0.5598,
+    "expected_4gram_hits_yf16": 0.0205
+  },
+  "summary_conclusion": "No unique, complete ordering rule (upright/inverted split, even/odd interleaving, L->R or R->L reading) accounts for all 10 positions / 12 rune-values of B660 r.20-29. Einarr (æinar) lacks i and leaves 8 of 12 values unused; ráð þú þat lacks a third þ; ráð rúnar leaves æ, t, r, þ unused; ráð þat consumes only 6 of the 8 values in r.24-29 (leaving r, ụ unused) and is severely underdetermined across permutations.",
+  "source_hashes": [
+    {
+      "file": "Nordby_2018_Lonnruner.pdf",
+      "bytes": 29412566,
+      "sha256": "bdcd3f4acdcb4fd7619bfdbd49dc336ce2908fe095aa7e7394fd896a03e48cb0",
+      "origin": "shared_cache"
+    },
+    {
+      "file": "nor_vol6_1991.pdf",
+      "bytes": 11500027,
+      "sha256": "1a26df46c3f2cfcde44c21fdcdb11ac8b9ef6168e4ad5dc6396af98ddf8e0d18",
+      "origin": "https://www.arild-hauge.com/Nytt_om_Runer/Nytt%20om%20Runer%20vol%206.pdf"
+    },
+    {
+      "file": "runinskrifter_nb660.html",
+      "bytes": 4972,
+      "sha256": "00ac2feaedb8c9c56a2bf1c283ca179d3289dfbd10bd2ad95591385379191024",
+      "origin": "https://runinskrifter.net/signum/N/B660"
+    }
+  ],
+  "credit": "Google Gemini (via Google Antigravity)"
+}
