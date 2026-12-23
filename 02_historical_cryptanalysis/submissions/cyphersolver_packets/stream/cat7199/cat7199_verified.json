@@ -1,0 +1,327 @@
+{
+  "catalogue_id": 7199,
+  "hcportal_id": 1334,
+  "collection_code": "pc_hcp_15",
+  "title": "Miss Wooster coded postcard, A Sylvan Scene, 1910-01-31",
+  "shelfmark": "Historical Cryptology Portal 1334, pc_hcp_15",
+  "postmark": "BARN[ET] / 9AM / JA 31 / 10 (green King Edward VII HALF PENNY stamp)",
+  "recipient_address": "Miss Wooster. / The Grange / Shenley / Herts",
+  "card_printer": "Julius Bendix, London E. C. The Charterhouse Series No. 902. Printed in Saxony.",
+  "picture_side": "A SYLVAN SCENE. (no handwriting)",
+  "cipher_class": "English word-initialism (non-substitution, lossy)",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "extent": "Full 45-letter bare-ink transcription and cipher-class identification complete. Because word-initial abbreviation discards all non-initial letters, the body clauses cannot be uniquely decrypted; only conjectural salutation/valediction formulae are noted.",
+  "method": "4x zoomed inspection of 1024x674 HCPortal scans (address and picture sides), paleographic variant logging, English running-text vs word-initial log-likelihood check, and comparison against cited sister Wooster cards.",
+  "prior_art_status": "Public note at JOPPA5/hcsolve (hcp-1334, 2026-10-30) likewise identifies the 7-card Wooster series as unexpanded word-initial shorthand (partial, no solution claimed). Bare-ink audit adds exact punctuation notes (O:, missing stops after L2#3 A, L4#6 E, L5#3 F, L5#5 E, and K- dash).",
+  "conjectural_frame_non_unique": [
+    "M O D A ... -> My Own Dear/Darling A[...]",
+    "H Y W G O A D -> Hope You Will Get On Alright, Dear/Darling (cf. sister cards H Y A G O A D)",
+    "W E L T A F K F Y E D C -> With Every/Everlasting Love To All, Fond Kisses From Your Ever Devoted C. (unconfirmed; compare W F L A K F Y D C)",
+    "B L T N -> set apart at foot; e.g. Best Love Till Next (unconfirmed)"
+  ],
+  "statistical_checks": {
+    "english_running_text": {
+      "shift0_log_likelihood": -144.72,
+      "best_shift": 0,
+      "best_shift_log_likelihood": -144.72
+    },
+    "english_word_initial": {
+      "shift0_log_likelihood": -146.43,
+      "best_shift": 11,
+      "best_shift_log_likelihood": -145.47
+    },
+    "caveat": "On a single 45-letter sample, single-card shift-0 likelihood is modest; the 7-card repeated frame and clear '15 to 11' insertion on sister card 1322 (cited from public notes) carry the initialism identification."
+  },
+  "paleographic_variants": [
+    {
+      "letter": "M",
+      "forms": "cursive (L1#1), block (L3#3)"
+    },
+    {
+      "letter": "A",
+      "forms": "heavy-ink block (L1#4), cursive (L1#5), plain block (L2#3, L4#3, L4#9)"
+    },
+    {
+      "letter": "H",
+      "forms": "cursive (L1#6), block (L3#7)"
+    },
+    {
+      "letter": "E",
+      "forms": "cursive looped (L3#2), block (L4#6, L5#5)"
+    },
+    {
+      "letter": "D",
+      "forms": "plain (8x), retraced/blotted (L2#9)"
+    },
+    {
+      "letter": "W",
+      "forms": "wide hooked-tail (L2#6, L3#9, L4#5), narrow hooked-tail (L3#4; minor N caveat)"
+    },
+    {
+      "letter": "G",
+      "forms": "looped descending cursive (L4#1)"
+    },
+    {
+      "letter": "N",
+      "forms": "straight three-stroke block (FOOT#4)"
+    }
+  ],
+  "sister_series_cited": [
+    {
+      "hcportal_id": "1322",
+      "note": "Opens M G D A A H A S D; includes clear text '15 to 11' inside initial sequence (public note)."
+    },
+    {
+      "hcportal_id": "1335",
+      "note": "Opens M O D A A H Q / S D; closes W F L A K / F Y D C (public note)."
+    },
+    {
+      "hcportal_id": "1336",
+      "note": "Dotted capitals; same word-initial series (public note)."
+    },
+    {
+      "hcportal_id": "1337",
+      "note": "Opens M G D A A H / Q S D; contains H Y A G O (public note; 13 Feb 1910)."
+    },
+    {
+      "hcportal_id": "1338",
+      "note": "Opens M O D A A H Q / S D; contains H Y A G O A D / W E L T A F K / F Y E A A D C (public note)."
+    },
+    {
+      "hcportal_id": "1339",
+      "note": "Opens M O D A A H Q S D; contains H Y W G O D D (public note)."
+    }
+  ],
+  "metrics": {
+    "cards_total": 1,
+    "transcribed_lines": 6,
+    "transcribed_letters": 45,
+    "distinct_letters": 18,
+    "index_of_coincidence": 0.0626,
+    "vowel_count": 11,
+    "vowel_pct": 24.4,
+    "e_count": 3,
+    "e_pct": 6.7,
+    "mapped_unique_plaintext_words": 0
+  },
+  "key_table": [
+    {
+      "letter": "A",
+      "initialism_class": "word_initial_unexpanded",
+      "count": 5,
+      "pct": 11.11,
+      "category": "vowel_initial",
+      "note": "L1#4 heavy block, L1#5 cursive, L2#3/L4#3/L4#9 plain block."
+    },
+    {
+      "letter": "B",
+      "initialism_class": "word_initial_unexpanded",
+      "count": 1,
+      "pct": 2.22,
+      "category": "consonant_initial",
+      "note": "FOOT#1 (B. L. T. N.)."
+    },
+    {
+      "letter": "C",
+      "initialism_class": "word_initial_unexpanded",
+      "count": 1,
+      "pct": 2.22,
+      "category": "consonant_initial",
+      "note": "L5#7 closing initial (likely sender's initial; unexpanded)."
+    },
+    {
+      "letter": "D",
+      "initialism_class": "word_initial_unexpanded",
+      "count": 8,
+      "pct": 17.78,
+      "category": "consonant_initial",
+      "note": "8x plain + L2#9 retraced/blotted; elevated frequency matches 'Dear/Darling/Devoted'."
+    },
+    {
+      "letter": "E",
+      "initialism_class": "word_initial_unexpanded",
+      "count": 3,
+      "pct": 6.67,
+      "category": "vowel_initial",
+      "note": "L3#2 cursive, L4#6 & L5#5 block; low count (6.7%) matches word-initial English rather than running text."
+    },
+    {
+      "letter": "F",
+      "initialism_class": "word_initial_unexpanded",
+      "count": 2,
+      "pct": 4.44,
+      "category": "consonant_initial",
+      "note": "L5#1, L5#3 (paler but clear); matches 'Fond/From'."
+    },
+    {
+      "letter": "G",
+      "initialism_class": "word_initial_unexpanded",
+      "count": 1,
+      "pct": 2.22,
+      "category": "consonant_initial",
+      "note": "L4#1 looped descending cursive G (not Y)."
+    },
+    {
+      "letter": "H",
+      "initialism_class": "word_initial_unexpanded",
+      "count": 2,
+      "pct": 4.44,
+      "category": "consonant_initial",
+      "note": "L1#6 cursive, L3#7 block."
+    },
+    {
+      "letter": "K",
+      "initialism_class": "word_initial_unexpanded",
+      "count": 1,
+      "pct": 2.22,
+      "category": "consonant_initial",
+      "note": "L5#2 (short dash after K); matches 'Kisses'."
+    },
+    {
+      "letter": "L",
+      "initialism_class": "word_initial_unexpanded",
+      "count": 3,
+      "pct": 6.67,
+      "category": "consonant_initial",
+      "note": "L2#5, L4#7, FOOT#2; matches 'Love'."
+    },
+    {
+      "letter": "M",
+      "initialism_class": "word_initial_unexpanded",
+      "count": 2,
+      "pct": 4.44,
+      "category": "consonant_initial",
+      "note": "L1#1 cursive, L3#3 block; L1#1 matches 'My'."
+    },
+    {
+      "letter": "N",
+      "initialism_class": "word_initial_unexpanded",
+      "count": 1,
+      "pct": 2.22,
+      "category": "consonant_initial",
+      "note": "FOOT#4 clean three-stroke block N."
+    },
+    {
+      "letter": "O",
+      "initialism_class": "word_initial_unexpanded",
+      "count": 3,
+      "pct": 6.67,
+      "category": "vowel_initial",
+      "note": "L1#2 (colon-like double dot), L2#4, L4#2; matches 'Own/On'."
+    },
+    {
+      "letter": "Q",
+      "initialism_class": "word_initial_unexpanded",
+      "count": 1,
+      "pct": 2.22,
+      "category": "consonant_initial",
+      "note": "L1#7 oval with right-descending tail (matches sister cards 1335-1339)."
+    },
+    {
+      "letter": "S",
+      "initialism_class": "word_initial_unexpanded",
+      "count": 1,
+      "pct": 2.22,
+      "category": "consonant_initial",
+      "note": "L2#1."
+    },
+    {
+      "letter": "T",
+      "initialism_class": "word_initial_unexpanded",
+      "count": 3,
+      "pct": 6.67,
+      "category": "consonant_initial",
+      "note": "L2#7, L4#8, FOOT#3."
+    },
+    {
+      "letter": "W",
+      "initialism_class": "word_initial_unexpanded",
+      "count": 4,
+      "pct": 8.89,
+      "category": "consonant_initial",
+      "note": "L2#6, L3#4 (narrow, minor N caveat), L3#9, L4#5; all show hooked right-up tail."
+    },
+    {
+      "letter": "Y",
+      "initialism_class": "word_initial_unexpanded",
+      "count": 3,
+      "pct": 6.67,
+      "category": "consonant_initial",
+      "note": "L3#5, L3#8, L5#4; block Y throughout; matches 'You/Your'."
+    }
+  ],
+  "lines": [
+    {
+      "line_id": "L1",
+      "line": 1,
+      "letter_count": 7,
+      "letters": "MODAAHQ",
+      "raw_punctuated": "M O: D A. A. H. Q",
+      "status": "transcribed_initialism_unexpanded",
+      "notes": "Opening cursive M, colon-like double dot after O, heavy-ink A at #4 (triangular apex + crossbar), cursive A at #5, cursive H at #6, clear Q at #7 (oval with right-descending tail)."
+    },
+    {
+      "line_id": "L2",
+      "line": 2,
+      "letter_count": 9,
+      "letters": "SDAOLWTDD",
+      "raw_punctuated": "S. D. A O. L. W. T. D. D",
+      "status": "transcribed_initialism_unexpanded",
+      "notes": "No stop visible after A (#3); L2#9 D is retraced/blotted over an earlier loop or flourish."
+    },
+    {
+      "line_id": "L3",
+      "line": 3,
+      "letter_count": 9,
+      "letters": "DEMWYDHYW",
+      "raw_punctuated": "D. E. M. W. Y. D. H. Y. W.",
+      "status": "transcribed_initialism_unexpanded",
+      "notes": "L3#2 is looped cursive E; L3#3 is block M; L3#4 and L3#9 both end in the hooked up-right tail of this writer's W (narrower at L3#4, N noted as minor caveat)."
+    },
+    {
+      "line_id": "L4",
+      "line": 4,
+      "letter_count": 9,
+      "letters": "GOADWELTA",
+      "raw_punctuated": "G. O. A. D. W. E L. T. A.",
+      "status": "transcribed_initialism_unexpanded",
+      "notes": "L4#1 is looped descending cursive G; no stop visible between block E (#6) and L (#7)."
+    },
+    {
+      "line_id": "L5",
+      "line": 5,
+      "letter_count": 7,
+      "letters": "FKFYEDC",
+      "raw_punctuated": "F. K - F Y. E D. C.",
+      "status": "transcribed_initialism_unexpanded",
+      "notes": "Short dash after K (#2); L5#3 F is paler than surrounding strokes but legible; no stop after F (#3) or E (#5)."
+    },
+    {
+      "line_id": "FOOT",
+      "line": 6,
+      "letter_count": 4,
+      "letters": "BLTN",
+      "raw_punctuated": "B. L. T. N.",
+      "status": "transcribed_initialism_unexpanded",
+      "notes": "Set apart at bottom left; clean three-stroke straight N at #4 (contrasts with hooked-tail W)."
+    }
+  ],
+  "archive_images": [
+    {
+      "file": "hcp1334_adr_large.jpg",
+      "url": "https://api.hcportal.eu/media/4063/conversions/pc_hcp_15_adr-large.jpg",
+      "bytes": 131078,
+      "sha256": "0b50a8637cb495a55276e55d0f4b1c6f439042918b69c88eaad1851ef0058160",
+      "side": "address + message (large conversion)",
+      "size": "1024x674"
+    },
+    {
+      "file": "hcp1334_pic_large.jpg",
+      "url": "https://api.hcportal.eu/media/4062/conversions/pc_hcp_15_pic-large.jpg",
+      "bytes": 142153,
+      "sha256": "aacd7d15685083b8634fdc6949863c8d253a8a947b640a47a102069afd57d2db",
+      "side": "picture: A Sylvan Scene (large conversion)",
+      "size": "1024x674"
+    }
+  ]
+}
