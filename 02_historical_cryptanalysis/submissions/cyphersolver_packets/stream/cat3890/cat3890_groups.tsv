@@ -1,0 +1,21 @@
+unit_id	face	pos	nordby_translit	rune_or_class	stroke_description_1400dpi	lr_branch_count	binary_321_tbmlR	notes
+A01	A	1	t	clear_rune	long-branch t (2 downward top branches)	NA	NA	Clear-text anchor /t, d/ (distinct from A05 þ)
+A02	A	2	u	clear_rune	vertical stave + curved right branch to baseline	NA	NA	Clear u
+A03	A	3	t	clear_rune	long-branch t (2 downward top branches)	NA	NA	Repeats A01 (t)
+A04	A	4	a	clear_rune	vertical stave + single left twig sloping down-left from mid-stave	NA	NA	Short-twig a (ᛆ); matches B07
+A05	A	5	þ	clear_rune	tall stave + wide rounded right bow	NA	NA	Clear-text anchor /theta, dh/ (distinct from A01/A03 t)
+A06	A	6	o	clear_rune	vertical stave + 2 downward-sloping left branches	NA	NA	Medieval Danish o (ᚮ)
+A07	A	7	r	clear_rune	vertical stave + bow + leg to baseline	NA	NA	Clear r; matches B06
+A08	A	8	e	clear_rune	vertical stave + short horizontal mid-stave dot/tick	NA	NA	Dotted i (e, ᛂ)
+A09	A	9	r	clear_rune	vertical stave + bow + leg to baseline	NA	NA	Repeats A07 (r)
+A10	A	10	e	clear_rune	vertical stave + short horizontal mid-stave dot/tick	NA	NA	Repeats A08 (e); Face A has 7 distinct forms (0,1,0,2,3,4,5,6,5,6)
+B01	B	1	æ	clear_or_crossing	leaning stave + 1 crossing diagonal rising L-to-R	1/1	t	Ordinary æ (ᛅ); if forced binary (1,1) = t (3-2-1) or f (1-2-3)
+B02	B	2	*	multi_branch_sign	leaning stave + 2 lower-left rising twigs (outer slightly detached) + 3 upper-right rising twigs (top barely meets stave)	2/3_ambig	i	Nordby (2018: 260, App. C) files under a-form lav/høy with caveat "Vel helst runelignende tegn"; alt counts 1/3 or 2/2
+B03	B	3	*	bellows_sign	1 vertical stave + 1 left arc + 1 right arc	1/1	t	Double-sided 1/1 belgtegn (visually double-bellied thorn)
+B04	B	4	*	compound_or_bind	1 vertical stave + 2 downward top branches (t) + 1 crossing diagonal rising L-to-R (æ)	2/2	n	Bind-rune reading t͡æ possible; symmetric branch count 2/2 = n
+B05	B	5	*	compound_or_bind	1 slightly curved stave + 2 downward top branches (t) + 2 parallel rising crossing bars (ø)	3/3	þ	Bind-rune reading t͡ø possible; symmetric branch count 3/3 = þ (3-2-1) or m/l (1-2-3)
+B06	B	6	r	clear_rune	vertical stave + bow + leg to baseline	non_binary	NA	Unambiguous clear r (matches A07, A09); breaks uniform binary encoding
+B07	B	7	a	clear_rune	vertical stave + 1 left twig sloping down-left from mid-stave (0 right twigs)	1/0_invalid	NA	Unambiguous clear short-twig a (matches A04); 0 right twigs breaks uniform 2-coordinate branch-count rule
+B08	B	8	*	complex_compound	1 vertical stave + 4-rayed upper star (up-left, up-right, mid-down-left, mid-down-right) + 1 lower-left twig + 1 lower-right twig (lower)	3/3	þ	Complex multi-branch compound (possible m/t/a/n elements); symmetric total 3/3 = þ (3-2-1) or m/l (1-2-3)
+B09	B	9	*	compound_or_bind	1 vertical stave + upper crossing / bar (æ) + lower crossing x (h)	3/3	þ	Visually æ stacked over × (h); symmetric total 3/3 = þ (3-2-1) or m/l (1-2-3)
+B10	B	10	*	compound_or_bind	1 vertical stave + 2 downward top branches (t) + 2 downward-splaying lower branches (yr)	2/2	n	Visually t͡ʀ / t͡y (compare DR 246 A12); symmetric total 2/2 = n

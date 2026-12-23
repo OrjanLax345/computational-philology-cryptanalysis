@@ -1,0 +1,139 @@
+{
+  "target_id": 3890,
+  "inscription": "DR EM85;460A (DK SkL 30), Repslagaren cattle bone, Lund (KM 61277:331)",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "counts": {
+    "face_A": 10,
+    "face_B": 10,
+    "total": 20
+  },
+  "face_a_analysis": {
+    "face_a_distinct_symbols": 7,
+    "face_b_distinct_whole_forms": 10,
+    "face_a_pattern_LR": [
+      0,
+      1,
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      5,
+      6
+    ],
+    "face_a_pattern_RL": [
+      0,
+      1,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      5
+    ],
+    "face_b_pattern": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "whole_form_bijection_LR_possible": false,
+    "whole_form_bijection_RL_possible": false,
+    "face_a_caesar_trials": 60,
+    "face_a_caesar_lex4_hits": []
+  },
+  "face_b_binary_and_hybrid": {
+    "uniform_branch_rule_failures": [
+      "B06:non_binary_plain_r",
+      "B07:1/0_out_of_bounds"
+    ],
+    "uniform_branch_rule_valid": false,
+    "hybrid_total_trials": 48,
+    "hybrid_distinct_strings": [
+      "nllarlnfbæ",
+      "nllarlnfiæ",
+      "nllarlnfnæ",
+      "nllarlnftæ",
+      "nllarlnfþæ",
+      "nmmarmnfbæ",
+      "nmmarmnfiæ",
+      "nmmarmnfnæ",
+      "nmmarmnftæ",
+      "nmmarmnfþæ",
+      "nþþarþntfæ",
+      "nþþarþntiæ",
+      "nþþarþntlæ",
+      "nþþarþntmæ",
+      "nþþarþntnæ",
+      "nþþarþntuæ",
+      "æbfnlralln",
+      "æbfnmrammn",
+      "æftnþraþþn",
+      "æifnlralln",
+      "æifnmrammn",
+      "æitnþraþþn",
+      "æltnþraþþn",
+      "æmtnþraþþn",
+      "ænfnlralln",
+      "ænfnmrammn",
+      "æntnþraþþn",
+      "ætfnlralln",
+      "ætfnmrammn",
+      "æutnþraþþn",
+      "æþfnlralln",
+      "æþfnmrammn"
+    ],
+    "hybrid_distinct_count": 32,
+    "hybrid_b02_23_sample_LR": [
+      {
+        "grid": "321_tbmlR",
+        "decoded_LR": "æitnþraþþn"
+      },
+      {
+        "grid": "321_tblmR",
+        "decoded_LR": "æitnþraþþn"
+      },
+      {
+        "grid": "123_tbmlR",
+        "decoded_LR": "æifnmrammn"
+      },
+      {
+        "grid": "123_tblmR",
+        "decoded_LR": "æifnlralln"
+      }
+    ],
+    "hybrid_lex4_hits": [],
+    "hybrid_lex4_expected_yf16": 0.1384
+  },
+  "summary_conclusion": "Face A (tutaþorere, 7 distinct runes with pattern [0,1,0,2,3,4,5,6,5,6]) cannot map 1-to-1 to Face B (10 visually distinct whole forms) in either reading direction. A uniform 2-coordinate binary branch-count rule fails on B06 (plain r) and B07 (plain short-twig a = 1/0). Hybrid literal+binary decoding across 48 trials (8 attested configs x 2 directions x 3 B02 counts) yields 32 distinct strings dominated by symmetric k/k consonant clusters and produces zero attested 4-letter Old Norse/Old Danish words.",
+  "source_hashes": [
+    {
+      "file": "Nordby_2018_Lonnruner.pdf",
+      "bytes": 29412566,
+      "sha256": "bdcd3f4acdcb4fd7619bfdbd49dc336ce2908fe095aa7e7394fd896a03e48cb0",
+      "origin": "shared_cache"
+    },
+    {
+      "file": "runor_em85_460a.html",
+      "bytes": 131582,
+      "sha256": "050008ba571447e821e715d53dabab35a74926184a7f60746e5b64d1dd772a75",
+      "origin": "https://runor.raa.se/inscription?id=0feb0e14-f70c-48ba-b555-0cdc4d41ac63"
+    },
+    {
+      "file": "runinskrifter_em85_460a.html",
+      "bytes": 8413,
+      "sha256": "e8554926ab51c8f651382b307f1d0a4b7a43ec7a351f1b143f7d2880f9784d3d",
+      "origin": "https://runinskrifter.net/signum/DR/EM85;460A"
+    }
+  ],
+  "credit": "Google Gemini (via Google Antigravity)"
+}
