@@ -1,0 +1,15 @@
+# Message inventory for Cat 12020 (NARA T1022 roll 35, ff. 836-841, SM U 63)
+msg_id	catalogue_ref	stream	date	log_time	filing_time	from_stn	to_stn	frames	wavelength_m	group_count	header	notes
+M17_cat	nara242-016 / msg 17	main_5digit	1918-10-28	18:30 (6:30 Nm)	0620	idb	idg	837R-838L		22	da idz nr 60 gr 23	74852 bracketed twice in log; ends 65366 12330 0620 sk.
+M18_cat	nara242-017 / msg 18	main_5digit	1918-10-28	19:18 (7:18 Nm)	1530	idb	ibz	838R-839L	2000	37	nr 2 da fbd a idg da idb gr 39	Operator marked '?' beside 12718; 12/37 groups start with '0'; closes 65366 12330 1530 sk.
+M19_cat	nara242-018 / msg 19	main_5digit	1918-10-28	19:43 (7:43 Nm)	1825	idz	idg	839L-839R	2500	24	nr 61 gr 27	Ink reads 73783 (closed '8'), contrasting with 73733 in M21; 24+2+1=27 exact match to gr 27.
+M21_cat	nara242-020 / msg 21	main_5digit	1918-10-28	21:28 (9:28 Nm)	2022	idg	idz	840L-840R		24	nr 105 gr 17	Shares 52179 74852 with M17 and 61397 73733/73783 with M19; gr 17 in header vs 24 5-digit groups logged.
+M_NEW_PHU	new (uncatalogued)	main_5digit	1918-10-28	21:12 (9:12 Nm)	1930	phu	pji	839R-840L		17	gr 16 / gr 19 / 175	Newly transcribed 5-digit message immediately preceding M21 on same spread.
+M_NEW_108	new (uncatalogued)	main_5digit	1918-10-29	07:12 (7:12 Vm)		idg	idz	841L		7	nr 108 (gr 12,13,15,16,20,21,22)	Selective retransmission of numbered groups 12,13,15,16,20,21,22; 5/7 end in {0,1}.
+PS_836L	new (ps tactical)	ps_short	1918-10-28	12:09	1100	fir	idg	836L		6	nr 58 gr 9 475 ps	Monotonic serial 01074; note 10487/04567 mirror 00487/00567.
+PS_836R_a	new (ph.ph tactical)	ps_short	1918-10-28	17:47 (5:47 Nm)	1620	fir	fpg/idb/idg	836R		8	nr 60 gr 11 476 ph.ph	Monotonic serial 01105; multi-station broadcast.
+PS_836R_b	new (ps tactical)	ps_short	1918-10-28	17:59 (5:59 Nm)	1630	idb	fpg/fir/idg	836R		6	nr 103 gr 8 ps	Monotonic serial 01127; 0487 written as 4 digits (matching 00487).
+PS_837L	new (ps tactical)	ps_short	1918-10-28	18:20 (6:20 Nm)	1600	idb	idg	837L		6	nr 180 gr 8 ps	Monotonic serial 01114; repeated on f.838L with note '(wiederholt Signal)'.
+PS_837R	new (ps tactical)	ps_short	1918-10-28	18:28 (6:28 Nm)	1610	idb	icp	837R		4	nr 181 gr 6 ps	Monotonic serial 01124; immediately precedes M17 on f.837R.
+PS_841L	new (ps tactical)	ps_short	1918-10-29	07:21 (7:21 Vm)	0620	fpg	fir/idb/idg	841L		4	nr 13 gr 6 ps	Monotonic serial 01156 (+82 over 19.3h from 01074).
+FXX_837L	new (fxx->ysz)	other_5digit	1918-10-28	18:06 (6:06 Nm)	1600	fxx	ysz	837L		3	nr 30 gr 5 egtes	Short Allied message with 'egtes' prefix on same page as PS_837L.

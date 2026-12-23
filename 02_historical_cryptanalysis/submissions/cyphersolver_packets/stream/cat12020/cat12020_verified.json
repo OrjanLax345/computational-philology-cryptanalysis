@@ -1,0 +1,301 @@
+{
+  "catalogue_id": 12020,
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "novelty_claim": "Expanded traffic card & statistical structural audit of SM U 63 wireless intercept log (PG/61629, NARA RG 242 T1022 roll 35, ff. 836-841). No codebook held online or in roll 35; plaintexts remain unread.",
+  "archive_source": {
+    "repository": "U.S. National Archives (NARA)",
+    "record_group": "RG 242, microfilm T1022, roll 35, PG/61629",
+    "naid": "335913278",
+    "frames_inspected": [
+      "0812",
+      "0835",
+      "0836",
+      "0837",
+      "0838",
+      "0839",
+      "0840",
+      "0841"
+    ]
+  },
+  "counts": {
+    "total_messages": 13,
+    "cat4_messages": 4,
+    "main_5digit_messages": 6,
+    "ps_messages": 6,
+    "other_messages": 1,
+    "cat4_groups": 107,
+    "main6_groups": 131,
+    "main6_unique": 125,
+    "ps_groups": 34,
+    "other_groups": 3,
+    "total_numeric_groups": 168
+  },
+  "statistics": {
+    "cat4_chi2_by_pos": {
+      "d0": 28.79,
+      "d1": 17.21,
+      "d2": 13.84,
+      "d3": 5.24,
+      "d4": 5.06
+    },
+    "main6_chi2_by_pos": {
+      "d0": 17.63,
+      "d1": 16.86,
+      "d2": 9.53,
+      "d3": 4.8,
+      "d4": 7.09
+    },
+    "main6_digit_dist": {
+      "d0": {
+        "0": 21,
+        "1": 14,
+        "2": 9,
+        "3": 13,
+        "4": 7,
+        "5": 9,
+        "6": 14,
+        "7": 22,
+        "8": 9,
+        "9": 13
+      },
+      "d1": {
+        "0": 11,
+        "1": 7,
+        "2": 16,
+        "3": 13,
+        "4": 24,
+        "5": 8,
+        "6": 14,
+        "7": 16,
+        "8": 9,
+        "9": 13
+      },
+      "d2": {
+        "0": 9,
+        "1": 14,
+        "2": 16,
+        "3": 19,
+        "4": 9,
+        "5": 8,
+        "6": 11,
+        "7": 17,
+        "8": 14,
+        "9": 14
+      },
+      "d3": {
+        "0": 12,
+        "1": 15,
+        "2": 12,
+        "3": 15,
+        "4": 13,
+        "5": 17,
+        "6": 14,
+        "7": 7,
+        "8": 13,
+        "9": 13
+      },
+      "d4": {
+        "0": 17,
+        "1": 12,
+        "2": 18,
+        "3": 9,
+        "4": 12,
+        "5": 10,
+        "6": 14,
+        "7": 15,
+        "8": 9,
+        "9": 15
+      }
+    },
+    "m18_leading_zero": {
+      "count": 12,
+      "n": 37,
+      "pct": 32.4,
+      "binom_p": "1.679e-04"
+    },
+    "m19_d4_eq_4": {
+      "count": 7,
+      "n": 24,
+      "pct": 29.2,
+      "binom_p": "7.456e-03"
+    },
+    "m108_d4_in_01": {
+      "count": 5,
+      "n": 7
+    },
+    "exact_repeats_main6": {
+      "12330": 2,
+      "52179": 2,
+      "61397": 2,
+      "65366": 2,
+      "74852": 3
+    },
+    "hamming_1_pairs": [
+      {
+        "a": "07111",
+        "b": "07112",
+        "pos": "d4"
+      },
+      {
+        "a": "07111",
+        "b": "07511",
+        "pos": "d2"
+      },
+      {
+        "a": "73083",
+        "b": "73783",
+        "pos": "d2"
+      },
+      {
+        "a": "73733",
+        "b": "73783",
+        "pos": "d3"
+      }
+    ],
+    "expected_random_h1": 3.49,
+    "sum_check_chi2": {
+      "mod_9": 4.69,
+      "mod_10": 11.98,
+      "mod_11": 12.67
+    },
+    "ps_serials": [
+      {
+        "msg_id": "PS_836L",
+        "from_stn": "fir",
+        "date": "1918-10-28",
+        "log_time": "12:09",
+        "filing_time": "1100",
+        "serial": "01074"
+      },
+      {
+        "msg_id": "PS_837L",
+        "from_stn": "idb",
+        "date": "1918-10-28",
+        "log_time": "18:20 (6:20 Nm)",
+        "filing_time": "1600",
+        "serial": "01114"
+      },
+      {
+        "msg_id": "PS_837R",
+        "from_stn": "idb",
+        "date": "1918-10-28",
+        "log_time": "18:28 (6:28 Nm)",
+        "filing_time": "1610",
+        "serial": "01124"
+      },
+      {
+        "msg_id": "PS_836R_a",
+        "from_stn": "fir",
+        "date": "1918-10-28",
+        "log_time": "17:47 (5:47 Nm)",
+        "filing_time": "1620",
+        "serial": "01105"
+      },
+      {
+        "msg_id": "PS_836R_b",
+        "from_stn": "idb",
+        "date": "1918-10-28",
+        "log_time": "17:59 (5:59 Nm)",
+        "filing_time": "1630",
+        "serial": "01127"
+      },
+      {
+        "msg_id": "PS_841L",
+        "from_stn": "fpg",
+        "date": "1918-10-29",
+        "log_time": "07:21 (7:21 Vm)",
+        "filing_time": "0620",
+        "serial": "01156"
+      }
+    ]
+  },
+  "catalogue_corrections": [
+    {
+      "field": "callsign",
+      "catalogue": "idç",
+      "verified": "idg",
+      "note": "German Kurrentschrift cursive 'g' with descending loop across ff. 836-841."
+    },
+    {
+      "field": "bigram M19 vs M21",
+      "catalogue": "61397 73733 in both",
+      "verified": "M19=73783 (closed '8'), M21=73733 (open '3')",
+      "note": "Verified on native-res scans of f.839R and f.840R."
+    },
+    {
+      "field": "marginal note f.838L",
+      "catalogue": "unnoted",
+      "verified": "(wiederholt Signal) beside 01114",
+      "note": "Links repeat to f.837L 18:20 nr 180 (PS_837L)."
+    },
+    {
+      "field": "wavelength notes",
+      "catalogue": "unnoted",
+      "verified": "M18=2000 m, M19=2500 m",
+      "note": "From Bemerkungen column on f.838R and f.839R."
+    }
+  ],
+  "recommended_archives": [
+    "Ufficio Storico della Marina Militare (Rome): Regia Marina 1918 five-figure codebooks (Cifrario della R. Marina / Mengarini variants).",
+    "The National Archives (Kew), ADM 137 / Room 40: Italian naval wireless & Otranto barrage code traffic, Oct 1918.",
+    "Bundesarchiv-Militärarchiv (Freiburg), RM 5 / RM 97: SM U 63 KTB & Nachrichtendienst files."
+  ],
+  "nara_scans": [
+    {
+      "file": "f0812.tif",
+      "bytes": 27126726,
+      "nara_object_id": "335914090",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0035/T1022-0035-00812.tif",
+      "sha256": "df339bbe0f469e04a75786965a78bda0f339e5b3ec8d6629aef6bad80ef14431"
+    },
+    {
+      "file": "f0835.tif",
+      "bytes": 95526358,
+      "nara_object_id": "335914113",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0035/T1022-0035-00835.tif",
+      "sha256": "bfea01709b1178f78fffc8e8d94d8bf55413c206fcb58308630436bb15e754d0"
+    },
+    {
+      "file": "f0836.tif",
+      "bytes": 50099190,
+      "nara_object_id": "335914114",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0035/T1022-0035-00836.tif",
+      "sha256": "2b76210e496827b18b8c97f400c2702d1d23ebe052ebeb0424373e5a58d0ebeb"
+    },
+    {
+      "file": "f0837.tif",
+      "bytes": 50099190,
+      "nara_object_id": "335914115",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0035/T1022-0035-00837.tif",
+      "sha256": "dd105a252adcf19b42f3bbe348886e0ffab03bb3a151ae72ec7e9aebf9fd7768"
+    },
+    {
+      "file": "f0838.tif",
+      "bytes": 50206582,
+      "nara_object_id": "335914116",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0035/T1022-0035-00838.tif",
+      "sha256": "4364af02c8622ee7c9f2d301fd07175330d0b30b49396fa5de3b12d9739be1f6"
+    },
+    {
+      "file": "f0839.tif",
+      "bytes": 49979766,
+      "nara_object_id": "335914117",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0035/T1022-0035-00839.tif",
+      "sha256": "94e98a2862c29f8c26a564d45327557a085eedc65a1d77800a65de8e9031bd2a"
+    },
+    {
+      "file": "f0840.tif",
+      "bytes": 50099190,
+      "nara_object_id": "335914118",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0035/T1022-0035-00840.tif",
+      "sha256": "fde228f40baf4011ee16f81083e20f61128db25bdd833cb48460a1f3b6c071ed"
+    },
+    {
+      "file": "f0841.tif",
+      "bytes": 49979766,
+      "nara_object_id": "335914119",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0035/T1022-0035-00841.tif",
+      "sha256": "2b497f0669e122fa56f452a07a5c5d028c86bdc4c115220b32ce9dcd1818c85f"
+    }
+  ]
+}
