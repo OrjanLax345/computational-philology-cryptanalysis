@@ -1,0 +1,79 @@
+# Catalogue 12036 unique five-digit code groups (MIT License)
+group	count	d2	d2d3d4	occurrence_indices	hamming1_neighbors	grammatical_slots
+00139	1	1	139	80	-	adj_or_noun_mod
+01159	1	1	159	47	-	place_or_point_start
+04525	1	5	525	36	-	adj_or_noun_gen
+05286	1	2	286	54	-	noun_m_or_n_sg_dat_after_diesem
+05553	1	5	553	65	55553(d0)	clause_or_sentence_final_cf_553
+07429	2	4	429	81,85	-	noun_after_fuer_cf_3c.7 | noun_coord1_cf_3c.6
+07648	1	6	648	6	-	noun_m_sg_dat_or_acc
+08611	1	6	611	66	-	noun_f_sg_dat_after_zur
+08629	6	6	629	2,8,20,67,76,88	-	key_noun_or_place_gen_or_appos | key_noun_or_place | key_noun_or_place_dat
+11123	1	1	123	61	-	noun_or_adj
+12362	1	3	362	93	-	noun_f_sg_acc_doc_type
+15222	1	2	222	62	-	noun_or_adj
+19436	2	4	436	43,77	-	noun_f_or_m_or_n_heading | noun_f_sg_gen_subject_cf_3.1
+19474	1	4	474	51	-	noun_or_place_wrap_differs_from_upstream
+22113	1	1	113	9	-	noun_or_place_coord1
+22436	1	4	436	48	23436(d1)	place_or_coord_mod
+22665	1	6	665	40	23665(d1)	noun_or_adj_cf_23665
+23436	1	4	436	63	22436(d1)	noun_or_place_cf_22436
+23665	1	6	665	34	22665(d1)	noun_f_sg_dat
+24117	3	1	117	32,41,90	-	noun_or_place_dat_cf_pt4 | noun_or_place_cf_pt4 | noun_or_place_cf_2.5_2.7
+24437	1	4	437	15	-	adj_or_noun_mod
+25240	1	2	240	26	-	noun_sg_acc
+25486	1	4	486	42	-	verb_inf_or_noun
+28393	1	3	393	11	-	verb_inf_or_noun_dat
+29629	1	6	629	75	-	adj_f_sg_gen_or_pl
+32146	2	1	146	1,22	-	noun_m_or_n_subject_before_gen_or_place | noun_m_or_n_paired_with_1.1
+35629	1	6	629	57	-	noun_or_place_before_und
+36236	1	2	236	30	-	verb_or_adj_or_prep
+38331	1	3	331	87	-	verb_past_part_passive
+38675	1	6	675	33	-	adj_f_sg_dat_or_noun
+40100	1	1	100	84	43100(d1)	adj_or_noun_init_cf_43100
+41567	1	5	567	49	-	place_or_adj_end
+43100	2	1	100	7,14	40100(d1)	prep_or_noun_before_08629 | prep_or_noun_paired_with_1.2
+43606	1	6	606	3	-	adj_or_noun_modifier
+43654	1	6	654	27	-	noun_f_or_pl_item1
+46419	2	4	419	44,70	-	noun_m_or_n_sg_gen_cf_pt3_f789 | noun_cf_3.1
+48294	2	2	294	37,68	48298(d4)	noun_f_sg_gen_cf_pt3 | noun_f_sg_gen_cf_2.6
+48298	1	2	298	73	48294(d4)	adv_or_num_or_adj_cf_48294
+48459	1	4	459	21	-	prep_or_adj_or_noun_before_32146
+48602	1	6	602	28	-	noun_item2
+50394	1	3	394	18	-	noun_f_sg_gen
+50412	1	4	412	12	-	verb_3sg_or_adj_coord1
+51524	1	5	524	56	-	noun_or_adj
+52429	1	4	429	86	-	noun_pl_coord2
+52553	1	5	553	91	53553(d1),55553(d1)	noun_f_sg_gen_or_pl_cf_553
+52572	1	5	572	13	-	verb_3sg_or_adj_coord2
+53468	1	4	468	59	-	noun_or_adj
+53553	1	5	553	69	52553(d1),55553(d1)	noun_m_or_n_sg_dat_after_im_cf_553
+54351	2	3	351	31,92	-	noun_m_or_n_sg_cf_pt4 | noun_m_or_n_sg_gen_cf_2.4
+54495	1	4	495	46	-	noun_before_von
+55196	2	1	196	53,60	-	noun_m_or_n_sg_dat_or_gen | noun_cf_3.3
+55336	2	3	336	35,89	-	noun_f_sg_acc_cf_pt4 | noun_f_sg_nom_cf_2.6
+55553	1	5	553	23	05553(d0),52553(d1),53553(d1)	noun_dat_or_adj
+59289	1	2	289	10	-	noun_or_place_coord2
+59296	1	2	296	82	-	prep_or_adv_before_bereits
+62623	1	6	623	78	-	noun_sg_pred_after_als
+64544	1	5	544	45	-	noun_or_adj_item
+65690	1	6	690	52	-	adj_or_noun_before_comma
+68508	1	5	508	71	-	adj_or_noun_or_part
+68643	1	6	643	39	-	noun_sg_acc
+68671	1	6	671	55	-	noun_or_place_cf_struck_68671
+71381	1	3	381	83	-	noun_f_or_pl_acc
+74472	1	4	472	5	-	noun_m_or_n_sg_acc_or_adj
+75318	1	3	318	4	-	noun_sg_pred
+75448	1	4	448	74	-	noun_unit_or_measure
+77301	1	3	301	24	-	noun_or_adj
+78190	1	1	190	64	-	noun_or_end_of_clause
+78603	1	6	603	79	-	adj_or_noun_mod
+79198	1	1	198	25	-	noun_or_verb_part
+82554	1	5	554	58	-	adj_or_noun_after_und
+83234	1	2	234	29	-	noun_or_verb_item3
+86674	1	6	674	72	-	noun_f_sg_nom_subj_of_auszubedingen
+89550	1	5	550	38	-	noun_gen_or_place
+91516	1	5	516	19	-	adj_m_or_n_gen_sg
+91529	1	5	529	16	-	noun_before_fuer
+93286	1	2	286	50	-	corr_noun_or_place_in_bubble
+93412	1	4	412	17	-	noun_f_sg_nom_or_pl

@@ -1,0 +1,95 @@
+# Catalogue 12036 diplomatic occurrence sequence, frames 788-789 (MIT License)
+occ_id	point	frame	line_note	left_context	group	right_context	slot_hypothesis
+occ_01	1	788	1.1	1.)	32146	08629 als	noun_m_or_n_subject_before_gen_or_place
+occ_02	1	788	1.1	32146	08629	als 43606	key_noun_or_place_gen_or_appos
+occ_03	1	788	1.1	als	43606	75318 ist	adj_or_noun_modifier
+occ_04	1	788	1.1	43606	75318	ist durch	noun_sg_pred
+occ_05	1	788	1.2	ist durch	74472	noch so guten	noun_m_or_n_sg_acc_or_adj
+occ_06	1	788	1.2	noch so guten	07648	43100 08629,	noun_m_sg_dat_or_acc
+occ_07	1	788	1.2	07648	43100	08629, wie	prep_or_noun_before_08629
+occ_08	1	788	1.3	43100	08629	, wie 22113	key_noun_or_place
+occ_09	1	788	1.3	wie	22113	und 59289	noun_or_place_coord1
+occ_10	1	788	1.3	und	59289	zu 28393.	noun_or_place_coord2
+occ_11	1	788	1.3	zu	28393	. Seine	verb_inf_or_noun_dat
+occ_12	1	788	1.4	Seine Wichtigkeit	50412	und 52572	verb_3sg_or_adj_coord1
+occ_13	1	788	1.4	und	52572	auch 43100	verb_3sg_or_adj_coord2
+occ_14	1	788	1.5	auch	43100	24437 91529	prep_or_noun_paired_with_1.2
+occ_15	1	788	1.5	43100	24437	91529 für	adj_or_noun_mod
+occ_16	1	788	1.5	24437	91529	für seine militärische	noun_before_fuer
+occ_17	2	788	2.1	2.) [Beste?/Lasten?]	93412	der 50394	noun_f_sg_nom_or_pl
+occ_18	2	788	2.1	der	50394	eines 91516	noun_f_sg_gen
+occ_19	2	788	2.1	eines	91516	08629 [struck]	adj_m_or_n_gen_sg
+occ_20	2	788	2.2	91516	08629	[struck] 48459	key_noun_or_place
+occ_21	2	788	2.2	[struck]	48459	32146 sehe	prep_or_adj_or_noun_before_32146
+occ_22	2	788	2.2	48459	32146	sehe ich in	noun_m_or_n_paired_with_1.1
+occ_23	2	788	2.2	sehe ich in	55553	77301 79198	noun_dat_or_adj
+occ_24	2	788	2.3	55553	77301	79198 durch	noun_or_adj
+occ_25	2	788	2.3	77301	79198	durch 25240.	noun_or_verb_part
+occ_26	2	788	2.3	durch	25240	. Wenn diese	noun_sg_acc
+occ_27	2	788	2.4	Wenn diese	43654	, 48602 und	noun_f_or_pl_item1
+occ_28	2	788	2.4	,	48602	und 83234	noun_item2
+occ_29	2	788	2.4	und	83234	36236 54351	noun_or_verb_item3
+occ_30	2	788	2.4	83234	36236	54351 mit	verb_or_adj_or_prep
+occ_31	2	788	2.4	36236	54351	mit 24117	noun_m_or_n_sg_cf_pt4
+occ_32	2	788	2.5	mit	24117	unter gleichzeitiger	noun_or_place_dat_cf_pt4
+occ_33	2	788	2.5	unter gleichzeitiger	38675	23665 über	adj_f_sg_dat_or_noun
+occ_34	2	788	2.5	38675	23665	über die 55336	noun_f_sg_dat
+occ_35	2	788	2.6	über die	55336	der 04525	noun_f_sg_acc_cf_pt4
+occ_36	2	788	2.6	der	04525	48294 der	adj_or_noun_gen
+occ_37	2	788	2.6	04525	48294	der 89550	noun_f_sg_gen_cf_pt3
+occ_38	2	788	2.6	der	89550	durch 68643,	noun_gen_or_place
+occ_39	2	788	2.7	durch	68643	, nötigenfalls	noun_sg_acc
+occ_40	2	788	2.7	nötigenfalls	22665	24117 25486.	noun_or_adj_cf_23665
+occ_41	2	788	2.7	22665	24117	25486.	noun_or_place_cf_pt4
+occ_42	2	788	2.7	24117	25486	.	verb_inf_or_noun
+occ_43	3	788	3.1	3.)	19436	des 46419:	noun_f_or_m_or_n_heading
+occ_44	3	788	3.1	des	46419	: 64544	noun_m_or_n_sg_gen_cf_pt3_f789
+occ_45	3	788	3.1	:	64544	54495 von	noun_or_adj_item
+occ_46	3	788	3.1	64544	54495	von 01159	noun_before_von
+occ_47	3	788	3.2	von	01159	22436 bis zu	place_or_point_start
+occ_48	3	788	3.2	01159	22436	bis zu 41567	place_or_coord_mod
+occ_49	3	788	3.2	bis zu	41567	[68671 struck] 93286	place_or_adj_end
+occ_50	3	788	3.2	41567	93286	19474 (replaces struck 68671)	corr_noun_or_place_in_bubble
+occ_51	3	788	3.2	[93286]	19474	/ 65690 (line 2 end)	noun_or_place_wrap_differs_from_upstream
+occ_52	3	788	3.3	19474 /	65690	55196, (line 3 start)	adj_or_noun_before_comma
+occ_53	3	788	3.3	65690	55196	, von diesem	noun_m_or_n_sg_dat_or_gen
+occ_54	3	788	3.3	von diesem [bubble]	05286	/ 68671 (line 3 end)	noun_m_or_n_sg_dat_after_diesem
+occ_55	3	788	3.4	05286 /	68671	51524 35629	noun_or_place_cf_struck_68671
+occ_56	3	788	3.4	68671	51524	35629 und	noun_or_adj
+occ_57	3	788	3.4	51524	35629	und 82554	noun_or_place_before_und
+occ_58	3	788	3.4	und	82554	53468 55196	adj_or_noun_after_und
+occ_59	3	788	3.4	82554	53468	55196	noun_or_adj
+occ_60	3	788	3.5	53468	55196	11123 15222	noun_cf_3.3
+occ_61	3	788	3.5	55196	11123	15222 23436	noun_or_adj
+occ_62	3	788	3.5	11123	15222	23436 78190	noun_or_adj
+occ_63	3	788	3.5	15222	23436	78190; 05553	noun_or_place_cf_22436
+occ_64	3	788	3.5	23436	78190	; 05553	noun_or_end_of_clause
+occ_65	3	788	3.5	78190;	05553	[end f. 788]	clause_or_sentence_final_cf_553
+occ_66	3c	789	3c.1	Zur	08611	der 08629	noun_f_sg_dat_after_zur
+occ_67	3c	789	3c.1	der	08629	48294 würde	key_noun_or_place
+occ_68	3c	789	3c.1	08629	48294	würde eine nicht	noun_f_sg_gen_cf_2.6
+occ_69	3c	789	3c.2	eine nicht im [struck]	53553	46419 68508	noun_m_or_n_sg_dat_after_im_cf_553
+occ_70	3c	789	3c.2	53553	46419	68508 86674	noun_cf_3.1
+occ_71	3c	789	3c.2	46419	68508	86674 auszubedingen	adj_or_noun_or_part
+occ_72	3c	789	3c.3	68508	86674	auszubedingen sein	noun_f_sg_nom_subj_of_auszubedingen
+occ_73	3c	789	3c.4	die etwa	48298	75448 außerhalb	adv_or_num_or_adj_cf_48294
+occ_74	3c	789	3c.4	48298	75448	außerhalb der 29629	noun_unit_or_measure
+occ_75	3c	789	3c.4	außerhalb der	29629	08629 19436	adj_f_sg_gen_or_pl
+occ_76	3c	789	3c.4	29629	08629	19436 verläuft.	key_noun_or_place
+occ_77	3c	789	3c.5	08629	19436	verläuft. Sie ist	noun_f_sg_gen_subject_cf_3.1
+occ_78	3c	789	3c.5	Sie ist gedacht als	62623	für 78603	noun_sg_pred_after_als
+occ_79	3c	789	3c.6	für	78603	00139 07429,	adj_or_noun_mod
+occ_80	3c	789	3c.6	78603	00139	07429, möglichst	adj_or_noun_mod
+occ_81	3c	789	3c.6	00139	07429	, möglichst 59296	noun_after_fuer_cf_3c.7
+occ_82	3c	789	3c.6	möglichst	59296	bereits vorhandene	prep_or_adv_before_bereits
+occ_83	3c	789	3c.7	bereits vorhandene	71381	. 40100	noun_f_or_pl_acc
+occ_84	3c	789	3c.7	.	40100	07429 und	adj_or_noun_init_cf_43100
+occ_85	3c	789	3c.7	40100	07429	und 52429	noun_coord1_cf_3c.6
+occ_86	3c	789	3c.8	und	52429	werden 38331	noun_pl_coord2
+occ_87	3c	789	3c.8	werden	38331	an 08629	verb_past_part_passive
+occ_88	3c	789	3c.8	an	08629	[no period; 4.)]	key_noun_or_place_dat
+occ_89	4	789	4.1	4.)	55336	von 24117	noun_f_sg_nom_cf_2.6
+occ_90	4	789	4.1	von	24117	würde bis zum	noun_or_place_cf_2.5_2.7
+occ_91	4	789	4.2	Abschluß der	52553	oder des [struck]	noun_f_sg_gen_or_pl_cf_553
+occ_92	4	789	4.3	obengenannten	54351	zu dauern haben.	noun_m_or_n_sg_gen_cf_2.4
+occ_93	close	789	c.2	auf meine	12362	B 36232 vom 28. X. 1917	noun_f_sg_acc_doc_type
