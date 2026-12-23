@@ -1,0 +1,177 @@
+{
+  "schema_version": 2,
+  "catalogue_id": 11827,
+  "title": "Colonel Gerónimo G. Álvarez, Iguala, to Tte. Cor. Lic. Trinidad Mastache, cipher telegram no. 4 (22 April 1920)",
+  "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inv. 66 (2), fol. 129; UNM Digital Collections item 5842, PDF p. 49",
+  "verdict": "PARTIAL_BREAK",
+  "method": "ciphertext_only_structural_break_linking_sibling_cat11826",
+  "ai_credit": "Google Gemini (via Google Antigravity)",
+  "license": "MIT",
+  "sources": [
+    {
+      "file": "unm_5842.pdf",
+      "bytes": 15074616,
+      "pages": 81,
+      "target_page": 49,
+      "reply_page": 50,
+      "sha256": "cc9ab9681e083810bb963e0f45c1db0e70f860926844af37206ba584a01a9c10",
+      "url": "https://econtent.unm.edu/digital/api/collection/fapecft/id/5842/download",
+      "item_url": "https://econtent.unm.edu/digital/collection/fapecft/id/5842"
+    }
+  ],
+  "metrics": {
+    "body_tokens": 22,
+    "cancelled_tokens": 1,
+    "clean_pairs": 114,
+    "clipped_pairs": 2,
+    "total_body_pairs": 116,
+    "distinct_clean_codes": 22,
+    "row_counts": {
+      "1": 32,
+      "2": 41,
+      "3": 41
+    },
+    "col_counts": {
+      "1": 15,
+      "2": 15,
+      "3": 4,
+      "4": 4,
+      "5": 42,
+      "6": 11,
+      "7": 21,
+      "8": 2,
+      "9": 0
+    },
+    "key_raw_attestation": {
+      "attested_multi": 17,
+      "attested_singleton": 5,
+      "unattested": 4
+    },
+    "key_crib_attestation": {
+      "attested_multi": 12,
+      "attested_singleton": 6,
+      "unattested": 8
+    },
+    "crib_core_chars": 72,
+    "crib_core_col_matches": 72,
+    "crib_l0_chars": 4,
+    "crib_l0_col_matches": 4,
+    "spanish_col_coincidence_rate": 0.1575,
+    "p_col_match_core_sci": "1.60e-58",
+    "d_cat11826_core": {
+      "0": 40,
+      "1": 9,
+      "2": 23
+    },
+    "d_cat11826_col5": {
+      "0": 8,
+      "1": 8,
+      "2": 8
+    },
+    "d_cat11826_noncol5": {
+      "0": 32,
+      "1": 1,
+      "2": 15
+    },
+    "d_mn_swap_core": {
+      "0": 48,
+      "1": 1,
+      "2": 23
+    },
+    "d_mn_swap_col5": {
+      "0": 16,
+      "1": 0,
+      "2": 8
+    },
+    "d_mn_swap_noncol5": {
+      "0": 32,
+      "1": 1,
+      "2": 15
+    },
+    "d_mn_swap_l0": {
+      "0": 1,
+      "1": 2,
+      "2": 1
+    },
+    "d_mn_swap_incl_l0": {
+      "0": 49,
+      "1": 3,
+      "2": 24
+    },
+    "p_d2_vs_d1_core": "2.980e-06",
+    "p_d2_vs_d1_noncol5": "5.188e-04",
+    "p_d2_vs_d1_col5": "7.812e-03",
+    "p_d2_vs_d1_incl_l0": "4.923e-05",
+    "chi2_col5_cat11826": 0.0,
+    "chi2_col5_mn_swap": 16.0,
+    "rr_to_cr_matrix_mn_core": {
+      "rr1": {
+        "cr1": 15,
+        "cr2": 1,
+        "cr3": 10
+      },
+      "rr2": {
+        "cr1": 5,
+        "cr2": 18,
+        "cr3": 0
+      },
+      "rr3": {
+        "cr1": 0,
+        "cr2": 8,
+        "cr3": 15
+      }
+    },
+    "runs_test_d02": {
+      "n0": 48,
+      "n2": 23,
+      "n_total": 71,
+      "runs_observed": 24,
+      "runs_expected": 32.1,
+      "z_score": -2.21
+    },
+    "word_internal_same_d": 40,
+    "word_internal_diff_d": 18,
+    "best_periodicity_1_to_24": {
+      "period": 23,
+      "hits": 56,
+      "total": 72,
+      "pct": 77.8
+    },
+    "best_keyword_sweep": {
+      "keyword": "MASTACHE",
+      "mode": "mod3_02",
+      "shift": 1,
+      "hits": 50,
+      "total": 72,
+      "pct": 69.4
+    }
+  },
+  "reproduced_in_replay": [
+    "raw_pair_counts_clean_clipped_cancelled",
+    "row_col_marginals_and_cell_attestation",
+    "column_match_72_of_72_and_coincidence_probability",
+    "d_shift_distribution_cat11826_vs_mn_swap",
+    "binomial_asymmetry_p_values_and_col5_chi2",
+    "wald_wolfowitz_runs_test_and_word_internal_persistence",
+    "periodicity_sweep_1_to_24_and_keyword_sweep"
+  ],
+  "additional_exploratory_sweeps": [
+    "monoalphabetic_A1Z26_and_linear_3x9_shifts_negative",
+    "shifted_cat11826_table_sweep_zero_high_hits",
+    "es_corpus_column_signature_and_d0d2_trigram_expansion",
+    "autokey_prev_letter_mod2_mod3_row_shift_triggers_negative"
+  ],
+  "unresolved_tokens": [
+    "L2_W3",
+    "L3_W1",
+    "L3_W3_tail",
+    "L4_W1",
+    "L4_W2",
+    "L5_W2",
+    "L6_W2",
+    "L6_W3_prefix",
+    "L8_W1",
+    "L8_W2"
+  ],
+  "why_partial_not_full": "Column coordinate (d2) matches cat11826's 3x9 column-major A-Z grid 72/72 (100.0%) across L1-L7 core cribs (plus 4/4 in L0_W1 COMO), and swapping M/N (15=N, 25=M, 35=O) aligns col-5 row shifts cleanly with non-col-5 (d=0: 48/72, d=2: 23/72, d=1: 1/72; p=2.980e-06). However, the trigger governing when row-shift d=2 (cr=rr-1 mod 3) fires vs d=0 (cr=rr) is not yet deterministically recovered, and 10 token spans remain unresolved or slip-corrupted."
+}

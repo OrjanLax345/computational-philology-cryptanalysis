@@ -1,0 +1,24 @@
+token_id	line	position_in_line	raw_ink	pair_count_clean	pair_count_clipped	d0_cat11826	d0_mn_swap	d2_mn_swap	col_sig	crib_reading	crib_scope	d_seq_mn_swap	confidence	notes
+L0_W1	L0	1	31253515.	4	0	CNOM	CMON	AONM	1555	COMO	crib_L0_separate	0211	HIGH	Top-right above L1 with trailing dot; under M/N swap yields d=0211 (2 of 3 total d=1 chars)
+L1_W1	L1	1	2235	2	0	EO	EO	FN	25	EN	crib_core	02	HIGH	Opening word of line 1
+L1_W2	L1	2	252228333135	6	0	NEWICO	MEWICO	OFXGAN	528315	MEXICO	crib_core	002000	HIGH	28=X (38 shifted d=2)
+L1_W3	L1	3	16371722	4	0	PUSE	PUSE	QSTF	6772	PUSE	crib_core	0000	HIGH	Exact d=0000
+L1_CANCEL	L1	4	11173715	4	0	ASUM	ASUN	BTSM	1775		cancelled_repeat		HIGH	Faint cancelled start of L2_W1 ASUN(TO) at L1 right margin; excluded from body pair count
+L2_W1	L2	1	111737152725	6	0	ASUMTN	ASUNTM	BTSMUO	177575	ASUNTO	crib_core	000002	HIGH	Exact d=000002
+L2_W2	L2	2	2511352537	5	0	NAONU	MAOMU	OBNOS	51557	MANOS	crib_core	00222	HIGH	d=00222 burst of three d=2
+L2_W3	L2	3	3526123725321[?]	6	1	OQDUNF?	OQDUMF?	NRESOD?	562752?		unresolved		MED	Last digit clipped at right scan edge; col prefix 562752 differs by 1 col from ORDENES (5622527)
+L3_W1	L3	1	351722	3	0	OSE	OSE	NTF	572		unresolved		HIGH	d=0 yields OSE (2 occ in corpus); d=020 yields OTE
+L3_W2	L3	2	31342721	4	0	CLTB	CLTB	AJUC	1471	ALTA	crib_core	2001	HIGH	Only d=1 in core cribs (pos 4: 21 for 11=A)
+L3_W3	L3	3	352126123335152537273[5?]	10	1	OBQDIOMNUT?	OBQDIONMUT?	NCREGNMOSU?	5162355577?	OBREGON	crib_core_prefix	0022200	MED	Prefix 7 pairs=OBREGON (d=0022200); tail 2537 + wrapped vertical 27 3[5?] unresolved (last digit partially clipped)
+L4_W1	L4	1	251136272515	6	0	NARTNM	MARTMN	OBPUOM	516755		unresolved		HIGH	col_sig 516755; d=000020 yields MARTON (proper-name/place candidate unconfirmed)
+L4_W2	L4	2	3625153125	5	0	RNMCN	RMNCM	POMAO	65515		unresolved		HIGH	col_sig 65515; matches RONCO (d=02002) in corpus; proper-name alt ROMAN requires d=1 on pos 5
+L5_W1	L5	1	2712342524	5	0	TDLNK	TDLMK	UEJOL	72454	TELOL	crib_core	02022	HIGH	Prefix of Teloloapan (same origin town as cat11826); d=02022
+L5_W2	L5	2	3314163115	5	0	IJPCM	IJPCN	GKQAM	34615		candidate_slip		HIGH	Trailing 163115=PAN (d=020); 3314 differs in cols from 3511 (OA) suggesting Teloloapan with 2 col slips
+L5_W3	L5	3	2237173135	5	0	EUSCO	EUSCO	FSTAN	27715	ESTAN	crib_core	02222	HIGH	d=02222 burst of four d=2
+L6_W1	L6	1	352612221517	6	0	OQDEMS	OQDENS	NREFMT	562257	ORDENS	crib_core	020000	HIGH	Missing second E of ORDENES; d=020000
+L6_W2	L6	2	1832	2	0	VF	VF	WD	82		unresolved		HIGH	Clear ink 1832 (col_sig 82); d=0 yields VF, corpus match VE requires d=1 on pos 2
+L6_W3	L6	3	26372535252215273517	10	0	QUNONEMTOS	QUMOMENTOS	RSONOFMUNT	6755525757	MOMENTOS	crib_core_suffix	00000000	HIGH	Final 17 wrapped cleanly at right margin; suffix 8 pairs=MOMENTOS (d=00000000); prefix 2637 (QU/RU?) unresolved
+L7_W1	L7	1	13251521362217	7	0	GNMBRES	GMNBRES	HOMCPFT	3551627	HOMBRES	crib_core	2220000	HIGH	d=2220000 burst of three d=2 followed by four d=0
+L7_W2	L7	2	11362531123537	7	0	ARNCDOU	ARMCDOU	BPOAENS	1651257	ARMADOS	crib_core	0002002	HIGH	d=0002002
+L8_W1	L8	1	25	1	0	N	M	O	5		unresolved		HIGH	Single pair before dash and L8_W2; M (d=0) or O (d=2)
+L8_W2	L8	2	2635151135	5	0	QOMAO	QONAO	RNMBN	65515		unresolved		HIGH	col_sig 65515 (same col_sig as L4_W2); followed by '= Coronel Geronimo G. Alvarez y Alvarez'
