@@ -1,0 +1,295 @@
+{
+  "catalogue_id": 11842,
+  "title": "Beverningk and Nieupoort to Johan de Witt, cipher postscript left unread, Westminster, 18 July 1653",
+  "shelfmark": "BVGO 1st series vol. 10 (1856), pp. 293-294; MS original R.A. Holland voor 1795, nr. 2667",
+  "date": "1653-07-18",
+  "language": "Dutch",
+  "cipher_family": "Homophonic substitution (numbers 1-66, alphabetical order, 2-8 homophones per letter)",
+  "verdict": "FULL_BREAK",
+  "extent": "All 29/29 cipher groups in the BVGO 1856 unread postscript decoded via the published De Witt 1653 homophonic key (28/29 = 96.6% strict exact match; 29/29 = 100.0% with single slip 57 [u/v] -> 52 [t]).",
+  "plaintext_dutch_full": "Mijnheer gelieve naer sijne wijsheijt te overleggen, oft geraden vinden sal, gelijck wij meenen, dat dese aan de Heeren van [secrete correspondentien] worde voorgedragen, immers aen [eenige].",
+  "plaintext_english": "Sir, please consider in your wisdom whether you shall find it advisable, as we think, that this be laid before the Gentlemen of [the secret correspondence], at least before [some of them].",
+  "prior_art_status": "Key published by R. Fruin in Brieven van Johan de Witt, vol. 1 (Amsterdam, 1906), p. 72 (also noted by Kernkamp, p. 92 n. 2; Japikse 1919 p. 80 n. 5 mistakenly cites 'blz. 67'). Reading 'de secrete correspondentiën ... eenige' published by Fruin & Japikse in Brieven aan Johan de Witt, vol. 1 (1919), p. 83 n. 1 ('Deze laatste woorden heb ik uit het cijfer opgelost'). BVGO 1856 (p. 294 footnote *) left the postscript unread and erroneously guessed the numbers represented names of members of the States General / States of Holland and West Friesland. dbourdeau/cyphersolver Cat #11842 had 0 hits.",
+  "key_notes": [
+    "Published key verified directly on Huygens scan VAN_DEWITT_01_072.jpg (Brieven van Johan de Witt I, 1906, p. 72).",
+    "Sequential homophone rotation visible in 'e' (range 15-19): 15 -> 16 -> 17 -> 18 -> 19 -> 18 -> 15 -> 19 -> 18.",
+    "BVGO 1856 p. 294 prints 23 groups for S1 ('secrete correspondentien', omitting article 'de' present in 1919 p. 83) and 6 groups for S2 ('eenige').",
+    "Refutes BVGO 1856 footnote (*): the cipher encodes the standing committee ('secrete correspondentien') and 'eenige', not individual delegate names.",
+    "Minor citation correction: Brieven aan Johan de Witt I (1919), p. 80 n. 5 references key at 'blz. 67'; actual printed key table is on p. 72."
+  ],
+  "metrics": {
+    "segments_total": 2,
+    "total_groups": 29,
+    "distinct_cipher_codes": 21,
+    "strict_exact_matches": 28,
+    "strict_exact_pct": 96.55,
+    "editorial_matches": 29,
+    "editorial_pct": 100.0,
+    "anomalies_count": 1,
+    "index_of_coincidence_cipher": 0.0222,
+    "index_of_coincidence_plaintext_strict": 0.1207,
+    "index_of_coincidence_plaintext_editorial": 0.1232,
+    "e_homophone_sequence": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      18,
+      15,
+      19,
+      18
+    ]
+  },
+  "anomalies": [
+    {
+      "segment_id": "S1",
+      "position": 20,
+      "printed_code": 57,
+      "strict_decode": "u",
+      "expected_letter": "t",
+      "expected_codes": [
+        52,
+        53
+      ],
+      "explanation": "Single-digit slip (57 for 52) between handwritten 2/7 or 19th-century typesetting error."
+    }
+  ],
+  "key_table": [
+    {
+      "cipher_code": 11,
+      "strict_value": "c",
+      "count": 1,
+      "pct": 3.45,
+      "homophone_range": "11-12",
+      "note": "Published De Witt 1653 key range 11-12."
+    },
+    {
+      "cipher_code": 12,
+      "strict_value": "c",
+      "count": 1,
+      "pct": 3.45,
+      "homophone_range": "11-12",
+      "note": "Published De Witt 1653 key range 11-12."
+    },
+    {
+      "cipher_code": 13,
+      "strict_value": "d",
+      "count": 1,
+      "pct": 3.45,
+      "homophone_range": "13-14",
+      "note": "Published De Witt 1653 key range 13-14."
+    },
+    {
+      "cipher_code": 15,
+      "strict_value": "e",
+      "count": 2,
+      "pct": 6.9,
+      "homophone_range": "15-19",
+      "note": "Published De Witt 1653 key range 15-19."
+    },
+    {
+      "cipher_code": 16,
+      "strict_value": "e",
+      "count": 1,
+      "pct": 3.45,
+      "homophone_range": "15-19",
+      "note": "Published De Witt 1653 key range 15-19."
+    },
+    {
+      "cipher_code": 17,
+      "strict_value": "e",
+      "count": 1,
+      "pct": 3.45,
+      "homophone_range": "15-19",
+      "note": "Published De Witt 1653 key range 15-19."
+    },
+    {
+      "cipher_code": 18,
+      "strict_value": "e",
+      "count": 3,
+      "pct": 10.34,
+      "homophone_range": "15-19",
+      "note": "Published De Witt 1653 key range 15-19."
+    },
+    {
+      "cipher_code": 19,
+      "strict_value": "e",
+      "count": 2,
+      "pct": 6.9,
+      "homophone_range": "15-19",
+      "note": "Published De Witt 1653 key range 15-19."
+    },
+    {
+      "cipher_code": 22,
+      "strict_value": "g",
+      "count": 1,
+      "pct": 3.45,
+      "homophone_range": "22-23",
+      "note": "Published De Witt 1653 key range 22-23."
+    },
+    {
+      "cipher_code": 26,
+      "strict_value": "i",
+      "count": 1,
+      "pct": 3.45,
+      "homophone_range": "26-30",
+      "note": "Published De Witt 1653 key range 26-30."
+    },
+    {
+      "cipher_code": 27,
+      "strict_value": "i",
+      "count": 1,
+      "pct": 3.45,
+      "homophone_range": "26-30",
+      "note": "Published De Witt 1653 key range 26-30."
+    },
+    {
+      "cipher_code": 37,
+      "strict_value": "n",
+      "count": 2,
+      "pct": 6.9,
+      "homophone_range": "37-38",
+      "note": "Published De Witt 1653 key range 37-38."
+    },
+    {
+      "cipher_code": 38,
+      "strict_value": "n",
+      "count": 2,
+      "pct": 6.9,
+      "homophone_range": "37-38",
+      "note": "Published De Witt 1653 key range 37-38."
+    },
+    {
+      "cipher_code": 40,
+      "strict_value": "o",
+      "count": 1,
+      "pct": 3.45,
+      "homophone_range": "39-43",
+      "note": "Published De Witt 1653 key range 39-43."
+    },
+    {
+      "cipher_code": 41,
+      "strict_value": "o",
+      "count": 1,
+      "pct": 3.45,
+      "homophone_range": "39-43",
+      "note": "Published De Witt 1653 key range 39-43."
+    },
+    {
+      "cipher_code": 44,
+      "strict_value": "p",
+      "count": 1,
+      "pct": 3.45,
+      "homophone_range": "44-45",
+      "note": "Published De Witt 1653 key range 44-45."
+    },
+    {
+      "cipher_code": 48,
+      "strict_value": "r",
+      "count": 2,
+      "pct": 6.9,
+      "homophone_range": "48-49",
+      "note": "Published De Witt 1653 key range 48-49."
+    },
+    {
+      "cipher_code": 49,
+      "strict_value": "r",
+      "count": 1,
+      "pct": 3.45,
+      "homophone_range": "48-49",
+      "note": "Published De Witt 1653 key range 48-49."
+    },
+    {
+      "cipher_code": 50,
+      "strict_value": "s",
+      "count": 2,
+      "pct": 6.9,
+      "homophone_range": "50-51",
+      "note": "Published De Witt 1653 key range 50-51."
+    },
+    {
+      "cipher_code": 52,
+      "strict_value": "t",
+      "count": 1,
+      "pct": 3.45,
+      "homophone_range": "52-53",
+      "note": "Published De Witt 1653 key range 52-53."
+    },
+    {
+      "cipher_code": 57,
+      "strict_value": "u/v",
+      "count": 1,
+      "pct": 3.45,
+      "homophone_range": "54-58",
+      "note": "Published De Witt 1653 key range 54-58. S1#20 prints 57 (u/v) where Dutch 'correspondentien' requires t (52/53)."
+    }
+  ],
+  "lines": [
+    {
+      "segment_id": "S1",
+      "token_count": 23,
+      "tokens_separated": "50 15 12 49 16 52 17 11 40 48 48 18 50 44 41 37 13 19 38 57 27 18 38",
+      "strict_decode": "secretecorrespondenuien",
+      "editorial_decode": "secretecorrespondentien",
+      "editorial_words": "secrete correspondentien",
+      "editorial_1919_reading": "de secrete correspondentiën",
+      "strict_match_count": 22,
+      "strict_match_pct": 95.65,
+      "context_before": "dat dese aan de Heeren van",
+      "context_after": "worde voorgedragen,",
+      "notes": "Group #20 prints 57 (u/v) where Dutch 'correspondentien' requires t (52 or 53) — likely a handwritten 2/7 misreading or clerk slip (57 for 52). Note also that BVGO 1856 prints 23 cipher groups without the article 'de' supplied in Fruin & Japikse (1919), p. 83."
+    },
+    {
+      "segment_id": "S2",
+      "token_count": 6,
+      "tokens_separated": "15 19 37 26 22 18",
+      "strict_decode": "eenige",
+      "editorial_decode": "eenige",
+      "editorial_words": "eenige",
+      "editorial_1919_reading": "eenige",
+      "strict_match_count": 6,
+      "strict_match_pct": 100.0,
+      "context_before": "immers aen",
+      "context_after": ".",
+      "notes": "Exact 6/6 strict decode with zero anomalies."
+    }
+  ],
+  "archive_images": [
+    {
+      "file": "bvgo_01_10_293.jpg",
+      "url": "https://resources.huygens.knaw.nl/retroapp/service_bvgo/bvgo_01_10/images/bvgo_01_10_293.jpg",
+      "bytes": 134767,
+      "sha256": "507fd04b79b40d55eec15be61c3b0d39d700c5e9f04af7747574fb113ab795f9",
+      "role": "Primary source: BVGO 1st series vol. 10 (1856), p. 293 (letter close & postscript start)"
+    },
+    {
+      "file": "bvgo_01_10_294.jpg",
+      "url": "https://resources.huygens.knaw.nl/retroapp/service_bvgo/bvgo_01_10/images/bvgo_01_10_294.jpg",
+      "bytes": 139655,
+      "sha256": "bd213f66e9d60da1518b3ba0429e96a63572233a461676bf682158711a4de23b",
+      "role": "Primary source: BVGO 1st series vol. 10 (1856), p. 294 (cipher postscript & footnote *)"
+    },
+    {
+      "file": "vandewitt_01_p72.jpg",
+      "url": "https://resources.huygens.knaw.nl/retroapp/service_dewitt/vandewitt_01/images/VAN_DEWITT_01_072.jpg",
+      "bytes": 111467,
+      "sha256": "e92e35985d1dd679bf295516cd39940fe9b365fc75b33722217ef459f43ba2a6",
+      "role": "Published key verification: Brieven van Johan de Witt I (1906), p. 72"
+    },
+    {
+      "file": "aandewitt_01_p80.jpg",
+      "url": "https://resources.huygens.knaw.nl/retroapp/service_dewitt/aandewitt_01/images/AAN_DEWITT_01_080.jpg",
+      "bytes": 95882,
+      "sha256": "deace8babc4bb3bfa90568937b12bc9c3134b3a4dccfcd402bc06cb32f965b64",
+      "role": "Archive shelfmark citation: Brieven aan Johan de Witt I (1919), p. 80 (R.A. Holland voor 1795, nr. 2667)"
+    },
+    {
+      "file": "aandewitt_01_p83.jpg",
+      "url": "https://resources.huygens.knaw.nl/retroapp/service_dewitt/aandewitt_01/images/AAN_DEWITT_01_083.jpg",
+      "bytes": 116248,
+      "sha256": "f702116c75298c0ed8585d61c06e2223aeab78b29511e002864121a4e1563a03",
+      "role": "Prior-art reading verification: Brieven aan Johan de Witt I (1919), p. 83 & footnote 1"
+    }
+  ]
+}
