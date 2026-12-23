@@ -1,0 +1,18 @@
+# Primary-scan errata vs catalogue_record and ww1ciphers.com (Nov 2026)
+erratum_id	category	location	baseline_reading	verified_reading	occurrences	evidence_class	notes
+E01	CAT_META	catalogue_record.folio_note	40493	40490	1	PROVED_SCAN	Both f.0616 and f.0618 clearly type 40490 (= zur), not 40493.
+E02	CAT_META	catalogue_record.status	Code not established / no reading	Red Falkenhayn Satzbuch (ww1ciphers.com, Nov 2026)	3	PRIOR_ART	All 3 telegrams already published on ww1ciphers.com under /messages/sb-falkenhayn/x-pless-constantinople-gallipoli-1915.
+E03	CAT_META	catalogue_record.folio_note (f.0616 vs f.0618)	nr. 17760 op only noted	f.0616 = nr . 17761 op; f.0618 = nr . 17760 op	2	PROVED_SCAN	Sequential Pless Ops-Abt. numbers distinguish No. 741 (17761) and No. 742 (17760).
+E04	WW1_F0618	f.0618 left dark margin	[?]0599 (lost digit)	[3]0599 (annähernd)	1	VISUAL_GAMMA	Gamma=0.45 lift of raw 4800x7016 TIFF reveals curved right half of '3' aligned under '3' of 37829; left curve grazed by scan crease.
+E05	WW1_F0691_8	f.0691-0694 Punkt (.)	36314	36814	6	VISUAL+ALPHA	363-14 violates alphabetical order (falls between 362-68 noch and 363-44 Oberst); 368-14 fits P. Native 4x TIFF shows closed figure-8.
+E06	WW1_F0691_8	f.0691-0694 über	33322 (Flugzeug-)	38822 (über)	1	VISUAL+TW_MATCH	Native 3x TIFF (f.0692 L14) shows closed 8s in d2 and d3; matches f.0618 38822 = über.
+E07	WW1_F0691_8	f.0691-0694 erobert-/erprobt-	32367 (eigenen)	32867 (erobert-/erprobt-)	1	VISUAL+TW_MATCH	Native TIFF (f.0692 L1 & f.0693 Vergleichung row 6) shows closed 8 in d3; matches f.0616/f.0618 32867.
+E08	WW1_F0691_8	f.0691-0694 aller	30513 (allerdings)	30518 (aller)	1	VISUAL+TW_MATCH	Native TIFF (f.0692 L3 & f.0693 Vergleichung row 8R) shows closed 8 in d5; matches f.0618 30518.
+E09	WW1_F0691_8	f.0691-0694 33071 33083 bigram	33033 (fahr-)	33083 (Fällen)	4	VISUAL+TW_MATCH	All 4 follow 33071; native TIFF shows closed 8 in d4; matches unambiguous typewriter bigram 33071 33083 in f.0616.
+E10	WW1_F0691_8	f.0691 L8 / f.0693 V2 dem	32043 (dazu)	32048 (dem)	1	VISUAL+TW_MATCH	Native TIFF (f.0693 Vergleichung row 2) shows closed 8 in d5; matches f.0618 32048.
+E11	WW1_F0691_8	f.0691 L8 / f.0693 V2 auf	30305 (aber)	30805 (auf)	1	VISUAL+TW_MATCH	Native TIFF (f.0693 Vergleichung row 2) shows closed 8 in d3; matches f.0618 30805 (other 4 occurrences flagged as TW_MATCH_CAND).
+E12	WW1_F0691_8	f.0692 L2 / f.0693 V8 sein	37330 (sagen)	37830 (sein)	1	VISUAL+TW_MATCH	40455 37830 36814 = 'zu sein .', identical to f.0618 '40455 37830 punkt'; second occ. at f.0691 L9 flagged as TW_MATCH_CAND.
+E13	WW1_F0691_8	f.0691-0694 remaining 3->8 candidates	30305/33533/33013/33432/37330	30805/33538/38013/38432/37830	9	TW_MATCH_CAND	Additional 3->8 collisions with f.0616/f.0618 typewriter codebook not independently forced without the complete Red Satzbuch key.
+E14	WW1_F0691_N8	f.0691 L8 / f.0693 V2	31414 (Besitz)	31314 (bekannt)	1	VISUAL_NON8	Both Copy I (f.0691 L8) and Vergleichung Copy II (f.0693 row 2) clearly print 31314, not 31414.
+E15	WW1_F0691_N8	f.0691 L8 / f.0693 V3	32532 (einschiff-)	32502	1	VISUAL_NON8	Both Copy I (f.0691 L8) and Vergleichung Copy II (f.0693 row 3) clearly print open-top '0' in d4 (32502), not '3'.
+E16	WW1_F0691_N8	f.0691 L10 / f.0693 V4	39533 (verständig-)	395[3/8]9	1	VISUAL_NON8	Both Copy I (f.0691 L10) and Vergleichung Copy II (f.0693 row 4) clearly print final digit '9', not '3'.

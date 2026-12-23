@@ -1,0 +1,496 @@
+{
+  "catalogue_id": 12029,
+  "verdict": "PARTIAL_BREAK",
+  "verdict_subtype": "PRIOR_ART_RESOLUTION_WITH_PRIMARY_SCAN_ERRATA",
+  "novelty_claim": "Prior-art resolution (NOT a new modern break): all three telegrams were already decoded and published by George Lasry (Nov 2026) on ww1ciphers.com using the Red 'Falkenhayn' Satzbuch (PAGLI, pages 303-406, initial 1 -> 3). New original contribution: primary-scan forensic audit of 14 full-res NARA TIFFs proving systematic 8->3 Ferndruck teleprinter misreadings (0/1135 '8' digits in ww1ciphers.com nr 9774 p vs 6.41% in f.0616+f.0618, P = 2.176e-33), recovering 3 non-'8' digit discrepancies on f.0691-0694, lifting clipped [3]0599 on f.0618, and correcting catalogue_record metadata (40493 -> 40490; 17761 op vs 17760 op).",
+  "archive_source": {
+    "repository": "U.S. National Archives (NARA)",
+    "record_group": "RG 242, microfilm T1022, roll 759",
+    "naid": "336511516",
+    "frames_inspected": [
+      "0615",
+      "0616",
+      "0617",
+      "0618",
+      "0619",
+      "0620",
+      "0621",
+      "0690",
+      "0691",
+      "0692",
+      "0693",
+      "0694",
+      "0695",
+      "0696"
+    ],
+    "telegrams": [
+      {
+        "no": "741",
+        "pless_op": "17761 op",
+        "date": "1915-11-07",
+        "frames": "0616-0617",
+        "admiralstab_ref": "B 21006 III",
+        "etappe": "ZOM 1002 / Germania Etappe Nr. 551",
+        "groups": 74
+      },
+      {
+        "no": "742",
+        "pless_op": "17760 op",
+        "date": "1915-11-07",
+        "frames": "0618-0619",
+        "admiralstab_ref": "B 21007 III",
+        "etappe": "ZOM 1003 / Germania Etappe Nr. 552",
+        "groups": 135
+      },
+      {
+        "no": "9774 p",
+        "pless_op": "3 b st n 542",
+        "date": "1915-11-16",
+        "frames": "0691-0695",
+        "admiralstab_ref": "B 21584 III (Ferndr. 752)",
+        "etappe": "Germania Etappe Constantinopel Nr. 621",
+        "groups": 227
+      }
+    ]
+  },
+  "prior_art": [
+    {
+      "source": "The WWI Cipher Repository (ww1ciphers.com) — The Red 'Falkenhayn' Satzbuch",
+      "author": "George Lasry",
+      "date": "November 2026",
+      "urls": [
+        "https://ww1ciphers.com/chapter/satzbuch-falkenhayn",
+        "https://ww1ciphers.com/messages/sb-falkenhayn/x-pless-constantinople-gallipoli-1915",
+        "https://ww1ciphers.com/message/nara-rg242-t1022-r759-0616-unidentified",
+        "https://ww1ciphers.com/message/nara-rg242-t1022-r759-0618-unidentified",
+        "https://ww1ciphers.com/message/nara-rg242-t1022-r759-0691-unidentified"
+      ],
+      "note": "Identifies the codebook as the Red 'Falkenhayn' Satzbuch (PAGLI, pages 303-406, initial 1 replaced by 3; place-name supplement 407+; null 30232; Givierge Dec 1915). Also notes Mackensen SB Punkt 42577 on roll 759 frame 0669 (14 Nov 1915)."
+    }
+  ],
+  "counts": {
+    "msg_741_groups": 74,
+    "msg_742_groups": 135,
+    "msg_9774_groups": 227,
+    "total_groups": 436,
+    "shared_prefix_741_742": 53,
+    "unique_typewriter_entries": 110,
+    "verified_key_tsv_rows": 111,
+    "errata_total_rows": 16,
+    "proved_3_to_8_occurrences": 16,
+    "candidate_3_to_8_occurrences": 9,
+    "non8_scan_corrections_f0691": 3,
+    "collision_types_9774_to_tw": 10
+  },
+  "digit_8_forensics": {
+    "f0616_typewriter": {
+      "groups": 74,
+      "total_digits": 370,
+      "count_8_all": 23,
+      "pct_8_all": 6.22,
+      "count_3_all": 98,
+      "pct_3_all": 26.49,
+      "tail_digits": 296,
+      "count_8_pos1_4": 23,
+      "pct_8_pos1_4": 7.77,
+      "count_3_pos1_4": 35,
+      "pct_3_pos1_4": 11.82
+    },
+    "f0618_typewriter": {
+      "groups": 135,
+      "total_digits": 675,
+      "count_8_all": 44,
+      "pct_8_all": 6.52,
+      "count_3_all": 176,
+      "pct_3_all": 26.07,
+      "tail_digits": 540,
+      "count_8_pos1_4": 44,
+      "pct_8_pos1_4": 8.15,
+      "count_3_pos1_4": 53,
+      "pct_3_pos1_4": 9.81
+    },
+    "f0691_ww1ciphers_ferndruck": {
+      "groups": 227,
+      "total_digits": 1135,
+      "count_8_all": 0,
+      "pct_8_all": 0.0,
+      "count_3_all": 364,
+      "pct_3_all": 32.07,
+      "tail_digits": 908,
+      "count_8_pos1_4": 0,
+      "pct_8_pos1_4": 0.0,
+      "count_3_pos1_4": 163,
+      "pct_3_pos1_4": 17.95
+    },
+    "pooled_typewriter_p8_all": 0.064115,
+    "expected_8s_in_f0691_all": 72.77,
+    "exact_binomial_p_zero_8s_all": "2.176e-33",
+    "pooled_typewriter_p8_pos1_4": 0.080144,
+    "expected_8s_in_f0691_pos1_4": 72.77,
+    "exact_binomial_p_zero_8s_pos1_4": "1.142e-33"
+  },
+  "collisions_3_to_8": [
+    {
+      "ww1_group": "30305",
+      "count_in_9774": 5,
+      "tw_matches": [
+        [
+          "30805",
+          "auf"
+        ]
+      ]
+    },
+    {
+      "ww1_group": "30513",
+      "count_in_9774": 1,
+      "tw_matches": [
+        [
+          "30518",
+          "aller"
+        ]
+      ]
+    },
+    {
+      "ww1_group": "32043",
+      "count_in_9774": 1,
+      "tw_matches": [
+        [
+          "32048",
+          "dem"
+        ]
+      ]
+    },
+    {
+      "ww1_group": "32367",
+      "count_in_9774": 1,
+      "tw_matches": [
+        [
+          "32867",
+          "erobert-/erprobt-"
+        ]
+      ]
+    },
+    {
+      "ww1_group": "33013",
+      "count_in_9774": 1,
+      "tw_matches": [
+        [
+          "38013",
+          "soweit/sowie"
+        ]
+      ]
+    },
+    {
+      "ww1_group": "33033",
+      "count_in_9774": 4,
+      "tw_matches": [
+        [
+          "33083",
+          "Fällen"
+        ]
+      ]
+    },
+    {
+      "ww1_group": "33322",
+      "count_in_9774": 1,
+      "tw_matches": [
+        [
+          "38822",
+          "über"
+        ]
+      ]
+    },
+    {
+      "ww1_group": "33432",
+      "count_in_9774": 1,
+      "tw_matches": [
+        [
+          "38432",
+          "t"
+        ]
+      ]
+    },
+    {
+      "ww1_group": "33533",
+      "count_in_9774": 2,
+      "tw_matches": [
+        [
+          "33538",
+          "für"
+        ]
+      ]
+    },
+    {
+      "ww1_group": "37330",
+      "count_in_9774": 2,
+      "tw_matches": [
+        [
+          "37830",
+          "sein"
+        ]
+      ]
+    }
+  ],
+  "nara_scans": [
+    {
+      "file": "f0615.tif",
+      "bytes": 33789758,
+      "nara_object_id": "336512131",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0759/T1022-0759-00615.tif",
+      "sha256": "23e4571f0455764f687fadd285704d9c079026144b9d45ac4d8c0c47c0f52e5f"
+    },
+    {
+      "file": "f0616.tif",
+      "bytes": 35922638,
+      "nara_object_id": "336512132",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0759/T1022-0759-00616.tif",
+      "sha256": "b8b1563c39461c480015d3e8971f4476590e1f213bd34bab6e86835c8fdcc7df"
+    },
+    {
+      "file": "f0617.tif",
+      "bytes": 33565246,
+      "nara_object_id": "336512133",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0759/T1022-0759-00617.tif",
+      "sha256": "177e4dfe164344e99a8b872ef55fedf491792868adaaf027bd93d6616a824a33"
+    },
+    {
+      "file": "f0618.tif",
+      "bytes": 33677502,
+      "nara_object_id": "336512134",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0759/T1022-0759-00618.tif",
+      "sha256": "3c51eafd7877e9d11aa91e788ebb6623fc1930681acbd46823171a1a53f638f7"
+    },
+    {
+      "file": "f0619.tif",
+      "bytes": 33565246,
+      "nara_object_id": "336512135",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0759/T1022-0759-00619.tif",
+      "sha256": "009d3f1d614695718cf7059931bdf7ecaef0166a87613829cbaa82f77880b106"
+    },
+    {
+      "file": "f0620.tif",
+      "bytes": 33452990,
+      "nara_object_id": "336512136",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0759/T1022-0759-00620.tif",
+      "sha256": "12d3e378586cdcf8c0e2c25d70a2ec8782e2baa14a98c3e395cc1a82c9d16137"
+    },
+    {
+      "file": "f0621.tif",
+      "bytes": 31738286,
+      "nara_object_id": "336512137",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0759/T1022-0759-00621.tif",
+      "sha256": "f10a5ce3adeb61d0569c88ea86ba4845fd8d7546697e900d9f64776e959181e5"
+    },
+    {
+      "file": "f0690.tif",
+      "bytes": 34608710,
+      "nara_object_id": "336512206",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0759/T1022-0759-00690.tif",
+      "sha256": "2388d20737850544d5acba1ca317c2c6cc37e147144ece9fee4eff21920a6d25"
+    },
+    {
+      "file": "f0691.tif",
+      "bytes": 36176718,
+      "nara_object_id": "336512207",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0759/T1022-0759-00691.tif",
+      "sha256": "6e2cd78982ad57b70143eff35b6a226f3a0c21e62240bb26e6e777b6d7986c54"
+    },
+    {
+      "file": "f0692.tif",
+      "bytes": 36371662,
+      "nara_object_id": "336512208",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0759/T1022-0759-00692.tif",
+      "sha256": "53d8234c8109e985e1bc42ee32706595701818fdc5b3e7577b48606b2501c834"
+    },
+    {
+      "file": "f0693.tif",
+      "bytes": 36259406,
+      "nara_object_id": "336512209",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0759/T1022-0759-00693.tif",
+      "sha256": "59fd79411dc67db9a06904b018b4019591aff8bade5fa1bbe77caed44f40f4b7"
+    },
+    {
+      "file": "f0694.tif",
+      "bytes": 36259406,
+      "nara_object_id": "336512210",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0759/T1022-0759-00694.tif",
+      "sha256": "eeec66eb400c03a792fa34cb205a324f463b62cf611c313dc15bf9affd1d6301"
+    },
+    {
+      "file": "f0695.tif",
+      "bytes": 36147150,
+      "nara_object_id": "336512211",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0759/T1022-0759-00695.tif",
+      "sha256": "023430afec30be482b67c43fec5d9d77ac01643a4c865fc0f0e13cce8efeb135"
+    },
+    {
+      "file": "f0696.tif",
+      "bytes": 36259406,
+      "nara_object_id": "336512212",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0759/T1022-0759-00696.tif",
+      "sha256": "4d049823598f22f2438ccd00eb6a1c3016bbde832657718205489aa60dc962f4"
+    }
+  ],
+  "errata": [
+    {
+      "erratum_id": "E01",
+      "category": "CAT_META",
+      "location": "catalogue_record.folio_note",
+      "baseline_reading": "40493",
+      "verified_reading": "40490",
+      "occurrences": 1,
+      "evidence_class": "PROVED_SCAN",
+      "notes": "Both f.0616 and f.0618 clearly type 40490 (= zur), not 40493."
+    },
+    {
+      "erratum_id": "E02",
+      "category": "CAT_META",
+      "location": "catalogue_record.status",
+      "baseline_reading": "Code not established / no reading",
+      "verified_reading": "Red Falkenhayn Satzbuch (ww1ciphers.com, Nov 2026)",
+      "occurrences": 3,
+      "evidence_class": "PRIOR_ART",
+      "notes": "All 3 telegrams already published on ww1ciphers.com under /messages/sb-falkenhayn/x-pless-constantinople-gallipoli-1915."
+    },
+    {
+      "erratum_id": "E03",
+      "category": "CAT_META",
+      "location": "catalogue_record.folio_note (f.0616 vs f.0618)",
+      "baseline_reading": "nr. 17760 op only noted",
+      "verified_reading": "f.0616 = nr . 17761 op; f.0618 = nr . 17760 op",
+      "occurrences": 2,
+      "evidence_class": "PROVED_SCAN",
+      "notes": "Sequential Pless Ops-Abt. numbers distinguish No. 741 (17761) and No. 742 (17760)."
+    },
+    {
+      "erratum_id": "E04",
+      "category": "WW1_F0618",
+      "location": "f.0618 left dark margin",
+      "baseline_reading": "[?]0599 (lost digit)",
+      "verified_reading": "[3]0599 (annähernd)",
+      "occurrences": 1,
+      "evidence_class": "VISUAL_GAMMA",
+      "notes": "Gamma=0.45 lift of raw 4800x7016 TIFF reveals curved right half of '3' aligned under '3' of 37829; left curve grazed by scan crease."
+    },
+    {
+      "erratum_id": "E05",
+      "category": "WW1_F0691_8",
+      "location": "f.0691-0694 Punkt (.)",
+      "baseline_reading": "36314",
+      "verified_reading": "36814",
+      "occurrences": 6,
+      "evidence_class": "VISUAL+ALPHA",
+      "notes": "363-14 violates alphabetical order (falls between 362-68 noch and 363-44 Oberst); 368-14 fits P. Native 4x TIFF shows closed figure-8."
+    },
+    {
+      "erratum_id": "E06",
+      "category": "WW1_F0691_8",
+      "location": "f.0691-0694 über",
+      "baseline_reading": "33322 (Flugzeug-)",
+      "verified_reading": "38822 (über)",
+      "occurrences": 1,
+      "evidence_class": "VISUAL+TW_MATCH",
+      "notes": "Native 3x TIFF (f.0692 L14) shows closed 8s in d2 and d3; matches f.0618 38822 = über."
+    },
+    {
+      "erratum_id": "E07",
+      "category": "WW1_F0691_8",
+      "location": "f.0691-0694 erobert-/erprobt-",
+      "baseline_reading": "32367 (eigenen)",
+      "verified_reading": "32867 (erobert-/erprobt-)",
+      "occurrences": 1,
+      "evidence_class": "VISUAL+TW_MATCH",
+      "notes": "Native TIFF (f.0692 L1 & f.0693 Vergleichung row 6) shows closed 8 in d3; matches f.0616/f.0618 32867."
+    },
+    {
+      "erratum_id": "E08",
+      "category": "WW1_F0691_8",
+      "location": "f.0691-0694 aller",
+      "baseline_reading": "30513 (allerdings)",
+      "verified_reading": "30518 (aller)",
+      "occurrences": 1,
+      "evidence_class": "VISUAL+TW_MATCH",
+      "notes": "Native TIFF (f.0692 L3 & f.0693 Vergleichung row 8R) shows closed 8 in d5; matches f.0618 30518."
+    },
+    {
+      "erratum_id": "E09",
+      "category": "WW1_F0691_8",
+      "location": "f.0691-0694 33071 33083 bigram",
+      "baseline_reading": "33033 (fahr-)",
+      "verified_reading": "33083 (Fällen)",
+      "occurrences": 4,
+      "evidence_class": "VISUAL+TW_MATCH",
+      "notes": "All 4 follow 33071; native TIFF shows closed 8 in d4; matches unambiguous typewriter bigram 33071 33083 in f.0616."
+    },
+    {
+      "erratum_id": "E10",
+      "category": "WW1_F0691_8",
+      "location": "f.0691 L8 / f.0693 V2 dem",
+      "baseline_reading": "32043 (dazu)",
+      "verified_reading": "32048 (dem)",
+      "occurrences": 1,
+      "evidence_class": "VISUAL+TW_MATCH",
+      "notes": "Native TIFF (f.0693 Vergleichung row 2) shows closed 8 in d5; matches f.0618 32048."
+    },
+    {
+      "erratum_id": "E11",
+      "category": "WW1_F0691_8",
+      "location": "f.0691 L8 / f.0693 V2 auf",
+      "baseline_reading": "30305 (aber)",
+      "verified_reading": "30805 (auf)",
+      "occurrences": 1,
+      "evidence_class": "VISUAL+TW_MATCH",
+      "notes": "Native TIFF (f.0693 Vergleichung row 2) shows closed 8 in d3; matches f.0618 30805 (other 4 occurrences flagged as TW_MATCH_CAND)."
+    },
+    {
+      "erratum_id": "E12",
+      "category": "WW1_F0691_8",
+      "location": "f.0692 L2 / f.0693 V8 sein",
+      "baseline_reading": "37330 (sagen)",
+      "verified_reading": "37830 (sein)",
+      "occurrences": 1,
+      "evidence_class": "VISUAL+TW_MATCH",
+      "notes": "40455 37830 36814 = 'zu sein .', identical to f.0618 '40455 37830 punkt'; second occ. at f.0691 L9 flagged as TW_MATCH_CAND."
+    },
+    {
+      "erratum_id": "E13",
+      "category": "WW1_F0691_8",
+      "location": "f.0691-0694 remaining 3->8 candidates",
+      "baseline_reading": "30305/33533/33013/33432/37330",
+      "verified_reading": "30805/33538/38013/38432/37830",
+      "occurrences": 9,
+      "evidence_class": "TW_MATCH_CAND",
+      "notes": "Additional 3->8 collisions with f.0616/f.0618 typewriter codebook not independently forced without the complete Red Satzbuch key."
+    },
+    {
+      "erratum_id": "E14",
+      "category": "WW1_F0691_N8",
+      "location": "f.0691 L8 / f.0693 V2",
+      "baseline_reading": "31414 (Besitz)",
+      "verified_reading": "31314 (bekannt)",
+      "occurrences": 1,
+      "evidence_class": "VISUAL_NON8",
+      "notes": "Both Copy I (f.0691 L8) and Vergleichung Copy II (f.0693 row 2) clearly print 31314, not 31414."
+    },
+    {
+      "erratum_id": "E15",
+      "category": "WW1_F0691_N8",
+      "location": "f.0691 L8 / f.0693 V3",
+      "baseline_reading": "32532 (einschiff-)",
+      "verified_reading": "32502",
+      "occurrences": 1,
+      "evidence_class": "VISUAL_NON8",
+      "notes": "Both Copy I (f.0691 L8) and Vergleichung Copy II (f.0693 row 3) clearly print open-top '0' in d4 (32502), not '3'."
+    },
+    {
+      "erratum_id": "E16",
+      "category": "WW1_F0691_N8",
+      "location": "f.0691 L10 / f.0693 V4",
+      "baseline_reading": "39533 (verständig-)",
+      "verified_reading": "395[3/8]9",
+      "occurrences": 1,
+      "evidence_class": "VISUAL_NON8",
+      "notes": "Both Copy I (f.0691 L10) and Vergleichung Copy II (f.0693 row 4) clearly print final digit '9', not '3'."
+    }
+  ]
+}
