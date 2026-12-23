@@ -1,0 +1,347 @@
+{
+  "track_id": "cat3751",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "siglum": "N B474",
+  "object": {
+    "name": "Bryggen wooden plug with branch runes",
+    "repository": "Universitetsmuseet i Bergen (Bryggens Museum collections)",
+    "inventory_number": "BRM 0/43757",
+    "findspot": "Bryggen, Bergen, Norway",
+    "material": "Wood",
+    "form": "Chamfered / approximately octagonal cross-section tapering toward one end, short tenon at thick end; severely damaged along thick end where most runes sit (Nordby 2018, p. 341). RuneS/Runor call it 'Stäbchen' / 'fyrkantig pinne'.",
+    "dating": {
+      "nordby_archaeological": "ca. 1170 (correlation by James Knirk, Nordby 2018, p. 341)",
+      "runes_broad_range": "1100-1500 (Medieval)"
+    },
+    "photo_access_note": "No open-access museum photograph of BRM 0/43757 located on RuneS 3428 or Runor; visual audit rests directly on 600 DPI crops of Nordby's autoptic drawing (2018, p. 341).",
+    "cross_catalogue_ids": {
+      "runes_findno": 3428,
+      "runor_uuid": "905c04c4-41fc-485a-ad14-e3ec45530cd2",
+      "srdb_uri": "http://kulturarvsdata.se/uu/srdb/6752353d-861e-4166-8bf7-ae9543d3e744",
+      "wgs84": [
+        60.3974,
+        5.32341
+      ]
+    }
+  },
+  "transliterations_and_catalogue_discrepancies": {
+    "nordby_p342_side_a": "— -/3 -/5 (:)hunst͡yrþil   ‘{þ,i,m} {r,s,y}’",
+    "nordby_p342_side_b": "—? 2/1̣ 3/2̣ 3/2̣ 3/3̣   ‘ḥ ụ ụ þ̣’",
+    "nordby_p342_side_c": "m m",
+    "nordby_p342_side_d": "m r͡r",
+    "runes_3428_runor": "§A -<----> §B ---<--> · hunst=urþil §C m r=r §D m m",
+    "discrepancies": [
+      "Face labels swapped: Nordby's Side a = RuneS/Runor §B; Nordby's Side b = RuneS/Runor §A; Nordby's Side c ('m m') = RuneS/Runor §D; Nordby's Side d ('m r͡r') = RuneS/Runor §C.",
+      "Dotted u (=y) omitted in RuneS/Runor: Nordby draws and reads bind-rune t͡y (dot clearly visible inside u-bow) for *húnsdýrðill; RuneS/Runor omit the dot (hunst=urþil).",
+      "Cross-section mismatch: RuneS/Runor describe a 'fyrkantig pinne' (square stick), whereas Nordby's autopsy (p. 341) describes chamfered edges forming an approximately octagonal cross-section tapering toward one end with a short tenon.",
+      "tbmly vs. tblmy on a:01 (-/3): Nordby p. 342 prints '{þ,i,m}', omitting 'l' despite B490 directly below on pp. 342-343 reading 'fuþork·hnias·tblmy*'."
+    ],
+    "side_a_proposed_lexical_reading": "*húnsdýrðill m. (Aslak Liestøl / Nordby 2018, p. 342: gen. sg. of húnn 'mast-top/block' + dýrðill, cf. Mod. Icel. dirðill 'short tail', Norw. dirl/dirdel 'something dangling' = peg/plug in a ship's mast).",
+    "nordby_typology": "Kvistruner, a-form, midten; UT (uninterpreted), 4 partially preserved examples on b + 2 remnants on a (Nordby 2018, Fig. 74 p. 214, App. C p. 259)."
+  },
+  "orthography_r1_checks": {
+    "side_a_clear_t_anchor": "a:07 t͡y in hunst͡yrþil = /t, d/ (representing /d/ in *dýrðill)",
+    "side_a_clear_þ_anchor": "a:09 þ in hunst͡yrþil = /θ, ð/ (representing /ð/ in *dýrðill)",
+    "r1_t_þ_distinct": true
+  },
+  "primary_sources_local_ia": [
+    {
+      "file": "runesdb_3428.html",
+      "source_label": "RuneS database entry 3428 (N B474, Bryggen, Bergen)",
+      "url": "https://www.runesdb.de/find/3428",
+      "bytes": 63967,
+      "sha256": "caca2f4b3aaf51021850e1bdb6957adaec7c869fdc4aadfa2b9f528a47c1dc62"
+    },
+    {
+      "file": "runor_b474.html",
+      "source_label": "Riksantikvarieämbetet / Uppsala Runor entry N B474 (905c04c4-41fc-485a-ad14-e3ec45530cd2)",
+      "url": "https://app.raa.se/open/runor/inscription?id=905c04c4-41fc-485a-ad14-e3ec45530cd2",
+      "bytes": 125709,
+      "sha256": "475da0b56218e69856bff7943ff977ec9e56dcd22ae7735aac795f931aedd33c"
+    }
+  ],
+  "shared_reference_monograph": {
+    "file": "Nordby_2018_Lonnruner.pdf",
+    "source_label": "Nordby 2018, Lønnruner (PhD diss., Univ. of Oslo), pp. 8, 180, 181 Fig. 59, 214 Fig. 74, 259 App. C, 313, 341-343",
+    "url": "https://www.arild-hauge.com/PDF/Lonnruner-Kryptografi_i_runeinnskrifter_fra_vikingtid_og_middelalder-K.Jonas_Nordby.pdf",
+    "bytes": 29412566,
+    "reference_sha256": "bdcd3f4acdcb4fd7619bfdbd49dc336ce2908fe095aa7e7394fd896a03e48cb0"
+  },
+  "analysis": {
+    "ground_truth_controls": {
+      "b13_a_coords": [
+        "3/6",
+        "3/2",
+        "3/3",
+        "3/6",
+        "2/3",
+        "3/1",
+        "2/3",
+        "3/4"
+      ],
+      "b13_a_decoded": "kuþkifio",
+      "b13_a_expected": "kuþkifio",
+      "b13_b_coords": [
+        "3/6",
+        "1/4",
+        "2/3",
+        "1/3"
+      ],
+      "b13_b_decoded": "klim",
+      "b13_b_expected": "klim",
+      "b13_pass": true,
+      "b490_same_page_t_order": "tblmy (Nordby 2018, pp. 342-343)"
+    },
+    "side_a_analysis": {
+      "a01_counts": "-/3",
+      "a02_counts": "-/5",
+      "r_gt_3_rules_out_r_as_aett_in_3aett_yf": true,
+      "a01_tbmlR": [
+        "i",
+        "m",
+        "þ"
+      ],
+      "a01_tblmR_note_nordby_omits_l": [
+        "i",
+        "l",
+        "þ"
+      ],
+      "a02_exact_p5": [
+        "R",
+        "r",
+        "s"
+      ],
+      "a02_with_lost_p6": [
+        "R",
+        "k",
+        "r",
+        "s"
+      ],
+      "exact_pairs_tbmlR_count": 9,
+      "exact_pairs_tbmlR": [
+        "iR",
+        "ir",
+        "is",
+        "mR",
+        "mr",
+        "ms",
+        "þR",
+        "þr",
+        "þs"
+      ],
+      "exact_pairs_tblmR": [
+        "iR",
+        "ir",
+        "is",
+        "lR",
+        "lr",
+        "ls",
+        "þR",
+        "þr",
+        "þs"
+      ],
+      "pairs_with_lost_p6_tbmlR_count": 12,
+      "pairs_with_lost_p6_tbmlR": [
+        "iR",
+        "ik",
+        "ir",
+        "is",
+        "mR",
+        "mk",
+        "mr",
+        "ms",
+        "þR",
+        "þk",
+        "þr",
+        "þs"
+      ],
+      "pairs_with_lost_p6_tblmR": [
+        "iR",
+        "ik",
+        "ir",
+        "is",
+        "lR",
+        "lk",
+        "lr",
+        "ls",
+        "þR",
+        "þk",
+        "þr",
+        "þs"
+      ]
+    },
+    "side_b_strict_observed": {
+      "obs_min_counts": [
+        "2/1",
+        "3/2",
+        "3/2",
+        "3/3"
+      ],
+      "systems_tested": 6,
+      "unique_valid_decodings": [
+        "biiþ",
+        "hbbm",
+        "huuþ",
+        "uiim",
+        "þuuh"
+      ],
+      "strict_lexicon_hits": 0,
+      "results": [
+        {
+          "system_id": "S1_STD_321_LR_tbmlR",
+          "aett_order": "3-2-1",
+          "side_mode": "L=aett,R=pos",
+          "t_aett_order": "tbmlR",
+          "retrograde": false,
+          "status": "attested_Bergen_standard_cf_B13",
+          "decoded": "huuþ",
+          "valid_in_3aett": true,
+          "in_on_lex_4_clean": false
+        },
+        {
+          "system_id": "S1b_STD_321_LR_tblmR",
+          "aett_order": "3-2-1",
+          "side_mode": "L=aett,R=pos",
+          "t_aett_order": "tblmR",
+          "retrograde": false,
+          "status": "attested_Bergen_variant_cf_B490",
+          "decoded": "huuþ",
+          "valid_in_3aett": true,
+          "in_on_lex_4_clean": false
+        },
+        {
+          "system_id": "S2_ASC_123_LR_tbmlR",
+          "aett_order": "1-2-3",
+          "side_mode": "L=aett,R=pos",
+          "t_aett_order": "tbmlR",
+          "retrograde": false,
+          "status": "attested_later_Icelandic_Isruna",
+          "decoded": "hbbm",
+          "valid_in_3aett": true,
+          "in_on_lex_4_clean": false
+        },
+        {
+          "system_id": "S3_STD_321_RL_tbmlR",
+          "aett_order": "3-2-1",
+          "side_mode": "R=aett,L=pos",
+          "t_aett_order": "tbmlR",
+          "retrograde": false,
+          "status": "negative_control_ruled_out_on_Side_a_by_R5",
+          "decoded": "biiþ",
+          "valid_in_3aett": true,
+          "in_on_lex_4_clean": false
+        },
+        {
+          "system_id": "S4_ASC_123_RL_tbmlR",
+          "aett_order": "1-2-3",
+          "side_mode": "R=aett,L=pos",
+          "t_aett_order": "tbmlR",
+          "retrograde": false,
+          "status": "negative_control_ruled_out_on_Side_a_by_R5",
+          "decoded": "uiim",
+          "valid_in_3aett": true,
+          "in_on_lex_4_clean": false
+        },
+        {
+          "system_id": "S5_STD_321_LR_retrograde",
+          "aett_order": "3-2-1",
+          "side_mode": "L=aett,R=pos",
+          "t_aett_order": "tbmlR",
+          "retrograde": true,
+          "status": "negative_control_retrograde_order",
+          "decoded": "þuuh",
+          "valid_in_3aett": true,
+          "in_on_lex_4_clean": false
+        }
+      ]
+    },
+    "side_b_upper_rim_damage_s1": {
+      "per_position_options": [
+        [
+          "2/1=h",
+          "2/2=n",
+          "2/3=i",
+          "2/4=a",
+          "2/5=s",
+          "3/1=f",
+          "3/2=u",
+          "3/3=þ",
+          "3/4=o",
+          "3/5=r",
+          "3/6=k"
+        ],
+        [
+          "3/2=u",
+          "3/3=þ",
+          "3/4=o",
+          "3/5=r",
+          "3/6=k"
+        ],
+        [
+          "3/2=u",
+          "3/3=þ",
+          "3/4=o",
+          "3/5=r",
+          "3/6=k"
+        ],
+        [
+          "3/3=þ",
+          "3/4=o",
+          "3/5=r",
+          "3/6=k"
+        ]
+      ],
+      "branch_counts_per_pos": [
+        11,
+        5,
+        5,
+        4
+      ],
+      "total_admissible_4rune_strings": 1100,
+      "shannon_bits_remaining_uncertainty": 10.1,
+      "lexicon_hit_count": 17,
+      "lexicon_hits": [
+        "arþr",
+        "auþr",
+        "foþr",
+        "hukr",
+        "koþr",
+        "krok",
+        "kruk",
+        "kurr",
+        "kuþr",
+        "roþr",
+        "rukr",
+        "surk",
+        "suþr",
+        "urþr",
+        "þorr",
+        "þorþ",
+        "þurr"
+      ],
+      "s1_plus1_twig_only_count": 32,
+      "s1_plus1_twig_only_hits": [],
+      "s2_123_damaged_count": 480,
+      "s2_123_damaged_hits": []
+    },
+    "look_elsewhere_quantification": {
+      "lexicon_name": "ON_LEX_4_CLEAN",
+      "lexicon_size": 41,
+      "yf16_4rune_space": 65536,
+      "p_single_uniform": 0.000626,
+      "uniform_expected_hits_strict_unique": 0.00313,
+      "p_ge1_strict_unique": 0.00312,
+      "uniform_expected_hits_plus1_s1": 0.02,
+      "p_ge1_plus1_s1": 0.0198,
+      "uniform_expected_hits_full_damaged_s1_1100": 0.6882,
+      "p_ge1_full_damaged_s1_1100": 0.4976,
+      "observed_vs_expected_ratio_damaged_s1": 24.7,
+      "monte_carlo_seed": 3751,
+      "monte_carlo_trials": 20000,
+      "monte_carlo_mean_hits_1100": 0.6803,
+      "monte_carlo_p_ge1_1100": 0.4943,
+      "note_on_enrichment": "S1 damaged-rim hits are enriched relative to a uniform baseline solely because all 1,100 candidates lock positions b:03-b:05 to the 5-rune f-aett {u,þ,o,r,k} (rich in common ON endings -r/-þ/-k and f-aett roots foþr/koþr/kuþr/roþr/suþr/þorr/þorþ/þurr); still, 17 competing genuine Old Norse words survive simultaneously with no context or photograph to distinguish them."
+    }
+  },
+  "conclusion": "TRAFFIC_CARD_ONLY. Direct inspection of 600 DPI crops of Nordby's (2018, p. 341) autoptic drawing (no open-access museum photo exists online) confirms that the thick end of Side b is sheared off along a dashed break line across the tops of all four surviving a-form branch runes (with b:01 lost and a deep V-notch dipping right of b:03). On Side a, a:02 (-/5) proves R=position and L=ætt in any 3-ætt Younger Futhark. On Side b, strict minimum counts (2/1, 3/2, 3/2, 3/3) yield 'huuþ' under the attested Bergen 3-2-1 standard (anchored on B13 Bryggen), which is not a standard Old Norse word (0/41 hits in ON_LEX_4_CLEAN across all 6 tested systems), while accounting for the sheared upper rim leaves 1,100 admissible 4-rune strings (10.1 bits remaining uncertainty) containing multiple competing real Old Norse words (arþr, auþr, foþr, hukr, koþr, krok, kruk, kurr, kuþr, roþr, rukr, surk, suþr, urþr, þorr, þorþ, þurr) with no syntactic context or photograph to isolate one. The Side a reading *húnsdýrðill concerns only the ordinary medieval runes and does not constrain the severed branch-rune sequence on Side b."
+}

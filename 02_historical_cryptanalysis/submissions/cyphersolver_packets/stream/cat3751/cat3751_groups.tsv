@@ -1,0 +1,28 @@
+# Epigraphic inventory of N B474 (BRM 0/43757, Bryggen, Bergen, Norway; RuneS 3428)
+# Compiled from first-hand inspection of Nordby 2018 (pp. 180, 181 Fig. 59, 214 Fig. 74, 259 App. C, 341-342),
+# RuneS 3428, and Riksantikvarieämbetet/Uppsala Runor (905c04c4-41fc-485a-ad14-e3ec45530cd2).
+# NOTE: Drawing-only evidence for strokes; no open-access museum photograph of BRM 0/43757 located online.
+# Side labels follow Nordby 2018 pp. 341-342 (note RuneS/Runor swap A<->B and C<->D!).
+# Format: sign_id, nordby_face, runes_srdb_face, script_class, nordby_drawing_obs, nordby_p342_translit, runes_srdb_translit, s1_321_lr_value, certainty, orthographic_note
+sign_id	nordby_face	runes_srdb_face	script_class	nordby_drawing_obs	nordby_p342_translit	runes_srdb_translit	s1_321_lr_value	certainty	orthographic_note
+a:01	a	B	kvistrune_a_mid_damaged	3_up_right_diag_twigs_only_left_lost	-/3	-	þ|i|m (tblmR:þ|i|l)	damaged_left_lost	Left side sheared off by diagonal break; tblmR variant (cf. B490) yields l instead of m
+a:02	a	B	kvistrune_a_mid_damaged	5_up_right_diag_twigs_only_left_lost	-/5	-	r|s|y (or k if 6th lost)	damaged_left_lost	R=5 > 3 rules out R=aett in 3-aett YF on Side a
+a:02a	a	B	divider_possible	short_vertical_wedge_or_dot	(:)	*	(:)	uncertain	Single short mark between a:02 and h
+a:03	a	B	clear_medieval	complete_h_rune_asteriform	h	h	h	clear	Clear medieval h (six-spoke)
+a:04	a	B	clear_medieval	complete_u_rune_arch	u	u	u	clear	Clear u
+a:05	a	B	clear_medieval	complete_n_rune_short_twig	n	n	n	clear	Clear short-twig n
+a:06	a	B	clear_medieval	short_twig_s_with_triangular_base	s	s	s	clear	Short-twig s
+a:07	a	B	clear_bindrune	bindrune_t_plus_dotted_u_y	ty(bind)	t=u	ty(bind)	clear_nordby	Dot clearly drawn inside u-bow (=y) in *hunsdyrdill; RuneS/Runor omit dot (u); R1: t=/t,d/
+a:08	a	B	clear_medieval	complete_r_rune	r	r	r	clear	Clear r
+a:09	a	B	clear_medieval	complete_þ_rune_bow_right	þ	þ	þ	clear	R1 clear-text anchor on same object: þ=/theta, eth/ (medial d->ð in -dyrdill)
+a:10	a	B	clear_medieval	complete_i_rune_faint_scratch	i	i	i	clear	Clear i with minor diagonal nick
+a:11	a	B	clear_medieval	complete_l_rune	l	l	l	clear	Clear l ending *hunsdyrdill (acc./nom. without -r)
+b:01	b	A	fragment_damaged	single_short_slanted_mark_in_cavity	-?	-	[lost]	severely_damaged	No confirmed stave or branch count at broken thick end
+b:02	b	A	kvistrune_a_mid_damaged	stave_top_cut_2downL_1upR_diag	2/1	-	h (min; L>=2,R>=1)	uncertain_top_cut	Top sheared by dashed break; 11 YF runes admissible under upper-twig loss
+b:03	b	A	kvistrune_a_mid_damaged	stave_top_cut_3downL_2upR_diag_deep_notch_R	3/2	-	u (min; L=3,R>=2)	uncertain_top_cut	Deep V-notch dips on right side; 5 f-aett runes (u,þ,o,r,k) admissible
+b:04	b	A	kvistrune_a_mid_damaged	stave_top_cut_3downL_2upR_diag	3/2	-	u (min; L=3,R>=2)	uncertain_top_cut	Upper rim sheared off; 5 f-aett runes (u,þ,o,r,k) admissible
+b:05	b	A	kvistrune_a_mid_damaged	stave_top_cut_3downL_3upR_diag	3/3	-	þ (min; L=3,R>=3)	uncertain_top_cut	Upper rim sheared off; 4 f-aett runes (þ,o,r,k) admissible
+c:01	c	D	clear_medieval	no_drawing_published_text_only	m	m	m	text_only	Nordby labels side c = 'm m' (RuneS/Runor label 'm m' as §D)
+c:02	c	D	clear_medieval	no_drawing_published_text_only	m	m	m	text_only	Uninterpreted isolated rune
+d:01	d	C	clear_medieval	no_drawing_published_text_only	m	m	m	text_only	Nordby labels side d = 'm r^r' (RuneS/Runor label 'm r^r' as §C)
+d:02	d	C	clear_bindrune	no_drawing_published_text_only	rr(bind)	r=r	rr(bind)	text_only	Doubled/ligatured r; no drawing on Nordby p. 341
