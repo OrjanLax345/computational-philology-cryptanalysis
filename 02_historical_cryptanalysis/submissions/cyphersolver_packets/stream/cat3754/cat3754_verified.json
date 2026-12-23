@@ -1,0 +1,990 @@
+{
+  "target_id": 3754,
+  "inscription": "Sl 62 Sigtuna, Kv. Professorn 4 [U NOR1998;25], find 5720, line a1",
+  "date": "Late 11th or early 12th century (stratigraphic dating; Anders Wikstrom 2012-08-27)",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "nordby_rotation_discrepancy": {
+    "sign": "S5 (r.5 upright / r.4 rotated 180 deg)",
+    "nordby_p394_upright": "2/5 ('s')",
+    "nordby_p394_rotated180": "3/4 ('o')",
+    "exact_180deg_flip_of_2_5": "5/2 (invalid in 3-aett L/R; 's' in 3-2-1 R/L)",
+    "exact_180deg_flip_of_3_4": "4/3 (invalid in 3-aett L/R; 'o' in 3-2-1 R/L)",
+    "visual_photo_range_upright": "L in {2,3}, R in {4,5} (3 left, 4-5 right at 6x)",
+    "gustavson_p11": "possibly 3:4 ('o')",
+    "note": "Rotating a binary branch-rune by 180 deg strictly swaps left and right twig counts (L,R) -> (R,L). Nordby (2018: 394) transcribes S5 as 2/5 upright but 3/4 rotated 180 deg (impossible under a single physical carving count without swapping sides AND altering both counts)."
+  },
+  "s6_epigraphic_audit": {
+    "sign": "S6 (r.6 upright / r.3 rotated 180 deg)",
+    "nordby_p394_upright": "* (unidentified)",
+    "nordby_p394_rotated180": "r (underdotted r; 'relatively high degree of certainty')",
+    "gustavson_p11": "þ or mirrored þ depending on reading direction",
+    "photo_6x_vs_same_bone": "Closed two-stroke triangular bow spanning full height of vertical stave with ZERO open lower leg. Matches Sl 62's closed-bow þ (a2:11) in topology (though wider/more angular), NOT Sl 62's r (a2:9), which has a 3-stroke angular upper bow and separate descending open leg."
+  },
+  "binary_validity_matrix": {
+    "A_321_tbmlR_LR__upright": {
+      "S3_binary_L34_R34": {
+        "valid_count": 2,
+        "valid_decodes": [
+          {
+            "L": 3,
+            "R": 3,
+            "rune": "þ"
+          },
+          {
+            "L": 3,
+            "R": 4,
+            "rune": "o"
+          }
+        ]
+      },
+      "S5_binary_L23_R45": {
+        "valid_count": 4,
+        "valid_decodes": [
+          {
+            "L": 2,
+            "R": 4,
+            "rune": "a"
+          },
+          {
+            "L": 2,
+            "R": 5,
+            "rune": "s"
+          },
+          {
+            "L": 3,
+            "R": 4,
+            "rune": "o"
+          },
+          {
+            "L": 3,
+            "R": 5,
+            "rune": "r"
+          }
+        ]
+      },
+      "S7_binary_L45_R45": {
+        "valid_count": 0,
+        "valid_decodes": []
+      },
+      "S8_binary_L34_R34": {
+        "valid_count": 2,
+        "valid_decodes": [
+          {
+            "L": 3,
+            "R": 3,
+            "rune": "þ"
+          },
+          {
+            "L": 3,
+            "R": 4,
+            "rune": "o"
+          }
+        ]
+      },
+      "all_four_twig_signs_valid_as_binary": false
+    },
+    "A_321_tbmlR_LR__rotated_180": {
+      "S3_binary_L34_R34": {
+        "valid_count": 2,
+        "valid_decodes": [
+          {
+            "L": 3,
+            "R": 3,
+            "rune": "þ"
+          },
+          {
+            "L": 3,
+            "R": 4,
+            "rune": "o"
+          }
+        ]
+      },
+      "S5_binary_L23_R45": {
+        "valid_count": 0,
+        "valid_decodes": []
+      },
+      "S7_binary_L45_R45": {
+        "valid_count": 0,
+        "valid_decodes": []
+      },
+      "S8_binary_L34_R34": {
+        "valid_count": 2,
+        "valid_decodes": [
+          {
+            "L": 3,
+            "R": 3,
+            "rune": "þ"
+          },
+          {
+            "L": 3,
+            "R": 4,
+            "rune": "o"
+          }
+        ]
+      },
+      "all_four_twig_signs_valid_as_binary": false
+    },
+    "B_321_tblmR_LR__upright": {
+      "S3_binary_L34_R34": {
+        "valid_count": 2,
+        "valid_decodes": [
+          {
+            "L": 3,
+            "R": 3,
+            "rune": "þ"
+          },
+          {
+            "L": 3,
+            "R": 4,
+            "rune": "o"
+          }
+        ]
+      },
+      "S5_binary_L23_R45": {
+        "valid_count": 4,
+        "valid_decodes": [
+          {
+            "L": 2,
+            "R": 4,
+            "rune": "a"
+          },
+          {
+            "L": 2,
+            "R": 5,
+            "rune": "s"
+          },
+          {
+            "L": 3,
+            "R": 4,
+            "rune": "o"
+          },
+          {
+            "L": 3,
+            "R": 5,
+            "rune": "r"
+          }
+        ]
+      },
+      "S7_binary_L45_R45": {
+        "valid_count": 0,
+        "valid_decodes": []
+      },
+      "S8_binary_L34_R34": {
+        "valid_count": 2,
+        "valid_decodes": [
+          {
+            "L": 3,
+            "R": 3,
+            "rune": "þ"
+          },
+          {
+            "L": 3,
+            "R": 4,
+            "rune": "o"
+          }
+        ]
+      },
+      "all_four_twig_signs_valid_as_binary": false
+    },
+    "B_321_tblmR_LR__rotated_180": {
+      "S3_binary_L34_R34": {
+        "valid_count": 2,
+        "valid_decodes": [
+          {
+            "L": 3,
+            "R": 3,
+            "rune": "þ"
+          },
+          {
+            "L": 3,
+            "R": 4,
+            "rune": "o"
+          }
+        ]
+      },
+      "S5_binary_L23_R45": {
+        "valid_count": 0,
+        "valid_decodes": []
+      },
+      "S7_binary_L45_R45": {
+        "valid_count": 0,
+        "valid_decodes": []
+      },
+      "S8_binary_L34_R34": {
+        "valid_count": 2,
+        "valid_decodes": [
+          {
+            "L": 3,
+            "R": 3,
+            "rune": "þ"
+          },
+          {
+            "L": 3,
+            "R": 4,
+            "rune": "o"
+          }
+        ]
+      },
+      "all_four_twig_signs_valid_as_binary": false
+    },
+    "C_321_tbmlR_RL__upright": {
+      "S3_binary_L34_R34": {
+        "valid_count": 2,
+        "valid_decodes": [
+          {
+            "L": 3,
+            "R": 3,
+            "rune": "þ"
+          },
+          {
+            "L": 4,
+            "R": 3,
+            "rune": "o"
+          }
+        ]
+      },
+      "S5_binary_L23_R45": {
+        "valid_count": 0,
+        "valid_decodes": []
+      },
+      "S7_binary_L45_R45": {
+        "valid_count": 0,
+        "valid_decodes": []
+      },
+      "S8_binary_L34_R34": {
+        "valid_count": 2,
+        "valid_decodes": [
+          {
+            "L": 3,
+            "R": 3,
+            "rune": "þ"
+          },
+          {
+            "L": 4,
+            "R": 3,
+            "rune": "o"
+          }
+        ]
+      },
+      "all_four_twig_signs_valid_as_binary": false
+    },
+    "C_321_tbmlR_RL__rotated_180": {
+      "S3_binary_L34_R34": {
+        "valid_count": 2,
+        "valid_decodes": [
+          {
+            "L": 3,
+            "R": 3,
+            "rune": "þ"
+          },
+          {
+            "L": 4,
+            "R": 3,
+            "rune": "o"
+          }
+        ]
+      },
+      "S5_binary_L23_R45": {
+        "valid_count": 4,
+        "valid_decodes": [
+          {
+            "L": 4,
+            "R": 2,
+            "rune": "a"
+          },
+          {
+            "L": 5,
+            "R": 2,
+            "rune": "s"
+          },
+          {
+            "L": 4,
+            "R": 3,
+            "rune": "o"
+          },
+          {
+            "L": 5,
+            "R": 3,
+            "rune": "r"
+          }
+        ]
+      },
+      "S7_binary_L45_R45": {
+        "valid_count": 0,
+        "valid_decodes": []
+      },
+      "S8_binary_L34_R34": {
+        "valid_count": 2,
+        "valid_decodes": [
+          {
+            "L": 3,
+            "R": 3,
+            "rune": "þ"
+          },
+          {
+            "L": 4,
+            "R": 3,
+            "rune": "o"
+          }
+        ]
+      },
+      "all_four_twig_signs_valid_as_binary": false
+    },
+    "D_123_tbmlR_LR_sens__upright": {
+      "S3_binary_L34_R34": {
+        "valid_count": 2,
+        "valid_decodes": [
+          {
+            "L": 3,
+            "R": 3,
+            "rune": "m"
+          },
+          {
+            "L": 3,
+            "R": 4,
+            "rune": "l"
+          }
+        ]
+      },
+      "S5_binary_L23_R45": {
+        "valid_count": 4,
+        "valid_decodes": [
+          {
+            "L": 2,
+            "R": 4,
+            "rune": "a"
+          },
+          {
+            "L": 2,
+            "R": 5,
+            "rune": "s"
+          },
+          {
+            "L": 3,
+            "R": 4,
+            "rune": "l"
+          },
+          {
+            "L": 3,
+            "R": 5,
+            "rune": "R"
+          }
+        ]
+      },
+      "S7_binary_L45_R45": {
+        "valid_count": 0,
+        "valid_decodes": []
+      },
+      "S8_binary_L34_R34": {
+        "valid_count": 2,
+        "valid_decodes": [
+          {
+            "L": 3,
+            "R": 3,
+            "rune": "m"
+          },
+          {
+            "L": 3,
+            "R": 4,
+            "rune": "l"
+          }
+        ]
+      },
+      "all_four_twig_signs_valid_as_binary": false
+    },
+    "D_123_tbmlR_LR_sens__rotated_180": {
+      "S3_binary_L34_R34": {
+        "valid_count": 2,
+        "valid_decodes": [
+          {
+            "L": 3,
+            "R": 3,
+            "rune": "m"
+          },
+          {
+            "L": 3,
+            "R": 4,
+            "rune": "l"
+          }
+        ]
+      },
+      "S5_binary_L23_R45": {
+        "valid_count": 0,
+        "valid_decodes": []
+      },
+      "S7_binary_L45_R45": {
+        "valid_count": 0,
+        "valid_decodes": []
+      },
+      "S8_binary_L34_R34": {
+        "valid_count": 2,
+        "valid_decodes": [
+          {
+            "L": 3,
+            "R": 3,
+            "rune": "m"
+          },
+          {
+            "L": 3,
+            "R": 4,
+            "rune": "l"
+          }
+        ]
+      },
+      "all_four_twig_signs_valid_as_binary": false
+    },
+    "E_123_tbmlR_RL_sens__upright": {
+      "S3_binary_L34_R34": {
+        "valid_count": 2,
+        "valid_decodes": [
+          {
+            "L": 3,
+            "R": 3,
+            "rune": "m"
+          },
+          {
+            "L": 4,
+            "R": 3,
+            "rune": "l"
+          }
+        ]
+      },
+      "S5_binary_L23_R45": {
+        "valid_count": 0,
+        "valid_decodes": []
+      },
+      "S7_binary_L45_R45": {
+        "valid_count": 0,
+        "valid_decodes": []
+      },
+      "S8_binary_L34_R34": {
+        "valid_count": 2,
+        "valid_decodes": [
+          {
+            "L": 3,
+            "R": 3,
+            "rune": "m"
+          },
+          {
+            "L": 4,
+            "R": 3,
+            "rune": "l"
+          }
+        ]
+      },
+      "all_four_twig_signs_valid_as_binary": false
+    },
+    "E_123_tbmlR_RL_sens__rotated_180": {
+      "S3_binary_L34_R34": {
+        "valid_count": 2,
+        "valid_decodes": [
+          {
+            "L": 3,
+            "R": 3,
+            "rune": "m"
+          },
+          {
+            "L": 4,
+            "R": 3,
+            "rune": "l"
+          }
+        ]
+      },
+      "S5_binary_L23_R45": {
+        "valid_count": 4,
+        "valid_decodes": [
+          {
+            "L": 4,
+            "R": 2,
+            "rune": "a"
+          },
+          {
+            "L": 5,
+            "R": 2,
+            "rune": "s"
+          },
+          {
+            "L": 4,
+            "R": 3,
+            "rune": "l"
+          },
+          {
+            "L": 5,
+            "R": 3,
+            "rune": "R"
+          }
+        ]
+      },
+      "S7_binary_L45_R45": {
+        "valid_count": 0,
+        "valid_decodes": []
+      },
+      "S8_binary_L34_R34": {
+        "valid_count": 2,
+        "valid_decodes": [
+          {
+            "L": 3,
+            "R": 3,
+            "rune": "m"
+          },
+          {
+            "L": 4,
+            "R": 3,
+            "rune": "l"
+          }
+        ]
+      },
+      "all_four_twig_signs_valid_as_binary": false
+    }
+  },
+  "combinatorial_summary": {
+    "configs_evaluated": 20,
+    "total_string_instances_attested_systems": 10368,
+    "unique_strings_attested_systems": 4032,
+    "total_string_instances_all_systems_incl_123": 17280,
+    "unique_strings_all_systems_incl_123": 7488,
+    "binary_only_all_4_twig_signs_valid_in_any_3aett_LR": false,
+    "binary_only_all_4_twig_signs_valid_in_any_3aett_RL": false,
+    "per_config_sample": {
+      "A_321_tbmlR_LR__upright__LR": {
+        "attested": true,
+        "order": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5",
+          "S6",
+          "S7",
+          "S8"
+        ],
+        "per_sign_counts": {
+          "S1": 3,
+          "S2": 1,
+          "S3": 6,
+          "S4": 1,
+          "S5": 4,
+          "S6": 2,
+          "S7": 6,
+          "S8": 2
+        },
+        "per_sign_values": {
+          "S1": [
+            "i",
+            "s",
+            ""
+          ],
+          "S2": [
+            "i"
+          ],
+          "S3": [
+            "a",
+            "i",
+            "l",
+            "m",
+            "o",
+            "þ"
+          ],
+          "S4": [
+            "i"
+          ],
+          "S5": [
+            "a",
+            "o",
+            "r",
+            "s"
+          ],
+          "S6": [
+            "þ",
+            "r"
+          ],
+          "S7": [
+            "R",
+            "a",
+            "l",
+            "o",
+            "r",
+            "s"
+          ],
+          "S8": [
+            "o",
+            "þ"
+          ]
+        },
+        "string_space_size": 1728
+      },
+      "A_321_tbmlR_LR__upright__RL": {
+        "attested": true,
+        "order": [
+          "S8",
+          "S7",
+          "S6",
+          "S5",
+          "S4",
+          "S3",
+          "S2",
+          "S1"
+        ],
+        "per_sign_counts": {
+          "S8": 2,
+          "S7": 6,
+          "S6": 2,
+          "S5": 4,
+          "S4": 1,
+          "S3": 6,
+          "S2": 1,
+          "S1": 3
+        },
+        "per_sign_values": {
+          "S8": [
+            "o",
+            "þ"
+          ],
+          "S7": [
+            "R",
+            "a",
+            "l",
+            "o",
+            "r",
+            "s"
+          ],
+          "S6": [
+            "þ",
+            "r"
+          ],
+          "S5": [
+            "a",
+            "o",
+            "r",
+            "s"
+          ],
+          "S4": [
+            "i"
+          ],
+          "S3": [
+            "a",
+            "i",
+            "l",
+            "m",
+            "o",
+            "þ"
+          ],
+          "S2": [
+            "i"
+          ],
+          "S1": [
+            "i",
+            "s",
+            ""
+          ]
+        },
+        "string_space_size": 1728
+      },
+      "A_321_tbmlR_LR__rotated_180__LR": {
+        "attested": true,
+        "order": [
+          "S8",
+          "S7",
+          "S6",
+          "S5",
+          "S4",
+          "S3",
+          "S2",
+          "S1"
+        ],
+        "per_sign_counts": {
+          "S8": 2,
+          "S7": 6,
+          "S6": 2,
+          "S5": 0,
+          "S4": 1,
+          "S3": 6,
+          "S2": 1,
+          "S1": 3
+        },
+        "per_sign_values": {
+          "S8": [
+            "o",
+            "þ"
+          ],
+          "S7": [
+            "R",
+            "a",
+            "l",
+            "o",
+            "r",
+            "s"
+          ],
+          "S6": [
+            "þ",
+            "r"
+          ],
+          "S5": [],
+          "S4": [
+            "i"
+          ],
+          "S3": [
+            "a",
+            "i",
+            "l",
+            "m",
+            "o",
+            "þ"
+          ],
+          "S2": [
+            "i"
+          ],
+          "S1": [
+            "i",
+            "s",
+            ""
+          ]
+        },
+        "string_space_size": 0
+      },
+      "C_321_tbmlR_RL__rotated_180__LR": {
+        "attested": true,
+        "order": [
+          "S8",
+          "S7",
+          "S6",
+          "S5",
+          "S4",
+          "S3",
+          "S2",
+          "S1"
+        ],
+        "per_sign_counts": {
+          "S8": 2,
+          "S7": 6,
+          "S6": 2,
+          "S5": 4,
+          "S4": 1,
+          "S3": 6,
+          "S2": 1,
+          "S1": 3
+        },
+        "per_sign_values": {
+          "S8": [
+            "o",
+            "þ"
+          ],
+          "S7": [
+            "R",
+            "a",
+            "l",
+            "o",
+            "r",
+            "s"
+          ],
+          "S6": [
+            "þ",
+            "r"
+          ],
+          "S5": [
+            "a",
+            "o",
+            "r",
+            "s"
+          ],
+          "S4": [
+            "i"
+          ],
+          "S3": [
+            "a",
+            "i",
+            "l",
+            "m",
+            "o",
+            "þ"
+          ],
+          "S2": [
+            "i"
+          ],
+          "S1": [
+            "i",
+            "s",
+            ""
+          ]
+        },
+        "string_space_size": 1728
+      },
+      "D_123_tbmlR_LR_sens__upright__LR": {
+        "attested": false,
+        "order": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5",
+          "S6",
+          "S7",
+          "S8"
+        ],
+        "per_sign_counts": {
+          "S1": 3,
+          "S2": 1,
+          "S3": 6,
+          "S4": 1,
+          "S5": 4,
+          "S6": 2,
+          "S7": 6,
+          "S8": 2
+        },
+        "per_sign_values": {
+          "S1": [
+            "i",
+            "s",
+            ""
+          ],
+          "S2": [
+            "i"
+          ],
+          "S3": [
+            "a",
+            "i",
+            "l",
+            "m",
+            "o",
+            "þ"
+          ],
+          "S4": [
+            "i"
+          ],
+          "S5": [
+            "R",
+            "a",
+            "l",
+            "s"
+          ],
+          "S6": [
+            "þ",
+            "r"
+          ],
+          "S7": [
+            "R",
+            "a",
+            "l",
+            "o",
+            "r",
+            "s"
+          ],
+          "S8": [
+            "l",
+            "m"
+          ]
+        },
+        "string_space_size": 1728
+      }
+    },
+    "zero_valid_configs": [
+      "A_321_tbmlR_LR__rotated_180__LR",
+      "A_321_tbmlR_LR__rotated_180__RL",
+      "B_321_tblmR_LR__rotated_180__LR",
+      "B_321_tblmR_LR__rotated_180__RL",
+      "C_321_tbmlR_RL__upright__LR",
+      "C_321_tbmlR_RL__upright__RL",
+      "D_123_tbmlR_LR_sens__rotated_180__LR",
+      "D_123_tbmlR_LR_sens__rotated_180__RL",
+      "E_123_tbmlR_RL_sens__upright__LR",
+      "E_123_tbmlR_RL_sens__upright__RL"
+    ]
+  },
+  "published_readings_check": {
+    "gustavson_2017_LR": "(s) i o i (o) þ - o  [S3=3:4, S5=3:4?, S7=unresolvable (>=5/>=4), S8=redundant 3:4]",
+    "gustavson_2017_RL": "o - þ (o) i o i (s)",
+    "nordby_2018_upright_LR": "i! i 4 i 2/5 * 5 3/4  [-> 's' at S5, 'o' at S8; S3=4, S7=5 single-value]",
+    "nordby_2018_rotated180_LR": "4/3 5 r! 3/4 i 4 i i!  [-> 'o' at S5 (contradicts 2/5 upright); S8=4/3]",
+    "all_published_connected_reading": false
+  },
+  "lexicon_hits_5plus": [],
+  "lexicon_hits_4_substr": {
+    "lioþ": {
+      "gloss": "lioð n. 'song/spell' (neuter; *lioþr is unattested)",
+      "unique_strings_containing": 42,
+      "sample": [
+        "iilioþRo",
+        "iilioþRþ",
+        "iilioþao"
+      ]
+    },
+    "siþi": {
+      "gloss": "siði m. 'sorcerer' (cf. Gustavson 2017: 8)",
+      "unique_strings_containing": 364,
+      "sample": [
+        "lRrsiþi",
+        "lRrsiþii",
+        "lRrsiþis"
+      ]
+    },
+    "þior": {
+      "gloss": "þiorr 'bull'",
+      "unique_strings_containing": 42,
+      "sample": [
+        "iiþiorRo",
+        "iiþiorRþ",
+        "iiþiorao"
+      ]
+    },
+    "þors": {
+      "gloss": "þurs / Þors",
+      "unique_strings_containing": 18,
+      "sample": [
+        "þorsiai",
+        "þorsiaii",
+        "þorsiais"
+      ]
+    }
+  },
+  "look_elsewhere_monte_carlo": {
+    "seed": 3754,
+    "mc_trials": 5000,
+    "alphabet_size": 16,
+    "lexicon_4_count": 71,
+    "lexicon_5plus_count": 11,
+    "effective_unique_strings_tested": 7488,
+    "mc_p_single_8rune_hits_any_4word": 0.0046,
+    "mc_p_single_8rune_hits_any_5word": 0.0,
+    "expected_uniform_hits_4word_across_space": 34.44,
+    "expected_uniform_hits_4word_analytical": 40.56,
+    "expected_uniform_hits_5word_analytical": 0.3142,
+    "analytical_p_specific_4gram_per_string": 7.629e-05,
+    "analytical_p_specific_5gram_per_string": 3.81e-06,
+    "analytical_p_specific_7gram_per_string": 7.5e-09,
+    "analytical_p_specific_8gram_per_string": 2.33e-10,
+    "bonferroni_expected_hits_any_specific_4gram_across_space": 0.5713,
+    "bonferroni_expected_hits_any_specific_5gram_across_space": 0.0286,
+    "interpretation": "Testing thousands of candidate 7-8 rune strings generated by unresolved sign ambiguity guarantees accidental 4-rune substring hits by look-elsewhere alone (~40.6 expected uniform hits), with zero full-length (7-8 rune) connected Old East/West Norse clause or charm formula and zero attested 5+-rune lexicon hits."
+  },
+  "source_artifacts": [
+    {
+      "file": "Sl-62-Sigtuna-Kv.-Professorn-4.pdf",
+      "bytes": 631258,
+      "sha256": "1de6ea0ecd7caf08a79e28b99aefad85079628470fe8f1bcabeef7bfaed6e4bc"
+    },
+    {
+      "file": "SD12-MK.pdf",
+      "bytes": 818864,
+      "sha256": "0e770c80e1e4ce17c37c72818054074635c1af4d33ccd31e34579af868e9eb25"
+    },
+    {
+      "file": "Nordby_2018_Lonnruner.pdf",
+      "bytes": 29412566,
+      "sha256": "bdcd3f4acdcb4fd7619bfdbd49dc336ce2908fe095aa7e7394fd896a03e48cb0"
+    }
+  ],
+  "lexicon_hits_5plus_count": 0,
+  "structural_pattern_note": {
+    "gustavson_vowel_skeleton": "S2=i, S3=o(3/4), S4=i, S5=o(3/4?), S8=o(3/4 doubled)",
+    "compare_nordby_p236_parallels": [
+      "*Vg 281 Lodose (þno repeated)",
+      "*Vg 283 Lodose (oootttaaarrr repeated)"
+    ],
+    "assessment": "The high repetition of 'i' and putative 'o' (3/4) plus doubled starburst S8 and non-binary crossing-diagonal signs S3 (4) and S7 (5) suggests either (a) damaged/experimental/pseudo-cryptic branch-rune formations ('fantasifulle konstruksjoner', Nordby 2018: 202) or (b) an apotropaic non-lexical/abbreviated sequence. Under either hypothesis, no unique plaintext is recoverable."
+  },
+  "information_theory": {
+    "max_entropy_8_yf16_runes_bits": 32.0,
+    "lost_aett_entropy_S3_S7_bits": 3.17,
+    "unique_connected_reading_found": false
+  }
+}
