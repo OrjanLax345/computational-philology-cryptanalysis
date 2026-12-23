@@ -1,0 +1,488 @@
+{
+  "target_id": "cat3752",
+  "object": "Bryggen runic stick N B556 (Bergen University Museum, BRM 0/79839)",
+  "archaeological_date": "ca. 1185 (Knirk correlation, Nordby 2018: 344)",
+  "side_label_mapping": "Nordby a = RuneS/Runor §B (-u mik man ek þik); Nordby b (b1, b2) = RuneS/Runor §A (-<b> þþþ · --)",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "sources": [
+    {
+      "label": "Nordby 2018 monograph (primary object catalogue)",
+      "citation": "Nordby, K. Jonas. 2018. Lønnruner. Kryptografi i runeinnskrifter fra vikingtid og middelalder. PhD diss., University of Oslo (pp. 50, 166-167, 175-186, 214-216, 260, 262, 344-345).",
+      "file": "Nordby_2018_Lonnruner.pdf",
+      "bytes": 29412566,
+      "sha256": "bdcd3f4acdcb4fd7619bfdbd49dc336ce2908fe095aa7e7394fd896a03e48cb0"
+    },
+    {
+      "label": "Kallstrom Humlegarden comparison report",
+      "citation": "Källström, Magnus. Ett runben från kvarteret Humlegården 12, Sigtuna, Uppland. Runrapport från Riksantikvarieämbetet (pp. 4-6).",
+      "url": "https://raa.diva-portal.org/smash/get/diva2%3A1234581/FULLTEXT01.pdf",
+      "file": "Kallstrom_Humlegarden_1234581.pdf",
+      "bytes": 444548,
+      "sha256": "8b8307831173e1017828058bdd98bb9e35a821846b27f018c88a364f96efe273"
+    },
+    {
+      "label": "RuneS database entry 3484",
+      "citation": "RuneS-Database (Göttingen Academy), Find 3484 = N B556.",
+      "url": "https://www.runesdb.de/en/find/3484",
+      "file": "runes_3484_B556.html",
+      "bytes": 62671,
+      "sha256": "1118b5fc1355668fcc2d61f12fcf82ede272cb88dd75cfe4b19ee3c0f9ba15fb"
+    },
+    {
+      "label": "Runor (Riksantikvarieämbetet) record",
+      "citation": "Runor database, N B556 (BRM 0/79839).",
+      "url": "https://app.raa.se/open/runor/inscription?id=a5cc1ad2-1c66-4318-a780-a02968ae2241",
+      "file": "linked_0.html",
+      "bytes": 125598,
+      "sha256": "d7c3fa8aa653a3c5ae68a3a4edd2c6780784f2dd02350fdf145eebb025d39231"
+    }
+  ],
+  "system_validity_5_4": {
+    "systems_tested": 11,
+    "valid_in_documented_systems": 0,
+    "valid_including_unattested_control": 2,
+    "details": [
+      {
+        "system": "YF 3-aett 6:5:5 standard (tbmlR), 3-2-1",
+        "source": "Nordby 2018: 175, 185-186 (DR Schl12)",
+        "attested_epigraphically": true,
+        "L_aett_5_4": null,
+        "R_aett_4_5": null,
+        "b2_1_minus_3_candidates_L_aett": [
+          "i",
+          "m",
+          "þ"
+        ],
+        "valid_for_5_4": false
+      },
+      {
+        "system": "YF 3-aett 6:5:5 l/m-transposed (tblmR), 3-2-1",
+        "source": "Nordby 2018: 342 (B490 Bryggen)",
+        "attested_epigraphically": true,
+        "L_aett_5_4": null,
+        "R_aett_4_5": null,
+        "b2_1_minus_3_candidates_L_aett": [
+          "i",
+          "l",
+          "þ"
+        ],
+        "valid_for_5_4": false
+      },
+      {
+        "system": "YF 3-aett 6:5:5 reversed (tbmlR), 1-2-3",
+        "source": "Nordby 2018: 167, 176-177 (isruna / Icelandic mss.)",
+        "attested_epigraphically": false,
+        "L_aett_5_4": null,
+        "R_aett_4_5": null,
+        "b2_1_minus_3_candidates_L_aett": [
+          "i",
+          "m",
+          "þ"
+        ],
+        "valid_for_5_4": false
+      },
+      {
+        "system": "YF 2-aett halfdeilur 8:8",
+        "source": "Nordby 2018: 166-167 (Membrana c. 1550)",
+        "attested_epigraphically": false,
+        "L_aett_5_4": null,
+        "R_aett_4_5": null,
+        "b2_1_minus_3_candidates_L_aett": [
+          "s",
+          "þ"
+        ],
+        "valid_for_5_4": false
+      },
+      {
+        "system": "YF 4-aett fjordeilur 4:4:4:4 (4-3-2-1)",
+        "source": "Nordby 2018: 167 (Liljegren 1832: 52)",
+        "attested_epigraphically": false,
+        "L_aett_5_4": null,
+        "R_aett_4_5": null,
+        "b2_1_minus_3_candidates_L_aett": [
+          "h",
+          "l",
+          "s",
+          "þ"
+        ],
+        "valid_for_5_4": false
+      },
+      {
+        "system": "YF 4-aett expanded 6:5:5:4 (1-2-3-4, incl. p,æ,g,d)",
+        "source": "Nordby 2018: 167 (Liljegren 1832: 52, literal ascending order)",
+        "attested_epigraphically": false,
+        "L_aett_5_4": null,
+        "R_aett_4_5": null,
+        "b2_1_minus_3_candidates_L_aett": [
+          "g",
+          "i",
+          "m",
+          "þ"
+        ],
+        "valid_for_5_4": false
+      },
+      {
+        "system": "YF 4-aett expanded 6:5:5:4 UNATTESTED reversed (4-3-2-1)",
+        "source": "Control permutation only (opposite of Liljegren 1832: 52 ascending order)",
+        "attested_epigraphically": false,
+        "L_aett_5_4": null,
+        "R_aett_4_5": "r",
+        "b2_1_minus_3_candidates_L_aett": [
+          "g",
+          "i",
+          "m",
+          "þ"
+        ],
+        "valid_for_5_4": true
+      },
+      {
+        "system": "YF 5-aett Bodley 572 fol. 41r (5-4-3-2-1)",
+        "source": "Nordby 2018: 50, Fig. 5 (Oxford ms., 10th/11th c.)",
+        "attested_epigraphically": false,
+        "L_aett_5_4": null,
+        "R_aett_4_5": null,
+        "b2_1_minus_3_candidates_L_aett": [
+          "i",
+          "k",
+          "l",
+          "t",
+          "þ"
+        ],
+        "valid_for_5_4": false
+      },
+      {
+        "system": "YF 5-aett Bodley 572 UNATTESTED reversed (1-2-3-4-5)",
+        "source": "Control permutation only (NOT in Bodley 572 ms.)",
+        "attested_epigraphically": false,
+        "L_aett_5_4": "R",
+        "R_aett_4_5": null,
+        "b2_1_minus_3_candidates_L_aett": [
+          "i",
+          "k",
+          "l",
+          "t",
+          "þ"
+        ],
+        "valid_for_5_4": true
+      },
+      {
+        "system": "YF 8-aett 2:2:2:2:2:2:2:2",
+        "source": "Nordby 2018: 167 (later Icelandic mss.)",
+        "attested_epigraphically": false,
+        "L_aett_5_4": null,
+        "R_aett_4_5": null,
+        "b2_1_minus_3_candidates_L_aett": [],
+        "valid_for_5_4": false
+      },
+      {
+        "system": "Elder Futhark 24-rune 3-aett 8:8:8",
+        "source": "Nordby 2018: 165-166 (3x8 division)",
+        "attested_epigraphically": false,
+        "L_aett_5_4": null,
+        "R_aett_4_5": null,
+        "b2_1_minus_3_candidates_L_aett": [
+          "e",
+          "i",
+          "þ"
+        ],
+        "valid_for_5_4": false
+      }
+    ]
+  },
+  "b1_analysis": {
+    "strict_2_2_unique_values": [
+      "n"
+    ],
+    "damaged_left_2to3_2_unique_values": [
+      "b",
+      "i",
+      "n",
+      "u"
+    ],
+    "note": "Under strict 2/2, all 8 attested 6:5:5 configs map identically to 'n' (nauðr). Allowing a lost 3rd left pocket (2..3/2) yields {n, u} (3-2-1 L=aett), {n, b} (1-2-3 L=aett), or {n, i} (R=aett).",
+    "per_config": [
+      {
+        "config": "3-2-1|tbmlR|L=aett",
+        "strict_2_2": "n",
+        "damaged_left_2to3_2": [
+          "n",
+          "u"
+        ]
+      },
+      {
+        "config": "3-2-1|tbmlR|R=aett",
+        "strict_2_2": "n",
+        "damaged_left_2to3_2": [
+          "i",
+          "n"
+        ]
+      },
+      {
+        "config": "3-2-1|tblmR|L=aett",
+        "strict_2_2": "n",
+        "damaged_left_2to3_2": [
+          "n",
+          "u"
+        ]
+      },
+      {
+        "config": "3-2-1|tblmR|R=aett",
+        "strict_2_2": "n",
+        "damaged_left_2to3_2": [
+          "i",
+          "n"
+        ]
+      },
+      {
+        "config": "1-2-3|tbmlR|L=aett",
+        "strict_2_2": "n",
+        "damaged_left_2to3_2": [
+          "b",
+          "n"
+        ]
+      },
+      {
+        "config": "1-2-3|tbmlR|R=aett",
+        "strict_2_2": "n",
+        "damaged_left_2to3_2": [
+          "i",
+          "n"
+        ]
+      },
+      {
+        "config": "1-2-3|tblmR|L=aett",
+        "strict_2_2": "n",
+        "damaged_left_2to3_2": [
+          "b",
+          "n"
+        ]
+      },
+      {
+        "config": "1-2-3|tblmR|R=aett",
+        "strict_2_2": "n",
+        "damaged_left_2to3_2": [
+          "i",
+          "n"
+        ]
+      }
+    ]
+  },
+  "b2_controls": {
+    "reversed_bodley_572_control": {
+      "forward": [
+        "þRi",
+        "kRi",
+        "iRi",
+        "tRi",
+        "lRi"
+      ],
+      "retrograde": [
+        "iRþ",
+        "iRk",
+        "iRi",
+        "iRt",
+        "iRl"
+      ],
+      "lexicon_hits": [],
+      "note": "Unattested control order (1-2-3-4-5, opposite of Bodley 572 ms. 5-4-3-2-1); yields 0 Old Norse words."
+    },
+    "liljegren_4aett_expanded_R_aett_control": {
+      "forward": [
+        "hri",
+        "nri",
+        "iri",
+        "ari",
+        "sri"
+      ],
+      "retrograde": [
+        "irh",
+        "irn",
+        "iri",
+        "ira",
+        "irs"
+      ],
+      "lexicon_hits": [],
+      "note": "UNATTESTED reversed control (4-3-2-1, opposite of Liljegren 1832: 52 ascending 1-2-3-4 printed in Nordby 2018: 167) with swapped R=aett (4/5='r', 3/?={h,n,i,a,s}); yields 0 Old Norse words."
+    },
+    "counterfactual_drop_b22_left_keep_right4": {
+      "std_321_tbmlR_L_aett_strings": [
+        "iai",
+        "iam",
+        "iaþ",
+        "ili",
+        "ilm",
+        "ilþ",
+        "ioi",
+        "iom",
+        "ioþ",
+        "mai",
+        "mli",
+        "moi",
+        "þai",
+        "þli",
+        "þoi"
+      ],
+      "std_hits": [],
+      "total_distinct_strings": 24,
+      "total_lexicon_hits": [],
+      "hit_glosses": {},
+      "per_config": [
+        {
+          "config": "3-2-1|tbmlR|L=aett",
+          "valid_strings": 15,
+          "strings": [
+            "iai",
+            "iam",
+            "iaþ",
+            "ili",
+            "ilm",
+            "ilþ",
+            "ioi",
+            "iom",
+            "ioþ",
+            "mai",
+            "mli",
+            "moi",
+            "þai",
+            "þli",
+            "þoi"
+          ],
+          "hits": []
+        },
+        {
+          "config": "3-2-1|tbmlR|R=aett",
+          "valid_strings": 0,
+          "hits": []
+        },
+        {
+          "config": "3-2-1|tblmR|L=aett",
+          "valid_strings": 15,
+          "strings": [
+            "iai",
+            "ial",
+            "iaþ",
+            "imi",
+            "iml",
+            "imþ",
+            "ioi",
+            "iol",
+            "ioþ",
+            "lai",
+            "lmi",
+            "loi",
+            "þai",
+            "þmi",
+            "þoi"
+          ],
+          "hits": []
+        },
+        {
+          "config": "3-2-1|tblmR|R=aett",
+          "valid_strings": 0,
+          "hits": []
+        },
+        {
+          "config": "1-2-3|tbmlR|L=aett",
+          "valid_strings": 15,
+          "strings": [
+            "iai",
+            "iam",
+            "iaþ",
+            "ili",
+            "ilm",
+            "ilþ",
+            "ioi",
+            "iom",
+            "ioþ",
+            "mai",
+            "mli",
+            "moi",
+            "þai",
+            "þli",
+            "þoi"
+          ],
+          "hits": []
+        },
+        {
+          "config": "1-2-3|tbmlR|R=aett",
+          "valid_strings": 0,
+          "hits": []
+        },
+        {
+          "config": "1-2-3|tblmR|L=aett",
+          "valid_strings": 15,
+          "strings": [
+            "iai",
+            "ial",
+            "iaþ",
+            "imi",
+            "iml",
+            "imþ",
+            "ioi",
+            "iol",
+            "ioþ",
+            "lai",
+            "lmi",
+            "loi",
+            "þai",
+            "þmi",
+            "þoi"
+          ],
+          "hits": []
+        },
+        {
+          "config": "1-2-3|tblmR|R=aett",
+          "valid_strings": 0,
+          "hits": []
+        }
+      ]
+    }
+  },
+  "look_elsewhere_controls": {
+    "reversed_bodley_10_candidates": {
+      "word_length": 3,
+      "alphabet_size": 16,
+      "total_rune_strings": 4096,
+      "lexicon_size": 68,
+      "single_random_string_hit_rate": 0.016602,
+      "candidates_tested": 10,
+      "expected_hits_by_chance": 0.166,
+      "exact_familywise_p_ge_1_hit": 0.154304,
+      "mc_trials": 20000,
+      "mc_seed": 3752,
+      "mc_p_ge_1_hit": 0.1533,
+      "mc_mean_hits": 0.165
+    },
+    "liljegren_4aett_10_candidates": {
+      "word_length": 3,
+      "alphabet_size": 16,
+      "total_rune_strings": 4096,
+      "lexicon_size": 68,
+      "single_random_string_hit_rate": 0.016602,
+      "candidates_tested": 10,
+      "expected_hits_by_chance": 0.166,
+      "exact_familywise_p_ge_1_hit": 0.154304,
+      "mc_trials": 20000,
+      "mc_seed": 3753,
+      "mc_p_ge_1_hit": 0.1528,
+      "mc_mean_hits": 0.165
+    },
+    "counterfactual_drop_b22_left": {
+      "word_length": 3,
+      "alphabet_size": 16,
+      "total_rune_strings": 4096,
+      "lexicon_size": 68,
+      "single_random_string_hit_rate": 0.016602,
+      "candidates_tested": 24,
+      "expected_hits_by_chance": 0.398,
+      "exact_familywise_p_ge_1_hit": 0.331637,
+      "mc_trials": 20000,
+      "mc_seed": 3752,
+      "mc_p_ge_1_hit": 0.32855,
+      "mc_mean_hits": 0.395
+    }
+  },
+  "lexicon_counts": {
+    "ON_LEX_3_size": 68
+  }
+}
