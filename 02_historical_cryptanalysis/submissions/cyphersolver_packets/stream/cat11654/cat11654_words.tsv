@@ -1,0 +1,41 @@
+token_id	line	word_index	glyphs	punct_before	punct_after	strict_decode	editorial_reading	matches_editorial	note
+L1W1	1	1	D4 O_BAR D1 QMARK			DEAR	DEAR	yes	
+L1W2	1	2	D7 HASH D9 DASH			GUIN	GUIN	yes	salutation short for addressee Guinevere
+L2W1	2	1	D9			I	I	yes	
+L2W2	2	2	DASH_DOT SEMI O_PLAIN O_PLAIN SEMI DASH_DOT O_BAR			SOPPOSE	SUPPOSE	no	writer encoded O (;) instead of U (#) -> strict SOPPOSE
+L2W3	2	3	T_ONEBAR D8 D1 T_ONEBAR			THAT	THAT	yes	
+L3W1	3	1	TRI_DOT SEMI HASH			YOU	YOU	yes	
+L3W2	3	2	EQ O_BAR QMARK O_BAR			WERE	WERE	yes	
+L3W3	3	3	QMARK D1 T_ONEBAR D8 O_BAR QMARK			RATHER	RATHER	yes	
+L4W1	4	1	DASH_DOT HASH QMARK O_PLAIN QMARK D9 DASH_DOT O_BAR D4			SURPRISED	SURPRISED	yes	
+L4W2	4	2	T_ONEBAR SEMI			TO	TO	yes	wide single one-bar T glyph + semicolon
+L4W3	4	3	D8 D1 C_SMALL O_BAR			HAVE	HAVE	yes	
+L5W1	5	1	STAR O_BAR			ME	ME	yes	underlined in ink on postcard
+L5W2	5	2	D3 D1 L_CURVE L_CURVE			CALL	CALL	yes	
+L5W3	5	3	TRI_DOT SEMI HASH			YOU	YOU	yes	
+L5W4	5	4	HASH O_PLAIN		.	UP	UP.	yes	ink period after O_PLAIN
+L6W1	6	1	EQ D1 DASH			WAN	WAS	no	plain dash written over printed O/R of CORRESPONDENCE; sub-dot omitted or occluded -> strict WAN
+L6W2	6	2	D1 EQ			AW	AW	yes	split from AWFULLY by clear space
+L6W3	6	3	D6 HASH L_CURVE L_CURVE TRI_DOT			FULLY	FULLY	yes	continuation of AWFULLY
+L6W4	6	4	DASH_DOT SEMI QMARK QMARK TRI_DOT			SORRY	SORRY	yes	
+L6W5	6	5	D9			I	I	yes	
+L6W6	6	6	D4 D9 D4			DID	DID	yes	joined across line break with L07W1 NT
+L7W1	7	1	DASH T_ONEBAR			NT	NT	yes	DIDNT split across line break without hyphen/apostrophe
+L7W2	7	2	DASH_DOT O_BAR O_BAR			SEE	SEE	yes	
+L7W3	7	3	TRI_DOT SEMI HASH			YOU	YOU	yes	
+L7W4	7	4	D2 HASH T_ONEBAR			BUT	BUT	yes	shows two-bar U (#) directly beside one-bar T (tt)
+L7W5	7	5	DASH O_BAR C_SMALL O_BAR QMARK			NEVER	NEVER	yes	
+L8W1	8	1	STAR			M	M	yes	slight gap before IND (MIND split slightly by handwriting spacing)
+L8W2	8	2	D9 DASH D4			IND	IND	yes	continuation of MIND
+L8W3	8	3	D9			I	I	yes	
+L8W4	8	4	EQ D9 L_CURVE L_CURVE			WILL	WILL	yes	
+L8W5	8	5	DASH_DOT SEMI STAR O_BAR			SOME	SOME	yes	
+L8W6	8	6	T_ONEBAR D9 STAR O_BAR		.	TIME	TIME.	yes	baseline period . directly beneath the upper-right bar of O_BAR (E)
+L9W1	9	1	D9			I	I	yes	
+L9W2	9	2	D8 SEMI O_PLAIN O_BAR			HOPE	HOPE	yes	
+L9W3	9	3	TRI_DOT SEMI HASH			YOU	YOU	yes	
+L9W4	9	4	EQ D9 L_CURVE L_CURVE			WILL	WILL	yes	
+L9W5	9	5	D1 DASH DASH_DOT			ANS	ANS	yes	1908 abbreviation for answer
+L10W1	10	1	T_ONEBAR D8 D9 DASH_DOT			THIS	THIS	yes	H and I overlapped by MARION postmark arc
+L10W2	10	2	PLUS D9 D4 D4 SEMI	""""	""""	KIDDO	"""KIDDO"""	yes	enclosed in ink quotation marks
+L10W3	10	3	D7 O_BAR D4			GED	GED	yes	sender initials or nickname; D7 matches L01W2 GUIN

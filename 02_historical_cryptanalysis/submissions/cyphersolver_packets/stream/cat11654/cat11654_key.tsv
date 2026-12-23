@@ -1,0 +1,23 @@
+glyph_id	ink_symbol	plaintext	occurrences	attestation_tier	first_attested	locations	note
+D1	1	A	8	multi	L1W1	L1W1,L2W3,L3W3,L4W3,L5W2,L6W1,L6W2,L9W5	digit 1 / straight slanted slash (distinct from curved L)
+D2	2	B	1	singleton	L7W4	L7W4	digit 2
+D3	3	C	1	singleton	L5W2	L5W2	digit 3
+D4	4	D	8	multi	L1W1	L1W1,L4W1,L6W6,L8W2,L10W2,L10W3	digit 4
+O_BAR	o-	E	16	multi	L1W1	L1W1,L2W2,L3W2,L3W3,L4W1,L4W3,L5W1,L7W2,L7W5,L8W5,L8W6,L9W2,L10W3	small circle with upper-right horizontal bar (masks position 5; distinct from plain circle P)
+D6	6	F	1	singleton	L6W3	L6W3	digit 6
+D7	7	G	2	multi	L1W2	L1W2,L10W3	digit 7 (salutation GUIN and signature GED)
+D8	8	H	5	multi	L2W3	L2W3,L3W3,L4W3,L9W2,L10W1	digit 8
+D9	9	I	13	multi	L1W2	L1W2,L2W1,L4W1,L6W5,L6W6,L8W2,L8W3,L8W4,L8W6,L9W1,L9W4,L10W1,L10W2	digit 9
+PLUS	+	K	1	singleton	L10W2	L10W2	two-stroke cross + (distinct from three-stroke asterisk M)
+L_CURVE	/	L	8	multi	L5W2	L5W2,L6W3,L8W4,L9W4	curved upward-right stroke (distinct from straight slash A)
+STAR	*	M	4	multi	L5W1	L5W1,L8W1,L8W5,L8W6	three-stroke asterisk * (distinct from two-stroke cross K)
+DASH	-	N	6	multi	L1W2	L1W2,L6W1,L7W1,L7W5,L8W2,L9W5	plain horizontal dash without sub-dot (note: L06W1 omits/occludes dot for S)
+SEMI	;	O	11	multi	L2W2	L2W2,L3W1,L4W2,L5W3,L6W4,L7W3,L8W5,L9W2,L9W3,L10W2	semicolon (dot over hook; writer uses it twice in L02W2 SOPPOSE)
+O_PLAIN	o	P	5	multi	L2W2	L2W2,L4W1,L5W4,L9W2	plain small circle with no bar (distinct from O_BAR E)
+QMARK	?	R	9	multi	L1W1	L1W1,L3W2,L3W3,L4W1,L6W4,L7W5	question mark (hook over dot)
+DASH_DOT	-.	S	9	multi	L2W2	L2W2,L4W1,L6W4,L7W2,L8W5,L9W5,L10W1	horizontal dash with dot directly underneath (distinct from plain dash N)
+T_ONEBAR	tt	T	8	multi	L2W3	L2W3,L3W3,L4W2,L7W1,L7W4,L8W6,L10W1	two slanted verticals crossed by ONE horizontal bar (distinct from two-bar hash U)
+HASH	#	U	9	multi	L1W2	L1W2,L3W1,L4W1,L5W3,L5W4,L6W3,L7W3,L7W4,L9W3	hash mark: two slanted verticals crossed by TWO horizontal bars (distinct from one-bar T)
+C_SMALL	c	V	2	multi	L4W3	L4W3,L7W5	small curved c
+EQ	=	W	5	multi	L3W2	L3W2,L6W1,L6W2,L8W4,L9W4	equals sign =
+TRI_DOT	:.	Y	6	multi	L3W1	L3W1,L5W3,L6W3,L6W4,L7W3,L9W3	three dots in triangle formation (therefore sign)

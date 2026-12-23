@@ -1,0 +1,129 @@
+{
+  "catalogue_id": 11654,
+  "hcportal_id": 1499,
+  "postcard_code": "pc_hcp_180",
+  "title": "Number-and-sign cipher postcard from Marion to Appleton, Wisconsin, 1908",
+  "shelfmark": "HCPortal collection, HCPortal 1499, pc_hcp_180",
+  "date_postmark": "14 November 1908, 8 PM, Marion, Wis.",
+  "addressee": "Guinevere Laubenstein, 702. Durky. St. [Durkee St.], Appleton, Wis.",
+  "verdict": "FULL_BREAK",
+  "cipher_type": "monoalphabetic_substitution_digits_and_signs",
+  "key_structure_note": "A-I mapped sequentially to digits 1-9 except E=o- (masks 5); remaining letters use punctuation/signs, including one-bar T (tt) vs two-bar U (#).",
+  "source_files": [
+    {
+      "file": "adr_large.jpg",
+      "portal_name": "pc_hcp_180_adr-large.jpg",
+      "url": "https://api.hcportal.eu/media/4558/conversions/pc_hcp_180_adr-large.jpg",
+      "role": "address_and_cipher_side",
+      "dimensions": "1024x674",
+      "bytes": 115140,
+      "sha256": "385317ea96169b6157f078541268713759bd0730c0ffebb9bc2ad2e06a4207c5"
+    },
+    {
+      "file": "pic_large.jpg",
+      "portal_name": "pc_hcp_180_pic-large.jpg",
+      "url": "https://api.hcportal.eu/media/4557/conversions/pc_hcp_180_pic-large.jpg",
+      "role": "picture_and_plaintext_note_side",
+      "dimensions": "1024x674",
+      "bytes": 110619,
+      "sha256": "bd1987e1d1023099b5dbc63690a074b67828aec27885c24cae93e9cf2b46a44c"
+    }
+  ],
+  "stats": {
+    "line_count": 10,
+    "word_count": 40,
+    "glyph_count": 138,
+    "strict_decoded_glyphs": 138,
+    "strict_decoded_glyph_pct": 100.0,
+    "strict_complete_words": 38,
+    "strict_complete_word_pct": 95.0,
+    "forward_reencryption_exact": true,
+    "active_key_entries": 22,
+    "entries_attested_ge2": 18,
+    "entries_singleton_1x": 4,
+    "unattested_letters": [
+      "J",
+      "Q",
+      "X",
+      "Z"
+    ],
+    "bijective": true,
+    "index_of_coincidence": 0.0572
+  },
+  "anomalies": [
+    {
+      "location": "L2W2",
+      "raw_glyphs": "DASH_DOT SEMI O_PLAIN O_PLAIN SEMI DASH_DOT O_BAR",
+      "strict_decode": "SOPPOSE",
+      "editorial_reading": "SUPPOSE",
+      "classification": "writer_spelling_or_encoding_slip",
+      "detail": "Both semicolon tokens match identically at 6x zoom; writer encoded O (;) rather than U (#)."
+    },
+    {
+      "location": "L6W1",
+      "raw_glyphs": "EQ D1 DASH",
+      "strict_decode": "WAN",
+      "editorial_reading": "WAS",
+      "classification": "omitted_or_occluded_diacritic",
+      "detail": "Plain dash sits directly above the printed dark O/R of CORRESPONDENCE; darker ink overlap on printed R is consistent with an omitted or visually occluded S sub-dot."
+    },
+    {
+      "location": "L6W2-L6W3",
+      "raw_glyphs": "D1 EQ / D6 HASH L_CURVE L_CURVE TRI_DOT",
+      "strict_decode": "AW FULLY",
+      "editorial_reading": "AWFULLY",
+      "classification": "word_spacing_split",
+      "detail": "Clear gap separates AW and FULLY on line 6."
+    },
+    {
+      "location": "L6W6-L7W1",
+      "raw_glyphs": "D4 D9 D4 / DASH T_ONEBAR",
+      "strict_decode": "DID / NT",
+      "editorial_reading": "DIDN'T",
+      "classification": "line_break_without_hyphen",
+      "detail": "Contraction split across line break with no hyphen or apostrophe."
+    },
+    {
+      "location": "L8W1-L8W2",
+      "raw_glyphs": "STAR / D9 DASH D4",
+      "strict_decode": "M IND",
+      "editorial_reading": "MIND",
+      "classification": "spacing_variation",
+      "detail": "Slightly wider gap after M (asterisk) before IND."
+    },
+    {
+      "location": "L9W5",
+      "raw_glyphs": "D1 DASH DASH_DOT",
+      "strict_decode": "ANS",
+      "editorial_reading": "ANS.",
+      "classification": "period_abbreviation",
+      "detail": "Standard 1908 postcard abbreviation for 'answer'."
+    }
+  ],
+  "lines_strict": {
+    "L01": "DEAR GUIN",
+    "L02": "I SOPPOSE THAT",
+    "L03": "YOU WERE RATHER",
+    "L04": "SURPRISED TO HAVE",
+    "L05": "ME CALL YOU UP.",
+    "L06": "WAN AW FULLY SORRY I DID",
+    "L07": "NT SEE YOU BUT NEVER",
+    "L08": "M IND I WILL SOME TIME.",
+    "L09": "I HOPE YOU WILL ANS",
+    "L10": "THIS \"KIDDO\" GED"
+  },
+  "lines_editorial": {
+    "L01": "DEAR GUIN",
+    "L02": "I SUPPOSE THAT",
+    "L03": "YOU WERE RATHER",
+    "L04": "SURPRISED TO HAVE",
+    "L05": "ME CALL YOU UP.",
+    "L06": "WAS AW FULLY SORRY I DID",
+    "L07": "NT SEE YOU BUT NEVER",
+    "L08": "M IND I WILL SOME TIME.",
+    "L09": "I HOPE YOU WILL ANS",
+    "L10": "THIS \"KIDDO\" GED"
+  },
+  "picture_side_plaintext": "Does this look familiar to you? Hope you'll be down for the dance (ahem) Yes I really do. I've been having a grand time this vacation I can tell you.",
+  "picture_side_caption": "GARFIELD AVE. MARION, WIS. No. 1"
+}
