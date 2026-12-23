@@ -1,0 +1,49 @@
+token_id	line	raw_ink	normalized	category	moreing_1888	moreing_1891	meyer_1880	abc4_1881	notes
+T01	1	Frankfurt	frankfurt	PROPER_NAME	-	-	-	-	destination city (Frankfurt am Main)
+T02	1	Main-	main	PROPER_NAME	-	-	-	-	destination city with short dash before T03
+T03	1	adducing	adducing	CODEWORD	0	1	0	0	caret correction over s/d in raw ink (asducing->adducing); Moreing 1891 no. 445
+T04	1	oxgoad	oxgoad	CODEWORD	0	0	0	1	Moreing 1891 has plural Oxgoads; ABC 4th has Oxgoad
+T05	2	promenade	promenade	CODEWORD	0	1	1	1	Moreing 1891 no. 24953; Meyer 1880 no. 442; ABC 4th no. 10961
+T06	2	actionaer	actionaer	CLEAR_DE_NAME	0	0	0	0	German Der Aktionär (Frankfurt financial weekly)
+T07	2	and	and	CLEAR_EN	-	-	-	-	cleartext English
+T08	2	remit	remit	CLEAR_EN	-	-	-	-	cleartext English
+T09	2	sonneman	sonneman	CLEAR_DE_NAME	0	0	0	0	Leopold Sonnemann (founder/publisher, Frankfurter Zeitung)
+T10	3	packsaddle	packsaddle	CODEWORD	1	1	1	0	Moreing 1888 no. 10247; Moreing 1891 no. 22421
+T11	3	splendid	splendid	CLEAR_EN	-	-	-	-	cleartext English
+T12	3	crop	crop	CLEAR_EN	-	-	-	-	cleartext English
+T13	3	further.	further	CLEAR_EN	-	-	-	-	cleartext English; period in ink
+T14	3	facing	facing	CLEAR_EN	-	-	-	-	dry press-transfer gap across middle letters; clearly readable at 2x
+T15	4	deficit	deficit	CLEAR_EN	-	-	-	-	cleartext English
+T16	4	and	and	CLEAR_EN	-	-	-	-	cleartext English
+T17	4	fall	fall	CLEAR_EN	-	-	-	-	cleartext English
+T18	4	silver	silver	CLEAR_EN	-	-	-	-	cleartext English
+T19	4	government	government	CLEAR_EN	-	-	-	-	cleartext English
+T20	4	decreed	decreed	CLEAR_EN	-	-	-	-	cleartext English
+T21	5	new	new	CLEAR_EN	-	-	-	-	cleartext English
+T22	5	duties	duties	CLEAR_EN	-	-	-	-	cleartext English
+T23	5	profligacy	profligacy	CODEWORD	0	1	1	1	Meyer 1880 no. 417
+T24	5	homilies	homilies	CODEWORD	1	0	0	0	Moreing 1888 no. 6883
+T25	5	oppressing	oppressing	CODEWORD	0	1	1	1	Moreing 1891 no. 21690; op-/or- cluster
+T26	6	opobalsam	opobalsam	CODEWORD	1	1	0	0	Moreing 1891 no. 21670; repeats at T32; op-/or- cluster
+T27	6	and	and	CLEAR_EN	-	-	-	-	cleartext English
+T28	6	ersparnisse	ersparnisse	CLEAR_DE_NAME	0	0	0	0	German Ersparnisse (savings/economies)
+T29	6	opsiometer	opsiometer	CODEWORD	1	1	0	0	op-/or- cluster
+T30	6	total	total	CLEAR_EN	-	-	-	-	cleartext English
+T31	7	oracular	oracular	CODEWORD	1	1	1	0	op-/or- cluster
+T32	7	opobalsam	opobalsam	CODEWORD	1	1	0	0	repeat of T26; op-/or- cluster
+T33	7	in	in	CLEAR_EN	-	-	-	-	cleartext English
+T34	7	total	total	CLEAR_EN	-	-	-	-	cleartext English
+T35	7	former	former	CLEAR_EN	-	-	-	-	cleartext English
+T36	7	budget	budget	CLEAR_EN	-	-	-	-	cleartext English
+T37	8	macrouran	macrouran	CODEWORD	1	0	0	0	Moreing 1888 no. 8515
+T38	8	millions	millions	CLEAR_EN	-	-	-	-	cleartext English
+T39	8	and	and	CLEAR_EN	-	-	-	-	cleartext English
+T40	8	if	if	CLEAR_EN	-	-	-	-	cleartext English
+T41	8	this	this	CLEAR_EN	-	-	-	-	cleartext English
+T42	8	reduction	reduction	CLEAR_EN	-	-	-	-	cleartext English
+T43	9	not	not	CLEAR_EN	-	-	-	-	cleartext English
+T44	9	unspotted	unspotted	CODEWORD	0	1	1	0	Moreing 1891 numerical table value 25
+T45	9	further	further	CLEAR_EN	-	-	-	-	cleartext English
+T46	9	reducing	reducing	CLEAR_EN	-	-	-	-	cleartext English
+T47	9	expenses.	expenses	CLEAR_EN	-	-	-	-	dry press-transfer gap; visible -p- and -es.
+T48	10	toryism.	toryism	CODEWORD	1	0	1	1	Moreing 1888; ABC 4th no. 14416; period in ink

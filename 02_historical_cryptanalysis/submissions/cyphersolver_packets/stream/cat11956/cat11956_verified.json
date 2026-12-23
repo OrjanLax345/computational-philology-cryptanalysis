@@ -1,0 +1,87 @@
+{
+  "catalogue_id": 11956,
+  "cehm_archivo_no": 248108,
+  "title": "Limantour to Herzberg, Effectenbank, Frankfurt, budget telegram in code words, 7 July 1893",
+  "shelfmark": "CEHM-Carso, CDLIV.Copiadores.Ministro-I.1.Libro1.187",
+  "date": "México, Julio 7 de 1,893",
+  "sender": "José Yves Limantour (signed 'Pase / Limantour')",
+  "addressee": "Herzberg Effectenbank, Frankfurt Main",
+  "language": "English (with 3 German terms/names and 13 commercial/private codewords)",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "plaintext_recovered": false,
+  "ai_credit": "Google Gemini (via Google Antigravity)",
+  "license": "MIT",
+  "neighbor_sweep": {
+    "leaves_checked": [
+      184,
+      185,
+      186,
+      188,
+      189,
+      190
+    ],
+    "notes": "All HTTP 200. Leaf 188 is marked 'DOCUMENTO FALTANTE DE ORIGEN DE PROCEDENCIA'; leaves 184-186 and 189-190 are unrelated July 5/7 1893 Spanish letters (no clear parallel of the Herzberg telegram)."
+  },
+  "prior_work_check": "Local catalogue/repo tree search returned only the catalogue index entry for 11956; no prior transcription, codebook identification, or solution.",
+  "transcription": {
+    "header": "México, Julio 7 de 1,893. / Herzberg Effectenbank.",
+    "signoff": "Pase / Limantour",
+    "lines": {
+      "L1": "Frankfurt Main- adducing oxgoad",
+      "L2": "promenade actionaer and remit sonneman",
+      "L3": "packsaddle splendid crop further. facing",
+      "L4": "deficit and fall silver government decreed",
+      "L5": "new duties profligacy homilies oppressing",
+      "L6": "opobalsam and ersparnisse opsiometer total",
+      "L7": "oracular opobalsam in total former budget",
+      "L8": "macrouran millions and if this reduction",
+      "L9": "not unspotted further reducing expenses.",
+      "L10": "toryism."
+    },
+    "notes": "T03 shows a small caret correction above s/d (asducing->adducing); T14 'facing' and T47 'expenses.' have dry press-transfer skips but remain legible at 2x contrast-enhanced zoom."
+  },
+  "metrics": {
+    "total_tokens": 48,
+    "category_counts": {
+      "CLEAR_DE_NAME": 3,
+      "CLEAR_EN": 29,
+      "CODEWORD": 14,
+      "PROPER_NAME": 2
+    },
+    "codeword_occurrences": 14,
+    "codeword_distinct": 13,
+    "repeated_codewords": {
+      "opobalsam": 2
+    },
+    "op_or_occurrences": 5,
+    "op_or_distinct": 4,
+    "op_or_words": [
+      "opobalsam",
+      "oppressing",
+      "opsiometer",
+      "oracular"
+    ],
+    "p_op_or_at_002": 5.509e-06,
+    "p_op_or_at_005": 0.0004274,
+    "moreing_1888_exact": 7,
+    "moreing_1891_exact": 9,
+    "moreing_union_exact": 12,
+    "codebooks_tested": 47,
+    "max_single_codebook_hits": 9,
+    "max_single_codebooks": [
+      "newgeneralmining00morerich.txt",
+      "generalminingnew00morerich.txt"
+    ]
+  },
+  "sources": [
+    {
+      "file": "CDLIV.Copiadores.Ministro-I.1.Libro1.187.0001.jpg",
+      "role": "single-sided press-copy leaf (folio 187, CEHM Archivo No. 248,108; .0002.jpg HTTP 404)",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/Copiadores/Ministro-I/1/Libro1/187/CDLIV.Copiadores.Ministro-I.1.Libro1.187.0001.jpg",
+      "format": "JPEG",
+      "dimensions": "1816x2393",
+      "bytes": 1446146,
+      "sha256": "b70694d82f2b80133771c7f072e7afd2fa160249bece54a8299672e6932db077"
+    }
+  ]
+}
