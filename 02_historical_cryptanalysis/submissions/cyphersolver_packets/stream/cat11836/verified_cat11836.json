@@ -1,0 +1,137 @@
+{
+  "catalogue_id": 11836,
+  "title": "H.W. Rumpf to Abel Tassin d'Alonne, cipher left unread, Stockholm, 14 November 1716, with letters of 1712 and 1718",
+  "shelfmark": "Nationaal Archief, The Hague, 3.01.19 Heinsius, inv. 1969, 1725 and 2030; Briefwisseling Heinsius 18 no. 142 (p. 95), 13 no. 219 (p. 156), and 18 no. 743 (pp. 447-448, H.A. 2030)",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "catalog_correction": "Catalogue cites '18 no. 309', which in Briefwisseling Heinsius vol. 18 (p. 194) is a Sauniere de l'Hermitage letter (16 March 1717). H.W. Rumpf's H.A. 2030 dispatch of 2 April 1718 (referencing his 19 and 23 March 1718 letters) is vol. 18 no. 743 (pp. 447-448), printed already deciphered in italics.",
+  "source_files": [
+    {
+      "file": "v18_p103.jpg",
+      "portal_name": "heinsius_18_GS244_094.jpg",
+      "url": "https://resources.huygens.knaw.nl/retroapp/service_heinsius/18_244/images/heinsius_18_GS244_094.jpg",
+      "role": "vol18_no142_start_p94",
+      "dimensions": "872x1379",
+      "bytes": 209505,
+      "sha256": "5b42c95fe803feb17ea2dc9e8ccab4815e990914ca1c50290ec1b0343181e2dd"
+    },
+    {
+      "file": "v18_p104.jpg",
+      "portal_name": "heinsius_18_GS244_095.jpg",
+      "url": "https://resources.huygens.knaw.nl/retroapp/service_heinsius/18_244/images/heinsius_18_GS244_095.jpg",
+      "role": "vol18_no142_cipher_p95",
+      "dimensions": "864x1376",
+      "bytes": 214363,
+      "sha256": "142f7eae4cc8b902f19bb20f09903bbccc00d495139512b5cc2f348415e5fc22"
+    },
+    {
+      "file": "v13_p164.jpg",
+      "portal_name": "heinsius_13_GS224_156.jpg",
+      "url": "https://resources.huygens.knaw.nl/retroapp/service_heinsius/13_224/images/heinsius_13_GS224_156.jpg",
+      "role": "vol13_no219_cipher_p156",
+      "dimensions": "868x1378",
+      "bytes": 227678,
+      "sha256": "d7766a8572bc2470b1ed2c899fba7020ed19359bc6bef9906aad95d30df16b97"
+    },
+    {
+      "file": "v18_p456.jpg",
+      "portal_name": "heinsius_18_GS244_447.jpg",
+      "url": "https://resources.huygens.knaw.nl/retroapp/service_heinsius/18_244/images/heinsius_18_GS244_447.jpg",
+      "role": "vol18_no743_ha2030_p447",
+      "dimensions": "864x1376",
+      "bytes": 184031,
+      "sha256": "ac048b004c2af4ea83223f91da55f1e497a711f17bf5aa1fd7c12f17e1dde73a"
+    },
+    {
+      "file": "v18_p457.jpg",
+      "portal_name": "heinsius_18_GS244_448.jpg",
+      "url": "https://resources.huygens.knaw.nl/retroapp/service_heinsius/18_244/images/heinsius_18_GS244_448.jpg",
+      "role": "vol18_no743_ha2030_p448",
+      "dimensions": "872x1379",
+      "bytes": 190448,
+      "sha256": "21e5f77f7a41b968ca13849903a2ce599d9bf99ce8a8f8edfe0dccb3a54838ff"
+    }
+  ],
+  "stats": {
+    "blocks_142": 6,
+    "tokens_142": 208,
+    "unique_142": 64,
+    "min_code_142": 1,
+    "max_code_142": 77,
+    "ic_142": 0.0186,
+    "blocks_219": 2,
+    "tokens_219": 27,
+    "unique_219": 17,
+    "ic_219": 0.037,
+    "total_tokens": 235,
+    "total_unique_codes": 66,
+    "ic_combined": 0.0183,
+    "overlap_219_in_142": 15,
+    "codes_only_in_219": [
+      14,
+      40
+    ],
+    "missing_142_in_1_to_77": [
+      7,
+      10,
+      12,
+      14,
+      21,
+      24,
+      30,
+      40,
+      41,
+      50,
+      56,
+      62,
+      71
+    ]
+  },
+  "repeated_bigrams_142_ge3": [
+    {
+      "bigram": "44 37",
+      "count": 4
+    },
+    {
+      "bigram": "47 53",
+      "count": 4
+    }
+  ],
+  "repeated_trigrams_142_ge2": [
+    {
+      "trigram": "76 47 53",
+      "count": 2
+    }
+  ],
+  "shared_219_motifs": {
+    "25 47": "C1 pos 4-5 & 12-13; C2 pos 3-4",
+    "28 59 19": "C1 pos 6-8; C2 pos 7-9",
+    "15 52": "C1 pos 14-15; C2 pos 11-12",
+    "47 15 42 (cross-letter)": "219 C1->47 15 and C2->15 42; 142 B5 contains 47 15 42 19"
+  },
+  "negative_sweeps": [
+    {
+      "method": "real_french_calibration_p95",
+      "result": "-3.87/quadgram on n=195 clear Rumpf French from same page"
+    },
+    {
+      "method": "fr26_homophonic_sa_unconstrained_soft_lam3",
+      "result": "-3.81/quadgram (overfits past real French -3.87/q without valid text)"
+    },
+    {
+      "method": "fr26_homophonic_sa_drop74_lam3",
+      "result": "-3.76/quadgram (overfits past real French -3.87/q without valid text)"
+    },
+    {
+      "method": "fr26_homophonic_sa_cap_e6c3_lam8",
+      "result": "-4.27/quadgram (non-French output)"
+    },
+    {
+      "method": "fr26_homophonic_sa_b2_cribs_5",
+      "result": "-4.53 to -4.77/quadgram (non-French output)"
+    },
+    {
+      "method": "modular_collapse_and_shift_mod20_to_26",
+      "result": "noise (-5.51 to -5.94/quadgram); no periodic IC spike"
+    }
+  ]
+}
