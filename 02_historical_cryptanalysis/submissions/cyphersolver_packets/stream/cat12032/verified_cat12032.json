@@ -1,0 +1,137 @@
+{
+  "catalogue_id": 12032,
+  "title": "General Staff code telegrams to the military attach\u00e9 at Madrid, 4, 8 and 9 November 1916 (Nos. 1077, 1083, 1084)",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "prior_art": {
+    "source_repo": "dbourdeau/cyphersolver",
+    "path": "research/hunt_2026-12-22/nara_242/",
+    "notes": "Initial record gst_madrid_nov16 (nara242-att-12, att-13, att-23). This packet adds full-resolution ink verification across all three frames (confirming the open-left typewriter '8' glyph on f.717 via crisp closed-loop matches on f.701/f.721), strict separation of occluded [?]5997, roll 797 OCR sweep confirming 0101 0888 / 0101 0999 are cross-code 1916-1917 Madrid service markers, and exact binomial d0 concentration stats."
+  },
+  "nara_scans": [
+    {
+      "file": "T1022-0797-00701.tif",
+      "roll": 797,
+      "naid": "336550057",
+      "frame": 701,
+      "date": "1916-11-04",
+      "role": "nara242-att-12 (No. 1077, B 29860 III, 21x5-digit + 3x4-digit service)",
+      "bytes": 35110470,
+      "sha256": "33f0ed88890adc4aaa49a7cdb786cff1406f25d0fa505e3d1ed5b68fb80fa5e7"
+    },
+    {
+      "file": "T1022-0797-00717.tif",
+      "roll": 797,
+      "naid": "336550057",
+      "frame": 717,
+      "date": "1916-11-08",
+      "role": "nara242-att-23 (No. 1083, B 30314 III, 91x5-digit + 7x4-digit service; open-left 8 font)",
+      "bytes": 37154006,
+      "sha256": "129d9d26bdcec642113a71588ad6a078d795a4321cb478b70b9dcc27f43ed76f"
+    },
+    {
+      "file": "T1022-0797-00721.tif",
+      "roll": 797,
+      "naid": "336550057",
+      "frame": 721,
+      "date": "1916-11-09",
+      "role": "nara242-att-13 (No. 1084, B 30438 III, 48x5-digit incl. occluded [?]5997 + 7x4-digit service)",
+      "bytes": 37436694,
+      "sha256": "93e39611ef02a736595f42700e9163f71f3b91f84a39266a0d1459f57d5ddedf"
+    }
+  ],
+  "counts": {
+    "total_tokens": 177,
+    "code5_total": 160,
+    "code5_clear_d0": 159,
+    "code5_occluded": 1,
+    "code5_unique_clear": 149,
+    "service_4digit": 17,
+    "exact_repeat_types": 9,
+    "hamming1_pairs_clear": 15,
+    "msg_1077_tokens": 24,
+    "msg_1083_tokens": 98,
+    "msg_1084_tokens": 55
+  },
+  "stats": {
+    "d0_counts": {
+      "0": 0,
+      "1": 3,
+      "2": 30,
+      "3": 13,
+      "4": 42,
+      "5": 33,
+      "6": 24,
+      "7": 10,
+      "8": 1,
+      "9": 3
+    },
+    "d0_zero_count": 0,
+    "d0_2_to_6_count": 142,
+    "d0_2_to_7_count": 152,
+    "p_d0_zero_exact": 5.303e-08,
+    "p_d0_2_to_6_exact": 4.768e-26,
+    "p_d0_2_to_7_exact": 1.49e-25,
+    "column_ic": [
+      0.1775,
+      0.1005,
+      0.099,
+      0.0988,
+      0.1029
+    ],
+    "repeated_groups": {
+      "24249": 2,
+      "30220": 2,
+      "45843": 2,
+      "58314": 3,
+      "65637": 2,
+      "66357": 2,
+      "68025": 2,
+      "69319": 2,
+      "71673": 2
+    },
+    "hamming1_by_col": {
+      "0": 3,
+      "1": 5,
+      "2": 1,
+      "3": 5,
+      "4": 1
+    },
+    "overlaps": {
+      "1077_and_1083": [
+        "45843",
+        "58314"
+      ],
+      "1077_and_1084": [
+        "58314"
+      ],
+      "1083_and_1084": [
+        "24249",
+        "30220",
+        "58314",
+        "66357",
+        "68025",
+        "71673"
+      ],
+      "all_three": [
+        "58314"
+      ]
+    },
+    "position_parallels": {
+      "pos4_1077_vs_1084": [
+        "91555",
+        "91539"
+      ],
+      "pos5_1077_vs_1083": [
+        "45843",
+        "45843"
+      ],
+      "pos9_1077_pos15_1083_pos9_1084": "58314",
+      "shared_4group_run_1083_1084": "58314 66357 30220 24249"
+    },
+    "roll797_ocr_sweep": {
+      "frames_searched": 1175,
+      "service_0101_0888_or_0999_later_frames": "25+ frames spanning May-Dec 1917 (f.0777-f.1167), confirming cross-code service suffix",
+      "other_frames_ge3_exact_5digit_hits": 0
+    }
+  }
+}
