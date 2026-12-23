@@ -1,0 +1,172 @@
+{
+  "track_id": "cat3895",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "siglum": "N B25",
+  "object": {
+    "name": "Bryggen rectangular wooden stick with jǫtunvillur opening",
+    "repository": "Universitetsmuseet i Bergen (Bryggens Museum collections)",
+    "inventory_number": "BRM 0/9610",
+    "findspot": "Bryggen, Bergen, Norway",
+    "material": "Wood",
+    "dimensions_mm": "175 × 16–17 × 13–14 mm (Nordby 2018, p. 315)",
+    "dating": {
+      "nordby_archaeological": "ca. 1250 (correlation by James Knirk, Nordby 2018, p. 315)",
+      "runor_broad_range": "1100-1500 (Medieval)"
+    },
+    "photo_access_note": "No open-access museum photograph of BRM 0/9610 located on Runor or RuneS; visual audit rests directly on 800 DPI crops of Nordby's autoptic drawing (2018, p. 145 Fig. 48, p. 315).",
+    "cross_catalogue_ids": {
+      "runor_uuid": "d5d02bd5-bb00-41e4-b680-7a8f47965007",
+      "srdb_uri": "http://kulturarvsdata.se/uu/srdb/4c278a05-36c8-45c4-9994-a4f14ba97c75",
+      "wgs84": [
+        60.3974,
+        5.32341
+      ]
+    }
+  },
+  "transliterations_and_discrepancies": {
+    "nordby_p315_side_a": "(—)srþlt͡rssþ:smnmuursmnmuh",
+    "nordby_p145_fig48": "(—)s r þ l r [<t] s s þ : smnmUursmnmuh",
+    "nordby_p315_side_b": "okuṭ",
+    "runor_srdb": "§A okui §B srþlt^rssþ : smnmuursmnmuh",
+    "discrepancies": [
+      "a:05 correction vs. bind-rune: Runor prints bind-rune t^r and Nordby p. 315 prints t͡r, whereas Nordby Fig. 48 (p. 145) and prose (p. 316) explicitly analyze a:05 as a carver's self-correction r[<t] (carved t, corrected to cipher rune r for Týr).",
+      "a:13 dotted u omitted in Runor: Nordby (pp. 144-145, 315) draws 3 (possibly 4) interior dots inside the u-bow; Runor prints plain u.",
+      "b:04 uncertainty omitted in Runor: Nordby (p. 315) prints okuṭ (twig possibly accidental -> i); Runor prints plain okui.",
+      "Swapped side labels: Runor assigns §A=okui, §B=srþl...; Nordby assigns a=broad face (srþl...), b=beveled end face (okuṭ).",
+      "Nordby p. 138 count slip: writes 'seks på Bryggen' (six) while enumerating five Bryggen inscriptions (*B25a, *B41a1, *B89a, *B364b, *B530).",
+      "Nordby p. 145 vs. p. 315 notation: p. 145 renders a:13 as small-cap U while p. 315 renders italic u."
+    ]
+  },
+  "orthography_r1_checks": {
+    "cipher_þ_runes": "a:03 and a:08 are þ (output of reið/nauðr in jǫtunvillur meiri)",
+    "correction_t_rune": "a:05 r[<t] encodes plaintext t (Týr -> r in meiri)",
+    "distinct_o_on_side_b": "b:01 o confirms distinct medieval o on the same stick (constraining Þór- vs *þur-)",
+    "r1_t_þ_distinct": true
+  },
+  "primary_sources_local_ia": [
+    {
+      "file": "runor_b25.html",
+      "source_label": "Riksantikvarieämbetet / Uppsala Runor entry N B25 (d5d02bd5-bb00-41e4-b680-7a8f47965007 / srdb 4c278a05)",
+      "url": "https://runor.raa.se/inscription?id=d5d02bd5-bb00-41e4-b680-7a8f47965007",
+      "bytes": 125478,
+      "sha256": "57000141ccdb04c41695b0895d9e6f7c668d6247dd9ce9781200e3565ba6ede1"
+    }
+  ],
+  "shared_reference_monograph": {
+    "file": "Nordby_2018_Lonnruner.pdf",
+    "source_label": "Nordby 2018, Lønnruner (PhD diss., Univ. of Oslo), pp. 138-145, Fig. 42, Fig. 48, pp. 315-316",
+    "url": "https://www.arild-hauge.com/PDF/Lonnruner-Kryptografi_i_runeinnskrifter_fra_vikingtid_og_middelalder-K.Jonas_Nordby.pdf",
+    "bytes": 29412566,
+    "reference_sha256": "bdcd3f4acdcb4fd7619bfdbd49dc336ce2908fe095aa7e7394fd896a03e48cb0"
+  },
+  "analysis": {
+    "ground_truth_controls": {
+      "b89a_lslrþs_matches_sihurþ": true,
+      "b89a_rrrþr_matches_laura": true,
+      "b364b1_sslr_matches_þost": true,
+      "b364b1_t_enciphers_to_r": true
+    },
+    "self_correction_proof_a05": {
+      "cipher_sequence_a01_a08": "srþlrssþ",
+      "correction_position": "a:05 (r[<t])",
+      "meiri_enc_t": "r",
+      "minni_dec_r": [
+        "h",
+        "s"
+      ],
+      "minni_dec_þ": [
+        "u",
+        "k",
+        "a",
+        "t",
+        "b",
+        "m",
+        "l",
+        "y"
+      ],
+      "selects_meiri_and_excludes_minni": true
+    },
+    "combinatorial_counts": {
+      "meiri_a05_fixed_t_count": 1296,
+      "meiri_a05_fixed_t_bits": 10.34,
+      "meiri_unconstrained_count": 7776,
+      "meiri_unconstrained_bits": 12.92,
+      "minni_unconstrained_negative_control_count": 20736,
+      "minni_unconstrained_bits": 14.34,
+      "retrograde_meiri_a05_fixed_t_count": 1296,
+      "unique_a01_a03_prefixes": 36,
+      "unique_a04_a08_suffixes": 36
+    },
+    "lexicon_and_name_audit": {
+      "clean_on_names_8_size": 20,
+      "hits_meiri_fixed_1296": [
+        "þurstiin"
+      ],
+      "hits_meiri_all_7776": [
+        "þurstiin"
+      ],
+      "hits_retro_fixed_1296": [],
+      "prefix_3_hits_in_36": [
+        "iar",
+        "iur",
+        "þan",
+        "þar",
+        "þur"
+      ],
+      "suffix_5_hits_in_36": [
+        "stiin"
+      ],
+      "þurstiin_enciphers_to": "srþlrssþ",
+      "þurstiin_matches_b25_exact": true,
+      "þorstiin_enciphers_to": "ssþlrssþ",
+      "þorstiin_matches_b25_exact": false,
+      "þurstin_7rune_enciphers_to": "srþlrsþ",
+      "spelling_objections_to_þurstiin": [
+        "Medieval Bergen ca. 1250 writes o in Þór- (cf. B364a þostæin, Nordby p. 140; B25b okuṭ uses distinct o rune).",
+        "Standard Bryggen diphthong spelling is æi (or ei), not doubled ii (Nordby p. 145 fn. 54, citing Spurkland 1991: 116).",
+        "Even inside the 1,296-string space, þurstiin is the SOLE match in CLEAN_ON_NAMES_8 (N=20, YF-16 pure) — and requires BOTH non-standard spellings simultaneously."
+      ]
+    },
+    "context_tail_a09_a21_analysis": {
+      "raw_tail_nordby_p145": "smnmUursmnmuh",
+      "length": 13,
+      "distinct_runes": [
+        "h",
+        "m",
+        "n",
+        "r",
+        "s",
+        "u"
+      ],
+      "distinct_rune_count": 6,
+      "non_jotunvillur_runes": [
+        "h",
+        "m",
+        "u"
+      ],
+      "can_be_jotunvillur": false,
+      "repeating_motif": "smnmu",
+      "motif_start_offsets_1based": [
+        1,
+        8
+      ],
+      "intervening_runes": "ur (a:14-a:15)",
+      "terminal_rune": "h (a:21)",
+      "non_overlapping_5gram_pairs_in_13": 10,
+      "p_single_5gram_repeat_over_6_runes": 0.000129,
+      "approx_p_any_5gram_repeat_in_13": 0.00129
+    },
+    "look_elsewhere_quantification": {
+      "p_single_pfx3_uniform": 0.001709,
+      "p_ge1_pfx3_in_36": 0.0597,
+      "mc_seed": 3895,
+      "mc_trials": 20000,
+      "mc_p_ge1_pfx3_in_36": 0.0597,
+      "p_single_sfx5_uniform": 7.6e-06,
+      "p_ge1_sfx5_in_36": 0.000275,
+      "p_single_name8_uniform": 4.7e-09,
+      "p_ge1_name8_in_1296": 6e-06
+    }
+  },
+  "conclusion": "TRAFFIC_CARD_ONLY. Direct 800 DPI inspection of Nordby's autoptic drawing (2018, p. 145 Fig. 48, p. 315; no open-access museum photograph online) confirms the eight-rune opening srþl r[<t] s s þ before ':' and the repeating non-jǫtunvillur tail smnmUursmnmuh (a:09-a:21; 'smnmu' repeats verbatim at offsets 1 and 8, chance P(any 5-gram repeat in length 13 over 6 runes) = 0.13%). The carver's self-correction at a:05 (r[<t]) independently proves jǫtunvillur meiri (where Týr -> r) and rules out jǫtunvillur minni (where Týr -> þ). With a:05 locked to 't', 1,296 plaintexts remain (10.34 bits; 7,776 unconstrained). Only ONE candidate in our 20-name Old Norse YF-16 lexicon matches: 'þurstiin' (Þorsteinn), which matches B25 exactly under encipherment but requires BOTH non-standard spellings for ca. 1250 Bergen simultaneously: archaic u for /o/ (contradicting b:01 distinct o on the same stick and B364a þostæin) AND rare doubled ii for /ei/ (Nordby p. 145 fn. 54, Spurkland 1991: 116). Because a:01 sits immediately against the cut left edge (possible lost prefix) and no unambiguous 13th-century Bergen name survives without double orthographic special pleading, N B25 remains TRAFFIC_CARD_ONLY."
+}

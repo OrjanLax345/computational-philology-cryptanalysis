@@ -1,0 +1,33 @@
+# Epigraphic inventory of N B25 (BRM 0/9610, Bryggen, Bergen, ca. 1250)
+# Compiled from first-hand inspection of Nordby 2018 (pp. 138-145, Fig. 42, Fig. 48, pp. 315-316)
+# and Riksantikvarieämbetet/Uppsala Runor (d5d02bd5-bb00-41e4-b680-7a8f47965007 / srdb 4c278a05).
+# NOTE: Drawing-only evidence; no open-access museum photograph of BRM 0/9610 located online.
+# Side labels follow Nordby 2018 pp. 315-316 (Runor swaps §A=okui, §B=srþl...).
+# Format: sign_id, nordby_face, runor_face, script_class, nordby_drawing_obs, nordby_p315_translit, nordby_p145_fig48, runor_translit, jv_meiri_plaintexts, certainty, orthographic_note
+sign_id	nordby_face	runor_face	script_class	nordby_drawing_obs	nordby_p315_translit	nordby_p145_fig48	runor_translit	jv_meiri_plaintexts	certainty	orthographic_note
+a:01	a	B	jotunvillur_cand	short_twig_s_close_to_cut_left_edge	s	s	s	þ|o|i	clear_edge_cut	Very close to left cut end; preceding rune(s) may be lost (Nordby p. 315)
+a:02	a	B	jotunvillur_cand	open_waist_r_rune	r	r	r	u|a|t|m|l|y	clear	Open-waist medieval r
+a:03	a	B	jotunvillur_cand	rounded_bow_þ_rune	þ	þ	þ	r|n	clear	R1: cipher rune þ (output of reið/nauðr)
+a:04	a	B	jotunvillur_cand	l_stave_with_forked_upper_right_stroke	l	l	l	h|s	minor_cut_variant	Short-twig/long l; small forked stroke rises right toward a:05 (possibly part of adjacent t-correction or wood mark)
+a:05	a	B	jotunvillur_corr	open_waist_r_adjacent_to_t_cut	tr(bind)	r[<t]	t^r	t (corr) / u|a|t|m|l|y	key_correction	Carver wrote t then corrected to r (Týr -> r), independently matching jǫtunvillur meiri and excluding minni (where Týr -> þ)
+a:06	a	B	jotunvillur_cand	short_twig_s_complete	s	s	s	þ|o|i	clear	Short-twig s
+a:07	a	B	jotunvillur_cand	short_twig_s_complete	s	s	s	þ|o|i	clear	Short-twig s
+a:08	a	B	jotunvillur_cand	rounded_bow_þ_rune	þ	þ	þ	r|n	clear	R1: cipher rune þ
+a:08a	a	B	divider_colon	two_stacked_wedges_colon	:	:	:	:	clear	Separates jǫtunvillur opening (a:01-a:08) from repeating sequence (a:09-a:21)
+a:09	a	B	non_jv_context	short_twig_s	s	s	s	N/A	clear	Start of repeating motif #1: smnmU
+a:10	a	B	non_jv_context	medieval_m_rune	m	m	m	N/A	clear	m outside jǫtunvillur output alphabet
+a:11	a	B	non_jv_context	short_twig_n_rune	n	n	n	N/A	clear	Medieval n
+a:12	a	B	non_jv_context	medieval_m_rune	m	m	m	N/A	clear	m outside jǫtunvillur output alphabet
+a:13	a	B	non_jv_context	u_arch_with_3_or_4_interior_dots	u(dotted)	U	u	N/A	clear_nordby	Nordby draws 3 (possibly 4) dots inside u-bow; Runor omits dots
+a:14	a	B	non_jv_context	u_arch_plain	u	u	u	N/A	clear	Plain u separating motif #1 and #2
+a:15	a	B	non_jv_context	open_waist_r_rune	r	r	r	N/A	clear	Plain r separating motif #1 and #2
+a:16	a	B	non_jv_context	short_twig_s	s	s	s	N/A	clear	Start of repeating motif #2: smnmu
+a:17	a	B	non_jv_context	medieval_m_rune	m	m	m	N/A	clear	m outside jǫtunvillur output alphabet
+a:18	a	B	non_jv_context	short_twig_n_rune	n	n	n	N/A	clear	Medieval n
+a:19	a	B	non_jv_context	medieval_m_rune	m	m	m	N/A	clear	m outside jǫtunvillur output alphabet
+a:20	a	B	non_jv_context	u_arch_plain	u	u	u	N/A	clear	Ends motif #2
+a:21	a	B	non_jv_context	h_asteriform_faint_lower_left_twig	h	h	h	N/A	clear_faint_twig	Six-spoke h; Nordby p. 315 notes weak but certain lower-left twig
+b:01	b	A	end_face_context	no_drawing_published_text_only	o	not_drawn	o	N/A	text_only	Distinct o rune on Side b (relevant when evaluating u vs o in *Þór-); no drawing in Nordby
+b:02	b	A	end_face_context	no_drawing_published_text_only	k	not_drawn	k	N/A	text_only	No drawing in Nordby
+b:03	b	A	end_face_context	no_drawing_published_text_only	u	not_drawn	u	N/A	text_only	No drawing in Nordby
+b:04	b	A	end_face_context	no_drawing_published_text_only	t(underdot)	not_drawn	i	N/A	uncertain_twig	Nordby notes twig may be accidental so intended rune is i; Runor prints i
