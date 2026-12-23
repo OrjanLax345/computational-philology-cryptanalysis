@@ -1,0 +1,190 @@
+{
+  "catalogue_id": 5477,
+  "hcportal_id": 1114,
+  "title": "Budapest cipher postcard to Etelka Lutz",
+  "shelfmark": "Historic Ciphers Portal 1114, Tobias Schrodel cryptographic postcard collection",
+  "date_postmark": "1912-01-04 (BUDAPEST / 912 JAN 4 - N 12)",
+  "recipient_address": "Onagysaga Lutz Etelka urholgynek, Budapest, Ulloi ut 16-11 [alt: 16-II]",
+  "language_context": "Hungarian (clear address cursive; ciphertext language unconfirmed)",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "extent": "Full high-res transcription and paleographic correction complete; cryptogram remains unbroken and mathematically underdetermined (9 consonant tokens across 8-9 distinct symbols, 0-1 repeats).",
+  "method": "Direct paleographic audit on unconverted 3468x2298 front/back scans plus watermark-separated luminance thresholding and negative-result rule testing.",
+  "prior_art_status": "Earlier public note at JOPPA5/hcsolve (hcp-1114, 2026-11-03) likewise left the card undeciphered (partial transcription only). High-res 3468x2298 inspection corrects three ink/bar observations attributed to watermark overlap and pen-lift.",
+  "paleographic_corrections": [
+    "L1#5 (I): full top and bottom serif bars are in the same dark ink as the stem; no separate lighter-ink overbar.",
+    "L1#7 (III): continuous top and bottom serif bars are in the same dark ink as the three stems; no separate lighter-ink overbar.",
+    "L2#9 (5_detached_cap): no extra overbar above the digit; same downward-hooked horizontal cap as L2#7 (5_joined) with a ~5 px pen-lift gap from the stem. Kept distinct in key TSV to avoid silent merge.",
+    "Address line 4: street detail reads 16-11 (two slanted entrance-hooked 1s matching the 1 in 16); 16-II (2nd floor) retained as alternate reading.",
+    "Stamp check: intact green 5 filler Hungarian stamp with Budapest postmark; no writing visible around or beneath the stamp."
+  ],
+  "negative_rule_tests": {
+    "hypothesis": "Csokolom (cs/c=3, k=2, l=1[I], m=3[III])",
+    "alphabets_tested": 8,
+    "direct_full_modulus_shift_hits": [],
+    "digital_root_hits": [],
+    "conclusion": "No full-alphabet shift or digital-root rule yields (3,2,1,3) for (cs/c, k, l, m)."
+  },
+  "metrics": {
+    "cards_total": 1,
+    "transcribed_lines": 2,
+    "transcribed_tokens": 17,
+    "punctuation_marks": 2,
+    "distinct_glyphs_strict": 12,
+    "distinct_glyphs_if_5_merged": 11,
+    "vowel_candidate_tokens": 8,
+    "consonant_tokens": 9,
+    "distinct_consonant_glyphs_strict": 9,
+    "distinct_consonant_glyphs_if_5_merged": 8,
+    "mapped_plaintext_tokens": 0,
+    "index_of_coincidence_strict": 0.0515,
+    "index_of_coincidence_if_5_merged": 0.0588,
+    "index_of_coincidence_consonants_strict": 0.0,
+    "index_of_coincidence_consonants_if_5_merged": 0.0278
+  },
+  "key_table": [
+    {
+      "glyph": "3",
+      "strict_value": "[undeciphered]",
+      "count": 1,
+      "pct": 5.88,
+      "category": "arabic_digit",
+      "note": "Arabic digit 3 with curved left-extending upper curl; unconfirmed Csokolom hypothesis would read cs."
+    },
+    {
+      "glyph": "o",
+      "strict_value": "o?",
+      "count": 3,
+      "pct": 17.65,
+      "category": "vowel_candidate",
+      "note": "Lowercase o with small top-right exit loop; likely plaintext vowel o (unverified without full break)."
+    },
+    {
+      "glyph": "2",
+      "strict_value": "[undeciphered]",
+      "count": 1,
+      "pct": 5.88,
+      "category": "arabic_digit",
+      "note": "Arabic digit 2 with small looped base; unconfirmed Csokolom hypothesis would read k."
+    },
+    {
+      "glyph": "ROM_I",
+      "strict_value": "[undeciphered]",
+      "count": 1,
+      "pct": 5.88,
+      "category": "roman_numeral",
+      "note": "Serifed Roman numeral I with full top and bottom bars in the same dark ink as the stem (watermark lies behind)."
+    },
+    {
+      "glyph": "ROM_III",
+      "strict_value": "[undeciphered]",
+      "count": 1,
+      "pct": 5.88,
+      "category": "roman_numeral",
+      "note": "Serifed Roman numeral III with continuous top and bottom bars in the same dark ink as the stems."
+    },
+    {
+      "glyph": "a",
+      "strict_value": "a?",
+      "count": 3,
+      "pct": 17.65,
+      "category": "vowel_candidate",
+      "note": "Alpha-shaped lowercase a (consistent across L1#8, L2#6, L2#8); likely plaintext vowel a (L1#8 may be Hungarian article 'a')."
+    },
+    {
+      "glyph": "9",
+      "strict_value": "[undeciphered]",
+      "count": 1,
+      "pct": 5.88,
+      "category": "arabic_digit",
+      "note": "Print-style 9 with unlooped left-curving descender (contrasts with cursive looped g in address 'Onagysaga')."
+    },
+    {
+      "glyph": "i",
+      "strict_value": "i?",
+      "count": 2,
+      "pct": 11.76,
+      "category": "vowel_candidate",
+      "note": "Dotted lowercase i; likely plaintext vowel i (unverified without full break)."
+    },
+    {
+      "glyph": "c",
+      "strict_value": "[undeciphered]",
+      "count": 1,
+      "pct": 5.88,
+      "category": "letter_or_roman",
+      "note": "Lowercase c (also Roman numeral 100)."
+    },
+    {
+      "glyph": "x",
+      "strict_value": "[undeciphered]",
+      "count": 1,
+      "pct": 5.88,
+      "category": "letter_or_roman",
+      "note": "Two crossing diagonal strokes: lowercase x (also Roman numeral 10)."
+    },
+    {
+      "glyph": "5_joined",
+      "strict_value": "[undeciphered]",
+      "count": 1,
+      "pct": 5.88,
+      "category": "arabic_digit",
+      "note": "Handwritten digit 5 at L2#7 with curved top bar joined smoothly to the vertical stem and downward right serif tick."
+    },
+    {
+      "glyph": "5_detached_cap",
+      "strict_value": "[undeciphered]",
+      "count": 1,
+      "pct": 5.88,
+      "category": "arabic_digit_variant",
+      "note": "Handwritten digit 5 at L2#9 with same downward-hooked horizontal cap separated by a ~5 px pen-lift gap (no separate overbar)."
+    }
+  ],
+  "lines": [
+    {
+      "line_id": "L1",
+      "card_id": "hcp1114_pic",
+      "line": 1,
+      "token_count": 8,
+      "tokens_separated": "3 o 2 o ROM_I o ROM_III a",
+      "raw_transcription": "3 o 2 o I o III , a",
+      "status": "transcribed_undeciphered",
+      "notes": "Lower right on cherub/doves picture side; I and III carry dark-ink top and bottom serif bars (same ink as stems)."
+    },
+    {
+      "line_id": "L2",
+      "card_id": "hcp1114_pic",
+      "line": 2,
+      "token_count": 9,
+      "tokens_separated": "9 i c i x a 5_joined a 5_detached_cap",
+      "raw_transcription": "9 i c i x a 5 a 5 .",
+      "status": "transcribed_undeciphered",
+      "notes": "Final 5 shows a ~5 px pen-lift gap between stem and horizontal cap (not a separate overbar); kept distinct pending confirmation."
+    }
+  ],
+  "archive_images": [
+    {
+      "file": "hcp1114_3402_large.jpg",
+      "url": "https://api.hcportal.eu/media/3402/conversions/cpc_1912-01-04_HU_Budapest_HU_Budapest__pic-large.jpg",
+      "bytes": 155677,
+      "sha256": "0e7e07955d472080fea3695e2d0735f048179d1c4c7ccbeb4f5caafe22d78297",
+      "side": "picture (large conversion)",
+      "size": "1024x679"
+    },
+    {
+      "file": "hcp1114_pic_orig.jpg",
+      "url": "https://api.hcportal.eu/media/3402/cpc_1912-01-04_HU_Budapest_HU_Budapest__pic.jpg",
+      "bytes": 1174296,
+      "sha256": "0321835f236ba96c1c1890e912c7676193fbc761c94aecb343778675bdb736b6",
+      "side": "picture (unconverted original)",
+      "size": "3468x2298"
+    },
+    {
+      "file": "hcp1114_adr_orig.jpg",
+      "url": "https://api.hcportal.eu/media/3403/cpc_1912-01-04_HU_Budapest_HU_Budapest__adr.jpg",
+      "bytes": 808450,
+      "sha256": "a40780c9485a0a6b1b35c8c7ca1a6a1208286a69993d3f794df75d497c584308",
+      "side": "address (unconverted original)",
+      "size": "3468x2298"
+    }
+  ]
+}
