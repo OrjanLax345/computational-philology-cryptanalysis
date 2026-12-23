@@ -1,0 +1,372 @@
+{
+  "catalogue_id": 12009,
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "title": "German wireless marked 'chif', four-letter groups, log of U 22, 7 and 15 November 1916 (3 messages)",
+  "shelfmark": "NARA, RG 242, T1022, roll 25, frames 37, 54, 54-55 (with r24 ff. 610-613 clear-text extract)",
+  "naid": "335905305",
+  "date": "7 November 1916, 15 November 1916",
+  "cipher_system": "30-symbol German naval 4-letter word/phrase codebook marked 'chif' (a-z, ä, ö, ü, ß; yß delimiter + β<callsign>)",
+  "scans": [
+    {
+      "file": "r24_0610.tif",
+      "bytes": 34407166,
+      "sha256": "fea8b1ac8fe521069b2a4c2db6300ea015a09d6d00f0d939b31f1629abce17be",
+      "role": "U 22 clear-text extract (roll 24, f. 610)."
+    },
+    {
+      "file": "r24_0611.tif",
+      "bytes": 34182654,
+      "sha256": "d9bea9b4af1c01b58822ec2fdd4ebc1a9f63107497360bd6c5a4ae4228235de2",
+      "role": "U 22 clear-text extract (roll 24, f. 611)."
+    },
+    {
+      "file": "r24_0612.tif",
+      "bytes": 34250238,
+      "sha256": "56b3da05e98474becfba9e3a3872d7153fb820adba846857909bf9b3bb4d447b",
+      "role": "U 22 clear-text extract (roll 24, f. 612): 1400, 1913 plaintext."
+    },
+    {
+      "file": "r24_0613.tif",
+      "bytes": 34328702,
+      "sha256": "c7fd31ce11be5e618b89b9efaf8209492ca0b7abef87c9807cca511c934bfbf0",
+      "role": "U 22 clear-text extract (roll 24, f. 613): 2140, 2202, 1922, 0500 plaintext."
+    },
+    {
+      "file": "r25_0036.tif",
+      "bytes": 49654902,
+      "sha256": "020e7a4186a0c2989ac547253de0c0459520466cdd7396d33e4b23c55a3cb0cd",
+      "role": "U 22 log (roll 25, f. 36): 7 Nov 1916 03h06/03h17 chif (16 groups, jäkl repeat)."
+    },
+    {
+      "file": "r25_0037.tif",
+      "bytes": 49759990,
+      "sha256": "d2a0aaba27a2f3bf43555b01464af23e068a296456f53026124751b7d7429ea7",
+      "role": "Primary target nara242-035 (roll 25, f. 37): 7 Nov 1916 10h14 mg->vr."
+    },
+    {
+      "file": "r25_0038.tif",
+      "bytes": 49759990,
+      "sha256": "4f3b602b07dac31ead2d32be7572c6ff16726a091101c349db372134be8845c5",
+      "role": "Adjacent frame (roll 25, f. 38) checked for clear text."
+    },
+    {
+      "file": "r25_0049.tif",
+      "bytes": 49654902,
+      "sha256": "e8843cf59af5e31b34e552b58e15ccf15c078474d13d5631eb271dd420adda35",
+      "role": "U 22 log (roll 25, f. 49): 14 Nov 1916 05h03 (1400) & 05h04 (19 groups, no chif tag)."
+    },
+    {
+      "file": "r25_0050.tif",
+      "bytes": 48919278,
+      "sha256": "78650c4ebd51935efa14e7938200cc709c2c6cb6ed5c4f36504bd7fd671885c4",
+      "role": "U 22 log (roll 25, f. 50): 14 Nov 1916 07h26 1913 chif (7 groups)."
+    },
+    {
+      "file": "r25_0051.tif",
+      "bytes": 49459830,
+      "sha256": "59e4719ba9c33db779b623e88e36d9926215b07260581e8de643947a695eb130",
+      "role": "U 22 log (roll 25, f. 51): 14 Nov 1916 08h12 1922 chif (11 groups, vr->kg)."
+    },
+    {
+      "file": "r25_0052.tif",
+      "bytes": 49143798,
+      "sha256": "1b433f234eb463df34c34c25197959bc5517ec848970091c3278b11f1255ecb5",
+      "role": "U 22 log (roll 25, f. 52): 14 Nov 1916 10h19 2140 chif (6 groups, mg->vr)."
+    },
+    {
+      "file": "r25_0053.tif",
+      "bytes": 49263222,
+      "sha256": "51c6af978e1855d55212d392bedaeda1732a96cb519b6bc24c71e0ff5e8a5cb1",
+      "role": "U 22 log (roll 25, f. 53): 2202 chif (5 groups) + 15 Nov 03h22 repeat of 1922."
+    },
+    {
+      "file": "r25_0054.tif",
+      "bytes": 49502070,
+      "sha256": "1a5d71ee62e41f396b2f630519e51e0a0c098c7f9edd37dad3bddc40109e9f47",
+      "role": "Primary targets nara242-036 (0135) and nara242-037 pt. 1 (04h55) (roll 25, f. 54)."
+    },
+    {
+      "file": "r25_0055.tif",
+      "bytes": 49065070,
+      "sha256": "338e520035866a4f57d56621f15454ac2e3c42bd889538a8d441bb2627a4df53",
+      "role": "Primary target nara242-037 pt. 2 + 05h01 kkvä repeat + 1922 (05h07) + 0500 (05h45) (f. 55)."
+    }
+  ],
+  "message_count_total": 10,
+  "target_groups_total": 67,
+  "corpus_groups_total": 137,
+  "corpus_unique_groups": 135,
+  "corpus_chars_total": 548,
+  "letter_counts": {
+    "a": 27,
+    "b": 16,
+    "c": 20,
+    "d": 18,
+    "e": 12,
+    "f": 19,
+    "g": 14,
+    "h": 25,
+    "i": 12,
+    "j": 26,
+    "k": 25,
+    "l": 12,
+    "m": 22,
+    "n": 20,
+    "o": 21,
+    "p": 11,
+    "q": 27,
+    "r": 18,
+    "s": 4,
+    "t": 27,
+    "u": 3,
+    "v": 15,
+    "w": 16,
+    "x": 21,
+    "y": 15,
+    "z": 18,
+    "ä": 40,
+    "ö": 3,
+    "ü": 18,
+    "ß": 23
+  },
+  "rarest_letters": [
+    {
+      "char": "u",
+      "count": 3
+    },
+    {
+      "char": "ö",
+      "count": 3
+    },
+    {
+      "char": "s",
+      "count": 4
+    },
+    {
+      "char": "p",
+      "count": 11
+    },
+    {
+      "char": "i",
+      "count": 12
+    },
+    {
+      "char": "l",
+      "count": 12
+    }
+  ],
+  "top_letters": [
+    {
+      "char": "ä",
+      "count": 40
+    },
+    {
+      "char": "a",
+      "count": 27
+    },
+    {
+      "char": "q",
+      "count": 27
+    },
+    {
+      "char": "t",
+      "count": 27
+    },
+    {
+      "char": "j",
+      "count": 26
+    },
+    {
+      "char": "h",
+      "count": 25
+    },
+    {
+      "char": "k",
+      "count": 25
+    }
+  ],
+  "chi2_vs_uniform_30": 98.5,
+  "ic_30": 0.0376,
+  "expected_ic_uniform_30": 0.0333,
+  "groups_with_repeated_letter": 10,
+  "expected_groups_with_repeated_letter": 25.8,
+  "repeated_groups_exact": [
+    {
+      "group": "aßqo",
+      "count": 2,
+      "messages": [
+        "nara242-036",
+        "crib-1922"
+      ]
+    },
+    {
+      "group": "jäkl",
+      "count": 2,
+      "messages": [
+        "crib-r25-f36",
+        "crib-r25-f36"
+      ]
+    }
+  ],
+  "hamming1_pairs": [
+    {
+      "diff_pos": 3,
+      "a": "aßqk",
+      "a_msgs": [
+        "nara242-036"
+      ],
+      "b": "aßqo",
+      "b_msgs": [
+        "nara242-036",
+        "crib-1922"
+      ]
+    },
+    {
+      "diff_pos": 3,
+      "a": "jäza",
+      "a_msgs": [
+        "crib-0500"
+      ],
+      "b": "jäzr",
+      "b_msgs": [
+        "crib-1922"
+      ]
+    },
+    {
+      "diff_pos": 3,
+      "a": "ncdl",
+      "a_msgs": [
+        "crib-r25-f36"
+      ],
+      "b": "ncdä",
+      "b_msgs": [
+        "crib-r25-f36"
+      ]
+    },
+    {
+      "diff_pos": 3,
+      "a": "ühjc",
+      "a_msgs": [
+        "nara242-036"
+      ],
+      "b": "ühjo",
+      "b_msgs": [
+        "nara242-036"
+      ]
+    }
+  ],
+  "expected_hamming1_in_30_4": 1.3,
+  "crib_compression_ratios": [
+    {
+      "msg_id": "crib-1400-0504",
+      "groups": 19,
+      "body_words": 22,
+      "groups_per_word": 0.86,
+      "ct_chars_per_pt_alnum": 0.54
+    },
+    {
+      "msg_id": "crib-1913",
+      "groups": 7,
+      "body_words": 10,
+      "groups_per_word": 0.7,
+      "ct_chars_per_pt_alnum": 0.54
+    },
+    {
+      "msg_id": "crib-1922",
+      "groups": 11,
+      "body_words": 10,
+      "groups_per_word": 1.1,
+      "ct_chars_per_pt_alnum": 0.6
+    },
+    {
+      "msg_id": "crib-2140",
+      "groups": 6,
+      "body_words": 6,
+      "groups_per_word": 1.0,
+      "ct_chars_per_pt_alnum": 0.65
+    },
+    {
+      "msg_id": "crib-2202",
+      "groups": 5,
+      "body_words": 6,
+      "groups_per_word": 0.83,
+      "ct_chars_per_pt_alnum": 0.57
+    },
+    {
+      "msg_id": "crib-0500",
+      "groups": 6,
+      "body_words": 6,
+      "groups_per_word": 1.0,
+      "ct_chars_per_pt_alnum": 0.53
+    }
+  ],
+  "protocol_markers": [
+    {
+      "marker": "chif",
+      "meaning": "Ciphered 4-letter message indicator",
+      "evidence": "r25 ff.36,37,50,51,52,53,54,55"
+    },
+    {
+      "marker": "yß",
+      "meaning": "Universal end-of-body delimiter before signature callsign",
+      "evidence": "r25 ff.36,37,49,50,51,52,53,54,55"
+    },
+    {
+      "marker": "βjä",
+      "meaning": "B.d.A.d.O. (Befehlshaber der Aufklärungsstreitkräfte der Ostsee)",
+      "evidence": "1913 (f.50), 1922 (ff.51,53,55), f.36, f.37"
+    },
+    {
+      "marker": "βmg",
+      "meaning": "S.M. U 22",
+      "evidence": "2140 (f.52), 1913 addressee (f.50), nara242-035 sender"
+    },
+    {
+      "marker": "βoq",
+      "meaning": "Kurland Drachenstation des M.L.V.",
+      "evidence": "2202 (f.53 vs r24 f.613)"
+    },
+    {
+      "marker": "βvh",
+      "meaning": "Danzig F.S.",
+      "evidence": "0500 (f.55 vs r24 f.613)"
+    },
+    {
+      "marker": "βds",
+      "meaning": "An alle F.T.R. Schiffe (broadcast)",
+      "evidence": "0500 (f.55), 2148 (f.52)"
+    },
+    {
+      "marker": "dd",
+      "meaning": "End-of-transmission procedural signal",
+      "evidence": "r25 ff.50,54,55"
+    }
+  ],
+  "catalogue_corrections": [
+    {
+      "item": "nara242-035 (f.37) trailer",
+      "prior": "Ended at öiüf",
+      "finding": "Scan shows closing delimiter 'yß' and station group 'ktk' below öiüf; marginal note records vr did not answer 10.22 call."
+    },
+    {
+      "item": "nara242-037 (ff.54-55) opening",
+      "prior": "Marked 'kkvä?' doubtful",
+      "finding": "Confirmed unambiguously as 'kkvä nxqp rtqa vxtm' by the 05h01 vr->ax repeat on f.55. Four faint continuation lines appear before kkvä on f.54; '(x)' marks correction at tpßä."
+    },
+    {
+      "item": "nara242-037 (f.55) trailer",
+      "prior": "Ended '... häjg ctda'",
+      "finding": "Omitted universal delimiter 'yß' visible between 'häjg' and 'ctda' before 'dd'."
+    },
+    {
+      "item": "1922 (f.55) 2nd group",
+      "prior": "Read as 'adit' in quick pass",
+      "finding": "High-res zoom confirms dotted 'j' -> 'adjt', matching f.51 and f.53 verbatim."
+    },
+    {
+      "item": "Held r24 cribs harvested",
+      "prior": "Only noted as possible cribs; not collected",
+      "finding": "Harvested 6 paired r25/r24 messages (1400/05h04, 1913, 1922, 2140, 2202, 0500) + f.36 chif sibling (+70 groups beyond targets)."
+    }
+  ]
+}
