@@ -92,15 +92,15 @@ print("\n  [Test 2B: Phonological & Lexical Breakdown of Sl 83 Side A]:")
 # Wait: in 11th-c. Sigtuna (Uppland, East Norse):
 #   fiil  -> fell ('fell'?) or *fīl or fē ill ('bad cattle/wealth') or fi[l] (with double i)?
 #   far-lt -> faralt / fareld ('plague, pestilence, traveling', ON farald / faraldr; OR far alt 'all journey/way', OR fær allt 'gets all')
-#   fiort- -> fiorta / fiortan ('fourteen' = fiōrtān! Or fiōrða 'fourth'! Or fiorþ- 'fjord'!)
+#   fiort- -> fiortan ('fourteen' = fiōrtān; note: fjórða 'fourth' is ruled out because /ð/ requires þ!)
 # WAIT A SECOND!! Look at rune 25 in Sl 83 PDF p. 2:
 #   "5 mm till höger om 24 t finns en rest av runa 25 i form av ett 1,5 mm långt streck snett uppåt höger.
 #    Strecket kan vara spetsen av en bistav i en a- eller - mindre troligt - o-runa."
 #   Wait: in Sl 83, rune 2, 8, 15 'a' have LEFT-ONLY twigs (ensidig bistav nedåt vänster)!
 #   Wait: why does rune 25 have a stroke going UP-RIGHT (snett uppåt höger)?!
 #   A stroke going UP-RIGHT in Younger Futhark is: 'f', 'k', 'n' (short-twig), 'a' (double-sided), or 'm'!
-#   And right after 'fiort-' -> 'fiortan' (fourteen!) or 'fiorta' (fourth)!
-print("    1. Direct East Norse: 'fiil' (fell / fē ill?) + 'faralt' (farald = pestilence/way, OR 'far alt' = goes all) + 'fiorta[n]' (fourteen / fourth)")
+#   And right after 'fiort-' -> 'fiortan' (fourteen!)
+print("    1. Direct East Norse (tentative): 'fiil' (fell / fē ill?) + 'faralt' (farald / far alt?) + 'fiorta[n]' (fourteen; note fjórða ruled out as /ð/ requires þ)")
 print("    2. Notice the F-alliteration: F-iil  F-ar[a]lt  F-iort[a] — 3 consecutive F-initials (just like 4x T on Side B: ttttlik!)")
 print("    3. Wait: Check 'ttttlik' on Side B:")
 print("       - Four T-runes (all left-only twig) + 'lik'!")
@@ -128,35 +128,29 @@ for sp, note in splits_70:
     print(f"  {sp:20} -> {note}")
 
 # ==============================================================================
-# 4. DEEP LEXICAL BREAKDOWN OF Sl 74 Side B: '...[k?/?t]nes : eke · runar'
+# 4. LEXICAL AUDIT OF Sl 74 Side B: '...---es : eke · runar' (Runråd 103 p. 3)
 # ==============================================================================
-print("\n=== 4. LEXICAL ANALYSIS OF Sl 74 Side B: '...[k?/?t]nes : eke · runar' ===")
+print("\n=== 4. LEXICAL AUDIT OF Sl 74 Side B: '...---es : eke · runar' ===")
 # Side A: '[R]āð þū rūnaʀ :' ("Decipher thou the runes!")
-# Side B (pricked with knife point!): '...[k-/?t]nes : eke · runar'
-# Wait: look at Nordby's reading of runes 1-3: 'k' + [unreadable] + 'n' OR [unreadable] + 't' + 'n'!
-# Plug EVERY vowel into 'k _ n e s':
-for v in "aeiouy":
-    cand = f"k{v}nes"
-    print(f"  k{v}nes : eke · runar  -> ", end="")
-    if v == "a": print("kan es / kann es ('knows [who] NOT runes' / 'kan(n) ek eigi rūnaʀ'? Wait: 'es' = relative 'who' or 3sg 'is'!)")
-    elif v == "u": print("kunnes ('could' / 'kynnes' / 'kunni es' -> '[he who] knew NOT runes' / 'kunnes eigi rūnaʀ' = 'runes are not known' [passive -sk/-s!]!!)")
-    elif v == "i": print("kines ('kinnis' / 'kynnis')")
-    else: print("(less likely)")
-print("  >>> WHOA!! CHECK 'kunnes : eke · runar' = 'kunnes eigi rūnaʀ' (OR 'kynnes' / 'kænnis' = 'runes are NOT known / recognized'!!)")
-print("  >>> AND CHECK '[ek] kan e[k] : eke · runar' (Wait: rune 5 is 's', NOT 'k'!)")
-print("  >>> Wait: in 11th-c. East Norse, 'kunn-es' / 'kann-s' (mediopassive -s/-sk of kunna/kenna!): 'kanns/kunnes ekki rūnaʀ' = 'the runes cannot be known/read!'")
+# Side B (pricked with knife point, fractured left edge!): '...---es : eke · runar'
+# Nordby (2018, p. 397) reads rune 3 as 'n' and runes 1-2 as 'k + ?' or '? + t'.
+print("  Status (2026-12-23 red-team audit): UNINTERPRETED (Side B); earlier 'kunnes ekki rūnaʀ' RETRACTED.")
+print("    1. Preterite-present 'kunna' does NOT take mediopassive '-es' in c. 1080 Runic Swedish (-sk/-s; kunna != kænna).")
+print("    2. Singular 'kunnes' disagrees in number with feminine plural 'rūnaʀ'.")
+print("    3. Runic Swedish 'eke' normally represents adverbial 'eigi' ('not'), not neuter 'ekki'.")
+print("    4. Fractured left edge ('...---es' in Runråd 103 p. 3): runes 1-5 may be the tail of a longer lost word/name.")
 
 # ==============================================================================
-# 5. DEEP LEXICAL BREAKDOWN OF Sl 82: 'kuþrikr ; o ; kufri ; tyti'
+# 5. LEXICAL AUDIT OF Sl 82: 'kuþrikr ; o ; kufri ; tyti' (Källström review 2026-12-23)
 # ==============================================================================
-print("\n=== 5. LEXICAL ANALYSIS OF Sl 82: 'kuþrikr ; o ; kufri ; tyti' ===")
-# Wait: look at EVERY Old Norse / Old Swedish verb & noun matching 't y t i' (1075-1090 Sigtuna, dotted y!):
+print("\n=== 5. LEXICAL AUDIT OF Sl 82: 'kuþrikr ; o ; kufri ; tyti' ===")
+# Peer-review status (Assoc. Prof. Magnus Källström, RAÄ, 2026-12-23):
 cands_82 = [
-    ("týði / týddi (< týja)", "ON týja (pret. týði / týddi) = 'to help, furnish, equip, make ready' (cognate OE tēon 'to make/fashion')"),
-    ("dytti (< dytta)",       "ON/OSw dytta (pret. dytti) = 'to plug, fit tightly, fasten/caulk' (literal comb-making verb!)"),
-    ("tø̄ði (< tø̄ja)",        "OSw tø̄ja = 'to help, stretch, avail'"),
-    ("þýddi (< þýða)",        "ON þýða = 'to interpret, join' (unlikely: initial þ- is written þ in kuþrikr, not t!)"),
-    ("týtti (< týta)",        "OSw/dial. týta = 'to chirp/toot/push out' (fits poorly for a comb)"),
+    ("RAÄ primary (Guðrīkʀ ā ...)", "Gustavson (Sl 82 p. 2): prep. ā ('i/på') + dat. place-name *Kufra-; o (óss) for oral ā ('äger') is unattested in æiga outside u-umlauted otu (Sö 367)."),
+    ("dytti (< dytta) [TENTATIVE]", "Formal match (/d/+/y/+/tt/+/i/) conditional on Kofri as subject; sparsely attested in ONP, no comb-assembly parallel in ONP/Norsk Ordbok/Söderwall/SAOB."),
+    ("týði (< týja) [RETRACTED]",   "ORTHOGRAPHICALLY IMPOSSIBLE: /ð/ strictly requires þ (*tyþi), proven by kuþrikr on this exact comb; earlier *týddi was morphologically erroneous for týja."),
+    ("þýddi (< þýða) [RULED OUT]",  "Initial þ- is written þ in kuþrikr, not t."),
+    ("týtti (< týta) [POOR FIT]",   "OSw/dial. týta = 'to chirp/toot/push out' (semantically unsuitable)."),
 ]
 for form, desc in cands_82:
-    print(f"  {form:24} -> {desc}")
+    print(f"  {form:30} -> {desc}")

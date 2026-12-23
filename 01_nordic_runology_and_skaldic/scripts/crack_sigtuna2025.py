@@ -21,7 +21,6 @@ FUTHARKS = {
 #   Aett 1 = t b m l R    (or t b m l y)
 SL91_AETT = {3: "fuþork", 2: "hnias", 1: "tbmlR"}
 SL91_AETT_Y = {3: "fuþork", 2: "hnias", 1: "tbmly"}
-SL91_AETT_6 = {3: "fuþork", 2: "hnias", 1: "tblmRy"}
 
 # Old Norse / Runic Swedish high-value words & stems for scoring
 ON_WORDS = set("""
@@ -29,7 +28,7 @@ raþ raþu runar runa runir runum ek ik ikh mik þik sik mer þer ser
 kys kyss kuss unna an elska elskar lit liuf liufr liufa
 uili uil uilia uilt kan kann kanst eke eki ikki aigi eigi
 gaf gafa gafo ok okh og auk fram framr fremi
-kuþ guþ gud rikr kuþrikr kufri kofri a á atti tyti tydi dytti þydi
+kuþ guþ gud rikr kuþrikr kufri kofri a á atti tyti dytti þydi
 fial fell fiol fioll far fór farit fari alt allt fiortan fiorta fiortu fiorþa fiorþr
 lik liki likr lita litr leika leik leikr tistil mistil kistil
 is er es uar uas uari uera uesa sa su þat þan þen þa þair þeim
