@@ -1,0 +1,369 @@
+{
+  "catalogue_id": 12024,
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "upstream_action": "archive_mirror_only",
+  "shelfmark": "NARA, RG 242, T1022, roll 278, NAID 336084781 (PG/63034, Akten des Minensonderkommandos Bulgarien, 1917)",
+  "system": "Static five-figure code 52000-59999 with 5555 separator (Naval Attache Sofia); parallel traffic to Admiralstab/S.K. Turkei uses separate full-range 00000-99999 code",
+  "metrics": {
+    "primary_target_messages": 3,
+    "primary_target_tokens_with_5555": 82,
+    "primary_target_tokens_without_5555": 77,
+    "extended_sofia_segments": 11,
+    "new_sofia_messages_recovered": 3,
+    "new_sofia_tokens_recovered": 26,
+    "total_sofia_token_occurrences": 140,
+    "unique_sofia_tokens_including_5555": 91,
+    "unique_sofia_5digit_groups": 90,
+    "codegroup_min": "52133",
+    "codegroup_max": "59945",
+    "prefix_histogram_5x": {
+      "52": 10,
+      "53": 9,
+      "54": 7,
+      "55": 19,
+      "56": 8,
+      "57": 5,
+      "58": 15,
+      "59": 17
+    },
+    "parallel_sk_pairs_recovered": 4,
+    "near_neighbor_pairs_diff_le_5": 14,
+    "cross_system_exact_token_overlap": []
+  },
+  "negative_and_structural_tests": {
+    "p4_const_additive_diff_hits": 0,
+    "p4_const_additive_sum_hits": 0,
+    "p4_distinct_diffs_mod_100000": 9,
+    "p4_distinct_sums_mod_100000": 9,
+    "numeric_block_59800_plus_n_exact": true,
+    "codebook_held_in_archive_file": false
+  },
+  "near_neighbors": [
+    {
+      "a": "52879",
+      "b": "52880",
+      "diff": 1,
+      "a_locs": [
+        "No_572[32]"
+      ],
+      "b_locs": [
+        "No_565[10]"
+      ]
+    },
+    {
+      "a": "52880",
+      "b": "52885",
+      "diff": 5,
+      "a_locs": [
+        "No_565[10]"
+      ],
+      "b_locs": [
+        "No_565[8]"
+      ]
+    },
+    {
+      "a": "55818",
+      "b": "55819",
+      "diff": 1,
+      "a_locs": [
+        "No_526[3]",
+        "Sofia_1859_p1[2]",
+        "Sofia_1859_p2[1]",
+        "No_595_p1[17]",
+        "No_595_p2[0]"
+      ],
+      "b_locs": [
+        "No_565[1]"
+      ]
+    },
+    {
+      "a": "55819",
+      "b": "55820",
+      "diff": 1,
+      "a_locs": [
+        "No_565[1]"
+      ],
+      "b_locs": [
+        "BNo_543_in[5]"
+      ]
+    },
+    {
+      "a": "56542",
+      "b": "56543",
+      "diff": 1,
+      "a_locs": [
+        "No_553[0]",
+        "No_560[2]"
+      ],
+      "b_locs": [
+        "No_565[3]"
+      ]
+    },
+    {
+      "a": "58149",
+      "b": "58151",
+      "diff": 2,
+      "a_locs": [
+        "No_595_p1[13]"
+      ],
+      "b_locs": [
+        "No_572[22]"
+      ]
+    },
+    {
+      "a": "59801",
+      "b": "59802",
+      "diff": 1,
+      "a_locs": [
+        "No_595_p1[12]"
+      ],
+      "b_locs": [
+        "No_595_p1[9]"
+      ]
+    },
+    {
+      "a": "59808",
+      "b": "59809",
+      "diff": 1,
+      "a_locs": [
+        "No_526[6]",
+        "BNo_543_in[1]",
+        "No_553[3]",
+        "No_595_p2[6]"
+      ],
+      "b_locs": [
+        "No_526[10]",
+        "BNo_543_in[3]",
+        "No_595_p2[8]"
+      ]
+    },
+    {
+      "a": "59809",
+      "b": "59810",
+      "diff": 1,
+      "a_locs": [
+        "No_526[10]",
+        "BNo_543_in[3]",
+        "No_595_p2[8]"
+      ],
+      "b_locs": [
+        "No_526[2]",
+        "No_595_p1[2]",
+        "No_595_p1[16]"
+      ]
+    },
+    {
+      "a": "59810",
+      "b": "59811",
+      "diff": 1,
+      "a_locs": [
+        "No_526[2]",
+        "No_595_p1[2]",
+        "No_595_p1[16]"
+      ],
+      "b_locs": [
+        "No_553[5]"
+      ]
+    },
+    {
+      "a": "59811",
+      "b": "59815",
+      "diff": 4,
+      "a_locs": [
+        "No_553[5]"
+      ],
+      "b_locs": [
+        "No_526[7]"
+      ]
+    },
+    {
+      "a": "59815",
+      "b": "59820",
+      "diff": 5,
+      "a_locs": [
+        "No_526[7]"
+      ],
+      "b_locs": [
+        "No_595_p2[3]"
+      ]
+    },
+    {
+      "a": "59942",
+      "b": "59944",
+      "diff": 2,
+      "a_locs": [
+        "No_526[0]"
+      ],
+      "b_locs": [
+        "No_595_p1[7]"
+      ]
+    },
+    {
+      "a": "59944",
+      "b": "59945",
+      "diff": 1,
+      "a_locs": [
+        "No_595_p1[7]"
+      ],
+      "b_locs": [
+        "No_595_p1[11]"
+      ]
+    }
+  ],
+  "scans": [
+    {
+      "frame": 216,
+      "file": "T1022-0278-00216.tif",
+      "bytes": 47107238,
+      "sha256": "d7235ac5cd979e3b0ef8a3231511d224d8b67c5ddbe2ab4380d3fcfb274be708",
+      "role": "Kriegstagebuch 14 May 1917 (parallel plaintext for No. 526/525)"
+    },
+    {
+      "frame": 217,
+      "file": "T1022-0278-00217.tif",
+      "bytes": 46691934,
+      "sha256": "c3ffc362e1015e5521762d5650e5bbde7bb345e5cbd5a1b74e25b27714905895",
+      "role": "Kriegstagebuch 14-15 May 1917 (mine-laying Q X / monitor sighting)"
+    },
+    {
+      "frame": 225,
+      "file": "T1022-0278-00225.tif",
+      "bytes": 47344550,
+      "sha256": "b7e6366e240d4d84564804d83d2dcd53676d54172bff17959db1a0ec6da5266e",
+      "role": "Kriegstagebuch 19-22 May 1917 (20 May bombardment of Kavalla)"
+    },
+    {
+      "frame": 226,
+      "file": "T1022-0278-00226.tif",
+      "bytes": 47166566,
+      "sha256": "5962711cce87347c444f489b68df14193114a53ff9ce8dc83d226ae4b6628874",
+      "role": "Kriegstagebuch 23-28 May 1917 (withdrawal / motorboat Fliege to Xanthi)"
+    },
+    {
+      "frame": 267,
+      "file": "T1022-0278-00267.tif",
+      "bytes": 80442598,
+      "sha256": "271751263dd3ca06664f7997cead3bedd5032e08aeed3f76782f6c6fe9a39f24",
+      "role": "Aktenverzeichnis entries 99-156 (German summaries of telegrams)"
+    },
+    {
+      "frame": 268,
+      "file": "T1022-0278-00268.tif",
+      "bytes": 43917710,
+      "sha256": "b6b2df4aaa5cbd6e543bfe802a119199fcf9102d21b69036c90ebddb22b267cf",
+      "role": "File index continuation (entry 147 / No. 595 context)"
+    },
+    {
+      "frame": 269,
+      "file": "T1022-0278-00269.tif",
+      "bytes": 25675262,
+      "sha256": "da58b5abaead04df080e3393ad454d0899c5d39af6135416033d4e3d0d0622b3",
+      "role": "Incoming Sofia 1859 (25 May 1917, embedded 52xxx-59xxx groups)"
+    },
+    {
+      "frame": 270,
+      "file": "T1022-0278-00270.tif",
+      "bytes": 25740926,
+      "sha256": "b438d9fa8199eba458cec191792a359ee50ad1d5c9263504d1c21efa1ac92667",
+      "role": "Target Cat #12024: No. 595 (25 May 1917, Sofia)"
+    },
+    {
+      "frame": 272,
+      "file": "T1022-0278-00272.tif",
+      "bytes": 24570486,
+      "sha256": "9dcbba2768e16bae7e0caa56f3e370716c4611dd036a556736719332170a8274",
+      "role": "New parallel: No. 593 (25 May 1917, S.K. Turkei, full-range)"
+    },
+    {
+      "frame": 278,
+      "file": "T1022-0278-00278.tif",
+      "bytes": 24669558,
+      "sha256": "dcfa7b09b3dbe9092ea516799b16a6b0a042701dc7c684ad379e944c4cf8c20e",
+      "role": "Target Cat #12024: No. 572 (20 May 1917, Sofia & II. bulg. Armee)"
+    },
+    {
+      "frame": 279,
+      "file": "T1022-0278-00279.tif",
+      "bytes": 25740926,
+      "sha256": "0f988d278946acfc3ff7cb324bb2ede6682ea7f9ea077f0016db7feb81b51685",
+      "role": "New parallel: No. 570a (20 May 1917, Admiralstab/S.K./V.O., full-range)"
+    },
+    {
+      "frame": 281,
+      "file": "T1022-0278-00281.tif",
+      "bytes": 25740926,
+      "sha256": "a0030fc355f8bc219161c5840dba680f5b568ead0ce1820732671fb2b043d663",
+      "role": "Incoming Arnim 1765 (17 May 1917, B.No. 560, prompt for No. 560)"
+    },
+    {
+      "frame": 282,
+      "file": "T1022-0278-00282.tif",
+      "bytes": 25675262,
+      "sha256": "9be750db2ee413fd538a372566cb1ed1a388d6fce1a34c0d46f1d9a8092c5153",
+      "role": "Incoming Arnim 1756 (17 May 1917, B.No. 559, motorboat Xanthi)"
+    },
+    {
+      "frame": 285,
+      "file": "T1022-0278-00285.tif",
+      "bytes": 25575166,
+      "sha256": "d5b2844ea6dc748134301fc2fa2038c0f7d66e89a3cf3d37d380911189909888",
+      "role": "New 52xxx-59xxx telegram: No. 560 (19 May 1917, Sofia)"
+    },
+    {
+      "frame": 287,
+      "file": "T1022-0278-00287.tif",
+      "bytes": 26660230,
+      "sha256": "ce8a0e0edb3b1bead8c9a42497b1db52ff659e08860a9b793decce9717684eff",
+      "role": "Target Cat #12024: No. 559 (18 May 1917, Sofia)"
+    },
+    {
+      "frame": 288,
+      "file": "T1022-0278-00288.tif",
+      "bytes": 25575166,
+      "sha256": "25376481a1086430b6d46d13f71d1e607c6ecb516c3f52fdfb5ef825a346e99b",
+      "role": "New 52xxx-59xxx telegram: No. 553 (ca. 17 May 1917, II. bulg. Armee)"
+    },
+    {
+      "frame": 292,
+      "file": "T1022-0278-00292.tif",
+      "bytes": 24669558,
+      "sha256": "5bde00dfe025ab66132798ebe064623ae655c960a823bc27722a620797631586",
+      "role": "Incoming II. bulg. Armee 1126 (14 May 1917, B.No. 543)"
+    },
+    {
+      "frame": 298,
+      "file": "T1022-0278-00298.tif",
+      "bytes": 25640574,
+      "sha256": "6832f18544558adef60dd58e0c5e68d911f76db38a0b0718df770310a23373e4",
+      "role": "New parallel: No. 567 (15/16 May 1917, Admiralstab/S.K., full-range)"
+    },
+    {
+      "frame": 300,
+      "file": "T1022-0278-00300.tif",
+      "bytes": 25740926,
+      "sha256": "0636cfd0f748e089bb1618f41f14346737364c7bddde8e569b83b1e0b5bef4dc",
+      "role": "New 52xxx-59xxx telegram: No. 565 (15 May 1917, Sofia & II. bulg. Armee)"
+    },
+    {
+      "frame": 304,
+      "file": "T1022-0278-00304.tif",
+      "bytes": 25575166,
+      "sha256": "3d50afa1cfb2ce40d5cf599f1a6b83f8612bfa86e8a6858f3d1945fbb4de8b4d",
+      "role": "Parallel: No. 527 (13 May 1917, Pola & MMD, full-range)"
+    },
+    {
+      "frame": 305,
+      "file": "T1022-0278-00305.tif",
+      "bytes": 25575166,
+      "sha256": "9062426a920d7f2f2d6dfa536c4c86acf67fb4820a686d90a1a7079954d0a232",
+      "role": "Context 52xxx-59xxx telegram: No. 526 (13 May 1917, Sofia & II. bulg. Armee)"
+    },
+    {
+      "frame": 306,
+      "file": "T1022-0278-00306.tif",
+      "bytes": 25575166,
+      "sha256": "06df685200c70f4a7eaf678fe1716e5bf6753581f646d968ff29811893f74d2f",
+      "role": "New parallel: No. 525 (13 May 1917, Admiralstab/S.K., full-range)"
+    }
+  ]
+}
