@@ -1,0 +1,417 @@
+{
+  "catalogue_id": 5476,
+  "hcportal_id": 1112,
+  "title": "Nebelhohle cipher postcard to Emil Beck",
+  "shelfmark": "Historic Ciphers Portal 1112, Tobias Schrodel cryptographic postcard collection",
+  "postmark": "HO[N]AU / 31. ? 98 / WURTT. (5 Pfennig green K. WURTT. POST stamp)",
+  "recipient_address": "Herrn Emil Beck, Kaufmann, in Reutlingen, [street partly worn beneath watermark, ends '8'?]",
+  "picture_signature_clear": "Herzlichen Gruss L. Tressler [alt: L. Trepler / L. Trefler]",
+  "language_context": "German (clear address, printed verses, and pencil signature)",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "extent": "Unbroken draft transcription and archival metadata record; heavy portal watermark overlaps 7 line slots across a mixed 27-sign pencil system (digits, math marks, and dotted/plain arcs). No forced plaintext break claimed.",
+  "method": "Unconverted 3468x2298 front/back inspection plus inverted blue-minus-red (B-R) channel watermark suppression to recover faint graphite strokes, followed by frequency/bigram analysis.",
+  "prior_art_status": "No prior solution located in public repositories checked.",
+  "metrics": {
+    "cards_total": 1,
+    "transcribed_lines": 7,
+    "total_slots_incl_occluded": 107,
+    "clear_tokens": 100,
+    "occluded_slots": 7,
+    "distinct_clear_glyphs": 27,
+    "mapped_plaintext_tokens": 0,
+    "index_of_coincidence_clear": 0.0624
+  },
+  "repeated_bigrams": [
+    {
+      "bigram": "d1 d9",
+      "count": 6
+    },
+    {
+      "bigram": "eq N_double",
+      "count": 3
+    },
+    {
+      "bigram": "d9 d1",
+      "count": 3
+    },
+    {
+      "bigram": "eq d1",
+      "count": 2
+    },
+    {
+      "bigram": "d1 d2",
+      "count": 2
+    },
+    {
+      "bigram": "tilde d0",
+      "count": 2
+    },
+    {
+      "bigram": "d0 slash",
+      "count": 2
+    },
+    {
+      "bigram": "slash P_hook",
+      "count": 2
+    },
+    {
+      "bigram": "P_hook eq",
+      "count": 2
+    },
+    {
+      "bigram": "d1 d1",
+      "count": 2
+    },
+    {
+      "bigram": "D_rev_c d9",
+      "count": 2
+    },
+    {
+      "bigram": "d1 slash",
+      "count": 2
+    },
+    {
+      "bigram": "dash d8",
+      "count": 2
+    },
+    {
+      "bigram": "d1 d8",
+      "count": 2
+    },
+    {
+      "bigram": "slash d1",
+      "count": 2
+    }
+  ],
+  "structural_anchors": [
+    "d1 d9 appears 6x (L1, L2 x2, L4 x2, L5); d9 d1 appears 3x (L2, L4, L5).",
+    "P_hook eq N_double appears at L1 end (after slash) and inside L7 (after d1 d8 d2).",
+    "eq N_double appears 3x (L1 end, L7 x2).",
+    "L1 contains symmetric d0 d8 d8 d0; L3 contains d1 d1 d8; L5 ends slash d9 d1 d9.",
+    "L6 shifts noticeably to dotted/plain curved signs (c_dot, n_dot, n_arch, i_dot)."
+  ],
+  "key_table": [
+    {
+      "glyph": "d1",
+      "strict_value": "[undeciphered]",
+      "count": 18,
+      "pct_of_clear": 18.0,
+      "category": "arabic_digit",
+      "note": "Diagonal-ticked numeral 1 shape (highest-frequency sign)."
+    },
+    {
+      "glyph": "d9",
+      "strict_value": "[undeciphered]",
+      "count": 10,
+      "pct_of_clear": 10.0,
+      "category": "arabic_digit",
+      "note": "Numeral 9 shape; frequently follows d1 (d1 d9) and precedes d1 (d9 d1)."
+    },
+    {
+      "glyph": "d8",
+      "strict_value": "[undeciphered]",
+      "count": 6,
+      "pct_of_clear": 6.0,
+      "category": "arabic_digit",
+      "note": "Figure-8 shape; appears doubled in L1 (d0 d8 d8 d0) and after d1 in L3/L7."
+    },
+    {
+      "glyph": "d0",
+      "strict_value": "[undeciphered]",
+      "count": 4,
+      "pct_of_clear": 4.0,
+      "category": "arabic_digit",
+      "note": "Oval 0 shape; dot visible above L1#15 in high-res crop."
+    },
+    {
+      "glyph": "d2",
+      "strict_value": "[undeciphered]",
+      "count": 4,
+      "pct_of_clear": 4.0,
+      "category": "arabic_digit",
+      "note": "Numeral 2 shape (L1, L4, L5, L7)."
+    },
+    {
+      "glyph": "d7",
+      "strict_value": "[undeciphered]",
+      "count": 1,
+      "pct_of_clear": 1.0,
+      "category": "arabic_digit",
+      "note": "Numeral 7-like hooked vertical stroke (L4)."
+    },
+    {
+      "glyph": "eq",
+      "strict_value": "[undeciphered]",
+      "count": 7,
+      "pct_of_clear": 7.0,
+      "category": "math_symbol",
+      "note": "Double horizontal bar (=); occurs in L1 and L7 (3x before N_double)."
+    },
+    {
+      "glyph": "slash",
+      "strict_value": "[undeciphered]",
+      "count": 7,
+      "pct_of_clear": 7.0,
+      "category": "math_symbol",
+      "note": "Tall forward slash (/); candidate letter or word separator."
+    },
+    {
+      "glyph": "dash",
+      "strict_value": "[undeciphered]",
+      "count": 4,
+      "pct_of_clear": 4.0,
+      "category": "math_symbol",
+      "note": "Single horizontal bar (-)."
+    },
+    {
+      "glyph": "times",
+      "strict_value": "[undeciphered]",
+      "count": 3,
+      "pct_of_clear": 3.0,
+      "category": "math_symbol",
+      "note": "Crossed diagonal x-mark (L2, L4, L7)."
+    },
+    {
+      "glyph": "tilde",
+      "strict_value": "[undeciphered]",
+      "count": 4,
+      "pct_of_clear": 4.0,
+      "category": "wave_symbol",
+      "note": "Low horizontal wave/double-curve (L1, L3, L7)."
+    },
+    {
+      "glyph": "caret",
+      "strict_value": "[undeciphered]",
+      "count": 1,
+      "pct_of_clear": 1.0,
+      "category": "angular_symbol",
+      "note": "Inverted V peak (L5)."
+    },
+    {
+      "glyph": "P_hook",
+      "strict_value": "[undeciphered]",
+      "count": 5,
+      "pct_of_clear": 5.0,
+      "category": "hook_symbol",
+      "note": "Tall rounded-top vertical hook (L1, L3, L5, L6, L7)."
+    },
+    {
+      "glyph": "N_double",
+      "strict_value": "[undeciphered]",
+      "count": 3,
+      "pct_of_clear": 3.0,
+      "category": "double_stroke",
+      "note": "Narrow paired slanted strokes curling right at base (L1 end, L7 x2)."
+    },
+    {
+      "glyph": "M_arch",
+      "strict_value": "[undeciphered]",
+      "count": 1,
+      "pct_of_clear": 1.0,
+      "category": "double_stroke",
+      "note": "Wide two-arch cursive M/n-like initial stroke on L1 (kept separate from N_double)."
+    },
+    {
+      "glyph": "H_stroke",
+      "strict_value": "[undeciphered]",
+      "count": 1,
+      "pct_of_clear": 1.0,
+      "category": "double_stroke",
+      "note": "Paired strokes joined diagonally like N/H/u on L6 (kept separate from N_double)."
+    },
+    {
+      "glyph": "D_rev_c",
+      "strict_value": "[undeciphered]",
+      "count": 3,
+      "pct_of_clear": 3.0,
+      "category": "curve_plain",
+      "note": "Right-facing open semicircle (reverse c)."
+    },
+    {
+      "glyph": "c_plain",
+      "strict_value": "[undeciphered]",
+      "count": 3,
+      "pct_of_clear": 3.0,
+      "category": "curve_plain",
+      "note": "Left-facing open semicircle without interior dot."
+    },
+    {
+      "glyph": "c_dot",
+      "strict_value": "[undeciphered]",
+      "count": 2,
+      "pct_of_clear": 2.0,
+      "category": "curve_dotted",
+      "note": "Left-facing open semicircle with interior dot (L6)."
+    },
+    {
+      "glyph": "n_arch",
+      "strict_value": "[undeciphered]",
+      "count": 3,
+      "pct_of_clear": 3.0,
+      "category": "curve_plain",
+      "note": "Downward-facing arch without interior dot (L2, L6, L7)."
+    },
+    {
+      "glyph": "n_dot",
+      "strict_value": "[undeciphered]",
+      "count": 3,
+      "pct_of_clear": 3.0,
+      "category": "curve_dotted",
+      "note": "Downward-facing arch with interior dot (L5, L6)."
+    },
+    {
+      "glyph": "u_dot",
+      "strict_value": "[undeciphered]",
+      "count": 1,
+      "pct_of_clear": 1.0,
+      "category": "curve_dotted",
+      "note": "Upward-facing cup with interior dot (L5)."
+    },
+    {
+      "glyph": "i_dot",
+      "strict_value": "[undeciphered]",
+      "count": 2,
+      "pct_of_clear": 2.0,
+      "category": "dotted_stroke",
+      "note": "Slanted stroke with crisp dot directly above (L6)."
+    },
+    {
+      "glyph": "g_loop",
+      "strict_value": "[undeciphered]",
+      "count": 1,
+      "pct_of_clear": 1.0,
+      "category": "letter_like",
+      "note": "Single gamma/loop stroke (L1#3)."
+    },
+    {
+      "glyph": "s_wave",
+      "strict_value": "[undeciphered]",
+      "count": 1,
+      "pct_of_clear": 1.0,
+      "category": "letter_like",
+      "note": "Short curved s-like hook (L1#5)."
+    },
+    {
+      "glyph": "t_cross",
+      "strict_value": "[undeciphered]",
+      "count": 1,
+      "pct_of_clear": 1.0,
+      "category": "letter_like",
+      "note": "Tall crossed vertical stroke (L4#7)."
+    },
+    {
+      "glyph": "h_loop",
+      "strict_value": "[undeciphered]",
+      "count": 1,
+      "pct_of_clear": 1.0,
+      "category": "letter_like",
+      "note": "Tall loop stroke immediately following c_plain on L7#8 (possible ch/digraph or distinct sign)."
+    },
+    {
+      "glyph": "OCCL",
+      "strict_value": "[occluded]",
+      "count": 7,
+      "pct_of_clear": 0.0,
+      "category": "occluded",
+      "note": "Position obscured by portal watermark text or worn pencil; excluded from IC/distinct counts."
+    }
+  ],
+  "lines": [
+    {
+      "line_id": "L1",
+      "card_id": "hcp1112_pic",
+      "line": 1,
+      "token_count": 19,
+      "occluded_count": 0,
+      "tokens_separated": "M_arch eq g_loop c_plain s_wave eq d1 d2 d1 d9 tilde d0 d8 d8 d0 slash P_hook eq N_double",
+      "status": "draft_transcribed_undeciphered",
+      "notes": "Upper right beneath printed verse; faint dot visible above final d0 before slash."
+    },
+    {
+      "line_id": "L2",
+      "card_id": "hcp1112_pic",
+      "line": 2,
+      "token_count": 14,
+      "occluded_count": 1,
+      "tokens_separated": "d1 d1 OCCL times d1 d9 D_rev_c d9 d1 slash D_rev_c n_arch d1 d9",
+      "status": "draft_transcribed_undeciphered",
+      "notes": "Middle-left strokes heavily crossed by watermark CIPHERS / sichere.it."
+    },
+    {
+      "line_id": "L3",
+      "card_id": "hcp1112_pic",
+      "line": 3,
+      "token_count": 10,
+      "occluded_count": 1,
+      "tokens_separated": "d1 dash d8 OCCL d1 d1 d8 tilde d0 P_hook",
+      "status": "draft_transcribed_undeciphered",
+      "notes": "Ends cleanly with a pencil period after P_hook; watermark CIPH obscures token 4."
+    },
+    {
+      "line_id": "L4",
+      "card_id": "hcp1112_pic",
+      "line": 4,
+      "token_count": 17,
+      "occluded_count": 1,
+      "tokens_separated": "D_rev_c d9 d1 OCCL d9 c_plain t_cross d1 d9 dash times d2 d7 d0 slash d1 d9",
+      "status": "draft_transcribed_undeciphered",
+      "notes": "Right side shows d2 d7 . d0 / d1 d9 partly behind watermark Tobias."
+    },
+    {
+      "line_id": "L5",
+      "card_id": "hcp1112_pic",
+      "line": 5,
+      "token_count": 13,
+      "occluded_count": 2,
+      "tokens_separated": "dash d1 d2 OCCL P_hook caret u_dot n_dot OCCL slash d9 d1 d9",
+      "status": "draft_transcribed_undeciphered",
+      "notes": "Transitions from digits into dotted curves (u_dot, n_dot), then ends / d9 d1 d9."
+    },
+    {
+      "line_id": "L6",
+      "card_id": "hcp1112_pic",
+      "line": 6,
+      "token_count": 11,
+      "occluded_count": 1,
+      "tokens_separated": "c_dot H_stroke i_dot n_dot n_arch i_dot c_dot n_dot OCCL slash P_hook",
+      "status": "draft_transcribed_undeciphered",
+      "notes": "Composed primarily of dotted/plain curved strokes; right end obscured by watermark ORTAL."
+    },
+    {
+      "line_id": "L7",
+      "card_id": "hcp1112_pic",
+      "line": 7,
+      "token_count": 23,
+      "occluded_count": 1,
+      "tokens_separated": "d1 tilde dash d8 eq slash c_plain h_loop tilde eq d1 slash d1 d8 d2 P_hook eq N_double times n_arch OCCL eq N_double",
+      "status": "draft_transcribed_undeciphered",
+      "notes": "Bottom edge; echoes L1 ending P_hook eq N_double. Extreme right strokes faintly worn."
+    }
+  ],
+  "archive_images": [
+    {
+      "file": "hcp1112_3396_large.jpg",
+      "url": "https://api.hcportal.eu/media/3396/conversions/cpc_1898--31_DE__DE_Renntlingen__pic-large.jpg",
+      "bytes": 210931,
+      "sha256": "c181daa84d28fdaa3b374c3ec8e3a04e6409972e0fb2b2eec1b9d9fd84673d71",
+      "side": "picture (large conversion)",
+      "size": "1024x679"
+    },
+    {
+      "file": "hcp1112_pic_orig.jpg",
+      "url": "https://api.hcportal.eu/media/3396/cpc_1898--31_DE__DE_Renntlingen__pic.jpg",
+      "bytes": 1479039,
+      "sha256": "3513d69f98d419aa4880618da30813f190d8f97abab9f98d0a06d525375e5091",
+      "side": "picture (unconverted original)",
+      "size": "3468x2298"
+    },
+    {
+      "file": "hcp1112_adr_orig.jpg",
+      "url": "https://api.hcportal.eu/media/3397/cpc_1898--31_DE__DE_Renntlingen__adr.jpg",
+      "bytes": 732493,
+      "sha256": "c1fc5cc404cf1c9fce9c4cf972a10eee5c8acb0e10bfa4bc671417c992e59cad",
+      "side": "address (unconverted original)",
+      "size": "3468x2298"
+    }
+  ]
+}

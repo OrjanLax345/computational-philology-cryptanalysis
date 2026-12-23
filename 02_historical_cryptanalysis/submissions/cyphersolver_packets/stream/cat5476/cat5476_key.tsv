@@ -1,0 +1,29 @@
+glyph	strict_value	count	pct_of_clear	category	note
+d1	[undeciphered]	18	18.0	arabic_digit	Diagonal-ticked numeral 1 shape (highest-frequency sign).
+d9	[undeciphered]	10	10.0	arabic_digit	Numeral 9 shape; frequently follows d1 (d1 d9) and precedes d1 (d9 d1).
+d8	[undeciphered]	6	6.0	arabic_digit	Figure-8 shape; appears doubled in L1 (d0 d8 d8 d0) and after d1 in L3/L7.
+d0	[undeciphered]	4	4.0	arabic_digit	Oval 0 shape; dot visible above L1#15 in high-res crop.
+d2	[undeciphered]	4	4.0	arabic_digit	Numeral 2 shape (L1, L4, L5, L7).
+d7	[undeciphered]	1	1.0	arabic_digit	Numeral 7-like hooked vertical stroke (L4).
+eq	[undeciphered]	7	7.0	math_symbol	Double horizontal bar (=); occurs in L1 and L7 (3x before N_double).
+slash	[undeciphered]	7	7.0	math_symbol	Tall forward slash (/); candidate letter or word separator.
+dash	[undeciphered]	4	4.0	math_symbol	Single horizontal bar (-).
+times	[undeciphered]	3	3.0	math_symbol	Crossed diagonal x-mark (L2, L4, L7).
+tilde	[undeciphered]	4	4.0	wave_symbol	Low horizontal wave/double-curve (L1, L3, L7).
+caret	[undeciphered]	1	1.0	angular_symbol	Inverted V peak (L5).
+P_hook	[undeciphered]	5	5.0	hook_symbol	Tall rounded-top vertical hook (L1, L3, L5, L6, L7).
+N_double	[undeciphered]	3	3.0	double_stroke	Narrow paired slanted strokes curling right at base (L1 end, L7 x2).
+M_arch	[undeciphered]	1	1.0	double_stroke	Wide two-arch cursive M/n-like initial stroke on L1 (kept separate from N_double).
+H_stroke	[undeciphered]	1	1.0	double_stroke	Paired strokes joined diagonally like N/H/u on L6 (kept separate from N_double).
+D_rev_c	[undeciphered]	3	3.0	curve_plain	Right-facing open semicircle (reverse c).
+c_plain	[undeciphered]	3	3.0	curve_plain	Left-facing open semicircle without interior dot.
+c_dot	[undeciphered]	2	2.0	curve_dotted	Left-facing open semicircle with interior dot (L6).
+n_arch	[undeciphered]	3	3.0	curve_plain	Downward-facing arch without interior dot (L2, L6, L7).
+n_dot	[undeciphered]	3	3.0	curve_dotted	Downward-facing arch with interior dot (L5, L6).
+u_dot	[undeciphered]	1	1.0	curve_dotted	Upward-facing cup with interior dot (L5).
+i_dot	[undeciphered]	2	2.0	dotted_stroke	Slanted stroke with crisp dot directly above (L6).
+g_loop	[undeciphered]	1	1.0	letter_like	Single gamma/loop stroke (L1#3).
+s_wave	[undeciphered]	1	1.0	letter_like	Short curved s-like hook (L1#5).
+t_cross	[undeciphered]	1	1.0	letter_like	Tall crossed vertical stroke (L4#7).
+h_loop	[undeciphered]	1	1.0	letter_like	Tall loop stroke immediately following c_plain on L7#8 (possible ch/digraph or distinct sign).
+OCCL	[occluded]	7	0.0	occluded	Position obscured by portal watermark text or worn pencil; excluded from IC/distinct counts.
