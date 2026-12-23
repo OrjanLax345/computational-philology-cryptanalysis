@@ -1,0 +1,98 @@
+{
+  "catalogue_id": 5316,
+  "hcportal_id": 920,
+  "title": "Cipher postcard to Maud Wick, Galesburg to Galva, 15 April 1907",
+  "shelfmark": "Private historical postcard, HCPortal cryptogram 920, cpc_1907-04-15_USA_Galesburg, Illinois_USA_Calva, Illinois_",
+  "date": "1907-04-15",
+  "caption": "EAST MAIN ST. FROM CENTRAL PARK, GALESBURG, ILLS. / HAND COLORED WORK. PECKS CHINA STORE PUB.",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "status_reason": "Underdetermined single-line symbol cipher (28 glyphs including raised dot, 18 strictly distinct forms, IC=0.0423); address/back side (adr) not linked on HCPortal (API HTTP 466).",
+  "source_files": [
+    {
+      "file": "pic_orig.jpg",
+      "portal_name": "cpc_1907-04-15_USA_Galesburg,-Illinois_USA_Calva,-Illinois__pic.jpg",
+      "url": "https://api.hcportal.eu/media/2820/cpc_1907-04-15_USA_Galesburg,-Illinois_USA_Calva,-Illinois__pic.jpg",
+      "role": "picture_side_unconverted_original",
+      "dimensions": "3410x2265",
+      "bytes": 1831796,
+      "sha256": "c1ffb80d3eb90eac3a24bac95099b0546939a24e1db95d6dc3950dbc30127685"
+    },
+    {
+      "file": "pic_large.jpg",
+      "portal_name": "cpc_1907-04-15_USA_Galesburg,-Illinois_USA_Calva,-Illinois__pic-large.jpg",
+      "url": "https://api.hcportal.eu/media/2820/conversions/cpc_1907-04-15_USA_Galesburg,-Illinois_USA_Calva,-Illinois__pic-large.jpg",
+      "role": "picture_side_large_conversion",
+      "dimensions": "1024x680",
+      "bytes": 193319,
+      "sha256": "1e511eed622b58a571daec945ad6c3bde102669667a16459f51623c95a2d8252"
+    }
+  ],
+  "stats": {
+    "line_count": 1,
+    "cipher_word_groups": 6,
+    "non_cipher_markers": 1,
+    "strict_glyph_tokens": 28,
+    "strict_unique_glyphs": 18,
+    "glyphs_ge2": 7,
+    "glyphs_singleton_1x": 11,
+    "tokens_excluding_dot": 27,
+    "unique_excluding_dot": 17,
+    "unique_merged_phi_e": 16,
+    "unique_nodot_merged": 15,
+    "ic_strict_28": 0.0423,
+    "ic_nodot_strict_27": 0.0456,
+    "ic_merged_phi_e_28": 0.0503,
+    "ic_nodot_merged_27": 0.0541
+  },
+  "transcription_groups": {
+    "W1": "PHI Q_LOOP Y_MARK",
+    "W2": "K_BAR PLUS BAR TRIPLE_BAR",
+    "W3": "D_BAR OMEGA O_STEM_R D2 E_REV HASH",
+    "W4": "TRI_UP PLUS T_WAVE",
+    "W5": "PLUS DOT F_MARK",
+    "W6": "\"TRIPLE_BAR PLUS PHI OMEGA K_BAR PLUS D2 E_HOOK TRI_UP\"",
+    "W7": "*_"
+  },
+  "negative_sweeps": [
+    {
+      "method": "en10k_csp_strict_28",
+      "corpus": "en10k (10,000 words)",
+      "result": "0 solutions"
+    },
+    {
+      "method": "en10k_csp_merged_phi_ehook",
+      "corpus": "en10k (10,000 words)",
+      "result": "0 solutions"
+    },
+    {
+      "method": "en10k_csp_dot_dropped",
+      "corpus": "en10k (10,000 words)",
+      "result": "0 solutions"
+    },
+    {
+      "method": "en10k_csp_w6_1splits",
+      "corpus": "en10k (10,000 words, all 1-splits of W6)",
+      "result": "0 coherent English sentences"
+    },
+    {
+      "method": "en_book_csp_joint_w2_w3_w4_w6",
+      "corpus": "11,526-word clean multi-book EN vocab (7 variant merges)",
+      "result": "0 joint hits"
+    },
+    {
+      "method": "en10k_csp_reversed_all",
+      "corpus": "en10k (W2,W3,W4,W6 reversed)",
+      "result": "0 joint hits"
+    },
+    {
+      "method": "de_words_joint_w2_w3_w6",
+      "corpus": "de_words.txt (39,351 words)",
+      "result": "1 non-idiomatic hit (LIPS / NUMERO / SIMULIERT)"
+    },
+    {
+      "method": "quadgram_sa_en_de_fr",
+      "corpus": "en26/de26/fr26_quad.bin (strict, merged, split, reversed)",
+      "result": "noise (-3.76 to -4.14 per quadgram)"
+    }
+  ]
+}

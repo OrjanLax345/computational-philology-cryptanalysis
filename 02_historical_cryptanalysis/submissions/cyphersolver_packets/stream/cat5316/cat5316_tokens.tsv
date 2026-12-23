@@ -1,0 +1,29 @@
+token_id	word	pos	glyph_id	punct_context	note
+W1P1	W1	1	PHI		
+W1P2	W1	2	Q_LOOP		
+W1P3	W1	3	Y_MARK		
+W2P1	W2	1	K_BAR		
+W2P2	W2	2	PLUS		
+W2P3	W2	3	BAR		
+W2P4	W2	4	TRIPLE_BAR		
+W3P1	W3	1	D_BAR		
+W3P2	W3	2	OMEGA		
+W3P3	W3	3	O_STEM_R		
+W3P4	W3	4	D2		
+W3P5	W3	5	E_REV		
+W3P6	W3	6	HASH		
+W4P1	W4	1	TRI_UP		
+W4P2	W4	2	PLUS		
+W4P3	W4	3	T_WAVE		
+W5P1	W5	1	PLUS		raised ink dot sits between PLUS and F_MARK
+W5P2	W5	2	DOT		
+W5P3	W5	3	F_MARK		
+W6P1	W6	1	TRIPLE_BAR	"""|"""	enclosed in ink double quotes; right-pointing arrow beneath K_BAR PLUS D2
+W6P2	W6	2	PLUS	"""|"""	
+W6P3	W6	3	PHI	"""|"""	
+W6P4	W6	4	OMEGA	"""|"""	
+W6P5	W6	5	K_BAR	"""|"""	
+W6P6	W6	6	PLUS	"""|"""	
+W6P7	W6	7	D2	"""|"""	
+W6P8	W6	8	E_HOOK	"""|"""	
+W6P9	W6	9	TRI_UP	"""|"""	

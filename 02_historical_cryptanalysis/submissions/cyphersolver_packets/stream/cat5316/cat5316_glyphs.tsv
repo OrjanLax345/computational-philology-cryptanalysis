@@ -1,0 +1,19 @@
+glyph_id	occurrences	attestation_tier	locations	visual_description
+PHI	2	multi	W1P1,W6P3	oval with diagonal stem passing through it (distinct from O_STEM_R)
+Q_LOOP	1	singleton	W1P2	small top-left loop with curved upper-right wing and descending stem
+Y_MARK	1	singleton	W1P3	uppercase Y-like fork
+K_BAR	2	multi	W2P1,W6P5	angle bracket > beside vertical/slanted stem (K-like)
+PLUS	5	multi	W2P2,W4P2,W5P1,W6P2,W6P6	plus cross + (most frequent symbol)
+BAR	1	singleton	W2P3	short slanted vertical stroke |
+TRIPLE_BAR	2	multi	W2P4,W6P1	single vertical crossed by THREE horizontal bars (distinct from HASH)
+D_BAR	1	singleton	W3P1	capital D/B-like loop crossed vertically by a stem
+OMEGA	2	multi	W3P2,W6P4	triple-pronged cup opening upward (W3#2 wide, W6#4 narrower)
+O_STEM_R	1	singleton	W3P3	loop with vertical stem descending on the RIGHT edge (9-like; distinct from PHI)
+D2	2	multi	W3P4,W6P7	digit 2 / curved Z
+E_REV	1	singleton	W3P5	curved reversed E opening left (distinct from E_HOOK)
+HASH	1	singleton	W3P6	TWO slanted verticals crossed by TWO horizontal bars (distinct from TRIPLE_BAR)
+TRI_UP	2	multi	W4P1,W6P9	triangle with flat base and upward apex
+T_WAVE	1	singleton	W4P3	curved lowercase t with extended wavy right crossbar
+DOT	1	singleton	W5P2	raised solid ink dot between PLUS and F_MARK in W5 (punctuation or symbol)
+F_MARK	1	singleton	W5P3	uppercase F-like form
+E_HOOK	1	singleton	W6P8	curved J/hook with horizontal crossbar opening up-left (distinct from E_REV)
