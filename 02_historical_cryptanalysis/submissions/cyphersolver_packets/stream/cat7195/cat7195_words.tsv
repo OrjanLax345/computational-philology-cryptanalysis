@@ -1,0 +1,53 @@
+slot_id	line	glyph	canonical	kind	punct_after	notes
+L1#01	L1	M_curs	M	initial	-	Ornate looped cursive M matching addressee 'Miss'
+L1#02	L1	b_loop	b	initial	-	Straight tall left stem curving into small closed right loop (alt: digit 6 / G)
+L1#03	L1	D_curs	D	initial		Cursive looped D
+L1#04	L1	A_curs	A	initial	.	Cursive script A
+L1#05	L1	A_curs	A	initial	.	Cursive script A
+L1#06	L1	H_curs	H	initial	-	Cursive looped H matching addressee 'Herts'
+L1#07	L1	A_curs	A	initial		Smaller cursive script a/A
+L1#08	L1	S_block	S	initial	.	Plain capital/small S
+L1#09	L1	D_block	D	initial	,	Block D with small top-left serif; trailing comma
+L2#01	L2	A_curs	A	initial		Cursive script a/A
+L2#02	L2	d6_loop	6	digit	.	Curved top arc down-left into small closed upper-right loop (distinct from empty oval O_block; alt: b/O/G)
+L2#03	L2	H_block	H	initial	.	Block H
+L2#04	L2	T_block	T	initial	.	Block T
+L2#05	L2	T_block	T	initial	.	Block T
+L2#06	L2	D_block	D	initial	.	Block D with slight stem extension below
+L2#07	L2	M_curs	M	initial		Smaller ornate cursive M
+L2#08	L2	L_curs	L	initial	.	Script looped L
+L2#09	L2	A_curs	A	initial		Cursive script a/A
+L2#10	L2	PAREN_NOTE	(in[?]s)	paren		Ambiguous parenthetical: dot over first minim ('i'), n/H/u strokes, gap, vertical/V/vertical, final 's'
+L3#01	L3	A_curs	A	initial		Cursive script a/A
+L3#02	L3	H_curs	H	initial		Cursive looped H
+L3#03	L3	A_curs	A	initial	.	Cursive script a/A
+L3#04	L3	PLAIN_15	15	plaintext	.	Plaintext number '15.' (time phrase '15. to 11.' = 10:45)
+L3#05	L3	PLAIN_to	to	plaintext		Plaintext word 'to'
+L3#06	L3	PLAIN_11	11	plaintext	.	Plaintext number '11.'
+L3#07	L3	f_curs	f	initial	.	Upper-right loop + vertical stem + closed lower-left loop (alt: cursive J/S/I/L)
+L3#08	L3	d9_loop	9	digit	.	Closed upper-left oval + straight descending stem with no lower loop (alt: cursive I/g/q/P/S)
+L3#09	L3	W_block	W	initial	.	Block W
+L3#10	L3	N_block	N	initial		Block N
+L3#11	L3	M_block	M	initial		Block M
+L4#01	L4	L_curs	L	initial	.	Script looped L
+L4#02	L4	D_block	D	initial	.	Block D
+L4#03	L4	A_curs	A	initial	.	Cursive script a/A
+L4#04	L4	W_block	W	initial		Block W
+L4#05	L4	Y_block	Y	initial	.	Block Y
+L4#06	L4	M_block	M	initial		Block M
+L4#07	L4	M_block	M	initial		Block M
+L4#08	L4	H_block	H	initial		Block H
+L4#09	L4	B_block	B	initial		Block B with closed upper bowl and open lower curve (alt: R)
+L4#10	L4	O_block	O	initial		Clean empty oval O (no inner loop, clearly distinct from d6_loop)
+L4#11	L4	T_block	T	initial		Block T
+L4#12	L4	D_block	D	initial		Block D
+L5#01	L5	F_block	F	initial	.	Block F
+L5#02	L5	Y_block	Y	initial	.	Block Y
+L5#03	L5	E_block	E	initial	-	Block E
+L5#04	L5	D_block	D	initial	.	Block D
+L5#05	L5	A_block	A	initial		Block A
+L5#06	L5	A_block	A	initial	.	Retraced block A
+L5#07	L5	C_block	C	initial		Open curve C with top serif
+L5#08	L5	E_eps	E	initial		Rounded epsilon-form cursive E (kept distinct from E_block)
+L5#09	L5	M_curs	M	initial		Ornate looped cursive M matching L1#01, L2#07, 'Miss'
+L5#10	L5	C_block	C	initial	.	Open curve C; trailing stop

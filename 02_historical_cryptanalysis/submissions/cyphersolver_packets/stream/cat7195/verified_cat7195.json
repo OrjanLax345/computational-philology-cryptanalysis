@@ -1,0 +1,751 @@
+{
+  "schema_version": 2,
+  "target_id": 7195,
+  "hcportal_id": 1322,
+  "source_slug": "pc_hcp_3",
+  "source_url": "https://crypto.hcportal.eu/dashboard/cryptograms/1322",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "cipher_class": "English word-initialism (non-substitution, lossy)",
+  "license": "MIT",
+  "postal_metadata": {
+    "postmark": "BARNET / 6:45 PM / DE. 27 / 09",
+    "stamp": "King Edward VII green Half Penny",
+    "addressee": "Miss Wooster / The Grange / Shenley / Herts",
+    "picture_caption": "BARNET CHURCH (picture side blank)"
+  },
+  "archive_files": [
+    {
+      "file": "pc_hcp_3_adr-large.jpg",
+      "bytes": 108356,
+      "sha256": "fb88b06e940f5e1c2ed0f62c24e8f43b4864bb7c2302a91123f9f0dad78bdbcb",
+      "description": "HCPortal 1322 large conversion address/message side (1024x674 RGB)"
+    },
+    {
+      "file": "pc_hcp_3_pic-large.jpg",
+      "bytes": 121923,
+      "sha256": "1ebcbef5fae5dadeba426700b002118549ed6c487e55e827a4d08dd5d9895f93",
+      "description": "HCPortal 1322 large conversion picture side, Barnet Church (1024x674 RGB)"
+    }
+  ],
+  "lines_canonical": {
+    "L1": "M- b- D A. A. H- A S. D,",
+    "L2": "A 6. H. T. T. D. M L. A (in[?]s)",
+    "L3": "A H A. 15. to 11. f. 9. W. N M",
+    "L4": "L. D. A. W Y. M M H B O T D",
+    "L5": "F. Y. E- D. A A. C E M C."
+  },
+  "stats": {
+    "total_lines": 5,
+    "total_slots": 52,
+    "single_glyph_tokens": 48,
+    "alpha_canonical_tokens": 46,
+    "digit_ambig_tokens": 2,
+    "plaintext_tokens": 3,
+    "paren_tokens": 1,
+    "unique_strict_glyphs": 24,
+    "unique_alpha_canonical": 15,
+    "ic_strict_48": 0.0479,
+    "ic_alpha_canonical_46": 0.0879,
+    "e_count": 2,
+    "e_pct": 4.3,
+    "a_count": 10,
+    "a_pct": 21.7,
+    "vowel_count": 13,
+    "vowel_pct": 28.3,
+    "model_ll": {
+      "running_text_shift0": -141.87,
+      "word_initial_shift0": -135.04,
+      "ll_advantage_word_initial_nats": 6.83,
+      "best_caesar_running_text": {
+        "shift": 0,
+        "ll": -141.87
+      },
+      "best_caesar_word_initial": {
+        "shift": 0,
+        "ll": -135.04
+      },
+      "atbash_running_text": -200.97
+    },
+    "canonical_freq": {
+      "A": 10,
+      "M": 6,
+      "D": 6,
+      "H": 4,
+      "T": 3,
+      "B": 2,
+      "L": 2,
+      "F": 2,
+      "W": 2,
+      "Y": 2,
+      "E": 2,
+      "C": 2,
+      "S": 1,
+      "N": 1,
+      "O": 1
+    }
+  },
+  "slots": [
+    {
+      "slot_id": "L1#01",
+      "line": "L1",
+      "glyph": "M_curs",
+      "canonical": "M",
+      "kind": "initial",
+      "punct_after": "-",
+      "notes": "Ornate looped cursive M matching addressee 'Miss'"
+    },
+    {
+      "slot_id": "L1#02",
+      "line": "L1",
+      "glyph": "b_loop",
+      "canonical": "b",
+      "kind": "initial",
+      "punct_after": "-",
+      "notes": "Straight tall left stem curving into small closed right loop (alt: digit 6 / G)"
+    },
+    {
+      "slot_id": "L1#03",
+      "line": "L1",
+      "glyph": "D_curs",
+      "canonical": "D",
+      "kind": "initial",
+      "punct_after": "",
+      "notes": "Cursive looped D"
+    },
+    {
+      "slot_id": "L1#04",
+      "line": "L1",
+      "glyph": "A_curs",
+      "canonical": "A",
+      "kind": "initial",
+      "punct_after": ".",
+      "notes": "Cursive script A"
+    },
+    {
+      "slot_id": "L1#05",
+      "line": "L1",
+      "glyph": "A_curs",
+      "canonical": "A",
+      "kind": "initial",
+      "punct_after": ".",
+      "notes": "Cursive script A"
+    },
+    {
+      "slot_id": "L1#06",
+      "line": "L1",
+      "glyph": "H_curs",
+      "canonical": "H",
+      "kind": "initial",
+      "punct_after": "-",
+      "notes": "Cursive looped H matching addressee 'Herts'"
+    },
+    {
+      "slot_id": "L1#07",
+      "line": "L1",
+      "glyph": "A_curs",
+      "canonical": "A",
+      "kind": "initial",
+      "punct_after": "",
+      "notes": "Smaller cursive script a/A"
+    },
+    {
+      "slot_id": "L1#08",
+      "line": "L1",
+      "glyph": "S_block",
+      "canonical": "S",
+      "kind": "initial",
+      "punct_after": ".",
+      "notes": "Plain capital/small S"
+    },
+    {
+      "slot_id": "L1#09",
+      "line": "L1",
+      "glyph": "D_block",
+      "canonical": "D",
+      "kind": "initial",
+      "punct_after": ",",
+      "notes": "Block D with small top-left serif; trailing comma"
+    },
+    {
+      "slot_id": "L2#01",
+      "line": "L2",
+      "glyph": "A_curs",
+      "canonical": "A",
+      "kind": "initial",
+      "punct_after": "",
+      "notes": "Cursive script a/A"
+    },
+    {
+      "slot_id": "L2#02",
+      "line": "L2",
+      "glyph": "d6_loop",
+      "canonical": "6",
+      "kind": "digit",
+      "punct_after": ".",
+      "notes": "Curved top arc down-left into small closed upper-right loop (distinct from empty oval O_block; alt: b/O/G)"
+    },
+    {
+      "slot_id": "L2#03",
+      "line": "L2",
+      "glyph": "H_block",
+      "canonical": "H",
+      "kind": "initial",
+      "punct_after": ".",
+      "notes": "Block H"
+    },
+    {
+      "slot_id": "L2#04",
+      "line": "L2",
+      "glyph": "T_block",
+      "canonical": "T",
+      "kind": "initial",
+      "punct_after": ".",
+      "notes": "Block T"
+    },
+    {
+      "slot_id": "L2#05",
+      "line": "L2",
+      "glyph": "T_block",
+      "canonical": "T",
+      "kind": "initial",
+      "punct_after": ".",
+      "notes": "Block T"
+    },
+    {
+      "slot_id": "L2#06",
+      "line": "L2",
+      "glyph": "D_block",
+      "canonical": "D",
+      "kind": "initial",
+      "punct_after": ".",
+      "notes": "Block D with slight stem extension below"
+    },
+    {
+      "slot_id": "L2#07",
+      "line": "L2",
+      "glyph": "M_curs",
+      "canonical": "M",
+      "kind": "initial",
+      "punct_after": "",
+      "notes": "Smaller ornate cursive M"
+    },
+    {
+      "slot_id": "L2#08",
+      "line": "L2",
+      "glyph": "L_curs",
+      "canonical": "L",
+      "kind": "initial",
+      "punct_after": ".",
+      "notes": "Script looped L"
+    },
+    {
+      "slot_id": "L2#09",
+      "line": "L2",
+      "glyph": "A_curs",
+      "canonical": "A",
+      "kind": "initial",
+      "punct_after": "",
+      "notes": "Cursive script a/A"
+    },
+    {
+      "slot_id": "L2#10",
+      "line": "L2",
+      "glyph": "PAREN_NOTE",
+      "canonical": "(in[?]s)",
+      "kind": "paren",
+      "punct_after": "",
+      "notes": "Ambiguous parenthetical: dot over first minim ('i'), n/H/u strokes, gap, vertical/V/vertical, final 's'"
+    },
+    {
+      "slot_id": "L3#01",
+      "line": "L3",
+      "glyph": "A_curs",
+      "canonical": "A",
+      "kind": "initial",
+      "punct_after": "",
+      "notes": "Cursive script a/A"
+    },
+    {
+      "slot_id": "L3#02",
+      "line": "L3",
+      "glyph": "H_curs",
+      "canonical": "H",
+      "kind": "initial",
+      "punct_after": "",
+      "notes": "Cursive looped H"
+    },
+    {
+      "slot_id": "L3#03",
+      "line": "L3",
+      "glyph": "A_curs",
+      "canonical": "A",
+      "kind": "initial",
+      "punct_after": ".",
+      "notes": "Cursive script a/A"
+    },
+    {
+      "slot_id": "L3#04",
+      "line": "L3",
+      "glyph": "PLAIN_15",
+      "canonical": "15",
+      "kind": "plaintext",
+      "punct_after": ".",
+      "notes": "Plaintext number '15.' (time phrase '15. to 11.' = 10:45)"
+    },
+    {
+      "slot_id": "L3#05",
+      "line": "L3",
+      "glyph": "PLAIN_to",
+      "canonical": "to",
+      "kind": "plaintext",
+      "punct_after": "",
+      "notes": "Plaintext word 'to'"
+    },
+    {
+      "slot_id": "L3#06",
+      "line": "L3",
+      "glyph": "PLAIN_11",
+      "canonical": "11",
+      "kind": "plaintext",
+      "punct_after": ".",
+      "notes": "Plaintext number '11.'"
+    },
+    {
+      "slot_id": "L3#07",
+      "line": "L3",
+      "glyph": "f_curs",
+      "canonical": "f",
+      "kind": "initial",
+      "punct_after": ".",
+      "notes": "Upper-right loop + vertical stem + closed lower-left loop (alt: cursive J/S/I/L)"
+    },
+    {
+      "slot_id": "L3#08",
+      "line": "L3",
+      "glyph": "d9_loop",
+      "canonical": "9",
+      "kind": "digit",
+      "punct_after": ".",
+      "notes": "Closed upper-left oval + straight descending stem with no lower loop (alt: cursive I/g/q/P/S)"
+    },
+    {
+      "slot_id": "L3#09",
+      "line": "L3",
+      "glyph": "W_block",
+      "canonical": "W",
+      "kind": "initial",
+      "punct_after": ".",
+      "notes": "Block W"
+    },
+    {
+      "slot_id": "L3#10",
+      "line": "L3",
+      "glyph": "N_block",
+      "canonical": "N",
+      "kind": "initial",
+      "punct_after": "",
+      "notes": "Block N"
+    },
+    {
+      "slot_id": "L3#11",
+      "line": "L3",
+      "glyph": "M_block",
+      "canonical": "M",
+      "kind": "initial",
+      "punct_after": "",
+      "notes": "Block M"
+    },
+    {
+      "slot_id": "L4#01",
+      "line": "L4",
+      "glyph": "L_curs",
+      "canonical": "L",
+      "kind": "initial",
+      "punct_after": ".",
+      "notes": "Script looped L"
+    },
+    {
+      "slot_id": "L4#02",
+      "line": "L4",
+      "glyph": "D_block",
+      "canonical": "D",
+      "kind": "initial",
+      "punct_after": ".",
+      "notes": "Block D"
+    },
+    {
+      "slot_id": "L4#03",
+      "line": "L4",
+      "glyph": "A_curs",
+      "canonical": "A",
+      "kind": "initial",
+      "punct_after": ".",
+      "notes": "Cursive script a/A"
+    },
+    {
+      "slot_id": "L4#04",
+      "line": "L4",
+      "glyph": "W_block",
+      "canonical": "W",
+      "kind": "initial",
+      "punct_after": "",
+      "notes": "Block W"
+    },
+    {
+      "slot_id": "L4#05",
+      "line": "L4",
+      "glyph": "Y_block",
+      "canonical": "Y",
+      "kind": "initial",
+      "punct_after": ".",
+      "notes": "Block Y"
+    },
+    {
+      "slot_id": "L4#06",
+      "line": "L4",
+      "glyph": "M_block",
+      "canonical": "M",
+      "kind": "initial",
+      "punct_after": "",
+      "notes": "Block M"
+    },
+    {
+      "slot_id": "L4#07",
+      "line": "L4",
+      "glyph": "M_block",
+      "canonical": "M",
+      "kind": "initial",
+      "punct_after": "",
+      "notes": "Block M"
+    },
+    {
+      "slot_id": "L4#08",
+      "line": "L4",
+      "glyph": "H_block",
+      "canonical": "H",
+      "kind": "initial",
+      "punct_after": "",
+      "notes": "Block H"
+    },
+    {
+      "slot_id": "L4#09",
+      "line": "L4",
+      "glyph": "B_block",
+      "canonical": "B",
+      "kind": "initial",
+      "punct_after": "",
+      "notes": "Block B with closed upper bowl and open lower curve (alt: R)"
+    },
+    {
+      "slot_id": "L4#10",
+      "line": "L4",
+      "glyph": "O_block",
+      "canonical": "O",
+      "kind": "initial",
+      "punct_after": "",
+      "notes": "Clean empty oval O (no inner loop, clearly distinct from d6_loop)"
+    },
+    {
+      "slot_id": "L4#11",
+      "line": "L4",
+      "glyph": "T_block",
+      "canonical": "T",
+      "kind": "initial",
+      "punct_after": "",
+      "notes": "Block T"
+    },
+    {
+      "slot_id": "L4#12",
+      "line": "L4",
+      "glyph": "D_block",
+      "canonical": "D",
+      "kind": "initial",
+      "punct_after": "",
+      "notes": "Block D"
+    },
+    {
+      "slot_id": "L5#01",
+      "line": "L5",
+      "glyph": "F_block",
+      "canonical": "F",
+      "kind": "initial",
+      "punct_after": ".",
+      "notes": "Block F"
+    },
+    {
+      "slot_id": "L5#02",
+      "line": "L5",
+      "glyph": "Y_block",
+      "canonical": "Y",
+      "kind": "initial",
+      "punct_after": ".",
+      "notes": "Block Y"
+    },
+    {
+      "slot_id": "L5#03",
+      "line": "L5",
+      "glyph": "E_block",
+      "canonical": "E",
+      "kind": "initial",
+      "punct_after": "-",
+      "notes": "Block E"
+    },
+    {
+      "slot_id": "L5#04",
+      "line": "L5",
+      "glyph": "D_block",
+      "canonical": "D",
+      "kind": "initial",
+      "punct_after": ".",
+      "notes": "Block D"
+    },
+    {
+      "slot_id": "L5#05",
+      "line": "L5",
+      "glyph": "A_block",
+      "canonical": "A",
+      "kind": "initial",
+      "punct_after": "",
+      "notes": "Block A"
+    },
+    {
+      "slot_id": "L5#06",
+      "line": "L5",
+      "glyph": "A_block",
+      "canonical": "A",
+      "kind": "initial",
+      "punct_after": ".",
+      "notes": "Retraced block A"
+    },
+    {
+      "slot_id": "L5#07",
+      "line": "L5",
+      "glyph": "C_block",
+      "canonical": "C",
+      "kind": "initial",
+      "punct_after": "",
+      "notes": "Open curve C with top serif"
+    },
+    {
+      "slot_id": "L5#08",
+      "line": "L5",
+      "glyph": "E_eps",
+      "canonical": "E",
+      "kind": "initial",
+      "punct_after": "",
+      "notes": "Rounded epsilon-form cursive E (kept distinct from E_block)"
+    },
+    {
+      "slot_id": "L5#09",
+      "line": "L5",
+      "glyph": "M_curs",
+      "canonical": "M",
+      "kind": "initial",
+      "punct_after": "",
+      "notes": "Ornate looped cursive M matching L1#01, L2#07, 'Miss'"
+    },
+    {
+      "slot_id": "L5#10",
+      "line": "L5",
+      "glyph": "C_block",
+      "canonical": "C",
+      "kind": "initial",
+      "punct_after": ".",
+      "notes": "Open curve C; trailing stop"
+    }
+  ],
+  "glyph_inventory": [
+    {
+      "glyph": "A_block",
+      "canonical": "A",
+      "class": "letter_block",
+      "count": 2,
+      "pct": 4.2,
+      "visual_description": "Block capital A (retraced at L5#06)"
+    },
+    {
+      "glyph": "A_curs",
+      "canonical": "A",
+      "class": "letter_curs",
+      "count": 8,
+      "pct": 16.7,
+      "visual_description": "Cursive script a/A (used across L1-L4)"
+    },
+    {
+      "glyph": "B_block",
+      "canonical": "B",
+      "class": "letter_block",
+      "count": 1,
+      "pct": 2.1,
+      "visual_description": "Block capital B with closed upper bowl and open lower curve (alt: R)"
+    },
+    {
+      "glyph": "C_block",
+      "canonical": "C",
+      "class": "letter_block",
+      "count": 2,
+      "pct": 4.2,
+      "visual_description": "Open curved C with top serif"
+    },
+    {
+      "glyph": "D_block",
+      "canonical": "D",
+      "class": "letter_block",
+      "count": 5,
+      "pct": 10.4,
+      "visual_description": "Block capital D"
+    },
+    {
+      "glyph": "D_curs",
+      "canonical": "D",
+      "class": "letter_curs",
+      "count": 1,
+      "pct": 2.1,
+      "visual_description": "Cursive looped D (L1#03)"
+    },
+    {
+      "glyph": "E_block",
+      "canonical": "E",
+      "class": "letter_block",
+      "count": 1,
+      "pct": 2.1,
+      "visual_description": "Block capital E (L5#03)"
+    },
+    {
+      "glyph": "E_eps",
+      "canonical": "E",
+      "class": "letter_curs",
+      "count": 1,
+      "pct": 2.1,
+      "visual_description": "Epsilon-form cursive E (L5#08)"
+    },
+    {
+      "glyph": "F_block",
+      "canonical": "F",
+      "class": "letter_block",
+      "count": 1,
+      "pct": 2.1,
+      "visual_description": "Block capital F (L5#01)"
+    },
+    {
+      "glyph": "H_block",
+      "canonical": "H",
+      "class": "letter_block",
+      "count": 2,
+      "pct": 4.2,
+      "visual_description": "Block capital H"
+    },
+    {
+      "glyph": "H_curs",
+      "canonical": "H",
+      "class": "letter_curs",
+      "count": 2,
+      "pct": 4.2,
+      "visual_description": "Cursive looped H matching addressee 'Herts'"
+    },
+    {
+      "glyph": "L_curs",
+      "canonical": "L",
+      "class": "letter_curs",
+      "count": 2,
+      "pct": 4.2,
+      "visual_description": "Cursive looped L"
+    },
+    {
+      "glyph": "M_block",
+      "canonical": "M",
+      "class": "letter_block",
+      "count": 3,
+      "pct": 6.2,
+      "visual_description": "Block capital M"
+    },
+    {
+      "glyph": "M_curs",
+      "canonical": "M",
+      "class": "letter_curs",
+      "count": 3,
+      "pct": 6.2,
+      "visual_description": "Ornate looped cursive M matching addressee 'Miss'"
+    },
+    {
+      "glyph": "N_block",
+      "canonical": "N",
+      "class": "letter_block",
+      "count": 1,
+      "pct": 2.1,
+      "visual_description": "Block capital N (L3#10)"
+    },
+    {
+      "glyph": "O_block",
+      "canonical": "O",
+      "class": "letter_block",
+      "count": 1,
+      "pct": 2.1,
+      "visual_description": "Clean empty oval O (L4#10, distinct from d6_loop)"
+    },
+    {
+      "glyph": "S_block",
+      "canonical": "S",
+      "class": "letter_block",
+      "count": 1,
+      "pct": 2.1,
+      "visual_description": "Plain capital/small S (L1#08)"
+    },
+    {
+      "glyph": "T_block",
+      "canonical": "T",
+      "class": "letter_block",
+      "count": 3,
+      "pct": 6.2,
+      "visual_description": "Block capital T"
+    },
+    {
+      "glyph": "W_block",
+      "canonical": "W",
+      "class": "letter_block",
+      "count": 2,
+      "pct": 4.2,
+      "visual_description": "Block capital W"
+    },
+    {
+      "glyph": "Y_block",
+      "canonical": "Y",
+      "class": "letter_block",
+      "count": 2,
+      "pct": 4.2,
+      "visual_description": "Block capital Y"
+    },
+    {
+      "glyph": "b_loop",
+      "canonical": "b",
+      "class": "ambig_glyph",
+      "count": 1,
+      "pct": 2.1,
+      "visual_description": "Straight tall left stem + small closed right loop (L1#02; alt: 6/G)"
+    },
+    {
+      "glyph": "d6_loop",
+      "canonical": "6",
+      "class": "digit_ambig",
+      "count": 1,
+      "pct": 2.1,
+      "visual_description": "Curved top arc + closed upper-right loop (L2#02; alt: b/O/G)"
+    },
+    {
+      "glyph": "d9_loop",
+      "canonical": "9",
+      "class": "digit_ambig",
+      "count": 1,
+      "pct": 2.1,
+      "visual_description": "Closed upper-left oval + straight descender (L3#08; alt: cursive I/g/q/P/S)"
+    },
+    {
+      "glyph": "f_curs",
+      "canonical": "f",
+      "class": "letter_curs",
+      "count": 1,
+      "pct": 2.1,
+      "visual_description": "Upper-right loop + vertical stem + lower-left loop (L3#07; alt: J/S/I/L)"
+    }
+  ]
+}
