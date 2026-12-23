@@ -1,0 +1,504 @@
+{
+  "catalogue_id": 12075,
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "title": "Code message J.Nr. 192/16 from the von Igel papers, New York, 3 March 1916",
+  "shelfmark": "NARA RG 65, Investigative Case Files of the Bureau of Investigation 1908-22, Old German Files (M1085 roll 260), frames 1023-1024",
+  "naid": "369364816",
+  "date": "3 March 1916",
+  "sender_signature": "K.N.St. (13232 46729 46819, verified via parallel J.No. 245/16 on ff. 1089-1090)",
+  "cipher_system": "German one-part two-tier alphabetical code (4-digit + 5-digit sections with syllable/letter fallback and uncoded German inflection suffixes)",
+  "scans": [
+    {
+      "file": "r260_1023.jpg",
+      "frame": 1023,
+      "bytes": 675180,
+      "sha256": "fd29661d3bf4e92f22c2c7460eb0bf591d52797d1547f727b60f5ca68ce35884",
+      "role": "Primary target: J.Nr. 192/16, New York, 3 March 1916 (weak speckled negative)."
+    },
+    {
+      "file": "r260_1024.jpg",
+      "frame": 1024,
+      "bytes": 642587,
+      "sha256": "fe0d579fb53142418154b4fb6bb0f4460e12c956b857cb7a011e39eca172873a",
+      "role": "Discovery: contemporary handwritten partial-plaintext worksheet of J.Nr. 192/16 itself."
+    },
+    {
+      "file": "r260_1026.jpg",
+      "frame": 1026,
+      "bytes": 368948,
+      "sha256": "3fd0e2a90abb1b81819f0e9590dde8466385e37c4276726a3bc1fd10c4adccff",
+      "role": "Bureau of Investigation glossary p. 1 (0087-2883)."
+    },
+    {
+      "file": "r260_1027.jpg",
+      "frame": 1027,
+      "bytes": 354570,
+      "sha256": "8092996738d4b8347d81d51203fa3846394db31c823a7fcbf42b471441ddf1dc",
+      "role": "Bureau of Investigation glossary p. 2 (3433-6121)."
+    },
+    {
+      "file": "r260_1028.jpg",
+      "frame": 1028,
+      "bytes": 347910,
+      "sha256": "9cbc9e3d3e469968e730e40760b6efc93c4162607c3aa0ab4993784b1fa26ebf",
+      "role": "Bureau of Investigation glossary p. 3 (6204-25553)."
+    },
+    {
+      "file": "r260_1029.jpg",
+      "frame": 1029,
+      "bytes": 349333,
+      "sha256": "689dcb95c26aeea56082b350f2d0df2a478b55cca119bba00ca5b4db0cf40a47",
+      "role": "Bureau of Investigation glossary p. 4 (28128-89651)."
+    },
+    {
+      "file": "r260_1030.jpg",
+      "frame": 1030,
+      "bytes": 418500,
+      "sha256": "f2dd8df2a24fb0d7aa2c37f653686a7e304a113812b168ca15d443900b81fabf",
+      "role": "Bureau of Investigation glossary p. 5 (90026-99635)."
+    },
+    {
+      "file": "r260_1089.jpg",
+      "frame": 1089,
+      "bytes": 480757,
+      "sha256": "170763be5b13d971de716546b6a27951a773ccf38186a778bc4593802c0b1f29",
+      "role": "Parallel J.No. 245/16 (21 March 1916) coded text; signature 13232 46729 46819."
+    },
+    {
+      "file": "r260_1090.jpg",
+      "frame": 1090,
+      "bytes": 529929,
+      "sha256": "1169200030dba427ce544be01da6c7334f79198323c37e60034b46febcf8a14d",
+      "role": "Parallel J.No. 245/16 interlinear German decrypt signed K.N.St."
+    },
+    {
+      "file": "r260_1336.jpg",
+      "frame": 1336,
+      "bytes": 385070,
+      "sha256": "4aa63f181cefe5142f3bd1b577f8354da50b61706a45ec4a1b4c8fc710e9ec25",
+      "role": "Duplicate Bureau glossary p. 1 (Ex. 63)."
+    },
+    {
+      "file": "r260_1337.jpg",
+      "frame": 1337,
+      "bytes": 326033,
+      "sha256": "2a34f54426a399e31055b49c091413b22ed112cd61ddd085f1abd8cde0d2cfc1",
+      "role": "Duplicate Bureau glossary p. 2 (Ex. 63)."
+    },
+    {
+      "file": "r260_1338.jpg",
+      "frame": 1338,
+      "bytes": 325470,
+      "sha256": "d2a27c7c0dc2a7a135b65f5e831d56c8a7f0127a20c17ca75ac90e31aae272a9",
+      "role": "Duplicate Bureau glossary p. 3 (Ex. 63)."
+    },
+    {
+      "file": "r260_1339.jpg",
+      "frame": 1339,
+      "bytes": 378883,
+      "sha256": "17767775036a5dd14617f51257d024982f80e5cb0fb17ec7f9efcef4bcd6a659",
+      "role": "Duplicate Bureau glossary p. 4 (Ex. 63)."
+    },
+    {
+      "file": "r260_1340.jpg",
+      "frame": 1340,
+      "bytes": 363277,
+      "sha256": "7cc080a16caa83ff08ecf82b8691caddfce0fe0bfce3d4062ee321202e3c2c7f",
+      "role": "Duplicate Bureau glossary p. 5 (Ex. 63)."
+    },
+    {
+      "file": "r260_1348.jpg",
+      "frame": 1348,
+      "bytes": 345096,
+      "sha256": "a9209afe7427cb94d9569f578486470a180c6404d5455f92735ff95ed42f364b",
+      "role": "Interlinear English decode of J.No. 303/16 reference message (4- and 5-digit keys)."
+    },
+    {
+      "file": "r260_1372.jpg",
+      "frame": 1372,
+      "bytes": 535174,
+      "sha256": "bd5dbae93f97fc5f862b05ac425447f3e6f81058039d163c5521077cc636548c",
+      "role": "J.Nr. 303/16 (7 April 1916, K.N.St.) coded text (Chakrabarty)."
+    },
+    {
+      "file": "r260_1375.jpg",
+      "frame": 1375,
+      "bytes": 540020,
+      "sha256": "8fd7a2ba4898b804170b8f78d3ea86dccc2fd37ff513da94bddfd8217ec3c166",
+      "role": "J.Nr. 303/16 English copy signed K.N.St. (Military Information Bureau)."
+    },
+    {
+      "file": "r260_1376.jpg",
+      "frame": 1376,
+      "bytes": 442648,
+      "sha256": "ab7b9d29ff8c1fcd0d44de1ee9248ac7afb021771ce5617231c8fbfe8e656776",
+      "role": "J.Nr. 303/16 plaintext & word-level code breakdown."
+    }
+  ],
+  "codebook_total_entries": 210,
+  "codebook_4digit_entries": 111,
+  "codebook_5digit_entries": 99,
+  "message_total_groups": 156,
+  "message_unique_groups": 110,
+  "message_4digit_groups": 12,
+  "message_5digit_groups": 144,
+  "exact_codebook_hits": 43,
+  "exact_codebook_pct": 27.6,
+  "exact_unique_hits": 19,
+  "exact_hit_counts": [
+    {
+      "group": "94616",
+      "count": 9,
+      "german": "die/schweigsamkeit",
+      "english": "the, who, which / discretion"
+    },
+    {
+      "group": "77860",
+      "count": 6,
+      "german": "zu",
+      "english": "to"
+    },
+    {
+      "group": "50729",
+      "count": 4,
+      "german": "in",
+      "english": "in"
+    },
+    {
+      "group": "30953",
+      "count": 3,
+      "german": "und",
+      "english": "and"
+    },
+    {
+      "group": "90616",
+      "count": 3,
+      "german": "der",
+      "english": "of the; the"
+    },
+    {
+      "group": "43324",
+      "count": 3,
+      "german": "sein",
+      "english": "to be; to have (been)"
+    },
+    {
+      "group": "46729",
+      "count": 2,
+      "german": "N.",
+      "english": "N. (of K.N.St. signature)"
+    },
+    {
+      "group": "63720",
+      "count": 2,
+      "german": "ermoeglichen",
+      "english": "enable, make possible"
+    },
+    {
+      "group": "79115",
+      "count": 1,
+      "german": "das",
+      "english": "the; that"
+    },
+    {
+      "group": "97416",
+      "count": 1,
+      "german": "diesseits",
+      "english": "by this office"
+    },
+    {
+      "group": "03547",
+      "count": 1,
+      "german": "seiner/seines",
+      "english": "of his, of its"
+    },
+    {
+      "group": "11012",
+      "count": 1,
+      "german": "berichte",
+      "english": "reports"
+    },
+    {
+      "group": "28228",
+      "count": 1,
+      "german": "Herrn",
+      "english": "Mr."
+    },
+    {
+      "group": "98756",
+      "count": 1,
+      "german": "von",
+      "english": "of, from"
+    },
+    {
+      "group": "10347",
+      "count": 1,
+      "german": "sich",
+      "english": "himself, itself, themselves"
+    },
+    {
+      "group": "79615",
+      "count": 1,
+      "german": "dass",
+      "english": "that (conjunction)"
+    },
+    {
+      "group": "93436",
+      "count": 1,
+      "german": "mit",
+      "english": "with; follow"
+    },
+    {
+      "group": "13232",
+      "count": 1,
+      "german": "K.",
+      "english": "K. (of K.N.St. signature)"
+    },
+    {
+      "group": "46819",
+      "count": 1,
+      "german": "St.",
+      "english": "St. (of K.N.St. signature)"
+    }
+  ],
+  "provisional_h1_optical_candidates": [
+    {
+      "group": "00547",
+      "candidates": [
+        "03547=seiner/seines"
+      ]
+    },
+    {
+      "group": "03436",
+      "candidates": [
+        "93436=mit"
+      ]
+    },
+    {
+      "group": "09452",
+      "candidates": [
+        "09432=ueber"
+      ]
+    },
+    {
+      "group": "12137",
+      "candidates": [
+        "12837=nachdem"
+      ]
+    },
+    {
+      "group": "13132",
+      "candidates": [
+        "13232=K."
+      ]
+    },
+    {
+      "group": "1377",
+      "candidates": [
+        "1367=bitte",
+        "1777=dann"
+      ]
+    },
+    {
+      "group": "26518",
+      "candidates": [
+        "25518=ein"
+      ]
+    },
+    {
+      "group": "2886",
+      "candidates": [
+        "2876=Eu-",
+        "2883=Excellenc"
+      ]
+    },
+    {
+      "group": "40549",
+      "candidates": [
+        "43549=gestellt"
+      ]
+    },
+    {
+      "group": "43449",
+      "candidates": [
+        "43549=gestellt"
+      ]
+    },
+    {
+      "group": "43649",
+      "candidates": [
+        "43549=gestellt"
+      ]
+    },
+    {
+      "group": "50929",
+      "candidates": [
+        "50129=immer",
+        "50729=in"
+      ]
+    },
+    {
+      "group": "51319",
+      "candidates": [
+        "91319=wird"
+      ]
+    },
+    {
+      "group": "63130",
+      "candidates": [
+        "62130=ist"
+      ]
+    },
+    {
+      "group": "88311",
+      "candidates": [
+        "88316=den"
+      ]
+    },
+    {
+      "group": "90756",
+      "candidates": [
+        "98756=von"
+      ]
+    },
+    {
+      "group": "91016",
+      "candidates": [
+        "91316=werden",
+        "95016=die"
+      ]
+    }
+  ],
+  "top_repeated_groups": [
+    {
+      "group": "94616",
+      "count": 9,
+      "exact_gloss": "die/schweigsamkeit"
+    },
+    {
+      "group": "77860",
+      "count": 6,
+      "exact_gloss": "zu"
+    },
+    {
+      "group": "91321",
+      "count": 5,
+      "exact_gloss": "-"
+    },
+    {
+      "group": "50729",
+      "count": 4,
+      "exact_gloss": "in"
+    },
+    {
+      "group": "91016",
+      "count": 3,
+      "exact_gloss": "-"
+    },
+    {
+      "group": "30953",
+      "count": 3,
+      "exact_gloss": "und"
+    },
+    {
+      "group": "90616",
+      "count": 3,
+      "exact_gloss": "der"
+    },
+    {
+      "group": "77025",
+      "count": 3,
+      "exact_gloss": "-"
+    },
+    {
+      "group": "51319",
+      "count": 3,
+      "exact_gloss": "-"
+    },
+    {
+      "group": "43324",
+      "count": 3,
+      "exact_gloss": "sein"
+    },
+    {
+      "group": "07717",
+      "count": 3,
+      "exact_gloss": "-"
+    },
+    {
+      "group": "76560",
+      "count": 3,
+      "exact_gloss": "-"
+    },
+    {
+      "group": "5009",
+      "count": 3,
+      "exact_gloss": "-"
+    },
+    {
+      "group": "59429",
+      "count": 3,
+      "exact_gloss": "-"
+    },
+    {
+      "group": "12137",
+      "count": 2,
+      "exact_gloss": "-"
+    },
+    {
+      "group": "46729",
+      "count": 2,
+      "exact_gloss": "N."
+    },
+    {
+      "group": "63720",
+      "count": 2,
+      "exact_gloss": "ermoeglichen"
+    },
+    {
+      "group": "16827",
+      "count": 2,
+      "exact_gloss": "-"
+    },
+    {
+      "group": "78130",
+      "count": 2,
+      "exact_gloss": "-"
+    },
+    {
+      "group": "2568",
+      "count": 2,
+      "exact_gloss": "-"
+    }
+  ],
+  "f1024_opening_gloss": "Vorstehendes gehorsamst gebeten ... Kgl. M. A. weiterzugeben (contemporary handwritten partial-plaintext worksheet of J.Nr. 192/16 on f. 1024; previously uncatalogued)",
+  "corrections_and_discoveries": [
+    {
+      "item": "f. 1024 identification",
+      "prior": "Not cited in catalogue 12075 record",
+      "finding": "Negative frame r260_1024.jpg is a contemporary handwritten partial-plaintext worksheet of J.Nr. 192/16 itself (same 12137 40549 91016 opening, 31913 paragraph, 13/16 und 67/16 refs), giving 'Vorstehendes gehorsamst gebeten ... Kgl. M. A. weiterzugeben'."
+    },
+    {
+      "item": "Signature code groups",
+      "prior": "Catalogue read '13238' and '46729 44019'",
+      "finding": "Direct comparison with crisp parallel message J.No. 245/16 (ff. 1089-1090) confirms signature is '13232 46729 46819' = K.N.St. (Military Information Bureau, New York)."
+    },
+    {
+      "item": "Run-together group in P7",
+      "prior": "10-digit string on weak scan",
+      "finding": "'7961594616' splits cleanly into '79615' (dass) + '94616' (die)."
+    },
+    {
+      "item": "Consolidated codebook",
+      "prior": "5-page glossary only (ff. 1026-1030 / 1336-1340)",
+      "finding": "Unified 210 unique entries by adding parallel translations from ff. 1089-1090, f. 1348, and ff. 1372/1375/1376 (exact matches in J.Nr. 192/16: 43/156 = 27.6%)."
+    }
+  ],
+  "prior_art_and_gate1": {
+    "cyphersolver_12075_hits": 0,
+    "cyphersolver_igel_hits": 0,
+    "cyphersolver_12137_hits": 0,
+    "cyphersolver_46729_hits": 0,
+    "note": "No prior solution; M1085 roll 671 clearer copy could not be located via public NARA proxy search. Recommended next step: inspect physical M1085 roll 671 and von Igel grand-jury exhibits."
+  }
+}
