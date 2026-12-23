@@ -1,0 +1,30 @@
+# Cat 12028 5-figure General Staff codebook numbers page (4xx92) and contextual cribs
+group	kind	value	evidence	context
+40292	numbers_page_d145_492	2	ocr_only	r854 f.443-445: 20711 23540 40292
+40492	numbers_page_d145_492	4	ocr_only	r854 f.520: 23540 40492 30157 40592 25742 (Nr. 4 vom 5.)
+40592	numbers_page_d145_492	5	ocr_only	r854 f.520: 23540 40492 30157 40592 25742 (Nr. 4 vom 5.)
+40692	numbers_page_d145_492	6	ink_verified	r854 f.438: qeseodyrgk 40692 = roemisch 6 (VI); closing marker across Dec 1915-Jan 1916
+40992	numbers_page_d145_492	9	ocr_only	r854 f.410: 05451 23540 40992
+41092	numbers_page_d145_492	10	ink_verified	r854 f.475 (att-01): 23540 41092 30157 42892 41292 (Nr. 10 vom 28.12.)
+41192	numbers_page_d145_492	11	ocr_only	r854 f.549: 23540 41192 70316 41592
+41292	numbers_page_d145_492	12	ink_verified	r854 f.475 (att-01): 42892 41292 (28.12.); also r854 f.477, f.482
+41492	numbers_page_d145_492	14	ink_verified	r854 f.447: 23540 41492 46353 41692; r854 f.477: 14, 16, 18, 20, 22
+41592	numbers_page_d145_492	15	ocr_only	r854 f.520, f.549
+41692	numbers_page_d145_492	16	ink_verified	r854 f.447: 23540 41492 46353 41692; r854 f.477: 14, 16, 18, 20, 22
+41792	numbers_page_d145_492	17	ocr_only	r854 f.539 (18 Jan 1916): 23540 41792
+41892	numbers_page_d145_492	18	ocr_only	r854 f.477: 41492 64433 41692 64433 41892 64433 42092 64433 42292
+42092	numbers_page_d145_492	20	ocr_only	r854 f.477, f.542 (19 Jan 1916): 23540 42092
+42292	numbers_page_d145_492	22	ocr_only	r854 f.477, f.551 (21 Jan 1916): 42292
+42892	numbers_page_d145_492	28	ink_verified	r854 f.475 (att-01, 29 Dec 1915): 30157 42892 41292 (vom 28.12.)
+42992	numbers_page_d145_492	29	ocr_only	r854 f.477 (30 Dec 1915): 30157 42992 25742 41292 25742 (vom 29.12.)
+43192	numbers_page_d145_492	31	ocr_only	r854 f.482: 23540 47792 30157 43192 25742 41292 25742 (Nr. 77 vom 31.12.)
+47692	numbers_page_d145_492	76_pattern	ink_verified	r854 f.438 & f.447 closing before 49192/49092
+49092	numbers_page_d145_492	90_pattern	ink_verified	r854 f.447 closing: 40692 86450 47692 49092
+49192	numbers_page_d145_492	91_pattern	ink_verified	r854 f.438 closing: 40692 25742 47692 49192 25742
+23540	contextual_crib	Nr.	ink_verified	Before 39 (f.438), 41092 (f.475), 41492 46353 41692 (f.447), 578/582/9699/83.
+25742	contextual_crib	Punkt (.)	ink_verified	Athens sentence separator; 75742 in Constantinople att-22 (f.895)
+75742	contextual_crib	Punkt (.)	ink_verified	Constantinople variant of 25742 on r759 f.895 (att-22)
+30157	contextual_crib	vom	ink_verified	r854 f.475: 41092 30157 42892 41292 (10 vom 28.12.); also f.477, f.482, f.520
+46353	contextual_crib	und	ink_verified	r854 f.447: 23540 41492 46353 41692 (Nr. 14 und 16)
+64433	contextual_crib	comma_or_sep	ocr_only	r854 f.477: separates 14, 16, 18, 20, 22; r854 f.438 before wird
+31040	contextual_crib	person_or_rank_noun	ink_verified	r759 f.895 (att-22): 'der 31040 kann in jeder hinsicht warm empfohlen werden'

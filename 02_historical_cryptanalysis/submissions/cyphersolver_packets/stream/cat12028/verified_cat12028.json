@@ -1,0 +1,1075 @@
+{
+  "catalogue_id": 12028,
+  "title": "General Staff code telegrams to the military attach\u00e9s at Athens, Constantinople and Sofia, November 1915 to January 1916",
+  "verdict": "PARTIAL_BREAK",
+  "system_summary": "Two-layer system: (1) embedded 12-pair self-reciprocal alphabetical substitution cipher (unprefixed on 11 Nov 1915; qe-prefixed from Dec 1915) \u2014 FULLY SOLVED; (2) 5-figure General Staff Balkan attach\u00e9 codebook (d2d3=line, d1d4d5=page/station-shifted, 4xx92=numbers page 00..99) \u2014 PARTIALLY BROKEN (numbers page + station d1 shift + contextual cribs; remainder of codebook open).",
+  "prior_art": {
+    "source_repo": "dbourdeau/cyphersolver",
+    "path": "research/hunt_2026-12-22/nara_242/",
+    "notes": "Transcriptions of nara242-att-01..05, 19..22 and initial structural observation (Athens d2d3 vs Sofia d4d5 line numbers, p=0.0002; Bucharest roll 672 match) credited to nara_242. Not previously solved: the 12-pair reciprocal alphabetical cipher, the 4xx92 numbers page, the 30157/46353/64433 cribs, and the d1d4d5 circular clustering."
+  },
+  "nara_scans": [
+    {
+      "file": "T1022-0854-00310.tif",
+      "roll": 854,
+      "naid": "336609854",
+      "frame": 310,
+      "date": "1915-11-11",
+      "role": "Unprefixed reciprocal cipher words (wysuoar, utnyjusy, hesla, oter)",
+      "bytes": 35910478,
+      "sha256": "2e996816688189affdbb6ef208c0dbbb382e47c2b9b23a5d8013448b62d986b1",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0854/T1022-0854-00310.tif"
+    },
+    {
+      "file": "T1022-0854-00438.tif",
+      "roll": 854,
+      "naid": "336609854",
+      "frame": 438,
+      "date": "1915-12-12",
+      "role": "nara242-att-02 to Athens (14 qe-prefixed tokens, 40692/47692/49192)",
+      "bytes": 35910478,
+      "sha256": "12b2f6f9dd9ea0ccad26a929e925179dd1b21310dafcf32061eb0db6805bc19e",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0854/T1022-0854-00438.tif"
+    },
+    {
+      "file": "T1022-0854-00447.tif",
+      "roll": 854,
+      "naid": "336609854",
+      "frame": 447,
+      "date": "1915-12-14",
+      "role": "Athens telegram (11 qe-prefixed tokens, 41492/41692/46353, closing 40692 86450 47692 49092)",
+      "bytes": 35423558,
+      "sha256": "86cd1d63f44ed02dc96006972e605aff69f66dd99d7a68231ff64d67045430bf",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0854/T1022-0854-00447.tif"
+    },
+    {
+      "file": "T1022-0854-00475.tif",
+      "roll": 854,
+      "naid": "336609854",
+      "frame": 475,
+      "date": "1915-12-29",
+      "role": "nara242-att-01 to Athens with collation repeat (41092 30157 42892 41292)",
+      "bytes": 34084542,
+      "sha256": "c6c98277fe80e1970832353d9ae14635a34d04aa8b301eea4e44815f4b93e5b4",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0854/T1022-0854-00475.tif"
+    },
+    {
+      "file": "T1022-0854-00488.tif",
+      "roll": 854,
+      "naid": "336609854",
+      "frame": 488,
+      "date": "1916-01-06",
+      "role": "Athens telegram (4 qe-prefixed tokens confirming b<->z both directions)",
+      "bytes": 37371222,
+      "sha256": "357190c48f01d53b7e97c7b6d05954cc1e9d1ca4b2665330754d0db33af0fe1e",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0854/T1022-0854-00488.tif"
+    },
+    {
+      "file": "T1022-0759-00895.tif",
+      "roll": 759,
+      "naid": "336511516",
+      "frame": 895,
+      "date": "1915-12-22",
+      "role": "nara242-att-22 No. 592 to Constantinople (75742, 31040, 53046..98538)",
+      "bytes": 36371662,
+      "sha256": "c45922c77c8c01544cbd72f39bbfc3c07bb1af59e9245e8edee6d302a251a599",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0759/T1022-0759-00895.tif"
+    },
+    {
+      "file": "T1022-0694-01025.tif",
+      "roll": 694,
+      "naid": "336445789",
+      "frame": 1025,
+      "date": "1915-12-08",
+      "role": "nara242-att-21 (Athens No. 572) and nara242-att-05 (Sofia No. 573) with collation repeats",
+      "bytes": 32758524,
+      "sha256": "e01db942e98c38daf5e3f8faa30bc66ab5d91b9a5a764743e7cc74af992f401d",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0694/T1022-0694-01025.tif"
+    }
+  ],
+  "involution_cipher": {
+    "pair_count": 12,
+    "unattested_cipher_letters": [
+      "v",
+      "x"
+    ],
+    "prefix_marker_from_dec1915": "qe",
+    "bidirectional_ink_verified_pairs": 11,
+    "ink_verified_tokens": 33,
+    "ink_verified_distinct": 30,
+    "ink_verified_decoded_ok": 33,
+    "ocr_only_tokens": 14,
+    "ocr_only_distinct": 13,
+    "ocr_only_decoded_ok": 14,
+    "key_rows": [
+      {
+        "cipher_a": "a",
+        "cipher_b": "u",
+        "a_to_b_ink": 8,
+        "b_to_a_ink": 29,
+        "a_to_b_all": 10,
+        "b_to_a_all": 43,
+        "bidirectional_ink": true
+      },
+      {
+        "cipher_a": "b",
+        "cipher_b": "z",
+        "a_to_b_ink": 2,
+        "b_to_a_ink": 3,
+        "a_to_b_all": 2,
+        "b_to_a_all": 4,
+        "bidirectional_ink": true
+      },
+      {
+        "cipher_a": "c",
+        "cipher_b": "g",
+        "a_to_b_ink": 4,
+        "b_to_a_ink": 8,
+        "a_to_b_all": 6,
+        "b_to_a_all": 13,
+        "bidirectional_ink": true
+      },
+      {
+        "cipher_a": "d",
+        "cipher_b": "m",
+        "a_to_b_ink": 10,
+        "b_to_a_ink": 8,
+        "a_to_b_all": 14,
+        "b_to_a_all": 9,
+        "bidirectional_ink": true
+      },
+      {
+        "cipher_a": "e",
+        "cipher_b": "o",
+        "a_to_b_ink": 17,
+        "b_to_a_ink": 17,
+        "a_to_b_all": 22,
+        "b_to_a_all": 27,
+        "bidirectional_ink": true
+      },
+      {
+        "cipher_a": "f",
+        "cipher_b": "l",
+        "a_to_b_ink": 12,
+        "b_to_a_ink": 8,
+        "a_to_b_all": 16,
+        "b_to_a_all": 9,
+        "bidirectional_ink": true
+      },
+      {
+        "cipher_a": "h",
+        "cipher_b": "k",
+        "a_to_b_ink": 11,
+        "b_to_a_ink": 6,
+        "a_to_b_all": 13,
+        "b_to_a_all": 10,
+        "bidirectional_ink": true
+      },
+      {
+        "cipher_a": "i",
+        "cipher_b": "y",
+        "a_to_b_ink": 1,
+        "b_to_a_ink": 20,
+        "a_to_b_all": 4,
+        "b_to_a_all": 31,
+        "bidirectional_ink": true
+      },
+      {
+        "cipher_a": "j",
+        "cipher_b": "v",
+        "a_to_b_ink": 4,
+        "b_to_a_ink": 0,
+        "a_to_b_all": 5,
+        "b_to_a_all": 0,
+        "bidirectional_ink": false
+      },
+      {
+        "cipher_a": "n",
+        "cipher_b": "t",
+        "a_to_b_ink": 6,
+        "b_to_a_ink": 16,
+        "a_to_b_all": 12,
+        "b_to_a_all": 24,
+        "bidirectional_ink": true
+      },
+      {
+        "cipher_a": "p",
+        "cipher_b": "w",
+        "a_to_b_ink": 2,
+        "b_to_a_ink": 2,
+        "a_to_b_all": 2,
+        "b_to_a_all": 4,
+        "bidirectional_ink": true
+      },
+      {
+        "cipher_a": "r",
+        "cipher_b": "s",
+        "a_to_b_ink": 12,
+        "b_to_a_ink": 18,
+        "a_to_b_all": 25,
+        "b_to_a_all": 25,
+        "bidirectional_ink": true
+      }
+    ],
+    "tokens": [
+      {
+        "source": "r854_f310",
+        "date": "1915-11-11",
+        "evidence": "ink_verified",
+        "prefix_qe": false,
+        "raw_token": "wysuoar",
+        "cipher_body": "wysuoar",
+        "decoded": "piraeus",
+        "roundtrip_ok": true,
+        "match_expected": true,
+        "gloss": "Piraeus"
+      },
+      {
+        "source": "r854_f310",
+        "date": "1915-11-11",
+        "evidence": "ink_verified",
+        "prefix_qe": false,
+        "raw_token": "utnyjusy",
+        "cipher_body": "utnyjusy",
+        "decoded": "antivari",
+        "roundtrip_ok": true,
+        "match_expected": true,
+        "gloss": "Antivari (Montenegro)"
+      },
+      {
+        "source": "r854_f310",
+        "date": "1915-11-11",
+        "evidence": "ink_verified",
+        "prefix_qe": false,
+        "raw_token": "hesla",
+        "cipher_body": "hesla",
+        "decoded": "korfu",
+        "roundtrip_ok": true,
+        "match_expected": true,
+        "gloss": "Corfu"
+      },
+      {
+        "source": "r854_f310",
+        "date": "1915-11-11",
+        "evidence": "ink_verified",
+        "prefix_qe": false,
+        "raw_token": "oter",
+        "cipher_body": "oter",
+        "decoded": "enos",
+        "roundtrip_ok": true,
+        "match_expected": true,
+        "gloss": "Enos (Thrace/Aegean)"
+      },
+      {
+        "source": "r854_f438",
+        "date": "1915-12-12",
+        "evidence": "ink_verified",
+        "prefix_qe": true,
+        "raw_token": "qekelldutt",
+        "cipher_body": "kelldutt",
+        "decoded": "hoffmann",
+        "roundtrip_ok": true,
+        "match_expected": true,
+        "gloss": "surname Hoffmann"
+      },
+      {
+        "source": "r854_f438",
+        "date": "1915-12-12",
+        "evidence": "ink_verified",
+        "prefix_qe": true,
+        "raw_token": "qegemo",
+        "cipher_body": "gemo",
+        "decoded": "code",
+        "roundtrip_ok": true,
+        "match_expected": true,
+        "gloss": "Code"
+      },
+      {
+        "source": "r854_f438",
+        "date": "1915-12-12",
+        "evidence": "ink_verified",
+        "prefix_qe": true,
+        "raw_token": "qeheotodutt",
+        "cipher_body": "heotodutt",
+        "decoded": "koenemann",
+        "roundtrip_ok": true,
+        "match_expected": true,
+        "gloss": "surname Koenemann"
+      },
+      {
+        "source": "r854_f438",
+        "date": "1915-12-12",
+        "evidence": "ink_verified",
+        "prefix_qe": true,
+        "raw_token": "qehsytcz",
+        "cipher_body": "hsytcz",
+        "decoded": "kringb",
+        "roundtrip_ok": true,
+        "match_expected": true,
+        "gloss": "raw decoded name/code kringb (b<->z)"
+      },
+      {
+        "source": "r854_f438",
+        "date": "1915-12-12",
+        "evidence": "ink_verified",
+        "prefix_qe": true,
+        "raw_token": "qewysuor",
+        "cipher_body": "wysuor",
+        "decoded": "piraes",
+        "roundtrip_ok": true,
+        "match_expected": true,
+        "gloss": "Piraeus (clerk omission of cipher 'a' -> plain 'u')"
+      },
+      {
+        "source": "r854_f438",
+        "date": "1915-12-12",
+        "evidence": "ink_verified",
+        "prefix_qe": true,
+        "raw_token": "qecofucosnot",
+        "cipher_body": "cofucosnot",
+        "decoded": "gelagerten",
+        "roundtrip_ok": true,
+        "match_expected": true,
+        "gloss": "gelagerten"
+      },
+      {
+        "source": "r854_f438",
+        "date": "1915-12-12",
+        "evidence": "ink_verified",
+        "prefix_qe": true,
+        "raw_token": "qedamser",
+        "cipher_body": "damser",
+        "decoded": "mudros",
+        "roundtrip_ok": true,
+        "match_expected": true,
+        "gloss": "Mudros (Lemnos)"
+      },
+      {
+        "source": "r854_f438",
+        "date": "1915-12-12",
+        "evidence": "ink_verified",
+        "prefix_qe": true,
+        "raw_token": "qehesla",
+        "cipher_body": "hesla",
+        "decoded": "korfu",
+        "roundtrip_ok": true,
+        "match_expected": true,
+        "gloss": "Corfu (occ 1/2)"
+      },
+      {
+        "source": "r854_f438",
+        "date": "1915-12-12",
+        "evidence": "ink_verified",
+        "prefix_qe": true,
+        "raw_token": "qelathnyetyosn",
+        "cipher_body": "lathnyetyosn",
+        "decoded": "funktioniert",
+        "roundtrip_ok": true,
+        "match_expected": true,
+        "gloss": "funktioniert"
+      },
+      {
+        "source": "r854_f438",
+        "date": "1915-12-12",
+        "evidence": "ink_verified",
+        "prefix_qe": true,
+        "raw_token": "qehesla",
+        "cipher_body": "hesla",
+        "decoded": "korfu",
+        "roundtrip_ok": true,
+        "match_expected": true,
+        "gloss": "Corfu (occ 2/2)"
+      },
+      {
+        "source": "r854_f438",
+        "date": "1915-12-12",
+        "evidence": "ink_verified",
+        "prefix_qe": true,
+        "raw_token": "qehupufu",
+        "cipher_body": "hupufu",
+        "decoded": "kawala",
+        "roundtrip_ok": true,
+        "match_expected": true,
+        "gloss": "Kavala (spelled Kawala)"
+      },
+      {
+        "source": "r854_f438",
+        "date": "1915-12-12",
+        "evidence": "ink_verified",
+        "prefix_qe": true,
+        "raw_token": "qedyfer",
+        "cipher_body": "dyfer",
+        "decoded": "milos",
+        "roundtrip_ok": true,
+        "match_expected": true,
+        "gloss": "Milos"
+      },
+      {
+        "source": "r854_f438",
+        "date": "1915-12-12",
+        "evidence": "ink_verified",
+        "prefix_qe": true,
+        "raw_token": "qetez",
+        "cipher_body": "tez",
+        "decoded": "nob",
+        "roundtrip_ok": true,
+        "match_expected": true,
+        "gloss": "raw decoded token nob (context: 13046 [nob] Nr. roemisch 6)"
+      },
+      {
+        "source": "r854_f438",
+        "date": "1915-12-12",
+        "evidence": "ink_verified",
+        "prefix_qe": true,
+        "raw_token": "qeseodyrgk",
+        "cipher_body": "seodyrgk",
+        "decoded": "roemisch",
+        "roundtrip_ok": true,
+        "match_expected": true,
+        "gloss": "roemisch (before 40692 = 6)"
+      },
+      {
+        "source": "r854_f447",
+        "date": "1915-12-14",
+        "evidence": "ink_verified",
+        "prefix_qe": true,
+        "raw_token": "qetygutmser",
+        "cipher_body": "tygutmser",
+        "decoded": "nicandros",
+        "roundtrip_ok": true,
+        "match_expected": true,
+        "gloss": "name Nicandros"
+      },
+      {
+        "source": "r854_f447",
+        "date": "1915-12-14",
+        "evidence": "ink_verified",
+        "prefix_qe": true,
+        "raw_token": "qedosbutyr",
+        "cipher_body": "dosbutyr",
+        "decoded": "merzanis",
+        "roundtrip_ok": true,
+        "match_expected": true,
+        "gloss": "name Merzanis"
+      },
+      {
+        "source": "r854_f447",
+        "date": "1915-12-14",
+        "evidence": "ink_verified",
+        "prefix_qe": true,
+        "raw_token": "qehujufu",
+        "cipher_body": "hujufu",
+        "decoded": "kavala",
+        "roundtrip_ok": true,
+        "match_expected": true,
+        "gloss": "Kavala (spelled Kavala; occ 1/3)"
+      },
+      {
+        "source": "r854_f447",
+        "date": "1915-12-14",
+        "evidence": "ink_verified",
+        "prefix_qe": true,
+        "raw_token": "qeutcofer",
+        "cipher_body": "utcofer",
+        "decoded": "angelos",
+        "roundtrip_ok": true,
+        "match_expected": true,
+        "gloss": "name Angelos"
+      },
+      {
+        "source": "r854_f447",
+        "date": "1915-12-14",
+        "evidence": "ink_verified",
+        "prefix_qe": true,
+        "raw_token": "qepulyur",
+        "cipher_body": "pulyur",
+        "decoded": "wafias",
+        "roundtrip_ok": true,
+        "match_expected": true,
+        "gloss": "name Wafias (raw decoded)"
+      },
+      {
+        "source": "r854_f447",
+        "date": "1915-12-14",
+        "evidence": "ink_verified",
+        "prefix_qe": true,
+        "raw_token": "qemsudu",
+        "cipher_body": "msudu",
+        "decoded": "drama",
+        "roundtrip_ok": true,
+        "match_expected": true,
+        "gloss": "Drama (Macedonia)"
+      },
+      {
+        "source": "r854_f447",
+        "date": "1915-12-14",
+        "evidence": "ink_verified",
+        "prefix_qe": true,
+        "raw_token": "qelsymosygy",
+        "cipher_body": "lsymosygy",
+        "decoded": "friderici",
+        "roundtrip_ok": true,
+        "match_expected": true,
+        "gloss": "surname Friderici"
+      },
+      {
+        "source": "r854_f447",
+        "date": "1915-12-14",
+        "evidence": "ink_verified",
+        "prefix_qe": true,
+        "raw_token": "qehujufu",
+        "cipher_body": "hujufu",
+        "decoded": "kavala",
+        "roundtrip_ok": true,
+        "match_expected": true,
+        "gloss": "Kavala (occ 2/3)"
+      },
+      {
+        "source": "r854_f447",
+        "date": "1915-12-14",
+        "evidence": "ink_verified",
+        "prefix_qe": true,
+        "raw_token": "qedunkyfmo",
+        "cipher_body": "dunkyfmo",
+        "decoded": "mathilde",
+        "roundtrip_ok": true,
+        "match_expected": true,
+        "gloss": "name Mathilde"
+      },
+      {
+        "source": "r854_f447",
+        "date": "1915-12-14",
+        "evidence": "ink_verified",
+        "prefix_qe": true,
+        "raw_token": "gehekf",
+        "cipher_body": "hekf",
+        "decoded": "kohl",
+        "roundtrip_ok": true,
+        "match_expected": true,
+        "gloss": "surname/word Kohl (clerk prefix typo: tape prints ge- for qe-; OCR on f.448 misreads k->l as gehelf)"
+      },
+      {
+        "source": "r854_f447",
+        "date": "1915-12-14",
+        "evidence": "ink_verified",
+        "prefix_qe": true,
+        "raw_token": "qehujufu",
+        "cipher_body": "hujufu",
+        "decoded": "kavala",
+        "roundtrip_ok": true,
+        "match_expected": true,
+        "gloss": "Kavala (occ 3/3)"
+      },
+      {
+        "source": "r854_f488",
+        "date": "1916-01-06",
+        "evidence": "ink_verified",
+        "prefix_qe": true,
+        "raw_token": "qegkufgkymygo",
+        "cipher_body": "gkufgkymygo",
+        "decoded": "chalchidice",
+        "roundtrip_ok": true,
+        "match_expected": true,
+        "gloss": "Chalchidice (Chalkidiki)"
+      },
+      {
+        "source": "r854_f488",
+        "date": "1916-01-06",
+        "evidence": "ink_verified",
+        "prefix_qe": true,
+        "raw_token": "qeridy",
+        "cipher_body": "ridy",
+        "decoded": "symi",
+        "roundtrip_ok": true,
+        "match_expected": true,
+        "gloss": "Symi (Dodecanese)"
+      },
+      {
+        "source": "r854_f488",
+        "date": "1916-01-06",
+        "evidence": "ink_verified",
+        "prefix_qe": true,
+        "raw_token": "qezamsad",
+        "cipher_body": "zamsad",
+        "decoded": "budrum",
+        "roundtrip_ok": true,
+        "match_expected": true,
+        "gloss": "Bodrum (Budrum)"
+      },
+      {
+        "source": "r854_f488",
+        "date": "1916-01-06",
+        "evidence": "ink_verified",
+        "prefix_qe": true,
+        "raw_token": "qegurnoffesybe",
+        "cipher_body": "gurnoffesybe",
+        "decoded": "castellorizo",
+        "roundtrip_ok": true,
+        "match_expected": true,
+        "gloss": "Castellorizo"
+      },
+      {
+        "source": "r854_f310",
+        "date": "1915-11-11",
+        "evidence": "ocr_only",
+        "prefix_qe": false,
+        "raw_token": "uryunyrgkot",
+        "cipher_body": "uryunyrgkot",
+        "decoded": "asiatischen",
+        "roundtrip_ok": true,
+        "match_expected": true,
+        "gloss": "asiatischen (below crop)"
+      },
+      {
+        "source": "r854_f310",
+        "date": "1915-11-11",
+        "evidence": "ocr_only",
+        "prefix_qe": false,
+        "raw_token": "had",
+        "cipher_body": "had",
+        "decoded": "kum",
+        "roundtrip_ok": true,
+        "match_expected": true,
+        "gloss": "Kum (with hufory = Kum Kalesi)"
+      },
+      {
+        "source": "r854_f310",
+        "date": "1915-11-11",
+        "evidence": "ocr_only",
+        "prefix_qe": false,
+        "raw_token": "hufory",
+        "cipher_body": "hufory",
+        "decoded": "kalesi",
+        "roundtrip_ok": true,
+        "match_expected": true,
+        "gloss": "Kalesi (with had = Kum Kalesi)"
+      },
+      {
+        "source": "r854_f311",
+        "date": "1915-11-11",
+        "evidence": "ocr_only",
+        "prefix_qe": false,
+        "raw_token": "umutu",
+        "cipher_body": "umutu",
+        "decoded": "adana",
+        "roundtrip_ok": true,
+        "match_expected": true,
+        "gloss": "Adana"
+      },
+      {
+        "source": "r854_f311",
+        "date": "1915-11-11",
+        "evidence": "ocr_only",
+        "prefix_qe": false,
+        "raw_token": "risyrgkot",
+        "cipher_body": "risyrgkot",
+        "decoded": "syrischen",
+        "roundtrip_ok": true,
+        "match_expected": true,
+        "gloss": "syrischen"
+      },
+      {
+        "source": "r854_f311",
+        "date": "1915-11-11",
+        "evidence": "ocr_only",
+        "prefix_qe": false,
+        "raw_token": "uociwnyrgkot",
+        "cipher_body": "uociwnyrgkot",
+        "decoded": "aegyptischen",
+        "roundtrip_ok": true,
+        "match_expected": true,
+        "gloss": "aegyptischen"
+      },
+      {
+        "source": "r854_f311",
+        "date": "1915-11-11",
+        "evidence": "ocr_only",
+        "prefix_qe": false,
+        "raw_token": "uzrefan",
+        "cipher_body": "uzrefan",
+        "decoded": "absolut",
+        "roundtrip_ok": true,
+        "match_expected": true,
+        "gloss": "absolut"
+      },
+      {
+        "source": "r854_f457",
+        "date": "1915-12-16",
+        "evidence": "ocr_only",
+        "prefix_qe": true,
+        "raw_token": "qeseodyrgk",
+        "cipher_body": "seodyrgk",
+        "decoded": "roemisch",
+        "roundtrip_ok": true,
+        "match_expected": true,
+        "gloss": "roemisch (before 40692 7346)"
+      },
+      {
+        "source": "r854_f539",
+        "date": "1916-01-18",
+        "evidence": "ocr_only",
+        "prefix_qe": true,
+        "raw_token": "qedeturnys",
+        "cipher_body": "deturnys",
+        "decoded": "monastir",
+        "roundtrip_ok": true,
+        "match_expected": true,
+        "gloss": "Monastir"
+      },
+      {
+        "source": "r854_f542",
+        "date": "1916-01-19",
+        "evidence": "ocr_only",
+        "prefix_qe": true,
+        "raw_token": "qeuociwnot",
+        "cipher_body": "uociwnot",
+        "decoded": "aegypten",
+        "roundtrip_ok": true,
+        "match_expected": true,
+        "gloss": "Aegypten"
+      },
+      {
+        "source": "r854_f551",
+        "date": "1916-01-21",
+        "evidence": "ocr_only",
+        "prefix_qe": true,
+        "raw_token": "qedeturnys",
+        "cipher_body": "deturnys",
+        "decoded": "monastir",
+        "roundtrip_ok": true,
+        "match_expected": true,
+        "gloss": "Monastir"
+      },
+      {
+        "source": "r854_f551",
+        "date": "1916-01-21",
+        "evidence": "ocr_only",
+        "prefix_qe": true,
+        "raw_token": "qelfesytu",
+        "cipher_body": "lfesytu",
+        "decoded": "florina",
+        "roundtrip_ok": true,
+        "match_expected": true,
+        "gloss": "Florina"
+      },
+      {
+        "source": "r854_f551",
+        "date": "1916-01-21",
+        "evidence": "ocr_only",
+        "prefix_qe": true,
+        "raw_token": "qerosjygo",
+        "cipher_body": "rosjygo",
+        "decoded": "service",
+        "roundtrip_ok": true,
+        "match_expected": true,
+        "gloss": "Service"
+      },
+      {
+        "source": "r854_f551",
+        "date": "1916-01-21",
+        "evidence": "ocr_only",
+        "prefix_qe": true,
+        "raw_token": "qefusyrru",
+        "cipher_body": "fusyrru",
+        "decoded": "larissa",
+        "roundtrip_ok": true,
+        "match_expected": true,
+        "gloss": "Larissa"
+      }
+    ]
+  },
+  "codebook_structure": {
+    "athens_const_groups_total": 329,
+    "athens_const_groups_unique": 206,
+    "d4_equals_zero_count": 0,
+    "same_d1_given_same_d45": 154,
+    "same_d45_pair_count": 419,
+    "same_d1_rate": 0.3675,
+    "chance_same_d1_rate": 0.1117,
+    "mean_circular_dist_d123_given_d45": 146.4,
+    "uniform_expected_circular_dist": 250.0,
+    "numbers_page_exact_verified_count": 18,
+    "numbers_page_exact_total": 18,
+    "numbers_page_ink_verified_count": 6,
+    "contextual_cribs": [
+      {
+        "group": "40292",
+        "kind": "numbers_page_d145_492",
+        "value": "2",
+        "evidence": "ocr_only",
+        "context": "r854 f.443-445: 20711 23540 40292"
+      },
+      {
+        "group": "40492",
+        "kind": "numbers_page_d145_492",
+        "value": "4",
+        "evidence": "ocr_only",
+        "context": "r854 f.520: 23540 40492 30157 40592 25742 (Nr. 4 vom 5.)"
+      },
+      {
+        "group": "40592",
+        "kind": "numbers_page_d145_492",
+        "value": "5",
+        "evidence": "ocr_only",
+        "context": "r854 f.520: 23540 40492 30157 40592 25742 (Nr. 4 vom 5.)"
+      },
+      {
+        "group": "40692",
+        "kind": "numbers_page_d145_492",
+        "value": "6",
+        "evidence": "ink_verified",
+        "context": "r854 f.438: qeseodyrgk 40692 = roemisch 6 (VI); closing marker across Dec 1915-Jan 1916"
+      },
+      {
+        "group": "40992",
+        "kind": "numbers_page_d145_492",
+        "value": "9",
+        "evidence": "ocr_only",
+        "context": "r854 f.410: 05451 23540 40992"
+      },
+      {
+        "group": "41092",
+        "kind": "numbers_page_d145_492",
+        "value": "10",
+        "evidence": "ink_verified",
+        "context": "r854 f.475 (att-01): 23540 41092 30157 42892 41292 (Nr. 10 vom 28.12.)"
+      },
+      {
+        "group": "41192",
+        "kind": "numbers_page_d145_492",
+        "value": "11",
+        "evidence": "ocr_only",
+        "context": "r854 f.549: 23540 41192 70316 41592"
+      },
+      {
+        "group": "41292",
+        "kind": "numbers_page_d145_492",
+        "value": "12",
+        "evidence": "ink_verified",
+        "context": "r854 f.475 (att-01): 42892 41292 (28.12.); also r854 f.477, f.482"
+      },
+      {
+        "group": "41492",
+        "kind": "numbers_page_d145_492",
+        "value": "14",
+        "evidence": "ink_verified",
+        "context": "r854 f.447: 23540 41492 46353 41692; r854 f.477: 14, 16, 18, 20, 22"
+      },
+      {
+        "group": "41592",
+        "kind": "numbers_page_d145_492",
+        "value": "15",
+        "evidence": "ocr_only",
+        "context": "r854 f.520, f.549"
+      },
+      {
+        "group": "41692",
+        "kind": "numbers_page_d145_492",
+        "value": "16",
+        "evidence": "ink_verified",
+        "context": "r854 f.447: 23540 41492 46353 41692; r854 f.477: 14, 16, 18, 20, 22"
+      },
+      {
+        "group": "41792",
+        "kind": "numbers_page_d145_492",
+        "value": "17",
+        "evidence": "ocr_only",
+        "context": "r854 f.539 (18 Jan 1916): 23540 41792"
+      },
+      {
+        "group": "41892",
+        "kind": "numbers_page_d145_492",
+        "value": "18",
+        "evidence": "ocr_only",
+        "context": "r854 f.477: 41492 64433 41692 64433 41892 64433 42092 64433 42292"
+      },
+      {
+        "group": "42092",
+        "kind": "numbers_page_d145_492",
+        "value": "20",
+        "evidence": "ocr_only",
+        "context": "r854 f.477, f.542 (19 Jan 1916): 23540 42092"
+      },
+      {
+        "group": "42292",
+        "kind": "numbers_page_d145_492",
+        "value": "22",
+        "evidence": "ocr_only",
+        "context": "r854 f.477, f.551 (21 Jan 1916): 42292"
+      },
+      {
+        "group": "42892",
+        "kind": "numbers_page_d145_492",
+        "value": "28",
+        "evidence": "ink_verified",
+        "context": "r854 f.475 (att-01, 29 Dec 1915): 30157 42892 41292 (vom 28.12.)"
+      },
+      {
+        "group": "42992",
+        "kind": "numbers_page_d145_492",
+        "value": "29",
+        "evidence": "ocr_only",
+        "context": "r854 f.477 (30 Dec 1915): 30157 42992 25742 41292 25742 (vom 29.12.)"
+      },
+      {
+        "group": "43192",
+        "kind": "numbers_page_d145_492",
+        "value": "31",
+        "evidence": "ocr_only",
+        "context": "r854 f.482: 23540 47792 30157 43192 25742 41292 25742 (Nr. 77 vom 31.12.)"
+      },
+      {
+        "group": "47692",
+        "kind": "numbers_page_d145_492",
+        "value": "76_pattern",
+        "evidence": "ink_verified",
+        "context": "r854 f.438 & f.447 closing before 49192/49092"
+      },
+      {
+        "group": "49092",
+        "kind": "numbers_page_d145_492",
+        "value": "90_pattern",
+        "evidence": "ink_verified",
+        "context": "r854 f.447 closing: 40692 86450 47692 49092"
+      },
+      {
+        "group": "49192",
+        "kind": "numbers_page_d145_492",
+        "value": "91_pattern",
+        "evidence": "ink_verified",
+        "context": "r854 f.438 closing: 40692 25742 47692 49192 25742"
+      },
+      {
+        "group": "23540",
+        "kind": "contextual_crib",
+        "value": "Nr.",
+        "evidence": "ink_verified",
+        "context": "Before 39 (f.438), 41092 (f.475), 41492 46353 41692 (f.447), 578/582/9699/83."
+      },
+      {
+        "group": "25742",
+        "kind": "contextual_crib",
+        "value": "Punkt (.)",
+        "evidence": "ink_verified",
+        "context": "Athens sentence separator; 75742 in Constantinople att-22 (f.895)"
+      },
+      {
+        "group": "75742",
+        "kind": "contextual_crib",
+        "value": "Punkt (.)",
+        "evidence": "ink_verified",
+        "context": "Constantinople variant of 25742 on r759 f.895 (att-22)"
+      },
+      {
+        "group": "30157",
+        "kind": "contextual_crib",
+        "value": "vom",
+        "evidence": "ink_verified",
+        "context": "r854 f.475: 41092 30157 42892 41292 (10 vom 28.12.); also f.477, f.482, f.520"
+      },
+      {
+        "group": "46353",
+        "kind": "contextual_crib",
+        "value": "und",
+        "evidence": "ink_verified",
+        "context": "r854 f.447: 23540 41492 46353 41692 (Nr. 14 und 16)"
+      },
+      {
+        "group": "64433",
+        "kind": "contextual_crib",
+        "value": "comma_or_sep",
+        "evidence": "ocr_only",
+        "context": "r854 f.477: separates 14, 16, 18, 20, 22; r854 f.438 before wird"
+      },
+      {
+        "group": "31040",
+        "kind": "contextual_crib",
+        "value": "person_or_rank_noun",
+        "evidence": "ink_verified",
+        "context": "r759 f.895 (att-22): 'der 31040 kann in jeder hinsicht warm empfohlen werden'"
+      }
+    ],
+    "station_d1_pairs": [
+      {
+        "d2345": "3046",
+        "athens": "13046",
+        "constantinople_bucharest": "53046",
+        "sofia": "58230",
+        "line": "30",
+        "note": "closing group 1"
+      },
+      {
+        "d2345": "6169",
+        "athens": "36169",
+        "constantinople_bucharest": "56169",
+        "sofia": "87261",
+        "line": "61",
+        "note": "closing group (also r672 Bucharest 56169, r759 att-03 56169)"
+      },
+      {
+        "d2345": "8719",
+        "athens": "18719",
+        "constantinople_bucharest": "18719",
+        "sofia": "25987",
+        "line": "87",
+        "note": "closing group (d1 unchanged)"
+      },
+      {
+        "d2345": "6113",
+        "athens": "36113",
+        "constantinople_bucharest": "96113",
+        "sofia": "22461",
+        "line": "61",
+        "note": "closing group (also r672 Bucharest 96113)"
+      },
+      {
+        "d2345": "8538",
+        "athens": "78538",
+        "constantinople_bucharest": "98538",
+        "sofia": "51685",
+        "line": "85",
+        "note": "closing group (also r672 Bucharest 98538)"
+      },
+      {
+        "d2345": "5742",
+        "athens": "25742",
+        "constantinople_bucharest": "75742",
+        "sofia": "",
+        "line": "57",
+        "note": "Punkt (.)"
+      },
+      {
+        "d2345": "1716",
+        "athens": "71716",
+        "constantinople_bucharest": "51716",
+        "sofia": "",
+        "line": "17",
+        "note": "att-19 vs att-03/att-22"
+      },
+      {
+        "d2345": "1040",
+        "athens": "31040",
+        "constantinople_bucharest": "31040",
+        "sofia": "",
+        "line": "10",
+        "note": "person/rank noun (d1 unchanged)"
+      },
+      {
+        "d2345": "5019",
+        "athens": "15019",
+        "constantinople_bucharest": "15019",
+        "sofia": "",
+        "line": "50",
+        "note": "att-02/19/21 vs att-03 (d1 unchanged)"
+      },
+      {
+        "d2345": "3540",
+        "athens": "23540",
+        "constantinople_bucharest": "23540",
+        "sofia": "",
+        "line": "35",
+        "note": "Nr. (d1 unchanged)"
+      }
+    ]
+  }
+}

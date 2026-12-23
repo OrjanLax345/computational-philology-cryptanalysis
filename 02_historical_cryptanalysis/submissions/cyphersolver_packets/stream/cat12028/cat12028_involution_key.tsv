@@ -1,0 +1,15 @@
+# Cat 12028 embedded 12-pair self-reciprocal alphabetical cipher key
+# Prefix marker from Dec 1915: qe (unprefixed on 11 Nov 1915 r854 f.310-312); v and x unattested as ciphertext letters
+pair	a_to_b_ink	b_to_a_ink	a_to_b_all	b_to_a_all	bidirectional_ink
+a<->u	8	29	10	43	true
+b<->z	2	3	2	4	true
+c<->g	4	8	6	13	true
+d<->m	10	8	14	9	true
+e<->o	17	17	22	27	true
+f<->l	12	8	16	9	true
+h<->k	11	6	13	10	true
+i<->y	1	20	4	31	true
+j<->v	4	0	5	0	false
+n<->t	6	16	12	24	true
+p<->w	2	2	2	4	true
+r<->s	12	18	25	25	true
