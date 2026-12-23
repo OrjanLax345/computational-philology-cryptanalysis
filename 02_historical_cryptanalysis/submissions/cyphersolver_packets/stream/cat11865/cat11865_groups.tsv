@@ -1,0 +1,33 @@
+word_id	line	word_idx	raw_token	clean_token	letter_count	notes
+W01	L1	1	megb	megb	4	Initial two-arch m with right descender curl
+W02	L1	2	meff.b	meffb	5	Internal raised dot between ff and b; crossed f pair
+W03	L1	3	hy	hy	2	Tall looped h + y with descending hook
+W04	L1	4	b	b	1	Standalone tall looped glyph (possible b/k/eszett variant)
+W05	L1	5	eqor	eqor	4	Bowl+descender q; short rounded r
+W06	L1	6	t	t	1	Standalone short crossed t (or et-sign?)
+W07	L1	7	ah	ah	2	Open-top a + looped h
+W08	L1	8	hohna	hohna	5	Superscript curl above penult glyph (possible r/e abbreviation)
+W09	L2	1	An	an	2	Capital A followed by straight two-leg n
+W10	L2	2	fqopm	fqopm	5	Crossed f, q, o, descender p, final m
+W11	L2	3	byaqk	byaqk	5	Clear looped k at end
+W12	L2	4	hfab	hfab	4	Crossed f and final looped b
+W13	L2	5	fdozn	fdozn	5	Looped-ascender d; z-like 3-shape
+W14	L2	6	meqp	meqp	4	Repeats me stem; final descender p
+W15	L2	7	bkecgfeq	bkecgfeq	8	Long token reaching right margin; slight tightness before gfeq
+W16	L3	1	finebt	finebt	6	Indented line start; clear final t
+W17	L3	2	'bbid.	bbid	4	Leading apostrophe/tick and trailing dot; word-initial double bb
+W18	L3	3	'kk	kk	2	Leading apostrophe/tick; standalone double kk
+W19	L3	4	wzo	wzo	3	Rounded initial w (or a+u); z-like 3-shape
+W20	L3	5	gdsa	gdsa	4	Right edge; looped d and crossed f/long-s
+W21	L4	1	Cmeff	cmeff	5	Capital C; sub-dot under e; repeats meff stem of W02
+W22	L4	2	kbamb	kbamb	5	Possible final b/p variant
+W23	L4	3	gozfl	gozfl	5	Clear tall final l
+W24	L4	4	doczy	doczy	5	Looped d, o, flat-top c, z, y
+W25	L4	5	hmcny	hmcny	5	Dot above h; superscript e/ae mark above c/o (possible umlaut/diphthong)
+W26	L4	6	kafm	kafm	4	Crossed f and final m
+W27	L4	7	da	da	2	Repeats exactly at W30 (L5)
+W28	L5	1	oxyb	oxyb	4	Bottom indented line start; sole x token
+W29	L5	2	mefi	mefi	4	Repeats mef stem (W02, W21, W31)
+W30	L5	3	da	da	2	Exact repeat of W27
+W31	L5	4	bmefb	bmefb	5	Repeats mef stem (W02, W21, W29)
+W32	L5	5	dbago	dbago	5	Looped initial d; terminal o at right margin

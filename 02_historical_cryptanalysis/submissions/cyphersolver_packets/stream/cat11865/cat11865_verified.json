@@ -1,0 +1,87 @@
+{
+  "catalogue_id": 11865,
+  "shelfmark": "Mainz, Wissenschaftliche Stadtbibliothek, Hs I 229, f. 75v",
+  "title": "Five lines in cipher at the end of a sermon collection from the Mainz Charterhouse, 15th century",
+  "date": "mid-15th century (volume date; note undated)",
+  "region": "Germany (Mainz Charterhouse)",
+  "language": "Latin or Early New High German (unrecovered; following folio 76r is Latin sermon De Sacra Eucharistia)",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "analysis_credit": "Google Gemini (via Google Antigravity)",
+  "license": "MIT",
+  "source_scans": [
+    {
+      "filename": "mzstb_hs_i_229_075v.jpg",
+      "url": "https://digi.ub.uni-heidelberg.de/diglitData/image/mzstb_hs_i_229/3/mzstb_hs_i_229_075v.jpg",
+      "iiif_manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/mzstb_hs_i_229/manifest.json",
+      "bytes": 343498,
+      "sha256": "cd1ab2474beb418c4482b580e66adbca364abcf71c9206bba697610fbb3a03b2",
+      "dimensions": "1452x2203",
+      "role": "target_folio_75v_cipher"
+    },
+    {
+      "filename": "mzstb_hs_i_229_076r.jpg",
+      "url": "https://digi.ub.uni-heidelberg.de/diglitData/image/mzstb_hs_i_229/3/mzstb_hs_i_229_076r.jpg",
+      "iiif_manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/mzstb_hs_i_229/manifest.json",
+      "bytes": 478364,
+      "sha256": "a17cf8e59510fd0abf2e915fff2eb00f62f40cef1f7ad84543808cbaa4f91dff",
+      "dimensions": "1452x2203",
+      "role": "adjacent_context_folio_76r_latin_sermon"
+    }
+  ],
+  "paleographic_metadata": {
+    "header_note_top_right": "Scoth (uncertain reading; possibly Scotk or Scoch)",
+    "adjacent_text_f76r": "De Sacra Eucharistia (Latin sermon in a distinct formal book hand)",
+    "access_note": "The Heidelberg HTML viewer page served a bot-challenge page; the officially published IIIF Presentation API manifest and direct diglitData/image JPEG URLs served HTTP 200 image/jpeg openly with no gate.",
+    "diacritics_and_punctuation": [
+      "W02 (meff.b): raised internal dot between ff and b",
+      "W08 (hohna): superscript curl above penultimate glyph",
+      "W17 ('bbid.): leading apostrophe/tick and trailing period",
+      "W18 ('kk): leading apostrophe/tick",
+      "W21 (Cmeff): capital C and sub-dot beneath e",
+      "W25 (hmcny): dot above h and superscript e/ae mark above c/o (possible umlaut or diphthong)"
+    ]
+  },
+  "metrics": {
+    "word_count": 32,
+    "transcribed_letters": 127,
+    "distinct_letters": 23,
+    "missing_letters": ["j", "u", "v"],
+    "index_of_coincidence": 0.059,
+    "top5_share": 0.4646,
+    "top6_share": 0.5354,
+    "mef_stem_count": 4,
+    "meff_stem_count": 2,
+    "exact_word_repeats": {
+      "da": 2
+    },
+    "letter_counts": {
+      "a": 11, "b": 15, "c": 4, "d": 7, "e": 10, "f": 13, "g": 5, "h": 6,
+      "i": 3, "k": 6, "l": 1, "m": 10, "n": 5, "o": 9, "p": 2, "q": 5,
+      "r": 1, "s": 1, "t": 2, "w": 1, "x": 1, "y": 5, "z": 4
+    }
+  },
+  "structural_findings": [
+    "Alphabet contains exactly 23 distinct symbols, omitting j, u, and v (matching a medieval Latin/German 23-letter alphabet; w appears once in W19 wzo).",
+    "Natural-language-like top-6 letter concentration (53.5%: b:15, f:13, a:11, m:10, e:10, o:9) despite slightly flattened IC=0.0590 (per-line IC spans 0.0351-0.0632).",
+    "High-frequency stem mef recurs 4 times across 3 lines (W02 meffb, W21 cmeff, W29 mefi, W31 bmefb), with meff verbatim in W02 and W21; exact 2-letter word da recurs at W27 and W30.",
+    "L3 tokens W17 ('bbid.) and W18 ('kk) display leading apostrophes/ticks, word-initial double bb, and standalone double kk alongside W04 (b) and W06 (t) singletons—anomalous for plain Latin/German monoalphabetic prose and consistent with embedded numerals, abbreviations, homophones, or paleographic/encipherment quirks."
+  ],
+  "cryptanalysis_summary": {
+    "reproduced_in_replay": [
+      "Caesar (26 shifts, DE and LA) and Atbash+Caesar (26 shifts, DE)",
+      "Affine mod 26 (312 coprime pairs, fwd and rev words, DE and LA)",
+      "Classic medieval vowel-to-following-consonant substitution (b=a, f=e, k=i, p=o, x=u)",
+      "Trithemius progressive shift (start 0..25, step +/-1, DE)",
+      "Exhaustive p=2 Vigenere (676 keys, DE) and 1-char primer autokey (vig_pt, vig_ct, beau_pt, var_pt, DE)",
+      "Deterministic 20-restart German bigram-log simulated annealing (seed 42)"
+    ],
+    "additional_exploratory_sweeps": [
+      "120-restart trigram+word-bonus German and Latin SA (fwd and rev words)",
+      "All 120 permutations of {b,f,k,p,c5}->{a,e,i,o,u}, 23/24-letter Latin Caesar & Atbash, consonant-only & vowel-only shifts, adjacent pair swaps, in-word 2-char swaps, per-line Caesar, half-alphabet swaps",
+      "Hill-climb Vigenere & Beaufort p=2..5 (DE and LA), rail fence 2..8 + Caesar, null-drop IC checks",
+      "12 pinned German meff stem SA runs (HERR, DASS, BESS, MESS, LASS, MANN, SINN, GOTT, MITT, BITT, WELL, KENN); none yielded coherent multi-line prose"
+    ],
+    "plaintext_recovered": false,
+    "honest_assessment": "No classical monoalphabetic, vowel-shift, polyalphabetic, or transposition sweep produced coherent Latin or German plaintext. The 5-line note combines natural-language top-6 concentration (53.5%) and clear repeating stems (mef x4, da x2) with flattened IC (0.0590) and unusual tokens ('bbid., 'kk, meff.b, singletons b and t), indicating either an unrecovered custom Carthusian cipher, embedded abbreviations/numerals, or a non-standard encipherment. Recorded honestly as TRAFFIC_CARD_ONLY."
+  }
+}
