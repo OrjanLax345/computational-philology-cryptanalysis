@@ -1,0 +1,174 @@
+{
+  "target_id": "cat3893",
+  "object": "Baglergaten cattle rib N A219 (Tønsberg, Norway)",
+  "archaeological_date": "1250-1300 (Gosling 1989: 187, cited in Nordby 2018: 311)",
+  "transliteration_nordby_p311": "ssþlrþnr[<m]þ[<r]ssṛænissk",
+  "transliteration_nordby_p146": "ssþlrþnr[<m]r[<þ]ssrænissk",
+  "transliteration_runor": "ssþlrþnmrr(s)sræni(s)(s)k",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "sources": [
+    {
+      "label": "Nordby 2018 monograph (Ch. 6.2.7 & object catalogue)",
+      "citation": "Nordby, K. Jonas. 2018. Lønnruner. Kryptografi i runeinnskrifter fra vikingtid og middelalder. PhD diss., University of Oslo (pp. 135-138, Fig. 40; pp. 145-146, Fig. 49; pp. 148, 243, 311).",
+      "file": "Nordby_2018_Lonnruner.pdf",
+      "bytes": 29412566,
+      "sha256": "bdcd3f4acdcb4fd7619bfdbd49dc336ce2908fe095aa7e7394fd896a03e48cb0"
+    },
+    {
+      "label": "Runor database record (runor.raa.se)",
+      "citation": "Runor (Samnordisk runtextdatabas / Riksantikvarieämbetet), N A219 (Baglergaten 2/4, Tønsberg).",
+      "url": "https://runor.raa.se/inscription?id=0c75daa8-e7bb-49e5-965d-1b99715adc4e",
+      "file": "runor_A219.html",
+      "bytes": 126196,
+      "sha256": "ef016f5037aa87a62cc0ce3aec65a725baf3bb05af08f93a0a58614d673aebda"
+    }
+  ],
+  "jotunvillur_tables": {
+    "source": "Nordby 2018: 137, Fig. 40",
+    "forward_entries": 16,
+    "inverse_matches_forward": true,
+    "meiri_output_alphabet": [
+      "e",
+      "l",
+      "n",
+      "r",
+      "s",
+      "þ"
+    ],
+    "minni_output_alphabet": [
+      "l",
+      "r",
+      "s",
+      "þ"
+    ],
+    "a219_chars_outside_meiri": [
+      "k",
+      "m",
+      "æ"
+    ],
+    "a219_chars_outside_minni": [
+      "i",
+      "k",
+      "m",
+      "n",
+      "æ"
+    ],
+    "a219_tokens_outside_meiri_count": 3,
+    "a219_tokens_outside_minni_count": 6
+  },
+  "nordby_internal_discrepancies": [
+    {
+      "id": "NB1",
+      "location": "Nordby 2018: p. 138 vs pp. 145, 311",
+      "issue": "p. 138 places *A219 in 'Gamlebyen i Oslo'; pp. 145, 311, Runor, and Gosling (1989: 187) place it in Baglergaten 2/4, Tønsberg."
+    },
+    {
+      "id": "NB2",
+      "location": "Nordby 2018: p. 146 (Fig. 49) vs p. 311",
+      "issue": "p. 146 reads r.9 as r[<þ] (þ corrected to r, leaving r.9 in the 6-value {u,a,t,m,l,R} set); p. 311 reverses to þ[<r] (open r corrected to þ, locking r.9='r')."
+    },
+    {
+      "id": "NB3",
+      "location": "Nordby 2018: p. 311 prose vs table/cluster line",
+      "issue": "p. 311 prose writes that corrections indicate plaintext 'm' and 'þ', whereas the p. 311 table and cluster line '{r,n} {k,b}mr' show plaintext 'm' (from r[<m]) and 'r' (from þ[<r])."
+    }
+  ],
+  "search_spaces": {
+    "models": [
+      {
+        "model": "M1_Nordby_p311_r8m_r9r_r15f",
+        "total_strings": 839808,
+        "bits_of_ambiguity": 19.68,
+        "left_r1_9_total": 864,
+        "left_r1_9_max_cons_le2": 0,
+        "left_r1_9_max_cons_le3": 0,
+        "right_r10_18_total": 972,
+        "right_r10_18_max_cons_le2": 600,
+        "right_r10_18_max_cons_le3": 864
+      },
+      {
+        "model": "M2_Nordby_p146_r8m_r9rset_r15f",
+        "total_strings": 5038848,
+        "bits_of_ambiguity": 22.26,
+        "left_r1_9_total": 5184,
+        "left_r1_9_max_cons_le2": 0,
+        "left_r1_9_max_cons_le3": 512,
+        "right_r10_18_total": 972,
+        "right_r10_18_max_cons_le2": 600,
+        "right_r10_18_max_cons_le3": 864
+      },
+      {
+        "model": "M3_p311_r15_f_or_i",
+        "total_strings": 1679616,
+        "bits_of_ambiguity": 20.68,
+        "left_r1_9_total": 864,
+        "left_r1_9_max_cons_le2": 0,
+        "left_r1_9_max_cons_le3": 0,
+        "right_r10_18_total": 1944,
+        "right_r10_18_max_cons_le2": 1400,
+        "right_r10_18_max_cons_le3": 1836
+      },
+      {
+        "model": "M4_unconstrained_meiri_r9_rplusþ_r15_f_or_i",
+        "total_strings": 80621568,
+        "bits_of_ambiguity": 26.26,
+        "left_r1_9_total": 41472,
+        "left_r1_9_max_cons_le2": 3072,
+        "left_r1_9_max_cons_le3": 6144,
+        "right_r10_18_total": 1944,
+        "right_r10_18_max_cons_le2": 1400,
+        "right_r10_18_max_cons_le3": 1836
+      }
+    ],
+    "m1_p311_r6_9_all": [
+      "nbmr",
+      "nkmr",
+      "rbmr",
+      "rkmr"
+    ],
+    "m2_p146_r6_9_vowel_endings": [
+      "nbma",
+      "nbmu",
+      "nkma",
+      "nkmu",
+      "rbma",
+      "rbmu",
+      "rkma",
+      "rkmu"
+    ],
+    "r12_15_with_r15_i_hits": {
+      "læki": "læki 'stream' (dat. sg. of lækr m.)",
+      "mæki": "mæki 'sword' (acc./dat. sg. mækir)",
+      "tæki": "tæki 'would take' (taka 3sg. pret. subj.)"
+    },
+    "r12_15_with_r15_f_hits": {},
+    "r16_18_hits": {
+      "þik": "þik 'thee' (pron. acc. sg.)"
+    },
+    "r12_18_candidates_r15_i": 108,
+    "r12_18_candidates_r15_f": 108
+  },
+  "caesar_atbash_controls": {
+    "input_note": "r.8='m', r.9='þ'; non-YF-16 'æ' preserved verbatim",
+    "caesar_shifts": {
+      "+1": "ttoRkoilottkæiatth",
+      "+2": "bbrfhraRrbbhæasbbn",
+      "+3": "mmkunksfkmmnæstmmi",
+      "+4": "llhþihtuhlliætblla",
+      "+5": "RRnoanbþnRRaæbmRRs",
+      "+6": "ffirsimoiffsæmlfft",
+      "+7": "uuaktalrauutælRuub",
+      "+8": "þþshbsRksþþbæRfþþm",
+      "+9": "ootnmtfhtoomæfuool",
+      "+10": "rrbilbunbrrlæuþrrR",
+      "+11": "kkmaRmþimkkRæþokkf",
+      "+12": "hhlsfloalhhfæorhhu",
+      "+13": "nnRtuRrsRnnuærknnþ",
+      "+14": "iifbþfktfiiþækhiio",
+      "+15": "aaumouhbuaaoæhnaar"
+    },
+    "atbash_fwd": "kkmutmiþmkktæinkks",
+    "atbash_rev": "skkniætkkmþimtumkk",
+    "note": "No shift or reversal produces a coherent Old Norse word sequence."
+  }
+}
