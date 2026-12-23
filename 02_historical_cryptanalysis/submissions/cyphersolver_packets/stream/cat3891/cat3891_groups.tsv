@@ -1,0 +1,21 @@
+# N B530, Bryggen, Bergen, Norway -- epigraphic & jotunvillur meiri sign inventory
+# Verified against K. Jonas Nordby's drawing (2018: 143 fig. 46, 344). Drawing-only evidence (no open-access photo).
+# Note: jotunvillur minni is strictly EXCLUDED by r.6 = 'n' (Nordby 2018: 139).
+pos	rune_id	nordby_translit	drawing_visual_note	jv_meiri_candidates	n_choices	einarr_hypothesis	damage_note	notes
+1	r.1	æ	full stave with single rising / branch	æ (literal); f (hyp.)	1	æ	none	Nordby p.344 treats r.1 as unencrypted 'æ'; p.139 fn.52 doubts 'æ' for long /e:/ in Bryggen.
+2	r.2	s	short-twig s with dot at bottom	þ;o;i	3	i	none	Clear dot at base matches divider style (Nordby p.344).
+3	r.3	þ	full stave with bow; small vertical slash inside pocket	r;n	2	n	none	Inner slash is NOT a dot (Nordby p.344: differs from colon and dotted s).
+4	r.4	r	clean angular/rounded r-rune	u;a;t;m;l;y	6	a	none	Intact.
+5	r.5	þ	clean þ-rune	r;n	2	r	none	Intact; ends opening segment before colon divider.
+6	div	:	two crisp stacked triangular colon marks	N/A	0	:	none	Separates putative personal name from 11-rune suffix.
+7	r.6	n	clean n-rune (full stave + descending twig)	k;b	2	N/A	none	STRICTLY excludes jotunvillur minni (Nordby p.139).
+8	r.7	s	short-twig s with dot at bottom	þ;o;i	3	N/A	none	Intact; rules out 'u', 'a', 'r', 'e'.
+9	r.8	r	clean r-rune	u;a;t;m;l;y	6	N/A	none	Intact; rules out 'þ', 'r', 'n', 's'.
+10	r.9	l	full stave + NW->SE twig; minor hatched damage right	h;s	2	N/A	minor right	No doubt in reading (Nordby p.344).
+11	r.10	r	clean r-rune; minor hatched damage left of bow	u;a;t;m;l;y	6	N/A	minor left	No doubt in reading (Nordby p.344).
+12	r.11	l	clean l-rune	h;s	2	N/A	none	Intact.
+13	r.12	r	clean r-rune	u;a;t;m;l;y	6	N/A	none	First of three consecutive r-runes (rrr -> 6^3=216 triples).
+14	r.13	r	clean r-rune	u;a;t;m;l;y	6	N/A	none	Second consecutive r-rune.
+15	r.14	r	clean r-rune; leg meets curved damage boundary	u;a;t;m;l;y	6	N/A	lower edge	Third consecutive r-rune.
+16	r.15	?	upper vertical stave only; lower half lost to fracture	f;þ;o;i;(k;b)	6	N/A	lower ~55% lost	Nordby p.344: e/i ('f') or s ('þ,o,i'); n ('k,b') less likely due to spacing to r.16.
+17	r.16	?	upper vertical stave + slightly curved upper-right bow/twig	u;a;t;m;l;y;h;s;(r;n)	10	N/A	lower ~55% lost	Nordby p.344: r most likely, l possible; p.143 also allows þ. Erasure patch + 2 deep cuts to right.

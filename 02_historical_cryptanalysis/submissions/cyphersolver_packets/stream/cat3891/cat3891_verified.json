@@ -1,0 +1,94 @@
+{
+  "target_id": 3891,
+  "inscription": "N B530, Bryggen, Bergen, Norway (æsþrþ:nsrlrlrrr??)",
+  "date": "c. 1200 (archaeological dating; correlation by James E. Knirk, Nordby 2018: 344)",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "evidence_class": "drawing_only (Nordby 2018: 143 fig. 46, 344; no open-access museum photograph)",
+  "nordby_internal_discrepancies": [
+    "Stick cross-section: p. 143 calls B530 'firkantet pinne' (square stick); p. 344 calls it 'Halvrund pinne' (half-round stick, inscribed on flat side).",
+    "Corpus count on p. 138: writes 'seks på Bryggen i Bergen' but lists five (*B25a, *B41a1, *B89a, *B364b, *B530); 5 + A219 + N114 = 7 total.",
+    "r.16 damaged candidates: p. 143 lists {r, l, þ}; p. 344 lists {r, l} (most likely r, l cannot be excluded)."
+  ],
+  "jotunvillur_minni_excluded_by": [
+    "n",
+    "æ"
+  ],
+  "prefix_r1_r5": {
+    "ciphertext": "æsþrþ",
+    "space_literal_æ": 72,
+    "space_hypothetical_f": 72,
+    "real_name_hits": [
+      {
+        "r1_mode": "literal_æ",
+        "string": "æinar",
+        "gloss": "Einarr (m. name, Nordby 2018: 143, 344)"
+      }
+    ],
+    "note": "Only 'æinar' (Einarr, Nordby 2018: 143, 344) matches an attested 5-rune Old Norse name across all 72+72=144 expansions, contingent on leaving r.1 'æ' unencrypted."
+  },
+  "suffix_r6_r16": {
+    "intact_ciphertext_r6_r14": "nsrlrlrrr",
+    "slot_factors_r6_r14": [
+      2,
+      3,
+      6,
+      2,
+      6,
+      2,
+      6,
+      6,
+      6
+    ],
+    "intact_9_space": 186624,
+    "intact_9_entropy_bits": 17.51,
+    "damaged_11_probable_space": 5971968,
+    "damaged_11_probable_entropy_bits": 22.51,
+    "damaged_11_full_space": 11197440,
+    "damaged_11_full_entropy_bits": 23.42,
+    "attested_post_name_formulas_tested": 16,
+    "formula_hits": [],
+    "expected_formula_hits_prob_uniform": 0.0011,
+    "expected_formula_hits_full_uniform": 0.0021,
+    "opening_3rune_hits_r6_r8": [
+      "bil",
+      "bit",
+      "bol",
+      "bot",
+      "kol",
+      "kom"
+    ],
+    "opening_4rune_hits_r6_r9": [
+      "bils",
+      "bits",
+      "bols",
+      "kils",
+      "kols"
+    ],
+    "rrr_3rune_hits_r12_r14": [
+      "all",
+      "alt",
+      "att",
+      "lam",
+      "lat",
+      "mal",
+      "mat",
+      "tal",
+      "tam",
+      "ull"
+    ],
+    "rrr_random_collision_rate": 0.0463,
+    "blocked_post_name_constructions": [
+      "reist / rist / gerði / biðr / kyss (maker/carving/prayer verbs: all require disallowed runes at r.6='n'->{k,b}, r.7='s'->{þ,o,i}, or r.8='r'->{u,a,t,m,l,y})",
+      "Biarnarson / Bjǫrnsson / Gunnarsson / Knútsson / Kollsson (patronymics: r.9='l'->{h,s} blocks 'r/n/t/b', and r.12-r.14='rrr'->{u,a,t,m,l,y}^3 excludes 's', 'o', and 'n')",
+      "Guð hjálpi / Guð blessi (prayers: r.7='s'->{þ,o,i} excludes 'u', and r.8='r'->{u,a,t,m,l,y} excludes 'þ')",
+      "kom til mín (requires r.9='t', r.10='i', r.11='l', r.14='n' — all disallowed by {h,s} and {u,a,t,m,l,y})"
+    ]
+  },
+  "source_artifacts": [
+    {
+      "file": "Nordby_2018_Lonnruner.pdf",
+      "bytes": 29412566,
+      "sha256": "bdcd3f4acdcb4fd7619bfdbd49dc336ce2908fe095aa7e7394fd896a03e48cb0"
+    }
+  ]
+}
