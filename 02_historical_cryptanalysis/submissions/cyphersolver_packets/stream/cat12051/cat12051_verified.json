@@ -1,0 +1,284 @@
+{
+  "catalogue_id": 12051,
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "novelty_claim": "Verbatim primary-scan verification and statistical structural fingerprint of the 14-group British four-letter wireless extract (NARA T1022 r1298 f.0867). No codebook held online or on ff. 0861-0870; plaintext remains unread.",
+  "archive_source": {
+    "repository": "U.S. National Archives (NARA)",
+    "record_group": "RG 242, microfilm T1022, roll 1298 (PG 77542)",
+    "naid": "337027894",
+    "frames_inspected": [
+      "0861",
+      "0862",
+      "0863",
+      "0864",
+      "0865",
+      "0866",
+      "0867",
+      "0868",
+      "0869",
+      "0870"
+    ]
+  },
+  "transcript": {
+    "header_line_1": "ss sms niobe 28/4. 12.. n .= gghm != an k d h .=",
+    "header_line_2": "im anschlusz an bda gg 223 / o vom 27.4. : .",
+    "prefix": "englischer ft auszug : . k 087 , lolava ,",
+    "groups": [
+      "GZUD",
+      "PNOR",
+      "ESAQ",
+      "OXWR",
+      "RXAO",
+      "MQOY",
+      "WZUD",
+      "EZDW",
+      "EHMF",
+      "GCUL",
+      "FHAM",
+      "NROR",
+      "ORKY",
+      "TMIQ"
+    ],
+    "suffix": "lolava 1605 , ve .- schlusz . + : neumuenster hat kenntnis .= bda 492 f .#",
+    "handwritten_ref": "Juni Vorg. K 1876.",
+    "filing_timestamp": "28.IV.1918 12:45 Nm (to F2 12 / K.d.H.)"
+  },
+  "counts": {
+    "groups": 14,
+    "chars": 56,
+    "unique_chars": 23,
+    "even_vowels_p0_p2": 15,
+    "total_vowels_aeiou": 16,
+    "vowels_by_pos": [
+      5,
+      0,
+      10,
+      1
+    ],
+    "p2_aiou_count": 10,
+    "raw_multiset_ge_3_pairs": 5,
+    "raw_pos_match_ge_2_pairs": 3,
+    "raw_pos_match_ge_3_pairs": 1,
+    "aligned_p2_vowels_exploratory": 14
+  },
+  "statistics": {
+    "global_ic": 0.0409,
+    "col_ics_raw": [
+      0.0549,
+      0.0659,
+      0.0989,
+      0.0659
+    ],
+    "mean_ic_period_4": 0.0714,
+    "cv_patterns_raw": {
+      "CCVC": 8,
+      "CCVV": 1,
+      "VCCC": 4,
+      "VCVC": 1
+    },
+    "binom_even_vowel_p": "0.000259",
+    "aligned_half_swap_groups_exploratory": [
+      "GZUD",
+      "PNOR",
+      "ESAQ",
+      "WROX",
+      "RXAO",
+      "MQOY",
+      "WZUD",
+      "DWEZ",
+      "MFEH",
+      "GCUL",
+      "FHAM",
+      "NROR",
+      "KYOR",
+      "TMIQ"
+    ],
+    "aligned_col_ics_exploratory": [
+      0.033,
+      0.022,
+      0.1868,
+      0.0549
+    ],
+    "raw_high_overlap_pairs": [
+      {
+        "i": 1,
+        "j": 7,
+        "a": "GZUD",
+        "b": "WZUD",
+        "pos_match": 3,
+        "multiset_overlap": 3
+      },
+      {
+        "i": 1,
+        "j": 10,
+        "a": "GZUD",
+        "b": "GCUL",
+        "pos_match": 2,
+        "multiset_overlap": 2
+      },
+      {
+        "i": 2,
+        "j": 12,
+        "a": "PNOR",
+        "b": "NROR",
+        "pos_match": 2,
+        "multiset_overlap": 3
+      },
+      {
+        "i": 4,
+        "j": 5,
+        "a": "OXWR",
+        "b": "RXAO",
+        "pos_match": 1,
+        "multiset_overlap": 3
+      },
+      {
+        "i": 7,
+        "j": 8,
+        "a": "WZUD",
+        "b": "EZDW",
+        "pos_match": 1,
+        "multiset_overlap": 3
+      },
+      {
+        "i": 9,
+        "j": 11,
+        "a": "EHMF",
+        "b": "FHAM",
+        "pos_match": 1,
+        "multiset_overlap": 3
+      }
+    ],
+    "aligned_pos_match_ge_2_pairs": [
+      {
+        "i": 1,
+        "j": 7,
+        "a": "GZUD",
+        "b": "WZUD",
+        "pos_match": 3
+      },
+      {
+        "i": 1,
+        "j": 10,
+        "a": "GZUD",
+        "b": "GCUL",
+        "pos_match": 2
+      },
+      {
+        "i": 2,
+        "j": 12,
+        "a": "PNOR",
+        "b": "NROR",
+        "pos_match": 2
+      },
+      {
+        "i": 2,
+        "j": 13,
+        "a": "PNOR",
+        "b": "KYOR",
+        "pos_match": 2
+      },
+      {
+        "i": 4,
+        "j": 12,
+        "a": "WROX",
+        "b": "NROR",
+        "pos_match": 2
+      },
+      {
+        "i": 12,
+        "j": 13,
+        "a": "NROR",
+        "b": "KYOR",
+        "pos_match": 2
+      }
+    ]
+  },
+  "permutation_mc": {
+    "seed": 20261223,
+    "trials": 100000,
+    "p_mean_ic_per4": 0.00331,
+    "p_ic_pos2": 0.01964,
+    "p_vowels_pos1_eq_0": 0.00387,
+    "p_aiou_pos2_ge_10": 1e-05,
+    "p_pos_match_ge_3": 0.022,
+    "p_pos_match_ge_2": 0.04848,
+    "p_multiset_ge_3": 9e-05
+  },
+  "recommended_archives": [
+    "The National Archives (Kew), ADM 137 / ADM 186 / HW 7: Royal Navy 4-letter codes, April 1918 (Auxiliary Patrol / Harwich Force / Naval Code).",
+    "Bundesarchiv-Militärarchiv (Freiburg), RM 5 / K.d.H. / Neumünster files: follow cross-reference 'Juni Vorg. K 1876.' on f.0867."
+  ],
+  "nara_scans": [
+    {
+      "file": "f0861.tif",
+      "bytes": 37001430,
+      "nara_object_id": "337028755",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-1298/T1022-1298-00861.tif",
+      "sha256": "3f81a09ccaa18527fd912483a8700288ed4fbcd9a3594b628b3336a44fbffcd6"
+    },
+    {
+      "file": "f0862.tif",
+      "bytes": 37964510,
+      "nara_object_id": "337028756",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-1298/T1022-1298-00862.tif",
+      "sha256": "ec7154116382d5be16453ed6db8b53d35ba334865f0de7011724b963b04d4e18"
+    },
+    {
+      "file": "f0863.tif",
+      "bytes": 38249694,
+      "nara_object_id": "337028757",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-1298/T1022-1298-00863.tif",
+      "sha256": "2bef7905629a8beb21b058622f64ef88942b45253957935354ba10a64b50b7f5"
+    },
+    {
+      "file": "f0864.tif",
+      "bytes": 36804822,
+      "nara_object_id": "337028758",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-1298/T1022-1298-00864.tif",
+      "sha256": "dd7ed573fe1c6d31d7ee42097828dce6ce162542444baf0af83739fb3a11f2ae"
+    },
+    {
+      "file": "f0865.tif",
+      "bytes": 32176046,
+      "nara_object_id": "337028759",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-1298/T1022-1298-00865.tif",
+      "sha256": "caf63706e5a09940a61286eec1893cbd70f457c3c7af4efa3fed1a49e35e6b45"
+    },
+    {
+      "file": "f0866.tif",
+      "bytes": 36804822,
+      "nara_object_id": "337028760",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-1298/T1022-1298-00866.tif",
+      "sha256": "956d5a0b54db2b9a463ebc186aeae7ecb2dd05986874aa7c625e7e489ded8d89"
+    },
+    {
+      "file": "f0867.tif",
+      "bytes": 37227734,
+      "nara_object_id": "337028761",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-1298/T1022-1298-00867.tif",
+      "sha256": "ec307ac71635c7308cb5028474bd2fc4453cc7e8ad297f763ae874c70fb1889c"
+    },
+    {
+      "file": "f0868.tif",
+      "bytes": 37198550,
+      "nara_object_id": "337028762",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-1298/T1022-1298-00868.tif",
+      "sha256": "3074d85983583ebc33f08235a96b25ffeece19df89befcd13586d48708001341"
+    },
+    {
+      "file": "f0869.tif",
+      "bytes": 37227734,
+      "nara_object_id": "337028763",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-1298/T1022-1298-00869.tif",
+      "sha256": "6559c723045263997f86eabac8a7e95a27fed58ab7988e6dc5b9fa534c3a12ff"
+    },
+    {
+      "file": "f0870.tif",
+      "bytes": 37143510,
+      "nara_object_id": "337028764",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-1298/T1022-1298-00870.tif",
+      "sha256": "7b59fd72f1ba9da88500b9a4fda9f7a3ea0a365fe713e6992bd9e9d865e3c03a"
+    }
+  ]
+}
