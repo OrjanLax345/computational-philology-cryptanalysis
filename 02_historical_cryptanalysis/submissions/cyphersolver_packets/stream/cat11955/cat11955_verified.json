@@ -1,0 +1,157 @@
+{
+  "schema_version": 2,
+  "catalogue_id": 11955,
+  "track_id": "cat11955",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "internal_status": "unbroken_letter_cipher_shift_m1_anomaly",
+  "archive": "CEHM-Carso, Fondo CDLIV (Coleccion Jose Y. Limantour)",
+  "shelfmark": "CDLIV.Copiadores.Ministro-I.2.Libro6.166",
+  "ficha_no": 252050,
+  "date": "1894-01-18",
+  "date_on_document": "18 Enero - , 94.",
+  "place": "Mexico",
+  "sender": "Jose Yves Limantour",
+  "recipient": "Sr. D. Ventura Barrera",
+  "destination": "Chihuahua",
+  "folio_note": "Top-left upside-down numeral '991' = '166'; ficha notes '[Documento 1 de 2, al reves]'. Adjacent verso doc 2 of 2 (Ficha 252,051, Libro6.166.1) is an unrelated thank-you note to Carlos Varona.",
+  "language": "Spanish",
+  "sources": [
+    {
+      "filename": "CDLIV.Copiadores.Ministro-I.2.Libro6.166.0001.jpg",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/Copiadores/Ministro-I/2/Libro6/166/CDLIV.Copiadores.Ministro-I.2.Libro6.166.0001.jpg",
+      "bytes": 779660,
+      "sha256": "f36f79b0d25be938ac0684b7c57664178dd81cd50c34f36734f304665f8cedc8",
+      "dimensions": "1999x1288",
+      "role": "Primary manuscript letterpress copybook scan (cropped half-folio containing full cipher telegram)"
+    },
+    {
+      "filename": "ficha_252050.html",
+      "url": "https://www.cehm.org.mx/Buscador/FichaBasica/252050?Tipo=A",
+      "bytes": 3892,
+      "sha256": "5ff85ce74a674dd73ba2553e8699f4fa92741a2062088fd801f0ef48a21756e5",
+      "role": "CEHM-Carso catalogue record"
+    }
+  ],
+  "neighbor_scans_checked": [
+    {
+      "filename": "Libro6.164.0001.jpg",
+      "bytes": 1661119,
+      "sha256": "7a63ba4ae4b333bd276d752996be0f8d9775ad8ac6ebc326a6c85eae9c4b526d",
+      "summary": "17 Enero 1894, plain Spanish letter to Manuel Sierra Mendez (no cipher)"
+    },
+    {
+      "filename": "Libro6.165.0001.jpg",
+      "bytes": 1657094,
+      "sha256": "832e8a0c75f2ad582c1198dea8e5dd8c0af0b44808061db028e6b78a1f6176f6",
+      "summary": "17 Enero 1894, plain Spanish letter to US Consul Thomas I. Crittenden (iron import duties, no cipher)"
+    },
+    {
+      "filename": "Libro6.167.0001.jpg",
+      "bytes": 1533604,
+      "sha256": "4c98ec332d4a73b948cce0a3286f4f2d1d07f1c508fa42a9ded72f4e927036ec",
+      "summary": "18 Enero 1894, plain Spanish letter to Pedro Gonzalez Gutierrez, Aduana de Camargo (no cipher)"
+    },
+    {
+      "filename": "Libro6.168.0001.jpg",
+      "bytes": 1577411,
+      "sha256": "99ad622b7567af66dc01f2eb4f7b4d3fc35e1a3901d17fd489cf2874deb465d9",
+      "summary": "18 Enero 1894, plain Spanish letter to Manuel M. Bauche, Ciudad Juarez (same clerk hand: c vs e exemplar reference; Chihuahua border vigilance, no cipher)"
+    }
+  ],
+  "transcription": {
+    "line1": "oñqsboeten eqme bjtbntp vpqtejed",
+    "line2": "qbfpáejp rueoev bopgq ejpogbu ápjeqpo.",
+    "raw_tokens": [
+      "oñqsboeten",
+      "eqme",
+      "bjtbntp",
+      "vpqtejed",
+      "qbfpáejp",
+      "rueoev",
+      "bopgq",
+      "ejpogbu",
+      "ápjeqpo"
+    ],
+    "trailing_punctuation": ".",
+    "minor_glyph_ambiguities": [
+      "W1 pos2: 'ñ' carries a flat tilde/macron bar (could represent ñ or geminate nn)",
+      "W1 pos7: revised from 'c' to 'e' after 7x side-by-side audit vs Libro6.168 clerk hand (closed diagonal eye loop matching pos9 'e', not open hook 'c')",
+      "W6 pos3: 'e' has a minute stray ink speck above baseline (loop matches 'e', faint alt 'i')",
+      "W6 pos5: revised from 'c' to 'e' after 7x side-by-side audit vs Libro6.168 (top join from 'o' closes upper eye loop like 'e'; minor alt 'c' due to pinched curve)",
+      "W8 pos7: 'u' slightly open base curve (alt 'n')"
+    ]
+  },
+  "reproduced_in_replay": {
+    "script": "replay_cat11955.py",
+    "stdlib_only": true,
+    "n_tokens": 9,
+    "n_chars": 62,
+    "unique_raw": 18,
+    "unique_norm26": 17,
+    "ic_raw": 0.078794,
+    "ic_norm26": 0.079852,
+    "missing_raw_az": "achiklwxyz",
+    "missing_norm26": "chiklwxyz",
+    "max_missing_gap_norm26": 4,
+    "caesar_top3_chi2": [
+      {"shift_minus": 1, "chi2": 61.73},
+      {"shift_minus": 0, "chi2": 226.01},
+      {"shift_minus": 15, "chi2": 251.64}
+    ],
+    "affine_best_chi2": {"a": 1, "b": 1, "chi2": 61.73},
+    "sum_conservation": {
+      "def_obs": 14,
+      "def_exp": 12.53,
+      "pqr_obs": 8,
+      "pqr_exp": 6.35,
+      "excluded_bins": ["d", "e", "f", "p", "q", "r", "z"],
+      "other_present_count": 10,
+      "other_present_chi2_sum": 6.56
+    },
+    "slice_caesar_peaks": {
+      "even": {"best_shift_minus": 1, "chi2": 41.86},
+      "odd": {"best_shift_minus": 1, "chi2": 66.02},
+      "line1": {"best_shift_minus": 1, "chi2": 32.54},
+      "line2": {"best_shift_minus": 1, "chi2": 65.2}
+    },
+    "word_final_test": {
+      "s1_ends": ["m", "d", "o", "c", "o", "u", "p", "t", "n"],
+      "s1_avg_logp": -4.488,
+      "s0_avg_logp": -4.764,
+      "s2_avg_logp": -4.089,
+      "es_expected_avg_logp": -2.265,
+      "mc_es_end_le_s1": 0,
+      "mc_es_end_trials": 20000
+    },
+    "vowel_check_s1": {
+      "max_vowel_run_s1_literal": 3,
+      "max_vowel_run_s1_preserve_aacute": 4,
+      "zero_vowel_words_s1": ["eqme"]
+    },
+    "monte_carlo_seed1984": {
+      "es_ic_mean": 0.07551,
+      "es_p_ic_le_obs": 0.6931,
+      "es_unique_mean": 17.02,
+      "es_p_unique_eq_obs": 0.2507,
+      "unif_ic_mean": 0.03844,
+      "unif_p_ic_ge_obs": 0.0,
+      "random_mono_p_gap_ge4": 0.1968,
+      "es_s1_p_gap_ge4": 0.4661,
+      "random_mono_min_chi_le_obs": "17/5000",
+      "random_mono_p_min_chi_le_obs": 0.0034,
+      "es_true_chi_le_obs": "4895/5000",
+      "es_true_p_chi_le_obs": 0.979,
+      "unif_chi_le_obs": "0/5000",
+      "es_def_weird_count": "0/20000"
+    },
+    "kasiski_3gram_repeats": {"ejp": {"positions": [34, 48], "diffs": [14]}}
+  },
+  "additional_exploratory_sweeps": {
+    "note": "Executed locally with Spanish/multilingual quadgram tables (es_quad.bin, en_quad.bin, fr_quad.bin, it_quad.bin, la_quad.bin); NOT reproduced inside stdlib-only replay_cat11955.py. Re-tested on revised W1=oñqsboeten, W6=rueoev (all negative; zero coherent Spanish plaintext).",
+    "families_tested": [
+      "Revised text (W1=oñqsboeten, W6=rueoev): Caesar 0..25 (best s=-1, qw=-6.530, qc=-6.763), shift -1 + 1-swap (best f<->q -5.685), shift -1 + remap (e,q) (best e->a,q->e -5.674), exhaustive p=2 Vig/Var/Beau cont & word-reset (best -6.491), all 36 perms efg->def x qrs->pqr (best -5.484), 100-restart unconstrained mono SA (best -4.218, overfitting), shift -1 columnar w=2..6 exhaustive (0 hits > -6.0)",
+      "Prior full battery on pre-revision reading (W1=oñqsbocten, W6=rueocv): multilingual es/en/fr/it/la Caesar, Affine (312 pairs), Atbash, ROT13, QWERTY mappings/shifts, diff/sum streams, vowel- & word-end-constrained mono SA, top-8-seeded 2-swaps, split-shift, half-alphabet shift, vowel/consonant shift (26x26), 1-letter-skipped alphabets, bounded-shift hill-climb, filtered p=3 & small-shift p=4..5 Vig, space-counted Vig p=2..4, quadgram hill-climb p=1..8, 100+ historical keywords, 9 header running keys, 40+ Gronsfeld date keys, Porta p=1..2, autokey primer 1..2 & word-reset, progressive & word-index/len shifts, rail fence 2..15, columnar w=4..14 SA, grid/route/snake/diag w=2..16, chunk reversals 2..8, even/odd interleavings — all negative"
+    ]
+  },
+  "ai_attribution": "Google Gemini (via Google Antigravity)"
+}

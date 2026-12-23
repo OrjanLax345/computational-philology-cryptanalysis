@@ -1,0 +1,10 @@
+token_id	line	position_in_line	raw_ink	punct_following	norm26	len	pattern_raw	shift_m1_a26	vowel_mask_s1_literal	vowel_mask_s1_preserve_aacute	ambiguity_notes
+W1	1	1	oñqsboeten		onqsboeten	10	0-1-2-3-4-0-5-6-5-7	nmprandsdm	CCCCVCCCCC	CCCCVCCCCC	pos2=ñ (flat tilde/macron bar over n, possibly ñ or geminate nn); pos3=q (straight descender); pos7=e (7x vs Libro6.168 clerk hand: closed diagonal eye loop identical to pos9 e, distinct from open hook c; alt c rejected)
+W2	1	2	eqme		eqme	4	0-1-2-0	dpld	CCCC	CCCC	pos2=q (straight descender); pos3=m (3 minims, right edge clear at 5x)
+W3	1	3	bjtbntp		bjtbntp	7	0-1-2-0-3-2-4	aisamso	VVCVCCV	VVCVCCV	pos3,6=t (tall stem with tick); pos5=n (clear at 5x)
+W4	1	4	vpqtejed		vpqtejed	8	0-1-2-3-4-5-4-6	uopsdidc	VVCCCVCC	VVCCCVCC	pos3=q (straight descender); pos8=d (tall upstroke loop)
+W5	2	1	qbfpáejp		qbfpaejp	8	0-1-2-3-4-5-6-3	paeozdio	CVVVCCVV	CVVVVCVV	pos1=q; pos3=f (tall loop + straight descender with baseline curl); pos5=á (clear acute accent; literal -1 gives z -> paeozdio [3 vowels aeo], preserved á gives paeoádio [4 vowels aeoá])
+W6	2	2	rueoev		rueoev	6	0-1-2-3-4-5	qtdndu	CCCCCV	CCCCCV	pos1=r; pos3=e (minute stray speck above baseline, loop matches e, faint alt i); pos5=e (7x vs Libro6.168: top join from o closes upper eye loop like e; minor alt c due to slightly pinched curve)
+W7	2	3	bopgq		bopgq	5	0-1-2-3-4	anofp	VCVCC	VCVCC	pos4=g (distinct looped descender); pos5=q (distinct straight descender)
+W8	2	4	ejpogbu		ejpogbu	7	0-1-2-3-4-5-6	dionfat	CVVCCVC	CVVCCVC	pos5=g (distinct looped descender); pos7=u (alt reading: n, slightly open base curve)
+W9	2	5	ápjeqpo	.	apjeqpo	7	0-1-2-3-4-1-5	zoidpon	CVVCCVC	VVVCCVC	pos1=á (clear acute accent; literal -1 gives z -> zoidpon, preserved á gives áoidpon); pos5=q (straight descender); trailing period in ink
