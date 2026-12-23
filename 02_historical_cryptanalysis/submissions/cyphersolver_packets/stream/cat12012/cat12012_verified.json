@@ -1,0 +1,337 @@
+{
+  "catalogue_id": 12012,
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "upstream_action": "archive_mirror_only",
+  "shelfmark": "NARA, RG 242, T1022, roll 76, NAID 335942321, f. 104 (F.T. Auszug B 98, annex to B.Nr.G.1198, 17 August 1915)",
+  "system": "Four-letter German naval wireless code marked 'nord' on lambda = 740 m (Kurrent prosigns ßir/ßak, sp, ßtk/ßnq/ßtn/ßtj; candidate HVB/Nordsee key; no codebook held)",
+  "metrics": {
+    "messages": 4,
+    "total_tokens_with_sp_and_nord": 58,
+    "total_tokens_excl_sp": 53,
+    "total_tokens_excl_sp_and_nord": 49,
+    "total_4letter_body_groups": 41,
+    "clear_4letter_body_groups": 37,
+    "doubtful_4letter_body_groups": 4,
+    "unique_body_groups": 34,
+    "exact_repeat_group_types": 6,
+    "hamming_1_clear_pairs": 7,
+    "pos0_clear_n": 40,
+    "pos0_ey_count": 22,
+    "pos0_ey_p_vs_2_26": 8.936e-15,
+    "pos0_ey_p_vs_2_29": 9.367e-16,
+    "pos0_eyzgx_count": 36,
+    "pos0_eyzgx_p_vs_5_26": 6.684e-22,
+    "pos0_eyzgx_p_vs_5_29": 1.441e-23,
+    "top_prefix2": [
+      [
+        "eh",
+        5
+      ],
+      [
+        "yx",
+        3
+      ],
+      [
+        "gd",
+        3
+      ],
+      [
+        "zb",
+        3
+      ],
+      [
+        "es",
+        3
+      ],
+      [
+        "yr",
+        2
+      ],
+      [
+        "gz",
+        2
+      ],
+      [
+        "zf",
+        2
+      ],
+      [
+        "yk",
+        2
+      ],
+      [
+        "xt",
+        2
+      ]
+    ],
+    "exact_repeats": {
+      "ehdü": 2,
+      "ehot": 2,
+      "gdyn": 3,
+      "yrwk": 2,
+      "zbom": 2,
+      "zfhn": 2
+    },
+    "position_stats": {
+      "pos_0": {
+        "n_clear": 40,
+        "unique_letters": 7,
+        "ic": 0.1808,
+        "top": [
+          [
+            "e",
+            12
+          ],
+          [
+            "y",
+            10
+          ],
+          [
+            "z",
+            6
+          ],
+          [
+            "g",
+            5
+          ],
+          [
+            "x",
+            3
+          ],
+          [
+            "p",
+            2
+          ]
+        ]
+      },
+      "pos_1": {
+        "n_clear": 41,
+        "unique_letters": 16,
+        "ic": 0.0622,
+        "top": [
+          [
+            "h",
+            7
+          ],
+          [
+            "d",
+            4
+          ],
+          [
+            "b",
+            4
+          ],
+          [
+            "s",
+            4
+          ],
+          [
+            "x",
+            3
+          ],
+          [
+            "f",
+            3
+          ]
+        ]
+      },
+      "pos_2": {
+        "n_clear": 41,
+        "unique_letters": 16,
+        "ic": 0.0683,
+        "top": [
+          [
+            "o",
+            7
+          ],
+          [
+            "b",
+            6
+          ],
+          [
+            "h",
+            4
+          ],
+          [
+            "w",
+            3
+          ],
+          [
+            "l",
+            3
+          ],
+          [
+            "y",
+            3
+          ]
+        ]
+      },
+      "pos_3": {
+        "n_clear": 38,
+        "unique_letters": 12,
+        "ic": 0.0839,
+        "top": [
+          [
+            "n",
+            7
+          ],
+          [
+            "k",
+            5
+          ],
+          [
+            "w",
+            5
+          ],
+          [
+            "r",
+            4
+          ],
+          [
+            "d",
+            3
+          ],
+          [
+            "g",
+            3
+          ]
+        ]
+      }
+    }
+  },
+  "hamming_1_pairs": [
+    {
+      "a": "esld",
+      "b": "esnd",
+      "pos": 2
+    },
+    {
+      "a": "esnd",
+      "b": "esnk",
+      "pos": 3
+    },
+    {
+      "a": "yhwk",
+      "b": "yrwk",
+      "pos": 1
+    },
+    {
+      "a": "yxbd",
+      "b": "yxbg",
+      "pos": 3
+    },
+    {
+      "a": "yxbd",
+      "b": "yxbr",
+      "pos": 3
+    },
+    {
+      "a": "yxbg",
+      "b": "yxbr",
+      "pos": 3
+    },
+    {
+      "a": "zbok",
+      "b": "zbom",
+      "pos": 3
+    }
+  ],
+  "negative_checks": {
+    "meaning_column_filled_ff104_107": false,
+    "clear_copy_in_gefechtsbericht_or_ktb": false,
+    "codebook_held_online": false
+  },
+  "scans": [
+    {
+      "frame": 97,
+      "file": "T1022-0076-00097.tif",
+      "bytes": 33169270,
+      "sha256": "733ce02e6c5c3420ff7a23929565eafa7029b137bf1d657acf315b930484a6a3",
+      "role": "B.Nr.G.1198 Gefechtsbericht p. 1 (18 Aug 1915)"
+    },
+    {
+      "frame": 98,
+      "file": "T1022-0076-00098.tif",
+      "bytes": 33091318,
+      "sha256": "35d75a67d25bcb4c8ee75d348875e746ace2ae6b9ce9039c4ff462822457eed9",
+      "role": "B.Nr.G.1198 Gefechtsbericht p. 2"
+    },
+    {
+      "frame": 99,
+      "file": "T1022-0076-00099.tif",
+      "bytes": 33169270,
+      "sha256": "e799601eceb62d1c4779f00dc9ae1da5ba221cabf40e9034aae1433d07521b83",
+      "role": "B.Nr.G.1198 Gefechtsbericht p. 3 (9:35 pm torpedo attack)"
+    },
+    {
+      "frame": 100,
+      "file": "T1022-0076-00100.tif",
+      "bytes": 33091318,
+      "sha256": "9c259637d95e6020dc709f1cfb96437dcc6329a0239d1444f51e80ff1946e6ea",
+      "role": "B.Nr.G.1198 Gefechtsbericht p. 4"
+    },
+    {
+      "frame": 101,
+      "file": "T1022-0076-00101.tif",
+      "bytes": 32982646,
+      "sha256": "4df6b41d98ccc4e7dc7712338e293bed27b09124ae6d7d89d21ee60f237bb925",
+      "role": "B.Nr.G.1198 Gefechtsbericht p. 5 (signed Schuur)"
+    },
+    {
+      "frame": 102,
+      "file": "T1022-0076-00102.tif",
+      "bytes": 33169270,
+      "sha256": "4a2d81f9872ecf11c118bc6b9004b8cf0f36198a32fca0b87692a1512e77dd5c",
+      "role": "Skizze zum Gefechtsbericht B 98 (17 Aug 1915, Quadrats 118a-138a)"
+    },
+    {
+      "frame": 103,
+      "file": "T1022-0076-00103.tif",
+      "bytes": 33060342,
+      "sha256": "b68344b89f4fb3b96ef73e337d09456559e6a58631a791a5a4d712f6b2be16d1",
+      "role": "Title page: Anlage zu G 1198, F.T. Auszug B 98"
+    },
+    {
+      "frame": 104,
+      "file": "T1022-0076-00104.tif",
+      "bytes": 57024686,
+      "sha256": "948325935463a3107e9273bb1338967b8e2ec12e4d4c6baf180b6e32426eadfb",
+      "role": "Primary target: F.T. log 17 Aug 1915, 7:02-7:53 pm (lambda = 740 m)"
+    },
+    {
+      "frame": 105,
+      "file": "T1022-0076-00105.tif",
+      "bytes": 57133614,
+      "sha256": "5e68810501cd9b298cfc190c4b82ac3bf7524071fab09d2c1f659f00a64b3290",
+      "role": "F.T. log continuation 7:53-10:05 pm (SKM 3-letter, lambda = 740/1000/1250 m)"
+    },
+    {
+      "frame": 106,
+      "file": "T1022-0076-00106.tif",
+      "bytes": 57024686,
+      "sha256": "e033e1e9612fc691b68d45e92fd4aa9f23a2f8e58c9c9c97bc49310214cfa6ad",
+      "role": "F.T. log continuation 10:06-11:18 pm (lambda = 1000/900 m)"
+    },
+    {
+      "frame": 107,
+      "file": "T1022-0076-00107.tif",
+      "bytes": 57024686,
+      "sha256": "4ac8581e03942a026660561ae27fb02591b0e1fc1085ab811dc118493d162c33",
+      "role": "F.T. log end 11:48-11:57 pm (certified copy, lambda = 900 m)"
+    },
+    {
+      "frame": 108,
+      "file": "T1022-0076-00108.tif",
+      "bytes": 57024686,
+      "sha256": "92b2c1984bc097726ca8bb00bde7cd19b3fe0d158b92444d846b56a0a68f5913",
+      "role": "Kriegstagebuch G.1287 (II. T. Flottille & B 98, 16-18 Aug 1915)"
+    },
+    {
+      "frame": 109,
+      "file": "T1022-0076-00109.tif",
+      "bytes": 56940334,
+      "sha256": "f2857a0c39c7b73231ac697e17735b347c8aca2176e2fea8fe10e3b8c1c3b0ec",
+      "role": "Kriegstagebuch G.1287 (19-28 Aug 1915)"
+    }
+  ]
+}
