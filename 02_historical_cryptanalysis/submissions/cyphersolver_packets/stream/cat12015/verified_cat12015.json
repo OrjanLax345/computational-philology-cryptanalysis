@@ -1,0 +1,274 @@
+{
+  "catalogue_id": 12015,
+  "title": "German wireless in five-letter groups with Greek letters, log of the Bismarck, 20 and 21 December 1915 (2 messages)",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "prior_art": {
+    "source_repo": "dbourdeau/cyphersolver",
+    "path": "research/hunt_2026-12-22/nara_242/",
+    "notes": "Initial catalogue card and transcriptions (nara242-060, nara242-061). This packet adds full-resolution ink verification, 4 primary-ink corrections/discoveries (a\u03b5prl closing match, \u03b3B prosign + reception-gap layout on f.552R, undocumented 12:50 pm partial repeat on f.554L, and f.549 war-diary note on missing orders for a new wireless cipher system), plus seeded Monte Carlo structural statistics."
+  },
+  "nara_scans": [
+    {
+      "file": "T1022-0240-00551.tif",
+      "roll": 240,
+      "naid": "336057562",
+      "frame": 551,
+      "date": "1915-12-20",
+      "role": "F.T. Journal Bismarck (4-letter chif traffic context, nara242-058/059)",
+      "bytes": 49870902,
+      "sha256": "b39dcbd65c9746faf902200c5bb98ff3f147041329c96604467c833475aac21f"
+    },
+    {
+      "file": "T1022-0240-00552.tif",
+      "roll": 240,
+      "naid": "336057562",
+      "frame": 552,
+      "date": "1915-12-20",
+      "role": "F.T. Journal Bismarck right page (nara242-060, 1820 / 6.42 pm, dbnt->dapn)",
+      "bytes": 49870902,
+      "sha256": "a35816b14b30838232961d275ac8d429c47c832836917e32ac90a38488b9b8f5"
+    },
+    {
+      "file": "T1022-0240-00553.tif",
+      "roll": 240,
+      "naid": "336057562",
+      "frame": 553,
+      "date": "1915-12-21",
+      "role": "F.T. Journal Bismarck left+right pages (nara242-061, 1120 / 12.41 pm, dbnt->dapn)",
+      "bytes": 49767222,
+      "sha256": "a8293eee6fd910d613758828b1c272095c5765917af6440c9c854f83d1191024"
+    },
+    {
+      "file": "T1022-0240-00554.tif",
+      "roll": 240,
+      "naid": "336057562",
+      "frame": 554,
+      "date": "1915-12-21..22",
+      "role": "F.T. Journal Bismarck left page (12.50 pm partial repeat of nara242-061) & right page (chif)",
+      "bytes": 48781102,
+      "sha256": "34bd03269e11da8def3102a8547505a6cfd72f1170de07059a8f562a3b6a7d91"
+    }
+  ],
+  "counts": {
+    "m60_4char_prefix": 2,
+    "m60_5char_code": 7,
+    "m60_reception_gaps": 2,
+    "m60_prosigns": 2,
+    "m61_5char_code": 43,
+    "m61_unique_5char": 36,
+    "m61_exact_repeat_instances": 7,
+    "m61_exact_repeat_types": 7,
+    "m61_prosigns": 9,
+    "f554L_repeat_tokens": 7,
+    "all_5char_code": 50,
+    "all_5char_alphabet_size": 28,
+    "m61_alphabet_size": 26,
+    "m60_5char_alphabet_size": 20,
+    "cross_msg_exact_overlap": 0
+  },
+  "stats_m61": {
+    "global_ic": 0.0497,
+    "pos_stats": [
+      {
+        "pos": 0,
+        "ic": 0.0642,
+        "unique_chars": 17,
+        "top": [
+          [
+            "v",
+            7
+          ],
+          [
+            "m",
+            5
+          ],
+          [
+            "a",
+            4
+          ],
+          [
+            "d",
+            4
+          ],
+          [
+            "k",
+            4
+          ],
+          [
+            "f",
+            3
+          ]
+        ]
+      },
+      {
+        "pos": 1,
+        "ic": 0.1063,
+        "unique_chars": 11,
+        "top": [
+          [
+            "\u03b5",
+            9
+          ],
+          [
+            "d",
+            7
+          ],
+          [
+            "i",
+            6
+          ],
+          [
+            "z",
+            5
+          ],
+          [
+            "n",
+            4
+          ],
+          [
+            "q",
+            3
+          ]
+        ]
+      },
+      {
+        "pos": 2,
+        "ic": 0.0476,
+        "unique_chars": 18,
+        "top": [
+          [
+            "p",
+            5
+          ],
+          [
+            "f",
+            4
+          ],
+          [
+            "y",
+            4
+          ],
+          [
+            "t",
+            4
+          ],
+          [
+            "b",
+            3
+          ],
+          [
+            "\u03b5",
+            3
+          ]
+        ]
+      },
+      {
+        "pos": 3,
+        "ic": 0.0731,
+        "unique_chars": 17,
+        "top": [
+          [
+            "i",
+            7
+          ],
+          [
+            "v",
+            6
+          ],
+          [
+            "n",
+            5
+          ],
+          [
+            "y",
+            5
+          ],
+          [
+            "q",
+            4
+          ],
+          [
+            "r",
+            2
+          ]
+        ]
+      },
+      {
+        "pos": 4,
+        "ic": 0.0642,
+        "unique_chars": 17,
+        "top": [
+          [
+            "f",
+            7
+          ],
+          [
+            "m",
+            6
+          ],
+          [
+            "g",
+            4
+          ],
+          [
+            "l",
+            3
+          ],
+          [
+            "t",
+            3
+          ],
+          [
+            "\u00fc",
+            3
+          ]
+        ]
+      }
+    ],
+    "mc_seed": 20261223,
+    "mc_trials": 20000,
+    "p_pos1_ic": 5e-05,
+    "p_max_ic": 5e-05,
+    "p_exact_repeats": 5e-05,
+    "p_hamming1": 0.00405,
+    "repeated_types": {
+      "a\u03b5prl": 2,
+      "dikyf": 2,
+      "kv\u03b5yi": 2,
+      "mnyif": 2,
+      "mptif": 2,
+      "v\u03b5dn\u00fc": 2,
+      "v\u03b5gqm": 2
+    },
+    "hamming1_pairs": [
+      [
+        "azfvm",
+        "uzfvm"
+      ],
+      [
+        "vd\u00fcpy",
+        "vd\u00fcwy"
+      ]
+    ],
+    "hamming2_pairs": [
+      [
+        "jdfna",
+        "jdin\u03b1"
+      ],
+      [
+        "kitdl",
+        "kitvg"
+      ],
+      [
+        "mnyif",
+        "mptif"
+      ]
+    ]
+  },
+  "corrections_vs_upstream": [
+    "nara242-061 closing group (f.553R bottom): reads a\u03b5prl (matching opening a\u03b5prl), not a\u03b5pvl.",
+    "nara242-060 (f.552R): includes end-of-message prosign \u03b3B after fbtmz (omitted upstream); opening '...' is specifically reception-gap annotation 've i ?' + blank '?'.",
+    "Undocumented 12:50 pm partial repeat on f.554L (dbnt->dapn): tz\u03b5iq \u03b3p nzvf\u03b5 pfrlz kitdl \u03b3p jdina, confirming nzvf\u03b5 pfrlz kitdl and recording variant tz\u03b5iq vs f.553L tzviq.",
+    "War diary f.549 (22 Dec 1915): notes no orders on the new wireless cipher system arrived by post ('Da mit Post keine Befehle \u00fcber neues Chiffriersystem eingegangen sind')."
+  ]
+}
