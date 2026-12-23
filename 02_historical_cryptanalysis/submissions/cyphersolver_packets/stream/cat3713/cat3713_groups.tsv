@@ -1,0 +1,29 @@
+unit_id	face	pos	nordby_translit	rune_or_class	stroke_description	visual_evidence	binary_lr_count	r_rodven_321_tbmlR	notes
+A01	A	1	s	clear_rune	zig-zag chair-s (3 strokes)	photo+drawing	NA	NA	Clear-text opening of ODan personal name Sighwarth (ON Sigvarthr)
+A02	A	2	i	clear_rune	1 vertical stave	photo+drawing	NA	NA	Clear-text Sighwarth
+A03	A	3	u	clear_rune	1 vertical stave + curved right branch to baseline	photo+drawing	NA	NA	Clear-text Sighwarth
+A04	A	4	a	clear_rune	1 vertical stave + crossing diagonal rising L-to-R	photo+drawing	NA	NA	Long-branch a; clear-text Sighwarth
+A05	A	5	r	clear_rune	1 vertical stave + angular bow and leg to baseline	photo+drawing	NA	NA	Clear-text Sighwarth; establishes plain /r/ on Face A
+A06	A	6	þ	clear_rune	1 vertical stave + angular mid-height bow	photo+drawing	NA	NA	Clear-text Sighwarth; anchors /theta, dh/ = thorn (distinct from A12 t)
+A07	A	7	*	symmetrical_group	6 straight diagonals (/ \ / \ / \) forming 3 overlapping inverted-V peaks stepping slightly lower L-to-R; no vertical stave	photo+drawing	NA	NA	Traditionally read as 3 overlapping u-runes; no aett/rune stave separation
+A08	A	8	*͡b	symmetrical_bind_group	left vertical stave + 4 diagonals (\ / \ /) forming 3 top vertices and 2 baseline valleys + right b-stave with 2 angular loops	photo+drawing	NA	NA	Traditionally read as 3 u-like units bound to b; symmetric counterpart to B5-B8
+A09	A	9	f	clear_rune	1 vertical stave + 2 rising right branches	photo+drawing	NA	NA	Clear f-rune after A8
+A10	A	10	k͡ʀ	bind_rune	1 vertical stave + mid-high rising right branch (k) + 2 downward-splaying base legs (yr)	photo+drawing	NA	NA	Bind-rune k+yr; late 11th c.+ Danish value of yr may be /y/ (k͡y) or /ʀ/ (k͡ʀ)
+A11	A	11	k	clear_rune	1 vertical stave + 1 mid-high rising right branch	photo+drawing	NA	NA	Clear k-rune; no base legs
+A12	A	12	t͡?	ambiguous_bind_rune	1 vertical stave + 2 downward-sloping top branches (long-branch t) + 2 downward-splaying base legs (left meets stave slightly higher than right)	photo+drawing	NA	NA	Nordby writes t͡?; top clearly t (/t, d/, distinct from A6 þ); base compatible with yr (ʀ/y) or irregular/secondary cuts
+A13	A	13	a	clear_rune	1 vertical stave + crossing diagonal rising L-to-R	photo+drawing	NA	NA	Matches A4 long-branch a; shallow scratches on rounded tip beyond A13 excluded as non-runic in DR Atlas pl. 590a
+B01	B	1	l	clear_rune	1 vertical stave + 1 downward-sloping top right branch	drawing_only	NA	NA	No Side B photo in DMR asset 6933; verified on DR Atlas pl. 591a (Nordby p. 86 fig. 15)
+B02	B	2	u	clear_rune	1 vertical stave + curved/angled right branch to baseline	drawing_only	NA	NA	Clear-text opening of lufr
+B03	B	3	f	clear_rune	1 vertical stave + 2 rising right branches	drawing_only	NA	NA	Clear-text opening of lufr
+B04	B	4	r	clear_rune	1 vertical stave + angular bow and leg to baseline	drawing_only	NA	NA	With B01-B03 read as ODan lyf (medicine/healing charm) + r, possibly abbrev. lyfr[unar] (Steenholt Olesen 2010: 171); note neuter lyf has no -r inflectional ending
+B05	B	5	*	bellows_sign	1 central vertical stave + 3 nested curved arcs left + 3 nested curved arcs right	drawing_only	3/3	þ	Double-sided belgtegn (3/3); descending count 3 if read L-to-R
+B06	B	6	*	crossed_stave_sign	1 full-height vertical stave + 2 full-height crossing diagonals (X from baseline to top frame)	drawing_only	2/2	n	Elongated h-rune shape or 2-diagonal/4-limb sign; interrupts bellows series B5, B7, B8; gives (3,2,2,1) by diagonals or (3,4,2,1) by radiating limbs
+B07	B	7	*	bellows_sign	1 central vertical stave + 2 nested curved arcs left + 2 nested curved arcs right	drawing_only	2/2	n	Double-sided belgtegn (2/2)
+B08	B	8	*	bellows_sign	1 central vertical stave + 1 curved arc left + 1 curved arc right	drawing_only	1/1	t	Double-sided belgtegn (1/1); visually matches double-bellied thorn
+B09	B	9	·	divider	1 tiny vertical stroke/nick in upper-mid field (~1/5 frame height)	drawing_only	NA	NA	Punctuation/divider mark transcribed as middle dot by Nordby
+B10	B	10	*	partial_stave	1 plain vertical stave from top frame stopping ~2/3 height above baseline	drawing_only	NA	NA	Short/incomplete stave; could be i-rune or truncated mark
+B11	B	11	*	ladder_sign	2 full-height parallel vertical staves joined by 5 parallel diagonal rungs rising L-to-R	drawing_only	2x5_ambig	NA	Verified 5 rungs (not 6) on 900 DPI crop of DR Atlas pl. 591a; no attested standard belgrune or kvistrune has two full staves with 5 spanning rungs
+B12	B	12	r	clear_rune	1 vertical stave + angular bow and leg to baseline	drawing_only	NA	NA	First of triple rrr; Nordby (2018: 86) retracts earlier *B89 comparison for rad rett runar
+B13	B	13	r	clear_rune	1 vertical stave + angular bow and leg to baseline	drawing_only	NA	NA	Second of triple rrr
+B14	B	14	r	clear_rune	1 vertical stave + angular bow and leg to baseline	drawing_only	NA	NA	Third of triple rrr; plain /r/ in A5 and B4 argues against jotunvillur
+B15	B	15	×	small_cross	2 short crossing diagonals (~1/3 frame height) near rounded tip; no vertical stave	drawing_only	NA	NA	Closing mark; markedly smaller than B6 full-height crossed stave

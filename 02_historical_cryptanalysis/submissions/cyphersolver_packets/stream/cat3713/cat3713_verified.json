@@ -1,0 +1,507 @@
+{
+  "target_id": 3713,
+  "inscription": "DR 246 (Sj 27), Roskilde bronze amulet (Nationalmuseet D. 29)",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "unit_counts": {
+    "face_A": 13,
+    "face_B": 15,
+    "total": 28
+  },
+  "total_hypothesis_evaluations": 517,
+  "sunnerby_binary_impossibility": {
+    "321_tbmlR": {
+      "decoded": "tnþ??",
+      "invalid_count": 2,
+      "valid_full_sequence": false
+    },
+    "321_tblmR": {
+      "decoded": "tnþ??",
+      "invalid_count": 2,
+      "valid_full_sequence": false
+    },
+    "123_tbmlR": {
+      "decoded": "fnm??",
+      "invalid_count": 2,
+      "valid_full_sequence": false
+    },
+    "123_tblmR": {
+      "decoded": "fnl??",
+      "invalid_count": 2,
+      "valid_full_sequence": false
+    }
+  },
+  "b5_b8_binary_tests": {
+    "total_hypotheses": 48,
+    "distinct_count": 18,
+    "distinct_decoded_strings": [
+      "fn?l",
+      "fn?m",
+      "fnhl",
+      "fnhm",
+      "fnnl",
+      "fnnm",
+      "l?nf",
+      "lhnf",
+      "lnnf",
+      "m?nf",
+      "mhnf",
+      "mnnf",
+      "tn?þ",
+      "tnhþ",
+      "tnnþ",
+      "þ?nt",
+      "þhnt",
+      "þnnt"
+    ],
+    "lexicon_hits": [],
+    "unaR_symmetry_test": {
+      "321_tbmlR": {
+        "coords": {
+          "u": [
+            3,
+            2
+          ],
+          "n": [
+            2,
+            2
+          ],
+          "a": [
+            2,
+            4
+          ],
+          "ʀ": [
+            1,
+            5
+          ]
+        },
+        "symmetric_count": 1,
+        "all_symmetric": false
+      },
+      "321_tblmR": {
+        "coords": {
+          "u": [
+            3,
+            2
+          ],
+          "n": [
+            2,
+            2
+          ],
+          "a": [
+            2,
+            4
+          ],
+          "ʀ": [
+            1,
+            5
+          ]
+        },
+        "symmetric_count": 1,
+        "all_symmetric": false
+      },
+      "123_tbmlR": {
+        "coords": {
+          "u": [
+            1,
+            2
+          ],
+          "n": [
+            2,
+            2
+          ],
+          "a": [
+            2,
+            4
+          ],
+          "ʀ": [
+            3,
+            5
+          ]
+        },
+        "symmetric_count": 1,
+        "all_symmetric": false
+      },
+      "123_tblmR": {
+        "coords": {
+          "u": [
+            1,
+            2
+          ],
+          "n": [
+            2,
+            2
+          ],
+          "a": [
+            2,
+            4
+          ],
+          "ʀ": [
+            3,
+            5
+          ]
+        },
+        "symmetric_count": 1,
+        "all_symmetric": false
+      }
+    }
+  },
+  "b5_b8_ordinal_caesar": {
+    "total_trials": 192,
+    "lexicon_hits": [],
+    "hit_count": 0,
+    "uniform_expected_hits": 0.0732
+  },
+  "monotonicity_comparison": {
+    "parallels": [
+      {
+        "inscription": "Sollested (DK Syd 15)",
+        "source": "Nordby 2018: 83-84, fig. 12",
+        "values": [
+          1,
+          2,
+          3
+        ],
+        "trend": "ascending"
+      },
+      {
+        "inscription": "Florida (A284)",
+        "source": "Nordby 2018: 84-85, fig. 13",
+        "values": [
+          2,
+          3,
+          4
+        ],
+        "trend": "ascending"
+      },
+      {
+        "inscription": "Sunnerby (b+a)",
+        "source": "Nordby 2018: 85-86, fig. 14",
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "trend": "ascending"
+      },
+      {
+        "inscription": "Storhedder I (N190)",
+        "source": "Nordby 2018: 87, fig. 16",
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "trend": "ascending"
+      },
+      {
+        "inscription": "Bratsberg (N145†)",
+        "source": "Nordby 2018: 87-88, fig. 17",
+        "values": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "trend": "ascending_uncertain_1_2"
+      }
+    ],
+    "parallel_count_ascending": 5,
+    "dr246_b5_b8_lr_diagonal_model": {
+      "values": [
+        3,
+        2,
+        2,
+        1
+      ],
+      "is_non_increasing": true,
+      "is_strictly_monotonic": false
+    },
+    "dr246_b5_b8_lr_limb_model": {
+      "values": [
+        3,
+        4,
+        2,
+        1
+      ],
+      "is_non_increasing": false,
+      "is_strictly_monotonic": false
+    },
+    "dr246_b5_b7_b8_bellows_only_lr": {
+      "values": [
+        3,
+        2,
+        1
+      ],
+      "is_strictly_decreasing": true
+    },
+    "single_direction_conflict": "Reading B5-B8 R->L yields ascending (1, 2, [2], 3) matching Sunnerby, but reverses clear-text B1-B4 (lufr -> rful) and places closing rrr× at the start."
+  },
+  "b11_ladder_test": {
+    "rungs_verified_900dpi": 5,
+    "staves": 2,
+    "binary_grid_outputs": {
+      "321_tbmlR": {
+        "2_5": "s",
+        "5_2": "?"
+      },
+      "321_tblmR": {
+        "2_5": "s",
+        "5_2": "?"
+      },
+      "123_tbmlR": {
+        "2_5": "s",
+        "5_2": "?"
+      },
+      "123_tblmR": {
+        "2_5": "s",
+        "5_2": "?"
+      }
+    },
+    "note": "Forced reading (2,5) gives 's' in all four grids (consistent with older DR-era reading of B11), while (5,2) is invalid in every 3-aett futhark. Visual geometry (5 spanning parallel rungs between two full staves) does not match standard belgruner or kvistruner."
+  },
+  "face_a_tail_and_b_rrr": {
+    "a9_a13_caesar_tbmlR_count": 45,
+    "a9_a13_caesar_samples": {
+      "f_k_R_k_t_a": [
+        {
+          "shift": 1,
+          "decoded": "uhfhbs"
+        },
+        {
+          "shift": 2,
+          "decoded": "þnunmt"
+        },
+        {
+          "shift": 3,
+          "decoded": "oiþilb"
+        },
+        {
+          "shift": 4,
+          "decoded": "raoaʀm"
+        },
+        {
+          "shift": 5,
+          "decoded": "ksrsfl"
+        },
+        {
+          "shift": 6,
+          "decoded": "htktuʀ"
+        },
+        {
+          "shift": 7,
+          "decoded": "nbhbþf"
+        },
+        {
+          "shift": 8,
+          "decoded": "imnmou"
+        },
+        {
+          "shift": 9,
+          "decoded": "alilrþ"
+        },
+        {
+          "shift": 10,
+          "decoded": "sʀaʀko"
+        },
+        {
+          "shift": 11,
+          "decoded": "tfsfhr"
+        },
+        {
+          "shift": 12,
+          "decoded": "butunk"
+        },
+        {
+          "shift": 13,
+          "decoded": "mþbþih"
+        },
+        {
+          "shift": 14,
+          "decoded": "lomoan"
+        },
+        {
+          "shift": 15,
+          "decoded": "ʀrlrsi"
+        }
+      ],
+      "f_k_R_k_t_R_a": [
+        {
+          "shift": 1,
+          "decoded": "uhfhbfs"
+        },
+        {
+          "shift": 2,
+          "decoded": "þnunmut"
+        },
+        {
+          "shift": 3,
+          "decoded": "oiþilþb"
+        },
+        {
+          "shift": 4,
+          "decoded": "raoaʀom"
+        },
+        {
+          "shift": 5,
+          "decoded": "ksrsfrl"
+        },
+        {
+          "shift": 6,
+          "decoded": "htktukʀ"
+        },
+        {
+          "shift": 7,
+          "decoded": "nbhbþhf"
+        },
+        {
+          "shift": 8,
+          "decoded": "imnmonu"
+        },
+        {
+          "shift": 9,
+          "decoded": "alilriþ"
+        },
+        {
+          "shift": 10,
+          "decoded": "sʀaʀkao"
+        },
+        {
+          "shift": 11,
+          "decoded": "tfsfhsr"
+        },
+        {
+          "shift": 12,
+          "decoded": "butuntk"
+        },
+        {
+          "shift": 13,
+          "decoded": "mþbþibh"
+        },
+        {
+          "shift": 14,
+          "decoded": "lomoamn"
+        },
+        {
+          "shift": 15,
+          "decoded": "ʀrlrsli"
+        }
+      ],
+      "f_k_k_t_a": [
+        {
+          "shift": 1,
+          "decoded": "uhhbs"
+        },
+        {
+          "shift": 2,
+          "decoded": "þnnmt"
+        },
+        {
+          "shift": 3,
+          "decoded": "oiilb"
+        },
+        {
+          "shift": 4,
+          "decoded": "raaʀm"
+        },
+        {
+          "shift": 5,
+          "decoded": "kssfl"
+        },
+        {
+          "shift": 6,
+          "decoded": "httuʀ"
+        },
+        {
+          "shift": 7,
+          "decoded": "nbbþf"
+        },
+        {
+          "shift": 8,
+          "decoded": "immou"
+        },
+        {
+          "shift": 9,
+          "decoded": "allrþ"
+        },
+        {
+          "shift": 10,
+          "decoded": "sʀʀko"
+        },
+        {
+          "shift": 11,
+          "decoded": "tffhr"
+        },
+        {
+          "shift": 12,
+          "decoded": "buunk"
+        },
+        {
+          "shift": 13,
+          "decoded": "mþþih"
+        },
+        {
+          "shift": 14,
+          "decoded": "looan"
+        },
+        {
+          "shift": 15,
+          "decoded": "ʀrrsi"
+        }
+      ]
+    },
+    "a9_a13_in_jotunvillur_meiri_keys": [],
+    "a9_a13_in_jotunvillur_minni_keys": [],
+    "b12_b14_rrr_jotunvillur_meiri_space": 216,
+    "b12_b14_rrr_jotunvillur_meiri_lexicon_hits": [
+      "all",
+      "alu",
+      "lam",
+      "lat",
+      "mal",
+      "mat",
+      "tal",
+      "tam"
+    ],
+    "b12_b14_rrr_jotunvillur_minni_space": 8,
+    "b12_b14_rrr_jotunvillur_minni_lexicon_hits": [],
+    "note": "In jotunvillur meiri, rrr expands to 216 strings (6^3), yielding numerous accidental 3-letter sequences; clear-text r in A5 (siuarþ) and B4 (lufr) argues against substituting r with jotunvillur (matching Nordby 2018: 86)."
+  },
+  "summary_conclusion": "No attested Scandinavian binary aett grid, Younger Futhark shift, jotunvillur substitution, or single reading direction produces a unique, period-authentic Old Danish/Old Norse connected reading for the uninterpreted groups on DR 246.",
+  "source_hashes": [
+    {
+      "file": "Nordby_2018_Lonnruner.pdf",
+      "bytes": 29412566,
+      "sha256": "bdcd3f4acdcb4fd7619bfdbd49dc336ce2908fe095aa7e7394fd896a03e48cb0",
+      "origin": "shared_cache"
+    },
+    {
+      "file": "steenholt_olesen_2010.pdf",
+      "bytes": 2349765,
+      "sha256": "a3001ba6a4b3746911aa649c5861cd5bab86adadc2d1ecf288d6954f22fc41e7",
+      "origin": "https://uu.diva-portal.org/smash/get/diva2%3A381126/FULLTEXT01.pdf"
+    },
+    {
+      "file": "natmus_6933.jpg",
+      "bytes": 68463,
+      "sha256": "0e8eae2e8b39bde8f9f49fc891b62a94d0928fdbdd95894f4cb9496110ed0d11",
+      "origin": "https://samlinger.natmus.dk/dmr/asset/6933.jpg"
+    },
+    {
+      "file": "natmus_6933.html",
+      "bytes": 29157,
+      "sha256": "8b202c5fe46d0b580d9af0ed5a7b42863eaa2092b83acb1aead26f9028cbbc2b",
+      "origin": "https://samlinger.natmus.dk/dmr/asset/6933"
+    },
+    {
+      "file": "runinskrifter_dr246.html",
+      "bytes": 6155,
+      "sha256": "f539059be9bf64e8d0a56040f082de9bca55f7024e0ff30a20b1f0451693b1dd",
+      "origin": "https://runinskrifter.net/signum/DR/246"
+    }
+  ],
+  "credit": "Google Gemini (via Google Antigravity)"
+}
