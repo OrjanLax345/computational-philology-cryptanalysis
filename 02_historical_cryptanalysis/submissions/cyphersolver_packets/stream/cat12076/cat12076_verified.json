@@ -1,0 +1,71 @@
+{
+  "catalogue_id": 12076,
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "upstream_action": "archive_mirror_only",
+  "shelfmark": "NARA RG 65, Old German Files, OG 257187 (M1085 roll 671, M1085-671A.pdf), PDF pp. 908-915 (sheets 4-11)",
+  "system": "German Foreign Office 26040-family five-figure diplomatic code (indicators 26042/26043 observed in sheets 4 and 9; groups 294-30938; sheets 1-3 lost)",
+  "metrics": {
+    "surviving_sheets": 8,
+    "missing_sheets": 3,
+    "total_printed_groups": 1003,
+    "struck_out_groups_sheet_8": 10,
+    "total_active_groups": 993,
+    "transcribed_sample_sheets": 2,
+    "transcribed_sample_groups": 170,
+    "transcribed_clear_groups": 158,
+    "transcribed_doubtful_groups": 12,
+    "sample_unique_groups": 153,
+    "sample_min_group": 294,
+    "sample_max_group": 30471,
+    "og257187_mi8_26040_snippets": 7,
+    "og257187_mi8_13040_snippets": 11,
+    "sample_overlap_with_26040_snippets": [],
+    "sample_overlap_with_13040_snippets": [],
+    "sample_repeated_groups": {
+      "10170": 2,
+      "11210": 2,
+      "11496": 2,
+      "13250": 3,
+      "13791": 2,
+      "16080": 4,
+      "17261": 2,
+      "17368": 2,
+      "23427": 2,
+      "29091": 2,
+      "5377": 2,
+      "7121": 2,
+      "7231": 2,
+      "9474": 2
+    }
+  },
+  "negative_checks": {
+    "sheets_1_to_3_found_in_pdf": false,
+    "codebook_26040_held_in_pdf": false,
+    "external_nsa_monograph_accessible": false,
+    "external_nsa_note": "HTTP 403 returned on public request; not bypassed."
+  },
+  "signature_note": "Cursive signature on sheet 11 (p. 915) reads 'Dr. Remy' (3 pointed downstrokes for cursive 'm'); prior catalogue recorded 'Dr Renny?'.",
+  "scans": [
+    {
+      "file": "M1085-671A.pdf",
+      "bytes": 418277444,
+      "sha256": "405963c45df36b289e60531fd2e04aa6afe17fb0067dc00ade64a011c8960ab5",
+      "total_pages": 1000,
+      "naid": "370644705",
+      "target_pages": [
+        908,
+        909,
+        910,
+        911,
+        912,
+        913,
+        914,
+        915
+      ],
+      "dewoody_letter_pages": [
+        902,
+        916
+      ]
+    }
+  ]
+}
