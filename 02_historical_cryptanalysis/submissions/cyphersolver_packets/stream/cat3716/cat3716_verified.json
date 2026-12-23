@@ -1,0 +1,176 @@
+{
+  "target_id": 3716,
+  "inscription": "N B392, BRM 0/36360, Bryggen, Bergen, Norway (face A: lsrlrsr:)",
+  "date": "c. 1200 (archaeological dating; correlation by James Knirk, Nordby 2018: 336)",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "face_a_ciphertext": "lsrlrsr",
+  "face_a_retrograde": "rsrlrsl",
+  "face_b_context": "sihur[<u]þrk͡oþ̣??  [edition-dependent; no Face B photo in Nordby 2018 or MOM 2020 survey]",
+  "nordby_sample_rows_verified": {
+    "meiri_hþuhuþu": true,
+    "meiri_soasaoa": true,
+    "minni_þfhþhfh": true,
+    "minni_orsosrs": true
+  },
+  "jotunvillur_space": {
+    "meiri_fwd_unique": 7776,
+    "meiri_rev_unique": 7776,
+    "minni_fwd_unique": 648,
+    "minni_rev_unique": 648,
+    "total_jv_unique_evaluated": 16848,
+    "meiri_slot_factors": [
+      2,
+      3,
+      6,
+      2,
+      6,
+      3,
+      6
+    ],
+    "minni_slot_factors": [
+      3,
+      3,
+      2,
+      3,
+      2,
+      3,
+      2
+    ]
+  },
+  "attested_lexicon_7_size": 82,
+  "attested_words_3_size": 46,
+  "attested_words_4_size": 50,
+  "lexicon_7_hits": [],
+  "lexicon_7_hits_count": 0,
+  "two_word_phrase_hits": {
+    "meiri_fwd_count": 0,
+    "meiri_fwd_sample": [],
+    "minni_fwd_count": 0,
+    "minni_fwd_sample": [],
+    "meiri_factored_counts": {
+      "W3_pos1_3": 5,
+      "W4_pos4_7": 0,
+      "W4_pos1_4": 0,
+      "W3_pos5_7": 0
+    }
+  },
+  "sigurd_forward_encryption_check": [
+    {
+      "plaintext": "sihurþr",
+      "meiri_encrypted": "lslrþsþ",
+      "minni_encrypted": "rlrþsls",
+      "meiri_hamming_vs_lsrlrsr": 4,
+      "meiri_hamming_vs_rsrlrsl": 5,
+      "minni_hamming_vs_lsrlrsr": 6,
+      "minni_hamming_vs_rsrlrsl": 5,
+      "meiri_matching_positions": [
+        1,
+        2,
+        6
+      ]
+    },
+    {
+      "plaintext": "sikurþr",
+      "meiri_encrypted": "lsnrþsþ",
+      "minni_encrypted": "rlþþsls",
+      "meiri_hamming_vs_lsrlrsr": 4,
+      "meiri_hamming_vs_rsrlrsl": 5,
+      "minni_hamming_vs_lsrlrsr": 7,
+      "minni_hamming_vs_rsrlrsl": 6,
+      "meiri_matching_positions": [
+        1,
+        2,
+        6
+      ]
+    },
+    {
+      "plaintext": "sihurtr",
+      "meiri_encrypted": "lslrþrþ",
+      "minni_encrypted": "rlrþsþs",
+      "meiri_hamming_vs_lsrlrsr": 5,
+      "meiri_hamming_vs_rsrlrsl": 6,
+      "minni_hamming_vs_lsrlrsr": 6,
+      "minni_hamming_vs_rsrlrsl": 5,
+      "meiri_matching_positions": [
+        1,
+        2
+      ]
+    },
+    {
+      "plaintext": "sikurtr",
+      "meiri_encrypted": "lsnrþrþ",
+      "minni_encrypted": "rlþþsþs",
+      "meiri_hamming_vs_lsrlrsr": 5,
+      "meiri_hamming_vs_rsrlrsl": 6,
+      "minni_hamming_vs_lsrlrsr": 7,
+      "minni_hamming_vs_rsrlrsl": 6,
+      "meiri_matching_positions": [
+        1,
+        2
+      ]
+    },
+    {
+      "plaintext": "sihurþy",
+      "meiri_encrypted": "lslrþsr",
+      "minni_encrypted": "rlrþslþ",
+      "meiri_hamming_vs_lsrlrsr": 3,
+      "meiri_hamming_vs_rsrlrsl": 5,
+      "minni_hamming_vs_lsrlrsr": 6,
+      "minni_hamming_vs_rsrlrsl": 5,
+      "meiri_matching_positions": [
+        1,
+        2,
+        6,
+        7
+      ]
+    },
+    {
+      "plaintext": "sihuþr",
+      "meiri_encrypted": "lslrsþ",
+      "minni_encrypted": "rlrþls"
+    }
+  ],
+  "r6_damage_sensitivity": {
+    "lsrlrþr": {
+      "meiri_space": 5184,
+      "minni_space": 1728,
+      "lexicon_7_hits": []
+    },
+    "lsrlrrr": {
+      "meiri_space": 15552,
+      "minni_space": 432,
+      "lexicon_7_hits": []
+    }
+  },
+  "caesar_yf16_hits_count": 0,
+  "caesar_yf16_fwd_sample": [
+    "ytkyktk",
+    "fbhfhbh",
+    "umnunmn",
+    "þliþili",
+    "oyaoaya"
+  ],
+  "look_elsewhere_stats": {
+    "alphabet_size": 16,
+    "total_jv_strings": 16848,
+    "expected_7rune_hits_uniform": 0.00515,
+    "p_single_random_7rune_matches_34_or_43": 1.71e-05,
+    "expected_phrases_meiri_uniform": 0.1333,
+    "expected_phrases_minni_uniform": 0.0111,
+    "meiri_entropy_bits": 12.92,
+    "minni_entropy_bits": 9.34,
+    "underdetermination_note": "Under jotunvillur meiri, lsrlrsr generates 7,776 distinct 7-rune strings (12.92 bits of residual ambiguity); under minni, 648 distinct strings (9.34 bits). Without an unambiguous clear-text match on Face B (unlike B89 and B364; Nordby 2018: 139, 148), no reading is uniquely identifiable. Encrypting Face B's 'sihurþr' fails at 4 of 7 positions under meiri (lslrþsþ vs lsrlrsr, matching pos 1, 2, 6) and 6 of 7 positions under minni (rlrþsls vs lsrlrsr, matching only pos 3)."
+  },
+  "source_artifacts": [
+    {
+      "file": "MOM_1805_Bergen_survey.pdf",
+      "bytes": 208117,
+      "sha256": "dff265da796a84db4e286c6478587275eae2e81695e1da9a21b072ab5d401eff"
+    },
+    {
+      "file": "Nordby_2018_Lonnruner.pdf",
+      "bytes": 29412566,
+      "sha256": "bdcd3f4acdcb4fd7619bfdbd49dc336ce2908fe095aa7e7394fd896a03e48cb0"
+    }
+  ]
+}

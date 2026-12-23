@@ -1,0 +1,12 @@
+# N B392, BRM 0/36360, Bryggen, Bergen, Norway -- face A epigraphic & jotunvillur inventory
+# Verified against Aslak Liestol photo (Nordby 2018: 337) and MOM 2020 Bergen survey (p. 7, no. 47).
+# Face B (sihur[<u]þrk͡oþ̣??) is NOT photographed in either PDF; explicitly marked edition-dependent.
+pos	rune_id	nordby_2018_p337	photo_4x_visual_note	jv_meiri_plaintexts	jv_minni_plaintexts	sigurþr_face_b_meiri_expected	match_sihurþr_meiri	notes
+1	r.1	l	tall vertical stave + NW->SE upper branch; curves slightly with cylinder grain	h;s	þ;o;i	l (from s)	YES	Clear l-rune at left end of shaft.
+2	r.2	s	cramped vertical/angled strokes between r.1 l and r.3 r	þ;o;i	f;r;n	s (from i)	YES	Tightly spaced; consistent with Liestol/Nordby s.
+3	r.3	r	tall stave, rounded upper bow, descending right leg; horizontal grain crack across middle	u;a;t;m;l;y	h;s	l (from h)	NO	Matches pos 4 expected 'r' if r.3/r.4 were swapped (Nordby 2018: 146-147).
+4	r.4	l	tall straight vertical stave + NW->SE twig curving next to dark knot/gouge	h;s	þ;o;i	r (from u)	NO	Matches pos 3 expected 'l' if r.3/r.4 were swapped (Nordby 2018: 146-147).
+5	r.5	r	tall stave entering dark diagonal gouge; clear long descending right leg	u;a;t;m;l;y	h;s	þ (from r)	NO	Would require unencrypted 'r' (Nordby 2018: 147) to match Sigurðr.
+6	r.6	s	abraded top edge below deep horizontal split; visible stave + curved upper-right bow-like mark	þ;o;i	f;r;n	s (from þ)	YES	Sensitivity tested for alt readings 'þ' and 'r' (0 lexicon-7 hits in all cases).
+7	r.7	r	heavily degraded below split/gouge at right end; faint descending traces only	u;a;t;m;l;y	h;s	þ (from r)	NO	Would require unencrypted 'r' (Nordby 2018: 147) or ungrammatical final 'y' to match Sigurðr.
+8	term	:	faint surface marks only at x=250..265; no crisp 3-dot mark visible in grayscale photo	N/A	N/A	N/A	N/A	Nordby p.337 prints 3-dot terminal mark ':' via RunlittA-Bold glyph '5'; unconfirmed in low-contrast photo alone.
