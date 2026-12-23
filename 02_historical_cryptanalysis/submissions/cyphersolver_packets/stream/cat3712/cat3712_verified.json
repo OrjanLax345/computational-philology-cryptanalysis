@@ -1,0 +1,2558 @@
+{
+  "target_id": "cat3712",
+  "object": "Oslo metal amulet F48300 (Museum of Cultural History, Oslo, C64430/21)",
+  "excavation_layer": "SL48239",
+  "archaeological_date": "1160-1220",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "primary_source": {
+    "citation": "Zilmer, Kristel and Mark Oldham. 2025. New runic finds from medieval Oslo. Maal og minne 2-2025, 269-321 (Table 1 p. 276; §3.3 pp. 303-306; Fig. 14 p. 304).",
+    "doi": "10.52145/mom.v117i2.2471",
+    "url": "https://ojs.novus.no/index.php/MOM/article/download/2471/2460",
+    "file": "Zilmer_Oldham_2025_MOM_2471.pdf",
+    "bytes": 1963839,
+    "sha256": "d32afe8e147078ade5b0a901a35889c6deab346a1c8786f19c49af3ffa9a82c2"
+  },
+  "secondary_monograph": {
+    "citation": "Nordby, K. Jonas. 2018. Lønnruner. Kryptografi i runeinnskrifter fra vikingtid og middelalder. PhD dissertation, University of Oslo (pp. 164-186, 206-210, 309-312, 342).",
+    "file": "Nordby_2018_Lonnruner.pdf",
+    "bytes": 29412566,
+    "sha256": "bdcd3f4acdcb4fd7619bfdbd49dc336ce2908fe095aa7e7394fd896a03e48cb0"
+  },
+  "erratum_check_zilmer_oldham_2025": {
+    "standard_grid": {
+      "3": [
+        "f",
+        "u",
+        "þ",
+        "o",
+        "r",
+        "k"
+      ],
+      "2": [
+        "h",
+        "n",
+        "i",
+        "a",
+        "s"
+      ],
+      "1": [
+        "t",
+        "b",
+        "m",
+        "l",
+        "R"
+      ]
+    },
+    "cases_checked": 10,
+    "discrepancy_count": 1,
+    "discrepancies": [
+      {
+        "sign": "A2 (branches down)",
+        "code": "2/1",
+        "left": 2,
+        "right": 1,
+        "published": "n",
+        "computed": "h",
+        "matches_standard_321": false
+      }
+    ],
+    "all_cases": [
+      {
+        "sign": "A1 (branches down)",
+        "code": "1/1",
+        "left": 1,
+        "right": 1,
+        "published": "t",
+        "computed": "t",
+        "matches_standard_321": true
+      },
+      {
+        "sign": "A2 (branches down)",
+        "code": "2/1",
+        "left": 2,
+        "right": 1,
+        "published": "n",
+        "computed": "h",
+        "matches_standard_321": false
+      },
+      {
+        "sign": "A2 (branches up, 180 deg)",
+        "code": "1/2",
+        "left": 1,
+        "right": 2,
+        "published": "b",
+        "computed": "b",
+        "matches_standard_321": true
+      },
+      {
+        "sign": "A1 (branches up, 180 deg)",
+        "code": "1/1",
+        "left": 1,
+        "right": 1,
+        "published": "t",
+        "computed": "t",
+        "matches_standard_321": true
+      },
+      {
+        "sign": "A4 (branches down, partial)",
+        "code": "2/-",
+        "left": 2,
+        "right": null,
+        "published": "h,n,i,a,s",
+        "computed": "a,h,i,n,s",
+        "matches_standard_321": true
+      },
+      {
+        "sign": "A4 (branches up, partial)",
+        "code": "-/2",
+        "left": null,
+        "right": 2,
+        "published": "b,n,u",
+        "computed": "b,n,u",
+        "matches_standard_321": true
+      },
+      {
+        "sign": "B1 (outward, partial)",
+        "code": "-/5",
+        "left": null,
+        "right": 5,
+        "published": "y,s,r",
+        "computed": "R,r,s",
+        "matches_standard_321": true
+      },
+      {
+        "sign": "B2 (outward)",
+        "code": "2/4",
+        "left": 2,
+        "right": 4,
+        "published": "a",
+        "computed": "a",
+        "matches_standard_321": true
+      },
+      {
+        "sign": "B3 (outward, primary)",
+        "code": "3/2",
+        "left": 3,
+        "right": 2,
+        "published": "u",
+        "computed": "u",
+        "matches_standard_321": true
+      },
+      {
+        "sign": "B3 (outward, alt)",
+        "code": "3/3",
+        "left": 3,
+        "right": 3,
+        "published": "þ",
+        "computed": "þ",
+        "matches_standard_321": true
+      }
+    ]
+  },
+  "side_b_geometry": {
+    "vertex_px": [
+      539,
+      553
+    ],
+    "ray_angles_deg_ccw_from_east": {
+      "B1": 167.0,
+      "B2": 100.4,
+      "B3": 33.2
+    },
+    "gap_B1_B2_deg": 66.6,
+    "gap_B2_B3_deg": 67.2,
+    "mean_gap_deg": 66.9,
+    "implied_rays_360_over_mean": 5.38,
+    "symmetry_hypotheses": [
+      {
+        "n_rays": 4,
+        "nominal_spacing_deg": 90.0,
+        "rms_angular_error_deg": 23.1,
+        "span_3_rays_deg": 180.0,
+        "observed_span_deg": 133.8
+      },
+      {
+        "n_rays": 5,
+        "nominal_spacing_deg": 72.0,
+        "rms_angular_error_deg": 5.1,
+        "span_3_rays_deg": 144.0,
+        "observed_span_deg": 133.8
+      },
+      {
+        "n_rays": 6,
+        "nominal_spacing_deg": 60.0,
+        "rms_angular_error_deg": 6.9,
+        "span_3_rays_deg": 120.0,
+        "observed_span_deg": 133.8
+      },
+      {
+        "n_rays": 8,
+        "nominal_spacing_deg": 45.0,
+        "rms_angular_error_deg": 21.9,
+        "span_3_rays_deg": 90.0,
+        "observed_span_deg": 133.8
+      }
+    ],
+    "best_fit_n_rays": 5
+  },
+  "lexicon_counts": {
+    "ON_LEX_3_size": 68,
+    "ON_LEX_4_size": 93,
+    "note": "Compact strictly R1/R3-filtered Younger Futhark lexicons (t=/t,d/, þ=/θ,ð/, no dotted runes)."
+  },
+  "side_b_sweeps": {
+    "strict_outward": {
+      "label": "Side B outward — strict Fig. 14 counts (B1=?/5, B2=2/4, B3=3/2)",
+      "configs_tested": 16,
+      "standard_321_tbmlR_L_aett_fwd_count": 3,
+      "standard_321_tbmlR_L_aett_fwd_strings": [
+        "Rau",
+        "rau",
+        "sau"
+      ],
+      "standard_321_tbmlR_L_aett_fwd_hits": [],
+      "total_distinct_strings_across_configs": 12,
+      "total_lexicon_hits": 3,
+      "lexicon_hits_detail": {
+        "bar": {
+          "gloss": "bar 'carried' (bera pret. 3sg.)",
+          "configs": [
+            "1-2-3|tbmlR|L=aett|rev",
+            "1-2-3|tblmR|L=aett|rev"
+          ]
+        },
+        "uar": {
+          "gloss": "var 'was' (vera pret. 1/3sg.) or vár 'spring / our'",
+          "configs": [
+            "3-2-1|tbmlR|L=aett|rev",
+            "3-2-1|tblmR|L=aett|rev"
+          ]
+        },
+        "uas": {
+          "gloss": "vas 'was' (older/conservative vera pret. 1/3sg.)",
+          "configs": [
+            "3-2-1|tbmlR|L=aett|rev",
+            "3-2-1|tblmR|L=aett|rev"
+          ]
+        }
+      },
+      "per_config": [
+        {
+          "config": "3-2-1|tbmlR|L=aett|fwd",
+          "valid_strings": 3,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "Rau",
+            "rau",
+            "sau"
+          ]
+        },
+        {
+          "config": "3-2-1|tbmlR|L=aett|rev",
+          "valid_strings": 3,
+          "lexicon_hits": [
+            "uar",
+            "uas"
+          ],
+          "sample_strings": [
+            "uaR",
+            "uar",
+            "uas"
+          ]
+        },
+        {
+          "config": "3-2-1|tbmlR|R=aett|fwd",
+          "valid_strings": 0,
+          "lexicon_hits": [],
+          "sample_strings": []
+        },
+        {
+          "config": "3-2-1|tbmlR|R=aett|rev",
+          "valid_strings": 0,
+          "lexicon_hits": [],
+          "sample_strings": []
+        },
+        {
+          "config": "3-2-1|tblmR|L=aett|fwd",
+          "valid_strings": 3,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "Rau",
+            "rau",
+            "sau"
+          ]
+        },
+        {
+          "config": "3-2-1|tblmR|L=aett|rev",
+          "valid_strings": 3,
+          "lexicon_hits": [
+            "uar",
+            "uas"
+          ],
+          "sample_strings": [
+            "uaR",
+            "uar",
+            "uas"
+          ]
+        },
+        {
+          "config": "3-2-1|tblmR|R=aett|fwd",
+          "valid_strings": 0,
+          "lexicon_hits": [],
+          "sample_strings": []
+        },
+        {
+          "config": "3-2-1|tblmR|R=aett|rev",
+          "valid_strings": 0,
+          "lexicon_hits": [],
+          "sample_strings": []
+        },
+        {
+          "config": "1-2-3|tbmlR|L=aett|fwd",
+          "valid_strings": 3,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "Rab",
+            "rab",
+            "sab"
+          ]
+        },
+        {
+          "config": "1-2-3|tbmlR|L=aett|rev",
+          "valid_strings": 3,
+          "lexicon_hits": [
+            "bar"
+          ],
+          "sample_strings": [
+            "baR",
+            "bar",
+            "bas"
+          ]
+        },
+        {
+          "config": "1-2-3|tbmlR|R=aett|fwd",
+          "valid_strings": 0,
+          "lexicon_hits": [],
+          "sample_strings": []
+        },
+        {
+          "config": "1-2-3|tbmlR|R=aett|rev",
+          "valid_strings": 0,
+          "lexicon_hits": [],
+          "sample_strings": []
+        },
+        {
+          "config": "1-2-3|tblmR|L=aett|fwd",
+          "valid_strings": 3,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "Rab",
+            "rab",
+            "sab"
+          ]
+        },
+        {
+          "config": "1-2-3|tblmR|L=aett|rev",
+          "valid_strings": 3,
+          "lexicon_hits": [
+            "bar"
+          ],
+          "sample_strings": [
+            "baR",
+            "bar",
+            "bas"
+          ]
+        },
+        {
+          "config": "1-2-3|tblmR|R=aett|fwd",
+          "valid_strings": 0,
+          "lexicon_hits": [],
+          "sample_strings": []
+        },
+        {
+          "config": "1-2-3|tblmR|R=aett|rev",
+          "valid_strings": 0,
+          "lexicon_hits": [],
+          "sample_strings": []
+        }
+      ]
+    },
+    "alt33_outward": {
+      "label": "Side B outward — detached mark attached on B3 (B1=?/5, B2=2/4, B3=3/2..3)",
+      "configs_tested": 16,
+      "standard_321_tbmlR_L_aett_fwd_count": 6,
+      "standard_321_tbmlR_L_aett_fwd_strings": [
+        "Rau",
+        "Raþ",
+        "rau",
+        "raþ",
+        "sau",
+        "saþ"
+      ],
+      "standard_321_tbmlR_L_aett_fwd_hits": [
+        "raþ",
+        "saþ"
+      ],
+      "total_distinct_strings_across_configs": 30,
+      "total_lexicon_hits": 9,
+      "lexicon_hits_detail": {
+        "bar": {
+          "gloss": "bar 'carried' (bera pret. 3sg.)",
+          "configs": [
+            "1-2-3|tbmlR|L=aett|rev",
+            "1-2-3|tblmR|L=aett|rev"
+          ]
+        },
+        "lar": {
+          "gloss": "lár n. 'chest, box' / lær n. 'thigh'",
+          "configs": [
+            "1-2-3|tblmR|L=aett|rev"
+          ]
+        },
+        "mar": {
+          "gloss": "már/marr 'sea / horse'",
+          "configs": [
+            "1-2-3|tbmlR|L=aett|rev"
+          ]
+        },
+        "raþ": {
+          "gloss": "ráð 'counsel / interpret!' (ráða imp. 2sg.)",
+          "configs": [
+            "3-2-1|tbmlR|L=aett|fwd",
+            "3-2-1|tblmR|L=aett|fwd"
+          ]
+        },
+        "sal": {
+          "gloss": "sal 'hall' (acc. sg.)",
+          "configs": [
+            "1-2-3|tblmR|L=aett|fwd"
+          ]
+        },
+        "saþ": {
+          "gloss": "sáð n. 'seed'",
+          "configs": [
+            "3-2-1|tbmlR|L=aett|fwd",
+            "3-2-1|tblmR|L=aett|fwd"
+          ]
+        },
+        "uar": {
+          "gloss": "var 'was' (vera pret. 1/3sg.) or vár 'spring / our'",
+          "configs": [
+            "3-2-1|tbmlR|L=aett|rev",
+            "3-2-1|tblmR|L=aett|rev"
+          ]
+        },
+        "uas": {
+          "gloss": "vas 'was' (older/conservative vera pret. 1/3sg.)",
+          "configs": [
+            "3-2-1|tbmlR|L=aett|rev",
+            "3-2-1|tblmR|L=aett|rev"
+          ]
+        },
+        "þar": {
+          "gloss": "þar 'there' (adv.)",
+          "configs": [
+            "3-2-1|tbmlR|L=aett|rev",
+            "3-2-1|tblmR|L=aett|rev"
+          ]
+        }
+      },
+      "per_config": [
+        {
+          "config": "3-2-1|tbmlR|L=aett|fwd",
+          "valid_strings": 6,
+          "lexicon_hits": [
+            "raþ",
+            "saþ"
+          ],
+          "sample_strings": [
+            "Rau",
+            "Raþ",
+            "rau",
+            "raþ",
+            "sau",
+            "saþ"
+          ]
+        },
+        {
+          "config": "3-2-1|tbmlR|L=aett|rev",
+          "valid_strings": 6,
+          "lexicon_hits": [
+            "uar",
+            "uas",
+            "þar"
+          ],
+          "sample_strings": [
+            "uaR",
+            "uar",
+            "uas",
+            "þaR",
+            "þar",
+            "þas"
+          ]
+        },
+        {
+          "config": "3-2-1|tbmlR|R=aett|fwd",
+          "valid_strings": 0,
+          "lexicon_hits": [],
+          "sample_strings": []
+        },
+        {
+          "config": "3-2-1|tbmlR|R=aett|rev",
+          "valid_strings": 0,
+          "lexicon_hits": [],
+          "sample_strings": []
+        },
+        {
+          "config": "3-2-1|tblmR|L=aett|fwd",
+          "valid_strings": 6,
+          "lexicon_hits": [
+            "raþ",
+            "saþ"
+          ],
+          "sample_strings": [
+            "Rau",
+            "Raþ",
+            "rau",
+            "raþ",
+            "sau",
+            "saþ"
+          ]
+        },
+        {
+          "config": "3-2-1|tblmR|L=aett|rev",
+          "valid_strings": 6,
+          "lexicon_hits": [
+            "uar",
+            "uas",
+            "þar"
+          ],
+          "sample_strings": [
+            "uaR",
+            "uar",
+            "uas",
+            "þaR",
+            "þar",
+            "þas"
+          ]
+        },
+        {
+          "config": "3-2-1|tblmR|R=aett|fwd",
+          "valid_strings": 0,
+          "lexicon_hits": [],
+          "sample_strings": []
+        },
+        {
+          "config": "3-2-1|tblmR|R=aett|rev",
+          "valid_strings": 0,
+          "lexicon_hits": [],
+          "sample_strings": []
+        },
+        {
+          "config": "1-2-3|tbmlR|L=aett|fwd",
+          "valid_strings": 6,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "Rab",
+            "Ram",
+            "rab",
+            "ram",
+            "sab",
+            "sam"
+          ]
+        },
+        {
+          "config": "1-2-3|tbmlR|L=aett|rev",
+          "valid_strings": 6,
+          "lexicon_hits": [
+            "bar",
+            "mar"
+          ],
+          "sample_strings": [
+            "baR",
+            "bar",
+            "bas",
+            "maR",
+            "mar",
+            "mas"
+          ]
+        },
+        {
+          "config": "1-2-3|tbmlR|R=aett|fwd",
+          "valid_strings": 0,
+          "lexicon_hits": [],
+          "sample_strings": []
+        },
+        {
+          "config": "1-2-3|tbmlR|R=aett|rev",
+          "valid_strings": 0,
+          "lexicon_hits": [],
+          "sample_strings": []
+        },
+        {
+          "config": "1-2-3|tblmR|L=aett|fwd",
+          "valid_strings": 6,
+          "lexicon_hits": [
+            "sal"
+          ],
+          "sample_strings": [
+            "Rab",
+            "Ral",
+            "rab",
+            "ral",
+            "sab",
+            "sal"
+          ]
+        },
+        {
+          "config": "1-2-3|tblmR|L=aett|rev",
+          "valid_strings": 6,
+          "lexicon_hits": [
+            "bar",
+            "lar"
+          ],
+          "sample_strings": [
+            "baR",
+            "bar",
+            "bas",
+            "laR",
+            "lar",
+            "las"
+          ]
+        },
+        {
+          "config": "1-2-3|tblmR|R=aett|fwd",
+          "valid_strings": 0,
+          "lexicon_hits": [],
+          "sample_strings": []
+        },
+        {
+          "config": "1-2-3|tblmR|R=aett|rev",
+          "valid_strings": 0,
+          "lexicon_hits": [],
+          "sample_strings": []
+        }
+      ]
+    },
+    "max_damage_outward": {
+      "label": "Side B outward — maximal damaged-edge range (B1=?/5, B2=2/3..4, B3=3/2..6)",
+      "configs_tested": 16,
+      "standard_321_tbmlR_L_aett_fwd_count": 30,
+      "standard_321_tbmlR_L_aett_fwd_strings": [
+        "Rak",
+        "Rao",
+        "Rar",
+        "Rau",
+        "Raþ",
+        "Rik",
+        "Rio",
+        "Rir",
+        "Riu",
+        "Riþ",
+        "rak",
+        "rao",
+        "rar",
+        "rau",
+        "raþ",
+        "rik",
+        "rio",
+        "rir",
+        "riu",
+        "riþ",
+        "sak",
+        "sao",
+        "sar",
+        "sau",
+        "saþ",
+        "sik",
+        "sio",
+        "sir",
+        "siu",
+        "siþ"
+      ],
+      "standard_321_tbmlR_L_aett_fwd_hits": [
+        "rak",
+        "raþ",
+        "rik",
+        "sak",
+        "sar",
+        "saþ",
+        "sik",
+        "sir"
+      ],
+      "total_distinct_strings_across_configs": 100,
+      "total_lexicon_hits": 18,
+      "lexicon_hits_detail": {
+        "bar": {
+          "gloss": "bar 'carried' (bera pret. 3sg.)",
+          "configs": [
+            "1-2-3|tbmlR|L=aett|rev",
+            "1-2-3|tblmR|L=aett|rev"
+          ]
+        },
+        "kar": {
+          "gloss": "kar n. 'vessel, vat'",
+          "configs": [
+            "3-2-1|tbmlR|L=aett|rev",
+            "3-2-1|tblmR|L=aett|rev"
+          ]
+        },
+        "lar": {
+          "gloss": "lár n. 'chest, box' / lær n. 'thigh'",
+          "configs": [
+            "1-2-3|tbmlR|L=aett|rev",
+            "1-2-3|tblmR|L=aett|rev"
+          ]
+        },
+        "mar": {
+          "gloss": "már/marr 'sea / horse'",
+          "configs": [
+            "1-2-3|tbmlR|L=aett|rev",
+            "1-2-3|tblmR|L=aett|rev"
+          ]
+        },
+        "mir": {
+          "gloss": "mér 'to me' (pron. dat.)",
+          "configs": [
+            "1-2-3|tbmlR|L=aett|rev",
+            "1-2-3|tblmR|L=aett|rev"
+          ]
+        },
+        "rak": {
+          "gloss": "rak 'drove' (reka pret. 3sg.)",
+          "configs": [
+            "3-2-1|tbmlR|L=aett|fwd",
+            "3-2-1|tblmR|L=aett|fwd"
+          ]
+        },
+        "raþ": {
+          "gloss": "ráð 'counsel / interpret!' (ráða imp. 2sg.)",
+          "configs": [
+            "3-2-1|tbmlR|L=aett|fwd",
+            "3-2-1|tblmR|L=aett|fwd"
+          ]
+        },
+        "rik": {
+          "gloss": "rík 'rich / powerful' (adj.)",
+          "configs": [
+            "3-2-1|tbmlR|L=aett|fwd",
+            "3-2-1|tblmR|L=aett|fwd"
+          ]
+        },
+        "sak": {
+          "gloss": "sak/søk 'case / cause'",
+          "configs": [
+            "3-2-1|tbmlR|L=aett|fwd",
+            "3-2-1|tblmR|L=aett|fwd"
+          ]
+        },
+        "sal": {
+          "gloss": "sal 'hall' (acc. sg.)",
+          "configs": [
+            "1-2-3|tbmlR|L=aett|fwd",
+            "1-2-3|tblmR|L=aett|fwd"
+          ]
+        },
+        "sar": {
+          "gloss": "sár 'wound' (n.)",
+          "configs": [
+            "3-2-1|tbmlR|L=aett|fwd",
+            "3-2-1|tblmR|L=aett|fwd"
+          ]
+        },
+        "saþ": {
+          "gloss": "sáð n. 'seed'",
+          "configs": [
+            "3-2-1|tbmlR|L=aett|fwd",
+            "3-2-1|tblmR|L=aett|fwd"
+          ]
+        },
+        "sik": {
+          "gloss": "sik 'oneself' (refl. pron.)",
+          "configs": [
+            "3-2-1|tbmlR|L=aett|fwd",
+            "3-2-1|tblmR|L=aett|fwd"
+          ]
+        },
+        "sir": {
+          "gloss": "sér 'sees / for oneself'",
+          "configs": [
+            "3-2-1|tbmlR|L=aett|fwd",
+            "3-2-1|tblmR|L=aett|fwd"
+          ]
+        },
+        "uar": {
+          "gloss": "var 'was' (vera pret. 1/3sg.) or vár 'spring / our'",
+          "configs": [
+            "3-2-1|tbmlR|L=aett|rev",
+            "3-2-1|tblmR|L=aett|rev"
+          ]
+        },
+        "uas": {
+          "gloss": "vas 'was' (older/conservative vera pret. 1/3sg.)",
+          "configs": [
+            "3-2-1|tbmlR|L=aett|rev",
+            "3-2-1|tblmR|L=aett|rev"
+          ]
+        },
+        "þar": {
+          "gloss": "þar 'there' (adv.)",
+          "configs": [
+            "3-2-1|tbmlR|L=aett|rev",
+            "3-2-1|tblmR|L=aett|rev"
+          ]
+        },
+        "þir": {
+          "gloss": "þér 'to thee / they'",
+          "configs": [
+            "3-2-1|tbmlR|L=aett|rev",
+            "3-2-1|tblmR|L=aett|rev"
+          ]
+        }
+      },
+      "per_config": [
+        {
+          "config": "3-2-1|tbmlR|L=aett|fwd",
+          "valid_strings": 30,
+          "lexicon_hits": [
+            "rak",
+            "raþ",
+            "rik",
+            "sak",
+            "sar",
+            "saþ",
+            "sik",
+            "sir"
+          ],
+          "sample_strings": [
+            "Rak",
+            "Rao",
+            "Rar",
+            "Rau",
+            "Raþ",
+            "Rik",
+            "Rio",
+            "Rir",
+            "Riu",
+            "Riþ",
+            "rak",
+            "rao"
+          ]
+        },
+        {
+          "config": "3-2-1|tbmlR|L=aett|rev",
+          "valid_strings": 30,
+          "lexicon_hits": [
+            "kar",
+            "uar",
+            "uas",
+            "þar",
+            "þir"
+          ],
+          "sample_strings": [
+            "kaR",
+            "kar",
+            "kas",
+            "kiR",
+            "kir",
+            "kis",
+            "oaR",
+            "oar",
+            "oas",
+            "oiR",
+            "oir",
+            "ois"
+          ]
+        },
+        {
+          "config": "3-2-1|tbmlR|R=aett|fwd",
+          "valid_strings": 0,
+          "lexicon_hits": [],
+          "sample_strings": []
+        },
+        {
+          "config": "3-2-1|tbmlR|R=aett|rev",
+          "valid_strings": 0,
+          "lexicon_hits": [],
+          "sample_strings": []
+        },
+        {
+          "config": "3-2-1|tblmR|L=aett|fwd",
+          "valid_strings": 30,
+          "lexicon_hits": [
+            "rak",
+            "raþ",
+            "rik",
+            "sak",
+            "sar",
+            "saþ",
+            "sik",
+            "sir"
+          ],
+          "sample_strings": [
+            "Rak",
+            "Rao",
+            "Rar",
+            "Rau",
+            "Raþ",
+            "Rik",
+            "Rio",
+            "Rir",
+            "Riu",
+            "Riþ",
+            "rak",
+            "rao"
+          ]
+        },
+        {
+          "config": "3-2-1|tblmR|L=aett|rev",
+          "valid_strings": 30,
+          "lexicon_hits": [
+            "kar",
+            "uar",
+            "uas",
+            "þar",
+            "þir"
+          ],
+          "sample_strings": [
+            "kaR",
+            "kar",
+            "kas",
+            "kiR",
+            "kir",
+            "kis",
+            "oaR",
+            "oar",
+            "oas",
+            "oiR",
+            "oir",
+            "ois"
+          ]
+        },
+        {
+          "config": "3-2-1|tblmR|R=aett|fwd",
+          "valid_strings": 0,
+          "lexicon_hits": [],
+          "sample_strings": []
+        },
+        {
+          "config": "3-2-1|tblmR|R=aett|rev",
+          "valid_strings": 0,
+          "lexicon_hits": [],
+          "sample_strings": []
+        },
+        {
+          "config": "1-2-3|tbmlR|L=aett|fwd",
+          "valid_strings": 24,
+          "lexicon_hits": [
+            "sal"
+          ],
+          "sample_strings": [
+            "RaR",
+            "Rab",
+            "Ral",
+            "Ram",
+            "RiR",
+            "Rib",
+            "Ril",
+            "Rim",
+            "raR",
+            "rab",
+            "ral",
+            "ram"
+          ]
+        },
+        {
+          "config": "1-2-3|tbmlR|L=aett|rev",
+          "valid_strings": 24,
+          "lexicon_hits": [
+            "bar",
+            "lar",
+            "mar",
+            "mir"
+          ],
+          "sample_strings": [
+            "RaR",
+            "Rar",
+            "Ras",
+            "RiR",
+            "Rir",
+            "Ris",
+            "baR",
+            "bar",
+            "bas",
+            "biR",
+            "bir",
+            "bis"
+          ]
+        },
+        {
+          "config": "1-2-3|tbmlR|R=aett|fwd",
+          "valid_strings": 0,
+          "lexicon_hits": [],
+          "sample_strings": []
+        },
+        {
+          "config": "1-2-3|tbmlR|R=aett|rev",
+          "valid_strings": 0,
+          "lexicon_hits": [],
+          "sample_strings": []
+        },
+        {
+          "config": "1-2-3|tblmR|L=aett|fwd",
+          "valid_strings": 24,
+          "lexicon_hits": [
+            "sal"
+          ],
+          "sample_strings": [
+            "RaR",
+            "Rab",
+            "Ral",
+            "Ram",
+            "RiR",
+            "Rib",
+            "Ril",
+            "Rim",
+            "raR",
+            "rab",
+            "ral",
+            "ram"
+          ]
+        },
+        {
+          "config": "1-2-3|tblmR|L=aett|rev",
+          "valid_strings": 24,
+          "lexicon_hits": [
+            "bar",
+            "lar",
+            "mar",
+            "mir"
+          ],
+          "sample_strings": [
+            "RaR",
+            "Rar",
+            "Ras",
+            "RiR",
+            "Rir",
+            "Ris",
+            "baR",
+            "bar",
+            "bas",
+            "biR",
+            "bir",
+            "bis"
+          ]
+        },
+        {
+          "config": "1-2-3|tblmR|R=aett|fwd",
+          "valid_strings": 0,
+          "lexicon_hits": [],
+          "sample_strings": []
+        },
+        {
+          "config": "1-2-3|tblmR|R=aett|rev",
+          "valid_strings": 0,
+          "lexicon_hits": [],
+          "sample_strings": []
+        }
+      ]
+    },
+    "strict_inward_control": {
+      "label": "Side B inward — left/right swapped (B1=5/?, B2=4/2, B3=2/3)",
+      "configs_tested": 16,
+      "standard_321_tbmlR_L_aett_fwd_count": 0,
+      "standard_321_tbmlR_L_aett_fwd_strings": [],
+      "standard_321_tbmlR_L_aett_fwd_hits": [],
+      "total_distinct_strings_across_configs": 12,
+      "total_lexicon_hits": 3,
+      "lexicon_hits_detail": {
+        "bar": {
+          "gloss": "bar 'carried' (bera pret. 3sg.)",
+          "configs": [
+            "1-2-3|tbmlR|R=aett|rev",
+            "1-2-3|tblmR|R=aett|rev"
+          ]
+        },
+        "uar": {
+          "gloss": "var 'was' (vera pret. 1/3sg.) or vár 'spring / our'",
+          "configs": [
+            "3-2-1|tbmlR|R=aett|rev",
+            "3-2-1|tblmR|R=aett|rev"
+          ]
+        },
+        "uas": {
+          "gloss": "vas 'was' (older/conservative vera pret. 1/3sg.)",
+          "configs": [
+            "3-2-1|tbmlR|R=aett|rev",
+            "3-2-1|tblmR|R=aett|rev"
+          ]
+        }
+      },
+      "per_config": [
+        {
+          "config": "3-2-1|tbmlR|L=aett|fwd",
+          "valid_strings": 0,
+          "lexicon_hits": [],
+          "sample_strings": []
+        },
+        {
+          "config": "3-2-1|tbmlR|L=aett|rev",
+          "valid_strings": 0,
+          "lexicon_hits": [],
+          "sample_strings": []
+        },
+        {
+          "config": "3-2-1|tbmlR|R=aett|fwd",
+          "valid_strings": 3,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "Rau",
+            "rau",
+            "sau"
+          ]
+        },
+        {
+          "config": "3-2-1|tbmlR|R=aett|rev",
+          "valid_strings": 3,
+          "lexicon_hits": [
+            "uar",
+            "uas"
+          ],
+          "sample_strings": [
+            "uaR",
+            "uar",
+            "uas"
+          ]
+        },
+        {
+          "config": "3-2-1|tblmR|L=aett|fwd",
+          "valid_strings": 0,
+          "lexicon_hits": [],
+          "sample_strings": []
+        },
+        {
+          "config": "3-2-1|tblmR|L=aett|rev",
+          "valid_strings": 0,
+          "lexicon_hits": [],
+          "sample_strings": []
+        },
+        {
+          "config": "3-2-1|tblmR|R=aett|fwd",
+          "valid_strings": 3,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "Rau",
+            "rau",
+            "sau"
+          ]
+        },
+        {
+          "config": "3-2-1|tblmR|R=aett|rev",
+          "valid_strings": 3,
+          "lexicon_hits": [
+            "uar",
+            "uas"
+          ],
+          "sample_strings": [
+            "uaR",
+            "uar",
+            "uas"
+          ]
+        },
+        {
+          "config": "1-2-3|tbmlR|L=aett|fwd",
+          "valid_strings": 0,
+          "lexicon_hits": [],
+          "sample_strings": []
+        },
+        {
+          "config": "1-2-3|tbmlR|L=aett|rev",
+          "valid_strings": 0,
+          "lexicon_hits": [],
+          "sample_strings": []
+        },
+        {
+          "config": "1-2-3|tbmlR|R=aett|fwd",
+          "valid_strings": 3,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "Rab",
+            "rab",
+            "sab"
+          ]
+        },
+        {
+          "config": "1-2-3|tbmlR|R=aett|rev",
+          "valid_strings": 3,
+          "lexicon_hits": [
+            "bar"
+          ],
+          "sample_strings": [
+            "baR",
+            "bar",
+            "bas"
+          ]
+        },
+        {
+          "config": "1-2-3|tblmR|L=aett|fwd",
+          "valid_strings": 0,
+          "lexicon_hits": [],
+          "sample_strings": []
+        },
+        {
+          "config": "1-2-3|tblmR|L=aett|rev",
+          "valid_strings": 0,
+          "lexicon_hits": [],
+          "sample_strings": []
+        },
+        {
+          "config": "1-2-3|tblmR|R=aett|fwd",
+          "valid_strings": 3,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "Rab",
+            "rab",
+            "sab"
+          ]
+        },
+        {
+          "config": "1-2-3|tblmR|R=aett|rev",
+          "valid_strings": 3,
+          "lexicon_hits": [
+            "bar"
+          ],
+          "sample_strings": [
+            "baR",
+            "bar",
+            "bas"
+          ]
+        }
+      ]
+    }
+  },
+  "side_a_sweeps": {
+    "down_partial_pure_cipher": {
+      "label": "Side A branches-down — pure cipher, A3 lost top=[1..3,1..6], A4=2/?",
+      "configs_tested": 16,
+      "standard_321_tbmlR_L_aett_fwd_count": 80,
+      "standard_321_tbmlR_L_aett_fwd_strings": [
+        "thRa",
+        "thRh",
+        "thRi",
+        "thRn",
+        "thRs",
+        "thaa",
+        "thah",
+        "thai",
+        "than",
+        "thas",
+        "thba",
+        "thbh",
+        "thbi",
+        "thbn",
+        "thbs",
+        "thfa",
+        "thfh",
+        "thfi",
+        "thfn",
+        "thfs",
+        "thha",
+        "thhh",
+        "thhi",
+        "thhn",
+        "thhs",
+        "thia",
+        "thih",
+        "thii",
+        "thin",
+        "this",
+        "thka",
+        "thkh",
+        "thki",
+        "thkn",
+        "thks",
+        "thla",
+        "thlh",
+        "thli",
+        "thln",
+        "thls",
+        "thma",
+        "thmh",
+        "thmi",
+        "thmn",
+        "thms",
+        "thna",
+        "thnh",
+        "thni",
+        "thnn",
+        "thns",
+        "thoa",
+        "thoh",
+        "thoi",
+        "thon",
+        "thos",
+        "thra",
+        "thrh",
+        "thri",
+        "thrn",
+        "thrs",
+        "thsa",
+        "thsh",
+        "thsi",
+        "thsn",
+        "thss",
+        "thta",
+        "thth",
+        "thti",
+        "thtn",
+        "thts",
+        "thua",
+        "thuh",
+        "thui",
+        "thun",
+        "thus",
+        "thþa",
+        "thþh",
+        "thþi",
+        "thþn",
+        "thþs"
+      ],
+      "standard_321_tbmlR_L_aett_fwd_hits": [],
+      "total_distinct_strings_across_configs": 440,
+      "total_lexicon_hits": 0,
+      "lexicon_hits_detail": {},
+      "per_config": [
+        {
+          "config": "3-2-1|tbmlR|L=aett|fwd",
+          "valid_strings": 80,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "thRa",
+            "thRh",
+            "thRi",
+            "thRn",
+            "thRs",
+            "thaa",
+            "thah",
+            "thai",
+            "than",
+            "thas",
+            "thba",
+            "thbh"
+          ]
+        },
+        {
+          "config": "3-2-1|tbmlR|L=aett|rev",
+          "valid_strings": 80,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "aRht",
+            "aaht",
+            "abht",
+            "afht",
+            "ahht",
+            "aiht",
+            "akht",
+            "alht",
+            "amht",
+            "anht",
+            "aoht",
+            "arht"
+          ]
+        },
+        {
+          "config": "3-2-1|tbmlR|R=aett|fwd",
+          "valid_strings": 27,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "tbbb",
+            "tbbn",
+            "tbbu",
+            "tbfb",
+            "tbfn",
+            "tbfu",
+            "tbhb",
+            "tbhn",
+            "tbhu",
+            "tbib",
+            "tbin",
+            "tbiu"
+          ]
+        },
+        {
+          "config": "3-2-1|tbmlR|R=aett|rev",
+          "valid_strings": 27,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "bbbt",
+            "bfbt",
+            "bhbt",
+            "bibt",
+            "bmbt",
+            "bnbt",
+            "btbt",
+            "bubt",
+            "bþbt",
+            "nbbt",
+            "nfbt",
+            "nhbt"
+          ]
+        },
+        {
+          "config": "3-2-1|tblmR|L=aett|fwd",
+          "valid_strings": 80,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "thRa",
+            "thRh",
+            "thRi",
+            "thRn",
+            "thRs",
+            "thaa",
+            "thah",
+            "thai",
+            "than",
+            "thas",
+            "thba",
+            "thbh"
+          ]
+        },
+        {
+          "config": "3-2-1|tblmR|L=aett|rev",
+          "valid_strings": 80,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "aRht",
+            "aaht",
+            "abht",
+            "afht",
+            "ahht",
+            "aiht",
+            "akht",
+            "alht",
+            "amht",
+            "anht",
+            "aoht",
+            "arht"
+          ]
+        },
+        {
+          "config": "3-2-1|tblmR|R=aett|fwd",
+          "valid_strings": 27,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "tbbb",
+            "tbbn",
+            "tbbu",
+            "tbfb",
+            "tbfn",
+            "tbfu",
+            "tbhb",
+            "tbhn",
+            "tbhu",
+            "tbib",
+            "tbin",
+            "tbiu"
+          ]
+        },
+        {
+          "config": "3-2-1|tblmR|R=aett|rev",
+          "valid_strings": 27,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "bbbt",
+            "bfbt",
+            "bhbt",
+            "bibt",
+            "blbt",
+            "bnbt",
+            "btbt",
+            "bubt",
+            "bþbt",
+            "nbbt",
+            "nfbt",
+            "nhbt"
+          ]
+        },
+        {
+          "config": "1-2-3|tbmlR|L=aett|fwd",
+          "valid_strings": 80,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "fhRa",
+            "fhRh",
+            "fhRi",
+            "fhRn",
+            "fhRs",
+            "fhaa",
+            "fhah",
+            "fhai",
+            "fhan",
+            "fhas",
+            "fhba",
+            "fhbh"
+          ]
+        },
+        {
+          "config": "1-2-3|tbmlR|L=aett|rev",
+          "valid_strings": 80,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "aRhf",
+            "aahf",
+            "abhf",
+            "afhf",
+            "ahhf",
+            "aihf",
+            "akhf",
+            "alhf",
+            "amhf",
+            "anhf",
+            "aohf",
+            "arhf"
+          ]
+        },
+        {
+          "config": "1-2-3|tbmlR|R=aett|fwd",
+          "valid_strings": 27,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "fubb",
+            "fubn",
+            "fubu",
+            "fufb",
+            "fufn",
+            "fufu",
+            "fuhb",
+            "fuhn",
+            "fuhu",
+            "fuib",
+            "fuin",
+            "fuiu"
+          ]
+        },
+        {
+          "config": "1-2-3|tbmlR|R=aett|rev",
+          "valid_strings": 27,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "bbuf",
+            "bfuf",
+            "bhuf",
+            "biuf",
+            "bmuf",
+            "bnuf",
+            "btuf",
+            "buuf",
+            "bþuf",
+            "nbuf",
+            "nfuf",
+            "nhuf"
+          ]
+        },
+        {
+          "config": "1-2-3|tblmR|L=aett|fwd",
+          "valid_strings": 80,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "fhRa",
+            "fhRh",
+            "fhRi",
+            "fhRn",
+            "fhRs",
+            "fhaa",
+            "fhah",
+            "fhai",
+            "fhan",
+            "fhas",
+            "fhba",
+            "fhbh"
+          ]
+        },
+        {
+          "config": "1-2-3|tblmR|L=aett|rev",
+          "valid_strings": 80,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "aRhf",
+            "aahf",
+            "abhf",
+            "afhf",
+            "ahhf",
+            "aihf",
+            "akhf",
+            "alhf",
+            "amhf",
+            "anhf",
+            "aohf",
+            "arhf"
+          ]
+        },
+        {
+          "config": "1-2-3|tblmR|R=aett|fwd",
+          "valid_strings": 27,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "fubb",
+            "fubn",
+            "fubu",
+            "fufb",
+            "fufn",
+            "fufu",
+            "fuhb",
+            "fuhn",
+            "fuhu",
+            "fuib",
+            "fuin",
+            "fuiu"
+          ]
+        },
+        {
+          "config": "1-2-3|tblmR|R=aett|rev",
+          "valid_strings": 27,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "bbuf",
+            "bfuf",
+            "bhuf",
+            "biuf",
+            "bluf",
+            "bnuf",
+            "btuf",
+            "buuf",
+            "bþuf",
+            "nbuf",
+            "nfuf",
+            "nhuf"
+          ]
+        }
+      ]
+    },
+    "down_a3_r1_cipher": {
+      "label": "Side A branches-down — A3=?/1, A4=2/?",
+      "configs_tested": 16,
+      "standard_321_tbmlR_L_aett_fwd_count": 15,
+      "standard_321_tbmlR_L_aett_fwd_strings": [
+        "thfa",
+        "thfh",
+        "thfi",
+        "thfn",
+        "thfs",
+        "thha",
+        "thhh",
+        "thhi",
+        "thhn",
+        "thhs",
+        "thta",
+        "thth",
+        "thti",
+        "thtn",
+        "thts"
+      ],
+      "standard_321_tbmlR_L_aett_fwd_hits": [],
+      "total_distinct_strings_across_configs": 102,
+      "total_lexicon_hits": 0,
+      "lexicon_hits_detail": {},
+      "per_config": [
+        {
+          "config": "3-2-1|tbmlR|L=aett|fwd",
+          "valid_strings": 15,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "thfa",
+            "thfh",
+            "thfi",
+            "thfn",
+            "thfs",
+            "thha",
+            "thhh",
+            "thhi",
+            "thhn",
+            "thhs",
+            "thta",
+            "thth"
+          ]
+        },
+        {
+          "config": "3-2-1|tbmlR|L=aett|rev",
+          "valid_strings": 15,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "afht",
+            "ahht",
+            "atht",
+            "hfht",
+            "hhht",
+            "htht",
+            "ifht",
+            "ihht",
+            "itht",
+            "nfht",
+            "nhht",
+            "ntht"
+          ]
+        },
+        {
+          "config": "3-2-1|tbmlR|R=aett|fwd",
+          "valid_strings": 9,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "tbbb",
+            "tbbn",
+            "tbbu",
+            "tbmb",
+            "tbmn",
+            "tbmu",
+            "tbtb",
+            "tbtn",
+            "tbtu"
+          ]
+        },
+        {
+          "config": "3-2-1|tbmlR|R=aett|rev",
+          "valid_strings": 9,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "bbbt",
+            "bmbt",
+            "btbt",
+            "nbbt",
+            "nmbt",
+            "ntbt",
+            "ubbt",
+            "umbt",
+            "utbt"
+          ]
+        },
+        {
+          "config": "3-2-1|tblmR|L=aett|fwd",
+          "valid_strings": 15,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "thfa",
+            "thfh",
+            "thfi",
+            "thfn",
+            "thfs",
+            "thha",
+            "thhh",
+            "thhi",
+            "thhn",
+            "thhs",
+            "thta",
+            "thth"
+          ]
+        },
+        {
+          "config": "3-2-1|tblmR|L=aett|rev",
+          "valid_strings": 15,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "afht",
+            "ahht",
+            "atht",
+            "hfht",
+            "hhht",
+            "htht",
+            "ifht",
+            "ihht",
+            "itht",
+            "nfht",
+            "nhht",
+            "ntht"
+          ]
+        },
+        {
+          "config": "3-2-1|tblmR|R=aett|fwd",
+          "valid_strings": 9,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "tbbb",
+            "tbbn",
+            "tbbu",
+            "tblb",
+            "tbln",
+            "tblu",
+            "tbtb",
+            "tbtn",
+            "tbtu"
+          ]
+        },
+        {
+          "config": "3-2-1|tblmR|R=aett|rev",
+          "valid_strings": 9,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "bbbt",
+            "blbt",
+            "btbt",
+            "nbbt",
+            "nlbt",
+            "ntbt",
+            "ubbt",
+            "ulbt",
+            "utbt"
+          ]
+        },
+        {
+          "config": "1-2-3|tbmlR|L=aett|fwd",
+          "valid_strings": 15,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "fhfa",
+            "fhfh",
+            "fhfi",
+            "fhfn",
+            "fhfs",
+            "fhha",
+            "fhhh",
+            "fhhi",
+            "fhhn",
+            "fhhs",
+            "fhta",
+            "fhth"
+          ]
+        },
+        {
+          "config": "1-2-3|tbmlR|L=aett|rev",
+          "valid_strings": 15,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "afhf",
+            "ahhf",
+            "athf",
+            "hfhf",
+            "hhhf",
+            "hthf",
+            "ifhf",
+            "ihhf",
+            "ithf",
+            "nfhf",
+            "nhhf",
+            "nthf"
+          ]
+        },
+        {
+          "config": "1-2-3|tbmlR|R=aett|fwd",
+          "valid_strings": 9,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "fufb",
+            "fufn",
+            "fufu",
+            "fuub",
+            "fuun",
+            "fuuu",
+            "fuþb",
+            "fuþn",
+            "fuþu"
+          ]
+        },
+        {
+          "config": "1-2-3|tbmlR|R=aett|rev",
+          "valid_strings": 9,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "bfuf",
+            "buuf",
+            "bþuf",
+            "nfuf",
+            "nuuf",
+            "nþuf",
+            "ufuf",
+            "uuuf",
+            "uþuf"
+          ]
+        },
+        {
+          "config": "1-2-3|tblmR|L=aett|fwd",
+          "valid_strings": 15,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "fhfa",
+            "fhfh",
+            "fhfi",
+            "fhfn",
+            "fhfs",
+            "fhha",
+            "fhhh",
+            "fhhi",
+            "fhhn",
+            "fhhs",
+            "fhta",
+            "fhth"
+          ]
+        },
+        {
+          "config": "1-2-3|tblmR|L=aett|rev",
+          "valid_strings": 15,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "afhf",
+            "ahhf",
+            "athf",
+            "hfhf",
+            "hhhf",
+            "hthf",
+            "ifhf",
+            "ihhf",
+            "ithf",
+            "nfhf",
+            "nhhf",
+            "nthf"
+          ]
+        },
+        {
+          "config": "1-2-3|tblmR|R=aett|fwd",
+          "valid_strings": 9,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "fufb",
+            "fufn",
+            "fufu",
+            "fuub",
+            "fuun",
+            "fuuu",
+            "fuþb",
+            "fuþn",
+            "fuþu"
+          ]
+        },
+        {
+          "config": "1-2-3|tblmR|R=aett|rev",
+          "valid_strings": 9,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "bfuf",
+            "buuf",
+            "bþuf",
+            "nfuf",
+            "nuuf",
+            "nþuf",
+            "ufuf",
+            "uuuf",
+            "uþuf"
+          ]
+        }
+      ]
+    },
+    "down_mixed_k_std": {
+      "label": "Side A branches-down — mixed (A3='k', A4=2/?) [standard 3-2-1]",
+      "configs_tested": 8,
+      "standard_321_tbmlR_L_aett_fwd_count": 5,
+      "standard_321_tbmlR_L_aett_fwd_strings": [
+        "thka",
+        "thkh",
+        "thki",
+        "thkn",
+        "thks"
+      ],
+      "standard_321_tbmlR_L_aett_fwd_hits": [],
+      "total_distinct_strings_across_configs": 5,
+      "total_lexicon_hits": 0,
+      "lexicon_hits_detail": {},
+      "per_config": [
+        {
+          "config": "3-2-1|tbmlR|L=aett|fwd",
+          "valid_strings": 5,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "thka",
+            "thkh",
+            "thki",
+            "thkn",
+            "thks"
+          ]
+        },
+        {
+          "config": "3-2-1|tbmlR|R=aett|fwd",
+          "valid_strings": 0,
+          "lexicon_hits": [],
+          "sample_strings": []
+        },
+        {
+          "config": "3-2-1|tblmR|L=aett|fwd",
+          "valid_strings": 5,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "thka",
+            "thkh",
+            "thki",
+            "thkn",
+            "thks"
+          ]
+        },
+        {
+          "config": "3-2-1|tblmR|R=aett|fwd",
+          "valid_strings": 0,
+          "lexicon_hits": [],
+          "sample_strings": []
+        },
+        {
+          "config": "1-2-3|tbmlR|L=aett|fwd",
+          "valid_strings": 0,
+          "lexicon_hits": [],
+          "sample_strings": []
+        },
+        {
+          "config": "1-2-3|tbmlR|R=aett|fwd",
+          "valid_strings": 0,
+          "lexicon_hits": [],
+          "sample_strings": []
+        },
+        {
+          "config": "1-2-3|tblmR|L=aett|fwd",
+          "valid_strings": 0,
+          "lexicon_hits": [],
+          "sample_strings": []
+        },
+        {
+          "config": "1-2-3|tblmR|R=aett|fwd",
+          "valid_strings": 0,
+          "lexicon_hits": [],
+          "sample_strings": []
+        }
+      ]
+    },
+    "up_mixed_a_std": {
+      "label": "Side A branches-up — mixed (A3'='a', A2'=1/2, A1'=1/1) [standard 3-2-1]",
+      "configs_tested": 8,
+      "standard_321_tbmlR_L_aett_fwd_count": 3,
+      "standard_321_tbmlR_L_aett_fwd_strings": [
+        "babt",
+        "nabt",
+        "uabt"
+      ],
+      "standard_321_tbmlR_L_aett_fwd_hits": [],
+      "total_distinct_strings_across_configs": 6,
+      "total_lexicon_hits": 0,
+      "lexicon_hits_detail": {},
+      "per_config": [
+        {
+          "config": "3-2-1|tbmlR|L=aett|fwd",
+          "valid_strings": 3,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "babt",
+            "nabt",
+            "uabt"
+          ]
+        },
+        {
+          "config": "3-2-1|tbmlR|R=aett|fwd",
+          "valid_strings": 0,
+          "lexicon_hits": [],
+          "sample_strings": []
+        },
+        {
+          "config": "3-2-1|tblmR|L=aett|fwd",
+          "valid_strings": 3,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "babt",
+            "nabt",
+            "uabt"
+          ]
+        },
+        {
+          "config": "3-2-1|tblmR|R=aett|fwd",
+          "valid_strings": 0,
+          "lexicon_hits": [],
+          "sample_strings": []
+        },
+        {
+          "config": "1-2-3|tbmlR|L=aett|fwd",
+          "valid_strings": 3,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "bauf",
+            "nauf",
+            "uauf"
+          ]
+        },
+        {
+          "config": "1-2-3|tbmlR|R=aett|fwd",
+          "valid_strings": 0,
+          "lexicon_hits": [],
+          "sample_strings": []
+        },
+        {
+          "config": "1-2-3|tblmR|L=aett|fwd",
+          "valid_strings": 3,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "bauf",
+            "nauf",
+            "uauf"
+          ]
+        },
+        {
+          "config": "1-2-3|tblmR|R=aett|fwd",
+          "valid_strings": 0,
+          "lexicon_hits": [],
+          "sample_strings": []
+        }
+      ]
+    },
+    "up_partial_pure_cipher": {
+      "label": "Side A branches-up — pure cipher (A4'=?/2, A3'=?/?, A2'=1/2, A1'=1/1)",
+      "configs_tested": 16,
+      "standard_321_tbmlR_L_aett_fwd_count": 48,
+      "standard_321_tbmlR_L_aett_fwd_strings": [
+        "bRbt",
+        "babt",
+        "bbbt",
+        "bfbt",
+        "bhbt",
+        "bibt",
+        "bkbt",
+        "blbt",
+        "bmbt",
+        "bnbt",
+        "bobt",
+        "brbt",
+        "bsbt",
+        "btbt",
+        "bubt",
+        "bþbt",
+        "nRbt",
+        "nabt",
+        "nbbt",
+        "nfbt",
+        "nhbt",
+        "nibt",
+        "nkbt",
+        "nlbt",
+        "nmbt",
+        "nnbt",
+        "nobt",
+        "nrbt",
+        "nsbt",
+        "ntbt",
+        "nubt",
+        "nþbt",
+        "uRbt",
+        "uabt",
+        "ubbt",
+        "ufbt",
+        "uhbt",
+        "uibt",
+        "ukbt",
+        "ulbt",
+        "umbt",
+        "unbt",
+        "uobt",
+        "urbt",
+        "usbt",
+        "utbt",
+        "uubt",
+        "uþbt"
+      ],
+      "standard_321_tbmlR_L_aett_fwd_hits": [],
+      "total_distinct_strings_across_configs": 312,
+      "total_lexicon_hits": 0,
+      "lexicon_hits_detail": {},
+      "per_config": [
+        {
+          "config": "3-2-1|tbmlR|L=aett|fwd",
+          "valid_strings": 48,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "bRbt",
+            "babt",
+            "bbbt",
+            "bfbt",
+            "bhbt",
+            "bibt",
+            "bkbt",
+            "blbt",
+            "bmbt",
+            "bnbt",
+            "bobt",
+            "brbt"
+          ]
+        },
+        {
+          "config": "3-2-1|tbmlR|L=aett|rev",
+          "valid_strings": 48,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "tbRb",
+            "tbRn",
+            "tbRu",
+            "tbab",
+            "tban",
+            "tbau",
+            "tbbb",
+            "tbbn",
+            "tbbu",
+            "tbfb",
+            "tbfn",
+            "tbfu"
+          ]
+        },
+        {
+          "config": "3-2-1|tbmlR|R=aett|fwd",
+          "valid_strings": 27,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "hbht",
+            "hfht",
+            "hhht",
+            "hiht",
+            "hmht",
+            "hnht",
+            "htht",
+            "huht",
+            "hþht",
+            "ibht",
+            "ifht",
+            "ihht"
+          ]
+        },
+        {
+          "config": "3-2-1|tbmlR|R=aett|rev",
+          "valid_strings": 27,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "thbh",
+            "thbi",
+            "thbn",
+            "thfh",
+            "thfi",
+            "thfn",
+            "thhh",
+            "thhi",
+            "thhn",
+            "thih",
+            "thii",
+            "thin"
+          ]
+        },
+        {
+          "config": "3-2-1|tblmR|L=aett|fwd",
+          "valid_strings": 48,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "bRbt",
+            "babt",
+            "bbbt",
+            "bfbt",
+            "bhbt",
+            "bibt",
+            "bkbt",
+            "blbt",
+            "bmbt",
+            "bnbt",
+            "bobt",
+            "brbt"
+          ]
+        },
+        {
+          "config": "3-2-1|tblmR|L=aett|rev",
+          "valid_strings": 48,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "tbRb",
+            "tbRn",
+            "tbRu",
+            "tbab",
+            "tban",
+            "tbau",
+            "tbbb",
+            "tbbn",
+            "tbbu",
+            "tbfb",
+            "tbfn",
+            "tbfu"
+          ]
+        },
+        {
+          "config": "3-2-1|tblmR|R=aett|fwd",
+          "valid_strings": 27,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "hbht",
+            "hfht",
+            "hhht",
+            "hiht",
+            "hlht",
+            "hnht",
+            "htht",
+            "huht",
+            "hþht",
+            "ibht",
+            "ifht",
+            "ihht"
+          ]
+        },
+        {
+          "config": "3-2-1|tblmR|R=aett|rev",
+          "valid_strings": 27,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "thbh",
+            "thbi",
+            "thbn",
+            "thfh",
+            "thfi",
+            "thfn",
+            "thhh",
+            "thhi",
+            "thhn",
+            "thih",
+            "thii",
+            "thin"
+          ]
+        },
+        {
+          "config": "1-2-3|tbmlR|L=aett|fwd",
+          "valid_strings": 48,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "bRuf",
+            "bauf",
+            "bbuf",
+            "bfuf",
+            "bhuf",
+            "biuf",
+            "bkuf",
+            "bluf",
+            "bmuf",
+            "bnuf",
+            "bouf",
+            "bruf"
+          ]
+        },
+        {
+          "config": "1-2-3|tbmlR|L=aett|rev",
+          "valid_strings": 48,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "fuRb",
+            "fuRn",
+            "fuRu",
+            "fuab",
+            "fuan",
+            "fuau",
+            "fubb",
+            "fubn",
+            "fubu",
+            "fufb",
+            "fufn",
+            "fufu"
+          ]
+        },
+        {
+          "config": "1-2-3|tbmlR|R=aett|fwd",
+          "valid_strings": 27,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "hbhf",
+            "hfhf",
+            "hhhf",
+            "hihf",
+            "hmhf",
+            "hnhf",
+            "hthf",
+            "huhf",
+            "hþhf",
+            "ibhf",
+            "ifhf",
+            "ihhf"
+          ]
+        },
+        {
+          "config": "1-2-3|tbmlR|R=aett|rev",
+          "valid_strings": 27,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "fhbh",
+            "fhbi",
+            "fhbn",
+            "fhfh",
+            "fhfi",
+            "fhfn",
+            "fhhh",
+            "fhhi",
+            "fhhn",
+            "fhih",
+            "fhii",
+            "fhin"
+          ]
+        },
+        {
+          "config": "1-2-3|tblmR|L=aett|fwd",
+          "valid_strings": 48,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "bRuf",
+            "bauf",
+            "bbuf",
+            "bfuf",
+            "bhuf",
+            "biuf",
+            "bkuf",
+            "bluf",
+            "bmuf",
+            "bnuf",
+            "bouf",
+            "bruf"
+          ]
+        },
+        {
+          "config": "1-2-3|tblmR|L=aett|rev",
+          "valid_strings": 48,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "fuRb",
+            "fuRn",
+            "fuRu",
+            "fuab",
+            "fuan",
+            "fuau",
+            "fubb",
+            "fubn",
+            "fubu",
+            "fufb",
+            "fufn",
+            "fufu"
+          ]
+        },
+        {
+          "config": "1-2-3|tblmR|R=aett|fwd",
+          "valid_strings": 27,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "hbhf",
+            "hfhf",
+            "hhhf",
+            "hihf",
+            "hlhf",
+            "hnhf",
+            "hthf",
+            "huhf",
+            "hþhf",
+            "ibhf",
+            "ifhf",
+            "ihhf"
+          ]
+        },
+        {
+          "config": "1-2-3|tblmR|R=aett|rev",
+          "valid_strings": 27,
+          "lexicon_hits": [],
+          "sample_strings": [
+            "fhbh",
+            "fhbi",
+            "fhbn",
+            "fhfh",
+            "fhfi",
+            "fhfn",
+            "fhhh",
+            "fhhi",
+            "fhhn",
+            "fhih",
+            "fhii",
+            "fhin"
+          ]
+        }
+      ]
+    },
+    "explicit_mixed_zo_down_corrected_21h": [
+      "thkh",
+      "thkn",
+      "thki",
+      "thka",
+      "thks"
+    ],
+    "explicit_mixed_zo_down_published_typo_21n": [
+      "tnkh",
+      "tnkn",
+      "tnki",
+      "tnka",
+      "tnks"
+    ],
+    "explicit_mixed_zo_up": [
+      "babt",
+      "nabt",
+      "uabt"
+    ],
+    "ordinary_a_variants": [
+      "þolko",
+      "þonko"
+    ]
+  },
+  "look_elsewhere_controls": {
+    "side_b_strict_out": {
+      "word_length": 3,
+      "alphabet_size": 16,
+      "total_rune_strings": 4096,
+      "lexicon_size": 68,
+      "single_random_string_hit_rate": 0.016602,
+      "candidates_tested": 12,
+      "expected_hits_by_chance": 0.199,
+      "exact_familywise_p_ge_1_hit": 0.182221,
+      "mc_trials": 20000,
+      "mc_seed": 3712,
+      "mc_p_ge_1_hit": 0.1852,
+      "mc_mean_hits": 0.203
+    },
+    "side_b_alt33_out": {
+      "word_length": 3,
+      "alphabet_size": 16,
+      "total_rune_strings": 4096,
+      "lexicon_size": 68,
+      "single_random_string_hit_rate": 0.016602,
+      "candidates_tested": 30,
+      "expected_hits_by_chance": 0.498,
+      "exact_familywise_p_ge_1_hit": 0.395908,
+      "mc_trials": 20000,
+      "mc_seed": 3712,
+      "mc_p_ge_1_hit": 0.40055,
+      "mc_mean_hits": 0.506
+    },
+    "side_b_max_damage_out": {
+      "word_length": 3,
+      "alphabet_size": 16,
+      "total_rune_strings": 4096,
+      "lexicon_size": 68,
+      "single_random_string_hit_rate": 0.016602,
+      "candidates_tested": 100,
+      "expected_hits_by_chance": 1.66,
+      "exact_familywise_p_ge_1_hit": 0.81637,
+      "mc_trials": 20000,
+      "mc_seed": 3712,
+      "mc_p_ge_1_hit": 0.8145,
+      "mc_mean_hits": 1.665
+    },
+    "side_a_down_partial": {
+      "word_length": 4,
+      "alphabet_size": 16,
+      "total_rune_strings": 65536,
+      "lexicon_size": 93,
+      "single_random_string_hit_rate": 0.001419,
+      "candidates_tested": 440,
+      "expected_hits_by_chance": 0.624,
+      "exact_familywise_p_ge_1_hit": 0.465774,
+      "mc_trials": 20000,
+      "mc_seed": 3712,
+      "mc_p_ge_1_hit": 0.4616,
+      "mc_mean_hits": 0.623
+    },
+    "side_a_up_partial": {
+      "word_length": 4,
+      "alphabet_size": 16,
+      "total_rune_strings": 65536,
+      "lexicon_size": 93,
+      "single_random_string_hit_rate": 0.001419,
+      "candidates_tested": 312,
+      "expected_hits_by_chance": 0.443,
+      "exact_familywise_p_ge_1_hit": 0.358611,
+      "mc_trials": 20000,
+      "mc_seed": 3712,
+      "mc_p_ge_1_hit": 0.35595,
+      "mc_mean_hits": 0.442
+    }
+  }
+}
