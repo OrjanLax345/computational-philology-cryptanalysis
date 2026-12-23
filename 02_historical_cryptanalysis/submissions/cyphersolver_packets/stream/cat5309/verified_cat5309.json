@@ -1,0 +1,599 @@
+{
+  "schema_version": 2,
+  "target_id": 5309,
+  "hcportal_id": 911,
+  "source_slug": "cpc_1900-03-28_DE_Mitterfels_DE_Mitterfels_",
+  "source_url": "https://crypto.hcportal.eu/dashboard/cryptograms/911",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "license": "MIT",
+  "postal_metadata": {
+    "date_postmark": "1900-03-28 (MITTERFELS / 28 / MAR / Vor. 10-11 / 00)",
+    "stamp": "3 Pfennig Bavaria (BAYERN)",
+    "addressee": "An Wohlgeboren Herrn Josef Bauer, Hilfs-Lehrer, in Mitterfels.",
+    "printed_front_header": "GRUSS aus / GUTEN ABEND",
+    "printed_poem": "Ein Freundesgruss, / Wie erquickend und labend, / Und wär' es auch nichts, als: / \"Guten Abend!\"",
+    "printer_code": "E.B.&C.i.B. 9079.",
+    "closing_initials": "O. L.",
+    "trailing_note": "Faint penciled Kurrent note below five dashes '— — — — —' (illegible tail, preserved as unconfirmed)."
+  },
+  "archive_files": [
+    {
+      "file": "pic_orig.jpg",
+      "bytes": 1050990,
+      "sha256": "09ea8a85b0f7e1205cabdb5c6926b4b6003ccf963c83dd478a6571c3664a564d",
+      "description": "Unconverted HCPortal 911 picture-side scan (3410x2265 RGB)"
+    },
+    {
+      "file": "adr_orig.jpg",
+      "bytes": 878910,
+      "sha256": "2bd99cf17d41beb70df72c33e4e7a01ca605a6f496ce183f43aaa7258b135227",
+      "description": "Unconverted HCPortal 911 address-side scan (3410x2265 RGB)"
+    },
+    {
+      "file": "pic_large.jpg",
+      "bytes": 150313,
+      "sha256": "32f6eb76916572d049b2b8ce6831132f8461fd98bc2e35c1fad8613d61a33bfc",
+      "description": "HCPortal 911 large conversion picture side (1024x680 RGB)"
+    },
+    {
+      "file": "adr_large.jpg",
+      "bytes": 121176,
+      "sha256": "8acd58a0672397650b0fca9b004124e45c2a533f4e692bdacb7e6a42a5a3072a",
+      "description": "HCPortal 911 large conversion address side (1024x680 RGB)"
+    }
+  ],
+  "stats": {
+    "total_lines": 7,
+    "total_words": 24,
+    "total_tokens": 98,
+    "unique_strict_glyphs": 25,
+    "digit_tokens": 51,
+    "letter_tokens": 47,
+    "ic_strict": 0.0736,
+    "ic_if_1uml_b_merged": 0.0882,
+    "ic_mid_if_1uml_b_merged": 0.0963,
+    "within_word_pairs": 74,
+    "transitions": {
+      "digit_to_digit": 14,
+      "digit_to_letter": 21,
+      "letter_to_digit": 18,
+      "letter_to_letter": 21,
+      "same_class_pct": 47.3,
+      "cross_class_pct": 52.7
+    },
+    "word_lengths": [
+      3,
+      5,
+      4,
+      4,
+      8,
+      3,
+      6,
+      3,
+      4,
+      3,
+      4,
+      1,
+      3,
+      7,
+      3,
+      3,
+      5,
+      3,
+      5,
+      3,
+      4,
+      2,
+      5,
+      7
+    ],
+    "period_ic_all_merged": {
+      "1": 0.0882,
+      "2": 0.094,
+      "3": 0.0863,
+      "4": 0.0863,
+      "5": 0.1054,
+      "6": 0.0884,
+      "7": 0.0895,
+      "8": 0.083
+    }
+  },
+  "words": [
+    {
+      "word_id": "T1W1",
+      "line": "T1",
+      "length": 3,
+      "tokens": "1 n 4",
+      "pattern": "ABC",
+      "notes": "Top border line 1 after printed 'GRUSS aus'; 'n' could be Kurrent n/e"
+    },
+    {
+      "word_id": "T1W2",
+      "line": "T1",
+      "length": 5,
+      "tokens": "2 i u_uml 8 n",
+      "pattern": "ABCDE",
+      "notes": "Double-tick over 3rd glyph ('u_uml'); '8' is closed figure-8 (alt: Kurrent s/f/d)"
+    },
+    {
+      "word_id": "T1W3",
+      "line": "T1",
+      "length": 4,
+      "tokens": "u b n 4",
+      "pattern": "ABCD",
+      "notes": "'u' could be Kurrent u/a/v; 'b' has exit curl"
+    },
+    {
+      "word_id": "T1W4",
+      "line": "T1",
+      "length": 4,
+      "tokens": "3 n i 1",
+      "pattern": "ABCD",
+      "notes": "Clear i-dot over 3rd glyph"
+    },
+    {
+      "word_id": "T2W1",
+      "line": "T2",
+      "length": 8,
+      "tokens": "n 2 1 7 n 4 2 1",
+      "pattern": "ABCDAEBC",
+      "notes": "'7' has top-left curl + stem (distinct from crossbar '4' at pos 6; alt: z/f/y)"
+    },
+    {
+      "word_id": "M1W1",
+      "line": "M1",
+      "length": 3,
+      "tokens": "cap_U 2 1",
+      "pattern": "ABC",
+      "notes": "Capital Kurrent U (alt: M/N/V/W) + 2 1"
+    },
+    {
+      "word_id": "M1W2",
+      "line": "M1",
+      "length": 6,
+      "tokens": "cap_L i r b n 2",
+      "pattern": "ABCDEF",
+      "notes": "Capital Kurrent L (alt: S/f) + faint speck upper-left; 'r'/'n' Kurrent minims"
+    },
+    {
+      "word_id": "M2W1",
+      "line": "M2",
+      "length": 3,
+      "tokens": "5 i n",
+      "pattern": "ABC",
+      "notes": "Clear i-dot over 2nd glyph; digit 5 matches M4W3 and M5W3"
+    },
+    {
+      "word_id": "M2W2",
+      "line": "M2",
+      "length": 4,
+      "tokens": "a r h f",
+      "pattern": "ABCD",
+      "notes": "Kurrent minim cluster: 1st a/u/e, 2nd r/n/c, 3rd-4th tall loops h/f"
+    },
+    {
+      "word_id": "M2W3",
+      "line": "M2",
+      "length": 3,
+      "tokens": "3 l r",
+      "pattern": "ABC",
+      "notes": "Digit 3 + tall loop 'l' + minim 'r' (alt: e/v)"
+    },
+    {
+      "word_id": "M2W4",
+      "line": "M2",
+      "length": 4,
+      "tokens": "9 cap_C l b",
+      "pattern": "ABCD",
+      "notes": "2nd glyph is ornate curved Kurrent C/E/G/k/d before l b"
+    },
+    {
+      "word_id": "M2W5",
+      "line": "M2",
+      "length": 1,
+      "tokens": "2",
+      "pattern": "A",
+      "notes": "Standalone digit 2 spaced between M2W4 and underlined M2W6"
+    },
+    {
+      "word_id": "M2W6",
+      "line": "M2",
+      "length": 3,
+      "tokens": "1 l 2",
+      "pattern": "ABC",
+      "notes": "UNDERLINED in original pencil; repeats identically as M3W2"
+    },
+    {
+      "word_id": "M3W1",
+      "line": "M3",
+      "length": 7,
+      "tokens": "2 1 4 3 f 4 4",
+      "pattern": "ABCDECC",
+      "notes": "6 digits + 1 letter; 3rd glyph open-angle '4' (no crossbar), 6th-7th crossbar '4'"
+    },
+    {
+      "word_id": "M3W2",
+      "line": "M3",
+      "length": 3,
+      "tokens": "1 l 2",
+      "pattern": "ABC",
+      "notes": "Exact repeat of underlined M2W6"
+    },
+    {
+      "word_id": "M3W3",
+      "line": "M3",
+      "length": 3,
+      "tokens": "2 b 4",
+      "pattern": "ABC",
+      "notes": "'b' shows small right exit hook"
+    },
+    {
+      "word_id": "M3W4",
+      "line": "M3",
+      "length": 5,
+      "tokens": "1 m g f 1",
+      "pattern": "ABCDA",
+      "notes": "3-minim 'm' + looped descender 'g' + tall loop 'f/h'"
+    },
+    {
+      "word_id": "M4W1",
+      "line": "M4",
+      "length": 3,
+      "tokens": "1 1 y",
+      "pattern": "AAB",
+      "notes": "Two identical '1' strokes (2nd slightly thicker) + open-cup looped descender 'y'"
+    },
+    {
+      "word_id": "M4W2",
+      "line": "M4",
+      "length": 5,
+      "tokens": "9 1_uml 2 l 2",
+      "pattern": "ABCDC",
+      "notes": "Razor-sharp parallel double-tick '//' directly over '1' ('1_uml')"
+    },
+    {
+      "word_id": "M4W3",
+      "line": "M4",
+      "length": 3,
+      "tokens": "5 f l",
+      "pattern": "ABC",
+      "notes": "Crossbarred 'f' + tall loop 'l'"
+    },
+    {
+      "word_id": "M4W4",
+      "line": "M4",
+      "length": 4,
+      "tokens": "2 f y 1",
+      "pattern": "ABCD",
+      "notes": "Crossbarred 'f' + open-cup looped descender 'y' (matches M4W1)"
+    },
+    {
+      "word_id": "M5W1",
+      "line": "M5",
+      "length": 2,
+      "tokens": "1 m",
+      "pattern": "AB",
+      "notes": "1st glyph stops at baseline with tiny hook (alt: long-s/f) + 3-minim 'm'"
+    },
+    {
+      "word_id": "M5W2",
+      "line": "M5",
+      "length": 5,
+      "tokens": "9 l 9 b 2",
+      "pattern": "ABACD",
+      "notes": "3rd glyph partly under watermark vertical stroke; 4th shows slight right curl ('b', alt: 'l')"
+    },
+    {
+      "word_id": "M5W3",
+      "line": "M5",
+      "length": 7,
+      "tokens": "5 1 4 l b l 2",
+      "pattern": "ABCDEDF",
+      "notes": "Digit 5 top overlapped by descender of M4W4 'y'; clear l-b-l distinction"
+    }
+  ],
+  "glyph_inventory": [
+    {
+      "glyph": "1",
+      "class": "digit",
+      "count": 15,
+      "pct": 15.3,
+      "initial": 6,
+      "medial": 4,
+      "final": 5,
+      "visual_description": "Diagonal straight stroke with small top-left hook"
+    },
+    {
+      "glyph": "1_uml",
+      "class": "digit_umlaut",
+      "count": 1,
+      "pct": 1.0,
+      "initial": 0,
+      "medial": 1,
+      "final": 0,
+      "visual_description": "Diagonal '1' stroke with two parallel ticks '//' above (M4W2)"
+    },
+    {
+      "glyph": "2",
+      "class": "digit",
+      "count": 15,
+      "pct": 15.3,
+      "initial": 5,
+      "medial": 4,
+      "final": 7,
+      "visual_description": "Looped handwritten digit 2"
+    },
+    {
+      "glyph": "3",
+      "class": "digit",
+      "count": 3,
+      "pct": 3.1,
+      "initial": 2,
+      "medial": 1,
+      "final": 0,
+      "visual_description": "Two-arc handwritten digit 3"
+    },
+    {
+      "glyph": "4",
+      "class": "digit",
+      "count": 8,
+      "pct": 8.2,
+      "initial": 0,
+      "medial": 4,
+      "final": 4,
+      "visual_description": "Open-angle handwritten digit 4 (with crossbar in M3W1 pos 6-7, T2W1 pos 6)"
+    },
+    {
+      "glyph": "5",
+      "class": "digit",
+      "count": 3,
+      "pct": 3.1,
+      "initial": 3,
+      "medial": 0,
+      "final": 0,
+      "visual_description": "Handwritten digit 5 with upper-right curl"
+    },
+    {
+      "glyph": "7",
+      "class": "digit",
+      "count": 1,
+      "pct": 1.0,
+      "initial": 0,
+      "medial": 1,
+      "final": 0,
+      "visual_description": "Curled-top glyph with down-left stem in T2W1 (distinct from '4'; alt: z/f/y)"
+    },
+    {
+      "glyph": "8",
+      "class": "digit",
+      "count": 1,
+      "pct": 1.0,
+      "initial": 0,
+      "medial": 1,
+      "final": 0,
+      "visual_description": "Closed figure-8 glyph in T1W2 (alt: Kurrent s/f/d)"
+    },
+    {
+      "glyph": "9",
+      "class": "digit",
+      "count": 4,
+      "pct": 4.1,
+      "initial": 3,
+      "medial": 1,
+      "final": 0,
+      "visual_description": "Top oval with straight sweeping down-left descender (alt: g/q)"
+    },
+    {
+      "glyph": "a",
+      "class": "letter",
+      "count": 1,
+      "pct": 1.0,
+      "initial": 1,
+      "medial": 0,
+      "final": 0,
+      "visual_description": "Kurrent rounded vowel minim in M2W2 (alt: u/e)"
+    },
+    {
+      "glyph": "b",
+      "class": "letter",
+      "count": 6,
+      "pct": 6.1,
+      "initial": 0,
+      "medial": 5,
+      "final": 1,
+      "visual_description": "Tall loop with small right exit curl/hook (kept distinct from plain 'l')"
+    },
+    {
+      "glyph": "cap_C",
+      "class": "capital",
+      "count": 1,
+      "pct": 1.0,
+      "initial": 0,
+      "medial": 1,
+      "final": 0,
+      "visual_description": "Curved ornate Kurrent letter in M2W4 (alt: E/G/K/d)"
+    },
+    {
+      "glyph": "cap_L",
+      "class": "capital",
+      "count": 1,
+      "pct": 1.0,
+      "initial": 1,
+      "medial": 0,
+      "final": 0,
+      "visual_description": "Tall looped capital Kurrent L in M1W2 (alt: S/f)"
+    },
+    {
+      "glyph": "cap_U",
+      "class": "capital",
+      "count": 1,
+      "pct": 1.0,
+      "initial": 1,
+      "medial": 0,
+      "final": 0,
+      "visual_description": "Two-stroke capital Kurrent U in M1W1 (alt: M/N/V/W)"
+    },
+    {
+      "glyph": "f",
+      "class": "letter",
+      "count": 5,
+      "pct": 5.1,
+      "initial": 0,
+      "medial": 4,
+      "final": 1,
+      "visual_description": "Tall loop with long descender and/or crossbar (Kurrent f/h)"
+    },
+    {
+      "glyph": "g",
+      "class": "letter",
+      "count": 1,
+      "pct": 1.0,
+      "initial": 0,
+      "medial": 1,
+      "final": 0,
+      "visual_description": "Closed-oval descender looping right-up in M3W4 (kept distinct from '9' and 'y')"
+    },
+    {
+      "glyph": "h",
+      "class": "letter",
+      "count": 1,
+      "pct": 1.0,
+      "initial": 0,
+      "medial": 1,
+      "final": 0,
+      "visual_description": "Tall double-loop Kurrent h in M2W2"
+    },
+    {
+      "glyph": "i",
+      "class": "letter",
+      "count": 4,
+      "pct": 4.1,
+      "initial": 0,
+      "medial": 4,
+      "final": 0,
+      "visual_description": "Single short minim with dot (speck near cap_L in M1W2)"
+    },
+    {
+      "glyph": "l",
+      "class": "letter",
+      "count": 9,
+      "pct": 9.2,
+      "initial": 0,
+      "medial": 8,
+      "final": 1,
+      "visual_description": "Plain tall upward loop without exit hook (kept distinct from 'b')"
+    },
+    {
+      "glyph": "m",
+      "class": "letter",
+      "count": 2,
+      "pct": 2.0,
+      "initial": 0,
+      "medial": 1,
+      "final": 1,
+      "visual_description": "Three-minim Kurrent m"
+    },
+    {
+      "glyph": "n",
+      "class": "letter",
+      "count": 8,
+      "pct": 8.2,
+      "initial": 1,
+      "medial": 5,
+      "final": 2,
+      "visual_description": "Two-minim Kurrent n (alt: e/r in tight joins)"
+    },
+    {
+      "glyph": "r",
+      "class": "letter",
+      "count": 3,
+      "pct": 3.1,
+      "initial": 0,
+      "medial": 2,
+      "final": 1,
+      "visual_description": "Hooked Kurrent r minim (alt: e/v)"
+    },
+    {
+      "glyph": "u",
+      "class": "letter",
+      "count": 1,
+      "pct": 1.0,
+      "initial": 1,
+      "medial": 0,
+      "final": 0,
+      "visual_description": "Plain two-stroke Kurrent u minim in T1W3 (alt: a/v)"
+    },
+    {
+      "glyph": "u_uml",
+      "class": "letter_umlaut",
+      "count": 1,
+      "pct": 1.0,
+      "initial": 0,
+      "medial": 1,
+      "final": 0,
+      "visual_description": "Kurrent u/r strokes with two parallel ticks '//' above in T1W2"
+    },
+    {
+      "glyph": "y",
+      "class": "letter",
+      "count": 2,
+      "pct": 2.0,
+      "initial": 0,
+      "medial": 1,
+      "final": 1,
+      "visual_description": "Open-cup top with down-left descender looping back right-up (kept distinct from '9' and 'g')"
+    }
+  ],
+  "negative_sweeps": [
+    {
+      "test": "German 1-to-1 monoalphabetic SA (all 24 words, 1_uml->1, b!=l, 40x6000)",
+      "dict": "de_50k.txt (50,000 German frequency words)",
+      "result": "0 readable German breaks (best dict_hits=10/24, score=-669.9)"
+    },
+    {
+      "test": "German 1-to-1 monoalphabetic SA (all 24 words, 1_uml->1, b->l, 40x6000)",
+      "dict": "de_50k.txt",
+      "result": "0 readable German breaks (best dict_hits=12/24, score=-688.0)"
+    },
+    {
+      "test": "Exact German CSP across 8 anchor words (strict & relaxed b->l, b!=l, m3w1 wildcard)",
+      "dict": "de_50k.txt",
+      "result": "0 solutions in all 4 CSP formulations"
+    },
+    {
+      "test": "Pairwise German CSP: M5W2 (9 l 9 [l/b] 2) + M4W2 (9 1_uml 2 l 2)",
+      "dict": "de_50k.txt (full 50k, both umlaut-collapsed and raw ä/ö/ü)",
+      "result": "0 consistent German word pairs (ABABC + A[äöü]CBC = 0; ABACD + A[äöü]CBC = 0)"
+    },
+    {
+      "test": "Leave-one-out CSP across 8 core middle-block words (24 subsets across 3 M5W2 readings)",
+      "dict": "de_50k.txt (freq >= 30)",
+      "result": "0 valid subsets for M5W2=9l9l2 and 9l9b2; 10 spurious hits only when dropping M5W3 and decoupling M5W2[2] using OCR artifact 'lhnen'"
+    },
+    {
+      "test": "Homophonic many-to-1 SA (all & mid, forward & reversed, 25-30x5000-6000)",
+      "dict": "de_50k.txt",
+      "result": "Overfit vowel/consonant gibberish ('ein nneri sein...') with no coherent German text"
+    },
+    {
+      "test": "Reversed 1-to-1 SA (word-separated & space-free stream, 25-35x5000-6000)",
+      "dict": "de_50k.txt",
+      "result": "0 breaks (stream best -12.485/quadgram vs ~-8.5 to -10.0 for genuine German)"
+    },
+    {
+      "test": "Single-symbol digraph scan (1,2,l,4,f x ch,ei,ie,en,er,sch on M1-M5)",
+      "dict": "de_50k.txt",
+      "result": "0 candidates above threshold (dict_hits >= 12 or score > -460)"
+    },
+    {
+      "test": "Space-free continuous 1-to-1 SA (ALL sep, ALL b->l, MID sep, 35x6000)",
+      "dict": "de_50k.txt",
+      "result": "0 breaks (best -13.315 to -14.048/quadgram)"
+    },
+    {
+      "test": "Periodic IC (p=1..8, ALL merged & MID merged)",
+      "dict": "intrinsic statistic",
+      "result": "Flat high IC (0.0830-0.1054 ALL; 0.0848-0.1108 MID), inconsistent with long-key polyalphabetic flattening"
+    }
+  ]
+}

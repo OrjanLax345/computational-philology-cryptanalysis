@@ -1,0 +1,25 @@
+word_id	line	length	tokens	pattern	notes
+T1W1	T1	3	1 n 4	ABC	Top border line 1 after printed 'GRUSS aus'; 'n' could be Kurrent n/e
+T1W2	T1	5	2 i u_uml 8 n	ABCDE	Double-tick over 3rd glyph ('u_uml'); '8' is closed figure-8 (alt: Kurrent s/f/d)
+T1W3	T1	4	u b n 4	ABCD	'u' could be Kurrent u/a/v; 'b' has exit curl
+T1W4	T1	4	3 n i 1	ABCD	Clear i-dot over 3rd glyph
+T2W1	T2	8	n 2 1 7 n 4 2 1	ABCDAEBC	'7' has top-left curl + stem (distinct from crossbar '4' at pos 6; alt: z/f/y)
+M1W1	M1	3	cap_U 2 1	ABC	Capital Kurrent U (alt: M/N/V/W) + 2 1
+M1W2	M1	6	cap_L i r b n 2	ABCDEF	Capital Kurrent L (alt: S/f) + faint speck upper-left; 'r'/'n' Kurrent minims
+M2W1	M2	3	5 i n	ABC	Clear i-dot over 2nd glyph; digit 5 matches M4W3 and M5W3
+M2W2	M2	4	a r h f	ABCD	Kurrent minim cluster: 1st a/u/e, 2nd r/n/c, 3rd-4th tall loops h/f
+M2W3	M2	3	3 l r	ABC	Digit 3 + tall loop 'l' + minim 'r' (alt: e/v)
+M2W4	M2	4	9 cap_C l b	ABCD	2nd glyph is ornate curved Kurrent C/E/G/k/d before l b
+M2W5	M2	1	2	A	Standalone digit 2 spaced between M2W4 and underlined M2W6
+M2W6	M2	3	1 l 2	ABC	UNDERLINED in original pencil; repeats identically as M3W2
+M3W1	M3	7	2 1 4 3 f 4 4	ABCDECC	6 digits + 1 letter; 3rd glyph open-angle '4' (no crossbar), 6th-7th crossbar '4'
+M3W2	M3	3	1 l 2	ABC	Exact repeat of underlined M2W6
+M3W3	M3	3	2 b 4	ABC	'b' shows small right exit hook
+M3W4	M3	5	1 m g f 1	ABCDA	3-minim 'm' + looped descender 'g' + tall loop 'f/h'
+M4W1	M4	3	1 1 y	AAB	Two identical '1' strokes (2nd slightly thicker) + open-cup looped descender 'y'
+M4W2	M4	5	9 1_uml 2 l 2	ABCDC	Razor-sharp parallel double-tick '//' directly over '1' ('1_uml')
+M4W3	M4	3	5 f l	ABC	Crossbarred 'f' + tall loop 'l'
+M4W4	M4	4	2 f y 1	ABCD	Crossbarred 'f' + open-cup looped descender 'y' (matches M4W1)
+M5W1	M5	2	1 m	AB	1st glyph stops at baseline with tiny hook (alt: long-s/f) + 3-minim 'm'
+M5W2	M5	5	9 l 9 b 2	ABACD	3rd glyph partly under watermark vertical stroke; 4th shows slight right curl ('b', alt: 'l')
+M5W3	M5	7	5 1 4 l b l 2	ABCDEDF	Digit 5 top overlapped by descender of M4W4 'y'; clear l-b-l distinction
