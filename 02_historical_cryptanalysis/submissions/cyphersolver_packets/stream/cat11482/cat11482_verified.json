@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "catalogue_id": 11482,
+  "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9920, PDF p. 19 (folio 12), p. 55 (folio 43)",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "classification": "1878 Mexican federal military numbered codebook (1..8749 with c^s/c^o and q^s/qq indicator suffixes); codebook not present in dossier, no plaintext fabricated",
+  "ai_credit": "Google Gemini (via Google Antigravity)",
+  "license": "MIT",
+  "telegrams": {
+    "p19_1878_04_21": {
+      "pdf_page": 19,
+      "printed_folio": 12,
+      "route": "Guadalajara -> Mexico City",
+      "deposited": "21 April 1878",
+      "received": "12:35 AM (Palacio Nacional stamp ABR 21 1878)",
+      "sender": "F. Tolentino",
+      "recipient": "C. Mtro Guerra",
+      "inline_plaintext": ["de ante mano", "de", "á que"],
+      "cipher_token_count": 19
+    },
+    "p55_1878_07_18": {
+      "pdf_page": 55,
+      "printed_folio": 43,
+      "route": "León (header note: 'de Guadalajara del 18') -> Mexico City",
+      "deposited": "16 July 1878",
+      "received": "18 July 1878, 9:30 AM (Palacio Nacional stamp JUL 18 1878)",
+      "sender": "F. Tolentino",
+      "recipient": "C. Ministro de Guerra",
+      "minister_reply": "C. General F. Tolentino, Guadalajara. El parte de V., en cifra, está incomprensible. Sirvase repetirlo. — Gonzales (Julio 18 de 1878)",
+      "cipher_token_count": 80,
+      "underlined_token_count": 15
+    }
+  },
+  "metrics": {
+    "total_cipher_tokens": 99,
+    "p19_tokens": 19,
+    "p55_tokens": 80,
+    "p55_underlined_tokens": 15,
+    "p19_numeric_tokens": 18,
+    "p55_numeric_tokens": 80,
+    "shared_base_numbers_p19_p55": [162, 227, 291],
+    "low_band_lt_300_count": 54,
+    "low_band_lt_300_pct": 55.1,
+    "mid_band_300_999_count": 4,
+    "high_band_ge_1000_count": 40,
+    "max_base_number": 8749
+  },
+  "dossier_context": {
+    "total_pdf_pages": 76,
+    "tolentino_decrypt_found_in_pdf": false,
+    "same_codebook_sibling_pages": [
+      "p4 (folio 2, 11 Apr 1878, Bruno Patiño, Morelia — uses 1..8412 + c^s + q^s q^s)",
+      "p9 (folio 6, 9 Apr 1878, Bruno Patiño, Morelia — shares 4626, 4920, 75, c^s, q^s q^s with p4)",
+      "p14 (folio 9, 18 Apr 1878, Veracruz) and p16 (folio 11, 22 Apr 1878, Veracruz)",
+      "p15 (folio 10, 22 Apr 1878, correction note: 'El quinto numero del telegrama que comienza por 2841 debe ser 1324 y no 1341')"
+    ],
+    "candidate_crib_pairs_same_codebook": [
+      "p2 (folio 1, 12 Apr 1878, plaintext) paired adjacent to p4 (11 Apr 1878, cipher)",
+      "p8 (folio 5, 6 Apr 1878, plaintext) referenced by p9 (9 Apr 1878, cipher)"
+    ],
+    "distinct_system_note": "Pages p56-p58, p64, p66, p69, p72, and p75 use a completely separate 2-digit monoalphabetic substitution system (e.g. p56: 21.33.14.36.8...) and must NOT be conflated with Tolentino's 1..8749 codebook."
+  },
+  "source_scans": [
+    {
+      "file": "SEDENA_AH_XI_481_4_9920.pdf",
+      "bytes": 10073020,
+      "pages": 76,
+      "sha256": "51c94668f51116acd7c3755711539f36231de2c03974db8091e4fe6757ad6cfc",
+      "url": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9920.pdf"
+    }
+  ]
+}
