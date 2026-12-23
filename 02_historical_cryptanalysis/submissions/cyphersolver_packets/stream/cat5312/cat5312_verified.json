@@ -1,0 +1,315 @@
+{
+  "catalogue_id": 5312,
+  "hcportal_id": 1099,
+  "title": "Cipher postcard to Hilda Brand, 21 May 1905 (HCPortal 1099)",
+  "shelfmark": "Tobias Schrodel historical cryptographic postcard collection, HCPortal cryptogram 1099, cpc_1905-05-21_DE_Hamburg_DE_Dulken_",
+  "date_postmark_departure": "1905-05-19 (HAMBURG 19.5.05. 11-12V., green 5 Pf. Deutsches Reich stamp)",
+  "date_postmark_arrival": "1905-05-21 (DULKEN 21.5.05. 8-9V. * * C)",
+  "plaintext_header": "Hamburg ab. 10. 30.",
+  "recipient_address": "Fraulein Hilda Brand, Dulken [Rhld / alt: Krefeld], Langestr.",
+  "language_context": "German postal context; ciphertext language/system unconfirmed",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "extent": "Full unconverted 3468x2298 high-res paleographic transcription and statistical audit complete (32 symbol tokens, 21 strict distinct glyphs, 13 singletons, 0 repeated bigrams). Cryptogram remains unbroken; low IC strongly rejects simple German monoalphabetic substitution.",
+  "method": "Direct paleographic audit on unconverted 3468x2298 front/back originals with per-line and glyph-level zoom crops, Monte Carlo IC testing against German monoalphabetic text, and simulated-annealing / anchor-word checks.",
+  "paleographic_notes": [
+    "Catalogue date 21 May 1905 matches the Dulken arrival postmark (21.5.05. 8-9V.); departure postmark on the green 5 Pf. stamp reads Hamburg 19.5.05. 11-12V.",
+    "Two visually distinct V forms kept unmerged: V_plain (L1#3, L3#1) vs v_hook with curved right-top flourish (L1#5, L2#2).",
+    "Two distinct dotted-e forms kept unmerged: e_dot_below (L1#4, sharp dark dot directly underneath) vs e_dot_above (L2#13, sharp dark dot directly above).",
+    "Three distinct corner/T orientations kept unmerged: corner_TR (L2#3, ┐), corner_TL (L2#14, Γ), and perp (L2#8, L3#4, ⊥).",
+    "Two opposite arcs kept unmerged: C (L2#1, open right) vs arc_R (L2#10, L3#3, open left).",
+    "L2#7 mu_2 (2 downstrokes) vs L2#12 w_3 (3 strokes) and L2#4 y_tail vs L2#11 u_sharp kept distinct pending key recovery.",
+    "L3 exhibits a mid-height dot immediately left of L3#2 pi (absent on L1#11 pi) and a baseline period following L3#5 S_open.",
+    "api.hcportal.eu/api/v1/cryptograms/1099 returned HTTP 404; unconverted 3468x2298 media originals and 1024x679 large conversions downloaded cleanly."
+  ],
+  "prior_art_status": "No public solution or transcription located for HCPortal 1099 / Hilda Brand (Dulken).",
+  "metrics": {
+    "cards_total": 1,
+    "transcribed_lines": 3,
+    "transcribed_tokens": 32,
+    "punctuation_marks_L3": 2,
+    "distinct_glyphs_strict": 21,
+    "singleton_glyphs_strict": 13,
+    "distinct_glyphs_merged_Ve": 19,
+    "distinct_glyphs_merged_near_shapes": 16,
+    "repeated_bigrams_strict": 0,
+    "repeated_bigrams_merged_Ve": 0,
+    "mapped_plaintext_tokens": 0,
+    "index_of_coincidence_strict": 0.0302,
+    "index_of_coincidence_merged_Ve": 0.0403,
+    "index_of_coincidence_merged_near_shapes": 0.0464
+  },
+  "monte_carlo_german": {
+    "trials": 10000,
+    "seed": 19050519,
+    "german_mono_mean_ioc": 0.0763,
+    "german_mono_mean_distinct": 14.3,
+    "p_ioc_le_strict": 0.0,
+    "p_distinct_ge_strict": 0.0,
+    "p_ioc_le_merged_Ve": 0.0045,
+    "p_distinct_ge_merged_Ve": 0.003,
+    "uniform26_expected_ioc": 0.0385,
+    "interpretation": "Observed IC (0.0302 strict, 0.0403 with V/v and e_dot variants merged) sits near uniform-26 random (0.0385) and far below German monoalphabetic (0.0763, p=0.0000 strict / p=0.0045 merged), consistent with polyalphabetic, homophonic, or abbreviated encoding rather than simple German monoalphabetic substitution."
+  },
+  "negative_rule_tests": {
+    "german_mono_sa_restarts_per_variant": 100,
+    "german_mono_sa_variants": [
+      "m1 (V/v + e_dot merged, 19 syms)",
+      "m2 (+corner+mu/w merged, 17 syms)",
+      "m3 (+u/y merged, 16 syms)"
+    ],
+    "readable_plaintext_hits": [],
+    "anchor_words_tested": [
+      "LIEBE",
+      "VIELE",
+      "DEINE",
+      "MEINE",
+      "HEUTE",
+      "REISE",
+      "BEIDE",
+      "KEINE",
+      "SEINE",
+      "WEISE",
+      "LEISE"
+    ],
+    "conclusion": "No coherent German plaintext recovered under monoalphabetic SA or opening anchor checks; statistical IC profile rejects plain German monoalphabetic substitution."
+  },
+  "key_table": [
+    {
+      "glyph": "+",
+      "strict_value": "[undeciphered]",
+      "count": 4,
+      "pct": 12.5,
+      "category": "geometric",
+      "note": "Orthogonal plus/cross stroke (L1#7, L1#10, L2#6, L2#15)."
+    },
+    {
+      "glyph": "C",
+      "strict_value": "[undeciphered]",
+      "count": 1,
+      "pct": 3.12,
+      "category": "arc",
+      "note": "Right-open curved arc (L2#1; opposite orientation to arc_R)."
+    },
+    {
+      "glyph": "H",
+      "strict_value": "[undeciphered]",
+      "count": 1,
+      "pct": 3.12,
+      "category": "letter",
+      "note": "Uppercase H with horizontal crossbar (L1#6)."
+    },
+    {
+      "glyph": "J_hook",
+      "strict_value": "[undeciphered]",
+      "count": 1,
+      "pct": 3.12,
+      "category": "stylized_letter",
+      "note": "Top bar sloping down-right, descending stem ending in bottom-left loop (L1#1)."
+    },
+    {
+      "glyph": "S_open",
+      "strict_value": "[undeciphered]",
+      "count": 2,
+      "pct": 6.25,
+      "category": "letter_or_greek",
+      "note": "Curved S / final-sigma-like glyph (L1#12, L3#5 followed by baseline period)."
+    },
+    {
+      "glyph": "V_plain",
+      "strict_value": "[undeciphered]",
+      "count": 2,
+      "pct": 6.25,
+      "category": "letter_variant",
+      "note": "Sharp bottom V without right-top tail (L1#3, L3#1; kept separate from v_hook)."
+    },
+    {
+      "glyph": "X",
+      "strict_value": "[undeciphered]",
+      "count": 3,
+      "pct": 9.38,
+      "category": "geometric_or_letter",
+      "note": "Two crossing diagonal strokes (L1#2, L2#5, L2#9)."
+    },
+    {
+      "glyph": "Z_bar",
+      "strict_value": "[undeciphered]",
+      "count": 1,
+      "pct": 3.12,
+      "category": "letter",
+      "note": "German crossbarred uppercase Z (L1#9)."
+    },
+    {
+      "glyph": "arc_R",
+      "strict_value": "[undeciphered]",
+      "count": 2,
+      "pct": 6.25,
+      "category": "arc",
+      "note": "Left-open curved arc / superset-like curve (L2#10, L3#3; opposite orientation to C)."
+    },
+    {
+      "glyph": "corner_TL",
+      "strict_value": "[undeciphered]",
+      "count": 1,
+      "pct": 3.12,
+      "category": "corner_rotated",
+      "note": "Top horizontal bar extending right with left vertical stem, Γ (L2#14)."
+    },
+    {
+      "glyph": "corner_TR",
+      "strict_value": "[undeciphered]",
+      "count": 1,
+      "pct": 3.12,
+      "category": "corner_rotated",
+      "note": "Top horizontal bar extending left with right vertical stem, ┐ (L2#3)."
+    },
+    {
+      "glyph": "e_dot_above",
+      "strict_value": "[undeciphered]",
+      "count": 1,
+      "pct": 3.12,
+      "category": "dotted_letter",
+      "note": "Cursive lowercase e with detached dark dot directly above (L2#13)."
+    },
+    {
+      "glyph": "e_dot_below",
+      "strict_value": "[undeciphered]",
+      "count": 1,
+      "pct": 3.12,
+      "category": "dotted_letter",
+      "note": "Cursive lowercase e with detached dark dot directly below (L1#4)."
+    },
+    {
+      "glyph": "eta",
+      "strict_value": "[undeciphered]",
+      "count": 1,
+      "pct": 3.12,
+      "category": "greek_or_hook",
+      "note": "Arched top with long right stem hooking upward (L1#8)."
+    },
+    {
+      "glyph": "mu_2",
+      "strict_value": "[undeciphered]",
+      "count": 1,
+      "pct": 3.12,
+      "category": "greek_or_multi",
+      "note": "Two-downstroke arch glyph resembling mu/n (L2#7; kept separate from w_3)."
+    },
+    {
+      "glyph": "perp",
+      "strict_value": "[undeciphered]",
+      "count": 2,
+      "pct": 6.25,
+      "category": "corner_rotated",
+      "note": "Inverted T with horizontal base and upward stem, ⊥ (L2#8, L3#4)."
+    },
+    {
+      "glyph": "pi",
+      "strict_value": "[undeciphered]",
+      "count": 2,
+      "pct": 6.25,
+      "category": "greek",
+      "note": "Top horizontal bar with two slanted downstrokes (L1#11 bare, L3#2 preceded by mid-height dot)."
+    },
+    {
+      "glyph": "u_sharp",
+      "strict_value": "[undeciphered]",
+      "count": 1,
+      "pct": 3.12,
+      "category": "letter_variant",
+      "note": "Sharp-angled U/4-like glyph with straight right leg (L2#11; kept separate from y_tail)."
+    },
+    {
+      "glyph": "v_hook",
+      "strict_value": "[undeciphered]",
+      "count": 2,
+      "pct": 6.25,
+      "category": "letter_variant",
+      "note": "Sharp bottom V with curved right-top flourish (L1#5, L2#2; kept separate from V_plain)."
+    },
+    {
+      "glyph": "w_3",
+      "strict_value": "[undeciphered]",
+      "count": 1,
+      "pct": 3.12,
+      "category": "letter_or_multi",
+      "note": "Three-stroke cursive wave resembling w/m (L2#12; kept separate from mu_2)."
+    },
+    {
+      "glyph": "y_tail",
+      "strict_value": "[undeciphered]",
+      "count": 1,
+      "pct": 3.12,
+      "category": "letter_variant",
+      "note": "Curved cup with left-slanting descender tail (L2#4; kept separate from u_sharp)."
+    }
+  ],
+  "lines": [
+    {
+      "line_id": "L1",
+      "card_id": "hcp1099_pic",
+      "line": 1,
+      "token_count": 12,
+      "tokens_separated": "J_hook X V_plain e_dot_below v_hook H + eta Z_bar + pi S_open",
+      "raw_transcription": "J X V e. v H + eta Z + pi S",
+      "punctuation_marks": 0,
+      "status": "transcribed_undeciphered",
+      "notes": "Follows plaintext header 'Hamburg ab. 10. 30.'. L1#4 has a sharp detached dot directly below lowercase e (kept separate from L2#13 e_dot_above). L1#5 v_hook has a curved top-right flourish (kept separate from L1#3 V_plain)."
+    },
+    {
+      "line_id": "L2",
+      "card_id": "hcp1099_pic",
+      "line": 2,
+      "token_count": 15,
+      "tokens_separated": "C v_hook corner_TR y_tail X + mu_2 perp X arc_R u_sharp w_3 e_dot_above corner_TL +",
+      "raw_transcription": "C v ┐ y X + mu perp X ) u w e' Gamma +",
+      "punctuation_marks": 0,
+      "status": "transcribed_undeciphered",
+      "notes": "L2#3 corner_TR (top bar left, stem right) and L2#14 corner_TL (top bar right, stem left) are opposite orientations and kept separate from L2#8 perp. L2#7 mu_2 (2 downstrokes) vs L2#12 w_3 (3 strokes) kept distinct. L2#13 has a clear detached dot directly above lowercase e."
+    },
+    {
+      "line_id": "L3",
+      "card_id": "hcp1099_pic",
+      "line": 3,
+      "token_count": 5,
+      "tokens_separated": "V_plain pi arc_R perp S_open",
+      "raw_transcription": "V . pi ) perp S .",
+      "punctuation_marks": 2,
+      "status": "transcribed_undeciphered",
+      "notes": "Mid-height dot sits left of L3#2 pi (absent on L1#11 pi); baseline period follows L3#5 S_open. Large visual spacing separates V_plain, dot+pi, and arc_R+perp+S_open."
+    }
+  ],
+  "archive_images": [
+    {
+      "file": "pic_orig.jpg",
+      "url": "https://api.hcportal.eu/media/3357/cpc_1905-05-21_DE_Hamburg_DE_Dulken__pic.jpg",
+      "bytes": 1914174,
+      "sha256": "6fa2c0d0da558b093f3bf2a152e240c3f27344f6961f284b59102043171c2644",
+      "side": "picture (unconverted original)",
+      "size": "3468x2298"
+    },
+    {
+      "file": "adr_orig.jpg",
+      "url": "https://api.hcportal.eu/media/3358/cpc_1905-05-21_DE_Hamburg_DE_Dulken__adr.jpg",
+      "bytes": 743039,
+      "sha256": "9fc5f2e6e08d896e1f991859a2516f6e87fb8df4900513d22108c9a23b0a0cf7",
+      "side": "address (unconverted original)",
+      "size": "3468x2298"
+    },
+    {
+      "file": "pic_large.jpg",
+      "url": "https://api.hcportal.eu/media/3357/conversions/cpc_1905-05-21_DE_Hamburg_DE_Dulken__pic-large.jpg",
+      "bytes": 172322,
+      "sha256": "7006b820a92e80d2817b0e234c7650857840938cbe21d705d3e5ad10e87c50ab",
+      "side": "picture (large conversion)",
+      "size": "1024x679"
+    },
+    {
+      "file": "adr_large.jpg",
+      "url": "https://api.hcportal.eu/media/3358/conversions/cpc_1905-05-21_DE_Hamburg_DE_Dulken__adr-large.jpg",
+      "bytes": 104374,
+      "sha256": "83269323fab10b88de54317617ff63ae47cd0513a1d447f98d376d512b29981e",
+      "side": "address (large conversion)",
+      "size": "1024x679"
+    }
+  ]
+}
