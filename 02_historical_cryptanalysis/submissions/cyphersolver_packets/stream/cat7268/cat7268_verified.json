@@ -1,0 +1,236 @@
+{
+  "catalogue_id": 7268,
+  "title": "Encoded closing on the Stenay postcard to the Lemaire family, December 1905",
+  "shelfmark": "Stenay Rue des Orfevres postcard to M. et Mme Lemaire (Lille); L'Est Republicain photograph 8CE4824B-796D-4692-A440-345C249C56ED",
+  "date_context": "December 1905 (dates differ in published accounts: 23/24 Dec vs 26/27 Dec 1905)",
+  "language_context": "French (plaintext body clear; 17-letter closing ciphertext unbroken)",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "extent": "Full pixel-level paleographic audit and transcription correction complete; published 'BEBEAC' (and '16 caracteres' miscount) corrected to 'BABEAC' (17 letters). Cryptogram remains unbroken and too short for an unconstrained statistical break.",
+  "method": "Pixel-level inspection of L'Est Republicain FB1200 scan (1200x630) cross-checked against uncropped postcard image extracted from Le Petit Vert No. 160 p. 40 (1000x500), plus deterministic negative-result sweeps across classical cipher families.",
+  "signature_initials": "A.D. (clear periods after A and D; left-aligned below L2)",
+  "paleographic_corrections": [
+    "L2#2 reads A (pointed apex, splayed legs, middle crossbar, open bottom), identical to L1#7, L1#8, and L2#5, and distinct from flat-barred E at L1#3 and L2#4. Published sources misread 'BABEAC' as 'BEBEAC'.",
+    "Total ciphertext length is 17 letters (11 on L1 + 6 on L2), excluding trailing initials 'A.D.'. Le Petit Vert No. 160 p. 41 erroneously states '16 caracteres' (preventing 4x4 scytale / square reasoning).",
+    "L1#2 is V; the vertical stroke above-right is the cursive descender of 'q' in 'qu'il est' on the line above.",
+    "L1#11 reads F (vertical stem, top bar, middle bar, open base); L1#10 L's bottom horizontal foot touches the base of F (low-resolution alt reading for L1#11: E).",
+    "Line breaks on the card are 'JVETLTAATLF' / 'BABEAC' / 'A.D.', not the newspaper's word-split 'JVETLT AATLF BEBEAC AD'."
+  ],
+  "prior_art_status": "L'Est Republicain (26 Dec 2023) cited local historian Alain Cesarini's unverified Caesar guess ('Bonnes fetes de fin d'annee', wrong length). Le Petit Vert No. 160 (Dec 2024, pp. 40-41) refuted Caesar shifts and tested short Vigenere keys (LILLE, NOEL, STENAY, LEMAIRE, FETE, BONNE) and scytale without success, leaving the card unsolved.",
+  "plaintext_body_excerpt": "... a la fatigue sur le moment meme mais attrapant quelques jours apres une ... De Bonville est actuellement a l'infirmerie. Pour moi, je ne crois pas du tout sur le bon chemin pour aller rejoindre. - Nous avons un nouvel adherent a notre groupe, Paul Hespel, de Bois-Grenier pres d'Armentieres; nous en esperons d'autres d'ici peu. - Nous irons probablement a la messe de minuit; on nous y conduira peut-etre en groupe. Quant a la coquille traditionnelle...? Pour le pot de confiture, il y a de beaux jours qu'il est loin. [CIPHERTEXT] A.D.",
+  "metrics": {
+    "cards_inspected": 1,
+    "transcribed_lines": 2,
+    "transcribed_tokens": 17,
+    "distinct_glyphs_strict": 9,
+    "mapped_plaintext_tokens": 0,
+    "index_of_coincidence_strict": 0.0882,
+    "index_of_coincidence_published_bebeac": 0.0809,
+    "low_letters_A_to_F_count": 10,
+    "low_letters_L2_count": 6,
+    "pattern_strict": "ABCDEDFFDEGHFHCFI",
+    "pattern_published_bebeac": "ABCDEDFFDEGHCHCFI"
+  },
+  "negative_rule_tests": {
+    "caesar_26_hits": [],
+    "affine_pairs_tested": 312,
+    "affine_multiword_hits": [],
+    "atbash_strict": "QEVGOGZZGOUYZYVZX",
+    "atbash_published": "QEVGOGZZGOUYVYVZX",
+    "cribs_tested": 12,
+    "crib_periodic_key_hits_p1_to_p8": [],
+    "monoalphabetic_exact_crib_hits": [],
+    "pure_transposition_excluded_missing_letters": [
+      "I",
+      "N",
+      "O",
+      "R",
+      "S",
+      "U"
+    ],
+    "period_iocs_strict": {
+      "1": {
+        "avg_ioc": 0.0882,
+        "columns": [
+          "JVETLTAATLFBABEAC"
+        ]
+      },
+      "2": {
+        "avg_ioc": 0.0814,
+        "columns": [
+          "JELATFAEC",
+          "VTTALBBA"
+        ]
+      },
+      "3": {
+        "avg_ioc": 0.1333,
+        "columns": [
+          "JTALAA",
+          "VLAFBC",
+          "ETTBE"
+        ]
+      },
+      "4": {
+        "avg_ioc": 0.0833,
+        "columns": [
+          "JLTAC",
+          "VTLB",
+          "EAFE",
+          "TABA"
+        ]
+      },
+      "5": {
+        "avg_ioc": 0.2,
+        "columns": [
+          "JTFA",
+          "VABC",
+          "EAA",
+          "TTB",
+          "LLE"
+        ]
+      },
+      "6": {
+        "avg_ioc": 0.1111,
+        "columns": [
+          "JAA",
+          "VAB",
+          "ETE",
+          "TLA",
+          "LFC",
+          "TB"
+        ]
+      }
+    },
+    "additional_sweeps_negative": [
+      "Reduced alphabets (22-25 letters, I=J / U=V / drop K,W,J) + AZERTY/QWERTY shifts",
+      "Progressive linear shifts (c - a*i - b mod 26, all 676 pairs) and math sequences (Fibonacci, squares, triangular, primes)",
+      "Autokey-1 (all 26 seeds, plain and cipher)",
+      "Exhaustive period-2 Vigenere/Beaufort (676 keys each) and filtered exhaustive period-3 Vigenere/Beaufort/Variant Beaufort",
+      "Exhaustive period-4 Gronsfeld (10,000 keys) plus all 366 DDMM/MMDD dates and years 1850-1910",
+      "Beam-searched period-5 Vigenere/Beaufort and French dictionary key sweeps (Vigenere/Beaufort/Variant Beaufort/Autokey/Porta)",
+      "Bifid (standard and keyed 5x5 squares, periods 0/3-10, I=J and J=I conventions, forward and reversed)",
+      "Rail fence (2-6 rails) + Caesar, keyed alphabets (K1/K2), and running-key from the postcard's French plaintext"
+    ]
+  },
+  "key_table": [
+    {
+      "glyph": "A",
+      "strict_value": "[undeciphered]",
+      "count": 4,
+      "pct": 23.53,
+      "category": "vowel_or_letter",
+      "note": "Pointed apex, splayed legs, middle crossbar, open base (L1#7, L1#8, L2#2, L2#5)."
+    },
+    {
+      "glyph": "B",
+      "strict_value": "[undeciphered]",
+      "count": 2,
+      "pct": 11.76,
+      "category": "letter",
+      "note": "Closed two-loop uppercase B (L2#1, L2#3)."
+    },
+    {
+      "glyph": "C",
+      "strict_value": "[undeciphered]",
+      "count": 1,
+      "pct": 5.88,
+      "category": "letter",
+      "note": "Open right-facing curved C (L2#6)."
+    },
+    {
+      "glyph": "E",
+      "strict_value": "[undeciphered]",
+      "count": 2,
+      "pct": 11.76,
+      "category": "vowel_or_letter",
+      "note": "Flat top, middle, and bottom horizontal bars (L1#3, L2#4)."
+    },
+    {
+      "glyph": "F",
+      "strict_value": "[undeciphered]",
+      "count": 1,
+      "pct": 5.88,
+      "category": "letter",
+      "note": "Vertical left stem, top and middle bars, open lower-right (L1#11; alt low-res reading: E)."
+    },
+    {
+      "glyph": "J",
+      "strict_value": "[undeciphered]",
+      "count": 1,
+      "pct": 5.88,
+      "category": "letter",
+      "note": "Downward stem with bottom-left hook (L1#1)."
+    },
+    {
+      "glyph": "L",
+      "strict_value": "[undeciphered]",
+      "count": 2,
+      "pct": 11.76,
+      "category": "letter",
+      "note": "Vertical stem with bottom horizontal bar (L1#5 short foot, L1#10 wider foot abutting F)."
+    },
+    {
+      "glyph": "T",
+      "strict_value": "[undeciphered]",
+      "count": 3,
+      "pct": 17.65,
+      "category": "letter",
+      "note": "Flat top bar with central vertical stem (L1#4, L1#6, L1#9)."
+    },
+    {
+      "glyph": "V",
+      "strict_value": "[undeciphered]",
+      "count": 1,
+      "pct": 5.88,
+      "category": "letter",
+      "note": "Two converging diagonal strokes meeting at bottom point (L1#2; 'q' descender above-right is separate)."
+    }
+  ],
+  "lines": [
+    {
+      "line_id": "L1",
+      "card_id": "stenay_1905_lemaire",
+      "line": 1,
+      "token_count": 11,
+      "tokens_separated": "J V E T L T A A T L F",
+      "raw_transcription": "J V E T L T A A T L F",
+      "status": "transcribed_undeciphered",
+      "notes": "Top cipher line right of 'loin.'. Cursive 'q' descender from 'qu'il est' above passes just right of V (not part of V). L1#11 reads F (vertical stem, top and middle bars, no bottom bar); L1#10 L foot abuts base of F."
+    },
+    {
+      "line_id": "L2",
+      "card_id": "stenay_1905_lemaire",
+      "line": 2,
+      "token_count": 6,
+      "tokens_separated": "B A B E A C",
+      "raw_transcription": "B A B E A C",
+      "status": "transcribed_undeciphered",
+      "notes": "Second cipher line above 'A.D.'. L2#2 is unambiguously A (pointed apex, splayed legs, crossbar, open bottom), matching L1#7, L1#8, and L2#5, contradicting published reading 'BEBEAC'."
+    }
+  ],
+  "archive_images": [
+    {
+      "file": "photo_1703520688.jpg",
+      "url": "https://cdn-s-www.estrepublicain.fr/images/8CE4824B-796D-4692-A440-345C249C56ED/FB1200/photo-1703520688.jpg",
+      "bytes": 112728,
+      "sha256": "4c353ea694ea580c1c36195b75bea0ed23c7279a524259334c65cb380efa5fa1",
+      "side": "picture (L'Est Republicain FB1200 crop)",
+      "size": "1200x630"
+    },
+    {
+      "file": "PV160.pdf",
+      "url": "https://partage.apmeplorraine.fr/petitVert/PV160.pdf",
+      "bytes": 15828871,
+      "sha256": "344b7bdd0a6d27e39123b939bd9409b78d8e4eacb81ca0dfcddf141efad0cc06",
+      "side": "Le Petit Vert No. 160 (Dec 2024), pp. 40-41",
+      "size": "52 pages"
+    },
+    {
+      "file": "pv160_p40_img1_1000x500.png",
+      "url": "https://partage.apmeplorraine.fr/petitVert/PV160.pdf#page=40",
+      "bytes": 843436,
+      "sha256": "9a1a797d80a294200392d193a00c3c5d334003973a5775947eb9f8ec60fdba76",
+      "side": "embedded uncropped postcard extracted from PV160.pdf p. 40",
+      "size": "1000x500"
+    }
+  ]
+}

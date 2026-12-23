@@ -1,0 +1,122 @@
+#!/usr/bin/env python3
+"""Standalone verification script for Cat #7268 (Stenay postcard, Dec 1905).
+
+Works both in the working directory (with packet_manifest.json) and standalone
+in the archive mirror (using STATIC_WHITELIST fallback).
+MIT License: Copyright (c) 2026. Free to use, modify, and distribute with attribution.
+"""
+from __future__ import annotations
+
+import csv
+import json
+import sys
+from collections import Counter
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+
+STATIC_WHITELIST = [
+    "LICENSE",
+    "REPORT_cat7268.md",
+    "cat7268_verified.json",
+    "cat7268_key.tsv",
+    "cat7268_lines.tsv",
+    "replay_cat7268.py",
+    "verify_cat7268.py",
+]
+
+
+def expected_files() -> list[str]:
+    mf = HERE / "packet_manifest.json"
+    if mf.is_file():
+        data = json.loads(mf.read_text(encoding="utf-8"))
+        wl = data.get("mirror_whitelist")
+        if isinstance(wl, list) and wl:
+            return list(wl)
+    return list(STATIC_WHITELIST)
+
+
+def main() -> int:
+    errors: list[str] = []
+
+    for rel in expected_files():
+        p = HERE / rel
+        if not p.is_file() or p.stat().st_size == 0:
+            errors.append(f"missing or empty: {rel}")
+
+    if errors:
+        for e in errors:
+            print("FAIL:", e)
+        return 1
+
+    data = json.loads((HERE / "cat7268_verified.json").read_text(encoding="utf-8"))
+    if data.get("catalogue_id") != 7268:
+        errors.append("unexpected catalogue_id")
+    if data.get("verdict") != "TRAFFIC_CARD_ONLY":
+        errors.append(f"unexpected verdict: {data.get('verdict')}")
+
+    with (HERE / "cat7268_key.tsv").open("r", encoding="utf-8") as f:
+        key_rows = list(csv.DictReader(f, delimiter="\t"))
+    with (HERE / "cat7268_lines.tsv").open("r", encoding="utf-8") as f:
+        line_rows = list(csv.DictReader(f, delimiter="\t"))
+
+    tokens: list[str] = []
+    for lr in line_rows:
+        toks = lr["tokens_separated"].split()
+        if len(toks) != int(lr["token_count"]):
+            errors.append(f"line {lr['line']} token_count mismatch")
+        tokens.extend(toks)
+
+    strict_ct = "".join(tokens)
+    if strict_ct != "JVETLTAATLFBABEAC":
+        errors.append(f"unexpected strict ciphertext: {strict_ct}")
+
+    counts = Counter(tokens)
+    seen_glyphs: set[str] = set()
+    key_total = 0
+    for kr in key_rows:
+        g = kr["glyph"]
+        if g in seen_glyphs:
+            errors.append(f"duplicate glyph in key TSV: {g}")
+        seen_glyphs.add(g)
+        c = int(kr["count"])
+        if c != counts[g]:
+            errors.append(f"count mismatch for {g}: key={c} lines={counts[g]}")
+        key_total += c
+
+    if key_total != len(tokens):
+        errors.append(f"total token mismatch: key={key_total} lines={len(tokens)}")
+
+    m = data.get("metrics", {})
+    if m.get("transcribed_tokens") != len(tokens):
+        errors.append("metrics.transcribed_tokens mismatch")
+    if m.get("distinct_glyphs_strict") != len(counts):
+        errors.append("metrics.distinct_glyphs_strict mismatch")
+
+    n = len(tokens)
+    ic_calc = round(sum(c * (c - 1) for c in counts.values()) / (n * (n - 1)), 4)
+    if m.get("index_of_coincidence_strict") != ic_calc:
+        errors.append(f"IC mismatch: json={m.get('index_of_coincidence_strict')} calc={ic_calc}")
+
+    neg = data.get("negative_rule_tests", {})
+    if neg.get("caesar_26_hits"):
+        errors.append("unexpected caesar hit reported")
+    if neg.get("crib_periodic_key_hits_p1_to_p8"):
+        errors.append("unexpected periodic crib hit reported")
+    if neg.get("monoalphabetic_exact_crib_hits"):
+        errors.append("unexpected monoalphabetic exact hit reported")
+
+    if errors:
+        for e in errors:
+            print("FAIL:", e)
+        return 1
+
+    print(
+        f"PASS: cat7268 verified ({len(line_rows)} lines, {len(tokens)} tokens, "
+        f"{len(counts)} strict glyphs, IC={ic_calc}, ct={strict_ct}, verdict={data['verdict']})"
+    )
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
