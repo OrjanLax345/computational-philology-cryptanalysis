@@ -19,7 +19,7 @@
     "dispatch_stamp": "Διεκπεραιώθη τη 20 Ιανουαρίου 1922 ώρα 5½ μ.μ.",
     "encryption_stamp": "Εκρυπτογραφήθη",
     "header_note": "Κρυπτογραφικόν / Επείγον",
-    "body_greek": "Κατόπιν 3378 εμπιστευτικού εγγράφου Υπουργ. Στρατιωτικών παρακαλούμεν αντικαταστήσετε αμέσως διευθύνοντα γραφείου Σουφλίου Νικ. Κοντόν ον θέσατε διαθέσιμον stop. Τηλεγρ[αφήσατε] ενέργειάς σας.",
+    "body_greek": "Κατόπιν 3378 εμπιστευτικού εγγράφου Υπουργ. Στρατιωτικών παρακαλούμεν αντικαταστήσητε αμέσως διευθύνοντα γραφείου Σουφλίου Νικ. Κοντόν ον θέσατε διαθέσιμον stop. Τηλεγρ[αφήσατε] ενέργειάς σας.",
     "english_gloss": "Following confidential document 3378 of the Ministry of War, please immediately replace the director of the Soufli office, Nik. Kontos, whom place at [our] disposal stop. Telegraph your actions.",
     "caveat": "Exact contemporaneous archival draft matching Prot. 2476, timestamp 20/01/1922 5:30 PM, sender, recipient, doc 3378, and closing formula; however, individual code-group-to-word/syllable mappings in Διοικητικόν 1922 cannot be deterministically inverted from a single 20-group telegram (11 words vs. 20 groups) without the printed codebook or additional messages."
   },
@@ -30,7 +30,10 @@
     "url": "https://repository.ft-museum.gr/index.php/Detail/objects/43994",
     "bytes": 83190,
     "sha256": "eaa1627dd015bbe99db1de0dfff2c4a90cbc67ed91e2bacd328f4f4a585cf0bf",
-    "dimensions_px": [700, 1014]
+    "dimensions_px": [
+      700,
+      1014
+    ]
   },
   "reference_files": [
     {
@@ -71,8 +74,8 @@
     "four_digit_count": 17,
     "five_digit_count": 3,
     "total_digits": 83,
-    "digit_ic": 0.097,
-    "digit_entropy_bits": 3.2708,
+    "digit_ic": 0.0973,
+    "digit_entropy_bits": 3.2683,
     "four_digit_min": 801,
     "four_digit_max": 9431,
     "prefix3_pairs_4d": 4,
@@ -88,38 +91,173 @@
   },
   "reproduced_in_replay": {
     "groups": [
-      "2097", "0804", "5049", "6785", "08005", "8168",
-      "1334", "3372", "9431", "5819", "3372", "3448",
-      "5781", "3379", "2364", "2915", "2132", "0801",
-      "68635", "79368"
+      "2097",
+      "0804",
+      "5049",
+      "6785",
+      "08005",
+      "8168",
+      "1334",
+      "3372",
+      "9431",
+      "5819",
+      "3372",
+      "3448",
+      "5781",
+      "3379",
+      "2364",
+      "4915",
+      "2132",
+      "0801",
+      "68635",
+      "72368"
     ],
-    "five_digit_groups": ["08005", "68635", "79368"],
+    "five_digit_groups": [
+      "08005",
+      "68635",
+      "72368"
+    ],
     "digit_counts": {
-      "0": 9, "1": 8, "2": 7, "3": 14, "4": 7,
-      "5": 7, "6": 6, "7": 7, "8": 11, "9": 7
+      "0": 9,
+      "1": 8,
+      "2": 7,
+      "3": 14,
+      "4": 8,
+      "5": 7,
+      "6": 6,
+      "7": 7,
+      "8": 11,
+      "9": 6
     },
-    "cluster_080x": ["0804", "08005", "0801"],
-    "cluster_337x": ["3372", "3372", "3379"],
-    "prefix3_repeats_4d": {"080": 2, "337": 3},
-    "exact_repeats": {"3372": 2},
+    "cluster_080x": [
+      "0804",
+      "08005",
+      "0801"
+    ],
+    "cluster_337x": [
+      "3372",
+      "3372",
+      "3379"
+    ],
+    "prefix3_repeats_4d": {
+      "080": 2,
+      "337": 3
+    },
+    "exact_repeats": {
+      "3372": 2
+    },
     "pair_test_offset0_count": 41,
-    "pair_test_offset0_unique": 31,
-    "pair_test_offset0_ic": 0.0134,
+    "pair_test_offset0_unique": 30,
+    "pair_test_offset0_ic": 0.0146,
     "pair_test_offset0_max": 97,
-    "pair_test_offset1_unique": 32,
+    "pair_test_offset1_unique": 31,
     "negative_checks": {
-      "group_values_mod24": "ΚΝΚΣΞΙΟΝΩΜΝΡΧΥΝΜΦΚΥΑ",
-      "digit_sums_mod24": "ΤΝΤΓΞΩΜΠΣΩΠΥΧΨΠΣΙΚΕΚ",
+      "group_values_mod24": "ΚΝΚΣΞΙΟΝΩΜΝΡΧΥΝΥΦΚΥΙ",
+      "digit_sums_mod24": "ΤΝΤΓΞΩΜΠΣΩΠΥΧΨΠΥΙΚΕΓ",
       "last2_mod24": "ΒΕΒΞΖΦΛΑΘΥΑΑΚΘΡΠΙΒΜΦ",
       "modular_subtractions": {
-        "1922": [175, 8882, 3127, 4863, 6083, 6246, 9412, 1450, 7509, 3897, 1450, 1526, 3859, 1457, 442, 993, 210, 8879, 66713, 77446],
-        "2476": [9621, 8328, 2573, 4309, 5529, 5692, 8858, 896, 6955, 3343, 896, 972, 3305, 903, 9888, 439, 9656, 8325, 66159, 76892],
-        "3378": [8719, 7426, 1671, 3407, 4627, 4790, 7956, 9994, 6053, 2441, 9994, 70, 2403, 1, 8986, 9537, 8754, 7423, 65257, 75990]
+        "1922": [
+          175,
+          8882,
+          3127,
+          4863,
+          6083,
+          6246,
+          9412,
+          1450,
+          7509,
+          3897,
+          1450,
+          1526,
+          3859,
+          1457,
+          442,
+          2993,
+          210,
+          8879,
+          66713,
+          70446
+        ],
+        "2476": [
+          9621,
+          8328,
+          2573,
+          4309,
+          5529,
+          5692,
+          8858,
+          896,
+          6955,
+          3343,
+          896,
+          972,
+          3305,
+          903,
+          9888,
+          2439,
+          9656,
+          8325,
+          66159,
+          69892
+        ],
+        "3378": [
+          8719,
+          7426,
+          1671,
+          3407,
+          4627,
+          4790,
+          7956,
+          9994,
+          6053,
+          2441,
+          9994,
+          70,
+          2403,
+          1,
+          8986,
+          1537,
+          8754,
+          7423,
+          65257,
+          68990
+        ]
       }
     }
   },
   "additional_exploratory_sweeps": {
     "museum_repository_search": "Searched repository.ft-museum.gr for 'κρυπτογραφικό' (2 objects: 43993, 43994), 'κρυπτ' (0), 'κώδικ' (0), 'Αδριανούπολ' (0), '3378' (43995, 58890), 'Τσαλδάρης' (36 objects; nearby 44096-44130 checked, all routine clerk hirings), and adjacent IDs 43988-44000 (uncovered dossier 43992, 43995, 43996, 43997).",
     "catalogue_erratum_detected": "Object 43996/43997 (Ε17-168-1-Α/Β) is catalogued as '6η Μεραρχία' (6th Division), whereas the original typed sheet unambiguously reads 'XI ΜΕΡΑΡΧΙΑ' (11th Division, and 'IIας Μεραρχίας' in the cover note — Roman numeral confusion)."
+  },
+  "peer_review_amendment": {
+    "upstream_issue": "dbourdeau/cyphersolver#3479",
+    "group_16": "Amended 2915 -> 4915 (open-top cursive 4 with lower-left loop and detached right vertical stem, matching 4 in 9431 and 2364).",
+    "group_20": "Updated primary 79368 -> 72368 with co-equal alternate 79368 (genuinely ambiguous at 700 px; U-trough upstroke into beta-shaped 3 matches 23 in 2364, while closed top oval keeps 79368 live).",
+    "draft_e17_164_orthography": "Corrected subjunctive aorist orthography to αντικαταστήσητε (verified on obj43992_rep80243_large.jpg)."
+  },
+  "escalation_checklist": {
+    "check1_companion_folder_sweep": {
+      "status": "HIT",
+      "siblings_checked": 6,
+      "notes": "Swept museum objects 43988-44000; matched exact plaintext draft E17-164 (43992), receipt E17-165 (43993), War Ministry 3378 E17-167 (43995), and XI Division report E17-168 (43996)."
+    },
+    "check2_digit_perm_120": {
+      "status": "NOT_APPLICABLE",
+      "notes": "Variable-length 4- and 5-digit codebook groups (17x4d + 3x5d) without printed Διοικητικόν 1922 codebook."
+    },
+    "check3_block_route_transposition": {
+      "status": "NOT_APPLICABLE",
+      "notes": "Numeric codebook telegram, not alphabetic transposition."
+    },
+    "check4_sibling_target_lookup": {
+      "status": "RUN",
+      "notes": "Checked sibling Greek Διοικητικόν 1922 entries (cat #11879 shares same code family; no solved Διοικητικόν 1922 key in targets/)."
+    },
+    "check5_free_homophone_and_full_corpus": {
+      "status": "RUN",
+      "pages_available": 1,
+      "pages_transcribed": 1,
+      "notes": "Full 20-group telegram transcribed and re-audited at 8x magnification after peer review."
+    }
   }
 }
