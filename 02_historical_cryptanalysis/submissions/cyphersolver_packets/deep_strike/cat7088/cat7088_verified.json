@@ -1,0 +1,343 @@
+{
+  "schema_version": "2.0",
+  "catalogue_id": 7088,
+  "related_catalogue_ids": [
+    7089,
+    7090
+  ],
+  "title": "Zweno 1922 four-digit Soviet radiogram dossier (Cat #7088 No. 87/ch, Cat #7089 No. 12 / 84/ch, Cat #7090 No. 6)",
+  "shelfmark": "Central Military Archive (CAW-WBH), Division II NDWP, I.301.8.655, part 4, PDF pp. 56-66 (complete Zwieno folder)",
+  "date_recorded": "26-29 March 1922 (intercepts logged 29 March 1922 at Chisinau and Iasi)",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "license": "MIT",
+  "attribution": "Google Gemini (via Google Antigravity)",
+  "sources": [
+    {
+      "file": "I_301_8_655_4.pdf",
+      "url": "https://web.archive.org/web/20200703143502id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_655_4.pdf",
+      "bytes": 123333917,
+      "sha256": "5d755440bbf48d50fdcf5709bc779b71b51562975faa112f054ce579e6141661",
+      "pdf_pages_total": 120
+    },
+    {
+      "file": "p056.png",
+      "note": "Zwieno cover sheet (folio 415, red 8), rendered at 200 DPI",
+      "bytes": 18219847,
+      "sha256": "e2b446c3d2be1d17229a602373f9a468fa6fa81db42a4e7b398841b9af7777e8"
+    },
+    {
+      "file": "p057.png",
+      "note": "Chisinau copy of No. 87/ch and No. 12 (folio 416 / 362), rendered at 200 DPI",
+      "bytes": 20109652,
+      "sha256": "49cba80ff130ddc6adf73ef4949ab138abf93f90d5a3af47ec4f9c7f5925a1f9"
+    },
+    {
+      "file": "p058.png",
+      "note": "Duplicate scan of Chisinau copy of No. 87/ch and No. 12 (folio 417 / 363), rendered at 200 DPI",
+      "bytes": 21405060,
+      "sha256": "b365cec92ddd5ad705a5083606ddb28ad190ab360fe2c22dea3857b1250d8678"
+    },
+    {
+      "file": "p059.png",
+      "note": "Chisinau copy of No. 6 (Kwok Zweno Kwok, folio 418 / 364), rendered at 200 DPI",
+      "bytes": 25765228,
+      "sha256": "b51de5db73004e250017b4f74d81c4330ad7c8a921a2ce32b09f26c433408142"
+    },
+    {
+      "file": "p060.png",
+      "note": "Duplicate scan of Chisinau copy of No. 6 (folio 419 / 365), rendered at 200 DPI",
+      "bytes": 27392415,
+      "sha256": "2812afb64c74fc4ff54ab606cb86db19e533aa4bcd43e1f20ec4072bd99128a9"
+    },
+    {
+      "file": "p061.png",
+      "note": "Iasi copy of No. 87/ch and No. 12 (Sold. N. Grimalschij, folio 420 / 366), rendered at 200 DPI",
+      "bytes": 18266221,
+      "sha256": "617b7ecff6081397aa03311829a09c12ef4b85ed936e4bb4be826d7f74e2c53d"
+    },
+    {
+      "file": "p062.png",
+      "note": "Duplicate scan of Iasi copy of No. 87/ch and No. 12 (folio 421 / 367), rendered at 200 DPI",
+      "bytes": 19523977,
+      "sha256": "c015c6d43ed522ba0a7238c93b678938f0e139d208c0cc5e07c4b7fb99eee5f5"
+    },
+    {
+      "file": "p063.png",
+      "note": "Iasi copy of No. 84/ch closing tail (12 groups) and No. 6 body (folio 422 / 368), rendered at 200 DPI",
+      "bytes": 24401127,
+      "sha256": "4acf685a80811f795224997fdc05cd88baa0e7a6d5cf97fea2e3d06a6cd1bf55"
+    },
+    {
+      "file": "p064.png",
+      "note": "Iasi copy of No. 6 closing 9 groups (plus unrelated 5-digit No. 69/chf, folio 423 / 369), rendered at 200 DPI",
+      "bytes": 18853814,
+      "sha256": "37e0f67b13053e83d4bcc719470a1ac59ab6a2bd195ede601a4a873337d3a136"
+    },
+    {
+      "file": "p065.png",
+      "note": "Duplicate scan of p. 64 (folio 424 / 370), rendered at 200 DPI",
+      "bytes": 19717087,
+      "sha256": "1b4acf30f4c50e731a09cea3472b54a1f72529f149b6d2afdbc0f778eae5217f"
+    },
+    {
+      "file": "p066.png",
+      "note": "Duplicate scan of p. 63 (folio 425 / 371), rendered at 200 DPI",
+      "bytes": 20466675,
+      "sha256": "3f1decbd1c6e36f37889d6fa237efecba98fa4a6fd75633a5b9a2bd2951ff8b1"
+    }
+  ],
+  "collation": {
+    "total_raw_rows": 274,
+    "total_clean_4d_groups": 267,
+    "total_clean_2d_tokens": 534,
+    "m87_cat7088": {
+      "raw_groups": 78,
+      "clean_groups": 75,
+      "overlap": 72,
+      "exact_matches": 69,
+      "diffs": 3
+    },
+    "m12_cat7089": {
+      "raw_groups": 53,
+      "clean_groups": 52,
+      "overlap": 48,
+      "exact_matches": 42,
+      "diffs": 6,
+      "iasi_only_closing": 5
+    },
+    "m84_cat7089_tail": {
+      "raw_groups": 12,
+      "clean_groups": 12,
+      "note": "Iasi p.63/66 top 2 lines labeled No. 84/ch; forms closing 12 groups of No. 12 (52+12=64 groups matching header 64gr)."
+    },
+    "m06_cat7090": {
+      "raw_groups": 131,
+      "clean_groups": 128,
+      "overlap": 127,
+      "exact_matches": 112,
+      "diffs": 15,
+      "chisinau_only": 1,
+      "aborted_or_repeat": 3
+    }
+  },
+  "stats": {
+    "clean_4d_groups": 267,
+    "clean_2d_tokens": 534,
+    "occupied_cells_00_99": 90,
+    "empty_cells": [
+      "00",
+      "06",
+      "29",
+      "38",
+      "53",
+      "67",
+      "68",
+      "74",
+      "75",
+      "86"
+    ],
+    "expected_occupied_uniform_n534": 99.53,
+    "pair_ic_even": 0.01686,
+    "pair_ic_even_z_vs_uniform": 26.0,
+    "pair_ic_odd_phase": 0.01121,
+    "low_00_49_count": 327,
+    "low_00_49_pct": 61.24,
+    "pearson_r_hi_lo": 0.6115,
+    "cross_msg_r_87_vs_6_shift0": 0.6979,
+    "cross_msg_r_87_vs_12_shift0": 0.5846,
+    "cross_msg_r_12_vs_6_shift0": 0.4494,
+    "bigram_ic_lag1": 0.000471,
+    "bigram_ic_within_group": 0.000422,
+    "bigram_ic_across_group": 0.000522,
+    "bigram_ic_shuffled_mean": 0.000285,
+    "bigram_ic_z_vs_shuffled": 4.34,
+    "sukhotin_vc_rate": 0.6849,
+    "sukhotin_vc_z_vs_shuffled": 2.47,
+    "self_repeat_rate": 0.0075,
+    "directional_lr_csim_ge7": 0.1674,
+    "directional_bigram_asymmetry": 0.8745,
+    "top_10_cells": {
+      "18": 22,
+      "43": 21,
+      "10": 20,
+      "03": 19,
+      "49": 17,
+      "60": 14,
+      "89": 13,
+      "21": 12,
+      "32": 12,
+      "56": 12
+    },
+    "shared_opening_crib": {
+      "m87_pos_0_to_7": [
+        "21",
+        "01",
+        "43",
+        "12",
+        "34",
+        "25",
+        "32",
+        "55"
+      ],
+      "m06_pos_0_to_6": [
+        "34",
+        "43",
+        "12",
+        "60",
+        "25",
+        "32",
+        "55"
+      ],
+      "m12_pos_25_to_27": [
+        "21",
+        "01",
+        "43"
+      ],
+      "match_pattern": "43 12 [34|60] 25 32 55 (5-of-6 shared opening across No. 87/ch and No. 6)"
+    }
+  },
+  "cryptanalysis_benchmarks": {
+    "language_model": "DVP SSSR 1920-22 Russian base-30 1..4-gram LM (18,256,842 chars from swet1921/dvp.u32.gz) + 150k-char Russian space-included LM",
+    "published_soviet_keys_swept": [
+      "burja1921",
+      "crimea1920no10",
+      "karmen1922",
+      "kaspij1920",
+      "kaspij1921",
+      "klub1920",
+      "kodst1920",
+      "koza1920",
+      "krasnyj1920",
+      "kubaniec1920",
+      "kurgan1920",
+      "kwadrat1921",
+      "natisk1920",
+      "seriesg1922",
+      "sirius1921",
+      "solnze1921c1",
+      "swet1921",
+      "xviarmy1921"
+    ],
+    "published_keys_result": "0 readable plaintexts across raw, +1..99 mod 100, +(d1,d2) mod 10, and digit-swap transforms",
+    "sa_positive_controls": {
+      "clean_pure_homophonic_ic00166_n534": {
+        "lm_per_token": -1.872,
+        "total_score": -1152.64,
+        "exact_letter_accuracy": "99.8% (533/534)"
+      },
+      "space_encoded_homophonic_n534": {
+        "lm_per_token": -2.0042,
+        "total_score": -1184.65,
+        "outcome": "CRACKED (readable Russian)"
+      },
+      "real_xviarmy1921_noisy_n534": {
+        "lm_per_token": -2.7699,
+        "total_score": -1568.38,
+        "outcome": "NO_BREAK (noisy 97-cell traffic below unicity at N=534)"
+      },
+      "real_swet1921_mixed_syllabic_n534": {
+        "true_key_score": -1366.43,
+        "true_key_lm_per_char": -2.4783,
+        "locked_0_free_acc": "0/88 (spurious SA total=-1285.86 beats true key)",
+        "locked_6_free_acc": "5/82 (spurious SA total=-1324.51 beats true key)",
+        "locked_15_free_acc": "14/73 (spurious SA total=-1330.39 beats true key)",
+        "locked_30_free_acc": "31/58 (SA total=-1247.15)"
+      }
+    },
+    "zweno_actual_runs": {
+      "unconstrained_homophonic_96x5M": {
+        "lm_per_token": -2.9247,
+        "total_score": -1668.19
+      },
+      "shuffled_zweno_negative_control": {
+        "lm_per_token": -3.0083,
+        "total_score": -1707.14
+      },
+      "reversed_zweno": {
+        "lm_per_token": -2.9884,
+        "total_score": -1704.92
+      },
+      "pair_swapped_d3d4_d1d2": {
+        "lm_per_token": -2.9916,
+        "total_score": -1721.48
+      },
+      "symmetric_ab_eq_ba": {
+        "lm_per_token": -3.3675,
+        "total_score": -1935.23
+      },
+      "space_included_lm": {
+        "lm_per_token": -3.193,
+        "total_score": -1796.5
+      },
+      "robust_clipped_lm_min_m5": {
+        "lm_per_token": -2.7246,
+        "total_score": -1515.78
+      },
+      "tied_34_eq_60_only": {
+        "lm_per_token": -2.9985
+      },
+      "crib_anchored_28_russian_military_openings": {
+        "best_lm_per_token": -2.9829,
+        "worst_lm_per_token": -3.3718,
+        "readable_plaintexts": 0
+      },
+      "free_mixed_letter_syllable": {
+        "lm_per_char": -2.5466,
+        "total_score": -1302.03,
+        "vs_shuffled": -1305.48
+      }
+    },
+    "directional_asymmetry_comparison": {
+      "zweno_actual": {
+        "lr_csim": 0.1674,
+        "asym": 0.8745
+      },
+      "mixed_syl_ctrl": {
+        "lr_csim": 0.1483,
+        "asym": 0.8866
+      },
+      "pure_hom_ctrl": {
+        "lr_csim": 0.2439,
+        "asym": 0.8514
+      },
+      "xvi_real_534": {
+        "lr_csim": 0.303,
+        "asym": 0.8213
+      },
+      "zweno_shuffled": {
+        "lr_csim": 0.1265,
+        "asym": 0.8851
+      }
+    }
+  },
+  "escalation_checklist": {
+    "check1_companion_folder_sweep": {
+      "status": "HIT",
+      "notes": "Swept all 120 pages of I_301_8_655_4.pdf (alphabetically organized: Zena..Zugner..Zwieno pp. 56-66..Zwiezda p. 68). Recovered and cross-collated the entire Zwieno dossier: p. 56 cover, pp. 57-58 & 61-62 (No. 87/ch #7088 + No. 12 #7089), pp. 59-60 & 63-66 (No. 6 #7090 + No. 84/ch closing 12 groups of No. 12 on p. 63/66). Also checked catalogue/issues indexes and TOCs of I_301_8_631_1..5 (485 pp., 1919-20 keybooks) and I_301_8_648_1 (130 pp.): #7088/#7089/#7090 comprise all surviving Zweno traffic."
+    },
+    "check2_digit_perm_120": {
+      "status": "RUN",
+      "notes": "Ran escalation_checks.py digit-perm on all 267 clean 4-digit groups (24 permutations): all 4 positions span 0-9, pos_unique_counts=[10,10,10,10], best/identity ABCD; no restricted-band transposition. Even-phase (d1d2,d3d4) IC=0.01686 vs odd-phase (d2d3,d4d1) IC=0.01121 confirms fixed 2-digit boundaries, and flat periodic IC across P=2..20 rules out periodic additive superencipherment."
+    },
+    "check3_block_route_transposition": {
+      "status": "NOT_APPLICABLE",
+      "notes": "Fixed 2-digit 00..99 numeric table with peak sequential bigram IC at lag=1 (0.000471, z=+4.34 vs shuffled) and equal within-group (0.000422) vs across-group (0.000522) bigram IC, ruling out columnar or block-route transposition."
+    },
+    "check4_sibling_target_lookup": {
+      "status": "HIT",
+      "notes": "Matched and swept 18 published 1920-22 Soviet/Polish cipher tables (burja1921, crimea1920no10, karmen1922, kaspij1920/21, klub1920, kodst1920, koza1920, krasnyj1920, kubaniec1920, kurgan1920, kwadrat1921, natisk1920, seriesg1922, sirius1921, solnze1921c1, swet1921, xviarmy1921) under raw, mod-100, digit-wise mod-10, and swap transforms: 0 hits. Confirmed Zweno (March 1922) is a distinct unpublished 2-digit Russian table."
+    },
+    "check5_free_homophone_and_full_corpus": {
+      "status": "RUN",
+      "pages_available": 11,
+      "pages_transcribed": 11,
+      "notes": "All 11 pages of the Zwieno folder (PDF pp. 56-66, including cover and duplicate scans) inspected and all 4 intercepts cross-collated into 267 clean 4-digit groups (534 two-digit tokens). Calibrated 24-thread C++ SA cracked clean pure-homophonic controls (99.8% at IC=0.01658; space-encoded control cracked) yet failed on Zweno across unconstrained, reversed, pair-swapped, symmetric, space-LM, robust-clipped, tied 34==60, and 28 crib-anchored military openings. Directional asymmetry (LR_csim=0.1674, asym=0.8745) and occupancy/low-half skew match Swet/Burja-class mixed letter+syllable tables; a matched N=534 real Swet 1921 benchmark proved sub-unicity (0/88 free accuracy unlocked; 5/82 with 6 top cells locked; 14/73 with 15 locked) with spurious keys scoring above ground truth."
+    }
+  },
+  "escalation_nomination": {
+    "nominate": false,
+    "priority": "NONE",
+    "hook_type": "none",
+    "evidence": "Deep-dive archival harvest and calibrated 24-thread C++ cryptanalysis exhausted all 534 clean 2-digit tokens across #7088/#7089/#7090. Zweno is proven to be an unpublished unshifted Swet/Burja-class mixed letter+syllable (or high-noise homophonic) 2-digit Russian table strictly below unicity at N=534; decipherment requires either locating additional Zweno intercepts outside I.301.8.655/4 or an archival key sheet."
+  }
+}
