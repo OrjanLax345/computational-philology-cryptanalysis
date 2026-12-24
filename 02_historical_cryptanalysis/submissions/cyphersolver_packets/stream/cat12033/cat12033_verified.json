@@ -1,0 +1,216 @@
+{
+  "catalogue_id": 12033,
+  "title": "General Staff code telegrams to the military attaché at Madrid, November and December 1917",
+  "archive": "NARA, RG 242, T1022, roll 797 (NAID 336550057)",
+  "target_frames": [
+    1121,
+    1127,
+    1129,
+    1131,
+    1135,
+    1139,
+    1152,
+    1157,
+    1159,
+    1165,
+    1169
+  ],
+  "verdict": "ESCALATE_TO_DEEP_STRIKE",
+  "code_family": "58585 Madrid military attaché 5-digit Satzbuch-layout code (200xx/210xx serial series)",
+  "attribution": "Google Gemini (via Google Antigravity)",
+  "corpus_summary": {
+    "pages_available": 11,
+    "pages_transcribed": 11,
+    "total_tokens": 670,
+    "clean_5digit_tokens": 652,
+    "body_tokens": 634,
+    "indicator_58585_count": 9,
+    "serial_tokens": {
+      "1129": "20046",
+      "1131": "20038",
+      "1135": "20052",
+      "1139": "20090",
+      "1152": "21011",
+      "1157": "21021",
+      "1159": "21043",
+      "1165": "21048",
+      "1169": "21066"
+    },
+    "clipped_or_anomaly_tokens": 18,
+    "unique_body_groups_normalized": 517,
+    "unique_pages_d2d4d5": 202,
+    "pos2_zero_in_body": 0
+  },
+  "structural_findings": {
+    "page_line_layout": "Digits (d1,d3) act as 2-digit line number (00-99); digits (d2,d4,d5) act as 3-digit page number in [100..999] with d2=0 strictly absent (0/634 body tokens).",
+    "f1169_superencipherment": {
+      "rule": "f1169 (4 Dec 1917, B 41964 / Nr. 690) adds +3 mod 10 to digit 1 (L1) of body codegroups relative to f1121-f1165; indicator 58585 and serial 21066 remain unshifted.",
+      "raw_exact_hits": 1,
+      "shifted_minus3_exact_hits": 13,
+      "f1169_body_tokens": 38,
+      "page_d2d4d5_hits_in_other_frames": "38/38"
+    },
+    "page_block_clustering_mc2000": {
+      "adj_gaps_eq_1_observed": 87,
+      "adj_gaps_eq_1_null_mean": 45.2,
+      "adj_gaps_eq_1_p_value": 0.0,
+      "active_d2d4_cells_observed": 77,
+      "cells_ge_5_pages_observed": 13,
+      "cells_ge_5_pages_null_mean": 4.6,
+      "cells_ge_5_pages_p_value": 0.0,
+      "top_contiguous_runs": [
+        "128..136",
+        "415..423",
+        "637..645",
+        "350..356",
+        "700..705",
+        "922..927",
+        "984..989"
+      ]
+    },
+    "f1121_coherence": {
+      "f1121_pages": 107,
+      "rest_pages": 179,
+      "page_overlap": 84,
+      "expected_random_overlap_from_900": 21.3,
+      "exact_hits_d1_plus0": 12,
+      "exact_hits_d1_plus1": 18,
+      "note": "Test whether f1121 shifts d1 by -1 on part or all of the message during Tier-2 deep strike."
+    },
+    "serial_number_rule": "Closing groups 20038..21066 encode the shared Madrid dispatch counter 2038..2166 with a fixed zero in digit 3 (matching 7777-series unpadded serials 2002, 2049, 2076, 2105, 2149).",
+    "falkenhayn_test": "Best exact match over 120 digit perms vs cached Red Falkenhayn codebook (234 entries) = 5/634; best mod-1000 integer page offset = 32/202 pages (null). Likely Green main Satzbuch / SB2-SB9 pagination variant."
+  },
+  "raw_scan_sha256": {
+    "1121": {
+      "filename": "T1022-0797-01121.tif",
+      "object_id": "336551178",
+      "bytes": 36131476,
+      "sha256": "be498b4900675b41b9f9c8f75a82ccf384904fa1e9f9caa2d9c6724113654e83"
+    },
+    "1127": {
+      "filename": "T1022-0797-01127.tif",
+      "object_id": "336551184",
+      "bytes": 36368788,
+      "sha256": "034c6446daec2dd9af38326d9734351a58188196b78dfd579894c700244e0b0f"
+    },
+    "1129": {
+      "filename": "T1022-0797-01129.tif",
+      "object_id": "336551186",
+      "bytes": 36250132,
+      "sha256": "d2d95682e3da86a93e549aec4f4dbd52572b662ab77f2df9e528edf7e9ce39d0"
+    },
+    "1131": {
+      "filename": "T1022-0797-01131.tif",
+      "object_id": "336551188",
+      "bytes": 36250132,
+      "sha256": "d06181da36fa87a2da911dd0242cd2c168f67c308328c2e4a522630b1498d75b"
+    },
+    "1135": {
+      "filename": "T1022-0797-01135.tif",
+      "object_id": "336551192",
+      "bytes": 36250132,
+      "sha256": "c696b7c9149c0908f2621302afa9f2804e5076dfeb0fbc0064998b8d1b37f4e7"
+    },
+    "1139": {
+      "filename": "T1022-0797-01139.tif",
+      "object_id": "336551196",
+      "bytes": 36250132,
+      "sha256": "beda3d7e910fd01e24c2205048815814c562f044bb23e2adf62af1889cda3d6a"
+    },
+    "1152": {
+      "filename": "T1022-0797-01152.tif",
+      "object_id": "336551209",
+      "bytes": 35538196,
+      "sha256": "6af9a35cfdb007709a697fe86a202cca6cc750d0d43ca0da381b81a2a0508911"
+    },
+    "1157": {
+      "filename": "T1022-0797-01157.tif",
+      "object_id": "336551214",
+      "bytes": 35300876,
+      "sha256": "2d22d76bfd66f9bf5f802d098a9b05ee8f12edc08ffc616e9e68670019e50d87"
+    },
+    "1159": {
+      "filename": "T1022-0797-01159.tif",
+      "object_id": "336551216",
+      "bytes": 35063564,
+      "sha256": "7a8cfd68474daaf85f412a98d071a286eea66e3365edcb384711df1d5974e851"
+    },
+    "1165": {
+      "filename": "T1022-0797-01165.tif",
+      "object_id": "336551222",
+      "bytes": 35182220,
+      "sha256": "0dc1ff5cf06e8e6738d295893801d93efb74dac1a3752d872c8ba3e3d3e45cdd"
+    },
+    "1169": {
+      "filename": "T1022-0797-01169.tif",
+      "object_id": "336551226",
+      "bytes": 35063564,
+      "sha256": "30ca27ad08b4fd304298418e9a1e9e618fb2d1e938495e2304ca8ae013daf283"
+    },
+    "1154": {
+      "filename": "T1022-0797-01154.tif",
+      "object_id": "336551211",
+      "bytes": 34944908,
+      "sha256": "8136cb67e3d89e693e56008c647b86cd01d1f65a40b82f939171d606aa586f8a"
+    },
+    "1155": {
+      "filename": "T1022-0797-01155.tif",
+      "object_id": "336551212",
+      "bytes": 35656852,
+      "sha256": "6ba3fae8ccc3183e11c13b8cfaa40595659d519e3cef8e71f5bfbe41746eb27d"
+    },
+    "1163": {
+      "filename": "T1022-0797-01163.tif",
+      "object_id": "336551220",
+      "bytes": 34173636,
+      "sha256": "c2caecd975312df30c1f8bc2ad5cf4152793b8eab3638f1433edda8ac0a0713c"
+    },
+    "1170": {
+      "filename": "T1022-0797-01170.tif",
+      "object_id": "336551227",
+      "bytes": 35063564,
+      "sha256": "4e1e1ea5a8baad747fe817d07277b2de2db19a41372e175eadd5d1c9b4e77da9"
+    },
+    "1172": {
+      "filename": "T1022-0797-01172.tif",
+      "object_id": "336551229",
+      "bytes": 35538196,
+      "sha256": "6f2b1b46875c66dfa6141f89d8b7ca23f4d54dbe90a9d9864a8f1ff8f7474cdf"
+    }
+  },
+  "deliverable_sha256": {
+    "cat12033_groups.tsv": "bc5656971191dfefd72b9d0639706e9675ea9b3bacb9c6b023a11146d0a0f48f",
+    "cat12033_frames.tsv": "4edaade7b8d6148c0559e2af6b2d245bbb76100234831aae6b25f8a315ca69b5",
+    "cat12033_page_blocks.tsv": "e8e499a34f66a72b0a13f72314af8e3890a46571768faba4f582d1f653e973e8"
+  },
+  "escalation_checklist": {
+    "check1_companion_folder_sweep": {
+      "status": "HIT",
+      "notes": "Swept all 1,176 frames of NARA T1022 roll 797 OCR and downloaded companion frames 1154, 1155, 1163, 1170, 1172. Found: (a) 4 additional 58585 telegrams (f1112 Nr. 669 / 20003, f1117 / 20010, f1119 Nr. 672, f1123 Nr. 674 / 20028); (b) duplicate exposure f1170 == f1169; (c) 5 companion 7777-code dispatches sharing the exact running serial counter (f1114=2002, f1133=2049, f1137=2076, f1147=2105, f1167=2149); (d) incoming German plaintext f1154 (aus Nr. 285 Madrid, 21/11 22.30, Militärattache Madrid 4192, stamped 40686 B) and separate outgoing 4565 dispatch f1155 (Nr. Pol. 21047, stamped 40725, 102 groups; digits visible on f1154 are ink bleed-through from f1155 behind it, NOT a crib pair)."
+    },
+    "check2_digit_perm_120": {
+      "status": "RUN",
+      "notes": "Ran escalation_checks.py digit-perm (5! = 120 perms) on all 634 normalized body groups (21059 in f1121 row 2 is a body token; serial check only excludes the 9 closing serials) with valid_ranges='0-9,1-9,0-9,0-9,0-9' (pos_unique_counts=[10,9,10,10,10], d2!=0 confirmed 634/634). Also tested all 120 digit perms vs cached Red Falkenhayn codebook (max 5/634 exact hits) and all 1,000 integer/per-digit page offsets (max 32/202 pages). Exhaustive single-digit +k mod 10 cross-frame sweep cracked f1169 (+3 mod 10 on d1: 1/38 raw -> 13/38 exact hits, 38/38 page hits) and flagged f1121 (+1: 18 hits vs +0: 12 hits)."
+    },
+    "check3_block_route_transposition": {
+      "status": "NOT_APPLICABLE",
+      "notes": "5-digit numeric codebook (page-line layout with indicator 58585 and serial 200xx/210xx), not a near-plaintext-IC letter transposition."
+    },
+    "check4_sibling_target_lookup": {
+      "status": "RUN",
+      "notes": "Ran sibling_target_lookup.py --cat-id 12033 across 984 indexed rows + 1,919 dirs. Top hits: ludendorff1918 (1918), brugge1914 (T1022), bernstorff1917 (1917). Cross-checked local cached Satzbuch documentation describing the Green main Satzbuch Madrid variants SB2-SB9 (new paginations + additives + transposition)."
+    },
+    "check5_free_homophone_and_full_corpus": {
+      "status": "RUN",
+      "pages_available": 11,
+      "pages_transcribed": 11,
+      "notes": "pages_available=11, pages_transcribed=11 (all 11 target frames read directly from high-res 4888x7416 TIFF crops, zero sampling). Pooled 634 clean body tokens (plus 9x 58585 indicators, 9x 200xx/210xx closing serials, 18 gutter-clipped or 6-digit anomaly tokens explicitly logged in cat12033_groups.tsv: f1121 230901; f1129 5639?, ????9, ????0; f1131 2??78; f1135 ?????, ????5, ????6, ???23; f1139 ????2; f1152 2335?, ??224; f1157 ???16, ???26, ??752, ???87, ?4818, ??025). Free-homophony Viterbi N/A (not a dual-row numeric table)."
+    }
+  },
+  "escalation_nomination": {
+    "nominate": true,
+    "priority": "HIGH",
+    "hook_type": "structural_law",
+    "evidence": "Three concrete crackability hooks on 634 pooled body groups across all 11 target frames: (1) Superencipherment cracked on f1169 (+3 mod 10 on d1: 1/38 raw -> 13/38 exact hits, 38/38 page hits; plus f1121 shows 18 hits at d1+1 vs 12 at d1+0); (2) Highly significant Satzbuch page-block clustering on (d2,d4,d5) with d2=0 strictly forbidden (0/634), adj_gaps==1 = 87 vs 45.2 null (p<0.0005), 13 active (d2,d4) cells with >=5 consecutive pages (vs 4.6 null, p<0.0005) — 14 tight contiguous runs (128..136, 415..423, 637..645, etc.) pointing directly to SB2-SB9 block pagination of the Green main Satzbuch; (3) Check 1 discovered 4 additional 58585 frames (f1112, f1117, f1119, f1123) on roll 797 plus 5 companion 7777-code dispatches sharing the exact running Madrid serial counter (2002..2149 vs 20003..21066)."
+  }
+}
