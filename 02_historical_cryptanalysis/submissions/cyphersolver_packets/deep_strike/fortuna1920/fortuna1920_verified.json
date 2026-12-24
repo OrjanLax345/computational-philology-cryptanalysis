@@ -1,0 +1,912 @@
+{
+  "schema_version": "fortuna1920_verified_v1",
+  "track_id": "fortuna1920",
+  "verdict": "VERIFIED_ARCHIVAL_KEY_READING",
+  "attribution": "Analysis and transcription assisted by Google Gemini (via Google Antigravity)",
+  "license": "MIT",
+  "source_artifacts": [
+    {
+      "file": "I_301_8_631_5.pdf",
+      "archive_ref": "CAW-WBH, Division II NDWP, I.301.8.631 part 5, PDF p. 30 (folio 430, Key Nr. 34)",
+      "bytes": 96554477,
+      "sha256": "62f091e58766f2c13db196ade811df0e3423409fdf12ce16d227f36a48ae9c6a"
+    },
+    {
+      "file": "I_301_8_648_1.pdf",
+      "archive_ref": "CAW-WBH, Division II NDWP, I.301.8.648 part 1, PDF pp. 82-84 and pp. 86-87 (folios 74-76, 78-79)",
+      "bytes": 133014672,
+      "sha256": "be7eaa83dbbcb148cbe6689599556facd49825f7cdc06d3038de808e7a21c386"
+    }
+  ],
+  "prior_work_audit": {
+    "cyphersolver_catalogue_status": "Uncatalogued in catalogue.json (only pp. 3, 24-25, 85 of I.301.8.648/1 are catalogued as IDs 7077, 7079, 7081). Mentioned without key name or transcription in research/hunt_2026-12-23/wbh_rest/README.md.",
+    "contemporary_polish_decipherments": "Present on all Fortuna pages (pp. 79-80, 82, 83-84, 86-87) as contemporary Polish red-ink (and purple-pencil on pp. 79-80) interlinear Russian glosses, with red X cancellation marks on pp. 79, 82, 83, 86.",
+    "neighboring_pages_78_92": {
+      "p78": "July 1920 NATISK intercept (folio 70)",
+      "p79_p80": "Third independent reception of the 8 April 1920 Fortuna summary (Szepetówka relay 288, nr 204, folios 71-72), continuing past дороги on p. 80 with heavy interference",
+      "p81": "July 1920 NATISK intercept (folio 73)",
+      "p82": "Fortuna reception (Szepetówka relay 287, nr 199, folio 74) — transcribed and decoded here as M2_p82",
+      "p83_p84": "Fortuna reception (2nd Army relay 618, nr 180, folios 75-76) — primary complete reading transcribed and decoded here as M1_p83_p84",
+      "p85": "Catalogue ID 7081 (Równe relay 563, folio 77) — NOT plain Fortuna; separate open target",
+      "p86_p87": "Second distinct Fortuna message (7 April 1920, 20:44, nr 187, 15th Div relay 123, folios 78-79) — transcribed and decoded here as M3_p86_p87",
+      "p88_p92": "July 1920 NATISK intercepts (folios 80-84, dated 7-8 July 1920)"
+    },
+    "issue_3502_invitation": "Prepared in direct response to the maintainer's invitation on dbourdeau/cyphersolver Issue #3502 to document the Fortuna sheet (I.301.8.631/5 p. 30) as the key of I.301.8.648/1 pp. 82-87 with key table, ciphertext, and full reading."
+  },
+  "key_sheet_summary": {
+    "archive_ref": "CAW-WBH I.301.8.631/5, PDF p. 30 (folio 430, Key Nr. 34)",
+    "title": "\"Fortuna\" 17 Kawdywizji",
+    "solver_note": "Rozw. przez por. Kowalewskiego d. 31/III 1920. Rozwiązany w przeciągu 3 minut.",
+    "archival_cells_total": 30,
+    "attested_ge_2x_count": 24,
+    "attested_ge_2x_codes": [
+      "01",
+      "03",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "19",
+      "21",
+      "23",
+      "24",
+      "31",
+      "32",
+      "36",
+      "41",
+      "42",
+      "51",
+      "61",
+      "63",
+      "71",
+      "91"
+    ],
+    "attested_1x_count": 3,
+    "attested_1x_codes": [
+      "30",
+      "72",
+      "82"
+    ],
+    "unattested_0x_count": 3,
+    "unattested_0x_codes": [
+      "27",
+      "28",
+      "66"
+    ],
+    "pad_00_count": 14
+  },
+  "corpus_totals": {
+    "messages_count": 3,
+    "distinct_dispatches_count": 2,
+    "cipher_groups": 186,
+    "cipher_digits": 923,
+    "decoded_pairs": 447,
+    "mapped_archival_pairs": 417,
+    "pad_00_pairs": 14,
+    "unmapped_slip_pairs": 16,
+    "archival_hit_rate": 0.9642,
+    "unmapped_breakdown": {
+      "04": 1,
+      "18": 1,
+      "22": 3,
+      "34": 1,
+      "44": 2,
+      "46": 1,
+      "49": 1,
+      "52": 1,
+      "62": 2,
+      "64": 1,
+      "81": 1,
+      "96": 1
+    }
+  },
+  "per_code_counts": {
+    "00": {
+      "value": ".",
+      "total": 14,
+      "M1_p83_p84": 5,
+      "M2_p82": 5,
+      "M3_p86_p87": 4
+    },
+    "01": {
+      "value": "з",
+      "total": 9,
+      "M1_p83_p84": 2,
+      "M2_p82": 4,
+      "M3_p86_p87": 3
+    },
+    "03": {
+      "value": "я",
+      "total": 13,
+      "M1_p83_p84": 7,
+      "M2_p82": 4,
+      "M3_p86_p87": 2
+    },
+    "10": {
+      "value": "а",
+      "total": 42,
+      "M1_p83_p84": 24,
+      "M2_p82": 13,
+      "M3_p86_p87": 5
+    },
+    "11": {
+      "value": "-",
+      "total": 3,
+      "M1_p83_p84": 2,
+      "M2_p82": 0,
+      "M3_p86_p87": 1
+    },
+    "12": {
+      "value": "б",
+      "total": 10,
+      "M1_p83_p84": 6,
+      "M2_p82": 3,
+      "M3_p86_p87": 1
+    },
+    "13": {
+      "value": "в",
+      "total": 32,
+      "M1_p83_p84": 16,
+      "M2_p82": 11,
+      "M3_p86_p87": 5
+    },
+    "14": {
+      "value": "п",
+      "total": 13,
+      "M1_p83_p84": 6,
+      "M2_p82": 4,
+      "M3_p86_p87": 3
+    },
+    "15": {
+      "value": "г",
+      "total": 8,
+      "M1_p83_p84": 4,
+      "M2_p82": 3,
+      "M3_p86_p87": 1
+    },
+    "16": {
+      "value": "р",
+      "total": 19,
+      "M1_p83_p84": 11,
+      "M2_p82": 8,
+      "M3_p86_p87": 0
+    },
+    "17": {
+      "value": "с",
+      "total": 15,
+      "M1_p83_p84": 8,
+      "M2_p82": 5,
+      "M3_p86_p87": 2
+    },
+    "19": {
+      "value": "т",
+      "total": 24,
+      "M1_p83_p84": 11,
+      "M2_p82": 9,
+      "M3_p86_p87": 4
+    },
+    "21": {
+      "value": "и",
+      "total": 31,
+      "M1_p83_p84": 13,
+      "M2_p82": 13,
+      "M3_p86_p87": 5
+    },
+    "23": {
+      "value": "д",
+      "total": 34,
+      "M1_p83_p84": 15,
+      "M2_p82": 11,
+      "M3_p86_p87": 8
+    },
+    "24": {
+      "value": "е",
+      "total": 45,
+      "M1_p83_p84": 19,
+      "M2_p82": 16,
+      "M3_p86_p87": 10
+    },
+    "27": {
+      "value": "у",
+      "total": 0,
+      "M1_p83_p84": 0,
+      "M2_p82": 0,
+      "M3_p86_p87": 0
+    },
+    "28": {
+      "value": "ф",
+      "total": 0,
+      "M1_p83_p84": 0,
+      "M2_p82": 0,
+      "M3_p86_p87": 0
+    },
+    "30": {
+      "value": "х",
+      "total": 1,
+      "M1_p83_p84": 0,
+      "M2_p82": 0,
+      "M3_p86_p87": 1
+    },
+    "31": {
+      "value": "к",
+      "total": 11,
+      "M1_p83_p84": 6,
+      "M2_p82": 3,
+      "M3_p86_p87": 2
+    },
+    "32": {
+      "value": "м",
+      "total": 13,
+      "M1_p83_p84": 8,
+      "M2_p82": 3,
+      "M3_p86_p87": 2
+    },
+    "36": {
+      "value": "ж",
+      "total": 5,
+      "M1_p83_p84": 1,
+      "M2_p82": 2,
+      "M3_p86_p87": 2
+    },
+    "41": {
+      "value": "ц",
+      "total": 6,
+      "M1_p83_p84": 1,
+      "M2_p82": 1,
+      "M3_p86_p87": 4
+    },
+    "42": {
+      "value": "н",
+      "total": 18,
+      "M1_p83_p84": 8,
+      "M2_p82": 8,
+      "M3_p86_p87": 2
+    },
+    "51": {
+      "value": "л",
+      "total": 10,
+      "M1_p83_p84": 4,
+      "M2_p82": 5,
+      "M3_p86_p87": 1
+    },
+    "61": {
+      "value": "ч",
+      "total": 2,
+      "M1_p83_p84": 1,
+      "M2_p82": 1,
+      "M3_p86_p87": 0
+    },
+    "63": {
+      "value": "о",
+      "total": 37,
+      "M1_p83_p84": 19,
+      "M2_p82": 12,
+      "M3_p86_p87": 6
+    },
+    "66": {
+      "value": "г",
+      "total": 0,
+      "M1_p83_p84": 0,
+      "M2_p82": 0,
+      "M3_p86_p87": 0
+    },
+    "71": {
+      "value": "ш",
+      "total": 4,
+      "M1_p83_p84": 1,
+      "M2_p82": 2,
+      "M3_p86_p87": 1
+    },
+    "72": {
+      "value": "ы",
+      "total": 1,
+      "M1_p83_p84": 1,
+      "M2_p82": 0,
+      "M3_p86_p87": 0
+    },
+    "82": {
+      "value": "ы",
+      "total": 1,
+      "M1_p83_p84": 0,
+      "M2_p82": 1,
+      "M3_p86_p87": 0
+    },
+    "91": {
+      "value": "ь",
+      "total": 10,
+      "M1_p83_p84": 5,
+      "M2_p82": 3,
+      "M3_p86_p87": 2
+    }
+  },
+  "messages": {
+    "M1_p83_p84": {
+      "cipher_groups": 87,
+      "cipher_5d": 86,
+      "cipher_4d": 1,
+      "separators": 4,
+      "preamble_4d": 14,
+      "interference": 0,
+      "cipher_digits": 434,
+      "decoded_pairs": 213,
+      "mapped_archival_pairs": 199,
+      "pad_00_pairs": 5,
+      "unmapped_slip_pairs": 9,
+      "archival_hit_rate": 0.9577,
+      "unmapped_breakdown": {
+        "18": 1,
+        "22": 1,
+        "34": 1,
+        "44": 1,
+        "46": 1,
+        "52": 1,
+        "62": 1,
+        "64": 1,
+        "81": 1
+      },
+      "joined_raw_decode": "оперсводкаштабасемнадцатоикавдикавдаббвадевятичасамвосьмогоапре[52?]яод-ндевятьдванольгода[00]{0} | картадесятьверствд[22?]-ме{0} | поло[46?]ениебезб[44?]ремен[00] | [64?]вбовнои[81?]таи | {6}игдвакавалериискои[00]{0} | семьапр[34?]ляпереведен[00] | из{0} | житомиравмтроян[62?]т{0} | погода[18?]ырая[00]{0} | до{1}",
+      "segments": [
+        {
+          "msg_id": "M1_p83_p84",
+          "segment_id": "M1_S01",
+          "pages": [
+            83
+          ],
+          "phase_offset": 0,
+          "group_count": 35,
+          "digit_count": 175,
+          "pair_count": 87,
+          "mapped_pairs": 85,
+          "pad_pairs": 1,
+          "unmapped_pairs": 1,
+          "raw_decode": "оперсводкаштабасемнадцатоикавдикавдаббвадевятичасамвосьмогоапре[52?]яод-ндевятьдванольгода[00]{0}"
+        },
+        {
+          "msg_id": "M1_p83_p84",
+          "segment_id": "M1_S02",
+          "pages": [
+            83
+          ],
+          "phase_offset": 0,
+          "group_count": 9,
+          "digit_count": 45,
+          "pair_count": 22,
+          "mapped_pairs": 21,
+          "pad_pairs": 0,
+          "unmapped_pairs": 1,
+          "raw_decode": "картадесятьверствд[22?]-ме{0}"
+        },
+        {
+          "msg_id": "M1_p83_p84",
+          "segment_id": "M1_S03",
+          "pages": [
+            83,
+            84
+          ],
+          "phase_offset": 0,
+          "group_count": 8,
+          "digit_count": 40,
+          "pair_count": 20,
+          "mapped_pairs": 17,
+          "pad_pairs": 1,
+          "unmapped_pairs": 2,
+          "raw_decode": "поло[46?]ениебезб[44?]ремен[00]"
+        },
+        {
+          "msg_id": "M1_p83_p84",
+          "segment_id": "M1_S04a",
+          "pages": [
+            84
+          ],
+          "phase_offset": 0,
+          "group_count": 5,
+          "digit_count": 24,
+          "pair_count": 12,
+          "mapped_pairs": 10,
+          "pad_pairs": 0,
+          "unmapped_pairs": 2,
+          "raw_decode": "[64?]вбовнои[81?]таи"
+        },
+        {
+          "msg_id": "M1_p83_p84",
+          "segment_id": "M1_S04b",
+          "pages": [
+            84
+          ],
+          "phase_offset": 1,
+          "group_count": 8,
+          "digit_count": 40,
+          "pair_count": 19,
+          "mapped_pairs": 18,
+          "pad_pairs": 1,
+          "unmapped_pairs": 0,
+          "raw_decode": "{6}игдвакавалериискои[00]{0}"
+        },
+        {
+          "msg_id": "M1_p83_p84",
+          "segment_id": "M1_S05",
+          "pages": [
+            84
+          ],
+          "phase_offset": 0,
+          "group_count": 8,
+          "digit_count": 40,
+          "pair_count": 20,
+          "mapped_pairs": 18,
+          "pad_pairs": 1,
+          "unmapped_pairs": 1,
+          "raw_decode": "семьапр[34?]ляпереведен[00]"
+        },
+        {
+          "msg_id": "M1_p83_p84",
+          "segment_id": "M1_S06a",
+          "pages": [
+            84
+          ],
+          "phase_offset": 0,
+          "group_count": 1,
+          "digit_count": 5,
+          "pair_count": 2,
+          "mapped_pairs": 2,
+          "pad_pairs": 0,
+          "unmapped_pairs": 0,
+          "raw_decode": "из{0}"
+        },
+        {
+          "msg_id": "M1_p83_p84",
+          "segment_id": "M1_S06b",
+          "pages": [
+            84
+          ],
+          "phase_offset": 0,
+          "group_count": 7,
+          "digit_count": 35,
+          "pair_count": 17,
+          "mapped_pairs": 16,
+          "pad_pairs": 0,
+          "unmapped_pairs": 1,
+          "raw_decode": "житомиравмтроян[62?]т{0}"
+        },
+        {
+          "msg_id": "M1_p83_p84",
+          "segment_id": "M1_S07",
+          "pages": [
+            84
+          ],
+          "phase_offset": 0,
+          "group_count": 5,
+          "digit_count": 25,
+          "pair_count": 12,
+          "mapped_pairs": 10,
+          "pad_pairs": 1,
+          "unmapped_pairs": 1,
+          "raw_decode": "погода[18?]ырая[00]{0}"
+        },
+        {
+          "msg_id": "M1_p83_p84",
+          "segment_id": "M1_S08",
+          "pages": [
+            84
+          ],
+          "phase_offset": 0,
+          "group_count": 1,
+          "digit_count": 5,
+          "pair_count": 2,
+          "mapped_pairs": 2,
+          "pad_pairs": 0,
+          "unmapped_pairs": 0,
+          "raw_decode": "до{1}"
+        }
+      ]
+    },
+    "M2_p82": {
+      "cipher_groups": 64,
+      "cipher_5d": 62,
+      "cipher_4d": 2,
+      "separators": 3,
+      "preamble_4d": 0,
+      "interference": 0,
+      "cipher_digits": 318,
+      "decoded_pairs": 152,
+      "mapped_archival_pairs": 145,
+      "pad_00_pairs": 5,
+      "unmapped_slip_pairs": 2,
+      "archival_hit_rate": 0.9868,
+      "unmapped_breakdown": {
+        "22": 1,
+        "44": 1
+      },
+      "joined_raw_decode": "{2}надцато | {0}вдивизиик{0} | девятичаса[22?]огоапрелзод | {1}ндевятьдвтнольгода[00]{0} | шарта | {7}ят | {4}рств{2} | твдыиме{0} | положед | {1}ебезб[44?]ремен[00] | основноиштабригдвакавалериискои[00]{0} | семьапреляпереведен[00] | {4}н[00] | из{0} | жи{1}",
+      "segments": [
+        {
+          "msg_id": "M2_p82",
+          "segment_id": "M2_S01a",
+          "pages": [
+            82
+          ],
+          "phase_offset": 1,
+          "group_count": 3,
+          "digit_count": 15,
+          "pair_count": 7,
+          "mapped_pairs": 7,
+          "pad_pairs": 0,
+          "unmapped_pairs": 0,
+          "raw_decode": "{2}надцато"
+        },
+        {
+          "msg_id": "M2_p82",
+          "segment_id": "M2_S01b",
+          "pages": [
+            82
+          ],
+          "phase_offset": 1,
+          "group_count": 4,
+          "digit_count": 20,
+          "pair_count": 9,
+          "mapped_pairs": 9,
+          "pad_pairs": 0,
+          "unmapped_pairs": 0,
+          "raw_decode": "{0}вдивизиик{0}"
+        },
+        {
+          "msg_id": "M2_p82",
+          "segment_id": "M2_S01c",
+          "pages": [
+            82
+          ],
+          "phase_offset": 0,
+          "group_count": 9,
+          "digit_count": 44,
+          "pair_count": 22,
+          "mapped_pairs": 21,
+          "pad_pairs": 0,
+          "unmapped_pairs": 1,
+          "raw_decode": "девятичаса[22?]огоапрелзод"
+        },
+        {
+          "msg_id": "M2_p82",
+          "segment_id": "M2_S01d",
+          "pages": [
+            82
+          ],
+          "phase_offset": 1,
+          "group_count": 8,
+          "digit_count": 40,
+          "pair_count": 19,
+          "mapped_pairs": 18,
+          "pad_pairs": 1,
+          "unmapped_pairs": 0,
+          "raw_decode": "{1}ндевятьдвтнольгода[00]{0}"
+        },
+        {
+          "msg_id": "M2_p82",
+          "segment_id": "M2_S02a",
+          "pages": [
+            82
+          ],
+          "phase_offset": 0,
+          "group_count": 2,
+          "digit_count": 10,
+          "pair_count": 5,
+          "mapped_pairs": 5,
+          "pad_pairs": 0,
+          "unmapped_pairs": 0,
+          "raw_decode": "шарта"
+        },
+        {
+          "msg_id": "M2_p82",
+          "segment_id": "M2_S02b",
+          "pages": [
+            82
+          ],
+          "phase_offset": 1,
+          "group_count": 1,
+          "digit_count": 5,
+          "pair_count": 2,
+          "mapped_pairs": 2,
+          "pad_pairs": 0,
+          "unmapped_pairs": 0,
+          "raw_decode": "{7}ят"
+        },
+        {
+          "msg_id": "M2_p82",
+          "segment_id": "M2_S02c",
+          "pages": [
+            82
+          ],
+          "phase_offset": 1,
+          "group_count": 2,
+          "digit_count": 10,
+          "pair_count": 4,
+          "mapped_pairs": 4,
+          "pad_pairs": 0,
+          "unmapped_pairs": 0,
+          "raw_decode": "{4}рств{2}"
+        },
+        {
+          "msg_id": "M2_p82",
+          "segment_id": "M2_S02d",
+          "pages": [
+            82
+          ],
+          "phase_offset": 0,
+          "group_count": 3,
+          "digit_count": 15,
+          "pair_count": 7,
+          "mapped_pairs": 7,
+          "pad_pairs": 0,
+          "unmapped_pairs": 0,
+          "raw_decode": "твдыиме{0}"
+        },
+        {
+          "msg_id": "M2_p82",
+          "segment_id": "M2_S03a",
+          "pages": [
+            82
+          ],
+          "phase_offset": 0,
+          "group_count": 3,
+          "digit_count": 14,
+          "pair_count": 7,
+          "mapped_pairs": 7,
+          "pad_pairs": 0,
+          "unmapped_pairs": 0,
+          "raw_decode": "положед"
+        },
+        {
+          "msg_id": "M2_p82",
+          "segment_id": "M2_S03b",
+          "pages": [
+            82
+          ],
+          "phase_offset": 1,
+          "group_count": 5,
+          "digit_count": 25,
+          "pair_count": 12,
+          "mapped_pairs": 10,
+          "pad_pairs": 1,
+          "unmapped_pairs": 1,
+          "raw_decode": "{1}ебезб[44?]ремен[00]"
+        },
+        {
+          "msg_id": "M2_p82",
+          "segment_id": "M2_S04",
+          "pages": [
+            82
+          ],
+          "phase_offset": 0,
+          "group_count": 13,
+          "digit_count": 65,
+          "pair_count": 32,
+          "mapped_pairs": 31,
+          "pad_pairs": 1,
+          "unmapped_pairs": 0,
+          "raw_decode": "основноиштабригдвакавалериискои[00]{0}"
+        },
+        {
+          "msg_id": "M2_p82",
+          "segment_id": "M2_S05",
+          "pages": [
+            82
+          ],
+          "phase_offset": 0,
+          "group_count": 8,
+          "digit_count": 40,
+          "pair_count": 20,
+          "mapped_pairs": 19,
+          "pad_pairs": 1,
+          "unmapped_pairs": 0,
+          "raw_decode": "семьапреляпереведен[00]"
+        },
+        {
+          "msg_id": "M2_p82",
+          "segment_id": "M2_S05d",
+          "pages": [
+            82
+          ],
+          "phase_offset": 1,
+          "group_count": 1,
+          "digit_count": 5,
+          "pair_count": 2,
+          "mapped_pairs": 1,
+          "pad_pairs": 1,
+          "unmapped_pairs": 0,
+          "raw_decode": "{4}н[00]"
+        },
+        {
+          "msg_id": "M2_p82",
+          "segment_id": "M2_S06a",
+          "pages": [
+            82
+          ],
+          "phase_offset": 0,
+          "group_count": 1,
+          "digit_count": 5,
+          "pair_count": 2,
+          "mapped_pairs": 2,
+          "pad_pairs": 0,
+          "unmapped_pairs": 0,
+          "raw_decode": "из{0}"
+        },
+        {
+          "msg_id": "M2_p82",
+          "segment_id": "M2_S06b",
+          "pages": [
+            82
+          ],
+          "phase_offset": 0,
+          "group_count": 1,
+          "digit_count": 5,
+          "pair_count": 2,
+          "mapped_pairs": 2,
+          "pad_pairs": 0,
+          "unmapped_pairs": 0,
+          "raw_decode": "жи{1}"
+        }
+      ]
+    },
+    "M3_p86_p87": {
+      "cipher_groups": 35,
+      "cipher_5d": 31,
+      "cipher_4d": 4,
+      "separators": 3,
+      "preamble_4d": 13,
+      "interference": 4,
+      "cipher_digits": 171,
+      "decoded_pairs": 82,
+      "mapped_archival_pairs": 73,
+      "pad_00_pairs": 4,
+      "unmapped_slip_pairs": 5,
+      "archival_hit_rate": 0.939,
+      "unmapped_breakdown": {
+        "04": 1,
+        "22": 1,
+        "49": 1,
+        "62": 1,
+        "96": 1
+      },
+      "joined_raw_decode": "ма{1} | ии | жодицше{1} | спкзц[62?][49?][04?]ов-цвевяв[96?]двадцатьгода[00]{0} | кз | {6}тадесять[00]{0} | д[00]{0} | положениебезпе[22?]емен[00] | идетдох{2}",
+      "segments": [
+        {
+          "msg_id": "M3_p86_p87",
+          "segment_id": "M3_S01",
+          "pages": [
+            86
+          ],
+          "phase_offset": 0,
+          "group_count": 1,
+          "digit_count": 5,
+          "pair_count": 2,
+          "mapped_pairs": 2,
+          "pad_pairs": 0,
+          "unmapped_pairs": 0,
+          "raw_decode": "ма{1}"
+        },
+        {
+          "msg_id": "M3_p86_p87",
+          "segment_id": "M3_S02",
+          "pages": [
+            86
+          ],
+          "phase_offset": 0,
+          "group_count": 1,
+          "digit_count": 4,
+          "pair_count": 2,
+          "mapped_pairs": 2,
+          "pad_pairs": 0,
+          "unmapped_pairs": 0,
+          "raw_decode": "ии"
+        },
+        {
+          "msg_id": "M3_p86_p87",
+          "segment_id": "M3_S03",
+          "pages": [
+            86
+          ],
+          "phase_offset": 0,
+          "group_count": 3,
+          "digit_count": 15,
+          "pair_count": 7,
+          "mapped_pairs": 7,
+          "pad_pairs": 0,
+          "unmapped_pairs": 0,
+          "raw_decode": "жодицше{1}"
+        },
+        {
+          "msg_id": "M3_p86_p87",
+          "segment_id": "M3_S04",
+          "pages": [
+            87
+          ],
+          "phase_offset": 0,
+          "group_count": 13,
+          "digit_count": 63,
+          "pair_count": 31,
+          "mapped_pairs": 26,
+          "pad_pairs": 1,
+          "unmapped_pairs": 4,
+          "raw_decode": "спкзц[62?][49?][04?]ов-цвевяв[96?]двадцатьгода[00]{0}"
+        },
+        {
+          "msg_id": "M3_p86_p87",
+          "segment_id": "M3_S05a",
+          "pages": [
+            87
+          ],
+          "phase_offset": 0,
+          "group_count": 1,
+          "digit_count": 4,
+          "pair_count": 2,
+          "mapped_pairs": 2,
+          "pad_pairs": 0,
+          "unmapped_pairs": 0,
+          "raw_decode": "кз"
+        },
+        {
+          "msg_id": "M3_p86_p87",
+          "segment_id": "M3_S05b",
+          "pages": [
+            87
+          ],
+          "phase_offset": 1,
+          "group_count": 4,
+          "digit_count": 20,
+          "pair_count": 9,
+          "mapped_pairs": 8,
+          "pad_pairs": 1,
+          "unmapped_pairs": 0,
+          "raw_decode": "{6}тадесять[00]{0}"
+        },
+        {
+          "msg_id": "M3_p86_p87",
+          "segment_id": "M3_S06",
+          "pages": [
+            87
+          ],
+          "phase_offset": 0,
+          "group_count": 1,
+          "digit_count": 5,
+          "pair_count": 2,
+          "mapped_pairs": 1,
+          "pad_pairs": 1,
+          "unmapped_pairs": 0,
+          "raw_decode": "д[00]{0}"
+        },
+        {
+          "msg_id": "M3_p86_p87",
+          "segment_id": "M3_S07",
+          "pages": [
+            87
+          ],
+          "phase_offset": 0,
+          "group_count": 8,
+          "digit_count": 40,
+          "pair_count": 20,
+          "mapped_pairs": 18,
+          "pad_pairs": 1,
+          "unmapped_pairs": 1,
+          "raw_decode": "положениебезпе[22?]емен[00]"
+        },
+        {
+          "msg_id": "M3_p86_p87",
+          "segment_id": "M3_S08",
+          "pages": [
+            87
+          ],
+          "phase_offset": 0,
+          "group_count": 3,
+          "digit_count": 15,
+          "pair_count": 7,
+          "mapped_pairs": 7,
+          "pad_pairs": 0,
+          "unmapped_pairs": 0,
+          "raw_decode": "идетдох{2}"
+        }
+      ]
+    }
+  }
+}

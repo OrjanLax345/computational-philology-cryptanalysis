@@ -1,0 +1,232 @@
+# Verbatim token-level transcription of Soviet 17th Cavalry Division "Fortuna" intercepts in CAW-WBH I.301.8.648/1 pp. 82-84 and pp. 86-87 (April 1920)
+# Note: PDF p. 85 (folio 77, Równe relay 563) is Catalogue ID 7081 (not enciphered in plain "Fortuna") and is excluded from this corpus.
+# All cipher digits are preserved verbatim as printed on the Polish Hughes-tape intercepts; zero silent clerk-slip repairs are made.
+# Attribution: Analysis and transcription assisted by Google Gemini (via Google Antigravity). License: MIT.
+token_id	msg_id	pdf_page	folio	strip	seq	segment_id	phase_offset	token_type	raw_token	contemporary_red_ink	clerk_slip_or_note
+M1_P01	M1_p83_p84	83	75	S1	1	PREAMBLE	0	preamble_4d	mmt	none	station service prefix before 4-digit station code
+M1_P02	M1_p83_p84	83	75	S1	2	PREAMBLE	0	preamble_4d	5645	none	4-digit station code (compare p.86 5645)
+M1_P03	M1_p83_p84	83	75	S1	3	PREAMBLE	0	preamble_4d	4850	none	4-digit station code (compare p.86 4850)
+M1_P04	M1_p83_p84	83	75	S1	4	PREAMBLE	0	preamble_4d	1290	none	4-digit station code
+M1_P05	M1_p83_p84	83	75	S1	5	PREAMBLE	0	preamble_4d	9011	none	4-digit station code
+M1_P06	M1_p83_p84	83	75	S1	6	PREAMBLE	0	preamble_4d	6986	none	4-digit station code
+M1_P07	M1_p83_p84	83	75	S1	7	PREAMBLE	0	preamble_4d	5645	none	4-digit station code
+M1_P08	M1_p83_p84	83	75	S1	8	PREAMBLE	0	preamble_4d	0186	none	4-digit station code (compare p.86 0186)
+M1_P09	M1_p83_p84	83	75	S1	9	PREAMBLE	0	preamble_4d	58	none	4-digit station code block
+M1_P10	M1_p83_p84	83	75	S1	10	PREAMBLE	0	preamble_4d	47	none	4-digit station code block
+M1_P11	M1_p83_p84	83	75	S1	11	PREAMBLE	0	preamble_4d	7	none	4-digit station code block
+M1_P12	M1_p83_p84	83	75	S1	12	PREAMBLE	0	preamble_4d	5293	none	4-digit station code (compare p.86 5293)
+M1_P13	M1_p83_p84	83	75	S1	13	PREAMBLE	0	preamble_4d	5013	none	4-digit station code
+M1_P14	M1_p83_p84	83	75	S1	14	PREAMBLE	0	preamble_4d	4766	none	4-digit station code
+M1_001	M1_p83_p84	83	75	S1	1	M1_S01	0	cipher_5d	63142	о п е	first digit 6 lightly inked on upper-left stem (closed bowl matches 4766)
+M1_002	M1_p83_p84	83	75	S1	2	M1_S01	0	cipher_5d	41617	р с	none
+M1_003	M1_p83_p84	83	75	S2	3	M1_S01	0	cipher_5d	13632	в о д	none
+M1_004	M1_p83_p84	83	75	S2	4	M1_S01	0	cipher_5d	33110	к а	none
+M1_005	M1_p83_p84	83	75	S2	5	M1_S01	0	cipher_5d	71191	ш т	none
+M1_006	M1_p83_p84	83	75	S2	6	M1_S01	0	cipher_5d	01210	а б а	none
+M1_007	M1_p83_p84	83	75	S2	7	M1_S01	0	cipher_5d	17243	с е м	none
+M1_008	M1_p83_p84	83	75	S2	8	M1_S01	0	cipher_5d	24210	н а	none
+M1_009	M1_p83_p84	83	75	S2	9	M1_S01	0	cipher_5d	23411	д ц	none
+M1_010	M1_p83_p84	83	75	S2	10	M1_S01	0	cipher_5d	01963	а т о	digit 4 is 6 (63=о)
+M1_011	M1_p83_p84	83	75	S2	11	M1_S01	0	cipher_5d	21311	и к	none
+M1_012	M1_p83_p84	83	75	S2	12	M1_S01	0	cipher_5d	01323	а в д	none
+M1_013	M1_p83_p84	83	75	S2	13	M1_S01	0	cipher_5d	21311	и к	operator duplicate of M1_011 (omits 21132 seen on p.82)
+M1_014	M1_p83_p84	83	75	S2	14	M1_S01	0	cipher_5d	01323	а в д	operator duplicate of M1_012 (omits 21132 seen on p.82)
+M1_015	M1_p83_p84	83	75	S3	15	M1_S01	0	cipher_5d	10121	а б	out-of-phase tail of кавдивизии к due to omitted 21132
+M1_016	M1_p83_p84	83	75	S3	16	M1_S01	0	cipher_5d	21310	б в а	out-of-phase tail of кавдивизии к (trailing 0 pad restores phase before M1_017)
+M1_017	M1_p83_p84	83	75	S3	17	M1_S01	0	cipher_5d	23241	д е	none
+M1_018	M1_p83_p84	83	75	S3	18	M1_S01	0	cipher_5d	30319	в я т	none
+M1_019	M1_p83_p84	83	75	S3	19	M1_S01	0	cipher_5d	21611	и ч	none
+M1_020	M1_p83_p84	83	75	S3	20	M1_S01	0	cipher_5d	01710	а с а	none
+M1_021	M1_p83_p84	83	75	S3	21	M1_S01	0	cipher_5d	32136	м в	none
+M1_022	M1_p83_p84	83	75	S3	22	M1_S01	0	cipher_5d	31791	о с ь	none
+M1_023	M1_p83_p84	83	75	S3	23	M1_S01	0	cipher_5d	32631	м о	none
+M1_024	M1_p83_p84	83	75	S3	24	M1_S01	0	cipher_5d	56310	г о а	none
+M1_025	M1_p83_p84	83	75	S3	25	M1_S01	0	cipher_5d	14162	п р	none
+M1_026	M1_p83_p84	83	75	S3	26	M1_S01	0	cipher_5d	45203	е л я	transmission slip 52 for 51=л (p.82 has 45101/45103)
+M1_027	M1_p83_p84	83	75	S4	27	M1_S01	0	cipher_5d	63231	о д	transmission slip digit 5 is 1 for 2 (11 for 21=и in один; p.79 has 63232)
+M1_028	M1_p83_p84	83	75	S4	28	M1_S01	0	cipher_5d	14223	и н д	none
+M1_029	M1_p83_p84	83	75	S4	29	M1_S01	0	cipher_5d	24130	е в	none
+M1_030	M1_p83_p84	83	75	S4	30	M1_S01	0	cipher_5d	31991	я т ь	none
+M1_031	M1_p83_p84	83	75	S4	31	M1_S01	0	cipher_5d	23131	д в	none
+M1_032	M1_p83_p84	83	75	S4	32	M1_S01	0	cipher_5d	04263	а н о	none
+M1_033	M1_p83_p84	83	75	S4	33	M1_S01	0	cipher_5d	51911	л ь	none
+M1_034	M1_p83_p84	83	75	S4	34	M1_S01	0	cipher_5d	56323	г о д	none
+M1_035	M1_p83_p84	83	75	S4	35	M1_S01	0	cipher_5d	10000	а	trailing 000 group pad before clear punctuation ogk
+M1_036	M1_p83_p84	83	75	S4	36	SEP	0	separator	ogk	none	clear Russian telegraph punctuation (тчк = period)
+M1_037	M1_p83_p84	83	75	S4	37	M1_S02	0	cipher_5d	31101	к а	none
+M1_038	M1_p83_p84	83	75	S4	38	M1_S02	0	cipher_5d	61910	р т а	none
+M1_039	M1_p83_p84	83	75	S4	39	M1_S02	0	cipher_5d	23241	д е	none
+M1_040	M1_p83_p84	83	75	S5	40	M1_S02	0	cipher_5d	70319	с я т	none
+M1_041	M1_p83_p84	83	75	S5	41	M1_S02	0	cipher_5d	91132	ь в	none
+M1_042	M1_p83_p84	83	75	S5	42	M1_S02	0	cipher_5d	41617	е р с	none
+M1_043	M1_p83_p84	83	75	S5	43	M1_S02	0	cipher_5d	19132	т в д	none
+M1_044	M1_p83_p84	83	75	S5	44	M1_S02	0	cipher_5d	32211	ю й	raw tape 32211 (unrecorded 22=ю; red ink 2 over digit 4 corrects 11->21=и/й; p.82/p.79 have 38221)
+M1_045	M1_p83_p84	83	75	S5	45	M1_S02	0	cipher_5d	32240	м е	trailing 0 group pad before clear punctuation ogk
+M1_046	M1_p83_p84	83	75	S5	46	SEP	0	separator	ogk	none	clear Russian telegraph punctuation (тчк = period)
+M1_047	M1_p83_p84	83	75	S5	47	M1_S03	0	cipher_5d	14635	п о	none
+M1_048	M1_p83_p84	83	75	S5	48	M1_S03	0	cipher_5d	16346	л о ж	transmission slip 46 for 36=ж (p.82 and p.87 have 16336)
+M1_049	M1_p83_p84	83	75	S5	49	M1_S03	0	cipher_5d	24422	е н	none
+M1_050	M1_p83_p84	83	75	S5	50	M1_S03	0	cipher_5d	12412	и е б	none
+M1_051	M1_p83_p84	83	75	S5	51	M1_S03	0	cipher_5d	24011	е з	none
+M1_052	M1_p83_p84	83	75	S5	52	M1_S03	0	cipher_5d	24416	п е р	Soviet clerk transposition 24416 for 42416 (1|42416=пер; identical slip on p.82)
+M1_053	M1_p83_p84	84	76	S6	53	M1_S03	0	cipher_5d	24322	е м	none
+M1_054	M1_p83_p84	84	76	S6	54	M1_S03	0	cipher_5d	44200	е н	trailing 00 clause pad before next sentence
+M1_055	M1_p83_p84	84	76	S6	55	M1_S04a	0	cipher_5d	64131	о н б	garbled for 63174 (основнои); red ink overwrites digits 2 and 4; p.82 has clean 63174
+M1_056	M1_p83_p84	84	76	S6	56	M1_S04a	0	cipher_5d	26313	о в	none
+M1_057	M1_p83_p84	84	76	S6	57	M1_S04a	0	cipher_5d	42632	н о	none
+M1_058	M1_p83_p84	84	76	S6	58	M1_S04a	0	cipher_5d	18119	ш т	transmission slip 8 for 7 (17119 on p.82)
+M1_059	M1_p83_p84	84	76	S6	59	M1_S04a	0	cipher_4d	1021	а и	4-digit group missing digit 3 (10121 on p.82); shifts remaining strip by 1 digit
+M1_060	M1_p83_p84	84	76	S6	60	M1_S04b	1	cipher_5d	62115	none	phase_offset=1 after 4-digit M1_059 skips orphan leading 6 (16=р of штабриг)
+M1_061	M1_p83_p84	84	76	S6	61	M1_S04b	1	cipher_5d	23131	д в	none
+M1_062	M1_p83_p84	84	76	S6	62	M1_S04b	1	cipher_5d	03110	а к а	none
+M1_063	M1_p83_p84	84	76	S6	63	M1_S04b	1	cipher_5d	13105	в а	none
+M1_064	M1_p83_p84	84	76	S6	64	M1_S04b	1	cipher_5d	12416	л е р	none
+M1_065	M1_p83_p84	84	76	S6	65	M1_S04b	1	cipher_5d	21211	и и	none
+M1_066	M1_p83_p84	84	76	S7	66	M1_S04b	1	cipher_5d	73163	с к о	none
+M1_067	M1_p83_p84	84	76	S7	67	M1_S04b	1	cipher_5d	21000	и	trailing 000 clause pad before date
+M1_068	M1_p83_p84	84	76	S7	68	M1_S05	0	cipher_5d	17243	с е м	none
+M1_069	M1_p83_p84	84	76	S7	69	M1_S05	0	cipher_5d	29110	ь а	none
+M1_070	M1_p83_p84	84	76	S7	70	M1_S05	0	cipher_5d	14163	п р	transmission slip digit 5 is 3 for 2 (14162 on p.82)
+M1_071	M1_p83_p84	84	76	S7	71	M1_S05	0	cipher_5d	45103	е л я	none
+M1_072	M1_p83_p84	84	76	S7	72	M1_S05	0	cipher_5d	14241	п е	none
+M1_073	M1_p83_p84	84	76	S7	73	M1_S05	0	cipher_5d	62413	р е в	none
+M1_074	M1_p83_p84	84	76	S7	74	M1_S05	0	cipher_5d	24232	е д	none
+M1_075	M1_p83_p84	84	76	S7	75	M1_S05	0	cipher_5d	44200	е н	trailing 00 word pad before из
+M1_076	M1_p83_p84	84	76	S7	76	M1_S06a	0	cipher_5d	21010	и з	single-group word with trailing 0 group pad before Житомира
+M1_077	M1_p83_p84	84	76	S7	77	M1_S06b	0	cipher_5d	36211	ж и	none
+M1_078	M1_p83_p84	84	76	S7	78	M1_S06b	0	cipher_5d	96332	т о м	none
+M1_079	M1_p83_p84	84	76	S8	79	M1_S06b	0	cipher_5d	21161	и р	none
+M1_080	M1_p83_p84	84	76	S8	80	M1_S06b	0	cipher_5d	01332	а в м	none
+M1_081	M1_p83_p84	84	76	S8	81	M1_S06b	0	cipher_5d	19166	т р	none
+M1_082	M1_p83_p84	84	76	S8	82	M1_S06b	0	cipher_5d	30342	о я н	none
+M1_083	M1_p83_p84	84	76	S8	83	M1_S06b	0	cipher_5d	62190	о в	raw tape 62190 (red ink 3 over digit 2 -> 63=о, red в over 19 -> 13=в); trailing 0 pad
+M1_084	M1_p83_p84	84	76	S8	84	SEP	0	separator	ogk	none	clear Russian telegraph punctuation (тчк = period)
+M1_085	M1_p83_p84	84	76	S8	85	M1_S07	0	cipher_5d	14631	п о	none
+M1_086	M1_p83_p84	84	76	S8	86	M1_S07	0	cipher_5d	56323	г о д	none
+M1_087	M1_p83_p84	84	76	S8	87	M1_S07	0	cipher_5d	10187	а с	transmission slip 18 for 17=с (red ink corrects over 18)
+M1_088	M1_p83_p84	84	76	S8	88	M1_S07	0	cipher_5d	21610	ы р а	none
+M1_089	M1_p83_p84	84	76	S8	89	M1_S07	0	cipher_5d	03000	я	trailing 000 group pad before zptu
+M1_090	M1_p83_p84	84	76	S8	90	SEP	0	separator	zptu	none	clear Russian telegraph punctuation (зпт = comma)
+M1_091	M1_p83_p84	84	76	S8	91	M1_S08	0	cipher_5d	23631	д о р	tape ends mid-word (дороги)
+M2_001	M2_p82	82	74	S1	1	M2_S01a	1	cipher_5d	24210	е н а	reception begins at M1_008 (leading 2 is second digit of 32=м); phase_offset=1
+M2_002	M2_p82	82	74	S1	2	M2_S01a	1	cipher_5d	23411	д ц	none
+M2_003	M2_p82	82	74	S1	3	M2_S01a	1	cipher_5d	01963	а т о	none
+M2_004	M2_p82	82	74	S1	4	M2_S01b	1	cipher_5d	01323	з т м / г в	drops 21311 (M1_011); leading 0 is second digit of 10=а; phase_offset=1
+M2_005	M2_p82	82	74	S1	5	M2_S01b	1	cipher_5d	21132	и в	preserves 21132 (дивизии) omitted on p.83
+M2_006	M2_p82	82	74	S2	6	M2_S01b	1	cipher_5d	10121	а б	in-phase with M2_005 -> изи
+M2_007	M2_p82	82	74	S2	7	M2_S01b	1	cipher_5d	21310	б в а	in-phase with M2_005 -> ик(0)
+M2_008	M2_p82	82	74	S2	8	M2_S01c	0	cipher_5d	23241	д е	none
+M2_009	M2_p82	82	74	S2	9	M2_S01c	0	cipher_5d	30319	з я	none
+M2_010	M2_p82	82	74	S2	10	M2_S01c	0	cipher_5d	21611	none	none
+M2_011	M2_p82	82	74	S2	11	M2_S01c	0	cipher_5d	01710	none	drops 32136 31791 (м вось) between M2_011 and M2_012
+M2_012	M2_p82	82	74	S2	12	M2_S01c	0	cipher_5d	22631	none	transmission slip 22 for 32=м (compare p.83 32631)
+M2_013	M2_p82	82	74	S2	13	M2_S01c	0	cipher_5d	56310	none	none
+M2_014	M2_p82	82	74	S2	14	M2_S01c	0	cipher_5d	14162	none	none
+M2_015	M2_p82	82	74	S2	15	M2_S01c	0	cipher_5d	45101	none	transmission slip digit 5 is 1 for 3 (01=з for 03=я; clean 51=л)
+M2_016	M2_p82	82	74	S2	16	M2_S01c	0	cipher_4d	6323	none	4-digit group missing trailing 2 of 63232 (один)
+M2_017	M2_p82	82	74	S2	17	M2_S01d	1	cipher_5d	14223	none	phase_offset=1 after 4-digit M2_016 skips orphan leading 1 of 21=и
+M2_018	M2_p82	82	74	S3	18	M2_S01d	1	cipher_5d	24130	none	none
+M2_019	M2_p82	82	74	S3	19	M2_S01d	1	cipher_5d	31991	none	none
+M2_020	M2_p82	82	74	S3	20	M2_S01d	1	cipher_5d	23131	none	none
+M2_021	M2_p82	82	74	S3	21	M2_S01d	1	cipher_5d	94263	о	transmission slip digit 1 is 9 for 0 (19=т for 10=а; compare p.83 04263)
+M2_022	M2_p82	82	74	S3	22	M2_S01d	1	cipher_5d	51911	none	none
+M2_023	M2_p82	82	74	S3	23	M2_S01d	1	cipher_5d	56323	none	none
+M2_024	M2_p82	82	74	S3	24	M2_S01d	1	cipher_5d	10000	none	trailing 000 group pad before toczka
+M2_025	M2_p82	82	74	S3	25	SEP	0	separator	toczka	none	clear Russian telegraph punctuation (точка = period)
+M2_026	M2_p82	82	74	S3	26	M2_S02a	0	cipher_5d	71101	none	transmission slip 71=ш for 31=к (compare p.83 31101)
+M2_027	M2_p82	82	74	S3	27	M2_S02a	0	cipher_5d	61910	т а	drops 23241 (де[с]) after M2_027
+M2_028	M2_p82	82	74	S3	28	M2_S02b	1	cipher_5d	70319	none	phase_offset=1 after dropped 23241 skips orphan 7 (17=с); drops 91132 after M2_028
+M2_029	M2_p82	82	74	S3	29	M2_S02c	1	cipher_5d	41617	none	phase_offset=1 after dropped 91132 skips orphan 4 (24=е)
+M2_030	M2_p82	82	74	S4	30	M2_S02c	1	cipher_5d	19132	none	repeated as M2_031 on tape
+M2_031	M2_p82	82	74	S4	31	M2_S02d	0	cipher_5d	19132	т в д	duplicate of M2_030 starting clean pair boundary for т в д
+M2_032	M2_p82	82	74	S4	32	M2_S02d	0	cipher_5d	38221	none	uses 82=(ы) + 21=и (attests parenthetical cell 82 on 631/5 p.30; matches p.79 38221)
+M2_033	M2_p82	82	74	S4	33	M2_S02d	0	cipher_5d	32240	none	trailing 0 group pad before toczka
+M2_034	M2_p82	82	74	S4	34	SEP	0	separator	toczka	none	clear Russian telegraph punctuation (точка = period)
+M2_035	M2_p82	82	74	S4	35	M2_S03a	0	cipher_5d	14635	п о	none
+M2_036	M2_p82	82	74	S4	36	M2_S03a	0	cipher_5d	16336	л о ж	clean 36=ж (resolves p.83 16346 slip)
+M2_037	M2_p82	82	74	S4	37	M2_S03a	0	cipher_4d	2423	е / д	4-digit garble for 24422 (ен[и])
+M2_038	M2_p82	82	74	S4	38	M2_S03b	1	cipher_5d	12412	б	phase_offset=1 after 4-digit M2_037 skips orphan leading 1 (21=и)
+M2_039	M2_p82	82	74	S4	39	M2_S03b	1	cipher_5d	24011	е з б	none
+M2_040	M2_p82	82	74	S4	40	M2_S03b	1	cipher_5d	24416	none	identical Soviet clerk transposition 24416 for 42416 as p.83 M1_052
+M2_041	M2_p82	82	74	S4	41	M2_S03b	1	cipher_5d	24322	none	none
+M2_042	M2_p82	82	74	S4	42	M2_S03b	1	cipher_5d	44200	none	trailing 00 group pad before toczka
+M2_043	M2_p82	82	74	S5	43	SEP	0	separator	toczka	none	clear Russian telegraph punctuation (точка = period)
+M2_044	M2_p82	82	74	S5	44	M2_S04	0	cipher_5d	63174	о с н	clean 63174 (resolves p.84 M1_055 64131 garble)
+M2_045	M2_p82	82	74	S5	45	M2_S04	0	cipher_5d	26313	о в	none
+M2_046	M2_p82	82	74	S5	46	M2_S04	0	cipher_5d	42632	н о и	none
+M2_047	M2_p82	82	74	S5	47	M2_S04	0	cipher_5d	17119	ш т	clean 17119 (resolves p.84 M1_058 18119 garble)
+M2_048	M2_p82	82	74	S5	48	M2_S04	0	cipher_5d	10121	а б	clean 5-digit 10121 (resolves p.84 M1_059 4-digit 1021)
+M2_049	M2_p82	82	74	S5	49	M2_S04	0	cipher_5d	62115	б р и г	штабриг (standard Soviet abbreviation for brigade staff)
+M2_050	M2_p82	82	74	S5	50	M2_S04	0	cipher_5d	23131	д в	none
+M2_051	M2_p82	82	74	S5	51	M2_S04	0	cipher_5d	03110	а к а	none
+M2_052	M2_p82	82	74	S5	52	M2_S04	0	cipher_5d	13105	в а	none
+M2_053	M2_p82	82	74	S5	53	M2_S04	0	cipher_5d	12416	л е р	none
+M2_054	M2_p82	82	74	S5	54	M2_S04	0	cipher_5d	21211	и и	none
+M2_055	M2_p82	82	74	S6	55	M2_S04	0	cipher_5d	73163	с к о	none
+M2_056	M2_p82	82	74	S6	56	M2_S04	0	cipher_5d	21000	и	trailing 000 clause pad before date
+M2_057	M2_p82	82	74	S6	57	M2_S05	0	cipher_5d	17243	с е м	none
+M2_058	M2_p82	82	74	S6	58	M2_S05	0	cipher_5d	29110	ь а	none
+M2_059	M2_p82	82	74	S6	59	M2_S05	0	cipher_5d	14162	п р	clean 14162 (resolves p.84 M1_070 14163 slip)
+M2_060	M2_p82	82	74	S6	60	M2_S05	0	cipher_5d	45103	е л я	none
+M2_061	M2_p82	82	74	S6	61	M2_S05	0	cipher_5d	14241	п е	none
+M2_062	M2_p82	82	74	S6	62	M2_S05	0	cipher_5d	62413	р е в	none
+M2_063	M2_p82	82	74	S6	63	M2_S05	0	cipher_5d	24232	е д	none
+M2_064	M2_p82	82	74	S6	64	M2_S05	0	cipher_5d	44200	е н	trailing 00 word pad
+M2_065	M2_p82	82	74	S6	65	M2_S05d	1	cipher_5d	44200	none	exact tape duplicate of M2_064 (phase_offset=1 skips leading 4 of 24=е)
+M2_066	M2_p82	82	74	S6	66	M2_S06a	0	cipher_5d	21010	и з	single-group word with trailing 0 pad
+M2_067	M2_p82	82	74	S6	67	M2_S06b	0	cipher_5d	36211	ж и	p.82 reception ends here (Жи[томира...])
+M3_P01	M3_p86_p87	86	78	S3	1	PREAMBLE	0	preamble_4d	5645	none	4-digit station code (compare p.83 5645)
+M3_P02	M3_p86_p87	86	78	S3	2	PREAMBLE	0	preamble_4d	4850	none	4-digit station code (compare p.83 4850)
+M3_P03	M3_p86_p87	86	78	S3	3	PREAMBLE	0	preamble_4d	0210	none	4-digit station code
+M3_P04	M3_p86_p87	86	78	S3	4	PREAMBLE	0	preamble_4d	9012	none	4-digit station code
+M3_P05	M3_p86_p87	86	78	S4	5	PREAMBLE	0	preamble_4d	6876	none	4-digit station code
+M3_P06	M3_p86_p87	86	78	S4	6	PREAMBLE	0	preamble_4d	545	none	4-digit station code (missing leading 6? compare p.83 5645)
+M3_P07	M3_p86_p87	86	78	S4	7	PREAMBLE	0	preamble_4d	0186	none	4-digit station code (compare p.83 0186)
+M3_P08	M3_p86_p87	86	78	S4	8	PREAMBLE	0	preamble_4d	58	none	4-digit station code block
+M3_P09	M3_p86_p87	86	78	S4	9	PREAMBLE	0	preamble_4d	7	none	4-digit station code block
+M3_P10	M3_p86_p87	86	78	S4	10	PREAMBLE	0	preamble_4d	47	none	4-digit station code block
+M3_P11	M3_p86_p87	86	78	S4	11	PREAMBLE	0	preamble_4d	5293	none	4-digit station code (compare p.83 5293)
+M3_P12	M3_p86_p87	86	78	S4	12	PREAMBLE	0	preamble_4d	1645	none	4-digit station code
+M3_P13	M3_p86_p87	86	78	S4	13	PREAMBLE	0	preamble_4d	5765	none	4-digit station code
+M3_I01	M3_p86_p87	86	78	S5	0	INT	0	interference	/ przeszkoda /	none	Polish operator interference note
+M3_001	M3_p86_p87	86	78	S5	1	M3_S01	0	cipher_5d	32101	none	isolated group between interference marks
+M3_I02	M3_p86_p87	86	78	S5	2	INT	0	interference	??	none	unreadable reception
+M3_002	M3_p86_p87	86	78	S5	3	M3_S02	0	cipher_4d	2121	none	isolated 4-digit group between interference marks
+M3_I03	M3_p86_p87	86	78	S5	4	INT	0	interference	??	none	unreadable reception
+M3_003	M3_p86_p87	86	78	S5	5	M3_S03	0	cipher_5d	36632	ж о	fragment before p.87 interference
+M3_004	M3_p86_p87	86	78	S5	6	M3_S03	0	cipher_5d	32141	д и ц	fragment before p.87 interference
+M3_005	M3_p86_p87	86	78	S5	7	M3_S03	0	cipher_5d	71241	ш е	fragment before p.87 interference
+M3_I04	M3_p86_p87	87	79	S6	8	INT	0	interference	???? 901? 71?? 2;-	none	unreadable opening on p.87 Strip 1
+M3_006	M3_p86_p87	87	79	S6	9	M3_S04	0	cipher_5d	17143	none	post-interference group
+M3_007	M3_p86_p87	87	79	S6	10	M3_S04	0	cipher_5d	10141	none	post-interference group
+M3_008	M3_p86_p87	87	79	S6	11	M3_S04	0	cipher_4d	6249	none	4-digit garbled group (even length preserves phase for M3_009+)
+M3_009	M3_p86_p87	87	79	S6	12	M3_S04	0	cipher_5d	04631	о в	post-interference group
+M3_010	M3_p86_p87	87	79	S6	13	M3_S04	0	cipher_5d	31141	ц	post-interference group
+M3_011	M3_p86_p87	87	79	S6	14	M3_S04	0	cipher_5d	13241	в е	transmission slip 13=в for 23=д (девять)
+M3_012	M3_p86_p87	87	79	S7	15	M3_S04	0	cipher_5d	30313	в я	transmission slip 13=в for 19=т (девять)
+M3_013	M3_p86_p87	87	79	S7	16	M3_S04	0	cipher_5d	96231	д	transmission slip 96 for 91=ь (девять)
+M3_014	M3_p86_p87	87	79	S7	17	M3_S04	0	cipher_5d	31023	в а д	none (двадцать)
+M3_015	M3_p86_p87	87	79	S7	18	M3_S04	0	cipher_5d	41101	ц а	none (двадцать)
+M3_016	M3_p86_p87	87	79	S7	19	M3_S04	0	cipher_5d	99115	т ь г	none (двадцать года)
+M3_017	M3_p86_p87	87	79	S7	20	M3_S04	0	cipher_5d	63231	о д а	none (года)
+M3_018	M3_p86_p87	87	79	S7	21	M3_S04	0	cipher_4d	0000	none	4-digit zero pad (completes 10=а + 000 pad before toek)
+M3_019	M3_p86_p87	87	79	S7	22	SEP	0	separator	toek	none	clear Russian telegraph punctuation (тчк = period)
+M3_020	M3_p86_p87	87	79	S7	23	M3_S05a	0	cipher_4d	3101	none	4-digit group missing digit 3 of 31101 (ка[р]); shifts phase by 1
+M3_021	M3_p86_p87	87	79	S7	24	M3_S05b	1	cipher_5d	61910	т а	phase_offset=1 after 4-digit M3_020 skips orphan leading 6 (16=р of карта)
+M3_022	M3_p86_p87	87	79	S8	25	M3_S05b	1	cipher_5d	23241	д е	none
+M3_023	M3_p86_p87	87	79	S8	26	M3_S05b	1	cipher_5d	70319	с я т	none
+M3_024	M3_p86_p87	87	79	S8	27	M3_S05b	1	cipher_5d	91000	ь	trailing 000 word pad
+M3_025	M3_p86_p87	87	79	S8	28	M3_S06	0	cipher_5d	23000	д	abbreviated д[юйме] with trailing 000 pad before tnek
+M3_026	M3_p86_p87	87	79	S8	29	SEP	0	separator	tnek	none	clear Russian telegraph punctuation (тчк = period)
+M3_027	M3_p86_p87	87	79	S8	30	M3_S07	0	cipher_5d	14635	п о	none
+M3_028	M3_p86_p87	87	79	S8	31	M3_S07	0	cipher_5d	16336	л о ж	clean 36=ж
+M3_029	M3_p86_p87	87	79	S8	32	M3_S07	0	cipher_5d	24422	е н	none
+M3_030	M3_p86_p87	87	79	S8	33	M3_S07	0	cipher_5d	12412	и е б	none
+M3_031	M3_p86_p87	87	79	S8	34	M3_S07	0	cipher_5d	24011	е з	none
+M3_032	M3_p86_p87	87	79	S9	35	M3_S07	0	cipher_5d	42422	п е р	preceded by rb; transmission slip 22 for 16=р (red ink corrects final digit); confirms 424.. order without 8 Apr 24416 transposition
+M3_033	M3_p86_p87	87	79	S9	36	M3_S07	0	cipher_5d	24322	е м	followed by + on tape
+M3_034	M3_p86_p87	87	79	S9	37	M3_S07	0	cipher_5d	44200	е н	trailing 00 group pad before toek
+M3_035	M3_p86_p87	87	79	S9	38	SEP	0	separator	toek	none	clear Russian telegraph punctuation (тчк = period)
+M3_036	M3_p86_p87	87	79	S9	39	M3_S08	0	cipher_5d	21232	и д	followed by dot on tape
+M3_037	M3_p86_p87	87	79	S9	40	M3_S08	0	cipher_5d	41923	т д	decodes 24=е 19=т 23=д (идет д...)
+M3_038	M3_p86_p87	87	79	S9	41	M3_S08	0	cipher_5d	63302	о х	attests 30=х on 631/5 p.30 (likely truncated/garbled идет дож[дь])
