@@ -1,0 +1,180 @@
+{
+  "catalog_id": 7081,
+  "verdict": "PARTIAL_BREAK",
+  "verdict_summary": "Layer-2 middle-dummy arithmetic superencipherment cracked (p < 5e-5, 0/20,000 Monte Carlo trials) and companion pp. 82-87 key identified as 'Fortuna' (CAW-WBH I.301.8.631/5 p. 30, fol. 430, Key Nr. 34); underlying 43-pair homophonic 10x10 base table of p. 85 remains unrecovered.",
+  "archive": "Central Military Archive (CAW-WBH), Warsaw — Division II NDWP",
+  "reference_code": "I.301.8.648 part 1, PDF p. 85 (ink folio 77, red-circled 71)",
+  "station_log_date": "1920-04-08 (docket 'Rowne 8/4 18:10'; typed '3/4.' matches worn Hughes '8' glyph on companion 8 April sheets pp. 62, 64, 68, 77)",
+  "relay_header": "fr rowne 563 8/4. 11.-30.",
+  "opening_marker": "= bez poczatku =",
+  "service_footer": "zapeta 19209 no 1012 johel dadite weocrom kwit poka konsaem tchka msk no 21 8/4. 0852 st szer brkowicz",
+  "footer_note": "Clear Russian closing: 'дадите вечером квит пока кончаем .' (acknowledge in evening, ending for now); 'johel' = 12th Army radio callsign '9 oel'.",
+  "language": "Russian (Soviet 12th Army 10x10 homophonic cipher with Layer-2 middle-dummy arithmetic superencipherment, April 1920)",
+  "attribution": "Analysis and transcription assisted by Google Gemini (via Google Antigravity)",
+  "license": "MIT",
+  "pages_available": 1,
+  "pages_transcribed": 1,
+  "pdf_total_pages": 130,
+  "companion_key_books_swept_pages": 485,
+  "source_artifacts": [
+    {
+      "file": "I_301_8_648_1.pdf",
+      "url": "https://web.archive.org/web/20200703133559id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_648_1.pdf",
+      "bytes": 133014672,
+      "sha256": "be7eaa83dbbcb148cbe6689599556facd49825f7cdc06d3038de808e7a21c386"
+    },
+    {
+      "file": "grajek_histocrypt.pdf",
+      "url": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57",
+      "bytes": 912196,
+      "sha256": "ccdeba8950f11766465940d8cbc56b2edf1ad987b9f6eca22c424e2d790acac6"
+    },
+    {
+      "file": "I_301_8_631_1.pdf",
+      "url": "https://web.archive.org/web/20200703182148id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_631_1.pdf",
+      "bytes": 91112264,
+      "sha256": "e8038dac05d82dca3d69c68741cc98491376008fd7ab24e0b0230986138f9213"
+    },
+    {
+      "file": "I_301_8_631_2.pdf",
+      "url": "https://web.archive.org/web/20200704062805id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_631_2.pdf",
+      "bytes": 99030181,
+      "sha256": "fc66872c40a8b152b7e27c57f2506fe6909114f1c127a52f11692baaad538e33"
+    },
+    {
+      "file": "I_301_8_631_3.pdf",
+      "url": "https://web.archive.org/web/20200703141720id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_631_3.pdf",
+      "bytes": 125412373,
+      "sha256": "36c178a8b0289d47c4cb9f73f490a396ed74ac9700c60c8c9bff839049bd9e94"
+    },
+    {
+      "file": "I_301_8_631_4.pdf",
+      "url": "https://web.archive.org/web/20200703131815id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_631_4.pdf",
+      "bytes": 123323774,
+      "sha256": "51ec12d963e675043f6698e5422c4e987779d1ec4f08b8af6ef0b37f42e0c674"
+    },
+    {
+      "file": "I_301_8_631_5.pdf",
+      "url": "https://web.archive.org/web/20200704154922id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_631_5.pdf",
+      "bytes": 96554477,
+      "sha256": "62f091e58766f2c13db196ade811df0e3423409fdf12ce16d227f36a48ae9c6a"
+    },
+    {
+      "file": "natisk_key.json",
+      "url": "https://raw.githubusercontent.com/dbourdeau/cyphersolver/main/targets/natisk1920/frozen/key.json",
+      "bytes": 1505,
+      "sha256": "7a8c2e9510829a45d4b0539a6e4fcdeab742160428bf3810e494e895221cf4b2"
+    },
+    {
+      "file": "kwadrat_key.tsv",
+      "url": "https://raw.githubusercontent.com/dbourdeau/cyphersolver/main/targets/kwadrat1921/key.tsv",
+      "bytes": 2069,
+      "sha256": "c796d9b9081ebd7dfbead56f69552a61903f40aa0aae8ec1a514f26289cd4a0c"
+    }
+  ],
+  "layer2_superencipherment": {
+    "status": "BROKEN",
+    "rule": "Fixed middle dummy digit d = g[2] subtracted arithmetically (mod 100 with borrow) from both outer 2-digit pairs: p1 = (int(g[0:2]) - d) % 100, p2 = (int(g[3:5]) - d) % 100; trailing 00 in S4-12 (43200 -> 41 + [00]) acts as un-incremented stop pad.",
+    "forward_roundtrip": "44/44 complete 5-digit groups exact",
+    "historical_precedent": "Combines the Red Army fixed middle-dummy rule ('co trzecia cyfra ślepa': I.301.8.631/1 pp. 17, 19; I.301.8.631/2 p. 93) with the 'Сюртук' arithmetic dummy-subtraction rule (I.301.8.631/2 p. 43, fol. 143).",
+    "smoking_gun_collapses": {
+      "three_way_4d_collapse": "S3-10 (33942, d=9), S4-01 (24033, d=0), S4-08 (27336, d=3) -> all decrypt to 24.33",
+      "x0_plus_d_collapses": [
+        "37777 (d=7) -> 30.70",
+        "33335 (d=3) -> 30.32",
+        "55526 (d=5) -> 50.21",
+        "97773 (d=7) -> 90.66",
+        "91143 (d=1) -> 90.42",
+        "06629 (d=6) -> 00.23",
+        "23787 (d=7) -> 16.80 (x2)"
+      ]
+    },
+    "monte_carlo_all44_20k_seed42": {
+      "obs_uniq_pairs": 43,
+      "total_pairs": 88,
+      "le_uniq_pairs": 0,
+      "p_uniq_pairs": 0.0,
+      "p_upper_bound": 5e-05,
+      "obs_pair_ic": 0.021421,
+      "exceed_pair_ic": 6,
+      "p_pair_ic": 0.0003,
+      "obs_max_distinct_4d_collapse": 3,
+      "exceed_max_distinct_4d": 19,
+      "p_max_distinct_4d_collapse": 0.00095
+    },
+    "monte_carlo_s34_20k_seed42": {
+      "obs_uniq_pairs": 28,
+      "total_pairs": 48,
+      "le_uniq_pairs": 34,
+      "p_uniq_pairs": 0.0017,
+      "obs_pair_ic": 0.030142,
+      "exceed_pair_ic": 16,
+      "p_pair_ic": 0.0008,
+      "obs_max_distinct_4d_collapse": 3,
+      "exceed_max_distinct_4d": 38,
+      "p_max_distinct_4d_collapse": 0.0019
+    },
+    "dominance_checks": "Wins #1 out of all 48 (24 permutations of {0,1,3,4} x sign {+1,-1}) on BOTH ALL44 and S3+S4, and #1 out of all 81 (a,b) in {-11,-10,-2,-1,0,1,2,10,11}^2 multipliers."
+  },
+  "layer1_base_table": {
+    "status": "UNRECOVERED",
+    "active_pairs_all44": 43,
+    "singletons_all44": 20,
+    "active_pairs_s34": 28,
+    "grid_footprint": "Dense rows 0..4 x cols 0..6 (62/88 pairs), selective extensions down cols 0, 3, 4 in rows 5..9 ({50,70,80,90}, {53,73}, {64,84,94}), sparse cols 7..9.",
+    "tables_screened": "All 485 pages of CAW-WBH I.301.8.631 parts 1-5 (Books Nr. 24-44), companion Fortuna key (631/5 p. 30), Siurtuk (631/2 p. 43), Boievoi, Vintovka/Molot, Donets, Delegat, Natisk, Trud, Klub, Kubaniec, Kwadrat, Kawalerja, Kinval, Koza, Krasnyj, Kurgan, 21845, 13130 (including all 100 mod-100 shifts and digit swaps).",
+    "unicity_note": "With 43 unique pairs across 88 slots (20 singletons) and 28 unique pairs across 48 slots in S3+S4, calibrated Russian trigram/bigram MCMC solves a 47-char monoalphabetic control (20 unique letters) cleanly but overfits p. 85 into non-unique syllables, confirming a second same-key intercept or surviving key sheet is required for base-table recovery."
+  },
+  "companion_fortuna_key": {
+    "historical_name": "Fortuna (17th Cavalry Division <-> 12th Army Staff)",
+    "archive_key_sheet": "CAW-WBH I.301.8.631 part 5, PDF p. 30 (folio 430, Key Nr. 34, solved by Lt. Jan Kowalewski on 31 March 1920 in 3 minutes)",
+    "worked_pages_in_648_1": "pp. 48-49, 57, 60, 62, 64, 66, 68, 72-77, 79-80, 82-84, 86-87, 95-96, 100-102",
+    "reconstructed_entries": 38,
+    "p83_verification_score": "81/81",
+    "p85_aborted_red_ink_explanation": "The Polish cryptanalyst tested plain Fortuna on p. 85, obtaining 4 chance consecutive hits on S2-09..10 ('76317 24245' -> 63=о, 17=с, 24=е, 24=е) and 1 hit on S1-01 ('96247' -> 24=е), immediately hit invalid pairs (75,76,45 / 54,50,84,02), and abandoned the sheet without drawing the red cancellation X."
+  },
+  "stats": {
+    "total_groups": 45,
+    "complete_5d_groups": 44,
+    "four_digit_groups": 1,
+    "total_digits": 224,
+    "repeated_5d_groups": {"23787": 2},
+    "raw_digit_ic_all": 0.1078,
+    "raw_pair_ic_off0": 0.0116,
+    "raw_pair_ic_off1": 0.0123,
+    "pos0_chi2_all44_df9": 37.36,
+    "pos0_chi2_all44_p": 2.266e-05,
+    "p_all44_at_least_2_missing": 0.002413,
+    "pos4_chi2_all44_df9": 22.36,
+    "pos4_chi2_all44_p": 0.007795,
+    "pos0_chi2_s3s4_df9": 28.5,
+    "pos0_chi2_s3s4_p": 0.0007866,
+    "p_s3s4_at_least_4_missing": 0.0009356,
+    "digit_8_total": 6,
+    "digit_8_at_pos024": 0
+  },
+  "escalation_checklist": {
+    "check1_companion_folder_sweep": {
+      "status": "HIT",
+      "notes": "Swept ALL 130 pages of CAW-WBH I.301.8.648/1 AND ALL 485 pages of CAW-WBH I.301.8.631 parts 1-5 (Kowalewski's solved Red Army cipher books Nr. 24-44). Identified 15+ worked April 1920 Równe 12th Army intercepts in I.301.8.648/1 (pp. 48-49, 57, 60, 62, 64, 66, 68, 72-77, 79-80, 82-84, 86-87, 95-96, 100-102) and located their exact official Polish key sheet in I.301.8.631/5 p. 30 (folio 430, Key Nr. 34, 'Fortuna', solved 31 March 1920 in 3 minutes). Also located 'Сюртук' (631/2 p. 43) and middle-dummy keys 'Groza 5'/'Umienje' (631/1 pp. 17, 19) and 'Kinżał' (631/2 p. 93), establishing the exact historical mechanism of Cat 7081's Layer-2 superencipherment. Confirmed Cat 7081's Layer-1 base table is absent from I.301.8.631/1-5, consistent with the sheet being uncrossed by Polish analysts."
+    },
+    "check2_digit_perm_120": {
+      "status": "HIT",
+      "notes": "Tested all 5!=120 continuous within-group permutations (null, max pair_IC=0.0148), all 5x24=120 dummy-drop permutations, periodic additive keys L=1..20 (odd, even, palindromic L=4..16, mod-100 m=1..8; all null), and all Surtuk-family dummy-arithmetic rules across fixed/rotating positions and all 48 (24 perms x sign {+1,-1}) configs. Fixed middle-dummy arithmetic subtraction sub_m100(pos2) on (0,1,3,4) won #1 decisively on BOTH ALL44 (uniq=43/88, 0/20,000 MC p<5e-5, pair_IC=0.0214 p=0.00030, 3-way 24.33 collapse p=0.00095) and S3+S4 (uniq=28/48 p=0.0017, pair_IC=0.0301 p=0.00080)."
+    },
+    "check3_block_route_transposition": {
+      "status": "NOT_APPLICABLE",
+      "notes": "Numeric 5-digit Soviet 10x10 homophonic cipher with Layer-2 middle-dummy arithmetic superencipherment, not a letter route/block transposition."
+    },
+    "check4_sibling_target_lookup": {
+      "status": "HIT",
+      "notes": "Indexed and screened CAW-WBH Soviet 1920-21 siblings (natisk1920, trud1920, klub1920no158, kubaniec1920, kwadrat1921, delegat1920, kawalerja1920, kinval1920, koza1920, krasnyj1920, kurgan1920, oreol1920) plus Grajek HistoCrypt keys (Donets, Boievoi, Vintovka/Molot, Delegat) and I.301.8.631/1-5 (Fortuna, Siurtuk, Proletarii, 21845, 13130) across all 100 mod-100 shifts and digit swaps against the stripped Layer-2 pairs."
+    },
+    "check5_free_homophone_and_full_corpus": {
+      "status": "RUN",
+      "notes": "Single intercept sheet (pages_available=1, pages_transcribed=1; all 45 groups / 224 digits transcribed and pooled). Verified calibrated Russian trigram/bigram MCMC on a 47-char monoalphabetic control (recovered plaintext) vs p. 85 stripped pairs (43 unique pairs / 88 slots, 20 singletons; S3+S4 28 unique / 48 slots): free homophonic MCMC overfits below unicity distance, confirming a second same-key message or archive key sheet is required to solve Layer 1.",
+      "pages_available": 1,
+      "pages_transcribed": 1
+    }
+  }
+}
