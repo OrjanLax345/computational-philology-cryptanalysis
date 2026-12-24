@@ -1,0 +1,120 @@
+{
+  "catalogue_id": 11484,
+  "title": "Doroteo López, Luis Mier y Terán and J. Alonso Flores to the Minister of War: three short code telegrams, May and June 1878",
+  "date": "1878-05-26 to 1878-06-11",
+  "archive_shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9920, PDF pp. 36, 39, 42 (companion clear slip PDF p. 38)",
+  "primary_source_url": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9920.pdf#page=42",
+  "archive_index_url": "https://memoricamexico.gob.mx/swb/memorica/Cedula?oId=n9hNC4ABlptk0C-x6KZD",
+  "local_scans": [
+    {
+      "filename": "SEDENA_AH_XI_481_4_9920.pdf",
+      "pages": 76,
+      "bytes": 10073020,
+      "sha256": "51c94668f51116acd7c3755711539f36231de2c03974db8091e4fe6757ad6cfc"
+    }
+  ],
+  "verdict": "PARTIAL_BREAK",
+  "language": "Spanish",
+  "cipher_family": "1878 Mexican War Ministry reverse-alphabetical syllabary + alphabetical codebook (trevino1878b system; offset-related to patino1878)",
+  "telegrams": {
+    "p36_mier_y_teran": {
+      "pdf_page": 36,
+      "folio": "27",
+      "date": "1878-05-26",
+      "origin": "Vera-Cruz",
+      "sender": "Luis Mier y Terán",
+      "verbatim_text": "Recibido su telégrama en cifras 5870. 27 c. 1586. 93. 257. 124. 251. 147. 182. 252.",
+      "numeric_codes": [5870, 1586, 93, 257, 124, 251, 147, 182, 252],
+      "verb_ending_markers": ["27 c."],
+      "trevino1878b_hits": {"257": "cu", "251": "do", "252": "di"}
+    },
+    "p39_flores": {
+      "pdf_page": 39,
+      "folio": "30",
+      "date": "1878-05-29",
+      "origin": "Tampico",
+      "sender": "J. A. Flores",
+      "verbatim_text": "3172. 13 c. tai 6363 y 6160. 4930: q^d q^d 4410. 2308. 1551. 6271. 1 c. aun que no 6.038. 1 c. 48. 77. 511. No hay novedad",
+      "numeric_codes": [3172, 6363, 6160, 4930, 4410, 2308, 1551, 6271, 6038, 48, 77, 511],
+      "verb_ending_markers": ["13 c.", "1 c.", "1 c."],
+      "paleographic_notes": "6363 may also be read 6563; 6.038 contains an internal dot; 511 has an overwritten first digit (511/577/3511).",
+      "contemporary_clear_slip_p38": "He redoblado la vigilancia y tomado providencias para evitar cualquiera trastorno aunque no temo pronunciamiento arriba. No hay novedad.",
+      "p38_aligned_values": {
+        "2308": "evitar",
+        "4410": "para",
+        "4930": "providencia",
+        "6038": "temer",
+        "6160": "tomado",
+        "6271": "trastorno"
+      }
+    },
+    "p42_lopez": {
+      "pdf_page": 42,
+      "folio": "33",
+      "date": "1878-06-11",
+      "origin": "Leon (Colima)",
+      "sender": "Doroteo Lopez",
+      "verbatim_text": "Con anterioridad 369. 15 c. 7870. 999. 99. 4545. 5803. 13. 2508. 99= Sirvase U. 4852. 154. 75. 155. 982. para que 5151. 43 c. 89. 101. 155. 261. 110. en concepto que 2549. 203. 75. 251. 3281. 85 c. en Tepic",
+      "numeric_codes": [369, 7870, 999, 99, 4545, 5803, 13, 2508, 99, 4852, 154, 75, 155, 982, 5151, 89, 101, 155, 261, 110, 2549, 203, 75, 251, 3281],
+      "verb_ending_markers": ["15 c.", "43 c.", "85 c."],
+      "paleographic_notes": "2508. 99= underlined in ink; 369 could be inspected against 569; 89=qu before 101-155-261-110 (Palacios).",
+      "trevino1878b_hits": {
+        "13": "y",
+        "154": "le",
+        "75": "si",
+        "155": "la",
+        "89": "qu",
+        "101": "pa",
+        "261": "ci",
+        "110": "os",
+        "203": "ha",
+        "251": "do"
+      },
+      "decoded_multi_syllable_words": {
+        "154-75-155": "lesila",
+        "101-155-261-110": "palacios",
+        "203-75-251": "hasido"
+      }
+    }
+  },
+  "metrics": {
+    "numeric_code_tokens_total": 46,
+    "verb_ending_markers_total": 7,
+    "trevino1878b_exact_token_hits": 15,
+    "p38_aligned_word_tokens": 6,
+    "attested_key_rows": 18,
+    "unused_key_rows": 0
+  },
+  "escalation_checklist": {
+    "check1_companion_folder_sweep": {
+      "status": "HIT",
+      "notes": "Inspected exp. XI/481.4/9920 PDF pp. 35-43 via contact sheet. Discovered contemporary clear-text decipherment slip on PDF p. 38 (f. 29) matching J. A. Flores's cipher telegram on PDF p. 39 (f. 30), plus outgoing Minister of War cipher drafts on PDF pp. 40-41."
+    },
+    "check2_digit_perm_120": {
+      "status": "NOT_APPLICABLE",
+      "notes": "Codebook + syllabary numbers (1..7870), not fixed-width digit groups; direct lookup in trevino1878b produces 15/46 exact hits including 'Palacios' and 'ha sido'."
+    },
+    "check3_block_route_transposition": {
+      "status": "NOT_APPLICABLE",
+      "notes": "Clear Spanish phrases and punctuation preserve exact plaintext word order across all three telegrams."
+    },
+    "check4_sibling_target_lookup": {
+      "status": "HIT",
+      "notes": "Tested 9 Mexican 1878-1879 keys (trevino1878, trevino1878b, trevino1879, charles1878, enriquez1879, canales1878, mierteran1879, diezgutierrez1878, patino1878). Exact match to trevino1878b (reverse-alphabetical syllabary + alphabetical codebook) and corroborated +85..+115 offset against patino1878 (4410 para vs 4325 para)."
+    },
+    "check5_free_homophone_and_full_corpus": {
+      "status": "RUN",
+      "pages_available": 3,
+      "pages_transcribed": 3,
+      "notes": "All 3 target pages (pp. 36, 39, 42) and companion clear slip (p. 38) are 100% transcribed. Unmapped 4-digit word codes require the printed 1878 codebook or additional clear/cipher witness pairs."
+    }
+  },
+  "escalation_nomination": {
+    "nominate": false,
+    "priority": "NONE",
+    "hook_type": "none",
+    "evidence": ""
+  },
+  "ai_attribution": "Transcription and codebook verification assisted by AI; primary archival scans owned by AHSEDENA / Memórica México.",
+  "license": "MIT"
+}

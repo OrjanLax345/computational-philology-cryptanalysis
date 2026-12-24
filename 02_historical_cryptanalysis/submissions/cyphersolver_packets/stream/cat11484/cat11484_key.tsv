@@ -1,0 +1,22 @@
+# Attested-only codebook mappings for Cat #11484 (AHSEDENA XI/481.4/9920, PDF pp. 36, 39, 42)
+# Syllable/word values marked trevino1878b derive from the published trevino1878b key (exp. XI/481.4/9922).
+# Candidate alignments marked p39_p38_alignment are derived from the contemporary clear slip on PDF p. 38 (f. 29).
+code	value	kind	telegram	source	note
+13	y	word_or_syllable	p42	trevino1878b	exact published match
+75	si	syllable	p42	trevino1878b	exact published match (2x: le-si-la, ha-si-do)
+89	qu	syllable	p42	trevino1878b	published value before 101-155-261-110 (Palacios); possible clerk slip for a/298 or prefix
+101	pa	syllable	p42	trevino1878b	exact published match (Palacios)
+110	os	syllable	p42	trevino1878b	exact published match (Palacios)
+154	le	syllable	p42	trevino1878b	exact published match (le-si-la)
+155	la	syllable	p42	trevino1878b	exact published match (2x: le-si-la, Palacios)
+203	ha	syllable	p42	trevino1878b	exact published match (ha-si-do)
+251	do	syllable	p36,p42	trevino1878b	exact published match (2x: p36, p42 ha-si-do)
+252	di	syllable	p36	trevino1878b	exact published match
+257	cu	syllable	p36	trevino1878b	exact published match
+261	ci	syllable	p42	trevino1878b	exact published match (Palacios)
+2308	evitar	word	p39	p39_p38_alignment	fits alphabetical bracket [2235 ello .. 2513 esta]
+4410	para	word	p39	p39_p38_alignment	patino1878 has para=4325 (diff=+85); slight offset vs trevino1878b pagar=4422
+4930	providencia	word	p39	p39_p38_alignment	near trevino1878b proporcionar=4934 (slight alphabetical/edition offset)
+6038	temer	word	p39	p39_p38_alignment	with 1 c. -> temo; fits [5922 suplicar .. 6146 todo]
+6160	tomado	word	p39	p39_p38_alignment	fits [6146 todo .. 6208 traer]
+6271	trastorno	word	p39	p39_p38_alignment	fits [6208 traer .. 6308 tropa]
