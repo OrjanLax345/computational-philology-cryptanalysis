@@ -1,0 +1,165 @@
+{
+  "schema_version": 3,
+  "license": "MIT",
+  "attribution": "Google Gemini (via Google Antigravity)",
+  "cat_id": 11429,
+  "cehm_record": 254462,
+  "shelfmark": "CEHM-Carso, CDLIV.Copiadores.Ministro-II.2.Libro4.589",
+  "date": "1895-09-24",
+  "sender": "José Y. Limantour",
+  "recipient": "Luis Camacho (London)",
+  "language": "Spanish",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "upstream_action": "archive_mirror_only",
+  "codebook_family": "Secretaría de Hacienda dual-tier word code (nunez1899 / camacho1900)",
+  "gate1_check": {
+    "repo": "dbourdeau/cyphersolver",
+    "query": "11429",
+    "hits": 0,
+    "status": "clean"
+  },
+  "metrics": {
+    "body_tokens_total": 11,
+    "clear_spanish_tokens": 5,
+    "clear_spanish_probable_tokens": 1,
+    "coded_tokens_total": 5,
+    "exact_key_decoded_tokens": 0,
+    "open_codewords": 5,
+    "new_key_entries_claimed": 0,
+    "body_read_pct": 54.5,
+    "coded_read_pct": 0.0
+  },
+  "cross_target_recurrences": [
+    {
+      "codeword": "injustice",
+      "other_cat_id": 11424,
+      "other_shelfmark": "CDLIV.Copiadores.Ministro-I.3.Libro7.54",
+      "other_date": "1894-02-26",
+      "status": "OPEN_UNDECODED",
+      "note": "Exact opening English Tier-2 codeword across both Limantour->Camacho cablegrams, 19 months apart."
+    }
+  ],
+  "neighbor_coded_discoveries": [
+    {
+      "shelfmark": "CDLIV.Copiadores.Ministro-II.2.Libro4.590",
+      "date": "1895-09-24",
+      "recipient": "Camacho (Paris, Hotel Términos)",
+      "catalogue_status": "unlisted",
+      "text": "Prefiero esperar tiempo necesario para ángulos",
+      "exact_hits": 0
+    },
+    {
+      "shelfmark": "CDLIV.Copiadores.Ministro-II.2.Libro4.591",
+      "date": "1895-09-25",
+      "recipient": "Camacho (London)",
+      "catalogue_status": "cat11430 (open)",
+      "text": "Reclame abrego rematante de crímenes dentro de ratón doblo.",
+      "exact_hits_key_frozen_K90": 2,
+      "exact_hits_combined_K225": 3,
+      "decoded_words": {
+        "abrego": "Ud. (key_frozen L9)",
+        "crimenes": "Bonos (key_frozen L21)",
+        "raton": "plazo (clave_hacienda_1899_1900 L147)"
+      },
+      "p_10k_kf_2of5_K90": 7.955182e-04,
+      "p_10k_clave_3of5_K185": 6.157223e-05,
+      "p_10k_combined_3of5_K225": 1.100965e-04
+    }
+  ],
+  "reference_key_tables": {
+    "key_frozen_tsv": {
+      "entries": 90,
+      "sha256": "0e2e0e2258cd0ddaf90d8f9566aec95502167782cc1d301954e12d8c26124740"
+    },
+    "key_tsv": {
+      "entries": 54,
+      "sha256": "24c7cd984f0e3f034b0a8d96f9938ce5e06af4381e076068ba6261cdcb699996"
+    },
+    "clave_hacienda_1899_1900_tsv": {
+      "entries": 185,
+      "sha256": "d923ffcec97fab145650147f9e5efd525b1c3145d44622a60913868fae29863c"
+    },
+    "combined_unique_lowercase": 225
+  },
+  "source_scans": [
+    {
+      "file": "CDLIV.Copiadores.Ministro-II.2.Libro4.589.0001.jpg",
+      "shelfmark": "CDLIV.Copiadores.Ministro-II.2.Libro4.589",
+      "role": "primary_cipher_cablegram",
+      "bytes": 1645431,
+      "sha256": "42c47a4c5d451bc3ec79041e16601d31114620ceaaaa0bae2d187b0316d869ad"
+    },
+    {
+      "file": "CDLIV.Copiadores.Ministro-II.2.Libro4.587.0001.jpg",
+      "shelfmark": "CDLIV.Copiadores.Ministro-II.2.Libro4.587",
+      "role": "neighbor_clear_spanish",
+      "bytes": 1879426,
+      "sha256": "9822d58434d48816fd196dcd311941ffcf3f11f13d1956c0b166cf15eb81e8a5"
+    },
+    {
+      "file": "CDLIV.Copiadores.Ministro-II.2.Libro4.588.0001.jpg",
+      "shelfmark": "CDLIV.Copiadores.Ministro-II.2.Libro4.588",
+      "role": "neighbor_clear_spanish",
+      "bytes": 2063765,
+      "sha256": "0ee84bf90c58d45f782b7b878efc37654157e8cf0b3ec5bfd8afa11fdd08a19a"
+    },
+    {
+      "file": "CDLIV.Copiadores.Ministro-II.2.Libro4.590.0001.jpg",
+      "shelfmark": "CDLIV.Copiadores.Ministro-II.2.Libro4.590",
+      "role": "neighbor_coded_unlisted",
+      "bytes": 1878584,
+      "sha256": "8c5d8147638f6abfa1a6cd7fc51a1b1315ea75c5143ed20f1254f5489034a475"
+    },
+    {
+      "file": "CDLIV.Copiadores.Ministro-II.2.Libro4.591.0001.jpg",
+      "shelfmark": "CDLIV.Copiadores.Ministro-II.2.Libro4.591",
+      "role": "neighbor_coded_cat11430",
+      "bytes": 1865410,
+      "sha256": "6ee521c479e2a2dc497ad7e2aa45add1ad0627526b47e5ad8aa1259a85aa6ad4"
+    },
+    {
+      "file": "CDLIV.Copiadores.Ministro-II.2.Libro4.592.0001.jpg",
+      "shelfmark": "CDLIV.Copiadores.Ministro-II.2.Libro4.592",
+      "role": "neighbor_clear_spanish",
+      "bytes": 963280,
+      "sha256": "8cbd41415e7d355e439412df0ae3fb10baa025863e475ba2aeea37b0db83568a"
+    },
+    {
+      "file": "CDLIV.Copiadores.Ministro-II.2.Libro4.593.0001.jpg",
+      "shelfmark": "CDLIV.Copiadores.Ministro-II.2.Libro4.593",
+      "role": "neighbor_clear_spanish",
+      "bytes": 1999878,
+      "sha256": "85570677ad87cbc9a473a7b5ebc5bf8831e55822facbce42daee976b63567437"
+    }
+  ],
+  "escalation_checklist": {
+    "check1_companion_folder_sweep": {
+      "status": "HIT",
+      "notes": "Inspected Libro4 neighboring folios 587-593 (and probed 586 HTTP 200; 589.0002 HTTP 404). Leaves 587, 588, 592, 593 are routine clear-Spanish correspondence. Leaf 590 (24 Sep 1895, Camacho/Paris) is an unlisted short cablegram ('Prefiero esperar tiempo necesario para ángulos'). Leaf 591 (25 Sep 1895, Camacho/London, catalogue #11430) is a Hacienda-code cablegram with 3/5 exact key hits (abrego=Ud., crimenes=Bonos, raton=plazo). No cleartext parallel for #11429 found."
+    },
+    "check2_digit_perm_120": {
+      "status": "NOT_APPLICABLE",
+      "notes": "Target is a natural-language dual-tier dictionary word-code cablegram (11 tokens), not a fixed-width numeric digit-group cipher."
+    },
+    "check3_block_route_transposition": {
+      "status": "NOT_APPLICABLE",
+      "notes": "Target is an 11-token dual-tier dictionary codebook cablegram (confirmed via exact 'Injustice' recurrence with #11424), not a letter-level transposition cipher."
+    },
+    "check4_sibling_target_lookup": {
+      "status": "HIT",
+      "notes": "Sibling lookup hit nunez1899, scherer1905, ernestomadero1911, limantour1898, delallave1911, pierce1911, vanglo1912, and Libro7 sibling cat11424. Exact token 'Injustice' recurs opening both #11429 (24 Sep 1895) and #11424 (26 Feb 1894), confirming identical dual-tier Hacienda codebook across 19 months. Cross-check vs 225-entry combined Hacienda key yielded 0 exact hits on #11429's 5 open codewords."
+    },
+    "check5_free_homophone_and_full_corpus": {
+      "status": "RUN",
+      "pages_available": 1,
+      "pages_transcribed": 1,
+      "notes": "Single-page press copy (589.0001.jpg; .0002.jpg returns HTTP 404). 100% of available body tokens (11/11) transcribed and verified with zoomed crops (including closed-oval terminal 'o' in rafao vs minor variant rafas). Free-homophony numeric table check is not applicable to dictionary word codes."
+    }
+  },
+  "escalation_nomination": {
+    "nominate": false,
+    "priority": "NONE",
+    "hook_type": "none",
+    "evidence": "Single 11-token dual-tier cablegram with 0/5 exact Hacienda key hits and no cleartext parallel on adjacent leaves 587-593. Cross-target continuity established via 'Injustice' matching #11424; neighboring leaf 590 (unlisted) and 591 (#11430, 3/5 exact key hits) recorded for separate catalogue tracking."
+  }
+}
