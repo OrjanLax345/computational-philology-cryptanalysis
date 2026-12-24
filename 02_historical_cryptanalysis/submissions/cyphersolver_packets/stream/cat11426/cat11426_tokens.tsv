@@ -1,0 +1,11 @@
+index	line	raw_ink	canonical	token_class	strict_decode	key_source	bracket_lo	bracket_hi	note
+1	L1	Sabio	sabio	exact_key_decode	que	key_frozen.tsv:L84 (9922,9929,9930)	-	-	exact Hacienda key hit
+2	L1	se	se	clear_spanish	se	-	-	-	clear Spanish pronoun
+3	L1	augura	augura	open_codeword	[augura]	-	ampida=[...]	baba=a	unverified alphabetical bracket
+4	L1	pleno	pleno	exact_key_decode	para	key_frozen.tsv:L78 (9930)	-	-	corrects CEHM Ficha 250435 'plano'
+5	L2	malla	malla	open_codeword	[malla]	-	litiandose=interesandose	mason=Ley	unverified alphabetical bracket
+6	L2	rata	rata	open_codeword	[rata]	-	punal=pero	raton=plazo	unverified alphabetical bracket
+7	L2	emir	emir	open_codeword	[emir]	-	embojo=definitivo	emulsion=deposito	also attested in cat11425 (Libro7.71, 1894-02-27)
+8	L2	cultivo	cultivo	exact_key_decode	cambio	key_frozen.tsv:L24 (9922)	-	-	exact Hacienda key hit
+9	L2	jefe	jefe	open_codeword	[jefe]	-	intitularse=se impriman	jirpee=indique	marginal dash-loop flourish after word
+10	L3	huespede..	huespede	open_codeword	[huespede]	-	hilazas=fondos	hullera=garantía	corrects CEHM Ficha 250435 'huespedes'

@@ -1,0 +1,176 @@
+{
+  "schema_version": 3,
+  "license": "MIT",
+  "attribution": "Google Gemini (via Google Antigravity)",
+  "cat_id": 11426,
+  "cehm_record": 250435,
+  "shelfmark": "CEHM-Carso, CDLIV.Copiadores.Ministro-I.3.Libro7.168",
+  "date": "1894-03-06",
+  "sender": "José Y. Limantour",
+  "recipient": "Luis Camacho (London)",
+  "language": "Spanish",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "upstream_action": "archive_mirror_only",
+  "codebook_family": "Secretaría de Hacienda dual-tier word code (nunez1899 / camacho1900)",
+  "gate1_check": {
+    "repo": "dbourdeau/cyphersolver",
+    "query": "11426",
+    "hits": 0,
+    "status": "clean"
+  },
+  "metrics": {
+    "body_tokens_total": 10,
+    "clear_spanish_tokens": 1,
+    "coded_tokens_total": 9,
+    "exact_key_decoded_tokens": 3,
+    "open_codewords": 6,
+    "new_key_entries_claimed": 0,
+    "body_read_pct": 40.0,
+    "coded_read_pct": 33.3,
+    "ficha_corrections": 2
+  },
+  "exact_decodes": [
+    {
+      "codeword": "sabio",
+      "plaintext": "que",
+      "source_table": "targets/nunez1899/key_frozen.tsv",
+      "line": 84,
+      "witnesses": "9922,9929,9930"
+    },
+    {
+      "codeword": "pleno",
+      "plaintext": "para",
+      "source_table": "targets/nunez1899/key_frozen.tsv",
+      "line": 78,
+      "witnesses": "9930",
+      "ficha_correction": "plano -> pleno"
+    },
+    {
+      "codeword": "cultivo",
+      "plaintext": "cambio",
+      "source_table": "targets/nunez1899/key_frozen.tsv",
+      "line": 24,
+      "witnesses": "9922"
+    }
+  ],
+  "ficha_corrections": [
+    {
+      "field": "Asunto",
+      "ficha_value": "plano",
+      "verified_value": "pleno",
+      "note": "Zoomed crop confirms looped l and curved e; matches key_frozen.tsv L78 (pleno=para)."
+    },
+    {
+      "field": "Asunto",
+      "ficha_value": "huespedes",
+      "verified_value": "huespede",
+      "note": "Zoomed crop confirms final e followed by two dots (..), no terminal s."
+    }
+  ],
+  "reference_key_tables": {
+    "key_frozen_tsv": {
+      "entries": 90,
+      "sha256": "0e2e0e2258cd0ddaf90d8f9566aec95502167782cc1d301954e12d8c26124740"
+    },
+    "key_tsv": {
+      "entries": 54,
+      "sha256": "24c7cd984f0e3f034b0a8d96f9938ce5e06af4381e076068ba6261cdcb699996"
+    },
+    "clave_hacienda_1899_1900_tsv": {
+      "entries": 185,
+      "sha256": "d923ffcec97fab145650147f9e5efd525b1c3145d44622a60913868fae29863c"
+    },
+    "combined_unique_lowercase": 225
+  },
+  "binomial_significance": {
+    "k_hits": 3,
+    "n_coded": 9,
+    "key_frozen_K90": {
+      "p_10k": 5.880014e-05,
+      "p_20k": 7.500884e-06,
+      "p_50k": 4.859342e-07
+    },
+    "combined_K225": {
+      "p_10k": 8.641873e-04,
+      "p_20k": 1.136813e-04,
+      "p_50k": 7.500884e-06
+    }
+  },
+  "cross_target_recurrences": [
+    {
+      "codeword": "emir",
+      "other_cat_id": 11425,
+      "other_shelfmark": "CDLIV.Copiadores.Ministro-I.3.Libro7.71",
+      "other_date": "1894-02-27",
+      "status": "OPEN_UNDECODED",
+      "bracket": "embojo=definitivo .. emulsion=deposito"
+    }
+  ],
+  "source_scans": [
+    {
+      "file": "CDLIV.Copiadores.Ministro-I.3.Libro7.168.0001.jpg",
+      "shelfmark": "CDLIV.Copiadores.Ministro-I.3.Libro7.168",
+      "role": "primary_cipher_cablegram",
+      "bytes": 2091696,
+      "sha256": "e8a4acbe60ec368be0795aae82c8244634431fd3cc7ef46a914163b95d3114ad"
+    },
+    {
+      "file": "CDLIV.Copiadores.Ministro-I.3.Libro7.166.0001.jpg",
+      "shelfmark": "CDLIV.Copiadores.Ministro-I.3.Libro7.166",
+      "role": "neighbor_clear_spanish",
+      "bytes": 2141689,
+      "sha256": "c5c1f3a36cfd6510c8575f5dfe15a3f016df09f4bb57ff5369e72c09947fae61"
+    },
+    {
+      "file": "CDLIV.Copiadores.Ministro-I.3.Libro7.167.0001.jpg",
+      "shelfmark": "CDLIV.Copiadores.Ministro-I.3.Libro7.167",
+      "role": "neighbor_clear_spanish",
+      "bytes": 2101490,
+      "sha256": "2000ff071bbc5d40ba17c810649f111814a5f83222838fbef1681d48dddc2a84"
+    },
+    {
+      "file": "CDLIV.Copiadores.Ministro-I.3.Libro7.169.0001.jpg",
+      "shelfmark": "CDLIV.Copiadores.Ministro-I.3.Libro7.169",
+      "role": "neighbor_caslob_coded",
+      "bytes": 1991163,
+      "sha256": "6eee7966cdf19b927aa0bfe2473bff6b502a32f11e2050079e9805717006ef50"
+    },
+    {
+      "file": "CDLIV.Copiadores.Ministro-I.3.Libro7.170.0001.jpg",
+      "shelfmark": "CDLIV.Copiadores.Ministro-I.3.Libro7.170",
+      "role": "neighbor_clear_spanish",
+      "bytes": 2099254,
+      "sha256": "3e1cd67216393b9f1114d383420cf856eda8cd1c6f44229e9eff06bc4b95f3da"
+    }
+  ],
+  "escalation_checklist": {
+    "check1_companion_folder_sweep": {
+      "status": "RUN",
+      "notes": "Inspected Libro7 neighboring folios 166, 167, 169, 170 (and probed 165, 171, 172 HTTP 200; 168.0002 and 169.0002 HTTP 404). Leaves 166, 167, 170 are routine clear-Spanish domestic correspondence; leaf 169 (same day, 6 March 1894) is a separate clipped Caslob/London English coded cablegram. Confirmed faint upper-left mirrored '6 Marzo' on 168 is press-copy bleed-through from leaf 169. No cleartext parallel found."
+    },
+    "check2_digit_perm_120": {
+      "status": "NOT_APPLICABLE",
+      "notes": "Target is a natural-language dictionary word-code cablegram (10 Spanish/dictionary tokens), not a fixed-width numeric digit-group cipher."
+    },
+    "check3_block_route_transposition": {
+      "status": "NOT_APPLICABLE",
+      "notes": "Target is a 10-word dictionary codebook telegram (confirmed 3/9 exact hits in nunez1899/key_frozen.tsv, p=5.88e-05 at N=10k), not a letter-level transposition cipher."
+    },
+    "check4_sibling_target_lookup": {
+      "status": "HIT",
+      "notes": "Sibling lookup hit nunez1899, scherer1905, ernestomadero1911, delallave1911, pierce1911, vanglo1912, and Libro7 sibling cat11425. Cross-check against targets/nunez1899/key_frozen.tsv (90 entries), key.tsv (54 entries), and camacho1900/clave_hacienda_1899_1900.tsv (185 entries; 225 combined) yielded 3/9 exact hits (sabio=que, pleno=para, cultivo=cambio) and identified recurring open codeword 'emir' shared with cat11425."
+    },
+    "check5_free_homophone_and_full_corpus": {
+      "status": "RUN",
+      "pages_available": 1,
+      "pages_transcribed": 1,
+      "notes": "Single-page press copy (168.0001.jpg; .0002.jpg returns HTTP 404). 100% of available body tokens (10/10) transcribed and verified with zoomed crops. Free-homophony numeric table check is not applicable to dictionary word codes."
+    }
+  },
+  "escalation_nomination": {
+    "nominate": false,
+    "priority": "NONE",
+    "hook_type": "none",
+    "evidence": "Single 10-word cablegram already matched 3/9 coded tokens to published nunez1899/key_frozen.tsv (sabio=que, pleno=para, cultivo=cambio) with 0 cleartext parallels in Libro7.166-170. Remaining 6 open codewords (augura, malla, rata, emir, jefe, huespede) cannot be recovered rigorously from a 10-word corpus alone; noted emir recurrence with cat11425 for future multi-document Hacienda merges."
+  }
+}
