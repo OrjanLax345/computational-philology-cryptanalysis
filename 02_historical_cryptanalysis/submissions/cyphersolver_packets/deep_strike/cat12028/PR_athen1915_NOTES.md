@@ -11,7 +11,7 @@ Across the five telegrams (`367` five-digit codegroups, `2` four-digit supplemen
 - **What this contribution adds (ciphertext-only with respect to key material prior to codebook lookup):**
   1. Ink-level transcriptions of all five Roll 854 Athens telegrams across **9 full-resolution NARA TIFF scans**, including the previously untracked continuation and collation-repeat frames (`f.311`, `f.312`, `f.439`, `f.448`).
   2. Complete 12-pair self-reciprocal letter involution key (`a<->u, b<->z, c<->g, d<->m, e<->o, f<->l, h<->k, i<->y, j<->v, n<->t, p<->w, r<->s`), adding **`b <-> z`** (`2x b->z`, `5x z->b` ink) and **`j -> v`** (`4x` ink) beyond the 10 pairs published on `ww1ciphers.com`, and identifying `tez` / `qetez` (`nob`) as **N.O.B.** (*Nachrichtenoffizier Berlin*).
-  3. Two newly confirmed Athens -> Bukarest word-page mappings missing from `ww1ciphers.com` Table 3 (**`Athens 416 = Bukarest 414`**, `68841 -> 414-88 = Pass-`, `3x`; **`Athens 538 = Bukarest 538`**, `88453 -> 538-84 = übrig`, exact published hit, plus `86553 -> 538-65` and `80753 -> 538-07`), plus the two opening geographical-name A-pages (**`Athens 685 = Bukarest 682`** and **`Athens 688 = Bukarest 683`**).
+  3. Two newly confirmed Athens -> Bukarest word-page mappings missing from `ww1ciphers.com` Table 3 (**`Athens 416 = Bukarest 414`**, `68841 -> 414-88 = Pass-`, `3x`; **`Athens 533 = Bukarest 538`**, `38453 -> 538-84 = übrig`, exact published hit, plus `36553 -> 538-65` and `30753 -> 538-07` *(corrected from an initial faint-stroke `3`/`8` misread `88453/86553/80753` after bold `37153` on Part 2 `f.477` and native-resolution re-check of `f.438/439`)*), plus the two opening geographical-name A-pages (**`Athens 685 = Bukarest 682`** and **`Athens 688 = Bukarest 683`**).
   4. Reproducible stdlib-only decoder (`replay_athen1915.py`), standalone verifier (`verify_athen1915.py`), attested-only key table (`athen1915_key_attested.tsv`, strictly limited to the `201` codegroups occurring `>= 1x` in these five telegrams), raw decodes, cleaned German readings, and English translations (`PR_athen1915_reading.md`).
 
 ## The Documents (NARA RG 242, T1022, Roll 854, NAID 336609854)
@@ -56,7 +56,7 @@ Adjacent frames `313`, `449`, `476`, and `489` were checked and confirmed to be 
 
 All nine frames were transcribed directly from native-resolution TIFF crops and cross-checked against every collation repeat (`f.312`, `f.439`, `f.447`, `f.448`, `f.475`):
 
-- **Teleprinter `3` vs. `8`:** On the Ferndruck tape (`f.438/439`, `f.447`), `3` has a wide flat horizontal top bar while `8` has a narrow rounded top loop with a faint left curve. Native-resolution inspection corrects systematic OCR `8 -> 3` misreads (`14785` Sofia, `92839` Nachrichtendienst, `78838` nach, `88453` übrig, `51338` mit, `17858` wird, `86414` beide, `89554` Verbindung, `88821` en, `28124` `[finanz?]`, `68841` Pass-, date `18.11. Nr. 39`).
+- **Teleprinter `3` vs. `8`:** On the Ferndruck tape (`f.438/439`, `f.447`), `3` has a wide flat horizontal top bar while `8` has a narrow rounded top loop with a faint left curve. Native-resolution inspection corrects systematic OCR `8 -> 3` misreads (`14785` Sofia, `92839` Nachrichtendienst, `78838` nach, `51338` mit, `17858` wird, `86414` beide, `89554` Verbindung, `88821` en, `28124` `[finanz?]`, `68841` Pass-, date `18.11. Nr. 39`).
 - **Raw-ink clerk slips (preserved unedited in `athen1915_messages.tsv`):**
   - `athen1915-01` (`f.312`, body & `vergl.`): `88513` (transposed `13` for `31` in `88531 = ist`, `b315-85`).
   - `athen1915-02` (`f.438`): `qewysuor -> piraes` (omitted cipher `a` -> plain `u`); `qehsytcz -> kringb` (crisp in ink, kept unedited).
@@ -77,4 +77,4 @@ All nine frames were transcribed directly from native-resolution TIFF crops and 
   - [Spelling names and words with letters](https://ww1ciphers.com/chapter/satzbuch-mackensen-letter-groups)
   - [SB Punkt 25742 (Athen) — published Rolls 694/695 messages](https://ww1ciphers.com/messages/sb-mackensen/x-sb-punkt-25742-athen)
 - AI assistance credit: **Google Gemini (via Google Antigravity)**.
-- **License:** MIT License — Copyright (c) 2026. Free to use, modify, and distribute with attribution.
+- **License:** MIT License — Copyright (c) 2026 (applies to original scripts, transcriptions, and commentary; Mackensen Satzbuch codebook values remain George Lasry's reconstruction on `ww1ciphers.com`).
