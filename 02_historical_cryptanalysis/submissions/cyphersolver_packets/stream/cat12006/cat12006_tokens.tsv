@@ -1,0 +1,139 @@
+tok_id	msg_id	seq_in_msg	token	frame	pos0	pos1	pos2	pos3	has_internal_repeat	in_corpus_repeat	notes
+T001	M1_f60L_0700	1	tgbr	f060L	t	g	b	r	0	0	crisp
+T002	M1_f60L_0700	2	gicp	f060L	g	i	c	p	0	0	crisp
+T003	M1_f60L_0700	3	tkvn	f060L	t	k	v	n	0	1	crisp
+T004	M1_f60L_0700	4	fiüy	f060L	f	i	ü	y	0	0	crisp
+T005	M1_f60L_0700	5	moüx	f060L	m	o	ü	x	0	0	alt moäx
+T006	M1_f60L_0700	6	ahbv	f060L	a	h	b	v	0	1	crisp
+T007	M1_f60L_0700	7	tgfm	f060L	t	g	f	m	0	0	crisp
+T008	M1_f60L_0700	8	fpcy	f060L	f	p	c	y	0	0	crisp
+T009	M1_f60L_0700	9	tnkz	f060L	t	n	k	z	0	0	alt tnky
+T010	M1_f60L_0700	10	yikn	f060L	y	i	k	n	0	0	crisp
+T011	M1_f60L_0700	11	lbjy	f060L	l	b	j	y	0	0	crisp
+T012	M1_f60L_0700	12	aütw	f060L	a	ü	t	w	0	0	crisp
+T013	M1_f60L_0700	13	alct	f060L	a	l	c	t	0	0	crisp
+T014	M1_f60L_0700	14	mfbp	f060L	m	f	b	p	0	1	crisp
+T015	M1_f60L_0700	15	mnka	f060L	m	n	k	a	0	0	crisp
+T016	M1_f60L_0700	16	mtoä	f060L	m	t	o	ä	0	0	crisp
+T017	M1_f60L_0700	17	pgnf	f060L	p	g	n	f	0	0	crisp
+T018	M1_f60L_0700	18	lvio	f060L	l	v	i	o	0	0	crisp
+T019	M1_f60L_0700	19	nabx	f060L	n	a	b	x	0	0	crisp
+T020	M1_f60L_0700	20	mtää	f060L	m	t	ä	ä	1	0	crisp
+T021	M1_f60L_0700	21	mfbp	f060L	m	f	b	p	0	1	crisp
+T022	M1_f60L_0700	22	ämsd	f060L	ä	m	s	d	0	0	crisp
+T023	M1_f60L_0700	23	fthl	f060L	f	t	h	l	0	0	crisp
+T024	M1_f60L_0700	24	lbji	f060L	l	b	j	i	0	0	alt lbjc
+T025	M1_f60L_0700	25	mäyp	f060L	m	ä	y	p	0	0	crisp
+T026	M1_f60L_0700	26	agtä	f060L	a	g	t	ä	0	1	crisp
+T027	M1_f60L_0700	27	rlce	f060L	r	l	c	e	0	0	alt vlce; rare pos0=r
+T028	M2_f60R_0815	1	ingo	f060R	i	n	g	o	0	1	crisp
+T029	M2_f60R_0815	2	mcxr	f060R	m	c	x	r	0	1	crisp
+T030	M2_f60R_0815	3	jäle	f060R	j	ä	l	e	0	0	faint pencil; alt jälc
+T031	M2_f60R_0815	4	fiky	f060R	f	i	k	y	0	0	crisp
+T032	M2_f60R_0815	5	jgdä	f060R	j	g	d	ä	0	0	faint pencil; alt jgäü
+T033	M2_f60R_0815	6	mifb	f060R	m	i	f	b	0	0	crisp
+T034	M2_f60R_0815	7	öfsi	f060R	ö	f	s	i	0	0	faint pencil; alt öfsä
+T035	M2_f60R_0815	8	mdeg	f060R	m	d	e	g	0	0	faint pencil; alt mdcg
+T036	M2_f60R_0815	9	jnit	f060R	j	n	i	t	0	0	faint pencil; alt jmit
+T037	M3_f60R_0920	1	mhrl	f060R	m	h	r	l	0	0	crisp
+T038	M3_f60R_0920	2	mäbo	f060R	m	ä	b	o	0	1	crisp
+T039	M3_f60R_0920	3	ymfa	f060R	y	m	f	a	0	0	crisp
+T040	M3_f60R_0920	4	ahbn	f060R	a	h	b	n	0	0	crisp
+T041	M3_f60R_0920	5	mgsn	f060R	m	g	s	n	0	0	crisp
+T042	M3_f60R_0920	6	yüon	f060R	y	ü	o	n	0	0	crisp
+T043	M3_f60R_0920	7	lfgb	f060R	l	f	g	b	0	0	crisp
+T044	M3_f60R_0920	8	myja	f060R	m	y	j	a	0	0	crisp
+T045	M3_f60R_0920	9	mruw	f060R	m	r	u	w	0	0	crisp
+T046	M3_f60R_0920	10	mgwi	f060R	m	g	w	i	0	0	crisp
+T047	M3_f60R_0920	11	jdgh	f060R	j	d	g	h	0	0	crisp
+T048	M3_f60R_0920	12	mügz	f060R	m	ü	g	z	0	0	crisp
+T049	M3_f60R_0920	13	mafi	f060R	m	a	f	i	0	0	alt masi/mati
+T050	M4_f63LR_1325	1	mkyg	f063L-R	m	k	y	g	0	0	crisp
+T051	M4_f63LR_1325	2	öhäb	f063L-R	ö	h	ä	b	0	0	crisp
+T052	M4_f63LR_1325	3	meaä	f063L-R	m	e	a	ä	0	0	crisp
+T053	M4_f63LR_1325	4	fktr	f063L-R	f	k	t	r	0	0	crisp
+T054	M4_f63LR_1325	5	lfjg	f063L-R	l	f	j	g	0	0	crisp
+T055	M4_f63LR_1325	6	yiöm	f063L-R	y	i	ö	m	0	0	crisp
+T056	M4_f63LR_1325	7	nöcä	f063L-R	n	ö	c	ä	0	0	crisp
+T057	M4_f63LR_1325	8	gnyf	f063L-R	g	n	y	f	0	1	crisp
+T058	M4_f63LR_1325	9	jtur	f063L-R	j	t	u	r	0	0	crisp
+T059	M4_f63LR_1325	10	acgr	f063L-R	a	c	g	r	0	0	crisp
+T060	M5_f64L_top	1	äboä	f064L	ä	b	o	ä	1	1	crisp
+T061	M5_f64L_top	2	äboä	f064L	ä	b	o	ä	1	1	crisp
+T062	M5_f64L_top	3	ykij	f064L	y	k	i	j	0	0	crisp
+T063	M5_f64L_top	4	lägc	f064L	l	ä	g	c	0	0	crisp
+T064	M5_f64L_top	5	grqc	f064L	g	r	q	c	0	0	crisp
+T065	M5_f64L_top	6	füzf	f064L	f	ü	z	f	1	0	alt füjf
+T066	M5_f64L_top	7	ykpn	f064L	y	k	p	n	0	0	crisp
+T067	M5_f64L_top	8	tägn	f064L	t	ä	g	n	0	0	alt tägw/tägö
+T068	M5_f64L_top	9	lakv	f064L	l	a	k	v	0	0	crisp
+T069	M5_f64L_top	10	füjf	f064L	f	ü	j	f	1	0	crisp
+T070	M5_f64L_top	11	glia	f064L	g	l	i	a	0	0	crisp
+T071	M5_f64L_top	12	aciu	f064L	a	c	i	u	0	0	crisp
+T072	M6_f64LR_1620	1	acfg	f064L-R	a	c	f	g	0	0	crisp
+T073	M6_f64LR_1620	2	ingo	f064L-R	i	n	g	o	0	1	crisp
+T074	M6_f64LR_1620	3	äfst	f064L-R	ä	f	s	t	0	0	crisp
+T075	M6_f64LR_1620	4	ahbv	f064L-R	a	h	b	v	0	1	crisp
+T076	M6_f64LR_1620	5	mzvl	f064L-R	m	z	v	l	0	0	crisp
+T077	M6_f64LR_1620	6	gdäx	f064L-R	g	d	ä	x	0	0	crisp
+T078	M6_f64LR_1620	7	tkvn	f064L-R	t	k	v	n	0	1	crisp
+T079	M6_f64LR_1620	8	höam	f064L-R	h	ö	a	m	0	0	crisp
+T080	M6_f64LR_1620	9	mnay	f064L-R	m	n	a	y	0	0	crisp
+T081	M6_f64LR_1620	10	mvyo	f064L-R	m	v	y	o	0	0	crisp
+T082	M6_f64LR_1620	11	miew	f064L-R	m	i	e	w	0	0	crisp
+T083	M6_f64LR_1620	12	ficn	f064L-R	f	i	c	n	0	0	crisp
+T084	M6_f64LR_1620	13	mpfo	f064L-R	m	p	f	o	0	0	crisp
+T085	M6_f64LR_1620	14	äfpr	f064L-R	ä	f	p	r	0	0	crisp
+T086	M6_f64LR_1620	15	mvyt	f064L-R	m	v	y	t	0	1	crisp
+T087	M6_f64LR_1620	16	äfpn	f064L-R	ä	f	p	n	0	0	crisp
+T088	M6_f64LR_1620	17	lcoe	f064L-R	l	c	o	e	0	1	crisp
+T089	M6_f64LR_1620	18	lbjt	f064L-R	l	b	j	t	0	0	crisp
+T090	M6_f64LR_1620	19	fujk	f064L-R	f	u	j	k	0	0	faint pencil; alt fujh
+T091	M6_f64LR_1620	20	äfpq	f064L-R	ä	f	p	q	0	0	crisp
+T092	M6_f64LR_1620	21	ygom	f064L-R	y	g	o	m	0	0	crisp
+T093	M6_f64LR_1620	22	yüxf	f064L-R	y	ü	x	f	0	0	crisp
+T094	M6_f64LR_1620	23	lärf	f064L-R	l	ä	r	f	0	0	faint pencil; alt lävf
+T095	M6_f64LR_1620	24	äfxm	f064L-R	ä	f	x	m	0	0	crisp
+T096	M6_f64LR_1620	25	gvbi	f064L-R	g	v	b	i	0	0	faint pencil; alt gvhi
+T097	M6_f64LR_1620	26	agtä	f064L-R	a	g	t	ä	0	1	crisp
+T098	M7_f65L_pre0554	1	mäbo	f065L	m	ä	b	o	0	1	crisp
+T099	M7_f65L_pre0554	2	äfsm	f065L	ä	f	s	m	0	0	crisp
+T100	M7_f65L_pre0554	3	lcoe	f065L	l	c	o	e	0	1	crisp
+T101	M7_f65L_pre0554	4	mjlt	f065L	m	j	l	t	0	0	crisp
+T102	M7_f65L_pre0554	5	mdfy	f065L	m	d	f	y	0	0	crisp
+T103	M7_f65L_pre0554	6	näca	f065L	n	ä	c	a	0	0	crisp
+T104	M7_f65L_pre0554	7	gnyf	f065L	g	n	y	f	0	1	crisp
+T105	M7_f65L_pre0554	8	mvyt	f065L	m	v	y	t	0	1	crisp
+T106	M7_f65L_pre0554	9	mgqv	f065L	m	g	q	v	0	0	alt mggv
+T107	M7_f65L_pre0554	10	äökn	f065L	ä	ö	k	n	0	0	crisp
+T108	M7_f65L_pre0554	11	noid	f065L	n	o	i	d	0	0	crisp
+T109	M7_f65L_pre0554	12	jlgh	f065L	j	l	g	h	0	0	crisp
+T110	M7_f65L_pre0554	13	öülx	f065L	ö	ü	l	x	0	0	crisp
+T111	M7_f65L_pre0554	14	yofc	f065L	y	o	f	c	0	0	crisp
+T112	M7_f65L_pre0554	15	aßäm	f065L	a	ß	ä	m	0	0	alt abäm/apäm
+T113	M7_f65L_pre0554	16	yhjl	f065L	y	h	j	l	0	0	crisp
+T114	M7_f65L_pre0554	17	mltd	f065L	m	l	t	d	0	0	alt mlßd
+T115	M7_f65L_pre0554	18	yoih	f065L	y	o	i	h	0	0	alt yoik
+T116	M7_f65L_pre0554	19	lbjä	f065L	l	b	j	ä	0	0	crisp
+T117	M7_f65L_pre0554	20	mdwn	f065L	m	d	w	n	0	0	crisp
+T118	M7_f65L_pre0554	21	yfäm	f065L	y	f	ä	m	0	0	crisp
+T119	M7_f65L_pre0554	22	agxc	f065L	a	g	x	c	0	0	crisp
+T120	M7_f65L_pre0554	23	aääy	f065L	a	ä	ä	y	1	0	crisp
+T121	M8_f65R_1800	1	ingo	f065R	i	n	g	o	0	1	crisp
+T122	M8_f65R_1800	2	mäbo	f065R	m	ä	b	o	0	1	crisp
+T123	M8_f65R_1800	3	lcuä	f065R	l	c	u	ä	0	0	crisp
+T124	M8_f65R_1800	4	mflg	f065R	m	f	l	g	0	1	crisp
+T125	M8_f65R_1800	5	lfij	f065R	l	f	i	j	0	0	faint pencil
+T126	M8_f65R_1800	6	agüt	f065R	a	g	ü	t	0	0	crisp
+T127	M8_f65R_1800	7	lvcö	f065R	l	v	c	ö	0	0	crisp
+T128	M9_f65R_1805	1	ingo	f065R	i	n	g	o	0	1	crisp
+T129	M9_f65R_1805	2	mcxr	f065R	m	c	x	r	0	1	crisp
+T130	M9_f65R_1805	3	yübt	f065R	y	ü	b	t	0	0	crisp
+T131	M9_f65R_1805	4	töpw	f065R	t	ö	p	w	0	0	crisp
+T132	M9_f65R_1805	5	mkyz	f065R	m	k	y	z	0	0	crisp
+T133	M9_f65R_1805	6	mupw	f065R	m	u	p	w	0	0	faint pencil
+T134	M9_f65R_1805	7	möxw	f065R	m	ö	x	w	0	0	crisp
+T135	M9_f65R_1805	8	mopv	f065R	m	o	p	v	0	0	crisp
+T136	M9_f65R_1805	9	tkuc	f065R	t	k	u	c	0	0	crisp
+T137	M9_f65R_1805	10	mflg	f065R	m	f	l	g	0	1	crisp
+T138	M9_f65R_1805	11	yhva	f065R	y	h	v	a	0	0	crisp

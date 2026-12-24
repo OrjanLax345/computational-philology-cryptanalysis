@@ -1,0 +1,430 @@
+{
+  "schema_version": 2,
+  "catalogue_id": 12006,
+  "track_id": "cat12006",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "internal_status": "german_naval_4letter_codebook_absent",
+  "archive": "NARA, RG 242, T1022, roll 380 (S.M.S. Breslau / Midilli F.T.-Buch)",
+  "shelfmark": "NARA RG 242, T1022, roll 380, ff. 60, 63-64, 65 (context ff. 61, 62, 66)",
+  "nara_naid": 336158224,
+  "date": "1916-04-04",
+  "theater": "Black Sea (Nordostliches Schwarzes Meer, Cap Kerempeh, Amastra, Songuldak)",
+  "language": "German",
+  "sources": [
+    {
+      "filename": "T1022-0380-00060.tif",
+      "bytes": 50495870,
+      "sha256": "6013d880b2b4383c12c24b858a382d81693296b9daac0af47811e75331f3a8a3",
+      "role": "Target frame f.60 (4 Apr 1916: M1 Nordostliches Schwarzes Meer; M2 0815 sf->au; M3 Nr.8 0920 os->vv)",
+      "dimensions": "7880x6408"
+    },
+    {
+      "filename": "T1022-0380-00061.tif",
+      "bytes": 50495870,
+      "sha256": "67b54035991cda4718646d92a336978d36383b156d7ff33a48448d00ed426b2a",
+      "role": "Context frame f.61 (4 Apr 1916: Nr.6 1030 ux->ox; same-day 4-letter traffic checked for repeats/cribs)",
+      "dimensions": "7880x6408"
+    },
+    {
+      "filename": "T1022-0380-00062.tif",
+      "bytes": 50393342,
+      "sha256": "fe3586b32f1a8765d3a1b77361dcf292a9b409f98a91db95aa322e2acce6ea84",
+      "role": "Context frame f.62 (4 Apr 1916: Nr.7 1100 ux->ox; 5-digit Verkehrsbuch traffic begins)",
+      "dimensions": "7864x6408"
+    },
+    {
+      "filename": "T1022-0380-00063.tif",
+      "bytes": 50267518,
+      "sha256": "891b41101cbab73aebdb1769fbc56b28670f40582797a24c4aba7854eedd0513",
+      "role": "Target frame f.63 (4 Apr 1916: 5-digit traffic top-left; M4 Nr.9 1325 os + Cap Kerempeh continuation)",
+      "dimensions": "7864x6392"
+    },
+    {
+      "filename": "T1022-0380-00064.tif",
+      "bytes": 50267518,
+      "sha256": "c14bf4d1ffc2c9a17b4ef702dcd6cb4f68db8f5163c5f7d7ed494bf10ea51874",
+      "role": "Target frame f.64 (4 Apr 1916: M5 Querab von Amastra; M6 Nr.8 1620 ux->ox)",
+      "dimensions": "7864x6392"
+    },
+    {
+      "filename": "T1022-0380-00065.tif",
+      "bytes": 50369790,
+      "sha256": "b4351f17edbc5c6dcd75327dadfe05754b0d621fa0d8c45bf3ca2a78bc7485b0",
+      "role": "Target frame f.65 (4 Apr 1916: M7 Querab von Songuldak; M8 1800 da->ol; M9 1805 da->ol)",
+      "dimensions": "7880x6392"
+    },
+    {
+      "filename": "T1022-0380-00066.tif",
+      "bytes": 50393342,
+      "sha256": "74dacc259cd77ffc1a2ca8f9b8cd456cfe72ddb154565b1cde2a3313bcdaeaab",
+      "role": "Context frame f.66 (4 Apr 1916: Nr.9 2020 ux->ox; 5-digit traffic repeating 31011 from f.63L)",
+      "dimensions": "7864x6408"
+    },
+    {
+      "filename": "nara_336158224.json",
+      "bytes": 208959,
+      "sha256": "d42a047719890c531f3641b32747de1ebf577e70ed5ed1500cd98c30abeeb1be",
+      "role": "NARA Catalog proxy API metadata for NAID 336158224 (T1022 roll 380, 724 digitalObjects)"
+    }
+  ],
+  "procedural_framing": {
+    "yß": "Universal end-of-body delimiter before sender callsign (matches U 22 Nov 1916 cat12009)",
+    "ingo": "Opening header/class indicator (x4: M2 0815, M6 1620, M8 1800, M9 1805)",
+    "mäbo": "Repeated early-body group (x3: M3 0920, M7 Songuldak, M8 1800)",
+    "ß_callsigns": {
+      "ßol": "Addressee station ol (M8 7:06 da->ol 1800, M9 7:08 da->ol 1805)",
+      "ßdä": "Addressee station da (M2 9:05 sf->au 0815)",
+      "ßux": "Sender ux = S.M.S. Breslau / Midilli (M6 Nr.8 1620 ux->ox)",
+      "ßfl": "Sender marker shared by M5 Amastra and M9 1805 da->ol",
+      "ßbg": "Sender marker in M4 Nr.9 1325",
+      "ßmft": "Sender marker in M7 Songuldak (ar von ßol)",
+      "ßaz": "Faint pencil sender marker in M2 0815",
+      "aipä": "Non-ß trailing signature/tag in M8 1800"
+    },
+    "companion_5digit": "Companion 5-digit Verkehrsbuch-style traffic on f.62R-f.63L and f.66R shares exact repeat 31011."
+  },
+  "cross_vessel_overlap": {
+    "cat12009_u22_baltic_nov1916_unique": 135,
+    "cat12009_exact_overlap": 0,
+    "cat12009_hd1_pairs": 2,
+    "cat12009_hd1_expected": 2.38,
+    "cat12012_b98_northsea_aug1916_unique": 30,
+    "cat12012_exact_overlap": 0,
+    "cat12012_hd1_pairs": 0,
+    "cat12012_hd1_expected": 0.53,
+    "conclusion": "Zero exact group overlap across Apr 1916 Black Sea (Breslau), Aug 1916 North Sea (B 98), and Nov 1916 Baltic (U 22), confirming distinct edition/theater tables or rotated superencipherment keys within the same 30-letter yß/ßxx Imperial German Navy FT convention."
+  },
+  "reproduced_in_replay": {
+    "script": "replay_cat12006.py",
+    "stdlib_only": true,
+    "message_count": 9,
+    "total_body_groups": 138,
+    "unique_body_groups": 123,
+    "total_chars": 552,
+    "alphabet_size_observed": 30,
+    "alphabet_size_expected": 30,
+    "chi2_df29": 235.07,
+    "ic": 0.0458,
+    "ic_uniform_30": 0.0333,
+    "top10_letters": [
+      [
+        "m",
+        51
+      ],
+      [
+        "f",
+        39
+      ],
+      [
+        "ä",
+        37
+      ],
+      [
+        "g",
+        36
+      ],
+      [
+        "y",
+        30
+      ],
+      [
+        "l",
+        29
+      ],
+      [
+        "n",
+        27
+      ],
+      [
+        "t",
+        26
+      ],
+      [
+        "a",
+        26
+      ],
+      [
+        "i",
+        25
+      ]
+    ],
+    "bottom10_letters": [
+      [
+        "ß",
+        1
+      ],
+      [
+        "q",
+        3
+      ],
+      [
+        "s",
+        5
+      ],
+      [
+        "z",
+        5
+      ],
+      [
+        "e",
+        7
+      ],
+      [
+        "u",
+        7
+      ],
+      [
+        "w",
+        8
+      ],
+      [
+        "d",
+        9
+      ],
+      [
+        "x",
+        10
+      ],
+      [
+        "ö",
+        10
+      ]
+    ],
+    "pos_distinct_of_30": [
+      15,
+      26,
+      28,
+      27
+    ],
+    "pos0_chi2_df29": 442.87,
+    "pos0_m_count": 41,
+    "pos0_counts": {
+      "m": 41,
+      "l": 15,
+      "a": 14,
+      "y": 14,
+      "ä": 10,
+      "f": 9,
+      "t": 8,
+      "g": 7,
+      "j": 6,
+      "n": 4,
+      "i": 4,
+      "ö": 3,
+      "p": 1,
+      "r": 1,
+      "h": 1
+    },
+    "internal_repeat_groups": 6,
+    "internal_repeat_expected": 25.9,
+    "internal_repeat_p_le": 5.378e-07,
+    "internal_repeat_tokens": [
+      "mtää",
+      "äboä",
+      "äboä",
+      "füzf",
+      "füjf",
+      "aääy"
+    ],
+    "repeated_group_count": 12,
+    "repeated_groups": {
+      "ingo": {
+        "count": 4,
+        "messages": [
+          "M2_f60R_0815",
+          "M6_f64LR_1620",
+          "M8_f65R_1800",
+          "M9_f65R_1805"
+        ]
+      },
+      "mäbo": {
+        "count": 3,
+        "messages": [
+          "M3_f60R_0920",
+          "M7_f65L_pre0554",
+          "M8_f65R_1800"
+        ]
+      },
+      "agtä": {
+        "count": 2,
+        "messages": [
+          "M1_f60L_0700",
+          "M6_f64LR_1620"
+        ]
+      },
+      "ahbv": {
+        "count": 2,
+        "messages": [
+          "M1_f60L_0700",
+          "M6_f64LR_1620"
+        ]
+      },
+      "gnyf": {
+        "count": 2,
+        "messages": [
+          "M4_f63LR_1325",
+          "M7_f65L_pre0554"
+        ]
+      },
+      "lcoe": {
+        "count": 2,
+        "messages": [
+          "M6_f64LR_1620",
+          "M7_f65L_pre0554"
+        ]
+      },
+      "mcxr": {
+        "count": 2,
+        "messages": [
+          "M2_f60R_0815",
+          "M9_f65R_1805"
+        ]
+      },
+      "mfbp": {
+        "count": 2,
+        "messages": [
+          "M1_f60L_0700"
+        ]
+      },
+      "mflg": {
+        "count": 2,
+        "messages": [
+          "M8_f65R_1800",
+          "M9_f65R_1805"
+        ]
+      },
+      "mvyt": {
+        "count": 2,
+        "messages": [
+          "M6_f64LR_1620",
+          "M7_f65L_pre0554"
+        ]
+      },
+      "tkvn": {
+        "count": 2,
+        "messages": [
+          "M1_f60L_0700",
+          "M6_f64LR_1620"
+        ]
+      },
+      "äboä": {
+        "count": 2,
+        "messages": [
+          "M5_f64L_top"
+        ]
+      }
+    },
+    "hd1_pair_count": 18,
+    "hd1_expected_uniform": 1.07,
+    "hd1_enrichment_ratio": 16.8,
+    "hd1_by_diff_pos": [
+      0,
+      1,
+      4,
+      13
+    ],
+    "hd1_pairs": [
+      [
+        3,
+        "ahbn",
+        "ahbv"
+      ],
+      [
+        2,
+        "fiky",
+        "fiüy"
+      ],
+      [
+        2,
+        "füjf",
+        "füzf"
+      ],
+      [
+        1,
+        "jdgh",
+        "jlgh"
+      ],
+      [
+        3,
+        "lbji",
+        "lbjt"
+      ],
+      [
+        3,
+        "lbji",
+        "lbjy"
+      ],
+      [
+        3,
+        "lbji",
+        "lbjä"
+      ],
+      [
+        3,
+        "lbjt",
+        "lbjy"
+      ],
+      [
+        3,
+        "lbjt",
+        "lbjä"
+      ],
+      [
+        3,
+        "lbjy",
+        "lbjä"
+      ],
+      [
+        3,
+        "mkyg",
+        "mkyz"
+      ],
+      [
+        2,
+        "mtoä",
+        "mtää"
+      ],
+      [
+        3,
+        "mvyo",
+        "mvyt"
+      ],
+      [
+        3,
+        "äfpn",
+        "äfpq"
+      ],
+      [
+        3,
+        "äfpn",
+        "äfpr"
+      ],
+      [
+        3,
+        "äfpq",
+        "äfpr"
+      ],
+      [
+        3,
+        "äfsm",
+        "äfst"
+      ],
+      [
+        2,
+        "äfsm",
+        "äfxm"
+      ]
+    ]
+  },
+  "additional_exploratory_sweeps": {
+    "note": "Structural comparison across context frames f.61, f.62, f.66 and sibling bureau packets.",
+    "checks": [
+      "Confirmed no Bedeutung (plaintext decryption) column entries exist on any of ff. 60-66.",
+      "Context frames f.61, f.62, and f.66 carry additional 4-letter traffic (Nr.6 1030, Nr.7 1100, Nr.9 2020) reusing core Breslau tokens (mfbp, mcxr, meaä, ygom, yüxf, mpfo, mnay, mvyo, miew, tkvn, ahbn, lbjy, jtur, lakv, noid, ingo, mäbo).",
+      "Companion 5-digit Verkehrsbuch-style messages appear on f.62R-f.63L (17155..19854) and f.66R (11:10 au->sf 2255 ßsf: 31011, 20633, 24162, 18364, 32846), sharing exact repeat 31011.",
+      "Cross-checked against cat12009 (U 22 chif, 135 unique) and cat12012 (SMS B 98 nord, 30 unique): 0 exact overlaps in both cases.",
+      "Monoalphabetic / Caesar / transposition attacks ruled out by 15/30 pos0 restriction (m=29.7%), 18 HD1 pairs (16.8x uniform, 13/18 differing solely in pos3), and 6/138 internal repeated-letter suppression (P=5.378e-07)."
+    ]
+  },
+  "ai_attribution": "Google Gemini (via Google Antigravity)"
+}
