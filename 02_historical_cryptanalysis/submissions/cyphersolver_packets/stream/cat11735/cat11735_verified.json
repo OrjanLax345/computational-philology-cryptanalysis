@@ -1,0 +1,119 @@
+{
+  "catalog_id": 11735,
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "archive": "Museu da Presidência da República (Arquivo António José de Almeida)",
+  "reference_code": "PT/MPR/AAJA/CX232/0061",
+  "archeevo_id": 168650,
+  "representation_id": 182706,
+  "representation_name": "PT-MPR-AAJA-CX232-0061",
+  "physical_quota": "APAJA/Cx232/061",
+  "date_dispatched": "1916-07-07T09:00",
+  "date_received_lisbon": "1916-07-08T00:56",
+  "date_archive_record": "1916-07-08",
+  "form_type": "Modêlo n.º 72 (Imprensa Nacional)",
+  "postmark": "EST. C. DOS TEL. DE LISBOA / -8.JUL.16",
+  "header_fields": {
+    "indications": "Of",
+    "to_address": "Ultramar Lisboa",
+    "origin_station": "Palma",
+    "origin_serial": "410",
+    "lisbon_serial": "420",
+    "word_count_declared": 30,
+    "telegram_no_in_body": 608
+  },
+  "sender": "Quartel-General chefe de Estado-Maior da Expedição a Palma Niassa",
+  "recipient": "Ministério das Colónias (Ultramar, Lisboa)",
+  "language": "Portuguese with 5-digit numeric code groups",
+  "pages_available": 1,
+  "pages_transcribed": 1,
+  "cipher_type_assessment": "5-digit numeric colonial codebook (unrecovered codebook); possibly offset/super-enciphered or band-limited section [11714, 30803]",
+  "source_artifacts": [
+    {
+      "file": "cat11735_168650.pdf",
+      "url": "https://www.arquivo.museu.presidencia.pt/PublicRestServices/Description/168650/pdfbitstream",
+      "bytes": 601395,
+      "sha256": "99e8807604b5fe34dcdbeb15112ed34af5b8b7ea81fc40201a20ce9bdb1c715b"
+    },
+    {
+      "file": "desc_168650.json",
+      "url": "https://www.arquivo.museu.presidencia.pt/PublicRestServices/Description/168650",
+      "bytes": 4583,
+      "sha256": "30e67f543854fa6a235ab2f372f8232580ad78681ac923f3f8bfdb5221e69b07"
+    },
+    {
+      "file": "assoc_168650.json",
+      "url": "https://www.arquivo.museu.presidencia.pt/PublicRestServices/Description/168650/associations",
+      "bytes": 51,
+      "sha256": "2df53ee293ae773852e042e9c598610e8a6e895def763e8a008d97901135803e"
+    },
+    {
+      "file": "details_168650.html",
+      "url": "https://www.arquivo.museu.presidencia.pt/details?id=168650",
+      "bytes": 95309,
+      "sha256": "46295709f46afe3e7201b0b523e6b9657f56ecceaa6a247848f87ac2511698d7"
+    },
+    {
+      "file": "viewer_168650.html",
+      "url": "https://www.arquivo.museu.presidencia.pt/viewer?id=168650&recordType=Description",
+      "bytes": 41174,
+      "sha256": "d21952c5b52dc61e5527ec0cb405895ea21ec8a9e5a62ae8ad9ccd5a9034cc32"
+    },
+    {
+      "file": "cx232_inventory.json",
+      "url": "https://www.arquivo.museu.presidencia.pt/PublicRestServices/Description/{168590..168695}",
+      "bytes": 35630,
+      "sha256": "4b6fc59655777216a87b0242a8dda6b3045071e11485ea3b67608cb8af412efa"
+    }
+  ],
+  "code_groups_5digit": [
+    "25538", "26177", "28686", "18619", "13430",
+    "15607", "30803", "16840", "24088", "28686",
+    "11714", "20714", "17747", "20053", "23191"
+  ],
+  "numeric_tokens_3digit": ["729", "533"],
+  "stats": {
+    "count_5digit_groups": 15,
+    "unique_5digit_groups": 14,
+    "repeated_groups": {"28686": 2},
+    "min_5digit": 11714,
+    "max_5digit": 30803,
+    "mean_5digit": 21459.5,
+    "median_5digit": 20714.0,
+    "leading_digit_counts": {"1": 6, "2": 8, "3": 1},
+    "pos_unique_counts": [3, 8, 7, 8, 8],
+    "suffix_3_repeats": {"686": 2, "714": 2},
+    "p_sample_range_vs_32k": 0.0048055,
+    "p_sample_range_vs_50k": 1.35e-05,
+    "p_sample_range_vs_100k": 1.052e-09
+  },
+  "escalation_checklist": {
+    "check1_companion_folder_sweep": {
+      "status": "HIT",
+      "notes": "Enumerated all 106 digitized items in PT/MPR/AAJA/CX232 (Archeevo IDs 168590-168695). Found 4 Palma/Niassa-authored telegrams (168591, 168636, 168650, 168663) plus 1 Lourenço Marques telegram mentioning Palma (168643; 5 Palma-related rows in TSV), and 21 total un-summarized items ending 'para o Ministério das Colónias.' (strong coded-telegram candidates, including 168663 Palma 1916-07-10, 168648 Gov. Mozambique 1916-07-08, 168647 1916-07-09, and 168671-168673 1916-07-10). Web index also flags neighboring boxes CX233/0001 (1916-10-07) and CX235/0088 (1916-11-28) for Palma Niassa. Companion pdfbitstream downloads returned HTTP 403 after metadata sweep (rate limiting); not bypassed."
+    },
+    "check2_digit_perm_120": {
+      "status": "RUN",
+      "notes": "Swept all 5! = 120 intra-group digit permutations on the 15 five-digit groups via escalation_checks.py digit-perm. Position unique counts [3,8,7,8,8] reflect leading-digit concentration {1:6, 2:8, 3:1}. Identity ABCDE scored 58.05 vs best ACBDE family 59.0 (z=1.604, non-significant). Discrete sample-range probability P(max-min <= 19089) for 15 draws from {1..100000} is p=1.05e-09 (vs {1..50000}: 1.35e-05; vs {1..32000}: 4.81e-03), consistent with a ~30k-entry codebook section or +10k..+11k offset."
+    },
+    "check3_block_route_transposition": {
+      "status": "NOT_APPLICABLE",
+      "notes": "Numeric 5-digit codebook telegram embedded in Portuguese plaintext frame ('no 608 ... 1915 ponto ... 2 Junho ponto General-Chefe Estado Maior'), not a letter transposition cipher."
+    },
+    "check4_sibling_target_lookup": {
+      "status": "RUN",
+      "notes": "Offline lookup across 984 indexed rows and 1,919 dirs found no other Museu da Presidência / AAJA / Palma Niassa targets. Closest Portuguese matches are earlier diplomatic ciphers (linhares1811, brochado1701b, pacheco1702, saintromain1668); none share this 1916 colonial codebook."
+    },
+    "check5_free_homophone_and_full_corpus": {
+      "status": "NOT_APPLICABLE",
+      "notes": "Single-page Modêlo n.º 72 telegram (pages_available=1, pages_transcribed=1), not a dual-row or multi-header numeric table. All 28 tokens transcribed from native 7112x7060 PDF render with 1:1 zoomed crops over watermarked digits.",
+      "pages_available": 1,
+      "pages_transcribed": 1
+    }
+  },
+  "escalation_nomination": {
+    "nominate": true,
+    "priority": "MEDIUM",
+    "hook_type": "companion_archive",
+    "evidence": "All 15 five-digit groups cluster tightly in [11714, 30803] (exact discrete sample-range P(max-min<=19089): p=1.05e-09 vs 1..100k, p=1.35e-05 vs 1..50k, p=4.81e-03 vs 1..32k) with repeat 28686 and shared suffix -714 (11714/20714). Check 1 identified 21 un-summarized digitized companion telegrams in the same box PT/MPR/AAJA/CX232 (incl. Palma Niassa 168663 dated 2 days later and Gov. Mozambique 168648 dated same day) plus CX233/0001 and CX235/0088. Gentle-paced retrieval of those 21+ scans plus identification of the ~30k-entry Portuguese colonial codebook could turn this 15-group sample into a multi-hundred-group corpus."
+  }
+}

@@ -1,0 +1,31 @@
+# Cat 11735 (PT/MPR/AAJA/CX232/0061, Archeevo ID 168650) full token transcription
+# Source: Modêlo n.º 72 telegraph receipt form, 1 page, de Palma -> Ultramar Lisboa, 7-8 July 1916 (Palavras: 30)
+seq	line	raw_token	token_type	normalized	alt_reading	notes
+1	0	Ultramar	address	ULTRAMAR		Telegraphic address for Ministério das Colónias
+2	0	Lisboa	address	LISBOA		Destination city
+3	1	no608	plaintext_ref	no 608		Telegram serial number; counted as 2 words in telegraph word count (no + 608)
+4	1	25538	code_group_5	25538	25938	Vertical watermark bars cross digits 2-4; digit 3 resembles clerk cursive 5 with top bar
+5	1	729	num_3	729		3-digit numeric token; unpadded codebook index or plaintext dispatch number
+6	1	26177	code_group_5	26177		Clear reading
+7	1	28686	code_group_5	28686		Clear reading; exact repeat at seq 16
+8	2	18619	code_group_5	18619		Clear reading
+9	2	13430	code_group_5	13430	13480	Vertical watermark bars cross digits 4-5; digit 4 matches clerk angular 3 in pos 2
+10	2	15607	code_group_5	15607	15707	Vertical watermark bars cross digits 1-4; closed lower bowl favors 6
+11	2	30803	code_group_5	30803	20803	Text watermark 'Presidência' overlaps; double right curve favors leading 3
+12	2	16840	code_group_5	16840		Open-top cursive 4 matches 24088; final oval 0 clear
+13	3	1915	plaintext_num	1915		Plaintext year immediately before 'ponto'
+14	3	ponto	plaintext_punct	.		Portuguese telegram period marker
+15	3	24088	code_group_5	24088		Open-top cursive 4 matches 16840
+16	3	28686	code_group_5	28686		Clear reading; exact repeat of seq 7
+17	3	11714	code_group_5	11714		Clear reading; shares suffix -714 with seq 18
+18	4	20714	code_group_5	20714		Clear reading; shares suffix -714 with seq 17
+19	4	17747	code_group_5	17747		Clear reading
+20	4	20053	code_group_5	20053		Clear reading
+21	4	23191	code_group_5	23191		Clear reading
+22	4	533	num_3	533		3-digit numeric token immediately before '2 Junho'; likely referenced dispatch number
+23	4	2	plaintext_num	2		Single digit separated by space before 'Junho' (day of month: 2 Junho)
+24	5	Junho	plaintext_word	JUNHO		Month name in date phrase '2 Junho'
+25	5	ponto	plaintext_punct	.		Portuguese telegram period marker
+26	5	General-Chefe	signature	GENERAL-CHEFE		Counted as 2 words in telegraph word count (Palavras: 30)
+27	5	Estado	signature	ESTADO		Signature block
+28	5	Maior	signature	MAIOR		Signature block
