@@ -1,0 +1,110 @@
+{
+  "schema_version": 2,
+  "catalogue_id": 5960,
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "title": "Le Figaro personal advertisement headed B4, 1890-09-28",
+  "source_newspaper": "Le Figaro (Paris), Correspondances personnelles",
+  "date": "1890-09-28",
+  "weekday": "Sunday",
+  "shelfmark": "Le Figaro (Paris), Correspondances personnelles, 1890-09-28, B4 (18900928-B4)",
+  "shelfmark_erratum": "Catalogue metadata described this item as a 'unique B4 notice'; Didier Müller's catalogue actually contains 52 B4 notices (1888: 36, 1889: 2, 1890: 11, 1892: 3). #5960 is notice #39 of 52 and opens an 11-notice near-daily run (1890-09-28 to 1890-10-09).",
+  "raw_ink_transcription": "B4 g2, g3 depuis ton dép., à toi avec D tout est sous ta gar. mer col lor n8, lux M1.",
+  "editorial_note": "4x visual verification confirmed a two-line drop-cap 'B', a solid ink blot filling the counter of 'o' in 'sous', and serif digit '1' (not 'l') in 'M1.'.",
+  "plaintext_recovered": null,
+  "ai_attribution": "Google Gemini (via Google Antigravity)",
+  "primary_scan": {
+    "file": "18900928-B4.jpg",
+    "url": "https://www.apprendre-en-ligne.net/crypto/Figaro/1890/18900928-B4.jpg",
+    "bytes": 27430,
+    "sha256": "53bb9b2f0d50e22fac0ac14a0c935c6bbeb5133f63807cef1e95789088ed1bf6",
+    "dimensions_px": [873, 91]
+  },
+  "reference_files": [
+    {
+      "file": "auteur_B4.html",
+      "url": "https://www.apprendre-en-ligne.net/crypto/Figaro/annonces.php",
+      "bytes": 16964,
+      "sha256": "cbef125a8951ac57266a4c00b2bfe0d911c92eb8974570a73a976952ea1ea72e",
+      "note": "Catalogue index returning all 52 B4 notices (1888-05-02 to 1892-06-14)"
+    },
+    {
+      "file": "siblings/18891024-B4.jpg",
+      "url": "https://www.apprendre-en-ligne.net/crypto/Figaro/1889/18891024-B4.jpg",
+      "bytes": 46647,
+      "sha256": "d3cec98f9d8438ec54c4aa8f8f71d324be7ea1f5ad26bd858c71c1b81dd393c1",
+      "note": "Earliest appearance of 'lor' and 'mer' Layer-2 trigram tokens ('m8 lor car oui mer')"
+    },
+    {
+      "file": "siblings/18900930-B4.jpg",
+      "url": "https://www.apprendre-en-ligne.net/crypto/Figaro/1890/18900930-B4.jpg",
+      "bytes": 31114,
+      "sha256": "a1eb53ec044a85d99574b824c23918d17929ca0598050e8cb4183da69bf09529",
+      "note": "Shows M2 contrast with M1 and 'lor mer mil n6 M 1.'"
+    },
+    {
+      "file": "siblings/18901002-B4.jpg",
+      "url": "https://www.apprendre-en-ligne.net/crypto/Figaro/1890/18901002-B4.jpg",
+      "bytes": 32220,
+      "sha256": "3cdd6188f34628a76eb8b19f34a4b7eae3658fa2bded49a44bbf5905dbe2f471",
+      "note": "Contains BOTH cleartext 'merci' and Layer-2 token 'mer', proving mer != merci"
+    },
+    {
+      "file": "siblings/18901006-B4.jpg",
+      "url": "https://www.apprendre-en-ligne.net/crypto/Figaro/1890/18901006-B4.jpg",
+      "bytes": 32235,
+      "sha256": "5e0dd9ae6223740e9298c6d5514d52c1a5e5a97fa356c6d8250a861af0e88247",
+      "note": "Four consecutive trigrams: 'mar, lor, sim, mil, Lux M1'"
+    },
+    {
+      "file": "siblings/18901009-B4.jpg",
+      "url": "https://www.apprendre-en-ligne.net/crypto/Figaro/1890/18901009-B4.jpg",
+      "bytes": 32356,
+      "sha256": "ae80357cacb30d1e1309c0e9fc6755c5f5693a858c0ca49b3c5a6c7e77d99e85",
+      "note": "Closing notice of the 1890 daily run: 'sic lor mer, g9, n8 n8 n6 far Lux M1.'"
+    }
+  ],
+  "metrics": {
+    "target_token_count": 21,
+    "catalogue_total_b4_notices": 52,
+    "transcribed_1889_1892_count": 16,
+    "layer2_distinct_trigrams": 15,
+    "layer2_cvc_count": 13
+  },
+  "reproduced_in_replay": {
+    "target_tokens": [
+      "B4", "g2", "g3", "depuis", "ton", "dép.", "à", "toi", "avec", "D", "tout", "est",
+      "sous", "ta", "gar.", "mer", "col", "lor", "n8", "lux", "M1"
+    ],
+    "catalogue_year_counts": {"1888": 36, "1889": 2, "1890": 11, "1892": 3},
+    "layer1_ld_counts": {
+      "B2": 1, "B4": 16, "M1": 15, "M2": 1, "a8": 1, "c6": 1,
+      "g2": 8, "g3": 3, "g4": 1, "g5": 1, "g6": 1, "g9": 1,
+      "m2": 1, "m3": 1, "m8": 2, "m9": 1, "n2": 2, "n6": 8, "n8": 8
+    },
+    "layer2_trigram_counts": {
+      "mer": 9, "lor": 7, "var": 3, "mil": 3, "mar": 2,
+      "moc": 1, "col": 1, "los": 1, "stg": 1, "ldt": 1,
+      "sim": 1, "suc": 1, "sol": 1, "sic": 1, "far": 1
+    },
+    "layer2_cvc_tokens": [
+      "mer", "col", "lor", "mil", "sim", "mar", "var", "far", "los", "suc", "sic", "sol", "moc"
+    ],
+    "layer2_non_cvc_tokens": ["stg", "ldt"],
+    "mer_and_merci_cooccurrence_dates": ["1890-10-02"],
+    "negative_checks": {
+      "caesar_shifts_ge3_fr3_hits": {"26": [], "25_noW": []},
+      "atbash_mer_col_lor": {"mer": "nvi", "col": "xlo", "lor": "oli"},
+      "reverse_mer_col_lor": {"mer": "rem", "col": "loc", "lor": "rol"},
+      "mercollor_rot1": "NFSDPMMPS",
+      "mercollor_rot13": "ZREPBYYBE"
+    }
+  },
+  "additional_exploratory_sweeps": {
+    "1888_series_context": "All 36 notices from 1888-05-02 through 1888-12-06 were visually inspected via contact sheets. They rely strictly on Layer-1 letter+digit codes (b/c/d/g/m/n + digits 2..9, plus countdown values 02..05, '02 et 1/2'), 'D' = 'Dieu' (1888-11-17 'où Dieu n. prot', 1888-12-06 'D. est av. n.'), recurring mottos/places ('France', 'Meudon', 'Paris', 'phare', 'ancre', 'ciel', 'lux'), and lack the 3-letter CVC tokens ('mer', 'col', 'lor', 'mil', etc.) introduced in October 1889."
+  },
+  "structural_findings": {
+    "two_layer_architecture": "B4 evolved from a Layer-1 letter+digit private code (1888) to a two-layer system adding 3-letter CVC-dominant closing tokens (13/15 CVC) starting October 1889 ('mer', 'lor', 'col', 'mil', 'mar', 'var', 'far', 'los', 'sic', 'sim', 'sol', 'suc', 'moc'; plus non-CVC 'stg', 'ldt').",
+    "mer_not_merci": "Notice 1890-10-02 prints both cleartext 'merci' and coded 'mer' in the same sentence, disproving the naive expansion mer=merci.",
+    "semantic_classes_in_cat5960": "D='Dieu' (verbatim parallel); g2=opening salutation; g3=absence/distress token ('g3 depuis ton dép.'); n8=recurring positive noun/milestone approaching in time ('n8 qui parait se rap. de j. en j.', 1888-12-01); M1=closing signature token (contrasts with M2 on 1890-09-30). Exact French lexical equivalents of g2, g3, n8, M1, mer, col, and lor cannot be uniquely proven from public notices alone."
+  }
+}

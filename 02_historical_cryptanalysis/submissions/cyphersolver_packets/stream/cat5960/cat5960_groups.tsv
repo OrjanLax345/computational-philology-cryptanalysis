@@ -1,0 +1,25 @@
+# Raw ink token transcription of Le Figaro B4 notice, 1890-09-28 (cat #5960, 18900928-B4.jpg)
+# Raw ink: B4 g2, g3 depuis ton dép., à toi avec D tout est / sous ta gar. mer col lor n8, lux M1.
+# Drop-cap B spans lines 1-2; ink blot fills counter of 'o' in 'sous'; M1 ends with serif digit '1' (not 'l').
+token_index	line	raw_token	category	trailing_punct	structural_role	editorial_note
+1	1	B4	header_code	-	series_identifier	39th of 52 catalogued B4 notices (1888-1892); contrasts with B2 (1890-10-05)
+2	1	g2	code_ld	,	opening_salutation	Opens 8/16 notices in 1889-1892 and most 1888 notices
+3	1	g3	code_ld	-	distress_token	Appears in absence/distress contexts (e.g. 'g3 depuis ton dép.')
+4	1	depuis	french_plain	-	framing	French plaintext preposition
+5	1	ton	french_plain	-	framing	French plaintext possessive
+6	1	dép.	french_abbrev	.,	framing	Abbreviation for 'départ' (or 'dépêche')
+7	1	à	french_plain	-	framing	French plaintext preposition
+8	1	toi	french_plain	-	framing	French plaintext pronoun
+9	1	avec	french_plain	-	framing	French plaintext preposition
+10	1	D	code_initial	-	deity_initial	Strongly attested 'Dieu' (1888-11-17 'où Dieu n. prot'; 1888-12-06 'D. est av. n.')
+11	1	tout	french_plain	-	framing	French plaintext
+12	1	est	french_plain	-	framing	French plaintext
+13	2	sous	french_plain	-	framing	Ink blot fills counter of 'o'
+14	2	ta	french_plain	-	framing	French plaintext
+15	2	gar.	french_abbrev	.	framing	Abbreviation for 'garde' (parallel: 1890-10-07 'tt est ta gar.')
+16	2	mer	code_tri	-	layer2_trigram	9/16 notices in 1889-1892; co-occurs with 'merci' in 1890-10-02 (mer != merci)
+17	2	col	code_tri	-	layer2_trigram	Singleton CVC trigram in 1889-1892 B4 subset
+18	2	lor	code_tri	-	layer2_trigram	7/16 notices in 1889-1892; introduced Oct 1889
+19	2	n8	code_ld	,	layer1_noun	8/16 notices in 1889-1892; 1888-12-01 'n8 qui parait se rap. de j. en j.'
+20	2	lux	code_word	-	closing_motto	Recurring Latin/code motto ('lux', 'France', 'Meudon', 'ancre' in 1888)
+21	2	M1	code_ld	.	closing_signature	15/16 notices in 1889-1892; contrasts with M2 (1890-09-30)
