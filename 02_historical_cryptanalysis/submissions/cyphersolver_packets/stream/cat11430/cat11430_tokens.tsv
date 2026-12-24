@@ -1,0 +1,10 @@
+index	line	raw_ink	canonical	token_class	strict_decode	key_source	bracket_lo	bracket_hi	note
+1	L1	Reclame	reclame	clear_spanish	Reclame	-	rebuko=Puedo	redigamo=posible	clear Spanish imperative (Claim); bracket recorded conservatively
+2	L1	abrego	abrego	exact_key_decode	Ud.	key_frozen.tsv:L9 (9930)	-	-	exact Hacienda key hit
+3	L2	rematante	rematante	open_codeword	[rematante]	-	rehuyenme=me preguntan	remero=Presidente	unverified alphabetical bracket
+4	L2	de	de	clear_spanish	de	-	-	-	preposition
+5	L2	crímenes	crimenes	exact_key_decode	Bonos	key_frozen.tsv:L21 (9930)	-	-	exact Hacienda key hit
+6	L2	dentro	dentro	clear_spanish	dentro	-	-	-	adverb/preposition
+7	L3	de	de	clear_spanish	de	-	-	-	preposition
+8	L3	ratón	raton	exact_key_decode	plazo	clave_hacienda_1899_1900.tsv:L147 (10759,10761)	-	-	exact Hacienda key hit
+9	L3	doblo.	doblo	open_codeword	[doblo]	-	doblame=pareceme	doncel=costo	adjacent to doblame=pareceme (key_frozen L36); kept open
