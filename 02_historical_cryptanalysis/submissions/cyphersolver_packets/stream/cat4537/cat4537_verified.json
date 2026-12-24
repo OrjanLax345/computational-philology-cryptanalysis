@@ -1,0 +1,153 @@
+{
+  "schema_version": 2,
+  "catalogue_id": 4537,
+  "track_id": "cat4537",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "internal_status": "period3_mod6_pm6_law_codebook_absent",
+  "archive": "Fundacao Mario Soares e Maria Barroso / Casa Comum, Arquivo Bernardino Machado",
+  "shelfmark": "06748.140",
+  "handle": "http://hdl.handle.net/11002/fms_dc_108691",
+  "date": "1911-05-25",
+  "date_on_document": "Em 25 de Maio de 1911",
+  "place": "Lisboa (Ministerio dos Estrangeiros)",
+  "sender": "Bernardino Machado, Ministro dos Negocios Estrangeiros",
+  "recipient": "Legacao de Portugal em Paris",
+  "language": "Portuguese",
+  "form_imprint": "4214 - IMPRENSA NACIONAL - 1910-1911",
+  "sources": [
+    {
+      "filename": "06748_140_p1.jpg",
+      "bytes": 216310,
+      "dimensions": "1560x2000",
+      "sha256": "3ef184245d59e2a9c42e10a3499499e50a031dce5a8363d46cb53ba589a9749c",
+      "casacomum_master_sha1": "53e20416410c3d0399564def383ecde8002863d5",
+      "role": "Page 1 (official MNE telegram form: 19 five-digit groups, signed (a) Bernardino Machado)"
+    },
+    {
+      "filename": "06748_140_p2.jpg",
+      "bytes": 99084,
+      "dimensions": "1560x2000",
+      "sha256": "ed5f964b8fe6e4c7eebc61db4c071c7f35a89ce8805fba1e04371d8bef0f7d0a",
+      "casacomum_master_sha1": "1ec9e23f96a0eba2443b6adb6ecfb2d6b68ef8e1",
+      "role": "Page 2 (routing cover: 'S. R. / Do Ministerio dos Negocios Estrangeiros / Para o Telegrapho Central')"
+    },
+    {
+      "filename": "record_06748_140.html",
+      "bytes": 12216,
+      "sha256": "74295187ecba719b4a46db0c8a0ade9b48fc03aadcc99012168e900fb7f96050",
+      "role": "Casa Comum catalogue record page"
+    }
+  ],
+  "neighbor_records_checked": [
+    "06748.130..150 catalogue metadata checked (mixed dates Dec 1910 - Jun 1911; no cipher key or companion 25 May 1911 dispatch).",
+    "Casa Comum full-text searches for May 1911 cipher telegrams (06663.053, 06663.076, 06675.199, 06701.075, 06740.062, 06705.152, 06723.144, 06745.101, 06673.032, 06673.039, 06673.175, 06734.012) checked; none is a decrypt or companion copy of 06748.140."
+  ],
+  "contrast_with_cat4538": {
+    "note": "Compared against FMSMB / Casa Comum 07218.135 (Afonso Costa, 27 March 1921, cat4538), which exhibits an interleaved 5-digit (d0+d2+d4) mod 3 == 0 law (31/33 groups, P=1.799e-16).",
+    "cat4537_d0d2d4_mod3_eq0": "8/19 (absent)",
+    "cat4538_block_b_lag3_mod3": "26/102 (z=-1.595, absent)",
+    "conclusion": "Distinct cipher architecture: cat4537 operates at period 3 across 5-digit group boundaries, whereas cat4538 operates within 5-digit word groups."
+  },
+  "reproduced_in_replay": {
+    "script": "replay_cat4537.py",
+    "stdlib_only": true,
+    "total_groups": 19,
+    "distinct_groups": 19,
+    "total_digits": 95,
+    "min_group": "01361",
+    "max_group": "97689",
+    "digit_counts": {
+      "0": 4,
+      "1": 15,
+      "2": 8,
+      "3": 11,
+      "4": 4,
+      "5": 7,
+      "6": 15,
+      "7": 10,
+      "8": 9,
+      "9": 12
+    },
+    "digit_uniform_chi2": 14.58,
+    "lag3_periodicity": {
+      "n_pairs": 92,
+      "mod6_eq": "39/92",
+      "mod6_ic_expected": 18.3,
+      "mod6_z": 5.415,
+      "mod3_eq": "55/92",
+      "mod3_ic_expected": 31.8,
+      "mod3_z": 5.088,
+      "mod3_p_uniform": 1.841e-07,
+      "mod3_p_ic_adj": 6.924e-07,
+      "exact_eq": "20/92",
+      "pm6_excl0": "19/92",
+      "pm6_excl0_p_uniform": 0.0001085,
+      "pm3_excl0": "15/92",
+      "in_minus6_0_plus6": "39/92",
+      "half_g01_g10_mod3": "26/47",
+      "half_g11_g19_mod3": "28/42",
+      "mc_270_look_elsewhere_trials": 2000,
+      "mc_270_max_z_observed": 5.415,
+      "mc_270_exceedances": 0
+    },
+    "mod3_mod2_contingency": {
+      "eq3_eq2": 39,
+      "eq3_neq2": 16,
+      "neq3_eq2": 16,
+      "neq3_neq2": 21,
+      "p_eq2_given_eq3": 0.7091,
+      "p_eq2_given_neq3": 0.4324,
+      "fisher_one_sided_p": 0.007406
+    },
+    "phase_breakdown_offset0": {
+      "mod3_eq_by_phase": ["16/31", "24/31", "15/30"],
+      "mod6_eq_by_phase": ["15/31", "17/31", "7/30"],
+      "mod3_runs_by_phase": [16, 8, 16],
+      "pm6_excl0_by_phase": ["7/31", "9/31", "3/30"],
+      "phase1_digits": "69393282411817732399666993666396",
+      "phase1_mod3": "00000222111211102000000000000000",
+      "phase1_zero_or_five": "0/32",
+      "phase1_zero_or_five_p": 0.0007923,
+      "phase1_in_369": "21/32",
+      "phase1_in_369_p": 3.367e-05,
+      "phase1_tail_t17_t31_in_369": "15/15",
+      "phase1_tail_15_union_bound_p03": 2.583e-07,
+      "phase1_max_run_mod3": 15,
+      "phase1_mc_trials": 10000,
+      "phase1_mc_runs_le8": 0,
+      "phase1_mc_max_run_ge15": 11
+    },
+    "pair_d0d1_mod6_lock": {
+      "consecutive_exact_matches": "11/31",
+      "mc_trials": 20000,
+      "mc_exceedances": 0,
+      "d0_in_0123_mod6": "29/32",
+      "d1_in_0123_mod6": "31/32",
+      "d2_in_0123_mod6": "24/31",
+      "d0d1_in_0123_mod6_p": 0.002056,
+      "pair_mod6_seq": "00 13 13 13 13 12 12 02 04 51 31 12 11 11 01 43 12 23 03 53 10 10 10 33 33 33 20 10 10 23 23 20"
+    },
+    "five_digit_contrast": {
+      "d0d2d4_mod3_eq0": "8/19",
+      "d0d2d4_mod2_eq0": "16/19",
+      "d4_mod5_eq1": "10/19"
+    }
+  },
+  "additional_exploratory_sweeps": {
+    "note": "Executed locally outside stdlib-only replay_cat4537.py; all negative for full plaintext recovery.",
+    "checks": [
+      "Linear mod-10 check-digit search (all 10,000 weight vectors): max 8/19 (no 5-digit check digit).",
+      "Exhaustive ternary weight vectors mod 3 on 5-digit groups (242 nonzero vectors): max 13/19 (no 5-digit mod-3 invariant).",
+      "Additive 5-digit offset K in 0..99999 testing (val-K) mod 100000 for (d0+d2+d4)%3: max 15/19 (noise).",
+      "Digitwise shift (k0,k2,k4) in 0..9^3 for (d0+d2+d4)%3: max 14/19; for (d0+d2+d4)%2: max 16/19 at (0,0,0) (MC look-elsewhere across 31 subsets x 2 residues: P=0.130).",
+      "Even/odd 2-digit stream IC: 0.0083 (even, 47 pairs) and 0.0065 (odd, 47 pairs) vs uniform 0.0100; shifted digit pairs span full 0..9 in tens and ones (rules out raw 5x5/6x6 Polybius/Nihilist).",
+      "2-digit mod-26 Portuguese monogram log-prob sweep (even/odd, all 26 shifts): negative (max -157.9, gibberish).",
+      "Trifid de-interleave over periods P=2..32 on s[i]%3: max IC=0.0677 at P=26 (n=26, single outlier, no readable plaintext).",
+      "3-digit base-3 symbol stream (all 6 axis permutations): 16/27 distinct symbols, IC=0.0602, no natural-language monogram profile.",
+      "Luhn, ISBN-like (5..1) and (1..5) mod-11 check digits on 5-digit groups: 2/19, 0/19, 0/19.",
+      "95-digit big-integer small-prime factor check (p<=97): only divisible by 2.",
+      "Five-digit subset look-elsewhere MC (N=5000): d0+d2+d4 mod 2 == 0 (16/19, raw P=0.00221) occurs in 650/5000 (0.130) random trials; d4 mod 5 == 1 (10/19, raw P=0.00158) occurs in 1123/5000 (0.225) trials — both properly flagged as non-significant after Bonferroni."
+    ]
+  },
+  "ai_attribution": "Google Gemini (via Google Antigravity)"
+}
