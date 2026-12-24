@@ -1,0 +1,1154 @@
+{
+  "schema_version": 2,
+  "catalogue_id": 6066,
+  "track_id": "cat6066",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "internal_status": "alphabetical_french_dictionary_book_cipher_superencipherment_cracked_key_book_absent",
+  "archive": "Le Figaro (Paris), Correspondances personnelles (via Gallica / BnF & apprendre-en-ligne.net)",
+  "shelfmark": "Le Figaro, 27 November 1892 (18921127.jpg) + 48 uncatalogued sibling notices (1892-11-29 to 1894-01-11)",
+  "date": "1892-11-27",
+  "series_span": "1892-11-27 to 1894-01-11",
+  "language": "French",
+  "sources": [
+    {
+      "filename": "18921127.jpg",
+      "bytes": 76902,
+      "sha256": "da681a1bdc862d9837d6448dd5569197ed5da2f693c1e4ca1814201ba3996684",
+      "role": "Primary target notice (Géo.)"
+    },
+    {
+      "filename": "18921129.jpg",
+      "bytes": 44985,
+      "sha256": "55a74fe56c7445f90cdc380c0589c9c28028de5739a340015b27e118212c0594",
+      "role": "Sibling notice (1892-11-29, tag Zy., desc1, phase 1)"
+    },
+    {
+      "filename": "18921130.jpg",
+      "bytes": 31726,
+      "sha256": "64cdc98aedf33af7f2eefc87a0acf80a6a4c1edaf178ff0495740b5241051fc3",
+      "role": "Sibling notice (1892-11-30, tag xv., desc1, phase 1)"
+    },
+    {
+      "filename": "18921202.jpg",
+      "bytes": 66593,
+      "sha256": "93a7861ac8ba8358fd67e3fa6c550a6c79c74cc7ba64594cdda3e669fad0542f",
+      "role": "Sibling notice (1892-12-02, tag ut., desc1, phase 1)"
+    },
+    {
+      "filename": "18921203.jpg",
+      "bytes": 29104,
+      "sha256": "5785321c9ed0876aaabe32137df738f0c68ff3b617c4734c8e9f7e78380ab01f",
+      "role": "Sibling notice (1892-12-03, tag s.r., desc1, phase 1)"
+    },
+    {
+      "filename": "18921207.jpg",
+      "bytes": 84500,
+      "sha256": "5e9998a47048b48a86a9dbc998cc8b7564900b0b321cce48250b0292174ebf7a",
+      "role": "Sibling notice (1892-12-07, tag q.p., desc1, phase 1)"
+    },
+    {
+      "filename": "18921210.jpg",
+      "bytes": 33679,
+      "sha256": "8fdedd5d2887806336da5ff3c566eeda29599f002f458a3ce29e6055b3e2036a",
+      "role": "Sibling notice (1892-12-10, tag o.n., desc1, phase 1)"
+    },
+    {
+      "filename": "18921213.jpg",
+      "bytes": 48798,
+      "sha256": "2d82c3df81472a9b605381fa2499256961a7a24726bc3b3f6b9550118b250e7e",
+      "role": "Sibling notice (1892-12-13, tag ml., desc1, phase 1)"
+    },
+    {
+      "filename": "18921215.jpg",
+      "bytes": 33855,
+      "sha256": "b1055683da68917d97eaeab62b19e557b281d522674528a5271368d8436c9d19",
+      "role": "Sibling notice (1892-12-15, tag ki., desc1, phase 1)"
+    },
+    {
+      "filename": "18921216.jpg",
+      "bytes": 34013,
+      "sha256": "147b2b168b5a7d9b53fd60b5f6a8750752cc773644417186cd16480ff8944f0a",
+      "role": "Sibling notice (1892-12-16, tag F.hg., desc1, phase 1)"
+    },
+    {
+      "filename": "18921218.jpg",
+      "bytes": 34767,
+      "sha256": "61de4cae290fdf5200e1f16b415cbfbde6a0fd7a56912c9d82541c9dc5b053a6",
+      "role": "Sibling notice (1892-12-18, tag fe., desc1, phase 1)"
+    },
+    {
+      "filename": "18921230.jpg",
+      "bytes": 77622,
+      "sha256": "a2cb0b5883bb547060187060e4d41f5b5e69ba21883f765288467629aa951a21",
+      "role": "Sibling notice (1892-12-30, tag dc., desc1, phase 1)"
+    },
+    {
+      "filename": "18930106.jpg",
+      "bytes": 49550,
+      "sha256": "5484c370be9f3e5d2db702cf2553e1cb78e88c499b63ff9602a47fe7b62f59d5",
+      "role": "Sibling notice (1893-01-06, tag ba., desc1, phase 1)"
+    },
+    {
+      "filename": "18930107.jpg",
+      "bytes": 50557,
+      "sha256": "d643e90a2231b68448c2a99783c86ac2d0bb4acf8ab31f0f8f8da15075c7c09a",
+      "role": "Sibling notice (1893-01-07, tag ab, asc1, phase 1)"
+    },
+    {
+      "filename": "18930110.jpg",
+      "bytes": 83099,
+      "sha256": "23858f5c2efde03574ab11b7fa3509cc9d10b8292211877a46116f5c45e72b2e",
+      "role": "Sibling notice (1893-01-10, tag cd, asc1, phase 1)"
+    },
+    {
+      "filename": "18930112.jpg",
+      "bytes": 95903,
+      "sha256": "9436357e685e2ec1a3010bf42d384c161b9c6ae2b8fbdf3ce3ec061401627ddd",
+      "role": "Sibling notice (1893-01-12, tag ef, asc1, phase 1)"
+    },
+    {
+      "filename": "18930122.jpg",
+      "bytes": 35223,
+      "sha256": "dda278d2b0afcce68940a4ae2bb2c20ebd1642e82455e8b3040318ef39883266",
+      "role": "Sibling notice (1893-01-22, tag gh, asc1, phase 1)"
+    },
+    {
+      "filename": "18930127.jpg",
+      "bytes": 33331,
+      "sha256": "90f6792717dd6fb61686d7f4faa49c996dd3320c1677b310d6424d27f718a7d1",
+      "role": "Sibling notice (1893-01-27, tag ik, asc1, phase 1)"
+    },
+    {
+      "filename": "18930212.jpg",
+      "bytes": 92101,
+      "sha256": "759d09e4b333f43da3669a1b2438971072b3d04c6c674bb3de75dc14141b4cb4",
+      "role": "Sibling notice (1893-02-12, tag lm, asc1, phase 1)"
+    },
+    {
+      "filename": "18930213.jpg",
+      "bytes": 62140,
+      "sha256": "d882d849fb8e99660315d57a3638aa456cdce207f57c29535d580ce8f97d4120",
+      "role": "Sibling notice (1893-02-13, tag no, asc1, phase 1)"
+    },
+    {
+      "filename": "18930217.jpg",
+      "bytes": 64552,
+      "sha256": "46093c9c5adad4cb01e1a209480e0a53c6819f1433d54513f798356b501a8f19",
+      "role": "Sibling notice (1893-02-17, tag pq, asc1, phase 2)"
+    },
+    {
+      "filename": "18930219.jpg",
+      "bytes": 72251,
+      "sha256": "bc47d5ac86512db03d4dd39dca52866124f41f6fd21c3d30dc2d3bf6eaa7f0f1",
+      "role": "Sibling notice (1893-02-19, tag rs, asc1, phase 2)"
+    },
+    {
+      "filename": "18930226.jpg",
+      "bytes": 63868,
+      "sha256": "f32e5cceb5797e85be9950131b957c7ded5eab9022bc0c3a30ea2fbc3f5a6244",
+      "role": "Sibling notice (1893-02-26, tag tu, asc1, phase 2)"
+    },
+    {
+      "filename": "18930305.jpg",
+      "bytes": 75104,
+      "sha256": "3530dc5120cb3eaf0bef172ab63304f88f761ab622b7bb1afbc8eb3e7322fbdb",
+      "role": "Sibling notice (1893-03-05, tag vx., asc1, phase 2)"
+    },
+    {
+      "filename": "18930306.jpg",
+      "bytes": 43254,
+      "sha256": "e985296f53db1290c2e9a2542782e8dbe734045556f445a4f4f0be25285b5598",
+      "role": "Sibling notice (1893-03-06, tag yz., asc1, phase 2)"
+    },
+    {
+      "filename": "18930308.jpg",
+      "bytes": 30526,
+      "sha256": "0ef4efe34f354697153ef820ac5be099f584788bd33410d204559b3f98aacd51",
+      "role": "Sibling notice (1893-03-08, tag zy, desc2, phase 2)"
+    },
+    {
+      "filename": "18930320.jpg",
+      "bytes": 50321,
+      "sha256": "a703ba8b258d3317e0bbe7c34c873c5828385a8f518cebecaed43ff9865a2973",
+      "role": "Sibling notice (1893-03-20, tag xv, desc2, phase 2)"
+    },
+    {
+      "filename": "18930401.jpg",
+      "bytes": 29504,
+      "sha256": "c1dbeb2a7a018331e9064077627a05617548506723f66f04b8882ae2f08d3bdb",
+      "role": "Sibling notice (1893-04-01, tag ut., desc2, phase 2)"
+    },
+    {
+      "filename": "18930413.jpg",
+      "bytes": 55644,
+      "sha256": "fc882e311a4f46c06933fcbd91cebe49394a43794b83043d7ce61ce00b56db3d",
+      "role": "Sibling notice (1893-04-13, tag sr., desc2, phase 2)"
+    },
+    {
+      "filename": "18930425.jpg",
+      "bytes": 33749,
+      "sha256": "722cce43e7c0cf27a099199f876aadd8588ca58960882b037382c0fb1b0b86eb",
+      "role": "Sibling notice (1893-04-25, tag qp., desc2, phase 2)"
+    },
+    {
+      "filename": "18930504.jpg",
+      "bytes": 64959,
+      "sha256": "0bea2a4ed1e265d5d4f4d66c5f18ada2c1a7985fb0b611ea70921235eff09b36",
+      "role": "Sibling notice (1893-05-04, tag on., desc2, phase 2)"
+    },
+    {
+      "filename": "18930507.jpg",
+      "bytes": 32594,
+      "sha256": "4de1dbafc2440ced83d69098fab113eb010b5386339c17539a34991b264f1ca2",
+      "role": "Sibling notice (1893-05-07, tag ml., desc2, phase 2)"
+    },
+    {
+      "filename": "18930514.jpg",
+      "bytes": 36216,
+      "sha256": "ff94cba310e959f819622c7ff299a63a5d085294a205691a374dd9db93cce030",
+      "role": "Sibling notice (1893-05-14, tag ki, desc2, phase 2)"
+    },
+    {
+      "filename": "18930520.jpg",
+      "bytes": 32428,
+      "sha256": "4b60848945478892bac6ffb425861d7d14272415c18a31ff1b694b8483592583",
+      "role": "Sibling notice (1893-05-20, tag hg., desc2, phase 2)"
+    },
+    {
+      "filename": "18930522.jpg",
+      "bytes": 31821,
+      "sha256": "f357ab258774604b9dce53d2e62cac433bfe72cd82454498801851cf4fbe4187",
+      "role": "Sibling notice (1893-05-22, tag fe, desc2, phase 2)"
+    },
+    {
+      "filename": "18930528.jpg",
+      "bytes": 32885,
+      "sha256": "f7521c827d473444d0a2df9bdb64c14f35267a32e6e08f8753ca96b02c81e2de",
+      "role": "Sibling notice (1893-05-28, tag dc., desc2, phase 2)"
+    },
+    {
+      "filename": "18930601.jpg",
+      "bytes": 51220,
+      "sha256": "1c0da5938fab5bd9406165c27152e2800c6e54ce2ae79b90e762002213862a10",
+      "role": "Sibling notice (1893-06-01, tag ba., desc2, phase 2)"
+    },
+    {
+      "filename": "18930604.jpg",
+      "bytes": 35839,
+      "sha256": "de6d58d888ee4d6a9481c8e4bba85fcdca84c1782cb63e6a851f2733ba5f5c67",
+      "role": "Sibling notice (1893-06-04, tag none, post, phase 2)"
+    },
+    {
+      "filename": "18930611.jpg",
+      "bytes": 33501,
+      "sha256": "4c83c45b9403fa6b5191bb1d8896a81295286d36cd9d86457608f0aa47cd1eb1",
+      "role": "Sibling notice (1893-06-11, tag à C., post, phase 2)"
+    },
+    {
+      "filename": "18930616.jpg",
+      "bytes": 66811,
+      "sha256": "a640d175234f22e924a53f433da6f126de283d6d8334b8a97c8cf90eadb8611b",
+      "role": "Sibling notice (1893-06-16, tag none, post, phase 2)"
+    },
+    {
+      "filename": "18930622.jpg",
+      "bytes": 34334,
+      "sha256": "9443f9b501e465bfba080c753d98441826ea0f12cd768faebea9d5196ef936ad",
+      "role": "Sibling notice (1893-06-22, tag none, post, phase 2)"
+    },
+    {
+      "filename": "18930625.jpg",
+      "bytes": 34118,
+      "sha256": "695ceb06ba1f27437812902711138334055a0470ad3d38c606552b195e5548db",
+      "role": "Sibling notice (1893-06-25, tag none, post, phase 2)"
+    },
+    {
+      "filename": "18930706.jpg",
+      "bytes": 34810,
+      "sha256": "b4bdc4a2c81407ca6194e76d59459e1c2eb3b59fa64c816eef6082e648b1eb9b",
+      "role": "Sibling notice (1893-07-06, tag none, post, phase 2)"
+    },
+    {
+      "filename": "18930709.jpg",
+      "bytes": 32355,
+      "sha256": "9faba598ce4fb72ef910bf8165fa96f1d27b4d70588e7f7febbb45067d4ddbef",
+      "role": "Sibling notice (1893-07-09, tag none, post, phase 2)"
+    },
+    {
+      "filename": "18930716.jpg",
+      "bytes": 51728,
+      "sha256": "562687246d86ae4b19da13035d3945d381fa47fae4bd1a37eef0dc2fa727163a",
+      "role": "Sibling notice (1893-07-16, tag none, post, phase 2)"
+    },
+    {
+      "filename": "18930721.jpg",
+      "bytes": 32021,
+      "sha256": "5c8db64acdb6c203e8aa1c6e6e39bb0987b104b79afcee1790a6aba706e584e5",
+      "role": "Sibling notice (1893-07-21, tag none, post, phase 2)"
+    },
+    {
+      "filename": "18930725.jpg",
+      "bytes": 36947,
+      "sha256": "de0155ecde45afe097b20a0e8294f428262cae380a208056c9465586128a02db",
+      "role": "Sibling notice (1893-07-25, tag Géo., post, phase 2)"
+    },
+    {
+      "filename": "18931228.jpg",
+      "bytes": 46321,
+      "sha256": "fc6b8c15938b9b6f56f09de9ef7d29ef508afd385a403ce808c7f8668dc4ebcb",
+      "role": "Sibling notice (1893-12-28, tag none, post, phase 2)"
+    },
+    {
+      "filename": "18940111.jpg",
+      "bytes": 52092,
+      "sha256": "cefdb91e455ad65bb0ece9b976bad163944c9f7d755645fcc0abfb67ca5590f4",
+      "role": "Sibling notice (1894-01-11, tag none, post, phase 2)"
+    }
+  ],
+  "catalogue_erratum": "Catalogue describes 1892-11-27 as a 'unique number-pair cipher notice'. Full sweep of the 3,994-notice Le Figaro database proves it opens an uncatalogued 49-notice serialized dictionary book-cipher correspondence spanning 13.5 months (1892-11-27 to 1894-01-11, 573 pairs) with three 12-notice 24-letter tag cycles (omitting J, W), 12 post-tag dispatches (including 1893-06-11 'à C.' and 1893-07-25 'Géo.'), and an exact Phase-2 open-spread facing-page swap superencipherment p' = p ^ 1 (2k <-> 2k+1) beginning 1893-02-17.",
+  "reproduced_in_replay": {
+    "script": "replay_cat6066.py",
+    "stdlib_only": true,
+    "notice_count": 49,
+    "phase1_notice_count": 20,
+    "phase2_notice_count": 29,
+    "target_pair_count": 22,
+    "target_cleartext_word": "si",
+    "target_signature": "Géo.",
+    "total_pairs": 573,
+    "unique_pairs_raw": 430,
+    "unique_pairs_normalized": 371,
+    "p_min": 1,
+    "p_max": 391,
+    "p_mean": 190.4,
+    "l_min": 1,
+    "l_max": 61,
+    "l_mean": 21.5,
+    "p_hist_bins_50": {
+      "0": 95,
+      "50": 62,
+      "100": 73,
+      "150": 45,
+      "200": 90,
+      "250": 95,
+      "300": 64,
+      "350": 49
+    },
+    "l_hist_bins_10": {
+      "0": 161,
+      "10": 127,
+      "20": 117,
+      "30": 83,
+      "40": 58,
+      "50": 25,
+      "60": 2
+    },
+    "l_hist_bins_5": {
+      "1": 97,
+      "6": 71,
+      "11": 53,
+      "16": 73,
+      "21": 59,
+      "26": 64,
+      "31": 58,
+      "36": 19,
+      "41": 37,
+      "46": 20,
+      "51": 14,
+      "56": 6,
+      "61": 2
+    },
+    "desc1_tag_sequence": [
+      "Zy.",
+      "xv.",
+      "ut.",
+      "s.r.",
+      "q.p.",
+      "o.n.",
+      "ml.",
+      "ki.",
+      "F.hg.",
+      "fe.",
+      "dc.",
+      "ba."
+    ],
+    "asc1_tag_sequence": [
+      "ab",
+      "cd",
+      "ef",
+      "gh",
+      "ik",
+      "lm",
+      "no",
+      "pq",
+      "rs",
+      "tu",
+      "vx.",
+      "yz."
+    ],
+    "desc2_tag_sequence": [
+      "zy",
+      "xv",
+      "ut.",
+      "sr.",
+      "qp.",
+      "on.",
+      "ml.",
+      "ki",
+      "hg.",
+      "fe",
+      "dc.",
+      "ba."
+    ],
+    "phase2_superencipherment_rule": "p' = p ^ 1 (open-spread facing-page swap 2k <-> 2k+1, starting 1893-02-17)",
+    "phase2_transform_matches": {
+      "identity": 3,
+      "p_xor_1_open_spread": 62,
+      "same_leaf_flip": 4,
+      "p_plus_1": 36,
+      "p_minus_1": 30,
+      "p_plus_2": 1,
+      "p_minus_2": 4
+    },
+    "elided_token_count": 14,
+    "elided_in_a_band_1_33": 8,
+    "elided_in_e_band_127_144": 5,
+    "elided_in_h_band_188": 1,
+    "elided_uniform_prob": 5.415e-13,
+    "elided_tokens": [
+      [
+        "1892-11-29",
+        "m'",
+        "1,7",
+        "1,7"
+      ],
+      [
+        "1893-01-06",
+        "m'",
+        "11,51",
+        "11,51"
+      ],
+      [
+        "1893-01-07",
+        "J'",
+        "29,11",
+        "29,11"
+      ],
+      [
+        "1893-01-12",
+        "J'",
+        "140,32",
+        "140,32"
+      ],
+      [
+        "1893-01-22",
+        "m'",
+        "30,2",
+        "30,2"
+      ],
+      [
+        "1893-02-12",
+        "l'",
+        "31,19",
+        "31,19"
+      ],
+      [
+        "1893-02-12",
+        "J'",
+        "144,61",
+        "144,61"
+      ],
+      [
+        "1893-02-12",
+        "m'",
+        "139,10",
+        "139,10"
+      ],
+      [
+        "1893-02-17",
+        "J'",
+        "28,11",
+        "29,11"
+      ],
+      [
+        "1893-02-19",
+        "d'",
+        "12,26",
+        "13,26"
+      ],
+      [
+        "1893-03-05",
+        "m'",
+        "126,45",
+        "127,45"
+      ],
+      [
+        "1893-03-05",
+        "m'",
+        "32,14",
+        "33,14"
+      ],
+      [
+        "1893-06-16",
+        "l'",
+        "141,7",
+        "140,7"
+      ],
+      [
+        "1893-06-16",
+        "l'",
+        "189,25",
+        "188,25"
+      ]
+    ],
+    "top_repeated_pairs_ge4": [
+      [
+        "271,16",
+        17,
+        [
+          "1892-11-27",
+          "1892-11-29",
+          "1892-12-13",
+          "1892-12-30",
+          "1893-01-06",
+          "1893-01-10",
+          "1893-01-12",
+          "1893-02-12",
+          "1893-02-17",
+          "1893-02-26",
+          "1893-03-05",
+          "1893-03-08",
+          "1893-04-25",
+          "1893-05-22",
+          "1893-06-01",
+          "1893-06-16",
+          "1893-06-25"
+        ]
+      ],
+      [
+        "195,3",
+        7,
+        [
+          "1893-03-06",
+          "1893-05-22",
+          "1893-05-28",
+          "1893-06-16",
+          "1893-06-22",
+          "1893-07-16"
+        ]
+      ],
+      [
+        "229,5",
+        7,
+        [
+          "1893-02-26",
+          "1893-03-05",
+          "1893-03-06",
+          "1893-04-01",
+          "1893-04-13",
+          "1893-05-22",
+          "1893-07-09"
+        ]
+      ],
+      [
+        "317,32",
+        7,
+        [
+          "1893-02-19",
+          "1893-03-06",
+          "1893-03-20",
+          "1893-04-13",
+          "1893-05-04",
+          "1893-05-14",
+          "1893-07-16"
+        ]
+      ],
+      [
+        "29,11",
+        6,
+        [
+          "1892-12-07",
+          "1893-01-07",
+          "1893-02-17",
+          "1893-06-16",
+          "1893-07-06",
+          "1893-07-09"
+        ]
+      ],
+      [
+        "217,4",
+        6,
+        [
+          "1892-11-30",
+          "1893-02-13",
+          "1893-02-26",
+          "1893-03-05",
+          "1893-03-20",
+          "1893-05-20"
+        ]
+      ],
+      [
+        "223,1",
+        6,
+        [
+          "1892-12-10",
+          "1892-12-15",
+          "1893-02-12",
+          "1893-02-17",
+          "1893-02-26",
+          "1893-06-22"
+        ]
+      ],
+      [
+        "234,27",
+        6,
+        [
+          "1893-01-22",
+          "1893-02-12",
+          "1893-02-19",
+          "1893-04-25",
+          "1893-05-04",
+          "1893-06-01"
+        ]
+      ],
+      [
+        "15,34",
+        5,
+        [
+          "1893-02-12",
+          "1893-02-19",
+          "1893-02-26",
+          "1893-05-04",
+          "1893-07-21"
+        ]
+      ],
+      [
+        "23,1",
+        5,
+        [
+          "1892-12-30",
+          "1893-01-06",
+          "1893-01-07",
+          "1893-01-10",
+          "1893-01-12"
+        ]
+      ],
+      [
+        "30,13",
+        5,
+        [
+          "1892-12-02",
+          "1893-01-12",
+          "1893-02-17",
+          "1893-03-06",
+          "1893-06-11"
+        ]
+      ],
+      [
+        "32,27",
+        5,
+        [
+          "1893-02-12",
+          "1893-02-13",
+          "1893-03-08",
+          "1893-03-20"
+        ]
+      ],
+      [
+        "187,56",
+        5,
+        [
+          "1892-12-02",
+          "1893-04-01",
+          "1893-05-04",
+          "1893-07-25"
+        ]
+      ],
+      [
+        "11,51",
+        4,
+        [
+          "1893-01-06",
+          "1893-05-07",
+          "1893-06-04"
+        ]
+      ],
+      [
+        "88,44",
+        4,
+        [
+          "1892-12-02",
+          "1893-04-01",
+          "1893-05-07",
+          "1893-05-22"
+        ]
+      ],
+      [
+        "209,44",
+        4,
+        [
+          "1892-12-18",
+          "1893-04-13",
+          "1893-06-04",
+          "1893-06-22"
+        ]
+      ],
+      [
+        "234,22",
+        4,
+        [
+          "1892-12-18",
+          "1893-02-13",
+          "1893-04-25",
+          "1893-05-20"
+        ]
+      ],
+      [
+        "239,8",
+        4,
+        [
+          "1893-02-19",
+          "1893-02-26",
+          "1893-06-01",
+          "1893-07-25"
+        ]
+      ],
+      [
+        "262,28",
+        4,
+        [
+          "1892-12-02",
+          "1893-03-20",
+          "1893-07-16"
+        ]
+      ],
+      [
+        "286,9",
+        4,
+        [
+          "1893-01-12",
+          "1893-02-12",
+          "1893-02-19",
+          "1893-05-04"
+        ]
+      ]
+    ],
+    "target_overlaps_by_date_count": 22,
+    "target_overlaps_by_date": {
+      "1892-11-29": [
+        "271,16"
+      ],
+      "1892-12-13": [
+        "271,16"
+      ],
+      "1892-12-16": [
+        "199,7"
+      ],
+      "1892-12-30": [
+        "271,16"
+      ],
+      "1893-01-06": [
+        "271,16"
+      ],
+      "1893-01-10": [
+        "271,16"
+      ],
+      "1893-01-12": [
+        "271,16"
+      ],
+      "1893-02-12": [
+        "271,16"
+      ],
+      "1893-02-17": [
+        "250,9",
+        "271,16"
+      ],
+      "1893-02-19": [
+        "325,28"
+      ],
+      "1893-02-26": [
+        "271,16"
+      ],
+      "1893-03-05": [
+        "127,45",
+        "271,16",
+        "292,36"
+      ],
+      "1893-03-06": [
+        "391,2"
+      ],
+      "1893-03-08": [
+        "271,16"
+      ],
+      "1893-04-25": [
+        "271,16",
+        "391,2"
+      ],
+      "1893-05-04": [
+        "199,7"
+      ],
+      "1893-05-14": [
+        "292,36"
+      ],
+      "1893-05-22": [
+        "271,16"
+      ],
+      "1893-06-01": [
+        "271,16"
+      ],
+      "1893-06-16": [
+        "271,16"
+      ],
+      "1893-06-25": [
+        "271,16"
+      ],
+      "1893-12-28": [
+        "250,9"
+      ]
+    },
+    "consecutive_repeat_52_31_286_11": [
+      "1892-12-02",
+      "1892-12-03"
+    ]
+  },
+  "context_locked_anchors": [
+    {
+      "real_pair": "11,51",
+      "phase2_pair": "10,51",
+      "word": "aimer",
+      "evidence": "v m' 11,51 (1893-01-06); J s ... et v 10,51 (1893-05-07); J v 10,51 (1893-06-04)"
+    },
+    {
+      "real_pair": "29,11",
+      "phase2_pair": "28,11",
+      "word": "attendre",
+      "evidence": "J' 29,11 (1893-01-07); J' 28,11 (1893-02-17); 391,25 v.q.j.v. 28,11 en 388,8 (1893-07-06); J. v. 28,11 ... en 388,8 (1893-07-09)"
+    },
+    {
+      "real_pair": "31,19",
+      "phase2_pair": "30,19",
+      "word": "autre",
+      "evidence": "Nos 75,21 se 230,27 l'un l' 31,19 (1893-02-12: 'Nos coeurs se ... l'un l'autre')"
+    },
+    {
+      "real_pair": "75,21",
+      "phase2_pair": "74,21",
+      "word": "cœur",
+      "evidence": "Nos 75,21 (1893-02-12); M 74,21 est 291,17 du 391,23 (1893-02-17: 'Mon coeur est ... du vôtre'); tjs av.v.de 74,21 et de 271,12 (1893-12-28)"
+    },
+    {
+      "real_pair": "187,56",
+      "phase2_pair": "186,56",
+      "word": "heure",
+      "evidence": "3 186,56 (1893-04-01: '3 heures'); serai 334,33 187,56 Chambre Députés (1892-12-02); serai ... 186,56 q.v. 391,25 (1893-07-25)"
+    },
+    {
+      "real_pair": "188,2",
+      "phase2_pair": "189,2",
+      "word": "heureux",
+      "evidence": "Soyez 189,2 (1894-01-11: 'Soyez heureux'); sits immediately after 187,56 = heure -> 188,1 heureusement, 188,2 heureux!"
+    },
+    {
+      "real_pair": "389,8",
+      "phase2_pair": "388,8",
+      "word": "voiture",
+      "evidence": "v.q.j.v. 28,11 en 388,8 (1893-07-06); J. v. 28,11 228,5 en 388,8 (1893-07-09: 'en voiture'), 1 page before vouloir (390,25)"
+    },
+    {
+      "real_pair": "390,23",
+      "phase2_pair": "391,23",
+      "word": "vôtre",
+      "evidence": "M 74,21 est 291,17 du 391,23 (1893-02-17: 'Mon coeur est ... du vôtre'); exactly 2 headwords before 390,25 = vouloir (390,24 = vouer)"
+    },
+    {
+      "real_pair": "390,25",
+      "phase2_pair": "391,25",
+      "word": "vouloir",
+      "evidence": "391,25 v.q.j.v. 28,11 (1893-07-06: 'Voulez-v. q. j. v. attende'); serai ... 186,56 q.v. 391,25 (1893-07-25: '... heure q. v. voulez')"
+    }
+  ],
+  "escalation_checklist": {
+    "check1_companion_folder_sweep": {
+      "status": "HIT",
+      "notes": "Swept all 3,994 notices in apprendre-en-ligne.net/crypto/Figaro (1892-1896). Found 0 bare unsolved notices before 1892-11-27 and 26 newly uncovered sibling notices after 1893-02-26 (1893-03-05 vx. through 1894-01-11, including complete Cycle 3 descending zy..ba. and 1893-07-25 signed Géo.), expanding the corpus from 23 notices (323 pairs) to 49 notices (573 pairs). Cross-correlating Phase 2 (1893-02-17..1894-01-11, 29 notices) against Phase 1 (1892-11-27..1893-02-13, 20 notices) cracked the exact superencipherment rule p' = p ^ 1 (open-spread facing-page swap 2k <-> 2k+1): 62 exact pair matches vs 3 identity and 4 same-leaf flips. Confirmed 1894-08-26 (E.e.t.), 1895-10-14 (L.pompadour), and 1896-01-28 are unrelated ciphers."
+    },
+    "check2_digit_perm_120": {
+      "status": "NOT_APPLICABLE",
+      "notes": "Cipher tokens are variable-width comma/period-separated (page, entry) pairs with p in [1..391] and l in [1..61] (not fixed-width 5-digit numeric codebook groups). Proven alphabetical French dictionary pagination via 14/14 normalized elided tokens (P=5.415e-13) and exact open-spread swap p' = p ^ 1."
+    },
+    "check3_block_route_transposition": {
+      "status": "NOT_APPLICABLE",
+      "notes": "Ciphertext consists of numeric (page, entry) dictionary coordinates mixed with French cleartext framing, not a letter transposition cipher."
+    },
+    "check4_sibling_target_lookup": {
+      "status": "RUN",
+      "notes": "Ran sibling_target_lookup.py (--cat-id 6066 --year 1892) and inspected SOLVED_CATALOGUE.md across all Le Figaro and French dictionary solves. figaro1893rmay uses F.-J. Sittler's 4-digit 100x100 Dictionnaire abréviatif chiffré (incompatible with 391+ pages and tapering l in [1..61]); figaro1881jeannette/1883apr26/1880ga/1893chav/1885ksv/1882linette/1894eet use unrelated substitution/transposition systems; no solved Le Figaro target uses this ~395-page pocket French dictionary."
+    },
+    "check5_free_homophone_and_full_corpus": {
+      "status": "RUN",
+      "pages_available": 49,
+      "pages_transcribed": 49,
+      "notes": "All 49/49 uncovered Le Figaro facsimile JPEGs were downloaded, SHA-256 verified on disk, visually transcribed (with high-resolution spot-checks on transition and anchor notices 1893-02-12, 02-13, 02-17, 02-19, 02-26, 03-05, 06-16, 07-06, 07-25, 12-28, and 1894-01-11), and pooled into replay_cat6066.py. Free-homophony multi-header table search is not applicable to single-key alphabetical dictionary pairs; instead executed a two-pass systematic dictionary search sweeping >900 Internet Archive records and ~1,500 BnF General Catalogue SRU records, downloading and testing 61 digitized 19th-century French and bilingual pocket dictionaries against a 5-anchor page filter (aimer=11, attendre=29, heure=187, voiture=389, vouloir=390) with 0 matches (Gallica full-text endpoints returned HTTP 403 and were not bypassed)."
+    }
+  },
+  "dictionary_search_summary": {
+    "ia_records_swept": 916,
+    "ia_digitized_editions_ocr_tested": 61,
+    "bnf_sru_records_swept": 1493,
+    "gallica_status": "HTTP 403 Forbidden on gallica.bnf.fr endpoints (respected without bypass); BnF General Catalogue SRU (catalogue.bnf.fr/api/SRU) queried cleanly.",
+    "eliminated_editions": [
+      {
+        "id": "bub_gb_nST0CrtfIkEC",
+        "author": "Napoléon Landais",
+        "title": "Petit dictionnaire des dictionnaires français illustré",
+        "year": "1860",
+        "pages": 618,
+        "reason": "618 pp. body; page proportions mismatch ~392-398 pp. A-Z span"
+      },
+      {
+        "id": "nouveaudictionna00zayx",
+        "author": "Zay",
+        "title": "Nouveau dictionnaire français-allemand et allemand-français (Paris, André-Guédon)",
+        "year": "1869",
+        "pages": 828,
+        "reason": "aimer=p.14, attendre=p.33, vouloir=p.385 (anchors off by 3-5 pp.)"
+      },
+      {
+        "id": "11253600bsb",
+        "author": "Anon.",
+        "title": "Nouveau dictionnaire de poche Français-Allemand",
+        "year": "1841",
+        "pages": 409,
+        "reason": "abandonner=0, aimer=11, attendre=32, vouloir=385 (off at attendre/vouloir)"
+      },
+      {
+        "id": "11358458bsb",
+        "author": "Anon.",
+        "title": "Schul- und Reise-Taschen-Wörterbuch der französischen und deutschen Sprache",
+        "year": "1877",
+        "pages": 783,
+        "reason": "attendre=27, vouloir=357 (French half ~360 pp., too short)"
+      },
+      {
+        "id": "dictionnaireclas00willuoft",
+        "author": "J. Willm",
+        "title": "Dictionnaire classique français-allemand et allemand-français",
+        "year": "1847",
+        "pages": 842,
+        "reason": "attendre=29, vouloir=362 (French half too short by ~28 pp.)"
+      },
+      {
+        "id": "nouveaudictionna00mola",
+        "author": "A. Molé",
+        "title": "Nouveau dictionnaire de poche français-allemand et allemand-français",
+        "year": "1874",
+        "pages": 722,
+        "reason": "attendre=26, vouloir=324 (French half ~330 pp., too short)"
+      },
+      {
+        "id": "newfrenchenglish00meadrich",
+        "author": "F. C. Meadows / T. Nugent",
+        "title": "A new French and English pronouncing dictionary",
+        "year": "1855",
+        "pages": 746,
+        "reason": "aimer=22, vouloir=406 (French half ~410 pp., aimer off by +11 pp.)"
+      },
+      {
+        "id": "nouveaudictionn68unkngoog",
+        "author": "O. Holtze",
+        "title": "Nouveau dictionnaire de poche français-anglais et anglais-français",
+        "year": "1884",
+        "pages": 770,
+        "reason": "French half in second half, span ~381 pp., anchors mismatch"
+      },
+      {
+        "id": "nouveaudictionn01villgoog",
+        "author": "G. Martinelli",
+        "title": "Nouveau dictionnaire de poche françois-italien",
+        "year": "1853",
+        "pages": 859,
+        "reason": "French half offset/order mismatch (span ~399, anchors miss)"
+      },
+      {
+        "id": "bub_gb_2ZcAklOsoNoC",
+        "author": "Thiériot",
+        "title": "Nouveau dictionnaire de poche français-italien",
+        "year": "1831",
+        "pages": 391,
+        "reason": "attendre=34, vouloir=387 (anchors off by 3-5 pp.)"
+      },
+      {
+        "id": "boyersfrenchdict00boyerich",
+        "author": "Abel Boyer",
+        "title": "Boyer's French dictionary (800 pp.; also 763pp / 817pp printings)",
+        "year": "1843",
+        "pages": 800,
+        "reason": "aimer=23-28, heure=292, vouloir=497-541 (French half ~500+ pp.)"
+      },
+      {
+        "id": "petitdictionnai00frangoog",
+        "author": "Académie française",
+        "title": "Petit dictionnaire de l'Académie française",
+        "year": "1855",
+        "pages": 733,
+        "reason": "aimer=16, attendre=38, vouloir=358 (page ratios mismatch)"
+      },
+      {
+        "id": "anewpocketdicti04wessgoog",
+        "author": "J. E. Wessely",
+        "title": "A New Pocket Dictionary of the English and French Languages (also Handy 524pp)",
+        "year": "1892",
+        "pages": 493,
+        "reason": "2-part combined ~493-524 pp.; each half ~230-260 pp. (too short)"
+      },
+      {
+        "id": "newfrenchenglis00nugegoog",
+        "author": "Thomas Nugent",
+        "title": "New French-English pronouncing dictionary (plus 1821/1830/1844/1854/1856/1865 printings)",
+        "year": "1875",
+        "pages": 511,
+        "reason": "All 7 IA Nugent editions (467-608 pp. combined) have ~230-300 pp. per half"
+      },
+      {
+        "id": "dictionaryfrenc00gascgoog",
+        "author": "F. E. A. Gasc",
+        "title": "Dictionary of the French and English languages",
+        "year": "1875",
+        "pages": 601,
+        "reason": "601 pp. combined (~300 pp. per half), anchors mismatch"
+      },
+      {
+        "id": "compendiousdicti00massuoft",
+        "author": "Gustave Masson",
+        "title": "A compendious dictionary of the French language",
+        "year": "1880",
+        "pages": 464,
+        "reason": "464 pp. combined; French-English ~350 pp., anchors mismatch"
+      },
+      {
+        "id": "pocketdictionary00fell",
+        "author": "F. E. Feller",
+        "title": "Pocket dictionary; English, French and German",
+        "year": "1900",
+        "pages": 388,
+        "reason": "Trilingual English-first ordering, anchors mismatch"
+      },
+      {
+        "id": "bub_gb_IOX0QisgWtoC",
+        "author": "Anon.",
+        "title": "Nouveau dictionnaire de poche français-espagnol",
+        "year": "1839",
+        "pages": 447,
+        "reason": "aimer=12, attendre=28, heure=206, vouloir=435 (too long by ~45 pp.)"
+      },
+      {
+        "id": "11280294bsb",
+        "author": "Anon.",
+        "title": "Nouveau dictionnaire de poche français-allemand (also 11280297bsb / 11280564bsb)",
+        "year": "1830",
+        "pages": 489,
+        "reason": "aimer=16, attendre=43, vouloir=485 (too long)"
+      },
+      {
+        "id": "nouveaudictionna00mart",
+        "author": "J. Martin",
+        "title": "Nouveau dictionnaire de poche français-allemand",
+        "year": "1840",
+        "pages": 618,
+        "reason": "aimer=10, attendre=25, heure=159, voiture/vouloir=293 (too short)"
+      },
+      {
+        "id": "cihm_29352",
+        "author": "Pierre Larousse",
+        "title": "Dictionnaire complet illustré / Nouveau dictionnaire (1874/1883/1890)",
+        "year": "1890",
+        "pages": 898,
+        "reason": "Langue française section ~672+ pp. (heure=382-406, far too long)"
+      },
+      {
+        "id": "nouveaudictionna01clif",
+        "author": "E. Clifton",
+        "title": "Nouveau dictionnaire anglais-français et français-anglais (Vols. 1-2)",
+        "year": "1883",
+        "pages": 1114,
+        "reason": "Large format ~1,100 pp. per volume, anchors mismatch"
+      },
+      {
+        "id": "petitdictionnai01sommgoog",
+        "author": "Édouard Sommer",
+        "title": "Petit dictionnaire des synonymes français",
+        "year": "1879",
+        "pages": 405,
+        "reason": "Synonyms only (attendre=348, non-comprehensive headword set)"
+      },
+      {
+        "id": "dictionnairedel01flgoog",
+        "author": "Adrien Féline",
+        "title": "Dictionnaire de la prononciation de la langue française",
+        "year": "1851",
+        "pages": 398,
+        "reason": "Phonetic dictionary; attendre=86, vouloir=393 (A-band far off)"
+      },
+      {
+        "id": "Sittler/Brunswik/Mamert-Gallian",
+        "author": "Sittler (1868), Brunswik (1869), Mamert-Gallian (1874)",
+        "title": "Published 19th-c. French cipher/telegraphic dictionaries",
+        "year": "1868-1874",
+        "pages": 143,
+        "reason": "Fixed 100-line grids (100-262 pp.) or single 4-digit codes; cannot produce 391+ pp. with tapering l in [1..61]"
+      }
+    ],
+    "unscanned_bnf_priority_leads": [
+      {
+        "author": "Thomas Nugent",
+        "title": "Nouveau dictionnaire de poche français-anglais et anglais-français",
+        "publisher": "Paris, Vve Thiériot (1839/1850/1852/1853)",
+        "collation": "2 parties en 1 vol. (318-393 p.)",
+        "note": "Exact 393-page part; not digitized on IA"
+      },
+      {
+        "author": "Abel Boyer",
+        "title": "Nouveau dictionnaire anglais-français et français-anglais abrégé",
+        "publisher": "Paris, Dramard-Baudry (1875)",
+        "collation": "2 tomes en 1 vol. (IX-453, 402 p.)",
+        "note": "Gallica ark:/12148/bpt6k30420840 (HTTP 403 automated block; test manually)"
+      },
+      {
+        "author": "Guillaume Belèze",
+        "title": "Petit Dictionnaire de la langue française",
+        "publisher": "Paris, Delalain (1847-1890s)",
+        "collation": "In-18, VIII-424 p.",
+        "note": "424 pp. total could hold ~395 pp. A-Z + proper-name/grammar appendix; not digitized on IA"
+      },
+      {
+        "author": "Édouard Hocquart",
+        "title": "Petit dictionnaire de la langue française",
+        "publisher": "Paris, Langlumé / T. Lefèvre (1831-1862)",
+        "collation": "436 p. (1831 ed.)",
+        "note": "Gallica ark:/12148/bpt6k1415618q (HTTP 403 automated block; test manually)"
+      },
+      {
+        "author": "Karl Rotteck",
+        "title": "Nouveau dictionnaire allemand-français et français-allemand",
+        "publisher": "Paris, Garnier frères (1860-1871)",
+        "collation": "In-32, IV-412 p.",
+        "note": "Compact Garnier pocket edition; not digitized on IA"
+      },
+      {
+        "author": "Auguste Guillaume Heinhold",
+        "title": "Petit dictionnaire français-allemand et allemand-français",
+        "publisher": "Paris, Hachette (1872/1876/1880/1885)",
+        "collation": "In-16, 431 p. (1870 Levrault: 360-424 p.)",
+        "note": "Popular Hachette edition in print right before 1892; not digitized on IA"
+      },
+      {
+        "author": "Pierre-Antoine de Lanneau",
+        "title": "Dictionnaire de poche de la langue française",
+        "publisher": "Paris, Barbou / Pourrat (1830-1851)",
+        "collation": "In-24/In-32, IV-454 p.",
+        "note": "Could hold ~395 pp. A-Z + appendix; not digitized on IA"
+      }
+    ]
+  },
+  "ai_attribution": "Google Gemini (via Google Antigravity)"
+}
