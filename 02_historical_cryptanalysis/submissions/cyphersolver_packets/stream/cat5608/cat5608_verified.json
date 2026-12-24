@@ -1,0 +1,53 @@
+{
+  "catalogue_id": 5608,
+  "title": "Fleur-de-thé cipher notice in Le Figaro, 1875-06-17",
+  "date": "1875-06-17",
+  "correspondents": "Anonymous advertiser under FLEUR-DE-THE -> unidentified recipient",
+  "shelfmark": "Le Figaro, Paris, 1875-06-17, classified notices, Fleur-de-thé; crop 18750617-fleur.jpg",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "cipher_type": "short_mixed_case_accented_letter_notice_with_paren2_suffix_modifier",
+  "sources": [
+    {
+      "filename": "18750617-fleur.jpg",
+      "url": "https://www.apprendre-en-ligne.net/crypto/Figaro/1875/18750617-fleur.jpg",
+      "width": 1036,
+      "height": 54,
+      "bytes": 23809,
+      "sha256": "de8a3e50aa913cf6ef6cd5b443c8e17c5b57c67f84e771e00529b01fc125efb2"
+    }
+  ],
+  "reproduced_in_replay": {
+    "token_count": 22,
+    "paren2_count": 6,
+    "alpha_len": 27,
+    "alpha_norm": "aeifroeeaclesrefioproepmsop",
+    "distinct_norm_letters": 11,
+    "present_norm_letters": "acefilmoprs",
+    "distinct_case_accent_symbols": 14,
+    "uppercase_count": 7,
+    "acute_e_count": 2,
+    "period_count": 2,
+    "vowel_count_norm": 14,
+    "vowel_fraction_norm": 0.5185,
+    "ic_norm_27": 0.088319,
+    "ic_case_accent_27": 0.059829,
+    "ic_repeat_expanded_33": 0.102273,
+    "paren2_prev_chars": ["i", "o", "r", "i", "o", "o"],
+    "ior_count_in_27": 9,
+    "p_paren2_in_ior_wo_repl": 0.0002837742,
+    "p_paren2_in_ior_w_repl": 0.001371742,
+    "p_zero_ntud_french": 0.0005841548,
+    "max_a1z26_value": 19,
+    "p_zero_t_to_z_french": 0.008741238,
+    "top_french_footprint_mass_pct": 68.5,
+    "top_french_footprint_shift": "F+0"
+  },
+  "additional_exploratory_sweeps": {
+    "sibling_search": "Checked Didier Müller Figaro 1875/ directory (95 crops), index.php, codes.php (403,587 bytes), and casseurs.php: 18750617-fleur.jpg is the sole Fleur-de-thé notice; 0 hits for '(2)' convention in codes.php.",
+    "monoalphabetic_shifts": "All 26 Caesar shifts (fwd/rev), Atbash, and 312 Affine maps tested on 26-letter, 25-letter (no W, no K), 24-letter (no K/W), and 27-letter (with é) alphabets across French, English, Spanish, and German — all yield noise (best raw footprint remains F+0 at 68.5%).",
+    "polyalphabetic": "All 676 2-letter Vigenère, Beaufort, and Variant Beaufort keys (0 hits with >=2 strict French words); thematic French wordlist Vigenère/Beaufort/Autokey (100+ keys incl. fleur, the, fleurdethe, lecocq, figaro, paris) and Porta (9 keys); Gronsfeld date keys (1875, 1706, 0617, etc.) — all noise.",
+    "transposition_and_keyboard": "Rail fence (2-6 rails), columnar (2-9 cols), 3x9/9x3 grids, full reversal, and AZERTY keyboard shifts (±1, ±2) — all noise.",
+    "sa_underdetermination_note": "Simulated annealing over 11-12 symbols on 27-33 chars is severely underdetermined (below unicity distance); no unverified monoalphabetic plaintext is claimed."
+  },
+  "attribution": "Google Gemini (via Google Antigravity)"
+}

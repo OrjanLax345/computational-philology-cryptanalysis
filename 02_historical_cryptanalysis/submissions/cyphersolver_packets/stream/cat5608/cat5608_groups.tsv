@@ -1,0 +1,23 @@
+tok_id	raw_token	tok_type	alpha_len	norm_alpha	has_upper	has_acute	has_period	is_paren2	prev_last_char	notes
+T01	Ae	alpha	2	ae	1	0	0	0		opens notice after em-dash; capital A
+T02	i	alpha	1	i	0	0	0	0	e	precedes (2)
+T03	(2)	modifier	0		0	0	0	1	i	parenthesized numeral 2 after i
+T04	Fro	alpha	3	fro	1	0	0	0		capital F; precedes (2)
+T05	(2)	modifier	0		0	0	0	1	o	parenthesized numeral 2 after o
+T06	ée	alpha	2	ee	0	1	0	0		acute accent on first e
+T07	ac	alpha	2	ac	0	0	0	0	e	tight kerning after ée
+T08	le	alpha	2	le	0	0	0	0	c	clear
+T09	Sr	alpha	2	sr	1	0	0	0	e	capital S; precedes (2)
+T10	(2)	modifier	0		0	0	0	1	r	parenthesized numeral 2 after r
+T11	e	alpha	1	e	0	0	0	0		clear
+T12	F.	alpha	1	f	1	0	1	0	e	capital F with period
+T13	i	alpha	1	i	0	0	0	0	f	precedes (2)
+T14	(2)	modifier	0		0	0	0	1	i	parenthesized numeral 2 after i
+T15	o	alpha	1	o	0	0	0	0		precedes (2)
+T16	(2)	modifier	0		0	0	0	1	o	parenthesized numeral 2 after o
+T17	P	alpha	1	p	1	0	0	0		capital P
+T18	roé	alpha	3	roe	0	1	0	0	p	acute accent on final e
+T19	Pm	alpha	2	pm	1	0	0	0	e	capital P
+T20	so	alpha	2	so	0	0	0	0	m	precedes (2)
+T21	(2)	modifier	0		0	0	0	1	o	parenthesized numeral 2 after o
+T22	P.	alpha	1	p	1	0	1	0		capital P with final period
