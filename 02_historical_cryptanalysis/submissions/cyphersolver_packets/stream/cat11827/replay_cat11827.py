@@ -5,9 +5,9 @@ Reads cat11827_groups.tsv and cat11827_key.tsv directly and reproduces:
 - Raw body pair counts (clean vs right-edge clipped vs cancelled repeat)
 - 3x9 row/column marginal and cell counts across clean body pairs
 - Key attestation split (raw body occurrences and crib-core occurrences)
-- Column-digit match rate against cat11826 (3x9 column-major A-Z grid)
-- Row-shift d=(cr-rr)%3 distribution under both cat11826 (15=M,25=N,35=O)
-  and the M/N-swapped variant (15=N,25=M,35=O), exact two-sided binomial p-values,
+- Column-digit match rate against targets/martinez1920 / cat11826 (25-letter Spanish 3x9 column-major grid omitting W, matching 38=y)
+- Row-shift d=(cr-rr)%3 distribution under both the Obregon copy (15=M,25=N,35=O)
+  and the Mastache-variant M/N swap (15=N,25=M,35=O), exact two-sided binomial p-values,
   col-5 uniformity chi-square (df=2), and Wald-Wolfowitz runs test on d in {0,2}
 - Negative-result periodicity sweep (periods 1..24) and historical keyword sweep
   on the d-stream
@@ -200,8 +200,10 @@ def run_replay() -> dict:
     col_match_l0 = sum(1 for x in crib_l0_obs if x[3] == x[5])
 
     col_prob: dict[int, float] = defaultdict(float)
+    es_total = sum(f for ch, f in ES_FREQ.items() if ch in pt_to_mn)
     for ch, f in ES_FREQ.items():
-        col_prob[pt_to_mn[ch][1]] += f / 100.0
+        if ch in pt_to_mn:
+            col_prob[pt_to_mn[ch][1]] += f / es_total
     ic_col = sum(v * v for v in col_prob.values())
     p_col_match_core = ic_col ** n_core
 

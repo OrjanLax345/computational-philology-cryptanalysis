@@ -76,10 +76,10 @@ def main() -> int:
 
     with (HERE / "cat11827_key.tsv").open("r", encoding="utf-8") as f:
         krows = list(csv.DictReader(f, delimiter="\t"))
-    if len(krows) != 26:
-        errors.append(f"expected 26 key rows, got {len(krows)}")
-    if len({r["code"] for r in krows}) != 26 or len({r["plaintext"] for r in krows}) != 26:
-        errors.append("key table is not bijective over 26 entries")
+    if len(krows) != 25:
+        errors.append(f"expected 25 key rows, got {len(krows)}")
+    if len({r["code"] for r in krows}) != 25 or len({r["plaintext"] for r in krows}) != 25:
+        errors.append("key table is not bijective over 25 entries")
 
     rep = replay_cat11827.run_replay()
     m = data["metrics"]
