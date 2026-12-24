@@ -1,0 +1,136 @@
+{
+  "schema_version": "1.0",
+  "catalogue_id": 11282,
+  "title": "QY and B3, apparent ADFGVX traffic in the Minsk log, 21 November (probably 1919)",
+  "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.665, part 1, PDF pp. 97-98 (pencil folios 96-97; packet serial 45 crossed out)",
+  "date_recorded": "21 November (probably 1919), forwarded from Minsk 22 November",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "license": "MIT",
+  "attribution": "Google Gemini (via Google Antigravity)",
+  "sources": [
+    {
+      "file": "I_301_8_665_1.pdf",
+      "url": "https://web.archive.org/web/20200704022234id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf",
+      "bytes": 137177515,
+      "sha256": "1a5716a58375c0caf4affcdcf9cd2338f7b1a047c5d8b38ae01c7682195d4afb",
+      "pdf_pages_total": 140,
+      "dossier_pages_total_from_cover": 489
+    },
+    {
+      "file": "source_editions.json",
+      "url": "https://raw.githubusercontent.com/icekylinx/adfgvx-cipher/main/data/source_editions.json",
+      "bytes": 2039650,
+      "sha256": "beb96e9b65eafc7925eae15354a07765e100623237b9fa2a74e3cbc71e274e57"
+    },
+    {
+      "file": "ice_keys.json",
+      "url": "https://raw.githubusercontent.com/icekylinx/adfgvx-cipher/main/data/keys.json",
+      "bytes": 54316,
+      "sha256": "8902ab53ea0005370f5578a36e74cb8ef04d667cf5f714f93acfa7cd535e0dc1"
+    },
+    {
+      "file": "p097.png",
+      "note": "Rendered from I_301_8_665_1.pdf page 97 at 220 DPI (6069x4837)",
+      "bytes": 12100345,
+      "sha256": "603dc2c7124f46237328ee6a6227c4910138a02642d5257bf0a7808266978dcf"
+    },
+    {
+      "file": "p098.png",
+      "note": "Rendered from I_301_8_665_1.pdf page 98 at 220 DPI (6075x4837)",
+      "bytes": 9878384,
+      "sha256": "3f38c5e7c33332f3eb677e26a6a99ba4fcf8e1b817624e1b969a443d42eb90c4"
+    }
+  ],
+  "companion_parts_wayback": [
+    {
+      "part": 2,
+      "status": 200,
+      "url": "https://web.archive.org/web/20200704052004id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_2.pdf"
+    },
+    {
+      "part": 3,
+      "status": 200,
+      "url": "https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf"
+    },
+    {
+      "part": 4,
+      "status": 200,
+      "url": "https://web.archive.org/web/20200703133211id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_4.pdf"
+    }
+  ],
+  "transcription_summary": {
+    "groups_total": 33,
+    "groups_p097": 30,
+    "groups_p098": 3,
+    "raw_chars": 163,
+    "advertised_chars_header": 194,
+    "deficit_vs_header": 31,
+    "raw_in_adfgvx": 151,
+    "raw_in_adfgvx_pct": 92.64,
+    "non_adfgvx_char_count": 12,
+    "non_adfgvx_breakdown": {
+      "U": 6,
+      "L": 1,
+      "I": 1,
+      "O": 1,
+      "3": 1,
+      "P": 1,
+      "W": 1
+    },
+    "short_groups_4": [5, 28, 33],
+    "long_groups_6": [29],
+    "notes": "Group 28 (axax, 4) + Group 29 (ava3vv, 6) sum to 10 (boundary slip). Group 5 (ddav, 4) is 1 char short; adding 1 yields 164 chars, congruent to 194 mod 5 (30-char / 6-group deficit vs header, or 6->9 digit misread). Three operator corrections appear on folio 97."
+  },
+  "stats": {
+    "raw_151_counts": {"A": 49, "D": 17, "F": 15, "G": 23, "V": 31, "X": 16},
+    "raw_151_chi2_uniform": 34.21,
+    "norm_163_p_to_g_counts": {"A": 49, "D": 19, "F": 15, "G": 25, "V": 39, "X": 16},
+    "norm_163_chi2_uniform": 35.37,
+    "norm_162_drop_p_counts": {"A": 49, "D": 19, "F": 15, "G": 24, "V": 39, "X": 16},
+    "norm_162_chi2_uniform": 35.78,
+    "norm_162_chi2_p_value": 1.052e-6,
+    "norm_162_ic": 0.1985,
+    "even_counts_norm_162": {"A": 24, "D": 12, "F": 4, "G": 17, "V": 17, "X": 7},
+    "odd_counts_norm_162": {"A": 25, "D": 7, "F": 11, "G": 7, "V": 22, "X": 9},
+    "even_vs_odd_chi2": 9.66,
+    "even_vs_odd_p_value": 0.0854,
+    "digraph_ic_offset0_norm_162": 0.0454,
+    "digraph_ic_offset1_norm_162": 0.0370,
+    "digraph_ic_mc2000_null_mean": 0.0392,
+    "repeated_5grams_norm_163": 3,
+    "repeated_4grams_norm_163": 18,
+    "published_1918_keys_tested": 25,
+    "published_1918_keys_best_bg": 12,
+    "published_1918_keys_verdict": "0 readable German plaintexts across all 25 published 1918 ADFGVX keys"
+  },
+  "escalation_checklist": {
+    "check1_companion_folder_sweep": {
+      "status": "HIT",
+      "notes": "Swept all 140/140 pages of I_301_8_665_1.pdf via contact sheets plus full-res inspection of pp. 94-101; zero other ADFGVX messages in part 1 (adjacent pp. 94-95 and 99-101 are Soviet ptg->oxe/eln/cln 5-letter traffic). Cover p. 1 confirms 489 total pages in dossier I.301.8.665; parts 2, 3, and 4 all returned HTTP 200 HEAD on Wayback Machine (349 un-downloaded companion pages documented)."
+    },
+    "check2_digit_perm_120": {
+      "status": "NOT_APPLICABLE",
+      "notes": "Ciphertext is a 6-symbol letter ADFGVX-family intercept (151/163 chars in {A,D,F,G,V,X}), not a 5-digit numeric codebook."
+    },
+    "check3_block_route_transposition": {
+      "status": "RUN",
+      "notes": "Ran escalation_checks.py route-transposition on the 162-char alpha string (--lang de): input score 0.0093, best route candidate row_boustro_rl (9x18) score 0.0606 (delta +0.0512, still fractionated non-plaintext because ADFGVX requires a 6x6 substitution square). Also swept straight columnar readout widths w=2..30 and stride pairs k=1..40: max digraph IC 0.0500 at w=19 (norm_162), no clear untransposed plaintext."
+    },
+    "check4_sibling_target_lookup": {
+      "status": "RUN",
+      "notes": "Ran offline sibling_target_lookup.py across 984 indexed catalogue rows and 1919 target dirs (queries: 'ADFGVX Minsk I.301.8.665 CAW-WBH' and 'I.301.8.648 I.301.8.655 wbh.wp.mil.pl'); nearest CAW-WBH matches are 1919-1921 Soviet radiograms (swet1921, chicherin1919caw6241, klub1920no158, kopp1920). Also verified zero I.301.8.665 / Minsk 1919 entries across all 307 documents in icekylinx/adfgvx-cipher source_editions.json and tested all 25 published 1918 keys (0 plaintext hits)."
+    },
+    "check5_free_homophone_and_full_corpus": {
+      "status": "NOT_APPLICABLE",
+      "pages_available": 2,
+      "pages_transcribed": 2,
+      "notes": "Both target pages (PDF pp. 97-98, pencil folios 96-97) transcribed completely (33/33 cipher groups, 163/163 raw chars, 12/12 radio-chatter events). Free-homophony numeric table test is not applicable to 6-symbol ADFGVX letter traffic. Note: cover p. 1 records 489 total pages in dossier I.301.8.665; parts 2-4 (349 pages) remain un-downloaded archive leads."
+    }
+  },
+  "escalation_nomination": {
+    "nominate": false,
+    "priority": "NONE",
+    "hook_type": "none",
+    "evidence": "Single 163-character ADFGVX-family intercept (151 raw ADFGVX + 12 Morse/glyph anomalies, possibly 30 chars short of the 194-char header) with no same-key companion traffic in part 1 (140/140 pages swept) and 0 hits on 25 published 1918 keys. Information-theoretically underdetermined without companion 1919 QY/B3/C3 traffic from un-downloaded I.301.8.665 parts 2-4."
+  }
+}

@@ -1,0 +1,34 @@
+idx	pdf_page	folio_pencil	line	col	literal	len_raw	norm_p_to_g	norm_drop_p	non_adfgvx_chars	alt_reading	operator_note	anomaly_flag
+1	97	96	1	1	fagav	5	FAGAV	FAGAV		fagav		OK
+2	97	96	1	2	avvgg	5	AVVGG	AVVGG		avvgg		OK
+3	97	96	1	3	gufax	5	GVFAX	GVFAX	U	gufax		MORSE_U
+4	97	96	1	4	xxdad	5	XXDAD	XXDAD		xxdad		OK
+5	97	96	1	5	ddav	4	DDAV	DDAV		ddav		SHORT_4
+6	97	96	1	6	avvxg	5	AVVXG	AVVXG		avvxg		OK
+7	97	96	1	7	vagav	5	VAGAV	VAGAV		vagav		OK
+8	97	96	1	8	vdavv	5	VDAVV	VDAVV		vdavv		OK
+9	97	96	1	9	avfax	5	AVFAX	AVFAX		avfax		OK
+10	97	96	1	10	aduav	5	ADVAV	ADVAV	U	adwav / advav	uwaga gr adwav lub advav	MORSE_U_OPERATOR_NOTE
+11	97	96	2	1	aggga	5	AGGGA	AGGGA		aggga		OK
+12	97	96	2	2	dagad	5	DAGAD	DAGAD		lagad		GLYPH_WEAK_D
+13	97	96	2	3	avaff	5	AVAFF	AVAFF		avaff		OK
+14	97	96	2	4	avgva	5	AVGVA	AVGVA		avgva		OK
+15	97	96	2	5	fggua	5	FGGVA	FGGVA	U	fggva	fggua lub fggva	MORSE_U_OPERATOR_NOTE
+16	97	96	2	6	dadag	5	DADAG	DADAG		dadag		OK
+17	97	96	2	7	dgfav	5	DGFAV	DGFAV		dgfav		OK
+18	97	96	2	8	lvdad	5	DVDAD	DVDAD	L	dvdad		GLYPH_L_FOR_D
+19	97	96	2	9	uavxf	5	VAVXF	VAVXF	U	vavxf		MORSE_U
+20	97	96	2	10	gvgva	5	GVGVA	GVGVA		gvgva		OK
+21	97	96	3	1	avaag	5	AVAAG	AVAAG		avaag		OK
+22	97	96	3	2	vadaf	5	VADAF	VADAF		vadaf		OK
+23	97	96	3	3	aafgg	5	AAFGG	AAFGG		aafgg		OK
+24	97	96	3	4	afxxa	5	AFXXA	AFXXA		afxxa		OK
+25	97	96	3	5	xafvf	5	XAFVF	XAFVF		xafvf		OK
+26	97	96	3	6	ixvud	5	DXVVD	DXVVD	I,U	dxvud / dxwad / dxvwi	gr dxwad lub dxvwi	GLYPH_I_MORSE_U_OPERATOR_NOTE
+27	97	96	3	7	axdof	5	AXDGF	AXDGF	O	axdgf		MORSE_O
+28	97	96	3	8	axax	4	AXAX	AXAX		axax		SHORT_4_BOUNDARY
+29	97	96	3	9	ava3vv	6	AVAVVV	AVAVVV	3	avavvv / avaavv		LONG_6_MORSE_3
+30	97	96	3	10	xaavx	5	XAAVX	XAAVX		xaavx		OK
+31	98	97	4	1	adupw	5	ADVGV	ADVV	U,P,W	adupw		MORSE_U_P_W
+32	98	97	4	2	gaagf	5	GAAGF	GAAGF		gaagf (chipped a)		GLYPH_CHIPPED_A
+33	98	97	4	3	vvgx	4	VVGX	VVGX		vvgx		SHORT_4_FINAL

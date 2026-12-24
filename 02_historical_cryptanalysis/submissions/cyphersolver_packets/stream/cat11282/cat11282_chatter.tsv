@@ -1,0 +1,13 @@
+seq	pdf_page	time_logged	sender_call	receiver_call	red_ink_annotation	literal_text	language_notes
+1	97	22/35	xswx	b 3	b 3 underlined red	= um slychac dobrze odbior dobry	Polish operator log; xswx overstruck
+2	97	22/47	xr	b 3	xr, b 3 underlined red	??? slychac dobrze odbior dobry	Polish operator log
+3	97	23/14	3 b	zv	3 b, zv, rf, b 3, za underlined red	"=" rf " mr = bitte an uns geben =" b 3" v " za " kk slychac	German service request + Polish log
+4	97	23/14	zw	c 3	zw annotated Torun in red	= vc = nr vir heisen " rf " nicht " fr " horen sie " rfzco kk slychac dobrze	German callsign correction ("wir heissen rf nicht fr, hoeren Sie")
+5	97	23/30	zv	b3	d5 annotated verstanden / danke schon in red	= vc = d5 = ell el mom sk slych dobrze	German ack (ve/verstanden, ds/d5/danke schon)
+6	97	23/22	qy	b 3	qy, b 3 underlined red	= kk slychac dobrze	Polish operator log
+7	97	23/25	3 b	.)	3 b underlined red	= ve = ga ag kk slychac zle	Bad reception noted prior to cipher dispatch
+8	97	23/30	qy	b 3	qy=Frankfurt n/O., b 3=Krolewiec	ve "1900 m 194 g n 194 [30 cipher groups follow]	1900m wavelength, 194 advertised letters/groups
+9	98	23/30 cont	qx	c 3	qx, c 3 underlined red	[3 cipher groups] qx " v " c 3"= kk slychac dobrze odbior dobry	Continuation of dispatch on folio 97
+10	98	23/35	qx	c 3	qx, c 3 underlined red	= ve = eg = ieg 2/ zw i = bi ga m " zw " qy " w " c 3" ( sk slychac dobrze odbior zly	Reception turns poor
+11	98	23/45	rf	c 3	rf, c 3 underlined red	=???= kk slychac dobrze	German station rf check-in
+12	98	23/45 cont	-	-	1., 21/11, pierzchala underlined red	uwaga gr adwav lub advav [stain: ?r] fggua lub fggva gr dxwad lub dxvwi + stop no 1. step 21/11 stop szer b pierzchala stop .+	Operator correction notes + date 21/11 + signer b. pierzchala
