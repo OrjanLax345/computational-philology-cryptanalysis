@@ -1,0 +1,51 @@
+idx	line	col	group	status	notes
+1	1	1	17935	intact	opening group; decimal.txt maps 17->7, 93->4, lit 5 => 745 (not 0xx)
+2	1	2	42188	intact	body group 1 (digit 3 stripped in SWET rule)
+3	1	3	35546	intact	body group 2 (heavy ink on third digit 5)
+4	1	4	13019	intact	body group 3
+5	1	5	97002	intact	body group 4
+6	1	6	4????	damaged	typed as '4...' followed by blank 5-digit gap
+7	1	7	26283	intact	body group 6
+8	1	8	32783	intact	body group 7
+9	1	9	96243	intact	body group 8
+10	1	10	20561	intact	body group 9
+11	1	11	69450	intact	body group 10 (last of first-10 strip group)
+12	1	12	24431	intact	body group 11
+13	1	13	19035	intact	body group 12
+14	2	1	?7197	damaged	left margin tear removes first digit
+15	2	2	20668	intact	body group 14
+16	2	3	98112	intact	body group 15
+17	2	4	97842	intact	body group 16
+18	2	5	29246	intact	body group 17
+19	2	6	77835	intact	body group 18
+20	2	7	78116	intact	body group 19
+21	2	8	81155	intact	body group 20
+22	2	9	52250	intact	body group 21
+23	2	10	26478	intact	body group 22
+24	2	11	91542	intact	body group 23
+25	2	12	43461	intact	body group 24; followed by service counter 00025
+26	3	1	51431	uncertain	left-edge fade; first digit reads 5 (less likely 9)
+27	3	2	92411	intact	body group 26
+28	3	3	79531	intact	body group 27
+29	3	4	10666	intact	body group 28; triple 6
+30	3	5	20684	intact	body group 29
+31	3	6	29883	intact	body group 30
+32	3	7	43758	intact	body group 31
+33	3	8	76521	overstrike	first digit overstruck 7 over 6 (or 8)
+34	3	9	24501	intact	body group 33
+35	3	10	15302	intact	body group 34
+36	3	11	53331	intact	body group 35; triple 3
+37	3	12	28319	intact	body group 36
+38	3	13	10434	overstrike	third digit overstruck 4 over 6 (or 6 over 4)
+39	4	1	65305	uncertain	left-edge fade; fifth digit reads 5/6 overstrike
+40	4	2	65964	intact	body group 39
+41	4	3	67838	intact	body group 40
+42	4	4	83333	intact	body group 41; quadruple 3
+43	4	5	58711	intact	body group 42
+44	4	6	18195	intact	body group 43
+45	4	7	95946	intact	body group 44
+46	4	8	50974	intact	body group 45
+47	4	9	62614	overstrike	final two digits overstruck (14/11/41)
+48	4	10	52223	intact	body group 47; triple 2
+49	4	11	41906	intact	body group 48
+50	4	12	43556	intact	body group 49; followed by service counter 00050; sheet ends

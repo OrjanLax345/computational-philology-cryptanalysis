@@ -1,0 +1,111 @@
+{
+  "catalog_id": 11217,
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "archive": "Central Military Archive (CAW-WBH), Warsaw — Division II NDWP",
+  "reference_code": "I.301.8.660 part 1, PDF p. 107 lower (marginal ink 83; upper folio L.283 / 106)",
+  "station_log_date": "1921-07-11",
+  "relay_header": "Poz de Msp dnia 11/7 godzina 2340 / de moskau nr 160 w 72 11/7 1152 folpred Kopp Berlin nr 327 swet",
+  "opening_marker": "17935",
+  "service_footer": "00050 (truncated at bottom edge; no closing indicator or signature)",
+  "footer_note": "Two periodic counters appear outside the 50 five-digit groups: 00025 (after group 25) and 00050 (after group 50). No closing '= 11 juli ... nr ...' signature line is present on PDF p. 107.",
+  "language": "Numeric body, Russian probable (SWET system)",
+  "pages_available": 1,
+  "pages_transcribed": 1,
+  "pdf_total_pages": 140,
+  "source_artifacts": [
+    {
+      "file": "I_301_8_660_1.pdf",
+      "url": "https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf",
+      "bytes": 138434621,
+      "sha256": "87ed29dbf29a091e645394badfb0035d36b8a59b0e70c9891cb725a9b66faa20"
+    },
+    {
+      "file": "swet1921_key.tsv",
+      "url": "https://raw.githubusercontent.com/dbourdeau/cyphersolver/main/targets/swet1921/key.tsv",
+      "bytes": 1034,
+      "sha256": "7d0a1868a08539f8b746fefc1df974ae98434e368f90f1a91cf604d671d90423"
+    },
+    {
+      "file": "swet1921_decimal.txt",
+      "url": "https://raw.githubusercontent.com/dbourdeau/cyphersolver/main/targets/swet1921/decimal.txt",
+      "bytes": 300,
+      "sha256": "b52254cb0447f19233f049bc83ffc84275ba79b9aaed012b03eee4dad61fd434"
+    },
+    {
+      "file": "swet1921_pool.tsv",
+      "url": "https://raw.githubusercontent.com/dbourdeau/cyphersolver/main/targets/swet1921/pool.tsv",
+      "bytes": 3491,
+      "sha256": "75693abcac0687ec35dddf192e00d9e6b83f9f9e55231d320b59b6c5506e083a"
+    },
+    {
+      "file": "swet1921_wires.json",
+      "url": "https://raw.githubusercontent.com/dbourdeau/cyphersolver/main/targets/swet1921/wires.json",
+      "bytes": 116991,
+      "sha256": "69d6588ea4f28a8aead25765e2d9d22d30a5e3d3fe8fb83eec9094d5f50786ea"
+    },
+    {
+      "file": "swet1921_later031.txt",
+      "url": "https://raw.githubusercontent.com/dbourdeau/cyphersolver/main/targets/swet1921/later031.txt",
+      "bytes": 71,
+      "sha256": "8934c7fcc9365b66f485f6d1860cd5b536f66e8263ce79db58235f4f2d439755"
+    }
+  ],
+  "stats": {
+    "total_groups": 50,
+    "intact_5d_groups": 43,
+    "damaged_groups": 2,
+    "uncertain_groups": 2,
+    "overstrike_groups": 3,
+    "counters_observed": ["00025", "00050"],
+    "header_word_count_w": 72,
+    "opener_decimal_decode": "17935 -> 745 (not 0xx)",
+    "stripped_body_digits_if_g6_5": 235,
+    "numeric_digits_in_stripped_body": 231,
+    "digit_ic_11217": 0.1019,
+    "digit_ic_adjacent_nr324": 0.1038,
+    "pos0_counts_48_known_body": {"0": 0, "1": 6, "2": 10, "3": 2, "4": 6, "5": 6, "6": 5, "7": 4, "8": 2, "9": 7},
+    "triple_or_quad_runs": ["10666", "53331", "83333", "52223"],
+    "swet_orders_tested": 53,
+    "mod100_direct_shifts_tested": 100,
+    "digitwise_mod10_direct_shifts_tested": 100,
+    "perm120_identity_score": 6.05,
+    "perm120_best_label": "EABCD",
+    "perm120_best_score": 9.05,
+    "perm120_z_best": 1.76,
+    "best_swet_4gram_lm_truncated": -2.803,
+    "best_swet_4gram_lm_complete": -3.528,
+    "adjacent_nr324_4gram_lm_sanity": -2.932,
+    "decoder_verified_on_ref_swet327_may2": true,
+    "decoder_verified_on_same_sheet_nr324": true
+  },
+  "escalation_checklist": {
+    "check1_companion_folder_sweep": {
+      "status": "HIT",
+      "notes": "Inspected CAW-WBH I.301.8.660 part 1 PDF pp. 106-108. Upper p. 107 (catalogue #11216, nr 323 to Brodowski, 4191/spe) is a 4-digit SOLNZE-family wire ending 3399 33 (incompatible system). Middle p. 107 (nr 324, de moskau nr 151 w 112, 10 July 1921, 4192/s, tschitscherin; matching catalogue #9160) is a complete 5-digit SWET dispatch ending 37102 (032) and decodes cleanly with published swet1921/key.tsv and order 032 (DVP 4-gram LM=-2.932, continuous Russian 'попостановлетею цека ... длялочениявгерманию'). p. 106 carries German ciphers; p. 108 carries a 4-digit Litvinov wire and Berlin SWET nr 511 (7 July). No continuation sheet for nr 327 / relay 160 appears on p. 108."
+    },
+    "check2_digit_perm_120": {
+      "status": "RUN",
+      "notes": "Ran escalation_checks.py digit-perm on 47 complete 5-digit body groups (120 permutations). Identity scored 6.05 vs best cyclic rotation EABCD 9.05 (z=1.76, pos unique counts [9,10,10,10,9]). Notably, pos0 contains zero '0's across 48 legible body groups (p=0.9^48=0.0063), while '0' is the most frequent digit in published SWET traffic (13.0% of d1; 13.5% in adjacent nr 324 vs 6.1% overall in #11217). Four triple/quad digit runs appear: 10666, 53331, 83333, 52223."
+    },
+    "check3_block_route_transposition": {
+      "status": "RUN",
+      "notes": "Verified exact SWET columnar transposition + strip-digit-3 rule against published swet1921 reference wire 327 (2 May 1921, order 082, L=110) and adjacent wire 324 on PDF p. 107 (10 July 1921, order 032, L=460). Swept all 53 unique SWET column orders (pool.tsv + later031.txt + wires.json) against #11217 across total grid lengths L in [len(s), len(s)+150], start offsets cut in [0..8], damaged group 6 lengths {0,4,5}, both complete and truncated strip rules, and both direct and inverse order conventions, scored with the DVP SSSR 4-gram Russian LM (dvp.u32.gz, 30-letter alphabet). No coherent Russian plaintext emerged (best truncated fragment LM=-2.803 on n=55 windows reads gibberish; best complete LM=-3.528)."
+    },
+    "check4_sibling_target_lookup": {
+      "status": "HIT",
+      "notes": "Sibling lookup ranked swet1921, kopp1920no534, moscow1920no356, swet1921no187, kopp1920, kopp1920no627, violet1920, djim1921. Fetched published swet1921/key.tsv (SHA-256 matches frozen digest 7d0a1868...), decimal.txt, pool.tsv, wires.json, and later031.txt. Tested direct substitution plus all 100 mod-100 shifts and all 100 digit-wise (d1+a, d2+b) mod 10 shifts on the stripped body; none yielded Russian (best mod-100 LM=-3.208, best digit-wise LM=-3.429). Note opener 17935 decodes via decimal.txt to 745 (not a 0xx order label)."
+    },
+    "check5_free_homophone_and_full_corpus": {
+      "status": "NOT_APPLICABLE",
+      "notes": "Single truncated telegram excerpt on PDF p. 107 lower (pages_available=1, pages_transcribed=1), not a multi-header table. All 50 visible 5-digit groups plus both periodic counters (00025, 00050) transcribed verbatim with damaged/overstruck positions preserved.",
+      "pages_available": 1,
+      "pages_transcribed": 1
+    }
+  },
+  "escalation_nomination": {
+    "nominate": true,
+    "priority": "HIGH",
+    "hook_type": "transposition",
+    "evidence": "Confirmed SWET intercept (header 'folpred Kopp Berlin nr 327 swet') on the exact same sheet (CAW I.301.8.660/1 p. 107) as readable SWET wire 324 (order 032, decoded cleanly as sanity check). None of the 53 published SWET column orders recovers Russian from #11217 across L=235..385 and cut=0..8, and opener 17935 maps to 745 (not 0xx) while overall '0' frequency drops to 6.1% (0/48 in pos0) vs 13.5% in nr 324. Strong follow-up paths: (a) check CAW I.301.8.660/2-6 and NARA M316-043/044 for a complete/untruncated copy of Moscow relay 160 / nr 327 (11 July 1921, 11:52), (b) test simulated annealing over widths 14-32 and shifted/superenciphered SWET tables including the separate SWET Latin/German table, and (c) resolve the 0-deficit in pos0."
+  }
+}
