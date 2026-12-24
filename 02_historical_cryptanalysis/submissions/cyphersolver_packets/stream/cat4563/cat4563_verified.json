@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "catalogue_id": 4563,
+  "title": "Aviación Militar cipher telegram 45, EJK to EJA, Villa del Prado, 6 February 1938",
+  "date": "1938-02-06",
+  "region": "Spain",
+  "language": "Spanish (presumed)",
+  "shelfmark": "Archivo Histórico del Ejército del Aire, A00122, stamped leaf 00243 (pencil reads 287; catalogue notes 284), scan AHEA009 p. 1, telegram 45",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "cipher_family": "two-band numeric codebook/nomenclator (4-digit AA=21..46, BB in {01..09} U {19..46}; 5-digit 11181..12079)",
+  "attribution_correction": "Although the historiatelefonia.com caption labels ahea009-A00122.pdf 'Ejército Nacional', the form imprint is Madrid ('IMP. VALLINAS — LUISA FERNANDA, 5 — TELF. 31.851'), Villa del Prado lay in the Republican zone in Feb 1938, and accompanying pp. 2-3 (Estado Mayor del Aire, 2a Sección Información, Salamanca, 8 Feb 1938, II Año Triunfal) explicitly request decipherment of enemy radios captured from the Republicans.",
+  "header_metadata": {
+    "origin_written": "Villa del Prado",
+    "service": "AVIACION MILITAR — SERVICIO Radio TELEGRAFICO MILITAR",
+    "calificacion": "AD",
+    "to": "EJA",
+    "from": "EJK",
+    "num": "45",
+    "stamped_leaf": "00243",
+    "pencil_leaf_visual": "287",
+    "preamble": "El 218018 - 11292 - 3904 - 11475 al 218031 = (6789) .",
+    "received": "Recibido a las 20'16 - 6 - 2 - 1938"
+  },
+  "transcription_lines": [
+    {"line": 1, "raw": "El 218018 - 11292 - 3904 - 11475"},
+    {"line": 2, "raw": "al 218031 = (6789) ."},
+    {"line": 3, "raw": "11726 - 11520 - 12079 - 4520 - 3225 -"},
+    {"line": 4, "raw": "3044 - 2146 - 2609 - 11292 2819 - 2601 -"},
+    {"line": 5, "raw": "2838 - 2631 - 4535 - 4542 - 3107 - 11292"},
+    {"line": 6, "raw": "EJH - 2139 - 11181 - 2526 - 2139 - 3339 -"},
+    {"line": 7, "raw": "3128 - 2404 - 4437 - 2428 - 4001 - 4539 -"},
+    {"line": 8, "raw": "2643 - 3107 - 3134 - 3845 - 3926 - 11787 -"},
+    {"line": 9, "raw": "4631 - 2434 - 2420 - 3109 - 11544 - 11352 -"},
+    {"line": 10, "raw": "4233 - 3437 - 11292 - 11326 - 3443 - 2123"},
+    {"line": 11, "raw": "3504 - 2139 - 11701 - 11292 : 3540 - 4543 -"},
+    {"line": 12, "raw": "3126 - 2133 - Stop 11292 - 11649 - 2543 -"},
+    {"line": 13, "raw": "3721 - 3231 - 11323 - 11840 - 11364 - 11993"},
+    {"line": 14, "raw": "11622 = Recibido a las 20'16 - 6 - 2 - 1938"}
+  ],
+  "stats": {
+    "total_groups": 67,
+    "unique_groups": 59,
+    "count_4d": 45,
+    "unique_4d": 42,
+    "count_5d": 22,
+    "unique_5d": 17,
+    "aa_min": 21,
+    "aa_max": 46,
+    "aa_unique": 19,
+    "aa_ic": 0.058586,
+    "bb_min": 1,
+    "bb_max": 46,
+    "bb_unique": 24,
+    "bb_ic": 0.033333,
+    "bb_in_01_09": 9,
+    "bb_in_10_18": 0,
+    "bb_in_19_46": 36,
+    "bb_gap_prob_uniform_01_46": 5.559e-05,
+    "g5_min": 11181,
+    "g5_max": 12079,
+    "repeats": {"11292": 6, "2139": 3, "3107": 2}
+  },
+  "sources": [
+    {"file": "ahea009-A00122.pdf", "url": "https://www.dropbox.com/scl/fi/6pwlswoart15pmcfi78x7/ahea009-A00122.pdf?rlkey=luf5xxtzua8pptv18u1puvg0f&dl=1", "bytes": 329649, "pages": 3, "sha256": "e24ba3db4097ee8e221c69c8808c84b582e0909509f300383f7455ce7cd2d98a"},
+    {"file": "ahea011-A00122.pdf", "url": "https://www.dropbox.com/s/1mf8oc4rn3yakh0/ahea011-A00122.pdf?dl=1", "bytes": 261416, "pages": 2, "sha256": "45c08b4f3a56133d2133af0f87e9ffbeaa0e0b74c83fd05fce627a037b0bb56c"},
+    {"file": "ahea013-A02178.pdf", "url": "https://www.dropbox.com/s/io4fabdb22pk7kh/ahea013-A02178.pdf?dl=1", "bytes": 867238, "pages": 9, "sha256": "5968e2fbe23ed212be22b0b4f619291854e71e2200ecefd0c0c8c81e9eb703ac"},
+    {"file": "ahea014-A02178.pdf", "url": "https://www.dropbox.com/s/aik3dg2hv8sd5bp/ahea014-A02178.pdf?dl=1", "bytes": 1041806, "pages": 9, "sha256": "01f44fdbeca3c85fa62e4fcc06e7f85a22c6eaaf6a56200756eb92cced55e0a3"},
+    {"file": "ahea015-A02178.pdf", "url": "https://www.dropbox.com/s/iktlfutraxdms1i/ahea015-A02178.pdf?dl=1", "bytes": 962010, "pages": 10, "sha256": "7673afaafdc7f6bebd1098ce52bbc70039c0fc22328e15db549148ceca4e82d7"},
+    {"file": "ahea016-A02178.pdf", "url": "https://www.dropbox.com/s/p7vanemllzajm1q/ahea016-A02178.pdf?dl=1", "bytes": 853719, "pages": 7, "sha256": "96718fe79516778dd1b419a12d5adaa12899c10467a9f715442105c2bac5f10d"},
+    {"file": "ahea017-A02178.pdf", "url": "https://www.dropbox.com/s/fp3nw227u9xm5pm/ahea017-A02178.pdf?dl=1", "bytes": 1094809, "pages": 11, "sha256": "2ed4f6e81c2bb0ffd062443222142fcbe52c297542032e4fd05adc1109202f75"}
+  ],
+  "escalation_checklist": {
+    "check1_companion_folder_sweep": {
+      "status": "RUN",
+      "notes": "Inspected all 3 pages of ahea009-A00122.pdf, downloaded and visually surveyed ahea011-A00122.pdf plus all four Nationalist cipher-instruction batches ahea013..ahea017-A02178.pdf (37 pages visually tiled), and scanned descriptions of all 61 AHEA PDFs (ahea001..ahea061) on historiatelefonia.com. Cross-checked upstream issue #2743 (cat 4559), confirming ahea004..ahea011 contain no sibling in this two-band codebook. ahea014..ahea017 document the distinct Nationalist Oct-Dec 1938 Código de Aviación / Clave Imperio / Clave D-AL / Clave Laberinto (48 pages x 100 entries; 5-digit Destinatarios 42411..42555)."
+    },
+    "check2_digit_perm_120": {
+      "status": "NOT_APPLICABLE",
+      "notes": "Message mixes variable-length 4-digit (2123..4631) and 5-digit (11181..12079) codebook groups rather than fixed-width enciphered letter groups."
+    },
+    "check3_block_route_transposition": {
+      "status": "NOT_APPLICABLE",
+      "notes": "Groups stand inline with clear tokens ('El 218018', 'al 218031 = (6789)', 'EJH', 'Stop', ':'), ruling out global block/route transposition across the telegram."
+    },
+    "check4_sibling_target_lookup": {
+      "status": "RUN",
+      "notes": "Ran sibling_target_lookup.py (1,006 solved entries) and compared against upstream issue #2743 (cat 4559) plus ahea011/ahea013..ahea017. No published Spanish Civil War codebook matches the 4-digit (21..46 x {01..09, 19..46}) + 5-digit (11181..12079) layout."
+    },
+    "check5_free_homophone_and_full_corpus": {
+      "status": "NOT_APPLICABLE",
+      "pages_available": 3,
+      "pages_transcribed": 1,
+      "partial_transcription_block": "Only p. 1 (leaf 00243) contains ciphertext (telegram 45); pp. 2-3 (leaf 00249, Núm. 277, Salamanca 8 Feb 1938) are a clear-text cover letter requesting decipherment.",
+      "notes": "Single 67-group two-band codebook intercept; unicity cannot be reached ciphertext-only without sibling wires or the Republican codebook."
+    }
+  },
+  "escalation_nomination": {
+    "nominate": true,
+    "priority": "MEDIUM",
+    "hook_type": "structural_law",
+    "evidence": "Striking two-band codebook structure across 67 groups (45 four-digit + 22 five-digit): 4-digit groups restrict AA to [21..46] (26 values, IC=0.0586) and BB to {01..09} U {19..46} with ZERO hits in [10..18] (P=5.559e-5 = 1 in 17,989 under uniform 01..46), while 5-digit groups cluster strictly in [11181..12079] with 11292 occurring 6x (header, before EJH, before ':', after 'Stop'). Unsolved without the Republican codebook or additional intercepted wires from A00122 at Villaviciosa de Odón."
+  },
+  "attribution": "Google Gemini (via Google Antigravity)",
+  "license": "MIT"
+}
