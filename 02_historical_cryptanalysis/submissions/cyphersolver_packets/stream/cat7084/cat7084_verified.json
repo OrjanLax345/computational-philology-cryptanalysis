@@ -1,0 +1,78 @@
+{
+  "catalogue_id": 7084,
+  "title": "REG to RAT cipher radiogram no. 100 for Chafunov, 2 December 1920",
+  "archive": "Central Military Archive (CAW), Division II NDWP, I.301.8.655, part 3 p. 110 (f. 349) and part 4 p. 16 (f. 375), L.dz. 1489",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "code_family": "Soviet 5-digit 'Zemczug' (Zhemchug / Pearl) cipher, Nov-Dec 1920 (Garbled call-markers: verug, remoug, vemoug)",
+  "attribution": "Google Gemini (via Google Antigravity)",
+  "corpus_summary": {
+    "pages_available": 2,
+    "pages_transcribed": 2,
+    "groups_total": 25,
+    "digits_total": 125,
+    "cross_witness_exact_match": "25/25",
+    "near_repeat_hd1": "g01 (08640) vs g25 (08680)",
+    "digit_counts_overall": {
+      "0": 14,
+      "1": 13,
+      "2": 13,
+      "3": 16,
+      "4": 10,
+      "5": 9,
+      "6": 14,
+      "7": 10,
+      "8": 16,
+      "9": 10
+    },
+    "companion_zemczug_folder_pages": 14,
+    "known_subtractor_tests": "Tested Zena (245013/310542, part 4 p. 18) and Slonim (164320/023461, part 5 p. 45) across all cyclic offsets and add/sub non-carrying mod 10 (0 hits >=36/62 in [01..32])."
+  },
+  "raw_scan_sha256": {
+    "I_301_8_655_3.pdf": {
+      "bytes": 170692213,
+      "sha256": "8db2ada8c7809dd86f1f95ca2844d44fc7a11cc55a025900488361676ddc40d7"
+    },
+    "I_301_8_655_4.pdf": {
+      "bytes": 123333917,
+      "sha256": "5d755440bbf48d50fdcf5709bc779b71b51562975faa112f054ce579e6141661"
+    },
+    "histocrypt_158.pdf": {
+      "bytes": 912196,
+      "sha256": "ccdeba8950f11766465940d8cbc56b2edf1ad987b9f6eca22c424e2d790acac6"
+    }
+  },
+  "deliverable_sha256": {
+    "cat7084_groups.tsv": "85c19c646fdf37ab862a21a084952b074369ad86c1898c887e9416133e433418",
+    "cat7084_zemczug_folder.tsv": "9c971511c3ca8d6eea5309480a9aea882df91aedf3ff7bea6881d92ba63c92d5"
+  },
+  "escalation_checklist": {
+    "check1_companion_folder_sweep": {
+      "status": "HIT",
+      "notes": "Swept I_301_8_655_3.pdf pp. 108-120 (folder cover p. 108 'Zemczug 5-cio cyfr. Listopad i Grudzien 1920 r.') and I_301_8_655_4.pdf pp. 14-18. Cataloged 14 items in cat7084_zemczug_folder.tsv: 3 witnesses of L.dz. 1282 (p3_109/115/116), L.dz. 1446 (p3_111, internal repeat 21933 x2), 2-page L.dz. 1811 (p3_112-113 with short Russian phrases), Jan 1921 p3_114, June 1921 'pervoe' p3_117-120, plus unrelated 6-digit Zena decryption sheet p4_018 (L.dz. 1402, 245013/310542). No inline Polish plaintext/key exists for cat7084."
+    },
+    "check2_digit_perm_120": {
+      "status": "RUN",
+      "notes": "Ran escalation_checks.py digit-perm (5! = 120 perms) on all 25 5-digit groups: pos_unique_counts=[10,9,10,10,9], restricted_positions=[], identity_score=5.05, best=9.0 (BEACD, z=1.731, noise on N=25). Also ran periodic mod-10 tens-window sweep (P=2,4,6,8,10,12,14) and Polybius 6-window coverage (67.2%-82.4%, random noise) and dummy-digit removal tests (all <78%). Tested Zena and Slonim subtractors (0 hits)."
+    },
+    "check3_block_route_transposition": {
+      "status": "NOT_APPLICABLE",
+      "notes": "5-digit numeric cipher (125 digits, uniform 0-9 distribution), not a near-plaintext-IC letter transposition."
+    },
+    "check4_sibling_target_lookup": {
+      "status": "RUN",
+      "notes": "Ran sibling_target_lookup.py --cat-id 7084 across 984 indexed rows + 1,919 dirs (top hits: swet1921, klub1920no158, kwadrat1921, burja1921). Downloaded and reviewed Grajek HistoCrypt 2018 paper (histocrypt_158.pdf) detailing Soviet 1920 cipher mechanisms (palindromic subtractors, dummy digits, digit permutations)."
+    },
+    "check5_free_homophone_and_full_corpus": {
+      "status": "RUN",
+      "pages_available": 2,
+      "pages_transcribed": 2,
+      "notes": "pages_available=2, pages_transcribed=2 (both independent witnesses I_301_8_655_3.pdf p. 110 and I_301_8_655_4.pdf p. 16 rendered at 200 DPI and cross-verified 25/25 groups identically). Pooled 107 groups across Zemczug messages p3_109/110/111/112 showed 0 cross-message exact repeats and near-uniform digit counts. Free-homophony Viterbi N/A (not a dual-row numeric table)."
+    }
+  },
+  "escalation_nomination": {
+    "nominate": false,
+    "priority": "NONE",
+    "hook_type": "none",
+    "evidence": "25-group (125-digit) standalone witness with zero inline Polish plaintext/key, zero cross-message exact repeats across 107 pooled Zemczug groups (p3_109-112), and uniform digit distribution (no periodic subtractor or Polybius signature). Clean archive card documenting full 25/25 witness match and 14-item Zemczug folder inventory."
+  }
+}

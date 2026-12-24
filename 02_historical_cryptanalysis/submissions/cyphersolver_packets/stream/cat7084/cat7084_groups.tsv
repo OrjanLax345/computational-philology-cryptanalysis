@@ -1,0 +1,26 @@
+group_id	group_p3_110	group_p4_016	consensus	rows	notes
+g01	08640	08640	08640	p3:R1,p4:R1	near-repeat with g25 08680 (Hamming distance 1)
+g02	30791	30791	30791	p3:R1,p4:R1	
+g03	57408	57408	57408	p3:R1,p4:R1	
+g04	81821	81821	81821	p3:R1,p4:R1	
+g05	60728	60728	60728	p3:R1,p4:R2	
+g06	14962	14962	14962	p3:R1,p4:R2	
+g07	97581	97581	97581	p3:R2,p4:R2	leading 9 slightly clipped on p3_110; clear on p4_016
+g08	14423	14423	14423	p3:R2,p4:R2	
+g09	02294	02294	02294	p3:R2,p4:R2	
+g10	37132	37132	37132	p3:R2,p4:R2	cross-confirmed identically on p3_110 and p4_016
+g11	02385	02385	02385	p3:R2,p4:R2	red circle/loop touches 0 on p4_016; clear on p3_110
+g12	11031	11031	11031	p3:R2,p4:R2	
+g13	96599	96599	96599	p3:R2,p4:R3	
+g14	84613	84613	84613	p3:R2,p4:R3	under blue Z stroke on p4_016; clear on p3_110
+g15	68745	68745	68745	p3:R2,p4:R3	
+g16	56850	56850	56850	p3:R2,p4:R3	under blue m stroke on p4_016; clear on p3_110
+g17	08303	08303	08303	p3:R2,p4:R3	under blue c stroke on p4_016; clear on p3_110
+g18	38692	38692	38692	p3:R3,p4:R3	under blue z stroke on p4_016; clear on p3_110
+g19	71736	71736	71736	p3:R3,p4:R3	under red stroke on p4_016; clear on p3_110
+g20	74338	74338	74338	p3:R3,p4:R3	cross-confirmed identically on p3_110 and p4_016
+g21	95378	95378	95378	p3:R3,p4:R4	
+g22	40621	40621	40621	p3:R3,p4:R4	blue horizontal stroke on p4_016; clear on p3_110
+g23	26653	26653	26653	p3:R3,p4:R4	
+g24	29326	29326	29326	p3:R3,p4:R4	
+g25	08680	08680	08680	p3:R3,p4:R4	near-repeat with g01 08640 (Hamming distance 1)
