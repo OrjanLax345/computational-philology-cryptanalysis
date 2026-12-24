@@ -1,0 +1,95 @@
+{
+  "catalog_id": 7065,
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "archive": "Central Military Archive (CAW-WBH), Warsaw — Division II NDWP",
+  "reference_code": "I.301.8.628 part 1, PDF p. 54 (ink folio 52)",
+  "station_log_date": "1919-07-18",
+  "intercepting_unit": "Polowa Stacya Radiotelegraficzna Nr. 6",
+  "routing_header": "SAF (?) de Riga:",
+  "routing_footer_b1": "repeated british helsingfors astoria troopers =",
+  "routing_footer_b2": "repeated british helsingfors astoria =trooper = x x x",
+  "callsign_identification": {
+    "SAF": "Vaxholm Radio (Swedish coastal station serving Stockholm, est. Dec 1914)",
+    "SAJ": "Karlsborg Radio (seen on PDF p. 56, 'Carlsborg de Carskie Sioło')",
+    "troopers": "War Office, London (per SERIALSET 07610, p. 39, para. 13)",
+    "astoria": "British Delegation military section, Hotel Astoria, Paris (per SERIALSET 07610, p. 39, para. 13)"
+  },
+  "pages_available": 1,
+  "pages_transcribed": 1,
+  "pdf_total_pages": 100,
+  "source_artifacts": [
+    {
+      "file": "I_301_8_628_1.pdf",
+      "url": "https://web.archive.org/web/20200703154206id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_628_1.pdf",
+      "bytes": 99686257,
+      "sha256": "e7e51e06b71abd8f8f62438a171fb0936683aa1099823fa8d1a735735df42e07"
+    },
+    {
+      "file": "SERIALSET_07610_105.pdf",
+      "url": "https://www.govinfo.gov/content/pkg/SERIALSET-07610_00_00-018-0105-0000/pdf/SERIALSET-07610_00_00-018-0105-0000.pdf",
+      "bytes": 21283456,
+      "sha256": "e7c549f2537dfd19866d3449a89a1c606eae31bb2beb93882a16e1c2f8fbdb09"
+    },
+    {
+      "file": "frus1919v07_d24.html",
+      "url": "https://history.state.gov/historicaldocuments/frus1919Parisv07/d24",
+      "bytes": 185734,
+      "sha256": "fa96b55a85e75d93106922639fbbfa12b49fd418697445ea983ddebee7888928"
+    }
+  ],
+  "stats": {
+    "b1_complete_5d": 56,
+    "b1_partial": 1,
+    "b1_unique_5d": 54,
+    "b1_repeats": {"26659": 2, "12967": 2},
+    "b2_complete_5d": 37,
+    "b2_partial": 6,
+    "b2_unique_5d": 36,
+    "b2_repeats": {"96475": 2},
+    "total_complete_5d": 93,
+    "total_partial": 7,
+    "total_unique_5d": 90,
+    "cross_block_overlaps": 0,
+    "b3_saf_ababab_count": 20,
+    "b3_saf_value_counts_top": {"16": 3, "07": 2},
+    "pos_unique_counts": [10, 10, 10, 10, 10],
+    "digit_counts_unique_90": {"0": 61, "1": 48, "2": 41, "3": 42, "4": 40, "5": 44, "6": 54, "7": 64, "8": 11, "9": 45},
+    "digit_chi2_df9": 42.53,
+    "p_digit8_le_11_of_450": 3.554e-10,
+    "val_mod3_chi2_df2": 1.27,
+    "val_mod9_chi2_df8": 4.0,
+    "val_mod11_chi2_df10": 14.13,
+    "dsum_mod10_chi2_df9": 4.44
+  },
+  "control_note_digit8": "The severe digit-'8' deficit (11/450 = 2.4% in B1+B2 combined, p=3.55e-10 vs p0=0.1) is mirrored in the unrelated same-day Soviet 'Moskwa:' 5-digit block on PDF p. 55 (~6/300 = 2.0%), whereas B3 ('SAF :') contains 484848 and 888888 clearly typed. Thus the '8' deficit appears to be a Station No. 6 reception/copying artifact rather than a British cipher constraint.",
+  "escalation_checklist": {
+    "check1_companion_folder_sweep": {
+      "status": "RUN",
+      "notes": "Inspected adjacent pages pp. 52-57 and p. 64 at full resolution plus contact sheets of 32 pages across the 100-page PDF I_301_8_628_1.pdf (pp. 1, 20, 40, 45-51, 58-63, 64-66, 68, 70, 72, 75, 78, 80, 82, 85, 88, 90, 93, 96, 100). Found zero additional 'SAF (?) de Riga' / 'astoria troopers' British cipher blocks. Confirmed p. 52 ('Kowno de Riga') is garbled English plaintext referencing Gen. Gough/von der Goltz; p. 55 ('Moskwa:') is a separate Soviet 5-digit cipher; p. 56 ('Carlsborg de Carskie Sioło', SAJ) is meteorological SYNOP traffic; p. 64 ('???') is another unrelated 5-digit intercept."
+    },
+    "check2_digit_perm_120": {
+      "status": "RUN",
+      "notes": "Ran escalation_checks.py digit-perm across all 93 complete 5-digit groups (56 B1 + 37 B2). All 5 positions contain all 10 digits [10,10,10,10,10]; identity ABCDE scored 0.05 (cyclic tie-break only, zero restricted positions). No check-digit/modulus structure found (mod 3 chi2=1.27, mod 9=4.00, mod 11=14.13, dsum mod 10=4.44)."
+    },
+    "check3_block_route_transposition": {
+      "status": "NOT_APPLICABLE",
+      "notes": "5-digit numeric cipher/codebook intercepts (plus 20 triple-repeat 2-digit 'SAF:' groups), not a letter transposition cipher."
+    },
+    "check4_sibling_target_lookup": {
+      "status": "RUN",
+      "notes": "Offline lookup across 984 indexed rows and 1,919 dirs returned other CAW-WBH intercepts (klub1920no158, chicherin1919caw6241, swet1921no187, chicherin1919no1499, djim1921), none sharing this British Baltic mission routing or codebook."
+    },
+    "check5_free_homophone_and_full_corpus": {
+      "status": "NOT_APPLICABLE",
+      "notes": "Single intercept sheet (PDF p. 54, folio 52; pages_available=1, pages_transcribed=1), not a dual-row or multi-header numeric table. All 3 numeric blocks (57 B1 + 43 B2 + 20 B3 = 120 tokens) transcribed and pooled.",
+      "pages_available": 1,
+      "pages_transcribed": 1
+    }
+  },
+  "escalation_nomination": {
+    "nominate": false,
+    "priority": "NONE",
+    "hook_type": "none",
+    "evidence": "Unrecovered British War Office/Baltic Mission 5-digit cipher/codebook with 90 unique complete groups across two blocks (zero cross-block overlaps, all 3 repeats are adjacent garble retransmissions, uniform [00000-99999] coverage, no checksum/modulus or digit-permutation structure). Companion sweep found no extra British Riga blocks in I_301_8_628_1.pdf; the digit-'8' deficit (11/450) replicates on the unrelated Soviet p. 55 block (~2.0%)."
+  }
+}

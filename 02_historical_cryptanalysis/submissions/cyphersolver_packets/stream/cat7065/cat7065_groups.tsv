@@ -1,0 +1,123 @@
+# Cat 7065 (CAW-WBH I.301.8.628 part 1, PDF p. 54, folio 52, 18 July 1919)
+# Full transcription of all 3 numeric blocks on folio 52 (Polowa Stacya Radiotelegraficzna Nr. 6)
+token_id	block	seq	line	raw_token	token_type	normalized	alt_reading	notes
+B1-01	B1	1	1	56313	code_5d	56313		Preceded by '----' (lost opening)
+B1-02	B1	2	1	33996	code_5d	33996		
+B1-03	B1	3	1	92909	code_5d	92909		
+B1-04	B1	4	1	00687	code_5d	00687		
+B1-05	B1	5	1	13405	code_5d	13405		
+B1-06	B1	6	1	86360	code_5d	86360	36360	Verified 1:1 RGB crop: closed faint left loop favors 8 over 3
+B1-07	B1	7	1	00589	code_5d	00589		
+B1-08	B1	8	2	15551	code_5d	15551		
+B1-09	B1	9	2	90170	code_5d	90170		
+B1-10	B1	10	2	07623	code_5d	07623		
+B1-11	B1	11	2	31016	code_5d	31016		
+B1-12	B1	12	2	60710	code_5d	60710		
+B1-13	B1	13	2	94669	code_5d	94669		
+B1-14	B1	14	2	09159	code_5d	09159		
+B1-15	B1	15	2	34319	code_5d	34319		
+B1-16	B1	16	3	97219	code_5d	97219		
+B1-17	B1	17	3	34800	code_5d	34800		
+B1-18	B1	18	3	72005	code_5d	72005		
+B1-19	B1	19	3	31940	code_5d	31940		
+B1-20	B1	20	3	26792	code_5d	26792		
+B1-21	B1	21	3	37302	code_5d	37302		
+B1-22	B1	22	3	21327	code_5d	21327		
+B1-23	B1	23	3	52908	code_5d	52908		Verified 1:1 RGB crop (pos 3 is 9)
+B1-24	B1	24	4	44073	code_5d	44073		
+B1-25	B1	25	4	43702	code_5d	43702		
+B1-26	B1	26	4	64151	code_5d	64151	04151	Pos 1 closed lower bowl favors 6
+B1-27	B1	27	4	39162	code_5d	39162		
+B1-28	B1	28	4	23654	code_5d	23654		
+B1-29	B1	29	4	51500	code_5d	51500		
+B1-30	B1	30	4	03927	code_5d	03927		
+B1-31	B1	31	4	03193	code_5d	03193		
+B1-32	B1	32	5	23700	code_5d	23700		
+B1-33	B1	33	5	26659	code_5d	26659		Repeated at B1 seq 35 after garbled 064--
+B1-34	B1	34	5	064--	partial	064--		Lost last 2 digits (garble marker --)
+B1-35	B1	35	5	26659	code_5d	26659		Retransmission/repeat of B1 seq 33
+B1-36	B1	36	5	06236	code_5d	06236		
+B1-37	B1	37	5	72301	code_5d	72301		
+B1-38	B1	38	5	90141	code_5d	90141		
+B1-39	B1	39	5	79021	code_5d	79021		
+B1-40	B1	40	6	25793	code_5d	25793		
+B1-41	B1	41	6	66754	code_5d	66754		
+B1-42	B1	42	6	06759	code_5d	06759		
+B1-43	B1	43	6	80660	code_5d	80660		
+B1-44	B1	44	6	23786	code_5d	23786		
+B1-45	B1	45	6	00244	code_5d	00244		
+B1-46	B1	46	6	25079	code_5d	25079		
+B1-47	B1	47	6	12967	code_5d	12967		Line-wrap repeat at B1 seq 48
+B1-48	B1	48	7	12967	code_5d	12967		Immediate repeat of B1 seq 47
+B1-49	B1	49	7	32021	code_5d	32021		
+B1-50	B1	50	7	71496	code_5d	71496		
+B1-51	B1	51	7	72003	code_5d	72003		
+B1-52	B1	52	7	01572	code_5d	01572		
+B1-53	B1	53	7	57465	code_5d	57465		
+B1-54	B1	54	7	07657	code_5d	07657		
+B1-55	B1	55	7	50761	code_5d	50761		
+B1-56	B1	56	8	54515	code_5d	54515		
+B1-57	B1	57	8	69963	code_5d	69963		Followed by 'repeated british helsingfors astoria troopers ='
+B2-01	B2	1	1	12876	code_5d	12876		Preceded by '_____ .' (lost opening)
+B2-02	B2	2	1	9912-	partial	9912-		Lost final digit
+B2-03	B2	3	1	31136	code_5d	31136		
+B2-04	B2	4	1	71695	code_5d	71695		Followed by hyphen '-' separator instead of '.'
+B2-05	B2	5	1	73730	code_5d	73730		
+B2-06	B2	6	1	98717	code_5d	98717		
+B2-07	B2	7	1	77053	code_5d	77053		
+B2-08	B2	8	2	49723	code_5d	49723		
+B2-09	B2	9	2	73471	code_5d	73471		
+B2-10	B2	10	2	17766	code_5d	17766	17786	WBH stamp overlaps pos 4; lower loop favors 6
+B2-11	B2	11	2	31760	code_5d	31760		WBH stamp overlaps
+B2-12	B2	12	2	17724	code_5d	17724		WBH stamp overlaps
+B2-13	B2	13	2	15552	code_5d	15552		
+B2-14	B2	14	2	70440	code_5d	70440		
+B2-15	B2	15	2	3039-	partial	3039-		Lost final digit
+B2-16	B2	16	3	96---	partial	96---		Lost final 3 digits
+B2-17	B2	17	3	93730	code_5d	93730		
+B2-18	B2	18	3	01065	code_5d	01065		
+B2-19	B2	19	3	71110	code_5d	71110		
+B2-20	B2	20	3	79654	code_5d	79654		
+B2-21	B2	21	3	27462	code_5d	27462		
+B2-22	B2	22	3	92522	code_5d	92522		
+B2-23	B2	23	3	52156	code_5d	52156		
+B2-24	B2	24	4	41544	code_5d	41544		
+B2-25	B2	25	4	74269	code_5d	74269		
+B2-26	B2	26	4	60947	code_5d	60947		
+B2-27	B2	27	4	75479	code_5d	75479		
+B2-28	B2	28	4	96475	code_5d	96475		Repeated at B2 seq 30 after partial 47---
+B2-29	B2	29	4	47---	partial	47---		Lost final 3 digits; followed by repeat of 96475 then 47076
+B2-30	B2	30	4	96475	code_5d	96475		Retransmission/repeat of B2 seq 28
+B2-31	B2	31	4	47076	code_5d	47076		Completion of garbled 47--- at B2 seq 29
+B2-32	B2	32	5	64467	code_5d	64467		
+B2-33	B2	33	5	12150	code_5d	12150		
+B2-34	B2	34	5	64779	code_5d	64779		
+B2-35	B2	35	5	55045	code_5d	55045		
+B2-36	B2	36	5	29668	code_5d	29668	29666	Verified 1:1 RGB crop: pinched waist on pos 5 favors 8 over 6
+B2-37	B2	37	5	1624-	partial	1624-		Lost final digit
+B2-38	B2	38	5	03789	code_5d	03789		
+B2-39	B2	39	5	77079	code_5d	77079		
+B2-40	B2	40	6	264--	partial	264--		Lost final 2 digits
+B2-41	B2	41	6	14406	code_5d	14406		
+B2-42	B2	42	6	69467	code_5d	69467		
+B2-43	B2	43	6	51634	code_5d	51634		Followed by 'repeated british helsingfors astoria =trooper = x x x'
+B3-01	B3	1	1	494949	saf_ababab	49		Triple-repeat 2-digit group (separate 'SAF :' block)
+B3-02	B3	2	1	636363	saf_ababab	63		Triple-repeat 2-digit group
+B3-03	B3	3	1	939393	saf_ababab	93		Triple-repeat 2-digit group
+B3-04	B3	4	1	161616	saf_ababab	16		Triple-repeat 2-digit group (1st of 3 occurrences of 16)
+B3-05	B3	5	1	070707	saf_ababab	07		Triple-repeat 2-digit group (1st of 2 occurrences of 07)
+B3-06	B3	6	1	414141	saf_ababab	41		Triple-repeat 2-digit group
+B3-07	B3	7	1	626262	saf_ababab	62		Triple-repeat 2-digit group
+B3-08	B3	8	2	161616	saf_ababab	16		Triple-repeat 2-digit group (2nd of 3 occurrences of 16)
+B3-09	B3	9	2	161616	saf_ababab	16		Triple-repeat 2-digit group (3rd of 3 occurrences of 16)
+B3-10	B3	10	2	616161	saf_ababab	61		Triple-repeat 2-digit group
+B3-11	B3	11	2	272727	saf_ababab	27		Triple-repeat 2-digit group
+B3-12	B3	12	2	333333	saf_ababab	33		Triple-repeat 2-digit group
+B3-13	B3	13	2	707070/	saf_ababab	70		Typed '7070707' with ink slash canceling stray trailing '7'
+B3-14	B3	14	2	606060	saf_ababab	60		Triple-repeat 2-digit group
+B3-15	B3	15	3	343434	saf_ababab	34		Triple-repeat 2-digit group
+B3-16	B3	16	3	121212	saf_ababab	12		Triple-repeat 2-digit group
+B3-17	B3	17	3	484848	saf_ababab	48		Triple-repeat 2-digit group
+B3-18	B3	18	3	888888	saf_ababab	88		Triple-repeat 2-digit group
+B3-19	B3	19	3	797979	saf_ababab	79		Triple-repeat 2-digit group
+B3-20	B3	20	3	070707	saf_ababab	07		Triple-repeat 2-digit group (2nd of 2 occurrences of 07)
