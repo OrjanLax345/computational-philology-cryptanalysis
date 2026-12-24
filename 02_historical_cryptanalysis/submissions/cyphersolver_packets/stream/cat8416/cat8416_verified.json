@@ -1,0 +1,189 @@
+{
+  "schema_version": 2,
+  "catalogue_id": 8416,
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "title": "Le Figaro personal notice, BMA, 1890-05-07",
+  "source_newspaper": "Le Figaro (Paris), Correspondances personnelles",
+  "date": "1890-05-07",
+  "weekday": "Wednesday",
+  "shelfmark": "Le Figaro (Paris), personal notices, 1890-05-07 BMA (18900507-BMA)",
+  "identifier_raw": "B. M. A.",
+  "signature_raw": "G.",
+  "raw_ink_transcription": "B. M. A. — 3.1111.99999.111.9999.1111. G.",
+  "editorial_note": "Primary scan verified at 3x and 4x magnification. The separator between 'B. M. A.' and '3.' prints as a slightly broken/split em-dash ('--' / '—'). Trailing periods separate all five {1,9} runs: 1111, 99999, 111, 9999, 1111. This is the final catalogued notice in Didier Müller's MIG/BMA series (1887-05-29 to 1890-05-07).",
+  "plaintext_recovered": null,
+  "ai_attribution": "Google Gemini (via Google Antigravity)",
+  "primary_scan": {
+    "file": "18900507-BMA.jpg",
+    "url": "https://www.apprendre-en-ligne.net/crypto/Figaro/1890/18900507-BMA.jpg",
+    "bytes": 36432,
+    "sha256": "b40c7ab8a8cdd49eaf88ca93735ffc4ed353709eab8704829ca5b83a99af42f1",
+    "dimensions_px": [1512, 96]
+  },
+  "reference_files": [
+    {
+      "file": "HistoCrypt_2024.pdf",
+      "url": "https://www.apprendre-en-ligne.net/auteur/articles/HistoCrypt_2024.pdf",
+      "bytes": 1428317,
+      "sha256": "53d889e474ff78be7fa48c72740247afe22304be2d0cf2300bca170cb515b5d1",
+      "note": "Dunin, Müller, Schmeh (2024), Proceedings of HistoCrypt 2024, pp. 68-75 (Fig. 4 p. 71; §5 p. 73)"
+    },
+    {
+      "file": "MIG-BMA_additional_notices.txt",
+      "url": "https://www.apprendre-en-ligne.net/crypto/Figaro/MIG-BMA_additional_notices.txt",
+      "bytes": 8918,
+      "sha256": "e7261f585f1c5f84e9126e02efffef226ca8c0c45163bd5b1d5794dd0a6ca8e4",
+      "note": "55 supplementary OCR-identified MIG/BMA notices (1885-1889), including 1885-1886 plaintext precursors"
+    },
+    {
+      "file": "auteur_BMA.html",
+      "url": "https://www.apprendre-en-ligne.net/crypto/Figaro/annonces.php",
+      "bytes": 8439,
+      "sha256": "edb1e6eacefed04c334c30ada2aae2884a5f3f98abc07a169ae3f4ffa1a38550",
+      "note": "Catalogue index listing all 24 BMA notices (1889-11-13 to 1890-05-07)"
+    },
+    {
+      "file": "auteur_MIG.html",
+      "url": "https://www.apprendre-en-ligne.net/crypto/Figaro/annonces.php",
+      "bytes": 37906,
+      "sha256": "633baa9354946e8d048a42bc893f3187ec2039ab5c48ef86611ded998e29ebc9",
+      "note": "Catalogue index listing all 119 MIG notices (1887-05-29 to 1889-08-07)"
+    }
+  ],
+  "metrics": {
+    "cat8416_numeric_tokens": 6,
+    "cat8416_payload_groups": 5,
+    "cat8416_core_digits": 20,
+    "cat8416_total_digit_sum": 92,
+    "cat8416_nine_count": 9,
+    "corpus_notices_transcribed": 94,
+    "corpus_digits_total": 1090,
+    "core_1359_share": 0.989,
+    "pure_digit_notices": 15,
+    "pure_stream_digits": 278,
+    "pure_stream_entropy_bits": 1.3085,
+    "pure_stream_ic_3sym": 0.4695,
+    "unimodal_pure_notices": 11,
+    "framed_1_to_1_pure_notices": 14,
+    "rank_palindromic_pure_notices": 11,
+    "length_palindromic_pure_notices": 0,
+    "mc_seed": 20261224,
+    "mc_trials": 50000,
+    "mc_p_unimodal": 2e-05,
+    "mc_p_frame_1_to_1": 2e-05,
+    "bma_series_count": 24,
+    "bma_leading_3_or_S": 23,
+    "bma_ending_1_run": 23,
+    "bma_pre_18900220_nines": 0
+  },
+  "reproduced_in_replay": {
+    "core_digits": "11119999911199991111",
+    "groups": ["1111", "99999", "111", "9999", "1111"],
+    "group_lengths": [4, 5, 3, 4, 4],
+    "group_sums": [4, 45, 3, 36, 4],
+    "digit_counts": {
+      "0": 0,
+      "1": 683,
+      "2": 4,
+      "3": 51,
+      "4": 4,
+      "5": 224,
+      "6": 2,
+      "7": 2,
+      "8": 0,
+      "9": 120
+    },
+    "bma_digit_counts": {
+      "0": 0,
+      "1": 207,
+      "2": 0,
+      "3": 23,
+      "4": 0,
+      "5": 69,
+      "6": 0,
+      "7": 1,
+      "8": 0,
+      "9": 35
+    },
+    "transitions": {
+      "1->5": 39,
+      "1->9": 9,
+      "5->1": 36,
+      "5->9": 10,
+      "9->1": 18,
+      "9->5": 5
+    },
+    "max_run_lengths": {
+      "1": 11,
+      "5": 4,
+      "9": 6
+    },
+    "first_159_digit_counts": {
+      "1": 84,
+      "5": 5,
+      "9": 5
+    },
+    "last_159_digit_counts": {
+      "1": 89,
+      "5": 4,
+      "9": 1
+    },
+    "bma_weekdays": {
+      "Thursday": 5,
+      "Tuesday": 1,
+      "Wednesday": 18
+    },
+    "negative_checks_cat8416": {
+      "morse_1dot_9dash": "H?S?H",
+      "morse_9dot_1dash": "??OH?",
+      "a1z26_group_lengths": "DECDD",
+      "a1z26_group_sums_mod26": "DSCJD",
+      "base3_interpretations": {
+        "1=0,5=1,9=2": 42876054,
+        "1=0,5=2,9=1": 21438027,
+        "1=1,5=0,9=2": 1764830227,
+        "1=1,5=2,9=0": 1721954173,
+        "1=2,5=0,9=1": 3465346373,
+        "1=2,5=1,9=0": 3443908346
+      }
+    }
+  },
+  "additional_exploratory_sweeps": {
+    "caesar_run_lengths_best": {
+      "shift": 16,
+      "chi2_fr": 165.0,
+      "sample": "URSSVSRUSYUUATUSTTVTXURURSVSYU"
+    },
+    "atbash_run_lengths": {
+      "chi2_fr": 8422.6,
+      "sample": "VYXXUXYVXRVVPWVXWWUWSVYVYXUXRV"
+    },
+    "ternary_3trit_best_of_18": {
+      "perm_159_to_012": "021",
+      "offset": 0,
+      "chi2_fr": 383.3,
+      "sample": "ACWRSAAINOYAAAAENAAAAANMBNAAAI"
+    },
+    "bacon_5bit_best_of_60": {
+      "symbol_A": "5",
+      "polarity": 1,
+      "offset": 2,
+      "alphabet": "24",
+      "score": 308.6,
+      "sample": "DDRA?HAAAAAAAAAAAQAADA?APAADUR"
+    }
+  },
+  "structural_findings": {
+    "prefix_3": "Replaces explicit 'Reç. let.' / 'Reçu lettre' between 1887-07-16 and 1887-07-20; opens 23/24 BMA notices (counting the typeset slip 'S.' in 1890-03-26 cat8412). Ambiguity remains in two edge cases: '3.3 avant lecture' (1888-12-09) and 'Avant 3 j'envoie 1 p. nouv. an.' (1889-12-31), where '3' may denote the noun 'lettre' or a date/slot reference.",
+    "tier_system_1_5_9": "Digits {1, 3, 5, 9} account for 1078/1090 digits (98.9%); 0 and 8 never occur. Contextual French anchors show an ascending, countable 3-tier token vocabulary (1 < 5 < 9): 'oui 5 beaucoup 5 et beaucoup 111' (1890-02-05), '3.111,555 et même 9.' (1890-02-20), 'Vraiment 9.' (1890-03-05), '9oui99 Communion' (1890-04-02), and 'oui 99. 55. 1111. Illusion 1.' (1890-04-30). Exact lexical equivalents for 1, 5, and 9 are not determinable from open evidence alone.",
+    "bma_escalation_arc": "From 1889-11-13 through 1890-02-05 (14 consecutive notices), the digit '9' never appears. It enters on 1890-02-20 ('et même 9') and escalates to a peak of 9 nines in the final notice cat8416 (1890-05-07): 3.1111.99999.111.9999.1111.",
+    "rare_auxiliary_digits": {
+      "2": "Sendable item/dispatch (e.g., 1889-01-29, 1889-02-01, 1889-04-11 'besoin envoyer 2', 1889-07-13 'Pui je t'envo. 2?')",
+      "32": "Postal address/drop code ('32 personnel double envelop.', 1889-04-12 and 1889-07-14)",
+      "4": "4 occurrences in MIG subset (1887-05-29 '114511', 1887-06-02 '11145111', 1889-03-28 '4 pas te voir le 5', 1889-07-06b '113499')",
+      "6": "2 occurrences in MIG subset (1888-11-30 '16. Brûle tout.', 1888-12-02 'Espace 2. 6.')",
+      "7": "2 verified printed '7' glyphs (1889-02-28 '1751', 1890-01-09 cat8402 '711551111555111'); also 'Inquiet pour 7' in 1888-11-18 supplementary OCR"
+    },
+    "caveats": "No plaintext decryption is claimed for cat8416. While 3 shows strong structural continuity with 'Reç. let.' and {1,5,9} form a statistically non-random ascending repeatable wave code (p = 2e-05 at 50,000 trials), private correspondence codes cannot be uniquely inverted without an external key or letter crib."
+  }
+}
