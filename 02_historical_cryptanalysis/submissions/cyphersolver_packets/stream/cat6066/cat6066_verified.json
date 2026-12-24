@@ -1,0 +1,388 @@
+{
+  "schema_version": 2,
+  "catalogue_id": 6066,
+  "track_id": "cat6066",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "internal_status": "alphabetical_french_dictionary_book_cipher_key_absent",
+  "archive": "Le Figaro (Paris), Correspondances personnelles (via Gallica / BnF & apprendre-en-ligne.net)",
+  "shelfmark": "Le Figaro, 27 November 1892 (18921127.jpg) + 22 uncatalogued sibling notices (1892-11-29 to 1893-02-26)",
+  "date": "1892-11-27",
+  "series_span": "1892-11-27 to 1893-02-26",
+  "language": "French",
+  "sources": [
+    {
+      "filename": "18921127.jpg",
+      "bytes": 76902,
+      "sha256": "da681a1bdc862d9837d6448dd5569197ed5da2f693c1e4ca1814201ba3996684",
+      "role": "Primary target notice (Géo.)"
+    },
+    {
+      "filename": "18921129.jpg",
+      "bytes": 44985,
+      "sha256": "55a74fe56c7445f90cdc380c0589c9c28028de5739a340015b27e118212c0594",
+      "role": "Sibling notice (1892-11-29, tag Zy., desc)"
+    },
+    {
+      "filename": "18921130.jpg",
+      "bytes": 31726,
+      "sha256": "64cdc98aedf33af7f2eefc87a0acf80a6a4c1edaf178ff0495740b5241051fc3",
+      "role": "Sibling notice (1892-11-30, tag xv., desc)"
+    },
+    {
+      "filename": "18921202.jpg",
+      "bytes": 66593,
+      "sha256": "93a7861ac8ba8358fd67e3fa6c550a6c79c74cc7ba64594cdda3e669fad0542f",
+      "role": "Sibling notice (1892-12-02, tag ut., desc)"
+    },
+    {
+      "filename": "18921203.jpg",
+      "bytes": 29104,
+      "sha256": "5785321c9ed0876aaabe32137df738f0c68ff3b617c4734c8e9f7e78380ab01f",
+      "role": "Sibling notice (1892-12-03, tag s.r., desc)"
+    },
+    {
+      "filename": "18921207.jpg",
+      "bytes": 84500,
+      "sha256": "5e9998a47048b48a86a9dbc998cc8b7564900b0b321cce48250b0292174ebf7a",
+      "role": "Sibling notice (1892-12-07, tag q.p., desc)"
+    },
+    {
+      "filename": "18921210.jpg",
+      "bytes": 33679,
+      "sha256": "8fdedd5d2887806336da5ff3c566eeda29599f002f458a3ce29e6055b3e2036a",
+      "role": "Sibling notice (1892-12-10, tag o.n., desc)"
+    },
+    {
+      "filename": "18921213.jpg",
+      "bytes": 48798,
+      "sha256": "2d82c3df81472a9b605381fa2499256961a7a24726bc3b3f6b9550118b250e7e",
+      "role": "Sibling notice (1892-12-13, tag ml., desc)"
+    },
+    {
+      "filename": "18921215.jpg",
+      "bytes": 33855,
+      "sha256": "b1055683da68917d97eaeab62b19e557b281d522674528a5271368d8436c9d19",
+      "role": "Sibling notice (1892-12-15, tag ki., desc)"
+    },
+    {
+      "filename": "18921216.jpg",
+      "bytes": 34013,
+      "sha256": "147b2b168b5a7d9b53fd60b5f6a8750752cc773644417186cd16480ff8944f0a",
+      "role": "Sibling notice (1892-12-16, tag F.hg., desc)"
+    },
+    {
+      "filename": "18921218.jpg",
+      "bytes": 34767,
+      "sha256": "61de4cae290fdf5200e1f16b415cbfbde6a0fd7a56912c9d82541c9dc5b053a6",
+      "role": "Sibling notice (1892-12-18, tag fe., desc)"
+    },
+    {
+      "filename": "18921230.jpg",
+      "bytes": 77622,
+      "sha256": "a2cb0b5883bb547060187060e4d41f5b5e69ba21883f765288467629aa951a21",
+      "role": "Sibling notice (1892-12-30, tag dc., desc)"
+    },
+    {
+      "filename": "18930106.jpg",
+      "bytes": 49550,
+      "sha256": "5484c370be9f3e5d2db702cf2553e1cb78e88c499b63ff9602a47fe7b62f59d5",
+      "role": "Sibling notice (1893-01-06, tag ba., desc)"
+    },
+    {
+      "filename": "18930107.jpg",
+      "bytes": 50557,
+      "sha256": "d643e90a2231b68448c2a99783c86ac2d0bb4acf8ab31f0f8f8da15075c7c09a",
+      "role": "Sibling notice (1893-01-07, tag ab, asc)"
+    },
+    {
+      "filename": "18930110.jpg",
+      "bytes": 83099,
+      "sha256": "23858f5c2efde03574ab11b7fa3509cc9d10b8292211877a46116f5c45e72b2e",
+      "role": "Sibling notice (1893-01-10, tag cd, asc)"
+    },
+    {
+      "filename": "18930112.jpg",
+      "bytes": 95903,
+      "sha256": "9436357e685e2ec1a3010bf42d384c161b9c6ae2b8fbdf3ce3ec061401627ddd",
+      "role": "Sibling notice (1893-01-12, tag ef, asc)"
+    },
+    {
+      "filename": "18930122.jpg",
+      "bytes": 35223,
+      "sha256": "dda278d2b0afcce68940a4ae2bb2c20ebd1642e82455e8b3040318ef39883266",
+      "role": "Sibling notice (1893-01-22, tag gh, asc)"
+    },
+    {
+      "filename": "18930127.jpg",
+      "bytes": 33331,
+      "sha256": "90f6792717dd6fb61686d7f4faa49c996dd3320c1677b310d6424d27f718a7d1",
+      "role": "Sibling notice (1893-01-27, tag ik, asc)"
+    },
+    {
+      "filename": "18930212.jpg",
+      "bytes": 92101,
+      "sha256": "759d09e4b333f43da3669a1b2438971072b3d04c6c674bb3de75dc14141b4cb4",
+      "role": "Sibling notice (1893-02-12, tag lm, asc)"
+    },
+    {
+      "filename": "18930213.jpg",
+      "bytes": 62140,
+      "sha256": "d882d849fb8e99660315d57a3638aa456cdce207f57c29535d580ce8f97d4120",
+      "role": "Sibling notice (1893-02-13, tag no, asc)"
+    },
+    {
+      "filename": "18930217.jpg",
+      "bytes": 64552,
+      "sha256": "46093c9c5adad4cb01e1a209480e0a53c6819f1433d54513f798356b501a8f19",
+      "role": "Sibling notice (1893-02-17, tag pq, asc)"
+    },
+    {
+      "filename": "18930219.jpg",
+      "bytes": 72251,
+      "sha256": "bc47d5ac86512db03d4dd39dca52866124f41f6fd21c3d30dc2d3bf6eaa7f0f1",
+      "role": "Sibling notice (1893-02-19, tag rs, asc)"
+    },
+    {
+      "filename": "18930226.jpg",
+      "bytes": 63868,
+      "sha256": "f32e5cceb5797e85be9950131b957c7ded5eab9022bc0c3a30ea2fbc3f5a6244",
+      "role": "Sibling notice (1893-02-26, tag tu, asc)"
+    }
+  ],
+  "catalogue_erratum": "Catalogue describes 1892-11-27 as a 'unique number-pair cipher notice'. Live query of the full 3,994-notice Figaro database proves it opens an uncatalogued 23-notice (minimum) serialized book-cipher correspondence running at least through 1893-02-26 using a 24-letter reverse/forward sequence tag (omitting J and W).",
+  "reproduced_in_replay": {
+    "script": "replay_cat6066.py",
+    "stdlib_only": true,
+    "notice_count": 23,
+    "target_pair_count": 22,
+    "target_cleartext_word": "si",
+    "target_signature": "Géo.",
+    "total_pairs": 323,
+    "unique_pairs": 262,
+    "p_min": 1,
+    "p_max": 391,
+    "p_mean": 188.6,
+    "l_min": 1,
+    "l_max": 61,
+    "l_mean": 21.7,
+    "p_hist_bins_50": {
+      "0": 56,
+      "50": 35,
+      "100": 45,
+      "150": 21,
+      "200": 45,
+      "250": 56,
+      "300": 37,
+      "350": 28
+    },
+    "l_hist_bins_10": {
+      "0": 94,
+      "10": 68,
+      "20": 64,
+      "30": 47,
+      "40": 35,
+      "50": 13,
+      "60": 2
+    },
+    "desc_tag_sequence": [
+      "Zy.",
+      "xv.",
+      "ut.",
+      "s.r.",
+      "q.p.",
+      "o.n.",
+      "ml.",
+      "ki.",
+      "F.hg.",
+      "fe.",
+      "dc.",
+      "ba."
+    ],
+    "asc_tag_sequence": [
+      "ab",
+      "cd",
+      "ef",
+      "gh",
+      "ik",
+      "lm",
+      "no",
+      "pq",
+      "rs",
+      "tu"
+    ],
+    "elided_token_count": 10,
+    "elided_in_a_band_1_31": 7,
+    "elided_in_e_band_139_144": 3,
+    "elided_uniform_prob": 5.758e-11,
+    "elided_tokens": [
+      [
+        "1892-11-29",
+        "m'",
+        "1,7"
+      ],
+      [
+        "1893-01-06",
+        "m'",
+        "11,51"
+      ],
+      [
+        "1893-01-07",
+        "J'",
+        "29,11"
+      ],
+      [
+        "1893-01-12",
+        "J'",
+        "140,32"
+      ],
+      [
+        "1893-01-22",
+        "m'",
+        "30,2"
+      ],
+      [
+        "1893-02-12",
+        "l'",
+        "31,19"
+      ],
+      [
+        "1893-02-12",
+        "J'",
+        "144,61"
+      ],
+      [
+        "1893-02-12",
+        "m'",
+        "139,10"
+      ],
+      [
+        "1893-02-17",
+        "J'",
+        "28,11"
+      ],
+      [
+        "1893-02-19",
+        "d'",
+        "12,26"
+      ]
+    ],
+    "top_repeated_pairs_ge3": [
+      [
+        "271,16",
+        8,
+        [
+          "1892-11-27",
+          "1892-11-29",
+          "1892-12-13",
+          "1892-12-30",
+          "1893-01-06",
+          "1893-01-10",
+          "1893-01-12",
+          "1893-02-12"
+        ]
+      ],
+      [
+        "23,1",
+        5,
+        [
+          "1892-12-30",
+          "1893-01-06",
+          "1893-01-07",
+          "1893-01-10",
+          "1893-01-12"
+        ]
+      ],
+      [
+        "32,27",
+        3,
+        [
+          "1893-02-12",
+          "1893-02-13"
+        ]
+      ],
+      [
+        "68,44",
+        3,
+        [
+          "1893-01-07",
+          "1893-01-12"
+        ]
+      ],
+      [
+        "136,19",
+        3,
+        [
+          "1892-12-30",
+          "1893-01-10"
+        ]
+      ],
+      [
+        "223,1",
+        3,
+        [
+          "1892-12-10",
+          "1892-12-15",
+          "1893-02-12"
+        ]
+      ],
+      [
+        "254,52",
+        3,
+        [
+          "1892-12-10",
+          "1892-12-13",
+          "1892-12-30"
+        ]
+      ],
+      [
+        "338,15",
+        3,
+        [
+          "1893-01-07",
+          "1893-01-12"
+        ]
+      ]
+    ],
+    "target_overlaps_by_date": {
+      "1892-11-29": [
+        "271,16"
+      ],
+      "1892-12-13": [
+        "271,16"
+      ],
+      "1892-12-16": [
+        "199,7"
+      ],
+      "1892-12-30": [
+        "271,16"
+      ],
+      "1893-01-06": [
+        "271,16"
+      ],
+      "1893-01-10": [
+        "271,16"
+      ],
+      "1893-01-12": [
+        "271,16"
+      ],
+      "1893-02-12": [
+        "271,16"
+      ]
+    },
+    "consecutive_repeat_52_31_286_11": [
+      "1892-12-02",
+      "1892-12-03"
+    ]
+  },
+  "additional_exploratory_sweeps": {
+    "note": "Executed outside stdlib-only replay_cat6066.py; all negative for identifying the exact edition.",
+    "checks": [
+      "Checked HistoCrypt 2024 PDF (all 8 pages): 1892-11-27 is not analyzed or solved.",
+      "Checked Figaro codes.php & index.php: 23 earlier GEO notices (1890-1891) use simple Caesar shifts (GEO, GEO2), distinct from this 1892-11-27 book cipher.",
+      "Checked Petit dictionnaire des dictionnaires francais illustre (Napoleon Landais, 1860, IA bub_gb_nST0CrtfIkEC, 618 pp.): page count (~618 vs ~391-400) does not match A=1..31 / E=139..144 proportional bands (343 would be ~55% M rather than ~88% S/T/V).",
+      "Checked Brunswik (1869) Dictionnaire pour la correspondance telegraphique secrete: uses single 4-digit codes (0000-9999), not page,entry pairs.",
+      "Web searches for 390-410 page 1880s-1890s pocket French dictionaries and 1892 Chambre des Deputes references returned no exact match."
+    ]
+  },
+  "ai_attribution": "Google Gemini (via Google Antigravity)"
+}
