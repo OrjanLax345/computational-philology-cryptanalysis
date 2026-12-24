@@ -1,0 +1,12 @@
+group_idx	raw_ink_token	token_role	cipher_segmentation	decoded_plaintext	trailing_punct	reencoded_token	notes
+1	Z.	header	Z	[addressee: Z]	.	Z.	Recipient identifier; matches Z139 series initial
+2	5e	body	5|e	pe	(none)	5e	5=p (cipher), e=e (plaintext literal); starts "peux"
+3	1012	body	10|12	ux	(none)	1012	10=u, 12=x (both cipher); completes "peux"
+4	5a8	body	5|a|8	pas	(none)	5a8	5=p (cipher), a=a (plaintext literal), 8=s (cipher)
+5	1123v719.	body	11|23|v|7|19	vivre	.	1123v719.	11=v, 23=i, v=v (literal), 7=r, 19=e; v appears both enciphered and plain
+6	8a	body	8|a	sa	(none)	8a	8=s (cipher), a=a (plaintext literal); starts "sans"
+7	38	body	3|8	ns	(none)	38	3=n, 8=s (both cipher); completes "sans"
+8	9	body	9	t	(none)	9	9=t (cipher); starts "toi"
+9	4	body	4	o	(none)	4	4=o (cipher); middle of "toi"
+10	23.	body	23	i	.	23.	23=i (cipher); completes "toi."
+11	m.	signature	m	[sender: m]	.	m.	Unenciphered lowercase initial signature (M.)

@@ -1,0 +1,89 @@
+{
+  "catalogue_id": 8417,
+  "title": "Le Figaro personal notice, Z, 1890-07-24",
+  "date": "1890-07-24",
+  "weekday": "Thursday",
+  "source_publication": "Le Figaro (Paris), Petites annonces / Petite correspondance",
+  "archive_shelfmark": "18900724-Z",
+  "primary_source_url": "https://www.apprendre-en-ligne.net/crypto/Figaro/1890/18900724-Z.jpg",
+  "archive_index_url": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php",
+  "verdict": "FULL_BREAK",
+  "cipher_family": "shifted_numeric_substitution_mixed_plaintext",
+  "cipher_system_match": "Z139 (codes.php row 2302; 25-letter French alphabet omitting W, Caesar shift +11: 1=l..14=z, 15=a..25=k)",
+  "alphabet_25": "abcdefghijklmnopqrstuvxyz",
+  "shift_formula": "plaintext = alphabet_25[(code + 10) % 25]; code = (alphabet_25.index(plaintext) - 11) % 25 + 1",
+  "raw_ink_transcription": "Z. 5e 1012 5a8 1123v719. 8a 38 9 4 23. m.",
+  "body_cipher_plaintext": "peux pas vivre. sans toi.",
+  "full_reading_french": "Z. peux pas vivre. sans toi. m.",
+  "normalized_editorial_french": "[Ne] peux pas vivre sans toi. M.",
+  "english_translation": "Z. Cannot live without you. M.",
+  "clerk_errors_in_target": 0,
+  "token_counts": {
+    "total_space_delimited_groups": 11,
+    "header_tokens": 1,
+    "body_groups": 9,
+    "signature_tokens": 1,
+    "body_numeric_cipher_tokens": 15,
+    "body_plaintext_literal_letters": 4,
+    "body_total_letters": 19,
+    "distinct_numeric_codes_in_target": 11,
+    "target_codes_at_least_2x": 3,
+    "target_codes_1x": 8,
+    "target_codes_unattested": 0,
+    "sibling_only_codes_in_z139": 14
+  },
+  "attestation_split": {
+    "ge_2x": [5, 8, 23],
+    "eq_1x": [3, 4, 7, 9, 10, 11, 12, 19],
+    "unattested_in_target": [],
+    "literal_body_letters": {"a": 2, "e": 1, "v": 1},
+    "signature_literal": "m"
+  },
+  "forward_reencryption_exact_match": true,
+  "chronological_significance": "Predates the earliest catalogued Z139 notice (1890-10-05) by 73 days (10 weeks 3 days).",
+  "sibling_references": [
+    {
+      "filename": "ref_18901005-Z.jpg",
+      "date": "1890-10-05",
+      "url": "https://www.apprendre-en-ligne.net/crypto/Figaro/1890/18901005-Z.jpg",
+      "bytes": 50580,
+      "sha256": "a9068f18c12c79695e0ca9a000486cb3afac65fa708310e174309a0a839cba12",
+      "role": "sibling_z139_visual_reference",
+      "note": "First catalogued Z139 notice; confirms identical mixed-numeric-plus-literal-lowercase style."
+    },
+    {
+      "filename": "ref_18901011-Z.jpg",
+      "date": "1890-10-11",
+      "url": "https://www.apprendre-en-ligne.net/crypto/Figaro/1890/18901011-Z.jpg",
+      "bytes": 20929,
+      "sha256": "b62f728c6603b4f86c5fad0e8d6925d18176905575716ef4de1e8ae7c2574508",
+      "role": "sibling_z139_visual_reference",
+      "raw_ink": "Z 139. Vais bien. 915d47e1999423c22723e.",
+      "note": "Direct visual parity: literal d, e, c embedded inside unspaced Z139 digit string (t'adore et toi ch[e]rie.)."
+    }
+  ],
+  "artifacts": [
+    {
+      "file": "18900724-Z.jpg",
+      "bytes": 36839,
+      "sha256": "922d2e4d1b9841ce53bf9381c9c7a13705879b2cc3db6384473a591fe460b8a1",
+      "dimensions": "1518x96",
+      "role": "primary_target_scan"
+    }
+  ],
+  "reproduced_in_replay": [
+    "exact_group_transcription_parity_with_tsv",
+    "z139_forward_reencryption_11_of_11_groups",
+    "z139_reverse_decode_peux_pas_vivre_sans_toi",
+    "key_attestation_split_3_ge2x_8_1x_0_unattested",
+    "sibling_18901011_z139_parity_check",
+    "exhaustive_25_and_26_letter_shift_sweep"
+  ],
+  "additional_exploratory_sweeps": [
+    "archive_index_query_for_auteur_Z_confirmed_single_unsolved_entry",
+    "codes_php_full_table_scan_matched_row_2302_Z139_and_row_2313_4747_offset",
+    "github_cyphersolver_issue_search_0_hits_for_18900724_and_Z139"
+  ],
+  "ai_attribution": "Google Gemini (via Google Antigravity)",
+  "license": "MIT"
+}
