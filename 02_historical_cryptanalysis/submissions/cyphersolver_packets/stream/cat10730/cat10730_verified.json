@@ -1,0 +1,91 @@
+{
+  "catalogue_id": 10730,
+  "title": "Hugh Thomas to Mar on proposals before Parliament, three cipher names",
+  "date": "11/22 November 1718",
+  "correspondents": "Hugh Thomas -> Duke of Mar",
+  "shelfmark": "Royal Archives, Windsor, Stuart Papers, Thomas to Mar, 11/22 November 1718, HMC VII, p. 558",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "cipher_type": "cant_names_and_personal_aliases",
+  "sources": [
+    {
+      "filename": "ia_n601.jpg",
+      "item": "calendarofstuart07grea",
+      "hmc_page": 558,
+      "ia_leaf": "n601",
+      "bytes": 1295014,
+      "sha256": "4481132a9f424500a3150f7d64ae73af6a09ceb00a75509aea537bc9ce102bdf"
+    },
+    {
+      "filename": "ia_n602.jpg",
+      "item": "calendarofstuart07grea",
+      "hmc_page": 559,
+      "ia_leaf": "n602",
+      "bytes": 1233130,
+      "sha256": "c305969822b7f3d6cf66962017735fc067dee310ead3f1d551e0bbb5e49afba9"
+    },
+    {
+      "filename": "ia_n777.jpg",
+      "item": "calendarofstuart07grea",
+      "hmc_page": 734,
+      "ia_leaf": "n777",
+      "bytes": 1017053,
+      "sha256": "69b60588307217c4a10529e7b2a8019d9646667d64e551c03c40e61fc7cff313"
+    },
+    {
+      "filename": "ia_p541_n584.jpg",
+      "item": "calendarofstuart07grea",
+      "hmc_page": 541,
+      "ia_leaf": "n584",
+      "bytes": 1248330,
+      "sha256": "41cb5d1874a80845e992797afaf09cf1cd782d9fec863eaf782670c3095e072a"
+    },
+    {
+      "filename": "ia_p437_n480.jpg",
+      "item": "calendarofstuart07grea",
+      "hmc_page": 437,
+      "ia_leaf": "n480",
+      "bytes": 1189140,
+      "sha256": "2da2a66169c3256ed2b015c90bf537b60192746e87dada2184dc446ebd8a7e68"
+    },
+    {
+      "filename": "ia_p438_n481.jpg",
+      "item": "calendarofstuart07grea",
+      "hmc_page": 438,
+      "ia_leaf": "n481",
+      "bytes": 1234493,
+      "sha256": "5a5bc4c5f59f0e083174a8be7adcc4e97df294686ecc40e42749262796efc7b0"
+    }
+  ],
+  "reproduced_in_replay": {
+    "target_date_os": "1718-11-11",
+    "target_alias_count": 3,
+    "resolved_count": 0,
+    "new_unindexed_witness_count": 2,
+    "witness_offsets_days": {
+      "AM_P541": -8,
+      "CG_P437": -29
+    },
+    "vol6_collision_count": 3,
+    "vol6_initial_letter_matches": 2,
+    "vol6_accepted_count": 0,
+    "corpus_volumes_checked": 8,
+    "corpus_total_chars": 22059225,
+    "corpus_hugh_thomas_hits": 45,
+    "corpus_rg_hits": 1,
+    "corpus_am_hits": 2,
+    "corpus_jg_hits": 1,
+    "corpus_cg_hits": 1,
+    "state_trials_vol16_alias_hits": 0,
+    "ocr_quirks_noted": [
+      "p.558: 11[-22] -> ll[-22]",
+      "p.734: sent -> rsent"
+    ]
+  },
+  "additional_exploratory_sweeps": {
+    "method": "Regex sweeps over Internet Archive DjVu text for HMC Stuart Papers Vols. I-VII and Howell State Trials Vol. XVI (not bundled in mirror; counts snapshotted in replay_cat10730.py)",
+    "vol6_rejected_key": "HMC Stuart Papers Vol. VI, pp. li-lvi (Mar to Scottish agent initial-letter cipher: Gwyne=Graham, senior; Guy=Gray (of Scotland); Anthony Murray absent)",
+    "historical_homonym_caveat": "Sir Rowland Gwynne (c. 1658-1726), real Whig politician in London c. 1718, is recorded as an unproved literal-name possibility only; HMC VII p. 558 footnotes all three names as undeciphered cipher names.",
+    "state_trials_link": "Howell State Trials Vol. XVI (1722-1723 Atterbury/Plunket proceedings, cols. 364, 448) documents Plunket's rejected claim attributing his seized cipher and Rogers letters to the deceased Hugh Thomas."
+  },
+  "attribution": "Google Gemini (via Google Antigravity)"
+}
