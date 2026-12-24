@@ -1,0 +1,130 @@
+{
+  "catalogue_id": 5479,
+  "title": "Slovak diplomatic cipher telegram 12/1944 (Borovetz -> Zahranicie Bratislava, Galvánek)",
+  "archive": "Slovenský národný archív, Bratislava, Ministerstvo zahraničných vecí, box 42, telegram 12/1944; HCPortal 363",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "code_family": "Slovak MZV diplomatic cipher (header 13400, 5-letter groups, removed indicator g03=SGTYP) exhibiting a unique 5.16-sigma zero-drift period-4 structural law incompatible with pure R-transposition of stationary Slovak prose",
+  "attribution": "Google Gemini (via Google Antigravity)",
+  "corpus_summary": {
+    "pages_available": 1,
+    "pages_transcribed": 1,
+    "numeric_header": "13400",
+    "signature": "GALVANEK 12",
+    "wire_header": "1317 BOROVETZ 331 85 24 1330 = (VOJNAR 0840, 8003/331, 146a, 25 III 1944)",
+    "service_note": "Služobná noticka (Borovetz 24.III.1944, Nr. 333, Bratislava 25.III.1944): 'Došla nasledujúca oprava: Ayhaw Bobula zahranicie Bratislava, repetons Bobula.'",
+    "groups_total": 80,
+    "stats_400_ita2": {
+      "len": 400,
+      "ic": 0.05807,
+      "vowel_ratio": 0.4125,
+      "vowel_ratio_aeiou": 0.3825,
+      "g_count": 1,
+      "q_count": 0,
+      "w_count": 0,
+      "x_count": 5
+    },
+    "stats_395_drop_sgtyp_ita2": {
+      "len": 395,
+      "ic": 0.05869,
+      "vowel_ratio": 0.4152,
+      "vowel_ratio_aeiou": 0.3873,
+      "g_count": 0,
+      "q_count": 0,
+      "w_count": 0,
+      "x_count": 5
+    },
+    "non_alpha_raw": {
+      "4": 3,
+      "8": 1
+    },
+    "ita2_figs_shift_mapping": {
+      "4": "R (P4AV4->PRAVR, 4ATXS->RATXS)",
+      "8": "I (V8EME->VIEME)"
+    },
+    "hcsolve_groups_corrected": 21,
+    "hcsolve_chars_corrected": 26,
+    "slovak_freq_cosine_vs_polyak80263": 0.9455
+  },
+  "period4_structural_law": {
+    "g_stat": 125.27,
+    "df": 66,
+    "z_score": 5.16,
+    "asymptotic_p_value": "1.49e-05",
+    "monte_carlo_p_value": "<0.0002 (0/5000 shuffles)",
+    "p4_mean_ic": 0.06489,
+    "coset_ics": [0.06535, 0.05339, 0.06761, 0.07322],
+    "coset_vowel_ratios": [0.4949, 0.2626, 0.5152, 0.3878],
+    "vow_chi2_p2": 13.20,
+    "vow_chi2_p2_exact_p": "2.80e-04 (df=1, |Z|=3.63)",
+    "vow_chi2_p4": 16.46,
+    "vow_chi2_p4_exact_p": "9.13e-04 (df=3)",
+    "coset_unshifted_slovak_cosines": [0.9056, 0.8557, 0.9004, 0.8798],
+    "h_positions_in_g395": [5, 9, 181, 217, 265, 297],
+    "h_counts_mod4": [0, 6, 0, 0],
+    "conditional_harmonics_z": {
+      "8": -0.79,
+      "12": 0.32,
+      "16": 1.34,
+      "20": -0.88,
+      "24": -0.87,
+      "28": -0.12,
+      "32": -1.48
+    },
+    "phase_locked_40char_windows": "15/15 at shift=0 (pos 0..40 through 350..390)",
+    "sgtyp_removal_bayes_factor": 837.1,
+    "sibling_r_telegrams_zG4_range": "[-1.29, +1.34] across 7 siblings (polyak80263/64/67/68, HCP 357, HCP 262, HCP 453)"
+  },
+  "attack_coverage_summary": {
+    "language_models": ["Slovak (UD-SNK 8088 sents + diplomatic)", "German (UD-GSD)", "French (UD-GSD)", "Czech (UD-CAC)", "Bulgarian-Latin (UD-BTB)"],
+    "known_r_keys_tested": ["polyak80263", "polyak80264/80226", "polyak80267", "polyak80268", "HistoCrypt 2020 Fig 5 (21/19/20)"],
+    "single_columnar_widths": "2..30 (g395, g400, rev) + all 80 single-group omissions x w=16..22; controls 100% exact at w=16,19,22",
+    "single_key_variants": "enc_col, serp0/1, same_key_2x/3x, rot_key_3x, disrupted/triangular (w=6..25)",
+    "complete_rect_double": "20x20, 16x25, 25x16 on g400 fwd/rev; 20x20 control k1_match=1 (-9.6857)",
+    "interleaved_2stream": "even(198), odd(197), even+odd(395) single columnar w=2..22",
+    "fractionated_and_digraph": "Bifid (p=4..20,395; p=7 control 100% exact) and Four-Square (5x5 no Q)",
+    "compound_sub_after_trans": "Sub_2/Sub_4(Trans_w) joint SA w=4..16",
+    "multilang_polyalphabetic": "P=1,2,4 arbitrary MASC on SK, DE, FR, CS, BG (fwd/rev); SK P=4 control cracked (-10.1127)"
+  },
+  "raw_scan_sha256": {
+    "hcp_363_orig.jpg": {
+      "bytes": 1400931,
+      "sha256": "99d30a004105aa5a8bccd1a08a0941bc1073f74108260f6642bce3545a76def2"
+    },
+    "hcp_363_large.jpg": {
+      "bytes": 316683,
+      "sha256": "f9ae872a913aa75dc3e2b27af7d79b8710ec440f49cbd7df8f53e6a0b3f9a848"
+    },
+    "hcp_363_SOLUTION.md": {
+      "bytes": 2360,
+      "sha256": "01073bda17e65d32aaa5f74a4b2fe38a4ec4e91b08027a1e6a1625d4762b23dd"
+    }
+  },
+  "deliverable_sha256": {
+    "cat5479_groups.tsv": "b851d5fd66209a555440a51f74baf01a0fe7b24cdfec5ca0baaadbdb07ad1945",
+    "cat5479_hcsolve_diffs.tsv": "7da9c90291d78482c2a86bcc98b77b297d60ded9f2d8632954b3f19355ccbe71"
+  },
+  "escalation_checklist": {
+    "check1_companion_folder_sweep": {
+      "status": "HIT",
+      "notes": "Swept all 1939-1945 Slovak MZV entries in catalogue.json, SOLVED_CATALOGUE.md, and JOPPA5/hcsolve. Inspected Sofia/Borovetz/Galvánek siblings HCP 262 (Sofia May 1943, header 6105), HCP 357 (Sofia/Tscham Koria = Borovetz, 15 Mar 1944, header 685), and HCP 453 (Galvánek Nov 1944, header 4105), plus MZV box-42 solved siblings polyak80263/64/226/67/68. None shares key #13 (13xxx) and none has an online clear draft; none of the 7 siblings exhibits the 5.16-sigma period-4 anomaly."
+    },
+    "check2_digit_perm_120": {
+      "status": "RUN",
+      "notes": "5-letter alphabetical cipher (IC=0.05869, G=Q=W=0 on g395), not a numeric codebook; the 4 boxed digits are European ITA2 FIGS-shift slips (4->R, 8->I). Exhaustive 5!=120 intra-group permutations and 4!=24 intra-4-block permutations were nevertheless run on cleaned g395/g400 (fwd/rev), returning pure noise (-13.83 vs Slovak PT -10.28)."
+    },
+    "check3_block_route_transposition": {
+      "status": "RUN",
+      "notes": "Ran exhaustive calibrated 24-thread C++17 attacks on cleaned ITA2 g395/g400: single columnar w=2..30 (fwd/rev + all 80 group omissions x w=16..22; controls 100% exact at w=16,19,22), enc_col, serpentine, same-key 2x/3x, rot-key 3x, disrupted/triangular, exact complete-rectangle doubles on g400 (20x20, 16x25, 25x16; 20x20 control k1_match=1), 2-stream interleaved columnar, railfence/stride 2..80, Bifid (p=4..20,395; p=7 control 100% exact), Four-Square, and compound Sub_2/Sub_4(Trans_w) — all null. Discovered a 5.16-sigma zero-drift period-4 law (G=125.27, 0/5000 shuffles) that mathematically rules out pure key-independent transposition of stationary Slovak prose."
+    },
+    "check4_sibling_target_lookup": {
+      "status": "HIT",
+      "notes": "Downloaded and audited Antal, Zajac & Grošek (HistoCrypt 2020 ecp2020_171_004.pdf) and all solved MZV box-42 targets (polyak80263, 80264/80226, 80267, 80268, bucharest1940). Verified HistoCrypt Fig. 5 (widths 21/19/20) exact round-trip and confirmed all 15 known R-stage rows are random non-keyword permutations (mean ascending pairs 48.5%). Tested all 5 known R-keys across all constant/progressive alignments and 6 stage orders on cleaned ITA2 g395/g400 (0 hits)."
+    },
+    "check5_free_homophone_and_full_corpus": {
+      "status": "RUN",
+      "pages_available": 1,
+      "pages_transcribed": 1,
+      "notes": "pages_available=1, pages_transcribed=1 (full 3024x4032 original scan verified across all 80 groups with 21 groups / 26 chars corrected vs prior hcsolve text and ITA2 4->R, 8->I decoding). Tested P=1, 2, 4 arbitrary MASC across 5 languages (Slovak, German, French, Czech, Bulgarian-Latin, fwd/rev; Slovak P=4 control cracked at -10.1127) — all target runs incoherent (-10.89 to -12.68)."
+    }
+  }
+}
