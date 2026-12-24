@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "catalogue_id": 6067,
+  "title": "Le Figaro personal advertisement (number-pair cipher), 1892-11-29",
+  "date": "1892-11-29",
+  "region": "France",
+  "language": "French framing and coded (p,q) number pairs",
+  "shelfmark": "Le Figaro (Paris), Correspondances personnelles, 1892-11-29, facsimile 18921129",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "cipher_family": "two-coordinate book/dictionary/codebook cipher (p in [1..391], q in [1..56]) inline with French clear framing",
+  "drop_cap_convention": "Ornamental drop-cap digit at left margin joins the immediately following digits (e.g., [2]71,16 = 271,16 in #6067/#6076; [3]91,2 = 391,2 in #6066; [3]0,13 = 30,13 in #6069; [1]69,7 = 169,7 in #6072).",
+  "sources": [
+    {"file": "figaro_18921127_cat6066.jpg", "url": "https://www.apprendre-en-ligne.net/crypto/Figaro/1892/18921127.jpg", "bytes": 76902, "dimensions": "1296x247", "sha256": "da681a1bdc862d9837d6448dd5569197ed5da2f693c1e4ca1814201ba3996684"},
+    {"file": "figaro_18921129_cat6067.jpg", "url": "https://www.apprendre-en-ligne.net/crypto/Figaro/1892/18921129.jpg", "bytes": 44985, "dimensions": "1300x136", "sha256": "55a74fe56c7445f90cdc380c0589c9c28028de5739a340015b27e118212c0594"},
+    {"file": "figaro_18921130_cat6068.jpg", "url": "https://www.apprendre-en-ligne.net/crypto/Figaro/1892/18921130.jpg", "bytes": 31726, "dimensions": "1299x87", "sha256": "64cdc98aedf33af7f2eefc87a0acf80a6a4c1edaf178ff0495740b5241051fc3"},
+    {"file": "figaro_18921202_cat6069.jpg", "url": "https://www.apprendre-en-ligne.net/crypto/Figaro/1892/18921202.jpg", "bytes": 66593, "dimensions": "1286x191", "sha256": "93a7861ac8ba8358fd67e3fa6c550a6c79c74cc7ba64594cdda3e669fad0542f"},
+    {"file": "figaro_18921207_cat6070.jpg", "url": "https://www.apprendre-en-ligne.net/crypto/Figaro/1892/18921207.jpg", "bytes": 84500, "dimensions": "1308x244", "sha256": "5e9998a47048b48a86a9dbc998cc8b7564900b0b321cce48250b0292174ebf7a"},
+    {"file": "figaro_18921210_cat6071.jpg", "url": "https://www.apprendre-en-ligne.net/crypto/Figaro/1892/18921210.jpg", "bytes": 33679, "dimensions": "1291x86", "sha256": "8fdedd5d2887806336da5ff3c566eeda29599f002f458a3ce29e6055b3e2036a"},
+    {"file": "figaro_18921213_cat6072.jpg", "url": "https://www.apprendre-en-ligne.net/crypto/Figaro/1892/18921213.jpg", "bytes": 48798, "dimensions": "1296x136", "sha256": "2d82c3df81472a9b605381fa2499256961a7a24726bc3b3f6b9550118b250e7e"},
+    {"file": "figaro_18921215_cat6073.jpg", "url": "https://www.apprendre-en-ligne.net/crypto/Figaro/1892/18921215.jpg", "bytes": 33855, "dimensions": "1296x89", "sha256": "b1055683da68917d97eaeab62b19e557b281d522674528a5271368d8436c9d19"},
+    {"file": "figaro_18921216_cat6074.jpg", "url": "https://www.apprendre-en-ligne.net/crypto/Figaro/1892/18921216.jpg", "bytes": 34013, "dimensions": "1296x81", "sha256": "147b2b168b5a7d9b53fd60b5f6a8750752cc773644417186cd16480ff8944f0a"},
+    {"file": "figaro_18921218_cat6075.jpg", "url": "https://www.apprendre-en-ligne.net/crypto/Figaro/1892/18921218.jpg", "bytes": 34767, "dimensions": "1295x87", "sha256": "61de4cae290fdf5200e1f16b415cbfbde6a0fd7a56912c9d82541c9dc5b053a6"},
+    {"file": "figaro_18921230_cat6076.jpg", "url": "https://www.apprendre-en-ligne.net/crypto/Figaro/1892/18921230.jpg", "bytes": 77622, "dimensions": "1296x233", "sha256": "a2cb0b5883bb547060187060e4d41f5b5e69ba21883f765288467629aa951a21"},
+    {"file": "figaro_18930507_cat6078.jpg", "url": "https://www.apprendre-en-ligne.net/crypto/Figaro/1893/18930507.jpg", "bytes": 32594, "dimensions": "1289x87", "sha256": "4de1dbafc2440ced83d69098fab113eb010b5386339c17539a34991b264f1ca2"},
+    {"file": "figaro_18930604_cat6079.jpg", "url": "https://www.apprendre-en-ligne.net/crypto/Figaro/1893/18930604.jpg", "bytes": 35839, "dimensions": "1297x88", "sha256": "de6d58d888ee4d6a9481c8e4bba85fcdca84c1782cb63e6a851f2733ba5f5c67"},
+    {"file": "figaro_18930611_cat6080.jpg", "url": "https://www.apprendre-en-ligne.net/crypto/Figaro/1893/18930611.jpg", "bytes": 33501, "dimensions": "1292x83", "sha256": "4c83c45b9403fa6b5191bb1d8896a81295286d36cd9d86457608f0aa47cd1eb1"},
+    {"file": "HistoCrypt_2024.pdf", "url": "https://www.apprendre-en-ligne.net/auteur/articles/HistoCrypt_2024.pdf", "bytes": 1428317, "sha256": "53d889e474ff78be7fa48c72740247afe22304be2d0cf2300bca170cb515b5d1"}
+  ],
+  "transcribed_notices": [
+    {"catalogue_id": 6066, "date": "1892-11-27", "text": "391,2 - 382,22 - 261,42 - 271,16 - 356,6 - 112,17 - 327,18 - 292,36 - 127,45 - 250,9 - 8,9 - si - 156,8 - 325,28 - 199,7 - 310,45 - 312,46 - 49,20 - 287,15 - 341,34 - 353,1 - 53,41 - 117,37 - Géo."},
+    {"catalogue_id": 6067, "date": "1892-11-29", "text": "271,16 . 258,30 . 124,5 . 287,25 . m' . 1,7 . 272,30 aurait 274,19 abouti. Nouvelle. Dix. Zy."},
+    {"catalogue_id": 6068, "date": "1892-11-30", "text": "77,43 v 155,24 . 265,4 . 221,12 . 217,4 . 112,6 . 145,4 . xv."},
+    {"catalogue_id": 6069, "date": "1892-12-02", "text": "30,13 . 378,30 serai 334,33 . 187,56 . 88,44 . 100,18 . 52,31 . 286,11 . Chambre Députés. Si venez pas 113,30 . 187,56 et 365,27 . 220,26 . 262,28 ut."},
+    {"catalogue_id": 6070, "date": "1892-12-07", "text": "V. fais les 2 295,29 . Par 297,41 319,1 261,30 342,48 . Il sera 51,25 ou 379,9 339,9 v. 389,30 . Avez 304,27 . Devons-n. 4,25 352,26 108,1 donc 42,50 et 274,19 195,8 ? 138,1 322,31 . Vaut-il pas 236,32 29,11 q. p."},
+    {"catalogue_id": 6071, "date": "1892-12-10", "text": "51,28 261,30 22,9 216,4 29,19 . à 223,1 254,52 o. n."},
+    {"catalogue_id": 6072, "date": "1892-12-13", "text": "169,7 42,52 342,1 ma 290,28 254,52 et m 322,7 87,21 271,16 77,34 199,3 189,4 188,48 et 292,29 126,37 m l."},
+    {"catalogue_id": 6073, "date": "1892-12-15", "text": "Pas osé v 313,29 223,1 113,19 v 155,24 347,21 ki."},
+    {"catalogue_id": 6074, "date": "1892-12-16", "text": "314,21 v 3,22 382,40 et 61,47 199,7 par 224,30 F.hg."},
+    {"catalogue_id": 6075, "date": "1892-12-18", "text": "234,22 à 209,44 Pour 242,11 140,7 6,19 364,33 fe."},
+    {"catalogue_id": 6076, "date": "1892-12-30", "text": "271,16 9,1 mais 206,19 151,17 136,19 3,27 369,18 135,43 297,12 et 233,23 14,4 aurait 314,21 et 21,15 . 14,4 108,17 . à 23,1 354,13 . Ai 295,31 3,22 254,52 et 267,9 . Que 116,30 267,44 15,14 ? dc."},
+    {"catalogue_id": 6078, "date": "1893-05-07", "text": "89,44 334,43 194,2 . J s 54,34 et v 10,51 360,16 m l."},
+    {"catalogue_id": 6079, "date": "1893-06-04", "text": "J v 10,51 30,7 mais 346,21 de 368,18 226,33 . A 208,44"},
+    {"catalogue_id": 6080, "date": "1893-06-11", "text": "220,12 89,49 2,28 247,33 et 379,31 . 31,13 101,14 à C."}
+  ],
+  "stats_1892": {
+    "notices": 11, "total_pairs": 131, "unique_pairs": 117, "p_min": 1, "p_max": 391, "q_min": 1, "q_max": 56,
+    "exact_collisions_obs": 18, "exact_collisions_exp": 0.3889, "exact_collision_ratio": 46.29, "poisson_upper_tail_p": 0.0,
+    "same_p_collisions_obs": 39, "same_p_collisions_exp": 21.78, "same_p_ratio": 1.79,
+    "q_eq_1_count": 9, "q_eq_1_exp": 2.34, "q_uniform_chi2_df5": 19.22,
+    "q_bins": {
+      "01-09": {"count": 35, "per_slot": 3.89}, "10-19": {"count": 27, "per_slot": 2.7},
+      "20-29": {"count": 27, "per_slot": 2.7}, "30-39": {"count": 20, "per_slot": 2.0},
+      "40-49": {"count": 15, "per_slot": 1.5}, "50-56": {"count": 7, "per_slot": 1.0}
+    },
+    "repeats": {"271,16": 4, "254,52": 3, "199,7": 2, "274,19": 2, "155,24": 2, "187,56": 2, "261,30": 2, "223,1": 2, "314,21": 2, "3,22": 2, "14,4": 2}
+  },
+  "stats_pooled_14": {
+    "notices": 14, "total_pairs": 150, "unique_pairs": 135, "p_min": 1, "p_max": 391, "q_min": 1, "q_max": 56,
+    "exact_collisions_obs": 19, "exact_collisions_exp": 0.5104, "exact_collision_ratio": 37.23, "poisson_upper_tail_p": 0.0,
+    "same_p_collisions_obs": 45, "same_p_collisions_exp": 28.58, "same_p_ratio": 1.57,
+    "q_eq_1_count": 9, "q_eq_1_exp": 2.68, "q_uniform_chi2_df5": 15.72,
+    "q_bins": {
+      "01-09": {"count": 37, "per_slot": 4.11}, "10-19": {"count": 32, "per_slot": 3.2},
+      "20-29": {"count": 29, "per_slot": 2.9}, "30-39": {"count": 24, "per_slot": 2.4},
+      "40-49": {"count": 19, "per_slot": 1.9}, "50-56": {"count": 9, "per_slot": 1.29}
+    },
+    "repeats": {"271,16": 4, "254,52": 3, "199,7": 2, "274,19": 2, "155,24": 2, "187,56": 2, "261,30": 2, "223,1": 2, "314,21": 2, "3,22": 2, "14,4": 2, "10,51": 2}
+  },
+  "extended_series_count": 46,
+  "extended_series_unharvested_ids": [
+    5975, 5976, 5977, 5978, 5979, 5980, 5981, 5982, 5983, 5984, 5985, 5986,
+    5987, 5988, 5989, 5990, 5991, 5992, 5993, 5994, 5995, 5996, 5997, 5998,
+    6081, 6082, 6083, 6084, 6085, 6086, 6093, 6113
+  ],
+  "syntactic_anchors": [
+    "271,16 (4x: #6066, #6067 opener, #6072, #6076 opener)",
+    "254,52 (3x: #6071 after 'à 223,1', #6072 after 'ma 290,28', #6076 after 'Ai 295,31 3,22')",
+    "10,51 (2x in 1893: #6078 'et v 10,51 360,16 m l.', #6079 'J v 10,51 30,7 mais' — shares 'm l.' closing tag with #6072)",
+    "155,24 (2x: #6068 'v 155,24', #6073 'v 155,24' — likely verb after 'vous')",
+    "274,19 (2x: #6067 'aurait 274,19 abouti.', #6070 'donc 42,50 et 274,19')",
+    "14,4 (2x in #6076: 'et 233,23 14,4 aurait 314,21 et 21,15 . 14,4 108,17 .')",
+    "Historical date anchor: #6069 (1892-12-02) mentions 'Chambre Députés' at the peak of the French Panama Canal scandal."
+  ],
+  "escalation_checklist": {
+    "check1_companion_folder_sweep": {
+      "status": "HIT",
+      "notes": "Pooled all 11 1892 number-pair notices (#6066-#6076, 131 pairs) plus 3 1893 siblings (#6078-#6080, 19 pairs -> 150 pairs total). Located 32 additional sibling catalogue entries spanning 1893-01-06 to 1894-01-11 (#5975-#5998, #6081-#6086, #6093, #6113), yielding a 46-notice corpus sharing one key."
+    },
+    "check2_digit_perm_120": {
+      "status": "NOT_APPLICABLE",
+      "notes": "Tokens are variable-length coordinate pairs (p,q) with p in [1..391] and q in [1..56], not fixed-width digit codegroups."
+    },
+    "check3_block_route_transposition": {
+      "status": "NOT_APPLICABLE",
+      "notes": "Pairs sit inline inside clear French syntax ('aurait 274,19 abouti', 'Chambre Députés. Si venez pas 113,30', 'J v 10,51'), ruling out block or route transposition."
+    },
+    "check4_sibling_target_lookup": {
+      "status": "RUN",
+      "notes": "Checked solved catalogue (1,006 solved entries) via sibling_target_lookup.py and Müller's index/HistoCrypt_2024.pdf. No solved Le Figaro key matches the (1..391, 1..56) two-coordinate schema; Sittler (1879) uses 100 entries/page over ~60 pages."
+    },
+    "check5_free_homophone_and_full_corpus": {
+      "status": "NOT_APPLICABLE",
+      "pages_available": 14,
+      "pages_transcribed": 14,
+      "notes": "All 14 downloaded facsimiles (11 from 1892 + 3 from 1893) are transcribed verbatim. System is a two-coordinate book/codebook cipher (1..391, 1..56), so free-homophony Viterbi does not apply. Identifying the exact printed French edition across the full 46-notice corpus is recommended for Tier-2."
+    }
+  },
+  "escalation_nomination": {
+    "nominate": true,
+    "priority": "HIGH",
+    "hook_type": "book_cipher",
+    "evidence": "Single shared (p,q) book/dictionary/codebook cipher across 46 Le Figaro notices (1892-11-27 to 1894-01-11): 14/46 transcribed here (150 pairs, p in [1..391], q in [1..56]). Exact-pair collisions = 18 vs 0.3889 expected in 1892 (46.3x, Poisson p < 1e-16) and 19 vs 0.5104 pooled (37.2x). Second coordinate q decays monotonically from 4.11/slot (q=1-9) to 1.29/slot (q=50-56; chi2=19.22 df=5 in 1892) with a q=1 spike (9 vs 2.34 expected), diagnostic of variable-length printed pages rather than a fixed grid. Strong syntax anchors ('271,16' x4, '254,52' x3, 'v 155,24' x2, 'J v 10,51' / 'et v 10,51', 'aurait 274,19 abouti', 'Chambre Députés' 1892-12-02) make systematic Gallica/IA matching against ~391-400p French dictionaries/codebooks high-value for Tier-2."
+  },
+  "attribution": "Google Gemini (via Google Antigravity)",
+  "license": "MIT"
+}
