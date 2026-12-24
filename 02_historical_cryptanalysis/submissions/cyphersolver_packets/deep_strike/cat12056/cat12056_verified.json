@@ -1,0 +1,147 @@
+{
+  "catalog_id": 12056,
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "archive": "U.S. National Archives (NARA), RG 59 Central Decimal File 1910-29, 861.00, microfilm M316 rolls 046-047 (RG 64 digital copy)",
+  "reference_code": "M316-046-0258b (Nr 8399/S, 7 Oct 1921), M316-046-1164b (Nr 1225, 2 Nov 1921), M316-047-0161c (Nr 9305/S, 11 Nov 1921)",
+  "station_log_date": "1921-10-07 to 1921-11-11",
+  "relay_header": "POLPRED BERLIN (046-0258b, 047-0161c); TSCHITSCHERIN MOS KAU (046-1164b)",
+  "opening_marker": "0120 / 3930 / 6717 (exact triple-marker framing: M [8 groups] M [body] M [trailer])",
+  "service_footer": "7533 9933 (046-0258b), 3399 33 (046-1164b), 4533 9933 (047-0161c)",
+  "footer_note": "All three messages share triple-marker framing M [8 groups] M [body] M [trailer] and a group-count trailer law: 4533 9933 matches 8+37=45 payload groups in 047-0161c, and 7533 9933 matches 74 visible payload groups plus exactly 1 missing group in the 046-0258b ellipsis gap (matching the observed odd even/odd phase flip).",
+  "language": "Russian (expected; untransposed monoalphabetic Russian and German eliminated against calibrated 100% positive controls)",
+  "pages_available": 3,
+  "pages_transcribed": 3,
+  "source_artifacts": [
+    {
+      "file": "M316-046-0258.jpg",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-046/M316-046-0258.jpg",
+      "bytes": 2905020,
+      "sha256": "664740e8422ccc4f66b2ba40b3fccd039acf66a26772d0b91dadfcb317d3ce9e"
+    },
+    {
+      "file": "M316-046-1164.jpg",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-046/M316-046-1164.jpg",
+      "bytes": 2615799,
+      "sha256": "5bf096b5d74ea9c21c3ace9cd930d2c8d06afe8e313d6f6af33ca5eb3b811fc2"
+    },
+    {
+      "file": "M316-047-0161.jpg",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-047/M316-047-0161.jpg",
+      "bytes": 1907233,
+      "sha256": "e8b75698de24f82cc6265537e5fac440635f57f709fb51051028127fd50989b9"
+    },
+    {
+      "file": "solnze1921c1_key.json",
+      "url": "https://raw.githubusercontent.com/dbourdeau/cyphersolver/main/targets/solnze1921c1/key.json",
+      "bytes": 2269,
+      "sha256": "79c1afcbf2ad62666d842256c1ae86b457a68b2a121b5f24b0515cf0c049aea6"
+    },
+    {
+      "file": "solnze1921c2_key.json",
+      "url": "https://raw.githubusercontent.com/dbourdeau/cyphersolver/main/targets/solnze1921c2/key.json",
+      "bytes": 2208,
+      "sha256": "841f2358512f30b3d4b53211e01a877820d7fcbda24c20e5871f97adb405fdbc"
+    },
+    {
+      "file": "solnze1921c3_key.json",
+      "url": "https://raw.githubusercontent.com/dbourdeau/cyphersolver/main/targets/solnze1921c3/key.json",
+      "bytes": 2133,
+      "sha256": "7c55ef0361313473a8b0b59bc8502f21c13821dd6120b4f6ca778de3fe63df6c"
+    },
+    {
+      "file": "solnze1921c4_key.json",
+      "url": "https://raw.githubusercontent.com/dbourdeau/cyphersolver/main/targets/solnze1921c4/key.json",
+      "bytes": 2143,
+      "sha256": "2af882f1274e65464239b8e9c595dd4925c0981679b7d28fa65c33f8c91f88ee"
+    },
+    {
+      "file": "anchar1921_key.tsv",
+      "url": "https://raw.githubusercontent.com/dbourdeau/cyphersolver/main/targets/anchar1921/key.tsv",
+      "bytes": 2739,
+      "sha256": "60b1214a43eeac49212ee4da16f139b5eb8c9876013016609599a89ee2b22be1"
+    }
+  ],
+  "stats": {
+    "total_messages": 3,
+    "total_groups_tsv": 165,
+    "groups_046_0258b": 79,
+    "groups_046_1164b": 36,
+    "groups_047_0161c": 50,
+    "markers": {"046-0258b": "0120", "046-1164b": "3930", "047-0161c": "6717"},
+    "hdr8_lengths": {"046-0258b": 8, "046-1164b": 8, "047-0161c": 8},
+    "trailer_declared_counts": {"046-0258b": 75, "047-0161c": 45},
+    "visible_payload_counts": {"046-0258b": 74, "046-1164b": 32, "047-0161c": 45},
+    "implied_missing_gap_groups_0258b": 1,
+    "ic_0258_pre_p2_d12": [0.0503, 0.0427],
+    "ic_0258_pre_p2_d34": [0.0688, 0.0598],
+    "ic_0161_d34_all": 0.0587,
+    "phase_flip_confirmed_across_gap": true,
+    "oscillating_repeat_0161c": "9203 9412 9203 9412 9203",
+    "deep_structural_proofs": {
+      "0258_p0_d12_vs_d34_mod100_cos": 0.8039,
+      "0258_p0_d12_vs_d34_mod100_shift": 23,
+      "0258_p0_pooled_uniq": 20,
+      "0258_p0_pooled_ic": 0.0647,
+      "0161_p0_34_vs_href_mod100": [0.7935, 70],
+      "0161_p0_34_vs_href_mod10": [0.8054, 7, 0],
+      "0258_p1_12_vs_href_mod100": [0.658, 84],
+      "0258_p1_12_vs_href_mod10": [0.8125, 8, 7],
+      "0258_p1_34_vs_href_mod100": [0.7037, 62],
+      "1164_p0_34_vs_0258_p1_34_mod100": [0.8237, 69],
+      "0161_p0_vs_p1_d12_cos0_vs_best": [0.3663, 0.6105, 98],
+      "0161_p0_vs_p1_d34_cos0_vs_best": [0.3398, 0.534, 3],
+      "mean_10stream_cos_mod100": 0.6239,
+      "mean_10stream_cos_mod10": 0.6443,
+      "0258_within_group_same_mod10": [11, 71],
+      "0258_p0_within_group_same_mod100": [4, 36]
+    },
+    "calibrated_solver_benchmarks": {
+      "ctrl_ru_mod10000_0258_only_144ch_qg": -1.6064,
+      "ctrl_ru_mod10000_all3_jittered_296ch_qg": -1.5611,
+      "ctrl_ru_mod10_all3_296ch_qg": -1.5611,
+      "ctrl_de_mod10_all3_296ch_qg": -9.2038,
+      "real_ru_mod100_all3_best_qg": -3.3471,
+      "real_ru_mod10000_all3_best_qg": -3.3307,
+      "real_ru_mod10_all3_best_qg": -3.1808,
+      "real_ru_pm_reflection_best_qg": -3.1892,
+      "real_ru_rect_transp_W3_12_best_qg": -3.0743,
+      "real_ru_single_stream_d34_best_qg": -2.693,
+      "real_de_all3_best_qg": -11.8716,
+      "ctrl_lag1_bg_ic_z": 7.0,
+      "ctrl_lag1_mi_z": 7.15,
+      "real_mod10000_lag1_bg_ic_z": 1.6,
+      "real_mod10000_lag1_mi_z": 0.98,
+      "real_mod10_lag1_bg_ic_z": 1.98,
+      "real_mod10_lag1_mi_z": 1.53,
+      "real_column_adj_W3_25_max_z": 2.3
+    }
+  },
+  "escalation_checklist": {
+    "check1_companion_folder_sweep": {
+      "status": "HIT",
+      "notes": "Swept all 428 M316 rolls 40-48 messages in the NARA inventory plus file units 604708415 (Roll 46) and 604709981 (Roll 47) and neighboring frames around 046-0258, 046-1164, and 047-0161. Neighboring dispatches are 5-digit MISTERIA, ANCHAR, FORUM, LIVEN, GER_TIFLIS, GER_UNDET, and Austrian code wires. Zero additional triple-marker M [8] M [body] M [trailer] four-figure messages exist on M316 Rolls 46-47; all 3 target dispatches (165 groups) are pooled."
+    },
+    "check2_digit_perm_120": {
+      "status": "RUN",
+      "notes": "Confirmed strict 2-digit pair structure (d12, d34) across all 3 messages and discovered exact group-count trailer law (4533 9933 = 45 payload groups in 047-0161c; 7533 9933 = 74 visible + 1 missing group in 046-0258b gap, proving exact odd phase flip) plus non-carrying digit-wise mod-10 alignment where 0258_p1_12 jumps from cos=0.658 (mod 100) to cos=0.8125@(8,7) (mod 10) and mean 10-stream cosine rises from 0.6239 to 0.6443."
+    },
+    "check3_block_route_transposition": {
+      "status": "RUN",
+      "notes": "Tested both language-independent keyed columnar adjacency (W=3..25, by_cols and by_rows, full and body-only; max z=+2.30, zero peaks >=4.0) and direct 24-thread C++ unpermuted rectangular / krassin1921-style square transposition sweeps (W=3..12, col2row and row2col, L->R and R->L, mod 10 and mod 10000, 160 runs; best pure_qg=-3.0743 vs -1.5611 positive control). No regular/unpermuted transposition recovered Russian."
+    },
+    "check4_sibling_target_lookup": {
+      "status": "HIT",
+      "notes": "Reviewed published 1921 M316 Soviet systems (solnze1921c1-c4, swet1921, krassin1921, anchar1921, kopp1921, karakhan1921, burja1921, kaspij1920, kubaniec1920, kwadrat1921, sirius1921). Confirmed all 3 dispatches share one underlying ~30-symbol table (0258_p0_12 vs 0258_p0_34 cos=0.8039@23, pooled IC=0.0647; 0161_p0_34 vs locked H_ref cos=0.7935@70 / 0.8054 mod-10; 0258_p1_34 vs 1164_p0_34 cos=0.8237@69) and proved 047-0161c is also period-2 (d12 p0 vs p1 cos 0.3663@00 -> 0.6105@98; d34 0.3398@00 -> 0.5340@03), distinct from SOLNZE's single-pair-per-group system."
+    },
+    "check5_free_homophone_and_full_corpus": {
+      "status": "RUN",
+      "notes": "All 3/3 frames transcribed verbatim (165 groups). Built calibrated 24-thread OpenMP C++ solvers (DVP Russian 30-letter 4-gram LM and German 26-letter 4-gram LM) achieving 100.0% exact recovery on synthetic positive controls (144-char single-msg qg=-1.6064; 296-char jittered-offset mod-10000 and mod-10 Russian qg=-1.5611; 296-char German qg=-9.2038). On real Cat #12056 across mod 100, mod 10000, mod 10 non-carrying, +-P reflection, normal/swapped/split/reversed, single-stream d12/d34, and German 26-letter LM, zero coherent plaintext emerged (best Russian all-3 qg=-3.1808; best German qg=-11.8716). Language-independent lag-1 MI/bigram-IC test eliminates untransposed monoalphabetic text at 7-sigma (control lag-1 bg_IC z=+7.00, MI z=+7.15 vs real mod-10000 z=+1.60/+0.98 and mod-10 z=+1.98/+1.53; locked 0258_p0 within-group same=4/36, mod-10 0258 within-group same=11/71 vs exp 4.13)."
+    }
+  },
+  "escalation_nomination": {
+    "nominate": true,
+    "priority": "HIGH",
+    "hook_type": "structural_law",
+    "evidence": "Deep structural analysis proved four reproducible laws beyond initial discovery: (1) Exact group-count trailer law (4533 9933 = 45 payload groups in 047-0161c; 7533 9933 = 74 visible + 1 missing group in 046-0258b gap, independently confirming the odd phase flip); (2) Single shared ~30-symbol underlying table across all 12 streams of all 3 dispatches (0258_p0_12 vs 0258_p0_34 cos=0.8039@23, IC=0.0647; 0161_p0_34 vs H_ref cos=0.8054 mod-10; 0258_p1_34 vs 1164_p0_34 cos=0.8237@69) and proof that 047-0161c is also period-2 (d12 cos 0.3663 -> 0.6105, d34 0.3398 -> 0.5340), mapping 9203 9412 9203 9412 9203 to oscillating top-2 bins; (3) Strong non-carrying digit-wise mod-10 ('Murashenko') preference (0258_p1_12 jumps 0.6580 -> 0.8125@(8,7), mean 10-stream cos 0.6443 vs 0.6239) plus an anomalous 11/71 (15.5%) within-group d12==d34 identity excess in 046-0258b; (4) Calibrated 7-sigma elimination of untransposed monoalphabetic Russian and German (100% control recovery qg=-1.5611 vs real -3.1808; lag-1 MI z=+0.98..+1.53 vs +7.15 control). Parallel Polish intercepts in CAW-WBH I.301.8.660/663 or an irregular/non-monoalphabetic codebook/transposition layer are required for full decryption."
+  }
+}

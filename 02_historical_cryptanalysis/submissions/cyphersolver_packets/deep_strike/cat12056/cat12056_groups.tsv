@@ -1,0 +1,166 @@
+id	frame	section	idx	group	status	notes
+1	046-0258b	marker	1	0120	intact	opening marker (repeats at idx 10 and idx 77)
+2	046-0258b	hdr8	2	3265	intact	hdr8[0] phase=0
+3	046-0258b	hdr8	3	2004	intact	hdr8[1] phase=1
+4	046-0258b	hdr8	4	3055	intact	hdr8[2] phase=0
+5	046-0258b	hdr8	5	1319	intact	hdr8[3] phase=1
+6	046-0258b	hdr8	6	4575	intact	hdr8[4] phase=0
+7	046-0258b	hdr8	7	2904	intact	hdr8[5] phase=1
+8	046-0258b	hdr8	8	4577	intact	hdr8[6] phase=0
+9	046-0258b	hdr8	9	1093	intact	hdr8[7] phase=1
+10	046-0258b	marker	10	0120	intact	inner marker after hdr8
+11	046-0258b	body_pre	11	5558	intact	phase=0
+12	046-0258b	body_pre	12	1697	intact	phase=1
+13	046-0258b	body_pre	13	4358	intact	phase=0
+14	046-0258b	body_pre	14	2506	intact	phase=1
+15	046-0258b	body_pre	15	3565	intact	phase=0
+16	046-0258b	body_pre	16	1297	intact	phase=1
+17	046-0258b	body_pre	17	4465	intact	phase=0
+18	046-0258b	body_pre	18	2998	intact	phase=1
+19	046-0258b	body_pre	19	5261	intact	phase=0
+20	046-0258b	body_pre	20	2192	intact	phase=1
+21	046-0258b	body_pre	21	6055	uncertain	heavy ink smudge on first digit (reads 6)
+22	046-0258b	body_pre	22	2607	intact	phase=1
+23	046-0258b	body_pre	23	3268	intact	phase=0
+24	046-0258b	body_pre	24	2600	intact	phase=1
+25	046-0258b	body_pre	25	3966	intact	phase=0
+26	046-0258b	body_pre	26	2204	intact	phase=1
+27	046-0258b	body_pre	27	3362	intact	phase=0
+28	046-0258b	body_pre	28	2592	intact	phase=1
+29	046-0258b	body_pre	29	3055	intact	phase=0
+30	046-0258b	body_pre	30	2718	intact	phase=1
+31	046-0258b	body_pre	31	4553	intact	phase=0
+32	046-0258b	body_pre	32	2998	intact	phase=1
+33	046-0258b	body_pre	33	3250	intact	phase=0
+34	046-0258b	body_pre	34	2892	intact	phase=1
+35	046-0258b	body_pre	35	4253	intact	phase=0
+36	046-0258b	body_pre	36	1294	intact	phase=1
+37	046-0258b	body_pre	37	3366	intact	phase=0
+38	046-0258b	body_pre	38	1307	intact	phase=1
+39	046-0258b	body_pre	39	4165	intact	phase=0
+40	046-0258b	body_pre	40	1603	intact	phase=1
+41	046-0258b	body_pre	41	4265	intact	phase=0
+42	046-0258b	body_pre	42	2596	intact	phase=1
+43	046-0258b	body_pre	43	4963	intact	phase=0
+44	046-0258b	body_pre	44	2703	intact	phase=1
+45	046-0258b	body_pre	45	4364	intact	phase=0
+46	046-0258b	body_pre	46	1906	intact	phase=1
+47	046-0258b	body_pre	47	4962	intact	phase=0
+48	046-0258b	body_pre	48	1500	intact	phase=1
+49	046-0258b	body_pre	49	3463	intact	phase=0
+50	046-0258b	body_pre	50	1403	intact	phase=1
+51	046-0258b	body_pre	51	3053	intact	phase=0
+52	046-0258b	body_pre	52	1297	intact	phase=1
+53	046-0258b	body_pre	53	4264	intact	phase=0
+54	046-0258b	body_pre	54	1792	intact	phase=1
+55	046-0258b	body_pre	55	3955	intact	phase=0
+56	046-0258b	body_pre	56	2607	intact	phase=1
+57	046-0258b	body_pre	57	3066	intact	phase=0
+58	046-0258b	body_pre	58	206?	damaged	last digit missing before ellipsis gap
+59	046-0258b	body_post	59	2124	intact	after gap; phase flips to pre-odd range
+60	046-0258b	body_post	60	4064	intact	after gap; pre-even range
+61	046-0258b	body_post	61	1914	intact	after gap; pre-odd range
+62	046-0258b	body_post	62	3067	intact	after gap; pre-even range
+63	046-0258b	body_post	63	2993	intact	after gap; pre-odd range
+64	046-0258b	body_post	64	4358	intact	after gap; pre-even range (repeats idx 13)
+65	046-0258b	body_post	65	1998	intact	after gap; pre-odd range
+66	046-0258b	body_post	66	3851	intact	after gap; pre-even range
+67	046-0258b	body_post	67	2403	intact	after gap; pre-odd range
+68	046-0258b	body_post	68	4265	intact	after gap; pre-even range (repeats idx 41)
+69	046-0258b	body_post	69	1590	intact	after gap; pre-odd range
+70	046-0258b	body_post	70	3055	intact	after gap; pre-even range (repeats idx 4, 29)
+71	046-0258b	body_post	71	3792	intact	after gap; odd d34=92
+72	046-0258b	body_post	72	4467	intact	after gap; pre-even range
+73	046-0258b	body_post	73	3909	intact	after gap; odd d34=09
+74	046-0258b	body_post	74	3961	intact	after gap; pre-even range
+75	046-0258b	body_post	75	2114	intact	after gap; pre-odd range
+76	046-0258b	body_post	76	4011	intact	after gap; pre-even d12=40, outlier d34=11
+77	046-0258b	marker	77	0120	intact	closing marker
+78	046-0258b	trailer	78	7533	intact	trailer group
+79	046-0258b	trailer	79	9933	intact	SOLNZE-family trailer
+80	046-1164b	marker	1	3930	intact	opening marker (repeats at idx 10 and idx 35)
+81	046-1164b	hdr8	2	6379	intact	hdr8[0] phase=0
+82	046-1164b	hdr8	3	5349	intact	hdr8[1] phase=1
+83	046-1164b	hdr8	4	4262	intact	hdr8[2] phase=0
+84	046-1164b	hdr8	5	7631	intact	hdr8[3] phase=1
+85	046-1164b	hdr8	6	4072	intact	hdr8[4] phase=0
+86	046-1164b	hdr8	7	7736	intact	hdr8[5] phase=1
+87	046-1164b	hdr8	8	4166	intact	hdr8[6] phase=0
+88	046-1164b	hdr8	9	5256	overstrike	typed '5' correction above first digit (5256/6256)
+89	046-1164b	marker	10	3930	intact	inner marker after hdr8
+90	046-1164b	body	11	6376	intact	phase=0
+91	046-1164b	body	12	6445	intact	phase=1
+92	046-1164b	body	13	4576	intact	phase=0
+93	046-1164b	body	14	5830	intact	phase=1
+94	046-1164b	body	15	6561	intact	phase=0
+95	046-1164b	body	16	6445	intact	phase=1
+96	046-1164b	body	17	6669	intact	phase=0
+97	046-1164b	body	18	5744	intact	phase=1
+98	046-1164b	body	19	5161	intact	phase=0
+99	046-1164b	body	20	5858	intact	phase=1
+100	046-1164b	body	21	5266	intact	phase=0
+101	046-1164b	body	22	5846	intact	phase=1
+102	046-1164b	body	23	4068	intact	phase=0
+103	046-1164b	body	24	5531	intact	phase=1
+104	046-1164b	body	25	5467	intact	phase=0
+105	046-1164b	body	26	5746	intact	phase=1
+106	046-1164b	body	27	6278	intact	phase=0
+107	046-1164b	body	28	5335	intact	phase=1
+108	046-1164b	body	29	6073	intact	phase=0
+109	046-1164b	body	30	5457	intact	phase=1
+110	046-1164b	body	31	4977	intact	phase=0
+111	046-1164b	body	32	5354	intact	phase=1
+112	046-1164b	body	33	5361	intact	phase=0
+113	046-1164b	body	34	7500	intact	phase=1
+114	046-1164b	marker	35	3930	intact	closing marker
+115	046-1164b	trailer	36	3399	intact	followed by short terminal '33'
+116	047-0161c	marker	1	6717	intact	opening marker (repeats at idx 10 and idx 48)
+117	047-0161c	hdr8	2	0700	intact	hdr8[0]
+118	047-0161c	hdr8	3	0916	intact	hdr8[1]
+119	047-0161c	hdr8	4	9512	intact	hdr8[2]
+120	047-0161c	hdr8	5	9603	intact	hdr8[3]
+121	047-0161c	hdr8	6	1814	intact	hdr8[4]
+122	047-0161c	hdr8	7	0612	intact	hdr8[5]
+123	047-0161c	hdr8	8	1000	intact	hdr8[6]
+124	047-0161c	hdr8	9	0225	intact	hdr8[7]
+125	047-0161c	marker	10	6717	intact	inner marker after hdr8
+126	047-0161c	body	11	1302	intact	body
+127	047-0161c	body	12	1000	intact	body
+128	047-0161c	body	13	0702	intact	body
+129	047-0161c	body	14	1811	intact	body
+130	047-0161c	body	15	0400	intact	body
+131	047-0161c	body	16	9316	intact	body
+132	047-0161c	body	17	9422	intact	body
+133	047-0161c	body	18	0998	intact	body
+134	047-0161c	body	19	0100	intact	body
+135	047-0161c	body	20	0216	intact	body
+136	047-0161c	body	21	0614	intact	body
+137	047-0161c	body	22	0117	intact	body
+138	047-0161c	body	23	1707	intact	body
+139	047-0161c	body	24	9497	intact	body
+140	047-0161c	body	25	0414	intact	body
+141	047-0161c	body	26	2517	intact	body
+142	047-0161c	body	27	2708	intact	body
+143	047-0161c	body	28	1111	intact	body
+144	047-0161c	body	29	1219	intact	body
+145	047-0161c	body	30	9203	intact	oscillating repeat 1/5
+146	047-0161c	body	31	9412	intact	oscillating repeat 2/5
+147	047-0161c	body	32	9203	intact	oscillating repeat 3/5
+148	047-0161c	body	33	9412	intact	oscillating repeat 4/5
+149	047-0161c	body	34	9203	intact	oscillating repeat 5/5
+150	047-0161c	body	35	0998	intact	body
+151	047-0161c	body	36	2?15	overstrike	second digit heavily overstruck (2515/2815)
+152	047-0161c	body	37	1225	intact	body
+153	047-0161c	body	38	0916	intact	body
+154	047-0161c	body	39	1811	intact	body
+155	047-0161c	body	40	1025	intact	body
+156	047-0161c	body	41	1302	intact	body
+157	047-0161c	body	42	1098	intact	body
+158	047-0161c	body	43	9311	intact	body
+159	047-0161c	body	44	0302	intact	body
+160	047-0161c	body	45	2811	intact	body
+161	047-0161c	body	46	9317	intact	body
+162	047-0161c	body	47	0800	intact	body
+163	047-0161c	marker	48	6717	intact	closing marker
+164	047-0161c	trailer	49	4533	intact	trailer group
+165	047-0161c	trailer	50	9933	intact	SOLNZE-family trailer
