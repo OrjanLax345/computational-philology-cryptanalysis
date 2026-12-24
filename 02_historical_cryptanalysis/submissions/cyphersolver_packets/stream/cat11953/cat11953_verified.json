@@ -1,0 +1,88 @@
+{
+  "catalogue_id": 11953,
+  "title": "Bernardo Reyes to Governor Miguel Cárdenas of Coahuila, letter with a cipher passage, 9 May 1903",
+  "date": "1903-05-09",
+  "archive_shelfmark": "CEHM-Carso, Fondo DLI-1, DLI-1.40.19958 (letterpress folio 385)",
+  "primary_source_url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI-1/40/19958/DLI-1.40.19958.0001.jpg",
+  "archive_index_url": "https://www.cehm.org.mx/Buscador/FichaBasica/75648?Tipo=A",
+  "image_sha256": "cbbffea94912c3cf3b1aa9a30338585908485e11146d3fb4608da8013b351536",
+  "image_bytes": 2234065,
+  "image_dimensions": [1444, 2459],
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "language": "Spanish",
+  "cipher_type_hypothesis": "Consecutive-block homophonic numerical substitution (range 1-63, matching the structural family of reyes1902)",
+  "header_transcription": {
+    "letterpress_number": "19958",
+    "folio_stamp": "385",
+    "date_line": "Monterrey, Mayo 9 de 1903.",
+    "addressee": "Sr. Gobernador, Lic. Miguel Cárdenas. Saltillo.",
+    "closing": "Soy de Ud. afmo. amigo y S. S."
+  },
+  "plaintext_body_spanish": "En la carta de Ud. fecha 1° del corriente, he visto los informes que Ud. recibió del Sr. Eduardo Lobatón, sobre la forma en que se propone el Lic. Frumencio Fuentes, utilizar el nombramiento que le fué expedido por el Comité Directivo de La Unión Liberal, para organizar uno que sirva de sucursal en Parras. Todo ello está de acuerdo con la opinión que nos hemos formado de La Unión Liberal, y los datos que tenemos respecto de las personas nombradas en ese Estado para encargarse de los trabajos relativos.",
+  "cipher_sentence_verbatim": "Ojalá pudiera Ud. 2-47-10-12- era 28-55-15- 11-17- al 35-59- 45-3-6-2-28-63-3- 12-16- 48-20-44-17-11-1.",
+  "cipher_runs": [
+    [2, 47, 10, 12],
+    [28, 55, 15],
+    [11, 17],
+    [35, 59],
+    [45, 3, 6, 2, 28, 63, 3],
+    [12, 16],
+    [48, 20, 44, 17, 11, 1]
+  ],
+  "ciphertext_tokens": [
+    2, 47, 10, 12, 28, 55, 15, 11, 17, 35, 59,
+    45, 3, 6, 2, 28, 63, 3, 12, 16, 48, 20, 44, 17, 11, 1
+  ],
+  "paleographic_variants": [
+    {"run_index": 4, "preferred": "35-59", "alternatives": ["35-39", "55-59", "55-39"], "reason": "ribbon wear on first digits"},
+    {"run_index": 5, "preferred": "45-3-6-2-28-63-3", "alternatives": ["43-3-6-2-28-63-3"], "reason": "flat-top 5 vs 3"},
+    {"run_index": 7, "preferred": "48-20-44-17-11-1", "alternatives": ["43-20-44-17-11-1"], "reason": "closed double loop 8 vs 3"}
+  ],
+  "statistics": {
+    "token_count": 26,
+    "run_count": 7,
+    "run_lengths": [4, 3, 2, 2, 7, 2, 6],
+    "unique_tokens": 20,
+    "min_token": 1,
+    "max_token": 63,
+    "ic": 0.0185,
+    "tokens_freq_2": [2, 3, 11, 12, 17, 28],
+    "adjacent_pairs_diff_le_2": [
+      [1, 2], [2, 3], [10, 11], [11, 12], [15, 16],
+      [16, 17], [44, 45], [45, 47], [47, 48]
+    ],
+    "adjacent_pair_count": 9
+  },
+  "escalation_checklist": {
+    "check1_companion_folder_sweep": {
+      "status": "RUN",
+      "notes": "HEAD-probed DLI-1.40.19955..19963 (all HTTP 200). Downloaded and visually inspected 19956, 19957, 19959, and 19960 via contact sheet; all four are unenciphered. Letter 19960 (10 May 1903, Reyes to Cárdenas) directly continues the same Unión Liberal Coahuila topic. Remaining DLI-1.40 correspondence outside 19956-19960 was not downloaded in the fast pass."
+    },
+    "check2_digit_perm_120": {
+      "status": "RUN",
+      "notes": "Swept additive (x+sh mod M) and reflected (sh-x mod M) shifts for M in {63, 64, 65, 100} across 8 fetched Mexican keys (reyes1885, reyes1886, reyes1890, reyes1901, reyes1902, escontria1902, coahuila1906, diaz1901). Zero shifts yielded plausible Spanish 2-letter words across runs 3, 4, and 6 simultaneously."
+    },
+    "check3_block_route_transposition": {
+      "status": "NOT_APPLICABLE",
+      "notes": "Word boundaries are preserved verbatim by unenciphered Spanish words ('era', 'al') and inter-run spacing/hyphens across 7 discrete runs ([4,3,2,2,7,2,6]); not a block/route transposition."
+    },
+    "check4_sibling_target_lookup": {
+      "status": "RUN",
+      "notes": "Indexed 1,006 catalogue rows + 1,951 target dirs; fetched and tested 10 sibling Mexican keys directly (reyes1885, reyes1886, reyes1890, reyes1901, reyes1902, escontria1902, coahuila1906, diaz1886, diaz1901, saltillo1912). reyes1902 (6 months earlier, DLI-1.39.19527, max=63) shares the exact integer range and consecutive-block homophone fingerprint but fails directly ([2]-[47]-i-f c-o-[15] f-m ... z-e-n-m-f-[1]), indicating a re-keyed 1903 table."
+    },
+    "check5_free_homophone_and_full_corpus": {
+      "status": "RUN",
+      "pages_available": 1,
+      "pages_transcribed": 1,
+      "notes": "Single-page letterpress copy 19958 (0002.jpg is HTTP 404) is 100% transcribed. With 26 tokens, 20 unique integers, and IC=0.0185, the homophonic table is underdetermined on one short sentence without pooling additional May 1903 DLI-1.40 cipher letters."
+    }
+  },
+  "escalation_nomination": {
+    "nominate": true,
+    "priority": "MEDIUM",
+    "hook_type": "structural_law",
+    "evidence": "Matches Bernardo Reyes's reyes1902 (6 months earlier) consecutive-block homophonic integer cipher family (max=63, 9 adjacent-integer pairs diff<=2: 1-2-3, 10-11-12, 15-16-17, 44-45-47-48, IC=0.0185), with an explicit homophone-pair parallel between run 3 (11-17) and run 6 (12-16). Solvable if pooled with other May 1903 cipher letters in CEHM DLI-1.40 / DLI-1.41."
+  },
+  "ai_attribution": "Transcription and statistical cryptanalysis assisted by AI; primary archival image owned by CEHM-Carso.",
+  "license": "MIT"
+}
