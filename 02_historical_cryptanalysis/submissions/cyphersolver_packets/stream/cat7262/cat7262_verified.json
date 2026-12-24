@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "catalogue_id": 7262,
+  "title": "Juan de Arziniega to Lope de Arziniega, cipher letter of 19 May 1579",
+  "date": "1579-05-19",
+  "region": "Spain",
+  "language": "Spanish",
+  "shelfmark": "Fundación Museo de las Ferias, Archivo Simón Ruiz, ASR, CC, C 47-7",
+  "verdict": "PARTIAL_BREAK",
+  "cipher_family": "five-vowel digit substitution (inline with clear Spanish)",
+  "recovered_key": {
+    "1": "a",
+    "2": "e",
+    "3": "i",
+    "4": "o",
+    "5": "u"
+  },
+  "key_order_note": "Standard alphabetical Spanish vowel ordering (a=1, e=2, i=3, o=4, u=5).",
+  "sources": [
+    {
+      "file": "ASR_ESP_Ed-Digital.pdf",
+      "url": "https://www.museoferias.net/wp-content/uploads/2023/08/ASR_ESP_Ed-Digital.pdf",
+      "pdf_page": 28,
+      "printed_page": 26,
+      "bytes": 5177167,
+      "sha256": "4c68eb8f35b07328b6166a75354112da63d6845a0f254edda004c932b0888652",
+      "access": "HTTP 200 open PDF"
+    },
+    {
+      "file": "p28_img0_xref745_507x815.jpeg",
+      "derived_from": "ASR_ESP_Ed-Digital.pdf#page=28 (xref 745, vertically flipped in PDF stream transform)",
+      "dimensions": "507x815",
+      "bytes": 115349,
+      "sha256": "5f05e5d4e1c0b1d46cd327166489d45ea9d2dcad3741ee12a5bbfe0f5471cf10"
+    }
+  ],
+  "access_constraints": {
+    "physical_occlusion": "In the sole open-access composite image (ASR_ESP_Ed-Digital.pdf p. 28 / printed p. 26), ASR, CC, C 47-7 sits beneath ASR, CC, C 38, 118 (Antonio de Quintanadueñas, Brujas, 11 Jan 1577). Only the top ~5.5 lines (~380x117 px crop) and a ~1-word left margin sliver (~20 partial lines) are visible.",
+    "portal_gate": "https://www.archivos.museoferias.net/index.php/informationobject/browse returns a Cloudflare Turnstile verification challenge ('Verificación de acceso'). Access stopped immediately without attempting bypass."
+  },
+  "permutation_test": {
+    "space_size": 120,
+    "digits": ["1", "2", "3", "4", "5"],
+    "alphabet": ["a", "e", "i", "o", "u"],
+    "tokens_tested": [
+      {"raw": "d2", "expected": "de"},
+      {"raw": "n4", "expected": "no"},
+      {"raw": "1", "expected": "a"},
+      {"raw": "2st1d4", "expected": "estado"},
+      {"raw": "2n", "expected": "en"},
+      {"raw": "s5", "expected": "su"},
+      {"raw": "c1s1", "expected": "casa"},
+      {"raw": "d31s", "expected": "dias"},
+      {"raw": "p1r1", "expected": "para"},
+      {"raw": "d2", "expected": "de"},
+      {"raw": "l4", "expected": "lo"}
+    ],
+    "strict_spanish_hits_natural_key": 11,
+    "total_tokens_tested": 11,
+    "unique_11_of_11_count": 1,
+    "runner_up_hits": 10,
+    "runner_up_key": {"1": "a", "2": "e", "3": "u", "4": "o", "5": "i"},
+    "runner_up_output": "de no a estado en si casa duas para de lo",
+    "exact_permutation_p_value": 0.008333333333333333
+  },
+  "visible_fragment_transcription": [
+    {
+      "line": 1,
+      "mode": "vowel_digit_cipher",
+      "raw": "[1/2]st[1] bin d2 [s?1b2r?] n4. 1 2st1d4 2n s5 c1s1 - [2s?] [l4s/l1s] d31s p1r1",
+      "decoded": "[a/e]sta bin de [saber?] no. a estado en su casa - [es?] [los/las] dias para",
+      "confidence": "High on 'd2 n4. 1 2st1d4 2n s5 c1s1 ... d31s p1r1'; uncertain on initial word, 4th token, and dash-adjacent '[2s?] [l4s/l1s]' (also plausible paleographically as '2st4s' -> 'estos', yielding 'no ha estado en su casa estos dias para...') at 507x815 composite resolution. Note 16th-c. 'a estado' for modern 'ha estado' and cursive similarity of '5' and 's' in 's5'."
+    },
+    {
+      "line": 2,
+      "mode": "mixed_cipher_to_clear",
+      "raw": "f2r 1 [ll1?] gr1n1 · 1 [h/t]2[b/c][1/4] d2 l4 vn person de vn [x...] que m[...]",
+      "decoded": "fer [a la grana?] · [a ...] de lo vn person de vn [x...] que m[...]",
+      "confidence": "High on 'f2r', 'd2 l4', and clear transition 'vn person de vn ... que'; middle tokens and word after 'de vn' uncertain."
+    },
+    {
+      "line": 3,
+      "mode": "clear_spanish_observed",
+      "raw": "[?]re — Agora — es benir — [unclear] a [blot]m [unclear] poder",
+      "decoded": "[clear Spanish commercial prose; several words occluded/blotted]",
+      "confidence": "Partial visual reading at native 507x815 px resolution."
+    },
+    {
+      "line": 4,
+      "mode": "clear_spanish_observed",
+      "raw": "nolo des [unclear] y sino [unclear] a lo en pezar",
+      "decoded": "[clear Spanish prose]",
+      "confidence": "Partial visual reading at native 507x815 px resolution."
+    },
+    {
+      "line": 5,
+      "mode": "clear_spanish_observed",
+      "raw": "[item] 3 [unclear] ; esta carta larga para que de ma",
+      "decoded": "[clear Spanish prose]",
+      "confidence": "Partial visual reading at native 507x815 px resolution."
+    },
+    {
+      "line": 6,
+      "mode": "clipped",
+      "raw": "mte de [occluded by ASR, CC, C 38, 118]",
+      "decoded": "[occluded]",
+      "confidence": "Clipped by overlapping letter."
+    }
+  ],
+  "margin_sliver_note": "Approximately 20 partial lines (1 word wide) along the left margin show mostly clear Spanish fragments ('y', 'se', 'que', 'sea de', 'mejor', 'V.m.', 'neg[...]'). Remaining text is physically occluded.",
+  "escalation_checklist": {
+    "check1_companion_folder_sweep": {
+      "status": "RUN",
+      "notes": "No sibling Arziniega or ASR, CC, C 47-7 entries exist in catalogue.json (1 hit total: Cat #7262). No other open-access scan of C 47-7 was located online; archivos.museoferias.net browse portal is behind Cloudflare Turnstile and was not bypassed."
+    },
+    "check2_digit_perm_120": {
+      "status": "HIT",
+      "notes": "Exhaustive 5! = 120 permutation sweep over digits {1,2,3,4,5} -> vowels {a,e,i,o,u} yields a unique 11/11 strict Spanish hit for the standard alphabetical mapping {1:a, 2:e, 3:i, 4:o, 5:u} -> 'de no a estado en su casa dias para de lo' (runner-up 10/11 yields non-Spanish 'duas'; exact permutation p = 1/120 = 0.0083)."
+    },
+    "check3_block_route_transposition": {
+      "status": "NOT_APPLICABLE",
+      "notes": "Cipher is direct inline vowel-to-digit monoalphabetic substitution inside Spanish word boundaries with clear prose continuation; no block or route transposition is present."
+    },
+    "check4_sibling_target_lookup": {
+      "status": "RUN",
+      "notes": "Queried solved catalogue (1,006 solved entries) via sibling_target_lookup.py and keyword scan. Close Spanish 5-vowel digit substitution parallels exist (e.g., solved #203 Juan Gara de Senisteros 1605 and #310 Veracruz 1832); no exact Arziniega/Simón Ruiz key entry was found."
+    },
+    "check5_free_homophone_and_full_corpus": {
+      "status": "NOT_APPLICABLE",
+      "pages_available": 1,
+      "pages_transcribed": 1,
+      "notes": "Only 1 partial composite image page is openly accessible (PDF p. 28). All legible exposed text on that page has been inspected and transcribed; vowel-digit cipher key is already recovered uniquely, so free-homophony search does not apply."
+    }
+  },
+  "escalation_nomination": {
+    "nominate": false,
+    "priority": "NONE",
+    "hook_type": "none",
+    "evidence": "Key ({1:a, 2:e, 3:i, 4:o, 5:u}) is already uniquely recovered (11/11 strict Spanish hits vs max 10/11 across all 120 permutations) on the exposed fragment; ~85% of the manuscript is physically occluded by ASR, CC, C 38, 118 in the sole open-access scan (archivos.museoferias.net is Turnstile-gated). No cryptanalytic escalation is warranted unless an unoccluded full-leaf scan becomes openly available."
+  },
+  "attribution": "Google Gemini (via Google Antigravity)",
+  "license": "MIT"
+}
