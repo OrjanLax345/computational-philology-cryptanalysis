@@ -1,0 +1,257 @@
+{
+  "catalogue_id": 12005,
+  "title": "German wireless in five-letter groups, S.M.S. Breslau log, 12 to 14 March 1916 (7 blocks across 6 frames)",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "archive_citation": "NARA, RG 242, T1022, roll 380, frames 4 (dup. 5), 6, 10, 14, 15 (NAID 336158224)",
+  "system_identification": "Black Sea / Mediterranean Division wireless traffic (stations do, co, dl, dm, ms) mixing 5-letter cipher groups and 4-letter FVB/HVB-era blocks framed by explicit indicators pwzt (annotated \"grün\" on f.6 & f.10), ingo (matching the documented Feb-Mar 1916 Mediterranean key INGO), kzap (closing before ar sk), and 4-letter oab_ delimiters (oabü, oabm, oabt, oabs). Note frame 14-15 msg 06 switches cleanly to 4-letter groups.",
+  "message_count": 7,
+  "total_tokens": 137,
+  "cipher_5char_count": 90,
+  "cipher_4char_count": 20,
+  "clear_word_count": 2,
+  "marker_counts": {
+    "oabü": 9,
+    "kzap": 3,
+    "pwzt": 6,
+    "ingo": 3,
+    "oabm": 2,
+    "oabt": 1,
+    "oabs": 1
+  },
+  "ic_5char": 0.03973,
+  "letters_5char": 450,
+  "distinct_5char": 29,
+  "exact_repeats_5char": {
+    "mnkyj": 2,
+    "gomjz": 2
+  },
+  "ic_4char": 0.04146,
+  "letters_4char": 80,
+  "distinct_4char": 24,
+  "minimal_pairs": [
+    [
+      "khjqn",
+      "ksjqn"
+    ]
+  ],
+  "position_stats_5char": {
+    "pos_0": {
+      "distinct": 18,
+      "ic": 0.07141,
+      "top5": [
+        [
+          "q",
+          12
+        ],
+        [
+          "k",
+          11
+        ],
+        [
+          "p",
+          8
+        ],
+        [
+          "j",
+          8
+        ],
+        [
+          "o",
+          8
+        ]
+      ]
+    },
+    "pos_1": {
+      "distinct": 25,
+      "ic": 0.04245,
+      "top5": [
+        [
+          "r",
+          9
+        ],
+        [
+          "o",
+          7
+        ],
+        [
+          "f",
+          6
+        ],
+        [
+          "l",
+          6
+        ],
+        [
+          "z",
+          6
+        ]
+      ]
+    },
+    "pos_2": {
+      "distinct": 26,
+      "ic": 0.0432,
+      "top5": [
+        [
+          "m",
+          8
+        ],
+        [
+          "a",
+          8
+        ],
+        [
+          "x",
+          7
+        ],
+        [
+          "l",
+          7
+        ],
+        [
+          "j",
+          7
+        ]
+      ]
+    },
+    "pos_3": {
+      "distinct": 26,
+      "ic": 0.03845,
+      "top5": [
+        [
+          "g",
+          7
+        ],
+        [
+          "j",
+          6
+        ],
+        [
+          "k",
+          6
+        ],
+        [
+          "ü",
+          6
+        ],
+        [
+          "e",
+          5
+        ]
+      ]
+    },
+    "pos_4": {
+      "distinct": 25,
+      "ic": 0.04395,
+      "top5": [
+        [
+          "e",
+          10
+        ],
+        [
+          "j",
+          7
+        ],
+        [
+          "g",
+          6
+        ],
+        [
+          "k",
+          6
+        ],
+        [
+          "o",
+          6
+        ]
+      ]
+    }
+  },
+  "primary_sources": [
+    {
+      "frame": 4,
+      "filename": "T1022-0380-00004.tif",
+      "object_id": "336158228",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0380/T1022-0380-00004.tif",
+      "bytes": 50965822,
+      "sha256": "158f4948fd5050096d90d7ed64d5a2856cbb1ab19f01a629c6ac75c52aacf5ad",
+      "note": "primary log spread"
+    },
+    {
+      "frame": 5,
+      "filename": "T1022-0380-00005.tif",
+      "object_id": "336158229",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0380/T1022-0380-00005.tif",
+      "bytes": 50862654,
+      "sha256": "f0c05f0ccc9c23102560b62b7d9c6bba8016785deb29213ce96b53cf38ef5925",
+      "note": "duplicate exposure of frame 4"
+    },
+    {
+      "frame": 6,
+      "filename": "T1022-0380-00006.tif",
+      "object_id": "336158230",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0380/T1022-0380-00006.tif",
+      "bytes": 51183998,
+      "sha256": "51f2d6d8d718b86e68b44d8bc598c7892ec2c2e11172a746321142c4fee44d06",
+      "note": "primary log spread"
+    },
+    {
+      "frame": 10,
+      "filename": "T1022-0380-00010.tif",
+      "object_id": "336158234",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0380/T1022-0380-00010.tif",
+      "bytes": 50862654,
+      "sha256": "5005aeac1cae53321fa23ffa464899817516792dc60f748a55cd7a3c350649f8",
+      "note": "primary log spread"
+    },
+    {
+      "frame": 14,
+      "filename": "T1022-0380-00014.tif",
+      "object_id": "336158238",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0380/T1022-0380-00014.tif",
+      "bytes": 50736446,
+      "sha256": "7468dfa49501efb68898e83225d085f168330ae0b140d24cd360ca034e21ffd7",
+      "note": "primary log spread"
+    },
+    {
+      "frame": 15,
+      "filename": "T1022-0380-00015.tif",
+      "object_id": "336158239",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0380/T1022-0380-00015.tif",
+      "bytes": 50736446,
+      "sha256": "1df9e471abdf2bfda2cbc53d92f3ee798f60f5a7713a5f6047ecc39585c106d8",
+      "note": "primary log spread"
+    }
+  ],
+  "escalation_checklist": {
+    "check1_companion_folder_sweep": {
+      "status": "RUN",
+      "notes": "All 6 target frames inspected (noting f.5 is a duplicate exposure of f.4). Separated 7 letter-group blocks (137 tokens) from unrelated 5-digit os<->uf numeric intercepts on ff.14-15 (31011, 17804, 24416, 19317). NARA roll 380 holds 724 frames total."
+    },
+    "check2_digit_perm_120": {
+      "status": "NOT_APPLICABLE",
+      "notes": "Alphabetic 5-letter and 4-letter groups over a 29-symbol German alphabet (a-z, ä, ö, ü), not numeric groups."
+    },
+    "check3_block_route_transposition": {
+      "status": "RUN",
+      "notes": "Overall 5-letter IC=0.03973 (N=450, K=29) matches flat codebook/polyalphabetic traffic over 29 symbols (0.0345) rather than German prose (0.0762), ruling out single transposition of plaintext. Opening position pos_0 is sharply restricted (18/29 distinct, IC=0.07141 vs 0.03845-0.04395 in pos 1-4), confirming a positional codebook structure."
+    },
+    "check4_sibling_target_lookup": {
+      "status": "HIT",
+      "notes": "Cross-checked ww1ciphers.com HVB/FVB Mediterranean documentation: explicitly records INGO and GRÜN as active Mediterranean keys in February-March 1916 (some tables including ä, ö, ü), matching the literal markers \"ingo\" (3x) and \"pwzt / grün\" (6x) in these S.M.S. Breslau intercepts."
+    },
+    "check5_free_homophone_and_full_corpus": {
+      "status": "RUN",
+      "pages_available": 6,
+      "pages_transcribed": 6,
+      "notes": "All 6/6 catalogued frames transcribed (137 tokens across 7 messages, incl. 12-14 March 1916 5-letter & 4-letter blocks). Strong structural hooks (pwzt/grün, ingo, oab[ü/m/t/s], kzap, punkt, minimal pair khjqn/ksjqn, exact repeats gomjz & mnkyj) merit Tier-2 extraction across more of T1022 roll 380."
+    }
+  },
+  "escalation_nomination": {
+    "nominate": true,
+    "priority": "HIGH",
+    "hook_type": "partial_key",
+    "evidence": "High-signal S.M.S. Breslau Black Sea corpus (7 blocks, 137 tokens, 5-letter IC=0.03973) carrying literal historical key markers INGO (3x) and PWZT/GRÜN (6x), recurring 4-letter oab_ delimiters (oabü/oabm/oabt/oabs, 13x), closing marker kzap (3x), clear punctuation \"punkt\" (2x), exact 5-letter repeats (gomjz, mnkyj), and an adjacent minimal pair khjqn/ksjqn on f.15r. Pairing with additional March 1916 traffic from roll 380 (724 frames) gives a concrete attack path. Crucially, opening position pos_0 shows only 18/29 distinct letters and IC=0.07141 (vs 25-26/29 and IC=0.03845-0.04395 in positions 1-4), a classic alphabetical codebook signature."
+  },
+  "attribution": "Google Gemini (via Google Antigravity)",
+  "license": "MIT"
+}
