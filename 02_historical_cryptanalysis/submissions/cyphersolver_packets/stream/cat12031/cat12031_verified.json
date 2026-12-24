@@ -1,0 +1,193 @@
+{
+  "catalogue_id": 12031,
+  "title": "General Staff telegrams to the military attache at Madrid in mixed four- and five-figure groups, June 1916 to June 1917",
+  "verdict": "FULL_BREAK",
+  "attribution_mode": "published_key_verification_and_nara_witness_collation",
+  "archive_citation": "NARA, RG 242, T1022, roll 797, frames 22-23, 343, 392, 813-814 (NAID 336550057)",
+  "external_prior_solution": "George Lasry and Gerhard Lang-Valchs, The WWI Cipher Repository (ww1ciphers.com), September 2026 (from BAM RM 5 duplicates; NARA frames 0813-0814 not previously listed as witnesses for Nos. 1550 and 1551).",
+  "message_count": 5,
+  "total_codegroups": 339,
+  "assigned_codegroups": 337,
+  "unassigned_codegroups": 2,
+  "coverage_pct": 99.4,
+  "sb4_decoded_groups": 275,
+  "sb7_decoded_groups": 38,
+  "sb6_half_pages_loaded": 32,
+  "ciphers": {
+    "SB4": "Main Satzbuch with +12 added to page numbers (00-89 -> 12-101; 900-989 -> 100-189 -> 112-201), line digits swapped (PAIL/PAGIL). Leading digit of 5-digit groups fixed at 9 through July 1916 and randomized 1-9 from August 1916.",
+    "SB7": "ALTENBURG method over SB6 half-pages: indicator 33333 plus two SB6 recognition groups yielding key letter L (letter 2 of ALTENBURG, 2nd of ALT -> PLAIG order, line additive -2 mod 10 without borrow on each line digit)."
+  },
+  "witness_discrepancies": [
+    {
+      "msg_id": "cat12031-01",
+      "frame": 23,
+      "token_idx": 92,
+      "nara_ink": "[clipped]",
+      "bam_ref_token": "992?3",
+      "type": "binding_clip_and_bam_uncertain",
+      "note": "Occluded in NARA binding and marked uncertain in BAM RM 5 No. 887."
+    },
+    {
+      "msg_id": "cat12031-02",
+      "frame": 343,
+      "token_idx": 5,
+      "nara_ink": "9405",
+      "bam_ref_token": "6405",
+      "type": "ink_diff_nara_vs_bam",
+      "note": "Clear 9 in NARA f.343 L1 (matches 9 in 9947 and 29331); BAM RM 5 No. 1027 reads 6405 (SB4 64-50 -> 52-50 = L)."
+    },
+    {
+      "msg_id": "cat12031-02",
+      "frame": 343,
+      "token_idx": 63,
+      "nara_ink": "[697]",
+      "bam_ref_token": "?7",
+      "type": "nara_improves_bam",
+      "note": "NARA f.343 L8 retains three crisp digits 697 (matching [5]697, same as #71 5697), resolving BAM ?7."
+    },
+    {
+      "msg_id": "cat12031-02",
+      "frame": 343,
+      "token_idx": 71,
+      "nara_ink": "5697",
+      "bam_ref_token": "5677",
+      "type": "ink_diff_nara_vs_bam",
+      "note": "Clear 9 in NARA f.343 L8 (5697); BAM RM 5 No. 1027 prints 5677 (44-77 = ihn)."
+    },
+    {
+      "msg_id": "cat12031-02",
+      "frame": 343,
+      "token_idx": 84,
+      "nara_ink": "[105]",
+      "bam_ref_token": "?5",
+      "type": "nara_improves_bam",
+      "note": "NARA f.343 L10 retains three crisp digits 105 (matching [8]105 = 81-50 -> 69-50 = Punkt), resolving BAM ?5."
+    },
+    {
+      "msg_id": "cat12031-03",
+      "frame": 392,
+      "token_idx": 60,
+      "nara_ink": "59254",
+      "bam_ref_token": "59284",
+      "type": "ink_diff_nara_vs_bam",
+      "note": "Clear 5 in NARA f.392 L6 (59254 -> 192-45 = 45, serial 1045); BAM RM 5 No. 1048 prints 59284 (192-48 = 48, serial 1048)."
+    },
+    {
+      "msg_id": "cat12031-04",
+      "frame": 814,
+      "token_idx": 2,
+      "nara_ink": "44398",
+      "bam_ref_token": "44395",
+      "type": "ink_diff_nara_vs_bam",
+      "note": "SB6 recognition word: BAM RM 5/2417 No. 1550 prints 44395 (annotated as intended 44396 = 496-43); NARA f.814 prints a rounded broken-arc digit consistent with 8 (44398), not flat-top 5."
+    },
+    {
+      "msg_id": "cat12031-05",
+      "frame": 813,
+      "token_idx": 2,
+      "nara_ink": "32507",
+      "bam_ref_token": "82507",
+      "type": "random_leading_digit_equiv",
+      "note": "On f.813 m2, the digit 8 frequently prints with a faint/broken left stroke (same lower-left curve as 8755 and 62178); 32507 may therefore be a broken-left-stroke 8 (82507) rather than a definite 3. Either way, both decode identically to SB4 125-70 -> 113-70 (wiederholung) under the post-July-1916 randomized leading-digit convention."
+    }
+  ],
+  "missing_continuation_frames_found": [
+    {
+      "frame": 23,
+      "note": "Continuation of B.16009 (No. 887) begun on f.22 (adds final 31 groups ending 8755 2211 100078)."
+    },
+    {
+      "frame": 814,
+      "note": "Complete clean copy of B.21136 (No. 1550) truncated at group 27 on f.813 (adds final 18 groups ending 0101 0888 7538 1550)."
+    }
+  ],
+  "primary_sources": [
+    {
+      "frame": 22,
+      "filename": "T1022-0797-00022.tif",
+      "object_id": "336550079",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0797/T1022-0797-00022.tif",
+      "bytes": 36664078,
+      "sha256": "54103e080bac53c7f006707b13ff6107b9b28540f1c9b6bebb5a18e3cef2ad25",
+      "in_catalogue_entry": true
+    },
+    {
+      "frame": 23,
+      "filename": "T1022-0797-00023.tif",
+      "object_id": "336550080",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0797/T1022-0797-00023.tif",
+      "bytes": 36750166,
+      "sha256": "7253fa873475e0279a551916f3cbf0885b774918d091cc2cdfee159eabe78b61",
+      "in_catalogue_entry": false
+    },
+    {
+      "frame": 343,
+      "filename": "T1022-0797-00343.tif",
+      "object_id": "336550400",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0797/T1022-0797-00343.tif",
+      "bytes": 36131470,
+      "sha256": "247fdc22a716c08effadabf09439a61c7d5f6b6e15f202c88ae3b0b02b6e1fb6",
+      "in_catalogue_entry": true
+    },
+    {
+      "frame": 392,
+      "filename": "T1022-0797-00392.tif",
+      "object_id": "336550449",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0797/T1022-0797-00392.tif",
+      "bytes": 36250126,
+      "sha256": "e44ca886e475999da9812859a26c9e5e6dbc8c700d109565b7e81db9ee051650",
+      "in_catalogue_entry": true
+    },
+    {
+      "frame": 813,
+      "filename": "T1022-0797-00813.tif",
+      "object_id": "336550870",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0797/T1022-0797-00813.tif",
+      "bytes": 36131470,
+      "sha256": "3183f0a9d4f53097ded4c93cb79ccee88a261faf9f5b379dbdc69a9b942edaf0",
+      "in_catalogue_entry": true
+    },
+    {
+      "frame": 814,
+      "filename": "T1022-0797-00814.tif",
+      "object_id": "336550871",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0797/T1022-0797-00814.tif",
+      "bytes": 36131470,
+      "sha256": "e892b1ef4030d304b88896ae237ee22233ee43173f6e3f5f74deb5c8c41fac55",
+      "in_catalogue_entry": false
+    }
+  ],
+  "escalation_checklist": {
+    "check1_companion_folder_sweep": {
+      "status": "HIT",
+      "notes": "Checked neighboring NARA T1022 roll 797 frames and recovered two omitted continuation frames: f.23 (B.16009 / No. 887) and f.814 (B.21136 / No. 1550)."
+    },
+    "check2_digit_perm_120": {
+      "status": "HIT",
+      "notes": "Ran full 120 five-digit permutations x 10 mod-10 additive shifts against Mackensen vocabulary; confirmed SB4 PAIL/PAGIL digit swap and SB7 PLAIG order + line additive -22 mod 10."
+    },
+    "check3_block_route_transposition": {
+      "status": "NOT_APPLICABLE",
+      "notes": "No whole-message transposition present; all 5 messages decode directly as un-transposed SB4 (4 messages) and SB7 (1 message)."
+    },
+    "check4_sibling_target_lookup": {
+      "status": "HIT",
+      "notes": "Cross-checked solved German military attache Satzbuch material (athen1915) and ww1ciphers.com Berlin-Madrid archive; matched all 5 messages to BAM RM 5 Nos. 887, 1027, 1048, 1550, and 1551."
+    },
+    "check5_free_homophone_and_full_corpus": {
+      "status": "RUN",
+      "pages_available": 6,
+      "pages_transcribed": 6,
+      "notes": "All 6 primary frames (22, 23, 343, 392, 813, 814) inspected at native resolution and collated across 339 codegroups (337 assigned, 99.4%; only #92 in No. 887 and #45 syllable ?1 uncertain)."
+    }
+  },
+  "escalation_nomination": {
+    "nominate": false,
+    "priority": "NONE",
+    "hook_type": "none",
+    "evidence": "All 5 telegrams (339 codegroups) in Cat #12031 are resolved via published SB4 and SB7 rules and collated against BAM RM 5 duplicates; no residual unsolved cipher remains."
+  },
+  "attribution": "Google Gemini (via Google Antigravity)",
+  "license": "MIT",
+  "sb6_half_pages_unused": 0
+}
