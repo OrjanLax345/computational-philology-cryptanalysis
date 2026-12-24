@@ -1,0 +1,95 @@
+{
+  "catalogue_id": 12003,
+  "title": "German wireless marked γα with four-letter groups, S.M.S. Posen log, 5 November 1916 (2 messages)",
+  "date": "1916-11-05",
+  "repository": "National Archives and Records Administration (NARA)",
+  "archival_reference": "RG 242, T1022, roll 411, frames 706 (p. 93/94), 708 (p. 95/96)",
+  "nara_naid": 336180363,
+  "source_urls": [
+    "https://catalog.archives.gov/id/336180363?objectPage=706",
+    "https://catalog.archives.gov/id/336180363?objectPage=708"
+  ],
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "cipher_family": "imperial_german_navy_4letter_gamma_alpha_codebook",
+  "target_messages": [
+    {
+      "msg_id": "0113",
+      "frame": 706,
+      "time": "1:15 am",
+      "from_to": "wc -> ua",
+      "header_groups": ["0113", "βmg", "βyw", "γα"],
+      "footer_groups": ["β", "βgm"],
+      "body_group_count": 14,
+      "group_length": 4
+    },
+    {
+      "msg_id": "0227",
+      "frame": 708,
+      "time": "2:50 am",
+      "from_to": "wc -> ua",
+      "header_groups": ["0227", "βbj", "βbü", "βbw", "βby", "γα"],
+      "footer_groups": ["β", "βgm"],
+      "body_group_count": 19,
+      "group_length": 4
+    }
+  ],
+  "context_3letter_messages": [
+    {"msg_id": "0049", "frame": 706, "time": "12:57 am", "from_to": "üe -> wc", "body_group_count": 7},
+    {"msg_id": "0103", "frame": 706, "time": "1:07 am", "from_to": "αü -> oo", "body_group_count": 1},
+    {"msg_id": "0302", "frame": 708, "time": "3:08 am", "from_to": "üt -> wc", "body_group_count": 3, "note": "Truncated at bottom of p. 96"}
+  ],
+  "statistics_4letter": {
+    "total_groups": 33,
+    "unique_groups": 31,
+    "total_chars": 132,
+    "distinct_symbols": 28,
+    "ic": 0.03898,
+    "entropy_bits_per_char": 4.5852,
+    "m1_ic": 0.03896,
+    "m2_ic": 0.04,
+    "missing_from_34_symbol_set": ["a", "k", "m", "n", "q", "α"],
+    "p_missing_6_in_132_uniform34": 7.407012671099107e-12,
+    "union_4letter_plus_3letter_distinct": 30,
+    "union_missing_from_34_symbol_set": ["a", "m", "n", "q"],
+    "p_missing_4_in_165_uniform34": 1.0739540911851765e-09,
+    "exact_repeats": {"öhpw": 2, "zöλd": 2},
+    "shared_3char_suffixes": {"hpw": ["öhpw", "öhpw"], "uxb": ["iuxb", "buxb"], "öλd": ["zöλd", "söλd", "zöλd"]},
+    "shared_2char_suffixes": {"bl": 2, "pw": 2, "λd": 4, "xb": 2},
+    "pos0_ic": 0.0625,
+    "pos0_ue_count": 7,
+    "pos0_ue_in_m1": 5,
+    "pos3_ic": 0.0682,
+    "pos3_dbl_count": 15
+  },
+  "artifacts": [
+    {
+      "file": "nara_336180363_p706_T1022-0411-00706.tif",
+      "bytes": 44324622,
+      "dimensions": "7040x6296",
+      "sha256": "e91423bb945640d2430e60a08309f5a25f2a708f6a08fd5f8909e67e1445dacd",
+      "role": "primary_target_scan_frame_706"
+    },
+    {
+      "file": "nara_336180363_p708_T1022-0411-00708.tif",
+      "bytes": 44324622,
+      "dimensions": "7040x6296",
+      "sha256": "f6893455a9fc84f8884f1ceaa0e084b973358e3e7b64c38792035c139893690b",
+      "role": "primary_target_scan_frame_708"
+    }
+  ],
+  "reproduced_in_replay": [
+    "exact_44_group_transcription_parity_with_tsv",
+    "alphabet_30_symbol_union_and_missing_a_m_n_q_p_value",
+    "ic_and_entropy_ruling_out_simple_monoalphabetic_german",
+    "cross_message_exact_repeat_oehpw_and_intra_message_zoeld",
+    "suffix_families_lambda_d_4_of_19_and_uxb_2_of_19_and_prefix_beta_hz",
+    "positional_ic_and_pos0_ue_and_pos3_d_b_l_clustering"
+  ],
+  "additional_exploratory_sweeps": [
+    "github_cyphersolver_issue_search_0_hits_for_12003_336180363_and_gamma_alpha",
+    "public_web_search_no_surviving_online_table_for_1916_german_naval_4letter_gamma_alpha_codebook",
+    "period_1_to_12_ic_sweep_no_strong_polyalphabetic_spike"
+  ],
+  "ai_attribution": "Google Gemini (via Google Antigravity)",
+  "license": "MIT"
+}

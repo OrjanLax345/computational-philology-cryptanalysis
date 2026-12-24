@@ -1,0 +1,45 @@
+row_idx	msg_id	frame	role	group_idx	raw_ink_group	group_len	alt_reading	notes
+1	0113	706	target_4letter	1	oölv	4		Frame 706 right (p. 94) row 1; cont. of 1:15 am wc->ua βmg βyw γα
+2	0113	706	target_4letter	2	ügje	4		p. 94 row 2; pos-0 ü cluster (5/14 in 0113)
+3	0113	706	target_4letter	3	cwls	4	rwls	p. 94 row 3; Kurrent c vs r (open hook, no bottom loop); final teardrop s (vs flat-barred o)
+4	0113	706	target_4letter	4	üvdl	4		p. 94 row 4; pos-0 ü; Kurrent d (delta-like top curl)
+5	0113	706	target_4letter	5	svbl	4		p. 94 row 5; shares -bl suffix with 0227 #9 wtbl
+6	0113	706	target_4letter	6	λcwh	4	λcwk	p. 94 row 6; Greek λ; final h (no k crossbar)
+7	0113	706	target_4letter	7	efäü	4		p. 94 row 7; tall looped f; umlaut ä and ü
+8	0113	706	target_4letter	8	üyöb	4		p. 94 row 8; pos-0 ü; descender y
+9	0113	706	target_4letter	9	ceco	4	rero	p. 94 row 9; repeated Kurrent c (vs r)
+10	0113	706	target_4letter	10	λptl	4		p. 94 row 10; Greek λ at pos 0; final l
+11	0113	706	target_4letter	11	üiäz	4		p. 94 row 11; pos-0 ü; shares üi- prefix with 0227 #5 üiγb
+12	0113	706	target_4letter	12	εögp	4		p. 94 row 12; Greek ε at pos 0
+13	0113	706	target_4letter	13	üzsj	4		p. 94 row 13; pos-0 ü (5th of 14 in 0113)
+14	0113	706	target_4letter	14	öhpw	4		p. 94 row 14; EXACT CROSS-MSG REPEAT with 0227 #10; footer β, βgm
+15	0227	708	target_4letter	1	hbäl	4		Frame 708 left (p. 95) row 1; 2:50 am wc->ua βbj βbü βbw βby γα
+16	0227	708	target_4letter	2	βhzs	4	βhzo	p. 95 row 2; β at pos 0; shares βhz- with #12 βhzö; final s
+17	0227	708	target_4letter	3	sdλd	4		p. 95 row 3; Greek λ; shares -λd with #8/#16/#18
+18	0227	708	target_4letter	4	iuxb	4		p. 95 row 4; Latin x; shares -uxb with #19 buxb
+19	0227	708	target_4letter	5	üiγb	4	üifb	p. 95 row 5; Greek γ (no tall f ascender loop); shares üi- with 0113 #11
+20	0227	708	target_4letter	6	εejd	4		p. 95 row 6; Greek ε beside Latin e proves distinct symbols
+21	0227	708	target_4letter	7	vdüg	4		p. 95 row 7; looped v with horizontal bar
+22	0227	708	target_4letter	8	zöλd	4		p. 95 row 8; EXACT REPEAT with #18 zöλd; shares -öλd with #16
+23	0227	708	target_4letter	9	wtbl	4		p. 95 row 9; shares -bl with 0113 #5 svbl
+24	0227	708	target_4letter	10	öhpw	4		p. 95 row 10; EXACT CROSS-MSG REPEAT with 0113 #14
+25	0227	708	target_4letter	11	ljyb	4		p. 95 row 11; descender y; final b
+26	0227	708	target_4letter	12	βhzö	4		p. 95 row 12; β at pos 0; shares βhz- with #2 βhzs
+27	0227	708	target_4letter	13	pixs	4		p. 95 row 13; Latin x
+28	0227	708	target_4letter	14	üowe	4		p. 95 row 14; pos-0 ü
+29	0227	708	target_4letter	15	iüuo	4	iüno	p. 95 row 15; flat merged-umlaut/breve bar sits over pos 1 (ü), while pos 2 is an unmarked cup-shaped u
+30	0227	708	target_4letter	16	söλd	4		p. 95 row 16; Greek λ; shares -öλd with #8/#18 zöλd
+31	0227	708	target_4letter	17	izrε	4	izve	p. 95 row 17; r with bottom tail; final Greek ε
+32	0227	708	target_4letter	18	zöλd	4		p. 95 row 18; EXACT REPEAT of #8 zöλd
+33	0227	708	target_4letter	19	buxb	4		p. 95 row 19; shares -uxb with #4 iuxb; footer β, βgm
+34	0049	706	context_3letter	1	αiε	3		Frame 706 left 12:57 am üe->wc βna βgm γα; Greek α and ε
+35	0049	706	context_3letter	2	kvü	3		Context 3-letter group; crossbarred v (vs tall looped f in kdf) + two-peaked ü; contains k (absent in 4-letter body)
+36	0049	706	context_3letter	3	kdf	3		Context 3-letter group; contains k
+37	0049	706	context_3letter	4	oür	3		Context 3-letter group
+38	0049	706	context_3letter	5	dos	3		Context 3-letter group
+39	0049	706	context_3letter	6	εüz	3		Context 3-letter group; Greek ε
+40	0049	706	context_3letter	7	koü	3		Context 3-letter group; contains k; footer β, βlf
+41	0103	706	context_3letter	1	his	3		Frame 706 left 1:07 am αü->oo βül wgz 2316 γα; footer β, βiü
+42	0302	708	context_3letter	1	αis	3		Frame 708 right (p. 96) 3:08 am üt->wc βna βgm βül γα; Greek α (matches γα above)
+43	0302	708	context_3letter	2	kvh	3	kvk	Context 3-letter group; crossbarred v + final h without k kick (alt kvk)
+44	0302	708	context_3letter	3	koe	3	kve	Context 3-letter group; contains k; page ends (cont. frame 709 not fetched)
