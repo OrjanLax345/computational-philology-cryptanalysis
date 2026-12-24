@@ -1,0 +1,25 @@
+# Visual transcription of cipher groups in E17-166 (cat #11880, ft-museum.gr object 43994)
+# Code indicator: "Διοικητικόν 1922 Stop." | 20 groups, 83 digits (17 four-digit + 3 five-digit)
+# Paired archival plaintext draft: E17-164 (object 43992, Prot. 2476, 20 Jan 1922 5:30 PM Julian, stamped ΕΚΡΥΠΤΟΓΡΑΦΗΘΗ)
+# No group-level codebook decryption is asserted; prefix clusters and pen ambiguities are logged directly.
+group_index	line	col	raw_group	digit_count	prefix_3	cluster_tag	pen_note
+1	1	1	2097	4	209	-	clear
+2	1	2	0804	4	080	080x	clear
+3	1	3	5049	4	504	-	clear
+4	1	4	6785	4	678	-	clear
+5	1	5	08005	5	080	080x_5d	clear 5-digit group (08005)
+6	1	6	8168	4	816	-	dot over digit 1 (clerk convention)
+7	2	1	1334	4	133	-	heavy vertical ink stroke over digit 1
+8	2	2	3372	4	337	337x_dup	exact repeat with group 11
+9	2	3	9431	4	943	-	dot over digit 1 (clerk convention)
+10	2	4	5819	4	581	-	dot over digit 1 (clerk convention)
+11	2	5	3372	4	337	337x_dup	exact repeat with group 8
+12	2	6	3448	4	344	-	clear
+13	3	1	5781	4	578	-	crossbarred 7; dot over digit 1
+14	3	2	3379	4	337	337x	shares 337 prefix with groups 8 and 11
+15	3	3	2364	4	236	-	looped-base 2; clear 3 (not 5)
+16	3	4	2915	4	291	-	looped-base 2 (not 4); dot over digit 1
+17	3	5	2132	4	213	-	looped-base 2s; dot over digit 1
+18	3	6	0801	4	080	080x	dot over digit 1 (clerk convention)
+19	4	1	68635	5	686	5d	4th digit overwritten (read 3; minor alt 2/5)
+20	4	2	79368	5	793	5d	minor pen ambiguity: 2nd digit 9 (vs 2), 3rd digit 3 (vs 5)
