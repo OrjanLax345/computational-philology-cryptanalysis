@@ -1,0 +1,82 @@
+{
+  "catalogue_id": 11766,
+  "title": "Sidónio Pais, Berlin, telegram No. 30 to the consuls in Hamburg and Bremen, 9 March (1916?)",
+  "archival_reference": "PT/MPR/ASP/CX025/087",
+  "repository": "Museu da Presidência da República (Arquivo Sidónio Pais)",
+  "mpr_record_id": 133027,
+  "mpr_representation_id": 32138,
+  "mpr_file_id": 204165,
+  "date_ink": "1915-03-09",
+  "date_museum_metadata": "1915-03-09",
+  "date_catalogue_title": "9 March (1916?)",
+  "handwritten_header": "Reg. 9. Março. 1915. / Nº. 30, / Pr. S.",
+  "address_line": "Consul Portugal em Hamburgo e Consul de Portugal em Bremen",
+  "signature_line": "Ministre Portugal",
+  "primary_source_url": "https://www.arquivo.museu.presidencia.pt/viewer?id=133027&recordType=Description",
+  "details_url": "https://www.arquivo.museu.presidencia.pt/details?id=133027",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "cipher_family": "five_digit_codebook_rr_ppp_variant",
+  "structural_finding": "Distinct 5-digit codebook edition or last-digit-transformed variant from the 1914-1916 Berlin-Lisbon/Legations MNE diplomatic codebook (dbourdeau/cyphersolver#3320).",
+  "group_counts": {
+    "total_numeric_groups": 47,
+    "five_digit_groups": 43,
+    "unique_five_digit_groups": 41,
+    "two_digit_groups": 4,
+    "two_digit_breakdown": {"06": 3, "10": 1},
+    "cleartext_signature_tokens": ["Ministre", "Portugal"]
+  },
+  "last_digit_comparison": {
+    "cat11766_five_digit_counts": {"0": 6, "1": 3, "2": 6, "3": 0, "4": 7, "5": 3, "6": 0, "7": 5, "8": 13, "9": 0},
+    "cat11766_missing_digits": ["3", "6", "9"],
+    "cat11766_p_missing_uniform": 2.1838143759917906e-07,
+    "cat11766_chi_sq_uniform_df9": 34.44,
+    "cat11766_even_count": 32,
+    "cat11766_even_pct": 74.4,
+    "cat11766_top_last2": {"58": 7, "82": 3, "47": 3},
+    "cat11766_ppp_repeats": {"558": 4, "458": 2, "518": 2, "612": 2},
+    "sibling_berna_133026_five_digit_counts": {"0": 1, "1": 6, "2": 0, "3": 8, "4": 3, "5": 4, "6": 0, "7": 9, "8": 2, "9": 1},
+    "sibling_berna_133026_missing_digits": ["2", "6"],
+    "mne_808_five_digit_missing_digits_exploratory": ["2", "6"],
+    "mne_808_p_missing_uniform_exploratory": 4.9740424744952007e-79,
+    "mne_808_chi_sq_uniform_df9_exploratory": 287.5
+  },
+  "overstrike_log": [
+    {"group_idx": 5, "raw": "58215", "line": 1, "col": 5, "note": "Overstrike on first digit (5 over 3 or 8); inspected at 4x"},
+    {"group_idx": 15, "raw": "93001", "line": 2, "col": 6, "note": "Overstrike on first digit (9 over 8 or 6); inspected at 4x"},
+    {"group_idx": 42, "raw": "36612", "line": 5, "col": 5, "alt_reading": "36618", "note": "5th-digit typewriter overstrike (2/8: flat 2 base + closed right lower loop of 8); inspected on unclipped 4x crop zoom_41_42_unclipped.png. Under alt 36618, pos 4 still has 5 crisp 2s, identical missing set {3, 6, 9}, identical 32/43 even count, and PPP=612 does not repeat."}
+  ],
+  "artifacts": [
+    {
+      "file": "mpr_apsp_cx025_doc087_001_storage_diss.jpg",
+      "bytes": 490275,
+      "sha256": "93564460f14dae4041f70e5f8eb44bcbfa38f35150e264bb75e7515de891b978",
+      "dimensions": "2048x3150",
+      "original_tiff_name": "mpr_apsp_cx025_doc087_001.tif",
+      "role": "primary_target_scan"
+    },
+    {
+      "file": "ref_133026_berna.jpg",
+      "bytes": 488175,
+      "sha256": "d436731aeac6423fbb2444ea1c41541ee1ff8cb87598812d86704f73ccc88e9a",
+      "role": "sibling_control_scan_PT_MPR_ASP_CX025_086_Berna"
+    }
+  ],
+  "reproduced_in_replay": [
+    "exact_47_group_transcription_parity_with_tsv",
+    "five_digit_last_digit_hole_0_3_6_9_and_chi_sq",
+    "even_digit_bias_32_of_43_and_last2_58_cluster_7_of_43",
+    "exact_and_ppp_repeat_counts",
+    "sibling_berna_133026_last_digit_hole_0_2_6_and_disjoint_digit_2_proof",
+    "exploratory_pos4_plus3_mod10_alignment_check"
+  ],
+  "additional_exploratory_sweeps": [
+    "mne_808_code_table_from_cyphersolver_issue_3320_direct_check_3_of_43_false_collision_77558_before_06",
+    "sibling_berna_133026_verified_15_of_37_40.5pct_against_mne_808_table",
+    "exhaustive_100000_full_mod100000_additive_shift_sweep_max_6_of_43_incoherent",
+    "exhaustive_100000_noncarrying_digitwise_mod10_sweep_max_7_of_43_incoherent",
+    "exhaustive_1000_ppp_mod1000_additive_sweep_0_with_ge4_exact_hits",
+    "exhaustive_120_digit_permutations_reversals_complements_max_3_of_43"
+  ],
+  "ai_attribution": "Google Gemini (via Google Antigravity)",
+  "license": "MIT"
+}
