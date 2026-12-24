@@ -1,0 +1,78 @@
+{
+  "catalog_id": 7095,
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "archive": "Central Military Archive (CAW-WBH), Warsaw — Division II NDWP",
+  "reference_code": "I.301.8.655 part 4, PDF p. 95 upper (folio 454, L.dz. 763/N, radio no. 49)",
+  "station_log_date": "1921-04-10",
+  "relay_header": "Pluton Radjotelegraficzny No 2 / L. dz. 763/N / Pilne! / 4 äs de 4 äg = sledite nr 49 b 73 18 gr 10/IV 16h20 =",
+  "opening_marker": "7126",
+  "service_footer": "nr 15/s = 4 äs à 4 äg stop Pluton Rdt No 2 stop L dz 763/N stop 10/IV 1921 stop 14h25 stop odebrał Wijbowski [uncertain] stop",
+  "footer_note": "Header states 18 gr; body holds 15 four-digit groups + 'točka' + '454' + 'tire' = 18 tokens verbatim. Final group reads 2279 (descending hooked 9; catalogue text says 2270).",
+  "language": "Russian (Soviet four-digit military radiogram, April 1921)",
+  "pages_available": 1,
+  "pages_transcribed": 1,
+  "pdf_total_pages": 120,
+  "source_artifacts": [
+    {
+      "file": "I_301_8_655_4.pdf",
+      "url": "https://web.archive.org/web/20200703143502id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_655_4.pdf",
+      "bytes": 123333917,
+      "sha256": "5d755440bbf48d50fdcf5709bc779b71b51562975faa112f054ce579e6141661"
+    }
+  ],
+  "stats": {
+    "cat7095_total_tokens": 18,
+    "cat7095_four_digit_groups": 15,
+    "cat7095_clear_or_3d_tokens": 3,
+    "sibling_11171_four_digit_groups": 14,
+    "pooled_7095_11171_4d_groups": 29,
+    "shared_exact_4d_with_11171": ["3120", "8402"],
+    "shared_d34_with_11171": ["02", "20", "27", "67"],
+    "shared_exact_4d_with_7096": [],
+    "ic_7095_4d": 0.0095,
+    "ic_7095_d12": 0.019,
+    "ic_7095_d34": 0.0095,
+    "ic_11171_d34": 0.0659,
+    "ic_pooled_d12": 0.0222,
+    "ic_pooled_d34": 0.0369,
+    "ic_7096_4d_79": 0.0071,
+    "ic_7096_d12_79": 0.0438,
+    "ic_7096_d34_79": 0.0185,
+    "perm24_pooled_identity": 18.05,
+    "perm24_pooled_best": 23.0,
+    "perm24_pooled_best_label": "CBDA",
+    "perm24_pooled_z": 1.639,
+    "soviet_keys_tested": 13,
+    "mod100_shift_keys_tested": 7
+  },
+  "escalation_checklist": {
+    "check1_companion_folder_sweep": {
+      "status": "HIT",
+      "notes": "Inspected CAW-WBH I.301.8.655 part 4 PDF pp. 93-97. p. 93 (folio 452, catalogue #11171, 8ob a 4äs = Nr 3, 14 gr, 11 Apr 1921, Nr 664/s) is a direct same-system sibling sharing exact 4-digit groups 8402 and 3120 plus d34 suffixes 27 (4x across both messages) and 67 (4x across both messages); pooled 29 four-digit groups recorded in cat7095_groups.tsv. p. 95 lower (catalogue #7096, 8ob de 8nn = nr 29, 79 four-digit groups + 998 + clear sew/ook/rok) is a separate station pair with 0 exact 4-digit matches to #7095 and inverted IC profile (d12_IC=0.0438 vs d34_IC=0.0185). pp. 94 & 96 (catalogue #9588, Zvezda 871/op) carry 6- and 7-digit Zvezda traffic. p. 97 (folio 456) is a blank OPRACOWANIE cover sheet marked 'Żywczik' [uncertain] in red pencil."
+    },
+    "check2_digit_perm_120": {
+      "status": "RUN",
+      "notes": "Ran escalation_checks.py digit-perm (4!=24) on pooled #7095+#11171 (29 four-digit groups): pos unique counts [9,8,7,8], identity=18.05, best CBDA=23.0 (z=1.639). Also ran on companion #7096 (79 four-digit groups): pos unique counts [10,10,10,10], identity=0.05 (flat)."
+    },
+    "check3_block_route_transposition": {
+      "status": "NOT_APPLICABLE",
+      "notes": "Numeric 4-digit Soviet military radiogram, not a letter transposition cipher."
+    },
+    "check4_sibling_target_lookup": {
+      "status": "HIT",
+      "notes": "Sibling lookup ranked swet1921, swet1921no187, burja1921no196, burja1921no205, klub1920no158, kubaniec1920, trud1920, burja1921no186, lutovinov1921no541. Tested 13 cached 1920-22 Soviet 2-digit tables (solnze1921c1-c4, anchar1921, swet1921, burja1921, kaspij1920, kubaniec1920, kwadrat1921, sirius1921) directly on #7095, #11171, and #7096, plus all 100 mod-100 shifts for solnze1921c1-c4, anchar1921, swet1921, and burja1921 scored with the DVP 4-gram Russian LM (dvp.u32.gz). Zero coherent Russian plaintext recovered."
+    },
+    "check5_free_homophone_and_full_corpus": {
+      "status": "NOT_APPLICABLE",
+      "notes": "Single short intercept sheet (pages_available=1, pages_transcribed=1; 15 four-digit groups + 3 clear/3-digit tokens = 18 tokens, pooled with 14 groups from sibling #11171 = 29 groups total). Too short for ciphertext-only key recovery without an archival key sheet or larger 4äs corpus.",
+      "pages_available": 1,
+      "pages_transcribed": 1
+    }
+  },
+  "escalation_nomination": {
+    "nominate": false,
+    "priority": "NONE",
+    "hook_type": "none",
+    "evidence": "Only 15 four-digit cipher groups in #7095 (29 pooled with same-system sibling #11171 on p. 93; companion #7096 on p. 95 lower is a separate 8ob/8nn system with 0 shared 4-digit groups). Zero hits against 13 published 1920-22 Soviet keys or mod-100 shifts, and no worked worksheet on pp. 93-97. Clean archival traffic card closure unless additional 4äs/4äg traffic is located."
+  }
+}
