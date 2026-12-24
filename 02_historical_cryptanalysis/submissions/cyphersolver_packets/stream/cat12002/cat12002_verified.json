@@ -1,0 +1,215 @@
+{
+  "catalogue_id": 12002,
+  "title": "German wireless marked \"chif\", four-letter groups, S.M.S. Posen log, 5 November 1916 (4 messages)",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "archive_citation": "NARA, RG 242, T1022, roll 411, frames 707, 720, 722, 731 (NAID 336180363)",
+  "note_on_ship_name": "S.M.S. Posen log (catalogue record notes \"S.M.S. Posen log, 5 November 1916\"); German handwritten radiotelegram logbook pages 95, 108, 110, and 119.",
+  "system_identification": "1916 German Navy Funkspruchverkehrsbuch (FVB) enciphered with the CHIF Geheim-Umsetztafel (separate pos-0 substitution table and pos 1-3 table over German alphabet a-z, ä, ö, ü, β/ß). Ruled out HVB (repeated letters inside 5/49 clean groups) and SKM (3-letter groups).",
+  "message_count": 4,
+  "total_groups": 50,
+  "clean_4char_groups": 49,
+  "overstruck_groups": 1,
+  "total_letters_clean4": 196,
+  "distinct_symbols_clean4": 31,
+  "ic_clean4": 0.03789,
+  "exact_group_repeats": 0,
+  "groups_with_internal_repeat": [
+    "eqäe",
+    "öggy",
+    "gtug",
+    "kirk",
+    "rckr"
+  ],
+  "position_stats": {
+    "pos_0": {
+      "distinct": 22,
+      "ic": 0.04422,
+      "chi2_30": 44.67,
+      "top5": [
+        [
+          "ö",
+          6
+        ],
+        [
+          "b",
+          6
+        ],
+        [
+          "v",
+          3
+        ],
+        [
+          "k",
+          3
+        ],
+        [
+          "n",
+          3
+        ]
+      ]
+    },
+    "pos_1": {
+      "distinct": 25,
+      "ic": 0.02891,
+      "chi2_30": 22.63,
+      "top5": [
+        [
+          "l",
+          4
+        ],
+        [
+          "p",
+          4
+        ],
+        [
+          "ü",
+          3
+        ],
+        [
+          "m",
+          3
+        ],
+        [
+          "r",
+          3
+        ]
+      ]
+    },
+    "pos_2": {
+      "distinct": 20,
+      "ic": 0.06037,
+      "chi2_30": 67.94,
+      "top5": [
+        [
+          "u",
+          7
+        ],
+        [
+          "k",
+          7
+        ],
+        [
+          "ä",
+          5
+        ],
+        [
+          "g",
+          4
+        ],
+        [
+          "m",
+          4
+        ]
+      ]
+    },
+    "pos_3": {
+      "distinct": 20,
+      "ic": 0.04082,
+      "chi2_30": 39.78,
+      "top5": [
+        [
+          "k",
+          5
+        ],
+        [
+          "z",
+          4
+        ],
+        [
+          "e",
+          4
+        ],
+        [
+          "u",
+          4
+        ],
+        [
+          "b",
+          3
+        ]
+      ]
+    }
+  },
+  "periodic_mean_ic_1_to_12": {
+    "1": 0.03789,
+    "2": 0.03703,
+    "3": 0.03522,
+    "4": 0.04358,
+    "5": 0.03663,
+    "6": 0.03417,
+    "7": 0.04082,
+    "8": 0.04605,
+    "9": 0.03646,
+    "10": 0.03573,
+    "11": 0.03825,
+    "12": 0.0424
+  },
+  "primary_sources": [
+    {
+      "frame": 707,
+      "filename": "T1022-0411-00707.tif",
+      "object_id": "336181070",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0411/T1022-0411-00707.tif",
+      "bytes": 44211982,
+      "sha256": "4381de16c8b0dbb34d55f98aec5a63157d8bbc81cd34da3c6a92d2f3bcd63a7c"
+    },
+    {
+      "frame": 720,
+      "filename": "T1022-0411-00720.tif",
+      "object_id": "336181083",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0411/T1022-0411-00720.tif",
+      "bytes": 44324622,
+      "sha256": "45320c80144d52f819f81e07df5ebe3a9f76390830c3bfe7a9736ef6eaed58dc"
+    },
+    {
+      "frame": 722,
+      "filename": "T1022-0411-00722.tif",
+      "object_id": "336181085",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0411/T1022-0411-00722.tif",
+      "bytes": 44324622,
+      "sha256": "c49d51c7bd3a7d6b379044b59b5b564aa49347ef8468325d3d2e81badaf7f4ce"
+    },
+    {
+      "frame": 731,
+      "filename": "T1022-0411-00731.tif",
+      "object_id": "336181094",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0411/T1022-0411-00731.tif",
+      "bytes": 43231494,
+      "sha256": "5453221d54e0d7fe2077f5a227fe9ca2074355c1c1908d24614120286e0c51b8"
+    }
+  ],
+  "escalation_checklist": {
+    "check1_companion_folder_sweep": {
+      "status": "RUN",
+      "notes": "All 4 target frames (707, 720, 722, 731) examined; surrounding messages on those pages are un-marked 3-letter SKM tactical signals. NARA roll 411 holds 757 total frames and likely contains additional CHIF FVB intercepts for future batch extraction."
+    },
+    "check2_digit_perm_120": {
+      "status": "NOT_APPLICABLE",
+      "notes": "Alphabetic 4-letter groups over a 30-symbol German alphabet (a-z, ä, ö, ü, β/ß), not numeric groups."
+    },
+    "check3_block_route_transposition": {
+      "status": "RUN",
+      "notes": "Ran periodic IC sweep (periods 1-12) and position uniformity test (chi2 df=29). Overall IC=0.03789 matches flat random over ~30 symbols (0.0333) rather than German prose (0.0762), ruling out transposition/Vigenere of plaintext. Position 2 shows significant non-uniformity (chi2=67.94, IC=0.06037)."
+    },
+    "check4_sibling_target_lookup": {
+      "status": "RUN",
+      "notes": "Cross-checked solved German naval targets and ww1ciphers.com FVB/HVB/SKM documentation. Identified CHIF explicitly as the FVB general service key; the only published FVB intercepts on ww1ciphers.com (T1022 r1249 ff.0334, 0336; Sept 1916 keys Signal/Sehrohr) lack recoverable codebook tables."
+    },
+    "check5_free_homophone_and_full_corpus": {
+      "status": "RUN",
+      "pages_available": 4,
+      "pages_transcribed": 4,
+      "notes": "All 4/4 catalogued frames transcribed verbatim (50/50 groups: 49 clean 4-char + 1 overstruck 5-char sβlgü). Corpus of 49 clean groups (0 exact repeats) is strictly below unicity for a 4-letter codebook under an unknown CHIF Geheim-Umsetztafel without either the FVB codebook (TNA ADM 137/4387) or a larger roll-411 CHIF corpus."
+    }
+  },
+  "escalation_nomination": {
+    "nominate": true,
+    "priority": "MEDIUM",
+    "hook_type": "companion_archive",
+    "evidence": "Confirmed FVB CHIF 4-letter codebook traffic with strong pos-2 non-uniformity (chi2=67.94, IC=0.06037) and 5/49 internal-repeat groups (ruling out HVB). Mining additional CHIF intercepts from the remaining 753 frames of NARA T1022 roll 411 or consulting TNA ADM 137/4387 (FVB) could bring the system above unicity."
+  },
+  "attribution": "Google Gemini (via Google Antigravity)",
+  "license": "MIT",
+  "distinct_symbols_merged_beta_eszett": 30,
+  "beta_eszett_note": "Transcriptions preserve Greek β (callsign-style stroke, 1x in clean4: βuaw) and German ß (2x in clean4: fßex, ömße) separately (31 raw glyphs; 30 merged)."
+}
