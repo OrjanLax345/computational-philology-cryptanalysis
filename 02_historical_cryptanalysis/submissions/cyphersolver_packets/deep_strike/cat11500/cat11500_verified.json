@@ -1,0 +1,250 @@
+{
+  "catalogue_id": 11500,
+  "title": "General Carlos Fuero, Monterrey, to the Minister of War, part-cipher telegram on the pay of his troops, 1 January 1876",
+  "date": "1876-01-01",
+  "archive_shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11632, PDF p. 24 (red-ink folio 21, pencil 42.)",
+  "primary_source_url": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11632.pdf#page=24",
+  "archive_index_url": "https://memoricamexico.gob.mx/swb/memorica/Cedula?oId=bpf2-X4B3NddnywVtcl4",
+  "pdf_sha256": "76cce7c5e2aad424d148400a14821fbd60908ed4c2101ff46c2fa9354d016439",
+  "pdf_bytes": 18652369,
+  "pdf_pages": 34,
+  "target_pdf_page": 24,
+  "local_scans": [
+    {
+      "file": "SEDENA_AH_XI_481_4_11632.pdf",
+      "bytes": 18652369,
+      "sha256": "76cce7c5e2aad424d148400a14821fbd60908ed4c2101ff46c2fa9354d016439",
+      "url": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11632.pdf"
+    },
+    {
+      "file": "SEDENA_AH_XI_481_4_10846.pdf",
+      "bytes": 12360819,
+      "sha256": "28dba66a5a2d36ea466abc87b739a84f790c783c637d60168d3808030f85f56c",
+      "url": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_10846.pdf"
+    }
+  ],
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "language": "Spanish",
+  "cipher_type_hypothesis": "Static 1-to-2-digit numerical homophonic (or mixed homophonic/codeword) substitution with sharp even-parity (75.0%) and unit-digit 8/4 bias; genuinely sub-unicity on 32 tokens without a second same-key Fuero witness",
+  "header_transcription": {
+    "origin_line": "Depositado en Monterey el 1° de Enero de 1876",
+    "received_line": "Recibido en México el ,, de ,, de 187,,",
+    "time_line": "á las 8 h. ,, min.s de la noche",
+    "addressee": "Ministro de Guerra.",
+    "signature": "C. Fuero.",
+    "folio_marks": {
+      "top_left_pencil": "42.",
+      "top_right_red_ink": "21"
+    }
+  },
+  "plaintext_prefix_spanish": "En nada ha mejorado situacion de estas fuerzas, los pesos once mil que mandó Hacienda el 25, se emplearon en pagar una parte de lo que se debia y se remitió otra pequeña á las fuerzas que se hallan fuera. Ayer",
+  "plaintext_suffix_spanish": "recomiendo mucho se cumpla con lo mandado. Suplico á U ordene se me remitan recursos.",
+  "raw_cipher_verbatim_with_punct": "33. 18 / 44, 28. 71. 4. 98, 28. 7. 71. 4. 28. 20. 38. 8. 33. 89. 4. / 71. 82. 8. 71. 8. 4. 44. 4. 98. 10. 28. 32. 18. 26.",
+  "ciphertext_tokens": [
+    33, 18, 44, 28, 71, 4, 98, 28, 7, 71, 4, 28, 20, 38, 8, 33,
+    89, 4, 71, 82, 8, 71, 8, 4, 44, 4, 98, 10, 28, 32, 18, 26
+  ],
+  "contemporary_pencil_glosses": [
+    {"pos": 1, "token": 33, "gloss": "ll", "ambiguity": "low"},
+    {"pos": 2, "token": 18, "gloss": "e", "ambiguity": "low"},
+    {"pos": 3, "token": 44, "gloss": "g", "ambiguity": "low (compare q)"},
+    {"pos": 4, "token": 28, "gloss": "o", "ambiguity": "low (faint accent mark above: ó)"},
+    {"pos": 5, "token": 71, "gloss": "m", "ambiguity": "medium (m vs n; two arches favor n, three strokes m)"},
+    {"pos": 6, "token": 4, "gloss": "o", "ambiguity": "medium (open upward exit mark: o vs a vs v)"}
+  ],
+  "statistics": {
+    "token_count": 32,
+    "unique_tokens": 16,
+    "min_token": 4,
+    "max_token": 98,
+    "even_token_count": 24,
+    "even_unique_count": 12,
+    "odd_unique_tokens": [7, 33, 71, 89],
+    "ic": 0.0585,
+    "repeated_bigrams": [
+      {"bigram": [4, 98], "count": 2},
+      {"bigram": [71, 4], "count": 2}
+    ],
+    "unit_digit_counts": {"0": 2, "1": 4, "2": 2, "3": 2, "4": 7, "5": 0, "6": 1, "7": 1, "8": 12, "9": 1},
+    "unit_digit_chi2_df9": 38.0,
+    "tens_digit_counts": {"0": 9, "1": 3, "2": 6, "3": 4, "4": 2, "5": 0, "6": 0, "7": 4, "8": 2, "9": 2},
+    "tens_digit_chi2_df9": 21.12,
+    "repeat_distances": [2, 2, 3, 4, 4, 5, 5, 6, 6, 7, 9, 15, 17, 20, 22, 29],
+    "repeat_distance_gcd": 1
+  },
+  "deep_analysis_summary": {
+    "extreme_contrast_pencil_check": "Confirmed zero hidden or erased pencil marks above tokens 7-32; glosses stop cleanly at token 6 right before 98.",
+    "periodicity_check": "Even-parity (24/32) and unit-8/4 spike persist across all positional residues mod 2, 3, 4, 5, ruling out polyalphabetic/running-key shifts.",
+    "sibling_keys_tested": [
+      "corona1871", "corella1872", "garciaguerra1871", "diezgutierrez1878",
+      "diezgutierrez1878b", "patino1878", "canales1878", "charles1878",
+      "trevino1878", "trevino1878b", "trevino1879", "enriquez1879", "mierteran1879"
+    ],
+    "sibling_sweep_max_crib_hits": 2,
+    "cat11478_ceballos_check": {
+      "shelfmark": "AHSEDENA XI/481.4/10846, PDF p. 37-39 (9 April 1876)",
+      "observed_number_range": "3..25",
+      "compatible_with_cat11500": false,
+      "notes": "Alphabet-index range 3..25 (tokens 3,6,8,10,13,15,17,19,20,21,23,24,25), disjoint from Cat #11500's 4..98 even/unit-8 structure."
+    },
+    "modular_affine_sweep": "0 hits across (a*x+b) mod M (M=25..44, normal and digit-reversed, 9 Spanish alphabet variants).",
+    "positive_control_calibration": {
+      "mono_29tok_score": 4.26,
+      "homo_29tok_5letters_score": 12.12,
+      "homo_29tok_exact_plaintext_recovered": true
+    },
+    "pure_spanish_trie_and_grid_models": {
+      "mono_anchored_llego_free_71_4": {"parses": 3692, "top_score": -42.39, "verdict": "nonsense"},
+      "mono_anchored_llego_71_m": {"parses": 0, "verdict": "zero_parses"},
+      "mono_anchored_llego_71_n": {"parses": 1231, "top_score": -36.95, "verdict": "nonsense"},
+      "homo_le4_71_m_4_o": {"parses": 12003, "top_score": -23.61, "verdict": "nonsense"},
+      "homo_le4_71_n_4_o": {"parses": 11565, "top_score": -15.54, "verdict": "nonsense"},
+      "column8_vowels_125_combos": {"parses_found_in_combos": 28, "top_score": -0.96, "verdict": "nonsense"},
+      "null_or_separator_4_or_8": {"del_4_top_score": 2.84, "del_8_parses": 0, "verdict": "nonsense"},
+      "mixed_1_and_2char_syllables": {"top_score": 6.41, "verdict": "overfit_nonsense"},
+      "one_slip_tolerant_28_positions": {"top_score_homo_m": -2.32, "top_score_homo_n": -3.85, "verdict": "nonsense"},
+      "independent_key_shift_after_llego": {"parses": 378, "top_score": -4.42, "verdict": "nonsense"},
+      "three_row_10col_table_sa": {"best_avg_quad": -9.87, "verdict": "nonsense"}
+    }
+  },
+  "companion_ramirez_1876": {
+    "status": "SOLVED_COMPANION_IN_SAME_DOSSIER",
+    "sender": "Teniente Coronel Francisco M. Ramírez (Tula, Tamaulipas)",
+    "recipient": "C. Ministro de Guerra (Ignacio Mejía, Mexico City)",
+    "archive_shelfmark": "AHSEDENA, Fondo Operaciones Militares, exp. XI/481.4/11632, PDF pp. 4, 9, 18-19",
+    "cipher_system": "Arbitrary 1-99 monoalphabetic substitution (25 core letters; ll encoded as double 4,4 rather than a single digraph)",
+    "key_file": "ramirez1876_key.tsv",
+    "total_tokens": 692,
+    "unique_tokens": 37,
+    "core25_coverage_tokens": 676,
+    "core25_coverage_ratio": 0.9769,
+    "disjointness_from_cat11500": {
+      "cat11500_pencil_gloss_agreements": 0,
+      "cat11500_pencil_gloss_checked": 6,
+      "direct_conflicts": {
+        "18": {"ramirez": "y", "fuero_gloss": "e"},
+        "44": {"ramirez": "v", "fuero_gloss": "g"},
+        "4": {"ramirez": "l", "fuero_gloss": "o/a/v"}
+      },
+      "absent_from_ramirez_key": [33, 28, 71],
+      "ll_encoding_difference": "Ramirez encodes ll as 4,4 (gavillas, llego, alla); Fuero encodes ll as single digraph 33."
+    },
+    "telegrams": [
+      {
+        "id": "ramirez_p04",
+        "pdf_pages": [4],
+        "red_folio": "3",
+        "date": "1876-01-03",
+        "token_count": 155,
+        "tokens": [
+          13,83,22,81,12,9,81,17,72,1,9,14,81,13,94,38,72,
+          83,72,38,61,17,81,13,15,1,83,83,17,4,96,13,8,4,83,9,
+          38,81,17,83,13,72,83,61,81,5,83,12,17,96,72,81,12,72,
+          82,4,43,13,14,96,72,81,44,96,96,49,96,5,86,12,
+          1,17,96,12,83,5,81,4,1,9,38,81,17,4,81,9,96,4,15,
+          1,83,72,83,5,81,49,96,9,83,16,18,81,83,13,22,83,
+          12,81,13,1,13,81,12,72,83,17,83,13,22,81,12,15,1,
+          83,83,4,72,81,10,68,17,61,81,83,13,22,12,81,44,
+          96,5,4,83,96,4,4,96,96,4,61,81,96,15,1,38
+        ],
+        "raw_core_decode": "seporconductosfidedignosqueenlasñlecionesdegobernadord[82]l[43]stadovaahab[86]runarebolucionlocalquedebohace[16]yoesperosusordenesporqueeldom[68]ngoesprovableallaalgoaqui",
+        "normalized_spanish": "Sé por conductos fidedignos que en las elecciones de gobernador del estado va a haber una revolución local; qué debo hacer, yo espero sus órdenes porque el domingo es probable haya algo aquí.",
+        "english_summary": "I know from reliable sources that during the state gubernatorial elections there will be a local uprising; what should I do? I await your orders because on Sunday something is likely to happen here."
+      },
+      {
+        "id": "ramirez_p09",
+        "pdf_pages": [9],
+        "red_folio": "8",
+        "date": "1876-03-17",
+        "token_count": 108,
+        "tokens": [
+          17,81,9,96,5,83,72,1,72,96,15,1,83,10,96,8,96,
+          17,96,13,83,12,83,1,17,83,17,61,96,44,38,4,4,
+          96,13,72,83,10,96,12,14,38,17,83,13,83,17,
+          49,96,9,38,83,17,72,96,5,1,83,17,96,44,38,13,
+          14,96,13,96,4,61,81,83,13,14,96,17,81,9,49,83,
+          96,38,10,22,83,72,38,12,4,81,12,83,13,22,
+          81,17,72,81,72,83,45,1,83,17,83,20,38,14,
+          81
+        ],
+        "raw_core_decode": "nocabedudaquemañanasereunengavillasdemartinesenhaciendabuenavistasalgoestanocheaimpedirlorespondode[45]uenexito",
+        "normalized_spanish": "No cabe duda que mañana se reúnen gavillas de Martínez en hacienda Buenavista; salgo esta noche a impedirlo, respondo de buen éxito.",
+        "english_summary": "There is no doubt that tomorrow bands of Martinez are gathering at Hacienda Buenavista; I leave tonight to prevent it and vouch for a successful outcome."
+      },
+      {
+        "id": "ramirez_p18_19",
+        "pdf_pages": [18, 19],
+        "red_folio": "17",
+        "date": "1876-04-30",
+        "token_count": 429,
+        "tokens": [
+          83,4,48,83,38,17,14,38,13,83,38,13,4,4,83,61,
+          81,96,44,38,9,14,81,12,38,96,4,38,9,83,17,12,
+          38,96,72,81,72,38,96,2,61,1,14,38,83,12,12,
+          83,2,72,83,10,96,14,96,10,81,12,81,13,14,1,
+          44,41,9,81,17,94,43,12,83,17,9,38,96,9,81,
+          17,81,83,17,83,12,96,4,72,38,96,2,14,12,96,
+          27,81,96,12,10,96,10,83,17,14,81,18,22,96,12,
+          15,1,83,38,61,17,81,12,81,83,4,17,1,10,83,12,
+          81,72,38,9,83,47,96,96,22,81,17,83,12,13,93,96,
+          9,96,5,83,13,96,72,83,13,15,4,83,44,96,72,
+          81,13,72,83,4,96,61,1,96,13,14,83,9,96,9,1,
+          83,15,14,96,15,1,83,13,83,22,12,12,81,17,9,38,
+          96,12,96,17,83,17,13,96,17,4,1,38,13,1,17,14,
+          12,96,17,4,96,12,14,83,96,4,96,12,83,81,12,
+          83,83,15,1,38,44,81,9,96,17,49,96,72,84,83,
+          83,96,12,12,84,96,61,96,27,96,9,81,5,81,5,83,
+          12,94,14,13,38,61,1,83,18,10,96,14,38,96,
+          13,94,83,12,17,96,12,72,83,2,96,18,83,12,
+          10,96,17,72,83,83,13,22,4,8,1,12,96,72,81,
+          12,83,13,15,1,83,44,38,61,38,4,83,17,22,
+          1,17,14,81,13,22,81,12,72,81,17,72,83,72,
+          83,48,83,22,96,13,96,12,83,4,96,12,10,
+          96,10,83,17,14,81,22,96,12,96,22,12,83,
+          49,83,17,72,83,12,4,81,14,81,72,81,31,
+          4,81,13,22,1,83,5,4,81,13,22,38,72,
+          83,17,94,1,83,12,2,96,10,96,8,96,17,
+          96,13,96,4,61,81,22,96,12,96,10,81,12,
+          83,4,81,13,72,81,17,72,83,83,13,14,96,
+          12,93,1,17,38,81,17,72,83,13,1,5,4,83,44,
+          96,72,81,13
+        ],
+        "raw_core_decode": "el[48]eintiseisllegoavictorialicenriadodiazgutierrezdematamorostuv[41]conf[43]renciaconoeneraldiaztrajoarmamentoyparqueignoroelnumerodice[47]aaponers[93]acabesadesqlevadosdelaguastecacueqtaqueseprronciaranensanluisuntranlartealareoreequivocanhad[84]eearr[84]agajacoboberftsigueymatiasfernardezayermandeesplñuradoresquevigilenpuntospordondede[48]epasarelarmamentoparaprehenderlotodo[31]lospueblospidenfuerzamañanasalgoparamorelosdondeestar[93]uniondesublevados",
+        "normalized_spanish": "El veintiséis llegó a Victoria Licenciado Díaz Gutiérrez de Matamoros, tuvo conferencia con General Díaz, trajo armamento y parque, ignoro el número; dice va a ponerse a cabeza de sublevados de la Huasteca; cuenta que se pronunciarán en San Luis [nombres garbled/parciales: ... Arriaga, Jacobo ..., Matías Fernández]. Ayer mandé exploradores que vigilen puntos por donde debe pasar el armamento para aprehenderlo. Todos los pueblos piden fuerza. Mañana salgo para Morelos donde está reunión de sublevados.",
+        "english_summary": "On the 26th Lic. Diaz Gutierrez arrived at Ciudad Victoria from Matamoros after conferring with General Diaz, bringing arms and ammunition in unknown quantity; he says he will lead insurgents in the Huasteca and reports planned uprisings in San Luis (naming Arriaga, Jacobo ..., Matias Fernandez among others). Yesterday I sent scouts to watch the routes where the arms must pass to seize them. All the towns request troops. Tomorrow I leave for Morelos where insurgents are gathering."
+      }
+    ]
+  },
+  "escalation_checklist": {
+    "check1_companion_folder_sweep": {
+      "status": "RUN",
+      "notes": "All 34 pages of exp. XI/481.4/11632 inspected; all 3 companion numerical telegrams by Lt. Col. Francisco M. Ramirez (p04, p09, p18-19; 692 tokens) fully transcribed and solved, proving a completely disjoint 1-99 monoalphabetic key (0/6 agreement with Fuero's pencil glosses). Checked Cat #11478 (exp. XI/481.4/10846, p. 37-39, Ceballos, 9 Apr 1876): uses numbers 3..25, disjoint from Cat #11500."
+    },
+    "check2_digit_perm_120": {
+      "status": "RUN",
+      "notes": "Tested normal and digit-reversed 2-digit tokens across all 100 additive shifts against 13 Mexican 1871-1879 keys, plus exhaustive affine/modular laws (a*x+b) mod M (M=25..44) over 9 Spanish alphabet variants: 0 solutions."
+    },
+    "check3_block_route_transposition": {
+      "status": "RUN",
+      "notes": "Verified static period-1 reading order from in-place contemporary pencil glosses (tokens 1-6 'll e g o ...') and persistent even-parity/unit-8 bias across all positional residues mod 2, 3, 4, 5 (repeat gcd=1)."
+    },
+    "check4_sibling_target_lookup": {
+      "status": "RUN",
+      "notes": "Tested 13 solved Mexican 1871-1879 keys (corona1871, corella1872, garciaguerra1871, diezgutierrez1878, diezgutierrez1878b, patino1878, canales1878, charles1878, trevino1878, trevino1878b, trevino1879, enriquez1879, mierteran1879) directly, digit-reversed, and across all 100 additive shifts: max 2/4 crib hits, 0 solutions."
+    },
+    "check5_free_homophone_and_full_corpus": {
+      "status": "RUN",
+      "pages_available": 4,
+      "pages_transcribed": 4,
+      "notes": "All 4 numerical telegrams in exp. XI/481.4/11632 (Fuero p24 + Ramirez p04, p09, p18-19) are 100% transcribed. Calibrated pure-Spanish 14,210-word trie beam search (recovering synthetic 29-token mono/homophonic controls at scores +4.26/+12.12) yields no grammatical Spanish on Cat #11500 across monoalphabetic, homophonic, 3-row x 10-col tables, column-8 vowels (125 combos), null/separator (4 or 8), mixed 1+2-char syllables, 1-slip tolerance, and key-shift models. Cat #11500 is genuinely sub-unicity on 32 tokens without an external same-key Fuero witness."
+    }
+  },
+  "escalation_nomination": {
+    "nominate": false,
+    "priority": "NONE",
+    "hook_type": "companion_archive",
+    "evidence": "All internal dossier, sibling-key, mathematical, and calibrated unicity attacks exhausted on the 32-token Fuero passage (while all 3 companion Ramirez telegrams in exp. 11632 were fully solved and proved key-disjoint). Breaking Cat #11500 requires locating an additional 1875-1876 Carlos Fuero numerical telegram in another AHSEDENA file."
+  },
+  "ai_attribution": "Transcription, statistical cryptanalysis, positive-control calibration, and companion Ramirez decryption assisted by Google Gemini (via Google Antigravity); primary archival scans owned by AHSEDENA / Memórica México (linked, not redistributed).",
+  "license": "MIT"
+}

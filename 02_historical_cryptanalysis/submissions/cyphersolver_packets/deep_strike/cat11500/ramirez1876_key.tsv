@@ -1,0 +1,38 @@
+code	plain	status	count	evidence
+1	u	core	31	p04 conductos/que/revolucion/sus/porque/aqui; p09 duda/reunen/buenavista/buen; p18-19 gutierrez/tuvo/numero/guasteca/luis/pueblos/fuerza/reunion
+2	z	core	5	p18-19 diaz/gutierrez/fernandez/fuerza
+4	l	core	35	p04 las/elecciones/del/local/el/probable/alla/algo; p09 gavillas/salgo/impedirlo; p18-19 el/llego/licenciado/general/numero/sublevados/guasteca/luis/vigilen/pueblos/morelos
+5	b	core	12	p04 gobernador/haber/rebolucion/debo/probable; p09 cabe/buenavista; p18-19 cabesa/jacobo/pueblos/sublevados
+8	ñ	core	4	p04 slip in eleciones (8 for 83); p09 mañana; p18-19 mañana; split 8-1 for 81 in espl(8-1)radores
+9	c	core	21	p04 conductos/elecciones/rebolucion/local/hacer; p09 cabe/hacienda/noche; p18-19 victoria/licenciado/conferencia/con/dice/cabesa/guasteca/cuenta/pronunciaran/jacobo
+10	m	core	15	p04 domingo; p09 mañana/martines/impedirlo; p18-19 matamoros/armamento/numero/matias/mande/mañana/morelos
+12	r	core	51	p04 por/gobernador/haber/revolucion/espero/ordenes/porque/probable; p09 reunen/martines/impedirlo/respondo; p18-19 victoria/gutierrez/matamoros/conferencia/general/trajo/armamento/parque/ignoro/numero/ponerse/pronunciaran/fernandez/ayer/esploradores/pasar/prehenderlo/fuerza/morelos/reunion
+13	s	core	42	p04 se/conductos/fidedignos/las/elecciones/estado/espero/sus/ordenes/es; p09 se/gavillas/martines/buenavista/salgo/esta/respondo; p18-19 veintiseis/matamoros/ponerse/cabesa/sublevados/guasteca/se/san/luis/matias/esploradores/puntos/pasar/pueblos/salgo/morelos/esta
+14	t	core	23	p04 conductos/estado; p09 martines/buenavista/esta/exito; p18-19 veintiseis/victoria/gutierrez/matamoros/tuvo/trajo/armamento/guasteca/cuenta/matias/puntos/todo/esta
+15	q	core	11	p04 que/porque/aqui; p09 que; p18-19 parque/que/equivocan (also clerk slip for u in sublevados/cuenta)
+17	n	core	49	p04 conductos/fidedignos/en/elecciones/gobernador/una/revolucion/ordenes/domingo; p09 no/mañana/reunen/martines/en/hacienda/buenavista/noche/respondo/buen; p18-19 veintiseis/licenciado/conferencia/con/general/armamento/ignoro/numero/ponerse/pronunciaran/en/san/fernandez/mande/vigilen/puntos/donde/prehenderlo/piden/mañana/reunion
+18	y	core	4	p04 yo; p18-19 armamento y parque / y matias / ayer
+20	x	core	1	p09 exito
+22	p	core	18	p04 por/espero/porque/probable; p09 impedirlo/respondo; p18-19 parque/ponerse/pronunciaran/esploradores/puntos/por/pasar/para/prehenderlo/pueblos/piden
+27	j	core	2	p18-19 trajo/jacobo
+38	i	core	34	p04 fidedignos/elecciones/revolucion/aqui; p09 gavillas/martines/hacienda/buenavista/impedirlo/exito; p18-19 veintiseis/victoria/licenciado/diaz/gutierrez/conferencia/ignoro/dice/pronunciaran/luis/equivocan/matias/vigilen/piden/reunion
+44	v	core	10	p04 va/provable; p09 gavillas/buenavista; p18-19 victoria/tuvo/sublevados/equivocan/vigilen
+49	h	core	6	p04 haber/hacer; p09 hacienda/noche; p18-19 prehenderlo
+61	g	core	14	p04 fidedignos/gobernador/domingo/algo; p09 gavillas/salgo; p18-19 llego/gutierrez/ignoro/guasteca/arriaga/sigue/vigilen/salgo
+72	d	core	39	p04 conductos/fidedignos/de/gobernador/del/estado/debo/ordenes/domingo; p09 duda/de/hacienda/impedirlo/respondo; p18-19 licenciado/diaz/de/dice/sublevados/fernandez/mande/esploradores/donde/debe/prehenderlo/todos/piden
+81	o	core	63	p04 por/conductos/fidedignos/elecciones/gobernador/estado/revolucion/local/debo/yo/espero/ordenes/porque/domingo/probable/algo; p09 no/salgo/noche/impedirlo/respondo/exito; p18-19 llego/victoria/licenciado/matamoros/conferencia/con/trajo/armamento/ignoro/numero/ponerse/sublevados/pronunciaran/jacobo/esploradores/puntos/por/donde/prehenderlo/todos/los/pueblos/salgo/morelos/reunion
+83	e	core	95	p04 se/fidedignos/que/en/elecciones/de/gobernador/revolucion/debo/hacer/espero/ordenes/porque/el/es/probable; p09 cabe/que/se/reunen/de/martines/en/hacienda/buenavista/esta/noche/impedirlo/respondo/buen/exito; p18-19 el/veintiseis/llego/licenciado/gutierrez/de/conferencia/general/armamento/parque/numero/dice/cabesa/sublevados/guasteca/se/en/fernandez/ayer/mande/esploradores/que/vigilen/donde/debe/prehenderlo/pueblos/piden/fuerza/morelos
+94	f	core	5	p04 fidedignos; p18-19 conferencia/fernandez/fuerza
+96	a	core	86	p04 las/gobernador/estado/va/a/haber/una/local/hacer/probable/alla/algo/aqui; p09 cabe/duda/mañana/gavillas/martines/hacienda/buenavista/salgo/esta/a; p18-19 a/victoria/licenciado/diaz/matamoros/conferencia/general/trajo/armamento/parque/a/cabesa/sublevados/guasteca/cuenta/pronunciaran/san/arriaga/jacobo/matias/fernandez/ayer/mande/esploradores/pasar/para/fuerza/mañana/salgo/morelos/esta
+16	r	slip	1	p04 hace[16] for hacer (16 written for 12)
+31	s	slip	1	p19 todo[31] for todos (31 digit-transposed for 13)
+41	o	slip	1	p18 tuv[41] for tuvo (41 written for 81)
+43	e	slip	2	p04 [43]stado; p18 conf[43]rencia (43 written for 83)
+45	b	slip	1	p09 [45]uen for buen (45 written for 5)
+47	v	slip	1	p18 [47]a for va (47 written for 44)
+48	v/b	variant	2	p18 [48]eintiseis; p19 de[48]e (consistent v/b variant alongside 44/5)
+68	i	slip	1	p04 dom[68]ngo (68 written for 38)
+82	e	slip	1	p04 d[82]l (82 written for 83)
+84	i	variant	2	p18 had[84]e / earr[84]aga (Arriaga; 84 written for 38)
+86	e	slip	1	p04 hab[86]r (86 written for 83)
+93	e	slip	2	p18 poners[93]; p19 r[93]union (93 written for 83)
