@@ -1,0 +1,35 @@
+occ_id	line_no	pos_in_line	raw_ink	code_group	suffix	d0	d1	d2	d3	d4	d1_in_1_6	d1d2d3_mod3	d0d2d4_mod3	prev_clear	next_clear	notes
+G01	3	2	52294-	52294		5	2	2	9	4	1	1	2	Elvas -	- que	curved d2 (not 7)
+G02	3	4	72386	72386		7	2	3	8	6	1	1	1	que	(line break)	clear
+G03	4	1	71936	71936		7	1	9	3	6	1	1	1	(line break)	(next group)	clear
+G04	4	2	83730	83730		8	3	7	3	0	1	1	0	(prev group)	(next group)	clear
+G05	4	3	54573	54573		5	4	5	7	3	1	1	1	(prev group)	(line break)	5457* pair with G34 (54574)
+G06	5	1	43346	43346		4	3	3	4	6	1	1	1	(line break)	mas	clear
+G07	5	3	11358	11358		1	1	3	5	8	1	0	0	mas	VEx.a	d1d2d3%3==0 (violates mode 1)
+G08	6	1	22082	22082		2	2	0	8	2	1	1	1	VEx.a	(next group)	clear
+G09	6	2	21199	21199		2	1	1	9	9	1	2	0	(prev group)	(next group)	211* prefix with G33; d1d2d3%3==2
+G10	6	3	13759s	13759	s	1	3	7	5	9	1	0	2	(prev group)	que	trailing cursive s (comma?); d1d2d3%3==0
+G11	7	2	24331s	24331	s	2	4	3	3	1	1	1	0	que	(next group)	trailing cursive s (comma?)
+G12	7	3	31419	31419		3	1	4	1	9	1	0	1	(prev group)	(next group)	d1d2d3%3==0
+G13	7	4	32866	32866		3	2	8	6	6	1	1	2	(prev group)	(line break)	clear
+G14	8	1	26350	26350		2	6	3	5	0	1	2	2	(line break)	(next group)	d1d2d3%3==2
+G15	8	2	54174	54174		5	4	1	7	4	1	0	1	(prev group)	(next group)	behind watermark Museu da; d1d2d3%3==0
+G16	8	3	71437	71437		7	1	4	3	7	1	2	0	(prev group)	(line break)	clear
+G17	9	1	56717.	56717	.	5	6	7	1	7	1	2	1	(line break)	Esta	period after group; d1d2d3%3==2
+G18	9	3	46134	46134		4	6	1	3	4	1	1	0	Esta	é	behind watermark da Republica; 4613* cluster
+G19	9	5	54961	54961		5	4	9	6	1	1	1	0	é	dignando-se	clear
+G20	10	4	24726	24726		2	4	7	2	6	1	1	0	responder	(line break)	clear
+G21	11	1	36101	36101		3	6	1	0	1	1	1	2	(line break)	(next group)	tiny stray ink dot after final 1
+G22	11	2	95718	95718		9	5	7	1	8	1	1	0	(prev group)	(next group)	clear
+G23	11	3	81641	81641		8	1	6	4	1	1	2	0	(prev group)	ou	d1d2d3%3==2
+G24	12	1	46132	46132		4	6	1	3	2	1	1	1	ou	caso	4613* cluster with G18 & G25
+G25	12	4	04613.	04613	.	0	4	6	1	3	1	2	0	VEx	(next group)	sole d0=0; 4613 shifted right 1 digit; d1d2d3%3==2
+G26	12	5	75414	75414		7	5	4	1	4	1	1	0	(prev group)	(line break)	clear
+G27	13	1	85443	85443		8	5	4	4	3	1	1	0	(line break)	fica	clear
+G28	13	3	11034	11034		1	1	0	3	4	1	1	2	fica	(next group)	clear
+G29	13	4	12147	12147		1	2	1	4	7	1	1	0	(prev group)	se	paper speck before group
+G30	14	2	84596	84596		8	4	5	9	6	1	0	1	se	(next group)	d1d2d3%3==0
+G31	14	3	74962s	74962	s	7	4	9	6	2	1	1	0	(prev group)	(next group)	clear cursive plural s
+G32	14	4	15832	15832		1	5	8	3	2	1	1	2	(prev group)	na	clear
+G33	15	4	21154	21154		2	1	1	5	4	1	1	1	que	(next group)	211* prefix with G09
+G34	15	5	54574	54574		5	4	5	7	4	1	1	2	(prev group)	(end)	5457* pair with G05 (54573)

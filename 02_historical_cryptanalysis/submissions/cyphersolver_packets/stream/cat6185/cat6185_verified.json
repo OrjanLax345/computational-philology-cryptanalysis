@@ -1,0 +1,67 @@
+{
+  "catalogue_id": 6185,
+  "title": "Urgent cipher telegram from Estremoz, Sidónio Pais archive",
+  "date": "Undated, probably 1918",
+  "correspondents": "Comandante de Cavalaria 1 (Estremoz) -> unidentified recipient (Presidency of the Republic)",
+  "shelfmark": "Museu da Presidência da República, PT/MPR/ASP/CX028/0032, record 132464, representation 32665, file 207104",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "cipher_type": "five_digit_numeric_codebook_with_clear_portuguese_and_inflections",
+  "sources": [
+    {
+      "filename": "mpr_132464_207104.jpg",
+      "record_id": 132464,
+      "representation_id": 32665,
+      "file_id": 207104,
+      "original_tiff": "mpr_apsp_cx028_doc032_001.tif",
+      "original_tiff_bytes": 44594400,
+      "original_tiff_md5": "6C3C55C1EAE1C9CC9BA196494B635763",
+      "width": 2048,
+      "height": 2603,
+      "bytes": 552359,
+      "sha256": "eb3cb5d26e23aeb0bad0c8c73931e7b8fbe630b3e2ba9ca61ff5c2b239addf91"
+    }
+  ],
+  "reproduced_in_replay": {
+    "total_occurrences": 34,
+    "total_distinct": 34,
+    "min_group": "04613",
+    "max_group": "95718",
+    "suffix_s_count": 3,
+    "digit_counts_by_pos": [
+      [1, 5, 6, 3, 3, 6, 0, 5, 4, 1],
+      [0, 8, 5, 3, 9, 4, 5, 0, 0, 0],
+      [2, 7, 1, 5, 4, 3, 2, 5, 2, 3],
+      [1, 5, 1, 8, 4, 4, 3, 3, 2, 3],
+      [2, 4, 4, 3, 7, 0, 6, 3, 2, 3]
+    ],
+    "chi2_by_pos": [12.4706, 30.7059, 8.9412, 11.2941, 10.7059],
+    "d0_missing": ["6"],
+    "d1_missing": ["0", "7", "8", "9"],
+    "d4_missing": ["5"],
+    "d1_in_1_6_count": 34,
+    "d1_in_1_6_p_raw": 2.865118e-08,
+    "d1_in_1_6_p_bonf_1050": 3.008374e-05,
+    "d1d2d3_mod3": {"0": 5, "1": 23, "2": 6},
+    "d1d2d3_mod3_eq1_p_raw": 4.512098e-05,
+    "d0d2d4_mod3": {"0": 15, "1": 11, "2": 8},
+    "sub4_clusters": {
+      "4613": ["46134", "46132", "04613"],
+      "5457": ["54573", "54574"]
+    },
+    "pref3_clusters": {
+      "211": ["21199", "21154"],
+      "461": ["46134", "46132"],
+      "545": ["54573", "54574"]
+    },
+    "zeros_in_d0": 1,
+    "sole_d0_zero_group": "04613"
+  },
+  "additional_exploratory_sweeps": {
+    "sibling_archive_overlap": "0 exact 5-digit group overlaps against MPR Évora 1927 (cat11659: 70 occurrences / 61 unique), Afonso Costa 1921 (cat4538: 42 occurrences / 33 distinct), and cat4537 (19 distinct).",
+    "family_comparison": "Shares restricted 2nd-digit band with MPR Évora 1927 (cat11659: d1 in {2, 3, 4, 5}, 61/61 unique / 70/70 occurrences), distinct from 1913 Évora/Beja/Santarém (4th digit d3 in {2..5}) and 1921 Afonso Costa (cat4538: (d0+d2+d4)%3==0).",
+    "exhaustive_linear_checksums": "No exact zero-defect linear checksum w·d ≡ r (mod m) found across w in {0,1,2}^5 mod 3 or {0,1,-1}^5 mod {4,5,7,9,10,11}.",
+    "bonferroni_note_d1d2d3": "(d1+d2+d3)%3==1 holds for 23/34 (raw P=4.512e-5); Bonferroni-adjusted over 120 tested 3-digit mod-3 linear forms gives P_adj≈5.41e-3 (secondary anomaly only, 11 clear-ink violators).",
+    "cx028_bracketing": "Neighboring ASP/CX028 records 132459 (0030: 1918-01-27) and 132462 (0031: 1918-05-06) support the 1918 box dating."
+  },
+  "attribution": "Google Gemini (via Google Antigravity)"
+}
