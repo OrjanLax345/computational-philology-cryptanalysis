@@ -1,0 +1,156 @@
+{
+  "catalogue_id": 12188,
+  "title": "\"Tiburcio\", Durango, to General Mariano Escobedo, four lines in figures and signs, October 1879",
+  "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/14609, vol. 19, PDF pp. 89-94 (cipher p. 94)",
+  "source_url": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_14609_19.pdf#page=94",
+  "source_pdf_sha256": "3332d4fd66cee070008df29a02c75a78fa3045e6345eb00625e4c7310bee693c",
+  "source_pdf_bytes": 44691213,
+  "source_pdf_total_pages": 375,
+  "date": "1879-10-28",
+  "origin": "Durango",
+  "sender": "\"Tiburcio\" (surname not given)",
+  "recipient": "General Mariano Escobedo",
+  "language": "Spanish",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "clear_text_frame": {
+    "intro": "... Vaya de crónica p.a que V. se ría.",
+    "outro": "Olvidaba decir á V. que es buena la firma del Sr. D. Luis G. Fontoura - Durango. Digame V. si puedo tomar una aceptacion de D. Benito S. Ardila. ... Sea V. feliz y mande á su amigo afmo. - Tiburcio"
+  },
+  "cipher_words": [
+    ["*", "99", "∧", "10", "33", "17", "70", "×"],
+    ["55", "69"],
+    ["53", "35", "72", "11", "42", "92", "34"],
+    ["64", "88", "58", "97", "67", "77", "36"],
+    ["55", "*"],
+    ["%", "25", "✗", "48", "73", "×", "88", "89", "34"],
+    ["13", "84", "59", "♁"],
+    ["55", "86"],
+    ["44", "90", "43", "×", "16", "#", "29"],
+    ["*", "=", "✗", "17", "40", "53"],
+    ["86", "28", "76", "67"],
+    ["H", "÷", "φ", "30", "70", "⊙", "♁", "∧", "15", "∩"]
+  ],
+  "paleographic_notes": [
+    "Reconciled 68-unit count: the three diagonal slashes '/' preceding words 4, 7, and 10 in some transcripts are trailing commas wrapped from the ends of lines 1, 2, and 3 (visually verified on 5x crops p094_l1..l4_5x.png).",
+    "Symbol '✗' (word 6 pos 3, word 10 pos 3): crossed circle/dot glyph visually distinct from plain multiplication cross '×' (words 1, 6, 9) and asterisk '*' (words 1, 5, 10).",
+    "Digits '5' vs '3': flat top bars checked at 5x zoom across '55', '53', '35', '58', '59', '15' vs curved '3' in '33', '34', '35', '36', '43', '73', '30'.",
+    "Symbol '♁' (word 7 end, word 12 pos 7): consistent inverted cross over circle (Earth/orb sign). Word 12 carries 7 distinct special/letter signs: H, ÷, φ, ⊙, ♁, ∧, ∩."
+  ],
+  "statistics": {
+    "total_tokens": 68,
+    "word_count": 12,
+    "word_lengths": [8, 2, 7, 7, 2, 9, 4, 2, 7, 6, 4, 10],
+    "unique_tokens": 52,
+    "numeric_tokens": 48,
+    "unique_numeric": 39,
+    "symbol_tokens": 20,
+    "unique_symbols": 13,
+    "symbol_alphabet": ["#", "%", "*", "=", "H", "×", "÷", "φ", "∧", "∩", "⊙", "♁", "✗"],
+    "index_of_coincidence": 0.008341,
+    "repeated_tokens": {
+      "*": 3,
+      "17": 2,
+      "34": 2,
+      "53": 2,
+      "55": 3,
+      "67": 2,
+      "70": 2,
+      "86": 2,
+      "88": 2,
+      "×": 3,
+      "∧": 2,
+      "♁": 2,
+      "✗": 2
+    },
+    "numeric_min": 10,
+    "numeric_max": 99,
+    "double_digits_unique": ["11", "33", "44", "55", "77", "88", "99"],
+    "double_digits_occurrences": 10,
+    "double_digits_binom_p": 0.018747,
+    "tens_counts": {
+      "1": 7,
+      "2": 3,
+      "3": 6,
+      "4": 5,
+      "5": 7,
+      "6": 4,
+      "7": 6,
+      "8": 6,
+      "9": 4
+    },
+    "ones_counts": {
+      "0": 6,
+      "1": 1,
+      "2": 3,
+      "3": 6,
+      "4": 5,
+      "5": 6,
+      "6": 5,
+      "7": 6,
+      "8": 5,
+      "9": 5
+    },
+    "tens_chi2_df8": 3.0,
+    "ones_chi2_df9": 4.9167,
+    "two_letter_word_initial_triple_p_analytic": 5.986112e-05,
+    "word12_symbols_fisher_p_raw": 0.005129,
+    "word12_symbols_fisher_p_bonf12": 0.061542
+  },
+  "statistical_interpretation": {
+    "homophonic_alphabet_estimate": "52 unique symbols in 68 draws (IC = 0.008341) matches uniform sampling from a ~100-120-symbol homophonic nomenclator (E[unique | M=100] = 49.51, E[unique | M=120] = 52.07).",
+    "two_letter_word_anchor": "All three 2-unit words start with '55' (55 69, 55 *, 55 86); exact multiset permutation p = 5.99e-5 (MC 13/200,000 = 6.50e-5), strongly indicating a high-frequency Spanish 2-letter consonant initial such as d- (de/da/di), s- (se/su/si), or l- (la/lo/le).",
+    "suggestive_non_significant_notes": "Word 12 carries 7/10 non-numeric symbols vs 13/58 in words 1-11 (Fisher p_raw = 0.0051, Bonferroni x12 = 0.0615 — suggestive only). Double-digit occurrences are 10/48 vs 10% expected (binomial p = 0.0187 — unadjusted, suggestive only)."
+  },
+  "unsearched_companion_volumes_live": {
+    "SEDENA_AH_XI_481_4_14609_25.pdf": {"http_status": 200, "bytes": 18232101},
+    "SEDENA_AH_XI_481_4_14609_26.pdf": {"http_status": 200, "bytes": 18637823},
+    "SEDENA_AH_XI_481_4_14609_27.pdf": {"http_status": 200, "bytes": 21145999}
+  },
+  "mexican_1871_1879_keys_swept": [
+    "ramirez1876_key.tsv",
+    "corella1872_key.tsv",
+    "corona1871_key.tsv",
+    "diezgutierrez1878_key.tsv",
+    "diezgutierrez1878b_key.tsv",
+    "garciaguerra1871_key.tsv",
+    "patino1878_key.tsv",
+    "canales1878_key.tsv",
+    "charles1878_key.tsv",
+    "enriquez1879_key.tsv",
+    "mierteran1879_key.tsv",
+    "trevino1878_key.tsv",
+    "trevino1878b_key.tsv",
+    "trevino1879_key.tsv"
+  ],
+  "escalation_checklist": {
+    "check1_companion_folder_sweep": {
+      "status": "HIT",
+      "notes": "Inspected pp. 89-96 of SEDENA_AH_XI_481_4_14609_19.pdf (full letter of Tiburcio) and ran a grid-score scan across all 375 pages (visually checking top 4 hits pp. 78, 79, 81, 195 — unrelated Mérida clear-text letters and a Hebrew calendar). No duplicate or key inside vol. 19; confirmed via HTTP HEAD that unsearched companion volumes exp. 14609 vols. 25, 26, and 27 are live (18.2, 18.6, and 21.1 MB)."
+    },
+    "check2_digit_perm_120": {
+      "status": "RUN",
+      "notes": "Ran escalation_checks.py digit-perm (width=2) on the 48 numeric tokens against diezgutierrez1878b_key.tsv: identity AB hit 45/48 (0.9375) vs reversed BA 38/48 (0.7917) purely from high table density over 10-99; decoded words were gibberish. Negative."
+    },
+    "check3_block_route_transposition": {
+      "status": "NOT_APPLICABLE",
+      "notes": "Cat #12188 is a 68-unit comma-delimited mixed 2-digit + 13-symbol homophonic nomenclator (IC=0.008341, 52 unique), not a letter-stream transposition."
+    },
+    "check4_sibling_target_lookup": {
+      "status": "RUN",
+      "notes": "Ran sibling_target_lookup.py (--cat-id 12188 --year 1879) and swept all 14 cached Mexican 1871-1879 key TSVs; none produced Spanish words (no match at 55->p/t/o/ll/y)."
+    },
+    "check5_free_homophone_and_full_corpus": {
+      "status": "RUN",
+      "pages_available": 1,
+      "pages_transcribed": 1,
+      "notes": "100% of p. 94 cipher block transcribed (68/68 units across 12 comma-delimited words). Ran free-homophone Viterbi on the 48 numeric tokens against diezgutierrez1878b_key.tsv (12 slips forced -> gibberish 'QUVTOPQMYNUENYYJRLTLAPARMJIYVFIPADOESITOMAJSTZOS', classic slip-overfit z=7.586) and enriquez1879_key.tsv (12 slips -> gibberish 'VRAPROQÑGKRASBTVMUPPCOGDÑVQBÑTQOUBXALIPRÑUDLUERO')."
+    }
+  },
+  "escalation_nomination": {
+    "nominate": true,
+    "priority": "MEDIUM",
+    "hook_type": "companion_archive",
+    "evidence": "68-unit homophonic nomenclator (52 unique, IC=0.008341, 48 two-digit 10-99 + 20 signs over 13 symbols) with a sharp structural anchor: all three 2-unit words begin with '55' (55 69, 55 *, 55 86; exact multiset permutation p=5.99e-5). Unicity-blocked standalone, but unsearched companion volumes SEDENA_AH_XI_481_4_14609_25/26/27.pdf are live HTTP 200 (18-21 MB each) for future Tiburcio correspondence / key hunting."
+  },
+  "attribution": "Google Gemini (via Google Antigravity)"
+}
