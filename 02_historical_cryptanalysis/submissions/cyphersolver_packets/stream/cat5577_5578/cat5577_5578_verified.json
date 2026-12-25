@@ -1,0 +1,138 @@
+{
+  "catalogue_ids": [
+    5577,
+    5578
+  ],
+  "attribution": "Google Gemini (via Google Antigravity)",
+  "license": "MIT",
+  "classification": "TRAFFIC_CARD_ONLY",
+  "reason": "ALREADY_COVERED_UPSTREAM_IN_TARGETS_FIGARO1879LC15",
+  "upstream_target": "dbourdeau/cyphersolver/targets/figaro1879lc15",
+  "upstream_pr_note": "PR #3558 (24 Dec 2026); second key separate in targets/figaro1881lc15b (issue #2039)",
+  "blocked_sources": [],
+  "primary_images": {
+    "5577": {
+      "date": "1880-10-19",
+      "file": "18801019-LC15.jpg",
+      "url": "https://www.apprendre-en-ligne.net/crypto/Figaro/1880/18801019-LC15.jpg",
+      "bytes": 37224,
+      "sha256": "44633bf77ee6c0a432c6a11d95d5533eee5222b65859e5e5e603be01058d0ab6",
+      "print": "Mghpl92tgbomy93p4i6mh2m995sys",
+      "literal_upstream_key": "encd?tlongsemtadf?reclettmbmb",
+      "upstream_status": "decoded_not_read_open_signs_i_l"
+    },
+    "5578": {
+      "date": "1880-10-26",
+      "file": "18801026-LC15.jpg",
+      "url": "https://www.apprendre-en-ligne.net/crypto/Figaro/1880/18801026-LC15.jpg",
+      "bytes": 35813,
+      "sha256": "1f1cd758fbb9632367ac123ccdaf1fa4d25b61aef9202933f70b6b29c8fcea6f",
+      "sha256_matches_upstream_notes": true,
+      "print": "3y3pt693997y839adut76mh2m95sys",
+      "literal_upstream_key": "amadortattimpatqujoirecletmbmb",
+      "upstream_status": "decoded_abbreviated_zero_open_signs"
+    }
+  },
+  "new_unincluded_siblings": [
+    {
+      "id": 5846,
+      "date": "1879-08-09",
+      "len": 35,
+      "in_upstream_figaro1879lc15": false,
+      "print": "96709mo3go5iogiui6082do37ymmy72s370",
+      "literal_upstream_key": "tristesansm?sn?j?rsplusaimeemilbais",
+      "file_info": {
+        "bytes": 34811,
+        "sha256": "d8ec062caca04c70cfecff9114bcfb41c68af3addeb879846bd755e9f20910b2"
+      }
+    },
+    {
+      "id": 5866,
+      "date": "1879-10-15",
+      "len": 33,
+      "in_upstream_figaro1879lc15": false,
+      "print": "Tgh2myt690d700l2mh675mn5370s7mgys",
+      "literal_upstream_key": "onclemortsuiss?lecrime?maisbienmb",
+      "file_info": {
+        "bytes": 33285,
+        "sha256": "8f5ce9ba21bce054c20cfa42fda0513b348efe66a4a0603744a44e00fbd6f3fc"
+      }
+    },
+    {
+      "id": 5868,
+      "date": "1879-10-21",
+      "len": 32,
+      "in_upstream_figaro1879lc15": false,
+      "print": "Ym6hhrm63pt6adstgr6m54y6m5mgy72s",
+      "literal_upstream_key": "merccheradorqubonhremfmremenmilb",
+      "file_info": {
+        "bytes": 31048,
+        "sha256": "8a076769edda5e69bd1b5bdac8ba688f972de37a1ddb189ac258a0ea093c8f02"
+      }
+    },
+    {
+      "id": 5683,
+      "date": "1881-04-24",
+      "len": 31,
+      "in_upstream_figaro1879lc15": false,
+      "print": "9iuoi44hm8y7imo982dgppmot293pys",
+      "literal_upstream_key": "t?js?ffcepmi?estplunddesoltadmb",
+      "file_info": {
+        "bytes": 33750,
+        "sha256": "0dd2db89567b6b92f0a789697366fe1353fb0740e664bdca793694dea8ce1627"
+      }
+    }
+  ],
+  "open_sign_counts_16_notices": {
+    "i": 12,
+    "l": 2,
+    "n": 1,
+    "r": 4,
+    "q": 1
+  },
+  "i_candidate_scores": {
+    "e": -0.56,
+    "o": -8.84,
+    "u": -15.34,
+    "i": -23.63,
+    "a": -27.25,
+    "g": -53.47,
+    "ou": -5.07,
+    "eu": -4.03,
+    "oi": -19.07
+  },
+  "l_candidate_scores": {
+    "e": 2.26,
+    "i": -0.1,
+    "a": -1.18,
+    "u": -1.6,
+    "o": -1.94,
+    "h": -9.21,
+    "oi": -0.5,
+    "ou": -1.08,
+    "eu": 0.24
+  },
+  "r_as_h_witnesses": [
+    {
+      "id": 5572,
+      "cipher": "hr3oo",
+      "literal": "chass"
+    },
+    {
+      "id": 5574,
+      "cipher": "y32ro",
+      "literal": "malhs"
+    },
+    {
+      "id": 5868,
+      "cipher": "hrm6",
+      "literal": "cher"
+    },
+    {
+      "id": 5868,
+      "cipher": "stgr",
+      "literal": "bonh"
+    }
+  ],
+  "downloads_ok_total_lc15_crops": 20
+}

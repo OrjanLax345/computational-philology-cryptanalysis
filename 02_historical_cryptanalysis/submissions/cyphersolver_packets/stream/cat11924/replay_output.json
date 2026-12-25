@@ -1,0 +1,392 @@
+{
+  "catalogue_id": 11924,
+  "classification": "TRAFFIC_CARD_ONLY",
+  "blocking_cause": "PRINTED_DIACRITICS_LOST_AND_ORIGINAL_UNSCANNED",
+  "sources": {
+    "pdf": {
+      "path": "unenvoyhollanda00nouagoog.pdf",
+      "bytes": 4299451,
+      "sha256": "ec1cce6a7f638ed4d3afdbdff9dbee8d291182253080ef86bfa1f51efa86930f",
+      "matches_expected": true
+    },
+    "djvu_txt": {
+      "path": "unenvoyhollanda00nouagoog_djvu.txt",
+      "bytes": 374799,
+      "sha256": "ef1f23acf88df117c5e93b2173338b6f0ce072b92b38d6fb44eeab5e5514370e",
+      "chiffre_family_hits": 6
+    }
+  },
+  "stats": {
+    "run_count": 13,
+    "total_tokens": 153,
+    "numeric_tokens": 148,
+    "letter_tokens": 5,
+    "letter_token_values": [
+      "p.",
+      "p.",
+      "ff.",
+      "h.",
+      "p."
+    ],
+    "distinct_all_tokens": 56,
+    "distinct_numeric_tokens": 53,
+    "min_numeric": 1,
+    "max_numeric": 95,
+    "missing_in_1_68": [
+      7,
+      8,
+      14,
+      15,
+      38,
+      42,
+      43,
+      45,
+      48,
+      49,
+      50,
+      56,
+      57,
+      58,
+      62,
+      65,
+      67
+    ],
+    "tokens_gt_68": [
+      76,
+      95
+    ],
+    "ioc_all": 0.022704,
+    "ioc_numeric": 0.023993,
+    "top_15_tokens": [
+      [
+        "1",
+        12
+      ],
+      [
+        "26",
+        9
+      ],
+      [
+        "27",
+        7
+      ],
+      [
+        "30",
+        6
+      ],
+      [
+        "24",
+        6
+      ],
+      [
+        "36",
+        5
+      ],
+      [
+        "29",
+        5
+      ],
+      [
+        "16",
+        5
+      ],
+      [
+        "37",
+        5
+      ],
+      [
+        "31",
+        4
+      ],
+      [
+        "28",
+        4
+      ],
+      [
+        "35",
+        4
+      ],
+      [
+        "21",
+        4
+      ],
+      [
+        "11",
+        3
+      ],
+      [
+        "23",
+        3
+      ]
+    ],
+    "range_breakdown": {
+      "1_20": {
+        "count": 43,
+        "distinct": 16
+      },
+      "21_40": {
+        "count": 73,
+        "distinct": 19
+      },
+      "41_68": {
+        "count": 30,
+        "distinct": 16
+      },
+      "gt_68": {
+        "count": 2,
+        "distinct": 2,
+        "values": [
+          76,
+          95
+        ]
+      }
+    },
+    "repeated_ngrams": {
+      "4": {
+        "40 4 60 1": [
+          "R6[1]",
+          "R12[11]"
+        ]
+      },
+      "3": {
+        "4 60 1": [
+          "R6[2]",
+          "R12[12]"
+        ],
+        "40 4 60": [
+          "R6[1]",
+          "R12[11]"
+        ]
+      },
+      "2": {
+        "26 27": [
+          "R2[6]",
+          "R3[10]",
+          "R11[3]"
+        ],
+        "60 1": [
+          "R5[43]",
+          "R6[3]",
+          "R12[13]"
+        ],
+        "11 30": [
+          "R2[0]",
+          "R12[5]"
+        ],
+        "32 1": [
+          "R9[1]",
+          "R12[3]"
+        ],
+        "4 60": [
+          "R6[2]",
+          "R12[12]"
+        ],
+        "40 4": [
+          "R6[1]",
+          "R12[11]"
+        ],
+        "46 24": [
+          "R6[12]",
+          "R13[8]"
+        ]
+      }
+    },
+    "run_lengths": {
+      "R1": {
+        "tokens": 12,
+        "numeric": 12,
+        "ref": "p.108 n.2",
+        "has_full_gloss": true,
+        "gloss": "Villeroy revient à son naturel."
+      },
+      "R2": {
+        "tokens": 8,
+        "numeric": 8,
+        "ref": "p.108 n.3",
+        "has_full_gloss": true,
+        "gloss": "En semblans."
+      },
+      "R3": {
+        "tokens": 14,
+        "numeric": 13,
+        "ref": "p.108 n.4",
+        "has_full_gloss": true,
+        "gloss": "Tout le conseil le suporte. Bouillon."
+      },
+      "R4": {
+        "tokens": 6,
+        "numeric": 6,
+        "ref": "p.108 n.5",
+        "has_full_gloss": true,
+        "gloss": "De ce monopole."
+      },
+      "R5": {
+        "tokens": 45,
+        "numeric": 41,
+        "ref": "p.108 n.6",
+        "has_full_gloss": false,
+        "gloss": "Au Roy. Il... [Le reste est illisible]."
+      },
+      "R6": {
+        "tokens": 16,
+        "numeric": 16,
+        "ref": "p.109 n.1",
+        "has_full_gloss": false,
+        "gloss": "En sa charge à... [Le reste est illisible]."
+      },
+      "R7": {
+        "tokens": 6,
+        "numeric": 6,
+        "ref": "p.109 n.2",
+        "has_full_gloss": true,
+        "gloss": "Le Roy est mortel."
+      },
+      "R8": {
+        "tokens": 2,
+        "numeric": 2,
+        "ref": "p.109 n.3",
+        "has_full_gloss": true,
+        "gloss": "Et ceux de la Religion."
+      },
+      "R9": {
+        "tokens": 6,
+        "numeric": 6,
+        "ref": "p.109 n.4",
+        "has_full_gloss": true,
+        "gloss": "Leur ruine."
+      },
+      "R10": {
+        "tokens": 1,
+        "numeric": 1,
+        "ref": "p.109 n.5",
+        "has_full_gloss": false,
+        "gloss": "Indéchiffrable."
+      },
+      "R11": {
+        "tokens": 5,
+        "numeric": 5,
+        "ref": "p.109 n.6",
+        "has_full_gloss": true,
+        "gloss": "Monsieur de Rosny."
+      },
+      "R12": {
+        "tokens": 16,
+        "numeric": 16,
+        "ref": "p.109 n.7",
+        "has_full_gloss": true,
+        "gloss": "N'a d'affaires que pour continuer sa charge."
+      },
+      "R13": {
+        "tokens": 16,
+        "numeric": 16,
+        "ref": "p.110 n.2",
+        "has_full_gloss": true,
+        "gloss": "Pour avoir pension."
+      }
+    }
+  },
+  "monte_carlo": {
+    "trials": 50000,
+    "seed": 11924,
+    "p_any_repeated_4gram": 0.00216,
+    "p_token_27_ends_ge4_runs": 0.0011,
+    "observed_repeated_4gram": "40 4 60 1 (R6[1..4] 'En sa charge a...' & R12[11..14] '...sa charge.')",
+    "observed_27_final_runs": [
+      "R2",
+      "R6",
+      "R11",
+      "R13"
+    ]
+  },
+  "non_injectivity_proofs": [
+    {
+      "id": "R12_boundary_31",
+      "rule": "Same token '31' at index 0 and index 15",
+      "normalized_gloss": "nadaffairesquepourcontinuersacharge",
+      "max_nonempty_prefix_suffix_overlap": 0,
+      "impossible_under_1to1_nonempty": true
+    },
+    {
+      "id": "R4_repeat_66",
+      "rule": "R4 = [17,2,63,66,26,66] forces 66 to be a repeated suffix of 'decemonopole'",
+      "normalized_gloss": "decemonopole",
+      "candidate_tok_66_suffixes": [
+        "e"
+      ],
+      "forced_tok_26_checks": [
+        {
+          "tok_66": "e",
+          "tok_26": "cemonopol",
+          "in_R1": false,
+          "in_R2": false,
+          "in_R11": false,
+          "consistent_with_R1_R2_R11": false
+        },
+        {
+          "tok_66": "e",
+          "tok_26": "monopol",
+          "in_R1": false,
+          "in_R2": false,
+          "in_R11": false,
+          "consistent_with_R1_R2_R11": false
+        }
+      ],
+      "impossible_under_1to1_nonempty": true
+    },
+    {
+      "id": "R2_R12_bigram_11_30",
+      "rule": "Bigram (11, 30) occurs at R2[0..1] and R12[5..6]",
+      "shared_plaintext_2grams": [],
+      "impossible_if_both_nonempty_exact": true
+    },
+    {
+      "id": "R13_length_16_vs_16",
+      "rule": "16 tokens vs 16 alpha letters ('pouravoirpension'), token '1' at indices 1 and 5",
+      "letters_at_1_and_5": [
+        "o",
+        "v"
+      ],
+      "impossible_under_1letter_per_token": true
+    },
+    {
+      "id": "R8_two_tokens_18_letters",
+      "rule": "R8 = [24, 26] glossed 'Et ceux de la Religion.'",
+      "tokens": 2,
+      "alpha_letters": 18,
+      "note": "Either code words / summary gloss rather than letter-or-syllable spelling"
+    }
+  ],
+  "sibling_key_tests": {
+    "available": true,
+    "total_gloss_alpha_chars": 167,
+    "aerssen1601_shift0_matched_chars": 22,
+    "aerssen1601_best_shift": {
+      "shift": 1,
+      "matched_chars": 35
+    },
+    "aerssen1598_shift0_matched_chars": 21,
+    "aerssen1598_best_shift": {
+      "shift": -7,
+      "matched_chars": 34
+    },
+    "aerssen1601_freq_pearson_shift0": 0.2512,
+    "aerssen1601_best_affine_freq_corr": {
+      "68": {
+        "r": 0.5603,
+        "a": 49,
+        "b": 38
+      },
+      "70": {
+        "r": 0.3872,
+        "a": 3,
+        "b": 9
+      },
+      "100": {
+        "r": 0.4752,
+        "a": 1,
+        "b": 91
+      }
+    },
+    "verdict": "NO_FIT — distinct key table (same Aerssen nomenclator family: numbers 1-68, letter signs p./ff./h., high codes 76/95)."
+  }
+}

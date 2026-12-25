@@ -1,0 +1,130 @@
+{
+  "catalogue_id": 1637,
+  "shelfmark": "HStA Darmstadt, D 4 Nr. 376/4",
+  "classification": "TRAFFIC_CARD_ONLY",
+  "classification_note": "Archival key sheet (images 100-101) with two worked examples only; no ciphered letters found in images 000-099. Resolves the 2 Nov 2026 vetting conflict (upside-down plain German Kurrentschrift with heavy bleed-through) and deciphers the previously unread final token 'fqxpqzbqo.' on image 100 as 'wegreisen'.",
+  "internal_date_window": {
+    "terminus_post_quem": "1697-05-06 (O.S.) / 1697-05-16 (N.S.) — marriage of Duke Eberhard Ludwig of Wuerttemberg to Johanna Elisabeth of Baden-Durlach",
+    "terminus_ante_quem": "1698-12-20 — death of Duke Friedrich Carl of Wuerttemberg-Winnental (some secondary sources cite 20 Dec 1697)"
+  },
+  "upstream_reservation_note": "Reserved by deansyme (issue #2329, 2026-12-15 to 2026-12-29); archive mirror only, no upstream push/post.",
+  "attribution": "Google Gemini (via Google Antigravity)",
+  "license": "MIT",
+  "scans_check": {
+    "expected_count": 102,
+    "verified_count": 102,
+    "total_bytes": 68812285,
+    "probe_102_status": 404,
+    "mismatches": [],
+    "all_ok": true,
+    "anchor_digests": {
+      "scan_040": {
+        "bytes": 779306,
+        "sha256": "36a39639e3d0574e8537a91a3d2fd581691ed8db5f02c1338940ab97c3035323"
+      },
+      "scan_100_key_alphabet": {
+        "bytes": 716460,
+        "sha256": "ea221c692b81dbebe3c97718fe751c1fb4f88c272ed5e86b7ef82a75a8a477b1"
+      },
+      "scan_101_key_nomenclator": {
+        "bytes": 672408,
+        "sha256": "5b5ec2e47c53d4b39b98f7c23b68140087fade555c3acabd8ab8e55d321111ac"
+      }
+    }
+  },
+  "blocked_sources_count": 1,
+  "blocked_sources": [
+    {
+      "url": "https://www.archivportal-d.de/item/2I3LIWQ7W7F4EXHIEHZ4ZIL6SFUKHWBR",
+      "http_status": 200,
+      "gate_type": "anti_bot_proof_of_work",
+      "gate_software": "Anubis v1.28.2",
+      "html_title": "Making sure you're not a bot!",
+      "challenge_method": "fast (difficulty 20)",
+      "saved_response": "meta/archivportal_item.html",
+      "action_taken": "Stopped immediately on first fetch; zero bypass, zero retry.",
+      "alternative_used": "Direct open archival metadata from https://arcinsys.hessen.de/arcinsys/detailAction.action?detailid=v2627846 (HTTP 200) and all 102 scans directly from https://digitalisate-he.arcinsys.de/hstad/d_4/376--4/ (HTTP 200, probe_102=404)."
+    }
+  ],
+  "replay_summary": {
+    "alphabet_size": 24,
+    "numeral_entries": 11,
+    "people_rows": 15,
+    "people_pseudonyms": 32,
+    "places_rows": 5,
+    "places_pseudonyms": 10,
+    "all_worked_examples_verified": true,
+    "worked_example_2_ciphertext": "der Hector wird in p. ckxqo von Tripoli fqxpqzbqo.",
+    "worked_example_2_decoded": "der Fürst v. Zollern wird in 3. tagen von Stutgard wegreisen."
+  },
+  "worked_examples": [
+    {
+      "id": "example_1",
+      "kind": "amore",
+      "plaintext_prompt": "Gnad",
+      "ciphertext_ms": "xoku",
+      "decoded": "gnad",
+      "expected_decoded": "gnad",
+      "re_encoded": "xoku",
+      "match": true,
+      "note": "Explained letter-by-letter in German prose on image 100 (g->x, n->o, a->k, d->u)."
+    },
+    {
+      "id": "example_2_numeral",
+      "kind": "numeral",
+      "plaintext_prompt": "3",
+      "ciphertext_ms": "p",
+      "decoded": "3",
+      "expected_decoded": "3",
+      "re_encoded": "p",
+      "match": true,
+      "note": "From 'in 3. Tagen' -> 'in p. ckxqo'."
+    },
+    {
+      "id": "example_2_word_tagen",
+      "kind": "amore",
+      "plaintext_prompt": "Tagen",
+      "ciphertext_ms": "ckxqo",
+      "decoded": "tagen",
+      "expected_decoded": "tagen",
+      "re_encoded": "ckxqo",
+      "match": true,
+      "note": "From 'in 3. Tagen' -> 'in p. ckxqo'."
+    },
+    {
+      "id": "example_2_person",
+      "kind": "person_pseudonym",
+      "plaintext_prompt": "Fürst v. Zollern",
+      "ciphertext_ms": "Hector",
+      "decoded": "Fürst v. Zollern",
+      "expected_decoded": "Fürst v. Zollern",
+      "re_encoded": "Hector",
+      "match": true,
+      "note": "Matches row 13 of image 101."
+    },
+    {
+      "id": "example_2_place",
+      "kind": "place_pseudonym",
+      "plaintext_prompt": "Stutgard",
+      "ciphertext_ms": "Tripoli",
+      "decoded": "Stutgard",
+      "expected_decoded": "Stutgard",
+      "re_encoded": "Tripoli",
+      "match": true,
+      "note": "Matches row 1 of image 101 place table."
+    },
+    {
+      "id": "example_2_final_verb",
+      "kind": "amore",
+      "plaintext_prompt": "weg gehen",
+      "ciphertext_ms": "fqxpqzbqo",
+      "decoded": "wegreisen",
+      "expected_decoded": "wegreisen",
+      "re_encoded": "fqxpqzbqo",
+      "match": true,
+      "note": "Previously unread final word on image 100 (issue #2329). Exact 9/9 reciprocal decode yields 'wegreisen' ('weg reisen'): the writer wrote 'weg gehen.' in the plaintext prompt above and enciphered its synonym 'wegreisen' below."
+    }
+  ],
+  "control_char_issues": {},
+  "overall_verified": true
+}

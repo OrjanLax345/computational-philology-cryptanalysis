@@ -1,0 +1,18 @@
+{
+  "catalogue_id": 1637,
+  "shelfmark": "HStA Darmstadt, D 4 Nr. 376/4",
+  "recorded_utc": "2026-12-25T13:58:16Z",
+  "blocked_sources": [
+    {
+      "url": "https://www.archivportal-d.de/item/2I3LIWQ7W7F4EXHIEHZ4ZIL6SFUKHWBR",
+      "http_status": 200,
+      "gate_type": "anti_bot_proof_of_work",
+      "gate_software": "Anubis v1.28.2",
+      "html_title": "Making sure you're not a bot!",
+      "challenge_method": "fast (difficulty 20)",
+      "saved_response": "meta/archivportal_item.html",
+      "action_taken": "Stopped immediately on first fetch; zero bypass, zero retry.",
+      "alternative_used": "Direct open archival metadata from https://arcinsys.hessen.de/arcinsys/detailAction.action?detailid=v2627846 (HTTP 200) and all 102 scans directly from https://digitalisate-he.arcinsys.de/hstad/d_4/376--4/ (HTTP 200, probe_102=404)."
+    }
+  ]
+}

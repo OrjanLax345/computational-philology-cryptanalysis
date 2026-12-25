@@ -1,0 +1,105 @@
+{
+  "catalogue_id": 11924,
+  "title": "Francois d'Aerssen to Jacques Valcke, Paris, 11 May 1601 (Nouaillac 1908, pp. 107-110)",
+  "classification": "TRAFFIC_CARD_ONLY",
+  "blocking_cause": "PRINTED_DIACRITICS_LOST_AND_ORIGINAL_UNSCANNED",
+  "all_checks_passed": true,
+  "checks": {
+    "run_count_13": true,
+    "total_tokens_153": true,
+    "numeric_tokens_148": true,
+    "letter_tokens_5": true,
+    "distinct_numeric_53": true,
+    "min_1_max_95": true,
+    "repeated_4gram_40_4_60_1": true,
+    "repeated_4gram_in_R6_and_R12": true,
+    "top_token_is_1_x12": true,
+    "pdf_sha256_verified": true,
+    "proof_R12_impossible": true,
+    "proof_R4_impossible": true,
+    "proof_R2_R12_zero_shared_2grams": true,
+    "proof_R13_16v16_conflict": true,
+    "aerssen1601_no_fit": true,
+    "aerssen1598_no_fit": true
+  },
+  "key_metrics": {
+    "runs": 13,
+    "total_tokens": 153,
+    "numeric_tokens": 148,
+    "letter_tokens": 5,
+    "distinct_numeric": 53,
+    "ioc_all": 0.022704,
+    "ioc_numeric": 0.023993,
+    "mc_p_any_repeated_4gram": 0.00216,
+    "mc_p_27_ends_ge4_runs": 0.0011
+  },
+  "source_verification": {
+    "edition_url": "https://archive.org/details/unenvoyhollanda00nouagoog",
+    "pdf_bytes": 4299451,
+    "pdf_sha256": "ec1cce6a7f638ed4d3afdbdff9dbee8d291182253080ef86bfa1f51efa86930f",
+    "archival_url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.11.01.01/invnr/58",
+    "archival_scan_status": "NOT_SCANNED (HTTP 200 live check: scans=[], has_scan_navigation=false)"
+  },
+  "sibling_key_tests": {
+    "available": true,
+    "total_gloss_alpha_chars": 167,
+    "aerssen1601_shift0_matched_chars": 22,
+    "aerssen1601_best_shift": {
+      "shift": 1,
+      "matched_chars": 35
+    },
+    "aerssen1598_shift0_matched_chars": 21,
+    "aerssen1598_best_shift": {
+      "shift": -7,
+      "matched_chars": 34
+    },
+    "aerssen1601_freq_pearson_shift0": 0.2512,
+    "aerssen1601_best_affine_freq_corr": {
+      "68": {
+        "r": 0.5603,
+        "a": 49,
+        "b": 38
+      },
+      "70": {
+        "r": 0.3872,
+        "a": 3,
+        "b": 9
+      },
+      "100": {
+        "r": 0.4752,
+        "a": 1,
+        "b": 91
+      }
+    },
+    "verdict": "NO_FIT — distinct key table (same Aerssen nomenclator family: numbers 1-68, letter signs p./ff./h., high codes 76/95)."
+  },
+  "file_hygiene": {
+    "replay_cat11924.py": {
+      "exists": true,
+      "control_chars": 0,
+      "sha256": "abf55150d4fd61f0a0abb45690aa6fa0c218e1636a29085206c4486be8b67305"
+    },
+    "verify_cat11924.py": {
+      "exists": true,
+      "control_chars": 0,
+      "sha256": "da54ab87b6d85d3bbc72c6a224f7b36ac99749468e6a767957c0d8d611b4bfcf"
+    },
+    "REPORT_cat11924.md": {
+      "exists": true,
+      "control_chars": 0,
+      "sha256": "99d90773da919a43869c9d7ee07448d403fae7318e391ba25a1aaa7a8394d351"
+    },
+    "LICENSE": {
+      "exists": true,
+      "control_chars": 0,
+      "sha256": "5b031b829512dffb3903b3ada73d2f8b4def0dcaf3d9cba71f16a1fbec525542"
+    },
+    "replay_output.json": {
+      "exists": true,
+      "control_chars": 0,
+      "sha256": "ea9a16e6fe7305b297b9548b58ab13138c7ced287929fc72c826f000d209a08b"
+    }
+  },
+  "attribution": "Google Gemini (via Google Antigravity)",
+  "license": "MIT"
+}
