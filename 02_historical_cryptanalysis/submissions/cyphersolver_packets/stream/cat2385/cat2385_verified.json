@@ -1,0 +1,349 @@
+{
+  "catalogue_id": 2385,
+  "shelfmark": "ASF, Mediceo avanti il Principato, filza LXXV, doc. 15",
+  "classification": "TRAFFIC_CARD_ONLY",
+  "classification_reason": "Doc. 15 (35 core non-struck cipher tokens, 30 fine-grained glyph labels; 43 extended including ambiguous inline 'ot roi 196') is unglossed and uses a different autograph alphabet from MAP LXXV docs. 14/17 (strict coverage 11/35 = 0.314, loose visual conflation 14/35 = 0.400) and from all 9 inspected MAP LXXII key/nomenclator sheets including doc. 184 ('Con Lionetto', pre-1490). Zero verified decipherment of doc. 15 is claimed.",
+  "primary_source_corrections": {
+    "date_correction": {
+      "catalogue_listed": "[June 1494]",
+      "verified_manuscript_date": "6 August 1494",
+      "manuscript_reading": "Cosimo suo salutem addi vi dagosto 1494.",
+      "corroborating_sibling": "MAP LXXV A0000037.jpg (Cosimo Sassetti to M. Tommaso, same autograph hand, signed 'Cosimo suo salutem adi vi dagosto 94').",
+      "significance": "Written 59 days after doc. 14 (8 June 1494) and 47 days after doc. 17 (20 June 1494), increasing the plausibility of a distinct cipher system or personal key."
+    },
+    "scribal_corrections_in_doc15": {
+      "line1_opening_struck": "fo (crossed out with horizontal ink stroke before long_s)",
+      "line2_mid_struck": "~7 strokes ending in 'qqq' (crossed out before clean 'q phi o H + C. q')"
+    },
+    "d184_terminus_ante_quem": {
+      "sheet": "MAP LXXII doc. 184 (c. 216 r/v, 'Con Lionetto')",
+      "names_on_sheet": [
+        "Cosimo Sassetti = 16",
+        "Galeazo Sassetti = 15",
+        "Ragione di Lione = 14",
+        "Francesco Sassetti = inv. tri. (d. 31 March 1490)",
+        "Filippo Strozzi = phi (d. May 1491)",
+        "Rex Ferdinandus = otto (d. 25 January 1494)"
+      ],
+      "conclusion": "Pre-1490 Lorenzo-era bank key, not a 1494 Piero-era key."
+    },
+    "prior_report_reconciliation_issue_1124": {
+      "issue": "dbourdeau/cyphersolver#1124",
+      "brice_counts": "27 types, 35 tokens, 13/35 (0.37) covered by docs 14/17",
+      "our_counts": "30 strict core types, 35 core tokens (43 incl. ambiguous 'ot roi 196'); docs 14/17 strict=11/35 (0.3143), loose=14/35 (0.4).",
+      "verdict": "CONFIRMED_WITH_REFINEMENTS"
+    }
+  },
+  "doc14_period_gloss_check": {
+    "passage": "MAP LXXV doc. 14 (A0000032), line 15",
+    "period_gloss": "del duca di nemorso",
+    "cipher_tokens": [
+      "theta",
+      "plus",
+      "xi",
+      "theta",
+      "cap_X",
+      "digit_2",
+      "epsilon",
+      "double_cross_eq",
+      "theta",
+      "rho_p",
+      "cap_K",
+      "digit_3",
+      "digit_6",
+      "cap_S",
+      "e_small",
+      "g_hook",
+      "cap_S"
+    ],
+    "decoded_letters": "delducadinemorso",
+    "exact_match": true
+  },
+  "doc15_transcription": {
+    "struck_opening": [
+      "f",
+      "o"
+    ],
+    "line1_22": [
+      "long_s",
+      "dotted_circle",
+      "gamma",
+      "barred_5_tick",
+      "phi",
+      "barred_A",
+      "q_hook",
+      "double_cross_eq",
+      "corner_L",
+      "circle_o",
+      "cross_t",
+      "barred_inv_tri",
+      "q_plain",
+      "dotted_C",
+      "barred_square",
+      "hook_pi_gamma",
+      "cap_N",
+      "barred_omega_w",
+      "slashed_o",
+      "barred_q",
+      "double_leg_pi",
+      "cap_M"
+    ],
+    "line2_head_6": [
+      "wave_v",
+      "barred_d",
+      "wave_v",
+      "five_dots",
+      "omega",
+      "four_dot"
+    ],
+    "line2_ambiguous_8": [
+      "o_amb",
+      "t_amb",
+      "r_amb",
+      "o_amb",
+      "i_amb",
+      "digit_1",
+      "digit_9",
+      "digit_6"
+    ],
+    "struck_line2": [
+      "struck_run_7_strokes_ending_qqq"
+    ],
+    "line2_tail_7": [
+      "q_plain",
+      "phi",
+      "circle_o",
+      "cap_H",
+      "plus",
+      "dotted_C",
+      "q_underlined"
+    ],
+    "core_token_count": 35,
+    "core_type_count": 30,
+    "extended_token_count": 43,
+    "extended_type_count": 37,
+    "types_in_14_17_strict": [
+      "barred_omega_w",
+      "barred_q",
+      "cross_t",
+      "double_cross_eq",
+      "plus",
+      "q_hook",
+      "q_plain",
+      "q_underlined",
+      "wave_v"
+    ],
+    "types_not_in_14_17_strict": [
+      "barred_5_tick",
+      "barred_A",
+      "barred_d",
+      "barred_inv_tri",
+      "barred_square",
+      "cap_H",
+      "cap_M",
+      "cap_N",
+      "circle_o",
+      "corner_L",
+      "dotted_C",
+      "dotted_circle",
+      "double_leg_pi",
+      "five_dots",
+      "four_dot",
+      "gamma",
+      "hook_pi_gamma",
+      "long_s",
+      "omega",
+      "phi",
+      "slashed_o"
+    ]
+  },
+  "key_tests": {
+    "MAP_LXXV_docs_14_17_strict": {
+      "total_tokens": 35,
+      "covered_tokens": 11,
+      "coverage_ratio": 0.3143,
+      "decoded_tokens": "? ? ? ? ? ? s [NULL] ? ? e ? s ? ? ? ? i ? s ? ? n ? n ? ? ? s ? ? ? e ? s",
+      "letters_only": "sesisnnses",
+      "italian_metrics": {
+        "alpha_len": 10,
+        "vowel_ratio": 0.3,
+        "bigram_avg": 0.6222,
+        "ioc": 0.2667
+      }
+    },
+    "MAP_LXXV_docs_14_17_loose": {
+      "total_tokens": 35,
+      "covered_tokens": 14,
+      "coverage_ratio": 0.4,
+      "decoded_tokens": "l ? ? ? ? ? s [NULL] ? o e ? s ? ? ? ? i ? s ? ? n ? n ? ? ? s ? o ? e ? s",
+      "letters_only": "lsoesisnnsoes",
+      "italian_metrics": {
+        "alpha_len": 13,
+        "vowel_ratio": 0.3846,
+        "bigram_avg": 0.3833,
+        "ioc": 0.1667
+      }
+    },
+    "MAP_LXXII_doc_184_core35": {
+      "total_tokens": 35,
+      "covered_tokens": 21,
+      "coverage_ratio": 0.6,
+      "decoded_tokens": "? cc ll ? [F.Strozzi] ? a e ? r f [F.Sassetti] r ? [D.Borbon] mm ? m ? s h ? ? d ? ? ? ? r [F.Strozzi] r t f ? s",
+      "letters_only": "ccllaerfrmmmshdrrtfs",
+      "italian_metrics": {
+        "alpha_len": 20,
+        "vowel_ratio": 0.1,
+        "bigram_avg": 0.3421,
+        "ioc": 0.0684
+      }
+    },
+    "MAP_LXXII_doc_184_ext43": {
+      "total_tokens": 43,
+      "covered_tokens": 21,
+      "coverage_ratio": 0.4884,
+      "decoded_tokens": "? cc ll ? [F.Strozzi] ? a e ? r f [F.Sassetti] r ? [D.Borbon] mm ? m ? s h ? ? d ? ? ? ? ? ? ? ? ? ? ? ? r [F.Strozzi] r t f ? s",
+      "letters_only": "ccllaerfrmmmshdrrtfs",
+      "italian_metrics": {
+        "alpha_len": 20,
+        "vowel_ratio": 0.1,
+        "bigram_avg": 0.3421,
+        "ioc": 0.0684
+      }
+    },
+    "random_italian_baseline_core35": {
+      "trials": 2000,
+      "seed": 2385,
+      "mean_bigram_avg": 0.4321,
+      "p95_bigram_avg": 0.7412,
+      "max_bigram_avg": 1.0118
+    },
+    "italian_plaintext_control": {
+      "alpha_len": 43,
+      "vowel_ratio": 0.4651,
+      "bigram_avg": 0.7476,
+      "ioc": 0.0664
+    }
+  },
+  "map72_key_sheets_matrix": [
+    {
+      "doc": 179,
+      "folio": "c. 211",
+      "image": "A0000419.ptif",
+      "era_clue": "Ferrando, Siena, Card. di Siena, Lo' d' Medici (Lorenzo era)",
+      "has_square": false,
+      "has_cap_N": false,
+      "has_cap_M": false,
+      "has_dotted_C": false,
+      "has_five_dots": false,
+      "has_omega": false,
+      "verdict": "NO_MATCH (digit+Greek alphabet; lacks signature doc. 15 signs)"
+    },
+    {
+      "doc": 180,
+      "folio": "c. 212",
+      "image": "A0000421.ptif",
+      "era_clue": "Agnolo della Pergola, Niccolo Piccinino (1430s-1440s)",
+      "has_square": true,
+      "has_cap_N": false,
+      "has_cap_M": true,
+      "has_dotted_C": false,
+      "has_five_dots": false,
+      "has_omega": false,
+      "verdict": "NO_MATCH (1430s-1440s condottieri nomenclator)"
+    },
+    {
+      "doc": 181,
+      "folio": "c. 213",
+      "image": "A0000423.ptif",
+      "era_clue": "Nomenclator only (Re Ferrando, Duca di Calabria, Piero/Giuliano di Lo.)",
+      "has_square": true,
+      "has_cap_N": false,
+      "has_cap_M": false,
+      "has_dotted_C": false,
+      "has_five_dots": false,
+      "has_omega": false,
+      "verdict": "NO_MATCH (short nomenclator slip, no letter alphabet)"
+    },
+    {
+      "doc": 182,
+      "folio": "c. 214",
+      "image": "A0000425.ptif",
+      "era_clue": "Cifra da ...; Cosimo, Lorenzo, Piero/Niccolo, Pietrasanta, Lucca",
+      "has_square": true,
+      "has_cap_N": true,
+      "has_cap_M": true,
+      "has_dotted_C": false,
+      "has_five_dots": true,
+      "has_omega": false,
+      "verdict": "NO_MATCH (different 15th-c. Tuscan alphabet; lacks barred_omega_w, phi, dotted_C, barred_A, corner_L)"
+    },
+    {
+      "doc": 183,
+      "folio": "c. 215",
+      "image": "A0000427.ptif",
+      "era_clue": "Re di Francia, Re di Spagna, Lo' d' Medici, Pope, Venice (Lorenzo era)",
+      "has_square": false,
+      "has_cap_N": true,
+      "has_cap_M": false,
+      "has_dotted_C": false,
+      "has_five_dots": false,
+      "has_omega": false,
+      "verdict": "NO_MATCH (lacks square, cap_M, dotted_C, five_dots, omega, phi)"
+    },
+    {
+      "doc": 184,
+      "folio": "c. 216 r/v",
+      "image": "A0000429.ptif / A0000430.ptif",
+      "era_clue": "Con Lionetto; names Cosimo Sassetti (16), Galeazo Sassetti (15), Ragione di Lione (14), Francesco Sassetti (d. Mar 1490), Filippo Strozzi (d. May 1491), Rex Ferdinandus (d. Jan 1494)",
+      "has_square": true,
+      "has_cap_N": false,
+      "has_cap_M": false,
+      "has_dotted_C": false,
+      "has_five_dots": false,
+      "has_omega": false,
+      "verdict": "NO_MATCH (closest institutional lineage, pre-1490 key; produces non-Italian output even with Duplicatae & nomenclator)"
+    },
+    {
+      "doc": 185,
+      "folio": "c. 217",
+      "image": "A0000431.ptif",
+      "era_clue": "Duca di Ferrara, Bongianni Gianfigliazzi, Conte Girolamo (Riario, d. 1488)",
+      "has_square": true,
+      "has_cap_N": true,
+      "has_cap_M": false,
+      "has_dotted_C": false,
+      "has_five_dots": false,
+      "has_omega": false,
+      "verdict": "NO_MATCH (pre-1488 Ferrara key; lacks phi, barred_A, dotted_C, five_dots, cap_M)"
+    },
+    {
+      "doc": 186,
+      "folio": "c. 218",
+      "image": "A0000433.ptif",
+      "era_clue": "Homophonic key sheet with large null & Duplicatae block (verso: Lan[ci]a...)",
+      "has_square": false,
+      "has_cap_N": false,
+      "has_cap_M": false,
+      "has_dotted_C": false,
+      "has_five_dots": false,
+      "has_omega": false,
+      "verdict": "NO_MATCH (lacks square, cap_N, cap_M, dotted_C, five_dots, omega)"
+    },
+    {
+      "doc": 188,
+      "folio": "c. 222",
+      "image": "A0000439.ptif",
+      "era_clue": "Shares alphabet family with doc. 183 (cc. 215/222), Lorenzo era",
+      "has_square": false,
+      "has_cap_N": true,
+      "has_cap_M": false,
+      "has_dotted_C": false,
+      "has_five_dots": false,
+      "has_omega": false,
+      "verdict": "NO_MATCH (same family as doc. 183; lacks signature doc. 15 signs)"
+    }
+  ],
+  "downloaded_files_count": 30,
+  "downloaded_files_total_bytes": 7967911,
+  "blocked_sources_count": 0
+}

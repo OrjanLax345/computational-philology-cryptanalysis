@@ -1,0 +1,32 @@
+{
+  "target": "Catalogue #11344 (DECODE R8086, BL Add MS 61574 ff. 173-174)",
+  "checked_utc": "2026-12-25",
+  "bypass_attempted": false,
+  "blocked_sources": [
+    {
+      "source": "DECODE R8086 full-resolution images (IMG_R8086_I36565_P1.jpg, P2.jpg, P3.jpg)",
+      "record_url": "https://de-crypt.org/decrypt-web/RecordsView/8086",
+      "reason": "AUTHENTICATION_REQUIRED_PRIVATE_CIPHERTEXT",
+      "evidence": "Public HTTP 200 record page explicitly states 'Access mode: Authentication required' and 'Private Ciphertext: True' ('The image is not in the public domain. Publishing it is only possible with the permission of the Library.'). Catalogue entry #11344 access_note confirms 'DECODE (login, cookie); BL images are not public domain'. Unauthenticated HTML embeds only 200x266 px thumbnails (TH_IMG_R8086_I36565_P1..P3.jpg), which yield ~3.3-3.7 px/digit (15x linear below the 3000x4000 scan) and cannot support reliable digit transcription. Full-resolution filesrv URLs were NOT requested or bypassed."
+    },
+    {
+      "source": "British Library Add MS 61574 (ff. 173-174)",
+      "url": "https://searcharchives.bl.uk/catalog/040-001950571",
+      "reason": "NOT_DIGITISED_READING_ROOM_ONLY",
+      "evidence": "Public HTTP 200 catalogue record has empty 'Digitised Content:' field and no viewer/IIIF/ARK links; physical consultation requires a BL Reader Pass."
+    },
+    {
+      "source": "British Library Add MS 20335 (du Bourg to Cardinal Gualterio, 1716-1719)",
+      "url": "https://searcharchives.bl.uk/catalog/040-002090616",
+      "reason": "NOT_DIGITISED_READING_ROOM_ONLY",
+      "evidence": "Public HTTP 200 catalogue record has empty 'Digitised Content:' field and no viewer/IIIF/ARK links."
+    },
+    {
+      "source": "British Library Add MS 20582 (Cardinal Gualterio cipher tables)",
+      "url": "https://searcharchives.bl.uk/catalog/040-002090908",
+      "reason": "NOT_DIGITISED_READING_ROOM_ONLY",
+      "evidence": "Public HTTP 200 catalogue record has empty 'Digitised Content:' field and no viewer/IIIF/ARK links."
+    }
+  ],
+  "notes": "Zero HTTP 403/429/CAPTCHA bypasses were attempted. No auth-gated endpoints were probed."
+}

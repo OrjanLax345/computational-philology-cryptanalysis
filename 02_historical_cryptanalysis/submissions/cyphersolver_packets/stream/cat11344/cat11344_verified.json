@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "catalogue_id": 11344,
+  "decode_id": "R8086",
+  "date": "2 February 1718",
+  "sender": "Abbe Jean-Baptiste Radiguet du Bourg (French charge d'affaires at Vienna)",
+  "recipient": "Abbe Guillaume Dubois",
+  "shelfmark": "British Library, Add MS 61574 ff. 173-174",
+  "classification": "TRAFFIC_CARD_ONLY",
+  "substatus": "DECODE_AUTH_REQUIRED_AND_BL_UNDIGITISED",
+  "honest_negative": true,
+  "gate1_open_confirmed": true,
+  "gate1_notes": "Open in upstream/main:catalogue.json (id=11344, split out from lead 11327 on 18 Dec 2026). No target directory in upstream/main:targets/ solves R8086.",
+  "access_control_status": {
+    "decode_record_http_status": 200,
+    "decode_access_mode": "Authentication required",
+    "decode_private_ciphertext": true,
+    "full_res_images_requested": false,
+    "bypass_attempted": false,
+    "bl_add_ms_61574_digitised": false,
+    "bl_add_ms_20335_digitised": false,
+    "bl_add_ms_20582_digitised": false
+  },
+  "downloaded_artifacts": [
+    {
+      "path": "sources/decode_8086.html",
+      "bytes": 104304,
+      "sha256": "1ec0cb7ea12062932ca56ddbe3f1478da67c0a450aed1a3c0d5b21bdf34f060e",
+      "http_status": 200
+    },
+    {
+      "path": "sources/bl_040_001950571.html",
+      "bytes": 54482,
+      "sha256": "d66bdd5da1882e2673061205c3d7159e102374b50493c1ae8397b314fd623eda",
+      "http_status": 200
+    },
+    {
+      "path": "images/TH_IMG_R8086_I36565_P1.jpg",
+      "bytes": 10584,
+      "sha256": "45ad0c59a7d3ded81a705558ce3a091d743cf9e43f4eacb386fc1acd740f5f0e",
+      "dims": "200x266",
+      "note": "Local preview thumbnail only; NOT for redistribution."
+    },
+    {
+      "path": "images/TH_IMG_R8086_I36565_P2.jpg",
+      "bytes": 6120,
+      "sha256": "178fd44b6fc3c141e2ebb1e9816cd6e5de59a80419311276909c03f360f006ce",
+      "dims": "200x266",
+      "note": "Local preview thumbnail only; NOT for redistribution."
+    },
+    {
+      "path": "images/TH_IMG_R8086_I36565_P3.jpg",
+      "bytes": 8542,
+      "sha256": "39e75bdebda530a3dadbd07c72bee0c7a858b5a97bab80527599c5cd35a8e171",
+      "dims": "200x266",
+      "note": "Local preview thumbnail only; NOT for redistribution."
+    }
+  ],
+  "ciphertext_status": {
+    "transcribed_groups": 0,
+    "expected_groups_per_catalogue": 140,
+    "reason_untranscribed": "Only 200x266 px public thumbnails available without DECODE login (~3.3-3.7 px/digit, 15.0x linear / 225.6x pixel-area deficit vs 3000x4000 scan). Refused to hallucinate digits.",
+    "thumbnail_visual_layout_confirmed": {
+      "P1_f173": "Top-left 'Copie'; header 'Vienne le 2 fevr 1718'; clear French upper half; cipher handoff; 5 lines of bare dot-separated number groups; no interlinear plaintext.",
+      "P2_docket": "Docket leaf: 'Vienne 2 fevr 1718 / a Mons. l'abbe du Bois / de Mr du Bourg / NB / part Cypher / D1-31'.",
+      "P3_f174": "7 lines of bare dot-separated number groups; closing formula and signature; no interlinear plaintext."
+    },
+    "opening_handoff_cited_by_catalogue": "J'ay appris Monsieur que parmy la 36.75."
+  },
+  "check6_sibling_keys": [
+    {
+      "target": "targets/iberville1717",
+      "correspondence": "Louis XV -> d'Iberville, Apr 1717 (BL Add MS 61574, R8071-R8072)",
+      "numeric_entries": 63,
+      "code_range": "3-824",
+      "code_36_75": "neither present",
+      "finding": "Proves multiple distinct keys coexist inside Add MS 61574: shares 5 codes [18, 19, 115, 284, 384] with Chateauneuf's 52-value table with 0/5 agreements; R8073 itself covers only 9.0% vs 30.6%/31.1%."
+    },
+    {
+      "target": "targets/vincelles1719",
+      "correspondence": "Dubois <-> chevalier de Vincelles, Jul-Oct 1719 (Dijon Ms 717)",
+      "numeric_entries": 293,
+      "code_range": "1-831",
+      "code_36_75": "36=troupe (C, inferred); 75 absent",
+      "finding": "Different station/year (Naples 1719); untestable without full-res transcription of R8086."
+    },
+    {
+      "target": "targets/torring1718",
+      "correspondence": "Munich <-> Vienna, 1718",
+      "numeric_entries": 358,
+      "code_range": "23-786",
+      "code_36_75": "neither present",
+      "finding": "Unrelated court (Bavaria/Empire); untestable without full-res transcription."
+    },
+    {
+      "target": "targets/chateauneuf1691",
+      "correspondence": "Chateauneuf, Constantinople, 1691-1694 (AN AE/B/I/381)",
+      "numeric_entries": 190,
+      "code_range": "3-368",
+      "code_36_75": "36=e, 75=ta",
+      "finding": "24 years earlier, different post; untestable without full-res transcription."
+    },
+    {
+      "target": "targets/windischgraetz1720 & windischgraetz1720b",
+      "correspondence": "Imperial diplomatic ciphers 1720",
+      "finding": "Mention 'Du Bourg' only as a plaintext nomenclator entry (431=Du Bourg in key5017; 60=du Bourg in key5018)."
+    }
+  ],
+  "archive_org_ocr_check": {
+    "volumes_scanned": 12,
+    "printed_2_feb_1718_dispatch_or_key_found": false,
+    "notable_provenance_leads": [
+      "Bourgeois (1909) vol. 1 cites Dubois->du Bourg 18 Feb 1718 (A. ETR., Ang., t. 315, f. 172), 5 Mar 1718 (t. 316, f. 169), 25 Mar 1718 (t. 316, f. 168).",
+      "Leclercq (1921-1922) vol. 1 cites Dubois->du Bourg 25 Mar 1718 (A. ETR., Ang., t. 316) and vol. 2 cites Dubourg->Dubois in A. ETR., Vienne (t. 135, f. 3 OCR).",
+      "Sorel (1884) Recueil des instructions Autriche prints 'Instruction pour le sieur du Bourg, 1er mars 1717' (pp. 191-196+) and notes Vienna ambassadors routinely received two cipher tables (easy + secret personal table).",
+      "Wiesener (1891) cites du Bourg->d'Huxelles, Vienna, 26 Mar 1718 (conflating the abbe with comte du Bourg in places)."
+    ]
+  },
+  "unblock_path": [
+    "Authenticated DECODE researcher session to transcribe IMG_R8086_I36565_P1.jpg and P3.jpg at 3000x4000, OR physical reading-room consultation / imaging order at British Library (Add MS 61574 ff. 173-174).",
+    "Cross-check French Foreign Ministry originals at La Courneuve (AMAE, Correspondance politique, Autriche 1718 and Angleterre t. 315-316) for unenciphered drafts, contemporary decipherments, or du Bourg's 1717-1718 cipher table.",
+    "Cross-check BL Add MS 20335 (du Bourg->Gualterio, 1716-1719) in the reading room only as a secondary lead (different recipient)."
+  ]
+}

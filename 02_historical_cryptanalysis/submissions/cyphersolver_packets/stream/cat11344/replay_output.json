@@ -1,0 +1,124 @@
+{
+  "target_id": 11344,
+  "decode_id": "R8086",
+  "shelfmark": "British Library, Add MS 61574 ff. 173-174",
+  "classification": "TRAFFIC_CARD_ONLY",
+  "substatus": "DECODE_AUTH_REQUIRED_AND_BL_UNDIGITISED",
+  "bypass_attempted": false,
+  "blocked_source_count": 4,
+  "sources": [
+    {
+      "file": "sources/decode_8086.html",
+      "bytes": 104304,
+      "sha256": "1ec0cb7ea12062932ca56ddbe3f1478da67c0a450aed1a3c0d5b21bdf34f060e"
+    },
+    {
+      "file": "sources/bl_040_001950571.html",
+      "bytes": 54482,
+      "sha256": "d66bdd5da1882e2673061205c3d7159e102374b50493c1ae8397b314fd623eda"
+    }
+  ],
+  "thumbnails": [
+    {
+      "file": "images/TH_IMG_R8086_I36565_P1.jpg",
+      "bytes": 10584,
+      "sha256": "45ad0c59a7d3ded81a705558ce3a091d743cf9e43f4eacb386fc1acd740f5f0e",
+      "width": 200,
+      "height": 266
+    },
+    {
+      "file": "images/TH_IMG_R8086_I36565_P2.jpg",
+      "bytes": 6120,
+      "sha256": "178fd44b6fc3c141e2ebb1e9816cd6e5de59a80419311276909c03f360f006ce",
+      "width": 200,
+      "height": 266
+    },
+    {
+      "file": "images/TH_IMG_R8086_I36565_P3.jpg",
+      "bytes": 8542,
+      "sha256": "39e75bdebda530a3dadbd07c72bee0c7a858b5a97bab80527599c5cd35a8e171",
+      "width": 200,
+      "height": 266
+    }
+  ],
+  "resolution_budget": {
+    "thumbnail_px": "200x266",
+    "catalogue_full_scan_px": "3000x4000",
+    "linear_scale_deficit": 15.0,
+    "area_scale_deficit": 225.56,
+    "f173_est_px_per_group_12_per_line": 13.33,
+    "f173_est_px_per_digit_4_chars": 3.33,
+    "f174_est_px_per_group_11_5_per_line": 14.78,
+    "f174_est_px_per_digit_4_chars": 3.69,
+    "reliable_transcription_feasible": false
+  },
+  "archive_org_volumes_scanned": 12,
+  "archive_org_ocr_summary": {
+    "ladiplomatiesecr01bouruoft": {
+      "chars": 1204173,
+      "hits_count": 10,
+      "error": null
+    },
+    "bourgeois-la-diplomatie-secrete-au-xviiie-siecle-v-2": {
+      "chars": 937171,
+      "hits_count": 3,
+      "error": null
+    },
+    "bourgeois-la-diplomatie-secrete-au-xviiie-siecle-v-3": {
+      "chars": 1077591,
+      "hits_count": 4,
+      "error": null
+    },
+    "sc_0000914514_00000000432379": {
+      "chars": 1448233,
+      "hits_count": 46,
+      "error": null
+    },
+    "lergentlabbdubo00wiesgoog": {
+      "chars": 1061714,
+      "hits_count": 2,
+      "error": null
+    },
+    "lergentlabbdubo01wiesgoog": {
+      "chars": 1158308,
+      "hits_count": 0,
+      "error": null
+    },
+    "wiesener-le-regent-labbe-dubois-et-les-anglais-v-2": {
+      "chars": 668873,
+      "hits_count": 1,
+      "error": null
+    },
+    "lergentlabbduboi03wies": {
+      "chars": 1051625,
+      "hits_count": 1,
+      "error": null
+    },
+    "labbduboisprem01seil": {
+      "chars": 847872,
+      "hits_count": 1,
+      "error": null
+    },
+    "labbduboisprem02seil": {
+      "chars": 907558,
+      "hits_count": 0,
+      "error": null
+    },
+    "leclercq-histoire-de-la-regence-pendant-la-minorite-de-louis-xv-v-1": {
+      "chars": 1853497,
+      "hits_count": 2,
+      "error": null
+    },
+    "leclercq-histoire-de-la-regence-pendant-la-minorite-de-louis-xv-v-2": {
+      "chars": 1384575,
+      "hits_count": 1,
+      "error": null
+    }
+  },
+  "printed_2_feb_1718_dispatch_found": false,
+  "ciphertext_groups_transcribed": 0,
+  "groups_expected_per_catalogue": 140,
+  "opening_handoff_from_catalogue": "J'ay appris Monsieur que parmy la 36.75.",
+  "sibling_key_test_status": "NOT_TESTABLE_WITHOUT_FULL_RES_TRANSCRIPTION",
+  "add_ms_61574_shared_key_warning": "upstream/main:targets/iberville1717 proves multiple distinct keys coexist in Add MS 61574 (Louis XV->d'Iberville R8071-R8072 vs Chateauneuf 52-value table: 5 shared codes [18,19,115,284,384], 0/5 agreements; R8073 itself shares only 9.0% coverage vs 30.6%/31.1%)."
+}

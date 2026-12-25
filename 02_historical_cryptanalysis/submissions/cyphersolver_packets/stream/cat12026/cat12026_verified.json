@@ -1,0 +1,83 @@
+{
+  "catalogue_id": 12026,
+  "title": "Five-figure cipher with key group, Minensonderkommando Bulgarien to Berlin, Constantinople and Pola, May 1917 (5 telegrams)",
+  "shelfmark": "NARA RG 242, T1022, roll 278 (NAID 336084781), frames 272, 279, 286, 299, 304 (plus f. 284 No. 569 same system)",
+  "classification": "TRAFFIC_CARD_ONLY",
+  "status": "UNSOLVED_OPEN",
+  "prior_art": {
+    "github_issue_3386": "Closed attempt notes (unsolved, Dec 2026): constant additives and Code 12024 additive excluded.",
+    "github_issue_3384": "Sibling #12024 (Sofia attaché code 52000-59999, targets/sofia1917): partial key, No. 595 counterpart to No. 593.",
+    "github_pr_3568": "Sibling #12025 (Code 2500 unsuperenciphered, Jan-Apr 1917, targets/msb1917): read in part (93/124); comment excluded Code 2500/18470 simple superencipherment for #12026.",
+    "ww1ciphers_note": "Respects robots.txt Content-Signal (ai-input=no, ai-train=no); no automated codebook scraping performed. GH #3386 maintainer comment confirms no message of this file appears on ww1ciphers.com."
+  },
+  "verified_tiff_count": 10,
+  "probe_tiff_count": 7,
+  "palaeographic_updates": [
+    {
+      "frame": 272,
+      "telegram": "No. 593",
+      "raw_hunt_reading": "?5616",
+      "hd_reading": "75616",
+      "note": "Clear German horizontal-crossbar 7 matching 17610, 81347, 90279, 90267, 08176; key group 11697. underlined and bracketed; line 2 duplicate 81458 crossed out."
+    },
+    {
+      "frame": 286,
+      "telegram": "No. 515",
+      "raw_hunt_reading": "49922? ... 10067",
+      "hd_reading": "79922 ... 70067",
+      "note": "Horizontal crossbar 7 favors 79922 (alt 49922) and 70067 (distinct from 1 in 12150, 18923, 14239, 11313); right bracket ] separates first four groups; crossed-out 79902 before 73202."
+    },
+    {
+      "frame": 304,
+      "telegram": "No. 527",
+      "raw_hunt_reading": "35419? ... 57243?",
+      "hd_reading": "35419 ... 57243",
+      "note": "Legible on lossless TIFF crop; key group 86384. followed by period."
+    },
+    {
+      "frame": 284,
+      "telegram": "No. 569",
+      "raw_hunt_reading": "held-569",
+      "hd_reading": "12306: 03697, 49533, 82903.",
+      "note": "Same #12026 system; index f. 267 row 149 crib: Sperrplan ist unterwegs."
+    }
+  ],
+  "probe_findings": {
+    "frames_checked": [281, 282, 283, 285, 287, 288, 289],
+    "repeat_of_515_search": "f. 281 (B.No. 560 incoming, Arnim 1765, 17/5) urgently requests repeat of No. 515 (11/5); no outgoing repeat telegram appears in f. 281-289."
+  },
+  "key_cryptanalytic_findings": {
+    "total_body_groups_cat12026_5msgs": 152,
+    "total_body_groups_incl_569": 155,
+    "unique_body_groups_incl_569": 142,
+    "cross_message_exact_matches": 0,
+    "static_within_message_gcd": {"515": 1, "527": 1, "566": 1, "593": 1},
+    "prefix3_clustering": {
+      "593": {"distinct_pairs": 12, "expected": 0.28, "mc_p_10k": 0.0, "other_mask_max": 0},
+      "566": {"distinct_pairs": 3, "expected": 0.30, "mc_p_10k": 0.0046, "cluster": "13320/13323/13325"},
+      "527": {"distinct_pairs": 1, "expected": 0.35, "mc_p_10k": 0.3109},
+      "515": {"distinct_pairs": 0, "expected": 0.47, "mc_p_10k": 1.0},
+      "570a": {"distinct_pairs": 0, "expected": 0.50, "mc_p_10k": 1.0}
+    },
+    "digit_skew_notable": {
+      "566_d0": {"chi2": 33.8, "mc_p_5k": 0.001, "missing": ["0", "2", "3", "9"]},
+      "593_d1": {"chi2": 25.2, "mc_p_5k": 0.004, "missing": ["3", "4", "5", "6"]},
+      "527_d1": {"chi2": 23.0, "mc_p_5k": 0.005, "missing": ["0", "4"]}
+    },
+    "eliminations": [
+      "Direct key-group arithmetic (raw/rev/120 perms, +/-/K-C, mod 100k & mod 10): max 2 accidental cross-msg matches.",
+      "120 digit-order permutations + pairwise constant additive mod 100000: 0 pairs >= 4 distinct matches.",
+      "Affine mod 1000 on (d0,d1,d2) across all 400 coprime multipliers: noise level (max 5-7 overlaps).",
+      "Pure 0..9 digit substitution on narrow-leading-digit books (Code 2500 [0-4], Sofia #12024 [5]): excluded by d0 cardinality (No. 570a uses 10/10, No. 515 uses 9/10, No. 593 uses 8/10).",
+      "Periodic/running additive within a message (period > 1): excluded by exact-repeat GCD = 1 in 515, 527, 566, 593.",
+      "No. 569 (Sperrplan ist unterwegs) vs Sofia No. 560: unterwegs - ist differs (33370 vs 03459 mod 100k; 43470 vs 04569 mod 10)."
+    ],
+    "exploratory_anomaly_unconfirmed": "d2==d3 occurs 4/142 unique groups (expected 14.2, one-sided exact binomial p_le=0.00104; Sofia #12024 has 6/64). Hold as hypothesis for blind check on held telegrams (509, 510, 511, 513, 525, 567)."
+  },
+  "blocked_sources": [],
+  "credits": {
+    "model": "Google Gemini via Google Antigravity",
+    "license": "MIT (scoped to sortie scripts/docs)",
+    "source_archive": "US National Archives (NARA), public domain RG 242 T1022 roll 278 (NAID 336084781)"
+  }
+}
