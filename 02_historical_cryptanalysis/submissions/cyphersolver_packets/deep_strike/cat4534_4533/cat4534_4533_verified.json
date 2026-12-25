@@ -1,0 +1,198 @@
+{
+  "catalogue_ids": [
+    4534,
+    4533
+  ],
+  "primary_catalogue_id": 4534,
+  "sibling_catalogue_id": 4533,
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "upstream_action": "archive_mirror_only",
+  "outbound_github_authorized": false,
+  "attribution": "Google Gemini (via Google Antigravity)",
+  "license": "MIT",
+  "targets": [
+    {
+      "catalogue_id": 4534,
+      "cota": "10427.065",
+      "date": "1933-07-20",
+      "sender": "Jorge Caroço, Director, Direcção dos Serviços e Negócios Indígenas (Bolama)",
+      "recipient": "Administração Canchungo",
+      "header_note": "Confirmação Nº 558/45/933; cover page 1 (red pencil): Processo nº 45 (Autoridades Indígenas) 1933 Julho",
+      "clear_text_verbatim": "159 Urgente [26172] [11246] [02240] [74126] [94119] [99143] [77166do] [15097s] [1515s] [5941] [4654] rogo [28162] [89174] [51186] [02240] ou [2120] [02249] [56172] [9521] [2120] com [2264] [28120do] [02249]",
+      "total_groups": 23,
+      "distinct_groups": 20
+    },
+    {
+      "catalogue_id": 4533,
+      "cota": "10415.037",
+      "date": "1923-02-09",
+      "sender": "Secretaria dos Negócios Indígenas (Bolama)",
+      "recipient": "Administrador S. Domingos",
+      "header_note": "Red pencil top-right: P. 31/922; signed Bol. 9.2.923",
+      "clear_text_verbatim": "8 Resposta seu 2 informo que dordem Sexa Governador [38220] [00277] [41390] [57214] ponto [38220] [00277] [41390] [82257] [63280.] [21367] [94375] [66404] [08234] [34277] [73277]",
+      "total_groups": 15,
+      "distinct_groups": 12
+    }
+  ],
+  "primary_sources": [
+    {
+      "filename": "10427_065_sib4534_p1.jpg",
+      "url": "https://casacomum.org/visualizador?cota=10427.065",
+      "bytes": 103993,
+      "sha256": "ad4d66045cc73303a386e464a5de2d34f86523f035ee646996311a34d01e2cce"
+    },
+    {
+      "filename": "10427_065_sib4534_p2.jpg",
+      "url": "https://casacomum.org/visualizador?cota=10427.065",
+      "bytes": 134090,
+      "sha256": "3bc21ea244a70d238248c2bae64477d6b84ac970db28f6925665f8cf7301c6b6"
+    },
+    {
+      "filename": "10415_037_sib4533_p1.jpg",
+      "url": "https://casacomum.org/visualizador?cota=10415.037",
+      "bytes": 149139,
+      "sha256": "56a10cb6b21870db7ec0a56196a5ff3b9f4ed423642eb22ad5bdb96a2827ecbc"
+    },
+    {
+      "filename": "Diccionario_cryptographico_1890_NYPL.pdf",
+      "url": "https://books.google.com/books?id=zNuWr_gIfCoC",
+      "bytes": 12152304,
+      "sha256": "d2837e9cd7ef9bcb2307428b08948e1232188b65006ff3778cc2f7ff5bb9df57"
+    }
+  ],
+  "exact_statistics": {
+    "cat4534": {
+      "total_tokens": 23,
+      "distinct_tokens": 20,
+      "four_digit_tokens": 7,
+      "five_digit_tokens": 16,
+      "distinct_d3d4d5_all": 19,
+      "d3d4d5_all_range": [
+        15,
+        249
+      ],
+      "d3d4d5_all_span": 234,
+      "d3d4d5_all_span_p": 4.955690974826926e-12,
+      "distinct_d3d4d5_5d": 13,
+      "d3d4d5_5d_range": [
+        97,
+        249
+      ],
+      "d3d4d5_5d_span": 152,
+      "d3d4d5_5d_span_p": 1.3242567977730593e-10,
+      "nz5_d3_eq_1_count": 10,
+      "nz5_count": 12,
+      "nz5_d3_eq_1_raw_p": 5.455000000000004e-09,
+      "nz5_d3_eq_1_bonf50_p": 2.727500000000002e-07,
+      "repeat_deltas_codegroups_only": {
+        "02240": 12,
+        "2120": 4,
+        "02249": 6
+      }
+    },
+    "cat4533": {
+      "total_tokens": 15,
+      "distinct_tokens": 12,
+      "distinct_d3d4d5": 10,
+      "d3d4d5_range": [
+        214,
+        404
+      ],
+      "d3d4d5_span": 190,
+      "d3d4d5_span_p_10_distinct": 1.2382618002096087e-07,
+      "d3d4d5_span_p_12_tokens": 6.556698025184171e-09,
+      "d3d4d5_span_bonf60_10_distinct": 7.4295708012576524e-06,
+      "d5_distinct_digits_in_10_pages": [
+        "0",
+        "4",
+        "5",
+        "7"
+      ],
+      "d5_at_most_4_digits_raw_p": 0.01786528,
+      "d5_at_most_4_digits_bonf5_p": 0.0893264,
+      "page_277_rows": [
+        "00",
+        "34",
+        "73"
+      ],
+      "repeated_trigram": [
+        "38220",
+        "00277",
+        "41390"
+      ]
+    }
+  },
+  "ruled_out_1890_search_space": {
+    "codebook_indexed": "Diccionario Cryptographico especialmente coordenado para a correspondencia official (Lisbon, 1890; NYPL PDF, 22,263/23,600 OCR-indexed entries across 236 content pages + Instruccoes pp. 14-17)",
+    "ruled_out_families": [
+      "Linear page shifts (p = d3d4d5 - K) and inversions (p = C - d3d4d5) across all 400 row transforms (id/rev x +/-r + R, R in 0..99)",
+      "Cyclic page shifts mod 236 and mod 238 (forward & inverted) across all 400 row transforms",
+      "All 120 interleaved 5-digit permutations filtered by wrap-span <= 245 (9 page-digit triples on #4534 incl. p_idx=(2,0,1) in [15..211]; 6 triples on #4533) x linear/inverted page x all row shifts",
+      "Affine modular pagination (a*p + b) mod 236 and mod 238 (all coprime a, all b, id/rev/99-r)",
+      "Split-half reversals (single-half and both-halves across splits 1..235), odd/even interpolations, interleaved halves, block reversals (sizes 2,4,5,10,20,50,100), and 100-page block swaps",
+      "8-page, 16-page, and 32-page printed signature/gathering reversals, pair-swaps, and cyclic gathering shifts on #4534 x all 200 row shifts (id/rev x R)",
+      "Periodic keys (L=2 codegroup-only tested independently per half across linear/inv/cyclic x 200 row shifts; L=2,3,4 with clear words counted falsified by repeat-residue collisions on 02240/02249)",
+      "Swapped tens/units page digits (d3 d5 d4) +/- K and C - (d3 d5 d4)",
+      "Reversed page formulas rev(page) +/- D and rev(page +/- D) (both variable-length and fixed-3-digit) across all row modes (id, rev, 99-r, colswap)",
+      "Non-carrying mod-10 digitwise keys on (d3, d4, d5) across row modes (id, rev, 99-r, colswap, colflip, +/-1) and digitwise mod-10 on row (d1, d2)",
+      "Two-part white/yellow separation on #4534 (testing 17 tokens in [15..186] alone across K in [-28..14] and C in [187..229] x 400 row modes, excluding 240/246/249) and 4-digit tokens alone at K=0",
+      "Stride s in {2, 3, 4} (evora1913/hintze1903/cat4538-style) across all 60 ordered 3-digit triples (0 triples with >= n-2 on one residue mod s)",
+      "Full 5-digit additive keys (G - A) and (A - G) across all 100,000 keys A on #4533",
+      "Page-277 triple-row fingerprint (00, 34, 73) across all 236 pages x 200 row shifts (id/rev x R) on #4533"
+    ],
+    "structural_conclusion": "Both #4534 (1933) and #4533 (1923) exhibit overwhelming statistical proof of (row 00..99, page ~1..238+K) codebook layout (p = 4.96e-12 on #4534; p = 1.24e-07 on #4533), yet neither resolves under any algebraic/structured superencipherment of the 1890 Diccionario Cryptographico. They therefore used either (a) a secret arbitrary non-sequential page renumbering of the 1890 book (as explicitly instructed on Instruccoes pp. 14-15) combined with an additive shift (+11..14 on #4534; +166..213 on #4533), or (b) a separate ~250-page colonial codebook not yet digitized. Recovery requires a contemporary pencil-glossed reply or clear copy in neighboring Casa Comum dossiers (exactly as 10428.200 unlocked #4532 and 10426.098 unlocked 10426.097)."
+  },
+  "human_browser_handoff_urls": [
+    {
+      "cota": "10427.064",
+      "url": "https://casacomum.org/visualizador?cota=10427.064",
+      "pages": 4,
+      "priority": "HIGH",
+      "reason": "Immediately adjacent to Cat #4534 (10427.065); catalogued as correspondence between Direcção dos Serviços e Negócios Indígenas and Canchungo. Timed out (WinError 10060) during polite automated sweep; check in browser for clear-text reply or pencil-glossed sister telegram for Processo nº 45 (Jul 1933)."
+    },
+    {
+      "cota": "10427.062",
+      "url": "https://casacomum.org/visualizador?cota=10427.062",
+      "pages": 2,
+      "priority": "MEDIUM",
+      "reason": "Two cotas before Cat #4534; correspondence circular regarding Ministério das Colónias communications. Timed out during polite sweep; check in browser for cipher/codebook instructions."
+    },
+    {
+      "cota": "10415.034..10415.055",
+      "url": "https://casacomum.org/visualizador?cota=10415.038",
+      "pages": null,
+      "priority": "HIGH",
+      "reason": "Immediate neighbors of Cat #4533 (10415.037, Feb 1923, P. 31/922, S. Domingos). Automated sweep covered 10415.020..033 cleanly (0 cipher hits) before Casa Comum timed out at 10415.034; inspect 10415.034..036 and 10415.038..055 in browser for a S. Domingos reply or glossed 1923 telegram."
+    }
+  ],
+  "escalation_checklist": {
+    "check1_companion_folder_sweep": {
+      "status": "RUN",
+      "notes": "Polite Casa Comum neighbor sweep inspected 49 cotas cleanly (10427.050..085 = all 35 neighbors of #4534, 0 additional 'cifrado' titles; 10415.020..033 = 14 neighbors of #4533) before aborting immediately on WinError 10060 IP timeout. Uninspected adjacent dossiers 10427.064 (4p, Canchungo), 10427.062 (2p), and 10415.034..055 logged for human browser handoff."
+    },
+    "check2_digit_perm_120": {
+      "status": "RUN",
+      "notes": "Exhaustive 120-permutation digit-split sweep run on both #4534 (mid0/left0/right0 padding -> 9 page-digit triples with wrap-span <= 245, incl. p_idx=(2,0,1) in [15..211]) and #4533 (6 triples with wrap-span <= 245); all tested across linear/inverted page offsets and all 400 row transforms against 22,263/23,600 indexed 1890 codebook cells with 0 coherent breaks."
+    },
+    "check3_block_route_transposition": {
+      "status": "RUN",
+      "notes": "Tested split-half reversals (1..235), odd/even interpolations, interleaved halves, block reversals (2,4,5,10,20,50,100), 100-page swaps, and 8/16/32-page printed signature/gathering reversals, pair-swaps, and cyclic gathering shifts against the 1890 codebook: 0 coherent breaks."
+    },
+    "check4_sibling_target_lookup": {
+      "status": "HIT",
+      "notes": "Cross-checked all solved Guinea-Bissau 1890 siblings (1932 10426.097/098, 1934 #4532 & 10428.200, 1934 10428.007.001/002, 1935 #4535 & #4536 p3/p4) and all Portuguese cyphersolver targets (evora1913, hintze1903, sabugosa1910, carlos1903, manuel1910, lima1909, ferreiragil1916); tested stride s=2..4, base-9, affine, periodic L=2..4, digitwise mod-10, and 5-digit additive rules: 0 hits on #4534 or #4533."
+    },
+    "check5_free_homophone_and_full_corpus": {
+      "status": "RUN",
+      "pages_available": 3,
+      "pages_transcribed": 3,
+      "notes": "All 3 available primary scan pages (10427.065 p1 cover + p2 23-group telegram; 10415.037 p1 15-group telegram) fully transcribed and verified at 3x/5x RGB zoom. Both messages are short (20 and 12 distinct codebook groups), precluding standalone statistical recovery of an arbitrary 236-page permutation without a glossed companion telegram."
+    }
+  },
+  "escalation_nomination": {
+    "nominate": false,
+    "priority": "NONE",
+    "hook_type": "none",
+    "evidence": "Exhaustive 1890 codebook algebraic/structural/periodic audit completed cleanly negative on both #4534 and #4533; next unlock depends strictly on human browser inspection of timed-out Casa Comum companion cotas (10427.064, 10427.062, 10415.034..055) or digitization of an alternate ~250-page Portuguese colonial codebook."
+  }
+}
