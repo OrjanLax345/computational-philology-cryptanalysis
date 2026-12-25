@@ -1,0 +1,187 @@
+{
+  "catalogue_id": 12192,
+  "title": "Eduardo Devaux, Boca del Monte, to the Minister of War, short cipher telegram, 3 November 1876",
+  "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11636, PDF p. 331 (folio 271)",
+  "source_url": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11636.pdf#page=331",
+  "source_pdf_sha256": "8ad13682fa475d8eee6d1578a81ec14b7105f3ae83d0fc620e9143588f9735c6",
+  "source_pdf_bytes": 165370674,
+  "source_pdf_total_pages": 335,
+  "date": "1876-11-03",
+  "time_received": "14:40 (2 y 40 min. de la tarde)",
+  "origin": "Boca del Monte",
+  "sender": "Eduardo Devaux",
+  "recipient": "C. Ministro de Guerra (Mexico City)",
+  "form_type": "Telégrafo Eléctrico de Veracruz, Mod. N.º 1 (Oficina de México situada en el edificio del Museo Nal., stamp 3 NOV. 76)",
+  "language": "Spanish",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "clear_text_frame": {
+    "header": "Recibido de Boca Monte el 3 de Nbre de 1876 á las 2 y 40 min.s de la tde / C. Mtro. de Guerra",
+    "leading_prefix": "O. (or C. — ambiguous double-looped capital preceding cipher line 1)",
+    "trailer": "y ninguna novedad, la via ferrea al corriente",
+    "signature": "Eduardo Devaux"
+  },
+  "ciphertext_lines": [
+    "o y 1 5 l 2 8 z y p s l p ñ",
+    "y 1 5 y 7 ñ o s l t m y q x d q",
+    "d y 7 3 8 1 p s l e 4 5 q x 3 2 q ñ"
+  ],
+  "ciphertext_tokens": [
+    "o", "y", "1", "5", "l", "2", "8", "z", "y", "p", "s", "l", "p", "ñ",
+    "y", "1", "5", "y", "7", "ñ", "o", "s", "l", "t", "m", "y", "q", "x", "d", "q",
+    "d", "y", "7", "3", "8", "1", "p", "s", "l", "e", "4", "5", "q", "x", "3", "2", "q", "ñ"
+  ],
+  "paleographic_notes": [
+    "Leading capital before 'o y 1 5': double-looped capital resembling either 'O.' (closed oval loop) or 'C.' (Ciudadano, matching 'C.' in 'C. Mtro. de Guerra' directly above).",
+    "Token 'q' (4 occurrences: line 2 pos 13, 16; line 3 pos 13, 17): consistent left-crossing bottom loop distinct from the clear-text 'g' in 'ninguna', reading 'q' (possibly 'g'; 100% consistent across all 4 occurrences).",
+    "Digits '5' vs '3': side-by-side 4x crop against header '3' ('el 3 de') confirms all three '5' glyphs ('15', '15', '45') carry a separate flat horizontal top bar sweeping right, completely distinct from the two curved '3' glyphs ('7381', '32').",
+    "Digit '1' vs letter 'l': every '1' is a straight slanted stroke without a top loop; every 'l' is a tall looped cursive ascender. Completely distinct.",
+    "Digit '4' (line 3): sharp crossed '4' matching the '4' in header '2 y 40 min.s'.",
+    "Letter 'ñ' (3 occurrences: end of line 1, line 2 pos 6, end of line 3): unmistakable horizontal macron/tilde bar above 'n'."
+  ],
+  "statistics": {
+    "total_tokens": 48,
+    "unique_symbols": 20,
+    "letter_count": 33,
+    "unique_letters": 13,
+    "digit_count": 15,
+    "unique_digits": 7,
+    "index_of_coincidence": 0.04344,
+    "letter_subset_ic": 0.073864,
+    "digit_subset_ic": 0.095238,
+    "symbol_frequencies": {
+      "y": 6,
+      "l": 4,
+      "q": 4,
+      "1": 3,
+      "5": 3,
+      "p": 3,
+      "s": 3,
+      "ñ": 3,
+      "2": 2,
+      "3": 2,
+      "7": 2,
+      "8": 2,
+      "d": 2,
+      "o": 2,
+      "x": 2,
+      "4": 1,
+      "e": 1,
+      "m": 1,
+      "t": 1,
+      "z": 1
+    },
+    "repeated_bigrams": {
+      "1 5": 2,
+      "p s": 2,
+      "q x": 2,
+      "s l": 3,
+      "y 1": 2,
+      "y 7": 2
+    },
+    "repeated_trigrams": {
+      "p s l": 2,
+      "y 1 5": 2
+    },
+    "transitions": {
+      "letter_to_letter": 25,
+      "letter_to_digit": 7,
+      "digit_to_letter": 7,
+      "digit_to_digit": 8
+    },
+    "present_digits": ["1", "2", "3", "4", "5", "7", "8"],
+    "missing_digits": ["0", "6", "9"],
+    "present_letters": ["d", "e", "l", "m", "o", "p", "q", "s", "t", "x", "y", "z", "ñ"]
+  },
+  "statistical_tests": {
+    "spanish_48char_monoalphabetic_mc": {
+      "trials": 5000,
+      "corpus_source": "weighted Spanish vocabulary stream",
+      "ic_mean": 0.0725,
+      "ic_p05": 0.0585,
+      "ic_p01": 0.0541,
+      "p_ic_le_observed": 0.0,
+      "unique_mean": 15.98,
+      "unique_p95": 18,
+      "unique_p99": 19,
+      "p_unique_ge_observed": 0.0034
+    },
+    "monoalphabetic_hill_climb_vs_null": {
+      "true_spanish_48char_avg_quadgram": -4.121,
+      "cat12192_best_avg_quadgram": -4.712,
+      "random_ctrl_1_avg_quadgram": -4.823,
+      "random_ctrl_2_avg_quadgram": -4.512,
+      "conclusion": "Indistinguishable from random permutation controls with identical multiplicity."
+    },
+    "period_ic_permutation_test": {
+      "trials": 2000,
+      "periods_tested": [2, 12],
+      "max_period": 8,
+      "max_period_ic": 0.075,
+      "p_raw_period_8": 0.078,
+      "p_look_elsewhere_corrected": 0.367,
+      "conclusion": "No statistically significant Vigenere/periodic signal after look-elsewhere correction."
+    },
+    "caesar_and_atbash": {
+      "alphabets_tested": ["AB27 (a-z+ñ)", "AB37 (a-z+ñ+0-9)"],
+      "result": "No Spanish plaintext produced."
+    }
+  },
+  "uncatalogued_companion_sibling_found": {
+    "pdf_page": 229,
+    "folio": 188,
+    "date": "1876-10-21",
+    "sender": "J. B. Cueto (Veracruz)",
+    "recipient": "C. Ministro de Guerra",
+    "cipher_system": "Pure 21-letter Spanish monoalphabetic substitution (no digits, IC = 0.0790, 191 cipher letters)",
+    "status": "SOLVED_IN_CONTEXT",
+    "approximate_plaintext_summary": "Concerns General Rocha sailing on the British steamer departing tomorrow for Tampico and New Orleans; asks whether to permit him, await another vessel for Havana, or dispatch a warship, with instructions if he lands at Tampico.",
+    "compatibility_with_cat12192": "NEGATIVE — applying p. 229's key (forward or inverse) to Cat #12192 yields non-Spanish strings; p. 229 uses pure letters (IC=0.0790) whereas p. 331 uses mixed letters and digits (IC=0.0434)."
+  },
+  "mexican_1871_1879_keys_swept": [
+    "ramirez1876_key.tsv (37 entries)",
+    "corella1872_key.tsv (26 entries)",
+    "corona1871_key.tsv (34 entries)",
+    "diezgutierrez1878_key.tsv (35 entries)",
+    "diezgutierrez1878b_key.tsv (82 entries)",
+    "garciaguerra1871_key.tsv (27 entries)",
+    "patino1878_key.tsv (105 entries)",
+    "canales1878_key.tsv (59 entries)",
+    "charles1878_key.tsv (22 entries)",
+    "enriquez1879_key.tsv (81 entries)",
+    "mierteran1879_key.tsv (68 entries)",
+    "trevino1878_key.tsv (62 entries)",
+    "trevino1878b_key.tsv (156 entries)",
+    "trevino1879_key.tsv (74 entries)"
+  ],
+  "escalation_checklist": {
+    "check1_companion_folder_sweep": {
+      "status": "HIT",
+      "notes": "Scanned all 335 pages of SEDENA_AH_XI_481_4_11636.pdf for telegraph-form paper (24 candidates visually reviewed on contact sheet) plus neighboring pages pp. 329-335. Found no clear-text key or duplicate of p. 331, but discovered an uncatalogued 1876 cipher telegram on PDF p. 229 (folio 188, J. B. Cueto, Veracruz, 21 Oct 1876), cracked as a pure-letter Spanish monoalphabetic cipher (IC=0.0790). Its key fails on Cat #12192 (both forward and inverse)."
+    },
+    "check2_digit_perm_120": {
+      "status": "RUN",
+      "notes": "Ran escalation_checks.py digit-perm (width=2) on the extracted numeric pairs '15 28 15 73 81 45 32' against ramirez1876_key.tsv: identity AB scored 0.571 (4/7 hits, 3/6 unique), reversed BA scored 0.286 (2/7 hits). Negative — Cat #12192 is a mixed single-symbol letter+digit stream, not a pure 2-digit codebook."
+    },
+    "check3_block_route_transposition": {
+      "status": "RUN",
+      "notes": "Ran escalation_checks.py route-transposition on letters-only (29 ASCII letters, length too short for grid sweep; 0 grids) and stripped stream (30 chars, 10 grids tested, max delta +0.4741 yielding gibberish 'LYPOYZPLOSYYTLQSYMQDPXYDELQSXQ'). Negative — Cat #12192 contains mixed digits and has IC=0.0434."
+    },
+    "check4_sibling_target_lookup": {
+      "status": "RUN",
+      "notes": "Ran sibling_target_lookup.py (--cat-id 12192 --year 1876) and manually swept all 14 cached Mexican 1871-1879 key TSVs (including ramirez1876_key.tsv) plus the newly broken p. 229 sibling key; none produced Spanish plaintext. Noted that catalogue entry #12191 (R. Carrillo, Mexico City, 29 Sep 1876) also uses a mixed letters+digits+ñ War Ministry cipher."
+    },
+    "check5_free_homophone_and_full_corpus": {
+      "status": "RUN",
+      "pages_available": 1,
+      "pages_transcribed": 1,
+      "notes": "100% of p. 331 cipher body transcribed (48/48 symbols). Ran escalation_checks.py free-homophone on numeric sub-stream against ramirez1876_key.tsv (output 'QIQ?DOBP', 3 slips — non-Spanish despite raw bigram z=5.164) and corona1871_key.tsv (all vowels 'AUEIAUEEIIAOUIE'). Spanish MC test confirms IC=0.0434 (p=0.0000) and unique=20 (p=0.0034) reject pure Spanish monoalphabetic substitution."
+    }
+  },
+  "escalation_nomination": {
+    "nominate": true,
+    "priority": "MEDIUM",
+    "hook_type": "companion_archive",
+    "evidence": "Only 48 mixed alphanumeric tokens (IC=0.0434, 20 distinct symbols: 13 letters incl. ñ + 7 digits 1,2,3,4,5,7,8), statistically rejecting pure Spanish monoalphabetic (p=0.0000), with strong internal repeats (s l x3, p s l x2, y 1 5 x2, q x x2, y 7 x2). Worth holding until comparison with Cat #12191 (1876-09-29, R. Carrillo, also mixed letters+digits+ñ) in case both share the same 1876 War Ministry mixed-alphanumeric key; also note newly discovered uncatalogued p. 229 sibling (J. B. Cueto, 1876-10-21) in the same expediente PDF."
+  },
+  "attribution": "Google Gemini (via Google Antigravity)"
+}
