@@ -1,0 +1,21 @@
+# Full 100% visually verified decodes for Cat #4535 (7/7) and Cat #4536 p4 (11/11) = 18/18 groups.
+# Codebook: Diccionario Cryptographico especialmente coordenado para a correspondencia official (Lisbon, 1890), NYPL scan.
+group_id	cat_id	cota	date	num_token	suffix	layout	dc_page	pdf_page	dc_row	book_entry	reading	context
+4535-01	4535	10429.111	1935-02-12	5848		p_first	58	75	48	Consta.	consta	Nao me ___ ter havido
+4535-02	4535	10429.111	1935-02-12	415	s	p_first	4	21	15	Acontecer. Acontecimento.	acontecimentos	ter havido ___
+4535-03	4535	10429.111	1935-02-12	1502	s	p_first	15	32	2	Anormal.	anormaes	___ [12219 s]
+4535-04	4535	10429.111	1935-02-12	12219	s	p_first	122	139	19	Indigena.	indigenas	___ [23501]
+4535-05	4535	10429.111	1935-02-12	23501		p_first	235	254	1	S. Domingos.	S. Domingos	___ no entanto
+4535-06	4535	10429.111	1935-02-12	13655		p_first	136	153	55	Localidade.	localidade	sigo aquela ___
+4535-07	4535	10429.111	1935-02-12	2537		p_first	25	42	37	Averiguar. Averiguação.	averiguar	___ [end]
+4536p4-01	4536	10430.089_p4	1935-01-05	9797		r_first	97	114	97	Vossa excellencia.	Vossa Excellencia	Lembro ___ pedido Director
+4536p4-02	4536	10430.089_p4	1935-01-05	70121		r_first	121	138	70	Incumbir. Incumbencia.	incumbir	Director ___ chefe
+4536p4-03	4536	10430.089_p4	1935-01-05	63167		r_first	167	184	63	Posto.	Posto	chefe ___ assistir sempre
+4536p4-04	4536	10430.089_p4	1935-01-05	7749		r_first	49	66	77	Código.	Codigo	termos ___
+4536p4-05	4536	10430.089_p4	1935-01-05	37202		r_first	202	219	37	Trabalhar. Trabalho.	Trabalho	___ [parallel to Obras in p3]
+4536p4-06	4536	10430.089_p4	1935-01-05	47157		r_first	157	174	47	Pagamento.	pagamento	___ [45186s]
+4536p4-07	4536	10430.089_p4	1935-01-05	45186	s	r_first	186	203	45	Salario.	salarios	___ [emenda: 45186s]
+4536p4-08	4536	10430.089_p4	1935-01-05	19122	s	r_first	122	139	19	Indigena.	indigenas	___ [33166]
+4536p4-09	4536	10430.089_p4	1935-01-05	33166		r_first	166	183	33	Ponte.	Ponte	___ [1661 8226]
+4536p4-10	4536	10430.089_p4	1935-01-05	1661		r_first	61	78	16	cor (syllaba).	Cor-	___ [8226]
+4536p4-11	4536	10430.089_p4	1935-01-05	8226		r_first	26	43	82	bal (syllaba).	-bal	___ fim evitar factos

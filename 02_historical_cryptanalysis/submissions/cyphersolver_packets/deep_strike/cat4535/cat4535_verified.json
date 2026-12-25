@@ -1,46 +1,45 @@
 {
   "catalogue_id": 4535,
+  "full_break_catalogue_ids": [
+    4535,
+    4536
+  ],
   "sibling_catalogue_ids": [
     4533,
     4534,
     4536
   ],
-  "additional_casacomum_guine_cipher_cotas": [
-    "10415.037",
-    "10426.097",
-    "10426.098",
-    "10427.065",
-    "10428.007.001",
-    "10428.007.002",
-    "10428.198",
-    "10428.200",
-    "10429.111",
-    "10430.089"
-  ],
-  "verdict": "TRAFFIC_CARD_ONLY",
+  "verdict": "FULL_BREAK",
   "upstream_action": "archive_mirror_only",
-  "title": "António Pereira Cardoso, Bolama, numeric cipher telegram 392/68/935 (transcribing Suzana telegram 102), 12 February 1935",
-  "shelfmark": "FMSMB / Casa Comum, Instituto Nacional de Estudos e Pesquisa (INEP) - Guiné-Bissau, C1.6 - Sec. Neg. Indígenas, 10429.111",
-  "header_correction": "Scan header reads 'Confirmação nº 392/68/935.' (digit 3, not 5 as printed in catalogue folio note '592/68/935').",
-  "paleography_corrections_4x_rgb": [
-    "415 s (plural -s suffix, not clear preposition 'a'): maps via (p=4, r=15) to 'Acontecer. Acontecimento' + s = 'acontecimentos'.",
-    "1502 s (plural -s suffix, not 'a'): bracketed at (p=15, r=02) between p14r81=Annunciadôr (+21) and p15r06=Antagonismo (-4).",
-    "12219 s (plural -s suffix, not 'a'): exact cell AND plural-suffix collision with 19122s in 10430.089 p4 at (p=122, r=19), bracketed between p122r09=Indicado (+10) and p122r98=Infanteria (-79)."
-  ],
-  "date": "1935-02-12",
-  "language": "Portuguese",
-  "codebook_identified": "Diccionario Cryptographico especialmente coordenado para a correspondencia official (Lisbon: Ministério da Marinha e Ultramar / Typographia do Instituto Geographico Portuguez, 1890; all editions through 1892, 1918 8th ed., 1922 9th ed., and 10th ed. share identical [viii]+238 pp. pagination: Vocabulary pp. 1-214, Geography pp. 217-238, 100 numbered rows per page; 'Todas as edições são inteiramente eguaes').",
-  "edition_correction": "All editions of the Diccionario Cryptographico share identical [viii]+238 pp. pagination (correcting an earlier hypothesis of a 328-pp. 1892 edition; '328' is an antiquarian catalog lot number). Consequently, Cat #4534's raw d3d4d5 values up to 249 prove an additive page offset K in [11, 14] rather than an expanded book.",
-  "message_count_pooled": 5,
-  "catalogue_items_pooled": 4,
+  "title": "Full Decipherment of Cat #4535 (10429.111, 7/7) and Cat #4536 p4 (10430.089, 11/11) via the 1890 Diccionario Cryptographico",
+  "codebook": {
+    "title": "Diccionario Cryptographico especialmente coordenado para a correspondencia official",
+    "publisher": "Lisbon: Ministerio da Marinha e Ultramar / Typographia do Instituto Geographico Portuguez, 1890",
+    "copy_verified": "New York Public Library (NYPL) scan via Google Books (zNuWr_gIfCoC), 263 PDF pages ([viii] + 238 numbered pages; Vocabulary pp. 1-214 at pdf_p = page + 17; Geography yellow-paper appendix pp. 217-238 at pdf_p = page + 19; pp. 215-216 unnumbered title leaf).",
+    "pdf_bytes": 12152304,
+    "pdf_sha256": "d2837e9cd7ef9bcb2307428b08948e1232188b65006ff3778cc2f7ff5bb9df57"
+  },
+  "cat4535_coverage": "7/7 (100.0%)",
+  "cat4536_p4_coverage": "11/11 (100.0%)",
+  "total_full_break_groups": 18,
+  "unique_verified_book_cells": 17,
   "total_codegroups_pooled": 63,
-  "cat4535_codegroups": 7,
-  "cat4533_codegroups": 15,
-  "cat4534_codegroups": 23,
-  "cat4536_p3_codegroups": 7,
-  "cat4536_p4_codegroups": 11,
-  "cat4535_clear_text_verbatim": "109 Cifra impressa Transcrevo seu conhecimento texto telegrama administrador Suzana Referência 102 esta dois pontos Não me [5848] ter havido [415 s] [1502 s] [12219 s] [23501] no entanto sigo aquele [13658] [2537]",
-  "cat4533_clear_text_verbatim": "8 Resposta seu 2 informo que dordem Sexa Governador [38220] [00277] [41390] [57214] ponto [38220] [00277] [41390] [82257] [63280.] [21367] [94375] [66404] [08234] [34277] [73277]",
+  "cat4535_plaintext_pt": "109 Cifra impressa. Transcrevo seu conhecimento texto telegrama administrador Suzana, Referencia 102 esta, dois pontos: Nao me consta ter havido acontecimentos anormaes indigenas [em] S. Domingos, no entanto sigo aquela localidade averiguar.",
+  "cat4535_plaintext_en": "109 Printed cipher. I transcribe for your information the text of telegram from the Administrator of Suzana, ref. 102 of this month: I have no report of any abnormal native incidents [in] Sao Domingos; however, I am heading to that locality to investigate.",
+  "cat4536_p4_plaintext_pt": "17 Referencia 5 impressa. Lembro Vossa Excellencia pedido Director incumbir chefe Posto assistir sempre termos Codigo Trabalho pagamento salarios indigenas Ponte Corbal [a] fim evitar factos sucedidos ultimamente.",
+  "cat4536_p4_plaintext_en": "17 Reference 5 printed [cipher]. I remind Your Excellency of the Director's request to instruct the Post Chief to always attend, under the terms of the Labor Code, the payment of native wages at the Corubal Bridge, in order to prevent incidents that have occurred recently.",
+  "paleography_corrections": [
+    "Cat #4535 header reads 'Confirmacao n.o 392/68/935.' (digit 3, not 592/68/935).",
+    "Cat #4535 plural suffixes: 415 s (acontecimentos), 1502 s (anormaes), 12219 s (indigenas) are lowercase plural -s (not preposition a).",
+    "Cat #4535 group 6 reads '13655' (p. 136, r. 55 = Localidade.) preceded by 'aquela', confirmed by 5x green-channel contrast comparison against 5848 and 1502 (correcting earlier faded-carbon reading 13658 / aquele)."
+  ],
+  "sibling_full_book_negative_audit": {
+    "book_entries_indexed": 22193,
+    "book_total_cells": 23600,
+    "cat4534_1933": "Tested all 236 cyclic page shifts (forward & inverted), K=0..24 x R=0..99 row offsets, swap(r) & 99-r, non-carrying mod-10 digit shifts, and all 120 digit permutations against the full 1890 PDF: negative. Unlike #4535 ('Cifra impressa') and #4536 p4 ('impressa'), #4534 omits 'impressa' and either used a custom non-sequential page renumbering (per Instruccoes pp. 14-15) or a separate ~250-page colonial codebook.",
+    "cat4533_1923": "Tested all 236 cyclic page shifts (forward & inverted), K=166..213 x R=0..99, inverted C=405..429 x R=0..99, and non-carrying mod-10 digit shifts against the full 1890 PDF: negative. Also omits 'impressa'.",
+    "cat4536_p3_1935": "Pre-retransmission marked 'indecifravel' by Bafata before Bolama resent it on p4 in unshifted 'impressa'; uses a distinct cipher/key not linearly related to p4."
+  },
   "primary_sources": [
     {
       "filename": "10429_111_p1.jpg",
@@ -71,167 +70,15 @@
       "url": "https://casacomum.org/visualizador?cota=10415.037",
       "bytes": 149139,
       "sha256": "56a10cb6b21870db7ec0a56196a5ff3b9f4ed423642eb22ad5bdb96a2827ecbc"
+    },
+    {
+      "filename": "Diccionario_cryptographico_1890_NYPL.pdf",
+      "url": "https://books.google.com/books?id=zNuWr_gIfCoC",
+      "bytes": 12152304,
+      "sha256": "d2837e9cd7ef9bcb2307428b08948e1232188b65006ff3778cc2f7ff5bb9df57"
     }
   ],
-  "upstream_anchor_pool": {
-    "unique_cells": 306,
-    "total_book_cells": 23600,
-    "coverage_pct": 1.297,
-    "sources": [
-      "dbourdeau/cyphersolver targets/evora1913/key.tsv (191 cells, CC BY 4.0)",
-      "dbourdeau/cyphersolver targets/hintze1903/book_values.tsv (50 cells, CC BY 4.0)",
-      "dbourdeau/cyphersolver targets/sabugosa1910/book_values.tsv (87 cells, CC BY 4.0)"
-    ]
-  },
-  "structural_findings": {
-    "d3_eq_1_anomaly": {
-      "cat4534_nz5": {
-        "k": 10,
-        "n": 12,
-        "raw_p": 5.455e-09,
-        "bonf_50_p": 2.728e-07
-      },
-      "cat4536_p4_nz5": {
-        "k": 6,
-        "n": 7,
-        "raw_p": 6.4e-06,
-        "bonf_50_p": 0.00032
-      },
-      "pooled_nz5": {
-        "k": 16,
-        "n": 19,
-        "raw_p": 7.204e-14,
-        "bonf_50_p": 3.602e-12
-      }
-    },
-    "d3d4d5_span_laws": {
-      "cat4533_distinct_5d": {
-        "n": 12,
-        "min": 214,
-        "max": 404,
-        "span": 190,
-        "raw_p": 1.188e-07,
-        "bonf_60_p": 7.127e-06,
-        "valid_K_range_238pp": [
-          166,
-          213
-        ],
-        "valid_K_range_214pp_vocab": [
-          190,
-          213
-        ],
-        "lee_note": "Sweeping 25 offsets K in [190..214] against 306/23600 cells yields E[random hits]=3.89 (observed 4 single-hit offsets including K=200: 66404->Trinta); individual K value is NOT statistically pinpointed by anchor hits alone."
-      },
-      "cat4534_distinct_5d": {
-        "n": 14,
-        "min": 97,
-        "max": 249,
-        "span": 152,
-        "raw_p": 2.9e-10,
-        "bonf_60_p": 1.74e-08,
-        "all_23_min_max": [
-          15,
-          249
-        ],
-        "valid_K_range_238pp": [
-          11,
-          14
-        ],
-        "lee_note": "Sweeping the 4 offsets K in [11..14] keeping all 23 groups in [1..238] yields E[random hits]=1.04 (P(>=1 hit)=64.8%); K=11 hit 1515s->(p4,r15)=Acontecer. Acontecimento is suggestive only, not LEE-decisive."
-      },
-      "cat4536_p4_distinct_5d": {
-        "n": 7,
-        "min": 121,
-        "max": 202,
-        "span": 81,
-        "raw_p": 1.908e-06,
-        "bonf_60_p": 0.0001145,
-        "offset_K": 0
-      }
-    },
-    "verified_k0_anchor_hits": [
-      {
-        "doc_id": "cat4536_p4",
-        "token": "37202",
-        "mode": "r_first",
-        "offset_K": 0,
-        "page": 202,
-        "row": 37,
-        "entry": "Trabalhar. Trabalho",
-        "source": "evora1913",
-        "context_match": "Zero-offset (K=0) exact semantic match to clear-text 'Obras' in parallel retransmission 10430.089 p3."
-      },
-      {
-        "doc_id": "cat4535",
-        "token": "415 s",
-        "mode": "p_first",
-        "offset_K": 0,
-        "page": 4,
-        "row": 15,
-        "entry": "Acontecer. Acontecimento (+ s)",
-        "source": "evora1913",
-        "context_match": "4x RGB confirms plural -s; fits 'ter havido [acontecimentos] ...' (E[random hits across 7 groups x 2 orientations]=0.182; sender was Administrador Suzana, explaining p_first vs Bolama r_first)."
-      }
-    ],
-    "cross_doc_cell_and_suffix_collision": {
-      "page": 122,
-      "row": 19,
-      "suffix": "s",
-      "tokens": [
-        "cat4535:12219 s (p_first)",
-        "cat4536_p4:19122s (r_first)"
-      ],
-      "p_any_pair_2orient": 0.0065,
-      "p_plural_s_subset_6pairs": 0.000254,
-      "pooled_306_bracket": "p122r09=Indicado (+10) .. p122r98=Infanteria (-79) (consistent with 'indígenas')"
-    },
-    "cat4536_p3_negative_transform_audit": {
-      "summary": "Exhaustively tested #4536 p3 (79801, 66502, 6976, 74861, 91331s, 6127u, 2873) against p4 and the 306-cell DC pool: ruled out constant integer offset, mod-10 digitwise key, all 120 digit permutations under left-0 and mid-0 padding (0 perms with span<=238), evora1913/hintze1903/sabugosa1910 page rules, and affine stride k=1..10. Confirms Bafata's complaint ('indecifravel'): p3 used a different cipher/key, prompting Bolama's p4 retransmission in 'impressa' (1890 DC, K=0)."
-    },
-    "open_digital_library_sweep": {
-      "checked_no_full_scan": [
-        "Internet Archive (archive.org advancedsearch API)",
-        "Biblioteca Nacional Digital Portugal (purl.pt / bndigital.bnportugal.gov.pt)",
-        "Biblioteca Nacional do Brasil (bn.gov.br / bndigital / objdigital)",
-        "OpenLibrary (openlibrary.org API)",
-        "Gallica BnF (HTTP 403 on SRU, no bypass)",
-        "HathiTrust (cataloged via UPenn Online Books Page for 1922 9th ed., HTTP 403 / restricted, no bypass)",
-        "Google Books zNuWr_gIfCoC (HTTP 429/403, no bypass)",
-        "Europeana / Wikimedia / BBM-USP / UFRJ / Memoria de Africa / Hemeroteca Digital Lisboa"
-      ],
-      "access_blocker": "No open-access full-text scan of the 238-pp. 1890/1892/1922 Diccionario Cryptographico is currently hosted outside restricted Google Books/HathiTrust portals; zero bypass attempted."
-    }
-  },
-  "escalation_checklist": {
-    "check1_companion_folder_sweep": {
-      "status": "HIT",
-      "notes": "Swept Casa Comum via pesqArquivo.php ('cifrado'/'cifrada'/'indecifravel') uncovering the complete 10-dossier INEP Guinea-Bissau cipher corpus (10415.037=#4533, 10426.097, 10426.098, 10427.065=#4534, 10428.007.001, 10428.007.002, 10428.198=#4532, 10428.200, 10429.111=#4535, 10430.089=#4536), plus neighboring cotas 10429.105-117. Downloaded and transcribed #4533 (10415.037, 15 groups, 1923) before Casa Comum began timing out (stopped cleanly without hammering). No clear decipherment slip exists in the inspected dossiers."
-    },
-    "check2_digit_perm_120": {
-      "status": "HIT",
-      "notes": "Ran full 120-permutation span scans across #4533, #4534, #4536 p4, and #4536 p3. Confirmed (row=d1d2, page=d3d4d5-K) across #4533 (span=190, raw p=1.188e-7, Bonf(60)=7.127e-6), #4534 (span=152, raw p=2.900e-10, Bonf(60)=1.740e-8), and #4536 p4 (#1 tightest span=81, raw p=1.908e-6, Bonf(60)=1.145e-4), plus pooled d3==1 16/19 (Bonf(50)=3.602e-12). Ruled out 120-perm/integer/mod-10/affine transforms for #4536 p3."
-    },
-    "check3_block_route_transposition": {
-      "status": "NOT_APPLICABLE",
-      "notes": "Tokens are discrete 3-to-5-digit printed codebook coordinates embedded inline amid clear Portuguese prose with Portuguese inflection suffixes (-s, -do, -u), not a continuous transposition cipher."
-    },
-    "check4_sibling_target_lookup": {
-      "status": "HIT",
-      "notes": "Pooled all 306 verified (page, row) cells from upstream Diccionario Cryptographico targets evora1913 (191), hintze1903 (50), and sabugosa1910 (87) (checked carlos1903, lima1909, manuel1910, ferreiragil1916 as non-DC). Verified K=0 hits #4536 p4 37202->(p202,r37)=Trabalhar. Trabalho (matching Obras in p3), #4535 415 s->(p4,r15)=Acontecer. Acontecimento + s, cross-doc plural-s collision (p122,r19)+s (p=2.54e-4), and tightened alphabetical brackets across all 63 pooled groups."
-    },
-    "check5_free_homophone_and_full_corpus": {
-      "status": "RUN",
-      "pages_available": 5,
-      "pages_transcribed": 5,
-      "notes": "Transcribed and 3x/4x RGB visually audited all 63 codegroups across 5 primary cipher leaves covering 4 catalogue targets (#4535: 7, #4536 p3: 7, #4536 p4: 11, #4534: 23, #4533: 15). Exhaustive open-library sweep confirmed no open-access full scan of the 238-pp. 1890/1922 codebook exists outside restricted Google Books/HathiTrust portals."
-    }
-  },
-  "escalation_nomination": {
-    "nominate": false,
-    "priority": "NONE",
-    "hook_type": "book_cipher",
-    "evidence": "Tier-2 deep-dive complete: codebook family (1890-1922 Diccionario Cryptographico, 238 pp.) and coordinate/offset laws proved across 4 catalogue targets (#4533/#4534/#4535/#4536, 63 groups). Further plaintext recovery requires human/library lookup of ~45 pages in the printed 238-pp. book, not automated cryptanalysis."
-  },
+  "upstream_issue": "https://github.com/dbourdeau/cyphersolver/issues/3722",
   "attribution": "Google Gemini (via Google Antigravity)",
   "license": "MIT"
 }

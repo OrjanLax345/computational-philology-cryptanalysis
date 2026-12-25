@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Deterministic statistical & LEE replay for Cat #4535 pooled with #4533, #4534, and #4536.
+"""Deterministic replay for Cat #4535 (7/7) & Cat #4536 p4 (11/11) 100% Full Breaks + pooled cluster #4533/#4534.
 
 MIT License: Copyright (c) 2026 Google Gemini (via Google Antigravity).
 """
@@ -11,96 +11,91 @@ import math
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-BOOK_CELLS = 23600  # 236 content pages (pp. 1-214 vocab + pp. 217-238 geography) x 100 rows
-ANCHOR_POOL = 306   # evora1913 (191) + hintze1903 (50) + sabugosa1910 (87) unique cells
+
+
+def parse_group(num_token: str, layout: str) -> tuple[int, int]:
+    if layout == "p_first":
+        return int(num_token[:-2]), int(num_token[-2:])
+    if layout == "r_first":
+        return int(num_token[2:]), int(num_token[:2])
+    raise ValueError(f"unsupported layout: {layout}")
+
+
+def printed_to_nypl_pdf(page: int) -> int:
+    if 1 <= page <= 214:
+        return page + 17
+    if 217 <= page <= 238:
+        return page + 19
+    raise ValueError(f"page out of 1890 Diccionario Cryptographico bounds: {page}")
+
+
+def span_exact_p(n: int, span: int, M: int = 1000) -> float:
+    if span == 0:
+        return M / (M ** n)
+    return ((M - span) * ((span + 1) ** n - 2 * (span ** n) + (span - 1) ** n)) / (M ** n)
 
 
 def binom_tail(k: int, n: int, p: float = 0.1) -> float:
-    return sum(math.comb(n, i) * (p ** i) * ((1.0 - p) ** (n - i)) for i in range(k, n + 1))
-
-
-def exact_span_p(n: int, w: int, m: int = 1000) -> float:
-    """Exact probability that n uniform integers in 0..m-1 have max-min <= w."""
-    return (m - w) * ((w + 1) / m) ** n - (m - w - 1) * (w / m) ** n
+    return sum(math.comb(n, i) * (p ** i) * ((1 - p) ** (n - i)) for i in range(k, n + 1))
 
 
 def main() -> int:
+    with (HERE / "cat4535_4536_decodes.tsv").open(encoding="utf-8") as f:
+        dec_rows = list(csv.DictReader((ln for ln in f if not ln.startswith("#")), delimiter="\t"))
     with (HERE / "cat4535_groups.tsv").open(encoding="utf-8") as f:
-        rows = list(csv.DictReader((ln for ln in f if not ln.startswith("#")), delimiter="\t"))
+        grp_rows = list(csv.DictReader((ln for ln in f if not ln.startswith("#")), delimiter="\t"))
 
-    by_doc: dict[str, list[dict[str, str]]] = {}
-    for r in rows:
-        by_doc.setdefault(r["doc_id"], []).append(r)
+    assert len(dec_rows) == 18, len(dec_rows)
+    assert len(grp_rows) == 63, len(grp_rows)
 
-    # 1. d3 == 1 anomaly on non-zero-lead 5-digit groups of #4534 and #4536_p4
-    nz5_4534 = [r["num_token"] for r in by_doc["cat4534"] if len(r["num_token"]) == 5 and not r["num_token"].startswith("0")]
-    nz5_p4 = [r["num_token"] for r in by_doc["cat4536_p4"] if len(r["num_token"]) == 5 and not r["num_token"].startswith("0")]
-    k_4534 = sum(1 for x in nz5_4534 if x[2] == "1")
-    k_p4 = sum(1 for x in nz5_p4 if x[2] == "1")
-    k_pool = k_4534 + k_p4
-    n_pool = len(nz5_4534) + len(nz5_p4)
-    p_d3_pool = binom_tail(k_pool, n_pool, 0.1)
+    cat4535_dec = []
+    cat4536_dec = []
+    unique_cells = set()
+    for r in dec_rows:
+        p, row = parse_group(r["num_token"], r["layout"])
+        assert p == int(r["dc_page"]), f"page mismatch {r['group_id']}: {p} != {r['dc_page']}"
+        assert row == int(r["dc_row"]), f"row mismatch {r['group_id']}: {row} != {r['dc_row']}"
+        assert printed_to_nypl_pdf(p) == int(r["pdf_page"]), f"pdf_page mismatch {r['group_id']}"
+        unique_cells.add((p, row))
+        if r["cat_id"] == "4535":
+            cat4535_dec.append(r["reading"])
+        elif r["cat_id"] == "4536":
+            cat4536_dec.append(r["reading"])
 
-    # 2. Exact d3d4d5 span laws on distinct 5-digit groups of #4533, #4534, #4536_p4
-    span_stats = {}
-    for doc_id in ("cat4533", "cat4534", "cat4536_p4"):
-        d5 = sorted({int(r["num_token"][2:]) for r in by_doc[doc_id] if len(r["num_token"]) == 5})
-        # Count distinct 5-digit tokens (not distinct pages)
-        toks5 = sorted({r["num_token"] for r in by_doc[doc_id] if len(r["num_token"]) == 5})
-        pvals = [int(t[2:]) for t in toks5]
-        sp = max(pvals) - min(pvals)
-        raw_p = exact_span_p(len(toks5), sp, 1000)
-        span_stats[doc_id] = {
-            "n_distinct_5d": len(toks5),
-            "min": min(pvals),
-            "max": max(pvals),
-            "span": sp,
-            "raw_p": f"{raw_p:.3e}",
-            "bonf60_p": f"{min(1.0, raw_p * 60):.3e}",
-        }
+    assert len(cat4535_dec) == 7
+    assert len(cat4536_dec) == 11
+    assert len(unique_cells) == 17
 
-    # 3. Cross-doc (page=122, row=19) + plural -s collision between #4535 and #4536_p4
-    c4535 = {(r["dc_page"], r["dc_row"], r["suffix"]): r["num_token"] for r in by_doc["cat4535"] if r["dc_page"]}
-    cp4 = {(r["dc_page"], r["dc_row"], r["suffix"]): r["num_token"] for r in by_doc["cat4536_p4"] if r["dc_page"]}
-    shared_exact = sorted([list(k) for k in set(c4535.keys()) & set(cp4.keys())])
-    n_s_4535 = sum(1 for r in by_doc["cat4535"] if r["suffix"] == "s")
-    n_s_p4 = sum(1 for r in by_doc["cat4536_p4"] if r["suffix"] == "s")
-    p_coll_s = 1.0 - (1.0 - 1.0 / BOOK_CELLS) ** (n_s_4535 * n_s_p4)
+    s4535 = {(r["dc_page"], r["dc_row"], r["suffix"]) for r in dec_rows if r["cat_id"] == "4535"}
+    s4536 = {(r["dc_page"], r["dc_row"], r["suffix"]) for r in dec_rows if r["cat_id"] == "4536"}
+    shared = sorted(s4535 & s4536)
 
-    # 4. Valid additive offset bounds K for uniform 238-pp codebook
-    all_p_4534 = [int(r["dc_page"]) for r in by_doc["cat4534"]]
-    k_min_4534, k_max_4534 = max(all_p_4534) - 238, min(all_p_4534) - 1
-    all_p_4533 = [int(r["dc_page"]) for r in by_doc["cat4533"]]
-    k_min_4533_238, k_max_4533_238 = max(all_p_4533) - 238, min(all_p_4533) - 1
-    k_min_4533_214 = max(all_p_4533) - 214
+    nz5_4534 = [r["num_token"] for r in grp_rows if r["doc_id"] == "cat4534" and len(r["num_token"]) == 5 and not r["num_token"].startswith("0")]
+    nz5_p4 = [r["num_token"] for r in grp_rows if r["doc_id"] == "cat4536_p4" and len(r["num_token"]) == 5 and not r["num_token"].startswith("0")]
+    d3_1_4534 = sum(1 for t in nz5_4534 if t[2] == "1")
+    d3_1_p4 = sum(1 for t in nz5_p4 if t[2] == "1")
 
-    # 5. Look-elsewhere expected random hits across valid offset grids
-    p_cell = ANCHOR_POOL / BOOK_CELLS
-    lee_4533_e = len({r["num_token"] for r in by_doc["cat4533"]}) * (k_max_4533_238 - k_min_4533_214 + 2) * p_cell
-    lee_4534_e = len({r["num_token"] for r in by_doc["cat4534"]}) * (k_max_4534 - k_min_4534 + 1) * p_cell
+    p_4533 = sorted({int(r["num_token"][2:]) for r in grp_rows if r["doc_id"] == "cat4533"})
+    p_4534 = sorted({int(r["num_token"][2:]) for r in grp_rows if r["doc_id"] == "cat4534" and len(r["num_token"]) == 5})
+    p_4536 = sorted({int(r["num_token"][2:]) for r in grp_rows if r["doc_id"] == "cat4536_p4" and len(r["num_token"]) == 5})
 
     out = {
         "status": "REPLAY_OK",
-        "total_pooled_groups": len(rows),
-        "doc_counts": {k: len(v) for k, v in sorted(by_doc.items())},
-        "d3_eq_1_cat4534": f"{k_4534}/{len(nz5_4534)}",
-        "d3_eq_1_cat4536_p4": f"{k_p4}/{len(nz5_p4)}",
-        "d3_eq_1_pooled": f"{k_pool}/{n_pool}",
-        "raw_p_d3_pooled": f"{p_d3_pool:.3e}",
-        "bonf50_p_d3_pooled": f"{min(1.0, p_d3_pool * 50):.3e}",
-        "span_laws": span_stats,
-        "shared_cell_and_suffix_4535_p4": shared_exact,
-        "plural_s_counts_4535_p4": [n_s_4535, n_s_p4],
-        "p_plural_s_collision": f"{p_coll_s:.3e}",
-        "valid_K_4534_238pp": [k_min_4534, k_max_4534],
-        "valid_K_4533_238pp": [k_min_4533_238, k_max_4533_238],
-        "valid_K_4533_214pp_vocab": [k_min_4533_214, k_max_4533_238],
-        "lee_expected_random_hits_4533_25K": round(lee_4533_e, 2),
-        "lee_expected_random_hits_4534_4K": round(lee_4534_e, 2),
-        "max_page_4535_pfirst": max(int(r["dc_page"]) for r in by_doc["cat4535"]),
-        "max_page_4536p4_rfirst": max(int(r["dc_page"]) for r in by_doc["cat4536_p4"]),
+        "cat4535_decoded": "7/7",
+        "cat4536_p4_decoded": "11/11",
+        "total_full_break_groups": len(dec_rows),
+        "unique_book_cells": len(unique_cells),
+        "shared_cell_and_suffix_4535_p4": [list(x) for x in shared],
+        "cat4535_phrase": " ".join(cat4535_dec),
+        "cat4536_p4_phrase": " ".join(cat4536_dec),
+        "total_pooled_groups": len(grp_rows),
+        "d3_eq_1_pooled": f"{d3_1_4534 + d3_1_p4}/{len(nz5_4534) + len(nz5_p4)}",
+        "d3_eq_1_bonf50": round(50.0 * binom_tail(d3_1_4534 + d3_1_p4, len(nz5_4534) + len(nz5_p4)), 15),
+        "span_4533": {"n": len(p_4533), "min": p_4533[0], "max": p_4533[-1], "span": p_4533[-1] - p_4533[0], "bonf60": round(60.0 * span_exact_p(len(p_4533), p_4533[-1] - p_4533[0]), 9)},
+        "span_4534_5d": {"n": len(p_4534), "min": p_4534[0], "max": p_4534[-1], "span": p_4534[-1] - p_4534[0], "bonf60": round(60.0 * span_exact_p(len(p_4534), p_4534[-1] - p_4534[0]), 11)},
+        "span_4536_5d": {"n": len(p_4536), "min": p_4536[0], "max": p_4536[-1], "span": p_4536[-1] - p_4536[0], "bonf60": round(60.0 * span_exact_p(len(p_4536), p_4536[-1] - p_4536[0]), 8)},
     }
-    print(json.dumps(out))
+    print(json.dumps(out, indent=2, ensure_ascii=False))
     return 0
 
 

@@ -2,13 +2,13 @@
 # 4x RGB paleography corrections on 10429.111: header Confirmacao n.o 392/68/935 (not 592/68/935); plural suffixes 415 s, 1502 s, 12219 s (not preposition a).
 # Note: dc_page holds the raw parsed page coordinate (unshifted; shifted docs #4533 and #4534 use parse_mode=r_first_shifted).
 group_id	doc_id	cota	date	num_token	suffix	context	parse_mode	dc_page	dc_row	note
-4535-01	cat4535	10429.111	1935-02-12	5848		Nao me ___ ter havido	p_first	58	48	faded carbon: 5848 (alt 5840/6848); bracket [p57r53=Congresso .. p59r48=Contestar]; context fits constar
-4535-02	cat4535	10429.111	1935-02-12	415	s	ter havido ___	p_first	4	15	4x RGB confirms plural -s (not a); EXACT (evora1913): Acontecer. Acontecimento + s (acontecimentos)
-4535-03	cat4535	10429.111	1935-02-12	1502	s	___ [12219 s]	p_first	15	2	4x RGB confirms plural -s (not a); faded final 2 (alt 8); bracket [p14r81=Annunciadôr .. p15r06=Antagonismo]
-4535-04	cat4535	10429.111	1935-02-12	12219	s	___ [23501]	p_first	122	19	4x RGB confirms plural -s (not a); exact cell+suffix match to 19122s in 10430.089 p4; bracket [p122r09=Indicado .. p122r98=Infanteria]
-4535-05	cat4535	10429.111	1935-02-12	23501		___ no entanto	p_first	235	1	faded 2nd digit 3 (alt 5); Geography appendix pp.217-238; bracket [p230r30=Montemór-o-novo .. p235r66=Serpa]
-4535-06	cat4535	10429.111	1935-02-12	13658		sigo aquele ___	p_first	136	58	faded 2nd digit 3 (alt 7); bracket [p135r92=Lista .. p138r85=Vossa Magestade]
-4535-07	cat4535	10429.111	1935-02-12	2537		___ [end]	p_first	25	37	faded 3rd digit 3 (alt 6); bracket [p24r43=Ausencia .. p31r37=bo (syllaba)]
+4535-01	cat4535	10429.111	1935-02-12	5848		Nao me ___ ter havido	p_first	58	48	VERIFIED (1890 NYPL PDF p.75): p58r48 = Consta. -> consta
+4535-02	cat4535	10429.111	1935-02-12	415	s	ter havido ___	p_first	4	15	VERIFIED (1890 NYPL PDF p.21): p4r15 = Acontecer. Acontecimento. -> acontecimentos
+4535-03	cat4535	10429.111	1935-02-12	1502	s	___ [12219 s]	p_first	15	2	VERIFIED (1890 NYPL PDF p.32): p15r02 = Anormal. -> anormaes
+4535-04	cat4535	10429.111	1935-02-12	12219	s	___ [23501]	p_first	122	19	VERIFIED (1890 NYPL PDF p.139): p122r19 = Indigena. -> indigenas
+4535-05	cat4535	10429.111	1935-02-12	23501		___ no entanto	p_first	235	1	VERIFIED (1890 NYPL PDF p.254): p235r01 = S. Domingos. -> S. Domingos
+4535-06	cat4535	10429.111	1935-02-12	13655		sigo aquela ___	p_first	136	55	5x green-channel RGB confirms 13655 (open-left 5 matching digit 4, correcting faded-carbon 13658) and aquela; VERIFIED (1890 NYPL PDF p.153): p136r55 = Localidade.
+4535-07	cat4535	10429.111	1935-02-12	2537		___ [end]	p_first	25	37	VERIFIED (1890 NYPL PDF p.42): p25r37 = Averiguar. Averiguação. -> averiguar
 4536p3-01	cat4536_p3	10430.089_p3	1935-01-03	79801		Lembro ___ pedido Director	unknown			pre-retransmission (marked indecifravel by Bafata); fails 120-perm, integer-shift, mod-10, and known DC page rules
 4536p3-02	cat4536_p3	10430.089_p3	1935-01-03	66502		Director ___ funcionario	unknown			pre-retransmission; parallel slot to 70121 in p4
 4536p3-03	cat4536_p3	10430.089_p3	1935-01-03	6976		sua ___ assistir sempre	unknown			4-digit pre-retransmission; parallel slot to 63167 in p4
@@ -16,17 +16,17 @@ group_id	doc_id	cota	date	num_token	suffix	context	parse_mode	dc_page	dc_row	not
 4536p3-05	cat4536_p3	10430.089_p3	1935-01-03	91331	s	___ Obras	unknown			plural -s suffix; precedes clear Obras
 4536p3-06	cat4536_p3	10430.089_p3	1935-01-03	6127	u	Obras ___	unknown			suffix u (alt a) on scan
 4536p3-07	cat4536_p3	10430.089_p3	1935-01-03	2873		___ afim evitar factos	unknown			4-digit pre-retransmission
-4536p4-01	cat4536_p4	10430.089_p4	1935-01-05	9797		Lembro ___ pedido Director	r_first	97	97	4-digit (leading 0 of page dropped); bracket [p97r65=Exaggerado .. p100r97=Facto]
-4536p4-02	cat4536_p4	10430.089_p4	1935-01-05	70121		Director ___ chefe	r_first	121	70	d3=1; bracket [p120r00=Imprensa .. p121r87=Indecoroso]
-4536p4-03	cat4536_p4	10430.089_p4	1935-01-05	63167		chefe ___ assistir sempre	r_first	167	63	d3=1; bracket [p167r22=Portuguez .. p167r77=Pouco]; context fits chefe [de Posto]
-4536p4-04	cat4536_p4	10430.089_p4	1935-01-05	7749		termos ___	r_first	49	77	4-digit (leading 0 of page dropped); bracket [p48r06=Circular .. p51r33=Com ella]
-4536p4-05	cat4536_p4	10430.089_p4	1935-01-05	37202		(parallel to Obras in p3)	r_first	202	37	d3=2; EXACT (evora1913): Trabalhar. Trabalho; matches clear Obras in parallel p3
-4536p4-06	cat4536_p4	10430.089_p4	1935-01-05	47157			r_first	157	47	d3=1; bracket [p156r87=Outros .. p157r67=Paiz]
-4536p4-07	cat4536_p4	10430.089_p4	1935-01-05	45186	s	(emenda diz: 45186s)	r_first	186	45	d3=1; plural -s confirmed by left-margin emenda; bracket [p185r58=Sabbado .. p188r68=Séde]
-4536p4-08	cat4536_p4	10430.089_p4	1935-01-05	19122	s		r_first	122	19	d3=1; plural -s; exact cell+suffix match to 12219 s in 10429.111; bracket [p122r09=Indicado .. p122r98=Infanteria]
-4536p4-09	cat4536_p4	10430.089_p4	1935-01-05	33166			r_first	166	33	d3=1; bracket [p165r88=Agente de policia .. p166r38=Ponto]
-4536p4-10	cat4536_p4	10430.089_p4	1935-01-05	1661			r_first	61	16	4-digit (leading 0 of page dropped); bracket [p60r62=Convém .. p61r24=Coração]
-4536p4-11	cat4536_p4	10430.089_p4	1935-01-05	8226		___ fim evitar factos	r_first	26	82	4-digit (leading 0 of page dropped); bracket [p24r43=Ausencia .. p31r37=bo (syllaba)]
+4536p4-01	cat4536_p4	10430.089_p4	1935-01-05	9797		Lembro ___ pedido Director	r_first	97	97	VERIFIED (1890 NYPL PDF p.114): p97r97 = Vossa excellencia. -> Vossa Excellencia
+4536p4-02	cat4536_p4	10430.089_p4	1935-01-05	70121		Director ___ chefe	r_first	121	70	VERIFIED (1890 NYPL PDF p.138): p121r70 = Incumbir. Incumbencia. -> incumbir
+4536p4-03	cat4536_p4	10430.089_p4	1935-01-05	63167		chefe ___ assistir sempre	r_first	167	63	VERIFIED (1890 NYPL PDF p.184): p167r63 = Posto. -> Posto
+4536p4-04	cat4536_p4	10430.089_p4	1935-01-05	7749		termos ___	r_first	49	77	VERIFIED (1890 NYPL PDF p.66): p49r77 = Código. -> Codigo
+4536p4-05	cat4536_p4	10430.089_p4	1935-01-05	37202		(parallel to Obras in p3)	r_first	202	37	VERIFIED (1890 NYPL PDF p.219): p202r37 = Trabalhar. Trabalho. -> Trabalho
+4536p4-06	cat4536_p4	10430.089_p4	1935-01-05	47157			r_first	157	47	VERIFIED (1890 NYPL PDF p.174): p157r47 = Pagamento. -> pagamento
+4536p4-07	cat4536_p4	10430.089_p4	1935-01-05	45186	s	(emenda diz: 45186s)	r_first	186	45	VERIFIED (1890 NYPL PDF p.203): p186r45 = Salario. -> salarios
+4536p4-08	cat4536_p4	10430.089_p4	1935-01-05	19122	s		r_first	122	19	VERIFIED (1890 NYPL PDF p.139): p122r19 = Indigena. -> indigenas
+4536p4-09	cat4536_p4	10430.089_p4	1935-01-05	33166			r_first	166	33	VERIFIED (1890 NYPL PDF p.183): p166r33 = Ponte. -> Ponte
+4536p4-10	cat4536_p4	10430.089_p4	1935-01-05	1661			r_first	61	16	VERIFIED (1890 NYPL PDF p.78): p61r16 = cor (syllaba). -> Cor-
+4536p4-11	cat4536_p4	10430.089_p4	1935-01-05	8226		___ fim evitar factos	r_first	26	82	VERIFIED (1890 NYPL PDF p.43): p26r82 = bal (syllaba). -> -bal
 4534-01	cat4534	10427.065_p2	1933-07-20	26172		Urgente ___	r_first_shifted	172	26	raw d3d4d5=172 (d3=1); under 238-pp offset K in 11..14 maps to p=158..161
 4534-02	cat4534	10427.065_p2	1933-07-20	11246			r_first_shifted	246	11	raw d3d4d5=246 (>238); requires offset K>=8; under K in 11..14 maps to Geography pp.232..235
 4534-03	cat4534	10427.065_p2	1933-07-20	02240			r_first_shifted	240	2	explicit leading 0; raw d3d4d5=240 (>238); under K in 11..14 maps to Geography pp.226..229
