@@ -1,0 +1,118 @@
+{
+  "catalogue_id": 12191,
+  "title": "R. Carrillo, Mexico City, to General José Ceballos, Guadalajara, telegram with cipher words, 29 September 1876",
+  "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/10831, PDF pp. 634-635 (folios 564 / 541)",
+  "source_url": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_10831.pdf#page=634",
+  "source_pdf": {
+    "file": "SEDENA_AH_XI_481_4_10831.pdf",
+    "sha256": "86deea7c0bc499b571a6b03e334dd2c30cd082cc6711a686bf32b2d3d080666d",
+    "bytes": 532789756,
+    "total_pages": 1178
+  },
+  "date": "1876-09-29",
+  "time_received": "20:20 (8 y 20 minutos de la noche)",
+  "origin": "Mexico City",
+  "destination": "Guadalajara",
+  "sender": "Diputado Remigio Carrillo (signed R. Carrillo)",
+  "recipient": "C. Gral. José Ceballos",
+  "form_type": "Telégrafo de Jalisco",
+  "language": "Spanish",
+  "verdict": "FULL_BREAK",
+  "cipher_system": "Mixed 1876 Jalisco monoalphabetic substitution combining single lowercase letters (including 'ñ' and connected double-v 'vv' = 'u') with sequential 2-sign digit+letter / letter+digit vowel tokens (1b=a, d2=e, n3=i; plus ñ=o, vv=u).",
+  "raw_passages": [
+    "c1Bj1bhpñoAjñzñon3rtpvvon3ld2",
+    "R1blb",
+    "ip1br",
+    "hñc1brñ"
+  ],
+  "tokenized_passages_raw": [
+    ["c", "1B", "j", "1b", "h", "p", "ñ", "o", "A", "j", "ñ", "z", "ñ", "o", "n3", "r", "t", "p", "vv", "o", "n3", "l", "d2"],
+    ["R", "1b", "l", "b"],
+    ["i", "p", "1b", "r"],
+    ["h", "ñ", "c", "1b", "r", "ñ"]
+  ],
+  "decoded_passages": [
+    "matarlosatodosinclusive",
+    "nava",
+    "plan",
+    "romano"
+  ],
+  "spaced_passages": [
+    "matarlos a todos inclusive",
+    "Nava",
+    "plan",
+    "Romano"
+  ],
+  "in_context_reading": {
+    "spanish_raw_ink_with_decipherment": "Perez ha comunicado sumision de todas gavillas de Tepic. = Asi asegura mas confianza del Gob.º. Amigos preferidos aconsejan á Escobedo política opuesta á indicaciones de Ud. = Propuso Morelos se autorice ampliamente á Perez y se nombre Romano Jefe de fuerza federal, tambien propuso se reuna capciosamente á todos Jefes de 24 y [matarlos a todos inclusive]. = [Nava]. Cupo [prob. Cuyo] [plan] a realizar 26. = Morelos compromete se buen exito dice que [Romano] ejecutará idea Romero Rubio. = Escribele á Ud hoy dandole estensas esplicaciones.",
+    "english_translation": "Perez has reported the submission of all armed bands of Tepic. = Thus he secures greater confidence from the Government. Favored friends advise Escobedo on a policy contrary to your recommendations. = Morelos proposed that Perez be given broad authority and that Romano be appointed commander of the federal force; he also proposed deceitfully assembling all commanders of the 24th [or code 24] and [killing them all, including] = [Nava], whose [ink: Cupo] [plan] is to be carried out on the 26th [or by the 26th]. = Morelos vouches for its success [and] says that [Romano] will execute Romero Rubio's idea. = He is writing to you today giving extensive explanations."
+  },
+  "independent_anchors": [
+    "Same-page clear ink (PDF p. 634, 4 lines above seg0): 'y se nombre Romano Jefe de fuerza federal' independently confirms seg3 hñc1brñ -> 'Romano' (h=r, ñ=o, c=m, 1b=a, r=n).",
+    "Contrast-enhanced faint pencil gloss (foot of PDF p. 634): '... nava  [mylo/cuyo?]  plan á realizar ...' independently confirms seg2 ip1br -> 'plan' (i=p, p=l, 1b=a, r=n) and seg1 R1blb -> 'Nava' (R=N, 1b=a, l=v, b=a).",
+    "Companion dispatches in the same archival volume (SEDENA_AH_XI_481_4_10831.pdf): PDF p. 878 (23 Sep 1876, Ceballos draft originally headed to Diputado Remigio Carrillo) explicitly names 'Cor.l Nava' and warns against 'Sr. Perez'; PDF p. 639 (20 Oct 1876, Ceballos to Minister of War) explicitly names 'Coronel Romano', 'Cor. Nava', and 'Pérez' together in Tepic; PDF p. 890 (16 Sep 1876, Remigio Carrillo to Ceballos) reports the arrival of 'Morelos' in Mexico City; PDF p. 691 (16 Oct 1876) confirms R. Carrillo's full identity as 'C. Diputado Remigio Carrillo'.",
+    "Lexical and structural uniqueness of 'inclusive': with r=n, p=l, o=s locked prior to solving the tail and n3 repeated at positions 0 and 6, the 9-token pattern X n _ l _ s X _ _ matches 'inclusive' uniquely in Spanish, assigns all three 2-sign vowels in exact sequential vowel order (1b=a, d2=e, n3=i), and cross-locks l=v directly into seg1 R1blb -> 'Nava'."
+  ],
+  "paleographic_notes": [
+    "seg0 (p. 634, line 11): 'c 1 B j 1 b' uses capital 'B' in the first '1b' token (normalized by case to 1b=a).",
+    "seg0 (p. 634, line 12): capital 'A' before 'j ñ z ñ o' ('todos') is either the Spanish preposition 'a' left in clear uppercase or a capital homophone for 'a'; recorded explicitly as active entry 'A -> a' (1x).",
+    "seg0 (p. 634, line 12): the glyph between 'r' and 'p' in 'n 3 r t p vv o n' is unambiguously crossed lowercase 't' (matching clear-text 't' in 'tambien' on line 9 of p. 634), correcting the catalogue's reading as '1'. The dark dot above the right shoulder of 'r' is a stray ink speck / pen blot directly below the previous line's '1', not a letter 'i'.",
+    "seg0 (p. 634, line 12): 'vv' between 'p' and 'o' is written as a single connected double-v glyph (cursive 'w' / doble ve, matching doubled 'v' of clear 'gavillas' on line 2), in sharp contrast to the wide spacing separating every other cipher sign on the page; decodes as a single token 'vv -> u'.",
+    "seg1 (p. 634, line 13): 'R 1 b l b .' begins with ornate capital 'R' (matching 'R' in clear 'Romano' on line 8, uppercase of r=n -> 'N') and ends with bare 'b' rather than '1b'. Raw ink 'R1blb' is preserved verbatim without silent repair; final 'b' represents either a telegraphist/copyist haplography omission of '1' after tall looped 'l' (l[1]b -> lb) or a shorthand variant of 1b=a.",
+    "Clear-text 'Cupo' (p. 634, line 13, between 'R1blb.' and 'ip1br'): literally written 'Cupo' in ink with an over-inked initial 'C'; context and syntax ('... inclusive = Nava. Cuyo plan a realizar 26') indicate a 1-letter telegraphist/copyist slip for 'Cuyo'. The second word of the faint pencil gloss at the foot of p. 634 ('nava [mylo/cuyo?] plan á realizar') remains too faint to read with certainty and is not relied upon for the key."
+  ],
+  "statistics": {
+    "total_tokens": 37,
+    "unique_tokens": 17,
+    "decoded_tokens": 37,
+    "unresolved_tokens": 0,
+    "decoded_fraction": 1.0,
+    "raw_char_count": 46,
+    "token_counts": {
+      "1b": 5,
+      "ñ": 5,
+      "r": 4,
+      "o": 3,
+      "p": 3,
+      "c": 2,
+      "h": 2,
+      "j": 2,
+      "l": 2,
+      "n3": 2,
+      "A": 1,
+      "b": 1,
+      "d2": 1,
+      "i": 1,
+      "t": 1,
+      "vv": 1,
+      "z": 1
+    },
+    "active_key_entries": 17,
+    "key_entries_ge_2": 10,
+    "key_singletons": 7,
+    "distinct_plaintext_letters": 15
+  },
+  "volume_sweep_10831": {
+    "total_pages_scanned": 1178,
+    "carrillo_telegrams_located": [606, 623, 624, 634, 635, 642, 650, 652, 658, 672, 691, 873, 874, 878, 879, 881, 890, 903, 907, 911, 917, 918, 927],
+    "other_cipher_pages_in_10831": [248, 665, 667, 670, 671, 677, 682, 683, 689, 718, 744, 745],
+    "same_key_found_elsewhere_in_10831": false,
+    "notes": "Cat #12191 (pp. 634-635) is the only ciphered telegram from Remigio Carrillo in exp. XI/481.4/10831. Other cipher telegrams in the volume (Escobedo pure-letter ciphers on pp. 665, 667, 670-671, 677, 682-683; Ceballos mixed hyphenated cipher on p. 689; Lomeli/Navarro ciphers on pp. 718, 744-745; Acosta cipher+clear on p. 248) use distinct cipher tables. Companion clear dispatches on pp. 639, 691, 878, 881, 890 independently confirm the sender (Diputado Remigio Carrillo) and key actors (Cor. Nava, Col. Romano, Morelos, Perez, Romero Rubio), while pp. 630 (21.o y 23.o battalions marching from Tepic to Guadalajara) and 691 (25 Batallon) contextualize numbered federal units alongside possible numeric code references such as p. 689."
+  },
+  "cross_key_tests": {
+    "cat12192_devaux_1876": {
+      "tested": true,
+      "source": "AHSEDENA XI/481.4/11636, PDF p. 331 (48 tokens)",
+      "forward_hits": 14,
+      "inverse_hits": 17,
+      "result": "NEGATIVE — full 17-entry Cat #12191 key (both forward and inverse) produces non-Spanish output on Cat #12192, which uses digits 4, 5, 7, 8 and lacks 1b/d2/n3/vv tokens."
+    },
+    "cat12190_vargas_1876": {
+      "tested": true,
+      "source": "AHSEDENA XI/481.4/11356, PDF p. 41 (46 tokens)",
+      "forward_hits": 7,
+      "result": "NEGATIVE — distinct key table."
+    }
+  },
+  "attribution": "Google Gemini (via Google Antigravity)"
+}
