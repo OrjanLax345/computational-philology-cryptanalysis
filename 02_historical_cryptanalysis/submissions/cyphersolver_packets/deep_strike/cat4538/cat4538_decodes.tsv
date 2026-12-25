@@ -1,0 +1,49 @@
+# Full 100% decipherment of Cat #4538 (FMSMB / Casa Comum 07218.135, Afonso Costa to Maria Emilia, Paris, 27 March 1921).
+# 42/42 occurrences (33/33 distinct codegroups): 40/42 exact 1890 book lookups + 2/42 transparent 1-digit/1-row encoder slips (44563->44573, 80773->80733).
+# Rule ('a nossa cifra') on Diccionario Cryptographico (Lisbon, 1890; NYPL PDF SHA-256 d2837e9cd7ef9bcb2307428b08948e1232188b65006ff3778cc2f7ff5bb9df57):
+#   Interleaving: label = 100*d0 + 10*d2 + d4, row = 10*d1 + d3.
+#   Part 1 (white pages dc_p = 1..214): label = 957 - 3*dc_p (label == 0 mod 3).
+#   Part 2 (yellow Vocabulario Geographico dc_p = 217..238): label = 826 - 3*dc_p (label == 1 mod 3).
+occ_id	section	scan_page	raw_token	suffix	effective_token	part	label	dc_page	pdf_page	dc_row	raw_book_entry	effective_book_entry	reading	status
+T01	telegram	p2_right	52736		52736	part1	576	127	144	23	Vamos.	Vamos.	Vamos	exact
+T02	telegram	p2_right	75757		75757	part1	777	60	77	55	Convidar.	Convidar.	convidar-	exact
+T03	telegram	p2_right	32673		32673	part1	363	198	215	27	Te.	Te.	te	exact
+T04	telegram	p2_right	59812		59812	part1	582	125	142	91	Intermedio.	Intermedio.	intermédio	exact
+T05	telegram	p2_right	62689	-s	62689	part1	669	96	113	28	Estrangeiro.	Estrangeiro.	Estrangeiros	exact
+T06	telegram	p2_right	44104		44104	part1	414	181	198	40	Representante.	Representante.	representante	exact
+T07	telegram	p2_right	61758		61758	part1	678	93	110	15	Especial.	Especial.	especial	exact
+T08	telegram	p2_right	11432		11432	part2_geo	142	228	247	13	Londres.	Londres.	Londres	exact
+T09	telegram	p2_right	52617		52617	part1	567	130	147	21	Junto.	Junto.	junto	exact
+T10	telegram	p2_right	60261		60261	part1	621	112	129	6	Governo.	Governo.	Governo	exact
+T11	telegram	p2_right	55888		55888	part1	588	123	140	58	Inglez.	Inglez.	inglês	exact
+T12	telegram	p2_right	67943		67943	part1	693	88	105	74	Entidade.	Entidade.	entidades	exact
+T13	telegram	p2_right	42912		42912	part1	492	155	172	21	Operar. Operação.	Operar. Operação.	operação	exact
+T14	telegram	p2_right	66465		66465	part1	645	104	121	66	Financeiro.	Financeiro.	financeira	exact
+T15	telegram	p2_right	52232		52232	part1	522	145	162	23	Ministro da fazenda.	Ministro da fazenda.	Ministro da Fazenda	exact
+T16	telegram	p2_right	80773		80733	part1	873	28	45	3	Barcaça.	Barboza.	Barboza [slip: 80773=r07 Barcaça -> 80733=r03 Barboza]	slip_1digit_dittography_7_for_3_p28_r07_to_r03
+T17	telegram	p2_right	58403		58403	part1	543	138	155	80	Magalhães.	Magalhães.	Magalhães	exact
+T18	telegram	p2_right	52585		52585	part1	555	134	151	28	Leva.	Leva.	leva	exact
+T19	telegram	p2_right	43589		43589	part1	459	166	183	38	Ponto.	Ponto.	ponto	exact
+T20	telegram	p2_right	31291		31291	part1	321	212	229	19	Vista.	Vista.	vista	exact
+T21	telegram	p2_right	95128		95128	part1	918	13	30	52	Analysar. Analyse.	Analysar. Analyse.	analysar-	exact
+T22	telegram	p2_right	84914		84914	part1	894	21	38	41	A's.	A's.	-ás [analysarás]	exact
+S01	sugar_letter	p1_left	19445		19445	part2_geo	145	227	246	94	* Lisboa.	* Lisboa.	Lisboa	exact
+S02	sugar_letter	p1_left	85921		85921	part1	891	22	39	52	Assucar.	Assucar.	açúcar	exact
+S03	sugar_letter	p1_left	44563		44573	part1	453	168	185	47	Preciso.	Preço.	preço [slip: 44563=r46 Preciso -> 44573=r47 Preço]	slip_1row_adjacent_line_p168_r46_to_r47
+S04	sugar_letter	p1_left	85921		85921	part1	891	22	39	52	Assucar.	Assucar.	açúcar	exact
+S05	sugar_letter	p1_left	80855		80855	part1	885	24	41	5	Auctoridade.	Auctoridade.	auctoridades	exact
+S06	sugar_letter	p1_left	19445		19445	part2_geo	145	227	246	94	* Lisboa.	* Lisboa.	Lisboa	exact
+S07	sugar_letter	p1_left	85921		85921	part1	891	22	39	52	Assucar.	Assucar.	açúcar	exact
+S08	sugar_letter	p1_left	30547		30547	part1	357	200	217	4	Territorio.	Territorio.	território	exact
+S09	sugar_letter	p1_left	42526		42526	part1	456	167	184	22	Portuguez.	Portuguez.	português	exact
+S10	sugar_letter	p1_left	85921		85921	part1	891	22	39	52	Assucar.	Assucar.	açúcar	exact
+S11	sugar_letter	p1_left	71632		71632	part1	762	65	82	13	Cunhado.	Cunhado.	cunhado	exact
+S12	sugar_letter	p1_left	36507		36507	part1	357	200	217	60	Thomaz.	Thomaz.	Thomaz	exact
+S13	sugar_letter	p1_left	51262	s	51262	part1	522	145	162	16	Ministro.	Ministro.	Ministros	exact
+S14	sugar_letter	p3	86081		86081	part1	801	52	69	68	Commissario.	Commissario.	Comissário	exact
+S15	sugar_letter	p3	93544	s	93544	part1	954	1	18	34	Abastecer. Abastecimento.	Abastecer. Abastecimento.	Abastecimentos	exact
+S16	sugar_letter	p3	71632		71632	part1	762	65	82	13	Cunhado.	Cunhado.	cunhado	exact
+S17	sugar_letter	p3	36507		36507	part1	357	200	217	60	Thomaz.	Thomaz.	Thomaz	exact
+S18	sugar_letter	p3	51262	s	51262	part1	522	145	162	16	Ministro.	Ministro.	Ministros	exact
+S19	sugar_letter	p3	86081		86081	part1	801	52	69	68	Commissario.	Commissario.	Comissário	exact
+S20	sugar_letter	p3	93544	s	93544	part1	954	1	18	34	Abastecer. Abastecimento.	Abastecer. Abastecimento.	Abastecimentos	exact

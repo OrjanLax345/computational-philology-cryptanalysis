@@ -1,0 +1,97 @@
+{
+  "catalogue_id": 4538,
+  "verdict": "FULL_BREAK",
+  "upstream_action": "archive_mirror_only",
+  "title": "Full Decipherment of Cat #4538 (Casa Comum 07218.135, Afonso Costa to Maria Emilia, Paris, 27 March 1921, 42/42 occurrences)",
+  "archive_cota": "07218.135",
+  "archive_url": "https://casacomum.org/visualizador?cota=07218.135",
+  "date": "1921-03-27",
+  "sender": "Afonso Costa (Paris)",
+  "recipient": "Maria Emilia Costa de Castro (daughter, Lisbon; with message for son-in-law Fernando de Castro)",
+  "codebook": "Diccionario Cryptographico especialmente coordenado para a correspondencia official (Lisbon, 1890; NYPL scan, 263 PDF pp., SHA-256 d2837e9cd7ef9bcb2307428b08948e1232188b65006ff3778cc2f7ff5bb9df57)",
+  "method": "Ciphertext-only with respect to key material (no key sheet or companion decode; rule derived directly from interleaved mod-3 page structure and clear-text contextual cribs within the letter, then verified visually against all 33 printed entries of the 1890 NYPL scan).",
+  "key_rule": {
+    "interleaving": "Given 5-digit group d0 d1 d2 d3 d4: label = 100*d0 + 10*d2 + d4, row = 10*d1 + d3",
+    "part1_white_pages_1_to_214": "label = 957 - 3 * dc_page (all labels == 0 mod 3; p. 1 -> 954 down to p. 214 -> 315)",
+    "part2_yellow_geo_pages_217_to_238": "label = 826 - 3 * dc_page (all labels == 1 mod 3; p. 217 -> 175 down to p. 238 -> 112; attested by p. 227 r. 94 = * Lisboa. [19445] and p. 228 r. 13 = Londres. [11432])"
+  },
+  "total_occurrences": 42,
+  "distinct_codegroups": 33,
+  "exact_occurrences": 40,
+  "documented_slip_occurrences": 2,
+  "part1_occurrences": 39,
+  "part2_geo_occurrences": 3,
+  "attestation_ge_2x": 7,
+  "attestation_singletons": 26,
+  "repeated_groups": {
+    "19445": 2,
+    "36507": 2,
+    "51262": 2,
+    "71632": 2,
+    "85921": 4,
+    "86081": 2,
+    "93544": 2
+  },
+  "encoder_slips": [
+    {
+      "occ_id": "S03",
+      "scan_page": "p1_left",
+      "raw_token": "44563",
+      "effective_token": "44573",
+      "raw_lookup": "dc_p=168 (pdf=185), row=46 -> Preciso.",
+      "intended_lookup": "dc_p=168 (pdf=185), row=47 -> Preço.",
+      "cause": "1-row adjacent-line lookup slip on p. 168 (46 Preciso. immediately above 47 Preço.) in context 'que fixou o [44563] desse [assucar] a 60 centavos o kilo'."
+    },
+    {
+      "occ_id": "T16",
+      "scan_page": "p2_right",
+      "raw_token": "80773",
+      "effective_token": "80733",
+      "raw_lookup": "dc_p=28 (pdf=45), row=07 -> Barcaça.",
+      "intended_lookup": "dc_p=28 (pdf=45), row=03 -> Barboza.",
+      "cause": "1-digit dittography slip (80733 -> 80773, repeating the 3rd digit 7 into the 4th digit) on p. 28 before 58403 (Magalhães.) and singular verb 52585 (Leva.) = Portuguese statesman Jose Maria Vilhena Barbosa de Magalhaes."
+    }
+  ],
+  "telegram_raw_literal": "{Vamos.} {Convidar.} {Te.} {Intermedio.} {Estrangeiro.}-s para como nosso {Representante.} {Especial.} tratares {Londres.} {Junto.} {Governo.} {Inglez.} e outras {Entidade.} {Operar. Operação.} {Financeiro.} | Este telegrama é do {Ministro da fazenda.} que acrescenta: {Barcaça.} {Magalhães.} {Leva.} meu {Ponto.} de {Vista.} que {Analysar. Analyse.} {A's.}",
+  "telegram_cleaned_pt": "Vamos convidar-te [por] intermédio [dos] Estrangeiros para, como nosso representante especial, tratares [em] Londres junto [ao] Governo inglês e outras entidades [de uma] operação financeira. | Este telegrama é do Ministro da Fazenda que acrescenta: Barboza [80773->80733] Magalhães leva meu ponto de vista que analisarás.",
+  "telegram_cleaned_en": "We are going to invite you through Foreign Affairs so that, as our special representative, you may negotiate in London with the British Government and other entities regarding a financial operation. | This telegram is from the Minister of Finance, who adds: Barboza Magalhaes is bringing my point of view, which you will analyse.",
+  "sugar_letter_cleaned_pt": "Dize ao Fernando que recebi do nosso grande cliente e amigo de Londres uma carta em que me diz o seguinte: 'Tenho as passagens tomadas para seguir para Africa em 22 d'Abril, mas ainda não estou certo se poderei partir por causa dos muitos atrapalhos que temos em Lisboa sobre os preços fixos para a venda do açúcar ao publico. — Quando se fez o ultimo decreto em 8-Set-1920 que fixou o preço [44563->44573] desse açúcar a 60 centavos o kilo, o cambio estava a 12, isto é, 20$400 a libra esterlina, hoje está a 40$00 a libra. — As auctoridades em Lisboa dizem \"Nós não temos nada que vêr com Libras, o açúcar é produzido e vendido em território português por conseguinte são só escudos que regulam\". — A isto respondo que o nosso custo de producção, impostos d'exportação, etc, e fretes, são todos pagos em ouro, de forma que é impossivel produzir com ouro e receber em Escudos se não se atende ao cambio. — Imagine V. Ex.a que o ano passado pagámos á Alfandega do Chinde £ 37.000 em ouro sobre embarques de açúcar de 18.000 toneladas. É uma das contas que acabo de receber. — O meu cunhado Thomaz anda tratando da questão com os Ministros e Comissário dos Abastecimentos, mas custa muito fazê-los andar; acham que temos razão mas não fazem nada, e se não se resolvem em breve não sei bem como poderei seguir na minha viagem para Africa o que muito me custará'.",
+  "optional_companion_urls_timed_out": [
+    "https://casacomum.org/id/07218.120",
+    "https://casacomum.org/id/07218.150"
+  ],
+  "primary_sources": [
+    {
+      "filename": "cat4538_07218_135_p1.jpg",
+      "url": "https://casacomum.org/visualizador?cota=07218.135",
+      "bytes": 217675,
+      "sha256": "e893f1d85b76be20e9910bd840467be9f3e20ccf6ce6ef714e88ddc3cb676326"
+    },
+    {
+      "filename": "cat4538_07218_135_p2.jpg",
+      "url": "https://casacomum.org/visualizador?cota=07218.135",
+      "bytes": 214290,
+      "sha256": "c9b14dc0e4527d29836ef14b02d13ac3c879da8c0ec0c21f4d67df396afb2941"
+    },
+    {
+      "filename": "cat4538_07218_135_p3.jpg",
+      "url": "https://casacomum.org/visualizador?cota=07218.135",
+      "bytes": 231827,
+      "sha256": "122e19378ff3a4e0c3a53baf74224023b1f680864c894457e8f5350960541f92"
+    },
+    {
+      "filename": "cat4538_07218_135_p4.jpg",
+      "url": "https://casacomum.org/visualizador?cota=07218.135",
+      "bytes": 202564,
+      "sha256": "c9f91e95626b34bf33916b1bfcce5a0e44faf813616271de351ceae50a236310"
+    },
+    {
+      "filename": "Diccionario_cryptographico_1890_NYPL.pdf",
+      "url": "https://books.google.com/books?id=zNuWr_gIfCoC",
+      "bytes": 12152304,
+      "sha256": "d2837e9cd7ef9bcb2307428b08948e1232188b65006ff3778cc2f7ff5bb9df57"
+    }
+  ],
+  "attribution": "Google Gemini (via Google Antigravity)",
+  "license": "MIT"
+}
