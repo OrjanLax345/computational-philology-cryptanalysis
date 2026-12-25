@@ -1,0 +1,108 @@
+{
+  "catalog_id": 3761,
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "verdict_summary": "Verified native-resolution IIIF scans of both cipher passages in RIA MS 1243 (23 Q 6, section D, 1565-1566): p. 45 col. 1 foot (two-line interlinear note under 'Misi Domnall') and p. 50 col. 2 (short cipher passage immediately preceding 'facbisc misi Semus'). Statistical analysis against the exact same-column clear Early Modern Irish colophon above on p. 50 proves extreme vowel depletion (4/32 = 12.5% vs 58/135 = 43.0%, exact binomial p=0.000220) and strong a-priori {b, f, p} enrichment (7/32 = 21.9% vs 6/135 = 4.4%, exact binomial p=0.000431, Bonf x5 p=0.002156), matching the medieval Irish +1 next-letter vowel-substitution family (a->b, e->f, o->p; 'mp'->'mo', 'sp'->'so') alongside an unresolved 5-stroke repeat ('sssss', printed 'ggggg' in the RIA catalogue). Nominated MEDIUM / structural_law pending specialist paleographic collation with Egerton 88 and In Lebor Ogaim.",
+  "archive": "Royal Irish Academy (Dublin) via Irish Script on Screen (ISOS)",
+  "reference_code": "RIA MS 1243 (23 Q 6), section D, pp. 45 and 50 (IIIF canvases 51.tif and 56.tif)",
+  "document_date": "1565-1566",
+  "correspondents": "Domhnall O Duibhdabhoireann and Semus (O Duibhdabhoireann law school, Baile Orlaith, Co. Clare)",
+  "language": "Early Modern Irish (cipher notes amid clear Gaelic legal tracts and colophons)",
+  "attribution": "Analysis and transcription assisted by Google Gemini (via Google Antigravity)",
+  "license": "MIT",
+  "pages_available": 2,
+  "pages_transcribed": 2,
+  "source_artifacts": [
+    {
+      "file": "RIA_MS_23_Q_6.html",
+      "url": "https://www.isos.dias.ie/RIA/RIA_MS_23_Q_6.html",
+      "bytes": 59309,
+      "sha256": "8a03a881198a2fb05d561823b73cc11ed6888b7eed128ed55293261c20e3dd0b"
+    },
+    {
+      "file": "p45_51_1800.jpg",
+      "url": "https://iiif.isos.dias.ie/iiif/2/RIA%2FRIA_MS_23_Q_6%2F51.tif/full/1800,/0/default.jpg",
+      "bytes": 1524218,
+      "sha256": "93c6150ce768218608ed28ef040395ff84ffef548f85985d81e678109a54dcd4"
+    },
+    {
+      "file": "p50_56_1800.jpg",
+      "url": "https://iiif.isos.dias.ie/iiif/2/RIA%2FRIA_MS_23_Q_6%2F56.tif/full/1800,/0/default.jpg",
+      "bytes": 1499761,
+      "sha256": "4d70c2480cd1c3529c532eddf7307f43104b3aa9c8bc41dfab5f128fdfc5a86a"
+    },
+    {
+      "file": "p44_50_1200.jpg",
+      "url": "https://iiif.isos.dias.ie/iiif/2/RIA%2FRIA_MS_23_Q_6%2F50.tif/full/1200,/0/default.jpg",
+      "bytes": 684890,
+      "sha256": "9de6f3969b32c1e57731089dbc046e8316b97d580431a95d1dd75ee9354cd052"
+    },
+    {
+      "file": "p46_52_1200.jpg",
+      "url": "https://iiif.isos.dias.ie/iiif/2/RIA%2FRIA_MS_23_Q_6%2F52.tif/full/1200,/0/default.jpg",
+      "bytes": 658776,
+      "sha256": "812565070e532db19e0fabec040907d06c5467feeb633b07ffff7ecc08532f23"
+    },
+    {
+      "file": "p49_55_1200.jpg",
+      "url": "https://iiif.isos.dias.ie/iiif/2/RIA%2FRIA_MS_23_Q_6%2F55.tif/full/1200,/0/default.jpg",
+      "bytes": 678144,
+      "sha256": "c2fdb8aea3d1d04491b535ff34d15c854745a078a192e8411d3123e29372ebce"
+    },
+    {
+      "file": "p51_57_1200.jpg",
+      "url": "https://iiif.isos.dias.ie/iiif/2/RIA%2FRIA_MS_23_Q_6%2F57.tif/full/1200,/0/default.jpg",
+      "bytes": 690967,
+      "sha256": "620c71e045b7a3321b622dd9d09d6d543c25b07ca687ae49c01948a334e9b211"
+    }
+  ],
+  "stats": {
+    "p50_no_repeat_len": 32,
+    "p50_all_len": 37,
+    "p50_unique_letters": 14,
+    "p50_ic_no_repeat": 0.05645,
+    "p50_ic_all": 0.07207,
+    "p50_vowels_no_repeat": 4,
+    "p50_vowel_pct_no_repeat": 12.5,
+    "clear_colophon_len": 135,
+    "clear_colophon_vowel_pct": 43.0,
+    "p50_bfp_count": 7,
+    "p50_bfp_pct": 21.9,
+    "clear_colophon_bfp_count": 6,
+    "clear_colophon_bfp_pct": 4.4,
+    "binom_p_vowels_vs_same_col": 0.00022,
+    "binom_p_vowels_vs_041": 0.000479,
+    "binom_p_vowels_vs_035": 0.004082,
+    "binom_p_bfp_vs_same_col": 0.000431,
+    "binom_p_bfp_bonf_x5": 0.002156
+  },
+  "escalation_checklist": {
+    "check1_companion_folder_sweep": {
+      "status": "RUN",
+      "notes": "Downloaded and inspected both target canvases (p. 45 / 51.tif and p. 50 / 56.tif), 4 flanking pages (pp. 44, 46, 49, 51), native-resolution IIIF region crops of both cipher passages (1600-2200 px wide), and the complete RIA MS 23 Q 6 catalogue HTML (59,309 B) covering all colophons and marginalia in sections A-E. Confirmed the RIA catalogue explicitly notes both passages ('puzzling cypher which cannot be reproduced in type' on p. 45; '?ft? btín mp dscn irc ré hbn?strift? a s in ggggg sp facbisc misi Semus...' on p. 50)."
+    },
+    "check2_digit_perm_120": {
+      "status": "NOT_APPLICABLE",
+      "notes": "16th-century Gaelic alphabetic/cryptic manuscript notes (0 digits)."
+    },
+    "check3_block_route_transposition": {
+      "status": "RUN",
+      "notes": "Executed route-transposition check on p. 50 (len 37, prime, 0 non-trivial rectangular grids) and inspected p. 45 two-line interlinear layout (top/bottom interleaving checked)."
+    },
+    "check4_sibling_target_lookup": {
+      "status": "RUN",
+      "notes": "Checked dbourdeau/cyphersolver issues for 23Q6/Baile/ogham/Duibhdabh (0 hits) and ran sibling lookup (no prior Irish law-school cipher in repo). Literature sweep located Dr. Chantal Kobel's 2023 OG(H)AM project study ('Ogam script and cryptography in the Irish legal manuscript tradition'), documenting medieval Irish vowel-substitution ciphers derived from In Lebor Ogaim (e.g. coll ar guta and consonant-for-vowel replacements) and noting BL MS Egerton 88 from the same O Duibhdabhoireann school."
+    },
+    "check5_free_homophone_and_full_corpus": {
+      "status": "RUN",
+      "notes": "Transcribed both cipher passages (pages_available=2, pages_transcribed=2). Tested 18/19/20/26-letter Gaelic Caesar shifts, affine maps (with p->o), Atbash, consonant-only shifts, word/whole reversals, and 14 classic medieval Irish vowel-substitution alphabets (a->b, e->f, o->p, varying i/u). Statistical testing against the same-column clear Irish colophon above confirms extreme vowel depletion (p=0.000220) and {b, f, p} enrichment (p=0.000431, Bonf x5 p=0.002156). Short length (32 non-repeat chars) and ambiguous Gaelic insular glyphs (s/g/r/e/c) prevent a unique full plaintext claim without Egerton 88 / specialist collation.",
+      "pages_available": 2,
+      "pages_transcribed": 2
+    }
+  },
+  "escalation_nomination": {
+    "nominate": true,
+    "priority": "MEDIUM",
+    "hook_type": "structural_law",
+    "evidence": "Statistically decisive medieval Irish vowel-substitution fingerprint on RIA MS 23 Q 6 p. 50 col. 2 (vowels 4/32=12.5% vs same-column clear Irish 43.0%, exact binomial p=0.000220; {b,f,p} 7/32=21.9% vs 4.4%, p=0.000431, Bonf x5 p=0.002156), matching a->b, e->f, o->p ('mp'->'mo', 'sp'->'so') plus a 5-stroke ogam-like repeat ('sssss', printed 'ggggg' in the RIA catalogue). Candidate for paleographic comparison against BL MS Egerton 88 and In Lebor Ogaim."
+  }
+}
