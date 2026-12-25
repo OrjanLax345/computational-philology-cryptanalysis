@@ -1,0 +1,811 @@
+{
+  "schema": "cryptanalysis_structural_packet_v2",
+  "catalogue_id": 11889,
+  "title": "W. S. DeWitt's \"Cipher Dispatch No. 1296\", printed challenge cipher sent to the Mormon Church, February 1882",
+  "shelfmark": "Church History Library, Salt Lake City, CR 1 180, Box 7, Folder 35 (items 00021-00032)",
+  "classification": "UNSOLVED_STRUCTURAL_ANALYSIS",
+  "prior_work_status": "Open; no prior solution or published key found in catalogue, patents, or contemporary 1882 newspapers. Written telegraphic specimen mentioned in Feb 12 letter is absent from CR 1 180.",
+  "blocked_sources": [],
+  "analysis": {
+    "catalogue_id": 11889,
+    "status": "UNSOLVED_STRUCTURAL_ANALYSIS",
+    "plaintext_recovered": false,
+    "length": 336,
+    "line_lengths": [
+      42,
+      41,
+      41,
+      42,
+      42,
+      40,
+      41,
+      41,
+      6
+    ],
+    "missing_letters_full": [
+      "j",
+      "z"
+    ],
+    "overall_ioc": 0.06114,
+    "overall_chi_sq_english_shift0": 56.63,
+    "blocks": {
+      "b1_len": 112,
+      "b1_ioc": 0.07883,
+      "b1_chi2": 31.83,
+      "b2_len": 56,
+      "b2_ioc": 0.08377,
+      "b2_chi2": 114.2,
+      "b3_len": 112,
+      "b3_ioc": 0.06419,
+      "b3_chi2": 20.83,
+      "b4_len": 56,
+      "b4_ioc": 0.07532,
+      "b4_chi2": 80.97,
+      "b1_plus_b3_len": 224,
+      "b1_plus_b3_ioc": 0.07123,
+      "b1_plus_b3_chi2": 22.04,
+      "b2_plus_b4_len": 112,
+      "b2_plus_b4_ioc": 0.08253,
+      "b2_plus_b4_chi2": 179.37
+    },
+    "b24_grammar": {
+      "present_16": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "g",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v"
+      ],
+      "forbidden_10": [
+        "e",
+        "f",
+        "h",
+        "i",
+        "j",
+        "k",
+        "w",
+        "x",
+        "y",
+        "z"
+      ],
+      "p_zero_forbidden_in_112": 1.4988881839054057e-20,
+      "diff_plus1_b24": 23,
+      "diff_plus1_b24_expected": 4.19,
+      "diff_plus1_b24_z": 9.37,
+      "diff_plus1_b13": 5,
+      "mu_adj_pairs": 39,
+      "mu_strictly_increasing": 33,
+      "mu_decreasing": 6,
+      "mu_equal": 0,
+      "mu_sign_test_p": 7.14963061909657e-06,
+      "mu_ascending_step_counts": {
+        "1": 23,
+        "2": 4,
+        "3": 6
+      },
+      "mu_max_ascending_step": 3,
+      "mu_all_steps_le3_p": 2.4337013786705437e-08,
+      "nonmu_dag_order": "ldcgbav",
+      "nonmu_dag_forward_edges": 30,
+      "nonmu_dag_total_edges": 40,
+      "deterministic_rules": {
+        "d_always_after": {
+          "l": 6
+        },
+        "q_always_before": {
+          "r": 2
+        },
+        "t_always_after": {
+          "s": 4
+        },
+        "v_always_after": {
+          "a": 3
+        },
+        "o_always_after": {
+          "m": 3,
+          "n": 7
+        },
+        "mu_exit_targets": {
+          "c": 1,
+          "g": 5,
+          "l": 9
+        }
+      }
+    },
+    "w14_frequency_gradient": {
+      "per_char_r_col_vs_log_eng": -0.2502,
+      "per_char_t_stat": -3.85,
+      "col_mean_r_log_eng": -0.8481,
+      "col_mean_r_freq": -0.8335,
+      "col_mean_r_log_eng_b1": -0.7146,
+      "col_mean_r_log_eng_b3": -0.6667,
+      "quarter_r_log_eng": {
+        "b1_q1": -0.3803,
+        "b1_q2": -0.2267,
+        "b3_q1": -0.2286,
+        "b3_q2": -0.1937
+      },
+      "col_mean_english_freq_0_to_13": [
+        0.08857,
+        0.07908,
+        0.07053,
+        0.07849,
+        0.06524,
+        0.06907,
+        0.0699,
+        0.06192,
+        0.06571,
+        0.06814,
+        0.05381,
+        0.06901,
+        0.05606,
+        0.05432
+      ],
+      "width_scan_top5": [
+        {
+          "width": 14,
+          "r": -0.2502,
+          "t": -3.85
+        },
+        {
+          "width": 7,
+          "r": -0.1322,
+          "t": -1.987
+        },
+        {
+          "width": 11,
+          "r": 0.1286,
+          "t": 1.933
+        },
+        {
+          "width": 28,
+          "r": -0.1119,
+          "t": -1.677
+        },
+        {
+          "width": 12,
+          "r": -0.1079,
+          "t": -1.618
+        }
+      ]
+    },
+    "letter_column_zones": {
+      "shared_letters_count": 18,
+      "r_mean_col_b1_vs_b3": 0.6663,
+      "t_mean_col_b1_vs_b3": 3.574,
+      "extreme6_letters": [
+        "h",
+        "e",
+        "f",
+        "w",
+        "k",
+        "x"
+      ],
+      "extreme6_in_b24_forbidden": 6,
+      "extreme6_hypergeom_p": 0.0002773732750849456,
+      "allowed_letters_mcol_range": [
+        5.154,
+        8.75
+      ],
+      "notable_letter_ranges": {
+        "h": {
+          "count": 10,
+          "min_col": 1,
+          "max_col": 7,
+          "mean_col": 4.6,
+          "cols": [
+            3,
+            5,
+            6,
+            5,
+            7,
+            6,
+            4,
+            2,
+            7,
+            1
+          ]
+        },
+        "e": {
+          "count": 33,
+          "min_col": 0,
+          "max_col": 13,
+          "mean_col": 4.94,
+          "cols": [
+            0,
+            0,
+            3,
+            0,
+            0,
+            7,
+            3,
+            5,
+            8,
+            8,
+            9,
+            11,
+            7,
+            8,
+            1,
+            1,
+            3,
+            6,
+            2,
+            5,
+            6,
+            2,
+            5,
+            11,
+            13,
+            2,
+            8,
+            3,
+            12,
+            0,
+            10,
+            0,
+            4
+          ]
+        },
+        "o": {
+          "count": 20,
+          "min_col": 0,
+          "max_col": 13,
+          "mean_col": 5.35,
+          "cols": [
+            1,
+            13,
+            1,
+            11,
+            6,
+            10,
+            6,
+            6,
+            7,
+            0,
+            1,
+            11,
+            7,
+            0,
+            7,
+            1,
+            1,
+            3,
+            3,
+            12
+          ]
+        },
+        "r": {
+          "count": 9,
+          "min_col": 1,
+          "max_col": 9,
+          "mean_col": 5.22,
+          "cols": [
+            3,
+            7,
+            8,
+            9,
+            3,
+            8,
+            1,
+            6,
+            2
+          ]
+        },
+        "l": {
+          "count": 5,
+          "min_col": 6,
+          "max_col": 11,
+          "mean_col": 8.4,
+          "cols": [
+            10,
+            6,
+            7,
+            8,
+            11
+          ]
+        },
+        "f": {
+          "count": 6,
+          "min_col": 7,
+          "max_col": 13,
+          "mean_col": 10.5,
+          "cols": [
+            9,
+            13,
+            12,
+            12,
+            7,
+            10
+          ]
+        },
+        "w": {
+          "count": 6,
+          "min_col": 8,
+          "max_col": 13,
+          "mean_col": 11.83,
+          "cols": [
+            13,
+            13,
+            12,
+            8,
+            12,
+            13
+          ]
+        },
+        "k": {
+          "count": 1,
+          "min_col": 12,
+          "max_col": 12,
+          "mean_col": 12.0,
+          "cols": [
+            12
+          ]
+        },
+        "x": {
+          "count": 1,
+          "min_col": 13,
+          "max_col": 13,
+          "mean_col": 13.0,
+          "cols": [
+            13
+          ]
+        }
+      }
+    },
+    "lag14_col012_concentration": {
+      "overall_matches": 40,
+      "overall_pairs": 322,
+      "overall_z": 4.42,
+      "col_adj_matches_all23": [
+        6,
+        6,
+        6,
+        2,
+        3,
+        2,
+        4,
+        1,
+        4,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "col_adj_matches_within20": [
+        6,
+        6,
+        6,
+        2,
+        3,
+        2,
+        4,
+        0,
+        4,
+        1,
+        0,
+        0,
+        1,
+        2
+      ],
+      "col012_within_matches": 18,
+      "col012_within_pairs": 60,
+      "col012_total_matches": 18,
+      "col3_13_total_matches": 22,
+      "col_iocs_b13": [
+        0.1583,
+        0.125,
+        0.0667,
+        0.075,
+        0.1,
+        0.0833,
+        0.0583,
+        0.05,
+        0.0583,
+        0.1,
+        0.0667,
+        0.0583,
+        0.0667,
+        0.0417
+      ],
+      "col_iocs_b24": [
+        0.1429,
+        0.25,
+        0.25,
+        0.0357,
+        0.0357,
+        0.0714,
+        0.1429,
+        0.0714,
+        0.1429,
+        0.0357,
+        0.0714,
+        0.0,
+        0.1429,
+        0.1429
+      ],
+      "col1_vowels_b13": 12,
+      "lag14_trigrams": [
+        {
+          "pos": 0,
+          "col": 0,
+          "trigram": "eot"
+        },
+        {
+          "pos": 182,
+          "col": 0,
+          "trigram": "tie"
+        },
+        {
+          "pos": 308,
+          "col": 0,
+          "trigram": "rst"
+        }
+      ]
+    },
+    "cross_block_mu_correlation": {
+      "mu_letters": [
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "u"
+      ],
+      "b1_minus_b3": [
+        -2,
+        8,
+        6,
+        0,
+        0,
+        -5,
+        -1,
+        1,
+        -2
+      ],
+      "b2_minus_b4": [
+        -2,
+        4,
+        2,
+        2,
+        0,
+        -4,
+        0,
+        -2,
+        -1
+      ],
+      "pearson_r": 0.8527,
+      "exact_9fact_ge_count": 792,
+      "exact_9fact_perm_p": 0.00218
+    },
+    "negative_controls": {
+      "vig14_b13_optimal_key": "aaaaaaaaaaaaaa",
+      "playfair_even_doubles_count": 6,
+      "eliminated_classes": [
+        "Caesar / Affine / Atbash / Simple monoalphabetic substitution (CT, B1+B3 SA q=-5.840, B2+B4)",
+        "Vigenere / Beaufort / Variant Beaufort (p=1..16; p=14 on B1+B3 yields 'aaaaaaaaaaaaaa')",
+        "Autokey / Progressive Caesar (C[i]-k*i, C[i]-i%14, C[i]-i//14)",
+        "Playfair (6 even-aligned doubles), Bifid/Trifid/Four-Square/Homophonic (contradict shift-0 chi2=22.04)",
+        "All unkeyed rectangular routes, spirals, diagonals, boustrophedon, railfences (r=2..20), strides, skips (m=2..16), chunk reversals (k=2..28), interleaves",
+        "Keyed columnar complete & incomplete (w=4..24, cw_rr & rw_cr, with & without col reversals) on B1, B3, B1+B3, JOINT",
+        "Exact global-optimum Held-Karp TSP over all 14! column permutations (8x14, 14x8, 16x7, 12x14, 14x12, 24x14)",
+        "Exact global-optimum Viterbi DP over all R^C vertical column slides (8x14, 14x8, 7x16, 16x7, 4x28, 28x4, individual & joint)",
+        "Double transposition (row+col perm on 8x14, 14x8, 7x16, 16x7), 4-turn 8x14 rectangular grille, redefence (rails=3..7), inverse BWT",
+        "Mathematical impossibility theorem: NO fixed permutation in S_112 of stationary English prose can create the W=14 letter-frequency gradient (t=-3.85) or cross-block letter column-zone replication (r=+0.666)"
+      ]
+    },
+    "ciphertext_lines": [
+      "eothahitnfutkoeoteinnmyndoifennrnyhradittn",
+      "eaunphoecaonfwysneieohetdbywnaatisooeenew",
+      "noosdadheetdotinectintowildwslgbanpsmogld",
+      "norglaqrsnglasnocglnogavldcnolgrpslnopstlg",
+      "avoecehcepvasifxtiegieeorrbttwtiermedurtne",
+      "nesaemvniaedsdiddrbetilmdbunegeohatnnlgc",
+      "nguisonodarhltelitehroeuvfttfsoaagldcmolg",
+      "morldavlgarstlanorsrstugamnldccldrstlgarp",
+      "qrslno"
+    ]
+  },
+  "scans": [
+    {
+      "letter": "letter_12feb",
+      "index": 1,
+      "title": "CR 1 180_b0007_f0035_00021.jpg",
+      "flid": "bfdd62b3-8de4-4b45-ab2a-e47e7c884a5e",
+      "bytes": 1306302,
+      "sha256": "c9f1210e093c90d6db51b76ab7577560a0ca8ec654fcb20927fb42bb9377ef43",
+      "url": "https://catalog.churchofjesuschrist.org/api/delivery/bfdd62b3-8de4-4b45-ab2a-e47e7c884a5e?op=ORIGINAL"
+    },
+    {
+      "letter": "letter_12feb",
+      "index": 2,
+      "title": "CR 1 180_b0007_f0035_00022.jpg",
+      "flid": "d8b75a36-8393-4d3f-a672-5a2f41e5c663",
+      "bytes": 1502253,
+      "sha256": "2e3af4aa4a0d91367f6d3955a1df02fec872a6ce53ca0ef8f37923d8245cacaa",
+      "url": "https://catalog.churchofjesuschrist.org/api/delivery/d8b75a36-8393-4d3f-a672-5a2f41e5c663?op=ORIGINAL"
+    },
+    {
+      "letter": "letter_12feb",
+      "index": 3,
+      "title": "CR 1 180_b0007_f0035_00023.jpg",
+      "flid": "7ff3523a-eab4-4771-9a16-7106bf52b5c9",
+      "bytes": 330455,
+      "sha256": "e046892739aed3ec44d1d6496c1a0a7fb666958d0d18687f571f9b0ac065ee0f",
+      "url": "https://catalog.churchofjesuschrist.org/api/delivery/7ff3523a-eab4-4771-9a16-7106bf52b5c9?op=ORIGINAL"
+    },
+    {
+      "letter": "letter_12feb",
+      "index": 4,
+      "title": "CR 1 180_b0007_f0035_00024.jpg",
+      "flid": "a8ece9d9-42d9-46de-a4c9-e1bfb7515a7d",
+      "bytes": 286321,
+      "sha256": "1bea11d574872afefdd3c2b710356885248d256b4776ed9e5a1212d91fafbd4b",
+      "url": "https://catalog.churchofjesuschrist.org/api/delivery/a8ece9d9-42d9-46de-a4c9-e1bfb7515a7d?op=ORIGINAL"
+    },
+    {
+      "letter": "letter_22feb",
+      "index": 1,
+      "title": "CR 1 180_b0007_f0035_00025.jpg",
+      "flid": "fc7f12cc-89a7-4403-b9c0-1d99d6678695",
+      "bytes": 771477,
+      "sha256": "f4362af762d44528e1fba4a7490e720cf2faeb82a52caaafbeb19cf5121fb39c",
+      "url": "https://catalog.churchofjesuschrist.org/api/delivery/fc7f12cc-89a7-4403-b9c0-1d99d6678695?op=ORIGINAL"
+    },
+    {
+      "letter": "letter_22feb",
+      "index": 2,
+      "title": "CR 1 180_b0007_f0035_00026.jpg",
+      "flid": "2b2cee13-868b-4dd7-a186-c16ca7611d1e",
+      "bytes": 790971,
+      "sha256": "d1462e92b53625b1456a696737ce4ba2ff991844d3ff6d1d05e07b3d768e0df5",
+      "url": "https://catalog.churchofjesuschrist.org/api/delivery/2b2cee13-868b-4dd7-a186-c16ca7611d1e?op=ORIGINAL"
+    },
+    {
+      "letter": "letter_22feb",
+      "index": 3,
+      "title": "CR 1 180_b0007_f0035_00027.jpg",
+      "flid": "88f8046f-f70e-463b-b2f4-f8805cec8f5d",
+      "bytes": 681373,
+      "sha256": "0d4fd667f02feed7ad701ec0410865611d74e19f2115d2f94d761a730ff072e1",
+      "url": "https://catalog.churchofjesuschrist.org/api/delivery/88f8046f-f70e-463b-b2f4-f8805cec8f5d?op=ORIGINAL"
+    },
+    {
+      "letter": "letter_22feb",
+      "index": 4,
+      "title": "CR 1 180_b0007_f0035_00028.jpg",
+      "flid": "cb4c1f60-36c1-4ed8-bfba-7c3ba93f3955",
+      "bytes": 665385,
+      "sha256": "60569113ab96c4f7d63c054d23aa4ad7ec44f3d1c5fbb2fa607a840428151518",
+      "url": "https://catalog.churchofjesuschrist.org/api/delivery/cb4c1f60-36c1-4ed8-bfba-7c3ba93f3955?op=ORIGINAL"
+    },
+    {
+      "letter": "letter_22feb",
+      "index": 5,
+      "title": "CR 1 180_b0007_f0035_00029.jpg",
+      "flid": "f568e384-2721-4240-9777-7b10a454dd41",
+      "bytes": 331532,
+      "sha256": "bdd5e81658206944aa2b80cc0900d0e643f540162ef018ba6ef1b4a932adf50c",
+      "url": "https://catalog.churchofjesuschrist.org/api/delivery/f568e384-2721-4240-9777-7b10a454dd41?op=ORIGINAL"
+    },
+    {
+      "letter": "letter_22feb",
+      "index": 6,
+      "title": "CR 1 180_b0007_f0035_00030.jpg",
+      "flid": "267a6624-e8b7-4a25-83cf-d5744f9cdd6c",
+      "bytes": 269639,
+      "sha256": "18a2b854d811af59b82630e6bc1a90b05b9c5096fdae7c2ec09730c920d56339",
+      "url": "https://catalog.churchofjesuschrist.org/api/delivery/267a6624-e8b7-4a25-83cf-d5744f9cdd6c?op=ORIGINAL"
+    },
+    {
+      "letter": "letter_22feb",
+      "index": 7,
+      "title": "CR 1 180_b0007_f0035_00031.jpg",
+      "flid": "64ebb1ef-4a6b-412c-bd38-da329951fa3e",
+      "bytes": 345324,
+      "sha256": "1be2c93bdc4cc013fc6a99693923f59309985b5e71102add9e9acf53c672a1c0",
+      "url": "https://catalog.churchofjesuschrist.org/api/delivery/64ebb1ef-4a6b-412c-bd38-da329951fa3e?op=ORIGINAL"
+    },
+    {
+      "letter": "letter_22feb",
+      "index": 8,
+      "title": "CR 1 180_b0007_f0035_00032.jpg",
+      "flid": "b7ed372f-2084-4018-8b04-0197ae2e1057",
+      "bytes": 322579,
+      "sha256": "ad908572a1f2b470eb314533b5366441adb729da103e3fd483f98dbed5b94ea5",
+      "url": "https://catalog.churchofjesuschrist.org/api/delivery/b7ed372f-2084-4018-8b04-0197ae2e1057?op=ORIGINAL"
+    }
+  ],
+  "verification": {
+    "checks_total": 34,
+    "checks_passed": 34,
+    "all_passed": true,
+    "checks": [
+      {
+        "check": "len_336",
+        "passed": true,
+        "detail": "len=336"
+      },
+      {
+        "check": "line_count_9",
+        "passed": true,
+        "detail": "lines=9"
+      },
+      {
+        "check": "lower_alpha_only",
+        "passed": true,
+        "detail": "a-z lowercase"
+      },
+      {
+        "check": "missing_j_z",
+        "passed": true,
+        "detail": "['j', 'z']"
+      },
+      {
+        "check": "status_honest",
+        "passed": true,
+        "detail": "UNSOLVED_STRUCTURAL_ANALYSIS"
+      },
+      {
+        "check": "no_false_plaintext",
+        "passed": true,
+        "detail": "false"
+      },
+      {
+        "check": "b13_chi2_lt_30",
+        "passed": true,
+        "detail": "22.04"
+      },
+      {
+        "check": "b24_present_16",
+        "passed": true,
+        "detail": "abcdglmnopqrstuv"
+      },
+      {
+        "check": "b24_p_zero_forbid_lt_1e12",
+        "passed": true,
+        "detail": "1.499e-20"
+      },
+      {
+        "check": "b24_diff_plus1_23",
+        "passed": true,
+        "detail": "23 (z=9.37)"
+      },
+      {
+        "check": "mu_inc_33_of_39",
+        "passed": true,
+        "detail": "33/39, 0 eq"
+      },
+      {
+        "check": "mu_max_asc_step_3",
+        "passed": true,
+        "detail": "max=+3 p=2.43e-08"
+      },
+      {
+        "check": "mu_exit_only_lgc",
+        "passed": true,
+        "detail": "{'c': 1, 'g': 5, 'l': 9}"
+      },
+      {
+        "check": "nonmu_dag_30_of_40",
+        "passed": true,
+        "detail": "30/40"
+      },
+      {
+        "check": "w14_freq_grad_t_lt_neg3_5",
+        "passed": true,
+        "detail": "r=-0.2502 t=-3.85"
+      },
+      {
+        "check": "w14_unique_top_width",
+        "passed": true,
+        "detail": "{'width': 14, 'r': -0.2502, 't': -3.85}"
+      },
+      {
+        "check": "w14_all_4_quarters_negative",
+        "passed": true,
+        "detail": "{'b1_q1': -0.3803, 'b1_q2': -0.2267, 'b3_q1': -0.2286, 'b3_q2': -0.1937}"
+      },
+      {
+        "check": "letter_zone_b1_b3_r_gt_06",
+        "passed": true,
+        "detail": "r=0.6663 t=3.574"
+      },
+      {
+        "check": "extreme6_all_in_forb",
+        "passed": true,
+        "detail": "6/6 p=0.000277"
+      },
+      {
+        "check": "lag14_40_of_322",
+        "passed": true,
+        "detail": "40/322 z=4.42"
+      },
+      {
+        "check": "col012_within_18_of_60",
+        "passed": true,
+        "detail": "18/60"
+      },
+      {
+        "check": "all_3_trigrams_at_col0",
+        "passed": true,
+        "detail": "[{'pos': 0, 'col': 0, 'trigram': 'eot'}, {'pos': 182, 'col': 0, 'trigram': 'tie'}, {'pos': 308, 'col': 0, 'trigram': 'rst'}]"
+      },
+      {
+        "check": "cross_block_mu_r_gt_08",
+        "passed": true,
+        "detail": "r=0.8527 p=0.00218"
+      },
+      {
+        "check": "vig14_b13_all_a",
+        "passed": true,
+        "detail": "aaaaaaaaaaaaaa"
+      },
+      {
+        "check": "playfair_excluded",
+        "passed": true,
+        "detail": "6 even doubles"
+      },
+      {
+        "check": "chl_scan_metadata_12",
+        "passed": true,
+        "detail": "12 CHL archival images recorded"
+      },
+      {
+        "check": "exists_LICENSE",
+        "passed": true,
+        "detail": "LICENSE"
+      },
+      {
+        "check": "no_ctrl_LICENSE",
+        "passed": true,
+        "detail": "bad=[]"
+      },
+      {
+        "check": "exists_replay_cat11889.py",
+        "passed": true,
+        "detail": "replay_cat11889.py"
+      },
+      {
+        "check": "no_ctrl_replay_cat11889.py",
+        "passed": true,
+        "detail": "bad=[]"
+      },
+      {
+        "check": "exists_verify_cat11889.py",
+        "passed": true,
+        "detail": "verify_cat11889.py"
+      },
+      {
+        "check": "no_ctrl_verify_cat11889.py",
+        "passed": true,
+        "detail": "bad=[]"
+      },
+      {
+        "check": "exists_REPORT_cat11889.md",
+        "passed": true,
+        "detail": "REPORT_cat11889.md"
+      },
+      {
+        "check": "no_ctrl_REPORT_cat11889.md",
+        "passed": true,
+        "detail": "bad=[]"
+      }
+    ]
+  }
+}
