@@ -1,0 +1,121 @@
+{
+  "catalogue_id": 858,
+  "classification": "FULL_BREAK",
+  "date": "2026-12-25",
+  "solver": "Google Gemini (via Google Antigravity)",
+  "shelfmark": "Heidelberg University Library, Urk. Lehmann 593",
+  "manuscriptorium_pid": "HUL___-HUL___URKLEHMANN5918PWTN4-de",
+  "iiif_manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/lehm593/manifest.json",
+  "doi": "https://doi.org/10.11588/diglit.9570",
+  "license_source": "Public Domain Mark 1.0 (Universitaetsbibliothek Heidelberg)",
+  "letter_metadata": {
+    "sender": "Frederick V of the Palatinate (signed 'Frideric')",
+    "recipient": "Johann Joachim von Rusdorf (salutation 'Monsr de Rustorff')",
+    "place": "The Hague ('a la Haije')",
+    "date_written": "1630-10-18/28 (Julian/Gregorian)",
+    "language": "French"
+  },
+  "gate1_prior_work": {
+    "upstream_targets_hit": [],
+    "upstream_catalogue_only": true,
+    "notes": "Zero matches for lehm593, Lehmann 593, or URKLEHMANN in upstream/main:targets/. Both recto (1_vorderseite.jpg) and verso (2_rueckseite.jpg) recovered via Heidelberg IIIF. Exact incoming letters (9 & 10 Oct 1630) recovered in BSB Munich Clm 10398 (bsb00116447, ff. 312-316). Exact contemporary Palatine 1627-1630 key recovered and independently verified 20/20 on distinct letter tokens plus null 13 and 1274=Capucinus in BSB Munich Clm 10375 (bsb00116431) and Clm 10373 (bsb00116429)."
+  },
+  "scans": [
+    {
+      "filename": "1_vorderseite.jpg",
+      "url": "https://digi.ub.uni-heidelberg.de/diglitData/image/lehm593/4/1_vorderseite.jpg",
+      "dimensions": [1784, 2711],
+      "bytes": 1118594,
+      "sha256": "9fd7e8de26638212f7a39a6ed8d51fdd70663915f8c448dde602b33f409a86cc"
+    },
+    {
+      "filename": "2_rueckseite.jpg",
+      "url": "https://digi.ub.uni-heidelberg.de/diglitData/image/lehm593/4/2_rueckseite.jpg",
+      "dimensions": [1793, 2699],
+      "bytes": 914880,
+      "sha256": "14338bc9c53ee49250608b74a15f268dbf63f7491b6002bf2633b15ed7e1bf76"
+    }
+  ],
+  "archival_witnesses": [
+    {
+      "repository": "Bayerische Staatsbibliothek Muenchen (MDZ)",
+      "shelfmark": "BSB Clm 10398 (Collectio Camerariana Vol. 48, n. 160-161, ff. 312r-316v)",
+      "bsb_id": "bsb00116447",
+      "canvases": [625, 626, 627, 628, 629, 630, 631, 632, 633, 634],
+      "role": "Exact incoming letters to which Urk. Lehmann 593 replies: Fra Alessandro d'Ales Capucino (alias Franciscus de Rota) to King Frederick V ('Ratisbona 9 Octobr. 1630', sending 'la presente figurina' = 'du petit pourtraict') and to Rusdorf (Oct 1630, proposing Catholic conversion of Frederick V or Catholic education of his children)."
+    },
+    {
+      "repository": "Bayerische Staatsbibliothek Muenchen (MDZ)",
+      "shelfmark": "BSB Clm 10375 (Collectio Camerariana Vol. 25, ff. 254r-263r, 1627-1630)",
+      "bsb_id": "bsb00116431",
+      "canvases": [521, 522, 523, 525, 526, 529, 533, 537, 538, 539],
+      "role": "Ludwig Camerarius to Rusdorf in the identical 1627-1630 Palatine cipher with Rusdorf's contemporary interlinear decipherments: directly attests 1274=Capucinus (twice: c.522 & c.529), 23=G (c.523 f.255r 'Goronio'), and letter codes via interlinear-glossed Charnasseus ubsaliae, -ibus, Zobelio (2x), Henricus, Ecken[berg], manifesto, illo freto, Voss[berg]; plus unglossed Latin-context witness on c.526 (f.256v) for null 13 ('24.40.56.13.107.' = 'nec') and contextual occurrence of 4931."
+    },
+    {
+      "repository": "Bayerische Staatsbibliothek Muenchen (MDZ)",
+      "shelfmark": "BSB Clm 10373 (Collectio Camerariana Vol. 23, ff. 235r-268r, 1628-1629)",
+      "bsb_id": "bsb00116429",
+      "canvases": [731, 751, 791, 811, 820, 831, 851, 871, 899, 950],
+      "role": "Andreas Pawel to Ludwig Camerarius in the identical 1627-1630 Palatine cipher with Camerarius's contemporary interlinear decipherments: directly attests remaining letter codes including 22=A (asinis, Pastorius), 35=D (dent), 38=X (Saxone, ex), 84=D (dominandi, duci), and 4879 contextual occurrence (c.751 'variae 4879. 2788[Caesareorum]. 975[minae].')."
+    }
+  ],
+  "cipher_structure": {
+    "family": "Palatine 1627-1630 homophonic 4x6 letter table + vowel extension + ~5000-entry 4-digit nomenclator",
+    "block1_col_starts_with_nulls_30_39": {
+      "col0_AGNT": [22, 23, 24, 25],
+      "col1_BHOU": [26, 27, 28, 29],
+      "null_a": 30,
+      "col2_CIPW": [31, 32, 33, 34],
+      "col3_DKQX": [35, 36, 37, 38],
+      "null_b": 39,
+      "col4_ELRY": [40, 41, 42, 43],
+      "col5_FMSZ": [44, 45, 46, 47]
+    },
+    "block2_stride24": "48..71 (A=48, G=49, ..., Z=71)",
+    "block3_stride24": "72..95 (A=72, G=73, ..., Z=95)",
+    "vowel_extension": {"96": "A", "97": "E", "98": "I", "99": "O", "100": "U"},
+    "nulls": "1..21, 30, 39, 101..115",
+    "elision_apostrophe": "Superscript apostrophe on 60' (R2) and 84' (R3) denotes French elision d' before vowel A (72/48)."
+  },
+  "cipher_runs": {
+    "recto_run1": {
+      "raw_tokens": ["4931:", "4879.", "29.", "40.", "64.", "31.", "36.", "97.", "24."],
+      "raw_decode": "[van/de] [der/la] UEECKEN",
+      "normalized_reading": "du Sr [van der / de la] Veecken",
+      "historical_identification": "Johann van der Veecken (1582-1636), agent of Elector Ferdinand of Cologne at the States General in The Hague (explicitly noted as intermediary for 1274 [Capucinus] in BSB Clm 10375 ff. 254v & 262r)."
+    },
+    "recto_run2": {
+      "raw_tokens": ["22.", "41.", "64.", "38.", "48.", "74.", "35.", "64.", "66.", "60'.", "72.", "65.", "40.", "46.", "12.", "13.", "1274."],
+      "raw_decode": "ALEXANDERD'ALES Capucin",
+      "normalized_reading": "le Sr Alexander d'Ales Capucin",
+      "paleographic_note_tail_null": "At 6x zoom the right-margin token after '12.' shows a narrow top arch and curved rightward base foot consistent with either a cramped/hooked '13.' or a dittographic clerk slip '23.' (echoing '12.') for intended null '13.'; resolved unambiguously to null '13.' by BSB Clm 10375 c.523 f.255r ('23=G' in interlinearly glossed 'Goronio', ruling out 'D'ALESG Capucin') and c.526 f.256v ('13=NULL' in unglossed Latin-context 'nec').",
+      "historical_identification": "Father Alessandro d'Ales, O.F.M.Cap. (alias Franciscus de Rota), Italian Capuchin diplomat at the 1630 Diet of Regensburg, author of the incoming 9 & 10 Oct 1630 letters in BSB Clm 10398 ff. 312-316."
+    },
+    "verso_run3": {
+      "raw_tokens": ["84'.", "48", "12.", "7.", "6.", "41.", "64.", "47."],
+      "raw_decode": "D'ALEZ",
+      "normalized_reading": "le dit Sr d'Alez",
+      "paleographic_note_line_break": "Verso line 1 ends '84'. 48' at the right paper edge with no visible ink dot after '48' before the line break to '12. 7. 6. 41. 64. 47.'.",
+      "historical_identification": "Father Alessandro d'Ales (17th-century French -s/-z spelling alternation d'Ales / d'Alez)."
+    }
+  },
+  "verification_metrics": {
+    "total_tokens": 34,
+    "letter_tokens": 26,
+    "null_tokens": 5,
+    "nomenclator_tokens": 3,
+    "active_entries": 27,
+    "attested_ge2_in_cat858": 5,
+    "singletons_in_cat858": 22,
+    "distinct_letter_codes_in_cat858": 20,
+    "distinct_letter_codes_independently_bsb_attested": 20,
+    "bsb_interlinear_words_passed": 25,
+    "bsb_interlinear_tokens_passed": 183,
+    "bsb_context_witnesses_passed": 1,
+    "bsb_context_tokens_passed": 5,
+    "bsb_control_words_passed": 26,
+    "bsb_control_tokens_passed": 188,
+    "nomenclator_direct_glossed": ["1274=Capucinus (BSB Clm 10375 c.522 & c.529)"],
+    "nomenclator_contextually_inferred": ["4931=[van/de] (BSB Clm 10375 c.526 + lehm593)", "4879=[der/la] (BSB Clm 10373 c.751 + lehm593)"]
+  }
+}

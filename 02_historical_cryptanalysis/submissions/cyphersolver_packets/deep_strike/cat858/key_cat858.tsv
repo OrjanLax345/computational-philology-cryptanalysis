@@ -1,0 +1,28 @@
+code	category	value	cat858_count	status	independent_bsb_attestation
+6	null	NULL	1	STRUCTURAL_NULL_RANGE	Null range 1..21 (< 22); verified by context in lehm593
+7	null	NULL	1	STRUCTURAL_NULL_RANGE	Null range 1..21 (< 22); verified by context in lehm593
+12	null	NULL	2	STRUCTURAL_NULL_RANGE	Null range 1..21 (< 22); verified by context in lehm593
+13	null	NULL	1	CONTEXTUAL_BSB_WITNESS	Clm 10375 c.526 (f.256v, 1627): unglossed Latin-context 'nec' (24.40.56.13.107.)
+22	letter	A	1	DIRECT_BSB_ATTESTATION	Clm 10373 c.820 (1628-1629): asinis; Clm 10373 c.811 (f.253r, 1629): agitare; Clm 10373 c.851 (f.263r, Jan 1629): dominandi
+24	letter	N	1	DIRECT_BSB_ATTESTATION	Clm 10375 c.537 (f.262r, Jan 1630): Charnasseus ubsaliae; Clm 10375 c.522 (f.254v, 1627): Henricus; Clm 10375 c.522 (f.254v, 1627): Ecken[berg]
+29	letter	U	1	DIRECT_BSB_ATTESTATION	Clm 10375 c.537 (f.262r, Jan 1630): Charnasseus ubsaliae; Clm 10375 c.522 (f.254v, 1627): Henricus; Clm 10373 c.811 (f.253r, 1629): insurgant
+31	letter	C	1	DIRECT_BSB_ATTESTATION	Clm 10375 c.537 (f.262r, Jan 1630): Charnasseus ubsaliae; Clm 10375 c.522 (f.254v, 1627): Henricus
+35	letter	D	1	DIRECT_BSB_ATTESTATION	Clm 10373 c.791 (f.248r, Oct 1628): dent
+36	letter	K	1	DIRECT_BSB_ATTESTATION	Clm 10375 c.522 (f.254v, 1627): Ecken[berg]
+38	letter	X	1	DIRECT_BSB_ATTESTATION	Clm 10373 c.811 (f.253r, 1629): Saxone; Clm 10373 c.851 (f.263r, Jan 1629): ex
+40	letter	E	2	DIRECT_BSB_ATTESTATION	Clm 10375 c.537 (f.262r, Jan 1630): Charnasseus ubsaliae; Clm 10375 c.522 (f.254v, 1627): Ecken[berg]; Clm 10375 c.521 (f.254r, Sept 1627): illo freto
+41	letter	L	2	DIRECT_BSB_ATTESTATION	Clm 10375 c.537 (f.262r, Jan 1630): Charnasseus ubsaliae; Clm 10375 c.521 (f.254r, Sept 1627): illo freto
+46	letter	S	1	DIRECT_BSB_ATTESTATION	Clm 10375 c.537 (f.262r, Jan 1630): Charnasseus ubsaliae; Clm 10375 c.537 (f.262r, Jan 1630): [persuasion]ibus; Clm 10373 c.820 (1628-1629): nostris
+47	letter	Z	1	DIRECT_BSB_ATTESTATION	Clm 10375 c.538 (f.262v, Jan 1630): Zobelio
+48	letter	A	2	DIRECT_BSB_ATTESTATION	Clm 10375 c.537 (f.262r, Jan 1630): Charnasseus ubsaliae; Clm 10375 c.522 (f.254v, 1627): manifesto; Clm 10373 c.811 (f.253r, 1629): agitare
+60	letter	D	1	DIRECT_BSB_ATTESTATION	Clm 10373 c.950 (6/16 Aug 1629): Stupidi; Clm 10373 c.811 (f.253r, 1629): hydrope; Clm 10373 c.851 (f.263r, Jan 1629): dominandi
+64	letter	E	4	DIRECT_BSB_ATTESTATION	Clm 10375 c.537 (f.262r, Jan 1630): Charnasseus ubsaliae; Clm 10375 c.539 (f.263r, 12 Jan 1630): Zobelio; Clm 10375 c.522 (f.254v, 1627): Henricus
+65	letter	L	1	DIRECT_BSB_ATTESTATION	Clm 10375 c.538 (f.262v, Jan 1630): Zobelio; Clm 10375 c.539 (f.263r, 12 Jan 1630): Zobelio; Clm 10375 c.521 (f.254r, Sept 1627): illo freto
+66	letter	R	1	DIRECT_BSB_ATTESTATION	Clm 10375 c.522 (f.254v, 1627): Henricus; Clm 10375 c.521 (f.254r, Sept 1627): illo freto; Clm 10373 c.820 (1628-1629): nostris
+72	letter	A	1	DIRECT_BSB_ATTESTATION	Clm 10375 c.537 (f.262r, Jan 1630): Charnasseus ubsaliae; Clm 10373 c.811 (f.253r, 1629): Saxone; Clm 10373 c.811 (f.253r, 1629): insurgant
+74	letter	N	1	DIRECT_BSB_ATTESTATION	Clm 10375 c.522 (f.254v, 1627): manifesto; Clm 10373 c.811 (f.253r, 1629): Saxone; Clm 10373 c.811 (f.253r, 1629): insurgant
+84	letter	D	1	DIRECT_BSB_ATTESTATION	Clm 10373 c.851 (f.263r, Jan 1629): dominandi; Clm 10373 c.731 (f.235r, 1628): duci
+97	letter	E	1	DIRECT_BSB_ATTESTATION	Clm 10375 c.538 (f.262v, Jan 1630): Zobelio; Clm 10375 c.522 (f.254v, 1627): Ecken[berg]; Clm 10373 c.851 (f.263r, Jan 1629): ex
+1274	nomenclator	Capucin	1	DIRECT_BSB_ATTESTATION	BSB Clm 10375 c.522 (f.254v) & c.529 (f.258r): glossed 'Capucinus'
+4879	nomenclator	[der/la]	1	CONTEXTUAL_INFERENCE	BSB Clm 10373 c.751 (f.238r): 'variae 4879. 2788[Caesareorum]. 975[minae].' + lehm593 'du Sr 4931: 4879. Veecken'
+4931	nomenclator	[van/de]	1	CONTEXTUAL_INFERENCE	BSB Clm 10375 c.526 (f.256v): '2829. 4931. 2055[pace]. 4915. audire voluit' + lehm593 'du Sr 4931: 4879. Veecken'

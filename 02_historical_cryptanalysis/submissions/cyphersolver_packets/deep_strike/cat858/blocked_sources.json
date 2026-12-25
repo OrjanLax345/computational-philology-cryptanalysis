@@ -1,0 +1,16 @@
+{
+  "catalogue_id": 858,
+  "blocked": [
+    {
+      "url": "https://digi.ub.uni-heidelberg.de/diglit/urk_lehmann",
+      "reason": "HTML anti-bot challenge ('Making sure you're not a bot!'); not bypassed.",
+      "alternative_used": "Open public IIIF Presentation API (https://digi.ub.uni-heidelberg.de/diglit/iiif/lehm*/manifest.json) returned HTTP 200 cleanly."
+    },
+    {
+      "url": "https://digi.ub.uni-heidelberg.de/diglit/lehm593",
+      "reason": "HTML anti-bot challenge ('Making sure you're not a bot!'); not bypassed.",
+      "alternative_used": "Open public IIIF Presentation & Image APIs (https://digi.ub.uni-heidelberg.de/diglit/iiif/lehm593/manifest.json) returned HTTP 200 cleanly."
+    }
+  ],
+  "notes": "Zero anti-bot challenges were bypassed. All Heidelberg manuscript metadata and scans (lehm593 and neighbors lehm575-lehm615) were fetched strictly via the open public IIIF Presentation/Image APIs, and all BSB Munich Collectio Camerariana manuscripts (Clm 10373 bsb00116429, Clm 10375 bsb00116431, Clm 10398 bsb00116447, Clm 10420 bsb00116468, Clm 10424 bsb00116472) and Loen 1725 (bsb11056958) were fetched strictly via the open BSB MDZ IIIF Presentation/Image/Content Search APIs (HTTP 200)."
+}
