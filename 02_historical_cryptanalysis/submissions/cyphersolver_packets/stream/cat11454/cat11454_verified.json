@@ -1,0 +1,86 @@
+{
+  "catalog_id": 11454,
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "verdict_summary": "Verified 28-letter Spanish monoalphabetic-profile ciphertext ('JONWO MOWOM TNIKM IKJTT WXHTC PWO', IC=0.076720, 12 unique letters; uniform-26 MC p=0.00325 vs Spanish unigram p=0.43245) from S. Aguirre to Col. Juan Barragan (25 March 1916). Screened against 6 published 1915-1916 Mexican reciprocal letter-pair tables (2,210 complete pre/post-shift trials), alvarado1916 'marte' Vigenere, 312 affine ciphers, Atbash, and block/route transpositions — all negative. At 28 characters with 4 singletons, free-key substitution sits at unicity distance and overfits into non-unique Spanish anagrams; clean closure pending a longer sibling message or the enclosed copy referenced in the letter.",
+  "archive": "Centro de Estudios de Historia de Mexico Carso (CEHM-Carso)",
+  "reference_code": "Fondo XXI, Manuscritos del Primer Jefe del Ejercito Constitucionalista (1889-1920), XXI.71.7820.1, record 18291",
+  "document_date": "1916-03-25 (quoting telegram of 1916-03-23 referencing message dated 2 March)",
+  "sender": "S. Aguirre (Director de la Oficina Impresora de Estampillas, Mexico City)",
+  "recipient": "Col. Juan Barragan (Jefe del Estado Mayor del C. Primer Jefe del E.C., Queretaro, Qro.)",
+  "language": "Spanish",
+  "attribution": "Analysis and transcription assisted by Google Gemini (via Google Antigravity)",
+  "license": "MIT",
+  "pages_available": 1,
+  "pages_transcribed": 1,
+  "source_artifacts": [
+    {
+      "file": "XXI.71.7820.1.0001.jpg",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/XXI/71/7820/1/XXI.71.7820.1.0001.jpg",
+      "bytes": 2087970,
+      "sha256": "0c6a58a7e2d33d3665436974eabd66ce3af05001f11167b8d09a0a5f4c83ab49"
+    },
+    {
+      "file": "cehm_18291.html",
+      "url": "https://www.cehm.org.mx/Buscador/FichaBasica/18291?Tipo=A",
+      "bytes": 31073,
+      "sha256": "06b6462caf4846a2adebfbc55d17d34e0b160df1d0d464a2039544fcc43995f5"
+    }
+  ],
+  "transcription": {
+    "cipher_groups": ["JONWO", "MOWOM", "TNIKM", "IKJTT", "WXHTC", "PWO"],
+    "cipher_stream": "JONWOMOWOMTNIKMIKJTTWXHTCPWO",
+    "quoted_telegram": "SU MENSAJE DEL 2 RECTIFICADO ANTIER JONWO MOWOM TNIKM IKJTT WXHTC PWO SALUDOLO AFECTUOSAMENTE",
+    "transcription_notes": "All 28 letters read cleanly in blue typewriter ribbon at 2x native zoom (1948x2476 px scan). In the final 3-letter group 'PWO', the left edge is slightly faint from worn ribbon pressure; 'P' shows a crisp upper bowl and vertical stem with no middle bar or lower leg. No contemporary decipherment appears on the sheet; no page 2 image exists at XXI.71.7820.1.0002.jpg (HTTP 404)."
+  },
+  "stats": {
+    "length": 28,
+    "unique_letters": 12,
+    "distinct_alphabet": "CHIJKMNOPTWX",
+    "frequencies": {"O": 5, "W": 4, "T": 4, "M": 3, "J": 2, "N": 2, "I": 2, "K": 2, "X": 1, "H": 1, "C": 1, "P": 1},
+    "ic": 0.07672,
+    "repeated_bigrams": {"WO": 3, "OM": 2, "IK": 2},
+    "repeated_trigrams": {"WOM": 2},
+    "mc_20k_seed42": {
+      "uniform26_p_ic_ge": 0.00325,
+      "uniform26_p_uniq_le": 0.00125,
+      "spanish1gram_p_ic_ge": 0.43245,
+      "spanish1gram_p_uniq_le": 0.3594
+    },
+    "periodic_ic_p2_to_p8_bonf_min": 1.0,
+    "affine_trials": 312,
+    "sibling_tables_direct": 6,
+    "sibling_shift_complete_trials": 2210,
+    "alvarado1916_marte_checked": true,
+    "route_transposition_grids_tested": 6
+  },
+  "escalation_checklist": {
+    "check1_companion_folder_sweep": {
+      "status": "RUN",
+      "notes": "Confirmed XXI.71.7820.1 is a single leaf (0002.jpg HTTP 404). Parsed CEHM record 18291 and inspected neighboring CEHM Buscador records 18288-18290 and 18292-18294 (18288 is Obregon->Carranza 25 Mar 1916 XXI.71.7819.1, unrelated; others are different dates/correspondents). No enclosed deciphered copy of the 4 March message is digitized at this record."
+    },
+    "check2_digit_perm_120": {
+      "status": "NOT_APPLICABLE",
+      "notes": "Alphabetic 5-letter-grouped ciphertext (28 letters, 0 digits), not a numeric digit-group cipher."
+    },
+    "check3_block_route_transposition": {
+      "status": "RUN",
+      "notes": "Executed route-transposition sweep across all 6 rectangular factorizations of length 28 (1x28, 2x14, 4x7, 7x4, 14x2, 28x1) and block divisors for Spanish; top preview ('JONWJTTOKOWMIWXOMPHWKCTOINTM', score 0.363) yields no Spanish words or valid digraph structure."
+    },
+    "check4_sibling_target_lookup": {
+      "status": "RUN",
+      "notes": "Ran sibling lookup for 1916 Mexico/CEHM/Carranza targets and fetched 25 solved 1912-1923 Mexican keys from dbourdeau/cyphersolver. Screened all 6 solved 1915-1916 Constitutionalist reciprocal letter-pair tables (cabrera1916, washington1916, garcia1916, carranza1915 1.29.1/1.39.1/1.32.1) directly and across 2,210 complete pre/post Caesar-shift pairs, plus alvarado1916 ('marte' period-5 Vigenere). Confirmed the remaining 18 fetched Mexican keys (aguilar1915/b, barragan1920, calles1916, carranza1914, carranza1916, castro1916, estrada1916, fuentes1914, gonzalez1913, gonzalez1916, gutierrez1923, medina1915, murguia1914, pablogonzalez1916, pesqueira1917, saltillo1912, alvarez1920) are numeric/codebook systems incompatible with bare alphabetic groups."
+    },
+    "check5_free_homophone_and_full_corpus": {
+      "status": "RUN",
+      "notes": "Single 1-page letter (pages_available=1, pages_transcribed=1; all 28/28 cipher letters transcribed). Statistical test confirms monoalphabetic-like entropy (IC=0.076720, 12 unique letters; uniform-26 MC p=0.00325 / 0.00125; Spanish unigram MC p=0.43245 / 0.35940; periodic IC p=2..8 all Bonferroni p=1.0000). Simulated annealing confirms general monoalphabetic and involution solvers overfit 28 letters with 4 singletons into non-unique Spanish anagrams; no external key or longer sibling exists to constrain a genuine reading.",
+      "pages_available": 1,
+      "pages_transcribed": 1
+    }
+  },
+  "escalation_nomination": {
+    "nominate": false,
+    "priority": "NONE",
+    "hook_type": "none",
+    "evidence": "28-letter Spanish monoalphabetic-profile ciphertext (IC=0.076720, 12 unique letters, 4 singletons) matching the 1915-1916 Constitutionalist letter-pair family, but negative across all 6 known sibling letter tables (2,210 shift combinations), alvarado1916 'marte', 312 affines, Atbash, and 6 route grids. Right at unicity distance with no longer sibling in CEHM XXI.71.7820, so free-key cryptanalysis cannot yield a unique verifiable reading."
+  }
+}
