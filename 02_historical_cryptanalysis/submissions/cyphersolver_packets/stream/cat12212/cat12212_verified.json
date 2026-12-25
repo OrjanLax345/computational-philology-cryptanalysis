@@ -1,0 +1,116 @@
+{
+  "catalog_id": 12212,
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "verdict_summary": "Verified all 42 printed figures (22 unique values in 2..64, IC=0.03717) in Avenel VII (1874), no. XXVIII, p. 356 (Richelieu to the baron du Tour, 1 March 1617; Gallica original BnF fr. 20651 f. 101v returned HTTP 403 and was not bypassed). Monte Carlo calibration (20,000 trials, seed=42) rejects BOTH uniform random 2..64 (p(IC)=0.00020, p(uniq<=22)<5e-5) AND plain French monoalphabetic (p(IC<=)=0.00005, p(uniq>=22)=0.00005), confirming an early-17th-century French homophonic nomenclator. Even-period IC hints (p=2,4,6,8) are suggestive only (Bonferroni x7 p=0.0686-0.2170). Full 3.19 MB Avenel VII OCR sweep confirmed no key for du Tour 1617 (pp. 391-393 belong to a separate May 1617 Deageant 3-digit system). Clean closure pending unedited 1617 du Tour letters or BnF fr. 20651 access.",
+  "archive": "Bibliotheque nationale de France (BnF), Francais 20651, f. 101v; printed in Avenel VII (1874), pp. 355-357 (via Internet Archive)",
+  "reference_code": "Avenel, Lettres, instructions diplomatiques et papiers d'Etat du cardinal de Richelieu, vol. VII (1874), no. XXVIII, pp. 355-357",
+  "document_date": "1617-03-01",
+  "correspondents": "Armand-Jean du Plessis, bishop of Lucon (Richelieu) -> Charles Cauchon de Maupas, baron du Tour (ambassador in England)",
+  "language": "French (42 numeric figures inside clear diplomatic letter)",
+  "attribution": "Analysis and transcription assisted by Google Gemini (via Google Antigravity)",
+  "license": "MIT",
+  "pages_available": 3,
+  "pages_transcribed": 3,
+  "source_artifacts": [
+    {
+      "file": "avenel7_n362.jpg",
+      "url": "https://archive.org/download/lettresinstructi07richuoft/page/n362.jpg",
+      "bytes": 767684,
+      "sha256": "f19e31ea016e0bc4d70c969a848a9a6f8eb070a0525458dbea4d84f159afecb5"
+    },
+    {
+      "file": "avenel7_n363.jpg",
+      "url": "https://archive.org/download/lettresinstructi07richuoft/page/n363.jpg",
+      "bytes": 831441,
+      "sha256": "2552cb94368a65cb1d4faa5824804066e76ab41f3c49e11ac3dba8f95f2f02fe"
+    },
+    {
+      "file": "avenel7_n364.jpg",
+      "url": "https://archive.org/download/lettresinstructi07richuoft/page/n364.jpg",
+      "bytes": 846382,
+      "sha256": "51473b6811bfbf7f40f71edaf6149d05e42e2f914a781ce48f0076f91124e29c"
+    },
+    {
+      "file": "avenel7_n398.jpg",
+      "url": "https://archive.org/download/lettresinstructi07richuoft/page/n398.jpg",
+      "bytes": 778333,
+      "sha256": "eb1512db94653a7df5c84dc9b2bca09600e51166bf20d406b1165b6fc6cf3020"
+    },
+    {
+      "file": "avenel7_n399.jpg",
+      "url": "https://archive.org/download/lettresinstructi07richuoft/page/n399.jpg",
+      "bytes": 964366,
+      "sha256": "34307edf1602e012b57b26b53d13b9847bb401b31d1832c0398bb06836938607"
+    },
+    {
+      "file": "avenel7_n400.jpg",
+      "url": "https://archive.org/download/lettresinstructi07richuoft/page/n400.jpg",
+      "bytes": 811427,
+      "sha256": "e75cb0c30a5e4eaeed78f6f766060c757fc34ac565528fdb79691d9112c73176"
+    },
+    {
+      "file": "avenel7_djvu.txt",
+      "url": "https://archive.org/download/lettresinstructi07richuoft/lettresinstructi07richuoft_djvu.txt",
+      "bytes": 3190160,
+      "sha256": "8e81a69df57d024d3d5a76fa526d05cc78eeef28b23ec7caac23dd40fe004bb1"
+    }
+  ],
+  "transcription": {
+    "line1_19": [10, 59, 2, 44, 61, 64, 13, 16, 31, 63, 42, 28, 40, 3, 8, 28, 16, 64, 8],
+    "line2_20": [30, 47, 4, 10, 28, 13, 16, 38, 44, 19, 10, 13, 54, 13, 47, 11, 8, 64, 4, 13],
+    "line3_3": [44, 63, 54],
+    "total_tokens": 42,
+    "gallica_status": "HTTP 403 Forbidden (btv1b9062224p f122-f124); not bypassed"
+  },
+  "stats": {
+    "length": 42,
+    "unique_values": 22,
+    "min_value": 2,
+    "max_value": 64,
+    "ic": 0.03717,
+    "even_count": 27,
+    "even_two_sided_binom_p": 0.08843,
+    "max_interior_gap": 8,
+    "repeated_bigrams": {"13-16": 2},
+    "mc_20k_seed42": {
+      "unif_2_64_p_ic_ge": 0.0002,
+      "unif_2_64_p_uniq_le": 0.0,
+      "unif_2_64_p_gap_ge": 0.09265,
+      "french_1gram_p_ic_le": 5e-05,
+      "french_1gram_p_uniq_ge": 5e-05
+    },
+    "p2_vocab_overlap": 6,
+    "p2_vocab_overlap_perm_p": 0.2208,
+    "periodic_ic_bonf_min": 0.0686
+  },
+  "escalation_checklist": {
+    "check1_companion_folder_sweep": {
+      "status": "RUN",
+      "notes": "Downloaded Avenel VII pp. 355-357 (n362-n364), pp. 391-393 (n398-n400), and full 3.19 MB volume OCR (avenel7_djvu.txt). Screened all 27 'chiffre', 5 'dechiffre', and 25 baron du Tour references: Avenel note 3 on p. 356 confirms the key was not found, and pp. 391-393 belong to a separate May 1617 Deageant 3-digit nomenclator (158=Luynes, 148=Rucellai, CXIIII=reine mere). Gallica IIIF for original BnF fr. 20651 f. 101v returned HTTP 403 and was not bypassed."
+    },
+    "check2_digit_perm_120": {
+      "status": "NOT_APPLICABLE",
+      "notes": "Variable-width 1-to-2-digit nomenclator integers (2..64), not fixed-width 5-digit grouped code."
+    },
+    "check3_block_route_transposition": {
+      "status": "RUN",
+      "notes": "Executed French route-transposition sweep on 22-letter canonical mapping across 8 rectangular/block grids; top score 0.2341 yields no French pattern."
+    },
+    "check4_sibling_target_lookup": {
+      "status": "RUN",
+      "notes": "Ran sibling lookup for 1617 France/BnF/Avenel (no solved Richelieu-du Tour 1617 key in repo). Literature check via Cryptiana confirms the published du Tour keys (BnF fr. 15972, fr. 15975) date to 1602-03 under Henri IV and use graphic symbols rather than pure integers 2..64."
+    },
+    "check5_free_homophone_and_full_corpus": {
+      "status": "RUN",
+      "notes": "Transcribed all 42/42 printed figures across Avenel VII no. XXVIII (pages_available=3, pages_transcribed=3). IC=0.03717 and 22 unique values reject both uniform random 2..64 (p=0.00020 / <5e-5) and plain French monoalphabetic (p=0.00005 / 0.00005), fitting a homophonic nomenclator below unicity distance. Even-period IC spikes (p=2,4,6,8) are suggestive only (Bonferroni x7 p=0.0686-0.2170). Clean closure pending companion 1617 du Tour dispatches.",
+      "pages_available": 3,
+      "pages_transcribed": 3
+    }
+  },
+  "escalation_nomination": {
+    "nominate": false,
+    "priority": "NONE",
+    "hook_type": "none",
+    "evidence": "Only 42 integers over 22 unique values in 2..64 (IC=0.03717) with homophonic-range entropy; no companion 1617 du Tour letters or key in Avenel VII, and Gallica manuscript view returns HTTP 403. Even-period IC hints do not reach Bonferroni significance (min Bonf x7 p=0.0686)."
+  }
+}
