@@ -1,0 +1,421 @@
+{
+  "catalogue_id": 12093,
+  "title": "Ukrainian underground in Poland: notes with cipher passages on four leaves copied by the MGB, November 1950",
+  "date": "5 November 1950 (MGB translation date; originals undated)",
+  "year": 1950,
+  "region": "Eastern Europe",
+  "language": "Probably Polish (or Ukrainian in Polish Latin orthography) with MGB Russian framing",
+  "source_edition": "HDA SBU (Kyiv), f. 13, spr. 372, t. 52, ff. 216-218 + 1 unnumbered leaf (avr.org.ua 23540-23543)",
+  "source_url": "https://avr.org.ua/viewDoc/23540",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "tier": "deep_strike",
+  "license": "MIT",
+  "attribution": "Google Gemini (via Google Antigravity)",
+  "gate1_live_check": {
+    "repo": "dbourdeau/cyphersolver",
+    "hits_for_12093": 0,
+    "note": "No published decipherment found in upstream repo, sibling lookups, or HDA SBU f.13 spr.372 t.52."
+  },
+  "source_scans": [
+    {
+      "file": "avr_23540.pdf",
+      "bytes": 412089,
+      "sha256": "c7845cbed3f81b94b5ea4264bb75375b58715c8100f12ce7fae6b5392defa987",
+      "description": "HDA SBU f.13 spr.372 t.52 f. 216 (avr 23540): MGB translation with cipher blocks 23540_B1-B3"
+    },
+    {
+      "file": "avr_23541.pdf",
+      "bytes": 383346,
+      "sha256": "166bb7f827f0fb3939f1bc1f41a8599daac72e459b03504a26e0412d5f4737f9",
+      "description": "HDA SBU f.13 spr.372 t.52 unnumbered leaf (avr 23541): cipher blocks 23541_B1-B4 incl. Avgi and Weaovsy"
+    },
+    {
+      "file": "avr_23542.pdf",
+      "bytes": 427055,
+      "sha256": "95de2c74e6b1128e52aaa88e69d560f110afe84bc8bdbbb9a1dc8aee44abd89a",
+      "description": "HDA SBU f.13 spr.372 t.52 f. 217 (avr 23542): cipher blocks 23542_B1-B5 incl. (Wiel pol) and Hrycia Rod"
+    },
+    {
+      "file": "avr_23543.pdf",
+      "bytes": 443322,
+      "sha256": "6eac9eb6fff2635148f6593927eb9ca0945983e6df292091af5762a435321ef1",
+      "description": "HDA SBU f.13 spr.372 t.52 f. 218 (avr 23543): cipher blocks 23543_B1-B5 incl. O.A.Y. and izjb 23"
+    },
+    {
+      "file": "avr_23531.pdf",
+      "bytes": 409959,
+      "sha256": "370472333f6c255e9d65f10ebd29faa403e77332a19e223cccc4d1094d430967",
+      "description": "Companion leaf f. 204 (avr 23531): Ukrainian OUN cover-word table (16 Nov 1950, Capt Bykhovets)"
+    },
+    {
+      "file": "avr_23533.pdf",
+      "bytes": 692106,
+      "sha256": "eb227aef07b1d3668d5871cdc5f76dd4a4918a24baf484fbebdf94d11b793497",
+      "description": "Companion leaves ff. 207-208 (avr 23533): Carpathian conference notes and vocabulary list (Nov 1950)"
+    },
+    {
+      "file": "avr_23535.pdf",
+      "bytes": 404539,
+      "sha256": "7599ca0ee8ded23c6307a572579653e770c455e27d908aa59a1ddeb24eef595d",
+      "description": "Companion leaf f. 210 (avr 23535): Ukrainian poem and expense list (17 Nov 1950)"
+    },
+    {
+      "file": "avr_23536.pdf",
+      "bytes": 396218,
+      "sha256": "4feec96a467c64902ee890a8319a8ff8ace72f3c39510f45953333f2c287ddba",
+      "description": "Companion leaf f. 211 (avr 23536): Polish-to-Russian cover-word table (18 Nov 1950)"
+    },
+    {
+      "file": "avr_23537.pdf",
+      "bytes": 783199,
+      "sha256": "91f7bb018bf6c004550cdbcdd89cfe140e7e2317cf01d19e81b5dfbd900d8442",
+      "description": "Companion leaves ff. 212-213 (avr 23537): Lt Sabat Polish cover-word tables (Polish cities, OUN leaders, chemical ink)"
+    },
+    {
+      "file": "avr_23538.pdf",
+      "bytes": 419540,
+      "sha256": "e6b6635612acc2b75d016934fa6e9b4c490f9f6489fce1dcf2320b2aeb7d4f4c",
+      "description": "Companion leaf f. 214 (avr 23538): Lt Sabat cover-word table and 5 cipher/code greeting indicators"
+    },
+    {
+      "file": "avr_23539.pdf",
+      "bytes": 265827,
+      "sha256": "4287d68291796a4d66cc4798cf198d0acb3938b8da940deb02f53064b55315a0",
+      "description": "Companion leaf f. 215 (avr 23539): Lt Sabat Warsaw-area suburb contact list"
+    },
+    {
+      "file": "avr_11795.pdf",
+      "bytes": 249225,
+      "sha256": "188d9fb421054a6f2f6fb37070c687bdfcbd887a8a8a25db7ee76bab9ee0e405",
+      "description": "GUSS cryptanalytic expertise (4 Dec 1950, avr 11795): 10x10 OUN 2-letter/letter Polybius rectangle explaining f. 214 'cipher (2 letters)'"
+    }
+  ],
+  "paleographic_audit_4x": {
+    "resolution_dpi": 350,
+    "corrections_applied": [
+      {
+        "block": "23540_B1",
+        "prior": "ptybz",
+        "audited": "ptyfz",
+        "basis": "Clear descender loop and crossbar on 'f', matching Ebgfi and efgpu on same leaf."
+      },
+      {
+        "block": "23540_B3",
+        "prior": "Wmppmtg",
+        "audited": "Wmpputg",
+        "basis": "Clear 2-hump 'u' adjacent to 3-hump 'm' in W-m-p-p-u-t-g."
+      },
+      {
+        "block": "23542_B2",
+        "prior": "Hkzfcc",
+        "audited": "Hkzfee",
+        "basis": "Two unmistakable looped 'e' glyphs matching Inelel and Ileo on same leaf."
+      },
+      {
+        "block": "23543_B5",
+        "prior": "y gdojd",
+        "audited": "J gdojd",
+        "basis": "Matches cursive capital 'J' in (J.eo) on f. 217 and upstream catalogue transcription."
+      }
+    ],
+    "preserved_polish_diacritics": [
+      "Tseazrsys (23541_B4, dotted z)",
+      "Zfecayewt (23542_B1, dot over initial Z)",
+      "Iknazuv (23542_B4, dotted z)",
+      "ikspw (23543_B2, acute accent over initial glyph)"
+    ],
+    "systematic_hand_ambiguities": [
+      "Looped-stem 't' vs descender 'f' at word end (Dyianuef/t, Dzsosf/t, oecf/t, Zmonf/t, Psf/t, otus/ofus).",
+      "All 3 'x' occurrences (Kxlzne, Zexoy, axmja) show cursive overwriting resembling z or r.",
+      "Cursive capital 'Z' vs 'E'/'L-bar' in Ze (23541_B2), Zexoy and Zuao (23543_B3)."
+    ]
+  },
+  "archival_sweep": {
+    "avr_range_swept": "23520..23565 (46 sequential records in HDA SBU f.13 spr.372 t.52 and adjacent volume)",
+    "volume_boundary": "avr 23543 (f. 218) is the last leaf of t. 52; avr 23544 begins a separate MGB document collection.",
+    "companion_leaves_inspected": [
+      "23531 (f.204)",
+      "23533 (ff.207-208)",
+      "23535 (f.210)",
+      "23536 (f.211)",
+      "23537 (ff.212-213)",
+      "23538 (f.214)",
+      "23539 (f.215)"
+    ],
+    "guss_mgb_cipher_files_inspected": [
+      "7415 (9x9 Polybius 'ruchenka')",
+      "7416 (1948 UPA 2-ring cipher disk)",
+      "8459-8460 (fraction book cipher 'Orko')",
+      "11792-11795",
+      "11799",
+      "11804"
+    ],
+    "key_identification_note": "GUSS expertise avr 11795 (4 Dec 1950, 2nd Main Dir MGB USSR capture) demonstrates a 10x10 OUN 2-letter-per-letter coordinate cipher, explaining f. 214's indicator 'written in cipher (2 letters)'. Because Cat #12093 has 70/120 odd-length words and 9 single-letter tokens, it corresponds to f. 214's 'written in our cipher', whose key sheet is absent from t. 52.",
+    "related_catalogue_entry": "Cat #12094 (IPN BU 1554/173, 5 Jun 1946 OUN-UPA report with photocopied ciphers and codes; archive-only, not online)."
+  },
+  "empirical_language_baselines": {
+    "polish_prose_160k": {
+      "letters": 160179,
+      "ic": 0.0579,
+      "within_word_double_pct": 0.49
+    },
+    "polish_proper_nouns_6907": {
+      "words": 6907,
+      "ic": 0.05893,
+      "within_word_double_pct": 0.58
+    },
+    "ukrainian_latynka_11k": {
+      "letters": 11398,
+      "ic": 0.0573,
+      "within_word_double_pct": 1.04
+    }
+  },
+  "deep_strike_attacks_ruled_out": [
+    {
+      "family": "Monoalphabetic substitution (Polish & Ukrainian latynka)",
+      "method": "Simulated annealing (40 restarts x 3,500 steps) on 160k Polish quadgram/trigram/boundary LM",
+      "control": "100% exact recovery of 550L Polish control (-8.951 vs -8.951)",
+      "result": "NEGATIVE (-10.462 gibberish; also excluded by 4.42% doubles and 5/111 word-initial doubles)"
+    },
+    {
+      "family": "Continuous, per-leaf, per-block-restart, and per-word-restart periodic Vig/Var/Beau",
+      "method": "LEE MC periodic IC (p=2..35) + Polish & Ukrainian latynka quadgram solvers (mod 26/25/24)",
+      "control": "Positive Polish periodic controls",
+      "result": "NEGATIVE (all LEE MC p=0.135-0.798; best quadgram scores near raw gibberish)"
+    },
+    {
+      "family": "2-letter key ('cipher 2 letters') & 2-alphabet alternating substitution",
+      "method": "Exhaustive 2-letter Vig/Var/Beau (mod 26/25/24, cont/block/word) + 2-alphabet SA",
+      "control": "Identity key 'aa' outperformed all 675 non-trivial 2-letter keys",
+      "result": "NEGATIVE"
+    },
+    {
+      "family": "Progressive / Trithemius affine shifts (a*i + b mod m)",
+      "method": "Exhaustive sweep over a=1..m-1, b=0..m-1, both signs, mod 26/25/24, cont/block/word",
+      "control": "Real Polish score -1.280 vs threshold -2.55",
+      "result": "NEGATIVE (0 hits)"
+    },
+    {
+      "family": "Standard-order & keyed-alphabet Autokey (CT and PT)",
+      "method": "Exhaustive 1- & 2-letter seeds + unencrypted-pos0 + zero-parameter within-word diff/sum IC + keyed-alphabet SA",
+      "control": "Zero-parameter within-word diff_IC = exact uniform (0.03846/0.04000/0.04124); interior pos>0 retains IC=0.04833 and e=47/430 (10.9%), excluding cumulative CT-autokey",
+      "result": "NEGATIVE"
+    },
+    {
+      "family": "Porta (p=1..10) & Quagmire III word-reset (p=2..5) & per-block affine/Caesar",
+      "method": "Exhaustive Porta & affine; Quagmire III SA on 25-letter no-Q alphabet",
+      "control": "Polish LM scoring",
+      "result": "NEGATIVE"
+    },
+    {
+      "family": "Bifid 5x5 (no-Q) & Four-Square 5x5 (no-Q)",
+      "method": "Row/col/cell-swap SA (word-by-word, block, period 5/7/8) + word-half/block-half chi2 asymmetry tests",
+      "control": "Period-7 Bifid control recovered 100% exact Polish (-13.787); Word-Bifid control recovered readable Polish (-10.855 vs -9.670)",
+      "result": "NEGATIVE (word-half p=0.3825; Cat #12093 SA gibberish)"
+    },
+    {
+      "family": "Clear-sentence keys & famous Polish/Ukrainian/OUN running keys",
+      "method": "40+ Polish back-translations of the 7 clear sentences tested as running keys, acrostics, word-length Gronsfeld keys, and keyword alphabets + 10 famous texts (prayers, anthems, OUN Decalogue, f. 210 poem)",
+      "control": "Polish quadgram LM (-13.5 Polish vs -18.7 raw)",
+      "result": "NEGATIVE (0 hits)"
+    }
+  ],
+  "stats": {
+    "blocks": 17,
+    "words": 120,
+    "total_letters": 550,
+    "letters_in_a24": 547,
+    "overall_ic": 0.04637,
+    "ic_vs_unif26_p_upper": 0.0002,
+    "ic_vs_unif24_p_upper": 0.0002,
+    "q_count": 0,
+    "q_zero_p_bonf_x26": 1.113e-08,
+    "x_count": 3,
+    "x_le_p_bonf_x26": 2.26e-05,
+    "e_count": 53,
+    "e_ge_p_bonf_x24": 4.639e-07,
+    "a24_flatness_chi2": 91.08,
+    "a24_flatness_mc_p_upper": 5e-05,
+    "a24_counts": {
+      "a": 33,
+      "b": 14,
+      "c": 16,
+      "d": 21,
+      "e": 53,
+      "f": 15,
+      "g": 23,
+      "h": 15,
+      "i": 22,
+      "j": 11,
+      "k": 25,
+      "l": 12,
+      "m": 14,
+      "n": 23,
+      "o": 36,
+      "p": 21,
+      "r": 11,
+      "s": 31,
+      "t": 30,
+      "u": 25,
+      "v": 21,
+      "w": 22,
+      "y": 27,
+      "z": 26
+    },
+    "within_word_double_letters": 19,
+    "within_word_adjacent_pairs": 430,
+    "within_word_double_pct": 4.42,
+    "within_word_double_even_pos": 13,
+    "within_word_double_odd_pos": 6,
+    "word_initial_double_letters": 5,
+    "words_len_ge2": 111,
+    "word_initial_double_pct": 4.5,
+    "even_length_words": 50,
+    "odd_length_words": 70,
+    "capitalized_words": 67,
+    "mean_len_capitalized": 5.22,
+    "mean_len_lowercase": 3.79,
+    "weaovsy_23540_pos": 62,
+    "weaovsy_23541_pos": 42,
+    "weaovsy_7gram_p_unif24": 5.907e-07,
+    "weaovsy_alignment_excl_matches": 0,
+    "weaovsy_alignment_excl_overlap": 42,
+    "pos0_vs_interior_chi2": 40.07,
+    "pos0_vs_interior_mc_p": 0.0148,
+    "pos0_counts_key_letters": {
+      "v": 0,
+      "z": 12,
+      "w": 10,
+      "e": 6
+    },
+    "interior_pos_gt0_ic": 0.04833,
+    "interior_pos_gt0_e_count": 47,
+    "interior_pos_gt0_len": 430,
+    "within_word_mi": {
+      "lag_1": {
+        "pairs": 430,
+        "mi_bits": 1.0449,
+        "mc_p": 0.026
+      },
+      "lag_2": {
+        "pairs": 319,
+        "mi_bits": 1.2135,
+        "mc_p": 0.5005
+      },
+      "lag_3": {
+        "pairs": 222,
+        "mi_bits": 1.4723,
+        "mc_p": 0.8505
+      }
+    },
+    "four_leaf_homogeneity_chi2": 71.32,
+    "four_leaf_homogeneity_mc_p": 0.39,
+    "combined_lee_periodic_ic": {
+      "best_period": 11,
+      "best_weighted_ic": 0.04794,
+      "lee_mc_p": 0.666
+    },
+    "per_block_restart_lee_periodic_ic": {
+      "best_period": 10,
+      "best_weighted_ic": 0.05022,
+      "lee_mc_p": 0.135
+    },
+    "per_word_restart_lee_periodic_ic": {
+      "best_period": 8,
+      "best_weighted_ic": 0.04813,
+      "lee_mc_p": 0.1955
+    },
+    "leaf_stats": {
+      "23540": {
+        "letters": 87,
+        "ic": 0.04918,
+        "top_letter": "e",
+        "top_letter_count": 10,
+        "best_period_2_10": 9,
+        "best_period_ic": 0.05619,
+        "lee_mc_p": 0.7633
+      },
+      "23541": {
+        "letters": 151,
+        "ic": 0.04945,
+        "top_letter": "e",
+        "top_letter_count": 16,
+        "best_period_2_10": 7,
+        "best_period_ic": 0.05866,
+        "lee_mc_p": 0.2547
+      },
+      "23542": {
+        "letters": 145,
+        "ic": 0.04138,
+        "top_letter": "e",
+        "top_letter_count": 12,
+        "best_period_2_10": 9,
+        "best_period_ic": 0.04471,
+        "lee_mc_p": 0.798
+      },
+      "23543": {
+        "letters": 167,
+        "ic": 0.04689,
+        "top_letter": "e",
+        "top_letter_count": 15,
+        "best_period_2_10": 9,
+        "best_period_ic": 0.05311,
+        "lee_mc_p": 0.4387
+      }
+    },
+    "within_word_adjacent_autokey_ic": {
+      "AZ26": {
+        "pairs": 430,
+        "diff_ic": 0.03846,
+        "sum_ic": 0.03858,
+        "expected_uniform": 0.03846
+      },
+      "noQ25": {
+        "pairs": 430,
+        "diff_ic": 0.04,
+        "sum_ic": 0.04056,
+        "expected_uniform": 0.04
+      },
+      "noQX24": {
+        "pairs": 427,
+        "diff_ic": 0.04124,
+        "sum_ic": 0.04169,
+        "expected_uniform": 0.04167
+      }
+    },
+    "word_half_bifid_chi2": 24.85,
+    "word_half_bifid_mc_p": 0.3825,
+    "all_pairs_max_kappa_ov20": 0.2917,
+    "all_pairs_max_kappa_lee_mc_p": 0.094
+  },
+  "escalation_checklist": {
+    "check1_companion_folder_sweep": {
+      "status": "RUN",
+      "notes": "Swept 46 sequential avr.org.ua records (23520..23565), confirming f. 218 (avr 23543) ends t. 52; visually inspected companion leaves ff. 204, 207-208, 210, 211, 212-213, 214, 215 plus GUSS/MGB OUN cipher files avr 7415, 7416, 8459-8460, 11792-11795, 11799, 11804. No key sheet in t. 52; avr 11795 identifies f. 214's 'cipher (2 letters)' as a 2-letter/letter Polybius rectangle, leaving Cat #12093 as 'our cipher'."
+    },
+    "check2_digit_perm_120": {
+      "status": "NOT_APPLICABLE",
+      "notes": "Ciphertext is alphabetic (550 Latin letters across 17 word-divided blocks), not fixed-width numeric code groups."
+    },
+    "check3_block_route_transposition": {
+      "status": "RUN",
+      "notes": "Route transposition negative in Tier-1 (delta +0.0163, gibberish); Tier-2 further ruled out monoalphabetic SA, periodic Vig/Var/Beau (continuous/leaf/block-restart/word-restart p=1..35), exhaustive 2-letter keys, 2-alphabet SA, progressive shifts, 1-/2-seed & keyed-alphabet autokey, Porta, Quagmire III, control-verified Bifid 5x5, Four-Square 5x5, per-block affine, 40+ clear-sentence key variants, and 10 Polish/OUN famous-text running keys."
+    },
+    "check4_sibling_target_lookup": {
+      "status": "RUN",
+      "notes": "Searched full 8,122-entry catalogue.json and sibling target index: only related Polish-area OUN-UPA cipher entry is Cat #12094 (IPN BU 1554/173, 5 Jun 1946, archive-only / not online); 1921-1922 Polish-Soviet military tables are unrelated."
+    },
+    "check5_free_homophone_and_full_corpus": {
+      "status": "RUN",
+      "pages_available": 4,
+      "pages_transcribed": 4,
+      "notes": "All 4/4 cipher leaves audited at 4x (350 DPI) with 4 paleographic fixes (ptyfz, Wmpputg, Hkzfee, J gdojd) and 3 confirmed Polish z-dot diacritics. Strengthened non-uniform 24-letter signature (IC=0.04637, q=0, x<=3, e=53, chi2=91.08, 4-leaf homogeneity p=0.390, pos=0 vs pos>0 chi2=40.07 MC p=0.0148, lag=1 MI=1.0449 MC p=0.026, 4.42% within-word doubles incl. 5/111 word-initial doubles vs 0.58% Polish proper nouns, Weaovsy 7-gram repeat with zero surrounding depth). Remains unbroken without key sheet or Polish original."
+    }
+  },
+  "escalation_nomination": {
+    "nominate": false,
+    "priority": "NONE",
+    "hook_type": "none",
+    "evidence": "Tier-2 deep-dive exhausted all local archival leaves in HDA SBU f.13 spr.372 t.52 and 14 control-verified classical/polyalphabetic/fractionating cipher families; further progress requires locating the missing key sheet or Polish original outside t. 52 (e.g. IPN BU 1554/173 or other MGB operational files)."
+  }
+}
