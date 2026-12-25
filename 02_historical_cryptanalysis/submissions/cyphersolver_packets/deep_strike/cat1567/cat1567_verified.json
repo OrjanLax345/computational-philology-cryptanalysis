@@ -1,0 +1,982 @@
+{
+  "catalogue_id": 1567,
+  "target_upstream": "targets/testi1630",
+  "classification": "PARTIAL_BREAK",
+  "scope": "Paleographic and structural audit of Ottonelli 1642/1647 (c. 4r-4v, c. 5r-6v) and Forni 1634 (c. 54r, c. 53r); upstream Bolognesi, Forni preregistration, and Ottonelli baseline preserved and credited",
+  "scans": {
+    "ottonelli_1642_c4r_pct25.jpg": {
+      "status": "verified",
+      "bytes": 568791,
+      "sha256": "b3c19e49392c62d33af34d728a23361181d0aa398b8a5e508e34da42c53735d2"
+    },
+    "ottonelli_1647_c5r_pct25.jpg": {
+      "status": "verified",
+      "bytes": 615540,
+      "sha256": "302763c6d0d93bb393bd6fc9ee41a20c7fee9e7167a1c0cfc8d3bed9d54b08ab"
+    },
+    "ottonelli_1642_c4v_pct25.jpg": {
+      "status": "verified",
+      "bytes": 458875,
+      "sha256": "8f62797af368102e5423ac4ac60c81883bde167241f83ca131dce0d988b12f0d"
+    },
+    "ottonelli_1647_c6v_pct25.jpg": {
+      "status": "verified",
+      "bytes": 392582,
+      "sha256": "07e18d728c061bf7fb2abac823ffe53d5c0ac96423b9bece5d73d416c3bbb741"
+    },
+    "c54r_pct25.jpg": {
+      "status": "verified",
+      "bytes": 761650,
+      "sha256": "5ff4cfd1f1ec9c809051230e021d93f01aefcd1c58091171a42427fd5065e561"
+    },
+    "c53r_pct25.jpg": {
+      "status": "verified",
+      "bytes": 685424,
+      "sha256": "0d7f4b3972c4fefdee38fbc61c0503bbcc71abc61c46c6b76991d1d114cfe013"
+    }
+  },
+  "key_hygiene": {
+    "tsv_file": "cat1567_key.tsv",
+    "total_tsv_rows": 30,
+    "zero_occurrence_entries": 0,
+    "active_letter_signs": 22,
+    "attested_ge_2x_count": 19,
+    "attested_ge_2x_signs": [
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "2u",
+      "29",
+      "31",
+      "35"
+    ],
+    "singleton_1x_count": 3,
+    "singleton_1x_signs": [
+      "30",
+      "32",
+      "33"
+    ],
+    "cross_confirmed_both_years_count": 17,
+    "cross_confirmed_both_years": [
+      "10",
+      "11",
+      "12",
+      "14",
+      "15",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "2u",
+      "29",
+      "35"
+    ],
+    "only_1642_letter_signs": [
+      "13",
+      "31"
+    ],
+    "only_1647_letter_signs": [
+      "30",
+      "32",
+      "33"
+    ],
+    "eliminated_upstream_singleton": {
+      "sign": "1u",
+      "reason": "Native 4x crop of c. 4r A3 pos 10 shows a single-loop unclosed-top '0' (= '10'), lacking the S-curved right arch present in all 10 true open-top '8' (u) glyphs across 1642 and 1647."
+    }
+  },
+  "discovery_u_slot_8": {
+    "audited_profile": {
+      "total_tokens": 178,
+      "two_digit_tokens": 176,
+      "three_digit_tokens": 2,
+      "three_digit_values": [
+        "600",
+        "176"
+      ],
+      "units_counts": {
+        "0": 26,
+        "1": 23,
+        "2": 15,
+        "3": 15,
+        "4": 22,
+        "5": 27,
+        "6": 6,
+        "7": 16,
+        "9": 16,
+        "u": 10
+      },
+      "tens_counts": {
+        "1": 69,
+        "2": 85,
+        "3": 16,
+        "4": 5,
+        "5": 1
+      },
+      "digit_8_in_units": 0,
+      "u_in_units": 10,
+      "u_in_tens": 0,
+      "u_signs": {
+        "2u": 6,
+        "3u": 2,
+        "4u": 2
+      },
+      "p_zero_eight_uniform_10": 8.844670561349016e-09
+    },
+    "upstream_profile": {
+      "total_tokens": 178,
+      "two_digit_tokens": 176,
+      "three_digit_tokens": 2,
+      "three_digit_values": [
+        "600",
+        "176"
+      ],
+      "units_counts": {
+        "0": 25,
+        "1": 23,
+        "2": 15,
+        "3": 15,
+        "4": 22,
+        "5": 27,
+        "6": 6,
+        "7": 16,
+        "9": 16,
+        "u": 11
+      },
+      "tens_counts": {
+        "1": 69,
+        "2": 85,
+        "3": 16,
+        "4": 5,
+        "5": 1
+      },
+      "digit_8_in_units": 0,
+      "u_in_units": 11,
+      "u_in_tens": 0,
+      "u_signs": {
+        "1u": 1,
+        "2u": 6,
+        "3u": 2,
+        "4u": 2
+      },
+      "p_zero_eight_uniform_10": 8.844670561349016e-09
+    },
+    "structural_interpretation": "All 10 true u-glyphs (2u x6, 3u x2, 4u x2) share a 3-stroke S-curved open-top 17th-c. Italian cursive '8' ductus across both the 1642 and 1647 hands, filling the exact absent digit-8 column (0/176 closed '8's, p = 8.845e-09) and converting the framing-null set into a contiguous high-band block {37, 38, 39, 40, 48} (+ candidate 51) immediately above the 10-35 alphabet."
+  },
+  "discovery_boundary_nulls": {
+    "strict_no_51_pooled": {
+      "null_signs": [
+        "37",
+        "3u",
+        "39",
+        "40",
+        "4u"
+      ],
+      "null_signs_numeric": [
+        "37",
+        "38",
+        "39",
+        "40",
+        "48"
+      ],
+      "total_positions": 178,
+      "run_count": 5,
+      "edge_zone_slots": 20,
+      "null_occurrences": 11,
+      "in_edge_zone_hits": 10,
+      "p_hypergeom_edge_zone": 2.826143506055488e-10,
+      "strict_endpoints_occupied": 6,
+      "strict_endpoints_possible": 10,
+      "p_hypergeom_strict_endpoints": 2.1603067595110064e-06,
+      "word_internal_occurrences": 0,
+      "run_details": [
+        {
+          "run": "1642_run1_A1_A4",
+          "length": 69,
+          "edge_slots": 4,
+          "null_tokens": [
+            [
+              0,
+              "3u"
+            ],
+            [
+              1,
+              "40"
+            ]
+          ],
+          "in_edge_zone": 2,
+          "strict_endpoints": 1
+        },
+        {
+          "run": "1642_run2_A5_A6",
+          "length": 16,
+          "edge_slots": 4,
+          "null_tokens": [
+            [
+              14,
+              "40"
+            ],
+            [
+              15,
+              "4u"
+            ]
+          ],
+          "in_edge_zone": 2,
+          "strict_endpoints": 1
+        },
+        {
+          "run": "1642_run3_A7_A8",
+          "length": 38,
+          "edge_slots": 4,
+          "null_tokens": [
+            [
+              0,
+              "3u"
+            ],
+            [
+              1,
+              "40"
+            ],
+            [
+              36,
+              "39"
+            ],
+            [
+              37,
+              "4u"
+            ]
+          ],
+          "in_edge_zone": 4,
+          "strict_endpoints": 2
+        },
+        {
+          "run": "1647_run4_B1",
+          "length": 14,
+          "edge_slots": 4,
+          "null_tokens": [],
+          "in_edge_zone": 0,
+          "strict_endpoints": 0
+        },
+        {
+          "run": "1647_run5_B2_B3",
+          "length": 41,
+          "edge_slots": 4,
+          "null_tokens": [
+            [
+              0,
+              "37"
+            ],
+            [
+              25,
+              "37"
+            ],
+            [
+              40,
+              "37"
+            ]
+          ],
+          "in_edge_zone": 2,
+          "strict_endpoints": 2
+        }
+      ]
+    },
+    "extended_with_51_pooled": {
+      "null_signs": [
+        "37",
+        "3u",
+        "39",
+        "40",
+        "4u",
+        "51"
+      ],
+      "null_signs_numeric": [
+        "37",
+        "38",
+        "39",
+        "40",
+        "48",
+        "51"
+      ],
+      "total_positions": 178,
+      "run_count": 5,
+      "edge_zone_slots": 20,
+      "null_occurrences": 12,
+      "in_edge_zone_hits": 11,
+      "p_hypergeom_edge_zone": 1.8442988322105348e-11,
+      "strict_endpoints_occupied": 7,
+      "strict_endpoints_possible": 10,
+      "p_hypergeom_strict_endpoints": 8.817326156507186e-08,
+      "word_internal_occurrences": 0,
+      "run_details": [
+        {
+          "run": "1642_run1_A1_A4",
+          "length": 69,
+          "edge_slots": 4,
+          "null_tokens": [
+            [
+              0,
+              "3u"
+            ],
+            [
+              1,
+              "40"
+            ],
+            [
+              68,
+              "51"
+            ]
+          ],
+          "in_edge_zone": 3,
+          "strict_endpoints": 2
+        },
+        {
+          "run": "1642_run2_A5_A6",
+          "length": 16,
+          "edge_slots": 4,
+          "null_tokens": [
+            [
+              14,
+              "40"
+            ],
+            [
+              15,
+              "4u"
+            ]
+          ],
+          "in_edge_zone": 2,
+          "strict_endpoints": 1
+        },
+        {
+          "run": "1642_run3_A7_A8",
+          "length": 38,
+          "edge_slots": 4,
+          "null_tokens": [
+            [
+              0,
+              "3u"
+            ],
+            [
+              1,
+              "40"
+            ],
+            [
+              36,
+              "39"
+            ],
+            [
+              37,
+              "4u"
+            ]
+          ],
+          "in_edge_zone": 4,
+          "strict_endpoints": 2
+        },
+        {
+          "run": "1647_run4_B1",
+          "length": 14,
+          "edge_slots": 4,
+          "null_tokens": [],
+          "in_edge_zone": 0,
+          "strict_endpoints": 0
+        },
+        {
+          "run": "1647_run5_B2_B3",
+          "length": 41,
+          "edge_slots": 4,
+          "null_tokens": [
+            [
+              0,
+              "37"
+            ],
+            [
+              25,
+              "37"
+            ],
+            [
+              40,
+              "37"
+            ]
+          ],
+          "in_edge_zone": 2,
+          "strict_endpoints": 2
+        }
+      ]
+    },
+    "strict_no_51_1642_only": {
+      "null_signs": [
+        "37",
+        "3u",
+        "39",
+        "40",
+        "4u"
+      ],
+      "null_signs_numeric": [
+        "37",
+        "38",
+        "39",
+        "40",
+        "48"
+      ],
+      "total_positions": 123,
+      "run_count": 3,
+      "edge_zone_slots": 12,
+      "null_occurrences": 8,
+      "in_edge_zone_hits": 8,
+      "p_hypergeom_edge_zone": 4.806415861823864e-10,
+      "strict_endpoints_occupied": 4,
+      "strict_endpoints_possible": 6,
+      "p_hypergeom_strict_endpoints": 0.00010950194215961597,
+      "word_internal_occurrences": 0,
+      "run_details": [
+        {
+          "run": "1642_run1_A1_A4",
+          "length": 69,
+          "edge_slots": 4,
+          "null_tokens": [
+            [
+              0,
+              "3u"
+            ],
+            [
+              1,
+              "40"
+            ]
+          ],
+          "in_edge_zone": 2,
+          "strict_endpoints": 1
+        },
+        {
+          "run": "1642_run2_A5_A6",
+          "length": 16,
+          "edge_slots": 4,
+          "null_tokens": [
+            [
+              14,
+              "40"
+            ],
+            [
+              15,
+              "4u"
+            ]
+          ],
+          "in_edge_zone": 2,
+          "strict_endpoints": 1
+        },
+        {
+          "run": "1642_run3_A7_A8",
+          "length": 38,
+          "edge_slots": 4,
+          "null_tokens": [
+            [
+              0,
+              "3u"
+            ],
+            [
+              1,
+              "40"
+            ],
+            [
+              36,
+              "39"
+            ],
+            [
+              37,
+              "4u"
+            ]
+          ],
+          "in_edge_zone": 4,
+          "strict_endpoints": 2
+        }
+      ]
+    },
+    "extended_with_51_1642_only": {
+      "null_signs": [
+        "37",
+        "3u",
+        "39",
+        "40",
+        "4u",
+        "51"
+      ],
+      "null_signs_numeric": [
+        "37",
+        "38",
+        "39",
+        "40",
+        "48",
+        "51"
+      ],
+      "total_positions": 123,
+      "run_count": 3,
+      "edge_zone_slots": 12,
+      "null_occurrences": 9,
+      "in_edge_zone_hits": 9,
+      "p_hypergeom_edge_zone": 1.6717968215039525e-11,
+      "strict_endpoints_occupied": 5,
+      "strict_endpoints_possible": 6,
+      "p_hypergeom_strict_endpoints": 3.400006147026617e-06,
+      "word_internal_occurrences": 0,
+      "run_details": [
+        {
+          "run": "1642_run1_A1_A4",
+          "length": 69,
+          "edge_slots": 4,
+          "null_tokens": [
+            [
+              0,
+              "3u"
+            ],
+            [
+              1,
+              "40"
+            ],
+            [
+              68,
+              "51"
+            ]
+          ],
+          "in_edge_zone": 3,
+          "strict_endpoints": 2
+        },
+        {
+          "run": "1642_run2_A5_A6",
+          "length": 16,
+          "edge_slots": 4,
+          "null_tokens": [
+            [
+              14,
+              "40"
+            ],
+            [
+              15,
+              "4u"
+            ]
+          ],
+          "in_edge_zone": 2,
+          "strict_endpoints": 1
+        },
+        {
+          "run": "1642_run3_A7_A8",
+          "length": 38,
+          "edge_slots": 4,
+          "null_tokens": [
+            [
+              0,
+              "3u"
+            ],
+            [
+              1,
+              "40"
+            ],
+            [
+              36,
+              "39"
+            ],
+            [
+              37,
+              "4u"
+            ]
+          ],
+          "in_edge_zone": 4,
+          "strict_endpoints": 2
+        }
+      ]
+    },
+    "1647_37_only": {
+      "null_signs": [
+        "37"
+      ],
+      "null_signs_numeric": [
+        "37"
+      ],
+      "total_positions": 55,
+      "run_count": 2,
+      "edge_zone_slots": 8,
+      "null_occurrences": 3,
+      "in_edge_zone_hits": 2,
+      "p_hypergeom_edge_zone": 0.052296550409757954,
+      "strict_endpoints_occupied": 2,
+      "strict_endpoints_possible": 4,
+      "p_hypergeom_strict_endpoints": 0.011816275967219363,
+      "word_internal_occurrences": 0,
+      "run_details": [
+        {
+          "run": "1647_run4_B1",
+          "length": 14,
+          "edge_slots": 4,
+          "null_tokens": [],
+          "in_edge_zone": 0,
+          "strict_endpoints": 0
+        },
+        {
+          "run": "1647_run5_B2_B3",
+          "length": 41,
+          "edge_slots": 4,
+          "null_tokens": [
+            [
+              0,
+              "37"
+            ],
+            [
+              25,
+              "37"
+            ],
+            [
+              40,
+              "37"
+            ]
+          ],
+          "in_edge_zone": 2,
+          "strict_endpoints": 2
+        }
+      ]
+    }
+  },
+  "ottonelli_replay": {
+    "audited": {
+      "1642": {
+        "tokens": 123,
+        "groups_by_status": {
+          "open": 10,
+          "trial": 31,
+          "read": 82
+        },
+        "words_by_status": {
+          "open": 10,
+          "trial": 5,
+          "read": 20
+        },
+        "strict_framing_null_groups": 8,
+        "extended_framing_null_groups": 9,
+        "conservative_secure_share": 0.5714,
+        "excl_strict_nulls_secure_share": 0.7407,
+        "excl_strict_nulls_plus_trial_share": 0.9259,
+        "excl_ext_nulls_secure_share": 0.7692,
+        "excl_ext_nulls_plus_trial_share": 0.9615,
+        "literal_lines": [
+          "A1 [3u][40]",
+          "A2 lelapocosinceritaconchecr",
+          "A3 edeuamocheipretiueniseroalac",
+          "A4 omodoconparma[51]",
+          "A5 stap",
+          "A6 erdiifarii[40][4u]",
+          "A7 [3u][40]perlosolecitoineami",
+          "A8 namentodei[600]fani[39][4u]"
+        ],
+        "scribal_or_key_slips": [
+          {
+            "row": "A2",
+            "pos": 1,
+            "literal": "le",
+            "expected": "de"
+          },
+          {
+            "row": "A2",
+            "pos": 5,
+            "literal": "poco",
+            "expected": "poca"
+          },
+          {
+            "row": "A6",
+            "pos": 3,
+            "literal": "diifarii",
+            "expected": "disfarsi"
+          },
+          {
+            "row": "A7",
+            "pos": 16,
+            "literal": "ineami",
+            "expected": "incami"
+          }
+        ]
+      },
+      "1647": {
+        "tokens": 55,
+        "groups_by_status": {
+          "read": 44,
+          "trial": 7,
+          "open": 4
+        },
+        "words_by_status": {
+          "read": 9,
+          "trial": 1,
+          "open": 4
+        },
+        "strict_framing_null_groups": 3,
+        "extended_framing_null_groups": 3,
+        "conservative_secure_share": 0.6429,
+        "excl_strict_nulls_secure_share": 0.8182,
+        "excl_strict_nulls_plus_trial_share": 0.9091,
+        "excl_ext_nulls_secure_share": 0.8182,
+        "excl_ext_nulls_plus_trial_share": 0.9091,
+        "literal_lines": [
+          "B1 nelnegotiocol[176]",
+          "B2 [37]mandateciascunadiloro",
+          "B3 per[37]espresapersona[37]"
+        ],
+        "scribal_or_key_slips": []
+      }
+    },
+    "upstream_baseline": {
+      "1642": {
+        "tokens": 123,
+        "groups_by_status": {
+          "open": 10,
+          "trial": 34,
+          "read": 79
+        },
+        "words_by_status": {
+          "open": 10,
+          "trial": 6,
+          "read": 19
+        },
+        "strict_framing_null_groups": 8,
+        "extended_framing_null_groups": 9,
+        "conservative_secure_share": 0.5429,
+        "excl_strict_nulls_secure_share": 0.7037,
+        "excl_strict_nulls_plus_trial_share": 0.9259,
+        "excl_ext_nulls_secure_share": 0.7308,
+        "excl_ext_nulls_plus_trial_share": 0.9615,
+        "literal_lines": [
+          "A1 [3u][40]",
+          "A2 lelapocosinceritaconchecr",
+          "A3 edeuamocheipretiueniseroalac",
+          "A4 omodoconparma[51]",
+          "A5 stap",
+          "A6 erdiifarii[40][4u]",
+          "A7 [3u][40]perlosolecitoineami",
+          "A8 namentodei[600]fani[39][4u]"
+        ],
+        "scribal_or_key_slips": [
+          {
+            "row": "A2",
+            "pos": 1,
+            "literal": "le",
+            "expected": "de"
+          },
+          {
+            "row": "A2",
+            "pos": 5,
+            "literal": "poco",
+            "expected": "poca"
+          },
+          {
+            "row": "A6",
+            "pos": 3,
+            "literal": "diifarii",
+            "expected": "disfarsi"
+          },
+          {
+            "row": "A7",
+            "pos": 16,
+            "literal": "ineami",
+            "expected": "incami"
+          }
+        ]
+      },
+      "1647": {
+        "tokens": 55,
+        "groups_by_status": {
+          "read": 44,
+          "trial": 7,
+          "open": 4
+        },
+        "words_by_status": {
+          "read": 9,
+          "trial": 1,
+          "open": 4
+        },
+        "strict_framing_null_groups": 3,
+        "extended_framing_null_groups": 3,
+        "conservative_secure_share": 0.6429,
+        "excl_strict_nulls_secure_share": 0.8182,
+        "excl_strict_nulls_plus_trial_share": 0.9091,
+        "excl_ext_nulls_secure_share": 0.8182,
+        "excl_ext_nulls_plus_trial_share": 0.9091,
+        "literal_lines": [
+          "B1 nelnegotiocol[176]",
+          "B2 [37]mandateciascunadiloro",
+          "B3 per[37]espresapersona[37]"
+        ],
+        "scribal_or_key_slips": []
+      }
+    }
+  },
+  "ottonelli_paleographic_and_historical_findings": [
+    "c. 4r A3 pos 10: single-loop unclosed '0' (= '10'), eliminating tentative '1u' and promoting A3 'che' from trial to secure.",
+    "c. 4r A2 pos 1 (?24): native crop confirms literal overwriting of '4' and open-top '8' (u), visually proving scribal self-correction behind le/de la.",
+    "c. 4r A2 pos 7 (?23): heavily overwritten 2/3 followed by 3 and 35 (o), explaining poco/poca without key conflict.",
+    "c. 4r A6 (diifarii): all four 25s are curved 25 (i), distinct from straight-stemmed 21 (s), confirming genuine clerk encipherment slip (25 for 21).",
+    "c. 4r A7 pos 18 (?20): overwritten 2 + oval 0 with pointed apex; retained honestly as trial clerk slip for 23 (incaminamento).",
+    "c. 4r A8 ([600] ?fani): 600 is un-underlined (unlike underlined nomenclator 176 in 1647 B1) and odd-length (3 digits in a 35-digit line), supporting plain Arabic quantity 600 + fani (omitted 26=t) as a contextual proposal.",
+    "c. 4r clear text before A7: 'Fate ogn'opera' (correcting upstream 'ogn'offerta').",
+    "c. 4r clear text body line 9: 'al Sig. Vicere' (Spanish Viceroy of Naples, Duke of Medina de las Torres); Francesco Boccapianola was his 1642 envoy to Modena/Florence during the First War of Castro; Francesco Ottonelli was Modena's resident agent in Naples (1642-1647).",
+    "c. 5r B1 clear text after underlined 176: manuscript literally writes 'habbiamo' (without 'v'')."
+  ],
+  "forni_post_measure_addendum": {
+    "preregistration_respected": "Frozen key_forni.tsv (SHA-256 844b6343893db14505d86aa90027862dab75416d7fbd523199cd181ea12491fc) and c. 53r held-out MEASURE.txt are left untouched.",
+    "c54r_header_verb_resolved": "Native crop of c. 54r period clear header line 3 reads 'ed'io stesso ho di Cifratto [dicifrato] la sua lettera' (previously marked illegible).",
+    "c54r_cipher_tokens": [
+      {
+        "line": "54r-03",
+        "upstream_tokens": [
+          "A",
+          "a",
+          "F",
+          "f",
+          "D",
+          "m",
+          "#",
+          "l"
+        ],
+        "upstream_raw": "dimorato",
+        "audited_tokens": [
+          "A",
+          "2",
+          "U",
+          "f",
+          "D",
+          "m",
+          "#",
+          "l"
+        ],
+        "audited_raw_with_f_as_i": "dizirato",
+        "period_clear_header_line3": "ed'io stesso ho di Cifratto [dicifrato] la sua lettera",
+        "visual_note": "3rd sign is curled-arm tau U (f/z, identical to U: directly above in 54r-02 altez:a), not slashed-circle F (m); crossed-slash f maps to i across 54r-05 sarei and 54r-07 discorsi (single-U haplography for dizifrato/dicifrato)."
+      },
+      {
+        "line": "54r-05",
+        "upstream_tokens": [
+          "z",
+          "4",
+          "T",
+          "r",
+          "f"
+        ],
+        "upstream_raw": "sareo",
+        "audited_tokens": [
+          "z",
+          "4",
+          "T",
+          "r",
+          "f"
+        ],
+        "audited_raw_with_f_as_i": "sarei",
+        "period_clear_header_line3": "n/a (continuation after clear 'e si puo assicurare che')",
+        "visual_note": "Crossed-slash f = i gives exact Italian 'sarei' (non vi sarei entrato); clear text reads 'assicurare' (not 'animare')."
+      },
+      {
+        "line": "54r-06a",
+        "upstream_tokens": [
+          "r",
+          "z",
+          "v",
+          "D",
+          "r",
+          "z:",
+          "f",
+          "8",
+          "D",
+          "A",
+          "2",
+          "E",
+          "r"
+        ],
+        "upstream_raw": "espressoordine",
+        "audited_tokens": [
+          "r",
+          "z",
+          "v",
+          "D",
+          "r",
+          "z:",
+          "l",
+          "8",
+          "D",
+          "A",
+          "2",
+          "E",
+          "r"
+        ],
+        "audited_raw_with_f_as_i": "espressoordine",
+        "period_clear_header_line3": "n/a",
+        "visual_note": "Sign between z: and 8 has no crossbar; visually plain l (o), giving exact 'espresso ordine' without forcing f=o."
+      },
+      {
+        "line": "54r-06b",
+        "upstream_tokens": [
+          "f",
+          "z",
+          "r",
+          "D",
+          "3"
+        ],
+        "upstream_raw": "oseru",
+        "audited_tokens": [
+          "{per}",
+          "z",
+          "r",
+          "D",
+          "3"
+        ],
+        "audited_raw_with_f_as_i": "{per}seru",
+        "period_clear_header_line3": "n/a",
+        "visual_note": "Glyph after 'stimando che' is standard 17th-c. clear-text crossed-p abbreviation for 'per' (identical to clear 'per l'avvenire' on 54r-08), not cipher sign f."
+      },
+      {
+        "line": "54r-07",
+        "upstream_tokens": [
+          "A",
+          "2",
+          "z",
+          "d",
+          "l",
+          "D",
+          "z:",
+          "f"
+        ],
+        "upstream_raw": "discorsso",
+        "audited_tokens": [
+          "A",
+          "2",
+          "z",
+          "d",
+          "l",
+          "D",
+          "z:",
+          "f"
+        ],
+        "audited_raw_with_f_as_i": "discorssi",
+        "period_clear_header_line3": "n/a",
+        "visual_note": "Crossed-slash f = i gives exact Italian plural 'discorssi' (simili discorsi)."
+      }
+    ],
+    "c54r_curequi_identified": "Period clear header line 4 reads 'fra Curequi, e me' (matching cipher 'qurequi'), identifying Charles I de Blanchefort, duc de Crequy (French ambassador extraordinary to Rome, June 1633 - July 1634, departing Rome in July 1634 northward via Florence/Venice).",
+    "c54r_clear_line5_correction": "Native crop reads 'e si puo assicurare che' (correcting upstream 'animare').",
+    "c53r_line10_diuete": "Native crop shows the 2nd sign of 'diuete' carries the diagonal up-right stroke of l (o) with a heavy ink blot at its base, supporting 'dovete'.",
+    "c53r_line17_final_sign": "Native crop shows the final sign after 'del' lacks any cipher overbar, differs from barred block H (q) in 53r-13 quando, and is followed by a period (.), indicating a plain-script/nomenclator initial abbreviation rather than cipher letter q."
+  },
+  "honest_open_items": [
+    "1647 B1 [176]: single-occurrence boldly underlined 3-digit nomenclator code in Naples (25 May 1647); unconfirmed without a second attestation or external key.",
+    "1642 A4 [51]: un-underlined terminal token of Run 1 after 'con Parma'; classified as candidate closing framing null/stop with nomenclator alternative preserved.",
+    "1642 A2/A6/A7/A8 confirmed scribal slips (?de, ?poca, ?disfarsi, ?incaminamento, ?fani) and [600] quantity proposal retained as trial/open rather than promoted to secure.",
+    "1634 c. 53r final un-barred initial after 'del': confirmed non-cipher abbreviation, exact referent (e.g. Grand Duke / Prince / minister) not forced."
+  ]
+}

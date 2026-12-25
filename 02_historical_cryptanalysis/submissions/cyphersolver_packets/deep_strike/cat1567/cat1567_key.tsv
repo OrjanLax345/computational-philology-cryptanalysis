@@ -1,0 +1,31 @@
+sign	num_slot	value	status	count_1642	count_1647	count_total	cross_doc	provenance_and_notes
+10	10	e	attested	12	3	15	both	per, sincerita, preti, uenisero, solecito, nel; includes A3 che (native-crop open-top 0, replacing upstream ?1u)
+11	11	a	attested	10	2	12	both	sincerita, credeuamo, Parma, sta, ciascuna
+12	12	p	attested	5	3	8	both	poca, preti, Parma, per, persona
+13	13	f	attested	2	0	2	1642_only	A6 disfarsi (trial), A8 fani/fanti (trial); 2x in 1642, 0x in 1647
+14	14	o	attested	11	3	14	both	poca, con, acomodo, lo, solecito, negotio, loro
+15	15	a	attested	2	4	6	both	la, Parma, mandate, ciascuna, espresa, persona
+19	19	r	attested	8	4	12	both	sincerita, credeuamo, preti, Parma, per, loro, espresa, persona
+20	20	e	attested	3	4	7	both	che, credeuamo, negotio, mandate, espresa; A7 ?20 (clerk slip for 23 in incaminamento)
+21	21	s	attested	4	4	8	both	sincerita, uenisero, sta, solecito, ciascuna, espresa, persona
+22	22	m	attested	5	1	6	both	credeuamo, acomodo, Parma, incaminamento, mandate
+23	23	c	attested	9	3	12	both	poca (?23 overwritten), sincerita, con, che, credeuamo, acomodo, solecito, col, ciascuna
+24	24	l	attested	5	3	8	both	la, al, lo, nel, col, loro; A2 ?24 overwritten 24/28 (de/le)
+25	25	i	attested	14	2	16	both	sincerita, i, preti, uenisero, solecito, incaminamento, dei, ciascuna, di; A6 25x2 clerk slip for 21
+26	26	t	attested	5	1	6	both	sincerita, preti, sta, solecito, incaminamento, mandate
+27	27	n	attested	8	5	13	both	sincerita, con, uenisero, incaminamento, nel, negotio, mandate, ciascuna, persona
+2u	28	d	attested	4	2	6	both	credeuamo, acomodo, disfarsi, dei, mandate, di; open-top 17th-c. Italian cursive 8
+29	29	u	attested	2	1	3	both	credeuamo, uenisero, ciascuna
+30	30	g	singleton_trial	0	1	1	1647_only	B1 negotio (tentative singleton)
+31	31	h	attested	2	0	2	1642_only	A2 che, A3 che
+32	32	t	singleton_trial	0	1	1	1647_only	B1 negotio (tentative singleton)
+33	33	i	singleton_trial	0	1	1	1647_only	B1 negotio (tentative singleton)
+35	35	o	attested	2	3	5	both	A4 acomodo, B1 col, B2 loro, B3 persona; A2 poco/poca (clerk slip or draft change)
+37	37	[NULL]	framing_null	0	3	3	1647_only	B2-B3 opener, word-boundary delimiter (per [37] espresa), closer; 0 semantic gap
+3u	38	[NULL]	framing_null	2	0	2	1642_only	A1 and A7 run-opener bigram [38 40]; open-top 17th-c. cursive 8
+39	39	[NULL]	framing_null	1	0	1	1642_only	A8 run-closer bigram [39 48]
+40	40	[NULL]	framing_null	3	0	3	1642_only	A1 and A7 opener [38 40], A6 closer [40 48]
+4u	48	[NULL]	framing_null	2	0	2	1642_only	A6 closer [40 48], A8 closer [39 48]; open-top 17th-c. cursive 8
+51	51	[NULL?]	candidate_null_or_nomenclator	1	0	1	1642_only	A4 terminal token of Run 1 after con Parma; un-underlined; candidate closing null/stop or unresolved nomenclator
+176	176	[OPEN]	underlined_nomenclator	0	1	1	1647_only	B1 nel negotio col [176]; boldly underlined 3-digit nomenclator code; unresolved singleton
+600	600	[600?]	plain_quantity_proposal	1	0	1	1642_only	A8 de i [600] ?fani; un-underlined 3-digit odd-length token; contextual proposal for 600 fanti
