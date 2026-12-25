@@ -1,0 +1,35 @@
+{
+  "captured_utc": "2026-12-25T22:07:00Z",
+  "source": "Casa Comum (Fundação Mário Soares e Maria Barroso) public HTML catalogue metadata only (no img_proxy.php image requests)",
+  "note": "Both URLs below returned HTTP 200 during the 2026-12-25 metadata sweep before Casa Comum began rate-limiting/timing out automated connections from this IP. Image endpoints (img_proxy.php) return HTTP 403 to automated clients.",
+  "verified_http_200_urls": {
+    "https://casacomum.org/arquivos?set=e_2823": {
+      "http_status": 200,
+      "bytes": 46103,
+      "folder_title": "Afonso Costa > 02. Correspondência > Afonso Costa > 1921",
+      "item_count": 11,
+      "cotas": [
+        "07218.133",
+        "07218.134",
+        "07218.135",
+        "07218.136",
+        "07218.137",
+        "07218.138",
+        "07218.139",
+        "07218.140",
+        "07218.141",
+        "07218.142",
+        "07218.143"
+      ],
+      "cipher_hits_in_metadata": ["07218.135"]
+    },
+    "https://casacomum.org/visualizador?cota=07218.143": {
+      "http_status": 200,
+      "date": "sábado, 5 de novembro de 1921",
+      "sender": "Afonso Costa",
+      "recipient": "Maria Emília",
+      "pages": 2,
+      "assunto": "Informação para Fernando de Castro relativa a cliente em Londres; conferência de Álvaro com Raposo; pedido de informação sobre a que ministério ficam pertencendo os serviços de abastecimento de açúcar e relativamente a liberdade de comércio; boas relações de Afonso Costa com Antão de Carvalho; questão relativa a pagamento de honorários a Fernando de Castro da parte de uma Companhia (não especificada); ida de Ulrich a Paris; acontecimentos passados entre Fernando de Castro, Vilhena e Ulrich; conversa com Alves da Veiga e suposto convite a este para dirigir o Pardido Democrático"
+    }
+  }
+}
