@@ -1,0 +1,159 @@
+{
+  "catalogue_id": 12205,
+  "title": "Sir Robert Walsh to Charles II, 30 August 1656: names left in figures in the Clarendon calendar",
+  "date": "[1656?] 30 and 31 August, O.S.",
+  "year": 1656,
+  "region": "England",
+  "language": "English",
+  "source_edition": "W. D. Macray (ed.), Calendar of the Clarendon State Papers, vol. III (1876), p. 169, nos. 514-515",
+  "source_url": "https://archive.org/details/calendarofclaren03bodluoft/page/n188/mode/1up",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "license": "MIT",
+  "attribution": "Google Gemini (via Google Antigravity)",
+  "gate1_live_check": {
+    "repo": "dbourdeau/cyphersolver",
+    "hits_for_12205": 0,
+    "note": "Checked Hyde-Barwick (targets/hyde/barwick_key.py), thurloe, lockhart1658, maynard1657, waddall1656, copinger1656, dugard1656, and hyde1657; none matches no. 514."
+  },
+  "source_scans": [
+    {
+      "file": "calendarofclaren03bodluoft_leaf_0188.jpg",
+      "bytes": 757567,
+      "sha256": "12f7f1ce311a87b882da84db51f5e215088b25c2567032d5b1351b43263d9599",
+      "description": "p. 169 (IA leaf n188): nos. 514 and 515 (Sir Robert Welsh/Walsh to Charles II)"
+    },
+    {
+      "file": "calendarofclaren03bodluoft_leaf_0187.jpg",
+      "bytes": 790905,
+      "sha256": "b5908586dc493bdf81f79fa741d74fd31520e6418be14492d7acac24e5824d16",
+      "description": "p. 168 (IA leaf n187): neighboring nos. 509-512"
+    },
+    {
+      "file": "calendarofclaren03bodluoft_leaf_0189.jpg",
+      "bytes": 785593,
+      "sha256": "79ab7884c0e00bf8fdf90f98b76dd843ec5b7f7556003c9bf17c65e75eb38123",
+      "description": "p. 170 (IA leaf n189): neighboring nos. 516-517"
+    },
+    {
+      "file": "calendarofclaren03bodluoft_leaf_0141.jpg",
+      "bytes": 838229,
+      "sha256": "ccec2e60bb64bff8a1c0fdf599a1c946087e6d3669f1999ed5559d81656c7533",
+      "description": "p. 122 (IA leaf n141): Armorer to Ormonde no. 342 (Cooper, Gilby, Hopton)"
+    },
+    {
+      "file": "calendarofclaren03bodluoft_leaf_0149.jpg",
+      "bytes": 818036,
+      "sha256": "37ac5963ba15239e02fbd9679afb8e2fd668bb8367a5b2f5c66c62ce10969f2b",
+      "description": "p. 130 (IA leaf n149): Armorer to Ormonde no. 370 (Hopton, Sydneham, Musgrave, Pyle)"
+    },
+    {
+      "file": "calendarofclaren03bodluoft_leaf_0138.jpg",
+      "bytes": 727482,
+      "sha256": "79f7360601ed76daec8fba7b38fb561289b7edbff2c726ae9d5d62b19fdb3ead",
+      "description": "p. 119 (IA leaf n138): neighboring nos. 331-334"
+    },
+    {
+      "file": "calendarofclaren03bodluoft_leaf_0190.jpg",
+      "bytes": 673728,
+      "sha256": "8a5e7f4a1c790f6374d074a9b80db9410e84fc53c9a84d984bd0ef1878190ee1",
+      "description": "p. 171 (IA leaf n190): neighboring entries"
+    },
+    {
+      "file": "calendarofclaren03bodluoft_djvu.txt",
+      "bytes": 1686727,
+      "sha256": "66b30e99d8c9a7396ca6164763d0cbadf1b6c36d418bc36b57febada686e50ef",
+      "description": "Full-volume Calendar III OCR text (1,686,727 bytes; 36 dotted-number runs scanned)"
+    }
+  ],
+  "stats": {
+    "total_rows": 54,
+    "name_groups": 45,
+    "code_groups": 9,
+    "unique_name_values": 32,
+    "min_name_value": 4,
+    "max_name_value": 97,
+    "bins_20wide": [
+      13,
+      13,
+      9,
+      6,
+      4
+    ],
+    "bins_chi2": 7.33,
+    "bins_mc_p": 0.1241,
+    "single_digit_count": 10,
+    "single_digit_p": 0.0059,
+    "c_one_le9": 4,
+    "c_one_le9_raw_p": 0.0008477,
+    "c_one_le9_bonf_x7_p": 0.005934,
+    "repeat_pairs": 16,
+    "repeat_expected_uniform_99": 10.0,
+    "repeat_poisson_p": 0.0487,
+    "armorer_mapped_tokens": 22,
+    "armorer_decodes": {
+      "A_betrayer": "D [27] R [35] [55] R G N [44] [71]",
+      "B_Mr": "[53] P [27] [48]",
+      "C_one": "C [24] H [8] A B",
+      "D_Major": "B A [93] N D",
+      "E_county": "B [27] [87] [88] [65] L",
+      "F_Col": "B [35] C [26] [97] [48] E",
+      "G_Mr": "A U [60] [74] [66] [71] N"
+    },
+    "affine_sweeps": {
+      "AZ26": {
+        "trials": 312,
+        "best_score": 5.34,
+        "a": 19,
+        "b": 11,
+        "E_county": "VEATYC",
+        "C_one": "AZGHJV"
+      },
+      "NOJ25": {
+        "trials": 500,
+        "best_score": 5.55,
+        "a": 8,
+        "b": 20,
+        "E_county": "TMRZQT",
+        "C_one": "SNEKCT"
+      },
+      "NOJV24": {
+        "trials": 192,
+        "best_score": 5.19,
+        "a": 19,
+        "b": 19,
+        "E_county": "OERMGI",
+        "C_one": "YUADZO"
+      }
+    }
+  },
+  "escalation_checklist": {
+    "check1_companion_folder_sweep": {
+      "status": "RUN",
+      "notes": "Scanned full 1.68 MB Calendar III OCR (36 dotted-number runs, 105 bracketed glosses, Walsh nos. 405, 412, 514, 515, 722) and visually verified scans pp. 122 (no. 342), 130 (no. 370), 168-171 (nos. 509-517). Tested exact catalogue hypothesis (Hopton, Sydenham, Musgrave, plus Cooper, Gilby, Pyle, Ihon Burk, Blubeard): 22/45 mapped tokens produce nonsense (C_one='C [24] H [8] A B', A_betrayer='D [27] R [35] [55] R G N [44] [71]', and 203=Brussels contradicts 'desire to be a 203')."
+    },
+    "check2_digit_perm_120": {
+      "status": "RUN",
+      "notes": "Ran escalation_checks.py digit-perm on 9 three-digit code words (6 perms; best CAB 21.05 vs ABC 19.05, z=1.255) and 45 two-digit padded name groups (2 perms; BA 2.05 vs AB 1.05, z=1.0). No significant permutation collapse."
+    },
+    "check3_block_route_transposition": {
+      "status": "NOT_APPLICABLE",
+      "notes": "Ciphertext consists of 45 isolated 1-2 digit numeric spelling groups across 7 separate proper names (lengths 4-10) plus 9 three-digit code numbers, not a contiguous letter stream suitable for route transposition."
+    },
+    "check4_sibling_target_lookup": {
+      "status": "RUN",
+      "notes": "Ran sibling_target_lookup.py (1656 +/- 10 yrs, Britain/Clarendon/Charles/Walsh) and directly checked dbourdeau/cyphersolver targets/hyde/barwick_key.py (THE=370; 213=gl, 889/931 missing), thurloe, lockhart1658, maynard1657, waddall1656, copinger1656, dugard1656, hyde1657, plus Calendar III Balcarres/Sexby/Pyle entries: 0 matches."
+    },
+    "check5_free_homophone_and_full_corpus": {
+      "status": "RUN",
+      "pages_available": 1,
+      "pages_transcribed": 1,
+      "notes": "Full 1/1 printed calendar page transcribed (54/54 groups: 45 name-letter groups over 32 distinct values 4..97 + 9 code words including glossed 213=Cromwell). Free-homophone Viterbi requires an existing homophonic table (--table); tested affine mod 26/25/24 (1,004 total trials; best score 5.55 vs ~6.55 plain English) and monotonic A..Z (ruled out by C_one=[9,24,23,8,4,6], 4/6 <= 9, Bonf x7 p=0.00593). Severely underdetermined (32 distinct tokens across 45 positions) without Bodleian manuscript."
+    }
+  },
+  "escalation_nomination": {
+    "nominate": false,
+    "priority": "NONE",
+    "hook_type": "none",
+    "evidence": "All printed Calendar III sibling keys (including Hopton/Sydenham/Musgrave in nos. 342/370) and upstream 1656-1659 Royalist/Thurloe keys fail; 45 tokens over 32 unique values across 7 proper names is strongly underdetermined without viewing the original Bodleian manuscripts of nos. 514-515."
+  }
+}
