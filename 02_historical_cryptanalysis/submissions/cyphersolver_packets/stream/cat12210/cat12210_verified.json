@@ -1,0 +1,309 @@
+{
+  "catalogue_id": 12210,
+  "title": "Emperor Paul I to Count S. R. Vorontsov, Gatchina, 26 November 1799: letter wholly in code",
+  "date": "26 November 1799",
+  "year": 1799,
+  "region": "Russia",
+  "language": "Russian framing (clear address and close); cipher plaintext language unknown",
+  "source_edition": "Arkhiv knyazya Vorontsova, kn. 28 (Moscow 1883), no. 29, pp. 207-208",
+  "source_url": "https://archive.org/details/arhivknjazjavorontsovakn28pismarussk69/page/n228/mode/1up",
+  "verdict": "TRAFFIC_CARD_ONLY",
+  "license": "MIT",
+  "attribution": "Google Gemini (via Google Antigravity)",
+  "gate1_live_check": {
+    "repo": "dbourdeau/cyphersolver",
+    "hits_for_12210": 0,
+    "contemporary_decipherment_in_volume": false,
+    "note": "Checked pp. 205-211 visually and searched full-volume OCR (591,019 chars) for shifr/tsifr/klyuch/chiffre/rasshifr; only 1 unrelated 1774 mention of 'shifry'."
+  },
+  "source_scans": [
+    {
+      "file": "arhivknjazjavorontsovakn28pismarussk69_leaf_0228.jpg",
+      "bytes": 331235,
+      "sha256": "5e11043332d2e77a6d08598bc1928d11412f73702b07ad8b0286b713526cf25c",
+      "description": "p. 207 (IA leaf n228): no. 29 opening and lines 1-25"
+    },
+    {
+      "file": "arhivknjazjavorontsovakn28pismarussk69_leaf_0229.jpg",
+      "bytes": 265088,
+      "sha256": "6a287b269dac7ac3feb7eef26ae327a789c2daca1bb6de2a723cfdd1142954b9",
+      "description": "p. 208 (IA leaf n229): no. 29 lines 1-17, close, date Gatchina 26 Nov 1799"
+    },
+    {
+      "file": "arhivknjazjavorontsovakn28pismarussk69_leaf_0226.jpg",
+      "bytes": 294223,
+      "sha256": "1295c844c101d178bf833e2ee81e3b06dcc5fcd979e26c5dbf78d8db59112ef2",
+      "description": "p. 205 (IA leaf n226): neighboring no. 28 enclosure start (French clear)"
+    },
+    {
+      "file": "arhivknjazjavorontsovakn28pismarussk69_leaf_0227.jpg",
+      "bytes": 192975,
+      "sha256": "cb4eae191f20f505d3b3ab7acff6832cba569e80a27d5d86dac9d693841f08dd",
+      "description": "p. 206 (IA leaf n227): neighboring no. 28 enclosure end (21 July 1799)"
+    },
+    {
+      "file": "arhivknjazjavorontsovakn28pismarussk69_leaf_0230.jpg",
+      "bytes": 310895,
+      "sha256": "62804784211218fa49c1ced0fff82d9e87fb49d938a8a9a8d1869af16cde7b47",
+      "description": "p. 209 (IA leaf n230): neighboring no. 30 (Russian clear, Viomenil)"
+    },
+    {
+      "file": "arhivknjazjavorontsovakn28pismarussk69_leaf_0231.jpg",
+      "bytes": 240170,
+      "sha256": "f7526651d2ac7934c722ea7ef6e36fa5dbda00af387ec7877c7c2466a1e39bfd",
+      "description": "p. 210 (IA leaf n231): neighboring no. 31 (Russian clear, 5 Feb 1800)"
+    },
+    {
+      "file": "arhivknjazjavorontsovakn28pismarussk69_leaf_0232.jpg",
+      "bytes": 218469,
+      "sha256": "7f174c2739bf1918094755937a700c4fe1040910645a2d68b494120e50dd3701",
+      "description": "p. 211 (IA leaf n232): neighboring no. 32 (Russian clear, 19 Feb 1800)"
+    },
+    {
+      "file": "arhivknjazjavorontsovakn28pismarussk69_djvu.txt",
+      "bytes": 996714,
+      "sha256": "2fc8dfc04a178f6d70d7848a5b9f8b9e36ecffd2c5227461914df5e3bd216912",
+      "description": "Full-volume OCR text (searched for cipher/key mentions)"
+    }
+  ],
+  "stats": {
+    "total_tokens": 393,
+    "numeric_tokens": 212,
+    "alpha_tokens": 181,
+    "alpha_letters_total": 349,
+    "page_counts": {
+      "207": 236,
+      "208": 157
+    },
+    "style_counts": {
+      "I": 298,
+      "M": 1,
+      "R": 94
+    },
+    "num_length_counts": {
+      "1": 2,
+      "2": 10,
+      "3": 10,
+      "4": 190
+    },
+    "alpha_shape_counts": {
+      "len1_supnone": 4,
+      "len1_sup2": 2,
+      "len1_sup3": 13,
+      "len1_sup4": 3,
+      "len1_sup5": 1,
+      "len2_supnone": 77,
+      "len2_sup2": 60,
+      "len2_sup3": 3,
+      "len2_sup4": 3,
+      "len2_sup5": 4,
+      "len2_sup7": 1,
+      "len3_supnone": 10
+    },
+    "buckets_1000": {
+      "0000-0999": 22,
+      "1000-1999": 33,
+      "2000-2999": 27,
+      "3000-3999": 6,
+      "4000-4999": 12,
+      "5000-5999": 28,
+      "6000-6999": 23,
+      "7000-7999": 22,
+      "8000-8999": 16,
+      "9000-9999": 23
+    },
+    "short_numbers_sorted": [
+      3,
+      9,
+      12,
+      12,
+      13,
+      13,
+      21,
+      27,
+      28,
+      32,
+      76,
+      91,
+      102,
+      115,
+      117,
+      130,
+      169,
+      179,
+      210,
+      261,
+      461,
+      831
+    ],
+    "alpha_ic": 0.04235,
+    "w_count": 0,
+    "w_zero_p_raw": 1.136e-06,
+    "w_zero_p_bonf_x26": 2.954e-05,
+    "i_count": 2,
+    "i_le2_p_raw": 7.858e-05,
+    "i_le2_p_bonf_x25": 0.001965,
+    "alpha24_flatness": {
+      "chi2": 32.64,
+      "df": 23,
+      "p_mc": 0.0808
+    },
+    "digit_positions_padded": {
+      "pos0": {
+        "counts": [
+          22,
+          33,
+          27,
+          6,
+          12,
+          28,
+          23,
+          22,
+          16,
+          23
+        ],
+        "chi2": 26.87,
+        "df": 9,
+        "raw_p": 0.0017,
+        "bonferroni_x4_p": 0.0068
+      },
+      "pos1": {
+        "counts": [
+          23,
+          26,
+          27,
+          16,
+          15,
+          18,
+          26,
+          17,
+          17,
+          27
+        ],
+        "chi2": 10.74,
+        "df": 9,
+        "raw_p": 0.30165,
+        "bonferroni_x4_p": 1.0
+      },
+      "pos2": {
+        "counts": [
+          34,
+          37,
+          28,
+          19,
+          12,
+          23,
+          20,
+          13,
+          15,
+          11
+        ],
+        "chi2": 36.02,
+        "df": 9,
+        "raw_p": 5e-05,
+        "bonferroni_x4_p": 0.0002
+      },
+      "pos3": {
+        "counts": [
+          35,
+          22,
+          26,
+          22,
+          13,
+          14,
+          19,
+          24,
+          15,
+          22
+        ],
+        "chi2": 18.19,
+        "df": 9,
+        "raw_p": 0.0327,
+        "bonferroni_x4_p": 0.1308
+      }
+    },
+    "num4_repeat_pairs": 14,
+    "num4_repeat_expected_uniform": 2.0,
+    "num4_repeat_poisson_p": 2.843e-08,
+    "sup2_vs_sup0_repeats": {
+      "sup2_n": 60,
+      "sup2_unique": 44,
+      "sup2_pairs": 24,
+      "sup0_n": 77,
+      "sup0_unique": 67,
+      "sup0_pairs": 10,
+      "perm_iterations": 50000,
+      "perm_exceedances": 0,
+      "perm_p_upper_bound": 2e-05
+    },
+    "two_letter_order": {
+      "asc": 55,
+      "eq": 4,
+      "desc": 89,
+      "two_sided_p": 0.00577
+    },
+    "num4_hi_vs_lo": {
+      "hi_gt_lo": 121,
+      "hi_lt_lo": 68,
+      "two_sided_p": 0.00014
+    },
+    "style_runs_excl_mixed": {
+      "runs": 42,
+      "expected": 143.9,
+      "z": -14.15
+    },
+    "repeated_exact_tokens_style": {
+      "total_repeated_types": 34,
+      "same_style": 22
+    },
+    "exact_bigram_repeats": [
+      [
+        "1500",
+        "O2",
+        2
+      ]
+    ],
+    "sup4_next_alpha": {
+      "alpha": 6,
+      "total": 6,
+      "raw_p": 0.0097,
+      "bonferroni_x6_p": 0.0581
+    },
+    "best_affine_fr": {
+      "score": 0.0455,
+      "a": 23,
+      "b": 3,
+      "trials": 312
+    }
+  },
+  "escalation_checklist": {
+    "check1_companion_folder_sweep": {
+      "status": "RUN",
+      "notes": "Visually inspected neighboring letters no. 28 (pp. 205-206, 21 Jul 1799), no. 30 (p. 209, Viomenil), no. 31 (p. 210, 5 Feb 1800), no. 32 (p. 211, 19 Feb 1800); searched full-volume kn. 28 OCR (only 1 unrelated 1774 hit for shifry); queried IA across 42 Vorontsov volumes for 7260+8627, QTV+FQE, DZL+RN, 1799+shifr+Vorontsov (0 hits). No key or clear minute found online."
+    },
+    "check2_digit_perm_120": {
+      "status": "RUN",
+      "notes": "Ran escalation_checks.py digit-perm over all 4! = 24 permutations of the 190 4-digit numbers with valid-ranges 1-9,0-9,0-2,0-9; identity ABCD and ADCB tie at 86/190 (0.4526, z=1.78 vs perms); non-identity permutations do not collapse the 3000-4999 hole or tens-digit skew."
+    },
+    "check3_block_route_transposition": {
+      "status": "RUN",
+      "notes": "Ran escalation_checks.py route-transposition on the 349-letter alpha stream (IC=0.04235, vowel ratio=0.1948, near_plaintext_ic=false, grids_tested=0) and swept 312 affine ciphers over French frequencies (best score 0.0455 vs ~0.074 plaintext FR). Alpha stream is nearly uniform over 24 letters (chi2=32.64, df=23, p=0.0808) with W=0 and I=2, inconsistent with simple transposition of natural text."
+    },
+    "check4_sibling_target_lookup": {
+      "status": "RUN",
+      "notes": "Ran sibling_target_lookup.py across 1,046 solved rows and 2,045 target dirs, plus direct lookup in catalogue.json and dbourdeau/cyphersolver targets/morkov1803 (cat #12211, 1803, 4-digit French code with sympathetic ink, no key). No Russian 1799 mixed letter/number diplomatic key exists in the upstream corpus."
+    },
+    "check5_free_homophone_and_full_corpus": {
+      "status": "RUN",
+      "pages_available": 2,
+      "pages_transcribed": 2,
+      "notes": "Full 2/2 pages transcribed (393/393 groups: 212 numeric, 181 alphabetic, matching catalogue count). Free-homophone Viterbi is NOT_APPLICABLE without an existing homophonic table (--table required); instead ran full statistical battery confirming strong structural signals (W=0, I<=2, sup=2 4x repeat rate p<2e-5, pad[2] tens skew Bonf p=0.0002, pad[0] 3000-4999 hole Bonf p=0.0068, 14 exact 4d repeat pairs p=2.84e-8, hi>lo 121/68 p=0.00014, 1500. O2. bigram repeat, style run clustering z=-14.15)."
+    }
+  },
+  "escalation_nomination": {
+    "nominate": true,
+    "priority": "MEDIUM",
+    "hook_type": "structural_law",
+    "evidence": "Complete 393-group 1799 Russian diplomatic mixed nomenclator with multiple Bonferroni-significant internal laws: W=0 (Bonf p=2.95e-5), I<=2 (Bonf p=1.96e-3), 2-letter sup=2 has 4x higher repeat rate than sup='' (24 pairs/60 vs 10/77, 0/50,000 perms, p<2e-5), pad[2] tens skew 0-2=46.7% (Bonf p=0.0002), 3000-4999 hole (Bonf p=0.0068), 14 exact 4d repeat pairs vs 2.0 expected (p=2.84e-8), and repeated bigram 1500. O2. Worth secondary deep-dive into remaining Arkhiv Vorontsova volumes or Russian/French nomenclator modeling, though archival key (AVPRI/RGADA) is likely required for full plaintext."
+  }
+}
