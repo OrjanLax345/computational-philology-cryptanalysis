@@ -1,0 +1,26 @@
+# Full 100% decipherment of Cat #4532 (Casa Comum 10428.198, 5 Sep 1934) = 23/23 groups (22 exact + 1 documented 1-digit typist slip 80718->80712 corroborated by 10428.200 p1).
+# Rule: code = rev(row) || (rev(page) + 11) on the 1890 Diccionario Cryptographico (NYPL PDF SHA-256 d2837e9c...f57).
+group_id	raw_token	suffix	effective_token	dc_page	pdf_page	dc_row	book_entry	reading	status
+4532-01	2873		2873	26	43	82	bal (syllaba).	Bal-	exact
+4532-02	8062		8062	15	32	8	Antas.	-antas	exact
+4532-03	00812	s	00812	108	125	0	Fugido.	fugidos	exact
+4532-04	0383		0383	27	44	30	bam (syllaba).	Bam-	exact
+4532-05	0173		0173	26	43	10	ba (syllaba).	-ba-	exact
+4532-06	4598		4598	78	95	54	din (syllaba).	-din-	exact
+4532-07	1854		1854	34	51	81	ca (syllaba).	-ca	exact
+4532-08	28482	-se	28482	174	191	82	Queixar. Queixa.	queixar-se	exact
+4532-09	80718		80712	107	124	8	Francisco.	Francisco	slip_1digit_8_for_2_confirmed_by_10428_200_p1
+4532-10	98382	s	98382	173	190	89	Quadro.	Quadros	exact
+4532-11	0724		0724	31	48	70	Bóla.	bola-	exact
+4532-12	66062		66062	150	167	66	nha (syllaba).	-nha	exact
+4532-13	1857	a	1857	64	81	81	Cultivado.	cultivada	exact
+4532-14	3581		3581	7	24	53	Aggredir. Aggressão.	agredir	exact
+4532-15	2873		2873	26	43	82	bal (syllaba).	Bal-	exact
+4532-16	8062		8062	15	32	8	Antas.	-antas	exact
+4532-17	67132		67132	121	138	76	ind (syllaba).	Ind-	exact
+4532-18	56832		56832	128	145	65	jal (syllaba).	-jal	exact
+4532-19	66062		66062	150	167	66	nha (syllaba).	Nha	exact
+4532-20	5214		5214	30	47	25	bi (syllaba).	Bi-	exact
+4532-21	64932		64932	129	146	46	jon (syllaba).	-jon	exact
+4532-22	28482	-se	28482	174	191	82	Queixar. Queixa.	queixar-se	exact
+4532-23	8460		8460	94	111	48	Essa.	essa	exact

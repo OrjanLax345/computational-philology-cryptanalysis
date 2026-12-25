@@ -1,0 +1,10 @@
+# Resolution of Cat #4536 p3 (Casa Comum 10430.089 p3, 3 Jan 1935 — marked 'indecifravel' by Bafata on p1).
+# Rule: Bolama clerk inverted the 1934 #4532 order of operations, computing rev(row) || rev(page + 11) instead of rev(row) || (rev(page) + 11).
+group_id	raw_token	suffix	dc_page	pdf_page	dc_row	book_entry	reading	status
+4536p3-01	79801		97	114	97	Vossa excellencia.	Vossa Excellencia	exact_rev_of_p_plus_11
+4536p3-02	66502		194	211	66	Sua.	[garbled/Sua?]	literal_p194_r66_Sua_syntactic_clerk_error
+4536p3-03	6976		56	73	96	Confiar. Confiança.	confiança	exact_rev_of_p_plus_11
+4536p3-04	74861		157	174	47	Pagamento.	pagamento	exact_rev_of_p_plus_11
+4536p3-05	91331	s	122	139	19	Indigena.	indígenas	exact_rev_of_p_plus_11
+4536p3-06	6127	u	61	78	16	cor (syllaba).	Coru-	exact_rev_of_p_plus_11
+4536p3-07	2873		26	43	82	bal (syllaba).	-bal	exact_rev_of_p_plus_11

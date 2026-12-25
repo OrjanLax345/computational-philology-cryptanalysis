@@ -1,0 +1,71 @@
+{
+  "catalogue_id": 4532,
+  "verdict": "FULL_BREAK",
+  "upstream_action": "archive_mirror_only",
+  "title": "Full Decipherment of Cat #4532 (10428.198, 5 Sep 1934, 23/23) and Resolution of Cat #4536 p3 ('indecifravel', 3 Jan 1935)",
+  "codebook": "Diccionario Cryptographico especialmente coordenado para a correspondencia official (Lisbon, 1890; NYPL scan, 263 PDF pp., SHA-256 d2837e9cd7ef9bcb2307428b08948e1232188b65006ff3778cc2f7ff5bb9df57)",
+  "cat4532_rule": "code = rev(row) || (rev(page) + 11)",
+  "cat4532_exact_groups": 22,
+  "cat4532_documented_slip_groups": 1,
+  "cat4532_total_groups": 23,
+  "cat4532_unique_cells": 19,
+  "cat4532_slip_detail": "Group 4532-09 typed '80718' is a 1-digit slip for '80712' (p. 107, r. 08 = Francisco.), independently corroborated verbatim by companion dossier 10428.200 p1 (7 Sep 1934) naming 'Francisco Quadros' and Balanta plaintiffs from 'Nha Bidjon'.",
+  "cat4532_plaintext_pt": "396. Encontram-se [n]esta Balantas fugidos Bambadinca queixar-se Francisco [80718->80712] Quadros ter-se apoderado bolanha cultivada e mandado agredir Balantas Indjal residentes Nha Bijon proibindo mesmos fossem queixar-se essa.",
+  "cat4532_plaintext_en": "396. Balantas who fled from Bambadinca are here complaining that Francisco Quadros seized a cultivated rice paddy (bolanha) and ordered an assault on Balantas of Indjal residing in Nha Bijon, forbidding them from going to complain to your [Administration].",
+  "cat4536_p3_rule": "code = rev(row) || rev(page + 11) (clerk reversed order of operations vs. 1934 #4532 rule rev(row) || (rev(page) + 11), explaining why Bafata reported telegram 9 'indecifravel' on 4-5 Jan 1935!)",
+  "cat4536_p3_context_resolved": "6/7",
+  "cat4536_p3_literal_table_lookup": "7/7 (66502 maps literally to p. 194 r. 66 = Sua., logged honestly as an apparent clerk encoding slip in the verb slot before 'funcionario sua confiança')",
+  "bonus_1932_rule": "code = r_units || (page + 100) || r_tens (recovered from pencil-glossed 10426.098 [12 Feb 1932, Fulacunda] and verified on unglossed 10426.097 [5 Jan 1932, Gabu]: 91035 72516 1200 -> Accuso a recepcao nota 1200).",
+  "primary_sources": [
+    {
+      "filename": "cat4532_10428_198_p1.jpg",
+      "url": "https://casacomum.org/visualizador?cota=10428.198",
+      "bytes": 161770,
+      "sha256": "37266cd1e0f2b858c832d4f058f18058f989ecc1f977962272ac39dda68db50f"
+    },
+    {
+      "filename": "uncat_10428_200_p1.jpg",
+      "url": "https://casacomum.org/visualizador?cota=10428.200",
+      "bytes": 183471,
+      "sha256": "59adc803e66b19ae06d99a543ea6a7e44c38af24759eb380df39915deba13512"
+    },
+    {
+      "filename": "uncat_10428_200_p3.jpg",
+      "url": "https://casacomum.org/visualizador?cota=10428.200",
+      "bytes": 276228,
+      "sha256": "a61af0951fabe7910de94db4242321cbf1e0afa50bf195031aa977a684ae1455"
+    },
+    {
+      "filename": "uncat_10428_200_p4.jpg",
+      "url": "https://casacomum.org/visualizador?cota=10428.200",
+      "bytes": 239604,
+      "sha256": "d30619e2706eaf5099452fad56a97f5ad232a7aa7e7edf3f5ec209f005f3b0f9"
+    },
+    {
+      "filename": "10430_089_sib4536_p3.jpg",
+      "url": "https://casacomum.org/visualizador?cota=10430.089",
+      "bytes": 153397,
+      "sha256": "151714de44ba4c39bd96f172e471b0319063a13e9e7d3be956b4c1d220c60bb9"
+    },
+    {
+      "filename": "uncat_10426_097_p1.jpg",
+      "url": "https://casacomum.org/visualizador?cota=10426.097",
+      "bytes": 156189,
+      "sha256": "af04155dd7b6af0ef780d7d017fc67f8cfc59a9969411eec632a8431208cd3cf"
+    },
+    {
+      "filename": "uncat_10426_098_p1.jpg",
+      "url": "https://casacomum.org/visualizador?cota=10426.098",
+      "bytes": 207256,
+      "sha256": "0c13e2c2ac4c349f4c2cd08e40805e6831ff0ccb13fc1deac68260cf094298d6"
+    },
+    {
+      "filename": "Diccionario_cryptographico_1890_NYPL.pdf",
+      "url": "https://books.google.com/books?id=zNuWr_gIfCoC",
+      "bytes": 12152304,
+      "sha256": "d2837e9cd7ef9bcb2307428b08948e1232188b65006ff3778cc2f7ff5bb9df57"
+    }
+  ],
+  "attribution": "Google Gemini (via Google Antigravity)",
+  "license": "MIT"
+}
