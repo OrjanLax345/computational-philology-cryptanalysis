@@ -1,0 +1,689 @@
+{
+  "target_id": "cat2327",
+  "verdict": "UNSOLVED_STRUCTURAL_ANALYSIS",
+  "attribution": "Google Gemini (via Google Antigravity)",
+  "archival_source": {
+    "archive": "Archivio di Stato di Firenze (ASF)",
+    "fonds": "Mediceo del Principato",
+    "filza": 406,
+    "folio": "c. 615r-v",
+    "date": "1551-12",
+    "recto_pad_id": 547952,
+    "verso_pad_id": 547953,
+    "adjacent_folios": {
+      "c614r_pad_id": 547950,
+      "c616r_pad_id": 547954,
+      "c616r_endorsement": "Altopascio al 18 di d.bre 51"
+    }
+  },
+  "transcription": {
+    "lines": [
+      "bczm pdfe zxcb riab xdqz qpoo lmya",
+      "lbuq cntr nily fecu tgdb aubc npez",
+      "lpiz bgel mbqb ndep bctd oubi xdyo",
+      "cnrp lxdu xboa yzup rbdm qmop biar",
+      "prbb eqxb qgol brpl mgyb yalo oydz",
+      "bspy uzaf napy qtsb xuyg adyp psqf",
+      "mmuh zqcr poga cass gqtr rgsu mair",
+      "ubdu zlrc lfqh qaro dcpe eruu troc",
+      "qfab lrye aaen rour pacm elgo edfy",
+      "urcf rcah sycu ffut amip flby onqz",
+      "trpt yrxy oabn fdfb grxi lldi tmas",
+      "fzly mmdh npoa gyrb puqx tdss syue",
+      "hsdp lnps rdai bbzm gubg bxpd qmrq",
+      "nrxq oxrc umuq nxnt higg pugm rsxs",
+      "heeo szzd ooxb stdf hqgl tnhr elmf",
+      "duxq zbho ffye srhl payz nsmy baoo",
+      "zcpc tmus rydy iczh xasr zbss osro",
+      "mncb zufl uolz hblc tosm ropl xtup",
+      "ftzt ppin ozhi pacc yxfs fzli xubin"
+    ],
+    "groups_total": 133,
+    "four_letter_groups": 132,
+    "final_group": "xubin",
+    "length": 533,
+    "alphabet_size": 22,
+    "alphabet": "abcdefghilmnopqrstuxyz",
+    "ct_sha256": "56d5ff4ce1ded33cddfea394b08db8c029f2042907ab8ca3551e3bc868325e49",
+    "bare_ink_corrections": [
+      {
+        "line": 5,
+        "group": 3,
+        "pos": 121,
+        "mod7": 2,
+        "initial": "qqol",
+        "verified": "qgol"
+      },
+      {
+        "line": 15,
+        "group": 5,
+        "pos": 410,
+        "mod7": 4,
+        "initial": "hqql",
+        "verified": "hqgl"
+      }
+    ],
+    "capitals": [
+      {
+        "char": "B",
+        "pos": 0,
+        "line": 1,
+        "group": 1,
+        "pos_in_group": 0,
+        "group_text": "Bczm"
+      },
+      {
+        "char": "E",
+        "pos": 70,
+        "line": 3,
+        "group": 4,
+        "pos_in_group": 2,
+        "group_text": "ndEp"
+      },
+      {
+        "char": "L",
+        "pos": 490,
+        "line": 18,
+        "group": 4,
+        "pos_in_group": 2,
+        "group_text": "hbLc"
+      }
+    ],
+    "all_capitals_mod7_zero": true,
+    "marginal_marks": [
+      {
+        "line": 4,
+        "after_group": 3,
+        "mark": "//"
+      },
+      {
+        "line": 4,
+        "after_group": 7,
+        "mark": "double-cross"
+      },
+      {
+        "line": 5,
+        "after_group": 7,
+        "mark": "x"
+      },
+      {
+        "line": 7,
+        "after_group": 7,
+        "mark": "dash"
+      }
+    ]
+  },
+  "letter_counts": {
+    "a": 27,
+    "b": 38,
+    "c": 24,
+    "d": 24,
+    "e": 17,
+    "f": 22,
+    "g": 17,
+    "h": 14,
+    "i": 16,
+    "l": 26,
+    "m": 23,
+    "n": 19,
+    "o": 30,
+    "p": 32,
+    "q": 22,
+    "r": 35,
+    "s": 26,
+    "t": 19,
+    "u": 30,
+    "x": 21,
+    "y": 26,
+    "z": 25
+  },
+  "basic_stats": {
+    "overall_ic": 0.0465,
+    "uniform_ic": 0.04545,
+    "uniformity_chi2": 33.18,
+    "uniformity_df": 21,
+    "consecutive_doubles_total": 25,
+    "even_offset_doubles": 18,
+    "odd_offset_doubles": 7,
+    "doubles_by_group_pos": {
+      "p0_1": 9,
+      "p1_2": 2,
+      "p2_3": 9,
+      "cross": 5
+    }
+  },
+  "period7_structure": {
+    "pooled_ic_p7": 0.05058,
+    "pooled_ic_p14": 0.0499,
+    "homogeneity_chi2_mod7": 173.61,
+    "homogeneity_df": 126,
+    "per_column_ic": [
+      0.05229,
+      0.05579,
+      0.04947,
+      0.05018,
+      0.04702,
+      0.04561,
+      0.05368
+    ],
+    "per_column_n": [
+      77,
+      76,
+      76,
+      76,
+      76,
+      76,
+      76
+    ],
+    "per_column_iqxy": [
+      3,
+      3,
+      16,
+      17,
+      17,
+      16,
+      13
+    ],
+    "c0_vs_c1_chi2": 15.1,
+    "xic_c0_c1": 0.05571,
+    "c01_ic": 0.05487,
+    "c26_ic": 0.04644,
+    "chi2_c01_vs_c26": 51.24,
+    "max_21pair_pair": [
+      0,
+      1
+    ],
+    "iqxy_c01": {
+      "count": 6,
+      "n": 153,
+      "pct": 3.9
+    },
+    "iqxy_c26": {
+      "count": 79,
+      "n": 380,
+      "pct": 20.8
+    },
+    "aiqxy_c01": {
+      "count": 9,
+      "n": 153,
+      "pct": 5.9
+    },
+    "aiqxy_c26": {
+      "count": 103,
+      "n": 380,
+      "pct": 27.1
+    },
+    "four_offset_replication": [
+      {
+        "offset": "0-1",
+        "c01_iqxy": 1,
+        "c01_n": 38,
+        "c01_pct": 2.6,
+        "c26_iqxy": 17,
+        "c26_n": 95,
+        "c26_pct": 17.9
+      },
+      {
+        "offset": "7-8",
+        "c01_iqxy": 3,
+        "c01_n": 38,
+        "c01_pct": 7.9,
+        "c26_iqxy": 21,
+        "c26_n": 95,
+        "c26_pct": 22.1
+      },
+      {
+        "offset": "14-15",
+        "c01_iqxy": 0,
+        "c01_n": 38,
+        "c01_pct": 0.0,
+        "c26_iqxy": 20,
+        "c26_n": 95,
+        "c26_pct": 21.1
+      },
+      {
+        "offset": "21-22",
+        "c01_iqxy": 2,
+        "c01_n": 38,
+        "c01_pct": 5.3,
+        "c26_iqxy": 21,
+        "c26_n": 95,
+        "c26_pct": 22.1
+      }
+    ],
+    "split_half_replication": {
+      "L01_L10": {
+        "chi2_c01_vs_c26": 44.51,
+        "c01_iqxy": 4,
+        "c01_n": 80,
+        "c01_pct": 5.0,
+        "c26_iqxy": 40,
+        "c26_n": 200,
+        "c26_pct": 20.0
+      },
+      "L11_L19": {
+        "chi2_c01_vs_c26": 37.42,
+        "c01_iqxy": 2,
+        "c01_n": 73,
+        "c01_pct": 2.7,
+        "c26_iqxy": 39,
+        "c26_n": 180,
+        "c26_pct": 21.7
+      }
+    },
+    "split_half_phase_xic": {
+      "aligned_diag": 0.0498,
+      "off_diag": 0.04503,
+      "diff": 0.00477
+    }
+  },
+  "autocorrelation_and_nonstationarity": {
+    "lags_7_to_56_step7": {
+      "matches": 231,
+      "pairs": 4012,
+      "rate": 0.05758
+    },
+    "lags_7_14_21_all": {
+      "matches": 107,
+      "pairs": 1557,
+      "rate": 0.06872
+    },
+    "lags_7_14_21_c01": {
+      "matches": 29,
+      "pairs": 447,
+      "rate": 0.06488
+    },
+    "lags_7_14_21_c26": {
+      "matches": 78,
+      "pairs": 1110,
+      "rate": 0.07027
+    },
+    "lags_63_to_105_step7": {
+      "matches": 140,
+      "pairs": 3143,
+      "rate": 0.04454
+    },
+    "lags_1_to_6_non7": {
+      "matches": 126,
+      "pairs": 3177,
+      "rate": 0.03966
+    },
+    "short_mult7_lags": {
+      "7": {
+        "matches": 36,
+        "pairs": 526,
+        "rate": 0.06844
+      },
+      "14": {
+        "matches": 34,
+        "pairs": 519,
+        "rate": 0.06551
+      },
+      "21": {
+        "matches": 37,
+        "pairs": 512,
+        "rate": 0.07227
+      },
+      "28": {
+        "matches": 28,
+        "pairs": 505,
+        "rate": 0.05545
+      },
+      "35": {
+        "matches": 19,
+        "pairs": 498,
+        "rate": 0.03815
+      },
+      "42": {
+        "matches": 32,
+        "pairs": 491,
+        "rate": 0.06517
+      },
+      "49": {
+        "matches": 27,
+        "pairs": 484,
+        "rate": 0.05579
+      },
+      "56": {
+        "matches": 18,
+        "pairs": 477,
+        "rate": 0.03774
+      }
+    },
+    "quarterly_chi2": 89.99,
+    "quarterly_df": 63,
+    "max_edge_absence": 171,
+    "first_s_pos": 141,
+    "first_h_pos": 171,
+    "q1_b_count": 19
+  },
+  "monte_carlo": {
+    "seed": 20261226,
+    "global_shuffles": 2000,
+    "within_col_shuffles": 5000,
+    "lag7_56_ge": 4,
+    "lag7_56_p": 0.002,
+    "max_21pair_ge": 9,
+    "max_21pair_p": 0.0045,
+    "hom_chi2_mod7_ge": 4,
+    "hom_chi2_mod7_p": 0.002,
+    "blind_ic_p2_28_ge": 1205,
+    "blind_ic_p2_28_p": 0.6025,
+    "quarterly_chi2_ge": 32,
+    "quarterly_chi2_p": 0.016,
+    "max_edge_absence_ge": 40,
+    "max_edge_absence_p": 0.02,
+    "lags_1_6_le": 66,
+    "lags_1_6_p": 0.033,
+    "within_col_lag7_14_21_all_ge": 2,
+    "within_col_lag7_14_21_all_p": 0.0004,
+    "within_col_lag7_14_21_c01_ge": 839,
+    "within_col_lag7_14_21_c01_p": 0.1678,
+    "within_col_lag7_14_21_c26_ge": 5,
+    "within_col_lag7_14_21_c26_p": 0.001
+  },
+  "cryptanalytic_sweep": {
+    "scoring_corpora": {
+      "it": {
+        "chars": 1497021,
+        "real_quadgram_per_char": -8.9441,
+        "source": "Manzoni I promessi sposi + Dante Commedia (22-letter normalized)"
+      },
+      "la": {
+        "chars": 492272,
+        "real_quadgram_per_char": -9.336,
+        "source": "Caesar De Bello Gallico + Virgil Aeneid (22-letter normalized)"
+      },
+      "es": {
+        "chars": 1652023,
+        "real_quadgram_per_char": -8.537,
+        "source": "Cervantes Don Quixote (22-letter normalized)"
+      },
+      "fr": {
+        "chars": 1157265,
+        "real_quadgram_per_char": -8.954,
+        "source": "16th-century French diplomatic prose corpus (22-letter normalized)"
+      }
+    },
+    "positive_controls_n533": [
+      {
+        "model": "2-alpha (A,A,B,B,B,B,B)",
+        "true_pt_q": -10.3376,
+        "recovered_q": -10.2934,
+        "status": "RECOVERED"
+      },
+      {
+        "model": "7-alpha (A,B,C,D,E,F,G)",
+        "true_pt_q": -10.3376,
+        "recovered_q": -10.8351,
+        "status": "RECOVERED"
+      },
+      {
+        "model": "Homophonic 22->20 (K=1)",
+        "true_pt_q": -8.9441,
+        "recovered_q": -8.9275,
+        "status": "RECOVERED"
+      },
+      {
+        "model": "Homophonic 22->20 + StdVig p=7",
+        "true_pt_q": -8.9441,
+        "recovered_q": -8.9275,
+        "status": "RECOVERED"
+      }
+    ],
+    "negative_results_it_primary": [
+      {
+        "family": "2-alpha (A,A,B,B,B,B,B) FULL",
+        "real_q": -14.5709,
+        "shuf_q": -14.5549,
+        "languages": [
+          "it",
+          "la",
+          "es",
+          "fr"
+        ]
+      },
+      {
+        "family": "3-alpha (A,A,B,B,B,B,C) FULL",
+        "real_q": -14.2414,
+        "shuf_q": -14.4007,
+        "languages": [
+          "it",
+          "la",
+          "es",
+          "fr"
+        ]
+      },
+      {
+        "family": "6-alpha (A,A,B,C,D,E,F) FULL",
+        "real_q": -13.4105,
+        "shuf_q": -13.7426,
+        "languages": [
+          "it",
+          "la",
+          "es",
+          "fr"
+        ]
+      },
+      {
+        "family": "7-alpha (A,B,C,D,E,F,G) FULL (boosted 48x350k)",
+        "real_q": -13.1663,
+        "shuf_q": -13.5051,
+        "languages": [
+          "it",
+          "la",
+          "es",
+          "fr"
+        ]
+      },
+      {
+        "family": "Quagmire-III p=7 FULL",
+        "real_q": -14.8922,
+        "shuf_q": -15.0271,
+        "languages": [
+          "it",
+          "la",
+          "es",
+          "fr"
+        ]
+      },
+      {
+        "family": "Quagmire-IV p=7 FULL",
+        "real_q": -14.3662,
+        "shuf_q": -14.4343,
+        "languages": [
+          "it",
+          "la",
+          "es",
+          "fr"
+        ]
+      },
+      {
+        "family": "Mixed Bellaso/Porta reciprocal p=7 FULL",
+        "real_q": -14.8598,
+        "shuf_q": -14.9802,
+        "languages": [
+          "it",
+          "la",
+          "es",
+          "fr"
+        ]
+      },
+      {
+        "family": "2-Regime Quagmire p=7 FULL",
+        "real_q": -14.2904,
+        "shuf_q": -14.4569,
+        "languages": [
+          "it",
+          "la",
+          "es",
+          "fr"
+        ]
+      },
+      {
+        "family": "Exhaustive 0/1-slip Vig/Beau/VarBeau/Porta p=7 (4268 configs)",
+        "real_q": -15.7195,
+        "shuf_q": null,
+        "languages": [
+          "it"
+        ]
+      },
+      {
+        "family": "Null-slot drop c0,c1 (n=380) MONO / 5-alpha / Quag3 p=2..10",
+        "real_q": -12.9103,
+        "shuf_q": -13.4552,
+        "languages": [
+          "it",
+          "la",
+          "es",
+          "fr"
+        ]
+      },
+      {
+        "family": "Keep ONLY c0,c1 (n=153) MONO / Quag3 p=2..6",
+        "real_q": -13.1273,
+        "shuf_q": -13.2123,
+        "languages": [
+          "it",
+          "la",
+          "es",
+          "fr"
+        ]
+      },
+      {
+        "family": "Drop x,y (20-letter, n=486) Quag3 p=1..14 & Playfair 4x5",
+        "real_q": -14.0629,
+        "shuf_q": null,
+        "languages": [
+          "it"
+        ]
+      },
+      {
+        "family": "Drop iqxy (18-letter, n=448) MONO & Quag3 p=4,7,8,12,16",
+        "real_q": -14.199,
+        "shuf_q": -14.1749,
+        "languages": [
+          "it",
+          "la",
+          "es",
+          "fr"
+        ]
+      },
+      {
+        "family": "Drop c0,c1 + iqxy (n=301) MONO",
+        "real_q": -13.8264,
+        "shuf_q": -13.7049,
+        "languages": [
+          "it",
+          "la",
+          "es",
+          "fr"
+        ]
+      },
+      {
+        "family": "Exhaustive all 7 single-slot & 21 pair-slot drops MONO",
+        "real_q": -14.7478,
+        "shuf_q": null,
+        "languages": [
+          "it"
+        ]
+      },
+      {
+        "family": "RowPerm7 + MONO / 2-alpha / 7-alpha",
+        "real_q": -13.5469,
+        "shuf_q": null,
+        "languages": [
+          "it"
+        ]
+      },
+      {
+        "family": "ColRead7 & ColPerm7 + MONO / 2-alpha",
+        "real_q": -14.537,
+        "shuf_q": null,
+        "languages": [
+          "it"
+        ]
+      },
+      {
+        "family": "Vertical 19x28 grid Homophonic",
+        "real_q": -11.58,
+        "shuf_q": null,
+        "languages": [
+          "it"
+        ]
+      },
+      {
+        "family": "Boustrophedon (7 & 28), Rev4-grp, Full-Rev (+ MONO / 2-alpha)",
+        "real_q": -14.5993,
+        "shuf_q": null,
+        "languages": [
+          "it"
+        ]
+      },
+      {
+        "family": "Keyed Autokey (lags 1,2,4,7 x 4 modes)",
+        "real_q": -15.1636,
+        "shuf_q": null,
+        "languages": [
+          "it"
+        ]
+      },
+      {
+        "family": "Bifid 5x5 (p=4,5,7,14,28)",
+        "real_q": -14.2311,
+        "shuf_q": null,
+        "languages": [
+          "it"
+        ]
+      },
+      {
+        "family": "Four-Square (5x5, offsets 0 & 1)",
+        "real_q": -13.2288,
+        "shuf_q": null,
+        "languages": [
+          "it"
+        ]
+      },
+      {
+        "family": "Many-to-one Homophonic 22->20 (K=1 0-null, K=1 <=4-null, K=2)",
+        "real_q": -10.5825,
+        "shuf_q": -10.5622,
+        "languages": [
+          "it"
+        ]
+      },
+      {
+        "family": "Homophonic 22->20 + Period-7 (StdVig/StdBeau/Quag3/Porta/<=3null)",
+        "real_q": -10.9878,
+        "shuf_q": -11.1131,
+        "languages": [
+          "it"
+        ]
+      },
+      {
+        "family": "Segmented Alberti/Bellaso Disk (12 configs: 3-cap/7-mark/4-qtr/2-line/1-line +/- p=7)",
+        "real_q": -14.4348,
+        "shuf_q": -14.3616,
+        "languages": [
+          "it"
+        ]
+      },
+      {
+        "family": "Full-CT Quagmire-III across periods p=2..17",
+        "real_q": -14.6581,
+        "shuf_q": null,
+        "languages": [
+          "it"
+        ]
+      },
+      {
+        "family": "Local high-IC(p=7) segments (L01-05, L06-10, L01-08, L03-08, B10-39)",
+        "real_q": -9.132,
+        "shuf_q": -9.2269,
+        "languages": [
+          "it"
+        ]
+      }
+    ]
+  }
+}

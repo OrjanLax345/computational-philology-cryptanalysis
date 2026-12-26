@@ -1,0 +1,713 @@
+{
+  "catalogue_id": 2384,
+  "attribution": "Google Gemini (via Google Antigravity)",
+  "verdict": "DECODED_AND_CATALOGUE_CORRECTION_NOT_BARE",
+  "archival_source": {
+    "repository": "Archivio di Stato di Firenze (ASF)",
+    "fonds": "Mediceo avanti il Principato (MAP)",
+    "unit": "Filza LXXV, doc. 106 (old c. 166)",
+    "recto_url": "https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=82151",
+    "verso_url": "https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=82152",
+    "native_resolution_px": [
+      1364,
+      872
+    ],
+    "ptif": "/data/iip-data/asfi/mediceo_avanti_principato/00100075/A0000327.ptif",
+    "primary_scan_sha256": {
+      "doc106r_82151.jpg": "cf95efaebc22280ecb2a653d29a856542dda669a37e12567f330b23cd0eee26b",
+      "doc106v_82152.jpg": "1030d0603fb85185f71c900f3a5d03f339b35faa58a73ac405ffdc2c03e346c9",
+      "doc110r_82161.jpg": "bc16b20404515c662dd09ff662ed11551a26c0eac5bf49e76eaa41d2c1b6a9e1",
+      "doc110v_82162.jpg": "c3b069ac93e4112ea9252f9ea0c564dc916077ece4baefc0307c04b7c114c869",
+      "f72_183r_79536.jpg": "146f34df717654d117cbda65af7995fac803a9a94185aac488e9654865ece065",
+      "f72_183v_79537.jpg": "97cd8e2361e4f072ba16223f74f1c1d66eddd03b3fd659f03e50b484649a52e8",
+      "f75_53_c72r_81965.jpg": "5b393fedf956912a72ac298b02d9afac096c9c6965016abaabe884f2b36907e5"
+    }
+  },
+  "summary": {
+    "status_note": "The 4-line clear text on the lower half of doc. 106r is the contemporary decipherment of the 4-line cipher above it. Catalogue entry #2384 (marked bare) should be closed/reclassified and its description corrected; the extracted 1493 permuted Medici-family key is preserved as a new archival key resource.",
+    "decoded_alphabetic_words": 36,
+    "decoded_letter_tokens": 153,
+    "unresolved_terminal_group": "2 ?m ?f (decodes as s?? after bisognara; no counterpart in clear decipherment)",
+    "active_letter_signs": 28,
+    "letter_signs_ge2x": 23,
+    "letter_signs_singleton": 5,
+    "letter_signs_zero_occ": 0,
+    "active_nomenclators": 3,
+    "nomenclators_ge2x": 1,
+    "nomenclators_singleton": 2,
+    "total_active_key_entries": 31,
+    "ioc_5x_bare_ink_split": 0.0491,
+    "deterministic_conflicts": 0
+  },
+  "decoded_lines": {
+    "L1": "galaso uene da:u. m. et per quella intendera el bisogno abocha",
+    "L2": "[Fracasso] lu manda che torni presto et lasalo qui conle [gente] et .io uo",
+    "L3": "con dicto [Fracasso] al [Duca di Ferrara] per concludere et intendere aduisarimo quelo",
+    "L4": "se fara et bisognara s??"
+  },
+  "clear_decipherment_aligned": {
+    "CL1": "galasso uiene da .v. m. et per quello intendera el bisogno abocha",
+    "CL2": "fra: lu manda ch[e] torni presto et lassalo qui con le gente et io uo.",
+    "CL3": "co[n] dicto fracosso al duca de ferrara per co[n]cluder et intender aduisarimo qlla",
+    "CL4": "se fara et bisognara"
+  },
+  "clear_decipherment_verbatim_lines": {
+    "CL1": "galasso uiene da .v.m. et per quello intendera el bisogno abocha —",
+    "CL2": "fra: lu manda ch[e] torni presto et lassalo qui con le gente et",
+    "CL3": "io uo. cō dicto fracosso al duca de ferrara per cōcluder [.L.:]",
+    "CL4": "et intender che aduisarimo qlla se fara et bisognara —"
+  },
+  "statistical_validation": {
+    "shuffled_key_trials": 10000,
+    "seed": 2384,
+    "lexicon_hits_ge2": 23,
+    "lexicon_total_ge2": 34,
+    "lexicon_null_mean": 1.51,
+    "lexicon_null_std": 1.56,
+    "lexicon_null_max": 9,
+    "lexicon_z": 13.75,
+    "lexicon_p": 0.0001,
+    "bigram_hits": 165,
+    "bigram_null_mean": 79.58,
+    "bigram_null_std": 11.46,
+    "bigram_null_max": 125,
+    "bigram_z": 7.46,
+    "bigram_p": 0.0001,
+    "independent_upstream_corpus_4gram_z": 9.15,
+    "independent_upstream_corpus_4gram_p": 0.0001,
+    "split_half_L12_to_L34_coverage": [
+      55,
+      61,
+      90.2
+    ],
+    "split_half_L34_to_L12_coverage": [
+      84,
+      92,
+      91.3
+    ]
+  },
+  "milan1494_comparison": {
+    "source": "upstream/main:targets/milan1494/aaymeloglu/key.json (ASF MAP LXXII doc. 183)",
+    "graphic_shape_overlap": [
+      27,
+      28,
+      96.4
+    ],
+    "sheet_full_shape_overlap": [
+      28,
+      28,
+      100.0
+    ],
+    "shared_plaintext_values": [
+      4,
+      27,
+      14.8
+    ],
+    "shared_value_signs": [
+      [
+        "sig",
+        "e"
+      ],
+      [
+        "INF",
+        "m"
+      ],
+      [
+        "ou",
+        "o"
+      ],
+      [
+        "a",
+        "q"
+      ]
+    ],
+    "literal_lxxii183_lexicon_hits_ge2": [
+      2,
+      34
+    ]
+  },
+  "catalogue_corrections": [
+    "doc. 106r is NOT bare: its lower 4 clear lines are the contemporary decipherment of its upper 4 cipher lines.",
+    "CATALOGUE.md line 1975 misreads 93÷327 (= galaso) as 13 ÷ 327.",
+    "CATALOGUE.md line 1975 misreads Medici sign-cipher words (e.g. 6300, 2627, 300, 5ch6p800 = intendera/intendere) as 3- and 4-figure phrase codes.",
+    "Only two numeric nomenclators occur: .83. (2x) = Fracasso (Gaspare Sanseverino) and 77 (1x, after al) = Duca di Ferrara (Ercole I dEste), plus word-sign Lp (1x) = gente. Token .57 is NOT a nomenclator: it is a separator dot plus letter signs 5(i) + 7(o) = io.",
+    "doc. 110r (old c. 171, Gentile Becchi hand, ~125 words on the French impresa del Reame) is completely unrelated to doc. 106r."
+  ],
+  "tokens": [
+    {
+      "line": 1,
+      "word": 1,
+      "tokens": [
+        "9",
+        "3",
+        "DIV",
+        "3",
+        "2",
+        "7"
+      ],
+      "kind": "alpha",
+      "decoded": "galaso",
+      "clear_counterpart": "galasso",
+      "note": "single-s galaso"
+    },
+    {
+      "line": 1,
+      "word": 2,
+      "tokens": [
+        "XDD",
+        "b",
+        "6",
+        "b"
+      ],
+      "kind": "alpha",
+      "decoded": "uene",
+      "clear_counterpart": "uiene",
+      "note": "northern/Florentine uene"
+    },
+    {
+      "line": 1,
+      "word": 3,
+      "tokens": [
+        "pb",
+        "3",
+        ":",
+        "XDD",
+        "."
+      ],
+      "kind": "alpha_punct",
+      "decoded": "da:u.",
+      "clear_counterpart": "da .v.",
+      "note": "colon separator + abbrev dot"
+    },
+    {
+      "line": 1,
+      "word": 4,
+      "tokens": [
+        "INF",
+        "."
+      ],
+      "kind": "alpha_punct",
+      "decoded": "m.",
+      "clear_counterpart": "m.",
+      "note": "abbrev dot"
+    },
+    {
+      "line": 1,
+      "word": 5,
+      "tokens": [
+        "b",
+        "hb"
+      ],
+      "kind": "alpha",
+      "decoded": "et",
+      "clear_counterpart": "et",
+      "note": "looped b + crossed h"
+    },
+    {
+      "line": 1,
+      "word": 6,
+      "tokens": [
+        "PHI",
+        "sig",
+        "e"
+      ],
+      "kind": "alpha",
+      "decoded": "per",
+      "clear_counterpart": "per",
+      "note": "barred circle + sigma + cursive e"
+    },
+    {
+      "line": 1,
+      "word": 7,
+      "tokens": [
+        "a",
+        "IT",
+        "sig",
+        "DIV",
+        "DIV",
+        "3"
+      ],
+      "kind": "alpha",
+      "decoded": "quella",
+      "clear_counterpart": "quello",
+      "note": "cipher spells quella; small mark below first DIV"
+    },
+    {
+      "line": 1,
+      "word": 8,
+      "tokens": [
+        "s",
+        "6",
+        "hb",
+        "sig",
+        "6",
+        "pb",
+        "b",
+        "e",
+        "o"
+      ],
+      "kind": "alpha",
+      "decoded": "intendera",
+      "clear_counterpart": "intendera",
+      "note": "future tense; final plain o = a"
+    },
+    {
+      "line": 1,
+      "word": 9,
+      "tokens": [
+        "sig",
+        "DIV"
+      ],
+      "kind": "alpha",
+      "decoded": "el",
+      "clear_counterpart": "el",
+      "note": "el"
+    },
+    {
+      "line": 1,
+      "word": 10,
+      "tokens": [
+        "pi",
+        "s",
+        "2",
+        "ou",
+        "4",
+        "6",
+        "7"
+      ],
+      "kind": "alpha",
+      "decoded": "bisogno",
+      "clear_counterpart": "bisogno",
+      "note": "ou = underlined o"
+    },
+    {
+      "line": 1,
+      "word": 11,
+      "tokens": [
+        "o",
+        "pi",
+        "7",
+        "m",
+        "db",
+        "3"
+      ],
+      "kind": "alpha",
+      "decoded": "abocha",
+      "clear_counterpart": "abocha",
+      "note": "abocha"
+    },
+    {
+      "line": 2,
+      "word": 1,
+      "tokens": [
+        ".83."
+      ],
+      "kind": "nomen",
+      "decoded": "[Fracasso]",
+      "clear_counterpart": "fra:",
+      "note": "dot-flanked nomenclator .83. = Gaspare Sanseverino (Fracasso)"
+    },
+    {
+      "line": 2,
+      "word": 2,
+      "tokens": [
+        "DIV",
+        "XDD"
+      ],
+      "kind": "alpha",
+      "decoded": "lu",
+      "clear_counterpart": "lu",
+      "note": "dialectal pronoun lu"
+    },
+    {
+      "line": 2,
+      "word": 3,
+      "tokens": [
+        "INF",
+        "3",
+        "6",
+        "pb",
+        "o"
+      ],
+      "kind": "alpha",
+      "decoded": "manda",
+      "clear_counterpart": "manda",
+      "note": "manda"
+    },
+    {
+      "line": 2,
+      "word": 4,
+      "tokens": [
+        "m",
+        "db",
+        "sig"
+      ],
+      "kind": "alpha",
+      "decoded": "che",
+      "clear_counterpart": "ch[e]",
+      "note": "che"
+    },
+    {
+      "line": 2,
+      "word": 5,
+      "tokens": [
+        "hb",
+        "7",
+        "e",
+        "6",
+        "s"
+      ],
+      "kind": "alpha",
+      "decoded": "torni",
+      "clear_counterpart": "torni",
+      "note": "torni"
+    },
+    {
+      "line": 2,
+      "word": 6,
+      "tokens": [
+        "PHI",
+        "e",
+        "sig",
+        "2",
+        "hb",
+        "7"
+      ],
+      "kind": "alpha",
+      "decoded": "presto",
+      "clear_counterpart": "presto",
+      "note": "presto"
+    },
+    {
+      "line": 2,
+      "word": 7,
+      "tokens": [
+        "b",
+        "hb"
+      ],
+      "kind": "alpha",
+      "decoded": "et",
+      "clear_counterpart": "et",
+      "note": "et"
+    },
+    {
+      "line": 2,
+      "word": 8,
+      "tokens": [
+        "DIV",
+        "3",
+        "2",
+        "o",
+        "DIV",
+        "7"
+      ],
+      "kind": "alpha",
+      "decoded": "lasalo",
+      "clear_counterpart": "lassalo",
+      "note": "single-s lasalo"
+    },
+    {
+      "line": 2,
+      "word": 9,
+      "tokens": [
+        "a",
+        "XDD",
+        "s"
+      ],
+      "kind": "alpha",
+      "decoded": "qui",
+      "clear_counterpart": "qui",
+      "note": "qui"
+    },
+    {
+      "line": 2,
+      "word": 10,
+      "tokens": [
+        "m",
+        "ou",
+        "6",
+        "DIV",
+        "b"
+      ],
+      "kind": "alpha",
+      "decoded": "conle",
+      "clear_counterpart": "con le",
+      "note": "joined conle"
+    },
+    {
+      "line": 2,
+      "word": 11,
+      "tokens": [
+        "Lp"
+      ],
+      "kind": "nomen",
+      "decoded": "[gente]",
+      "clear_counterpart": "gente",
+      "note": "monogram L with superscript p = gente"
+    },
+    {
+      "line": 2,
+      "word": 12,
+      "tokens": [
+        "b",
+        "hb"
+      ],
+      "kind": "alpha",
+      "decoded": "et",
+      "clear_counterpart": "et",
+      "note": "et"
+    },
+    {
+      "line": 2,
+      "word": 13,
+      "tokens": [
+        ".",
+        "5",
+        "7"
+      ],
+      "kind": "alpha_punct",
+      "decoded": ".io",
+      "clear_counterpart": "io",
+      "note": "leading separator dot + 5(i) + 7(o) = io (not nomenclator 57)"
+    },
+    {
+      "line": 2,
+      "word": 14,
+      "tokens": [
+        "XDD",
+        "7"
+      ],
+      "kind": "alpha",
+      "decoded": "uo",
+      "clear_counterpart": "uo.",
+      "note": "uo (vo = vado)"
+    },
+    {
+      "line": 3,
+      "word": 1,
+      "tokens": [
+        "m",
+        "7",
+        "6"
+      ],
+      "kind": "alpha",
+      "decoded": "con",
+      "clear_counterpart": "co[n]",
+      "note": "con"
+    },
+    {
+      "line": 3,
+      "word": 2,
+      "tokens": [
+        "[dicto]"
+      ],
+      "kind": "clear",
+      "decoded": "dicto",
+      "clear_counterpart": "dicto",
+      "note": "clear-text Italian dicto inside cipher line"
+    },
+    {
+      "line": 3,
+      "word": 3,
+      "tokens": [
+        ".83."
+      ],
+      "kind": "nomen",
+      "decoded": "[Fracasso]",
+      "clear_counterpart": "fracosso",
+      "note": "dot-flanked nomenclator .83. = Fracasso"
+    },
+    {
+      "line": 3,
+      "word": 4,
+      "tokens": [
+        "3",
+        "DIV"
+      ],
+      "kind": "alpha",
+      "decoded": "al",
+      "clear_counterpart": "al",
+      "note": "al (preceding nomenclator 77 after small gap)"
+    },
+    {
+      "line": 3,
+      "word": 5,
+      "tokens": [
+        "[77]"
+      ],
+      "kind": "nomen",
+      "decoded": "[Duca di Ferrara]",
+      "clear_counterpart": "duca de ferrara",
+      "note": "nomenclator 77 = Ercole I d'Este, Duke of Ferrara"
+    },
+    {
+      "line": 3,
+      "word": 6,
+      "tokens": [
+        "PHI",
+        "sig",
+        "e"
+      ],
+      "kind": "alpha",
+      "decoded": "per",
+      "clear_counterpart": "per",
+      "note": "per"
+    },
+    {
+      "line": 3,
+      "word": 7,
+      "tokens": [
+        "m",
+        "7",
+        "6",
+        "m",
+        "DIV",
+        "XDD",
+        "pb",
+        "sig",
+        "e",
+        "b"
+      ],
+      "kind": "alpha",
+      "decoded": "concludere",
+      "clear_counterpart": "co[n]cluder",
+      "note": "concludere"
+    },
+    {
+      "line": 3,
+      "word": 8,
+      "tokens": [
+        "sig",
+        "hb"
+      ],
+      "kind": "alpha",
+      "decoded": "et",
+      "clear_counterpart": "et",
+      "note": "et"
+    },
+    {
+      "line": 3,
+      "word": 9,
+      "tokens": [
+        "s",
+        "6",
+        "hb",
+        "sig",
+        "6",
+        "pb",
+        "b",
+        "e",
+        "sig"
+      ],
+      "kind": "alpha",
+      "decoded": "intendere",
+      "clear_counterpart": "intender",
+      "note": "infinitive intendere; final flat-tailed sig = e"
+    },
+    {
+      "line": 3,
+      "word": 10,
+      "tokens": [
+        "3",
+        "pb",
+        "XDD",
+        "s",
+        "2",
+        "3",
+        "8",
+        "5",
+        "g0",
+        "7"
+      ],
+      "kind": "alpha",
+      "decoded": "aduisarimo",
+      "clear_counterpart": "aduisarimo",
+      "note": "aduisarimo"
+    },
+    {
+      "line": 3,
+      "word": 11,
+      "tokens": [
+        "a",
+        "XDD",
+        "sig",
+        "n",
+        "7"
+      ],
+      "kind": "alpha",
+      "decoded": "quelo",
+      "clear_counterpart": "qlla",
+      "note": "cipher spells quelo (n = l or ll)"
+    },
+    {
+      "line": 4,
+      "word": 1,
+      "tokens": [
+        "2",
+        "sig"
+      ],
+      "kind": "alpha",
+      "decoded": "se",
+      "clear_counterpart": "se",
+      "note": "se"
+    },
+    {
+      "line": 4,
+      "word": 2,
+      "tokens": [
+        "qb",
+        "3",
+        "8",
+        "o"
+      ],
+      "kind": "alpha",
+      "decoded": "fara",
+      "clear_counterpart": "fara",
+      "note": "fara"
+    },
+    {
+      "line": 4,
+      "word": 3,
+      "tokens": [
+        "sig",
+        "hb"
+      ],
+      "kind": "alpha",
+      "decoded": "et",
+      "clear_counterpart": "et",
+      "note": "et"
+    },
+    {
+      "line": 4,
+      "word": 4,
+      "tokens": [
+        "pi",
+        "s",
+        "2",
+        "7",
+        "4",
+        "6",
+        "3",
+        "8",
+        "o"
+      ],
+      "kind": "alpha",
+      "decoded": "bisognara",
+      "clear_counterpart": "bisognara",
+      "note": "bisognara"
+    },
+    {
+      "line": 4,
+      "word": 5,
+      "tokens": [
+        "2",
+        "?m",
+        "?f"
+      ],
+      "kind": "terminal_unresolved",
+      "decoded": "s??",
+      "clear_counterpart": "-",
+      "note": "unresolved 3-glyph terminal group/flourish after bisognara"
+    }
+  ]
+}

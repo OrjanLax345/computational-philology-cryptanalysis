@@ -1,0 +1,363 @@
+{
+  "catalogue_id": 12234,
+  "verdict": "UNSOLVED_STRUCTURAL_ANALYSIS",
+  "attribution": "Google Gemini (via Google Antigravity)",
+  "n_perm": 5000,
+  "seed": 20261226,
+  "counts": {
+    "total_tokens": 204,
+    "p112_tokens": 124,
+    "p113_tokens": 80,
+    "clean_6digit_groups": 186,
+    "p112_clean": 118,
+    "p113_clean": 68,
+    "irregular_tokens": 18,
+    "unbroken_runs": 21,
+    "total_pairs": 558,
+    "unbroken_bigrams": 537,
+    "distinct_pairs_global": 87,
+    "distinct_pairs_by_slot": [
+      65,
+      64,
+      63
+    ],
+    "slot_specific_symbols": 192,
+    "slot_specific_singletons": 59,
+    "slot_specific_le_2": 101
+  },
+  "tens_profile": {
+    "p1": {
+      "0": 22,
+      "1": 0,
+      "2": 17,
+      "3": 19,
+      "4": 10,
+      "5": 14,
+      "6": 41,
+      "7": 20,
+      "8": 23,
+      "9": 20
+    },
+    "p3": {
+      "0": 6,
+      "1": 0,
+      "2": 5,
+      "3": 4,
+      "4": 49,
+      "5": 27,
+      "6": 30,
+      "7": 17,
+      "8": 31,
+      "9": 17
+    },
+    "p5": {
+      "0": 10,
+      "1": 2,
+      "2": 30,
+      "3": 11,
+      "4": 39,
+      "5": 18,
+      "6": 49,
+      "7": 8,
+      "8": 13,
+      "9": 6
+    },
+    "ones_digit_1x_by_slot": [
+      0,
+      0,
+      2
+    ],
+    "ones_digit_1x_total": 2,
+    "even_tens_by_slot": [
+      113,
+      121,
+      141
+    ],
+    "even_tens_total": 375,
+    "even_tens_pct_by_slot": [
+      60.8,
+      65.1,
+      75.8
+    ],
+    "even_tens_pct_total": 67.2
+  },
+  "homogeneity": {
+    "tens_chi2_df9": {
+      "p1_p3": 58.75,
+      "p1_p5": 46.06,
+      "p3_p5": 47.49
+    },
+    "ones_chi2_df9": {
+      "p2_p4": 6.94,
+      "p2_p6": 15.65,
+      "p4_p6": 13.29
+    },
+    "sheet_p112_vs_p113_chi2_df9": [
+      2.87,
+      8.45,
+      7.21,
+      12.13,
+      9.41,
+      5.89
+    ]
+  },
+  "pair_ics_x100": {
+    "all_123456": 1.557,
+    "s1": 1.552,
+    "s2": 1.813,
+    "s3": 2.244,
+    "cross_2345": 1.513,
+    "kwadrat_rule": 1.085,
+    "slot_ic_range": 0.692,
+    "slot_ic_range_ge": 16,
+    "slot_ic_range_p_exact": 0.0034
+  },
+  "bigram_ic_x10000": {
+    "all_unbroken": {
+      "obs": 4.17,
+      "null_mean": 2.45,
+      "ge": 2,
+      "p_exact": 0.0006
+    },
+    "s1_to_s2": {
+      "obs": 6.97,
+      "null_mean": 2.81,
+      "ge": 24,
+      "p_exact": 0.005
+    },
+    "s2_to_s3": {
+      "obs": 10.46,
+      "null_mean": 4.06,
+      "ge": 5,
+      "p_exact": 0.0012
+    },
+    "s3_to_next_s1": {
+      "obs": 8.87,
+      "null_mean": 3.48,
+      "ge": 29,
+      "p_exact": 0.006
+    }
+  },
+  "lag1_self_repeats": {
+    "obs": 8,
+    "slot_analytical_exp": 7.52,
+    "slot_mc_mean": 7.55,
+    "global_pooled_exp": 8.36
+  },
+  "phase_bigram_repeats": {
+    "full_same_phase": {
+      "obs": 42,
+      "null_mean": 16.53,
+      "ge": 0,
+      "p_exact": 0.0002
+    },
+    "full_diff_phase": {
+      "obs": 18,
+      "null_mean": 18.75,
+      "ge": 2957,
+      "p_exact": 0.59148
+    },
+    "excl_repeat_same_phase": {
+      "obs": 25,
+      "null_mean": 14.82,
+      "ge": 48,
+      "p_exact": 0.0098
+    },
+    "excl_repeat_diff_phase": {
+      "obs": 15,
+      "null_mean": 16.75,
+      "ge": 3479,
+      "p_exact": 0.69586
+    }
+  },
+  "adjacent_code_context_sim": {
+    "full_unbroken": {
+      "n_edges": 57,
+      "obs": 0.1232,
+      "null_mean": 0.0894,
+      "z": 3.09,
+      "ge": 5,
+      "p_exact": 0.0012
+    },
+    "excl_repeat": {
+      "n_edges": 55,
+      "obs": 0.1285,
+      "null_mean": 0.0892,
+      "z": 3.53,
+      "ge": 3,
+      "p_exact": 0.0008
+    }
+  },
+  "cross_slot_cosine_row_null": {
+    "s1_s2": {
+      "obs": 0.5644,
+      "null_mean": 0.4954,
+      "ge": 52,
+      "p_exact": 0.02649
+    },
+    "s1_s3": {
+      "obs": 0.5936,
+      "null_mean": 0.5022,
+      "ge": 28,
+      "p_exact": 0.01449
+    },
+    "s2_s3": {
+      "obs": 0.6017,
+      "null_mean": 0.5427,
+      "ge": 95,
+      "p_exact": 0.04798
+    }
+  },
+  "hughes_cleaned_sensitivity_192": {
+    "clean_groups": 192,
+    "ones_digit_1x_by_slot": [
+      0,
+      0,
+      2
+    ],
+    "even_tens_by_slot": [
+      116,
+      125,
+      146
+    ]
+  },
+  "source": {
+    "title": "Soviet six-figure radiogram RAK to 5SN no. 8302 ('sledite'), Lwow reception 1511 of 27 November 1921",
+    "archive": "Centralne Archiwum Wojskowe - Wojskowe Biuro Historyczne (CAW-WBH), Warsaw",
+    "shelfmark": "NDWP Division II, I.301.8.664, part 3, PDF pp. 112-113 (bureau sheet II: 'II, do N 1511', pencil 380 / 347)",
+    "paleographic_corrections": [
+      {
+        "location": "p. 113 r02 token 1",
+        "prior_reading": "411066",
+        "verified_4x_reading": "4:1066?",
+        "note": "5 digits with Hughes blank/colon smudge ':' between '4' and '1', matching '9:87703' on p. 113 r09; removes the sole apparent 1x pair in slot 2."
+      }
+    ]
+  },
+  "archival_checks": {
+    "caw_wbh_631_parts_1_to_5_pages": 485,
+    "caw_wbh_631_latest_date_observed": "1921-07-30 (I.301.8.631/4 p. 84, Ptg-Murmansk 6-figure key; I.301.8.631/3 p. 100 'Kommuna' is 22.II.21, not November)",
+    "caw_wbh_664_3_siblings": {
+      "p106_cat12235_1921_11_13": "Distinct system (abundant 1x pairs: 16, 17, 18, 12, 11; 0 and 9 rare; repeated 615817, 527427)",
+      "p110_rak_2021_11_20": "Standard Kwadrat (bureau pencil decodes 349832 -> 17 57 = м о, 353496 -> 24 13, 437756 -> 91 99, 235361 -> 14 15)",
+      "p114_115_cat12236_1921_12_14": "Distinct single-table 47-pair homophonic system (IC 3.141, identical slot ICs, strong lag-1 repulsion 4 vs 14.89, strong H1->H2 homophone drift 85->99)"
+    },
+    "known_2digit_cyrillic_tables_tested": 59,
+    "kwadrat_carry_rules_tested": 1440,
+    "kwadrat_carry_hits_ic_gt_1_30": 0
+  },
+  "cpp_sa_calibration_and_attacks": {
+    "language_model": "Base-30 Russian 4-gram LM (Dokumenty vneshnei politiki SSSR 1919-1921, smoothed orders 1-4)",
+    "positive_controls": [
+      {
+        "name": "ctrl_shared87",
+        "mode": "shared100",
+        "active_syms": 82,
+        "n_tokens": 558,
+        "restarts": 48,
+        "steps": 1500000,
+        "best_tot_per_tok": -2.6176,
+        "best_lm_per_tok": -2.2068,
+        "truth_accuracy_pct": 95.7,
+        "verdict": "SOLVED"
+      },
+      {
+        "name": "ctrl_3mono",
+        "mode": "slot300",
+        "active_syms": 83,
+        "n_tokens": 558,
+        "restarts": 48,
+        "steps": 1500000,
+        "best_tot_per_tok": -2.4667,
+        "best_lm_per_tok": -2.1203,
+        "truth_accuracy_pct": 94.98,
+        "verdict": "SOLVED"
+      },
+      {
+        "name": "ctrl_3table64",
+        "mode": "slot300",
+        "active_syms": 149,
+        "n_tokens": 558,
+        "restarts": 48,
+        "steps": 1500000,
+        "best_tot_per_tok": -2.7677,
+        "best_lm_per_tok": -2.1771,
+        "truth_accuracy_pct": 7.17,
+        "verdict": "UNICITY_BLOCKED"
+      }
+    ],
+    "cat12234_runs": [
+      {
+        "name": "shared100_fwd",
+        "active_syms": 87,
+        "restarts": 96,
+        "steps": 2000000,
+        "best_tot_per_tok": -3.2528,
+        "best_lm_per_tok": -2.775,
+        "shuf_tot_per_tok": -3.2939,
+        "rev_tot_per_tok": -3.2862,
+        "verdict": "RULED_OUT"
+      },
+      {
+        "name": "shared100_adj1.5_fwd",
+        "active_syms": 87,
+        "restarts": 96,
+        "steps": 2000000,
+        "best_tot_per_tok": -3.2534,
+        "best_lm_per_tok": -2.7114,
+        "shuf_tot_per_tok": -3.2798,
+        "verdict": "RULED_OUT"
+      },
+      {
+        "name": "half50_even_fwd",
+        "active_syms": 47,
+        "restarts": 96,
+        "steps": 2000000,
+        "best_tot_per_tok": -3.5347,
+        "best_lm_per_tok": -3.0663,
+        "shuf_tot_per_tok": -3.6033,
+        "verdict": "RULED_OUT"
+      },
+      {
+        "name": "half50_odd_fwd",
+        "active_syms": 47,
+        "restarts": 96,
+        "steps": 2000000,
+        "best_tot_per_tok": -3.5471,
+        "best_lm_per_tok": -3.1105,
+        "shuf_tot_per_tok": -3.609,
+        "verdict": "RULED_OUT"
+      },
+      {
+        "name": "slot300_couple0.0_fwd",
+        "active_syms": 192,
+        "restarts": 72,
+        "steps": 2000000,
+        "best_tot_per_tok": -2.6862,
+        "best_lm_per_tok": -2.0383,
+        "shuf_tot_per_tok": -2.7135,
+        "verdict": "UNICITY_BLOCKED"
+      },
+      {
+        "name": "slot300_couple1.5_fwd",
+        "active_syms": 192,
+        "restarts": 72,
+        "steps": 2000000,
+        "best_tot_per_tok": -2.6878,
+        "best_lm_per_tok": -2.0669,
+        "shuf_tot_per_tok": -2.736,
+        "verdict": "UNICITY_BLOCKED"
+      },
+      {
+        "name": "slot300_couple3.5_fwd",
+        "active_syms": 192,
+        "restarts": 72,
+        "steps": 2000000,
+        "best_tot_per_tok": -2.5163,
+        "best_lm_per_tok": -2.2887,
+        "shuf_tot_per_tok": -2.5808,
+        "verdict": "UNICITY_BLOCKED"
+      }
+    ]
+  }
+}

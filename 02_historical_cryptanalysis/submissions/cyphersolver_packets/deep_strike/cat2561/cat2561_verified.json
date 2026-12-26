@@ -1,0 +1,576 @@
+{
+  "catalogue_id": 2561,
+  "verdict": "DECODED",
+  "classification_note": "Substantial/near-complete decipherment (214/219 tokens = 97.7% mapped; 203/219 = 92.7% at zero DOF from ASF MAP XLVIII doc. 5). Classified honestly as DECODED rather than a noise-free 100% complete reading because 5 singleton tokens (rho, hbar_sup_b, q9_dot, y_flour, x_cross) remain unresolved (at least hbar_sup_b and q9_dot appear to be nomenclator/superscript/dotted codegroups), 2 scribal slips occur (amdata=andata, ierte=certe), and two short spans (B1_r2 'anriila' and B2_r3 '[y_flour]uiha[x_cross]oe') remain obscure.",
+  "attribution": "Google Gemini (via Google Antigravity)",
+  "license": "MIT",
+  "document": {
+    "repository": "Archivio di Stato di Firenze (ASF)",
+    "collection": "Mediceo avanti il Principato (MAP)",
+    "shelfmark": "filza XLIX, doc. 8",
+    "viewer_id": 60434,
+    "author": "Francesco Gaddi (Franciscus Gaddius)",
+    "recipient": "Lorenzo de' Medici",
+    "date_corrected": "1482-11-13",
+    "date_catalogue_error": "Nov 1485 (Barons' War) — corrected to 13 Nov 1482 (War of Ferrara, Roman Campagna)",
+    "place": "Ex felicissimis castris Sanctissime Lige prope Sanctum Laurentium in Campania",
+    "inventory_ref": "Morandini, Archivio Mediceo avanti il Principato: Inventario, vol. II, p. 484",
+    "form": "Contemporary chancery copy ('Copia'), 1 leaf (recto A0000017.ptif, verso A0000018.ptif)"
+  },
+  "parallel_key_witness": {
+    "shelfmark": "ASF MAP filza XLVIII, doc. 5",
+    "image": "A0000009.ptif",
+    "author": "Francesco Gaddi (Franciscus Gaddius)",
+    "recipient": "Lorenzo de' Medici",
+    "date": "1483-04-22",
+    "place": "Rome",
+    "inventory_ref": "Morandini, Archivio Mediceo avanti il Principato: Inventario, vol. II, p. 479",
+    "xlviii5_only_signs": {
+      "o_plain": "b",
+      "b_tt": "tt",
+      "bb_cross": "bb"
+    }
+  },
+  "archival_scans": [
+    {
+      "file": "A0000017_full.jpg",
+      "shelfmark": "ASF MAP XLIX doc. 8 (recto)",
+      "iiif_url": "https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/00100049/A0000017.ptif/full/max/0/default.jpg",
+      "bytes": 331135,
+      "sha256": "730ca0da699e2e27f7e33821b804725f62676dd1644bc6a8505702c7c60aae04"
+    },
+    {
+      "file": "xlviii_5_A009.jpg",
+      "shelfmark": "ASF MAP XLVIII doc. 5 (recto, interlinearly glossed)",
+      "iiif_url": "https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/00100048/A0000009.ptif/full/max/0/default.jpg",
+      "bytes": 405878,
+      "sha256": "017e455091948b1e7b3766b04246f55dc5924015eb10470a1b1357dc876bcb59"
+    }
+  ],
+  "prior_art_audit": {
+    "upstream_repo_status": "Open in CATALOGUE.md (row 2561); no targets/ directory; research/catalogue_2026-12-06_florence_gaddi_michelozzi/README.md identified author/date and flagged MAP XLVIII doc. 5 as a parallel but explicitly claimed no solution.",
+    "r4_hold_resolution": "CATALOGUE.md R4 hold cited Lettere di Lorenzo de' Medici Vols. VII-IX under the erroneous Nov 1485 date. Corrected to 13 Nov 1482, only Vol. VII (1482-1484, ed. M. E. Mallett, Florence: Giunti, 1998) covers the date. Web, Archive.org, Google Books, Medici Archive Project, Treccani DBI, and Morandini Vol. II sweeps found zero published transcriptions or decipherments of MAP XLIX doc. 8 or of its distinctive phrases ('tempi crudeli', 'Piero Vespucci ... capitanatico', 'terre de colonesi', 'recuporare Marino'). Caveat: Mallett Vol. VII is not digitized in full text online, so its print footnote apparatus was not inspected page-by-page; even if cited as an incoming letter, no cipher key or decipherment is known in print.",
+    "sibling_sweep_asf_map": [
+      {
+        "shelfmark": "ASF MAP XLVIII doc. 5 (A0000009.ptif, 22 Apr 1483)",
+        "result": "HIT — interlinearly glossed witness of the exact same Gaddi cipher (30 active signs transferred at zero DOF)."
+      },
+      {
+        "shelfmark": "ASF MAP XLVIII doc. 6 (A0000011-14.ptif, 23 Apr 1485, Gaddi -> Michelozzi)",
+        "result": "All clear text; no cipher."
+      },
+      {
+        "shelfmark": "ASF MAP XLVIII doc. 209 (A0000533-34.ptif, 30 Jun 1483, Gaddi -> Lorenzo, Milan)",
+        "result": "All clear text; no cipher."
+      },
+      {
+        "shelfmark": "ASF MAP XLVIII doc. 214 (A0000545-46.ptif, s.d., 'Documento cifrato')",
+        "result": "Different cipher system (numerals 31/87/14/32 and inverted-T/division signs; filed among Bernardo Rucellai Milan dispatches)."
+      },
+      {
+        "shelfmark": "ASF MAP XLIX doc. 9 / A0000020.ptif (Piero Capponi, Naples, 1482-83)",
+        "result": "Different cipher system (X, # signs; interlinearly glossed)."
+      }
+    ]
+  },
+  "token_summary": {
+    "total_tokens": 219,
+    "unique_symbols_total": 41,
+    "active_mapped_symbols": 36,
+    "zero_occurrence_entries": 0,
+    "attestation_split": {
+      "ge_2x": 30,
+      "singletons_1x": 6,
+      "singleton_symbols": [
+        "f",
+        "o_acute",
+        "b_bar",
+        "3",
+        "b_rr",
+        "h"
+      ]
+    },
+    "provenance_split": {
+      "XLVIII_5_glossed_signs": 30,
+      "XLVIII_5_glossed_tokens": 203,
+      "XLVIII_5_glossed_pct": 92.7,
+      "XLIX_8_inferred_signs": 6,
+      "XLIX_8_inferred_tokens": 11,
+      "total_mapped_tokens": 214,
+      "total_mapped_pct": 97.7,
+      "unresolved_signs": [
+        "hbar_sup_b",
+        "q9_dot",
+        "rho",
+        "x_cross",
+        "y_flour"
+      ],
+      "unresolved_tokens": 5
+    }
+  },
+  "transcription_pass_b": {
+    "B1_r1": "m rho 11 m b_bar 5 open_i 4 plus 6 gt o_slash sigma 9 th gt 5 2 open_q hbar n gt th 2 n 6 hbar_sup_b",
+    "B1_r2": "2 v m eq 2 open_q 11 v sigma open_i phi open_q phi c gt n open_q eq 11 2 th gt tau 4 v t c 4 n gt v m hbar open_q 4 q_cross pi e q gt pi o_acute s_round 2 th m",
+    "B1_r3": "9 6 q_cross open_i n q 9 4 h gt hbar gt 11 n 2 v p",
+    "B2_r1": "e 4 11 8 m 11 q_cross 6 sigma 4 v th p 2 q9_dot n gt 5 t c pi 11 p th p b_rr p t open_i v o_slash pi q_cross th gt 11 e 6 4 th q_cross th 2 11 m t c p q_cross 6 s_round m 11 3 eq gt 11",
+    "B2_r2": "n 2 th 6 n pi t 4 11 e q f gt 11 th 6 plus 4 v r_5slash 4 t 9 tau q v gt r_5slash p hbar gt r_5slash 6 11 q plus 4 v o_slash 4 v th gt 6 11 th 4 phi 6 8 4 11 th 6 gt",
+    "B2_r3": "y_flour pi open_i c gt x_cross q 4 o_slash q 5 m eq 11 4 q_cross gt"
+  },
+  "raw_mechanical_decode_zero_dof": {
+    "B1_r1": "o[rho]nonliepiaciutalaa[hbar]datadi[hbar_sup_b]",
+    "B1_r2": "aromaanriilalhadamnata[tau]erchedaro[hbar]aesutoau[o_acute]sato",
+    "B1_r3": "uisidoue[h]a[hbar]andare",
+    "B2_r1": "ten[8]onsiiertea[q9_dot]dalchuneterrecircustantietstanochesisonoman",
+    "B2_r2": "datiducento[f]antiperrecu[tau]orare[hbar]arinopercertainteli[8]entia",
+    "B2_r3": "[y_flour]uiha[x_cross]oecolomnesa"
+  },
+  "raw_mechanical_decode_full": {
+    "B1_r1": "o[rho]nonliepiaciutalaamdatadi[hbar_sup_b]",
+    "B1_r2": "aromaanriilalhadamnataperchedaromaesutoauisato",
+    "B1_r3": "uisidoueuamandare",
+    "B2_r1": "tengonsiiertea[q9_dot]dalchuneterrecircustantietstanochesisonoman",
+    "B2_r2": "datiducentofantiperrecuporaremarinopercertainteligentia",
+    "B2_r3": "[y_flour]uiha[x_cross]oecolomnesa"
+  },
+  "scribal_slips_logged": [
+    {
+      "line": "B1_r1",
+      "token_index_1based": 20,
+      "ink_symbol": "hbar",
+      "mechanical_value": "m",
+      "expected_symbol": "11",
+      "expected_value": "n",
+      "word": "amdata -> andata",
+      "explanation": "Visual crossbar error turning 11 (n) into hbar (m)."
+    },
+    {
+      "line": "B2_r1",
+      "token_index_1based": 9,
+      "ink_symbol": "sigma",
+      "mechanical_value": "i",
+      "expected_symbol": "o_slash",
+      "expected_value": "c",
+      "word": "ierte -> certe",
+      "explanation": "Possible copyist slip substituting sigma (i) for o_slash (c), dropping the diagonal cross-stroke."
+    }
+  ],
+  "normalized_cipher_reading": {
+    "block_1": "[o?] non li è piaciuta la a[n]data di [H^b] a Roma [anriila] l'ha damnata, perché da Roma è suto avisato. [clear: che per niente] vi si doveva mandare",
+    "block_2": "Tengonsi [c]erte [a?] d'alchune terre circustanti, et stano che si sono mandati ducento fanti per recuporare Marino per certa inteligentia [?uiha?oe] colomnesa."
+  },
+  "permutation_controls": {
+    "zero_dof_core_full": {
+      "n_trials": 10000,
+      "seed": 20261226,
+      "n_quadgrams": 151,
+      "observed": -10.9491,
+      "null_mean": -12.723,
+      "null_sd": 0.1782,
+      "null_best": -11.7779,
+      "z_score": 9.95,
+      "rank": 1,
+      "empirical_p": 0.0001
+    },
+    "zero_dof_core_leave_out": {
+      "n_trials": 10000,
+      "seed": 20261226,
+      "n_quadgrams": 135,
+      "observed": -11.0395,
+      "null_mean": -12.7226,
+      "null_sd": 0.1803,
+      "null_best": -11.802,
+      "z_score": 9.34,
+      "rank": 1,
+      "empirical_p": 0.0001
+    },
+    "zero_dof_core_block1_only": {
+      "n_trials": 10000,
+      "seed": 20261226,
+      "n_quadgrams": 56,
+      "observed": -11.3747,
+      "null_mean": -12.7263,
+      "null_sd": 0.255,
+      "null_best": -11.4026,
+      "z_score": 5.3,
+      "rank": 1,
+      "empirical_p": 0.0001
+    },
+    "full_key_full": {
+      "n_trials": 10000,
+      "seed": 20261226,
+      "n_quadgrams": 193,
+      "observed": -10.8852,
+      "null_mean": -12.8376,
+      "null_sd": 0.1523,
+      "null_best": -12.0779,
+      "z_score": 12.82,
+      "rank": 1,
+      "empirical_p": 0.0001
+    },
+    "full_key_leave_out": {
+      "n_trials": 10000,
+      "seed": 20261226,
+      "n_quadgrams": 173,
+      "observed": -10.9961,
+      "null_mean": -12.8375,
+      "null_sd": 0.1531,
+      "null_best": -12.1444,
+      "z_score": 12.03,
+      "rank": 1,
+      "empirical_p": 0.0001
+    }
+  },
+  "xlviii5_witnesses": [
+    {
+      "phrase": "se la electione de buoni prevarra tochera al cardinal di lisbona",
+      "tokens": 52,
+      "decoded": "silaelectionedebuonipreuarratocheraalcardinaldilisbna"
+    },
+    {
+      "phrase": "al cardinal di milano",
+      "tokens": 18,
+      "decoded": "alcardinaldimilano"
+    },
+    {
+      "phrase": "io sono stato advertito",
+      "tokens": 20,
+      "decoded": "iosonostatoaduertito"
+    },
+    {
+      "phrase": "come costoro attendono a siena habbiate",
+      "tokens": 32,
+      "decoded": "comecostoroattendonoasienahabbiate"
+    },
+    {
+      "phrase": "loro li ochi ale mani",
+      "tokens": 17,
+      "decoded": "loroliochialemani"
+    }
+  ],
+  "key_table": [
+    {
+      "symbol": "gt",
+      "plaintext": "a",
+      "provenance": "XLVIII_5_glossed",
+      "cat2561_count": 19,
+      "attestation_tier": ">=2x",
+      "xlviii5_count": 14,
+      "glyph_description": "right-pointing angle >"
+    },
+    {
+      "symbol": "2",
+      "plaintext": "a",
+      "provenance": "XLVIII_5_glossed",
+      "cat2561_count": 10,
+      "attestation_tier": ">=2x",
+      "xlviii5_count": 3,
+      "glyph_description": "numeral 2"
+    },
+    {
+      "symbol": "open_q",
+      "plaintext": "a",
+      "provenance": "XLVIII_5_glossed",
+      "cat2561_count": 5,
+      "attestation_tier": ">=2x",
+      "xlviii5_count": 4,
+      "glyph_description": "open-top cup on vertical stem"
+    },
+    {
+      "symbol": "t",
+      "plaintext": "c",
+      "provenance": "XLVIII_5_glossed",
+      "cat2561_count": 6,
+      "attestation_tier": ">=2x",
+      "xlviii5_count": 5,
+      "glyph_description": "small cross t"
+    },
+    {
+      "symbol": "o_slash",
+      "plaintext": "c",
+      "provenance": "XLVIII_5_glossed",
+      "cat2561_count": 4,
+      "attestation_tier": ">=2x",
+      "xlviii5_count": 2,
+      "glyph_description": "circle joined to diagonal cross o/"
+    },
+    {
+      "symbol": "n",
+      "plaintext": "d",
+      "provenance": "XLVIII_5_glossed",
+      "cat2561_count": 9,
+      "attestation_tier": ">=2x",
+      "xlviii5_count": 7,
+      "glyph_description": "lowercase n"
+    },
+    {
+      "symbol": "4",
+      "plaintext": "e",
+      "provenance": "XLVIII_5_glossed",
+      "cat2561_count": 17,
+      "attestation_tier": ">=2x",
+      "xlviii5_count": 8,
+      "glyph_description": "numeral 4 (crossed stem)"
+    },
+    {
+      "symbol": "p",
+      "plaintext": "e",
+      "provenance": "XLVIII_5_glossed",
+      "cat2561_count": 7,
+      "attestation_tier": ">=2x",
+      "xlviii5_count": 4,
+      "glyph_description": "lowercase p"
+    },
+    {
+      "symbol": "f",
+      "plaintext": "f",
+      "provenance": "XLIX_8_inferred",
+      "cat2561_count": 1,
+      "attestation_tier": "1x_singleton",
+      "xlviii5_count": 0,
+      "glyph_description": "curved stem with crossbar f"
+    },
+    {
+      "symbol": "8",
+      "plaintext": "g",
+      "provenance": "XLIX_8_inferred",
+      "cat2561_count": 2,
+      "attestation_tier": ">=2x",
+      "xlviii5_count": 0,
+      "glyph_description": "numeral 8"
+    },
+    {
+      "symbol": "c",
+      "plaintext": "h",
+      "provenance": "XLVIII_5_glossed",
+      "cat2561_count": 5,
+      "attestation_tier": ">=2x",
+      "xlviii5_count": 3,
+      "glyph_description": "open-right crescent c"
+    },
+    {
+      "symbol": "6",
+      "plaintext": "i",
+      "provenance": "XLVIII_5_glossed",
+      "cat2561_count": 12,
+      "attestation_tier": ">=2x",
+      "xlviii5_count": 10,
+      "glyph_description": "numeral 6 (curved top, closed loop)"
+    },
+    {
+      "symbol": "sigma",
+      "plaintext": "i",
+      "provenance": "XLVIII_5_glossed",
+      "cat2561_count": 3,
+      "attestation_tier": ">=2x",
+      "xlviii5_count": 5,
+      "glyph_description": "circle with long top-right bar"
+    },
+    {
+      "symbol": "open_i",
+      "plaintext": "i",
+      "provenance": "XLVIII_5_glossed",
+      "cat2561_count": 5,
+      "attestation_tier": ">=2x",
+      "xlviii5_count": 1,
+      "glyph_description": "open-left rounded crescent"
+    },
+    {
+      "symbol": "o_acute",
+      "plaintext": "i",
+      "provenance": "XLIX_8_inferred",
+      "cat2561_count": 1,
+      "attestation_tier": "1x_singleton",
+      "xlviii5_count": 0,
+      "glyph_description": "small loop with acute tick above"
+    },
+    {
+      "symbol": "5",
+      "plaintext": "l",
+      "provenance": "XLVIII_5_glossed",
+      "cat2561_count": 4,
+      "attestation_tier": ">=2x",
+      "xlviii5_count": 8,
+      "glyph_description": "numeral 5 / tall S-curve"
+    },
+    {
+      "symbol": "phi",
+      "plaintext": "l",
+      "provenance": "XLVIII_5_glossed",
+      "cat2561_count": 3,
+      "attestation_tier": ">=2x",
+      "xlviii5_count": 3,
+      "glyph_description": "circle bisected vertically (phi)"
+    },
+    {
+      "symbol": "eq",
+      "plaintext": "m",
+      "provenance": "XLVIII_5_glossed",
+      "cat2561_count": 4,
+      "attestation_tier": ">=2x",
+      "xlviii5_count": 3,
+      "glyph_description": "double horizontal bar ="
+    },
+    {
+      "symbol": "hbar",
+      "plaintext": "m",
+      "provenance": "XLIX_8_inferred",
+      "cat2561_count": 4,
+      "attestation_tier": ">=2x",
+      "xlviii5_count": 0,
+      "glyph_description": "double vertical bars with crossbar H"
+    },
+    {
+      "symbol": "11",
+      "plaintext": "n",
+      "provenance": "XLVIII_5_glossed",
+      "cat2561_count": 17,
+      "attestation_tier": ">=2x",
+      "xlviii5_count": 7,
+      "glyph_description": "double vertical stroke 11"
+    },
+    {
+      "symbol": "b_bar",
+      "plaintext": "n",
+      "provenance": "XLVIII_5_glossed",
+      "cat2561_count": 1,
+      "attestation_tier": "1x_singleton",
+      "xlviii5_count": 4,
+      "glyph_description": "vertical stem + loop + right bar"
+    },
+    {
+      "symbol": "m",
+      "plaintext": "o",
+      "provenance": "XLVIII_5_glossed",
+      "cat2561_count": 9,
+      "attestation_tier": ">=2x",
+      "xlviii5_count": 9,
+      "glyph_description": "lowercase m"
+    },
+    {
+      "symbol": "3",
+      "plaintext": "o",
+      "provenance": "XLVIII_5_glossed",
+      "cat2561_count": 1,
+      "attestation_tier": "1x_singleton",
+      "xlviii5_count": 8,
+      "glyph_description": "numeral 3"
+    },
+    {
+      "symbol": "q",
+      "plaintext": "o",
+      "provenance": "XLVIII_5_glossed",
+      "cat2561_count": 7,
+      "attestation_tier": ">=2x",
+      "xlviii5_count": 1,
+      "glyph_description": "closed-loop q (plain vertical stem)"
+    },
+    {
+      "symbol": "plus",
+      "plaintext": "p",
+      "provenance": "XLVIII_5_glossed",
+      "cat2561_count": 3,
+      "attestation_tier": ">=2x",
+      "xlviii5_count": 1,
+      "glyph_description": "upright cross +"
+    },
+    {
+      "symbol": "tau",
+      "plaintext": "p",
+      "provenance": "XLIX_8_inferred",
+      "cat2561_count": 2,
+      "attestation_tier": ">=2x",
+      "xlviii5_count": 0,
+      "glyph_description": "capital tau T"
+    },
+    {
+      "symbol": "v",
+      "plaintext": "r",
+      "provenance": "XLVIII_5_glossed",
+      "cat2561_count": 11,
+      "attestation_tier": ">=2x",
+      "xlviii5_count": 6,
+      "glyph_description": "lowercase v"
+    },
+    {
+      "symbol": "r_5slash",
+      "plaintext": "r",
+      "provenance": "XLVIII_5_glossed",
+      "cat2561_count": 3,
+      "attestation_tier": ">=2x",
+      "xlviii5_count": 1,
+      "glyph_description": "5 followed by diagonal slash (5/)"
+    },
+    {
+      "symbol": "b_rr",
+      "plaintext": "rr",
+      "provenance": "XLVIII_5_glossed",
+      "cat2561_count": 1,
+      "attestation_tier": "1x_singleton",
+      "xlviii5_count": 1,
+      "glyph_description": "tall double-curved loop B_r"
+    },
+    {
+      "symbol": "q_cross",
+      "plaintext": "s",
+      "provenance": "XLVIII_5_glossed",
+      "cat2561_count": 7,
+      "attestation_tier": ">=2x",
+      "xlviii5_count": 4,
+      "glyph_description": "q with horizontal crossbar on tail"
+    },
+    {
+      "symbol": "s_round",
+      "plaintext": "s",
+      "provenance": "XLVIII_5_glossed",
+      "cat2561_count": 2,
+      "attestation_tier": ">=2x",
+      "xlviii5_count": 2,
+      "glyph_description": "rounded tailed loop (delta-like)"
+    },
+    {
+      "symbol": "th",
+      "plaintext": "t",
+      "provenance": "XLVIII_5_glossed",
+      "cat2561_count": 14,
+      "attestation_tier": ">=2x",
+      "xlviii5_count": 5,
+      "glyph_description": "circle/cup with interior dot (theta)"
+    },
+    {
+      "symbol": "e",
+      "plaintext": "t",
+      "provenance": "XLVIII_5_glossed",
+      "cat2561_count": 4,
+      "attestation_tier": ">=2x",
+      "xlviii5_count": 3,
+      "glyph_description": "curled e-shape"
+    },
+    {
+      "symbol": "pi",
+      "plaintext": "u",
+      "provenance": "XLVIII_5_glossed",
+      "cat2561_count": 6,
+      "attestation_tier": ">=2x",
+      "xlviii5_count": 2,
+      "glyph_description": "Greek pi (u/v)"
+    },
+    {
+      "symbol": "9",
+      "plaintext": "u",
+      "provenance": "XLVIII_5_glossed",
+      "cat2561_count": 4,
+      "attestation_tier": ">=2x",
+      "xlviii5_count": 1,
+      "glyph_description": "left-hooked descender 9 (u/v)"
+    },
+    {
+      "symbol": "h",
+      "plaintext": "u",
+      "provenance": "XLIX_8_inferred",
+      "cat2561_count": 1,
+      "attestation_tier": "1x_singleton",
+      "xlviii5_count": 0,
+      "glyph_description": "lowercase h (u/v)"
+    }
+  ]
+}
