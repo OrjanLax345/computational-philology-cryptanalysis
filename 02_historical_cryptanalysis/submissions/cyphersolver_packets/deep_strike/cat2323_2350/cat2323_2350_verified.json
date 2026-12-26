@@ -1,0 +1,1251 @@
+{
+  "catalogue_ids": [
+    2323,
+    2350
+  ],
+  "target": "targets/rucellai1482 (ASF MAP LXXII 196, 200, 202, 206, 211)",
+  "key_version": "K_HP_v3",
+  "key_stats": {
+    "active_entries": 48,
+    "clear_witness_provenance": 45,
+    "bare_corpus_provenance": 3,
+    "bare_only_tokens": [
+      "F",
+      "O",
+      "RR"
+    ],
+    "total_corpus_ge2": 48,
+    "total_corpus_singletons": 0,
+    "bare_corpus_ge2": 45,
+    "bare_corpus_singletons": 3,
+    "bare_corpus_singleton_tokens": [
+      "C",
+      "PP",
+      "SS"
+    ],
+    "zero_occurrence_entries": 0,
+    "pair_hacks": 0,
+    "context_rules": 0
+  },
+  "clear_witness_benchmarks": {
+    "MAP_LXXII_201": {
+      "ref_letters": 149,
+      "edit_distance": 0,
+      "agreement": 1.0
+    },
+    "MAP_LXXII_204_205": {
+      "ref_letters": 358,
+      "edit_distance": 8,
+      "agreement": 0.9777
+    },
+    "MAP_LXXII_207_208": {
+      "ref_letters": 522,
+      "edit_distance": 21,
+      "agreement": 0.9598
+    }
+  },
+  "bare_documents": {
+    "211": {
+      "catalogue_id": 2323,
+      "shelfmark": "ASF MAP LXXII, doc. 211 (image ids 79616 r, 79617 v)",
+      "date": "3 June 1482 (verso endorsement: '.1482. / da Bernardo rucellaj / adi .iij. di giugno.')",
+      "token_count": 292,
+      "clear_only_0dof": {
+        "decoded_letters": 270,
+        "lex4_coverage": 0.8296,
+        "quad_real": -6.5089,
+        "quad_shuf_mean": -8.9138,
+        "quad_shuf_sd": 0.1003,
+        "quad_shuf_max": -8.358,
+        "z_score": 23.99,
+        "exceed_count": 0,
+        "n_trials": 10000,
+        "p_value_upper": 9.999000099990002e-05
+      },
+      "full_v3": {
+        "decoded_letters": 286,
+        "lex4_coverage": 0.8427,
+        "quad_real": -6.4082,
+        "quad_shuf_mean": -8.7178,
+        "quad_shuf_sd": 0.0996,
+        "quad_shuf_max": -8.2286,
+        "z_score": 23.19,
+        "exceed_count": 0,
+        "n_trials": 10000,
+        "p_value_upper": 9.999000099990002e-05
+      },
+      "raw_runs": [
+        {
+          "line": "L00a",
+          "tokens": "oP V 7 y oa P L X g f G = rP Q d h 7 X g V",
+          "raw_decode_0dof": "emapareconpendere",
+          "raw_decode_full": "emapareconpendere"
+        },
+        {
+          "line": "L00b",
+          "tokens": "D t Q n d oo",
+          "raw_decode_0dof": "segni",
+          "raw_decode_full": "segni"
+        },
+        {
+          "line": "L00c",
+          "tokens": "HP y Q gP a T 9",
+          "raw_decode_0dof": "meglo",
+          "raw_decode_full": "meglo"
+        },
+        {
+          "line": "L01a",
+          "tokens": "d G c 6 X 7 1F",
+          "raw_decode_0dof": "notare",
+          "raw_decode_full": "notare"
+        },
+        {
+          "line": "L01b",
+          "tokens": "Lo S f X oo 1 Q X 7 Lo J",
+          "raw_decode_0dof": "chescriuereche",
+          "raw_decode_full": "chescriuereche"
+        },
+        {
+          "line": "L01c",
+          "tokens": "V t % c b f G = S f oo b 9",
+          "raw_decode_0dof": "suticonscii",
+          "raw_decode_full": "suticonscii"
+        },
+        {
+          "line": "L02a",
+          "tokens": "h b s 1 oa d c T 6 m L TT G O D",
+          "raw_decode_0dof": "diquantoafatto?",
+          "raw_decode_full": "diquantoafattoSignori"
+        },
+        {
+          "line": "L02b",
+          "tokens": "oP h b 6 rP T = f b oa X 7 9 s % g t c L V",
+          "raw_decode_0dof": "diaponciarequesta",
+          "raw_decode_full": "diaponciarequesta"
+        },
+        {
+          "line": "L03a",
+          "tokens": "oP rP Q X",
+          "raw_decode_0dof": "per",
+          "raw_decode_full": "per"
+        },
+        {
+          "line": "L03b",
+          "tokens": "J V a 7 TT g X Q P 6 X 7 Lo L X gP 1 oo S f Q 9",
+          "raw_decode_0dof": "lettereparechearguisce",
+          "raw_decode_full": "lettereparechearguisce"
+        },
+        {
+          "line": "L04a",
+          "tokens": "HP V rP G f T Lo",
+          "raw_decode_0dof": "pocoche",
+          "raw_decode_full": "pocoche"
+        },
+        {
+          "line": "L05a",
+          "tokens": "1F Lo P X 7 S 1 rP G t c T",
+          "raw_decode_0dof": "chepresuposto",
+          "raw_decode_full": "chepresuposto"
+        },
+        {
+          "line": "L05b",
+          "tokens": "h oa a f L = c G d T t c X G V",
+          "raw_decode_0dof": "dalcantonostro",
+          "raw_decode_full": "dalcantonostro"
+        },
+        {
+          "line": "L06a",
+          "tokens": "oP 6 n X L c % m b f oa X S b f G d s 1 7 t c oo O V",
+          "raw_decode_0dof": "agratuficarsiconquesti?",
+          "raw_decode_full": "agratuficarsiconquestiSignori"
+        },
+        {
+          "line": "L06b",
+          "tokens": "1F f G = P b 6 f 7 X 7 9",
+          "raw_decode_0dof": "conpiacere",
+          "raw_decode_full": "conpiacere"
+        },
+        {
+          "line": "L07a",
+          "tokens": "J L s 1 g t c 6 oo y rP X 7 S oa D h b F HP",
+          "raw_decode_0dof": "aquestaimpresadi?",
+          "raw_decode_full": "aquestaimpresadi"
+        },
+        {
+          "line": "L07b",
+          "tokens": "oP 7 SS g X Q oo d 7 RR G X 7",
+          "raw_decode_0dof": "essereine?ore",
+          "raw_decode_full": "essereinerrore"
+        },
+        {
+          "line": "L08a",
+          "tokens": "J P 1 X 7 G % T a 1 c G h b X c oo h oo d [del:b] 6 G rP oa X 7 X g",
+          "raw_decode_0dof": "pureouolutodirtidinaoparere",
+          "raw_decode_full": "pureouolutodirtidinaoparere"
+        },
+        {
+          "line": "L09a",
+          "tokens": "oP f G = c Q f T b d G rP b = b [del:=] T = Q h oo c X G PP T t G S P g TT T t G 9",
+          "raw_decode_0dof": "contecoinopinioneditropposospettoso",
+          "raw_decode_full": "contecoinopinioneditropposospettoso"
+        }
+      ]
+    },
+    "206": {
+      "catalogue_id": 2350,
+      "shelfmark": "ASF MAP LXXII, doc. 206 (image ids 79606 r, 79607 v)",
+      "date": "4 September 1482 (verso endorsement: '1482 / Da bernardo rucellaj ... / adi 4 di sette[m]bre.')",
+      "token_count": 213,
+      "clear_only_0dof": {
+        "decoded_letters": 197,
+        "lex4_coverage": 0.7157,
+        "quad_real": -7.269,
+        "quad_shuf_mean": -8.9196,
+        "quad_shuf_sd": 0.1021,
+        "quad_shuf_max": -8.2884,
+        "z_score": 16.17,
+        "exceed_count": 0,
+        "n_trials": 10000,
+        "p_value_upper": 9.999000099990002e-05
+      },
+      "full_v3": {
+        "decoded_letters": 201,
+        "lex4_coverage": 0.7612,
+        "quad_real": -7.0272,
+        "quad_shuf_mean": -8.9149,
+        "quad_shuf_sd": 0.1039,
+        "quad_shuf_max": -8.2752,
+        "z_score": 18.16,
+        "exceed_count": 0,
+        "n_trials": 10000,
+        "p_value_upper": 9.999000099990002e-05
+      },
+      "raw_runs": [
+        {
+          "line": "L00a",
+          "tokens": "oP h 6 n oo 7 = G 1 6 d T = t b m L P g X = G d V 1F",
+          "raw_decode_0dof": "dagienouanonsifapernon",
+          "raw_decode_full": "dagienouanonsifapernon"
+        },
+        {
+          "line": "L01a",
+          "tokens": "J D HP Q a c 7 X oa b n T 9 V",
+          "raw_decode_0dof": "elteraigo",
+          "raw_decode_full": "elteraigo"
+        },
+        {
+          "line": "L01b",
+          "tokens": "h g 9 a c Q V S G X 9 T Lo",
+          "raw_decode_0dof": "deltesoroche",
+          "raw_decode_full": "deltesoroche"
+        },
+        {
+          "line": "L02a",
+          "tokens": "y % t f 6 L h oo X 7 Lo = G d oa 1 7 t oa L d G rP b 1 d Q Lo = T d",
+          "raw_decode_0dof": "muscaadirechenonauesaanopiunechenon",
+          "raw_decode_full": "muscaadirechenonauesaanopiunechenon"
+        },
+        {
+          "line": "L03a",
+          "tokens": "9 1F rP 7 X a G X T X Q P 1 c oa o b G = g V",
+          "raw_decode_0dof": "perlororeputazione",
+          "raw_decode_full": "perlororeputazione"
+        },
+        {
+          "line": "L04a",
+          "tokens": "HP 9 oP a 6 a 7 = c Q o L h g LL 7 n Q d c b h oo y G = m 7 RR L c T",
+          "raw_decode_0dof": "lalentezadellegentidimonfe?ato",
+          "raw_decode_full": "lalentezadellegentidimonferrato"
+        },
+        {
+          "line": "L05a",
+          "tokens": "f q G t c T X G S T = G y 6 a 7 f q G d c Q d c b 1F D J",
+          "raw_decode_0dof": "chostorosonomalechontenti",
+          "raw_decode_full": "chostorosonomalechontenti"
+        },
+        {
+          "line": "L06a",
+          "tokens": "V J 9 B t b c oo Q = g d 6 a 7 S L c G t m oa TT G h 7 a S = 7 LL g f q T S Q h b m g RR L X 7 t Q V 1F",
+          "raw_decode_0dof": "S.Lositienenalesatosfattodelsnellechosedife?arese",
+          "raw_decode_full": "S.Lositienenalesatosfattodelsnellechosediferrarese"
+        }
+      ]
+    },
+    "202": {
+      "catalogue_id": 2350,
+      "shelfmark": "ASF MAP LXXII, doc. 202 (image ids 79598 r, 79599 v)",
+      "date": "11 July 1482 (verso endorsement: '1482 / Da Milano da Bernardo rucellaj / adi .xj. di luglio / Rta adi 17 detto')",
+      "token_count": 159,
+      "clear_only_0dof": {
+        "decoded_letters": 128,
+        "lex4_coverage": 0.6797,
+        "quad_real": -6.6878,
+        "quad_shuf_mean": -8.964,
+        "quad_shuf_sd": 0.1078,
+        "quad_shuf_max": -8.1444,
+        "z_score": 21.12,
+        "exceed_count": 0,
+        "n_trials": 10000,
+        "p_value_upper": 9.999000099990002e-05
+      },
+      "full_v3": {
+        "decoded_letters": 134,
+        "lex4_coverage": 0.7836,
+        "quad_real": -6.3318,
+        "quad_shuf_mean": -8.951,
+        "quad_shuf_sd": 0.1103,
+        "quad_shuf_max": -8.1969,
+        "z_score": 23.75,
+        "exceed_count": 0,
+        "n_trials": 10000,
+        "p_value_upper": 9.999000099990002e-05
+      },
+      "raw_runs": [
+        {
+          "line": "L00a",
+          "tokens": "V y G = m 7 RR 6 c T 9",
+          "raw_decode_0dof": "monfe?ato",
+          "raw_decode_full": "monferrato"
+        },
+        {
+          "line": "L00b",
+          "tokens": "J f L d f Q LL b 7 X g",
+          "raw_decode_0dof": "cancelliere",
+          "raw_decode_full": "cancelliere"
+        },
+        {
+          "line": "L01a",
+          "tokens": "D h oo f = t c T X G 1F",
+          "raw_decode_0dof": "dicnstoro",
+          "raw_decode_full": "dicnstoro"
+        },
+        {
+          "line": "L03a",
+          "tokens": "D V B 1F 9",
+          "raw_decode_0dof": "S.Lo",
+          "raw_decode_full": "S.Lo"
+        },
+        {
+          "line": "L05a",
+          "tokens": "V f G S c T X = J",
+          "raw_decode_0dof": "costorn",
+          "raw_decode_full": "costorn"
+        },
+        {
+          "line": "L05b",
+          "tokens": "a L P X 7 t c 6 d oo",
+          "raw_decode_0dof": "laprestani",
+          "raw_decode_full": "laprestani"
+        },
+        {
+          "line": "L06a",
+          "tokens": "h b h oo G",
+          "raw_decode_0dof": "didio",
+          "raw_decode_full": "didio"
+        },
+        {
+          "line": "L06b",
+          "tokens": "f T = c g d c b",
+          "raw_decode_0dof": "contenti",
+          "raw_decode_full": "contenti"
+        },
+        {
+          "line": "L07a",
+          "tokens": "B oP D V 9 1F Q c S rP b 6 = L n T G c 6 a 7 d c oo V",
+          "raw_decode_0dof": "S.Loetspianagootalenti",
+          "raw_decode_full": "S.Loetspianagootalenti"
+        },
+        {
+          "line": "L08a",
+          "tokens": "9 oP y G = m Q RR L c G",
+          "raw_decode_0dof": "monfe?ato",
+          "raw_decode_full": "monferrato"
+        },
+        {
+          "line": "L09a",
+          "tokens": "V B HP J 9",
+          "raw_decode_0dof": "S.Lo",
+          "raw_decode_full": "S.Lo"
+        },
+        {
+          "line": "L09b",
+          "tokens": "X 6 h 1 RR 7 V 9",
+          "raw_decode_0dof": "radu?e",
+          "raw_decode_full": "radurre"
+        },
+        {
+          "line": "L10a",
+          "tokens": "9 6 G t rP g TT Q oo",
+          "raw_decode_0dof": "aospettei",
+          "raw_decode_full": "aospettei"
+        },
+        {
+          "line": "L10b",
+          "tokens": "HP 9 J X 7 q m X V 6 = f b oa",
+          "raw_decode_0dof": "rehfrancia",
+          "raw_decode_full": "rehfrancia"
+        },
+        {
+          "line": "L12a",
+          "tokens": "J S 9 1F 6 t f oa d oo T 9",
+          "raw_decode_0dof": "sascanio",
+          "raw_decode_full": "sascanio"
+        },
+        {
+          "line": "L12b",
+          "tokens": "B V oP 1F HP",
+          "raw_decode_0dof": "S.Lo",
+          "raw_decode_full": "S.Lo"
+        }
+      ]
+    },
+    "200": {
+      "catalogue_id": 2350,
+      "shelfmark": "ASF MAP LXXII, doc. 200 (image ids 79594 r, 79595 v)",
+      "date": "19 July 1482 (verso endorsement: '.1482. / da Bernardo rucellaj / adi .19. di luglio. / Rta adi detto')",
+      "token_count": 186,
+      "clear_only_0dof": {
+        "decoded_letters": 172,
+        "lex4_coverage": 0.7849,
+        "quad_real": -7.1016,
+        "quad_shuf_mean": -8.9087,
+        "quad_shuf_sd": 0.0995,
+        "quad_shuf_max": -8.3353,
+        "z_score": 18.17,
+        "exceed_count": 0,
+        "n_trials": 10000,
+        "p_value_upper": 9.999000099990002e-05
+      },
+      "full_v3": {
+        "decoded_letters": 174,
+        "lex4_coverage": 0.8046,
+        "quad_real": -6.9651,
+        "quad_shuf_mean": -8.9063,
+        "quad_shuf_sd": 0.0997,
+        "quad_shuf_max": -8.3434,
+        "z_score": 19.47,
+        "exceed_count": 0,
+        "n_trials": 10000,
+        "p_value_upper": 9.999000099990002e-05
+      },
+      "raw_runs": [
+        {
+          "line": "L00a",
+          "tokens": "V a 1 b n oo q % G y T h 7 a h 1 f 6 h b f L a oa e X oo 6",
+          "raw_decode_0dof": "luigihuomodelducadicalabria",
+          "raw_decode_full": "luigihuomodelducadicalabria"
+        },
+        {
+          "line": "L01a",
+          "tokens": "J % g = 1 c G P Q X 6 a c X L",
+          "raw_decode_0dof": "uenutoperaltra",
+          "raw_decode_full": "uenutoperaltra"
+        },
+        {
+          "line": "L01b",
+          "tokens": "Lo s 1 7 LL oa",
+          "raw_decode_0dof": "chequella",
+          "raw_decode_full": "chequella"
+        },
+        {
+          "line": "L02a",
+          "tokens": "h b y G = S oo gP d T X 7 L t f 6 = b G",
+          "raw_decode_0dof": "dimonsignoreascanio",
+          "raw_decode_full": "dimonsignoreascanio"
+        },
+        {
+          "line": "L02b",
+          "tokens": "HP 9 t oo y G = 7 n 1 Q RR b 7 X T V",
+          "raw_decode_0dof": "simonegue?iero",
+          "raw_decode_full": "simoneguerriero"
+        },
+        {
+          "line": "L03a",
+          "tokens": "V Lo a % b n oo",
+          "raw_decode_0dof": "cheluigi",
+          "raw_decode_full": "cheluigi"
+        },
+        {
+          "line": "L03b",
+          "tokens": "B V J 9 V",
+          "raw_decode_0dof": "S.Lo",
+          "raw_decode_full": "S.Lo"
+        },
+        {
+          "line": "L04a",
+          "tokens": "D V Lo h 1 f 6 h b f L a oa e X b 6",
+          "raw_decode_0dof": "cheducadicalabria",
+          "raw_decode_full": "cheducadicalabria"
+        },
+        {
+          "line": "L04b",
+          "tokens": "S G X L",
+          "raw_decode_0dof": "sora",
+          "raw_decode_full": "sora"
+        },
+        {
+          "line": "L05a",
+          "tokens": "V 9 s % 7 t c T a 1 oo gP b",
+          "raw_decode_0dof": "questoluigi",
+          "raw_decode_full": "questoluigi"
+        },
+        {
+          "line": "L06a",
+          "tokens": "rP 7 X a G 6 rP T X d G f T a e",
+          "raw_decode_0dof": "perloapornocolb",
+          "raw_decode_full": "perloapornocolb"
+        },
+        {
+          "line": "L07a",
+          "tokens": "oP V J 9 HP",
+          "raw_decode_0dof": "",
+          "raw_decode_full": ""
+        },
+        {
+          "line": "L07b",
+          "tokens": "t 7 = G d P g X m T X o 6 T rP 7 X",
+          "raw_decode_0dof": "senonperforzaoper",
+          "raw_decode_full": "senonperforzaoper"
+        },
+        {
+          "line": "L08a",
+          "tokens": "V Q d HP",
+          "raw_decode_0dof": "en",
+          "raw_decode_full": "en"
+        },
+        {
+          "line": "L09a",
+          "tokens": "B V oP D 9",
+          "raw_decode_0dof": "S.Lo",
+          "raw_decode_full": "S.Lo"
+        },
+        {
+          "line": "L11a",
+          "tokens": "f 6 t c 7 LL 1 rP %",
+          "raw_decode_0dof": "castellupu",
+          "raw_decode_full": "castellupu"
+        }
+      ]
+    },
+    "196": {
+      "catalogue_id": 2350,
+      "shelfmark": "ASF MAP LXXII, doc. 196 (image ids 79582 r, 79583 v)",
+      "date": "3 July 1482 (verso endorsement: '1482 / Da Milano / adi .iij. di luglio / Rta adi viij detto')",
+      "token_count": 350,
+      "clear_only_0dof": {
+        "decoded_letters": 328,
+        "lex4_coverage": 0.7104,
+        "quad_real": -7.0162,
+        "quad_shuf_mean": -8.9537,
+        "quad_shuf_sd": 0.0749,
+        "quad_shuf_max": -8.4633,
+        "z_score": 25.88,
+        "exceed_count": 0,
+        "n_trials": 10000,
+        "p_value_upper": 9.999000099990002e-05
+      },
+      "full_v3": {
+        "decoded_letters": 337,
+        "lex4_coverage": 0.7329,
+        "quad_real": -6.8962,
+        "quad_shuf_mean": -8.869,
+        "quad_shuf_sd": 0.0743,
+        "quad_shuf_max": -8.3722,
+        "z_score": 26.55,
+        "exceed_count": 0,
+        "n_trials": 10000,
+        "p_value_upper": 9.999000099990002e-05
+      },
+      "raw_runs": [
+        {
+          "line": "L00a",
+          "tokens": "f G t c T X G V 6 =",
+          "raw_decode_0dof": "costoroan",
+          "raw_decode_full": "costoroan"
+        },
+        {
+          "line": "L00b",
+          "tokens": "D f 6 S G h oo L t f oa d b T V",
+          "raw_decode_0dof": "casodiascanio",
+          "raw_decode_full": "casodiascanio"
+        },
+        {
+          "line": "L01a",
+          "tokens": "a g f T d h oo o b G = 7 t 1 Q V",
+          "raw_decode_0dof": "lecondizionesue",
+          "raw_decode_full": "lecondizionesue"
+        },
+        {
+          "line": "L02a",
+          "tokens": "D a 7 f G = h b c oo T d g h Q a B V",
+          "raw_decode_0dof": "leconditionedelS.Lo",
+          "raw_decode_full": "leconditionedelS.Lo"
+        },
+        {
+          "line": "L03a",
+          "tokens": "HP h 6 n X 6 d h 7 L = oo y T 9",
+          "raw_decode_0dof": "dagrandeanimo",
+          "raw_decode_full": "dagrandeanimo"
+        },
+        {
+          "line": "L03b",
+          "tokens": "S a d P 7 c C P",
+          "raw_decode_0dof": "slnpetxp",
+          "raw_decode_full": "slnpetxp"
+        },
+        {
+          "line": "L04a",
+          "tokens": "oa S f 6 = oo G m % f T = m b d L c G HP",
+          "raw_decode_0dof": "ascaniofuconfinato",
+          "raw_decode_full": "ascaniofuconfinato"
+        },
+        {
+          "line": "L05a",
+          "tokens": "J n q b e 7 LL oo = b V 9",
+          "raw_decode_0dof": "ghibellini",
+          "raw_decode_full": "ghibellini"
+        },
+        {
+          "line": "L05b",
+          "tokens": "Q f T d m b = oo t b G",
+          "raw_decode_0dof": "econfinisio",
+          "raw_decode_full": "econfinisio"
+        },
+        {
+          "line": "L07a",
+          "tokens": "V f q Q a 1 b s 1 6 = h T S X L oa f 6 t c 7 a d % G 1 T V",
+          "raw_decode_0dof": "cheluiquandosraacastelnuouo",
+          "raw_decode_full": "cheluiquandosraacastelnuouo"
+        },
+        {
+          "line": "L08a",
+          "tokens": "f G = 9 rP 7 X b d c X G h 1 X a oo = P oa % b L 6 f q Q V J",
+          "raw_decode_0dof": "conperintrodurlinpauiaache",
+          "raw_decode_full": "conperintrodurlinpauiaache"
+        },
+        {
+          "line": "L09a",
+          "tokens": "% oa d T g a f G = c 7 n oo G 1 6 HP b e T a G gP = d b 6 Q a y 6 X f q 7 S h oo y G d m g",
+          "raw_decode_0dof": "uanoelcontegiouaibolognniaelmarchesdimonfe",
+          "raw_decode_full": "uanoelcontegiouaibolognniaelmarchesdimonfe"
+        },
+        {
+          "line": "L10a",
+          "tokens": "RR L c T V",
+          "raw_decode_0dof": "?ato",
+          "raw_decode_full": "rrato"
+        },
+        {
+          "line": "L10b",
+          "tokens": "h g d c X G Q h b",
+          "raw_decode_0dof": "dentroedi",
+          "raw_decode_full": "dentroedi"
+        },
+        {
+          "line": "L11a",
+          "tokens": "m % G X 6",
+          "raw_decode_0dof": "fuora",
+          "raw_decode_full": "fuora"
+        },
+        {
+          "line": "L12a",
+          "tokens": "J V f G = L t f q oa d b T F gP g = G 1 6 O",
+          "raw_decode_0dof": "conaschanio?genoua?",
+          "raw_decode_full": "conaschaniogenouaSignori"
+        },
+        {
+          "line": "L13a",
+          "tokens": "y T X e G h b % 7 c c oo f q T Lo",
+          "raw_decode_0dof": "morbodiuettichoche",
+          "raw_decode_full": "morbodiuettichoche"
+        },
+        {
+          "line": "L13b",
+          "tokens": "rP X Q t % P G d 7 V",
+          "raw_decode_0dof": "presupone",
+          "raw_decode_full": "presupone"
+        },
+        {
+          "line": "L14a",
+          "tokens": "J h 1 e oo c 6 y G = T d f oa o [unk:A] oo",
+          "raw_decode_0dof": "dubitamononcaz?i",
+          "raw_decode_full": "dubitamononcaz?i"
+        },
+        {
+          "line": "L14b",
+          "tokens": "h L X 6 X g",
+          "raw_decode_0dof": "darare",
+          "raw_decode_full": "darare"
+        },
+        {
+          "line": "L15a",
+          "tokens": "V Lo m X b a g 7 c 1 rP Q = S b L c S h g X d",
+          "raw_decode_0dof": "chefrileetupensiatsdern",
+          "raw_decode_full": "chefrileetupensiatsdern"
+        },
+        {
+          "line": "L16a",
+          "tokens": "y Q h oo 6 e % G = T X L 7 J",
+          "raw_decode_0dof": "mediabuonorae",
+          "raw_decode_full": "mediabuonorae"
+        }
+      ]
+    }
+  },
+  "pooled_bare_5docs": {
+    "clear_only_0dof": {
+      "decoded_letters": 1095,
+      "lex4_coverage": 0.7507,
+      "quad_real": -6.9265,
+      "quad_shuf_mean": -8.9324,
+      "quad_shuf_sd": 0.0613,
+      "quad_shuf_max": -8.6127,
+      "z_score": 32.73,
+      "exceed_count": 0,
+      "n_trials": 10000,
+      "p_value_upper": 9.999000099990002e-05
+    },
+    "full_v3": {
+      "decoded_letters": 1132,
+      "lex4_coverage": 0.7827,
+      "quad_real": -6.7564,
+      "quad_shuf_mean": -8.8555,
+      "quad_shuf_sd": 0.0622,
+      "quad_shuf_max": -8.5188,
+      "z_score": 33.73,
+      "exceed_count": 0,
+      "n_trials": 10000,
+      "p_value_upper": 9.999000099990002e-05
+    }
+  },
+  "attestation_table": [
+    {
+      "sign": "%",
+      "value": "u",
+      "kind": "letter",
+      "provenance": "clear",
+      "clear_count": 13,
+      "bare_count": 18,
+      "total_count": 31,
+      "bare_ink_shape": "looped x / % (u/v)",
+      "note": "201, 204/205, 207/208"
+    },
+    {
+      "sign": "1",
+      "value": "u",
+      "kind": "letter",
+      "provenance": "clear",
+      "clear_count": 26,
+      "bare_count": 30,
+      "total_count": 56,
+      "bare_ink_shape": "single short vertical stroke (u/v)",
+      "note": "201, 204/205, 207/208"
+    },
+    {
+      "sign": "1F",
+      "value": "",
+      "kind": "null",
+      "provenance": "clear",
+      "clear_count": 12,
+      "bare_count": 12,
+      "total_count": 24,
+      "bare_ink_shape": "1 + barred circle phi",
+      "note": "201, 204/205, 207/208"
+    },
+    {
+      "sign": "6",
+      "value": "a",
+      "kind": "letter",
+      "provenance": "clear",
+      "clear_count": 35,
+      "bare_count": 47,
+      "total_count": 82,
+      "bare_ink_shape": "curved-top b / figure-6",
+      "note": "201, 204/205, 207/208"
+    },
+    {
+      "sign": "7",
+      "value": "e",
+      "kind": "letter",
+      "provenance": "clear",
+      "clear_count": 57,
+      "bare_count": 59,
+      "total_count": 116,
+      "bare_ink_shape": "right-pointing chevron > / 7",
+      "note": "201, 204/205, 207/208"
+    },
+    {
+      "sign": "9",
+      "value": "",
+      "kind": "null",
+      "provenance": "clear",
+      "clear_count": 35,
+      "bare_count": 30,
+      "total_count": 65,
+      "bare_ink_shape": "curved 9",
+      "note": "201, 204/205, 207/208"
+    },
+    {
+      "sign": "=",
+      "value": "n",
+      "kind": "letter",
+      "provenance": "clear",
+      "clear_count": 48,
+      "bare_count": 49,
+      "total_count": 97,
+      "bare_ink_shape": "equals sign (=)",
+      "note": "201, 204/205, 207/208"
+    },
+    {
+      "sign": "B",
+      "value": "S.Lo",
+      "kind": "nomenclator",
+      "provenance": "clear",
+      "clear_count": 2,
+      "bare_count": 8,
+      "total_count": 10,
+      "bare_ink_shape": "capital B (Il Signor Lodovico Sforza)",
+      "note": "204/205 (1x), 207/208 (1x)"
+    },
+    {
+      "sign": "C",
+      "value": "x",
+      "kind": "letter",
+      "provenance": "clear",
+      "clear_count": 1,
+      "bare_count": 1,
+      "total_count": 2,
+      "bare_ink_shape": "crescent c-like sign",
+      "note": "204/205 (expedire); 196 L03"
+    },
+    {
+      "sign": "D",
+      "value": "",
+      "kind": "null",
+      "provenance": "clear",
+      "clear_count": 17,
+      "bare_count": 12,
+      "total_count": 29,
+      "bare_ink_shape": "capital D",
+      "note": "201, 204/205, 207/208"
+    },
+    {
+      "sign": "F",
+      "value": "",
+      "kind": "null",
+      "provenance": "bare",
+      "clear_count": 0,
+      "bare_count": 2,
+      "total_count": 2,
+      "bare_ink_shape": "standalone barred-circle/T null",
+      "note": "bare-attested 2x (196 L12, 211 L07)"
+    },
+    {
+      "sign": "G",
+      "value": "o",
+      "kind": "letter",
+      "provenance": "clear",
+      "clear_count": 56,
+      "bare_count": 73,
+      "total_count": 129,
+      "bare_ink_shape": "q with horizontal crossbar on descender (q-bar, bowl left)",
+      "note": "201, 204/205, 207/208"
+    },
+    {
+      "sign": "HP",
+      "value": "",
+      "kind": "null",
+      "provenance": "clear",
+      "clear_count": 40,
+      "bare_count": 14,
+      "total_count": 54,
+      "bare_ink_shape": "barred H + rho",
+      "note": "201, 204/205, 207/208"
+    },
+    {
+      "sign": "J",
+      "value": "",
+      "kind": "null",
+      "provenance": "clear",
+      "clear_count": 1,
+      "bare_count": 20,
+      "total_count": 21,
+      "bare_ink_shape": "tall sweeping descending J-hook run-boundary null",
+      "note": "204/205 (L16a); 20x across bare letters"
+    },
+    {
+      "sign": "L",
+      "value": "a",
+      "kind": "letter",
+      "provenance": "clear",
+      "clear_count": 38,
+      "bare_count": 33,
+      "total_count": 71,
+      "bare_ink_shape": "two short parallel vertical strokes (||)",
+      "note": "201, 204/205, 207/208"
+    },
+    {
+      "sign": "LL",
+      "value": "ll",
+      "kind": "double",
+      "provenance": "clear",
+      "clear_count": 8,
+      "bare_count": 6,
+      "total_count": 14,
+      "bare_ink_shape": "vertical stem with DOUBLE horizontal crossbar",
+      "note": "201 (quelli, quella), 204/205 (cappellari, alle), 207/208 (allegro, della, quelli)"
+    },
+    {
+      "sign": "Lo",
+      "value": "che",
+      "kind": "nomenclator",
+      "provenance": "clear",
+      "clear_count": 10,
+      "bare_count": 13,
+      "total_count": 23,
+      "bare_ink_shape": "script l with superscript o",
+      "note": "201 (3x), 204/205 (7x)"
+    },
+    {
+      "sign": "O",
+      "value": "Signori",
+      "kind": "nomenclator",
+      "provenance": "bare",
+      "clear_count": 0,
+      "bare_count": 3,
+      "total_count": 3,
+      "bare_ink_shape": "dotted circle (circle with center dot)",
+      "note": "bare-attested 3x across 2 bare letters (211 L02, 211 L06, 196 L12)"
+    },
+    {
+      "sign": "P",
+      "value": "p",
+      "kind": "letter",
+      "provenance": "clear",
+      "clear_count": 12,
+      "bare_count": 15,
+      "total_count": 27,
+      "bare_ink_shape": "rho with horizontal crossbar on descender (rho-bar, bowl right)",
+      "note": "201, 204/205, 207/208"
+    },
+    {
+      "sign": "PP",
+      "value": "pp",
+      "kind": "double",
+      "provenance": "clear",
+      "clear_count": 1,
+      "bare_count": 1,
+      "total_count": 2,
+      "bare_ink_shape": "capital E / epsilon",
+      "note": "204/205 (cappellari); confirmed in 211 (troppo)"
+    },
+    {
+      "sign": "Q",
+      "value": "e",
+      "kind": "letter",
+      "provenance": "clear",
+      "clear_count": 33,
+      "bare_count": 37,
+      "total_count": 70,
+      "bare_ink_shape": "small circle with left-extending lead-in dash (-o)",
+      "note": "201, 204/205, 207/208"
+    },
+    {
+      "sign": "RR",
+      "value": "rr",
+      "kind": "double",
+      "provenance": "bare",
+      "clear_count": 0,
+      "bare_count": 8,
+      "total_count": 8,
+      "bare_ink_shape": "serifed capital I",
+      "note": "bare-attested 8x across all 5 bare letters (211 errore; 196/202/206 Monferrato; 206 Ferrarese; 200 guerriero; 202 radurre)"
+    },
+    {
+      "sign": "S",
+      "value": "s",
+      "kind": "letter",
+      "provenance": "clear",
+      "clear_count": 19,
+      "bare_count": 24,
+      "total_count": 43,
+      "bare_ink_shape": "tilted open-top / sweeping-up-right &/S-loop",
+      "note": "201 (san, chonsentito, segni), 204/205 (palese, disposizione), 207/208 (mostro)"
+    },
+    {
+      "sign": "SS",
+      "value": "ss",
+      "kind": "double",
+      "provenance": "clear",
+      "clear_count": 8,
+      "bare_count": 1,
+      "total_count": 9,
+      "bare_ink_shape": "tall diagonal slash (/)",
+      "note": "201 (mirassi), 204/205 (fussi, d'assai, essere), 207/208 (dispiacessi); confirmed in 211 (essere)"
+    },
+    {
+      "sign": "T",
+      "value": "o",
+      "kind": "letter",
+      "provenance": "clear",
+      "clear_count": 43,
+      "bare_count": 51,
+      "total_count": 94,
+      "bare_ink_shape": "Greek pi",
+      "note": "201, 204/205, 207/208"
+    },
+    {
+      "sign": "TT",
+      "value": "tt",
+      "kind": "double",
+      "provenance": "clear",
+      "clear_count": 2,
+      "bare_count": 5,
+      "total_count": 7,
+      "bare_ink_shape": "filled dot / small circle with horizontal bar (-o-)",
+      "note": "207/208 (detto L08, fatti L09); confirmed in 211 (fatto, lettere, sospettoso), 206 (sfatto), 202 (sospetto)"
+    },
+    {
+      "sign": "V",
+      "value": "",
+      "kind": "null",
+      "provenance": "clear",
+      "clear_count": 27,
+      "bare_count": 45,
+      "total_count": 72,
+      "bare_ink_shape": "inverted triangle",
+      "note": "201, 204/205, 207/208"
+    },
+    {
+      "sign": "X",
+      "value": "r",
+      "kind": "letter",
+      "provenance": "clear",
+      "clear_count": 49,
+      "bare_count": 67,
+      "total_count": 116,
+      "bare_ink_shape": "capital R with diagonal slash across leg",
+      "note": "201, 204/205, 207/208"
+    },
+    {
+      "sign": "a",
+      "value": "l",
+      "kind": "letter",
+      "provenance": "clear",
+      "clear_count": 40,
+      "bare_count": 34,
+      "total_count": 74,
+      "bare_ink_shape": "cursive a",
+      "note": "201, 204/205, 207/208"
+    },
+    {
+      "sign": "b",
+      "value": "i",
+      "kind": "letter",
+      "provenance": "clear",
+      "clear_count": 59,
+      "bare_count": 53,
+      "total_count": 112,
+      "bare_ink_shape": "straight vertical stem b (no top curve, no descender)",
+      "note": "201, 204/205, 207/208"
+    },
+    {
+      "sign": "c",
+      "value": "t",
+      "kind": "letter",
+      "provenance": "clear",
+      "clear_count": 51,
+      "bare_count": 53,
+      "total_count": 104,
+      "bare_ink_shape": "cedilla-z / Greek xi",
+      "note": "201, 204/205, 207/208"
+    },
+    {
+      "sign": "d",
+      "value": "n",
+      "kind": "letter",
+      "provenance": "clear",
+      "clear_count": 39,
+      "bare_count": 45,
+      "total_count": 84,
+      "bare_ink_shape": "round bowl with high curved/looped ascender",
+      "note": "201, 204/205, 207/208"
+    },
+    {
+      "sign": "e",
+      "value": "b",
+      "kind": "letter",
+      "provenance": "clear",
+      "clear_count": 8,
+      "bare_count": 8,
+      "total_count": 16,
+      "bare_ink_shape": "small cursive e-loop",
+      "note": "201, 204/205, 207/208"
+    },
+    {
+      "sign": "f",
+      "value": "c",
+      "kind": "letter",
+      "provenance": "clear",
+      "clear_count": 44,
+      "bare_count": 50,
+      "total_count": 94,
+      "bare_ink_shape": "script f with crossbar",
+      "note": "201, 204/205, 207/208"
+    },
+    {
+      "sign": "g",
+      "value": "e",
+      "kind": "letter",
+      "provenance": "clear",
+      "clear_count": 40,
+      "bare_count": 29,
+      "total_count": 69,
+      "bare_ink_shape": "upright closed-bowl g / figure-8",
+      "note": "201 (apertamente, parole), 204/205, 207/208"
+    },
+    {
+      "sign": "gP",
+      "value": "g",
+      "kind": "letter",
+      "provenance": "clear",
+      "clear_count": 6,
+      "bare_count": 6,
+      "total_count": 12,
+      "bare_ink_shape": "composite g/q joined to rho",
+      "note": "201 (segni), 204/205 (giustizia), 207/208 (allegro, segni)"
+    },
+    {
+      "sign": "h",
+      "value": "d",
+      "kind": "letter",
+      "provenance": "clear",
+      "clear_count": 37,
+      "bare_count": 41,
+      "total_count": 78,
+      "bare_ink_shape": "tall stem with right-curving bottom hook",
+      "note": "201, 204/205, 207/208"
+    },
+    {
+      "sign": "m",
+      "value": "f",
+      "kind": "letter",
+      "provenance": "clear",
+      "clear_count": 7,
+      "bare_count": 16,
+      "total_count": 23,
+      "bare_ink_shape": "script m",
+      "note": "201, 204/205, 207/208"
+    },
+    {
+      "sign": "n",
+      "value": "g",
+      "kind": "letter",
+      "provenance": "clear",
+      "clear_count": 11,
+      "bare_count": 12,
+      "total_count": 23,
+      "bare_ink_shape": "tall curved n/j stem",
+      "note": "201, 204/205, 207/208"
+    },
+    {
+      "sign": "o",
+      "value": "z",
+      "kind": "letter",
+      "provenance": "clear",
+      "clear_count": 8,
+      "bare_count": 5,
+      "total_count": 13,
+      "bare_ink_shape": "plain isolated small circle without tail",
+      "note": "204/205 (disposizione, inposizione, mutazione, giustizia, contenteza, udienze), 207/208 (inanzi, alterazione)"
+    },
+    {
+      "sign": "oP",
+      "value": "",
+      "kind": "null",
+      "provenance": "clear",
+      "clear_count": 12,
+      "bare_count": 13,
+      "total_count": 25,
+      "bare_ink_shape": "o + slash/rho",
+      "note": "201, 204/205, 207/208"
+    },
+    {
+      "sign": "oa",
+      "value": "a",
+      "kind": "letter",
+      "provenance": "clear",
+      "clear_count": 30,
+      "bare_count": 24,
+      "total_count": 54,
+      "bare_ink_shape": "small circle with right-extending horizontal tail (o-)",
+      "note": "201, 204/205, 207/208"
+    },
+    {
+      "sign": "oo",
+      "value": "i",
+      "kind": "letter",
+      "provenance": "clear",
+      "clear_count": 40,
+      "bare_count": 40,
+      "total_count": 80,
+      "bare_ink_shape": "double-circle ligature (oo)",
+      "note": "201, 204/205, 207/208"
+    },
+    {
+      "sign": "q",
+      "value": "h",
+      "kind": "letter",
+      "provenance": "clear",
+      "clear_count": 19,
+      "bare_count": 11,
+      "total_count": 30,
+      "bare_ink_shape": "plain unbarred q (no crossbar on descender)",
+      "note": "201 (rocha, chonsentito), 204/205 (qualche, chomincia), 207/208 (che, ha)"
+    },
+    {
+      "sign": "rP",
+      "value": "p",
+      "kind": "letter",
+      "provenance": "clear",
+      "clear_count": 14,
+      "bare_count": 19,
+      "total_count": 33,
+      "bare_ink_shape": "r + unbarred rho ligature",
+      "note": "201 (paolo, parole, opinione), 204/205, 207/208"
+    },
+    {
+      "sign": "s",
+      "value": "q",
+      "kind": "letter",
+      "provenance": "clear",
+      "clear_count": 11,
+      "bare_count": 7,
+      "total_count": 18,
+      "bare_ink_shape": "small s/5-like glyph",
+      "note": "201, 204/205, 207/208"
+    },
+    {
+      "sign": "t",
+      "value": "s",
+      "kind": "letter",
+      "provenance": "clear",
+      "clear_count": 27,
+      "bare_count": 32,
+      "total_count": 59,
+      "bare_ink_shape": "vertical stem with SINGLE horizontal crossbar",
+      "note": "201, 204/205, 207/208"
+    },
+    {
+      "sign": "y",
+      "value": "m",
+      "kind": "letter",
+      "provenance": "clear",
+      "clear_count": 29,
+      "bare_count": 17,
+      "total_count": 46,
+      "bare_ink_shape": "tailed y / gamma",
+      "note": "201, 204/205, 207/208"
+    }
+  ]
+}

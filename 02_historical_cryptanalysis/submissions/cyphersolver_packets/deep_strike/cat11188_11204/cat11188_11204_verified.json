@@ -1,0 +1,534 @@
+{
+  "packet_id": "cat11188_11204_kopp_salambo_double_break",
+  "attribution": "Google Gemini (via Google Antigravity)",
+  "targets": {
+    "cat11188": {
+      "catalogue_id": 11188,
+      "dispatch_number": "565",
+      "date": "1920-11-24",
+      "relay_header": "ss berkin [berlin] nr. 217 w. 110 25/11 9.30; Nauen -> Moskwy, received 26/11/1920 040h by Lakomy, typed by Wolfowna",
+      "sender_recipient": "Berlin mission (Viktor Kopp) -> Georgy Chicherin, Moscow",
+      "archive_witness": {
+        "shelfmark": "CAW-WBH I.301.8.660 part 1, folio 37, PDF p. 38 upper",
+        "archive_url": "https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=38",
+        "pdf_sha256": "87ed29dbf29a091e645394badfb0035d36b8a59b0e70c9891cb725a9b66faa20"
+      },
+      "cipher_system": "SALAMBO ragged single columnar transposition",
+      "spoken_indicator": "salambo odin nul czetyrie tri (1043 -> haplography for 10443: Key 10, length 443)",
+      "key_provenance": {
+        "key_id": "Key 10",
+        "width": 24,
+        "upstream_source": "targets/kopp1920/supplement-771-772/data/772.key",
+        "wire_block_for_each_plain_column_zero_based": [
+          3,
+          4,
+          18,
+          23,
+          10,
+          13,
+          19,
+          20,
+          7,
+          0,
+          15,
+          16,
+          21,
+          6,
+          5,
+          12,
+          17,
+          1,
+          2,
+          14,
+          22,
+          8,
+          11,
+          9
+        ],
+        "columns_in_sending_order_zero_based": [
+          9,
+          17,
+          18,
+          0,
+          1,
+          14,
+          13,
+          8,
+          21,
+          23,
+          4,
+          22,
+          15,
+          5,
+          19,
+          10,
+          11,
+          16,
+          2,
+          6,
+          7,
+          12,
+          20,
+          3
+        ],
+        "zero_dof": true
+      },
+      "status": "decoded (full break with 19 transmission omissions; 424/443 = 95.7% cells observed)",
+      "counts": {
+        "raw_groups": 89,
+        "raw_letters": 440,
+        "repeated_groups_removed": 3,
+        "repeated_letters_removed": 15,
+        "extra_letter_removed": 1,
+        "modeled_length": 443,
+        "observed_cells_aligned": 424,
+        "masked_cells_aligned": 19,
+        "coverage_pct": 95.7
+      },
+      "raw_lines_verbatim": [
+        "ktaax sntin ytsmo oinor gikao pvaax megan priex oxzsy hjpag vtnei",
+        "xokri ereat xisro uoona boxot tsbob lkeuv xnuov aermp okxri oeeop",
+        "ettik zpest chtes otakv giomx iuns ivxds ktvpl zspad oeeop ettik",
+        "zpest tunuk roilh nuhel nemph nvrk mcovt aueid itcgn sxetu dassi",
+        "mobmv oxice asein evein igpsa gixea ertvr wnssa aepeg ginos evesr",
+        "kitii xador oxqoi iioxn vtqvs sxxeu dneop edlye osakk vsavs drgan",
+        "ysir rkrrkx etdeo evsma ionhz pepos xinas slitt cklrr amzip txlti",
+        "chooh aqiwp ovisio xaiao wycoa oesax rtasn alhom lesas yaaxr ihhzz a"
+      ],
+      "minimal_dedup_stream_443": "ktaaxsntinytsmooinorgikaopvaaxmeganpriexoxzsyhjpagvtneixokriereatxisrouoonaboxottsboblkeuvxnuovaermpokxrichtesotakvgiomx?iunsivxdsktvplzspadoeeopettikzpesttunukroilhnuhelnemph?nvrkmcovtaueiditcgnsxetudassimobmvoxiceaseineveinigpsagixeaertvrwnssaaepegginosevesrkitiixadoroxqoiiioxnvtqvssxxeudneopedlyeosakkvsavsdrganysirrkrrkxetdeoevsmaionhzpeposxinasslittcklrramziptxltichoohaqiwpovisioxaiaowycoaoesaxrtasnalhomlesasyaaxrihhzza????????????????",
+      "aligned_stream_443": "ktaaxsntinytsmooinorgikaopvaaxmeganpriexoxzsyhjpagvtneixokriereatxisrouoonaboxottsboblkeuvxnuovaermpokxrichtesotakvgiomx?iunsivxdsktvplzspadoeeopettikzpesttunukroilhnuhelnemph?nvrkmcovtaueiditcgnsxetudassimobmvoxiceaseineveinigpsagixeaertvrwnssaaepegginosevesrkitiixadoroxqoiiioxnvtqvssxxeudneopedlyeosakkvsavsdrganysirrkrrkxetdeoevsmaionhzpeposxinasslittcklrramziptxltichoohaqiwpovisoxai??????????aowycoaoesaxrtasnalhomlesas?????yaaxrihhzza??",
+      "raw_transposition_rows_minimal": [
+        "xavztrsiskieitovarisaisu",
+        "obszawlcktodaavengerlkih",
+        "komaunihtaxlokaiyixkhzme",
+        "rxa?estovanywvenskoiopol",
+        "ioi?istopxveygriiaxtmebn",
+        "eto?dachlstocimgrozilsme",
+        "rtn?iakaznqsoopprpsietvm",
+        "esh?telqstvaamoskvyxstop",
+        "abz?cpripiskoxkarahaauxh",
+        "top?gerwanske?xgrajdsni?",
+        "xbe?ngapdyxvsirikxpoyucn",
+        "ilp?sgmootxsauixxmarakev",
+        "sko?xizveseaxnceeegoarar",
+        "res?eniiemuvrshatgvxxosk",
+        "oux?topsoodstitedatqriem",
+        "uvi?ustipondaverennoilic",
+        "oxn?dexoeiersxstopeihhno",
+        "ona?avlxtnogndoveriihnev",
+        "nus?setatop"
+      ],
+      "raw_transposition_rows_aligned": [
+        "xavstrsiskie?tovariseisu",
+        "obs?awlcktod?avengerskih",
+        "kom?unihtaxl?kaiyixkazme",
+        "rxa?estovany?venskoixpol",
+        "ioi?istopxve?griiaxtrebn",
+        "eto?dachlsto?imgrozitsme",
+        "rtnyiakaznqs?opprpsiatvm",
+        "eshatelqstva?moskvyxstop",
+        "abzacpripisk?xkarahanuxh",
+        "topxgerwansk??xgrajdani?",
+        "xberngapdyxvairikxpolucn",
+        "ilpisgmootxsouixxmarhkev",
+        "skohxizveseawnceeegoorar",
+        "resheniiemuvyshatgvxmosk",
+        "ouxztopsoodscitedatqliem",
+        "uvizustopondoverennoelic",
+        "oxnadexxeieraxstopeishno",
+        "ona?avlatnogodoveriianev",
+        "nus?setitop"
+      ],
+      "forward_reencryption_exact": true,
+      "null_controls_10k_embedded_stdlib": {
+        "minimal_zero_tail_gap": {
+          "trials": 10000,
+          "seed": 20261226,
+          "trigram": {
+            "obs": -0.26,
+            "null_mean": -1.4999,
+            "null_sd": 0.1248,
+            "z": 9.93,
+            "exceedances": 0,
+            "exact_p": 0.0001
+          },
+          "fourgram": {
+            "obs": 0.3227,
+            "null_mean": -0.3512,
+            "null_sd": 0.0452,
+            "z": 14.92,
+            "exceedances": 0,
+            "exact_p": 0.0001
+          }
+        },
+        "aligned_443": {
+          "trials": 10000,
+          "seed": 20261226,
+          "trigram": {
+            "obs": 0.2103,
+            "null_mean": -1.5112,
+            "null_sd": 0.1258,
+            "z": 13.69,
+            "exceedances": 0,
+            "exact_p": 0.0001
+          },
+          "fourgram": {
+            "obs": 0.6862,
+            "null_mean": -0.3534,
+            "null_sd": 0.0459,
+            "z": 22.63,
+            "exceedances": 0,
+            "exact_p": 0.0001
+          }
+        }
+      },
+      "null_controls_10k_full_llr_bin": {
+        "minimal_zero_tail_gap": {
+          "trials": 10000,
+          "seed": 20261226,
+          "trigram": {
+            "obs": -0.0315,
+            "null_mean": -0.8853,
+            "null_sd": 0.0946,
+            "z": 9.03,
+            "exceedances": 0,
+            "exact_p": 0.0001
+          },
+          "fourgram": {
+            "obs": -0.3139,
+            "null_mean": -0.8251,
+            "null_sd": 0.071,
+            "z": 7.2,
+            "exceedances": 0,
+            "exact_p": 0.0001
+          }
+        },
+        "aligned_443": {
+          "trials": 10000,
+          "seed": 20261226,
+          "trigram": {
+            "obs": 0.2312,
+            "null_mean": -0.8933,
+            "null_sd": 0.0954,
+            "z": 11.79,
+            "exceedances": 0,
+            "exact_p": 0.0001
+          },
+          "fourgram": {
+            "obs": 0.1365,
+            "null_mean": -0.8238,
+            "null_sd": 0.0711,
+            "z": 13.51,
+            "exceedances": 0,
+            "exact_p": 0.0001
+          }
+        }
+      }
+    },
+    "cat11204": {
+      "catalogue_id": 11204,
+      "dispatch_number": "504",
+      "date": "1920-11-18",
+      "relay_header": "nr 134 berlin w 103 19/11 (red serial 2814); sheet 2 marked '2', 'ciag dalszy', red serial 2814, closing '01407 ar'",
+      "sender_recipient": "Zinovy Grzhebin (via Berlin mission) -> Maxim Gorky (addressed via Chicherin, Moscow)",
+      "archive_witnesses": [
+        {
+          "sheet": 1,
+          "shelfmark": "CAW-WBH I.301.8.660 part 1, PDF p. 39",
+          "archive_url": "https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=39",
+          "pdf_sha256": "87ed29dbf29a091e645394badfb0035d36b8a59b0e70c9891cb725a9b66faa20",
+          "letters_transcribed": 319
+        },
+        {
+          "sheet": 2,
+          "shelfmark": "CAW-WBH I.301.8.660 part 7, folio 869, PDF p. 29 upper",
+          "archive_url": "https://web.archive.org/web/20200703130939id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_7.pdf#page=29",
+          "pdf_sha256": "7814d78fa77571bf8a5da5087cbd4d895d6efdd0129802901e3d212fae8c5906",
+          "letters_transcribed": 77
+        }
+      ],
+      "cipher_system": "SALAMBO ragged single columnar transposition",
+      "spoken_indicator": "salambo nul odin tschetyre nul sem (01407: Key 01, length 407; repeated as 01407 ar on sheet 2)",
+      "key_provenance": {
+        "key_id": "Key 01",
+        "width": 26,
+        "upstream_source": "targets/kopp1920no671/key.json",
+        "wire_block_for_each_plain_column_zero_based": [
+          21,
+          6,
+          4,
+          16,
+          5,
+          15,
+          25,
+          1,
+          20,
+          17,
+          22,
+          0,
+          7,
+          13,
+          14,
+          24,
+          11,
+          12,
+          9,
+          23,
+          2,
+          18,
+          8,
+          3,
+          19,
+          10
+        ],
+        "columns_in_sending_order_zero_based": [
+          11,
+          7,
+          20,
+          23,
+          2,
+          4,
+          1,
+          12,
+          22,
+          18,
+          25,
+          16,
+          17,
+          13,
+          14,
+          5,
+          3,
+          9,
+          21,
+          24,
+          8,
+          0,
+          10,
+          19,
+          15,
+          6
+        ],
+        "zero_dof": true,
+        "adjudication_vs_kopp1920no416": {
+          "kopp1920no671_embedded_stdlib_3g": -0.1924,
+          "kopp1920no671_embedded_stdlib_4g": 0.2592,
+          "kopp1920no416_embedded_stdlib_3g": -1.4127,
+          "kopp1920no416_embedded_stdlib_4g": -0.3755,
+          "kopp1920no671_full_bin_3g": 0.0151,
+          "kopp1920no671_full_bin_4g": -0.1956,
+          "kopp1920no416_full_bin_3g": -0.9221,
+          "kopp1920no416_full_bin_4g": -0.9085
+        }
+      },
+      "status": "decoded (full break across both archive sheets; 396/407 = 97.3% cells observed)",
+      "counts": {
+        "p39_groups": 64,
+        "p39_letters": 319,
+        "p29_groups": 16,
+        "p29_letters": 77,
+        "modeled_length": 407,
+        "observed_cells": 396,
+        "masked_cells": 11,
+        "coverage_pct": 97.3
+      },
+      "p39_raw_lines_verbatim": [
+        "katts litoa",
+        "stoets pie tobae tckru eprei eouge",
+        "ocooo huksn okefn dtmov soayr gdgls ospok",
+        "oiiso dotoo inapi tsosm ysouo cekra toris",
+        "cavov ioasy trsuy csini ohoiy siovo",
+        "pvmtm oveki iblny iiose incsa esycp",
+        "ycieb sxome ostgy rkole nsmsd pycbb",
+        "lcoec cxbnt evshu lisph ehrii ueugm",
+        "scorr toivt kkore rpkip itssm lorei",
+        "vkiti velzi egipa skert rmbng pxnra",
+        "envig loomy olgea eveir lopoa nnxxa"
+      ],
+      "p29_raw_lines_verbatim": [
+        "iybgy hhprp rxicr ehsoo gymne orggr",
+        "aosmr ooabn hiaci xvleh esinn nmnco",
+        "nmxni onoka aoopv do"
+      ],
+      "aligned_stream_407": "kattslitoastoets?pietobaetckruepreieougeocooohuksnokefndtmovsoayrgdglsospokoiisodotooinapitsosmysouocekratoriscavovioasytrsuycsiniohoiysiovopvmtmovekiiblnyiioseincsa??????????esycpyciebsxomeostgyrkolensmsdpycbblcoeccxbntevshulisphehriiueugmscorrtoivtkkorerpkipitssmloreivkitivelziegipaskertrmbngpxnraenvigloomyolgeaeveirlopoannxxaiybgyhhprprxicrehsoogymneorggraosmrooabnhiacixvlehesinnnmnconmxnionokaaoopvdo",
+      "raw_transposition_rows": [
+        "xmaksim?gorkcmnx?ovariskni",
+        "ayykouxpereaastv?mmoepisro",
+        "isrodeniaehtvdel?etsiannas",
+        "yogrouieeistopve?ommesioee",
+        "budetgotvvosvyshesorokokni",
+        "gogromnoekolichestvouehevn",
+        "yclposobiigiobusygeogrofic",
+        "heskickartytablicykaetings",
+        "hkoinoaelimoslinpriborydla",
+        "prsparatovnaycsnykincmsto?",
+        "rapiprocpeestopncobhobimo?",
+        "ptotitokolotrehmillionoom?",
+        "rokstoprazrosceneenaogvvy?",
+        "xrossivunigeuchcbnychposo?",
+        "iiimovdenegtyxrossiiuxpol?",
+        "csilstopxgrscbinx"
+      ],
+      "forward_reencryption_exact": true,
+      "p29_exhaustive_5fact_tail_test": {
+        "tail_columns_frozen_order": [
+          0,
+          10,
+          19,
+          15,
+          6
+        ],
+        "rank_of_frozen_order": 1,
+        "total_permutations": 120,
+        "exact_p": 0.008333,
+        "embedded_top1_4g": 0.2592,
+        "embedded_top2_4g": 0.1631,
+        "full_bin_top1_4g": -0.1956,
+        "full_bin_top2_4g": -0.3491
+      },
+      "null_controls_10k_embedded_stdlib": {
+        "p39_only_319": {
+          "trials": 10000,
+          "seed": 20261226,
+          "trigram": {
+            "obs": -0.2598,
+            "null_mean": -1.5322,
+            "null_sd": 0.1812,
+            "z": 7.02,
+            "exceedances": 0,
+            "exact_p": 0.0001
+          },
+          "fourgram": {
+            "obs": -0.0016,
+            "null_mean": -0.3557,
+            "null_sd": 0.0713,
+            "z": 4.97,
+            "exceedances": 4,
+            "exact_p": 0.0005
+          }
+        },
+        "full_p39_plus_p29_396": {
+          "trials": 10000,
+          "seed": 20261226,
+          "trigram": {
+            "obs": -0.1924,
+            "null_mean": -1.5465,
+            "null_sd": 0.1253,
+            "z": 10.81,
+            "exceedances": 0,
+            "exact_p": 0.0001
+          },
+          "fourgram": {
+            "obs": 0.2592,
+            "null_mean": -0.358,
+            "null_sd": 0.0446,
+            "z": 13.84,
+            "exceedances": 0,
+            "exact_p": 0.0001
+          }
+        }
+      },
+      "null_controls_10k_full_llr_bin": {
+        "p39_only_319": {
+          "trials": 10000,
+          "seed": 20261226,
+          "trigram": {
+            "obs": 0.0801,
+            "null_mean": -0.9241,
+            "null_sd": 0.1415,
+            "z": 7.1,
+            "exceedances": 0,
+            "exact_p": 0.0001
+          },
+          "fourgram": {
+            "obs": -0.3822,
+            "null_mean": -0.847,
+            "null_sd": 0.1272,
+            "z": 3.66,
+            "exceedances": 1,
+            "exact_p": 0.0002
+          }
+        },
+        "full_p39_plus_p29_396": {
+          "trials": 10000,
+          "seed": 20261226,
+          "trigram": {
+            "obs": 0.0151,
+            "null_mean": -0.9437,
+            "null_sd": 0.0967,
+            "z": 9.91,
+            "exceedances": 0,
+            "exact_p": 0.0001
+          },
+          "fourgram": {
+            "obs": -0.1956,
+            "null_mean": -0.8353,
+            "null_sd": 0.0703,
+            "z": 9.11,
+            "exceedances": 0,
+            "exact_p": 0.0001
+          }
+        }
+      }
+    },
+    "cat11185_companion_witness_kopp1920no385": {
+      "catalogue_id": 11185,
+      "classification": "independent complete typewritten third witness of existing repo target targets/kopp1920no385 (PR #2145)",
+      "dispatch_number": "385",
+      "date": "1920-10-28",
+      "relay_header": "Nauen -> Moskwy, received 2/11/1920 09:05 by Kawczynski, typed by Wolfowna, w. 205.-; bln nr. 208 29.10., funkspruch nummer 385 vom 28. oktober 1920, salambo tri nul dieviat odin siem (30917), closing 30917 kopp ar",
+      "archive_witness": {
+        "shelfmark": "CAW-WBH I.301.8.660 part 1, folio 13, PDF p. 14 body",
+        "archive_url": "https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=14",
+        "pdf_sha256": "87ed29dbf29a091e645394badfb0035d36b8a59b0e70c9891cb725a9b66faa20"
+      },
+      "upstream_target": "targets/kopp1920no385",
+      "width": 31,
+      "modeled_length": 917,
+      "p14_25cell_seam": "VVEGBAIHWYOEMMTNAPRGREOIS",
+      "hand385_25cell_seam": "VVEGBAIHPYOEMMTNAPRQREOIS",
+      "seam_agreement_with_hand385": "23/25",
+      "masks_before_p14": 36,
+      "masks_after_p14": 1,
+      "remaining_mask_reason": "4-letter group LIXN (row 18 end) is also 4 letters on p. 14, confirming transmission omission in Nauen broadcast",
+      "non_mask_fixes_from_p14": [
+        {
+          "group": "HIPM -> HOIPM",
+          "plain_pos_1based": 828,
+          "before": "LEESANI?T?IAT",
+          "after": "LEESANOSTOIAT"
+        },
+        {
+          "group": "TAP? -> TAOOP",
+          "plain_pos_1based": 757,
+          "before": "STIIAVPVLASTI",
+          "after": "STIIAVOVLASTI"
+        }
+      ],
+      "p14_raw_lines_verbatim": [
+        "oikas soans shsnv osink haeec satch nkirp taube pupnn",
+        "ibcyi benos aioro ceoap tekps otnie esxtx itocm",
+        "hoipm vaomo qpqeo rksiv mihxi oswsa axqxs pokor coroo",
+        "eszla acmob avmob ebail ptton kpija aegio rrngn sohan",
+        "sitie waxhm vvegb aihwy oemmt naprg reois lapai rrpeo",
+        "oxaoi hwiwi irosn neroo ecxlk eeodt roros saiam svtte",
+        "eskrn okal ialki uxait eihlm arpev evmij vmcae tntma",
+        "upiin ueisb aqrki yssox ilahi driis umsts acmpa roetx",
+        "iaedv eosol eosol inwpw veorn sasho olxro twvmf atxoa e",
+        "ohpxo otxtn aoopi pmaaz rmlde dikps rsev merlr onrlv",
+        "ouvtm aiaas ekooh ensio lsaat lioee oueda manek iconl",
+        "emlao iabik qnipt tksiv oitic astta winha taoop ehodo",
+        "dytio wrglk mpile ndver cesdo orean iseid orran orran koomm",
+        "ikiam nvain skoee sltri elieo sioeo areap vesnt sdyni",
+        "awckc uaini iiioe hlaru pzwid ymgon edapi lacis jbleo",
+        "erarq iottn xtnki laass mnttx bnrdy tienv oaoub rxdrp",
+        "eirin tokvp iexnl tatya ivoer asser tztai inees jipea",
+        "fuiov kssvo ebkqy okosa tsoti onslr ldnoa ctkgo lixn",
+        "nskna igzrv icayi vucni cordn ytack sotlt kiodi raaao",
+        "cihtv issro otiob wqkhl ksqik ksqik lioko jzvab epsxz",
+        "sttbs awgot accia oizej rsepq un"
+      ],
+      "upgraded_plaintext_917": "XPRODXNOMERATRIVOSDMQCHETYREOTXLAPINSKOGOXSTOPODNOVREMEUNOBLIZKIELXPILSUDSKOMUYKRAKOVSKIEKINSERXAIORXNERESTAVTPROIAVLIATQ?NTERESAKPREDPRIIATIIAMXPETLWRYXSTOPVSEETODAETVOZMOJNOSTGRACIONABDEMOKSATAMIZOBRAJATQSEBIAKAKNASTOIASCUWPARTIWMIRAIPOKAESCEOSTAROJNCOBVINIATQLAGERAXPILSUDSKOWOXVSTREMLENIIKDALGNEISHIMAVANTGRAMSTOPFAKTICHESKIPOLOWENIETAKOVOCHTOUACIONALDEMOKRATYOTNOCIATSIASKEPTICHESLIKPROCHNOSTISOGLASKENIISXSOVETSKOIROSSIEIXIOTRICAWTVOZMOJNPSTQPOLNOIDEMOBILIZACIINODLIABLIJAISHEGOVREMENIIAVLIAWTSIABOLEEISKRENNIMISTORONNIKAMIMIRACHEMXPILSUDSKIIXNADEWSCIOSIANACYPOLNENIESVOISSTARYHPLANIVRUKAMIXBALAHOVIEHAXIXPETIWRYXSTOPHAOBOLOTFAKTORAMIMIRAIAVLIAETSIAOBSCAIAUTOMLENUOSTGPEREDVIJONIECENTRATIAJESTIVSTORONUONUTRENNEIBORQBJVOZRASTAWSCEEVPROCESSEUCHASTIIAVOVLASTIAAMOSOZNANIEKRESTIANSKIHPARTIINSCHINAWSCIHPROIAVLIATQVEEBOLEESANOSTOIATELQNOSTIPOOTNOSHWNIEWKXPILSUDSKCMUXOBOSTRENIEVOPROIAOZAPADNYHGRANICASSTOPXPRODSLESX"
+    }
+  }
+}

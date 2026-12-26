@@ -1,0 +1,164 @@
+{
+  "catalogue_id": 11732,
+  "title": "Lourenço Marques telegraph service to its Lisbon office, coded telegram cable no. 97 of 18 January 1917",
+  "archive": {
+    "institution": "Museu da Presidência da República (Lisbon)",
+    "fund": "Arquivo António José de Almeida (PT/MPR/AAJA)",
+    "primary_shelfmark": "PT/MPR/AAJA/CX235/0110",
+    "primary_record_id": 169057,
+    "primary_url": "https://www.arquivo.museu.presidencia.pt/viewer?id=169057&recordType=Description",
+    "duplicate_copies": [
+      {
+        "shelfmark": "PT/MPR/AAJA/CX235/0112",
+        "record_id": 169059,
+        "scans": 2,
+        "note": "Independent clerk copy (original + carbon copy) on Modelo n.º 72 bearing N.º 97, Palavras 39, em 18 às 16 h 35 m, Indicações eventuais S",
+        "url": "https://www.arquivo.museu.presidencia.pt/viewer?id=169059&recordType=Description"
+      },
+      {
+        "shelfmark": "PT/MPR/AAJA/CX235/0113",
+        "record_id": 169060,
+        "scans": 1,
+        "note": "Carbon copy of 169057 (same tear, stamp, and clerk hand)",
+        "url": "https://www.arquivo.museu.presidencia.pt/viewer?id=169060&recordType=Description"
+      }
+    ]
+  },
+  "correspondence": {
+    "sender": "Telégrafos de Lourenço Marques (Mozambique)",
+    "recipient": "Repartição dos Telégrafos do Ultramar (Ministério das Colónias, Lisbon)",
+    "cable_number": 97,
+    "sent_date": "1917-01-18",
+    "sent_weekday": "Thursday",
+    "sent_time": "16:35",
+    "received_date": "1917-01-19",
+    "received_weekday": "Friday",
+    "referenced_monday": "1917-01-22",
+    "declared_words_palavras": 39,
+    "palavras_breakdown": {
+      "address_169059": ["Repartição", "Ultramar", "Lisbon"],
+      "body_tokens": 34,
+      "code_groups": 18,
+      "clear_words": 16,
+      "signature_169059": ["Telegrafos"],
+      "service_indication_169059": ["S"],
+      "total": 39
+    }
+  },
+  "codebook": {
+    "title": "Diccionario Cryptographico especialmente coordenado para a correspondencia official",
+    "imprint": "Lisbon: Typographia do Instituto Geral de Agricultura, 1890",
+    "copy": "New York Public Library (Google Books zNuWr_gIfCoC, 263 PDF pages)",
+    "url": "https://books.google.com/books?id=zNuWr_gIfCoC",
+    "pdf_sha256": "d2837e9cd7ef9bcb2307428b08948e1232188b65006ff3778cc2f7ff5bb9df57",
+    "pdf_bytes": 12152304
+  },
+  "key_rule": {
+    "method": "ciphertext-only with respect to key material",
+    "publication_status": "both text and key unpublished",
+    "page_offset": 19,
+    "formula": "printed_page = (code // 100) - 19; row = code % 100; pdf_page_1idx = printed_page + 17",
+    "inverse_formula": "code = (printed_page + 19) * 100 + row",
+    "part1_page_range_used": [11, 191],
+    "cipher_page_range": [30, 210],
+    "row_reversal": false,
+    "digit_transposition": false,
+    "wraparound_required": false
+  },
+  "summary_metrics": {
+    "code_groups_total": 18,
+    "code_groups_decoded_strict_as_sent": 18,
+    "code_groups_pct": 100.0,
+    "body_tokens_total": 34,
+    "body_tokens_clear": 16,
+    "body_tokens_decoded": 34,
+    "four_digit_groups": 6,
+    "five_digit_groups": 12,
+    "total_cipher_digits": 84,
+    "slips": 0,
+    "holes": 0,
+    "attestation_split": {
+      "active_entries": 18,
+      "attested_ge_2x": 0,
+      "singletons_1x": 18,
+      "zero_occurrence_entries": 0
+    },
+    "cross_target_repo_confirmations": 3,
+    "cross_target_repo_agreement": "3/3"
+  },
+  "transcriptions": {
+    "copy_a_169057_169060_header": "Telegrafos L. Marques a Telegrafos Repartição Ultramar Lisboa -",
+    "copy_b_169059_header": "de L Marques | N.º 97 | Palavras 39 | em 18 às 16 h 35 m | Indicações eventuais: S | Repartição Ultramar Lisbon",
+    "body_tokens": [
+      "7936", "3097", "3419", "5518", "antes", "19219", "organisação", "visto",
+      "14360", "como", "19289", "12978", "não", "fazerem", "parte", "4142",
+      "privativa", "10439", "provincia", "ponto", "responda", "urgente",
+      "pois", "17513", "é", "19217", "20791", "ponto", "importancia", "10792",
+      "6341", "21028", "11101", "21025"
+    ],
+    "copy_b_169059_trailer": "= Telegrafos",
+    "inter_copy_digit_discrepancies": 0
+  },
+  "verified_groups": [
+    {"id": "G01", "code": "7936", "cipher_page": 79, "printed_page": 60, "row": "36", "pdf_page_1idx": 77, "entry_1890": "Conveniente.", "gloss": "conveniente", "occurrences": 1, "status": "exact_visual_verified", "repo_match": null},
+    {"id": "G02", "code": "3097", "cipher_page": 30, "printed_page": 11, "row": "97", "pdf_page_1idx": 28, "entry_1890": "Amadeu.", "gloss": "Amadeu", "occurrences": 1, "status": "exact_visual_verified", "repo_match": null},
+    {"id": "G03", "code": "3419", "cipher_page": 34, "printed_page": 15, "row": "19", "pdf_page_1idx": 32, "entry_1890": "Antecipar. Antecipação.", "gloss": "antecipar", "occurrences": 1, "status": "exact_visual_verified", "repo_match": null},
+    {"id": "G04", "code": "5518", "cipher_page": 55, "printed_page": 36, "row": "18", "pdf_page_1idx": 53, "entry_1890": "Caixa.", "gloss": "Caixa", "occurrences": 1, "status": "exact_visual_verified", "repo_match": null},
+    {"id": "G05", "code": "19219", "cipher_page": 192, "printed_page": 173, "row": "19", "pdf_page_1idx": 190, "entry_1890": "Publicar. Publicação.", "gloss": "publicação", "occurrences": 1, "status": "exact_visual_verified", "repo_match": null},
+    {"id": "G06", "code": "14360", "cipher_page": 143, "printed_page": 124, "row": "60", "pdf_page_1idx": 141, "entry_1890": "Inspector.", "gloss": "Inspector", "occurrences": 1, "status": "exact_visual_verified", "repo_match": null},
+    {"id": "G07", "code": "19289", "cipher_page": 192, "printed_page": 173, "row": "89", "pdf_page_1idx": 190, "entry_1890": "Quadro.", "gloss": "Quadro", "occurrences": 1, "status": "exact_visual_verified", "repo_match": {"target": "bafata1934", "group": "98382", "entry": "Quadro"}},
+    {"id": "G08", "code": "12978", "cipher_page": 129, "printed_page": 110, "row": "78", "pdf_page_1idx": 127, "entry_1890": "Geral.", "gloss": "Geral", "occurrences": 1, "status": "exact_visual_verified", "repo_match": null},
+    {"id": "G09", "code": "4142", "cipher_page": 41, "printed_page": 22, "row": "42", "pdf_page_1idx": 39, "entry_1890": "Associar se. Associação.", "gloss": "Associação", "occurrences": 1, "status": "exact_visual_verified", "repo_match": null},
+    {"id": "G10", "code": "10439", "cipher_page": 104, "printed_page": 85, "row": "39", "pdf_page_1idx": 102, "entry_1890": "Empregado.", "gloss": "empregados", "occurrences": 1, "status": "exact_visual_verified", "repo_match": null},
+    {"id": "G11", "code": "17513", "cipher_page": 175, "printed_page": 156, "row": "13", "pdf_page_1idx": 173, "entry_1890": "Organisação.", "gloss": "organisação", "occurrences": 1, "status": "exact_visual_verified", "repo_match": null},
+    {"id": "G12", "code": "19217", "cipher_page": 192, "printed_page": 173, "row": "17", "pdf_page_1idx": 190, "entry_1890": "Publicado.", "gloss": "publicada", "occurrences": 1, "status": "exact_visual_verified", "repo_match": {"target": "rocha1916", "group": "25317", "entry": "Publicado"}},
+    {"id": "G13", "code": "20791", "cipher_page": 207, "printed_page": 188, "row": "91", "pdf_page_1idx": 205, "entry_1890": "Segunda-feira.", "gloss": "segunda-feira", "occurrences": 1, "status": "exact_visual_verified", "repo_match": null},
+    {"id": "G14", "code": "10792", "cipher_page": 107, "printed_page": 88, "row": "92", "pdf_page_1idx": 105, "entry_1890": "Entrar.", "gloss": "entrar", "occurrences": 1, "status": "exact_visual_verified", "repo_match": null},
+    {"id": "G15", "code": "6341", "cipher_page": 63, "printed_page": 44, "row": "41", "pdf_page_1idx": 61, "entry_1890": "Cento.", "gloss": "cento", "occurrences": 1, "status": "exact_visual_verified", "repo_match": null},
+    {"id": "G16", "code": "21028", "cipher_page": 210, "printed_page": 191, "row": "28", "pdf_page_1idx": 208, "entry_1890": "Setenta e sete.", "gloss": "setenta e sete", "occurrences": 1, "status": "exact_visual_verified", "repo_match": null},
+    {"id": "G17", "code": "11101", "cipher_page": 111, "printed_page": 92, "row": "01", "pdf_page_1idx": 109, "entry_1890": "Escudo.", "gloss": "escudos", "occurrences": 1, "status": "exact_visual_verified", "repo_match": {"target": "guine1917", "group": "012935", "entry": "Escudo"}},
+    {"id": "G18", "code": "21025", "cipher_page": 210, "printed_page": 191, "row": "25", "pdf_page_1idx": 208, "entry_1890": "Setenta e quatro.", "gloss": "setenta e quatro", "occurrences": 1, "status": "exact_visual_verified", "repo_match": null}
+  ],
+  "readings": {
+    "raw_headword_output": "[Conveniente.] [Amadeu.] [Antecipar. Antecipação.] [Caixa.] antes [Publicar. Publicação.] organisação visto [Inspector.] como [Quadro.] [Geral.] não fazerem parte [Associar se. Associação.] privativa [Empregado.] provincia ponto responda urgente pois [Organisação.] é [Publicado.] [Segunda-feira.] ponto importancia [Entrar.] [Cento.] [Setenta e sete.] [Escudo.] [Setenta e quatro.]",
+    "portuguese_reading": "Conveniente Amadeu antecipar [à] Caixa antes [da] publicação [da] organisação, visto [o] Inspector como [o] Quadro Geral não fazerem parte [da] Associação privativa [dos] empregados [da] província. Responda urgente pois [a] organisação é publicada segunda-feira. Importância [a] entrar: cento [e] setenta e sete escudos [e] setenta e quatro [centavos]. = Telégrafos.",
+    "english_translation": "Advisable [for] Amadeu to pay in advance [to the] Fund (Caixa) before publication of the organisation [decree], since the Inspector as well as the General Staff (Quadro Geral) do not belong to the private Association of the employees of the province. Reply urgently, for the organisation is published on Monday [22 January 1917]. Amount to be paid in: 177 escudos and 74 [centavos] (177$74). — Telegraphs."
+  },
+  "null_control": {
+    "semantic_locks_tested": 6,
+    "true_offset_k19_r0_locks": 6,
+    "non_wrapping_part1_offsets_k_minus4_to_29_excl_19": {
+      "tested": 33,
+      "max_locks": 1,
+      "hits_6_of_6": 0
+    },
+    "cyclic_part1_page_offsets_excl_19": {
+      "tested": 213,
+      "max_locks": 2,
+      "hits_6_of_6": 0
+    },
+    "exhaustive_page_row_pairs_excl_19_0": {
+      "tested": 21399,
+      "max_locks": 4,
+      "hits_6_of_6": 0,
+      "exact_p": 4.672897196261682e-05
+    },
+    "monte_carlo_random_offset_trials": {
+      "seed": 11732,
+      "trials": 10000,
+      "max_locks": 3,
+      "hits_6_of_6": 0,
+      "histogram": {"0": 9868, "1": 91, "2": 39, "3": 2},
+      "empirical_p_bound": "< 1e-4"
+    }
+  },
+  "primary_sources_sha256": [
+    {"file": "169057_p1_f577914.jpg", "record": "PT/MPR/AAJA/CX235/0110 (169057)", "bytes": 614020, "sha256": "3c80500bf41490fab3eb80316ffe19fe706402c9f0379c40f879c21a49623ad7"},
+    {"file": "169059_p1_f577853.jpg", "record": "PT/MPR/AAJA/CX235/0112 (169059 p1)", "bytes": 621422, "sha256": "43ad7b7e9fb97f3798106c985bd84fd5c0f4100a4103a2e1a775e3a217c82999"},
+    {"file": "169059_p2_f577852.jpg", "record": "PT/MPR/AAJA/CX235/0112 (169059 p2)", "bytes": 666531, "sha256": "01094308166d9090db334c4a8c1a111d105544355eaf99d08bc41b479b3f1b43"},
+    {"file": "169060_p1_f577952.jpg", "record": "PT/MPR/AAJA/CX235/0113 (169060)", "bytes": 588363, "sha256": "3ce8176caae9cb279ea202fadf0cc2d5d78c3331ff31f480bb9bc322f83654cb"},
+    {"file": "Diccionario_cryptographico_1890_NYPL.pdf", "record": "Google Books zNuWr_gIfCoC (1890)", "bytes": 12152304, "sha256": "d2837e9cd7ef9bcb2307428b08948e1232188b65006ff3778cc2f7ff5bb9df57"}
+  ],
+  "attribution": "Google Gemini (via Google Antigravity)",
+  "license": "MIT (scoped to original transcriptions, verification scripts, key tables, and analytical commentary)"
+}

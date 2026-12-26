@@ -1,0 +1,218 @@
+{
+  "catalogue_id": 12166,
+  "title": "Moscow (MSK) to Tashkent (TCHK / Turkestan Commission), 1920 five-figure diplomatic dispatch on Turkestan foreign policy",
+  "status": "decoded",
+  "classification_note": "Classified honestly as decoded (full static key recovered, all 6 unread sheets and unglossed p. 135 L1 decoded continuously into fluent Russian, with minor transmission garbles, missing-digit dots, and sender/Morse slips preserved separately from editorial readings).",
+  "archival_source": {
+    "archive": "Central Military Archive (CAW-WBH), Division II NDWP",
+    "shelfmark": "I.301.8.657, part 2, PDF pp. 118 and 130-135",
+    "pdf_url": "https://web.archive.org/web/20200705120104id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_2.pdf",
+    "pdf_bytes": 139549335,
+    "pdf_sha256": "0d23783a3fc85e7a3e902b7b82c40a8eea12529db688cfd1dbc29cb793e0e833",
+    "form_imprint": "Druk. Nacz. Dow. Nr. 898. 5,000. 16.II.20. Wydawn. Szefostwa Sluzby Lacznosci N. D. Stacji Radjotel. Nr 7301 lacz.",
+    "dated_context": "Spring 1920 (most likely March 1920; post-16 Feb 1920 form imprint, coinciding with the Moscow NKID / Chicherin clash with Turkestan Commission official G. I. Broido over the Khiva expedition, Turkmen Republic, and M. M. Litvinov's negotiations with Britain).",
+    "correspondents_proved": "MSK (Moscow, NKID / G. V. Chicherin) -> TCHK (Tashkent, Turkestan Commission / Turkkomissiya)"
+  },
+  "cipher_system": {
+    "type": "Static 100-pair (00..99) Russian homophonic substitution table (2 digits per Cyrillic letter, grouped in 5-digit transmission groups, no additive/superencipherment)",
+    "root_cause_of_prior_vetter_ambiguity": "1-digit parity misalignment caused by 9 five-figure groups (45 digits, odd) on p. 135 L1 and an inserted 5-digit garbled duplicate group (89189) on p. 135 L2g3; aligning parity collapses ambiguities to zero.",
+    "prior_work_check": "Unpublished as far as checked: zero matching keys in upstream Soviet/CAW targets, zero DECODE records, and zero printed editions located for the unread sheets.",
+    "novelty_classification": "both_unpublished_as_far_as_checked"
+  },
+  "corpus": {
+    "sheet_order_proved": [
+      "p118",
+      "p130",
+      "p131",
+      "p132",
+      "p133",
+      "p134",
+      "p135"
+    ],
+    "p118_identification": "Proved to be old sheet 2 (detached, top 3 rows cropped), joining mid-word into p. 130 (old sheet 3) across 'нежела-' (p118 L9g9-10) + '-ние' (p130 L1g1).",
+    "total_sheets": 7,
+    "total_five_figure_groups": 750,
+    "groups_per_sheet": {
+      "p118": 90,
+      "p130": 119,
+      "p131": 119,
+      "p132": 109,
+      "p133": 102,
+      "p134": 119,
+      "p135": 92
+    },
+    "dedup_true_parity_pairs_total": 1835,
+    "dedup_true_parity_dot_pairs_total": 13,
+    "dedup_unglossed_pairs": 1634,
+    "dedup_unglossed_dot_pairs": 10,
+    "dedup_glossed_p135_pairs": 201,
+    "dedup_glossed_p135_dot_pairs": 3
+  },
+  "key_hygiene": {
+    "active_entries": 98,
+    "attested_ge2": 89,
+    "singletons_1x": 9,
+    "omitted_zero_occurrence": [
+      "65",
+      "83"
+    ],
+    "alphabet_letters_covered": 31,
+    "glossed_p135_attested_keys": 72,
+    "inferred_unglossed_only_keys": 26,
+    "zero_dof_bureau_p135_key_size": 71,
+    "zero_dof_oos_coverage_pairs": 1364,
+    "zero_dof_oos_coverage_pct": 83.48,
+    "tentative_singletons": {
+      "32": "д (1x, p133 L6g8 'поездке', bare ink 32011; possible slip for 52=д)",
+      "41": "р (1x, p131 L9g7 'препятствуете', bare ink 86441; possible slip for 43=р inside 4-slip cluster)"
+    },
+    "reassigned_from_initial_bureau_estimates": {
+      "11": "ф (2 clean attestations out of 4 total dedup occurrences in key.tsv: Афганистана p132 L3, фактически p133 L1; plus slip for 01/10=к in политифу p130 L2 and garbled span p134 L7)",
+      "31": "ж (3 clean attestations out of 3 total dedup occurrences in key.tsv: нежела- p118 L9, нужно p133 L9, glossed престижем p135 L9)",
+      "49": "щ (3 clean attestations out of 4 total dedup occurrences in key.tsv: облегчающим p118 L3, осуществляющим p118 L5, plus Polish Bureau initial pencil gloss 'щ' on p135 L4g8 before context-correction to 'ве'; plus slip for 42=т in вщаком p130 L9)",
+      "53": "щ (3 clean attestations out of 5 total dedup occurrences in key.tsv: осуществляющим p118 L5, срывающий p131 L3, меняющаяся p133 L10; plus slips for 43=р in пщоводить p130 L1 and 93=у in противоположнщю p134 L10)",
+      "62": "э (3 clean attestations out of 4 total dedup occurrences in key.tsv: это p131 L3, эти p133 L8, этих p133 L11; plus slip for 02=м in ваэ p133 L7)",
+      "89": "э (3 clean attestations out of 4 total dedup occurrences in key.tsv: экспедицией p132 L1, этим p132 L10, в этом p132 L12g10 + p133 L1g1; plus digit transposition of 98=р in напэимер p135 L7g2-3)",
+      "91": "х (1 clean attestation out of 1 total dedup occurrence in key.tsv: двух p130 L2g10 + L3g1)"
+    }
+  },
+  "parity_and_radio_events": [
+    {
+      "location": "p130 L09g5-g6",
+      "event": "radio_repeat_5d",
+      "raw_groups": "24610 24610",
+      "parity_effect": "flips parity by 1 digit; resuming from g5[-1]+g6 decodes 'мскву и в [т]аком случае...'"
+    },
+    {
+      "location": "p131 L11g3-g4",
+      "event": "radio_drop_5d",
+      "raw_groups": "69212 | 94319",
+      "parity_effect": "drops 1 five-figure group ('за' + first digit of '59=т'), leaving '9' at g4[0] and shifting parity by 1 digit ('вы [зат]рудняете')"
+    },
+    {
+      "location": "p132 L05-L06g2",
+      "event": "operator_pause_and_2g_repeat",
+      "raw_groups": "L04g9-10 (71837 54301) repeated at L06g1-2",
+      "parity_effect": "10 digits (even); no net parity shift after deduplicating L06g1-2"
+    },
+    {
+      "location": "p132 L06g8",
+      "event": "radio_drop_5d",
+      "raw_groups": "10046",
+      "parity_effect": "drops 1 five-figure group ('-мен-') between '10=к' and '46=с', leaving single digit '0' and flipping parity by 1 digit ('турк[мен]ская')"
+    },
+    {
+      "location": "p132 L12g6-g7",
+      "event": "radio_repeat_5d",
+      "raw_groups": "31022 31022",
+      "parity_effect": "repeats 5-digit group, flipping parity by 1 digit ('турко [rep] миссия в э-'); trailing '8' joins p133 L01g1 '9' to form '89=э' ('в этом')"
+    },
+    {
+      "location": "p133 L02-L04g2",
+      "event": "operator_pause_and_2g_repeat",
+      "raw_groups": "L02g2-3 (59707 02201) repeated at L04g1-2 (59701 02201)",
+      "parity_effect": "resumption overlap ('тем х' -> 'ткм х'); trailing '4' on p133 L12g10 joins p134 L01g1 '7' to form '47=л' ('точк есл|и')"
+    },
+    {
+      "location": "p134 L12g4-g10 -> p135 L01g1",
+      "event": "garble_and_3g_retransmission",
+      "raw_groups": "09431 89768 42300 [garbled 71402 21865 05597 59259] 09431 89768 42300 | 71902",
+      "parity_effect": "g8-g10 repeats g1-g3 ('оритет н'), and trailing '0' joins p135 L01g1 '7' to form '07=е' ('оритет не умаляется')"
+    },
+    {
+      "location": "p135 L02g3",
+      "event": "garble_duplicate_5d",
+      "raw_groups": "89189 86189",
+      "parity_effect": "inserted 5-digit garbled duplicate of L02g4 ('86189'); shifts parity by 1 digit for L02g4-L09g4 (root cause of prior catalogue vetter's apparent ambiguity)"
+    },
+    {
+      "location": "p135 L09g5",
+      "event": "radio_drop_5d",
+      "raw_groups": "17189",
+      "parity_effect": "drops 1 five-figure group ('пол-' minus trailing '7' of '47=л') after '61=ю', shifting parity by 1 digit ('внешнюю [пол]итику фактически')"
+    }
+  ],
+  "inter_sheet_joins": [
+    "p118 -> p130: 'нежела-' (p118 L9g9-10) + '-ние' (p130 L1g1)",
+    "p130 -> p131: 'политику' (p130 L12g7-10) + 'за москву' (p131 L1g1-3)",
+    "p131 -> p132: 'хиви-' (p131 L12g9-10) + '-[н]ской экспедицией' (p132 L1g1-6)",
+    "p132 -> p133: 'комиссия в' + half-pair '8' (p132 L12g10) + half-pair '9' (p133 L1g1) = '89=э' + 'том фактически'",
+    "p133 -> p134: 'в ташкенте точк ес' + half-pair '4' (p133 L12g10) + half-pair '7' (p134 L1g1) = '47=л' + 'и вы будете'",
+    "p134 -> p135: 'оритет н' + half-pair '0' (p134 L12g10) + half-pair '7' (p135 L1g1) = '07=е' + 'умаляется от того что внеш'"
+  ],
+  "null_tests": {
+    "oos_zero_dof_p135_to_6_unglossed": {
+      "n_trials": 10000,
+      "seed": 20261226,
+      "key_size": 71,
+      "adjacent_mapped_pairs": 1126,
+      "obs_bigram_hits": 614,
+      "obs_bigram_rate_pct": 54.53,
+      "null_bigram_mean": 198.71,
+      "null_bigram_sd": 40.71,
+      "null_bigram_max": 361,
+      "z_score_bigram": 10.2,
+      "ge_bigram": 0,
+      "p_value_bigram": 9.999000099990002e-05,
+      "obs_word_stem_hits": 40,
+      "null_word_stem_max": 7,
+      "ge_word_stem": 0,
+      "p_value_word_stem": 9.999000099990002e-05
+    },
+    "oos_full_98_to_6_unglossed": {
+      "n_trials": 10000,
+      "seed": 20261226,
+      "key_size": 98,
+      "adjacent_mapped_pairs": 1615,
+      "obs_bigram_hits": 792,
+      "obs_bigram_rate_pct": 49.04,
+      "null_bigram_mean": 201.03,
+      "null_bigram_sd": 46.04,
+      "null_bigram_max": 406,
+      "z_score_bigram": 12.84,
+      "ge_bigram": 0,
+      "p_value_bigram": 9.999000099990002e-05,
+      "obs_word_stem_hits": 90,
+      "null_word_stem_max": 9,
+      "ge_word_stem": 0,
+      "p_value_word_stem": 9.999000099990002e-05
+    },
+    "full_98_to_all_7_sheets": {
+      "n_trials": 10000,
+      "seed": 20261226,
+      "key_size": 98,
+      "adjacent_mapped_pairs": 1810,
+      "obs_bigram_hits": 890,
+      "obs_bigram_rate_pct": 49.17,
+      "null_bigram_mean": 225.46,
+      "null_bigram_sd": 49.25,
+      "null_bigram_max": 448,
+      "z_score_bigram": 13.49,
+      "ge_bigram": 0,
+      "p_value_bigram": 9.999000099990002e-05,
+      "obs_word_stem_hits": 96,
+      "null_word_stem_max": 9,
+      "ge_word_stem": 0,
+      "p_value_word_stem": 9.999000099990002e-05
+    }
+  },
+  "raw_decodes": {
+    "p118_L01_L09": "тикибудетенашимисполнителчныморганомтехническиоблегчающимнамведениевнешнейполитикивприлегающихстранахнвосуществлнющимнашидярективыточкмксожалениввыповелисвоюеобственнуювнешнююполитикунесчитаясьсцентромипрояв[4.]зинеумениеинежела",
+    "p130_L01_L09g4": "ниепщоводитьвнешнююполитифу[.5]мзтраточкаодноиздвухдвоеточиелибмтуркечтанестьавтономнмяколониякакавитралияиимеетсвоювнешнююполитикуновтакомслучаеташкентнеговоритзамоскюуатол[.4]иозасебнзапнтаялиботашкентговоритзнв",
+    "p130_L09g6_L12": "мсквуивщакомслучаевташкентеисполн[.8]тельныйорганнаркоминоделаточканочтобташкентвелполитику",
+    "p131_L01_L11g3": "замосквунесчитаясьитейииногдаюпротивоположномсмыслеэтоабсурдсрывающийвсюнашювнешнююполитикуточканемогутдвацентравестивесривсеротсийскуювнешнююполикупротиворечадругдругумыусданавливаемротсийскуюполитикувберсииавыейорепитстйуетеважейнуркменскойреспубликойвы",
+    "p131_L11g4_L12": "рудняетенашумусульмансмююполитикувашейхиви",
+    "p132_L01_L04_L06g8": "[.5]лкойэкспедициейчыбросаедевкорзинунашиинструкцииотносительноафган[.4]станавочкамыпотомуостановижисьнаоройдочтотурк",
+    "p132_L06g8_L12g6": "скаяреспубликабылаеговыдумкоймыеекатегорическиотверглиониепользуясеполнотойвластиэтимпренетрегатакжепотомучтоименноонбылвааипосланвхивуноеслитурко",
+    "p132_L12g8_p133_L02": "миссиявэтомфактичевкиответственна",
+    "p133_L04_p134_L12g7": "ткмхужедлятуркахдсеииточканамвовиененадочтозвыпосвоемуучитывалипоездкелинвиноваперипетиикоторойваэнеизвестйыэтипзрипетиимыздесьучитываеминамнужночтобнашаменяющаясявзависямостиотэтихперипенийполитикапроводиласьвташкентеточкесливыбудетевыдумыватьсвоюполитикуотносителььоанглиивысорвейен[2.]ычдочк[.4]делтидетнеозаменетуркомиссиималоавторитетнойкмллегиейаозаменевашейпараллмльнойюнешнейполптху[.1]едбфзв[..]серосвийскюййскойточкаеслибройдотылумнееновелпожитикупротимдположнщюнашейегоумприносиллишьвредточкавашквторитетнеамаляеттв",
+    "p134_join_p135_L01": "еумаляетсяоттогочтовнеш",
+    "p135_L02g1_g2": "няяпо",
+    "p135_L02g4_L09g5": "литикаведетсянамиитониктонеудивитсаам[1.]ивнешняяполитикароссиищедетсяеец[.0]нтромточкааппаранзылегкосоорудитьеслионийамнулнынапэимервицекорольиндиипользуетсявелочайшимпрестижемв[5.]ешнюю",
+    "p135_L09g5_L10": "итикуфактическиведитл"
+  },
+  "editorial_russian_continuous": "[...поли]тики, будете нашим исполнительным органом, технически облегчающим нам ведение внешней политики в прилегающих странах и осуществляющим наши директивы. К сожалению, вы повели свою собственную внешнюю политику, не считаясь с центром, и проявили(?) неумение и нежелание проводить внешнюю политику центра. Одно из двух: либо Туркестан есть автономная колония, как Австралия, и имеет свою внешнюю политику, но в таком случае Ташкент не говорит за Москву, а только за себя, либо Ташкент говорит за Москву, и в таком случае в Ташкенте исполнительный орган Наркоминодела. Но чтоб Ташкент вел политику за Москву, не считаясь с ней и иногда в противоположном смысле — это абсурд, срывающий всю нашу внешнюю политику. Не могут два центра вести [вести] всероссийскую внешнюю политику, противореча друг другу. Мы устанавливаем российскую политику в Персии, а вы ей препятствуете вашей Туркменской республикой. Вы [зат]рудняете нашу мусульманскую политику вашей хиви[н]ской экспедицией. Вы бросаете в корзину наши инструкции относительно Афганистана. Мы потому остановились на Бройдо, что Турк[мен]ская республика была его выдумкой. Мы ее категорически отвергли. Он же, пользуясь полнотой власти, этим пренебрег, а также потому, что именно он был вами послан в Хиву. Но если Туркомиссия в этом фактически ответственна, тем хуже для Туркомиссии. Нам вовсе не надо, чтоб вы по-своему учитывали поездку Литвинова, перипетии которой вам неизвестны. Эти перипетии мы здесь учитываем, и нам нужно, чтоб наша меняющаяся в зависимости от этих перипетий политика проводилась в Ташкенте. Если вы будете выдумывать свою политику относительно Англии, вы сорвете н[ашу?]. Дело идет не о замене Туркомиссии малоавторитетной коллегией, а о замене вашей параллельной внешней политики [единой?] [в]сероссийской. Если Бройдо был умнее, но вел политику противоположную нашей, его ум приносил лишь вред. Ваш авторитет не умаляется от того, что внешняя политика ведется нами, ибо никто не удивится, [если?] внешняя политика России ведется ее центром. Аппарат вы легко соорудите(?), если он вам нужен(?). Например, вице-король Индии пользуется величайшим престижем, [а] внешнюю [пол]итику фактически [не] ведет.",
+  "english_translation": "[...foreign pol]icy, you will be our executive organ, technically facilitating for us the conduct of foreign policy in the adjacent countries and carrying out our directives. Unfortunately, you have pursued your own independent foreign policy without regard for the center, and have displayed(?) ineptitude and unwillingness to carry out the foreign policy of the center. One of two things: either Turkestan is an autonomous colony, like Australia, and has its own foreign policy — in which case Tashkent does not speak for Moscow, but only for itself — or else Tashkent speaks for Moscow, and in that case there is an executive organ of the People's Commissariat of Foreign Affairs (Narkominodel) in Tashkent. But for Tashkent to conduct policy on behalf of Moscow, without regard for it and sometimes in the opposite sense — that is an absurdity that wrecks our entire foreign policy. Two centers cannot conduct [dittography: conduct] all-Russian foreign policy while contradicting each other. We establish Russian policy in Persia, and you obstruct it with your Turkmen Republic. You [ham]per our Muslim policy with your Khiv[an] expedition. You throw our instructions regarding Afghanistan into the wastebasket. We focused on Broido because the Turk[men] Republic was his invention. We categorically rejected it. Yet he, taking advantage of his plenipotentiary authority, disregarded this — and also because it was specifically he who was sent by you to Khiva. But if the Turkcommission is factually responsible for this, so much the worse for the Turkcommission. We have no need whatsoever for you to interpret Litvinov's trip in your own way, whose twists and turns are unknown to you. We take account of these twists and turns here, and we need our policy, which changes depending on these developments, to be carried out in Tashkent. If you invent your own policy regarding England, you will wreck [ours?]. It is not a question of replacing the Turkcommission with a low-authority collegium, but of replacing your parallel foreign policy with [a single?] all-Russian one. If Broido was cleverer, yet pursued a policy opposite to ours, his cleverness brought only harm. Your authority is not diminished by the fact that foreign policy is conducted by us, for no one will be surprised [if?] Russia's foreign policy is conducted by its center. You can easily set up an apparatus if [it is / they are] needed by you. For example, the Viceroy of India enjoys the greatest prestige, [yet] does [not] in fact conduct foreign policy.",
+  "attribution": "Google Gemini (via Google Antigravity)",
+  "license": "MIT"
+}

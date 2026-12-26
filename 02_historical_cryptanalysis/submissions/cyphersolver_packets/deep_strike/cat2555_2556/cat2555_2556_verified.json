@@ -1,0 +1,1287 @@
+{
+  "packet_id": "cat2555_2556",
+  "catalogue_ids": [
+    2555,
+    2556
+  ],
+  "correspondents": "Piero Capponi (Florentine Commissario with the League Army) -> Lorenzo de' Medici",
+  "historical_context": "Barons' War (Guerra dei Baroni), August 1486 — camp near Ponzano (agro Romano); Pope Innocent VIII, King Ferrante of Naples, Alfonso Duke of Calabria, Orsini & Colonna factions, Sarzana/Genoa dispute",
+  "documents": {
+    "2555": {
+      "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza XLIII, doc. 10 (cc. 22r-22v)",
+      "date": "1486-08-02",
+      "iiif_viewer_ids": [
+        56223,
+        56224
+      ],
+      "cipher_lines": 34,
+      "cipher_tokens": 1280,
+      "sheet_58_28_hits": 1260,
+      "sheet_58_28_coverage_pct": 98.44,
+      "pr1367_lines_excluded_for_new_only": [
+        "22r_F01",
+        "22r_F02",
+        "22r_F03",
+        "22r_U02",
+        "22r_U03"
+      ],
+      "clear_blocks": {
+        "22r_CLEAR0": "Magnifico Lorenzo a uoi mi raccomando. Io saro brieue perche sono certo che la lettera che io ui scripsi adi xxv le uenuta salua",
+        "22r_CLEAR1": "et io al Baccio ugolini et a Giouanni Lanfredini scriuero quello che mi ochore. Questo diauolo di questo spagnuolo diciffera tucte le ciffere anchora che alle uolte ui arrogha et io lo so chiaro, et se ui trouassi cosa pel mezo della quale possi mettere disensione fra noi lo fa et habbiatemi per scusato se io uo ritenuto et lasso interpretare qualche cosa auoi che credo me intendiate benche non chiarischia enomi et presto harete da me unaltro modo dal potermi scriuere piu sicuro. Non mi da noya ecaldi ne edisagi adstare qui:",
+        "22v_CLEAR1": "Io harei caro se mancandomi danari per le cose ordinarie et io truouj daccatarene uoi mi consigliate che io lo facci o no perche non mi uorej impaciare sanza uostro consiglio che e una delle principali quistioni ci sieno state.",
+        "22v_CLEAR2": "Organtino e malcontento perche uoleua il contado di sam ualentino et gliano dato quelle altre castella non furino: inuero il duca fauoriua organtino ma il S. uerginio fauoriua Iulio perche haueua paura che il Cardinale non sdegnassi se io ci ho ad fare altro ditelo ma questo ordine non credo si muti se Iulio non senaccorda altro non mi occore. Racomandomi auoi che xpo uiguardi. Dat. in felicibus Castris Ser.me lige in agro Romano militantibus iuxta Ponzanum die secundo Augusti 1486. S.tor Petrus Capponus Comiss. Floren. [Postscript:] Questa e scripta con la Ciffra de dieci perche e piu forte della nostra."
+      },
+      "lines": [
+        {
+          "line_id": "22r_U01",
+          "pr1367_touched": false,
+          "tokens": "s 8^w c^e 7^m L^o 7 z^m n g^so y^e y^e tt 59 8^v f^o uyu co uu 3^a 8^v m^o m^1 i~ y^s R^1 4 uu",
+          "token_count": 27,
+          "raw_zero_dof_decode": "stamanisuapertoleletteredelconparedanapolietin",
+          "raw_zero_dof_spaced": "s ta ma ni su a pe r to le le tt e re de l co n pa re da na po li et i n",
+          "commentary_expanded_decode": "stamanisuapertoleletteredelconparedanapolietin"
+        },
+        {
+          "line_id": "22r_U02",
+          "pr1367_touched": true,
+          "tokens": "3^s c^w 7 uyu H R~ 9^n 30 ce x^v 4 y^a 10~ 9 7 a^n g^e y~ So z 8^v ob co 7 uu R^o M 30 uu f^o o- uu a^n x^o pp 4 z p~ x^v 13",
+          "token_count": 40,
+          "raw_zero_dof_decode": "<3^s>neal[DUCA]nonpiacevoilassiatequellhereticoanchegrandementevipriegavoi",
+          "raw_zero_dof_spaced": "<3^s> ne a l [DUCA] non pi a ce vo i la ss i a te que ll h e re ti co a n che gr a n de me n te vi pr i e ga vo i",
+          "commentary_expanded_decode": "(fi)neal[DUCA]nonpiacevoilassiatequellhereticoanchegrandementevipriegavoi"
+        },
+        {
+          "line_id": "22r_U03",
+          "pr1367_touched": true,
+          "tokens": "y^o a^n tri m^1 a^n R^1 11~ uyu x^o 7 a^n co s ob co g^s v~ 3^a 8^v xd w 9 7 a^n q 8^v z pi 30 v~ m^1 a^n u^o c^w co g^s 5^1 10^a pp 7 y^e pp 30 ob R^o",
+          "token_count": 45,
+          "raw_zero_dof_decode": "lotegnateetsalviatecosticosimiparedbiatefareexaminatebenecosimosopralepratiche",
+          "raw_zero_dof_spaced": "lo te g na te et sa l vi a te co s ti co si mi pa re d b i a te fa re e x a mi na te be ne co si mo so pr a le pr a ti che",
+          "commentary_expanded_decode": "lotegnateetsalviatecosticosimiparedbiatefareexaminatebenecosimosopralepratiche"
+        },
+        {
+          "line_id": "22r_U04",
+          "pr1367_touched": false,
+          "tokens": "So 7 w 4 7 5^1 50 y~ z c^e m^a 9 y^e g^a y^s cr z xl So 7 5^o m^a 16 z p 60 p g^so R^1 z g^e s g^so Z^a 12~ tri x^1 z^m n x^u 7",
+          "token_count": 41,
+          "raw_zero_dof_decode": "habiamoallemannilequalicredoharannoefeftoetequesto<Z^a>segvepervaa",
+          "raw_zero_dof_spaced": "h a b i a mo a ll e ma nn i le qua li cr e do h a ra nn o e f e f to et e que s to <Z^a> se g ve pe r va a",
+          "commentary_expanded_decode": "habiamoallemannilequalicredoharannoefeftoetequesto<Z^a>segvepervaa"
+        },
+        {
+          "line_id": "22r_U05",
+          "pr1367_touched": false,
+          "tokens": "v Lo 8^o uu 16 R^o co 11~ a y^e x^u 8^w 8^o 4 1 i~ 10~ 4 7 5^1 q 8^v R^1 7 16 tri 7^m pp 51 i~ g^s g^so g^e s 8^w 8^v v~ 5^o ob 16 c^w f^o A",
+          "token_count": 43,
+          "raw_zero_dof_decode": "fe[SIGNORIE_VOSTRE]nonochecosarilevatanoicipossiamofareetaognipropositoquestaremirationede[PAPA]",
+          "raw_zero_dof_spaced": "fe [SIGNORIE_VOSTRE] no n o che co sa ri le va ta no i ci po ss i a mo fa re et a o g ni pr o po si to que s ta re mi ra ti o ne de [PAPA]",
+          "commentary_expanded_decode": "fe[io/S.V.]nonochecosarilevatanoicipossiamofareetaognipropositoquestaremirationede[PAPA]"
+        },
+        {
+          "line_id": "22r_U06",
+          "pr1367_touched": false,
+          "tokens": "R^1 R~ So 7 x^1 8^v Z^a v~ z a uu pp 16 x 5^o g^so z uyu f^o g^s f^o a 16 z tri 5^o uu f^o f^o uyu c^e uu m^o 8^v M^a c^w uyu",
+          "token_count": 37,
+          "raw_zero_dof_decode": "etnonhavere<Z^a>mierinprocaratoeldesiderioegrandedelmandare<M^a>nel",
+          "raw_zero_dof_spaced": "et non h a ve re <Z^a> mi e ri n pr o ca ra to e l de si de ri o e g ra n de de l ma n da re <M^a> ne l",
+          "commentary_expanded_decode": "etnonhavere<Z^a>mierinprocaratoeldesiderioegrandedelmandare<M^a>nel"
+        },
+        {
+          "line_id": "22r_U07",
+          "pr1367_touched": false,
+          "tokens": "8^v 7 o- 60 8~ z 1 y^o p x^1 8^v uu 7 8^o 30 7^a 16 uu 1 z uu ob 8~ R^1 Lo y^s 7 B^o g^so c^w y^a y^e tt z 5^o co uu y^a 8~ s ce uu",
+          "token_count": 42,
+          "raw_zero_dof_decode": "reameediecilofverenanoacconcientidiet[SIGNORIE_VOSTRE]lia<B^o>tonelaletteraconladiscen",
+          "raw_zero_dof_spaced": "re a me e di e ci lo f ve re n a no a cc o n ci e n ti di et [SIGNORIE_VOSTRE] li a <B^o> to ne la le tt e ra co n la di s ce n",
+          "commentary_expanded_decode": "reameediecilofverenanoacconcientidiet[io/S.V.]lia(iu)tonelaletteraconladiscen"
+        },
+        {
+          "line_id": "22r_U08",
+          "pr1367_touched": false,
+          "tokens": "g^s 16 c^w m^1 8^w z^m n y^n 5^1 n a^n f^o uyu 6~ 3^m uu u^o 16 R~ 51 yb s 8^w uu a^n R^o g^a uu x a^n o- 10~ 4 5^1 8~ S 8^o 4",
+          "token_count": 38,
+          "raw_zero_dof_decode": "sionenataperlumortedeltronbeononopstantechequancatemessimodi<S>noi",
+          "raw_zero_dof_spaced": "si o ne na ta pe r lu mo r te de l t ro n be o non o p s ta n te che qua n ca te me ss i mo di <S> no i",
+          "commentary_expanded_decode": "sionenataperlumortedeltronbeononopstantechequancatemessimodi<S>noi"
+        },
+        {
+          "line_id": "22r_U09",
+          "pr1367_touched": false,
+          "tokens": "16 R^o B^a z^m n y^e x^u n 1 8~ g^v g^s q 8^w 10~ 4 7 xd 10~ 16 7 8^o 13 cq So z R~ x 3^a 8^v 8^o q 16 c^w x^u y^e 4 8~ 12~ c^w",
+          "token_count": 40,
+          "raw_zero_dof_decode": "oche<B^a>perlevarcidiquisifatassiadssoanoichenoncaparenofaonevaleidisene",
+          "raw_zero_dof_spaced": "o che <B^a> pe r le va r ci di qui si fa ta ss i a d ss o a no i c h e non ca pa re no fa o ne va le i di se ne",
+          "commentary_expanded_decode": "oche<B^a>perlevarcidiquisifatassiadssoanoichenoncaparenofaonevaleidisene"
+        },
+        {
+          "line_id": "22r_U10",
+          "pr1367_touched": false,
+          "tokens": "So 7 x^u 10~ 4 5^1 bi5 10^a tri 8^o z^m q cq ob f^o 9x 8^o x^1 g^s x^v 8^v 4 9^n 96 g^so s g^so M^a co uu y^a 8^o s 6~ 5^o 3^a n a^n f^o y^s",
+          "token_count": 40,
+          "raw_zero_dof_decode": "havassimobisognopefactidegenovesivoreipiutosto<M^a>conlanostrapartedeli",
+          "raw_zero_dof_spaced": "h a va ss i mo bi so g no pe fa c ti de ge no ve si vo re i pi u to s to <M^a> co n la no s t ra pa r te de li",
+          "commentary_expanded_decode": "havassimobisognopefactidegenovesivoreipiutosto<M^a>conlanostrapartedeli"
+        },
+        {
+          "line_id": "22r_U11",
+          "pr1367_touched": false,
+          "tokens": "16 n g^s 7^m R^1 P^a =. o- g^s tri 8^o 8^v 8~ q z uu =. c^e n =. c^w s cq So 4 z c^o 16 12~ p uu ob g^s 5^o q 16 R~",
+          "token_count": 37,
+          "raw_zero_dof_decode": "orsiniet<P^a>zamesignoredifaenzamarzaneschieduosefntisirafaonon",
+          "raw_zero_dof_spaced": "o r si ni et <P^a> za me si g no re di fa e n za ma r za ne s c h i e du o se f n ti si ra fa o non",
+          "commentary_expanded_decode": "orsiniet<P^a>zamesignoredifaenzamarzaneschieduosefntisirafaonon"
+        },
+        {
+          "line_id": "22r_U12",
+          "pr1367_touched": false,
+          "tokens": "x^v 8^v 13 1 uu g^a uu 8^w 7 uyu ss z s g^a 6 z x 9^n 8^w m^1 a^n z^m m^o g^a y^n uu R^o g^s g^s 7 30 uyu ss 16 R^1 o- 5^o 7 x^1 8^v M^a",
+          "token_count": 41,
+          "raw_zero_dof_decode": "voreicinquantaaltresquadrecapitanatepedaqualunchesisiaaltroetmeraavere<M^a>",
+          "raw_zero_dof_spaced": "vo re i ci n qua n ta a l tr e s qua dr e ca pi ta na te pe da qua lu n che si si a a l tr o et me ra a ve re <M^a>",
+          "commentary_expanded_decode": "voreicinquantaaltresquadrecapitanatepedaqualunchesisiaaltroetmeraavere<M^a>"
+        },
+        {
+          "line_id": "22r_U13",
+          "pr1367_touched": false,
+          "tokens": "z 6~ R~ uyu So 7 x^1 8^v a 4 a^n 8^v 4 m^o x^o uu ce 8^v 16 z^m n f^o 8^v c^e z^m n R^o R~ cr z xd 7 cq So z",
+          "token_count": 35,
+          "raw_zero_dof_decode": "etnonlhavereriitereidavincereoperderemaperchenoncredache",
+          "raw_zero_dof_spaced": "e t non l h a ve re ri i te re i da vi n ce re o pe r de re ma pe r che non cr e d a c h e",
+          "commentary_expanded_decode": "etnonlhavereriitereidavincereoperderemaperchenoncredache"
+        },
+        {
+          "line_id": "22r_U14",
+          "pr1367_touched": false,
+          "tokens": "g^e s a^n co 12~ So 7 w 4 8^o 7 o- 60 10~ z 8^v R^1 z^m n y^a s 1 7 8^v E z 6~ H u^o c^w z 8~ 3^s x ob co uu L^o z",
+          "token_count": 39,
+          "raw_zero_dof_decode": "questecosehabinoameessereetperlasciare[RE_FERRANDO]et[DUCA]beneedi<3^s>caticonsue",
+          "raw_zero_dof_spaced": "que s te co se h a b i no a me e ss e re et pe r la s ci a re [RE_FERRANDO] e t [DUCA] be ne e di <3^s> ca ti co n su e",
+          "commentary_expanded_decode": "questecosehabinoameessereetperlasciare[RE_FERRANDO]et[DUCA]beneedi(fi)caticonsue"
+        },
+        {
+          "line_id": "22r_U15",
+          "pr1367_touched": false,
+          "tokens": "q s ob 8^o s ss 13 c^w x^o 4 12~ n^o 7 8^v 13 4 8~ x^v 4 g^s 7 a^n 11~ x^o 16 12~ 8~ 8^v a^n 8~ g^s co uyu M 7 xl 3^s 7 x^v s ss 16",
+          "token_count": 42,
+          "raw_zero_dof_decode": "fastinostrineviisefuareiidivoisiatesaviosediretedisicolgrado<3^s>avostro",
+          "raw_zero_dof_spaced": "fa s ti no s tr i ne vi i se fu a re i i di vo i si a te sa vi o se di re te di si co l gr a do <3^s> a vo s tr o",
+          "commentary_expanded_decode": "fastinostrineviisefuareiidivoisiatesaviosediretedisicolgrado(fi)avostro"
+        },
+        {
+          "line_id": "22r_U16",
+          "pr1367_touched": false,
+          "tokens": "12~ 8~ 8^v a^n 8~ 8^o 4 uyu x a co 3^s 7 4~ h 13 co 11~ uu =. o- cq a^n n x^o =. 3^m f^o y^a x^v s ss 7 a 4~ 8^w ob 16",
+          "token_count": 38,
+          "raw_zero_dof_decode": "sediretedinoilcarico<3^s>apublicosanzamectervizarodelavostrariputatio",
+          "raw_zero_dof_spaced": "se di re te di no i l ca ri co <3^s> a pu bl i co sa n za me c te r vi za ro de la vo s tr a ri pu ta ti o",
+          "commentary_expanded_decode": "sediretedinoilcarico(fi)apublicosanzamectervizarodelavostrariputatio"
+        },
+        {
+          "line_id": "22r_U17",
+          "pr1367_touched": false,
+          "tokens": "c^w",
+          "token_count": 1,
+          "raw_zero_dof_decode": "ne",
+          "raw_zero_dof_spaced": "ne",
+          "commentary_expanded_decode": "ne"
+        },
+        {
+          "line_id": "22r_F01",
+          "pr1367_touched": true,
+          "tokens": "y^a 3^a ob z uu ob 7 g^s R^o 11~ z^m a^n R^o z 5^1 uyu",
+          "token_count": 16,
+          "raw_zero_dof_decode": "lapatientiasichesapetecheemol",
+          "raw_zero_dof_spaced": "la pa ti e n ti a si che sa pe te che e mo l",
+          "commentary_expanded_decode": "lapatientiasichesapetecheemol"
+        },
+        {
+          "line_id": "22r_F02",
+          "pr1367_touched": true,
+          "tokens": "g^so m^1 hb 5^o y^e 4 uu o- R^1 12~ g^a uyu 3~ 8^o R~ M^1 8^w x^u 5^1 xl z 5^o c^w ce 10~ 7 a 16 x^v 4 1 pp 16 x^1 f^o 10~ 13 7 51 tri",
+          "token_count": 40,
+          "raw_zero_dof_decode": "tonaturaleinmeetsequalcunononmutavamodoeranecessariovoiciprovedessiaog",
+          "raw_zero_dof_spaced": "to na tu ra le i n me et se qua l cu no non mu ta va mo do e ra ne ce ss a ri o vo i ci pr o ve de ss i a o g",
+          "commentary_expanded_decode": "tonaturaleinmeetsequalcunononmutavamodoeranecessariovoiciprovedessiaog"
+        },
+        {
+          "line_id": "22r_F03",
+          "pr1367_touched": true,
+          "tokens": "7^m 5^1 xl c^e m^o 90 8^o z^m zi 4 uu g^a y^e co 12~ 10^a 8^o 5^1 f^o 5^o 8^w o- uu a^n 4 uu 5^1 xl R^o s 8^w uu xl 1 4 16 R~ cr z xl",
+          "token_count": 40,
+          "raw_zero_dof_decode": "nimodomadaunopeziinqualecosesonomoderatamenteinmodochestandociiononcredo",
+          "raw_zero_dof_spaced": "ni mo do ma da u no pe zi i n qua le co se so no mo de ra ta me n te i n mo do che s ta n do ci i o non cr e do",
+          "commentary_expanded_decode": "nimodomadaunopeziinqualecosesonomoderatamenteinmodochestandociiononcredo"
+        },
+        {
+          "line_id": "22v_U01",
+          "pr1367_touched": false,
+          "tokens": "So 7 x^1 8^v So 30 x^1 n z 8^w uu 8^w [?plain_5] 4 p~ 3^a n a^n uu xl v~ y^a s cq 4 z 3^m y^e co 12~ o- x6 4 16 7 x^o 30 a^n z^m n 13 uyu",
+          "token_count": 42,
+          "raw_zero_dof_decode": "haverehaveretanta<[?plain_5]>igapartendomilascierolecosemeglioaviateperil",
+          "raw_zero_dof_spaced": "h a ve re h a ve r e ta n ta <[?plain_5]> i ga pa r te n do mi la s c i e ro le co se me gl i o a vi a te pe r i l",
+          "commentary_expanded_decode": "haverehaveretanta<[?plain_5]>igapartendomilascierolecosemeglioaviateperil"
+        },
+        {
+          "line_id": "22v_U02",
+          "pr1367_touched": false,
+          "tokens": "L^o 7^a z 10~ 16 8^v z 96 m^1 co 11~ 60 pi ss z c^e R^o 4 uu hb cq a^n y^e 8~ s 4~ a^n 8^w uu g^so 8~ s z^m 12~ g^a uu g^so",
+          "token_count": 37,
+          "raw_zero_dof_decode": "successoreeunacosaextremacheintucteledisputetantodispesequanto",
+          "raw_zero_dof_spaced": "su cc e ss o re e u na co sa e x tr e ma che i n tu c te le di s pu te ta n to di s pe se qua n to",
+          "commentary_expanded_decode": "successoreeunacosaextremacheintucteledisputetantodispesequanto"
+        },
+        {
+          "line_id": "22v_U03",
+          "pr1367_touched": false,
+          "tokens": "xl tri 7^m 7 uyu ss 7 co 11~ 12~ uu pp z 8^o 4 So 7 w 4 7 5^1 13 uyu g^so n g^so R^1 c^w 60 x 9^ob 16 c^w g^e y~ 4 M 7 LOOP2",
+          "token_count": 39,
+          "raw_zero_dof_decode": "dognialtracosasenprenoihabiamoiltortoetneecagionequelligra<LOOP2>",
+          "raw_zero_dof_spaced": "do g ni a l tr a co sa se n pr e no i h a b i a mo i l to r to et ne e ca gi o ne que ll i gr a <LOOP2>",
+          "commentary_expanded_decode": "dognialtracosasenprenoihabiamoiltortoetneecagionequelligra(n)"
+        },
+        {
+          "line_id": "22v_U04",
+          "pr1367_touched": false,
+          "tokens": "3^a n ob ob g^s 10^a 8^o q cq ob 7 m^1 i~ y^s z^m n y^s 8^o s ss 9 [?invT] R^o m^o m^a 16 28 9^n 7^m 16 c^w cq So z y^a 1 8^w 8^o s ss 7",
+          "token_count": 41,
+          "raw_zero_dof_decode": "partitisisonofactianapoliperlinostri<[?invT]>chedannoopinionechelacitanostra",
+          "raw_zero_dof_spaced": "pa r ti ti si so no fa c ti a na po li pe r li no s tr i <[?invT]> che da nn o o pi ni o ne c h e la ci ta no s tr a",
+          "commentary_expanded_decode": "partitisisonofactianapoliperlinostri<[?invT]>chedannoopinionechelacitanostra"
+        },
+        {
+          "line_id": "22v_U05",
+          "pr1367_touched": false,
+          "tokens": "So w 4 y^e M^1 5^o xl 3^m 4~ 8^v m^o 8~ 8^o x^1 4 uu g^a y^e co 12~ g^s 10^a 8^o g- x^1 n m^1 a^n 5^1 f^o s 8^w o- uu a^n R^1 q cq a^n y^e",
+          "token_count": 40,
+          "raw_zero_dof_decode": "hbilemuradoropuredadinoveinqualecosesisonogovernatemodestamenteetfactele",
+          "raw_zero_dof_spaced": "h b i le mu ra do ro pu re da di no ve i n qua le co se si so no go ve r na te mo de s ta me n te et fa c te le",
+          "commentary_expanded_decode": "hbilemuradoropuredadinoveinqualecosesisonogovernatemodestamenteetfactele"
+        },
+        {
+          "line_id": "22v_U06",
+          "pr1367_touched": false,
+          "tokens": "8~ s 4~ a^n c^w y~ z x o- 8^v xl x^1 g^s f^o w 16 8^o q 8^v",
+          "token_count": 19,
+          "raw_zero_dof_decode": "disputenellecameredovesidebonofare",
+          "raw_zero_dof_spaced": "di s pu te ne ll e ca me re do ve si de b o no fa re",
+          "commentary_expanded_decode": "disputenellecameredovesidebonofare"
+        },
+        {
+          "line_id": "22v_L01",
+          "pr1367_touched": false,
+          "tokens": "Lo 10^a 8^o s 8^w g^so x 9^ob 16 c^w g^s co uu xl 9 uyu H R^o R~ So 7 pp z 10^a A R^1 co g^s cr z xl x^o q 5^o a v a 8^v m^o n hb s z^m n cq So z",
+          "token_count": 47,
+          "raw_zero_dof_decode": "[SIGNORIE_VOSTRE]sonostatocagionesicondoil[DUCA]chenonhapreso[PAPA]etcosicredovifarariferiredartusperche",
+          "raw_zero_dof_spaced": "[SIGNORIE_VOSTRE] so no s ta to ca gi o ne si co n do i l [DUCA] che non h a pr e so [PAPA] et co si cr e do vi fa ra ri fe ri re da r tu s pe r c h e",
+          "commentary_expanded_decode": "[io/S.V.]sonostatocagionesicondoil[DUCA]chenonhapreso[PAPA]etcosicredovifarariferiredartusperche"
+        },
+        {
+          "line_id": "22v_L02",
+          "pr1367_touched": false,
+          "tokens": "Lo 8^o uu v~ 10^a 8^o q cq g^so u^o v f^o y~ z co v~ 10~ 4 16 7^m f^o 8~ z 1 R^1 s 16 uyu m^o g^so 7 10~ 30 4 q uu ob z 6~ 7 7^a 30 8^w g^so z m^o m^1 a",
+          "token_count": 48,
+          "raw_zero_dof_decode": "[SIGNORIE_VOSTRE]nonmisonofactobefedellecomissionidediecietsoldatoassaifantietaccatatoedanari",
+          "raw_zero_dof_spaced": "[SIGNORIE_VOSTRE] no n mi so no fa c to be fe de ll e co mi ss i o ni de di e ci et s o l da to a ss a i fa n ti e t a cc a ta to e da na ri",
+          "commentary_expanded_decode": "[io/S.V.]nonmisonofactobefedellecomissionidediecietsoldatoassaifantietaccatatoedanari"
+        },
+        {
+          "line_id": "22v_L03",
+          "pr1367_touched": false,
+          "tokens": "z 6~ 16 h 4 p~ 6~ 28 y^a v~ 7 pp 16 pp 4 z 8^w 7 g^a uyu g^s 96 x^v 16 y^e s 51 LOOP2 c^e 4 16 10^a 8^o co uu a^n uu g^so 7 16 tri 7^m co 11~ z 6~",
+          "token_count": 46,
+          "raw_zero_dof_decode": "etobligatolamiaproprietaaqualsiuvooleso<LOOP2>maiosonocontentoaognicosaet",
+          "raw_zero_dof_spaced": "e t o bl i ga t o la mi a pr o pr i e ta a qua l si u vo o le s o <LOOP2> ma i o so no co n te n to a o g ni co sa e t",
+          "commentary_expanded_decode": "etobligatolamiaproprietaaqualsiuvooleso(n)maiosonocontentoaognicosaet"
+        },
+        {
+          "line_id": "22v_L04",
+          "pr1367_touched": false,
+          "tokens": "R^o 8~ g^a c^e So 7 x^1 8^v 7 uu cq So z m^o g^so x 96 11~ f^o y~ z X1 8~ un tri 8^o y^o 4~ 8^v cq So z R~ v~ g^s 7 9^n cq So 4 x a cq So 16 co",
+          "token_count": 46,
+          "raw_zero_dof_decode": "chediquamahavereanchedatocausadelle<X1>dibagnolopurechenonmisiapichicarichoco",
+          "raw_zero_dof_spaced": "che di qua ma h a ve re a n c h e da to ca u sa de ll e <X1> di ba g no lo pu re c h e non mi si a pi c h i ca ri c h o co",
+          "commentary_expanded_decode": "chediquamahavereanchedatocausadelle<X1>dibagnolopurechenonmisiapichicarichoco"
+        },
+        {
+          "line_id": "22v_L05",
+          "pr1367_touched": false,
+          "tokens": "s ob 7 pp z 10~ 16 y^s 4 uu a^n uu f^o uu ob 16 tri 7^m co 11~ 9 uu 6 7 u^o c^w z 6~ c^e pi 4 o- 7 x^v 4 bi5 10^a tri m^1 [?9_or_3_crease] co uu a^n uu 8^w n y^o",
+          "token_count": 47,
+          "raw_zero_dof_decode": "stiapressoliintendentiognicosaindrabeneetmaximeavoibisogna<[?9_or_3_crease]>contentarlo",
+          "raw_zero_dof_spaced": "s ti a pr e ss o li i n te n de n ti o g ni co sa i n dr a be ne e t ma x i me a vo i bi so g na <[?9_or_3_crease]> co n te n ta r lo",
+          "commentary_expanded_decode": "stiapressoliintendentiognicosaindrabeneetmaximeavoibisogna<[?9_or_3_crease]>contentarlo"
+        },
+        {
+          "line_id": "22v_L06",
+          "pr1367_touched": false,
+          "tokens": "96 16 4 q 1 7 a^n g^a uu g^so Lo s cr 4 yb g^s 7 8~ z 1 z^m n y^a v~ 7 f^o 8~ 12~ 8~ 1 s 8^w 12~ 5^o So 7 w 4 7 5^1 ss 16 x^u g^so 3^a 8^v cq So 4 So 96 [?10_bare]",
+          "token_count": 52,
+          "raw_zero_dof_decode": "uoifaciatequanto[SIGNORIE_VOSTRE]scripsiadieciperlamiadedisedicistaserahabiamotrovatoparechihu<[?10_bare]>",
+          "raw_zero_dof_spaced": "u o i fa ci a te qua n to [SIGNORIE_VOSTRE] s cr i p si a di e ci pe r la mi a de di se di ci s ta se ra h a b i a mo tr o va to pa re c h i h u <[?10_bare]>",
+          "commentary_expanded_decode": "uoifaciatequanto[io/S.V.]scripsiadieciperlamiadedisedicistaserahabiamotrovatoparechihu<[?10_bare]>"
+        },
+        {
+          "line_id": "22v_L07",
+          "pr1367_touched": false,
+          "tokens": "v~ 7^m m^o n o- f^o 8^o s ss 9 R^o g^s n^o 9^ob x^u 8^o z 6~ 12~ m^o m^1 a 8^o uu 96 4 z c^w y^e co 12~ 7 uu 6 7 8^o c^e y^e z^m 3^m z^m n x^v s",
+          "token_count": 44,
+          "raw_zero_dof_decode": "minidarmedenostrichesifugivanoetsedanarinonuienelecoseandranomaleperopervos",
+          "raw_zero_dof_spaced": "mi ni da r me de no s tr i che si fu gi va no e t se da na ri no n u i e ne le co se a n dr a no ma le pe ro pe r vo s",
+          "commentary_expanded_decode": "minidarmedenostrichesifugivanoetsedanarinonuienelecoseandranomaleperopervos"
+        },
+        {
+          "line_id": "22v_L08",
+          "pr1367_touched": false,
+          "tokens": "ss 7 v f^o 10^a y~ z 1 8^w a^n",
+          "token_count": 10,
+          "raw_zero_dof_decode": "trafedesollecitate",
+          "raw_zero_dof_spaced": "tr a fe de so ll e ci ta te",
+          "commentary_expanded_decode": "trafedesollecitate"
+        }
+      ]
+    },
+    "2556": {
+      "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza XLIII, doc. 12 (cc. 26r-27r)",
+      "date": "1486-08-14 (postscript 1486-08-16)",
+      "iiif_viewer_ids": [
+        56231,
+        56232,
+        56233
+      ],
+      "cipher_lines": 38,
+      "cipher_tokens": 1454,
+      "sheet_58_28_hits": 1419,
+      "sheet_58_28_coverage_pct": 97.59,
+      "pr1367_lines_excluded_for_new_only": [
+        "26v_L09",
+        "26v_L19"
+      ],
+      "clear_blocks": {
+        "26r_CLEAR0": "Mag.co Lorenzo auoi mi Raccomando. perche adieri scriuo alungho saro brieue con uoi: Voi harete uisto la pace laquale al papa ha facto far sdegno col S. Roberto [?] non so et paura de Colonnesi et Sauelli: fra laltre cose il Cardinale Colonna scripse a misser Agnolo della Stupha duna lettera gli scriueua il fratello che tractaua delle conditioni uoleua dal papa et poi dice ma non fermate perche io ho hauuto sempre uno appetito il quale desidererei cauarmi: di che il papa fe gran caso. Come si sia se alle cose nostre di Serzana si piglia qualche termine buono che ame pare ci sia da pigliarlo la pace mi parra buona: el papa credo sia uolto ad andare a buon giuochi et in questo principio se ne uede assai buoni segni: questi roberteschi hanno in boccha molto quelli duo uersi del pulcio alfrinito che uoi solete dire sono cosi buoni aduisandoui che il S. Roberto e ito al buio et pure hieri disse a suoi che nella pace si conteneua che egli haueua hauere di prouisione dalla lega ducati 120 mila: hora uedremo le inuectiue et giustificationi luno contro de laltro. // Organtino e malcontento et io non posso far altro perche nella defectione del Cardinale ad Organtino fu promesso Sam Valentino nella ritornata, a Giulio fu promesso rimetterlo ne piedi suoi, et quando una cosa si promette a dua uno bisogna sempre resti malcontento. Organtino merita piu perche infine ci misse in Monte Rotondo luj che se stauamo alla bada daltri non erauamo atempo, ma Giulio e piu stimato et di Organtino il signor Virginio ne fa tanto pocho conto quanto segno, anzi se non fussi uoi non sarebbe punto: bisogna spagnere Virginio a fare contento Iulio o il Re che lo scambi et io faro delluna parte et laltra quello buono che io posso",
+        "27r_CLEAR1": ": Farete che edieci mi rispondano aparte aparte alle chieste factomi Il duca che non e huomo da tenerlo in pratiche che disubito apiccha il facto darme Et",
+        "27r_CLEAR2": "Ex felicibus Castris Sereniss. lige apud Ponzanum Die xiiii Augusti Mcccclxxxvi hora noctis secunda. E. D. S.tor Petrus Capp.us Comiss.us Gnalis. [Postscript, 16 Aug 1486:] Die xvi eiusdem mensis et anni. Oggi e uenuto qui il Car.le Orsino et credo acconcera la disputa era tra il duca et il Conte. Io auiso nella lettera de X [crossed out] la lettera uenuta da Napoli et [?] messa sara uista per te quanto darla a loro Sig.rie. La lettera da Napoli mando pure a X."
+      },
+      "lines": [
+        {
+          "line_id": "26r_L01",
+          "pr1367_touched": false,
+          "tokens": "c^e z 1 59 96 m^1 uyu ss 7",
+          "token_count": 9,
+          "raw_zero_dof_decode": "maecieunaltra",
+          "raw_zero_dof_spaced": "ma e ci e u na l tr a",
+          "commentary_expanded_decode": "maecieunaltra"
+        },
+        {
+          "line_id": "26r_L02",
+          "pr1367_touched": false,
+          "tokens": "co 11~ 8~ c^e 9^ob 16 8^v s + uu xl y^o E R~ g^s 96 16 y^e m^o 8^v 8^o y^a 7 uu u^a 12~ 8^o a uu 9^ob 96 5^o 8~ 8^o uu y^s",
+          "token_count": 36,
+          "raw_zero_dof_decode": "cosadimagiorescandolo[RE_FERRANDO]nonsiuoledarenolaanbusenoringiuradinonli",
+          "raw_zero_dof_spaced": "co sa di ma gi o re s ca n do lo [RE_FERRANDO] non si u o le da re no la a n bu se no ri n gi u ra di no n li",
+          "commentary_expanded_decode": "cosadimagiorescandolo[RE_FERRANDO]nonsiuoledarenolaanbusenoringiuradinonli"
+        },
+        {
+          "line_id": "26r_L03",
+          "pr1367_touched": false,
+          "tokens": "z 10~ 59 8^v c^e 4 co uu ss 16 M~ 8^o uu y^o 90 96 16 y^e q 8^v R^1 8~ ce cq So z z^m n ss z v~ y^a",
+          "token_count": 32,
+          "raw_zero_dof_decode": "esseremaicontro<M~>nonlouuolefareetdicechepertremila",
+          "raw_zero_dof_spaced": "e ss e re ma i co n tr o <M~> no n lo u u o le fa re et di ce c h e pe r tr e mi la",
+          "commentary_expanded_decode": "esseremaicontro<M~>nonlouuolefareetdicechepertremila"
+        },
+        {
+          "line_id": "26r_L04",
+          "pr1367_touched": false,
+          "tokens": "c^o x ob y^a m^a 16 cq So z 11~ 16 4 8^v uu f^o 8^v 8^o y^a 8^o uu g^s 96 90 16 y^e 96 h 4 p~ 8^v c^w z 10~ z 8^v",
+          "token_count": 35,
+          "raw_zero_dof_decode": "ducatilannochesaoirenderenolanonsiuuoleubligareneessere",
+          "raw_zero_dof_spaced": "du ca ti la nn o c h e sa o i re n de re no la no n si u u o le u bl i ga re ne e ss e re",
+          "commentary_expanded_decode": "ducatilannochesaoirenderenolanonsiuuoleubligareneessere"
+        },
+        {
+          "line_id": "26r_L05",
+          "pr1367_touched": false,
+          "tokens": "y^e p~ g^so 8~ 8^o uu i~ a^n 8^v 7 uu m^o 8^v xl x^1 90 96 16 y^e m^o y^n 8^o y^a g^so q uyu 9^ob 96 5^o o- uu g^so co uu pp z uu xd",
+          "token_count": 38,
+          "raw_zero_dof_decode": "legatodinonpotereandaredoveuuoledalunolatofalgiuramentoconprend",
+          "raw_zero_dof_spaced": "le ga to di no n po te re a n da re do ve u u o le da lu no la to fa l gi u ra me n to co n pr e n d",
+          "commentary_expanded_decode": "legatodinonpotereandaredoveuuoledalunolatofalgiuramentoconprend"
+        },
+        {
+          "line_id": "26v_L01",
+          "pr1367_touched": false,
+          "tokens": "g^s 7 pp 16 m^e n c^e z 6~ z^m n 16 M~ y^o x^v 8^v w 59 x^v uyu 9^ob z 8^v 7 LOOP 96 8^o L^o 16 3^s tri y^s 4 90 16 y^o m^o y^a uyu ss 16 + uu g^so M~",
+          "token_count": 45,
+          "raw_zero_dof_decode": "siaproformaetpero<M~>lovorebevolgierea<LOOP>unosuo<3^s>gliiuolodalaltrocanto<M~>",
+          "raw_zero_dof_spaced": "si a pr o fo r ma e t pe r o <M~> lo vo re b e vo l gi e re a <LOOP> u no su o <3^s> g li i u o lo da la l tr o ca n to <M~>",
+          "commentary_expanded_decode": "siaproformaetpero<M~>lovorebevolgierea(d)unosuo(fi)gliiuolodalaltrocanto<M~>"
+        },
+        {
+          "line_id": "26v_L02",
+          "pr1367_touched": false,
+          "tokens": "8^o uu So 7 co uyu g^so n g^so z^m n R^o z ss 16 i~ u^o y~ 7 co 11~ So 16 9^ob y^a z^m n 10^a m^1 L^o 30 7 LOOP 16 h 4 p~ n y^o",
+          "token_count": 39,
+          "raw_zero_dof_decode": "nonhacoltortopercheetropobellacosahogilapersonasuaa<LOOP>obligarlo",
+          "raw_zero_dof_spaced": "no n h a co l to r to pe r che e tr o po be ll a co sa h o gi la pe r so na su a a <LOOP> o bl i ga r lo",
+          "commentary_expanded_decode": "nonhacoltortopercheetropobellacosahogilapersonasuaa(d)obligarlo"
+        },
+        {
+          "line_id": "26v_L03",
+          "pr1367_touched": false,
+          "tokens": "30 LOOP 90 8^o s 8^w g^so pp z x a 16 8~ ss z v~ y~ 7 c^o x ob y^a m^a 16 12~ n^o 10~ 4 y^s u^o 3^m 8^o uu 8~ 8^v 4 co g^s z^m n 9^n 7 ce 8^v",
+          "token_count": 44,
+          "raw_zero_dof_decode": "a<LOOP>unostatoprecarioditremilladucatilannosefussiliberonondireicosiperpiacere",
+          "raw_zero_dof_spaced": "a <LOOP> u no s ta to pr e ca ri o di tr e mi ll a du ca ti la nn o se fu ss i li be ro no n di re i co si pe r pi a ce re",
+          "commentary_expanded_decode": "a(d)unostatoprecarioditremilladucatilannosefussiliberonondireicosiperpiacere"
+        },
+        {
+          "line_id": "26v_L04",
+          "pr1367_touched": false,
+          "tokens": "7 uyu co uu a^n Lo c^w So 16 3^a n y^a g^so co uyu H~ 4 uyu g^a y^e x^1 g- g^s uu a^n uu f^o co uyu H 4 uu g^e s g^so",
+          "token_count": 35,
+          "raw_zero_dof_decode": "alconte[SIGNORIE_VOSTRE]nehoparlatocol<H~>ilqualevegosintendecol[DUCA]inquesto",
+          "raw_zero_dof_spaced": "a l co n te [SIGNORIE_VOSTRE] ne h o pa r la to co l <H~> i l qua le ve go si n te n de co l [DUCA] i n que s to",
+          "commentary_expanded_decode": "alconte[io/S.V.]nehoparlatocol<H~>ilqualevegosintendecol[DUCA]inquesto"
+        },
+        {
+          "line_id": "26v_L05",
+          "pr1367_touched": false,
+          "tokens": "z 6~ 13 uu 3^s c^w 11~ 7^a 16 n f^o 8^v w 16 8^o M~ n^o 10~ 13 y^s u^o 3^m 7 LOOP i~ a^n n g^s 7 7^a 16 uu 1 a n g^s co uu y^a y^e p~ z 6~",
+          "token_count": 43,
+          "raw_zero_dof_decode": "etin<3^s>nesaccorderebono<M~>fussiliberoa<LOOP>potersiacconcirirsiconlalegaet",
+          "raw_zero_dof_spaced": "e t i n <3^s> ne sa cc o r de re b o no <M~> fu ss i li be ro a <LOOP> po te r si a cc o n ci ri r si co n la le ga e t",
+          "commentary_expanded_decode": "etin(fi)nesaccorderebono<M~>fussiliberoa(d)potersiacconcirirsiconlalegaet"
+        },
+        {
+          "line_id": "26v_L06",
+          "pr1367_touched": false,
+          "tokens": "co uu cq So 13 tri y^s 3^a 8^v 10~ 13 R^1 m^e n 12~ H~ y^a ob 5^o 8^v w z R^o g^s i~ a^n 10~ 4 7 7^a 16 uu 1 7 8^v co uu 51 tri",
+          "token_count": 39,
+          "raw_zero_dof_decode": "conchigliparessietforse<H~>latirarebechesipotessiacconciareconog",
+          "raw_zero_dof_spaced": "co n c h i g li pa re ss i et fo r se <H~> la ti ra re b e che si po te ss i a cc o n ci a re co n o g",
+          "commentary_expanded_decode": "conchigliparessietforse<H~>latirarebechesipotessiacconciareconog"
+        },
+        {
+          "line_id": "26v_L07",
+          "pr1367_touched": false,
+          "tokens": "5~ 8^o z pi ce yb g^so co uu y^s K M~ 8^o uu y^o 96 90 16 y^e q 8^v z 6~ c^o bi5 g^so z^m n g^e s g^so 8^o uu tri y^s",
+          "token_count": 35,
+          "raw_zero_dof_decode": "nunoexceptoconli<K><M~>nonlouuolefareetdubitoperquestonongli",
+          "raw_zero_dof_spaced": "nu no e x ce p to co n li <K> <M~> no n lo u u o le fa re e t du bi to pe r que s to no n g li",
+          "commentary_expanded_decode": "nunoexceptoconli<K><M~>nonlouuolefareetdubitoperquestonongli"
+        },
+        {
+          "line_id": "26v_L08",
+          "pr1367_touched": false,
+          "tokens": "g^s 7 x^1 5~ g^so x^v tri y^s 7 M 7 uu 8~ 10~ 4 c^e m^o 7^a 16 uu 1 7 n g^s co uu K co uu o- 8^o 8^o uu So 7 8^v w z q cq g^so",
+          "token_count": 41,
+          "raw_zero_dof_decode": "siavenutovogliagrandissimadacconciarsicon<K>conmenononharebefacto",
+          "raw_zero_dof_spaced": "si a ve nu to vo g li a gr a n di ss i ma da cc o n ci a r si co n <K> co n me no no n h a re b e fa c to",
+          "commentary_expanded_decode": "siavenutovogliagrandissimadacconciarsicon<K>conmenononharebefacto"
+        },
+        {
+          "line_id": "26v_L09",
+          "pr1367_touched": true,
+          "tokens": "pp 4 c^e 7 uu x c^o bi5 g^so R^o 7 y~ 30 3^s c^w f^o y~ 7 co uu xl cq 8^w q 8^o 16 tri 7^m co 11~ z^m n q n y^o z^m n cq So z f^o uyu",
+          "token_count": 42,
+          "raw_zero_dof_decode": "primaancadubitochealla<3^s>nedellacondoctafanoognicosaperfarloperchedel",
+          "raw_zero_dof_spaced": "pr i ma a n ca du bi to che a ll a <3^s> ne de ll a co n do c ta fa no o g ni co sa pe r fa r lo pe r c h e de l",
+          "commentary_expanded_decode": "primaancadubitochealla(fi)nedellacondoctafanoognicosaperfarloperchedel"
+        },
+        {
+          "line_id": "26v_L10",
+          "pr1367_touched": false,
+          "tokens": "H z 6~ f^o uyu H~ 8^v s 8^w 8^w uu g^so c^e y^e co uu a^n uu g^so g^a uu g^so g^s 4~ 16 7 uyu bi5 8^o x^1 c^w 3^a n y^e 5^o m^o 3^a n a^n f^o uyu",
+          "token_count": 41,
+          "raw_zero_dof_decode": "[DUCA]etdel<H~>restatantomalecontentoquantosipuoalbinoveneparleradapartedel",
+          "raw_zero_dof_spaced": "[DUCA] e t de l <H~> re s ta ta n to ma le co n te n to qua n to si pu o a l bi no ve ne pa r le ra da pa r te de l",
+          "commentary_expanded_decode": "[DUCA]etdel<H~>restatantomalecontentoquantosipuoalbinoveneparleradapartedel"
+        },
+        {
+          "line_id": "26v_L11",
+          "pr1367_touched": false,
+          "tokens": "H z^m n cq So z 4 uyu c^o x So 7 q cq g^so u^a 16 m^1 co uu cq y^n g^s 16 c^w 1 16 z x^u x g^e s g^so 4 e- 9^n 7 s ss 16 y^n 4 9^n tri y^s 7 5^1",
+          "token_count": 47,
+          "raw_zero_dof_decode": "[DUCA]percheilducahafactobuonaconclusionecioevacaquestoimpiastroluipigliamo",
+          "raw_zero_dof_spaced": "[DUCA] pe r c h e i l du ca h a fa c to bu o na co n c lu si o ne ci o e va ca que s to i m pi a s tr o lu i pi g li a mo",
+          "commentary_expanded_decode": "[DUCA]percheilducahafactobuonaconclusionecioevacaquestoimpiastroluipigliamo"
+        },
+        {
+          "line_id": "26v_L12",
+          "pr1367_touched": false,
+          "tokens": "3^a 8^v 8^v co uu y^n 13 co o- g^e s g^so q cq g^so s So 7 w 4 7 g- x^1 n m^1 8^v g^s cq So z z^m uu 11~ ob x^o g^a uyu cq So z u^a 16",
+          "token_count": 42,
+          "raw_zero_dof_decode": "parereconluicomequestofactoshabiagovernaresichepensativiqualchebuo",
+          "raw_zero_dof_spaced": "pa re re co n lu i co me que s to fa c to s h a b i a go ve r na re si c h e pe n sa ti vi qua l c h e bu o",
+          "commentary_expanded_decode": "parereconluicomequestofactoshabiagovernaresichepensativiqualchebuo"
+        },
+        {
+          "line_id": "26v_L13",
+          "pr1367_touched": false,
+          "tokens": "8^o 5^1 xl 13 uyu o- tri y^s 16 cq 8^v xl 11~ 8^v w 59 x^v uyu 9^ob z n y^o 7 uyu 3^s tri y^s 96 16 y^o z^m n cq So z co s hb 4 8^o uu x^v 5^o c^e 13",
+          "token_count": 45,
+          "raw_zero_dof_decode": "nomodoilmegliocredosarebevolgierloal<3^s>gliuoloperchecostuinonvoramai",
+          "raw_zero_dof_spaced": "no mo do i l me g li o c re do sa re b e vo l gi e r lo a l <3^s> g li u o lo pe r c h e co s tu i no n vo ra ma i",
+          "commentary_expanded_decode": "nomodoilmegliocredosarebevolgierloal(fi)gliuoloperchecostuinonvoramai"
+        },
+        {
+          "line_id": "26v_L14",
+          "pr1367_touched": false,
+          "tokens": "So 7 x^1 8^v 30 uyu 3~ 8^o 16 h 4 g- 7 xl 10~ 28 z 6~ y^s So 96 16 v~ 7^m g^s a^n uu g- 8^o o- tri y^s 16 z^m n 7 5^1 8^v cq So z z^m n",
+          "token_count": 43,
+          "raw_zero_dof_decode": "haverealcunoobligoadossoetlihuominisitengonomeglioperamorecheper",
+          "raw_zero_dof_spaced": "h a ve re a l cu no o bl i go a do ss o e t li h u o mi ni si te n go no me g li o pe r a mo re c h e pe r",
+          "commentary_expanded_decode": "haverealcunoobligoadossoetlihuominisitengonomeglioperamorecheper"
+        },
+        {
+          "line_id": "26v_L15",
+          "pr1367_touched": false,
+          "tokens": "m^e n =. z 6~ Lo x^v 8^v 4 x^o c^e uu a^n c^w 10~ 13 M~ 8~ 12~ n =. m^1 8^o uu 10^a g^e y~ 16 x^o q 8^v a^n co uu g^a uu g^so 7 8^o 13",
+          "token_count": 40,
+          "raw_zero_dof_decode": "forzaet[SIGNORIE_VOSTRE]voreivimantenessi<M~>diserzananonsoquellovifareteconquantoanoi",
+          "raw_zero_dof_spaced": "fo r za e t [SIGNORIE_VOSTRE] vo re i vi ma n te ne ss i <M~> di se r za na no n so que ll o vi fa re te co n qua n to a no i",
+          "commentary_expanded_decode": "forzaet[io/S.V.]voreivimantenessi<M~>diserzananonsoquellovifareteconquantoanoi"
+        },
+        {
+          "line_id": "26v_L16",
+          "pr1367_touched": false,
+          "tokens": "cr z xl 12~ x^o z m^o m^1 a 13 uyu a^n e- i~ 11~ 8^v w z So 16 5^o z^m n R^o So 7 w 4 7 5^1 y^a n o- 9 uu c^e 8^o cq So z R~",
+          "token_count": 41,
+          "raw_zero_dof_decode": "credoseviedanariiltemposarebehoraperchehabiamolarmeinmanochenon",
+          "raw_zero_dof_spaced": "cr e do se vi e da na ri i l te m po sa re b e h o ra pe r che h a b i a mo la r me i n ma no c h e non",
+          "commentary_expanded_decode": "credoseviedanariiltemposarebehoraperchehabiamolarmeinmanochenon"
+        },
+        {
+          "line_id": "26v_L17",
+          "pr1367_touched": false,
+          "tokens": "g^s 9^n tri y^s 7 8^o i~ 13 co g^s g^so s g^so z 6~ y^a s 8^w 9^ob 16 c^w z 7 pp 16 i~ g^s g^so c^e cr z xl u^o c^w cq So 59 H x^v 8^v w z g^s 8~",
+          "token_count": 44,
+          "raw_zero_dof_decode": "sipiglianopoicositostoetlastagioneeapropositomacredobeneche[DUCA]vorebesidi",
+          "raw_zero_dof_spaced": "si pi g li a no po i co si to s to e t la s ta gi o ne e a pr o po si to ma cr e do be ne c h e [DUCA] vo re b e si di",
+          "commentary_expanded_decode": "sipiglianopoicositostoetlastagioneeapropositomacredobeneche[DUCA]vorebesidi"
+        },
+        {
+          "line_id": "26v_L18",
+          "pr1367_touched": false,
+          "tokens": "p z a 10~ 4 8^w uu g^so z^m n i~ a^n n g^s x^u y^e 8^v 8~ g^a uyu R^o 7 B^o g^so m^o 8^o 4 7 uu cq So 16 5^o g^a uu g^so z^m n 8^o uu",
+          "token_count": 40,
+          "raw_zero_dof_decode": "ferissitantoperpotersivalerediqualchea<B^o>todanoianchoraquantopernon",
+          "raw_zero_dof_spaced": "f e ri ss i ta n to pe r po te r si va le re di qua l che a <B^o> to da no i a n c h o ra qua n to pe r no n",
+          "commentary_expanded_decode": "ferissitantoperpotersivalerediqualchea(iu)todanoianchoraquantopernon"
+        },
+        {
+          "line_id": "26v_L19",
+          "pr1367_touched": true,
+          "tokens": "13 s 4 8^w 8^v 8~ 5~ 16 x^v A 4~ 8^v z^m uu 11~ a^n y^a u^o c^w c^e 12~ y^a 8~ p z a a^n z u^o c^w 9^n tri y^s 7 8^v g^e s ob 16 h 4 tri So 13",
+          "token_count": 44,
+          "raw_zero_dof_decode": "isitaredinuovo[PAPA]purepensatelabenemaseladiferiteebenepigliarequestioblighi",
+          "raw_zero_dof_spaced": "i s i ta re di nu o vo [PAPA] pu re pe n sa te la be ne ma se la di f e ri te e be ne pi g li a re que s ti o bl i g h i",
+          "commentary_expanded_decode": "isitaredinuovo[PAPA]purepensatelabenemaseladiferiteebenepigliarequestioblighi"
+        },
+        {
+          "line_id": "26v_L20",
+          "pr1367_touched": false,
+          "tokens": "m^o v~ y^a 8^o z 6~ m^o uyu E 1 x^v 8^v w z g^s cq So 4 7 a 10~ 13 8^o y^e g^a y^s 8^w f^o y~ 4 7 B^o ob R^1 Lo cr z xl g^s q 1",
+          "token_count": 41,
+          "raw_zero_dof_decode": "damilanoetdal[RE_FERRANDO]civorebesichiarissinolequalitadellia<B^o>tiet[SIGNORIE_VOSTRE]credosifaci",
+          "raw_zero_dof_spaced": "da mi la no e t da l [RE_FERRANDO] ci vo re b e si c h i a ri ss i no le qua li ta de ll i a <B^o> ti et [SIGNORIE_VOSTRE] cr e do si fa ci",
+          "commentary_expanded_decode": "damilanoetdal[RE_FERRANDO]civorebesichiarissinolequalitadellia(iu)tiet[io/S.V.]credosifaci"
+        },
+        {
+          "line_id": "26v_L21",
+          "pr1367_touched": false,
+          "tokens": "z^m n 8^o 4 z 6~ cq So 4 z f^o 8^v 4 y^e 9x uu a^n 16 n g^s c^w 3^a p~ a^n 7 96 10^a 8~ S z^m n cq So 59 12~ n x^o 8^v",
+          "token_count": 38,
+          "raw_zero_dof_decode": "pernoietchiedereilegenteorsinepagateausodi<S>percheservire",
+          "raw_zero_dof_spaced": "pe r no i e t c h i e de re i le ge n te o r si ne pa ga te a u so di <S> pe r c h e se r vi re",
+          "commentary_expanded_decode": "pernoietchiedereilegenteorsinepagateausodi<S>percheservire"
+        },
+        {
+          "line_id": "26v_L22",
+          "pr1367_touched": false,
+          "tokens": "M+ 8^o 7 LOOP q 8^v x e- i~ z 6~ 96 bi5 8~ 8^v 7 uyu x i~ 8^o s ss 16 z 6~ 12~ n x^o 8^v w 16 8^o 7 LOOP s bi5 g- ob 8^v A z 6~",
+          "token_count": 42,
+          "raw_zero_dof_decode": "bonoa<LOOP>farecampoetubidirealcaponostroetservirebonoa<LOOP>sbigotire[PAPA]et",
+          "raw_zero_dof_spaced": "bo no a <LOOP> fa re ca m po e t u bi di re a l ca po no s tr o e t se r vi re b o no a <LOOP> s bi go ti re [PAPA] e t",
+          "commentary_expanded_decode": "bonoa(d)farecampoetubidirealcaponostroetservirebonoa(d)sbigotire[PAPA]et"
+        },
+        {
+          "line_id": "26v_L23",
+          "pr1367_touched": false,
+          "tokens": "g^s 3~ 5^o 8^v H cq So z 8^o uu n^o 10~ 4 8^o 5^1 y^e s 8^w ob z^m n 8~ x^1 n g^s 16 7^m z 6~ 7 uyu E cq So 4 z f^o 8^v 4 p~ y^e z",
+          "token_count": 42,
+          "raw_zero_dof_decode": "sicurare[DUCA]chenonfussinomolestatiperdiversionietal[RE_FERRANDO]chiedereigalee",
+          "raw_zero_dof_spaced": "si cu ra re [DUCA] c h e no n fu ss i no mo le s ta ti pe r di ve r si o ni e t a l [RE_FERRANDO] c h i e de re i ga le e",
+          "commentary_expanded_decode": "sicurare[DUCA]chenonfussinomolestatiperdiversionietal[RE_FERRANDO]chiedereigalee"
+        },
+        {
+          "line_id": "26v_L24",
+          "pr1367_touched": false,
+          "tokens": "59 6~ A z 6~ g^a uu xl y^a co 11~ n^o 10~ 4 7 10~ z 8^w 8^w co g^s m^e n 12~ g^s i~ ss z w 59 x^1 7^m 8^v 7 LOOP g^a uyu cq So z",
+          "token_count": 40,
+          "raw_zero_dof_decode": "et[PAPA]etquandolacosafussiassetatacosiforsesipotrebevenirea<LOOP>qualche",
+          "raw_zero_dof_spaced": "e t [PAPA] e t qua n do la co sa fu ss i a ss e ta ta co si fo r se si po tr e b e ve ni re a <LOOP> qua l c h e",
+          "commentary_expanded_decode": "et[PAPA]etquandolacosafussiassetatacosiforsesipotrebevenirea(d)qualche"
+        },
+        {
+          "line_id": "26v_L25",
+          "pr1367_touched": false,
+          "tokens": "co e- i~ g^s ob 16 c^w co uu NU co uu 9^n 96 x^v s ss 16 So 16 8^o 8^v 4~ 8^v Lo 7 tt z uu xl m^o x^v 13 4 uu g^e s g^so",
+          "token_count": 38,
+          "raw_zero_dof_decode": "compositionecon<NU>conpiuvostrohonorepure[SIGNORIE_VOSTRE]attendodavoiinquesto",
+          "raw_zero_dof_spaced": "co m po si ti o ne co n <NU> co n pi u vo s tr o h o no re pu re [SIGNORIE_VOSTRE] a tt e n do da vo i i n que s to",
+          "commentary_expanded_decode": "compositionecon<NU>conpiuvostrohonorepure[io/S.V.]attendodavoiinquesto"
+        },
+        {
+          "line_id": "26v_L26",
+          "pr1367_touched": false,
+          "tokens": "+ 10^a g^e y~ 16 cq So z Lo So 16 7 LOOP q 8^v co uu x^v 13 R~ v~ 3^a 8^v z^m 7^a 7 g^so 7 LOOP 96 s 1 8^v f^o uyu",
+          "token_count": 35,
+          "raw_zero_dof_decode": "casoquelloche[SIGNORIE_VOSTRE]hoa<LOOP>fareconvoinonmiparepeccatoa<LOOP>usciredel",
+          "raw_zero_dof_spaced": "ca so que ll o c h e [SIGNORIE_VOSTRE] h o a <LOOP> fa re co n vo i non mi pa re pe cc a to a <LOOP> u s ci re de l",
+          "commentary_expanded_decode": "casoquelloche[io/S.V.]hoa(d)fareconvoinonmiparepeccatoa(d)usciredel"
+        },
+        {
+          "line_id": "27r_L01",
+          "pr1367_touched": false,
+          "tokens": "f^o xd g^so v~ 16 cq So z 59 8~ z pi g^v 8^v z 6~ 8^o uu 8~ co uu g^s tri y^s 7 8^v",
+          "token_count": 26,
+          "raw_zero_dof_decode": "dedtomiocheediexquireetnondiconsigliare",
+          "raw_zero_dof_spaced": "de d to mi o c h e e di e x qui re e t no n di co n si g li a re",
+          "commentary_expanded_decode": "dedtomiocheediexquireetnondiconsigliare"
+        },
+        {
+          "line_id": "27r_L02",
+          "pr1367_touched": false,
+          "tokens": "K~ 8~ 7 s co y^s z c^w y^a o- f^o g^s c^e 16 9^n 7^m 16 c^w cq So z uyu M~ 8~ 8^o y^a R^1 s 8^w 7 8^o x^1 f^o 8^v",
+          "token_count": 34,
+          "raw_zero_dof_decode": "<K~>diascolienelamedesimaopinionechel<M~>dinolaetstaanovedere",
+          "raw_zero_dof_spaced": "<K~> di a s co li e ne la me de si ma o pi ni o ne c h e l <M~> di no la et s ta a no ve de re",
+          "commentary_expanded_decode": "<K~>diascolienelamedesimaopinionechel<M~>dinolaetstaanovedere"
+        },
+        {
+          "line_id": "27r_L03",
+          "pr1367_touched": false,
+          "tokens": "g^e y^s 16 1 z x^1 f^o uyu co uu a^n g^e s g^so A co 1 16 cq So z 4 16 8~ co q uu g^s u^o 7^m x^v y^o M~ z uu 1 10~ z uu s 9 z 10~ 59 8^v 8^o 13",
+          "token_count": 47,
+          "raw_zero_dof_decode": "queliocievedelcontequesto[PAPA]cociocheiodicofansibenivolo<M~>encissensiesserenoi",
+          "raw_zero_dof_spaced": "que li o ci e ve de l co n te que s to [PAPA] co ci o c h e i o di co fa n si be ni vo lo <M~> e n ci ss e n s i e ss e re no i",
+          "commentary_expanded_decode": "queliocievedelcontequesto[PAPA]cociocheiodicofansibenivolo<M~>encissensiesserenoi"
+        },
+        {
+          "line_id": "27r_L04",
+          "pr1367_touched": false,
+          "tokens": "9^n y^s 7 8^v 5^1 g^a uyu cq So z pp 7 ob + co uu O z^m n s 8^w 7^a 30 n y^s m^o uyu B 8^w uu g^so cq So z x^u 8~ x^o 7 z^m 3^m 7 x^1 n",
+          "token_count": 43,
+          "raw_zero_dof_decode": "piliaremoqualchepraticacon<O>perstaccarlidal<B>tantochevadiviaperoaver",
+          "raw_zero_dof_spaced": "pi li a re mo qua l c h e pr a ti ca co n <O> pe r s ta cc a r li da l <B> ta n to c h e va di vi a pe ro a ve r",
+          "commentary_expanded_decode": "piliaremoqualchepraticacon<O>perstaccarlidal<B>tantochevadiviaperoaver"
+        },
+        {
+          "line_id": "27r_L05",
+          "pr1367_touched": false,
+          "tokens": "ob a^n g^a uyu cq So z x^v s ss 16 7 v~ co cq So z g^a uu xl c^w 12~ uu ob 10~ z 8^o co 11~ 7 uyu 3~ m^1 R~ c^w q tri y^s 8^o 6~ m^o",
+          "token_count": 41,
+          "raw_zero_dof_decode": "titequalchevostroamicochequandonesentissenocosaalcunanonnefaglinotda",
+          "raw_zero_dof_spaced": "ti te qua l c h e vo s tr o a mi co c h e qua n do ne se n ti ss e no co sa a l cu na non ne fa g li no t da",
+          "commentary_expanded_decode": "titequalchevostroamicochequandonesentissenocosaalcunanonnefaglinotda"
+        },
+        {
+          "line_id": "27r_L06",
+          "pr1367_touched": false,
+          "tokens": "ob 16 c^w z 6~ g^a uu xl So 7 x^1 10~ 13 8^o 10^a s z^m 6~ g^so f^o uyu H 7 co n 8^o uu g^s cq So z g^e s g^so z pi s 9 n 1 g^so z",
+          "token_count": 42,
+          "raw_zero_dof_decode": "tioneetquandohavessinosospettodel[DUCA]acornonsichequestoexsircitoe",
+          "raw_zero_dof_spaced": "ti o ne e t qua n do h a ve ss i no so s pe t to de l [DUCA] a co r no n si c h e que s to e x s i r ci to e",
+          "commentary_expanded_decode": "tioneetquandohavessinosospettodel[DUCA]acornonsichequestoexsircitoe"
+        },
+        {
+          "line_id": "27r_L07",
+          "pr1367_touched": false,
+          "tokens": "f^o uyu I R^1 L",
+          "token_count": 5,
+          "raw_zero_dof_decode": "del<I>et<L>",
+          "raw_zero_dof_spaced": "de l <I> et <L>",
+          "commentary_expanded_decode": "del<I>et<L>"
+        }
+      ]
+    }
+  },
+  "key_metadata": {
+    "name": "Gabbrielli Vol. 1, Key 24 (Capponius Petrus, 1486, Carteg. de' X di Balia Filze N. 37)",
+    "source_doi": "doi:10.60600/YU/XKVOWE (Yale Dataverse, Ilardi reel 58, frame 58-28, datafile 7993, CC0)",
+    "total_sheet_entries": 118,
+    "active_sheet_entries": 114,
+    "attested_ge2x": 109,
+    "singletons_1x": 5,
+    "zero_occurrence_omitted_from_key_tsv": [
+      "m^er",
+      "al",
+      "ooo",
+      "C^a"
+    ],
+    "combined_cipher_tokens": 2734,
+    "combined_sheet_hits": 2679,
+    "combined_sheet_coverage_pct": 97.99,
+    "postscript_key_confirmation": "Cat #2555 c. 22v postscript explicitly states: 'Questa e scripta con la Ciffra de dieci perche e piu forte della nostra', matching Gabbrielli Key 24's archival heading 'Carteg. de' X di Balia Filze N. 37'."
+  },
+  "prior_art_credits": [
+    "Brice Dudout (issue #610): indexed Gabbrielli Vol. 1 headings including Key 24.",
+    "Malcolm McBratney (PR #1178, Dec 2026): identified Gabbrielli Key 24 as the probable key for MAP XLIII docs. 10 & 12 (2,210/2,980 = 74.2% unjudged token valuation; explicitly distinguished from a reading).",
+    "Andrew Beling (PR #1367, merged via #1368 into research/capponi_1486_august_passages/): sign-by-sign reading of two short spans on #2555 c. 22r (upper 2b-3a and footer 1-3) and two partial lines on #2556 c. 26v (L09 with 5 unresolved signs and L19).",
+    "fauxnatty (targets/lorenzo1485/attempt_fauxnatty/second_reading/key24.tsv): digitized Gabbrielli Key 24 (118 sheet entries + non-sheet tokens on MAP LXXII doc. 216)."
+  ],
+  "non_sheet_inventory": [
+    {
+      "token": "LOOP",
+      "category": "corroborated_non_sheet",
+      "commentary_gloss": "d",
+      "count_2555": 0,
+      "count_2556": 9,
+      "count_total": 9,
+      "note": "o with rising right bar; occurs 9x on 26v exclusively after a (7/30) for preposition ad (ad uno, ad obligarlo, ad potersi, ad fare, ad sbigotire, ad qualche, ad uscire); also on MAP LXXII doc. 216 (V02, V10)"
+    },
+    {
+      "token": "3^s",
+      "category": "corroborated_non_sheet",
+      "commentary_gloss": "fi",
+      "count_2555": 4,
+      "count_2556": 4,
+      "count_total": 8,
+      "note": "3 with raised s; fills Gabbrielli sheet's blank fi slot; independently attested 8x across BOTH letters (infine 2x, edificati, fia 2x, figliuolo 2x, fine)"
+    },
+    {
+      "token": "M~",
+      "category": "unexpanded_nomenclator",
+      "commentary_gloss": "?",
+      "count_2555": 0,
+      "count_2556": 8,
+      "count_total": 8,
+      "note": "capital M with tilde; 8x in #2556 (26r_L03, 26v_L01 x2, L05, L07, L15, 27r_L02 'M~ di Nola', L03); contextual referent: Niccolo Orsini, Conte di Pitigliano e di Nola; also on MAP LXXII doc. 216 V11"
+    },
+    {
+      "token": "B^o",
+      "category": "corroborated_non_sheet",
+      "commentary_gloss": "iu",
+      "count_2555": 1,
+      "count_2556": 2,
+      "count_total": 3,
+      "note": "capital B with raised o; attested 3x across BOTH letters in aiuto/aiuti (22r_U07, 26v_L18, 26v_L20)"
+    },
+    {
+      "token": "H~",
+      "category": "unexpanded_nomenclator",
+      "commentary_gloss": "?",
+      "count_2555": 0,
+      "count_2556": 3,
+      "count_total": 3,
+      "note": "capital H with tilde; 3x on 26v (L04, L06, L10); allied lord/commander alongside Duke of Calabria (plausibly Gentile Virginio Orsini); also on MAP LXXII doc. 216 V11"
+    },
+    {
+      "token": "M^a",
+      "category": "unexpanded_nomenclator",
+      "commentary_gloss": "?",
+      "count_2555": 3,
+      "count_2556": 0,
+      "count_total": 3,
+      "note": "capital M with raised a; 3x on 22r (U06 'mandare M^a nel Reame', U10 'vorei piutosto M^a con la nostra parte deli Orsini', U12 'avere M^a et non l'havere')"
+    },
+    {
+      "token": "K",
+      "category": "unexpanded_nomenclator",
+      "commentary_gloss": "?",
+      "count_2555": 0,
+      "count_2556": 2,
+      "count_total": 2,
+      "note": "capital K; 2x on 26v (L07 'excepto con li K', L08 'dacconciarsi con K'); plural adversary/power (plausibly Venetians/Church party); also on MAP LXXII doc. 216 V11"
+    },
+    {
+      "token": "LOOP2",
+      "category": "corroborated_non_sheet",
+      "commentary_gloss": "n",
+      "count_2555": 2,
+      "count_2556": 0,
+      "count_total": 2,
+      "note": "loop with hooked tail; attested 2x on 22v (gra[n] partiti U03, so[n]ma L03) plus MAP LXXII doc. 216 V10 (gra[n] constione)"
+    },
+    {
+      "token": "S",
+      "category": "unexpanded_nomenclator",
+      "commentary_gloss": "?",
+      "count_2555": 1,
+      "count_2556": 1,
+      "count_total": 2,
+      "note": "capital S; 2x across both letters (22r_U08 'di S noi', 26v_L21 'pagate a uso di S')"
+    },
+    {
+      "token": "Z^a",
+      "category": "unexpanded_nomenclator",
+      "commentary_gloss": "?",
+      "count_2555": 2,
+      "count_2556": 0,
+      "count_total": 2,
+      "note": "angular Z with raised a; 2x on 22r (U04, U06)"
+    },
+    {
+      "token": "B",
+      "category": "unexpanded_nomenclator",
+      "commentary_gloss": "?",
+      "count_2555": 0,
+      "count_2556": 1,
+      "count_total": 1,
+      "note": "capital B; 1x on 27r_L04 ('per staccarli dal B')"
+    },
+    {
+      "token": "B^a",
+      "category": "unexpanded_nomenclator",
+      "commentary_gloss": "?",
+      "count_2555": 1,
+      "count_2556": 0,
+      "count_total": 1,
+      "note": "capital B with raised a; 1x on 22r_U09 ('che B^a per levarci di qui')"
+    },
+    {
+      "token": "I",
+      "category": "unexpanded_nomenclator",
+      "commentary_gloss": "?",
+      "count_2555": 0,
+      "count_2556": 1,
+      "count_total": 1,
+      "note": "dot/exclamation-marked I; 1x on 27r_L07 ('questo exercito e del I et L')"
+    },
+    {
+      "token": "K~",
+      "category": "unexpanded_nomenclator",
+      "commentary_gloss": "?",
+      "count_2555": 0,
+      "count_2556": 1,
+      "count_total": 1,
+      "note": "capital K with tilde; 1x on 27r_L02 ('K~ di Ascoli e nella medesima opinione che l M~ di Nola')"
+    },
+    {
+      "token": "L",
+      "category": "unexpanded_nomenclator",
+      "commentary_gloss": "?",
+      "count_2555": 0,
+      "count_2556": 1,
+      "count_total": 1,
+      "note": "capital L; 1x on 27r_L07 ('del I et L')"
+    },
+    {
+      "token": "NU",
+      "category": "unexpanded_nomenclator",
+      "commentary_gloss": "?",
+      "count_2555": 0,
+      "count_2556": 1,
+      "count_total": 1,
+      "note": "joined N-U monogram; 1x on 26v_L25 ('compositione con NU con piu vostro honore' in Sarzana paragraph); confirms MAP LXXII doc. 216 hypothesis Genova/Genovesi"
+    },
+    {
+      "token": "O",
+      "category": "unexpanded_nomenclator",
+      "commentary_gloss": "?",
+      "count_2555": 0,
+      "count_2556": 1,
+      "count_total": 1,
+      "note": "dot-flanked capital O (.O.); 1x on 27r_L04 ('pratica con O')"
+    },
+    {
+      "token": "P^a",
+      "category": "unexpanded_nomenclator",
+      "commentary_gloss": "?",
+      "count_2555": 1,
+      "count_2556": 0,
+      "count_total": 1,
+      "note": "capital P with raised a; 1x on 22r_U11 ('Orsini et P^a ... signore di Faenza')"
+    },
+    {
+      "token": "X1",
+      "category": "unexpanded_nomenclator",
+      "commentary_gloss": "?",
+      "count_2555": 1,
+      "count_2556": 0,
+      "count_total": 1,
+      "note": "tall hooked crossbar sign; 1x on 22v_L04 ('delle X1 di Bagnolo' = 1484 Peace/League of Bagnolo); matches MAP LXXII doc. 216 (6x, feminine sg. noun pace/lega/tregua)"
+    },
+    {
+      "token": "[?10_bare]",
+      "category": "unclear_ink_or_slip",
+      "commentary_gloss": "?",
+      "count_2555": 1,
+      "count_2556": 0,
+      "count_total": 1,
+      "note": "22v_L06 end: bare 10 without 6 ascender (clerk slip for 16=o in 'huomini')"
+    },
+    {
+      "token": "[?9_or_3_crease]",
+      "category": "unclear_ink_or_slip",
+      "commentary_gloss": "?",
+      "count_2555": 1,
+      "count_2556": 0,
+      "count_total": 1,
+      "note": "22v_L05: curved glyph sitting directly on horizontal paper fold crease between 'bisogna' and 'contentarlo'"
+    },
+    {
+      "token": "[?invT]",
+      "category": "unclear_ink_or_slip",
+      "commentary_gloss": "?",
+      "count_2555": 1,
+      "count_2556": 0,
+      "count_total": 1,
+      "note": "22v_U04: inverted-T glyph between 'li nostri' and 'che danno opinione' (possible nomenclator for Florentine merchants/bankers in Naples)"
+    },
+    {
+      "token": "[?plain_5]",
+      "category": "unclear_ink_or_slip",
+      "commentary_gloss": "?",
+      "count_2555": 1,
+      "count_2556": 0,
+      "count_total": 1,
+      "note": "22v_U01: bare upright 5 before iga in 'tanta [?5]iga' (context: briga/fatiga; likely clerk slip)"
+    }
+  ],
+  "clerk_slips_and_paleography": [
+    {
+      "cat": 2555,
+      "line_id": "22r_U01",
+      "tokens": "L^o",
+      "raw": "su",
+      "expected": "fu (n^o)",
+      "note": "Long-s / f cursive confusion (stamani su aperto for stamani fu aperto)"
+    },
+    {
+      "cat": 2555,
+      "line_id": "22r_U03",
+      "tokens": "xd w 9 7 a^n",
+      "raw": "dbiate",
+      "expected": "debiate / dobiate",
+      "note": "Omitted first vowel after d (plain x + b=w)"
+    },
+    {
+      "cat": 2555,
+      "line_id": "22r_U04",
+      "tokens": "z p 60 p g^so",
+      "raw": "efef to",
+      "expected": "effeto",
+      "note": "Doubled f-sign (p) before to where tt/t expected"
+    },
+    {
+      "cat": 2555,
+      "line_id": "22v_U01",
+      "tokens": "So 7 x^1 8^v So 30 x^1 n z",
+      "raw": "havere havere",
+      "expected": "havere",
+      "note": "Clerk dittography across page turn (22r_F03 'non credo' -> 22v_U01), using two different homophone spellings"
+    },
+    {
+      "cat": 2555,
+      "line_id": "22v_U01",
+      "tokens": "[?plain_5] 4 p~",
+      "raw": "[?plain_5]iga",
+      "expected": "briga / fatiga",
+      "note": "Bare upright 5 before iga"
+    },
+    {
+      "cat": 2555,
+      "line_id": "22v_U05",
+      "tokens": "So w 4",
+      "raw": "hbi",
+      "expected": "habi (habbi)",
+      "note": "Omitted vowel a between h and b"
+    },
+    {
+      "cat": 2555,
+      "line_id": "22v_L03",
+      "tokens": "96 x^v 16 y^e",
+      "raw": "uvoole",
+      "expected": "vuole",
+      "note": "Redundant 16 (o) after x^v (vo)"
+    },
+    {
+      "cat": 2555,
+      "line_id": "22v_L04",
+      "tokens": "f^o y~ z X1",
+      "raw": "delle <X1>",
+      "expected": "della <X1>",
+      "note": "Plural article delle before singular Bagnolo noun X1 (or plural capitoli/paci)"
+    },
+    {
+      "cat": 2555,
+      "line_id": "22v_L05",
+      "tokens": "9 uu 6 7",
+      "raw": "indra",
+      "expected": "andra",
+      "note": "9 (i) written for 7 (a) in andra"
+    },
+    {
+      "cat": 2555,
+      "line_id": "22v_L06",
+      "tokens": "So 96 [?10_bare]",
+      "raw": "hu[?10_bare]",
+      "expected": "huo[mini]",
+      "note": "Bare 10 without 6 ascender for 16 (o) at right margin"
+    },
+    {
+      "cat": 2556,
+      "line_id": "26v_L01",
+      "tokens": "3^s tri y^s 4 90 16 y^o",
+      "raw": "<3^s>gliiuolo",
+      "expected": "figliuolo",
+      "note": "Extra 4 (i) after y^s (li)"
+    },
+    {
+      "cat": 2556,
+      "line_id": "26v_L02",
+      "tokens": "co uyu g^so n g^so",
+      "raw": "coltorto",
+      "expected": "alcuno / molto torto",
+      "note": "Ink unambiguously reads co-l-to-r-to"
+    },
+    {
+      "cat": 2556,
+      "line_id": "26v_L05",
+      "tokens": "7 7^a 16 uu 1 a n g^s",
+      "raw": "acconcirirsi",
+      "expected": "acconciarsi",
+      "note": "a (ri) written for 7 (a) before n (r) in acconciarsi (yielding acconcirirsi)"
+    },
+    {
+      "cat": 2556,
+      "line_id": "26v_L11",
+      "tokens": "4 e- 9^n 7 ^[s ss 16]",
+      "raw": "impia^[stro]",
+      "expected": "impiastro",
+      "note": "Clerk omitted stro and inserted s ss 16 interlinearly with caret above the line"
+    },
+    {
+      "cat": 2556,
+      "line_id": "26v_L19",
+      "tokens": "13 s 4 8^w 8^v",
+      "raw": "isitare",
+      "expected": "iscitare / irritare / esitare",
+      "note": "4 (i) for 1 (ci) or Renaissance spelling of esitare/eccitare"
+    },
+    {
+      "cat": 2556,
+      "line_id": "27r_L01",
+      "tokens": "f^o xd g^so",
+      "raw": "dedto",
+      "expected": "detto / debito",
+      "note": "d (xd) before to (g^so)"
+    },
+    {
+      "cat": 2556,
+      "line_id": "27r_L06",
+      "tokens": "z pi s 9 n 1 g^so",
+      "raw": "exsirci to",
+      "expected": "exercito",
+      "note": "Florentine phonetics / slip s+i for e+r in exercito"
+    }
+  ],
+  "monte_carlo_quadgram_controls": {
+    "corpus": "Out-of-sample Italian word-frequency lexicon (top 4,000 quadgrams, u/v and i/j folded, floor=-7.4263)",
+    "results": {
+      "sheet_58_28_class_shuffle": {
+        "cat2555_full": {
+          "trials": 10000,
+          "seed": 14860802,
+          "mode": "class_preserving_shuffle",
+          "quadgrams": 1895,
+          "observed": -5.5798,
+          "null_mean": -6.8754,
+          "null_sd": 0.0709,
+          "null_max": -6.5644,
+          "z_score": 18.26,
+          "ge_observed": 0,
+          "p_empirical_upper": 0.0001
+        },
+        "cat2556_full": {
+          "trials": 10000,
+          "seed": 14860802,
+          "mode": "class_preserving_shuffle",
+          "quadgrams": 1970,
+          "observed": -5.4225,
+          "null_mean": -6.9248,
+          "null_sd": 0.0783,
+          "null_max": -6.5362,
+          "z_score": 19.19,
+          "ge_observed": 0,
+          "p_empirical_upper": 0.0001
+        },
+        "cat2555_new_only": {
+          "trials": 10000,
+          "seed": 14860802,
+          "mode": "class_preserving_shuffle",
+          "quadgrams": 1601,
+          "observed": -5.5812,
+          "null_mean": -6.8741,
+          "null_sd": 0.0742,
+          "null_max": -6.5828,
+          "z_score": 17.42,
+          "ge_observed": 0,
+          "p_empirical_upper": 0.0001
+        },
+        "cat2556_new_only": {
+          "trials": 10000,
+          "seed": 14860802,
+          "mode": "class_preserving_shuffle",
+          "quadgrams": 1845,
+          "observed": -5.4162,
+          "null_mean": -6.9272,
+          "null_sd": 0.0793,
+          "null_max": -6.5366,
+          "z_score": 19.05,
+          "ge_observed": 0,
+          "p_empirical_upper": 0.0001
+        },
+        "combined_new_only": {
+          "trials": 10000,
+          "seed": 14860802,
+          "mode": "class_preserving_shuffle",
+          "quadgrams": 3446,
+          "observed": -5.4929,
+          "null_mean": -6.9317,
+          "null_sd": 0.0718,
+          "null_max": -6.6196,
+          "z_score": 20.05,
+          "ge_observed": 0,
+          "p_empirical_upper": 0.0001
+        }
+      },
+      "sheet_58_28_full_shuffle": {
+        "cat2555_full": {
+          "trials": 10000,
+          "seed": 14860802,
+          "mode": "full_value_shuffle",
+          "quadgrams": 1895,
+          "observed": -5.5798,
+          "null_mean": -6.8918,
+          "null_sd": 0.0814,
+          "null_max": -6.5745,
+          "z_score": 16.11,
+          "ge_observed": 0,
+          "p_empirical_upper": 0.0001
+        },
+        "cat2556_full": {
+          "trials": 10000,
+          "seed": 14860802,
+          "mode": "full_value_shuffle",
+          "quadgrams": 1970,
+          "observed": -5.4225,
+          "null_mean": -6.8817,
+          "null_sd": 0.0961,
+          "null_max": -6.4637,
+          "z_score": 15.19,
+          "ge_observed": 0,
+          "p_empirical_upper": 0.0001
+        },
+        "cat2555_new_only": {
+          "trials": 10000,
+          "seed": 14860802,
+          "mode": "full_value_shuffle",
+          "quadgrams": 1601,
+          "observed": -5.5812,
+          "null_mean": -6.8778,
+          "null_sd": 0.0851,
+          "null_max": -6.5078,
+          "z_score": 15.24,
+          "ge_observed": 0,
+          "p_empirical_upper": 0.0001
+        },
+        "cat2556_new_only": {
+          "trials": 10000,
+          "seed": 14860802,
+          "mode": "full_value_shuffle",
+          "quadgrams": 1845,
+          "observed": -5.4162,
+          "null_mean": -6.8817,
+          "null_sd": 0.0976,
+          "null_max": -6.4623,
+          "z_score": 15.02,
+          "ge_observed": 0,
+          "p_empirical_upper": 0.0001
+        },
+        "combined_new_only": {
+          "trials": 10000,
+          "seed": 14860802,
+          "mode": "full_value_shuffle",
+          "quadgrams": 3446,
+          "observed": -5.4929,
+          "null_mean": -6.9172,
+          "null_sd": 0.0877,
+          "null_max": -6.5419,
+          "z_score": 16.24,
+          "ge_observed": 0,
+          "p_empirical_upper": 0.0001
+        }
+      },
+      "homograph_collapsed_0dof_class_shuffle": {
+        "cat2555_full": {
+          "trials": 10000,
+          "seed": 14860802,
+          "mode": "class_preserving_shuffle",
+          "quadgrams": 1883,
+          "observed": -5.5712,
+          "null_mean": -6.8599,
+          "null_sd": 0.0718,
+          "null_max": -6.575,
+          "z_score": 17.95,
+          "ge_observed": 0,
+          "p_empirical_upper": 0.0001
+        },
+        "cat2556_full": {
+          "trials": 10000,
+          "seed": 14860802,
+          "mode": "class_preserving_shuffle",
+          "quadgrams": 1958,
+          "observed": -5.4276,
+          "null_mean": -6.9065,
+          "null_sd": 0.0795,
+          "null_max": -6.5301,
+          "z_score": 18.6,
+          "ge_observed": 0,
+          "p_empirical_upper": 0.0001
+        },
+        "cat2555_new_only": {
+          "trials": 10000,
+          "seed": 14860802,
+          "mode": "class_preserving_shuffle",
+          "quadgrams": 1589,
+          "observed": -5.5724,
+          "null_mean": -6.8571,
+          "null_sd": 0.0753,
+          "null_max": -6.5564,
+          "z_score": 17.07,
+          "ge_observed": 0,
+          "p_empirical_upper": 0.0001
+        },
+        "cat2556_new_only": {
+          "trials": 10000,
+          "seed": 14860802,
+          "mode": "class_preserving_shuffle",
+          "quadgrams": 1835,
+          "observed": -5.4238,
+          "null_mean": -6.9087,
+          "null_sd": 0.0806,
+          "null_max": -6.53,
+          "z_score": 18.42,
+          "ge_observed": 0,
+          "p_empirical_upper": 0.0001
+        },
+        "combined_new_only": {
+          "trials": 10000,
+          "seed": 14860802,
+          "mode": "class_preserving_shuffle",
+          "quadgrams": 3424,
+          "observed": -5.4928,
+          "null_mean": -6.9162,
+          "null_sd": 0.0725,
+          "null_max": -6.5533,
+          "z_score": 19.62,
+          "ge_observed": 0,
+          "p_empirical_upper": 0.0001
+        }
+      }
+    }
+  }
+}

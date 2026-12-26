@@ -1,0 +1,527 @@
+{
+  "catalogue_id": 11891,
+  "verdict": "SOLVED_CODEBOOK_VERIFIED",
+  "classification": "Decoded (20/21 distinct codewords / 21/22 occurrences = 95.5% directly verified from printed Meyer 1874 General Edition; 1/21 'terrific' verified as Meyer 1874 p. 233 printed manuscript-addition blank)",
+  "attribution": "Google Gemini (via Google Antigravity)",
+  "document": {
+    "title": "Thomas A. Edison to Samuel Insull, coded cable on share dealings, 28 July 1880",
+    "sender": "Thomas A. Edison (Menlo Park, New Jersey)",
+    "recipient": "Samuel Insull (London)",
+    "date": "1880-07-28",
+    "archive": "Thomas Edison National Historical Park, Letterbook LB006, p. 241 (Edison Papers Digital Edition LB006241; microfilm 80:328)",
+    "source_url": "https://edisondigital.rutgers.edu/document/LB006241",
+    "lower_paragraph_status": "Confirmed continuation of the same cable (L9 'Pennsylvania Shares. Parboiled increased dividend.' continues directly into L10 'seven or eight.', same hand, same Meyer 1874 codebook including repeated codeword 'quotient' = 1000)."
+  },
+  "codebook": {
+    "author": "Henry Robert Meyer",
+    "title": "The General Telegraph Code, Compiled for the Use of Bankers, Merchants, Brokers, and Sharebrokers, for the Economical and Secret Transmission of Mercantile Telegrams",
+    "publisher": "London: Hamilton, Adams, and Co., Paternoster Row; St. Petersburg: Watkins and Co.",
+    "year": 1874,
+    "edition": "General Edition ('G.E.' footer on every page; 280 numbered pages)",
+    "reference_copy": "Bodleian Library scan via Google Books (volume ID 4AoIAAAAQAAJ)",
+    "edition_discrimination": "Pre-1875 >10-letter codewords 'parishioner' (11 letters, p. 175) and 'princeliness' (12 letters, p. 189) appear in Meyer (1874) and were excised in Meyer's post-1875 International (1875) and Commercial (1880) codes after the 10-letter telegraph Congress cap; numerals 'quotient', 'racketing', 'radically', 'rampant', 'rapidity' live in Numerals (pp. 192-193) in 1874 rather than Shillings (1880)."
+  },
+  "counts": {
+    "total_body_words": 73,
+    "upper_sheet_words": 45,
+    "lower_sheet_words": 28,
+    "crossed_out_words": 1,
+    "total_codeword_occurrences": 22,
+    "active_codewords": 21,
+    "attested_ge2x": 1,
+    "singletons_1x": 20,
+    "zero_occurrence_entries": 0,
+    "verified_printed_distinct": 20,
+    "verified_printed_occurrences": 21,
+    "printed_manuscript_blank_distinct": 1,
+    "printed_manuscript_blank_occurrences": 1,
+    "ge2x_codewords": [
+      "quotient"
+    ],
+    "singleton_codewords": [
+      "acropolis",
+      "adjourning",
+      "antlered",
+      "breaking",
+      "centaur",
+      "parboiled",
+      "parishioner",
+      "path",
+      "pelvis",
+      "piazza",
+      "plighted",
+      "police",
+      "preference",
+      "princeliness",
+      "princess",
+      "racketing",
+      "radically",
+      "rampant",
+      "rapidity",
+      "terrific"
+    ]
+  },
+  "transcription_verbatim_lines": [
+    {
+      "line": 0,
+      "sheet": "header",
+      "text": "Menlo Park, N.J. July 28 [188]0 / Insull, London."
+    },
+    {
+      "line": 1,
+      "sheet": "upper",
+      "text": "Shares. Could buy only quotient path prefer-"
+    },
+    {
+      "line": 2,
+      "sheet": "upper",
+      "text": "ence interest breaking princeliness. Shall"
+    },
+    {
+      "line": 3,
+      "sheet": "upper",
+      "text": "centaur plighted. Terrific princess. pelvis"
+    },
+    {
+      "line": 4,
+      "sheet": "upper",
+      "text": "Acropolis earnings larger piazza expect"
+    },
+    {
+      "line": 5,
+      "sheet": "upper",
+      "text": "all Denvers police. Rampant dollars re-"
+    },
+    {
+      "line": 6,
+      "sheet": "upper",
+      "text": "ceived. Consols. parishioner buy only rapidity."
+    },
+    {
+      "line": 7,
+      "sheet": "upper",
+      "text": "Adjourning [crossed-out] confirming your parti-"
+    },
+    {
+      "line": 8,
+      "sheet": "upper",
+      "text": "cipation. Radically not yet received."
+    },
+    {
+      "line": 9,
+      "sheet": "upper",
+      "text": "Pennsylvania Shares. Parboiled increased dividend."
+    },
+    {
+      "line": 10,
+      "sheet": "lower",
+      "text": "seven or eight."
+    },
+    {
+      "line": 11,
+      "sheet": "lower",
+      "text": "earnings enormous principally main line ; leased"
+    },
+    {
+      "line": 12,
+      "sheet": "lower",
+      "text": "lines now paying. Advise buying. Shall be"
+    },
+    {
+      "line": 13,
+      "sheet": "lower",
+      "text": "glad antlered quotient or racketing shares."
+    },
+    {
+      "line": 14,
+      "sheet": "lower",
+      "text": "Friends confidence in them in great."
+    }
+  ],
+  "paleographic_notes": [
+    {
+      "location": "Header",
+      "note": "Bare ink reads 'Menlo Park, N.J. July 28   0', where '0' completes printed '188_' letterhead (year 1880)."
+    },
+    {
+      "location": "L2",
+      "note": "'breaking' verified at 8x native resolution (b-r-e-a-k-i-n-g); Meyer 1874 p. 26 'ADVICE OF SALES (HAVE SOLD :)' col. 1 [blank share/commodity column] row 400."
+    },
+    {
+      "location": "L3",
+      "note": "'Terrific' verified at 8x native resolution with two distinct i-dots (T-e-r-r-i-f-i-c), ruling out 'Traffic' as bare ink; appears in Meyer 1874 p. 233 as a printed blank manuscript-addition cipher ('...... terrific')."
+    },
+    {
+      "location": "L6",
+      "note": "'only' in 'parishioner buy only rapidity.' verified at 8x side-by-side against L1 'only' and L6/L13 flat-topped 'r' ('rapidity', 'racketing'), ruling out 'rule' and 'owl'."
+    },
+    {
+      "location": "L7",
+      "note": "Single heavily crossed-out word (~8-10 letters) between 'Adjourning' and 'confirming'; excluded from transmitted stream."
+    },
+    {
+      "location": "L8",
+      "note": "'Radically' verified at 8x side-by-side against L5 'Rampant' (capital R) and L11 'principally' (-ally ending); unique Ra...i...lly codeword in Meyer 1874 (p. 192, Numerals = 3000), ruling out 'Rabidly' (1500) and 'Ravishing' (absent)."
+    },
+    {
+      "location": "Gap L9-L10",
+      "note": "Faint right-reading impressions in the unbacked middle gap are bleed-through from the adjacent letterbook tissue leaf (p. 242), not part of LB006241; L10 'seven or eight.' directly continues L9 'increased dividend.' on a second press-copied telegraph blank."
+    },
+    {
+      "location": "L14",
+      "note": "Bare ink reads 'Friends confidence in them in great.' (second 'in' is a clear clerk slip for 'is'; kept verbatim in raw transcription and decode)."
+    }
+  ],
+  "raw_unedited_decode": {
+    "upper_sheet_L1_L9": "Shares. Could buy only [1000] [You have got] [1/2] interest [Have sold 400] [73]. Shall [Replace] [If possible]. [MANUSCRIPT BLANK (p. 233)] [75]. [You must expect] [Next week] earnings larger [When you may] expect all Denvers [At very high prices]. [20000] dollars received. Consols. [We could] buy only [400000]. [Telegram received] confirming your participation. [3000] not yet received. Pennsylvania Shares. [We can rely upon] increased dividend.",
+    "lower_sheet_L10_L14": "seven or eight. earnings enormous principally main line; leased lines now paying. Advise buying. Shall be glad [Buy for joint account of] [1000] or [2000] shares. Friends confidence in them in great."
+  },
+  "plain_english_reading": "Menlo Park, N.J., July 28, [188]0 — To: Samuel Insull, London. [Denver & Rio Grande] Shares: Could buy only 1,000 [shares]. You have got a 1/2 interest [500 shares]. Have sold 400 [at] 73. Shall replace if possible. [Manuscript blank cipher 'terrific', p. 233 — unattested private fill-in, e.g. market/quote/traffic] 75. You must expect next week earnings [to be] larger, when you may expect all Denvers at very high prices. 20,000 dollars received. [Denver & Rio Grande] Consols: We could buy only 400,000 [face value]. Telegram received confirming your participation. 3,000 not yet received. Pennsylvania [Railroad] Shares: We can rely upon [an] increased dividend [of] seven or eight [percent]. Earnings enormous, principally main line; leased lines now paying. Advise buying. Shall be glad [to] buy for joint account of 1,000 or 2,000 shares. Friends' confidence in them is [ink: in] great.",
+  "historical_context": {
+    "Denvers": "Denver & Rio Grande Railway common stock; in July 1880, immediately after the Treaty of Boston resolved the Royal Gorge War and the Leadville extension opened (20 July 1880), D&RG shares and earnings surged in New York and London.",
+    "Consols": "Denver & Rio Grande Railway First Consolidated Mortgage 7% bonds (issued 1880, interest payable in New York, London, and Amsterdam; widely traded as 'Denver Consols' in $1,000 denominations; alternatively British Consols, though the immediately preceding 'Denvers' context points strongly to D&RG Consols).",
+    "Pennsylvania Shares": "Pennsylvania Railroad Co. ($50 shares, explicitly listed in Meyer 1874 p. 266); in 1880 PRR main-line earnings surged and leased lines (such as the Pittsburgh, Fort Wayne & Chicago) became profitable, driving an increased dividend rate."
+  },
+  "validation": {
+    "n_trials": 10000,
+    "seed": 18800728,
+    "test1_random_meyer1874_section_alignment": {
+      "observed_hits": 21,
+      "total_printed_slots": 21,
+      "null_mean": 1.4642,
+      "null_std": 1.1669,
+      "z_score": 16.74,
+      "trials_ge_observed": 0,
+      "empirical_p": 0.0001,
+      "exact_log10_p_distinct20": -24.18,
+      "exact_log10_p_slots21": -25.35
+    },
+    "test2_within_cable_permutation": {
+      "observed_hits": 21,
+      "total_printed_slots": 21,
+      "null_mean": 6.5778,
+      "null_std": 2.1242,
+      "z_score": 6.79,
+      "trials_ge_observed": 0,
+      "empirical_p": 0.0001
+    }
+  },
+  "codewords": [
+    {
+      "codeword": "acropolis",
+      "page": 4,
+      "section": "DATES—continued",
+      "category": "DATE",
+      "meaning": "Next week",
+      "occurrences": 1,
+      "attestation_tier": "singleton",
+      "status": "VERIFIED_PRINTED",
+      "anchor_prev": "acritude = Day after to-morrow",
+      "anchor_next": "across = Week after next",
+      "attested_positions": [
+        "L4:Acropolis"
+      ]
+    },
+    {
+      "codeword": "adjourning",
+      "page": 5,
+      "section": "DESPATCHES SENT OR RECEIVED—continued",
+      "category": "DESPATCH",
+      "meaning": "Telegram received",
+      "occurrences": 1,
+      "attestation_tier": "singleton",
+      "status": "VERIFIED_PRINTED",
+      "anchor_prev": "adjourn = Don't telegraph through the Company direct",
+      "anchor_next": "adjournment = Telegram received of —",
+      "attested_positions": [
+        "L7:Adjourning"
+      ]
+    },
+    {
+      "codeword": "antlered",
+      "page": 10,
+      "section": "INSTRUCTIONS FOR BUYING—continued",
+      "category": "TRADE_ACTION",
+      "meaning": "Buy for joint account of",
+      "occurrences": 1,
+      "attestation_tier": "singleton",
+      "status": "VERIFIED_PRINTED",
+      "anchor_prev": "antler = Buy for our account",
+      "anchor_next": "anus = Buy for joint account with —",
+      "attested_positions": [
+        "L13:antlered"
+      ]
+    },
+    {
+      "codeword": "breaking",
+      "page": 26,
+      "section": "ADVICE OF SALES (HAVE SOLD :)",
+      "category": "TRADE_ACTION",
+      "meaning": "Have sold 400",
+      "occurrences": 1,
+      "attestation_tier": "singleton",
+      "status": "VERIFIED_PRINTED_BLANK_COL",
+      "anchor_prev": "breakfast = 350",
+      "anchor_next": "breast = 450",
+      "attested_positions": [
+        "L2:breaking"
+      ]
+    },
+    {
+      "codeword": "centaur",
+      "page": 34,
+      "section": "REPLACING",
+      "category": "TRADE_ACTION",
+      "meaning": "Replace",
+      "occurrences": 1,
+      "attestation_tier": "singleton",
+      "status": "VERIFIED_PRINTED",
+      "anchor_prev": "(first entry under REPLACING)",
+      "anchor_next": "centenarian = Replace carefully",
+      "attested_positions": [
+        "L3:centaur"
+      ]
+    },
+    {
+      "codeword": "parboiled",
+      "page": 175,
+      "section": "GENERAL PHRASES : ANSWERS—continued",
+      "category": "GENERAL_PHRASE",
+      "meaning": "We can rely upon",
+      "occurrences": 1,
+      "attestation_tier": "singleton",
+      "status": "VERIFIED_PRINTED",
+      "anchor_prev": "parboil = We can replace",
+      "anchor_next": "parcel = We can sell",
+      "attested_positions": [
+        "L9:Parboiled"
+      ]
+    },
+    {
+      "codeword": "parishioner",
+      "page": 175,
+      "section": "GENERAL PHRASES : ANSWERS—continued",
+      "category": "GENERAL_PHRASE",
+      "meaning": "We could",
+      "occurrences": 1,
+      "attestation_tier": "singleton",
+      "status": "VERIFIED_PRINTED",
+      "anchor_prev": "parish = We can not wait any longer",
+      "anchor_next": "parity = We could not",
+      "attested_positions": [
+        "L6:parishioner"
+      ]
+    },
+    {
+      "codeword": "path",
+      "page": 177,
+      "section": "GENERAL PHRASES : ANSWERS—continued",
+      "category": "GENERAL_PHRASE",
+      "meaning": "You have got",
+      "occurrences": 1,
+      "attestation_tier": "singleton",
+      "status": "VERIFIED_PRINTED",
+      "anchor_prev": "paternity = You have discretion",
+      "anchor_next": "pathetic = You have paid",
+      "attested_positions": [
+        "L1:path"
+      ]
+    },
+    {
+      "codeword": "pelvis",
+      "page": 179,
+      "section": "GENERAL PHRASES : ANSWERS—continued",
+      "category": "GENERAL_PHRASE",
+      "meaning": "You must expect",
+      "occurrences": 1,
+      "attestation_tier": "singleton",
+      "status": "VERIFIED_PRINTED",
+      "anchor_prev": "pelting = You must be cautious in dealing with",
+      "anchor_next": "penal = You must get",
+      "attested_positions": [
+        "L3:pelvis"
+      ]
+    },
+    {
+      "codeword": "piazza",
+      "page": 182,
+      "section": "GENERAL PHRASES : ANSWERS—continued",
+      "category": "GENERAL_PHRASE",
+      "meaning": "When you may",
+      "occurrences": 1,
+      "attestation_tier": "singleton",
+      "status": "VERIFIED_PRINTED",
+      "anchor_prev": "piastre = When you had",
+      "anchor_next": "pickerel = When you must",
+      "attested_positions": [
+        "L4:piazza"
+      ]
+    },
+    {
+      "codeword": "plighted",
+      "page": 184,
+      "section": "GENERAL PHRASES : ANSWERS—continued",
+      "category": "GENERAL_PHRASE",
+      "meaning": "If possible",
+      "occurrences": 1,
+      "attestation_tier": "singleton",
+      "status": "VERIFIED_PRINTED",
+      "anchor_prev": "pliancy = If it will be possible",
+      "anchor_next": "plinth = If practicable",
+      "attested_positions": [
+        "L3:plighted."
+      ]
+    },
+    {
+      "codeword": "police",
+      "page": 185,
+      "section": "GENERAL PHRASES : ANSWERS—continued",
+      "category": "GENERAL_PHRASE",
+      "meaning": "At very high prices",
+      "occurrences": 1,
+      "attestation_tier": "singleton",
+      "status": "VERIFIED_PRINTED",
+      "anchor_prev": "polemical = At high prices",
+      "anchor_next": "polish = Nothing less than",
+      "attested_positions": [
+        "L5:police."
+      ]
+    },
+    {
+      "codeword": "preference",
+      "page": 189,
+      "section": "NUMERALS",
+      "category": "NUMERAL",
+      "meaning": "1/2",
+      "occurrences": 1,
+      "attestation_tier": "singleton",
+      "status": "VERIFIED_PRINTED",
+      "anchor_prev": "preferable = 15/32",
+      "anchor_next": "preferment = 17/32",
+      "attested_positions": [
+        "L1:prefer-ence"
+      ]
+    },
+    {
+      "codeword": "princeliness",
+      "page": 189,
+      "section": "NUMERALS",
+      "category": "NUMERAL",
+      "meaning": "73",
+      "occurrences": 1,
+      "attestation_tier": "singleton",
+      "status": "VERIFIED_PRINTED",
+      "anchor_prev": "prince = 72",
+      "anchor_next": "princely = 74",
+      "attested_positions": [
+        "L2:princeliness."
+      ]
+    },
+    {
+      "codeword": "princess",
+      "page": 189,
+      "section": "NUMERALS",
+      "category": "NUMERAL",
+      "meaning": "75",
+      "occurrences": 1,
+      "attestation_tier": "singleton",
+      "status": "VERIFIED_PRINTED",
+      "anchor_prev": "princely = 74",
+      "anchor_next": "principal = 76",
+      "attested_positions": [
+        "L3:princess."
+      ]
+    },
+    {
+      "codeword": "quotient",
+      "page": 192,
+      "section": "NUMERALS—continued",
+      "category": "NUMERAL",
+      "meaning": "1000",
+      "occurrences": 2,
+      "attestation_tier": ">=2x",
+      "status": "VERIFIED_PRINTED",
+      "anchor_prev": "quota = 990",
+      "anchor_next": "rabbit = 1100",
+      "attested_positions": [
+        "L1:quotient",
+        "L13:quotient"
+      ]
+    },
+    {
+      "codeword": "racketing",
+      "page": 192,
+      "section": "NUMERALS—continued",
+      "category": "NUMERAL",
+      "meaning": "2000",
+      "occurrences": 1,
+      "attestation_tier": "singleton",
+      "status": "VERIFIED_PRINTED",
+      "anchor_prev": "racketed = 1900",
+      "anchor_next": "racking = 2100",
+      "attested_positions": [
+        "L13:racketing"
+      ]
+    },
+    {
+      "codeword": "radically",
+      "page": 192,
+      "section": "NUMERALS—continued",
+      "category": "NUMERAL",
+      "meaning": "3000",
+      "occurrences": 1,
+      "attestation_tier": "singleton",
+      "status": "VERIFIED_PRINTED",
+      "anchor_prev": "radicalism = 2900",
+      "anchor_next": "radish = 3100",
+      "attested_positions": [
+        "L8:Radically"
+      ]
+    },
+    {
+      "codeword": "rampant",
+      "page": 193,
+      "section": "NUMERALS—continued",
+      "category": "NUMERAL",
+      "meaning": "20000",
+      "occurrences": 1,
+      "attestation_tier": "singleton",
+      "status": "VERIFIED_PRINTED",
+      "anchor_prev": "ramified = 15000",
+      "anchor_next": "rampantly = 25000",
+      "attested_positions": [
+        "L5:Rampant"
+      ]
+    },
+    {
+      "codeword": "rapidity",
+      "page": 193,
+      "section": "NUMERALS—continued",
+      "category": "NUMERAL",
+      "meaning": "400000",
+      "occurrences": 1,
+      "attestation_tier": "singleton",
+      "status": "VERIFIED_PRINTED",
+      "anchor_prev": "rape = 300000",
+      "anchor_next": "rapier = 500000",
+      "attested_positions": [
+        "L6:rapidity."
+      ]
+    },
+    {
+      "codeword": "terrific",
+      "page": 233,
+      "section": "COMMODITIES—continued (manuscript-addition blank)",
+      "category": "MANUSCRIPT_BLANK",
+      "meaning": "[MANUSCRIPT BLANK (p. 233)]",
+      "occurrences": 1,
+      "attestation_tier": "singleton",
+      "status": "PRINTED_MANUSCRIPT_BLANK",
+      "anchor_prev": "terrier = Peruvian bark",
+      "anchor_next": "terrified = Petroleum, crude",
+      "attested_positions": [
+        "L3:Terrific"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,717 @@
+{
+  "catalogue_ids": [
+    7063,
+    7069
+  ],
+  "attribution": "Google Gemini (via Google Antigravity)",
+  "verdict": "UNSOLVED_STRUCTURAL_ANALYSIS",
+  "archive": {
+    "repository": "Central Military Archive, Military Historical Bureau, Warsaw (CAW-WBH), Division II NDWP",
+    "primary_shelfmark": "I.301.8.628 part 1, PDF pp. 32-33 (ink folios 30-31), Polish Field Radio Station No. 6",
+    "intercept_date": "1919-07-07",
+    "inspected_volumes": [
+      {
+        "shelfmark": "I.301.8.628 part 1",
+        "pages": 100,
+        "bytes": 99686257,
+        "sha256": "e7e51e06b71abd8f8f62438a171fb0936683aa1099823fa8d1a735735df42e07",
+        "coverage": "Field Radio Station No. 6, June-October 1919 (contains #7069, #7063, #7070/kun1919, #7064/rakovsky1919, #12223, #12224); no other 20229/20221 or osobyj wires"
+      },
+      {
+        "shelfmark": "I.301.8.628 part 2",
+        "pages": 100,
+        "bytes": 113840358,
+        "sha256": "72cb93be6837698b95c5242e4ecb5633905b1dc440f0d35c7b1d95ff8061e4a6",
+        "coverage": "Station No. 6 (late Oct 1919-Jan 1920) and Jan 1920 Riga logs; zero July 1919 pages"
+      },
+      {
+        "shelfmark": "I.301.8.628 part 3",
+        "pages": 100,
+        "bytes": 94663661,
+        "sha256": "e5dc4f880f62b95d66ca3ba7141cde66a2a831748aea78be73d614ac240ee404",
+        "coverage": "Station No. 4 (Jan-Mar 1920), Aug 1919 Warsaw/Lida (#7066), Station No. 1 (Dec 1919); zero July 1919 pages"
+      },
+      {
+        "shelfmark": "I.301.8.628 part 4",
+        "pages": 95,
+        "bytes": 92387653,
+        "sha256": "f4b3687d8a42f2cd7c0d7a3ca24bf968fe2a04825e70de38b896bf495d4c6e06",
+        "coverage": "Station No. 1 (Dec 1919), No. 16 (Dec 1919), No. 20 (Mar-Apr 1920), No. 22 (Apr 1920 #7067), Jun 1920 (#7068); zero July 1919 pages"
+      },
+      {
+        "shelfmark": "I.301.8.631 part 1",
+        "pages": 101,
+        "bytes": 91112264,
+        "sha256": "e8038dac05d82dca3d69c68741cc98491376008fd7ab24e0b0230986138f9213",
+        "coverage": "Polish Cipher Bureau key books Nr. 23-26 (1919-1920; includes Rewolucja p.91, Krym 57 p.97)"
+      },
+      {
+        "shelfmark": "I.301.8.631 part 2",
+        "pages": 100,
+        "bytes": 99030181,
+        "sha256": "fc66872c40a8b152b7e27c57f2506fe6909114f1c127a52f11692baaad538e33",
+        "coverage": "Key books Nr. 27-35 (includes Saper/Piechota p.5, Molot/Wintowka p.7, Bojewoj p.9, Denikin/Wrangel)"
+      },
+      {
+        "shelfmark": "I.301.8.631 part 3",
+        "pages": 100,
+        "bytes": 125412373,
+        "sha256": "36c178a8b0289d47c4cb9f73f490a396ed74ac9700c60c8c9bff839049bd9e94",
+        "coverage": "Key books Nr. 35-38 (1920-1921 shifted-column homophonic & grid keys)"
+      },
+      {
+        "shelfmark": "I.301.8.631 part 4",
+        "pages": 100,
+        "bytes": 123323774,
+        "sha256": "51ec12d963e675043f6698e5422c4e987779d1ec4f08b8af6ef0b37f42e0c674",
+        "coverage": "Key books Nr. 39-44 (includes June 1919 Majak p.88, Mars p.90, Delegat p.92, 43021 p.96)"
+      },
+      {
+        "shelfmark": "I.301.8.631 part 5",
+        "pages": 84,
+        "bytes": 96554477,
+        "sha256": "62f091e58766f2c13db196ade811df0e3423409fdf12ce16d227f36a48ae9c6a",
+        "coverage": "Key book Nr. 44 cont. (Nr. 4-86, Aug 1919-1920; includes 54128 p.3, Godlo nieznane Nr. 12 p.9)"
+      }
+    ],
+    "total_pages_visually_swept": 880,
+    "printed_edition_checked": "Bak (1971), Vierteljahrshefte fuer Zeitgeschichte 19(2), 38 pp. (25 June - 8 July 1919 Budapest-Moscow telegrams; neither #7063 nor #7069 printed)"
+  },
+  "cat7069": {
+    "catalogue_id": 7069,
+    "verdict": "UNSOLVED_STRUCTURAL_ANALYSIS",
+    "cipher_class": "Pure character-level transposition of German wire plaintext, paleographically spliced across Row-7 dropout between two distinct Budapest-to-Moscow indicators",
+    "paleographic_errata": {
+      "catalogue_header_reading": "20222 = 449",
+      "verified_header_reading": "02.30 Moskwa de Budapeszt: ss msk de hb nr. ____ 10,50 = tschitscherin moskau = 20229 = 448",
+      "verified_footer_reading": "= erx = 408 = 20221 = nummer 118 fortsetzung 20221 = fgrts = dftoe = agnrw = okeim = iddnep = _ _ _ _ _",
+      "splice_proof": "Body holds 93 lettered typed groups (50 in Part 1 + 43 in Part 2) plus 1 Row-7 dropout line (_____) = 94 body tokens (469 raw letters; 473 five-cell aligned slots = 255 before dropout + 5 gap + 213 after dropout), exceeding both stated letter counts (448 and 408) while indicator (20229 -> 20221) and count (448 -> 408) change across the dropout."
+    },
+    "transcription": {
+      "p1_groups": [
+        "wdkt",
+        "knioe",
+        "npsax",
+        "numsr",
+        "accze",
+        "ekfmd",
+        "wxnee",
+        "rmops",
+        "shbtx",
+        "fistl",
+        "enxnf",
+        "xfmbt",
+        "vrbtu",
+        "bnhu",
+        "tseet",
+        "muono",
+        "neixa",
+        "sshin",
+        "veiur",
+        "viaes",
+        "eraeap",
+        "madehmabc",
+        "wnntz",
+        "npxxee",
+        "mosii",
+        "tixae",
+        "ntkre",
+        "egvix",
+        "eguhx",
+        "icgre",
+        "sraou",
+        "rnaxa",
+        "rhxed",
+        "xhiae",
+        "sfttd",
+        "eotxn",
+        "xeerk",
+        "axtsn",
+        "exeoi",
+        "exden",
+        "ufius",
+        "trlax",
+        "elura",
+        "nktfg",
+        "ieega",
+        "luxoc",
+        "asagr",
+        "rxito",
+        "roeee",
+        "rbhdb"
+      ],
+      "p2_groups": [
+        "sfsce",
+        "osmek",
+        "nxtrs",
+        "apnno",
+        "sseou",
+        "xobws",
+        "mrxet",
+        "stree",
+        "paxmo",
+        "isces",
+        "dfskn",
+        "tfpar",
+        "aesoo",
+        "ruhia",
+        "geipm",
+        "enxhn",
+        "ovhia",
+        "esdie",
+        "sebii",
+        "xknrs",
+        "xkinm",
+        "daksmo",
+        "aruat",
+        "rtene",
+        "dxpxg",
+        "eobhe",
+        "niete",
+        "chrte",
+        "rexfr",
+        "arien",
+        "exxut",
+        "entpor",
+        "lxbp",
+        "bxwtt",
+        "civetn",
+        "nrggt",
+        "uerud",
+        "raknn",
+        "ashne",
+        "kadxm",
+        "calxw",
+        "ssman",
+        "erx"
+      ],
+      "fortsetzung_groups": [
+        "fgrts",
+        "dftoe",
+        "agnrw",
+        "okeim",
+        "iddnep"
+      ],
+      "p1_typed_groups": 50,
+      "p2_typed_groups": 43,
+      "total_body_typed_groups": 93,
+      "row7_dropout_tokens": 1,
+      "total_body_tokens_incl_dropout": 94,
+      "p1_raw_chars": 254,
+      "p2_raw_chars": 215,
+      "body_raw_chars": 469,
+      "fortsetzung_raw_chars": 26,
+      "p1_aligned_cells": 255,
+      "p2_aligned_cells": 213,
+      "full_aligned_cells_with_gap": 473,
+      "skipgap_aligned_cells": 468,
+      "fortsetzung_aligned_cells": 25,
+      "p1_coverage_of_448": 0.5692,
+      "p2_coverage_of_408": 0.5221
+    },
+    "statistics": {
+      "ic1_body": 0.06349,
+      "ic2_body": 0.00432,
+      "letter_counts": {
+        "A": 34,
+        "B": 12,
+        "C": 10,
+        "D": 13,
+        "E": 64,
+        "F": 11,
+        "G": 10,
+        "H": 14,
+        "I": 27,
+        "K": 13,
+        "L": 6,
+        "M": 16,
+        "N": 37,
+        "O": 22,
+        "P": 11,
+        "R": 34,
+        "S": 34,
+        "T": 31,
+        "U": 17,
+        "V": 6,
+        "W": 6,
+        "X": 39,
+        "Z": 2
+      },
+      "missing_letters": [
+        "J",
+        "Q",
+        "Y"
+      ],
+      "e_pct": 13.65,
+      "x_pct": 8.32,
+      "lag1_mi_bits": 0.7587,
+      "lag1_mi_null_10k_mean": 0.7063,
+      "lag1_mi_null_10k_sd": 0.0328,
+      "lag1_mi_null_10k_z": 1.6,
+      "lag1_mi_null_10k_p": 0.05729
+    },
+    "cryptanalysis_summary": {
+      "planted_positive_controls": {
+        "partial_28x16_15pct_noise_255of448": {
+          "adj_sweep_H16_z": 5.06,
+          "gap_sa_z": 5.05
+        },
+        "full_26x18_15pct_noise_468": {
+          "noisy_de_q4_mean": -0.2045,
+          "plaintext_recovered": true
+        }
+      },
+      "attacks_run_all_negative": [
+        "Known 1919 sibling columnar keys (kun1919 W=26, rakovsky1919 W=19, soviet1919 27001 W=19 & 27003 W=25) on 473 and 468 streams",
+        "C++20/OpenMP pairwise column-adjacency Z-sweep (H=8..34, delta in {0, +/-1}, 400 row-shuffled nulls, DE & HU wire LMs) across p1_al, p1_rw, p2_al(END), p2_rw(END), p2_al(start), full_473, skip_468",
+        "All phase offsets (off=0..H-1) on p1_al (H=12..28) and p2_al(END) (H=12..24); boustrophedon alternating-direction column check (H=10..31)",
+        "Invariant sliding-window lag scan (Wlen in {12,14,16,17,18,20,22,24}, 120-150 shuffled nulls, DE & HU) immune to irregular column lengths and group slips",
+        "C++20/OpenMP gap-aware partial-column SA across exact divisors (448: 28x16, 32x14, 16x28; 408: 24x17, 17x24, 34x12) and irregular widths (W=17..26), verified against 25 row-shuffled null SA runs (top peaks p2(END) 24x17 Z=+2.92 and p1 19x23 off=7 Z=+3.86 yielded zero readable German)",
+        "Station-6 15%-noisy-channel 4-gram LLR SA on full_473 and skip_468: single irregular/complete columnar (W=12..30, DE & HU) and same-key double columnar UBCHI (W=8..22, DE)"
+      ],
+      "blocking_mechanism": "Both spliced halves (56.9% of 20229=448 and 52.2% of 20221=408) lie inside the empirical Station No. 6 14.5%-noise truncation collapse zone (<=69% coverage, where true-phase scores fall below wrong-phase overfitting). No intact witness exists in I.301.8.628 parts 1-4."
+    }
+  },
+  "cat7063": {
+    "catalogue_id": 7063,
+    "verdict": "UNSOLVED_STRUCTURAL_ANALYSIS",
+    "cipher_class": "Un-superenciphered static 2-digit Russian homophonic or 100-cell syllabic substitution, below single-message unicity",
+    "paleographic_errata": {
+      "catalogue_opening_reading": "93 53 36 59 53 62 04 38 00 26",
+      "verified_opening_reading": "93 = 53 = 36 = 59 = 53 = 62 = 04 = 36 = 00 = 26",
+      "verified_header": "07,15: Kiew de Budapeszt: bdpsz nr 73 w 207 7./7. 7,40 = radio nr.10 = kiew rakowskomu = osobyj =",
+      "note": "Token 8 is clearly 36 (not catalogue's 38), matching repeated 3-gram 36-00-26 in line 5."
+    },
+    "transcription": {
+      "tokens": [
+        "93",
+        "53",
+        "36",
+        "59",
+        "53",
+        "62",
+        "04",
+        "36",
+        "00",
+        "26",
+        "48",
+        "38",
+        "31",
+        "03",
+        "06",
+        "70",
+        "41",
+        "86",
+        "70",
+        "22",
+        "26",
+        "79",
+        "31",
+        "toöka",
+        "80",
+        "86",
+        "37",
+        "toöka",
+        "80",
+        "86",
+        "37",
+        "53",
+        "29",
+        "95",
+        "22",
+        "26",
+        "79",
+        "31",
+        "05",
+        "26",
+        "21",
+        "56",
+        "65",
+        "60",
+        "99",
+        "41",
+        "26",
+        "16",
+        "42",
+        "28",
+        "toöka",
+        "12",
+        "29",
+        "41",
+        "73",
+        "84",
+        "92",
+        "84",
+        "46",
+        "36",
+        "00",
+        "26",
+        "17",
+        "19",
+        "62",
+        "70",
+        "57",
+        "02",
+        "26",
+        "79",
+        "70",
+        "01",
+        "16",
+        "66",
+        "80",
+        "59",
+        "95",
+        "57",
+        "29",
+        "16",
+        "53",
+        "93",
+        "53",
+        "62",
+        "53",
+        "06",
+        "84",
+        "16",
+        "53",
+        "15",
+        "83",
+        "74",
+        "70",
+        "toöka",
+        "86",
+        "95",
+        "__",
+        "57",
+        "70",
+        "05",
+        "35",
+        "62",
+        "84",
+        "74",
+        "36",
+        "57",
+        "26",
+        "72",
+        "06",
+        "90",
+        "09",
+        "59",
+        "41",
+        "__",
+        "__",
+        "83",
+        "74",
+        "16",
+        "07",
+        "toöka",
+        "70",
+        "16",
+        "64",
+        "20",
+        "56",
+        "56",
+        "65",
+        "621",
+        "26",
+        "00",
+        "25",
+        "48",
+        "40",
+        "70",
+        "57",
+        "95",
+        "57",
+        "16",
+        "toöka",
+        "92",
+        "48",
+        "27",
+        "64",
+        "36",
+        "48",
+        "16",
+        "11",
+        "81",
+        "45",
+        "18",
+        "83",
+        "16",
+        "53",
+        "16",
+        "13",
+        "16",
+        "31",
+        "42",
+        "19",
+        "97",
+        "74",
+        "36",
+        "48",
+        "71",
+        "__",
+        "66",
+        "21",
+        "15",
+        "53",
+        "36",
+        "31",
+        "__",
+        "26",
+        "00",
+        "2_",
+        "26",
+        "72",
+        "45",
+        "50",
+        "53",
+        "78",
+        "str",
+        "22",
+        "16",
+        "46",
+        "ar",
+        "28",
+        "08",
+        "21",
+        "85",
+        "73",
+        "58",
+        "____ikt",
+        "ar"
+      ],
+      "total_tokens": 194,
+      "clean_2digit_pairs": 177,
+      "distinct_2digit_pairs": 67,
+      "pairs_ge_2x": 39,
+      "singleton_pairs_1x": 28,
+      "singleton_pct": 41.79,
+      "tooka_breaks": 6
+    },
+    "statistics": {
+      "pair_ic": 0.02144,
+      "pair_ic_x100": 2.14,
+      "top_15_pairs": [
+        [
+          "16",
+          12
+        ],
+        [
+          "26",
+          11
+        ],
+        [
+          "53",
+          10
+        ],
+        [
+          "70",
+          8
+        ],
+        [
+          "36",
+          7
+        ],
+        [
+          "57",
+          6
+        ],
+        [
+          "48",
+          5
+        ],
+        [
+          "31",
+          5
+        ],
+        [
+          "62",
+          4
+        ],
+        [
+          "00",
+          4
+        ],
+        [
+          "41",
+          4
+        ],
+        [
+          "86",
+          4
+        ],
+        [
+          "95",
+          4
+        ],
+        [
+          "84",
+          4
+        ],
+        [
+          "74",
+          4
+        ]
+      ],
+      "d1_counts": {
+        "0": 16,
+        "1": 21,
+        "2": 25,
+        "3": 16,
+        "4": 16,
+        "5": 24,
+        "6": 11,
+        "7": 21,
+        "8": 16,
+        "9": 11
+      },
+      "d2_counts": {
+        "0": 20,
+        "1": 16,
+        "2": 15,
+        "3": 19,
+        "4": 11,
+        "5": 15,
+        "6": 44,
+        "7": 12,
+        "8": 12,
+        "9": 13
+      },
+      "d2_eq_6_count": 44,
+      "d2_eq_6_pct": 24.86,
+      "lag1_mi_bits": 4.07,
+      "lag1_mi_null_10k_mean": 3.9144,
+      "lag1_mi_null_10k_sd": 0.0524,
+      "lag1_mi_null_10k_z": 2.97,
+      "lag1_mi_null_10k_p": 0.0016,
+      "max_d2_null_10k_mean": 30.58,
+      "max_d2_null_10k_sd": 4.54,
+      "max_d2_null_10k_z": 2.95,
+      "max_d2_null_10k_p": 0.0127,
+      "repeats": {
+        "repeated_2grams": [
+          {
+            "ngram": "26-79",
+            "count": 3
+          },
+          {
+            "ngram": "16-53",
+            "count": 3
+          },
+          {
+            "ngram": "93-53",
+            "count": 2
+          },
+          {
+            "ngram": "53-36",
+            "count": 2
+          },
+          {
+            "ngram": "53-62",
+            "count": 2
+          },
+          {
+            "ngram": "36-00",
+            "count": 2
+          },
+          {
+            "ngram": "00-26",
+            "count": 2
+          },
+          {
+            "ngram": "22-26",
+            "count": 2
+          },
+          {
+            "ngram": "79-31",
+            "count": 2
+          },
+          {
+            "ngram": "80-86",
+            "count": 2
+          },
+          {
+            "ngram": "86-37",
+            "count": 2
+          },
+          {
+            "ngram": "56-65",
+            "count": 2
+          },
+          {
+            "ngram": "70-57",
+            "count": 2
+          },
+          {
+            "ngram": "95-57",
+            "count": 2
+          },
+          {
+            "ngram": "83-74",
+            "count": 2
+          },
+          {
+            "ngram": "74-36",
+            "count": 2
+          },
+          {
+            "ngram": "26-72",
+            "count": 2
+          },
+          {
+            "ngram": "26-00",
+            "count": 2
+          },
+          {
+            "ngram": "36-48",
+            "count": 2
+          }
+        ],
+        "repeated_3grams": [
+          {
+            "ngram": "36-00-26",
+            "count": 2
+          },
+          {
+            "ngram": "22-26-79",
+            "count": 2
+          },
+          {
+            "ngram": "26-79-31",
+            "count": 2
+          },
+          {
+            "ngram": "80-86-37",
+            "count": 2
+          }
+        ],
+        "repeated_4grams": [
+          {
+            "ngram": "22-26-79-31",
+            "count": 2
+          }
+        ]
+      }
+    },
+    "cryptanalysis_summary": {
+      "keys_swept_all_negative": 26,
+      "newly_tested_631_1919_tables": [
+        "Rewolucja (I.301.8.631/1 p.91)",
+        "Krym 57 (I.301.8.631/1 p.97)",
+        "Saper/Piechota (I.301.8.631/2 p.5)",
+        "Molot/Wintowka (I.301.8.631/2 p.7)",
+        "Bojewoj (I.301.8.631/2 p.9)",
+        "Majak (I.301.8.631/4 p.88, recd 20 Jun 1919)",
+        "Mars (I.301.8.631/4 p.90, recd Jun 1919)",
+        "43021 (I.301.8.631/4 p.96)",
+        "54128 (I.301.8.631/5 p.3)",
+        "Godlo nieznane Nr. 12 (I.301.8.631/5 p.9)"
+      ],
+      "structural_checks_negative": [
+        "Mod-M folding for M=10..55 (500 label-perm nulls; max Z=+2.00 at M=54, M=27 Z=+1.81)",
+        "Shifted-column homophone offsets D=1..50 (max context cosine=0.1238)",
+        "All 100 mod-100 shifts, 100 per-digit shifts, and digit-swaps across all 26 historical 1919-1922 Soviet tables (10 extracted from I.301.8.631/1-5 plus 16 published/catalogued 1919-1922 Soviet reference tables)"
+      ],
+      "blocking_mechanism": "With 67 distinct 2-digit symbols over 177 clean pairs (2.64 occurrences/symbol; 39 attested >=2x + 28 singletons = 41.79% singletons), #7063 lies strictly below homophonic/syllabary ciphertext-only unicity (~400-600 tokens). Complete visual sweeps of I.301.8.631 parts 1-5 (485 pp.) and I.301.8.628 parts 1-4 (395 pp.) yielded neither a July 1919 Osobyj key nor sister Budapest-Kyiv dispatches to pool."
+    }
+  }
+}

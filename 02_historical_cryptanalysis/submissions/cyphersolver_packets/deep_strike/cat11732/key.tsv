@@ -1,0 +1,22 @@
+# Printed page and line in the Diccionario Cryptographico (Lisbon, 1890) of every code group as sent in Catalogue #11732 (PT/MPR/AAJA/CX235/0110, record 169057; duplicate copies 169059 and 169060).
+# Rule: printed_page = (group // 100) - 19; line = group % 100; NYPL PDF page (1-indexed) = printed_page + 17.
+# Attestation split: 18 active code groups = 0 attested >=2x + 18 singletons (1x); 0 zero-occurrence entries; 0 slips; 18/18 (100.0%) strict as-sent count.
+group	page	line	pdf_page	entry	gloss	occurrences	docs	note
+7936	60	36	77	Conveniente.	conveniente	1	169057,169059,169060	exact_visual_verified
+3097	11	97	28	Amadeu.	Amadeu	1	169057,169059,169060	exact_visual_verified
+3419	15	19	32	Antecipar. Antecipação.	antecipar	1	169057,169059,169060	exact_visual_verified
+5518	36	18	53	Caixa.	Caixa	1	169057,169059,169060	exact_visual_verified
+19219	173	19	190	Publicar. Publicação.	publicação	1	169057,169059,169060	exact_visual_verified; cognate with 19217 (p.173.17)
+14360	124	60	141	Inspector.	Inspector	1	169057,169059,169060	exact_visual_verified
+19289	173	89	190	Quadro.	Quadro	1	169057,169059,169060	exact_visual_verified; confirmed by bafata1934 (98382)
+12978	110	78	127	Geral.	Geral	1	169057,169059,169060	exact_visual_verified
+4142	22	42	39	Associar se. Associação.	Associação	1	169057,169059,169060	exact_visual_verified; feminine noun before clear privativa
+10439	85	39	102	Empregado.	empregados	1	169057,169059,169060	exact_visual_verified; singular for plural per 1890 p.[IV]
+17513	156	13	173	Organisação.	organisação	1	169057,169059,169060	exact_visual_verified; echoes clear organisação (token 7)
+19217	173	17	190	Publicado.	publicada	1	169057,169059,169060	exact_visual_verified; confirmed by rocha1916 (25317)
+20791	188	91	205	Segunda-feira.	segunda-feira	1	169057,169059,169060	exact_visual_verified; 1917-01-18 was Thursday -> Mon 22 Jan
+10792	88	92	105	Entrar.	entrar	1	169057,169059,169060	exact_visual_verified
+6341	44	41	61	Cento.	cento	1	169057,169059,169060	exact_visual_verified; 177$74 run
+21028	191	28	208	Setenta e sete.	setenta e sete	1	169057,169059,169060	exact_visual_verified; 3 rows after 21025 (77 - 74 = 3)
+11101	92	01	109	Escudo.	escudos	1	169057,169059,169060	exact_visual_verified; confirmed by guine1917 (012935)
+21025	191	25	208	Setenta e quatro.	setenta e quatro	1	169057,169059,169060	exact_visual_verified; 177$74 run
