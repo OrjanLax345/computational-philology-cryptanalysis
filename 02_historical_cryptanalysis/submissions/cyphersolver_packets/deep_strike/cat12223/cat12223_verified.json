@@ -1,0 +1,415 @@
+{
+  "catalogue_id": 12223,
+  "attribution": "Google Gemini (via Google Antigravity)",
+  "verdict": "UNSOLVED_STRUCTURAL_ANALYSIS",
+  "cipher_classification": "pure_character_level_transposition",
+  "source": {
+    "archive": "Central Military Archive, Military Historical Bureau, Warsaw (CAW-WBH), Division II NDWP, I.301.8.628 part 1, PDF p. 59 (ink folio 57), Field Radio Station No. 6 log L.op. 109, sheet 3",
+    "date": "22 July 1919 (dated on L.op. 109 sheet 1, PDF p. 57: 'dnia 22. lipca 1919.')",
+    "route_header": "Moskwa de Budapeszt:",
+    "trailer": "20240 = fünfter teil = rd ? msk de hb =",
+    "pdf_sha256": "e7e51e06b71abd8f8f62438a171fb0936683aa1099823fa8d1a735735df42e07",
+    "pdf_bytes": 99686257,
+    "p059_png_sha256": "051ef86213a800a2510af3c7784ad830267ee70cf08f1634a3dd4bb5ae6cf5eb",
+    "p059_png_bytes": 14175599,
+    "p059_dimensions_px": [
+      5145,
+      8184
+    ],
+    "prior_work_status": "Open; 0 existing solved targets, issues, or pull requests matching catalogue #12223 or reference 20240.",
+    "parts_1_to_4_availability": "No other parts of ref. 20240 appear in I.301.8.628 part 1 (all 100 pages inspected). Wayback CDX queries for I_301_8_628_{1..4}.pdf returned timeout / HTTP 503 Service Unavailable; parts 2-4 remain unarchived or truncated.",
+    "same_volume_siblings": [
+      {
+        "catalogue_id": 7070,
+        "pdf_page": 35,
+        "reference": "20204",
+        "target": "kun1919",
+        "date": "6 July 1919",
+        "direction": "Budapeszt de Moskwa",
+        "status": "solved",
+        "system": "single columnar transposition, complete rectangle 26x22 (572 cells), Hungarian wire spelling",
+        "station6_error_rate_pct": 14.5
+      },
+      {
+        "catalogue_id": 7064,
+        "pdf_page": 38,
+        "reference": "10003",
+        "target": "rakovsky1919",
+        "date": "7 July 1919",
+        "direction": "Kijow de Budapeszt",
+        "status": "solved",
+        "system": "single columnar transposition, complete rectangle 19x9 (171 cells), German wire spelling",
+        "station6_error_rate_pct": 14.0
+      },
+      {
+        "catalogue_id": 7069,
+        "pdf_page": 32,
+        "reference": "20222",
+        "date": "Early July 1919",
+        "direction": "Moskwa de Budapeszt",
+        "status": "open",
+        "note": "449 letters, ~6% X, groups separated by '='"
+      },
+      {
+        "catalogue_id": null,
+        "pdf_page": 33,
+        "reference": "20221",
+        "date": "Early July 1919",
+        "direction": "Moskwa de Budapeszt",
+        "status": "open",
+        "note": "408 letters ('nummer 118 fortsetzung'), groups separated by '='"
+      }
+    ]
+  },
+  "transcription": {
+    "opening_gap_mark": "----- . ----- ,",
+    "middle_gap_mark": "----- , ----- .",
+    "seg1_groups": [
+      "aunpr",
+      "eattl",
+      "aieer",
+      "innnr",
+      "ithal",
+      "hoaoh",
+      "noegs",
+      "iweso",
+      "xsfni",
+      "utcod",
+      "inuii",
+      "eiacc",
+      "imhch",
+      "epeeo",
+      "seebnl",
+      "msobi",
+      "lniet",
+      "beahe",
+      "eldss",
+      "ssfne",
+      "noinu",
+      "mlunu",
+      "sngte",
+      "oiuse",
+      "fgiro",
+      "rpriu"
+    ],
+    "seg2_groups": [
+      "estlo",
+      "armrm",
+      "eiiiu",
+      "ilfiv",
+      "flsbt",
+      "ohnse",
+      "evvte",
+      "ekdon",
+      "natnr",
+      "eusid",
+      "fsuse",
+      "krlas",
+      "kknap",
+      "ttwor",
+      "iniee",
+      "tsnom"
+    ],
+    "seg1_raw": "AUNPREATTLAIEERINNNRITHALHOAOHNOEGSIWESOXSFNIUTCODINUIIEIACCIMHCHEPEEOSEEBNLMSOBILNIETBEAHEELDSSSSFNENOINUMLUNUSNGTEOIUSEFGIRORPRIU",
+    "seg2_raw": "ESTLOARMRMEIIIUILFIVFLSBTOHNSEEVVTEEKDONNATNREUSIDFSUSEKRLASKKNAPTTWORINIEETSNOM",
+    "full_raw": "AUNPREATTLAIEERINNNRITHALHOAOHNOEGSIWESOXSFNIUTCODINUIIEIACCIMHCHEPEEOSEEBNLMSOBILNIETBEAHEELDSSSSFNENOINUMLUNUSNGTEOIUSEFGIRORPRIUESTLOARMRMEIIIUILFIVFLSBTOHNSEEVVTEEKDONNATNREUSIDFSUSEKRLASKKNAPTTWORINIEETSNOM",
+    "total_typed_groups": 42,
+    "seg1_typed_groups": 26,
+    "seg2_typed_groups": 16,
+    "total_typed_chars": 211,
+    "seg1_typed_chars": 131,
+    "seg2_typed_chars": 80,
+    "station6_five_cell_convention": {
+      "seg1_cells": 130,
+      "seg2_cells": 80,
+      "six_letter_group_index": 15,
+      "six_letter_group_raw": "seebnl",
+      "primary_five_cell_fit": "sebnl",
+      "note": "Per kun1919 and rakovsky1919, 6-letter groups on Station No. 6 logs represent 5 transmitted cells (1 spurious operator insertion); both 5-cell (130-char seg1) and literal 6-cell (131-char seg1) models were tested."
+    },
+    "cancelled_false_start": {
+      "position": "between group 8 (iweso) and group 9 (xsfni)",
+      "description": "Typed 'sxxfni' with 'xfnix' overtyped above, both struck out with 'x' characters before clean ', xsfni'."
+    },
+    "visual_corrections_vs_catalogue": [
+      {
+        "group_index": 3,
+        "catalogue": "aiser",
+        "native_scan": "aieer"
+      },
+      {
+        "group_index": 6,
+        "catalogue": "hoach",
+        "native_scan": "hoaoh"
+      },
+      {
+        "group_index": 12,
+        "catalogue": "eiecc",
+        "native_scan": "eiacc"
+      },
+      {
+        "group_index": 26,
+        "catalogue": "rpriä",
+        "native_scan": "rpriu",
+        "note": "Final 'u' struck through with horizontal bar and overbar immediately before middle dropout."
+      }
+    ]
+  },
+  "statistics": {
+    "ic1_full": 0.06843,
+    "ic1_seg1": 0.06988,
+    "ic1_seg2": 0.06139,
+    "ic1_squared": 0.00468,
+    "ic2_full": 0.00478,
+    "ic2_shuffled_null_mean": 0.00469,
+    "ic2_shuffled_null_sd": 0.00044,
+    "ic2_z_score": 0.22,
+    "vowel_count": 89,
+    "vowel_ratio": 0.4218,
+    "letter_counts": {
+      "A": 11,
+      "B": 4,
+      "C": 4,
+      "D": 4,
+      "E": 28,
+      "F": 6,
+      "G": 3,
+      "H": 7,
+      "I": 24,
+      "K": 4,
+      "L": 10,
+      "M": 6,
+      "N": 21,
+      "O": 15,
+      "P": 4,
+      "R": 11,
+      "S": 19,
+      "T": 13,
+      "U": 11,
+      "V": 3,
+      "W": 2,
+      "X": 1
+    },
+    "missing_letters": [
+      "J",
+      "Q",
+      "Y",
+      "Z"
+    ],
+    "o_count": 15,
+    "o_pct": 7.11,
+    "station6_empirical_channel": {
+      "source_targets": [
+        "kun1919 (572 cells, 83 errors, 14.5%)",
+        "rakovsky1919 (164 read cells, 23 errors, 14.0%)"
+      ],
+      "combined_error_rate_pct": 14.4,
+      "top_directed_confusions": [
+        {
+          "typed": "u",
+          "true": "n",
+          "count": 20
+        },
+        {
+          "typed": "c",
+          "true": "e",
+          "count": 12
+        },
+        {
+          "typed": "o",
+          "true": "a",
+          "count": 6
+        },
+        {
+          "typed": "n",
+          "true": "m",
+          "count": 4
+        },
+        {
+          "typed": "e",
+          "true": "t",
+          "count": 4
+        },
+        {
+          "typed": "t",
+          "true": "l",
+          "count": 3
+        },
+        {
+          "typed": "d",
+          "true": "l",
+          "count": 3
+        }
+      ]
+    }
+  },
+  "positive_control_calibrations": [
+    {
+      "control": "real_rakovsky1919_19x9_noisy_lm",
+      "noise": "14.0% real Station-6",
+      "result": "14/19 adjacent joins (mean=+0.5971, z=9.85; clean LM 9/19)"
+    },
+    {
+      "control": "real_kun1919_26x22_noisy_lm",
+      "noise": "14.5% real Station-6",
+      "result": "25/26 adjacent joins (mean=+1.2417 vs wrong-phase +0.8307, delta=+0.4110)"
+    },
+    {
+      "control": "planted_rect_19x12_clean",
+      "noise": "0% + dual 10-char gaps",
+      "result": "19/19 exact key (mean=+2.9441, z=16.63)"
+    },
+    {
+      "control": "planted_rect_19x12_noisy15",
+      "noise": "15% Station-6 + dual gaps",
+      "result": "19/19 exact key (mean=+1.6975, z=11.91)"
+    },
+    {
+      "control": "planted_rect_23x10_noisy15",
+      "noise": "15% Station-6 + dual gaps",
+      "result": "exact key up to cyclic shift (mean=+1.6539, z=11.22)"
+    },
+    {
+      "control": "planted_ragged_W19_N230_noisy15",
+      "noise": "15% Station-6 + dual gaps",
+      "result": "19/19 exact key (mean=+1.5249, z=10.75)"
+    },
+    {
+      "control": "planted_rect2p_R12_mg13_noisy15",
+      "noise": "15% Station-6 + irregular mg=13",
+      "result": "exact phase (p1=5, p2=4) ranked 1/144 (mean=+1.9662)"
+    },
+    {
+      "control": "planted_ubchi_W13_N230_gapped",
+      "noise": "0% + dual gaps",
+      "result": "exact key (mean=+3.0492, z=17.57)"
+    },
+    {
+      "control": "planted_disrupted_tri_W15_N230_gapped",
+      "noise": "0% + dual gaps",
+      "result": "exact key (mean=+3.0329, z=14.89)"
+    },
+    {
+      "control": "planted_nihilist_15x15_row_and_col",
+      "noise": "0% + dual gaps",
+      "result": "exact key (row mean=+2.8700 z=14.66; col mean=+3.0051 z=14.88)"
+    },
+    {
+      "control": "planted_dct2_9x11_N230_gapped",
+      "noise": "0% + dual gaps",
+      "result": "exact both keys (mean=+3.1261, z=15.68)"
+    }
+  ],
+  "attacks_run_on_cat12223": {
+    "known_1919_keys_tested": {
+      "keys": [
+        "kun1919 (W=26)",
+        "rakovsky1919 (W=19)",
+        "soviet1919_27001 (W=19)",
+        "soviet1919_27003 (W=25)"
+      ],
+      "gap_grid": "sg in [0..30] U {35,40..300}, mg in {5,10,15}, eg in {0..4}, 5-cell and 6-cell seebnl, DE and HU",
+      "result": "negative (best mean=+0.7307 on 41 valid 4-grams, gibberish)"
+    },
+    "complete_rectangle_sweep": {
+      "scope": "R=6..24, all phases p=0..R-1 (285 configs x 5 languages: DE, EN, FR, HU, RU = 1,425 SA runs + clean-DE R=8..18)",
+      "result": "negative (no phase anomaly above null; all top candidates gibberish)"
+    },
+    "independent_2phase_complete_rectangle": {
+      "scope": "R=8..16, all (p1, p2) in [0..R-1]^2 (1,356 configs x 4 languages DE/EN/FR/HU + 1,356 DE 6-cell seebnl = 6,780 SA runs; immune to arbitrary start_gap and mid_gap)",
+      "result": "negative (max phase-gap within multiple-testing null; all top candidates gibberish)"
+    },
+    "seg1_alone_complete_rectangle": {
+      "scope": "R=6..18, all phases, 5-cell (130 chars) and 6-cell (131 chars) seebnl x 4 languages (DE, EN, FR, HU)",
+      "result": "negative"
+    },
+    "ragged_columnar_sweep": {
+      "scope": "W=8..28 across 12 gap geometries (sg in {0,5,8,10,15}, mg in {5,10,15}, eg in {0,1,2,4}, 5-cell and 6-cell seebnl) x 4 languages (1,008 SA runs + lexicon word-coverage audit)",
+      "result": "negative"
+    },
+    "directional_and_irregular_variants": {
+      "scope": "inv_ragged, rev_ragged, boustro_cols, boustro_rows (W=8..26), WWI disrupted triangular (W=8..24), Myszkowski (W=8..22), across CT230/CT220 x 4 languages",
+      "result": "negative"
+    },
+    "same_key_ubchi": {
+      "scope": "W=7..22, nulls in {0,1,2,3} x 4 languages",
+      "result": "negative"
+    },
+    "nihilist_transposition": {
+      "scope": "15x15 (sg=0,5) and 16x16 (sg=10,20,36), row-read and col-read x 4 languages",
+      "result": "negative"
+    },
+    "two_key_double_columnar": {
+      "scope": "all 49 (W1, W2) pairs in {7..13}^2 on CT230 (DE noisy-channel LM)",
+      "result": "negative (best mean=+1.0320, gibberish)"
+    },
+    "partial_column_matching_and_sparse_chains": {
+      "scope": "R=8..35 all phases, pairwise max-weight matching and 3-/4-column beam chains across DE, EN, FR, HU, RU",
+      "result": "negative"
+    }
+  },
+  "empirical_front_truncation_curve_kun1919": {
+    "description": "Front-truncation experiment on real kun1919 (26x22=572, 14.5% real Station-6 noise, plus 10-cell mid-gap matching #12223), comparing true phase p=0 against wrong phase p=11 at R=22 under hu_q4_noisy.",
+    "points": [
+      {
+        "cols_kept": 26,
+        "pct_kept": 100.0,
+        "cells": 572,
+        "true_p0_mean": 1.2417,
+        "wrong_p11_mean": 0.8307,
+        "delta": 0.411,
+        "adj_joins_recovered": "25/26"
+      },
+      {
+        "cols_kept": 22,
+        "pct_kept": 84.6,
+        "cells": 484,
+        "true_p0_mean": 0.6683,
+        "wrong_p11_mean": 0.6689,
+        "delta": -0.0006,
+        "adj_joins_recovered": "15/18"
+      },
+      {
+        "cols_kept": 18,
+        "pct_kept": 69.2,
+        "cells": 396,
+        "true_p0_mean": 0.3879,
+        "wrong_p11_mean": 0.563,
+        "delta": -0.1751,
+        "adj_joins_recovered": "9/11"
+      },
+      {
+        "cols_kept": 15,
+        "pct_kept": 57.7,
+        "cells": 330,
+        "true_p0_mean": 0.3367,
+        "wrong_p11_mean": 0.6592,
+        "delta": -0.3225,
+        "adj_joins_recovered": "7/9"
+      },
+      {
+        "cols_kept": 13,
+        "pct_kept": 50.0,
+        "cells": 286,
+        "true_p0_mean": 0.2393,
+        "wrong_p11_mean": 0.5297,
+        "delta": -0.2904,
+        "adj_joins_recovered": "4/6"
+      },
+      {
+        "cols_kept": 10,
+        "pct_kept": 38.5,
+        "cells": 220,
+        "true_p0_mean": -0.0275,
+        "wrong_p11_mean": 0.3573,
+        "delta": -0.3848,
+        "adj_joins_recovered": "4/4"
+      }
+    ],
+    "separator_column_island_test": {
+      "cols_10_of_26_rank_of_true_p0": "19/22",
+      "cols_15_of_26_rank_of_true_p0": "8/22"
+    },
+    "conclusion": "At 14.5% real Station-6 noise and <=60% column coverage (including the 220-cell / 38.5% regime matching #12223), true-phase single columnar transposition drops below wrong-phase overfitting noise, making single-witness ciphertext-only key recovery mathematically unidentifiable without the missing opening or Parts 1-4 from CAW-WBH I.301.8.628 parts 2-4."
+  }
+}

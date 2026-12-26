@@ -1,0 +1,779 @@
+{
+  "catalogue_id": 11501,
+  "verdict": "UNSOLVED_STRUCTURAL_ANALYSIS",
+  "attribution": "Google Gemini (via Google Antigravity)",
+  "archive_shelfmark": "AHSEDENA, Fondo Operaciones Militares, exp. XI/481.4/11632, PDF p. 27 (red ink folio 23, pencil 42.)",
+  "pdf_url": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11632.pdf#page=27",
+  "memorica_url": "https://memoricamexico.gob.mx/swb/memorica/Cedula?oId=bpf2-X4B3NddnywVtcl4",
+  "sender": "Julio M. Cervantes",
+  "recipient": "Ministro de Guerra (General Mariano Escobedo)",
+  "place": "Querétaro",
+  "date": "1876-10-27",
+  "time_received": "9 h 20 min de la noche",
+  "clear_text_between": "Sírvase decirme lo conveniente. Puedo",
+  "archival_witnesses_checked": [
+    {
+      "filename": "SEDENA_AH_XI_481_4_11632.pdf",
+      "shelfmark": "AHSEDENA exp. XI/481.4/11632",
+      "pages": 34,
+      "bytes": 18652369,
+      "sha256": "76cce7c5e2aad424d148400a14821fbd60908ed4c2101ff46c2fa9354d016439",
+      "pages_inspected": "1-34 (complete dossier)",
+      "same_key_witnesses_found": 0,
+      "notes": "Contains target cat #11501 on p. 27 (folio 23). No decipherment slip, key sheet, or second same-key Cervantes dot-letter telegram. Other cipher pages use distinct systems: pp. 20-21 Cervantes 1 Sep 1876 (5x5 coordinate square, issue #4029); p. 24 Fuero 1 Jan 1876 (numerical, issue #3582); pp. 25-26 Benítez y Pinillos (digits 1-7); pp. 28-29 Potosí 31 Oct & p. 30 Saltillo 2 Nov (dash-separated letters with ch/ll/ñ); pp. 31-32 Ceballos 4 Nov (reciprocal pairs)."
+    },
+    {
+      "filename": "SEDENA_AH_XI_481_4_11355.pdf",
+      "shelfmark": "AHSEDENA exp. XI/481.4/11355 (Estado de Querétaro, 1876, Primer Tomo)",
+      "pages": 377,
+      "bytes": 31090298,
+      "sha256": "dd53ba2bff52c6d9da11d61bc54472c590ec473f82916f657934730de7c9b2ae",
+      "pages_inspected": "245-377 (complete 29 Aug - 15 Nov 1876 range, 133 pages) plus chronological index sample across pp. 1-244",
+      "same_key_witnesses_found": 0,
+      "notes": "No second Cervantes dot-separated cipher telegram in pp. 245-377. Contains 3 clear-text Julio M. Cervantes items (p. 258 Querétaro 18 Oct; p. 271 Querétaro 31 Oct with Escobedo draft reply; p. 272 Escobedo to Cervantes at Celaya 31 Oct) and Bandala's unrelated reciprocal-pair telegram on p. 293 (3 Nov 1876, cat #12189, issue #4021)."
+    },
+    {
+      "filename": "SEDENA_AH_XI_481_4_11356.pdf",
+      "shelfmark": "AHSEDENA exp. XI/481.4/11356",
+      "pages": 84,
+      "bytes": 7240095,
+      "sha256": "58359fd58afd78e64862679f9b3677c55f782b124e29f50b89ecee8f1b0a41d9",
+      "pages_inspected": "Cover page (p. 1)",
+      "same_key_witnesses_found": 0,
+      "notes": "Estado de Michoacán (1876, Primer Tomo) — different operational theater."
+    },
+    {
+      "filename": "SEDENA_AH_XI_481_4_11509.pdf",
+      "shelfmark": "AHSEDENA exp. XI/481.4/11509",
+      "pages": 7,
+      "bytes": 3237056,
+      "sha256": "c5f13b06b03e4cb05a2ac697782e9d5a8607ee6ee952a6753e3feff9d2482550",
+      "pages_inspected": "Cover page (p. 1)",
+      "same_key_witnesses_found": 0,
+      "notes": "Telésforo Ruiz (4 fojas, 1876) — unrelated dossier."
+    },
+    {
+      "filename": "SEDENA_AH_XI_481_4_11633.pdf",
+      "shelfmark": "AHSEDENA exp. XI/481.4/11633",
+      "pages": 2,
+      "bytes": 1223829,
+      "sha256": "3af913c6a5d0105adfc8192dad4d30826304f2bd99aa7a8cbc40c8de76c46f33",
+      "pages_inspected": "Cover page (p. 1)",
+      "same_key_witnesses_found": 0,
+      "notes": "Cuarta División (1 foja, 1876) — unrelated dossier."
+    }
+  ],
+  "prior_work_checks": {
+    "cyphersolver_catalogue_11501": "Listed as open / no decipherment.",
+    "cyphersolver_targets_cervantes1885": "Checked (DLI.2.333.1, 18 Nov 1885, 2-digit homophonic 1..86; disjoint system).",
+    "cyphersolver_targets_carrillo1876": "Checked (cat #12191, exp. 10831, alphanumeric vowel-digit; disjoint system).",
+    "cyphersolver_issue_4029_open": "Checked (Cervantes Querétaro 1 Sep 1876, exp. XI/481.4/11632 pp. 20-21, 5x5 coordinate square; explicitly states key does not read cat #11501).",
+    "cyphersolver_issue_4021_open": "Checked (Bandala Querétaro 3 Nov 1876, exp. XI/481.4/11355 p. 293, cat #12189, reciprocal-pair alphabet; explicitly states key does not read cat #11501; independently verified negative here).",
+    "cyphersolver_issue_3582_closed": "Checked (Fuero 1 Jan 1876, exp. XI/481.4/11632 p. 24, cat #11500, numerical cipher; disjoint system)."
+  },
+  "cipher_lines_v0_conservative": {
+    "L1": [
+      "H",
+      "w",
+      "n",
+      "b",
+      "j",
+      "p",
+      "b",
+      "p",
+      "b",
+      "h",
+      "b",
+      "l"
+    ],
+    "L2": [
+      "j",
+      "d",
+      "j",
+      "p",
+      "d",
+      "r",
+      "h",
+      "r",
+      "j",
+      "b"
+    ],
+    "L3_tail": [
+      "j"
+    ],
+    "L4": [
+      "l",
+      "b",
+      "r",
+      "g",
+      "d",
+      "b",
+      "z",
+      "b",
+      "i",
+      "ñ",
+      "v",
+      "p",
+      "b"
+    ],
+    "L5": [
+      "c",
+      "r",
+      "h",
+      "r",
+      "ll",
+      "b",
+      "d",
+      "b",
+      "l",
+      "j",
+      "e",
+      "u",
+      "r",
+      "h",
+      "r",
+      "j"
+    ],
+    "L6": [
+      "b"
+    ]
+  },
+  "cipher_lines_v1_ink_revised": {
+    "L1": [
+      "H",
+      "v",
+      "n",
+      "b",
+      "j",
+      "p",
+      "b",
+      "p",
+      "b",
+      "h",
+      "b",
+      "l"
+    ],
+    "L2": [
+      "j",
+      "d",
+      "j",
+      "p",
+      "a",
+      "r",
+      "h",
+      "r",
+      "j",
+      "b"
+    ],
+    "L3_tail": [
+      "j"
+    ],
+    "L4": [
+      "l",
+      "b",
+      "r",
+      "g",
+      "d",
+      "b",
+      "z",
+      "b",
+      "i",
+      "ñ",
+      "v",
+      "p",
+      "b"
+    ],
+    "L5": [
+      "c",
+      "r",
+      "h",
+      "r",
+      "ll",
+      "b",
+      "d",
+      "b",
+      "l",
+      "j",
+      "e",
+      "u",
+      "r",
+      "h",
+      "r",
+      "j"
+    ],
+    "L6": [
+      "b"
+    ]
+  },
+  "stats_v0_conservative": {
+    "passage1_tokens": [
+      "h",
+      "w",
+      "n",
+      "b",
+      "j",
+      "p",
+      "b",
+      "p",
+      "b",
+      "h",
+      "b",
+      "l",
+      "j",
+      "d",
+      "j",
+      "p",
+      "d",
+      "r",
+      "h",
+      "r",
+      "j",
+      "b"
+    ],
+    "passage2_tokens": [
+      "j",
+      "l",
+      "b",
+      "r",
+      "g",
+      "d",
+      "b",
+      "z",
+      "b",
+      "i",
+      "ñ",
+      "v",
+      "p",
+      "b",
+      "c",
+      "r",
+      "h",
+      "r",
+      "ll",
+      "b",
+      "d",
+      "b",
+      "l",
+      "j",
+      "e",
+      "u",
+      "r",
+      "h",
+      "r",
+      "j",
+      "b"
+    ],
+    "passage1_len": 22,
+    "passage2_len": 31,
+    "total_tokens": 53,
+    "unique_tokens": 18,
+    "multi_occurrence_tokens": 7,
+    "multi_occurrence_positions": 42,
+    "singleton_tokens": 11,
+    "singleton_list": [
+      "c",
+      "e",
+      "g",
+      "i",
+      "ll",
+      "n",
+      "u",
+      "v",
+      "w",
+      "z",
+      "ñ"
+    ],
+    "shared_p1_p2": [
+      "b",
+      "d",
+      "h",
+      "j",
+      "l",
+      "p",
+      "r"
+    ],
+    "freq_full": {
+      "b": 12,
+      "j": 7,
+      "r": 7,
+      "h": 5,
+      "d": 4,
+      "p": 4,
+      "l": 3,
+      "c": 1,
+      "e": 1,
+      "g": 1,
+      "i": 1,
+      "ll": 1,
+      "n": 1,
+      "u": 1,
+      "v": 1,
+      "w": 1,
+      "z": 1,
+      "ñ": 1
+    },
+    "ic_full": 0.0965,
+    "ic_p1": 0.1039,
+    "ic_p2": 0.0796,
+    "ic_without_b": 0.0817,
+    "lag1_adj": 0.0,
+    "lag2_aba": 0.1837,
+    "repeated_ngrams": {
+      "2": {
+        "h.r": 3,
+        "p.b": 3,
+        "r.h": 3,
+        "b.l": 2,
+        "d.b": 2,
+        "j.b": 2,
+        "j.p": 2,
+        "l.j": 2,
+        "r.j": 2
+      },
+      "3": {
+        "r.h.r": 3,
+        "b.l.j": 2,
+        "h.r.j": 2,
+        "r.j.b": 2
+      },
+      "4": {
+        "h.r.j.b": 2,
+        "r.h.r.j": 2
+      },
+      "5": {
+        "r.h.r.j.b": 2
+      }
+    }
+  },
+  "stats_v1_ink_revised": {
+    "passage1_tokens": [
+      "h",
+      "v",
+      "n",
+      "b",
+      "j",
+      "p",
+      "b",
+      "p",
+      "b",
+      "h",
+      "b",
+      "l",
+      "j",
+      "d",
+      "j",
+      "p",
+      "a",
+      "r",
+      "h",
+      "r",
+      "j",
+      "b"
+    ],
+    "passage2_tokens": [
+      "j",
+      "l",
+      "b",
+      "r",
+      "g",
+      "d",
+      "b",
+      "z",
+      "b",
+      "i",
+      "ñ",
+      "v",
+      "p",
+      "b",
+      "c",
+      "r",
+      "h",
+      "r",
+      "ll",
+      "b",
+      "d",
+      "b",
+      "l",
+      "j",
+      "e",
+      "u",
+      "r",
+      "h",
+      "r",
+      "j",
+      "b"
+    ],
+    "passage1_len": 22,
+    "passage2_len": 31,
+    "total_tokens": 53,
+    "unique_tokens": 18,
+    "multi_occurrence_tokens": 8,
+    "multi_occurrence_positions": 43,
+    "singleton_tokens": 10,
+    "singleton_list": [
+      "a",
+      "c",
+      "e",
+      "g",
+      "i",
+      "ll",
+      "n",
+      "u",
+      "z",
+      "ñ"
+    ],
+    "shared_p1_p2": [
+      "b",
+      "d",
+      "h",
+      "j",
+      "l",
+      "p",
+      "r",
+      "v"
+    ],
+    "freq_full": {
+      "b": 12,
+      "j": 7,
+      "r": 7,
+      "h": 5,
+      "p": 4,
+      "d": 3,
+      "l": 3,
+      "v": 2,
+      "a": 1,
+      "c": 1,
+      "e": 1,
+      "g": 1,
+      "i": 1,
+      "ll": 1,
+      "n": 1,
+      "u": 1,
+      "z": 1,
+      "ñ": 1
+    },
+    "ic_full": 0.0951,
+    "ic_p1": 0.0996,
+    "ic_p2": 0.0796,
+    "ic_without_b": 0.0793,
+    "lag1_adj": 0.0,
+    "lag2_aba": 0.1837,
+    "repeated_ngrams": {
+      "2": {
+        "h.r": 3,
+        "p.b": 3,
+        "r.h": 3,
+        "b.l": 2,
+        "d.b": 2,
+        "j.b": 2,
+        "j.p": 2,
+        "l.j": 2,
+        "r.j": 2
+      },
+      "3": {
+        "r.h.r": 3,
+        "b.l.j": 2,
+        "h.r.j": 2,
+        "r.j.b": 2
+      },
+      "4": {
+        "h.r.j.b": 2,
+        "r.h.r.j": 2
+      },
+      "5": {
+        "r.h.r.j.b": 2
+      }
+    }
+  },
+  "contested_glyphs": [
+    {
+      "pos": "P1[1] (L1 tok 2)",
+      "v0_conservative": "w",
+      "v1_ink_revised": "v",
+      "alternatives": [
+        "v",
+        "w",
+        "u",
+        "a",
+        "d",
+        "x"
+      ],
+      "note": "Heavily overwritten in dark ink. Side-by-side 600 DPI comparison with unambiguous v. at P2[11] and u. at P2[25] shows the same cursive v. loop and horizontal right bar as P2[11]; 19th-century Spanish RAE/War Ministry cipher alphabets also omit w."
+    },
+    {
+      "pos": "P1[16] (L2 tok 5)",
+      "v0_conservative": "d",
+      "v1_ink_revised": "a",
+      "alternatives": [
+        "a",
+        "d"
+      ],
+      "note": "Side-by-side 600 DPI comparison with unambiguous d. at P1[13], P2[5], P2[20] (each having a clean unlooped 45-degree ascender) and clear a in Sirvase shows that the tall upward loop belongs entirely to the descender of L1 tok 5 j. crossing the baseline; underneath is a short round bowl+tail matching a."
+    },
+    {
+      "pos": "P2[4] (L4 tok 4)",
+      "v0_conservative": "g",
+      "v1_ink_revised": "g",
+      "alternatives": [
+        "g",
+        "q"
+      ],
+      "note": "Cursive descender loop curves left and returns across the baseline (standard Spanish cursive g)."
+    },
+    {
+      "pos": "P2[11] (L4 tok 11)",
+      "v0_conservative": "v",
+      "v1_ink_revised": "v",
+      "alternatives": [
+        "v",
+        "u",
+        "x",
+        "w"
+      ],
+      "note": "Curled cursive v. with horizontal right bar, distinct from open two-stroke u. at P2[25]."
+    },
+    {
+      "pos": "P1/P2 (7 occurrences)",
+      "v0_conservative": "j",
+      "v1_ink_revised": "j",
+      "alternatives": [
+        "j",
+        "f"
+      ],
+      "note": "Unbarred descender consistent across all 7 occurrences (relabeling j to f leaves monoalphabetic structure invariant)."
+    },
+    {
+      "pos": "P2[18] (L5 tok 5)",
+      "v0_conservative": "ll",
+      "v1_ink_revised": "ll",
+      "alternatives": [],
+      "note": "Single dot-delimited digraph token (two tall thin loops, no internal dot), matching the 1876 Mexican War Ministry Spanish alphabet (cf. exp. 11632 pp. 28, 30, 31). Treated as an unconstrained substitution symbol in all solvers."
+    }
+  ],
+  "monte_carlo_spanish_comparison": {
+    "reference_corpus": "2,000 random 22+31=53-char slices from Manuel Payno, Los bandidos de Río Frío (19th-century Mexican Spanish)",
+    "ic": {
+      "v0": 0.0965,
+      "v1": 0.0951,
+      "es_mean": 0.0732,
+      "es_p05": 0.0595,
+      "es_p95": 0.0914,
+      "pct_ge_v0": 2.6
+    },
+    "unique_symbols": {
+      "v0": 18,
+      "v1": 18,
+      "es_mean": 16.866,
+      "es_p05": 15.0,
+      "es_p95": 19.0,
+      "pct_ge_v0": 33.4
+    },
+    "singletons": {
+      "v0": 11,
+      "v1": 10,
+      "es_mean": 5.002,
+      "es_p05": 2.0,
+      "es_p95": 8.0,
+      "pct_ge_v0": 0.2
+    },
+    "max_freq": {
+      "v0": 0.2264,
+      "v1": 0.2264,
+      "es_mean": 0.1677,
+      "es_p05": 0.1321,
+      "es_p95": 0.2264,
+      "pct_ge_v0": 6.2
+    },
+    "lag1_adj": {
+      "v0": 0.0,
+      "v1": 0.0,
+      "es_mean": 0.0211,
+      "es_p05": 0.0,
+      "es_p95": 0.0588,
+      "pct_ge_v0": 100.0
+    },
+    "lag2_aba": {
+      "v0": 0.1837,
+      "v1": 0.1837,
+      "es_mean": 0.0748,
+      "es_p05": 0.0204,
+      "es_p95": 0.1429,
+      "pct_ge_v0": 0.8
+    },
+    "rep_5grams": {
+      "v0": 1,
+      "v1": 1,
+      "es_mean": 0.134,
+      "es_p05": 0.0,
+      "es_p95": 1.0,
+      "pct_ge_v0": 6.2
+    },
+    "end5_match": {
+      "v0": 1,
+      "v1": 1,
+      "es_mean": 0.0,
+      "es_p05": 0.0,
+      "es_p95": 0.0,
+      "pct_ge_v0": 0.0
+    }
+  },
+  "cryptanalysis_results": {
+    "language_model": "19th-century Spanish/Mexican combined corpus (Payno + Pérez Galdós + Don Quijote + 1876 Mexican military telegrams): 4,315,113 chars, 46,087 unique 4-grams, 211,817 unique 5-grams, 46,293-word lexicon; combined objective = 5-gram + 0.35 * 4-gram.",
+    "bandala_4021_key_test": {
+      "v0_p1": "rwvaloaoarajlsloshrhla",
+      "v0_p2": "ljahtsauaxñnoamhrhllasajlfzhrhla",
+      "v1_p1": "rnvaloaoarajlslobhrhla",
+      "v1_p2": "ljahtsauaxñnoamhrhllasajlfzhrhla",
+      "readable": false
+    },
+    "calibrated_controls": {
+      "ctrl_a_cervantes_4029_53chars": {
+        "unique": 14,
+        "exact_recovery": true,
+        "comb": -266.76,
+        "5g": -202.66,
+        "4g": -183.13,
+        "margin_over_runner_up": 38.6
+      },
+      "ctrl_b_synthetic_1876_proper_noun_twin": {
+        "plaintext": "iglesiasfugoayeranoche || salirporcalzadadequeretaroanoch",
+        "unique": 19,
+        "singletons": 6,
+        "true_pt_5g": -237.48,
+        "true_pt_4g": -205.59,
+        "pure_5g_sa_comb": -293.84,
+        "pure_5g_sa_char_acc": "25/53",
+        "puedo_beam_joint": -149.6,
+        "puedo_beam_seg": -80.5,
+        "puedo_beam_char_acc": "34/53"
+      },
+      "unicity_by_singleton_count_24_real_spanish_slices": {
+        "S_le_4": {
+          "n": 6,
+          "mean_K": 16.3,
+          "mean_S": 3.7,
+          "mean_acc_pct": 99.4,
+          "exact_pct": 83.3,
+          "mean_best_comb": -267.3,
+          "mean_margin": 21.55
+        },
+        "S_5_to_7": {
+          "n": 6,
+          "mean_K": 17.2,
+          "mean_S": 6.3,
+          "mean_acc_pct": 92.1,
+          "exact_pct": 16.7,
+          "mean_best_comb": -276.66,
+          "mean_margin": 4.41
+        },
+        "S_8_to_9": {
+          "n": 6,
+          "mean_K": 19.2,
+          "mean_S": 8.5,
+          "mean_acc_pct": 95.0,
+          "exact_pct": 33.3,
+          "mean_best_comb": -281.93,
+          "mean_margin": 8.5
+        },
+        "S_ge_10": {
+          "n": 6,
+          "mean_K": 19.7,
+          "mean_S": 10.3,
+          "mean_acc_pct": 86.5,
+          "exact_pct": 33.3,
+          "mean_best_comb": -272.21,
+          "mean_margin": 6.23
+        }
+      },
+      "plain_shuffle_null_12_trials": {
+        "comb_mean": -324.04,
+        "comb_std": 11.27,
+        "comb_max": -306.14,
+        "5g_mean": -249.24,
+        "5g_max": -237.16
+      },
+      "structure_matched_null_15_trials_lag1_0_end5_repeat": {
+        "comb_mean": -301.74,
+        "comb_std": 6.29,
+        "comb_min": -318.86,
+        "comb_max": -290.61
+      }
+    },
+    "free_monoalphabetic_sa_ll_unconstrained": {
+      "budget": "480 restarts x 45,000 steps per configuration across 10 contested-glyph variants (V0..V9), FWD and REV",
+      "v0_fwd_best": {
+        "comb": -288.94,
+        "5g": -222.24,
+        "4g": -190.55,
+        "margin": 0.42
+      },
+      "v0_rev_best": {
+        "comb": -282.99,
+        "5g": -216.33,
+        "4g": -190.47,
+        "margin": 0.3
+      },
+      "v1_fwd_best": {
+        "comb": -282.79,
+        "5g": -217.32,
+        "4g": -187.08,
+        "margin": 0.81
+      },
+      "v1_rev_best": {
+        "comb": -281.45,
+        "5g": -215.43,
+        "4g": -188.63,
+        "margin": 0.62
+      },
+      "verdict": "Beats plain shuffle by +42.59 (+3.78 sigma) and structure-matched null by +20.29 (+3.23 sigma), yet sits ~10 log10 below real S>=10 Spanish (-272.21) with razor-thin margins (<0.9) and zero coherent Spanish readings."
+    },
+    "exhaustive_7_symbol_core_search": {
+      "core_symbols": [
+        "r",
+        "h",
+        "j",
+        "b",
+        "p",
+        "d",
+        "l"
+      ],
+      "fwd_attested_rhrjb_tuples": 10080,
+      "rev_attested_bjrhr_tuples": 9501,
+      "pdl_triples_per_tuple": 6840,
+      "v0_fwd_global_opt": -97.16,
+      "v0_rev_global_opt": -92.9,
+      "v1_fwd_global_opt": -70.3,
+      "v1_rev_global_opt": -68.98,
+      "verdict": "Zero coherent Spanish global optima on the 19-char P1[3..21] core (0 singletons in V0, 1 in V1)."
+    },
+    "puedo_prefix_constrained_beam": {
+      "fwd_prefixes_tested": 461,
+      "rev_prefixes_tested": 129,
+      "v0_fwd_best_joint": -194.4,
+      "v1_fwd_best_joint": -178.8,
+      "v0_rev_best_joint": -160.0,
+      "v1_rev_best_joint": -161.9,
+      "ctrl_b_benchmark_joint": -149.6,
+      "verdict": "Negative — all top candidates score 10 to 45 points below CTRL-B and produce fragmented non-Spanish."
+    },
+    "pure_word_dp_sa": {
+      "v0_fwd_seg": -76.5,
+      "v1_fwd_seg": -77.9,
+      "v0_word_reversed_seg": -81.3,
+      "v1_word_reversed_seg": -77.6,
+      "shuffle_mean_seg": -91.1,
+      "shuffle_max_seg": -83.3,
+      "verdict": "Negative across FWD, REV, and word-by-word reversal."
+    },
+    "structured_and_alternative_families": {
+      "caesar_atbash_affine_keyword_27_to_30_spanish_alphabets": "0 hits above 5-gram threshold -275 across 8 Spanish alphabet variants (incl. ch, ll, ñ, rr) and 2,500+ keywords.",
+      "vigenere_beaufort_keywords_and_exhaustive_period_1_to_3": "0 hits (550+ keywords and exhaustive M^3 period-3 search on ES27_rae, ES28_rr, ES28_k; best 5g=-309.63 noise).",
+      "reciprocal_pair_involution_28_slot_ll_free": "Negative (comb -324.37 to -336.41, indistinguishable from plain shuffle mean -324.04; rules out Bandala/Ceballos reciprocal-pair keys).",
+      "b_as_word_space_exact_lexicon": "Negative — P1 10-letter word l.j.d.j.p.[d/a].r.h.r.j has 0 exact matches in the 46,293-word Spanish lexicon (both FWD and REV).",
+      "columnar_transposition_k2_to_k5_and_skip": "313 configurations tested (all k! permutations ENC/DEC plus coprime skips); best comb=-285.04 (COL k=3 ENC), worse than identity V1_FWD (-282.79).",
+      "single_symbol_null_drop": "Dropping b, j, r, h, or p yields non-Spanish noise (comb/5g -6.22 to -6.74).",
+      "digraph_pair_ic_if_ll_split": "27 pairs (P1=11, P2=16), 22 unique, IC=0.0171 (rules out standard 2-to-1 Playfair/Polybius).",
+      "cross_language_quadgram_check": "ES (-185.83), FR (-183.39), IT (-184.37), LA (-188.88), EN (-193.95) all yield garbled overfits."
+    }
+  }
+}

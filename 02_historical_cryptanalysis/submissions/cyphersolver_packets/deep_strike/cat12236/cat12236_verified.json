@@ -1,0 +1,919 @@
+{
+  "catalogue_id": 12236,
+  "verdict": "UNSOLVED_STRUCTURAL_ANALYSIS",
+  "attribution": "Google Gemini (via Google Antigravity)",
+  "analysis_scope_note": "Clear-text Polish and Soviet routing headers name RAK, 6HG, Brest, and December 1921; cryptanalysis is ciphertext-only with respect to key material.",
+  "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.664, part 3, PDF pp. 114-115 (bureau sheet marks I. 98.- / II.- 98.-; pencil top-right 381/382, bottom-right 348/349)",
+  "source_pdf": {
+    "filename": "I_301_8_664_3.pdf",
+    "bytes": 149824808,
+    "pages": 141,
+    "sha256": "a0983240f4ada19e87d813d431b821602ebb08d3e14d8dbfdc0f56f753f99ee0",
+    "source_urls": [
+      "https://web.archive.org/web/20200703162619id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_3.pdf#page=114",
+      "https://web.archive.org/web/20200703162619id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_3.pdf#page=115"
+    ]
+  },
+  "header_p114": "b pilne scisle tajne = / referat radjowywiadowczy oddzial 2 rzm szt gen m s wojsk warszawa = / Przyjeto na stacji dnia 18/XII 1921 o 2 godz 45 min. z Brzescia [pencil: Kwadrat] / dok brzesc 98 17/12 21 1353 = / 6 hg rak = sledite 2 oast = 2 oast =",
+  "footer_p115": "= u 22 a rak stop przyjal rozanowski stop dn 14/12 21 r o godz 0830 stop = dow st goniok... i stop nr 68/p stop +",
+  "archival_and_prior_work_audit": {
+    "repository_targets_matching_12236": 0,
+    "repository_issues_matching_12236": 0,
+    "nearby_open_issues": "Issue #3973 covers cat #6982 (I.301.8.664/3 p. 109, 19 Nov 1921); #3606 covers cat #12220 (23 Dec 1920, keyword МОСКВА).",
+    "bundle_folder_cover_p88": "CAW-WBH I.301.8.664/3 p. 88 (folio 365) carries the contemporary Polish Cipher Bureau handwritten label 'Czesci - Zapewne nie Kwadrat' ('Parts - Probably not Kwadrat'), enclosing pp. 89-115.",
+    "full_141p_664_3_sibling_sweep": "All 141 pages of I_301_8_664_3.pdf reviewed via contact sheets and full-page inspections (pp. 53, 75-76, 88, 92, 100-101, 104-105, 109-110, 112-120, 132). Adjacent 6-figure RAK dispatches use Kwadrat outer-digit subtraction (bc-af, de-af) or have disjoint digit profiles (cat #12235 on p. 106 lacks digits 0 and 9). No Part 1 ('1 oast') of Brest no. 98 and no sibling message in the un-subtracted 47-pair alphabet occurs in I_301_8_664_3.pdf.",
+    "keybook_631_parts1_to_5_sweep": "All 5 parts of CAW-WBH I.301.8.631 (485 pages total: 101 + 100 + 100 + 100 + 84) reviewed via contact sheets and key-sheet inspections. The keybooks span 1919 to early 1921 (ending at 631/5 p. 77 'Wooruzenje' 1921 and p. 83 'Jedinyj' (No. 86)) and do not include December 1921 RAK keys. Sparse 52-cell 10x10 table 'Afryka' (631/5 p. 79) tested across all 200 digit-shifts and digit-swaps (max coverage 359/479 = 74.9%, negative). All 180 published 1919-1923 Soviet 2-digit key tables and 18 JSON tables tested directly and across mod-100 shifts and digit-swaps (all negative)."
+  },
+  "raw_ink_transcription": {
+    "p114_rows": [
+      "063661 590685 633611 569337 854485 882344 024481",
+      "558902 060302 813644 033621 857569 533603 692637",
+      "950853 852369 060791 279989 478156",
+      "787836 757823 993738 637802 445385 894436 812895",
+      "638156 789599 638163 830236 276344 488563 998936",
+      "581006 272459 068511 788552 065623 375695 068544",
+      "569385 568144 787744 633753 375553 857806",
+      "752703 368159 210226 775306 278944 533708 370603",
+      "693706 279989 234724 693623 785326 594459",
+      "380202 245644 817824 692437 280611 776507 630263",
+      "858153 566395 378153 695885 072385",
+      "107885 076978 522726 884427 073611 933656"
+    ],
+    "p115_rows": [
+      "633785 594481 781455 279906 892303",
+      "272611 379521 818753 069953 853644 260823 568537",
+      "859975 078937 472326 234478 994426 754438 699975",
+      "980389 440224 .02875 .87763 026310 277895 833656",
+      "590748 776336 379907 583685 116327 060724 365269",
+      "951181 113798 077863 932399 995388 598810 449545",
+      "958199 957799 770285 022137 116906 021111 372611 366908",
+      "060711 078937 069899 564744 267565 103724 567526",
+      "382399 567824 692453 990244 287511 237797 599548",
+      "376302 839537 990753 695302 995863 990206 271178",
+      "531178 525927 0656006 999523 881193 509381 264859",
+      "448178 996399 551169 789577 998127 9503..",
+      "219989 693623"
+    ],
+    "total_groups": 161,
+    "p114_groups": 77,
+    "p115_groups": 84,
+    "clean_6digit_groups": 157,
+    "irregular_groups": [
+      {
+        "loc": "p115 r4c3",
+        "raw_ink": ".02875",
+        "note": "Missing leading digit (likely 10, 28, 75)"
+      },
+      {
+        "loc": "p115 r4c4",
+        "raw_ink": ".87763",
+        "note": "Missing leading digit (?8, 77, 63)"
+      },
+      {
+        "loc": "p115 r11c3",
+        "raw_ink": "0656006",
+        "note": "7 digits; likely typist doubled 0 in 065606 (00=0x, 06=20x)"
+      },
+      {
+        "loc": "p115 r12c6",
+        "raw_ink": "9503..",
+        "note": "Two dots where final pair lost (95, 03, ??)"
+      }
+    ]
+  },
+  "unbroken_segments": {
+    "n_segments": 5,
+    "segment_lengths": [
+      294,
+      2,
+      148,
+      29,
+      6
+    ],
+    "total_tokens": 479
+  },
+  "statistics_clean_raw_only": {
+    "n_pairs": 471,
+    "n_unique_pairs": 47,
+    "attestation_split": {
+      "ge_3": 39,
+      "eq_2": 1,
+      "eq_1_singletons": 7,
+      "ge_2": 40,
+      "core_39_token_share_pct": 98.09
+    },
+    "ic_12_34_56_x100": 3.1413,
+    "ic_23_45_x100": 1.2678,
+    "ic_slot_12_x100": 3.1439,
+    "ic_slot_34_x100": 3.348,
+    "ic_slot_56_x100": 3.1602,
+    "cross_ic_12_34_x100": 2.9575,
+    "cross_ic_12_56_x100": 3.0346,
+    "cross_ic_34_56_x100": 3.3186,
+    "ic_p114_x100": 3.4143,
+    "ic_p115_x100": 3.1137,
+    "cross_ic_p114_p115_x100": 3.0249,
+    "kwadrat_rule_ic_x100": 1.0785,
+    "diff_mod100_ic_x100": 1.1087,
+    "diff_digitwise_ic_x100": 1.0534,
+    "repeated_6digit_groups": {
+      "078937": 2,
+      "279989": 2,
+      "693623": 2
+    },
+    "repeated_ngrams_unbroken": {
+      "3grams": {
+        "44-81-78": [
+          {
+            "stream": 0,
+            "pos": 182
+          },
+          {
+            "stream": 0,
+            "pos": 235
+          },
+          {
+            "stream": 3,
+            "pos": 12
+          }
+        ],
+        "07-89-37": [
+          {
+            "stream": 0,
+            "pos": 270
+          },
+          {
+            "stream": 2,
+            "pos": 80
+          }
+        ],
+        "24-69-24": [
+          {
+            "stream": 0,
+            "pos": 185
+          },
+          {
+            "stream": 2,
+            "pos": 103
+          }
+        ],
+        "27-99-89": [
+          {
+            "stream": 0,
+            "pos": 51
+          },
+          {
+            "stream": 0,
+            "pos": 162
+          }
+        ],
+        "37-99-07": [
+          {
+            "stream": 2,
+            "pos": 17
+          },
+          {
+            "stream": 2,
+            "pos": 124
+          }
+        ],
+        "44-26-75": [
+          {
+            "stream": 0,
+            "pos": 280
+          },
+          {
+            "stream": 2,
+            "pos": 88
+          }
+        ],
+        "59-06-85": [
+          {
+            "stream": 0,
+            "pos": 3
+          },
+          {
+            "stream": 0,
+            "pos": 104
+          }
+        ],
+        "59-44-81": [
+          {
+            "stream": 0,
+            "pos": 234
+          },
+          {
+            "stream": 3,
+            "pos": 11
+          }
+        ],
+        "63-02-63": [
+          {
+            "stream": 0,
+            "pos": 195
+          },
+          {
+            "stream": 2,
+            "pos": 1
+          }
+        ],
+        "69-36-23": [
+          {
+            "stream": 0,
+            "pos": 168
+          },
+          {
+            "stream": 4,
+            "pos": 3
+          }
+        ],
+        "78-24-69": [
+          {
+            "stream": 0,
+            "pos": 184
+          },
+          {
+            "stream": 2,
+            "pos": 102
+          }
+        ],
+        "81-56-78": [
+          {
+            "stream": 0,
+            "pos": 55
+          },
+          {
+            "stream": 0,
+            "pos": 79
+          }
+        ],
+        "95-77-99": [
+          {
+            "stream": 2,
+            "pos": 56
+          },
+          {
+            "stream": 3,
+            "pos": 22
+          }
+        ]
+      },
+      "4grams": {
+        "59-44-81-78": [
+          {
+            "stream": 0,
+            "pos": 234
+          },
+          {
+            "stream": 3,
+            "pos": 11
+          }
+        ],
+        "78-24-69-24": [
+          {
+            "stream": 0,
+            "pos": 184
+          },
+          {
+            "stream": 2,
+            "pos": 102
+          }
+        ]
+      }
+    },
+    "grid_10x10_summary": {
+      "row_occupied_cells": [
+        5,
+        3,
+        6,
+        3,
+        4,
+        7,
+        4,
+        3,
+        6,
+        6
+      ],
+      "col_occupied_cells": [
+        2,
+        5,
+        2,
+        6,
+        3,
+        6,
+        4,
+        7,
+        8,
+        4
+      ],
+      "row_token_counts": [
+        62,
+        24,
+        61,
+        47,
+        33,
+        56,
+        38,
+        38,
+        60,
+        52
+      ],
+      "col_token_counts": [
+        6,
+        43,
+        22,
+        68,
+        35,
+        53,
+        67,
+        65,
+        48,
+        64
+      ],
+      "rows_6_8_9_odd_col_plus_88_98_only": true
+    },
+    "monte_carlo_1000_shuffles_seed2026": {
+      "mi": {
+        "real": 1.8623,
+        "shuf_mean": 1.7609,
+        "shuf_std": 0.0335,
+        "z": 3.03,
+        "p_ge": 0.001,
+        "p_le": 0.999
+      },
+      "same": {
+        "real": 4.0,
+        "shuf_mean": 14.63,
+        "shuf_std": 3.6899,
+        "z": -2.88,
+        "p_ge": 1.0,
+        "p_le": 0.0
+      },
+      "d2_diff": {
+        "real": 24.0,
+        "shuf_mean": 39.789,
+        "shuf_std": 6.0994,
+        "z": -2.59,
+        "p_ge": 0.998,
+        "p_le": 0.002
+      },
+      "d1_diff": {
+        "real": 34.0,
+        "shuf_mean": 34.83,
+        "shuf_std": 5.666,
+        "z": -0.15,
+        "p_ge": 0.576,
+        "p_le": 0.493
+      },
+      "bip": {
+        "real": -0.4435,
+        "shuf_mean": -0.4456,
+        "shuf_std": 0.0404,
+        "z": 0.05,
+        "p_ge": 0.599,
+        "p_le": 0.401
+      },
+      "frob": {
+        "real": 21.7352,
+        "shuf_mean": 20.428,
+        "shuf_std": 0.4444,
+        "z": 2.94,
+        "p_ge": 0.003,
+        "p_le": 0.997
+      },
+      "sv1": {
+        "real": 7.4879,
+        "shuf_mean": 6.9583,
+        "shuf_std": 0.2923,
+        "z": 1.81,
+        "p_ge": 0.039,
+        "p_le": 0.961
+      }
+    },
+    "d2_diff_out_of_sample_split": {
+      "p114": {
+        "n_pairs": 231,
+        "obs_d2_diff": 9,
+        "shuf_mean": 19.18,
+        "shuf_std": 4.18,
+        "p_le": 0.003
+      },
+      "p115": {
+        "n_pairs": 240,
+        "obs_d2_diff": 15,
+        "shuf_mean": 20.26,
+        "shuf_std": 4.2,
+        "p_le": 0.12
+      }
+    },
+    "periodicity_p2_to_p15": {
+      "2": {
+        "within_ic": 3.1618,
+        "cross_ic": 3.1212,
+        "diff": 0.0406
+      },
+      "3": {
+        "within_ic": 3.2174,
+        "cross_ic": 3.1036,
+        "diff": 0.1138
+      },
+      "4": {
+        "within_ic": 3.139,
+        "cross_ic": 3.1424,
+        "diff": -0.0034
+      },
+      "5": {
+        "within_ic": 3.1441,
+        "cross_ic": 3.1415,
+        "diff": 0.0026
+      },
+      "6": {
+        "within_ic": 3.2964,
+        "cross_ic": 3.111,
+        "diff": 0.1854
+      },
+      "7": {
+        "within_ic": 3.2228,
+        "cross_ic": 3.1286,
+        "diff": 0.0942
+      },
+      "8": {
+        "within_ic": 3.15,
+        "cross_ic": 3.1407,
+        "diff": 0.0093
+      },
+      "9": {
+        "within_ic": 3.0348,
+        "cross_ic": 3.1544,
+        "diff": -0.1196
+      },
+      "10": {
+        "within_ic": 3.3179,
+        "cross_ic": 3.1236,
+        "diff": 0.1944
+      },
+      "11": {
+        "within_ic": 2.8984,
+        "cross_ic": 3.1624,
+        "diff": -0.264
+      },
+      "12": {
+        "within_ic": 3.2535,
+        "cross_ic": 3.1326,
+        "diff": 0.1209
+      },
+      "13": {
+        "within_ic": 3.4201,
+        "cross_ic": 3.1187,
+        "diff": 0.3014
+      },
+      "14": {
+        "within_ic": 3.0796,
+        "cross_ic": 3.1453,
+        "diff": -0.0657
+      },
+      "15": {
+        "within_ic": 3.3387,
+        "cross_ic": 3.1273,
+        "diff": 0.2114
+      }
+    },
+    "h1_h2_homophone_drift": {
+      "99": {
+        "h1": 5,
+        "h2": 21,
+        "total": 26,
+        "fisher_p": 0.001891
+      },
+      "85": {
+        "h1": 17,
+        "h2": 5,
+        "total": 22,
+        "fisher_p": 0.008862
+      },
+      "11": {
+        "h1": 4,
+        "h2": 14,
+        "total": 18,
+        "fisher_p": 0.027816
+      },
+      "44": {
+        "h1": 14,
+        "h2": 10,
+        "total": 24,
+        "fisher_p": 0.411579
+      },
+      "06": {
+        "h1": 13,
+        "h2": 7,
+        "total": 20,
+        "fisher_p": 0.179243
+      },
+      "36": {
+        "h1": 13,
+        "h2": 7,
+        "total": 20,
+        "fisher_p": 0.179243
+      },
+      "37": {
+        "h1": 12,
+        "h2": 11,
+        "total": 23,
+        "fisher_p": 0.834563
+      },
+      "78": {
+        "h1": 12,
+        "h2": 9,
+        "total": 21,
+        "fisher_p": 0.513367
+      }
+    },
+    "fisher_p_85_vs_99_h1_h2": 0.000106,
+    "pair_frequencies": [
+      {
+        "pair": "99",
+        "count": 26
+      },
+      {
+        "pair": "44",
+        "count": 24
+      },
+      {
+        "pair": "37",
+        "count": 23
+      },
+      {
+        "pair": "85",
+        "count": 22
+      },
+      {
+        "pair": "78",
+        "count": 21
+      },
+      {
+        "pair": "06",
+        "count": 20
+      },
+      {
+        "pair": "36",
+        "count": 20
+      },
+      {
+        "pair": "63",
+        "count": 19
+      },
+      {
+        "pair": "11",
+        "count": 18
+      },
+      {
+        "pair": "02",
+        "count": 18
+      },
+      {
+        "pair": "81",
+        "count": 18
+      },
+      {
+        "pair": "53",
+        "count": 17
+      },
+      {
+        "pair": "23",
+        "count": 16
+      },
+      {
+        "pair": "69",
+        "count": 16
+      },
+      {
+        "pair": "56",
+        "count": 15
+      },
+      {
+        "pair": "95",
+        "count": 15
+      },
+      {
+        "pair": "27",
+        "count": 15
+      },
+      {
+        "pair": "07",
+        "count": 13
+      },
+      {
+        "pair": "26",
+        "count": 12
+      },
+      {
+        "pair": "59",
+        "count": 11
+      },
+      {
+        "pair": "89",
+        "count": 11
+      },
+      {
+        "pair": "24",
+        "count": 10
+      },
+      {
+        "pair": "75",
+        "count": 9
+      },
+      {
+        "pair": "77",
+        "count": 8
+      },
+      {
+        "pair": "03",
+        "count": 7
+      },
+      {
+        "pair": "93",
+        "count": 6
+      },
+      {
+        "pair": "88",
+        "count": 5
+      },
+      {
+        "pair": "21",
+        "count": 5
+      },
+      {
+        "pair": "10",
+        "count": 5
+      },
+      {
+        "pair": "55",
+        "count": 4
+      },
+      {
+        "pair": "08",
+        "count": 4
+      },
+      {
+        "pair": "47",
+        "count": 4
+      },
+      {
+        "pair": "38",
+        "count": 4
+      },
+      {
+        "pair": "48",
+        "count": 4
+      },
+      {
+        "pair": "58",
+        "count": 4
+      },
+      {
+        "pair": "52",
+        "count": 4
+      },
+      {
+        "pair": "28",
+        "count": 3
+      },
+      {
+        "pair": "83",
+        "count": 3
+      },
+      {
+        "pair": "98",
+        "count": 3
+      },
+      {
+        "pair": "65",
+        "count": 2
+      },
+      {
+        "pair": "61",
+        "count": 1
+      },
+      {
+        "pair": "91",
+        "count": 1
+      },
+      {
+        "pair": "14",
+        "count": 1
+      },
+      {
+        "pair": "87",
+        "count": 1
+      },
+      {
+        "pair": "45",
+        "count": 1
+      },
+      {
+        "pair": "97",
+        "count": 1
+      },
+      {
+        "pair": "50",
+        "count": 1
+      }
+    ]
+  },
+  "calibrated_cryptanalysis_benchmarks": {
+    "solver_engine": "24-thread OpenMP C++ simulated annealing with exact incremental 4-gram delta updates and greedy polish",
+    "primary_russian_lm": "18,256,842-character 1920-1922 Soviet Russian diplomatic/military 1..4-gram LM (base-30 Cyrillic)",
+    "positive_controls_47cell_N471": {
+      "CTRL1_ru_flat_hom47": {
+        "lm_per_tok": -2.2428,
+        "total": -1159.2197,
+        "bip": -0.611,
+        "sv1": 9.5,
+        "result": "CRACKED (5/5 identical convergence, readable Russian)"
+      },
+      "CTRL2_ru_80_20_h1_h2_drift47": {
+        "lm_per_tok": -2.2428,
+        "total": -1159.2197,
+        "bip": -0.617,
+        "sv1": 9.44,
+        "result": "CRACKED (5/5 identical convergence, readable Russian)"
+      },
+      "CTRL3_ru_plus_space47": {
+        "lm_per_tok": -1.5159,
+        "total": -822.0624,
+        "bip": -0.633,
+        "sv1": 10.36,
+        "result": "CRACKED (readable Russian with word spaces)"
+      },
+      "CTRL4_ru_prereform_hard_sign47": {
+        "lm_per_tok": -2.1276,
+        "total": -1113.9641,
+        "result": "CRACKED (readable Russian)"
+      },
+      "CTRL5_ru_heavy_hom7_on_O": {
+        "lm_per_tok": -1.7188,
+        "total": -925.1419,
+        "bip": -0.646,
+        "result": "CRACKED (readable Russian)"
+      },
+      "CTRL6_ru_plus_35pct_digit_blocks": {
+        "lm_per_tok": -2.6003,
+        "total": -1412.0347,
+        "bip": -0.572,
+        "sv1": 10.27,
+        "result": "CRACKED (readable Russian text segments)"
+      },
+      "CTRL7_real_1921_swet_pt_to_47cell": {
+        "lm_per_tok": -2.3923,
+        "total": -1238.2762,
+        "sv1": 8.78,
+        "result": "CRACKED (98%+ exact real 1921 Soviet telegram text)"
+      },
+      "CTRL8_ukrainian_47cell_on_ru_lm": {
+        "lm_per_tok": -2.7057,
+        "total": -1326.1975,
+        "result": "STRONG_SIGNAL (+390 above shuffled null)"
+      }
+    },
+    "target_12236_runs": {
+      "dvp_4g_real_48x500k": {
+        "total": -1691.1091,
+        "lm_per_tok": -3.1567,
+        "result": "NO_BREAK"
+      },
+      "dvp_4g_rev_48x500k": {
+        "total": -1683.2297,
+        "lm_per_tok": -3.1271,
+        "result": "NO_BREAK (reversed exceeds forward)"
+      },
+      "dvp_4g_shuf_48x500k": {
+        "total": -1716.3615,
+        "lm_per_tok": -3.1317,
+        "result": "NULL_BASELINE"
+      },
+      "dvp_4g_robust_real_96x1M": {
+        "total": -1528.2077,
+        "lm_per_tok": -2.9108,
+        "result": "NO_BREAK"
+      },
+      "dvp_4g_robust_shuf_96x1M": {
+        "total": -1538.6591,
+        "lm_per_tok": -2.942,
+        "result": "NULL_BASELINE"
+      },
+      "dvp_4g_low_pen_96x1M": {
+        "total": -1501.8701,
+        "lm_per_tok": -2.9409,
+        "result": "NO_BREAK"
+      },
+      "dvp_4g_seeded_85eq99_44eq11_96x1M": {
+        "total": -1669.5251,
+        "lm_per_tok": -3.0823,
+        "result": "NO_BREAK"
+      },
+      "dvp_4g_norare_39cells_48x500k": {
+        "total": -1630.7262,
+        "lm_per_tok": -3.1226,
+        "result": "NO_BREAK"
+      },
+      "dvp_2g_only_real_vs_rev_vs_shuf": {
+        "real": -1433.7385,
+        "rev": -1432.5977,
+        "shuf": -1455.2682,
+        "result": "NO_BREAK"
+      },
+      "dvp_3g_only_real_vs_rev_vs_shuf": {
+        "real": -1520.0417,
+        "rev": -1532.4979,
+        "shuf": -1550.2477,
+        "result": "NO_BREAK"
+      },
+      "ru_space_lm_real_48x500k": {
+        "total": -1807.7484,
+        "lm_per_tok": -3.5012,
+        "result": "NO_BREAK"
+      },
+      "null_skip_mode_v2_npen_m3.4_to_m4.6": {
+        "lm_per_ch_range": [
+          -3.547,
+          -3.2202
+        ],
+        "result": "NO_BREAK"
+      },
+      "mixed_letter_plus_syllable_v2_mode2": {
+        "real_total": -1440.433,
+        "shuf_total": -1417.5425,
+        "result": "NO_BREAK (shuffled beats real)"
+      },
+      "split_message_h1_h2_p114_p115": {
+        "h1_268_lm": -2.7976,
+        "h2_203_lm": -2.6335,
+        "p114_lm": -2.787,
+        "p115_lm": -2.7322,
+        "result": "NO_BREAK"
+      },
+      "within_group_perms_and_adjswap": {
+        "lm_range": [
+          -3.2226,
+          -3.127
+        ],
+        "result": "NO_BREAK"
+      },
+      "boustrophedon_W3_to_W24_and_rows": {
+        "lm_range": [
+          -3.225,
+          -2.9967
+        ],
+        "result": "NO_BREAK"
+      },
+      "non_russian_languages_real_vs_shuf": {
+        "polish_clean": {
+          "real_lm": -3.6027,
+          "shuf_lm": -3.7258,
+          "result": "NO_BREAK"
+        },
+        "german": {
+          "real_lm": -2.9078,
+          "shuf_lm": -3.0116,
+          "result": "NO_BREAK"
+        },
+        "english": {
+          "real_lm": -3.199,
+          "shuf_lm": -3.3712,
+          "result": "NO_BREAK"
+        },
+        "french": {
+          "real_lm": -2.7659,
+          "shuf_lm": -2.9614,
+          "result": "NO_BREAK"
+        },
+        "spanish": {
+          "real_lm": -3.1216,
+          "shuf_lm": -3.1972,
+          "result": "NO_BREAK"
+        },
+        "latinized_russian": {
+          "real_lm": -3.1803,
+          "shuf_lm": -3.2023,
+          "result": "NO_BREAK"
+        }
+      }
+    },
+    "structural_model_match": {
+      "simulated_4digit_codebook_to_47_homophones": {
+        "bip": -0.439,
+        "dMI": 0.1341,
+        "z_mi": 4.4,
+        "sv1": 7.49,
+        "same": 0,
+        "note": "Simultaneously matches #12236 zero vowel-consonant bipartiteness (real -0.4435), moderate dMI (+0.1014, z=+3.03), top singular value (real 7.49), lag-1 self-repulsion, stationary 4-gram repeats, and total resistance to single-letter natural-language SA."
+      },
+      "simulated_polyphonic10_collision": {
+        "bip": -0.488,
+        "sv1": 8.13,
+        "sa_lm": -3.1314,
+        "note": "Secondary candidate; reproduces low bipartiteness, stationary repeats, and SA failure, though with elevated IC (4.00) and reduced active vocabulary."
+      }
+    }
+  }
+}

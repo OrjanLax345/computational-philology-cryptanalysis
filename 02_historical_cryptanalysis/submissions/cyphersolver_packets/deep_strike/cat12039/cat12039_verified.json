@@ -1,0 +1,270 @@
+{
+  "catalogue_id": 12039,
+  "record_key": "colombo_thelma_1941",
+  "message_id": "nara242c-008",
+  "attribution": "Google Gemini (via Google Antigravity)",
+  "verdict": "UNSOLVED_STRUCTURAL_ANALYSIS",
+  "summary": "Exhaustive 40-roll (32,162-object) NARA RG 242 T1022 archival audit and cryptanalytic verification of the 25 September 1941 Admiral Colombo -> M/T Thelma (LJSJ) intercept (1037 DGZ / 0536 GMT, cde 22, indicators cfyw uqlu, marked 'nicht geloest'). Primary War Diary entries of German auxiliary cruiser Kormoran (Schiff 41, T1022 roll 3051 ff. 679-680, KTB pp. 170-171) prove that the unsolved 1037 DGZ message was transmitted 'nach neuem Verfahren' (in a newly introduced British cryptographic procedure) and was sent 3h 48m before the companion 1222 DGZ (0924 GMT) Tafel 13 transmission, with Captain Detmers explicitly noting that both messages probably shared the same contents and referring the pair to MND III (B-Dienst). Contemporary B-Dienst/SKL intelligence (T1022 roll 1816 ff. 374-375, citing AMSI 462/488 and an Admiralty message of 20 September 1941) documents the September 1941 merchant cipher suite: S.P. 02272 general recoding tables (carried by British and Allied ships), S.P. 02404 recoding table series (issued personally only to masters of British independently routed ships), the 4-letter Merchant Navy Code, and Mersigs Vol. I (explicitly not yet in force). Exhaustive cryptanalytic testing confirms no static bigram table (vertical, horizontal, split-group, strided, flat, flipped, shifted, reversed, or column-permuted), no monoalphabetic or periodic polyalphabetic cipher (periods 1-8), and no letter transposition maps Message 2's 20 base MNC codegroups to Message 1's 20 ciphertext groups. Neither the cfyw/uqlu key table nor the MNC base codebook appears in any of the 40 digitized NARA T1022 rolls examined.",
+  "prior_art_and_literature": {
+    "github_dbourdeau_cyphersolver_hits": 0,
+    "github_unrelated_merchant_navy_hits": [4040],
+    "published_solutions_found": 0,
+    "literature_notes": [
+      "British Merchant Navy Code (MNC, in force 11 January 1940 through April 1942) used 4-letter base codegroups superenciphered by S.P. 02272(n) vertical-bigram recoding tables (confirmed directly from captured S.P. 02272(8)/(9) on T1022 roll 2941 ff. 1087-1102 and duplicate filming on roll 4095 ff. 639-652).",
+      "Ralph Erskine (Cryptologia, citing PRO HW 40/65) noted MNC base codegroups omit vowels E, I, O and forbid H in positions 0 and 3; independently verified on Message 2's 20 base codegroups (80 letters: E=0, I=0, O=0, H only at index 1 in mhmw).",
+      "No published decryption or archival key for the 25 September 1941 1037 DGZ (0536 GMT/25) message is known."
+    ]
+  },
+  "primary_archival_sources": {
+    "target_intercept_sheet": {
+      "repository": "NARA RG 242, Microfilm Publication T1022, Roll 3051",
+      "naId": 338691929,
+      "primary_frame": 728,
+      "duplicate_filming_frame": 729,
+      "url": "https://catalog.archives.gov/id/338691929?objectPage=728",
+      "heading_verbatim": "Anlage zu Kriegstagebuch Schidd 41 - Seite 170 -",
+      "heading_sic_note": "Typist wrote 'Schidd' for 'Schiff'; handwritten sheet number '3' on f. 728 appears as '4' on duplicate filming f. 729."
+    },
+    "kormoran_war_diary_entries": {
+      "repository": "NARA RG 242, T1022, Roll 3051",
+      "naId": 338691929,
+      "frames": [679, 680],
+      "ktb_pages": [170, 171],
+      "urls": [
+        "https://catalog.archives.gov/id/338691929?objectPage=679",
+        "https://catalog.archives.gov/id/338691929?objectPage=680"
+      ],
+      "verbatim_excerpt_f679_24sep1941": "Schluesselmittel sind uns vollzaehlig in die Haende gefallen. Leider war es mit dem neuen Verfahren nicht ausgeruestet.",
+      "verbatim_excerpt_f680_25sep1941": "1422 [1 Anlage] Einen F.T. an Norweger Thelma (Motortanker 8297 BRT) aufgenommen. Um 1237 war ein F.T. nach neuem Verfahren an dasselbe Schiff von demselben Absender abgesetzt, sodass anzunehmen ist, dass beide F.T. gleichen Inhalt haben. Abschriften sind beigefuegt.",
+      "margin_annotation_f680": "Handwritten SKL referral in left margin next to 1422/1 Anlage: MND III (Marine-Nachrichtendienst III, German naval cryptanalysis office).",
+      "followup_traffic_f680": [
+        "1800 (ship time): Norweger Thelma requests repeat of the signal; DF bearing 43 deg true (near Minicoy).",
+        "1950 (ship time): Thelma signals Colombo her intention to proceed direct to Cape Town; DF bearing again 43 deg true."
+      ]
+    },
+    "skl_bdienst_september_1941_cipher_inventory": {
+      "repository": "NARA RG 242, T1022, Roll 1816",
+      "naId": 337428864,
+      "frames": [374, 375],
+      "document_pages": [54, 55, 56, 57],
+      "urls": [
+        "https://catalog.archives.gov/id/337428864?objectPage=374",
+        "https://catalog.archives.gov/id/337428864?objectPage=375"
+      ],
+      "cited_admiralty_notices": ["AMSI 443", "AMSI 453", "AMSI 462", "AMSI 488", "CAMSI 504", "Admiralitaetsnachricht v. 20.9.41"],
+      "british_ships_over_500t_with_wt": [
+        "S.P. 02272 recoding table series",
+        "Tabellenserie SP 02404 (issued personally only to masters of independently routed vessels)",
+        "Merchant Navy Code and Decode (2 copies)",
+        "Mersigs, Band I (noch nicht in Kraft - not yet in force)"
+      ],
+      "allied_ships_over_500t_with_wt": [
+        "S.P. 02272 series (issued personally to masters of overseas ships)",
+        "Merchant Navy Code and Decode",
+        "Mersigs, Band I (noch nicht in Kraft)"
+      ],
+      "operational_significance": "SP 02404 appears under Category A (British ships) and is absent from Category C (Allied/Norwegian ships), matching Kormoran's observation that neither the Greek freighter Stamatios G. Embiricos (24 Sep) nor Norwegian tanker Thelma (25 Sep) used the new procedure, forcing Admiral Colombo to retransmit in legacy Tafel 13."
+    },
+    "tafel13_and_sp02272_chronology_scans": [
+      {
+        "roll": 3052,
+        "naId": 338692739,
+        "frames": [269, 275],
+        "note": "German translation of Admiralty Serially Lettered Messages: Message AA brings MNC + Recoding Table No. 1 into force 11 Jan 1940; Message CM brings S.P. 02272(5) into force 19 Aug 1940."
+      },
+      {
+        "roll": 2941,
+        "naId": 338601750,
+        "frames": [1087, 1102],
+        "note": "Captured S.P. 02272(8) (Copy No. 7763) and S.P. 02272(9) (Copy No. 7744), 15 May 1940, from Schiff 45 (Komet), 1. Skl. 2642 g.Kdos./41."
+      },
+      {
+        "roll": 4095,
+        "naId": 339480638,
+        "frames": [639, 652],
+        "note": "Duplicate filming of the exact same Komet capture (Copy No. 7763 and Copy No. 7744, 1. Skl. 2642 g.Kdos./41)."
+      },
+      {
+        "roll": 2943,
+        "naId": 338603504,
+        "frames": [123, 124, 330, 737, 738],
+        "note": "f. 330: Adm. Message EA (3 Jan 1941) recalling S.P. 02272(8)/(9). ff. 123-124 & 737-738 (10-11 Apr 1941): GBMS encrypted with Tafeln 10, 11, 12 (known) and Tafel 13 (initially unknown, solved by Funkmeister Menzel on 11 Apr 1941 without groups from Berlin)."
+      },
+      {
+        "roll": 3134,
+        "naId": 338753097,
+        "frames": [32, 35, 452, 453, 623, 629],
+        "note": "ff. 32-35 are a German Doppelbuchstaben-Tauschtafel + Kastenwuerfel cipher (not MNC); ff. 452-453 document raider Bord-B-Dienst breaking MNC Tafel 11 (560 bigrams) on 28-29 Mar 1941; ff. 623-629 duplicate Admiralty Serially Lettered Messages."
+      },
+      {
+        "roll": 3659,
+        "naId": 339179018,
+        "frames": [223, 235],
+        "note": "19-22 Jan 1943 Naval Attache Tokyo war diary listing Schiff 28 (Michel) captures: S.P. 2405 (Mersigs Vol. II), S.P. 02272(18), and S.P. 02272(19), with Berlin Funkaufklaerung urgently requesting Tafel 19 and Tafel 18."
+      }
+    ]
+  },
+  "messages": {
+    "target_msg1_unsolved": {
+      "header_verbatim": "25.9.1941 1037 DGZ von Admiral Colombo an Norweger Thelma/LJSJ",
+      "count_line": "cde 22",
+      "timestamp_footer": "0536 GMT/25",
+      "status_note": "(nicht geloest )",
+      "indicators_raw": ["cfyw", "uqlu"],
+      "body_raw_verbatim": [
+        "qdaf", "xnos", "knpi", "xyww", "mdbs",
+        "byrl", "adgc", "kula", "ajdz", "omhe(i)",
+        "ycjo", "ytgg", "goah", "ibov", "dlhq",
+        "exwd", "wpce", "ciyt", "gowb", "hphp"
+      ],
+      "clerk_uncertainty": {
+        "group_index_1based": 10,
+        "raw_token": "omhe(i)",
+        "candidates": ["omhe", "omhi"]
+      },
+      "vertical_bigram_repeats": {
+        "ao": [2, 16, 26]
+      },
+      "unique_vertical_bigrams": 38,
+      "total_vertical_bigrams": 40
+    },
+    "companion_msg2_solved_tafel13": {
+      "header_verbatim": "25.9.1941 1222 DGZ von Admiral Colombo an Norweger Thelma/LJSJ",
+      "count_line": "cde 22",
+      "timestamp_footer": "0924 GMT/25",
+      "status_note": "( geloest nach Tafel 13 )",
+      "indicators_raw": ["zthc", "mvgl"],
+      "cipher_body": [
+        "ukdr", "laqw", "igqd", "lnye", "bmso",
+        "ddxn", "kkzb", "zffj", "dmhx", "mwxp",
+        "czik", "onpp", "pdzw", "hsyp", "vitd",
+        "kyam", "uktl", "jiau", "kfiv", "aome"
+      ],
+      "base_mnc_code_raw": [
+        "fzwb", "zvka", "dwgz", "ywzl", "fbpg",
+        "mhmw", "tzpx", "mqwd", "lbry", "uqyt",
+        "mlnu", "qmjt", "aqgf", "vgmr", "scwl",
+        "rkgu", "mqwd", "ajgm", "zcpl", "vwka"
+      ],
+      "base_mnc_code_slip_note": "Group 8 (zffj -> mqwd) shows raw ink clerk overstrike m[x]qwd on f. 728/729, confirmed by group 17 uktl -> mqwd ('fullstop').",
+      "period_gloss": [
+        "acknowledge", "my 01 -", "- 58", "19 th september", "ordering",
+        "you to", "Cape Town", "fullstop", "if nessecary", "call",
+        "Cochin", "Colombo", "or", "Mombasa", "for",
+        "bunker", "fullstop", "report", "intention", "by W/T"
+      ],
+      "mnc_alphabet_check": {
+        "total_letters": 80,
+        "count_E": 0,
+        "count_I": 0,
+        "count_O": 0,
+        "H_positions_0based": [1],
+        "missing_letters": ["e", "i", "o"]
+      }
+    }
+  },
+  "tafel13_partial_key": {
+    "mechanism": "Vertical-bigram substitution on consecutive pairs of 4-letter MNC base codegroups (S.P. 02272 series), preceded by 2 un-recoded indicator groups.",
+    "total_bigram_positions": 40,
+    "unique_entries_attested": 37,
+    "attested_ge_2x": 3,
+    "singletons_1x": 34,
+    "repeated_matches": {
+      "zv": {"cipher": "ka", "count": 2},
+      "lu": {"cipher": "dm", "count": 2},
+      "wg": {"cipher": "ta", "count": 2}
+    },
+    "reciprocal_pairs_observed": [["dm", "lu"]],
+    "conflicts": 0,
+    "fixed_first_letter": 0,
+    "fixed_second_letter": 0,
+    "mappings": {
+      "av": "ph", "ba": "rw", "bh": "md", "bq": "mw", "ck": "iy",
+      "cw": "fo", "dm": "lu", "dy": "il", "fm": "bd", "fr": "wp",
+      "fz": "ul", "gm": "zy", "gw": "on", "gz": "qy", "la": "ve",
+      "lm": "zn", "lu": "dm", "ma": "uj", "mq": "co", "nj": "ip",
+      "pk": "im", "pm": "sx", "pw": "zf", "qg": "ds", "qj": "ki",
+      "ry": "hx", "sr": "vk", "tm": "kz", "ut": "kp", "wg": "ta",
+      "wk": "dq", "ww": "gn", "xd": "bj", "yt": "xp", "zl": "de",
+      "zq": "kf", "zv": "ka"
+    }
+  },
+  "cryptanalytic_tests_p2_vs_c1": {
+    "note": "Tested whether Message 1 body (C1, both omhe and omhi readings) can be derived from Message 2 base MNC code (P2) via any static substitution, bigram recoding, periodic polyalphabetic cipher, or transposition.",
+    "repeated_group_mqwd": {
+      "positions_0based": [7, 16],
+      "c2_outputs": ["zffj", "uktl"],
+      "c1_outputs": ["kula", "wpce"]
+    },
+    "static_bigram_models_tested": [
+      {"model": "vertical_standard_off0", "matches": 0, "conflicts": 3},
+      {"model": "vertical_c1_flip_off0", "matches": 0, "conflicts": 3},
+      {"model": "vertical_standard_off1", "matches": 0, "conflicts": 2},
+      {"model": "vertical_stride_2", "matches": 0, "conflicts": 3},
+      {"model": "vertical_stride_5", "matches": 0, "conflicts": 2},
+      {"model": "vertical_stride_10", "matches": 0, "conflicts": 4},
+      {"model": "horizontal_01_23", "matches": 0, "conflicts": 3},
+      {"model": "horizontal_10_32", "matches": 0, "conflicts": 3},
+      {"model": "split_02_13", "matches": 0, "conflicts": 4},
+      {"model": "split_03_12", "matches": 0, "conflicts": 2},
+      {"model": "flat_stream_off0", "matches": 0, "conflicts": 3},
+      {"model": "flat_stream_off1", "matches": 0, "conflicts": 2}
+    ],
+    "shifted_permuted_reversed_vertical_sweep": {
+      "shifts": "-3..+3",
+      "offsets": [0, 1],
+      "column_permutations": 5,
+      "group_reversal": true,
+      "best_matches": 1,
+      "any_hit_ge_2": false
+    },
+    "polyalphabetic_and_transposition_checks": {
+      "same_letter_multiset_c1_vs_c2": false,
+      "same_letter_multiset_c1_vs_p2": false,
+      "diff_c1_minus_p2_ic_omhe": 0.0427,
+      "sum_c1_plus_p2_ic_omhe": 0.0392,
+      "periodic_polyalphabetic_1_to_8_min_conflicts": ">3",
+      "tafel13_ciphertext_overlap_with_c1": {"observed": 1, "expected_random": 2.19, "matching_bigram": {"pos": 28, "cipher": "de", "t13_plain": "zl"}}
+    },
+    "cryptographic_conclusion": "Because Detmers explicitly identifies Message 1 as sent in a 'new procedure' (neues Verfahren) with identical 22-group length (2 indicators + 20 body groups), the complete absence of static bigram or periodic polyalphabetic consistency between P2 and C1 is consistent with a non-static / position-dependent superencipherment (such as a running-key / subtractor / multi-table recoding indexed by cfyw uqlu) applied to P2, or an independently worded 20-group MNC message. Without the surviving key material (e.g., S.P. 02404 or the September 1941 new-procedure tables, or a TNA ADM 199 / HW 40 plaintext), Message 1 is unsolvable from the 20-group ciphertext alone."
+  },
+  "nara_t1022_archival_sweep": {
+    "total_rolls_scanned_frame_by_frame": 40,
+    "total_digital_objects_scanned": 32162,
+    "indicator_hits_outside_roll_3051": {
+      "cfyw": 0,
+      "uqlu_true_indicator": 0,
+      "uqlu_ocr_false_positive": [{"roll": 3655, "seq": 74, "reason": "OCR artifact for handwritten signature on 31 May 1943 Flotilla log"}],
+      "zthc": 0,
+      "mvgl": 0
+    },
+    "mnc_base_codegroup_hits_outside_roll_3051": 0,
+    "sp02272_hits_total_frames": 16,
+    "sp02404_hits_total_frames": 1,
+    "primary_flagged_rolls_audited": [
+      {"roll": 3052, "naId": 338692739, "objects": 612, "finding": "Admiralty Serially Lettered Messages (ff. 269-275, citing S.P. 02272(1) and (5)) + Australian MNC decrypt summaries (ff. 217-219); no recoding tables."},
+      {"roll": 4095, "naId": 339480638, "objects": 682, "finding": "Duplicate filming of Schiff 45 (Komet) S.P. 02272(8)/(9) (ff. 639-652, Copy Nos. 7763 & 7744); no 1941 tables or MNC codebook."},
+      {"roll": 3134, "naId": 338753097, "objects": 803, "finding": "German Doppelbuchstaben-Tauschtafel 1/2 + Kastenwuerfel (ff. 31-35, not MNC); raider Bord-B-Dienst break of MNC Tafel 11 (ff. 452-453); duplicate Admiralty Serially Lettered Messages (ff. 623-629)."},
+      {"roll": 3659, "naId": 339179018, "objects": 851, "finding": "Jan 1943 Naval Attache Tokyo diary listing Schiff 28 captures of S.P. 2405 (Mersigs Vol. II) and S.P. 02272(18)/(19) (ff. 223, 235, 383); tables themselves not filmed on roll."},
+      {"roll": 4014, "naId": 339425086, "objects": 850, "finding": "POW interrogation of RN wireless operators describing Naval Code/Cypher grid/stencil subtractor (ff. 222-229); no MNC tables."},
+      {"roll": 4317, "naId": 339644390, "objects": 730, "finding": "False positive: German G7e electric torpedo technical manual (Tafel 4-25 mechanical diagram plates)."},
+      {"roll": 1816, "naId": 337428864, "objects": 656, "finding": "SKL/B-Dienst compendium (ff. 324, 374-375) listing Sept 1941 merchant cipher inventory: S.P. 02272, SP 02404 (independent ships), MNC, and Mersigs Band I (not yet in force); no codebook pages."},
+      {"roll": 2945, "naId": 338605422, "objects": 732, "finding": "Schiff 16 (Atlantis) war diary mentioning MNC Tafeln 1, 2, 5 captures/breaks (1940) plus unrelated German Schnepfesignaltafel Tafel 15 (f. 174); no codebook or 1941 tables."},
+      {"roll": 4139, "naId": 339496692, "objects": 410, "finding": "English translation of Schiff 16 (Atlantis) war diary (1940), noting need for MNC conversion Table No. 5 (ff. 230-231); no codebook or 1941 tables."}
+    ],
+    "additional_rolls_audited": [
+      64, 289, 326, 327, 481, 798, 816, 1096, 2111, 2388, 2776, 2810, 2832, 2882,
+      2941, 2943, 3028, 3051, 3064, 3116, 3196, 3197, 3379, 3396, 3650, 3655,
+      3676, 3704, 3942, 4188, 4225
+    ]
+  },
+  "historical_vessel_note": {
+    "ship": "M/T Thelma",
+    "call_sign": "LJSJ",
+    "flag": "Norway (Nortraship)",
+    "built": "1937, Goetaverken, Gothenburg",
+    "tonnage": "8,297 GRT",
+    "owners": "Toennevolds Rederi A/S, Grimstad",
+    "fate": "Torpedoed and sunk 26 August 1942 by U-162 at 13.20N 58.10W (2 killed)."
+  }
+}
