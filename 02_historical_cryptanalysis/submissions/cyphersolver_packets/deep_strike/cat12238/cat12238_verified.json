@@ -1,0 +1,602 @@
+{
+  "target": "Catalogue #12238 (CAW-WBH I.301.8.632/3, pp. 54-72)",
+  "attribution": "Google Gemini (via Google Antigravity)",
+  "verdict": "SUPERENCIPHERMENT_BROKEN_CODEBOOK_OPEN",
+  "upstream_transcription_sha256": "f955adf25f9433daf1c1dca2924ffba5633a9585625c3105c991cea18df03ad5",
+  "inventory": {
+    "telegrams": 18,
+    "raw_tokens": 568,
+    "valid_5distinct_1_to_9": 566,
+    "body_groups_excl_open_close": 530,
+    "p56_overtype_anomalies": [
+      [
+        56,
+        1,
+        "?????"
+      ],
+      [
+        56,
+        2,
+        "97748"
+      ]
+    ],
+    "p73_cat12239_groups": 22,
+    "p73_cat12239_with_zero_or_repeat": 16,
+    "opening_groups_unique": 18,
+    "opening_groups_in_any_body": 0,
+    "packet_numbers_1_to_20_missing": [
+      17
+    ]
+  },
+  "stratified_ic": {
+    "all_valid_566": {
+      "same_msg": {
+        "repeats": 5,
+        "pairs": 11771,
+        "exp": 0.7785,
+        "ratio": 6.42
+      },
+      "same_post_diff_msg": {
+        "repeats": 3,
+        "pairs": 19090,
+        "exp": 1.2626,
+        "ratio": 2.38
+      },
+      "within_post": {
+        "repeats": 8,
+        "pairs": 30861,
+        "exp": 2.0411,
+        "ratio": 3.92
+      },
+      "between_post": {
+        "repeats": 10,
+        "pairs": 129034,
+        "exp": 8.534,
+        "ratio": 1.17
+      }
+    },
+    "body_only_530": {
+      "same_msg": {
+        "repeats": 5,
+        "pairs": 10693,
+        "exp": 0.7072,
+        "ratio": 7.07
+      },
+      "same_post_diff_msg": {
+        "repeats": 3,
+        "pairs": 16722,
+        "exp": 1.106,
+        "ratio": 2.71
+      },
+      "within_post": {
+        "repeats": 8,
+        "pairs": 27415,
+        "exp": 1.8132,
+        "ratio": 4.41
+      },
+      "between_post": {
+        "repeats": 9,
+        "pairs": 112770,
+        "exp": 7.4583,
+        "ratio": 1.21
+      }
+    }
+  },
+  "ic_monte_carlo_5000": {
+    "p_same_msg_ge5": 0.0014,
+    "p_max_single_msg_ge3": 0.0034,
+    "p_within_post_ge8": 0.0012,
+    "single_4_1x_codebook_exp_between_post": 34.99,
+    "single_4_1x_codebook_poisson_p_le10": 6.665508165404842e-07
+  },
+  "p57_exact_deduplicated_stats": {
+    "models": {
+      "model_A_typed_orig_r2c11_dot3527": {
+        "tokens": 45,
+        "distinct_patterns": 44,
+        "dots_total": 76,
+        "dot_fraction": 0.3378,
+        "dot_dist_tokens": {
+          "0": 4,
+          "1": 12,
+          "2": 23,
+          "3": 6
+        },
+        "dot_dist_distinct": {
+          "0": 4,
+          "1": 12,
+          "2": 23,
+          "3": 5
+        },
+        "disjoint_match_space": {
+          "nodot": 4,
+          "dotted": 204,
+          "total": 208
+        },
+        "p71_nodot_ge2_hg": 3.2971883780316304e-05,
+        "p71_nodot_ge2_bonf18": 0.0005934939080456935,
+        "p71_nodot_ge2_union18": 0.0005988900431018987,
+        "p71_total_ge3_hg": 0.013123581046997339,
+        "p71_total_ge3_bonf18": 0.2362244588459521,
+        "p71_joint_nodot2_dot1_mvhg": 1.2208492964357944e-05,
+        "p71_joint_nodot2_dot1_bonf18": 0.000219752873358443,
+        "p71_joint_nodot2_dot1_union18": 0.00027613550236439406,
+        "other_17_msgs_total_distinct_hits": 8,
+        "per_msg_hits": [
+          {
+            "page": 56,
+            "number": "455",
+            "post": "Bucharest",
+            "date": "25 Oct",
+            "distinct_groups": 47,
+            "distinct_nodot_hits": 0,
+            "distinct_dot_hits": 1,
+            "matches": [
+              "5.47.==58471"
+            ]
+          },
+          {
+            "page": 58,
+            "number": "496",
+            "post": "Tokyo",
+            "date": "4 Nov",
+            "distinct_groups": 47,
+            "distinct_nodot_hits": 0,
+            "distinct_dot_hits": 1,
+            "matches": [
+              "5.47.==51476"
+            ]
+          },
+          {
+            "page": 68,
+            "number": "406",
+            "post": "Paris",
+            "date": "18 Oct",
+            "distinct_groups": 56,
+            "distinct_nodot_hits": 0,
+            "distinct_dot_hits": 2,
+            "matches": [
+              "3745.==37456",
+              "92.5.==92651"
+            ]
+          },
+          {
+            "page": 69,
+            "number": "380",
+            "post": "Moscow",
+            "date": "3 Oct",
+            "distinct_groups": 20,
+            "distinct_nodot_hits": 0,
+            "distinct_dot_hits": 1,
+            "matches": [
+              "7..43==78643"
+            ]
+          },
+          {
+            "page": 70,
+            "number": "390",
+            "post": "Moscow",
+            "date": "Oct (day unclear)",
+            "distinct_groups": 61,
+            "distinct_nodot_hits": 0,
+            "distinct_dot_hits": 2,
+            "matches": [
+              "95.3.==95831",
+              "9.523==91523"
+            ]
+          },
+          {
+            "page": 71,
+            "number": "405",
+            "post": "Bucharest",
+            "date": "18 Oct",
+            "distinct_groups": 36,
+            "distinct_nodot_hits": 2,
+            "distinct_dot_hits": 1,
+            "matches": [
+              "25739==25739",
+              "43527==43527",
+              "7..43==76143"
+            ]
+          },
+          {
+            "page": 72,
+            "number": "399",
+            "post": "Bucharest",
+            "date": "15 Oct",
+            "distinct_groups": 17,
+            "distinct_nodot_hits": 0,
+            "distinct_dot_hits": 1,
+            "matches": [
+              "3745.==37458"
+            ]
+          }
+        ]
+      },
+      "model_B_r2c11_as_43527": {
+        "tokens": 45,
+        "distinct_patterns": 43,
+        "dots_total": 75,
+        "dot_fraction": 0.3333,
+        "dot_dist_tokens": {
+          "0": 5,
+          "1": 11,
+          "2": 23,
+          "3": 6
+        },
+        "dot_dist_distinct": {
+          "0": 4,
+          "1": 11,
+          "2": 23,
+          "3": 5
+        },
+        "disjoint_match_space": {
+          "nodot": 4,
+          "dotted": 201,
+          "total": 205
+        },
+        "p71_nodot_ge2_hg": 3.2971883780316304e-05,
+        "p71_nodot_ge2_bonf18": 0.0005934939080456935,
+        "p71_nodot_ge2_union18": 0.0005988900431018987,
+        "p71_total_ge3_hg": 0.01262231710592401,
+        "p71_total_ge3_bonf18": 0.2272017079066322,
+        "p71_joint_nodot2_dot1_mvhg": 1.2065844222912347e-05,
+        "p71_joint_nodot2_dot1_bonf18": 0.00021718519601242225,
+        "p71_joint_nodot2_dot1_union18": 0.0002732576834350993,
+        "other_17_msgs_total_distinct_hits": 8,
+        "per_msg_hits": [
+          {
+            "page": 56,
+            "number": "455",
+            "post": "Bucharest",
+            "date": "25 Oct",
+            "distinct_groups": 47,
+            "distinct_nodot_hits": 0,
+            "distinct_dot_hits": 1,
+            "matches": [
+              "5.47.==58471"
+            ]
+          },
+          {
+            "page": 58,
+            "number": "496",
+            "post": "Tokyo",
+            "date": "4 Nov",
+            "distinct_groups": 47,
+            "distinct_nodot_hits": 0,
+            "distinct_dot_hits": 1,
+            "matches": [
+              "5.47.==51476"
+            ]
+          },
+          {
+            "page": 68,
+            "number": "406",
+            "post": "Paris",
+            "date": "18 Oct",
+            "distinct_groups": 56,
+            "distinct_nodot_hits": 0,
+            "distinct_dot_hits": 2,
+            "matches": [
+              "3745.==37456",
+              "92.5.==92651"
+            ]
+          },
+          {
+            "page": 69,
+            "number": "380",
+            "post": "Moscow",
+            "date": "3 Oct",
+            "distinct_groups": 20,
+            "distinct_nodot_hits": 0,
+            "distinct_dot_hits": 1,
+            "matches": [
+              "7..43==78643"
+            ]
+          },
+          {
+            "page": 70,
+            "number": "390",
+            "post": "Moscow",
+            "date": "Oct (day unclear)",
+            "distinct_groups": 61,
+            "distinct_nodot_hits": 0,
+            "distinct_dot_hits": 2,
+            "matches": [
+              "95.3.==95831",
+              "9.523==91523"
+            ]
+          },
+          {
+            "page": 71,
+            "number": "405",
+            "post": "Bucharest",
+            "date": "18 Oct",
+            "distinct_groups": 36,
+            "distinct_nodot_hits": 2,
+            "distinct_dot_hits": 1,
+            "matches": [
+              "25739==25739",
+              "43527==43527",
+              "7..43==76143"
+            ]
+          },
+          {
+            "page": 72,
+            "number": "399",
+            "post": "Bucharest",
+            "date": "15 Oct",
+            "distinct_groups": 17,
+            "distinct_nodot_hits": 0,
+            "distinct_dot_hits": 1,
+            "matches": [
+              "3745.==37458"
+            ]
+          }
+        ]
+      }
+    },
+    "monte_carlo_50000_model_A": {
+      "n_trials": 50000,
+      "p71_nodot_ge2": 0.0,
+      "any18_nodot_ge2": 0.00044,
+      "p71_joint_nodot2_dot1": 0.0,
+      "any18_joint_nodot2_dot1": 0.00022
+    }
+  },
+  "superencipherment_break": {
+    "mechanism": "Single shared 15,120-group distinct-digit (1-9, no 0) codebook superenciphered by a per-message constant monoalphabetic digit substitution pi in S_9 (S_5 position permutation = identity), framed by unnumbered opening and closing indicator groups.",
+    "link_1_p56_p57_p71": {
+      "p56_to_p57_exact_order_matches": "45/45",
+      "p56_to_p57_log10_e_value": -155.01,
+      "partial_6digit_map_p56_to_p71": {
+        "1": "7",
+        "2": "9",
+        "4": "5",
+        "5": "4",
+        "6": "3",
+        "9": "2"
+      },
+      "masked_digits_p56_to_p71": {
+        "p56_source": [
+          "3",
+          "7",
+          "8"
+        ],
+        "p71_target": [
+          "1",
+          "6",
+          "8"
+        ]
+      },
+      "resolved_3digit_completion_via_76143": {
+        "3": "8",
+        "7": "1",
+        "8": "6"
+      },
+      "full_pi_56_to_71": "798543162",
+      "cycles_56_to_71": "(17)(29)(386)(45)",
+      "r2c11_resolution": {
+        "p56_idx": 22,
+        "p56_grp": "36491",
+        "p57_typed": ".3527",
+        "true_p71_key": "83527",
+        "note": "Analyst penciled 4 over dot, boxed blue, then crossed out with #."
+      },
+      "p56_to_p71_shared_groups": [
+        {
+          "p56_idx": 3,
+          "p56_grp": "94162",
+          "p71_grp": "25739",
+          "p71_idx": 13
+        },
+        {
+          "p56_idx": 17,
+          "p56_grp": "56491",
+          "p71_grp": "43527",
+          "p71_idx": 16
+        },
+        {
+          "p56_idx": 25,
+          "p56_grp": "18756",
+          "p71_grp": "76143",
+          "p71_idx": 31
+        }
+      ]
+    },
+    "link_2_p68_p71": {
+      "full_pi_68_to_71": "286417593",
+      "cycles_68_to_71": "(12893675)(4)",
+      "derived_pi_56_to_68": "682749531",
+      "cycles_56_to_68": "(169)(283)(475)",
+      "body_hits": 10,
+      "runner_up_hits": 4,
+      "hg_single_perm": 1.716121956710844e-17,
+      "e_value_x362880": 6.227463356512311e-12,
+      "e_value_x362880_x153": 9.528018935463834e-10,
+      "contiguous_bigrams": [
+        "p68[24..25]->p71[6..7]",
+        "p68[27..28]->p71[10..11]"
+      ],
+      "explains_p71_blue_circled_58732": "p68[3]=72691 -> p71[4]=58732",
+      "matches": [
+        {
+          "p68_idx": 3,
+          "p68_grp": "72691",
+          "p71_idx": 4,
+          "p71_grp": "58732"
+        },
+        {
+          "p68_idx": 13,
+          "p68_grp": "85196",
+          "p71_idx": 3,
+          "p71_grp": "91237"
+        },
+        {
+          "p68_idx": 14,
+          "p68_grp": "38926",
+          "p71_idx": 33,
+          "p71_grp": "69387"
+        },
+        {
+          "p68_idx": 22,
+          "p68_grp": "34691",
+          "p71_idx": 27,
+          "p71_grp": "64732"
+        },
+        {
+          "p68_idx": 24,
+          "p68_grp": "58497",
+          "p71_idx": 6,
+          "p71_grp": "19435"
+        },
+        {
+          "p68_idx": 25,
+          "p68_grp": "78312",
+          "p71_idx": 7,
+          "p71_grp": "59628"
+        },
+        {
+          "p68_idx": 27,
+          "p68_grp": "49873",
+          "p71_idx": 10,
+          "p71_grp": "43956"
+        },
+        {
+          "p68_idx": 28,
+          "p68_grp": "67591",
+          "p71_idx": 11,
+          "p71_grp": "75132"
+        },
+        {
+          "p68_idx": 32,
+          "p68_grp": "37542",
+          "p71_idx": 32,
+          "p71_grp": "65148"
+        },
+        {
+          "p68_idx": 34,
+          "p68_grp": "85246",
+          "p71_idx": 30,
+          "p71_grp": "91847"
+        }
+      ]
+    },
+    "link_3_p59_p60": {
+      "full_pi_59_to_60": "549172863",
+      "cycles_59_to_60": "(1578624)(39)",
+      "body_hits": 6,
+      "runner_up_hits": 3,
+      "all_6_contiguous": true,
+      "hg_unordered_single_perm": 1.282099824137125e-13,
+      "e_value_unordered_x362880": 4.652483841828799e-08,
+      "e_value_unordered_x362880_x153": 7.118300277998062e-06,
+      "e_value_contiguous_6run_x362880": 6.802997388092493e-18,
+      "matches": [
+        {
+          "p59_idx": 11,
+          "p59_grp": "18452",
+          "p60_idx": 7,
+          "p60_grp": "56174"
+        },
+        {
+          "p59_idx": 12,
+          "p59_grp": "64932",
+          "p60_idx": 8,
+          "p60_grp": "21394"
+        },
+        {
+          "p59_idx": 13,
+          "p59_grp": "92763",
+          "p60_idx": 9,
+          "p60_grp": "34829"
+        },
+        {
+          "p59_idx": 14,
+          "p59_grp": "41627",
+          "p60_idx": 10,
+          "p60_grp": "15248"
+        },
+        {
+          "p59_idx": 15,
+          "p59_grp": "69485",
+          "p60_idx": 11,
+          "p60_grp": "23167"
+        },
+        {
+          "p59_idx": 16,
+          "p59_grp": "39158",
+          "p60_idx": 12,
+          "p60_grp": "93576"
+        }
+      ]
+    },
+    "all_153_pairs_top5": [
+      {
+        "p1": 68,
+        "p2": 71,
+        "hits": 10,
+        "runner_up": 4,
+        "pi": "286417593",
+        "hg_single": 1.716121956710844e-17,
+        "e_s9": 6.227463356512311e-12,
+        "e_s9_x153": 9.528018935463834e-10
+      },
+      {
+        "p1": 59,
+        "p2": 60,
+        "hits": 6,
+        "runner_up": 3,
+        "pi": "549172863",
+        "hg_single": 1.282099824137125e-13,
+        "e_s9": 4.652483841828799e-08,
+        "e_s9_x153": 7.118300277998062e-06
+      },
+      {
+        "p1": 67,
+        "p2": 70,
+        "hits": 5,
+        "runner_up": 4,
+        "pi": "453286179",
+        "hg_single": 8.410438498980197e-08,
+        "e_s9": 0.03051979922509934,
+        "e_s9_x153": 4.669529281440199
+      },
+      {
+        "p1": 60,
+        "p2": 61,
+        "hits": 4,
+        "runner_up": 3,
+        "pi": "175392468",
+        "hg_single": 1.1583432379113477e-07,
+        "e_s9": 0.04203395941732698,
+        "e_s9_x153": 6.431195790851028
+      },
+      {
+        "p1": 58,
+        "p2": 68,
+        "hits": 5,
+        "runner_up": 4,
+        "pi": "957182643",
+        "hg_single": 5.269302659582457e-07,
+        "e_s9": 0.1912124549109282,
+        "e_s9_x153": 29.255505601372015
+      }
+    ],
+    "aligned_c71_distinct_body_groups": 120,
+    "c71_remaining_15_msgs_best_e_s9": 0.5058694468937043
+  },
+  "negative_controls": {
+    "shift_mod_9_pairs": {
+      "0": 18,
+      "1": 7,
+      "2": 8,
+      "3": 9,
+      "4": 11,
+      "5": 8,
+      "6": 11,
+      "7": 9,
+      "8": 10
+    }
+  }
+}

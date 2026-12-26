@@ -1,0 +1,1126 @@
+{
+  "attribution": "Google Gemini (via Google Antigravity)",
+  "targets": {
+    "cat3098_1045": {
+      "catalogue_id": 3098,
+      "slug": "shd-1k686-134-19150304-hu-v-hr-1045-abc",
+      "date": "1915-03-04",
+      "intercept_station": "Verdun",
+      "header": "4 MARS ( de VERDUN ) 9 h 45 HU v HR I045 CHI 43:",
+      "grouped": "AXNNB GLOLN XXLNU EGYHN IRKAN VZYZD QENEW OILLR PPU",
+      "ciphertext": "AXNNBGLOLNXXLNUEGYHNIRKANVZYZDQENEWOILLRPPU"
+    },
+    "cat3097_1040": {
+      "catalogue_id": 3097,
+      "slug": "shd-1k686-134-19150304-hu-v-hr-1040-abc",
+      "date": "1915-03-04",
+      "intercept_station": "Toul",
+      "header": "4 MARS ( de TOUL ) 9 h 53 HU v HR I040 CHI 38:",
+      "grouped": "RLABX FOELE KZPAU FUAMR LMAFF UMXAZ MWUCE KWN",
+      "ciphertext": "RLABXFOELEKZPAUFUAMRLMAFFUMXAZMWUCEKWN"
+    },
+    "cat3311_0940": {
+      "catalogue_id": 3311,
+      "slug": "shd-1k686-134-19150306-hu-v-hr-0940-unidentified",
+      "date": "1915-03-06",
+      "intercept_station": "Eiffel Tower (FL)",
+      "header": "du 6 MARS , le 6 MARS ( FL ) 9 h IO HU v HR 0940 CHI 39:",
+      "grouped": "ARXMB XXAYM LEQRD MBRFL BAZML FAEEE VOREN ODAR",
+      "ciphertext": "ARXMBXXAYMLEQRDMBRFLBAZMLFAEEEVORENODAR"
+    }
+  },
+  "key_tested": {
+    "name": "MAR04_18",
+    "columns": 18,
+    "ranks": [
+      3,
+      8,
+      2,
+      4,
+      9,
+      14,
+      13,
+      7,
+      10,
+      6,
+      15,
+      1,
+      16,
+      17,
+      11,
+      5,
+      18,
+      12
+    ]
+  },
+  "scorer": {
+    "type": "German 25-letter trigram log-probability (top 2,500 trigrams, 98.3% mass)",
+    "source": "dbourdeau/cyphersolver lang/lexicons/de.json.gz",
+    "floor": -22.027151
+  },
+  "positive_controls": {
+    "do_bf_1615": {
+      "length": 134,
+      "variant": "V01",
+      "trigram_score": -9.862,
+      "chi2_ger_abc": 32.9,
+      "cos_ger_abc": 0.915,
+      "chi2_emp_558": 57.5,
+      "cos_emp_558": 0.889,
+      "plaintext_prefix": "RAPPORTFEBRUARUNDANGABEUEBEREISENBAHNFAHRTUND",
+      "passed": true
+    },
+    "bf_do_1035": {
+      "length": 64,
+      "variant": "V09",
+      "intermediate_suffix": "XYZ",
+      "trigram_score": -10.227,
+      "chi2_ger_abc": 30.4,
+      "cos_ger_abc": 0.847,
+      "chi2_emp_558": 20.3,
+      "cos_emp_558": 0.881,
+      "plaintext_prefix": "BITTEMITTEILULGVONERGEBNISDERHEUTIGENORTSBEST",
+      "passed": true
+    }
+  },
+  "preregistered_16_variants": {
+    "cat3098_1045": {
+      "catalogue_id": 3098,
+      "length": 43,
+      "mar04_18_best_variant": "V16",
+      "mar04_18_best_score": -18.196,
+      "mar04_18_best_output": "KKFPWMLWONTPNYZENVYZLEKLIMLNYBVKIETGROEW",
+      "random_200_best_score": -16.117,
+      "random_200_median_score": -18.282,
+      "random_200_rank_p": 0.425,
+      "all_16_variants": [
+        {
+          "id": "V01",
+          "mode": "1T",
+          "key_order": "std",
+          "col_dir": "down",
+          "read_mode": "row",
+          "nulls": 0,
+          "trigram_score": -20.778,
+          "output": "GXLLHLDDYNNYLQTXOWLGLNQCQFLUHVLOXLTXOMZXIUE"
+        },
+        {
+          "id": "V02",
+          "mode": "1T",
+          "key_order": "std",
+          "col_dir": "down",
+          "read_mode": "row_rl",
+          "nulls": 0,
+          "trigram_score": -18.915,
+          "output": "YOVVQIANLADBNHINXEZTIZOIXHSNFOEQLNGIEVHXALO"
+        },
+        {
+          "id": "V03",
+          "mode": "1T",
+          "key_order": "std",
+          "col_dir": "up",
+          "read_mode": "row",
+          "nulls": 0,
+          "trigram_score": -20.181,
+          "output": "OMZXIUEFLUHVLOXLTXLGLNQCQDYNNYLQTXOWGXLLHLD"
+        },
+        {
+          "id": "V04",
+          "mode": "1T",
+          "key_order": "std",
+          "col_dir": "up",
+          "read_mode": "row_rl",
+          "nulls": 0,
+          "trigram_score": -19.907,
+          "output": "ZTIZOIXHSNFCWIVBMMYOVVQIANLADOEQLNGIDMGLMWG"
+        },
+        {
+          "id": "V05",
+          "mode": "1T",
+          "key_order": "inv_perm",
+          "col_dir": "down",
+          "read_mode": "row",
+          "nulls": 0,
+          "trigram_score": -20.48,
+          "output": "YFYLHHYMVIVNEMTQMPZKVNKYHAIRNSGTXEDNDNLXKLN"
+        },
+        {
+          "id": "V06",
+          "mode": "1T",
+          "key_order": "inv_perm",
+          "col_dir": "down",
+          "read_mode": "row_rl",
+          "nulls": 0,
+          "trigram_score": -19.81,
+          "output": "RMOVMCPVGXMWKHIAFWPDCZTEUNPLAFAKLXKXNMIXMMD"
+        },
+        {
+          "id": "V07",
+          "mode": "1T",
+          "key_order": "inv_perm",
+          "col_dir": "up",
+          "read_mode": "row",
+          "nulls": 0,
+          "trigram_score": -20.475,
+          "output": "DNLXKLNAIRNSGTXEDNZKVNKYHMVIVNEMTQMPYFYLHHY"
+        },
+        {
+          "id": "V08",
+          "mode": "1T",
+          "key_order": "inv_perm",
+          "col_dir": "up",
+          "read_mode": "row_rl",
+          "nulls": 0,
+          "trigram_score": -19.187,
+          "output": "PDCZTEUNPLALNKVNNBRMOVMCPVGXMFAKLXKXYIGLZEY"
+        },
+        {
+          "id": "V09",
+          "mode": "2T",
+          "key_order": "std",
+          "col_dir": "down",
+          "read_mode": "row",
+          "nulls": 3,
+          "trigram_score": -18.597,
+          "output": "NXLAMIIWPRYEUNOAALDKINMNXOCVKWZMELWSEGGO"
+        },
+        {
+          "id": "V10",
+          "mode": "2T",
+          "key_order": "std",
+          "col_dir": "down",
+          "read_mode": "row_rl",
+          "nulls": 3,
+          "trigram_score": -19.997,
+          "output": "UIBXDFYMGPMEEKLXFINWLIVIPMILXORYYVYYEQSO"
+        },
+        {
+          "id": "V11",
+          "mode": "2T",
+          "key_order": "std",
+          "col_dir": "up",
+          "read_mode": "row",
+          "nulls": 3,
+          "trigram_score": -19.321,
+          "output": "GGHIMPATCZWLYXCLKLEKVUMIOKPPUMPFOXMYWYZN"
+        },
+        {
+          "id": "V12",
+          "mode": "2T",
+          "key_order": "std",
+          "col_dir": "up",
+          "read_mode": "row_rl",
+          "nulls": 3,
+          "trigram_score": -18.53,
+          "output": "AKUOMIUMVLMORUEPOGNHCACFZMHRACEWLZXVUKML"
+        },
+        {
+          "id": "V13",
+          "mode": "2T",
+          "key_order": "inv_perm",
+          "col_dir": "down",
+          "read_mode": "row",
+          "nulls": 3,
+          "trigram_score": -21.722,
+          "output": "BIWXDLRKNLYLQMYOFBLXEIOIZHCXDVNUFUTMRMYW"
+        },
+        {
+          "id": "V14",
+          "mode": "2T",
+          "key_order": "inv_perm",
+          "col_dir": "down",
+          "read_mode": "row_rl",
+          "nulls": 3,
+          "trigram_score": -21.383,
+          "output": "NZZGHYLMCYUWZKGRDMNKFUKEXWCKMNUYVNOPNPUL"
+        },
+        {
+          "id": "V15",
+          "mode": "2T",
+          "key_order": "inv_perm",
+          "col_dir": "up",
+          "read_mode": "row",
+          "nulls": 3,
+          "trigram_score": -19.803,
+          "output": "IALOQIZKEXPIEYFPMEXMMRMLPWSLUYETYWDWNMBL"
+        },
+        {
+          "id": "V16",
+          "mode": "2T",
+          "key_order": "inv_perm",
+          "col_dir": "up",
+          "read_mode": "row_rl",
+          "nulls": 3,
+          "trigram_score": -18.196,
+          "output": "KKFPWMLWONTPNYZENVYZLEKLIMLNYBVKIETGROEW"
+        }
+      ]
+    },
+    "cat3097_1040": {
+      "catalogue_id": 3097,
+      "length": 38,
+      "mar04_18_best_variant": "V05",
+      "mar04_18_best_score": -18.293,
+      "mar04_18_best_output": "FWPETPFZCALUAYKMZCFEILBIUAHMVLUOYXYHUN",
+      "random_200_best_score": -14.691,
+      "random_200_median_score": -17.988,
+      "random_200_rank_p": 0.67,
+      "all_16_variants": [
+        {
+          "id": "V01",
+          "mode": "1T",
+          "key_order": "std",
+          "col_dir": "down",
+          "read_mode": "row",
+          "nulls": 0,
+          "trigram_score": -20.567,
+          "output": "XEYELYMZIZLPUDYEVDFTZLQXXTKPVICIDKMSOZ"
+        },
+        {
+          "id": "V02",
+          "mode": "1T",
+          "key_order": "std",
+          "col_dir": "down",
+          "read_mode": "row_rl",
+          "nulls": 0,
+          "trigram_score": -19.564,
+          "output": "FVCADSRLXLZKALCAEVUMHFIALVNMTVZQIBTDAN"
+        },
+        {
+          "id": "V03",
+          "mode": "1T",
+          "key_order": "std",
+          "col_dir": "up",
+          "read_mode": "row",
+          "nulls": 0,
+          "trigram_score": -21.328,
+          "output": "OZZLQXXTKPVICIDKMSFTYELYMZIZLPUDYEVDXE"
+        },
+        {
+          "id": "V04",
+          "mode": "1T",
+          "key_order": "std",
+          "col_dir": "up",
+          "read_mode": "row_rl",
+          "nulls": 0,
+          "trigram_score": -20.313,
+          "output": "UMHFIALVNMTVZQIBZMFVCADSRLXLZKALCATDFW"
+        },
+        {
+          "id": "V05",
+          "mode": "1T",
+          "key_order": "inv_perm",
+          "col_dir": "down",
+          "read_mode": "row",
+          "nulls": 0,
+          "trigram_score": -18.293,
+          "output": "FWPETPFZCALUAYKMZCFEILBIUAHMVLUOYXYHUN"
+        },
+        {
+          "id": "V06",
+          "mode": "1T",
+          "key_order": "inv_perm",
+          "col_dir": "down",
+          "read_mode": "row_rl",
+          "nulls": 0,
+          "trigram_score": -19.854,
+          "output": "EZKMYYWLYEZDRTCRWDKYVAOSNVKKASLBILEDOT"
+        },
+        {
+          "id": "V07",
+          "mode": "1T",
+          "key_order": "inv_perm",
+          "col_dir": "up",
+          "read_mode": "row",
+          "nulls": 0,
+          "trigram_score": -18.831,
+          "output": "UNILBIUAHMVLUOYXYHFEPETPFZCALUAYKMZCFW"
+        },
+        {
+          "id": "V08",
+          "mode": "1T",
+          "key_order": "inv_perm",
+          "col_dir": "up",
+          "read_mode": "row_rl",
+          "nulls": 0,
+          "trigram_score": -19.746,
+          "output": "KYVAOSNVKKASLBILNSEZKMYYWLYEZDRTCREDXE"
+        },
+        {
+          "id": "V09",
+          "mode": "2T",
+          "key_order": "std",
+          "col_dir": "down",
+          "read_mode": "row",
+          "nulls": 3,
+          "trigram_score": -20.527,
+          "output": "MZYMVSZTDMOVLIZLIPADCAEKXDSRVDCEIZM"
+        },
+        {
+          "id": "V10",
+          "mode": "2T",
+          "key_order": "std",
+          "col_dir": "down",
+          "read_mode": "row_rl",
+          "nulls": 3,
+          "trigram_score": -20.51,
+          "output": "KAXKQVFLYUZAWEPEDCUKDLYUULLMKNXLYAT"
+        },
+        {
+          "id": "V11",
+          "mode": "2T",
+          "key_order": "std",
+          "col_dir": "up",
+          "read_mode": "row",
+          "nulls": 3,
+          "trigram_score": -20.003,
+          "output": "ZIIUTIMISLLYUZCPVKREZXMYABDWYMRDYMD"
+        },
+        {
+          "id": "V12",
+          "mode": "2T",
+          "key_order": "std",
+          "col_dir": "up",
+          "read_mode": "row_rl",
+          "nulls": 3,
+          "trigram_score": -21.241,
+          "output": "ETKADYNZVWQPZNUFAAAOCMLSLTDZTKAKHLI"
+        },
+        {
+          "id": "V13",
+          "mode": "2T",
+          "key_order": "inv_perm",
+          "col_dir": "down",
+          "read_mode": "row",
+          "nulls": 3,
+          "trigram_score": -20.446,
+          "output": "CTDFTDMQCAVVALIUIYLQVAODMDYEMXZVIBL"
+        },
+        {
+          "id": "V14",
+          "mode": "2T",
+          "key_order": "inv_perm",
+          "col_dir": "down",
+          "read_mode": "row_rl",
+          "nulls": 3,
+          "trigram_score": -19.188,
+          "output": "LLLXZPLAVALCKKUEYNKVYFTDUECMQXCLYAT"
+        },
+        {
+          "id": "V15",
+          "mode": "2T",
+          "key_order": "inv_perm",
+          "col_dir": "up",
+          "read_mode": "row",
+          "nulls": 3,
+          "trigram_score": -21.271,
+          "output": "RKMBYDXKKKVYPMCAZKUBSUZDAKHZLKUVPFD"
+        },
+        {
+          "id": "V16",
+          "mode": "2T",
+          "key_order": "inv_perm",
+          "col_dir": "up",
+          "read_mode": "row_rl",
+          "nulls": 3,
+          "trigram_score": -18.887,
+          "output": "EDKMTAFESKZIATUZTYAVKBKPANKXKCRMHPY"
+        }
+      ]
+    },
+    "cat3311_0940": {
+      "catalogue_id": 3311,
+      "length": 39,
+      "mar04_18_best_variant": "V12",
+      "mar04_18_best_score": -18.121,
+      "mar04_18_best_output": "EWXMLIRDCAAMAZPLALOQPLXCACKFUYQEPELB",
+      "random_200_best_score": -16.99,
+      "random_200_median_score": -18.922,
+      "random_200_rank_p": 0.135,
+      "all_16_variants": [
+        {
+          "id": "V01",
+          "mode": "1T",
+          "key_order": "std",
+          "col_dir": "down",
+          "read_mode": "row",
+          "nulls": 0,
+          "trigram_score": -19.463,
+          "output": "XAVYKCECYQNYENKLZDXQKMATELXRQPNCIEQYAEZ"
+        },
+        {
+          "id": "V02",
+          "mode": "1T",
+          "key_order": "std",
+          "col_dir": "down",
+          "read_mode": "row_rl",
+          "nulls": 0,
+          "trigram_score": -19.6,
+          "output": "FZIMNCANOACCEKWXAVAQCLCLRQPZLCVAKMQVBEY"
+        },
+        {
+          "id": "V03",
+          "mode": "1T",
+          "key_order": "std",
+          "col_dir": "up",
+          "read_mode": "row",
+          "nulls": 0,
+          "trigram_score": -19.463,
+          "output": "AEZMATELXRQPNCIEQYXQKYKCECYQNYENKLZDXAV"
+        },
+        {
+          "id": "V04",
+          "mode": "1T",
+          "key_order": "std",
+          "col_dir": "up",
+          "read_mode": "row_rl",
+          "nulls": 0,
+          "trigram_score": -19.28,
+          "output": "AQCLCLRQPZLCVAKBEYFZIMNCANOACCEKWMQVXAV"
+        },
+        {
+          "id": "V05",
+          "mode": "1T",
+          "key_order": "inv_perm",
+          "col_dir": "down",
+          "read_mode": "row",
+          "nulls": 0,
+          "trigram_score": -20.556,
+          "output": "LWYYDZBLIFNYDPXEDMFWPMMYRACLQPMQKEUBAZV"
+        },
+        {
+          "id": "V06",
+          "mode": "1T",
+          "key_order": "inv_perm",
+          "col_dir": "down",
+          "read_mode": "row_rl",
+          "nulls": 0,
+          "trigram_score": -19.163,
+          "output": "ODCZPBANDLLZBDWAWIDUCMQKRQIEAPAMKRWDXZY"
+        },
+        {
+          "id": "V07",
+          "mode": "1T",
+          "key_order": "inv_perm",
+          "col_dir": "up",
+          "read_mode": "row",
+          "nulls": 0,
+          "trigram_score": -20.556,
+          "output": "AZVMMYRACLQPMQKEUBFWPYDZBLIFNYDPXEDMLWY"
+        },
+        {
+          "id": "V08",
+          "mode": "1T",
+          "key_order": "inv_perm",
+          "col_dir": "up",
+          "read_mode": "row_rl",
+          "nulls": 0,
+          "trigram_score": -19.88,
+          "output": "DUCMQKRQIEAPAMKXZYODCZPBANDLLZBDWRWDAWI"
+        },
+        {
+          "id": "V09",
+          "mode": "2T",
+          "key_order": "std",
+          "col_dir": "down",
+          "read_mode": "row",
+          "nulls": 3,
+          "trigram_score": -21.343,
+          "output": "LLVEZXEDVOQVNKKAQZEKWDEPMNPAQZDDKQZT"
+        },
+        {
+          "id": "V10",
+          "mode": "2T",
+          "key_order": "std",
+          "col_dir": "down",
+          "read_mode": "row_rl",
+          "nulls": 3,
+          "trigram_score": -19.357,
+          "output": "DQOELTFLBADPRAYLXMNWYLLZADCRKPZWMMWC"
+        },
+        {
+          "id": "V11",
+          "mode": "2T",
+          "key_order": "std",
+          "col_dir": "up",
+          "read_mode": "row",
+          "nulls": 3,
+          "trigram_score": -20.888,
+          "output": "VDKMZODCPRZDOKWRECBKZEQYEMVRNYELKZZI"
+        },
+        {
+          "id": "V12",
+          "mode": "2T",
+          "key_order": "std",
+          "col_dir": "up",
+          "read_mode": "row_rl",
+          "nulls": 3,
+          "trigram_score": -18.121,
+          "output": "EWXMLIRDCAAMAZPLALOQPLXCACKFUYQEPELB"
+        },
+        {
+          "id": "V13",
+          "mode": "2T",
+          "key_order": "inv_perm",
+          "col_dir": "down",
+          "read_mode": "row",
+          "nulls": 3,
+          "trigram_score": -20.826,
+          "output": "NDIBLDZZIEQTDNPRDKAAVMQVEXDOQBQZKBKC"
+        },
+        {
+          "id": "V14",
+          "mode": "2T",
+          "key_order": "inv_perm",
+          "col_dir": "down",
+          "read_mode": "row_rl",
+          "nulls": 3,
+          "trigram_score": -19.556,
+          "output": "MKPELZXAVFDWDZYOPPRDPMACFQILYYVMMECK"
+        },
+        {
+          "id": "V15",
+          "mode": "2T",
+          "key_order": "inv_perm",
+          "col_dir": "up",
+          "read_mode": "row",
+          "nulls": 3,
+          "trigram_score": -20.522,
+          "output": "BZYBPVELIDZMRQWMECEMYRCDMWCVNCMQPBKX"
+        },
+        {
+          "id": "V16",
+          "mode": "2T",
+          "key_order": "inv_perm",
+          "col_dir": "up",
+          "read_mode": "row_rl",
+          "nulls": 3,
+          "trigram_score": -20.892,
+          "output": "RKMZQLFAYELVEDPVLBYEYEAYXLYLDKOAPDQO"
+        }
+      ]
+    }
+  },
+  "extended_negative_sweeps": {
+    "cat3098_1045": {
+      "cyclic_rotations_best": {
+        "score": -17.276,
+        "tag": "rot=1|1T|off=0"
+      },
+      "shifted_abc_best": {
+        "score": -16.087,
+        "tag": "1T|k=21|d=1|off=1"
+      },
+      "alt_march_keys_best": {
+        "score": -17.463,
+        "tag": "MAR20_19|2T_ne3|PLAIN"
+      },
+      "caesar_affine_best": {
+        "score": -15.11,
+        "tag": "2T_ne3|aff25(19,1)"
+      },
+      "autokey_1char_best": {
+        "score": -17.004,
+        "tag": "pt_ak:X"
+      }
+    },
+    "cat3097_1040": {
+      "cyclic_rotations_best": {
+        "score": -17.864,
+        "tag": "rot=15|2T_ne3|off=2"
+      },
+      "shifted_abc_best": {
+        "score": -15.933,
+        "tag": "1T|k=19|d=1|off=1"
+      },
+      "alt_march_keys_best": {
+        "score": -17.961,
+        "tag": "MAR20_19|2T_ne3|PLAIN"
+      },
+      "caesar_affine_best": {
+        "score": -14.116,
+        "tag": "raw|aff26(17,4)"
+      },
+      "autokey_1char_best": {
+        "score": -16.618,
+        "tag": "pt_ak:R"
+      }
+    },
+    "cat3311_0940": {
+      "cyclic_rotations_best": {
+        "score": -18.174,
+        "tag": "rot=17|2T_ne3|off=2"
+      },
+      "shifted_abc_best": {
+        "score": -15.426,
+        "tag": "2T_ne3|k=23|d=-1|off=2"
+      },
+      "alt_march_keys_best": {
+        "score": -17.647,
+        "tag": "MAR20_19|2T_ne3|PLAIN"
+      },
+      "caesar_affine_best": {
+        "score": -13.198,
+        "tag": "2T_ne3|aff25(16,2)"
+      },
+      "autokey_1char_best": {
+        "score": -16.356,
+        "tag": "pt_ak:C"
+      }
+    }
+  },
+  "monte_carlo_unigram_rejection": {
+    "GER_ABC": {
+      "label": "Textbook German ABC(0,1,2) (25-letter I=J)",
+      "expected_st_pct": 11.6,
+      "expected_xyz_pct": 2.03,
+      "slices": {
+        "cat3098_1045": {
+          "length": 43,
+          "ic": 0.0509,
+          "chi2": 75.5,
+          "p_chi2": 0.0,
+          "cos": 0.662,
+          "p_cos": 0.0003,
+          "xyz_count": 7,
+          "xyz_pct": 16.3,
+          "p_xyz": 0.0,
+          "st_count": 0,
+          "p_st_exact": 0.004983,
+          "p_st_mc": 0.006
+        },
+        "cat3097_1040": {
+          "length": 38,
+          "ic": 0.0555,
+          "chi2": 76.3,
+          "p_chi2": 0.0001,
+          "cos": 0.65,
+          "p_cos": 0.0003,
+          "xyz_count": 4,
+          "xyz_pct": 10.5,
+          "p_xyz": 0.0068,
+          "st_count": 0,
+          "p_st_exact": 0.00923,
+          "p_st_mc": 0.0102
+        },
+        "pooled_mar4_81L": {
+          "length": 81,
+          "ic": 0.0485,
+          "chi2": 112.5,
+          "p_chi2": 0.0,
+          "cos": 0.739,
+          "p_cos": 0.0,
+          "xyz_count": 11,
+          "xyz_pct": 13.6,
+          "p_xyz": 0.0,
+          "st_count": 0,
+          "p_st_exact": 4.599e-05,
+          "p_st_mc": 0.0
+        },
+        "cat3311_0940": {
+          "length": 39,
+          "ic": 0.0648,
+          "chi2": 93.2,
+          "p_chi2": 0.0,
+          "cos": 0.554,
+          "p_cos": 0.0,
+          "xyz_count": 5,
+          "xyz_pct": 12.8,
+          "p_xyz": 0.0011,
+          "st_count": 0,
+          "p_st_exact": 0.008159,
+          "p_st_mc": 0.0088
+        },
+        "pooled_all3_120L": {
+          "length": 120,
+          "ic": 0.0536,
+          "chi2": 176.1,
+          "p_chi2": 0.0,
+          "cos": 0.71,
+          "p_cos": 0.0,
+          "xyz_count": 16,
+          "xyz_pct": 13.3,
+          "p_xyz": 0.0,
+          "st_count": 0,
+          "p_st_exact": 3.752e-07,
+          "p_st_mc": 0.0
+        }
+      }
+    },
+    "EMP_558": {
+      "label": "Empirical 7-sibling SHD 1K686 Feb-Mar 1915 ABC corpus (558 letters)",
+      "expected_st_pct": 11.83,
+      "expected_xyz_pct": 6.27,
+      "slices": {
+        "cat3098_1045": {
+          "length": 43,
+          "ic": 0.0509,
+          "chi2": 61.1,
+          "p_chi2": 0.0008,
+          "cos": 0.637,
+          "p_cos": 0.0001,
+          "xyz_count": 7,
+          "xyz_pct": 16.3,
+          "p_xyz": 0.0158,
+          "st_count": 0,
+          "p_st_exact": 0.004459,
+          "p_st_mc": 0.0052
+        },
+        "cat3097_1040": {
+          "length": 38,
+          "ic": 0.0555,
+          "chi2": 89.8,
+          "p_chi2": 0.0,
+          "cos": 0.594,
+          "p_cos": 0.0,
+          "xyz_count": 4,
+          "xyz_pct": 10.5,
+          "p_xyz": 0.2049,
+          "st_count": 0,
+          "p_st_exact": 0.008367,
+          "p_st_mc": 0.0079
+        },
+        "pooled_mar4_81L": {
+          "length": 81,
+          "ic": 0.0485,
+          "chi2": 103.0,
+          "p_chi2": 0.0,
+          "cos": 0.695,
+          "p_cos": 0.0,
+          "xyz_count": 11,
+          "xyz_pct": 13.6,
+          "p_xyz": 0.0111,
+          "st_count": 0,
+          "p_st_exact": 3.731e-05,
+          "p_st_mc": 0.0001
+        },
+        "cat3311_0940": {
+          "length": 39,
+          "ic": 0.0648,
+          "chi2": 120.5,
+          "p_chi2": 0.0,
+          "cos": 0.508,
+          "p_cos": 0.0,
+          "xyz_count": 5,
+          "xyz_pct": 12.8,
+          "p_xyz": 0.0971,
+          "st_count": 0,
+          "p_st_exact": 0.007377,
+          "p_st_mc": 0.0079
+        },
+        "pooled_all3_120L": {
+          "length": 120,
+          "ic": 0.0536,
+          "chi2": 190.2,
+          "p_chi2": 0.0,
+          "cos": 0.662,
+          "p_cos": 0.0,
+          "xyz_count": 16,
+          "xyz_pct": 13.3,
+          "p_xyz": 0.0034,
+          "st_count": 0,
+          "p_st_exact": 2.752e-07,
+          "p_st_mc": 0.0
+        }
+      }
+    },
+    "EMP_756": {
+      "label": "Empirical 9-sibling SHD 1K686 ABC corpus incl. Mar 4/6 controls (756 letters)",
+      "expected_st_pct": 11.77,
+      "expected_xyz_pct": 5.82,
+      "slices": {
+        "cat3098_1045": {
+          "length": 43,
+          "ic": 0.0509,
+          "chi2": 63.1,
+          "p_chi2": 0.0005,
+          "cos": 0.627,
+          "p_cos": 0.0,
+          "xyz_count": 7,
+          "xyz_pct": 16.3,
+          "p_xyz": 0.0105,
+          "st_count": 0,
+          "p_st_exact": 0.004581,
+          "p_st_mc": 0.005
+        },
+        "cat3097_1040": {
+          "length": 38,
+          "ic": 0.0555,
+          "chi2": 87.9,
+          "p_chi2": 0.0,
+          "cos": 0.598,
+          "p_cos": 0.0,
+          "xyz_count": 4,
+          "xyz_pct": 10.5,
+          "p_xyz": 0.1717,
+          "st_count": 0,
+          "p_st_exact": 0.008569,
+          "p_st_mc": 0.0094
+        },
+        "pooled_mar4_81L": {
+          "length": 81,
+          "ic": 0.0485,
+          "chi2": 102.7,
+          "p_chi2": 0.0,
+          "cos": 0.691,
+          "p_cos": 0.0,
+          "xyz_count": 11,
+          "xyz_pct": 13.6,
+          "p_xyz": 0.0069,
+          "st_count": 0,
+          "p_st_exact": 3.926e-05,
+          "p_st_mc": 0.0001
+        },
+        "cat3311_0940": {
+          "length": 39,
+          "ic": 0.0648,
+          "chi2": 114.6,
+          "p_chi2": 0.0,
+          "cos": 0.511,
+          "p_cos": 0.0,
+          "xyz_count": 5,
+          "xyz_pct": 12.8,
+          "p_xyz": 0.0741,
+          "st_count": 0,
+          "p_st_exact": 0.007561,
+          "p_st_mc": 0.0071
+        },
+        "pooled_all3_120L": {
+          "length": 120,
+          "ic": 0.0536,
+          "chi2": 185.1,
+          "p_chi2": 0.0,
+          "cos": 0.661,
+          "p_cos": 0.0,
+          "xyz_count": 16,
+          "xyz_pct": 13.3,
+          "p_xyz": 0.002,
+          "st_count": 0,
+          "p_st_exact": 2.968e-07,
+          "p_st_mc": 0.0
+        }
+      }
+    },
+    "UNIF_25": {
+      "label": "Uniform 25-letter alphabet (I=J)",
+      "expected_st_pct": 8.0,
+      "expected_xyz_pct": 12.0,
+      "slices": {
+        "cat3098_1045": {
+          "length": 43,
+          "ic": 0.0509,
+          "chi2": 35.5,
+          "p_chi2": 0.0712,
+          "cos": 0.74,
+          "p_cos": 0.0712,
+          "xyz_count": 7,
+          "xyz_pct": 16.3,
+          "p_xyz": 0.2528,
+          "st_count": 0,
+          "p_st_exact": 0.02773,
+          "p_st_mc": 0.0282
+        },
+        "cat3097_1040": {
+          "length": 38,
+          "ic": 0.0555,
+          "chi2": 38.3,
+          "p_chi2": 0.0382,
+          "cos": 0.706,
+          "p_cos": 0.0382,
+          "xyz_count": 4,
+          "xyz_pct": 10.5,
+          "p_xyz": 0.6812,
+          "st_count": 0,
+          "p_st_exact": 0.04207,
+          "p_st_mc": 0.0438
+        },
+        "pooled_mar4_81L": {
+          "length": 81,
+          "ic": 0.0485,
+          "chi2": 40.9,
+          "p_chi2": 0.017,
+          "cos": 0.815,
+          "p_cos": 0.017,
+          "xyz_count": 11,
+          "xyz_pct": 13.6,
+          "p_xyz": 0.3806,
+          "st_count": 0,
+          "p_st_exact": 0.001166,
+          "p_st_mc": 0.0011
+        },
+        "cat3311_0940": {
+          "length": 39,
+          "ic": 0.0648,
+          "chi2": 47.5,
+          "p_chi2": 0.0044,
+          "cos": 0.671,
+          "p_cos": 0.0044,
+          "xyz_count": 5,
+          "xyz_pct": 12.8,
+          "p_xyz": 0.5131,
+          "st_count": 0,
+          "p_st_exact": 0.0387,
+          "p_st_mc": 0.0384
+        },
+        "pooled_all3_120L": {
+          "length": 120,
+          "ic": 0.0536,
+          "chi2": 64.6,
+          "p_chi2": 0.0,
+          "cos": 0.806,
+          "p_cos": 0.0,
+          "xyz_count": 16,
+          "xyz_pct": 13.3,
+          "p_xyz": 0.3636,
+          "st_count": 0,
+          "p_st_exact": 4.514e-05,
+          "p_st_mc": 0.0001
+        }
+      }
+    }
+  },
+  "structural_and_cipher_class": {
+    "missing_letters_26": {
+      "cat3098_1045": "CFJMST",
+      "cat3097_1040": "DGHIJQSTVY",
+      "cat3311_0940": "CGHIJKPSTUW",
+      "pooled_mar4_81L": "JST",
+      "pooled_all3_120L": "JST"
+    },
+    "distinct_letters_pooled_120L": 23,
+    "pairwise_cosines": {
+      "1040_vs_1045": 0.575,
+      "1040_vs_0940": 0.775,
+      "1045_vs_0940": 0.6
+    },
+    "shared_ngrams": {
+      "1040_vs_1045_bigrams": [],
+      "1040_vs_0940_bigrams": [
+        "AZ",
+        "BX",
+        "LE",
+        "XA",
+        "ZM"
+      ],
+      "1045_vs_0940_bigrams": [
+        "EN",
+        "XX"
+      ],
+      "1040_vs_0940_trigrams": [
+        "AZM"
+      ]
+    },
+    "playfair_exclusions": {
+      "cat3098_length_odd": true,
+      "cat3311_length_odd": true,
+      "cat3098_even_index_doubled_digrams": [
+        [
+          2,
+          "NN"
+        ],
+        [
+          10,
+          "XX"
+        ],
+        [
+          40,
+          "PP"
+        ]
+      ]
+    },
+    "european_plaintext_st_zero_p": {
+      "German": {
+        "p_st_zero_81L": 8.689e-06,
+        "p_st_zero_120L": 3.178e-08
+      },
+      "French": {
+        "p_st_zero_81L": 1.585e-06,
+        "p_st_zero_120L": 2.556e-09
+      },
+      "English": {
+        "p_st_zero_81L": 1.309e-06,
+        "p_st_zero_120L": 1.925e-09
+      },
+      "Italian": {
+        "p_st_zero_81L": 6.629e-05,
+        "p_st_zero_120L": 6.45e-07
+      },
+      "Latin": {
+        "p_st_zero_81L": 1.309e-06,
+        "p_st_zero_120L": 1.925e-09
+      },
+      "Polish": {
+        "p_st_zero_81L": 0.0008952,
+        "p_st_zero_120L": 3.05e-05
+      },
+      "Russian_translit": {
+        "p_st_zero_81L": 3.828e-05,
+        "p_st_zero_120L": 2.859e-07
+      }
+    },
+    "empirical_558_sibling_slugs": [
+      "shd-1k686-134-19150221-tl-v-bf-1100-abc",
+      "shd-1k686-134-19150228-zn-v-pm-1645-abc",
+      "shd-1k686-134-19150306-bf-v-do-1050-abc",
+      "shd-1k686-134-19150307-do-v-bf-1715-abc",
+      "shd-1k686-134-19150315-do-v-bf-1645-abc",
+      "shd-1k686-134-19150316-bf-v-do-1136-abc",
+      "shd-1k686-134-19150320-hr-v-cu-1030-abc"
+    ],
+    "empirical_558_letter_counts": {
+      "A": 7,
+      "B": 18,
+      "C": 10,
+      "D": 10,
+      "E": 45,
+      "F": 42,
+      "G": 39,
+      "H": 21,
+      "I": 33,
+      "K": 21,
+      "L": 17,
+      "M": 10,
+      "N": 20,
+      "O": 40,
+      "P": 30,
+      "Q": 5,
+      "R": 12,
+      "S": 25,
+      "T": 41,
+      "U": 34,
+      "V": 30,
+      "W": 13,
+      "X": 7,
+      "Y": 14,
+      "Z": 14
+    },
+    "pooled_120L_letter_counts": {
+      "A": 12,
+      "B": 5,
+      "C": 1,
+      "D": 3,
+      "E": 11,
+      "F": 6,
+      "G": 2,
+      "H": 1,
+      "I": 2,
+      "J": 0,
+      "K": 3,
+      "L": 11,
+      "M": 8,
+      "N": 9,
+      "O": 5,
+      "P": 3,
+      "Q": 2,
+      "R": 9,
+      "S": 0,
+      "T": 0,
+      "U": 6,
+      "V": 2,
+      "W": 3,
+      "X": 8,
+      "Y": 3,
+      "Z": 5
+    }
+  }
+}

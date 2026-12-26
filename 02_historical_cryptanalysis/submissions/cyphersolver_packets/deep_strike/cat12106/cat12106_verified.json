@@ -1,0 +1,1973 @@
+{
+  "schema_version": 1,
+  "catalogue_id": 12106,
+  "title": "Cat #12106: Third Witness of targets/oreol1920 No. 1 (I.301.8.660/2 p. 35) and Cross-Target Key Link to targets/station22no3",
+  "attribution": "Google Gemini (via Google Antigravity)",
+  "license": "MIT",
+  "verdict": "DUPLICATE_THIRD_WITNESS_WITH_HOLE_FIX_AND_CROSS_TARGET_KEY_LINK",
+  "upstream_reference": {
+    "commit": "8c3eb5033e119e4d224a177bf5c418d5a1b333e0",
+    "files": [
+      "catalogue.json",
+      "research/hunt_2026-12-22/wbh_a/transcripts/r21.merged.txt",
+      "targets/oreol1920/key.tsv",
+      "targets/oreol1920/glosses.tsv",
+      "targets/oreol1920/a111.tsv",
+      "targets/oreol1920/p49.tsv",
+      "targets/oreol1920/no1/copies.tsv",
+      "targets/oreol1920/no1/words.tsv",
+      "targets/oreol1920/no1/decryption.txt",
+      "targets/oreol1920/no1/reading.txt",
+      "targets/station22no3/key.tsv",
+      "targets/station22no3/pairs.txt"
+    ]
+  },
+  "archival_witness": {
+    "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.660, part 2, PDF p. 35",
+    "source_url": "https://web.archive.org/web/20200704063402id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_2.pdf#page=35",
+    "station": "Polish Stacja No 10, kpr. Kotowski / Emrich(?) ppor.",
+    "preamble_bare_ink": "= 4öü ä Ogü - 13 nr 1. - 68 gr = 0529r 1830r -",
+    "closing_bare_ink": "- 18r Otgü ar Stacja Nr 10 stop / Kotowski kapral. / Emrich(?) ppor.",
+    "qrm_note_bare_ink": "( qrm od wildorga )",
+    "p035_jpeg": {
+      "filename": "p035.jpg",
+      "bytes": 1036316,
+      "sha256": "0463fe60b992754283e0a1103c9f72569293c7220c0db3c48999427429eb3fe2",
+      "dimensions_px": [
+        2739,
+        4315
+      ]
+    }
+  },
+  "verified_metrics": {
+    "no1_collation": {
+      "edition_groups": 68,
+      "r21_groups": 61,
+      "extra_group": {
+        "r21_idx": 2,
+        "token": "oidebe"
+      },
+      "qrm_dropped_groups": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "qrm_dropped_count": 8,
+      "aligned_groups": 60,
+      "exact_matches": 39,
+      "exact_match_pct": 65.0,
+      "matches_ignoring_u_umlaut": 43,
+      "matches_ignoring_u_umlaut_pct": 71.7,
+      "umlaut_only_diffs": 4,
+      "non_umlaut_diffs": 17,
+      "tie_breakers": {
+        "corroborates_B129": [
+          3,
+          13,
+          15,
+          28,
+          30,
+          32,
+          34,
+          50,
+          65,
+          67
+        ],
+        "corroborates_B139": [
+          2
+        ],
+        "clears_B129_doubt_mark": [
+          56,
+          57
+        ],
+        "differs_from_both": [
+          10,
+          11,
+          12,
+          14,
+          25,
+          26,
+          47,
+          60,
+          61,
+          66,
+          68
+        ],
+        "editorial_agreement_on_tie_breaks": "13/13"
+      },
+      "bare_ink_highlights": {
+        "g66_mechanical_fix": {
+          "group": 66,
+          "r21_idx": 59,
+          "B129": "sähimu?",
+          "B139": "sähimu",
+          "p035_bare_ink": "sähichū",
+          "r21_merged": "sähichu",
+          "decoded": "сту",
+          "resolves": "Ст[у]дени[ц]а -> Студени[ц]а (fills ? at pos 198; [ц] remains bracketed as üv ш/ц alternate)"
+        },
+        "g61_witness_update": {
+          "group": 61,
+          "r21_idx": 54,
+          "B129": "oravih?",
+          "B139": "oravuh",
+          "p035_bare_ink": "oravūhi",
+          "r21_merged": "oravuhi",
+          "note": "7-letter group confirmed at 4x; resolves B129 trailing ? as i and confirms B139 u, proving anomalous 7-sign transmission over the air; hour before надцат[ь] remains open."
+        },
+        "g31_cavalry_candidate": {
+          "group": 31,
+          "r21_idx": 24,
+          "B129": "basore",
+          "B139": "basore",
+          "p035_bare_ink": "bahore",
+          "r21_merged": "bahore",
+          "decoded": "ика",
+          "note": "1 Morse dot from basore (h=.... vs s=...); paired with g32 mūmolä (?ал) shifts ба?ал -> ка?ал (candidate ка[в]ал. = cavalry), consistent with signer P. M. Borevich (15th Cavalry Division, May 1920) and following sentence on wire and swamps. Contextual candidate only; mu/mü remains unglossed."
+        },
+        "g14_garble_confirmed": {
+          "group": 14,
+          "r21_idx": 15,
+          "B129": "orcori",
+          "B139": "ttrej?",
+          "p035_bare_ink": "ore[x]eol",
+          "r21_merged": "oreeol",
+          "note": "Struck-out letter(s) between ore and eol confirmed at 4x; heavy air garble across all 3 stations."
+        }
+      }
+    },
+    "cross_target_key_audit": {
+      "oreol1920_units": 58,
+      "oreol1920_attestation_split": {
+        "ge_2x": 55,
+        "singleton_1x": 3,
+        "singleton_units": [
+          "ga",
+          "na",
+          "we"
+        ]
+      },
+      "station22no3_units": 25,
+      "station22no3_attestation_split": {
+        "ge_2x": 16,
+        "singleton_1x": 9,
+        "singleton_units": [
+          "cha",
+          "ga",
+          "go",
+          "la",
+          "no",
+          "sa",
+          "so",
+          "ty",
+          "wo"
+        ]
+      },
+      "overlap_total": 21,
+      "exact_agreements": 19,
+      "exact_agreement_units": [
+        "bi",
+        "ca",
+        "cha",
+        "da",
+        "go",
+        "hi",
+        "ko",
+        "or",
+        "pa",
+        "po",
+        "re",
+        "ri",
+        "sa",
+        "si",
+        "so",
+        "ty",
+        "vi",
+        "wi",
+        "wo"
+      ],
+      "resolved_by_oreol": 1,
+      "resolved_units": {
+        "we": {
+          "station22no3": "н/х (1/1)",
+          "oreol1920": "х (1 gloss + 5 independent contexts)"
+        }
+      },
+      "single_use_conflicts": 1,
+      "conflict_units": {
+        "ga": {
+          "station22no3": "х (1x: орех)",
+          "oreol1920": "п (1x gloss B5 + 4x B37 garuhi/vugaru; but х fits no4 Глу[х]о[й] and no1 Мо[х]овиче)"
+        }
+      },
+      "station22_only_units": [
+        "la",
+        "no",
+        "ta",
+        "tu"
+      ],
+      "permutation_test": {
+        "trials": 100000,
+        "seed": 42,
+        "observed_exact": 19,
+        "observed_compatible": 20,
+        "max_random_compatible": 8,
+        "hits_exact_ge_obs": 0,
+        "hits_compat_ge_obs": 0,
+        "p_bound": "< 1e-5"
+      },
+      "analytical_dp": {
+        "expected_matches": 0.8448,
+        "p_ge_20_of_21": 9.734371933588516e-28
+      },
+      "geographic_corroboration_ga_to_x": {
+        "studenitsa_coords": [
+          54.9077,
+          27.0289
+        ],
+        "mokhovichi_coords": [
+          54.8774,
+          27.0505
+        ],
+        "district": "Myadel district, Minsk region, Belarus (historically Vileyka uyezd, 15th Army Miadziol-Postawy sector)",
+        "haversine_distance_km": 3.64
+      },
+      "repo_family_sweep": {
+        "targets_swept": 2345,
+        "key_tsvs_swept": 1478,
+        "catalogue_entries_swept": 8040,
+        "oreol_family_targets_found": [
+          "targets/oreol1920",
+          "targets/station22no3"
+        ],
+        "third_member_found": false
+      }
+    }
+  },
+  "verbatim_snapshots": {
+    "r21_merged_groups": [
+      "öibibe",
+      "oidebe",
+      "mowobu",
+      "momabe",
+      "wigoru",
+      "hiwomo",
+      "siuvre",
+      "zahopa",
+      "sabyne",
+      "careva",
+      "zudalu",
+      "chukowu",
+      "hasuvi",
+      "pobipa",
+      "oreeol",
+      "varesä",
+      "zadyua",
+      "typosk",
+      "zamsbi",
+      "orhisi",
+      "lärubi",
+      "gopovi",
+      "mouvda",
+      "bahore",
+      "mumolä",
+      "caruor",
+      "bibihi",
+      "luvuza",
+      "orkika",
+      "vuzasä",
+      "hiorhi",
+      "kawivu",
+      "higovi",
+      "bilupa",
+      "mypaho",
+      "modadi",
+      "pamybi",
+      "himopa",
+      "womoko",
+      "siuaka",
+      "dipama",
+      "vukada",
+      "vapapa",
+      "kapavu",
+      "wohop",
+      "bearmo",
+      "badelu",
+      "bukamo",
+      "siuvmo",
+      "hibuvu",
+      "karubi",
+      "mopipa",
+      "bemofu",
+      "oravuhi",
+      "womobu",
+      "demoza",
+      "vamosä",
+      "pakapa",
+      "sähichu",
+      "buvuwo",
+      "daurmo"
+    ],
+    "oreol_no1_copies": [
+      {
+        "group": "1",
+        "B129": "öibibe",
+        "B139": "öibibe",
+        "edition": "öibibe"
+      },
+      {
+        "group": "2",
+        "B129": "mowobi",
+        "B139": "mowobu",
+        "edition": "mowobu"
+      },
+      {
+        "group": "3",
+        "B129": "momabe",
+        "B139": "momade",
+        "edition": "momabe"
+      },
+      {
+        "group": "4",
+        "B129": "wigoru",
+        "B139": "wigoru",
+        "edition": "wigoru"
+      },
+      {
+        "group": "5",
+        "B129": "hiwomo",
+        "B139": "hiwomo",
+        "edition": "hiwomo"
+      },
+      {
+        "group": "6",
+        "B129": "siüvre",
+        "B139": "siüvre",
+        "edition": "siüvre"
+      },
+      {
+        "group": "7",
+        "B129": "zahopa",
+        "B139": "zahopa",
+        "edition": "zahopa"
+      },
+      {
+        "group": "8",
+        "B129": "sabyne",
+        "B139": "sabyne",
+        "edition": "sabyne"
+      },
+      {
+        "group": "9",
+        "B129": "careva",
+        "B139": "careva",
+        "edition": "careva"
+      },
+      {
+        "group": "10",
+        "B129": "budalu",
+        "B139": "dudalu",
+        "edition": "budalu"
+      },
+      {
+        "group": "11",
+        "B129": "chukovu",
+        "B139": "chakovu",
+        "edition": "chukovu"
+      },
+      {
+        "group": "12",
+        "B129": "hisuvi",
+        "B139": "nihuvi",
+        "edition": "hisuvi"
+      },
+      {
+        "group": "13",
+        "B129": "pobipa",
+        "B139": "podipa",
+        "edition": "pobipa"
+      },
+      {
+        "group": "14",
+        "B129": "orcori",
+        "B139": "ttrej?",
+        "edition": "orcori"
+      },
+      {
+        "group": "15",
+        "B129": "varesä",
+        "B139": "varesa",
+        "edition": "varesä"
+      },
+      {
+        "group": "16",
+        "B129": "zadysa",
+        "B139": "zadysa",
+        "edition": "zadysa"
+      },
+      {
+        "group": "17",
+        "B129": "mabadi",
+        "B139": "madadi",
+        "edition": "mabadi"
+      },
+      {
+        "group": "18",
+        "B129": "ämmyda",
+        "B139": "kamyda",
+        "edition": "ämmyda"
+      },
+      {
+        "group": "19",
+        "B129": "kasäza",
+        "B139": "kasäza",
+        "edition": "kasäza"
+      },
+      {
+        "group": "20",
+        "B129": "wisivu",
+        "B139": "wisivu",
+        "edition": "wisivu"
+      },
+      {
+        "group": "21",
+        "B129": "wobade",
+        "B139": "wobade",
+        "edition": "wobade"
+      },
+      {
+        "group": "22",
+        "B129": "vutybi",
+        "B139": "vulybi",
+        "edition": "vutybi"
+      },
+      {
+        "group": "23",
+        "B129": "gapalu",
+        "B139": "gapalu",
+        "edition": "gapalu"
+      },
+      {
+        "group": "24",
+        "B129": "davavu",
+        "B139": "davavu",
+        "edition": "davavu"
+      },
+      {
+        "group": "25",
+        "B129": "typosä",
+        "B139": "typosa",
+        "edition": "typosä"
+      },
+      {
+        "group": "26",
+        "B129": "zamabi",
+        "B139": "zamabe",
+        "edition": "zamabi"
+      },
+      {
+        "group": "27",
+        "B129": "orhisi",
+        "B139": "orhisi",
+        "edition": "orhisi"
+      },
+      {
+        "group": "28",
+        "B129": "lärubi",
+        "B139": "lavudi",
+        "edition": "lärubi"
+      },
+      {
+        "group": "29",
+        "B129": "gopovi",
+        "B139": "gopovi",
+        "edition": "gopovi"
+      },
+      {
+        "group": "30",
+        "B129": "moüvda",
+        "B139": "moüvma",
+        "edition": "moüvda"
+      },
+      {
+        "group": "31",
+        "B129": "basore",
+        "B139": "basore",
+        "edition": "basore"
+      },
+      {
+        "group": "32",
+        "B129": "mümolä",
+        "B139": "mumoli",
+        "edition": "mümolä"
+      },
+      {
+        "group": "33",
+        "B129": "cavuor",
+        "B139": "cavuor",
+        "edition": "cavuor"
+      },
+      {
+        "group": "34",
+        "B129": "bibihi",
+        "B139": "bidihi",
+        "edition": "bibihi"
+      },
+      {
+        "group": "35",
+        "B129": "luvuza",
+        "B139": "luvuza",
+        "edition": "luvuza"
+      },
+      {
+        "group": "36",
+        "B129": "orhika",
+        "B139": "orhika",
+        "edition": "orhika"
+      },
+      {
+        "group": "37",
+        "B129": "vuzasä",
+        "B139": "vuzasä",
+        "edition": "vuzasä"
+      },
+      {
+        "group": "38",
+        "B129": "hiorhi",
+        "B139": "hiorhi",
+        "edition": "hiorhi"
+      },
+      {
+        "group": "39",
+        "B129": "kawivu",
+        "B139": "kawivu",
+        "edition": "kawivu"
+      },
+      {
+        "group": "40",
+        "B129": "higovi",
+        "B139": "higovi",
+        "edition": "higovi"
+      },
+      {
+        "group": "41",
+        "B129": "bilupa",
+        "B139": "bilupa",
+        "edition": "bilupa"
+      },
+      {
+        "group": "42",
+        "B129": "mypaho",
+        "B139": "mypaho",
+        "edition": "mypaho"
+      },
+      {
+        "group": "43",
+        "B129": "modadi",
+        "B139": "modadi",
+        "edition": "modadi"
+      },
+      {
+        "group": "44",
+        "B129": "pamybi",
+        "B139": "pamybi",
+        "edition": "pamybi"
+      },
+      {
+        "group": "45",
+        "B129": "himopa",
+        "B139": "himopa",
+        "edition": "himopa"
+      },
+      {
+        "group": "46",
+        "B129": "womoko",
+        "B139": "womoko",
+        "edition": "womoko"
+      },
+      {
+        "group": "47",
+        "B129": "sivaka",
+        "B139": "siñaka?",
+        "edition": "sivaka"
+      },
+      {
+        "group": "48",
+        "B129": "dipama",
+        "B139": "dipama",
+        "edition": "dipama"
+      },
+      {
+        "group": "49",
+        "B129": "vukada",
+        "B139": "vukada",
+        "edition": "vukada"
+      },
+      {
+        "group": "50",
+        "B129": "vapapa",
+        "B139": "vakoka",
+        "edition": "vapapa"
+      },
+      {
+        "group": "51",
+        "B129": "kapavu",
+        "B139": "kapavu",
+        "edition": "kapavu"
+      },
+      {
+        "group": "52",
+        "B129": "wohopa",
+        "B139": "wohopa",
+        "edition": "wohopa"
+      },
+      {
+        "group": "53",
+        "B129": "bearmo",
+        "B139": "bearmo",
+        "edition": "bearmo"
+      },
+      {
+        "group": "54",
+        "B129": "badelu",
+        "B139": "badelu",
+        "edition": "badelu"
+      },
+      {
+        "group": "55",
+        "B129": "bukamo",
+        "B139": "bukamo",
+        "edition": "bukamo"
+      },
+      {
+        "group": "56",
+        "B129": "siüvmo?",
+        "B139": "siüvmo",
+        "edition": "siüvmo"
+      },
+      {
+        "group": "57",
+        "B129": "hibuvu?",
+        "B139": "hibuvu",
+        "edition": "hibuvu"
+      },
+      {
+        "group": "58",
+        "B129": "karuhi",
+        "B139": "karuhi",
+        "edition": "karuhi"
+      },
+      {
+        "group": "59",
+        "B129": "mopipa",
+        "B139": "mopipa",
+        "edition": "mopipa"
+      },
+      {
+        "group": "60",
+        "B129": "bemoru",
+        "B139": "boworu?",
+        "edition": "bemoru"
+      },
+      {
+        "group": "61",
+        "B129": "oravih?",
+        "B139": "oravuh",
+        "edition": "oravuh"
+      },
+      {
+        "group": "62",
+        "B129": "womobu",
+        "B139": "womobu",
+        "edition": "womobu"
+      },
+      {
+        "group": "63",
+        "B129": "demoza",
+        "B139": "demoza",
+        "edition": "demoza"
+      },
+      {
+        "group": "64",
+        "B129": "vamosä",
+        "B139": "vamosä",
+        "edition": "vamosä"
+      },
+      {
+        "group": "65",
+        "B129": "pakapa",
+        "B139": "pakago",
+        "edition": "pakapa"
+      },
+      {
+        "group": "66",
+        "B129": "sähimu?",
+        "B139": "sähimu",
+        "edition": "sähimu"
+      },
+      {
+        "group": "67",
+        "B129": "buvuwo",
+        "B139": "duvuüo",
+        "edition": "buvuwo"
+      },
+      {
+        "group": "68",
+        "B129": "dauvmo?",
+        "B139": "daüvmo",
+        "edition": "daüvmo"
+      }
+    ],
+    "oreol_no1_words": [
+      {
+        "first": "1",
+        "last": "10",
+        "output": "командарму",
+        "reading": "Командарму",
+        "class": "sure",
+        "words": "1"
+      },
+      {
+        "first": "11",
+        "last": "19",
+        "output": "пятнадшат",
+        "reading": "пятнад[ц]ат[ь].",
+        "class": "hole",
+        "words": "1"
+      },
+      {
+        "first": "20",
+        "last": "24",
+        "output": "коп?я",
+        "reading": "Коп[и]я",
+        "class": "hole",
+        "words": "1"
+      },
+      {
+        "first": "25",
+        "last": "31",
+        "output": "начдиву",
+        "reading": "начдиву",
+        "class": "sure",
+        "words": "1"
+      },
+      {
+        "first": "32",
+        "last": "37",
+        "output": "четыре",
+        "reading": "четыре.",
+        "class": "sure",
+        "words": "1"
+      },
+      {
+        "first": "38",
+        "last": "42",
+        "output": "оос?ь",
+        "reading": "[…]",
+        "class": "hole",
+        "words": "1"
+      },
+      {
+        "first": "43",
+        "last": "47",
+        "output": "част?",
+        "reading": "Част[и]",
+        "class": "hole",
+        "words": "1"
+      },
+      {
+        "first": "48",
+        "last": "54",
+        "output": "прибыли",
+        "reading": "прибыли",
+        "class": "sure",
+        "words": "1"
+      },
+      {
+        "first": "55",
+        "last": "55",
+        "output": "в",
+        "reading": "в",
+        "class": "sure",
+        "words": "1"
+      },
+      {
+        "first": "56",
+        "last": "64",
+        "output": "студенице",
+        "reading": "Студенице,",
+        "class": "sure",
+        "words": "1"
+      },
+      {
+        "first": "65",
+        "last": "72",
+        "output": "моповиче",
+        "reading": "[Моповиче?].",
+        "class": "hole",
+        "words": "1"
+      },
+      {
+        "first": "73",
+        "last": "80",
+        "output": "местрост",
+        "reading": "Мест[н]ост[ь]",
+        "class": "hole",
+        "words": "1"
+      },
+      {
+        "first": "81",
+        "last": "83",
+        "output": "для",
+        "reading": "для",
+        "class": "sure",
+        "words": "1"
+      },
+      {
+        "first": "84",
+        "last": "91",
+        "output": "операшии",
+        "reading": "опера[ц][и]и",
+        "class": "hole",
+        "words": "1"
+      },
+      {
+        "first": "92",
+        "last": "96",
+        "output": "ба?ал",
+        "reading": "[…]",
+        "class": "hole",
+        "words": "1"
+      },
+      {
+        "first": "97",
+        "last": "98",
+        "output": "не",
+        "reading": "не",
+        "class": "sure",
+        "words": "1"
+      },
+      {
+        "first": "99",
+        "last": "118",
+        "output": "соответстветстствует",
+        "reading": "соответств[етст]вует.",
+        "class": "hole",
+        "words": "1"
+      },
+      {
+        "first": "119",
+        "last": "127",
+        "output": "проволока",
+        "reading": "Проволока",
+        "class": "sure",
+        "words": "1"
+      },
+      {
+        "first": "128",
+        "last": "128",
+        "output": "и",
+        "reading": "и",
+        "class": "sure",
+        "words": "1"
+      },
+      {
+        "first": "129",
+        "last": "134",
+        "output": "болота",
+        "reading": "болота.",
+        "class": "sure",
+        "words": "1"
+      },
+      {
+        "first": "135",
+        "last": "135",
+        "output": "о",
+        "reading": "[…]",
+        "class": "hole",
+        "words": "1"
+      },
+      {
+        "first": "136",
+        "last": "141",
+        "output": "начдчв",
+        "reading": "Начд[и]в",
+        "class": "hole",
+        "words": "1"
+      },
+      {
+        "first": "142",
+        "last": "148",
+        "output": "боревич",
+        "reading": "Боревич",
+        "class": "sure",
+        "words": "1"
+      },
+      {
+        "first": "149",
+        "last": "150",
+        "output": "оо",
+        "reading": "[…]",
+        "class": "hole",
+        "words": "1"
+      },
+      {
+        "first": "151",
+        "last": "157",
+        "output": "военком",
+        "reading": "военком",
+        "class": "sure",
+        "words": "1"
+      },
+      {
+        "first": "158",
+        "last": "162",
+        "output": "заицв",
+        "reading": "За[й]ц[е]в.",
+        "class": "hole",
+        "words": "1"
+      },
+      {
+        "first": "163",
+        "last": "169",
+        "output": "двадшат",
+        "reading": "Двад[ц]ат[ь]",
+        "class": "hole",
+        "words": "1"
+      },
+      {
+        "first": "170",
+        "last": "177",
+        "output": "девятаго",
+        "reading": "девятаго",
+        "class": "sure",
+        "words": "1"
+      },
+      {
+        "first": "178",
+        "last": "180",
+        "output": "мая",
+        "reading": "мая,",
+        "class": "sure",
+        "words": "1"
+      },
+      {
+        "first": "181",
+        "last": "189",
+        "output": "с??надцат",
+        "reading": "[…]надцат[ь]",
+        "class": "hole",
+        "words": "1"
+      },
+      {
+        "first": "190",
+        "last": "194",
+        "output": "часов",
+        "reading": "часов,",
+        "class": "sure",
+        "words": "1"
+      },
+      {
+        "first": "195",
+        "last": "195",
+        "output": "о",
+        "reading": "[…]",
+        "class": "hole",
+        "words": "1"
+      },
+      {
+        "first": "196",
+        "last": "204",
+        "output": "ст?дениша",
+        "reading": "Ст[у]дени[ц]а.",
+        "class": "hole",
+        "words": "1"
+      }
+    ],
+    "oreol_key": [
+      {
+        "unit": "ar",
+        "primary": "з",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "з33"
+      },
+      {
+        "unit": "ba",
+        "primary": "и",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "и25 й4"
+      },
+      {
+        "unit": "be",
+        "primary": "м",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "м14 т1"
+      },
+      {
+        "unit": "bi",
+        "primary": "о",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "о35"
+      },
+      {
+        "unit": "bu",
+        "primary": "д",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "д14"
+      },
+      {
+        "unit": "ca",
+        "primary": "н",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "н23"
+      },
+      {
+        "unit": "cha",
+        "primary": "г",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "г4"
+      },
+      {
+        "unit": "chu",
+        "primary": "у",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "г1 у5"
+      },
+      {
+        "unit": "da",
+        "primary": "и",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "а1 и133 й4"
+      },
+      {
+        "unit": "de",
+        "primary": "ц",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "ц2"
+      },
+      {
+        "unit": "di",
+        "primary": "б",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "б31 д5 и1 о1"
+      },
+      {
+        "unit": "do",
+        "primary": "и",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "и3"
+      },
+      {
+        "unit": "fa",
+        "primary": "ш",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "ш8"
+      },
+      {
+        "unit": "ga",
+        "primary": "п",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "п1"
+      },
+      {
+        "unit": "go",
+        "primary": "п",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "п18"
+      },
+      {
+        "unit": "ha",
+        "primary": "п",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "б1 п4"
+      },
+      {
+        "unit": "hi",
+        "primary": "т",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "д1 к1 о3 т88"
+      },
+      {
+        "unit": "ho",
+        "primary": "к",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "к12"
+      },
+      {
+        "unit": "ka",
+        "primary": "в",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "в24"
+      },
+      {
+        "unit": "ko",
+        "primary": "ч",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "е1 ч36"
+      },
+      {
+        "unit": "ku",
+        "primary": "ь",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "и1 ь27"
+      },
+      {
+        "unit": "le",
+        "primary": "з",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "з18"
+      },
+      {
+        "unit": "li",
+        "primary": "ю",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "у1 ю9"
+      },
+      {
+        "unit": "lu",
+        "primary": "в",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "в91"
+      },
+      {
+        "unit": "ly",
+        "primary": "м",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "м2"
+      },
+      {
+        "unit": "lä",
+        "primary": "л",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "л29"
+      },
+      {
+        "unit": "ma",
+        "primary": "р",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "а1 р42"
+      },
+      {
+        "unit": "mo",
+        "primary": "а",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "а48 ч1"
+      },
+      {
+        "unit": "my",
+        "primary": "л",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "л9"
+      },
+      {
+        "unit": "na",
+        "primary": "ж",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "ж1"
+      },
+      {
+        "unit": "ne",
+        "primary": "я",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "а1 я31"
+      },
+      {
+        "unit": "ni",
+        "primary": "ф",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "ф3"
+      },
+      {
+        "unit": "or",
+        "primary": "с",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "с81"
+      },
+      {
+        "unit": "pa",
+        "primary": "о",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "г1 е1 о124"
+      },
+      {
+        "unit": "pe",
+        "primary": "я",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "е1 я4"
+      },
+      {
+        "unit": "pi",
+        "primary": "г",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "г16 о1 т1"
+      },
+      {
+        "unit": "po",
+        "primary": "е",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "е101 о1 т3"
+      },
+      {
+        "unit": "re",
+        "primary": "а",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "а88 ь1 я1"
+      },
+      {
+        "unit": "ri",
+        "primary": "ь",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "ь29"
+      },
+      {
+        "unit": "ru",
+        "primary": "я",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "а1 я10"
+      },
+      {
+        "unit": "sa",
+        "primary": "п",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "д4 е1 п29 с5"
+      },
+      {
+        "unit": "si",
+        "primary": "д",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "д100 е1 р1 т5"
+      },
+      {
+        "unit": "so",
+        "primary": "б",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "б25 к2 с1"
+      },
+      {
+        "unit": "su",
+        "primary": "ы",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "ы10"
+      },
+      {
+        "unit": "sä",
+        "primary": "с",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "с13"
+      },
+      {
+        "unit": "te",
+        "primary": "ж",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "ж2"
+      },
+      {
+        "unit": "to",
+        "primary": "м",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "м2"
+      },
+      {
+        "unit": "ty",
+        "primary": "м",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "м29"
+      },
+      {
+        "unit": "va",
+        "primary": "ч",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "р2 ч9"
+      },
+      {
+        "unit": "vi",
+        "primary": "р",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "р46"
+      },
+      {
+        "unit": "vu",
+        "primary": "е",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "е42 о2 р1"
+      },
+      {
+        "unit": "we",
+        "primary": "х",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "х1"
+      },
+      {
+        "unit": "wi",
+        "primary": "у",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "у11"
+      },
+      {
+        "unit": "wo",
+        "primary": "н",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "н67"
+      },
+      {
+        "unit": "za",
+        "primary": "т",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "т25"
+      },
+      {
+        "unit": "äm",
+        "primary": "ы",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "ы2"
+      },
+      {
+        "unit": "öi",
+        "primary": "к",
+        "alternatives": "-",
+        "grade": "C",
+        "gloss_votes": "к30"
+      },
+      {
+        "unit": "üv",
+        "primary": "ш",
+        "alternatives": "ц",
+        "grade": "C",
+        "gloss_votes": "ш11"
+      }
+    ],
+    "station22_key": [
+      {
+        "syllable": "bi",
+        "letter": "о",
+        "uses": "2"
+      },
+      {
+        "syllable": "ca",
+        "letter": "н",
+        "uses": "2"
+      },
+      {
+        "syllable": "cha",
+        "letter": "г",
+        "uses": "1"
+      },
+      {
+        "syllable": "da",
+        "letter": "и",
+        "uses": "5"
+      },
+      {
+        "syllable": "ga",
+        "letter": "х",
+        "uses": "1"
+      },
+      {
+        "syllable": "go",
+        "letter": "п",
+        "uses": "1"
+      },
+      {
+        "syllable": "hi",
+        "letter": "т",
+        "uses": "3"
+      },
+      {
+        "syllable": "ko",
+        "letter": "ч",
+        "uses": "2"
+      },
+      {
+        "syllable": "la",
+        "letter": "л",
+        "uses": "1"
+      },
+      {
+        "syllable": "no",
+        "letter": "к",
+        "uses": "1"
+      },
+      {
+        "syllable": "or",
+        "letter": "с",
+        "uses": "2"
+      },
+      {
+        "syllable": "pa",
+        "letter": "о",
+        "uses": "7"
+      },
+      {
+        "syllable": "po",
+        "letter": "е",
+        "uses": "6"
+      },
+      {
+        "syllable": "re",
+        "letter": "а",
+        "uses": "2"
+      },
+      {
+        "syllable": "ri",
+        "letter": "ь",
+        "uses": "2"
+      },
+      {
+        "syllable": "sa",
+        "letter": "п",
+        "uses": "1"
+      },
+      {
+        "syllable": "si",
+        "letter": "д",
+        "uses": "5"
+      },
+      {
+        "syllable": "so",
+        "letter": "б",
+        "uses": "1"
+      },
+      {
+        "syllable": "ta",
+        "letter": "ш/щ",
+        "uses": "1/1"
+      },
+      {
+        "syllable": "tu",
+        "letter": "в",
+        "uses": "2"
+      },
+      {
+        "syllable": "ty",
+        "letter": "м",
+        "uses": "1"
+      },
+      {
+        "syllable": "vi",
+        "letter": "р",
+        "uses": "4"
+      },
+      {
+        "syllable": "we",
+        "letter": "н/х",
+        "uses": "1/1"
+      },
+      {
+        "syllable": "wi",
+        "letter": "у",
+        "uses": "2"
+      },
+      {
+        "syllable": "wo",
+        "letter": "н",
+        "uses": "1"
+      }
+    ],
+    "station22_pairs": [
+      {
+        "syllables": [
+          "or",
+          "bi",
+          "pa",
+          "so",
+          "ta",
+          "po",
+          "cha",
+          "si",
+          "po"
+        ],
+        "red_gloss": "сообщегде"
+      },
+      {
+        "syllables": [
+          "si",
+          "pa",
+          "go",
+          "pa",
+          "la",
+          "wi",
+          "ko",
+          "da",
+          "hi",
+          "ri"
+        ],
+        "red_gloss": "дополучить"
+      },
+      {
+        "syllables": [
+          "pa",
+          "vi",
+          "po",
+          "ga"
+        ],
+        "red_gloss": "орех"
+      },
+      {
+        "syllables": [
+          "tu",
+          "vi",
+          "da",
+          "si",
+          "wo",
+          "re",
+          "ko",
+          "vi",
+          "re",
+          "si",
+          "da",
+          "bi"
+        ],
+        "red_gloss": "вридначрадио"
+      },
+      {
+        "syllables": [
+          "pa",
+          "si",
+          "da",
+          "ca",
+          "ta",
+          "po",
+          "or",
+          "hi",
+          "ri"
+        ],
+        "red_gloss": "одиншесть"
+      },
+      {
+        "syllables": [
+          "tu",
+          "pa",
+          "po",
+          "we",
+          "no",
+          "pa",
+          "ty"
+        ],
+        "red_gloss": "военком"
+      },
+      {
+        "syllables": [
+          "sa",
+          "po",
+          "hi",
+          "vi",
+          "wi",
+          "we",
+          "da",
+          "ca"
+        ],
+        "red_gloss": "петрухин"
+      }
+    ],
+    "oreol_cross_hits": {
+      "B37": [
+        {
+          "pos": 89,
+          "group": "garuhi",
+          "unit": "ga",
+          "word_first": 89,
+          "word_last": 92,
+          "output": "пять",
+          "reading": "пять",
+          "class": "sure"
+        },
+        {
+          "pos": 105,
+          "group": "garuhi",
+          "unit": "ga",
+          "word_first": 105,
+          "word_last": 108,
+          "output": "пять",
+          "reading": "пять",
+          "class": "sure"
+        },
+        {
+          "pos": 115,
+          "group": "vugaru",
+          "unit": "ga",
+          "word_first": 115,
+          "word_last": 118,
+          "output": "пять",
+          "reading": "пять,",
+          "class": "sure"
+        },
+        {
+          "pos": 119,
+          "group": "garuhi",
+          "unit": "ga",
+          "word_first": 119,
+          "word_last": 122,
+          "output": "пять",
+          "reading": "пять",
+          "class": "sure"
+        }
+      ],
+      "no1": [
+        {
+          "pos": 67,
+          "group": "gapalu",
+          "unit": "ga",
+          "word_first": 65,
+          "word_last": 72,
+          "output": "моповиче",
+          "reading": "[Моповиче?].",
+          "class": "hole"
+        }
+      ],
+      "A103b": [
+        {
+          "pos": 68,
+          "group": "ämwebu",
+          "unit": "we",
+          "word_first": 63,
+          "word_last": 68,
+          "output": "рувных",
+          "reading": "ру[ч]ных",
+          "class": "hole"
+        },
+        {
+          "pos": 92,
+          "group": "kutuwo",
+          "unit": "tu",
+          "word_first": 76,
+          "word_last": 98,
+          "output": "астзябкиподсвиль?нольвт",
+          "reading": "[… 4]",
+          "class": "hole"
+        }
+      ],
+      "no16": [
+        {
+          "pos": 153,
+          "group": "kopoga",
+          "unit": "ga",
+          "word_first": 151,
+          "word_last": 156,
+          "output": "чепыре",
+          "reading": "че[т]ыре,",
+          "class": "hole"
+        },
+        {
+          "pos": 211,
+          "group": "dagada",
+          "unit": "ga",
+          "word_first": 199,
+          "word_last": 240,
+          "output": "нвличииго??ипизмазочнд?мтнесено?елеграммри",
+          "reading": "[… 7]",
+          "class": "hole"
+        }
+      ],
+      "no4": [
+        {
+          "pos": 66,
+          "group": "kasula",
+          "unit": "la",
+          "word_first": 62,
+          "word_last": 66,
+          "output": "в?вы?",
+          "reading": "[…]",
+          "class": "hole"
+        },
+        {
+          "pos": 167,
+          "group": "vubula",
+          "unit": "la",
+          "word_first": 166,
+          "word_last": 168,
+          "output": "д?я",
+          "reading": "д[л]я",
+          "class": "hole"
+        },
+        {
+          "pos": 191,
+          "group": "noämoo",
+          "unit": "no",
+          "word_first": 185,
+          "word_last": 192,
+          "output": "белича?ы",
+          "reading": "Белича[н]ы",
+          "class": "hole"
+        },
+        {
+          "pos": 337,
+          "group": "lavuma",
+          "unit": "la",
+          "word_first": 256,
+          "word_last": 345,
+          "output": "пемьн?д??тич??а?п?мдв?вопемьм??ыи?????реити????в??р???оиоррш?евичи?опггпивв???мче?ерв??ч??",
+          "reading": "[… 15]",
+          "class": "hole"
+        },
+        {
+          "pos": 526,
+          "group": "gabida",
+          "unit": "ga",
+          "word_first": 523,
+          "word_last": 528,
+          "output": "глупои",
+          "reading": "Глу[х]о[й]",
+          "class": "hole"
+        },
+        {
+          "pos": 553,
+          "group": "gapabu",
+          "unit": "ga",
+          "word_first": 532,
+          "word_last": 562,
+          "output": "?чполо?ыид?лвиеишеивыподиар?пи?",
+          "reading": "[… 5]",
+          "class": "hole"
+        },
+        {
+          "pos": 560,
+          "group": "madyga",
+          "unit": "ga",
+          "word_first": 532,
+          "word_last": 562,
+          "output": "?чполо?ыид?лвиеишеивыподиар?пи?",
+          "reading": "[… 5]",
+          "class": "hole"
+        },
+        {
+          "pos": 601,
+          "group": "lahichu",
+          "unit": "la",
+          "word_first": 598,
+          "word_last": 618,
+          "output": "нас?тулени??ртоу??мч?",
+          "reading": "[… 4]",
+          "class": "hole"
+        },
+        {
+          "pos": 657,
+          "group": "tavupo",
+          "unit": "ta",
+          "word_first": 651,
+          "word_last": 659,
+          "output": "требую?ее",
+          "reading": "требую[щ]ее",
+          "class": "hole"
+        },
+        {
+          "pos": 694,
+          "group": "vuweco",
+          "unit": "we",
+          "word_first": 690,
+          "word_last": 694,
+          "output": "успех",
+          "reading": "Успех",
+          "class": "sure"
+        },
+        {
+          "pos": 766,
+          "group": "lahida",
+          "unit": "la",
+          "word_first": 764,
+          "word_last": 773,
+          "output": "пр?тив??к?",
+          "reading": "пр[о]тив[нику]",
+          "class": "hole"
+        }
+      ]
+    },
+    "oreol_a111_hits": [
+      {
+        "A111": "eoha",
+        "B55": "wecha",
+        "gloss": "х?",
+        "A111_units": [
+          "eo",
+          "ha"
+        ],
+        "B55_units": [
+          "we",
+          "cha"
+        ]
+      },
+      {
+        "A111": "lamolu",
+        "B55": "lknolu",
+        "gloss": "лав",
+        "A111_units": [
+          "la",
+          "mo",
+          "lu"
+        ],
+        "B55_units": [
+          "lk",
+          "no",
+          "lu"
+        ]
+      },
+      {
+        "A111": "dalavu",
+        "B55": "dalkvu",
+        "gloss": "иле",
+        "A111_units": [
+          "da",
+          "la",
+          "vu"
+        ],
+        "B55_units": [
+          "da",
+          "lk",
+          "vu"
+        ]
+      },
+      {
+        "A111": "lakugo",
+        "B55": "pamudi",
+        "gloss": "льп",
+        "A111_units": [
+          "la",
+          "ku",
+          "go"
+        ],
+        "B55_units": [
+          "pa",
+          "mu",
+          "di"
+        ]
+      },
+      {
+        "A111": "larewo",
+        "B55": "laerewo",
+        "gloss": "лан",
+        "A111_units": [
+          "la",
+          "re",
+          "wo"
+        ],
+        "B55_units": [
+          "la",
+          "er",
+          "ew"
+        ]
+      },
+      {
+        "A111": "palaku",
+        "B55": "palaeku",
+        "gloss": "оль",
+        "A111_units": [
+          "pa",
+          "la",
+          "ku"
+        ],
+        "B55_units": [
+          "pa",
+          "la",
+          "ek",
+          "u"
+        ]
+      },
+      {
+        "A111": "lakusa",
+        "B55": "ilaeku",
+        "gloss": "льп",
+        "A111_units": [
+          "la",
+          "ku",
+          "sa"
+        ],
+        "B55_units": [
+          "il",
+          "ae",
+          "ku"
+        ]
+      },
+      {
+        "A111": "lawifo",
+        "B55": "lawisc",
+        "gloss": "луш",
+        "A111_units": [
+          "la",
+          "wi",
+          "fo"
+        ],
+        "B55_units": [
+          "la",
+          "wi",
+          "sc"
+        ]
+      }
+    ],
+    "oreol_p49_hits": [
+      {
+        "line": 5,
+        "pos_in_line": 9,
+        "unit": "we",
+        "gloss": "х",
+        "line_gloss": "ишестонахожд"
+      },
+      {
+        "line": 7,
+        "pos_in_line": 8,
+        "unit": "no",
+        "gloss": "а",
+        "line_gloss": "внойиправофл"
+      }
+    ]
+  }
+}
