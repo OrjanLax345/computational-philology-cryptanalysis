@@ -1,0 +1,286 @@
+{
+  "schema_version": "1.0",
+  "catalogue_ids": [10582, 10583],
+  "verdict": "UNSOLVED_STRUCTURAL_ANALYSIS",
+  "verdict_summary": "Both notices remain open and uncracked. Bare-ink facsimile inspection uncovered four substantive Gallica OCR errata (including 6 misread as 1 in #10582, eliminating index 1 from both notices, and the dropped 3, 8, + garbled ane ! in #10583) and confirmed the homophonic positional-indexing mechanism (key length >= 30, literal 'm' in clear). High-budget multi-start SA calibrated on synthetic ground truth demonstrates that single-key 91-token French homophonic ciphers break at 91.2%-98.9% accuracy, whereas the real pair plateaus 64-105 points worse (matching our two-key synthetic control) and single-notice SA falls below unicity.",
+  "prior_art_and_openness": {
+    "catalogue_10582_status": "open (outcome: null, vetted 2026-12-13)",
+    "catalogue_10583_status": "open (outcome: null, vetted 2026-12-13)",
+    "upstream_targets_dir": "none",
+    "upstream_github_issues": 0,
+    "sibling_coded_notices_in_same_issues": 0,
+    "source_facsimiles": [
+      {
+        "catalogue_id": 10582,
+        "publication": "Le Supplement (catalogued under La Lanterne on Gallica)",
+        "date": "1906-02-01",
+        "ark": "ark:/12148/bpt6k7526033d",
+        "page": 6,
+        "column": 2,
+        "native_raster_px": [1024, 1335]
+      },
+      {
+        "catalogue_id": 10583,
+        "publication": "Le Supplement (catalogued under La Lanterne on Gallica)",
+        "date": "1906-02-10",
+        "ark": "ark:/12148/bpt6k75260372",
+        "page": 6,
+        "column": 4,
+        "native_raster_px": [1024, 1333]
+      }
+    ]
+  },
+  "verified_bare_ink_transcriptions": {
+    "cat10582": {
+      "date": "1906-02-01",
+      "ark": "bpt6k7526033d",
+      "full_text_primary": "Ka. Ecris mon prénom, nom, nom de rue, et numérote les lettres. Tu pourras lire. Suis revenu voyage, 15, 9, 17, 2, 22, 15, 8, 21. Espérais au retour, suivant lettre. Temps si, si long ! 10, 24, 10, 26, 14, 8, 18, 25, 11, 27, 12, 3, 21, 26, 24, 22, 21, 15, 20, 15, 9, 13, 26, 14, 3, 12, 9, 5, 8, 9, 6, 23, 14, 12, 4, 15, 30, 27, 13, 26, 25, 11, 3, pense sortir bientôt. Loupchic.",
+      "runs": [
+        {
+          "run_id": "10582.R1",
+          "context_before": "Suis revenu voyage,",
+          "context_after": ". Espérais au retour, suivant lettre. Temps si, si long !",
+          "tokens": [15, 9, 17, 2, 22, 15, 8, 21]
+        },
+        {
+          "run_id": "10582.R2",
+          "context_before": "Temps si, si long !",
+          "context_after": ", pense sortir bientôt. Loupchic.",
+          "tokens": [
+            10, 24, 10, 26, 14, 8, 18, 25, 11, 27, 12, 3, 21,
+            26, 24, 22, 21, 15, 20, 15, 9, 13, 26, 14, 3, 12,
+            9, 5, 8, 9, 6, 23, 14, 12, 4, 15, 30, 27, 13,
+            26, 25, 11, 3
+          ]
+        }
+      ],
+      "token_count": 51
+    },
+    "cat10583": {
+      "date": "1906-02-10",
+      "ark": "bpt6k75260372",
+      "full_text_primary": "Ka. Merci. 22, 21, 29, 12, 4, 5 plus. Vrai bonheur 11, 14, 17, 20, 12, 14. Si cas nécessaire 23, 18, 20, 23, 21, 20, 12 mad. 21, 22, 12, 20, 23, 7, 3, 8, 3, 8, un dimanche. Ton 15, 7, 29, 11, 9, 13, 8, âne ! Trop joli rêve pour appar. 11, 27, 20 m, 21.",
+      "runs": [
+        {
+          "run_id": "10583.R1",
+          "context_before": "Ka. Merci.",
+          "context_after": "plus. Vrai bonheur",
+          "tokens": [22, 21, 29, 12, 4, 5]
+        },
+        {
+          "run_id": "10583.R2",
+          "context_before": "Vrai bonheur",
+          "context_after": ". Si cas nécessaire",
+          "tokens": [11, 14, 17, 20, 12, 14]
+        },
+        {
+          "run_id": "10583.R3",
+          "context_before": "Si cas nécessaire",
+          "context_after": "mad.",
+          "tokens": [23, 18, 20, 23, 21, 20, 12]
+        },
+        {
+          "run_id": "10583.R4",
+          "context_before": "mad.",
+          "context_after": ", un dimanche. Ton",
+          "tokens": [21, 22, 12, 20, 23, 7, 3, 8, 3, 8]
+        },
+        {
+          "run_id": "10583.R5",
+          "context_before": "Ton",
+          "context_after": ", âne ! Trop joli rêve pour appar.",
+          "tokens": [15, 7, 29, 11, 9, 13, 8]
+        },
+        {
+          "run_id": "10583.R6",
+          "context_before": "Trop joli rêve pour appar.",
+          "context_after": ".",
+          "tokens": [11, 27, 20, "m", 21]
+        }
+      ],
+      "numeric_token_count": 40,
+      "literal_clear_tokens": ["m"]
+    }
+  },
+  "gallica_ocr_errata": [
+    {
+      "catalogue_id": 10582,
+      "location": "p. 6, line 7, token 5 (Run 2 index 30)",
+      "pixel_box": [250, 1055, 261, 1063],
+      "gallica_ocr": "1,",
+      "bare_ink": "6,",
+      "confidence": "high",
+      "impact": "Eliminates index 1 completely from both notices; active symbol set shifts from 1..30 minus {16,28} to 26 active symbols minus {1,16,19,28} (or minus {1,16,28} if L5p1=19)."
+    },
+    {
+      "catalogue_id": 10582,
+      "location": "p. 6, line 7, token 1 (Run 2 index 26)",
+      "pixel_box": [208, 1055, 219, 1063],
+      "gallica_ocr": "9.",
+      "bare_ink": "9,",
+      "confidence": "high",
+      "impact": "Confirms Run 2 is a single continuous 43-token numeric block with no internal period."
+    },
+    {
+      "catalogue_id": 10583,
+      "location": "p. 6, line 4 start & line 5 start",
+      "pixel_box": [519, 864, 540, 879],
+      "gallica_ocr": "...7,3,8, undimanche.Ton15,7,29,11,9,13,8, &ne 3,8,1Tropjolirêve",
+      "bare_ink": "...7, 3, 8, / 3, 8, un dimanche. Ton 15, 7, 29, 11, 9, 13, 8, / âne ! Trop joli rêve",
+      "confidence": "high",
+      "impact": "Restores the repeated-bigram ending 3, 8, 3, 8, to Run 4 (10 tokens total) and confirms the clear word 'âne !' (2-stem 'n', not 'âme !')."
+    },
+    {
+      "catalogue_id": 10583,
+      "location": "p. 6, line 1 right edge",
+      "pixel_box": [644, 846, 675, 855],
+      "gallica_ocr": "Vraibonheur.",
+      "bare_ink": "Vrai bonheur",
+      "confidence": "high",
+      "impact": "No period after 'bonheur', linking Run 2 directly to the phrase 'Vrai bonheur 11, 14, 17, 20, 12, 14.'."
+    }
+  ],
+  "confirmed_bare_ink_landmarks": [
+    {
+      "catalogue_id": 10582,
+      "location": "p. 6, line 7, token 11",
+      "pixel_box": [322, 1055, 336, 1063],
+      "reading": "30,",
+      "note": "Rounded '3' matching unambiguous '3,' at L5p12 and L8p4 (unlike flat-base '20,' at L6p6); confirms key string length >= 30."
+    },
+    {
+      "catalogue_id": 10582,
+      "location": "p. 6, line 8 right",
+      "pixel_box": [320, 1060, 360, 1070],
+      "reading": "Loupchic.",
+      "note": "Clear signature preceding the horizontal rule above PEINE."
+    },
+    {
+      "catalogue_id": 10583,
+      "location": "p. 6, line 3 middle",
+      "pixel_box": [573, 858, 593, 867],
+      "reading": "mad.",
+      "note": "Clear abbreviation between Run 3 and Run 4."
+    },
+    {
+      "catalogue_id": 10583,
+      "location": "p. 6, line 5 right",
+      "pixel_box": [620, 870, 674, 879],
+      "reading": "11, 27, 20 m, 21.",
+      "note": "Unmistakable 3-stem lowercase 'm,' with no comma after 20 and a comma after m; strong indicator that 'm' is absent from the key string."
+    }
+  ],
+  "residual_ink_ambiguities": [
+    {
+      "catalogue_id": 10582,
+      "location": "p. 6, line 5, token 1 (Run 2 index 0)",
+      "pixel_box": [208, 1042, 222, 1051],
+      "primary_bare_ink": 10,
+      "ocr_or_alt": [19],
+      "note": "Second digit forms a symmetric closed oval matching '10,' two tokens later at (232, 1042); OCR read '19,'. Both 10 and 19 were tested in all cryptanalytic runs."
+    },
+    {
+      "catalogue_id": 10582,
+      "location": "p. 6, line 6, token 12 (Run 2 index 24)",
+      "pixel_box": [340, 1049, 351, 1057],
+      "primary_bare_ink": 3,
+      "ocr_or_alt": [2, 9],
+      "note": "Weak lower-left ink at 1024px raster resolution; OCR read '3,', visually compatible with 3, 2, or 9. Tested in solver variants."
+    },
+    {
+      "catalogue_id": 10582,
+      "location": "p. 6, line 6, token 9 (Run 2 index 21)",
+      "pixel_box": [304, 1049, 318, 1057],
+      "primary_bare_ink": 13,
+      "ocr_or_alt": [11],
+      "note": "Narrow curved second digit matching '13,' (minor visual resemblance to '11,')."
+    },
+    {
+      "catalogue_id": 10583,
+      "location": "p. 6, line 1, token 1 (Run 1 index 0)",
+      "pixel_box": [553, 846, 566, 855],
+      "primary_bare_ink": 22,
+      "ocr_or_alt": [23, 28],
+      "note": "Second digit blurred on right edge; OCR read '22,', visually compatible with 22, 23, or 28. Tested in solver variants."
+    }
+  ],
+  "structural_metrics": {
+    "total_numeric_tokens": 91,
+    "cat10582_tokens": 51,
+    "cat10583_numeric_tokens": 40,
+    "cat10583_literal_tokens": 1,
+    "max_index": 30,
+    "active_distinct_symbols_primary": 26,
+    "attested_ge_2x_primary": 23,
+    "singletons_primary": 3,
+    "missing_indices_primary": [1, 16, 19, 28],
+    "shared_indices_both_notices": [3, 4, 5, 8, 9, 11, 12, 13, 14, 15, 17, 18, 20, 21, 22, 23, 27],
+    "only_10582_indices": [2, 6, 10, 24, 25, 26, 30],
+    "only_10583_indices": [7, 29],
+    "ioc_10582": 0.0345,
+    "ioc_10583": 0.0462,
+    "ioc_combined": 0.0391,
+    "entropy_combined_bits": 4.488,
+    "lag1_adjacent_repeats": 0,
+    "lag1_adjacent_pairs": 82,
+    "lag1_note": "Split 10583.R6 at literal 'm' so (20, 21) across 'm' is not counted as adjacent.",
+    "cross_notice_pearson_r": 0.2166,
+    "cross_notice_pearson_p_10k": 0.1214,
+    "cross_notice_homogeneity_chi2": 25.73,
+    "cross_notice_homogeneity_p_20k": 0.4446
+  },
+  "cryptanalysis_summary": {
+    "non_homophonic_shifts_mod26": {
+      "tested": 52,
+      "directions": ["forward (26)", "reverse (26)"],
+      "best_4gram_log10": -6.797,
+      "french_baseline_4gram_log10": -3.943,
+      "result": "eliminated"
+    },
+    "paris_street_tail_alignments": {
+      "unique_streets_tested": 12289,
+      "alignments_evaluated": 25510,
+      "result": "no coherent street-anchored plaintext lock"
+    },
+    "synthetic_ground_truth_calibration": {
+      "solver": "C++20/OpenMP multi-start SA (single, swap, whole-letter-class moves) with 3.25M-char pure French 4-gram LM + 307,712-word Viterbi trie + unigram chi2 regularization",
+      "single_key_91tok_clean_accuracy_range": "91.21% - 98.90% (scores -929.60 to -950.87)",
+      "single_key_91tok_telegraphic_plus_2slips_accuracy": "94.51% (score -971.28)",
+      "two_different_keys_91tok_control_score": -1063.64
+    },
+    "real_ciphertext_sa_results": {
+      "scale_w_vit_1_5_no_f3": {
+        "objective": "f4 + 1.5*viterbi - 2.0*chi2 (+ lam_key * key_score)",
+        "real_combined_best_score_lam0": -1035.15,
+        "real_combined_joint_key_best_score_lam05": -1191.03,
+        "single_key_synthetic_range": "-929.60 to -971.28",
+        "two_key_synthetic_control": -1063.64,
+        "delta_shift_sweep_minus6_to_plus6_best": -998.21,
+        "delta_shift_best_delta": -6,
+        "delta_shift_note": "At delta=-6, shifting #10583 reduces index overlap and adds +4 free parameters (act=30 vs. 26 at delta=0, which scored -1046.49); decoded output remains pseudo-French gibberish."
+      },
+      "scale_w_vit_0_5_plus_0_15_f3": {
+        "objective": "f4 + 0.15*f3 + 0.5*viterbi - 2.0*chi2",
+        "real_combined_forward_score": -856.18,
+        "shuffled_ciphertext_null_mean": -889.68,
+        "shuffled_ciphertext_null_sd": 16.30,
+        "real_combined_vs_shuffled_null_z": 2.05,
+        "real_reversed_plaintext_score": -856.51,
+        "reversed_minus_forward": -0.33
+      },
+      "scale_w_vit_1_0_plus_0_15_f3_single_notice": {
+        "objective": "f4 + 0.15*f3 + 1.0*viterbi - 2.0*chi2",
+        "isolated_10582_51tok_vs_shuffled_null_z": 1.31,
+        "isolated_10583_41tok_vs_shuffled_null_z": -0.67
+      },
+      "cross_notice_oos_w_vit_1_5": {
+        "cross_notice_oos_10582_to_10583_z": 1.93,
+        "cross_notice_oos_10582_to_10583_p": 0.03,
+        "cross_notice_oos_10583_to_10582_z": 1.17,
+        "cross_notice_oos_10583_to_10582_p": 0.12
+      },
+      "coherent_french_plaintext_found": false,
+      "coherent_french_key_found": false
+    }
+  }
+}
