@@ -1,0 +1,6 @@
+Quick visual follow-up on the three 1921 siblings flagged above (`07218.143`, `07218.138`, and `07218.139`, inspected directly in a browser on Casa Comum):
+
+- **No additional 1921 cipher passages:** All 6 pages (`07218.143` pp. 1–2, `07218.138` pp. 1–2, `07218.139` pp. 1–2) are pure clear-text handwritten Portuguese, with no embedded cipher groups.
+- **Primary-ink confirmation of *Paiva Raposo* in `07218.143` (p. 1, dated `Paris, 5 de Novembro 1921`, *Banco Nacional Ultramarino, 8, Rue du Helder* letterhead):** Afonso Costa writes explicitly—going beyond the catalogue summary's bare *"Raposo"*—*"Dize ao Fernando que tomei boa nota do que me transmitiste àcêrca do Cliente de Londres. Desejava em todo o caso saber se o Alvaro chegou a conferenciar com o Raposo antes do regresso do Fernando a Lisboa [...] desejava ainda ser informado do Ministerio a que ficarão pertencendo esses serviços do abastecimento do assucar, se se passa para a liberdade do comercio, etc. [...] **Que o Fernando fale, pois, com o P. Raposo para saber o estado actual da questão e se e quando será preciso intervir.**"* (The right-hand side of p. 1 also explicitly links *Vilhena* and *Dr. F. de Castro*, *"seu genro"*.)
+
+*(Visual verification prepared with Google Gemini (via Google Antigravity); MIT licence.)*
