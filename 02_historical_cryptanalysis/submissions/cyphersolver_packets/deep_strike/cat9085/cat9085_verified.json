@@ -1,0 +1,1396 @@
+{
+  "attribution": "Google Gemini (via Google Antigravity)",
+  "catalogue_id": 9085,
+  "verdict": "DECODED_FIRST_BREAK",
+  "classification_note": "Classified strictly as decoded (not a 100% noise-free reading) due to the intercept operator's explicit 5-group radio fadeout (2372. ... across missing counter 00025, which falls entirely inside column 2), 2 opaque/overwritten ink spots (L11g9 6755? and L19g6 31?19), and 12 crisp bare-ink telegraph/encipherer slips (all kept raw and logged separately).",
+  "first_break": true,
+  "prior_art_status": {
+    "cyphersolver_live_check": "OPEN (catalogue.json id=9085, counted=true, verdict='open'; 0 hits in SOLVED_CATALOGUE.md, 0 targets/, 0 solution issues/PRs; skipped by closed PR #3097)",
+    "oranchak_2026_12_21": "NOT READ ([no] not read, lm=-2.8622 under single-edit D83, empty note/reading/translation); prior-art credit given for pool 045 identification on sibling wires #9084 (wire 300) and #9155 (wire 559) and initial OCR draft",
+    "swet1921_frozen_assets": "Reuses pre-existing frozen targets/swet1921/key.tsv (SHA-256 7d0a1868...) and frozen targets/swet1921/pool.tsv Order 045 (width 26, source P6334, indicator family 045/046, also used on merged wire 546) with ZERO fitted key parameters",
+    "published_editions": "Absent from Documents of Soviet Foreign Policy IV (docs. 60-66) and Soviet-German Relations II (docs. 185-186)"
+  },
+  "document": {
+    "title": "Soviet diplomatic cipher radiogram 301, Viktor Kopp to Georgy Chicherin, 27 April 1921",
+    "date": "27 April 1921",
+    "route": "Berlin -> Moscow (relay 406)",
+    "wire_number": "301",
+    "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.660/4, PDF pp. 57-58 (fols. VII. 476 - VIII. 477, blue pencil 3264)",
+    "station": "Stała Stacja Radiotelegraficzna Toruń",
+    "header_verbatim": "nr 406 berlin 28 - tschitscherin moskau - funkspruch nr 301 vom 27 april 1921 swet.",
+    "signature_verbatim": "- kopp ar -",
+    "second_witness_search": "None found in catalogue.json (8,122 entries) or surrounding pages I.301.8.660/4 pp. 55-60",
+    "native_scans": [
+      {
+        "page": 57,
+        "pdf_obj": 114,
+        "dimensions": "2573x4084",
+        "bytes": 946669,
+        "sha256": "85bbe4345dbe741b3b09b822fb1bd3f7294de253322870170c2e5ddf45396d64"
+      },
+      {
+        "page": 58,
+        "pdf_obj": 116,
+        "dimensions": "2572x4081",
+        "bytes": 905504,
+        "sha256": "31d76ff71d951d892597070d8d161829557a4ff2d3fbab5d45be74741711b671"
+      }
+    ]
+  },
+  "cipher_system": {
+    "family": "SWET 1921 Russian (dinome substitution + columnar transposition)",
+    "frozen_key_tsv_sha256": "7d0a1868a08539f8b746fefc1df974ae98434e368f90f1a91cf604d671d90423",
+    "exported_active_key_tsv_sha256": "00d038f49a56e4bb14a9beba0ebe918991a5f081b2fdd5e61bdf32077b4f5311",
+    "order_code": "045",
+    "indicator_family": "045/046",
+    "order_source": "targets/swet1921/pool.tsv (P6334)",
+    "width": 26,
+    "order": [
+      18,
+      25,
+      3,
+      2,
+      15,
+      12,
+      19,
+      24,
+      8,
+      6,
+      9,
+      14,
+      16,
+      21,
+      23,
+      5,
+      13,
+      20,
+      1,
+      17,
+      22,
+      0,
+      10,
+      11,
+      7,
+      4
+    ],
+    "fitted_parameters": 0,
+    "bank_sweep_rank": "1 / 260 merged+bank orders (+1.007489 vs #2 -1.428131)",
+    "two_opt_improving_swaps": "0 / 325"
+  },
+  "framing": {
+    "opener": "80426",
+    "raw_tokens": 165,
+    "counters_observed": [
+      "00050",
+      "00075",
+      "00100",
+      "00125",
+      "00150"
+    ],
+    "missing_counter": "00025 (lost inside p57 L03 dotted reception gap '2372. .....')",
+    "gap_token_raw_idx": 22,
+    "gap_expansion_groups": 5,
+    "gap_effect": "Restores 49 body groups before counter 00050 (24 before missing 00025 + 25 before 00050); all 26 lost digits fall strictly inside column 2 (stream[91:122])",
+    "spurious_group_raw_idx": 82,
+    "spurious_group_loc": "p58 L10g5",
+    "spurious_group_value": "35067",
+    "spurious_group_effect": "Block 00075->00100 contains 26 groups instead of 25; dropping L10g5=35067 (scribal blend of L10g4=30367 and L10g6=35853) uniquely locks all 30 rows of column 21 and restores exact 162 body groups",
+    "fill": 2,
+    "fill_group": "97800 (trailing '00')",
+    "body_groups_aligned": 162,
+    "stream_length": 788,
+    "known_digits": 760,
+    "masked_digits": 28,
+    "early_indicator_raw": "3744611458",
+    "early_indicator_decoded": "046/788",
+    "late_indicator_raw": "6899885736",
+    "late_indicator_decoded": "788/046",
+    "indicator_agreement": true,
+    "forward_reencryption_parity": "100% deterministic (reenc == unpacked 788-digit stream)"
+  },
+  "scan_corrections_vs_prior_drafts": [
+    {
+      "loc": "p57 L02g3",
+      "prior": "6?691 (Oranchak draft)",
+      "bare_ink": "68691",
+      "evidence": "3x native crop shows an unblotted, crisp figure-8 identical to 8 in flanking 45836 and 52918",
+      "decode_effect": "R11d12 4? -> 48 (на): нежелая?ча?ем -> нежелаянача?ем"
+    },
+    {
+      "loc": "p57 L07g6",
+      "prior": "48343 (Oranchak draft)",
+      "bare_ink": "40343",
+      "evidence": "3x native crop shows a clean open oval 0 identical to 0 in flanking 50953 and 99040",
+      "decode_effect": "R24d03 82 (я) -> 02 (ны): самостово?льями -> самостово?льным и"
+    },
+    {
+      "loc": "p58 L17g7",
+      "prior": "10387 (Oranchak draft)",
+      "bare_ink": "10381",
+      "evidence": "3x native crop shows an uncrossed baseline 1 (identical to initial 1 in 10381), whereas every 7 on this page (flanking 79438, 47303) has a bold crossbar and long descender",
+      "decode_effect": "R13d05 07 (л) -> 01 (и): ?кцил -> ?кции"
+    },
+    {
+      "loc": "p58 L20g3",
+      "prior": "97500 (catalogue.json & Oranchak draft)",
+      "bare_ink": "97800",
+      "evidence": "3x native crop shows an unmistakable figure-8 with no horizontal top bar (compare barred 5 in adjacent 85736 and figure-8 in 68998)",
+      "decode_effect": "R30d02 50 (ре) -> 80 (ки): раеласреи -> раеласкии (Раевский, corroborated by Kopp wire 316 / Cat #9200)"
+    }
+  ],
+  "raw_lines": [
+    {
+      "page": "p57",
+      "line": "L01",
+      "groups": [
+        "80426",
+        "27364",
+        "10797",
+        "63483",
+        "96416",
+        "38679",
+        "46101",
+        "94141",
+        "81431"
+      ]
+    },
+    {
+      "page": "p57",
+      "line": "L02",
+      "groups": [
+        "11532",
+        "45836",
+        "68691",
+        "16643",
+        "56464",
+        "79010",
+        "82510",
+        "44270",
+        "52918"
+      ]
+    },
+    {
+      "page": "p57",
+      "line": "L03",
+      "groups": [
+        "16527",
+        "06236",
+        "34473",
+        "2372.",
+        ".....",
+        "41362",
+        "21037",
+        "59092",
+        "54740",
+        "92623"
+      ]
+    },
+    {
+      "page": "p57",
+      "line": "L04",
+      "groups": [
+        "97603",
+        "09121",
+        "60813",
+        "38732",
+        "28417",
+        "31406",
+        "16039",
+        "10340",
+        "72102"
+      ]
+    },
+    {
+      "page": "p57",
+      "line": "L05",
+      "groups": [
+        "46276",
+        "51762",
+        "21441",
+        "96870",
+        "22200",
+        "19763",
+        "00543",
+        "50005",
+        "30230"
+      ]
+    },
+    {
+      "page": "p57",
+      "line": "L06",
+      "groups": [
+        "00050",
+        "42733",
+        "04243",
+        "39482",
+        "05129",
+        "08731",
+        "21071",
+        "62449"
+      ]
+    },
+    {
+      "page": "p57",
+      "line": "L07",
+      "groups": [
+        "67240",
+        "74832",
+        "34152",
+        "24541",
+        "50953",
+        "40343",
+        "99040",
+        "36254"
+      ]
+    },
+    {
+      "page": "p57",
+      "line": "L08",
+      "groups": [
+        "28552",
+        "31736",
+        "52074",
+        "95476",
+        "69706",
+        "91063",
+        "85341",
+        "21986"
+      ]
+    },
+    {
+      "page": "p57",
+      "line": "L09",
+      "groups": [
+        "41238",
+        "95315",
+        "00075",
+        "05402",
+        "06735",
+        "32403",
+        "31454",
+        "03224"
+      ]
+    },
+    {
+      "page": "p58",
+      "line": "L10",
+      "groups": [
+        "06882",
+        "00910",
+        "85647",
+        "30367",
+        "35067",
+        "35853",
+        "63267",
+        "87370"
+      ]
+    },
+    {
+      "page": "p58",
+      "line": "L11",
+      "groups": [
+        "05028",
+        "30069",
+        "67432",
+        "29144",
+        "36022",
+        "45213",
+        "86610",
+        "77877",
+        "6755?"
+      ]
+    },
+    {
+      "page": "p58",
+      "line": "L12",
+      "groups": [
+        "09931",
+        "56415",
+        "31240",
+        "77204",
+        "00100",
+        "41038",
+        "28634",
+        "89227",
+        "24826"
+      ]
+    },
+    {
+      "page": "p58",
+      "line": "L13",
+      "groups": [
+        "82121",
+        "44511",
+        "41231",
+        "49429",
+        "12244",
+        "29900",
+        "27529",
+        "69898",
+        "10566"
+      ]
+    },
+    {
+      "page": "p58",
+      "line": "L14",
+      "groups": [
+        "32282",
+        "44131",
+        "02411",
+        "55321",
+        "45147",
+        "15103",
+        "50386",
+        "85625",
+        "56838"
+      ]
+    },
+    {
+      "page": "p58",
+      "line": "L15",
+      "groups": [
+        "39395",
+        "25187",
+        "70044",
+        "00125",
+        "14184",
+        "08142",
+        "94014",
+        "71180",
+        "72441"
+      ]
+    },
+    {
+      "page": "p58",
+      "line": "L16",
+      "groups": [
+        "91249",
+        "10217",
+        "76409",
+        "09761",
+        "15592",
+        "41304",
+        "10905",
+        "99199"
+      ]
+    },
+    {
+      "page": "p58",
+      "line": "L17",
+      "groups": [
+        "45930",
+        "37959",
+        "58442",
+        "01304",
+        "03775",
+        "79438",
+        "10381",
+        "47303"
+      ]
+    },
+    {
+      "page": "p58",
+      "line": "L18",
+      "groups": [
+        "92003",
+        "15910",
+        "33772",
+        "07340",
+        "00150",
+        "86541",
+        "70865",
+        "11083"
+      ]
+    },
+    {
+      "page": "p58",
+      "line": "L19",
+      "groups": [
+        "25652",
+        "61997",
+        "90443",
+        "11534",
+        "62995",
+        "31?19",
+        "07233"
+      ]
+    },
+    {
+      "page": "p58",
+      "line": "L20",
+      "groups": [
+        "68998",
+        "85736",
+        "97800"
+      ]
+    }
+  ],
+  "raw_decode_bare_ink": "кароднмртринульнуль.ветомотношенииминоделполучилоизриг?толькоголословноеуве?ниечторижскоепра?всегдабылонеитральр?впо\"тспоре.ввилево?комвопросепольпранес?лаетникакогоболеесерь?знагошагадоокончатель?горазрешенияверсиле??говопросанежелаянача?емпротивоковенскои?кциивозстановитьп?тивсебялигунации?преждевсегоанглии.?днакопслеокончатель?горазрешенияверсиле?коговопросапольпрабу?тиметьсвободныеру??дляокончательного?зрешениявилеосского?просаемуприьтсяп?ибетанутьксамостово?льнымимужественнымша?мневзираянатобудет?етоодобреновлондоне?женевеилириме.наети?точкезрениястоичабельведеривитос.раеласкии",
+  "cleaned_russian": "[П]род[.] нмр три нуль нуль. В этом отношении Минодел получило из Риг[и] только голословное уве[ре]ние, что рижское пра[вительство] всегда было нейтраль[ным] в по[лли]тспоре. В виле[нс]ком вопросе польпра не с[де]лает никакого более серь[е]знаго шага до окончатель[но]го разрешения вер[хне]силе[зско]го вопроса, не желая нача[ти]ем противоковенской [а]кции возстановить п[ро]тив себя Лигу Наций [и] прежде всего Англии. [О]днако п[о]сле окончатель[но]го разрешения вер[хне]силе[зс]кого вопроса польпра бу[де]т иметь свободные ру[ки] [?] для окончательного [ра]зрешения виле[н]ского [во]проса; ему при[де]тся п[р]ибе[г]нуть к самосто[яте]льным и мужественным ша[га]м, невзирая на то, будет [ли] это одобрено в Лондоне[,] Женеве или Риме. На эт[ой] [же] точке зрения стои[т] Бельведер и Витос. Рае[в]ский.",
+  "english_translation": "Continuation of No. 300. In this respect the [Polish] Foreign Ministry received from Riga only an unsubstantiated assurance that the Riga government has always been neutral in the Polish-Lithuanian dispute. In the Vilna question the Polish government will not take any more serious step before the final settlement of the Upper Silesian question, not wishing by initiating an anti-Kovno action to turn the League of Nations and above all England against itself. However, after the final settlement of the Upper Silesian question the Polish government will have a free hand [?] for the final settlement of the Vilna question; it will have to resort to independent and courageous steps, regardless of whether this is approved in London, Geneva, or Rome. Belweder [Piłsudski] and Witos stand on this [same] point of view. Raevsky.",
+  "word_counts_bare_ink": {
+    "total_words": 98,
+    "exact_verbatim": 65,
+    "exact_verbatim_pct": 66.3,
+    "intact_column_words": 72,
+    "intact_column_exact_pct": 90.3,
+    "gap_only_words": 21,
+    "slip_only_words": 7,
+    "slip_and_gap_words": 5,
+    "words": [
+      {
+        "raw": "карод",
+        "expected": "прод.",
+        "status": "SLIP"
+      },
+      {
+        "raw": "нмр",
+        "expected": "нмр",
+        "status": "EXACT"
+      },
+      {
+        "raw": "три",
+        "expected": "три",
+        "status": "EXACT"
+      },
+      {
+        "raw": "нуль",
+        "expected": "нуль",
+        "status": "EXACT"
+      },
+      {
+        "raw": "нуль.",
+        "expected": "нуль.",
+        "status": "EXACT"
+      },
+      {
+        "raw": "в",
+        "expected": "в",
+        "status": "EXACT"
+      },
+      {
+        "raw": "етом",
+        "expected": "этом",
+        "status": "EXACT"
+      },
+      {
+        "raw": "отношении",
+        "expected": "отношении",
+        "status": "EXACT"
+      },
+      {
+        "raw": "минодел",
+        "expected": "минодел",
+        "status": "EXACT"
+      },
+      {
+        "raw": "получило",
+        "expected": "получило",
+        "status": "EXACT"
+      },
+      {
+        "raw": "из",
+        "expected": "из",
+        "status": "EXACT"
+      },
+      {
+        "raw": "риг?",
+        "expected": "риги",
+        "status": "GAP"
+      },
+      {
+        "raw": "только",
+        "expected": "только",
+        "status": "EXACT"
+      },
+      {
+        "raw": "голословное",
+        "expected": "голословное",
+        "status": "EXACT"
+      },
+      {
+        "raw": "уве?ние",
+        "expected": "уверение",
+        "status": "GAP"
+      },
+      {
+        "raw": "что",
+        "expected": "что",
+        "status": "EXACT"
+      },
+      {
+        "raw": "рижское",
+        "expected": "рижское",
+        "status": "EXACT"
+      },
+      {
+        "raw": "пра?",
+        "expected": "прав[ительство]",
+        "status": "GAP"
+      },
+      {
+        "raw": "всегда",
+        "expected": "всегда",
+        "status": "EXACT"
+      },
+      {
+        "raw": "было",
+        "expected": "было",
+        "status": "EXACT"
+      },
+      {
+        "raw": "неитральр?",
+        "expected": "нейтральным",
+        "status": "SLIP+GAP"
+      },
+      {
+        "raw": "в",
+        "expected": "в",
+        "status": "EXACT"
+      },
+      {
+        "raw": "по\"тспоре.",
+        "expected": "поллитспоре.",
+        "status": "SLIP"
+      },
+      {
+        "raw": "в",
+        "expected": "в",
+        "status": "EXACT"
+      },
+      {
+        "raw": "вилево?ком",
+        "expected": "виленском",
+        "status": "SLIP+GAP"
+      },
+      {
+        "raw": "вопросе",
+        "expected": "вопросе",
+        "status": "EXACT"
+      },
+      {
+        "raw": "польпра",
+        "expected": "польпра",
+        "status": "EXACT"
+      },
+      {
+        "raw": "не",
+        "expected": "не",
+        "status": "EXACT"
+      },
+      {
+        "raw": "с?лает",
+        "expected": "сделает",
+        "status": "GAP"
+      },
+      {
+        "raw": "никакого",
+        "expected": "никакого",
+        "status": "EXACT"
+      },
+      {
+        "raw": "более",
+        "expected": "более",
+        "status": "EXACT"
+      },
+      {
+        "raw": "серь?знаго",
+        "expected": "серьезного",
+        "status": "GAP"
+      },
+      {
+        "raw": "шага",
+        "expected": "шага",
+        "status": "EXACT"
+      },
+      {
+        "raw": "до",
+        "expected": "до",
+        "status": "EXACT"
+      },
+      {
+        "raw": "окончатель?го",
+        "expected": "окончательного",
+        "status": "GAP"
+      },
+      {
+        "raw": "разрешения",
+        "expected": "разрешения",
+        "status": "EXACT"
+      },
+      {
+        "raw": "версиле??го",
+        "expected": "верхнесилезского",
+        "status": "GAP"
+      },
+      {
+        "raw": "вопроса",
+        "expected": "вопроса",
+        "status": "EXACT"
+      },
+      {
+        "raw": "не",
+        "expected": "не",
+        "status": "EXACT"
+      },
+      {
+        "raw": "желая",
+        "expected": "желая",
+        "status": "EXACT"
+      },
+      {
+        "raw": "нача?ем",
+        "expected": "начатием",
+        "status": "GAP"
+      },
+      {
+        "raw": "противоковенскои",
+        "expected": "противоковенской",
+        "status": "EXACT"
+      },
+      {
+        "raw": "?кции",
+        "expected": "акции",
+        "status": "GAP"
+      },
+      {
+        "raw": "возстановить",
+        "expected": "восстановить",
+        "status": "EXACT"
+      },
+      {
+        "raw": "п?тив",
+        "expected": "против",
+        "status": "GAP"
+      },
+      {
+        "raw": "себя",
+        "expected": "себя",
+        "status": "EXACT"
+      },
+      {
+        "raw": "лигу",
+        "expected": "лигу",
+        "status": "EXACT"
+      },
+      {
+        "raw": "нации",
+        "expected": "наций",
+        "status": "EXACT"
+      },
+      {
+        "raw": "?",
+        "expected": "и",
+        "status": "GAP"
+      },
+      {
+        "raw": "прежде",
+        "expected": "прежде",
+        "status": "EXACT"
+      },
+      {
+        "raw": "всего",
+        "expected": "всего",
+        "status": "EXACT"
+      },
+      {
+        "raw": "англии.",
+        "expected": "англии.",
+        "status": "EXACT"
+      },
+      {
+        "raw": "?днако",
+        "expected": "однако",
+        "status": "GAP"
+      },
+      {
+        "raw": "псле",
+        "expected": "после",
+        "status": "SLIP"
+      },
+      {
+        "raw": "окончатель?го",
+        "expected": "окончательного",
+        "status": "GAP"
+      },
+      {
+        "raw": "разрешения",
+        "expected": "разрешения",
+        "status": "EXACT"
+      },
+      {
+        "raw": "версиле?кого",
+        "expected": "верхнесилезского",
+        "status": "GAP"
+      },
+      {
+        "raw": "вопроса",
+        "expected": "вопроса",
+        "status": "EXACT"
+      },
+      {
+        "raw": "польпра",
+        "expected": "польпра",
+        "status": "EXACT"
+      },
+      {
+        "raw": "бу?т",
+        "expected": "будет",
+        "status": "GAP"
+      },
+      {
+        "raw": "иметь",
+        "expected": "иметь",
+        "status": "EXACT"
+      },
+      {
+        "raw": "свободные",
+        "expected": "свободные",
+        "status": "EXACT"
+      },
+      {
+        "raw": "ру??",
+        "expected": "руки [и?]",
+        "status": "GAP"
+      },
+      {
+        "raw": "для",
+        "expected": "для",
+        "status": "EXACT"
+      },
+      {
+        "raw": "окончательного",
+        "expected": "окончательного",
+        "status": "EXACT"
+      },
+      {
+        "raw": "?зрешения",
+        "expected": "разрешения",
+        "status": "GAP"
+      },
+      {
+        "raw": "вилеосского",
+        "expected": "виленского",
+        "status": "SLIP"
+      },
+      {
+        "raw": "?проса",
+        "expected": "вопроса",
+        "status": "GAP"
+      },
+      {
+        "raw": "ему",
+        "expected": "ему",
+        "status": "EXACT"
+      },
+      {
+        "raw": "приьтся",
+        "expected": "придется",
+        "status": "SLIP"
+      },
+      {
+        "raw": "п?ибетануть",
+        "expected": "прибегнуть",
+        "status": "SLIP+GAP"
+      },
+      {
+        "raw": "к",
+        "expected": "к",
+        "status": "EXACT"
+      },
+      {
+        "raw": "самостово?льным",
+        "expected": "самостоятельным",
+        "status": "SLIP+GAP"
+      },
+      {
+        "raw": "и",
+        "expected": "и",
+        "status": "EXACT"
+      },
+      {
+        "raw": "мужественным",
+        "expected": "мужественным",
+        "status": "EXACT"
+      },
+      {
+        "raw": "ша?м",
+        "expected": "шагам",
+        "status": "GAP"
+      },
+      {
+        "raw": "невзирая",
+        "expected": "невзирая",
+        "status": "EXACT"
+      },
+      {
+        "raw": "на",
+        "expected": "на",
+        "status": "EXACT"
+      },
+      {
+        "raw": "то",
+        "expected": "то",
+        "status": "EXACT"
+      },
+      {
+        "raw": "будет",
+        "expected": "будет",
+        "status": "EXACT"
+      },
+      {
+        "raw": "?",
+        "expected": "ли",
+        "status": "GAP"
+      },
+      {
+        "raw": "ето",
+        "expected": "это",
+        "status": "EXACT"
+      },
+      {
+        "raw": "одобрено",
+        "expected": "одобрено",
+        "status": "EXACT"
+      },
+      {
+        "raw": "в",
+        "expected": "в",
+        "status": "EXACT"
+      },
+      {
+        "raw": "лондоне",
+        "expected": "лондоне",
+        "status": "EXACT"
+      },
+      {
+        "raw": "?",
+        "expected": "зпт",
+        "status": "GAP"
+      },
+      {
+        "raw": "женеве",
+        "expected": "женеве",
+        "status": "EXACT"
+      },
+      {
+        "raw": "или",
+        "expected": "или",
+        "status": "EXACT"
+      },
+      {
+        "raw": "риме.",
+        "expected": "риме.",
+        "status": "EXACT"
+      },
+      {
+        "raw": "на",
+        "expected": "на",
+        "status": "EXACT"
+      },
+      {
+        "raw": "ети?",
+        "expected": "этой же",
+        "status": "SLIP+GAP"
+      },
+      {
+        "raw": "точке",
+        "expected": "точке",
+        "status": "EXACT"
+      },
+      {
+        "raw": "зрения",
+        "expected": "зрения",
+        "status": "EXACT"
+      },
+      {
+        "raw": "стоича",
+        "expected": "стоит",
+        "status": "SLIP"
+      },
+      {
+        "raw": "бельведер",
+        "expected": "бельведер",
+        "status": "EXACT"
+      },
+      {
+        "raw": "и",
+        "expected": "и",
+        "status": "EXACT"
+      },
+      {
+        "raw": "витос.",
+        "expected": "витос.",
+        "status": "EXACT"
+      },
+      {
+        "raw": "раеласкии",
+        "expected": "раевский",
+        "status": "SLIP"
+      }
+    ]
+  },
+  "clerk_and_wire_slips_errata": [
+    {
+      "row": "R00",
+      "dinome": 0,
+      "raw_pair": "98",
+      "raw_text": "ка",
+      "expected_pair": "93",
+      "expected_text": "п",
+      "reading_fix": "карод -> прод.",
+      "source": "p58 L13g8d5 (69898)",
+      "nature": "crisp bare-ink 1-digit wire/clerk slip (8 for 3)"
+    },
+    {
+      "row": "R06",
+      "dinome": 0,
+      "raw_pair": "03",
+      "raw_text": "р",
+      "expected_pair": "02",
+      "expected_text": "ны",
+      "reading_fix": "неитральр? -> нейтральным",
+      "source": "p58 L14g1d1 (32282)",
+      "nature": "crisp bare-ink adjacent transposition 32<->23 with R07 (L14g1d1-d2)"
+    },
+    {
+      "row": "R06",
+      "dinome": 4,
+      "raw_pair": "84",
+      "raw_text": "\"",
+      "expected_pair": "94",
+      "expected_text": "ли",
+      "reading_fix": "впо\"тспоре -> в по[лли]тспоре",
+      "source": "p57 L06g4d4 (39482)",
+      "nature": "crisp bare-ink 1-digit wire/clerk slip (8 for 9; or omitted л + ли)"
+    },
+    {
+      "row": "R07",
+      "dinome": 0,
+      "raw_pair": "22",
+      "raw_text": "во",
+      "expected_pair": "23",
+      "expected_text": "н",
+      "reading_fix": "вилево?ком -> виленском",
+      "source": "p58 L14g1d2 (32282)",
+      "nature": "crisp bare-ink adjacent transposition 32<->23 with R06 (L14g1d1-d2)"
+    },
+    {
+      "row": "R16",
+      "dinome": 5,
+      "raw_pair": "93/12/64",
+      "raw_text": "псле",
+      "expected_pair": "93/46/12/64",
+      "expected_text": "после",
+      "reading_fix": "псле -> после",
+      "source": "p58 L17g2d3..L17g8d3",
+      "nature": "encipherer omitted vowel о in telegraphic spelling псле"
+    },
+    {
+      "row": "R21",
+      "dinome": 10,
+      "raw_pair": "27",
+      "raw_text": "ос",
+      "expected_pair": "23",
+      "expected_text": "н",
+      "reading_fix": "вилеосского -> виленского",
+      "source": "p58 L10g7d5 (63267)",
+      "nature": "crisp bare-ink crossed 7 for 3 (1-digit wire/clerk slip)"
+    },
+    {
+      "row": "R22",
+      "dinome": 10,
+      "raw_pair": "78",
+      "raw_text": "ь",
+      "expected_pair": "77",
+      "expected_text": "де",
+      "reading_fix": "приьтся -> придется",
+      "source": "p58 L10g8d1 (87370)",
+      "nature": "crisp bare-ink 8 for 7 (1-digit wire/clerk slip)"
+    },
+    {
+      "row": "R23",
+      "dinome": 4,
+      "raw_pair": "65",
+      "raw_text": "та",
+      "expected_pair": "45",
+      "expected_text": "г",
+      "reading_fix": "п?ибетануть -> прибегнуть",
+      "source": "p57 L06g8d1 (62449)",
+      "nature": "crisp bare-ink 6 for 4 (1-digit wire/clerk slip)"
+    },
+    {
+      "row": "R24",
+      "dinome": 0,
+      "raw_pair": "22",
+      "raw_text": "во",
+      "expected_pair": "82",
+      "expected_text": "я",
+      "reading_fix": "самостово?льным -> самостоятельным",
+      "source": "p58 L16g5d5 (15592)",
+      "nature": "crisp bare-ink 2 for 8 (1-digit wire/clerk slip)"
+    },
+    {
+      "row": "R28",
+      "dinome": 0,
+      "raw_pair": "01",
+      "raw_text": "и",
+      "expected_pair": "46/01",
+      "expected_text": "ой",
+      "reading_fix": "наети? -> на этой [же]",
+      "source": "p58 L16g6d4 (41304) + L14g5d3 (45147)",
+      "nature": "telegraphic omission of о (or етой -> ети) before R28d01 ?7 (37=же)"
+    },
+    {
+      "row": "R29",
+      "dinome": 0,
+      "raw_pair": "44",
+      "raw_text": "ча",
+      "expected_pair": "14",
+      "expected_text": "т",
+      "reading_fix": "стоича -> стоит",
+      "source": "p58 L16g6d5 (41304)",
+      "nature": "crisp bare-ink adjacent transposition 41<->14 across group boundary with R30 (L16g6d5-L16g7d1)"
+    },
+    {
+      "row": "R30",
+      "dinome": 0,
+      "raw_pair": "17",
+      "raw_text": "ла",
+      "expected_pair": "47",
+      "expected_text": "в",
+      "reading_fix": "раеласкии -> раевский",
+      "source": "p58 L16g7d1 (10905)",
+      "nature": "crisp bare-ink adjacent transposition 41<->14 across group boundary with R29 (L16g6d5-L16g7d1)"
+    }
+  ],
+  "dinome_attestation": {
+    "frozen_table_size": 100,
+    "known_dinomes_in_wire": 366,
+    "masked_dinomes_in_wire": 28,
+    "active_entries": 76,
+    "attested_ge_2x": 63,
+    "singletons_1x": 13,
+    "unused_frozen_entries": 24,
+    "unused_frozen_list": [
+      "00",
+      "05",
+      "09",
+      "13",
+      "26",
+      "31",
+      "32",
+      "42",
+      "51",
+      "52",
+      "53",
+      "54",
+      "58",
+      "61",
+      "63",
+      "68",
+      "70",
+      "75",
+      "76",
+      "79",
+      "81",
+      "86",
+      "89",
+      "95"
+    ],
+    "counts": {
+      "01": 23,
+      "02": 3,
+      "03": 12,
+      "04": 1,
+      "06": 3,
+      "07": 3,
+      "08": 7,
+      "10": 2,
+      "11": 8,
+      "12": 11,
+      "14": 6,
+      "15": 7,
+      "16": 8,
+      "17": 3,
+      "18": 1,
+      "19": 4,
+      "20": 1,
+      "21": 2,
+      "22": 8,
+      "23": 10,
+      "24": 7,
+      "25": 6,
+      "27": 1,
+      "28": 2,
+      "29": 2,
+      "30": 3,
+      "33": 5,
+      "34": 3,
+      "35": 6,
+      "36": 12,
+      "37": 3,
+      "38": 6,
+      "39": 3,
+      "40": 14,
+      "41": 2,
+      "43": 2,
+      "44": 5,
+      "45": 4,
+      "46": 7,
+      "47": 9,
+      "48": 6,
+      "49": 4,
+      "50": 7,
+      "55": 10,
+      "56": 2,
+      "57": 1,
+      "59": 3,
+      "60": 5,
+      "62": 2,
+      "64": 6,
+      "65": 2,
+      "66": 1,
+      "67": 1,
+      "69": 3,
+      "71": 1,
+      "72": 11,
+      "73": 2,
+      "74": 4,
+      "77": 4,
+      "78": 2,
+      "80": 1,
+      "82": 8,
+      "83": 1,
+      "84": 1,
+      "85": 3,
+      "87": 5,
+      "88": 1,
+      "90": 5,
+      "91": 4,
+      "92": 3,
+      "93": 13,
+      "94": 3,
+      "96": 7,
+      "97": 6,
+      "98": 2,
+      "99": 1
+    }
+  },
+  "monte_carlo_N5000": {
+    "scorer_scope": {
+      "offline_research_suite": [
+        "table (frozen targets/swet1921 dinome+contact log-likelihood)",
+        "pair_contact (offline pair+contact model)",
+        "dvp_lm4 (offline disjoint DVP 4-gram LM)"
+      ],
+      "live_standalone_verifier": "live_verifier_stdlib_dinome_ll (verify_cat9085.py stdout: 'Live stdlib dinome-LL MC (N=5000): real=+0.2661 | Ctrl 1a z=+11.67 (0/5000) | Ctrl 1b z=+12.59 (0/5000)')"
+    },
+    "live_verifier_stdlib_dinome_ll": {
+      "stdout_line": "Live stdlib dinome-LL MC (N=5000): real=+0.2661 | Ctrl 1a z=+11.67 (0/5000) | Ctrl 1b z=+12.59 (0/5000)",
+      "ctrl1a_rand_perm": {
+        "real": 0.2661436439248337,
+        "null_mean": -0.36216484436324026,
+        "null_sd": 0.05384112196673556,
+        "null_max": -0.16277719438616894,
+        "z": 11.669676732893107,
+        "ge": 0,
+        "N": 5000,
+        "seed": 9085045
+      },
+      "ctrl1b_shuf_ct": {
+        "real": 0.2661436439248337,
+        "null_mean": -0.3732674984397424,
+        "null_sd": 0.05079202309402805,
+        "null_max": -0.2022246516231382,
+        "z": 12.588810277961853,
+        "ge": 0,
+        "N": 5000,
+        "seed": 9085046
+      }
+    },
+    "strict_bare_ink": {
+      "dvp_windows": 459,
+      "ctrl1a_rand_perm": {
+        "table": {
+          "real": 1.0074888330698522,
+          "null_mean": -1.7292934223842025,
+          "null_sd": 0.10349109141530162,
+          "null_max": -1.32062938888221,
+          "z": 26.444616807369076,
+          "ge": 0,
+          "N": 5000
+        },
+        "pair_contact": {
+          "real": 0.5150429536696016,
+          "null_mean": -0.6121105412230718,
+          "null_sd": 0.056281077358243614,
+          "null_max": -0.39315327614003204,
+          "z": 20.027219587820785,
+          "ge": 0,
+          "N": 5000
+        },
+        "dvp_lm4": {
+          "real": -2.204583901865351,
+          "null_mean": -4.220533903071609,
+          "null_sd": 0.12771863126778418,
+          "null_max": -3.776874846522272,
+          "z": 15.784306339608907,
+          "ge": 0,
+          "N": 5000
+        }
+      },
+      "ctrl1b_shuf_ct": {
+        "table": {
+          "real": 1.0074888330698522,
+          "null_mean": -1.7504696887074016,
+          "null_sd": 0.10324167445269167,
+          "null_max": -1.3606208762016574,
+          "z": 26.71361672888239,
+          "ge": 0,
+          "N": 5000
+        },
+        "pair_contact": {
+          "real": 0.5150429536696016,
+          "null_mean": -0.6230969755424536,
+          "null_sd": 0.05325728261749927,
+          "null_max": -0.41225253521322863,
+          "z": 21.370597095355468,
+          "ge": 0,
+          "N": 5000
+        },
+        "dvp_lm4": {
+          "real": -2.204583901865351,
+          "null_mean": -4.229603226315008,
+          "null_sd": 0.12455927495020544,
+          "null_max": -3.831420751049917,
+          "z": 16.257475208162464,
+          "ge": 0,
+          "N": 5000
+        }
+      }
+    },
+    "all_6_contested_masked_sensitivity": {
+      "dvp_windows": 444,
+      "ctrl1a_rand_perm": {
+        "table": {
+          "real": 0.9858388496236103,
+          "null_mean": -1.7109078280903738,
+          "null_sd": 0.10373053178740664,
+          "null_max": -1.3478959186105879,
+          "z": 25.997617396206017,
+          "ge": 0,
+          "N": 5000
+        },
+        "pair_contact": {
+          "real": 0.5019934044192891,
+          "null_mean": -0.609574814840977,
+          "null_sd": 0.056486250236791276,
+          "null_max": -0.38714976203202567,
+          "z": 19.67856274049975,
+          "ge": 0,
+          "N": 5000
+        },
+        "dvp_lm4": {
+          "real": -2.2070571321129067,
+          "null_mean": -4.216007466316273,
+          "null_sd": 0.12944916596862244,
+          "null_max": -3.7672204129137343,
+          "z": 15.519221921370445,
+          "ge": 0,
+          "N": 5000
+        }
+      },
+      "ctrl1b_shuf_ct": {
+        "table": {
+          "real": 0.9858388496236103,
+          "null_mean": -1.7286233330865093,
+          "null_sd": 0.1012694200812953,
+          "null_max": -1.2671936759229965,
+          "z": 26.80436187479943,
+          "ge": 0,
+          "N": 5000
+        },
+        "pair_contact": {
+          "real": 0.5019934044192891,
+          "null_mean": -0.6182914024190932,
+          "null_sd": 0.052827322571207355,
+          "null_max": -0.4390994070893299,
+          "z": 21.206541469678317,
+          "ge": 0,
+          "N": 5000
+        },
+        "dvp_lm4": {
+          "real": -2.2070571321129067,
+          "null_mean": -4.225454037073109,
+          "null_sd": 0.12486346411057558,
+          "null_max": -3.722673232729198,
+          "z": 16.164831877263687,
+          "ge": 0,
+          "N": 5000
+        }
+      }
+    },
+    "secondary_L11g9_67556": {
+      "dvp_windows": 461,
+      "ctrl1a_rand_perm": {
+        "table": {
+          "real": 1.014078941075664,
+          "null_mean": -1.734112229641689,
+          "null_sd": 0.10361888166640205,
+          "null_max": -1.3238375005277465,
+          "z": 26.522108003105785,
+          "ge": 0,
+          "N": 5000
+        },
+        "pair_contact": {
+          "real": 0.5182234567120363,
+          "null_mean": -0.6123964424224787,
+          "null_sd": 0.05626977053641356,
+          "null_max": -0.39891440752773044,
+          "z": 20.09284716032142,
+          "ge": 0,
+          "N": 5000
+        },
+        "dvp_lm4": {
+          "real": -2.199147882968188,
+          "null_mean": -4.221637093898143,
+          "null_sd": 0.1278511039425038,
+          "null_max": -3.7795307990207423,
+          "z": 15.81909853386556,
+          "ge": 0,
+          "N": 5000
+        }
+      },
+      "ctrl1b_shuf_ct": {
+        "table": {
+          "real": 1.014078941075664,
+          "null_mean": -1.7483915544804207,
+          "null_sd": 0.10172570539394714,
+          "null_max": -1.3528725346474215,
+          "z": 27.15607117058592,
+          "ge": 0,
+          "N": 5000
+        },
+        "pair_contact": {
+          "real": 0.5182234567120363,
+          "null_mean": -0.6225184714104245,
+          "null_sd": 0.05297228435885564,
+          "null_max": -0.4405512054907665,
+          "z": 21.53469388623331,
+          "ge": 0,
+          "N": 5000
+        },
+        "dvp_lm4": {
+          "real": -2.199147882968188,
+          "null_mean": -4.228149331372172,
+          "null_sd": 0.12354064844634703,
+          "null_max": -3.6865456462777546,
+          "z": 16.4237558562368,
+          "ge": 0,
+          "N": 5000
+        }
+      }
+    }
+  }
+}

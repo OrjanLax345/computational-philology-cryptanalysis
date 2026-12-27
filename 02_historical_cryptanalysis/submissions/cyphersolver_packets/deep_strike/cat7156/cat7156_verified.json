@@ -1,0 +1,730 @@
+{
+  "attribution": "Google Gemini (via Google Antigravity)",
+  "license": "MIT (analysis, code, and tables; archival scans excluded)",
+  "target": "Cat #7156 (1909 Yinchang Berlin Dental Congress Telegram, control 1100)",
+  "source": "晚清國際會議檔案 vol. 9 part 15, pp. 5214-5215 (Commons SSID-12447213, PDF pp. 15-16)",
+  "status_on_main": "open, genuinely unpublished (verified absent from JJC_v32, JJC_v24, 清宣統朝外交史料, and open Chinese web)",
+  "merged_pr4461_context": "PR #4461 (bdudout, merged 2026-12-27T23:23:48Z, commit c07f3796, targets/luzhengxiang1907/dudout/clears-2712/) contributes 15 pairs (+217 Grade-C codes, bringing live post-#4461 main baseline to 567 unified codes); our 4 witnesses have 0 overlap and 0 conflicts with BOTH pre-#4461 main (443) and merged PR #4461 (217), lifting live main 567 -> 587 (+20 brand-new, +5 independent 2nd witnesses) and #7156 to 29/34 (85.3%) READ.",
+  "witness_provenance_and_audit_notes": {
+    "V2-180_cat11402": "JJC Vol. 31 item 360, p. 167 (found by Vincent Johansson with Google Gemini, #4387). Holdout note in catalogue.json: 'Kept out of the key of targets/luzhengxiang1907 as a check'. Maintainers may leave V2-180 out of the key; the other 3 witnesses stand independently (567 -> 584, +17 brand-new / +5 2nd witnesses) and still yield #7156 = 29/34 (85.3%) READ.",
+    "V9-Paris1058_cat7157": "Prior art: Craig Vander Galien (#1873, targets/qing1909t331/wires1909/7157/ + wires1909/paris_quotation.txt) and Jason Yao (#2184, targets/qing1909t331/yao_2026-12-14/). Three logged scan-audit diffs vs live wires1909: (1) pos 8 (3158) wires1909/paris_quotation.txt reads 植民地 (matching 3158 in 木+8), quoted verbatim and conservatively excluded pending 2nd-reader check of p. 5221 植 vs 殖; (2) pos 11 (R3C1) 62531 vs wires1909 62521 (6253 農 already Grade C on main and confirmed at R11C1 62531); (3) pos 59 (R12C3) 23500 vs wires1909 235?0 (5008 興 between 5007 與 and 5009 舉)."
+  },
+  "ciphertext_rows_5digit": [
+    [
+      "31632",
+      "97276",
+      "44386",
+      "00371"
+    ],
+    [
+      "10116",
+      "69622",
+      "71659",
+      "70419"
+    ],
+    [
+      "00913",
+      "49307",
+      "12642",
+      "10426"
+    ],
+    [
+      "00092",
+      "96570",
+      "53187",
+      "73420"
+    ],
+    [
+      "34190",
+      "76535",
+      "02745",
+      "42420"
+    ],
+    [
+      "03710",
+      "30514",
+      "15447",
+      "86402"
+    ],
+    [
+      "44713",
+      "39628",
+      "94144",
+      "41202"
+    ]
+  ],
+  "ciphertext_groups_count": 28,
+  "ciphertext_digits_count": 140,
+  "body_codes_count": 34,
+  "docket_22char": "本館無人學過牙醫入會協贊是否必派人前往祈賜示",
+  "active_key_split": {
+    "total_active_entries": 28,
+    "attested_ge2": 1,
+    "singletons_1x": 27
+  },
+  "new_parallels_summary": {
+    "witness_count": 4,
+    "witnesses": [
+      "V5-028",
+      "V2-180",
+      "V9-Paris1058",
+      "V7-108-r8r9"
+    ],
+    "total_positions": 162,
+    "value_positions": 130,
+    "excluded_positions": 32,
+    "distinct_value_codes": 95,
+    "overlap_with_main_443": 70,
+    "new_vs_main_443": 25,
+    "brand_new_vs_main_and_pr4461": 20,
+    "independent_2nd_witnesses_for_pr4461": 5,
+    "conflicts_vs_main_443": 0,
+    "conflicts_vs_pr4461_217": 0,
+    "brand_new_codes": {
+      "0212": {
+        "char": "六",
+        "witnesses": [
+          "V9-Paris1058#27"
+        ]
+      },
+      "0281": {
+        "char": "利",
+        "witnesses": [
+          "V9-Paris1058#60"
+        ]
+      },
+      "0419": {
+        "char": "但",
+        "witnesses": [
+          "V7-108-r8r9#7"
+        ]
+      },
+      "0584": {
+        "char": "儉",
+        "witnesses": [
+          "V2-180#25"
+        ]
+      },
+      "1333": {
+        "char": "宗",
+        "witnesses": [
+          "V9-Paris1058#54"
+        ]
+      },
+      "1338": {
+        "char": "宜",
+        "witnesses": [
+          "V9-Paris1058#39"
+        ]
+      },
+      "1426": {
+        "char": "徑",
+        "witnesses": [
+          "V5-028#29"
+        ]
+      },
+      "1684": {
+        "char": "巴",
+        "witnesses": [
+          "V9-Paris1058#30"
+        ]
+      },
+      "1730": {
+        "char": "地",
+        "witnesses": [
+          "V9-Paris1058#10"
+        ]
+      },
+      "1829": {
+        "char": "境",
+        "witnesses": [
+          "V2-180#10"
+        ]
+      },
+      "2283": {
+        "char": "民",
+        "witnesses": [
+          "V9-Paris1058#9"
+        ]
+      },
+      "4664": {
+        "char": "黎",
+        "witnesses": [
+          "V9-Paris1058#31"
+        ]
+      },
+      "4749": {
+        "char": "虞",
+        "witnesses": [
+          "V5-028#50"
+        ]
+      },
+      "5008": {
+        "char": "興",
+        "witnesses": [
+          "V9-Paris1058#59"
+        ]
+      },
+      "5623": {
+        "char": "荒",
+        "witnesses": [
+          "V9-Paris1058#58"
+        ]
+      },
+      "5967": {
+        "char": "籌",
+        "witnesses": [
+          "V9-Paris1058#34"
+        ]
+      },
+      "6371": {
+        "char": "貴",
+        "witnesses": [
+          "V9-Paris1058#42"
+        ]
+      },
+      "6401": {
+        "char": "賞",
+        "witnesses": [
+          "V2-180#16"
+        ]
+      },
+      "6909": {
+        "char": "謹",
+        "witnesses": [
+          "V5-028#43"
+        ]
+      },
+      "7127": {
+        "char": "闢",
+        "witnesses": [
+          "V9-Paris1058#57"
+        ]
+      }
+    },
+    "pr4461_confirmations": {
+      "0063": {
+        "char": "乞",
+        "witnesses": [
+          "V9-Paris1058#65"
+        ]
+      },
+      "3724": {
+        "char": "憑",
+        "witnesses": [
+          "V5-028#9",
+          "V5-028#23"
+        ]
+      },
+      "4471": {
+        "char": "示",
+        "witnesses": [
+          "V5-028#47",
+          "V9-Paris1058#69"
+        ]
+      },
+      "4478": {
+        "char": "祈",
+        "witnesses": [
+          "V5-028#46"
+        ]
+      },
+      "4661": {
+        "char": "稱",
+        "witnesses": [
+          "V9-Paris1058#5"
+        ]
+      }
+    }
+  },
+  "phase_test_7156": {
+    "main": {
+      "+0": {
+        "hits": 21,
+        "total": 35,
+        "pct": 60.0
+      },
+      "+1": {
+        "hits": 1,
+        "total": 34,
+        "pct": 2.9
+      },
+      "+2": {
+        "hits": 4,
+        "total": 34,
+        "pct": 11.8
+      },
+      "+3": {
+        "hits": 1,
+        "total": 34,
+        "pct": 2.9
+      }
+    },
+    "main_plus_ours": {
+      "+0": {
+        "hits": 24,
+        "total": 35,
+        "pct": 68.6
+      },
+      "+1": {
+        "hits": 1,
+        "total": 34,
+        "pct": 2.9
+      },
+      "+2": {
+        "hits": 4,
+        "total": 34,
+        "pct": 11.8
+      },
+      "+3": {
+        "hits": 1,
+        "total": 34,
+        "pct": 2.9
+      }
+    },
+    "live_main_post_pr4461": {
+      "+0": {
+        "hits": 28,
+        "total": 35,
+        "pct": 80.0
+      },
+      "+1": {
+        "hits": 2,
+        "total": 34,
+        "pct": 5.9
+      },
+      "+2": {
+        "hits": 4,
+        "total": 34,
+        "pct": 11.8
+      },
+      "+3": {
+        "hits": 2,
+        "total": 34,
+        "pct": 5.9
+      }
+    },
+    "main_plus_pr4461_plus_ours": {
+      "+0": {
+        "hits": 29,
+        "total": 35,
+        "pct": 82.9
+      },
+      "+1": {
+        "hits": 2,
+        "total": 34,
+        "pct": 5.9
+      },
+      "+2": {
+        "hits": 4,
+        "total": 34,
+        "pct": 11.8
+      },
+      "+3": {
+        "hits": 2,
+        "total": 34,
+        "pct": 5.9
+      }
+    }
+  },
+  "null_controls_7156": {
+    "main": {
+      "key_size": 443,
+      "body_hits": 21,
+      "body_total": 34,
+      "body_pct": 61.8,
+      "docket_lcs": 15,
+      "docket_len": 22,
+      "trials": 100000,
+      "seed": 19090606,
+      "null_max": 4,
+      "hits_ge_obs": 0,
+      "p_bound": "< 1.0e-5",
+      "raw_decode_bracketed": "本館[3860]人學[6696]牙醫[0419]入會[0712]贊似不為[7053]屆[3420]是否必[7454]派人前[1415][4478][6402][4471][3396]敬[1444]巧"
+    },
+    "main_plus_ours": {
+      "key_size": 468,
+      "body_hits": 24,
+      "body_total": 34,
+      "body_pct": 70.6,
+      "docket_lcs": 17,
+      "docket_len": 22,
+      "trials": 100000,
+      "seed": 19090607,
+      "null_max": 4,
+      "hits_ge_obs": 0,
+      "p_bound": "< 1.0e-5",
+      "raw_decode_bracketed": "本館[3860]人學[6696]牙醫但入會[0712]贊似不為[7053]屆[3420]是否必[7454]派人前[1415]祈[6402]示[3396]敬[1444]巧"
+    },
+    "live_main_post_pr4461": {
+      "key_size": 567,
+      "body_hits": 28,
+      "body_total": 34,
+      "body_pct": 82.4,
+      "docket_lcs": 19,
+      "docket_len": 22,
+      "trials": 100000,
+      "seed": 19090609,
+      "null_max": 5,
+      "hits_ge_obs": 0,
+      "p_bound": "< 1.0e-5",
+      "raw_decode_bracketed": "本館無人學[6696]牙醫[0419]入會[0712]贊似不為[7053]屆[3420]是否必須派人前往祈[6402]示昌敬復巧"
+    },
+    "main_plus_pr4461_plus_ours": {
+      "key_size": 587,
+      "body_hits": 29,
+      "body_total": 34,
+      "body_pct": 85.3,
+      "docket_lcs": 19,
+      "docket_len": 22,
+      "trials": 100000,
+      "seed": 19090608,
+      "null_max": 5,
+      "hits_ge_obs": 0,
+      "p_bound": "< 1.0e-5",
+      "raw_decode_bracketed": "本館無人學[6696]牙醫但入會[0712]贊似不為[7053]屆[3420]是否必須派人前往祈[6402]示昌敬復巧"
+    }
+  },
+  "bare_ink_slips_7156": {
+    "12": {
+      "coord": "R3C (12642)",
+      "raw_code": "0712",
+      "intended_code": "0700",
+      "intended_char": "協",
+      "kind": "period_wire_slip",
+      "note": "Bare ink digit 2 is curved 2 (Yao #2184 silently edited 12642->00642); 0712 sits inside 二 block (0711 二 .. 0714 五) whereas 協 (十+6) belongs at 0700 before 0701 南."
+    },
+    "17": {
+      "coord": "R4B-C (96570 53187)",
+      "raw_code": "7053",
+      "intended_code": "7063",
+      "intended_char": "難",
+      "kind": "clerk_underlined_slip",
+      "note": "Heavy black clerk underline directly beneath 7053 on native 2360x3307 scan; 1-digit slip for Grade-C 7063=難 (V3-206#6, V2-180#2) -> 似不為難."
+    },
+    "19": {
+      "coord": "R4D (73420)",
+      "raw_code": "3420",
+      "intended_code": "3421",
+      "intended_char": "時",
+      "kind": "clerk_underlined_slip",
+      "note": "Second crisp black clerk underline directly beneath 3420 on native scan (Yao misread 5420 and missed underline); 1-digit slip for 3421=時 (t331:P, PR #4461 V4-021#101) -> 屆時."
+    }
+  },
+  "positions_7156": [
+    {
+      "pos": 0,
+      "code": "3163",
+      "main": "—",
+      "main_plus_ours": "—",
+      "all_with_pr4461": "—",
+      "status": "public_marker_洪"
+    },
+    {
+      "pos": 1,
+      "code": "2972",
+      "main": "本",
+      "main_plus_ours": "本",
+      "all_with_pr4461": "本",
+      "status": "Grade_C"
+    },
+    {
+      "pos": 2,
+      "code": "7644",
+      "main": "館",
+      "main_plus_ours": "館",
+      "all_with_pr4461": "館",
+      "status": "Grade_C"
+    },
+    {
+      "pos": 3,
+      "code": "3860",
+      "main": "—",
+      "main_plus_ours": "—",
+      "all_with_pr4461": "無",
+      "status": "Grade_C"
+    },
+    {
+      "pos": 4,
+      "code": "0371",
+      "main": "人",
+      "main_plus_ours": "人",
+      "all_with_pr4461": "人",
+      "status": "Grade_C"
+    },
+    {
+      "pos": 5,
+      "code": "1011",
+      "main": "學",
+      "main_plus_ours": "學",
+      "all_with_pr4461": "學",
+      "status": "Grade_C"
+    },
+    {
+      "pos": 6,
+      "code": "6696",
+      "main": "—",
+      "main_plus_ours": "—",
+      "all_with_pr4461": "—",
+      "status": "open_hole"
+    },
+    {
+      "pos": 7,
+      "code": "2271",
+      "main": "牙",
+      "main_plus_ours": "牙",
+      "all_with_pr4461": "牙",
+      "status": "Grade_C"
+    },
+    {
+      "pos": 8,
+      "code": "6597",
+      "main": "醫",
+      "main_plus_ours": "醫",
+      "all_with_pr4461": "醫",
+      "status": "Grade_C"
+    },
+    {
+      "pos": 9,
+      "code": "0419",
+      "main": "—",
+      "main_plus_ours": "但",
+      "all_with_pr4461": "但",
+      "status": "Grade_C"
+    },
+    {
+      "pos": 10,
+      "code": "0091",
+      "main": "入",
+      "main_plus_ours": "入",
+      "all_with_pr4461": "入",
+      "status": "Grade_C"
+    },
+    {
+      "pos": 11,
+      "code": "3493",
+      "main": "會",
+      "main_plus_ours": "會",
+      "all_with_pr4461": "會",
+      "status": "Grade_C"
+    },
+    {
+      "pos": 12,
+      "code": "0712",
+      "main": "—",
+      "main_plus_ours": "—",
+      "all_with_pr4461": "—",
+      "status": "bare_ink_slip",
+      "slip": {
+        "coord": "R3C (12642)",
+        "raw_code": "0712",
+        "intended_code": "0700",
+        "intended_char": "協",
+        "kind": "period_wire_slip",
+        "note": "Bare ink digit 2 is curved 2 (Yao #2184 silently edited 12642->00642); 0712 sits inside 二 block (0711 二 .. 0714 五) whereas 協 (十+6) belongs at 0700 before 0701 南."
+      }
+    },
+    {
+      "pos": 13,
+      "code": "6421",
+      "main": "贊",
+      "main_plus_ours": "贊",
+      "all_with_pr4461": "贊",
+      "status": "Grade_C"
+    },
+    {
+      "pos": 14,
+      "code": "0426",
+      "main": "似",
+      "main_plus_ours": "似",
+      "all_with_pr4461": "似",
+      "status": "Grade_C"
+    },
+    {
+      "pos": 15,
+      "code": "0009",
+      "main": "不",
+      "main_plus_ours": "不",
+      "all_with_pr4461": "不",
+      "status": "Grade_C"
+    },
+    {
+      "pos": 16,
+      "code": "2965",
+      "main": "為",
+      "main_plus_ours": "為",
+      "all_with_pr4461": "為",
+      "status": "Grade_C"
+    },
+    {
+      "pos": 17,
+      "code": "7053",
+      "main": "—",
+      "main_plus_ours": "—",
+      "all_with_pr4461": "—",
+      "status": "bare_ink_slip",
+      "slip": {
+        "coord": "R4B-C (96570 53187)",
+        "raw_code": "7053",
+        "intended_code": "7063",
+        "intended_char": "難",
+        "kind": "clerk_underlined_slip",
+        "note": "Heavy black clerk underline directly beneath 7053 on native 2360x3307 scan; 1-digit slip for Grade-C 7063=難 (V3-206#6, V2-180#2) -> 似不為難."
+      }
+    },
+    {
+      "pos": 18,
+      "code": "1877",
+      "main": "屆",
+      "main_plus_ours": "屆",
+      "all_with_pr4461": "屆",
+      "status": "Grade_C"
+    },
+    {
+      "pos": 19,
+      "code": "3420",
+      "main": "—",
+      "main_plus_ours": "—",
+      "all_with_pr4461": "—",
+      "status": "bare_ink_slip",
+      "slip": {
+        "coord": "R4D (73420)",
+        "raw_code": "3420",
+        "intended_code": "3421",
+        "intended_char": "時",
+        "kind": "clerk_underlined_slip",
+        "note": "Second crisp black clerk underline directly beneath 3420 on native scan (Yao misread 5420 and missed underline); 1-digit slip for 3421=時 (t331:P, PR #4461 V4-021#101) -> 屆時."
+      }
+    },
+    {
+      "pos": 20,
+      "code": "3419",
+      "main": "是",
+      "main_plus_ours": "是",
+      "all_with_pr4461": "是",
+      "status": "Grade_C"
+    },
+    {
+      "pos": 21,
+      "code": "0765",
+      "main": "否",
+      "main_plus_ours": "否",
+      "all_with_pr4461": "否",
+      "status": "Grade_C"
+    },
+    {
+      "pos": 22,
+      "code": "3502",
+      "main": "必",
+      "main_plus_ours": "必",
+      "all_with_pr4461": "必",
+      "status": "Grade_C"
+    },
+    {
+      "pos": 23,
+      "code": "7454",
+      "main": "—",
+      "main_plus_ours": "—",
+      "all_with_pr4461": "須",
+      "status": "Grade_C"
+    },
+    {
+      "pos": 24,
+      "code": "2420",
+      "main": "派",
+      "main_plus_ours": "派",
+      "all_with_pr4461": "派",
+      "status": "Grade_C"
+    },
+    {
+      "pos": 25,
+      "code": "0371",
+      "main": "人",
+      "main_plus_ours": "人",
+      "all_with_pr4461": "人",
+      "status": "Grade_C"
+    },
+    {
+      "pos": 26,
+      "code": "0305",
+      "main": "前",
+      "main_plus_ours": "前",
+      "all_with_pr4461": "前",
+      "status": "Grade_C"
+    },
+    {
+      "pos": 27,
+      "code": "1415",
+      "main": "—",
+      "main_plus_ours": "—",
+      "all_with_pr4461": "往",
+      "status": "Grade_C"
+    },
+    {
+      "pos": 28,
+      "code": "4478",
+      "main": "—",
+      "main_plus_ours": "祈",
+      "all_with_pr4461": "祈",
+      "status": "Grade_C"
+    },
+    {
+      "pos": 29,
+      "code": "6402",
+      "main": "—",
+      "main_plus_ours": "—",
+      "all_with_pr4461": "—",
+      "status": "open_hole"
+    },
+    {
+      "pos": 30,
+      "code": "4471",
+      "main": "—",
+      "main_plus_ours": "示",
+      "all_with_pr4461": "示",
+      "status": "Grade_C"
+    },
+    {
+      "pos": 31,
+      "code": "3396",
+      "main": "—",
+      "main_plus_ours": "—",
+      "all_with_pr4461": "昌",
+      "status": "Grade_C"
+    },
+    {
+      "pos": 32,
+      "code": "2894",
+      "main": "敬",
+      "main_plus_ours": "敬",
+      "all_with_pr4461": "敬",
+      "status": "Grade_C"
+    },
+    {
+      "pos": 33,
+      "code": "1444",
+      "main": "—",
+      "main_plus_ours": "—",
+      "all_with_pr4461": "復",
+      "status": "Grade_C"
+    },
+    {
+      "pos": 34,
+      "code": "1202",
+      "main": "巧",
+      "main_plus_ours": "巧",
+      "all_with_pr4461": "巧",
+      "status": "Grade_C"
+    }
+  ],
+  "cross_target_gains": {
+    "cat7156_pre_pr4461_main_only": "21/34 (61.8%)",
+    "cat7156_pre_pr4461_main_plus_ours": "24/34 (70.6%)",
+    "cat7156_live_post_pr4461_main": "28/34 (82.4%)",
+    "cat7156_live_post_pr4461_main_plus_ours_raw_ink": "29/34 (85.3%) READ (identical 29/34 = 85.3% if holdout V2-180 is omitted, 584 codes)",
+    "cat7156_with_3_bare_ink_slips_documented": "32/34 (94.1%)",
+    "cat7153_t331_open_code_cracked": "4749 = 虞 (V5-028#50, brand-new vs live post-#4461 main; plus 4471 = 示 vs pre-#4461 main)",
+    "cat8570_gain_on_top_of_pr4461": "1730 = 地 (V9-Paris1058#10, brand-new vs live post-#4461 main -> 134/163 = 82.2%)",
+    "cat8571_confirmation": "4661 = 稱 (V9-Paris1058#5, 2nd witness confirming merged PR #4461)"
+  }
+}

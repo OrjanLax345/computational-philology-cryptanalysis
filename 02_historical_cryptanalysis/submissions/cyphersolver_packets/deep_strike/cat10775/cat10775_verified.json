@@ -1,0 +1,461 @@
+{
+  "catalogue_id": 10775,
+  "title": "Unsigned telegram to Noetzlin, Ganelon and gerbages",
+  "status": "read (12/12 = 100.0% complete reading; promotes prior 11/12 partial decode from PR #2961 by solving pekin = 20 %, visually verifying all source scans, confirming multi-year verb stems, and providing contemporary letter corroboration)",
+  "archive": {
+    "institution": "Centro de Estudios de Historia de México Carso, Fundación Carlos Slim (CEHM-Carso)",
+    "fund": "Fondo CDLIV (Colección José Y. Limantour)",
+    "shelfmark": "CDLIV.2a.1903.11.131",
+    "record_id": 220706,
+    "catalogue_url": "https://www.cehm.org.mx/Buscador/FichaBasica/220706?Tipo=A",
+    "image_url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1903/11/131/CDLIV.2a.1903.11.131.0001.jpg",
+    "page_count": 1
+  },
+  "correspondence": {
+    "header_verbatim": "Noetzlin / Paris",
+    "date_footer_verbatim": "Dic 19/903",
+    "date_iso": "1903-12-19",
+    "archive_folio_mark": "131",
+    "signature": "(unsigned pencil draft)",
+    "sender_identified": "José Yves Limantour (Secretary of Finance of Mexico) — handwriting visually identical to Limantour's pencil draft CDLIV.2a.1904.13.2 (Enero 7/904) and explicitly cited by Noetzlin in CDLIV.2a.1904.13.3 p. 2 as 'votre dépêche du 19 ct'",
+    "recipient": "Édouard Noetzlin (Banque de Paris et des Pays-Bas / Banamex Comité de Paris, 73 Boulevard Haussmann, Paris)",
+    "language": "French"
+  },
+  "prior_work_credit": {
+    "key_1908_source": "Brice Dudout (with Claude agents), PR #2749 (targets/noetzlin1907/key_1908.tsv, 19 Dec 2026) and PR #3363 (targets/noetzlin1907/telegrams_1904/, 23 Dec 2026, incl. clears_in_letters.tsv recording 1904.13.2 pekin pauvresse = 21 % with unknown split)",
+    "partial_1900_1903_decode": "Vincent Johansson, issue #2944 / PR #2961 (targets/noetzlin1907/telegrams_1900_1903/, 21 Dec 2026), which matched 11/12 tokens of #10775 against AI-transcribed key_1908.tsv, leaving pekin open and flagging stem and list-page checks",
+    "period_list_fidelity_checks": "tox5tox5 (with Claude), issues #4267 and #4337 (26-27 Dec 2026), confirming the 1907/1908 decode lists as faithful period records",
+    "novel_promotion_contribution": [
+      "Algebraic and archival proof of the sole remaining open codeword pekin = 20 % (simultaneously resolving the unknown split pekin = 20 % + pauvresse = 1 % in CDLIV.2a.1904.13.2 / telegrams_1904/clears_in_letters.tsv)",
+      "Direct primary-scan visual verification of CDLIV.2a.1903.11.131 (at 4x-5x zoom) and all 8 cited 1908 decode list scans (0003, 0026, 0027, 0028, 0034, 0082, 0101, 0268) plus 10 additional 1901/1903/1907/1908 corroborating scans",
+      "Multi-year primary-scan verification of both conjugated verb stems: cheval- = connait- across 4 inflected forms (1903-1908) and strid- = suppos- across 2 inflected forms (1901-1908)",
+      "Exact contemporary narrative corroboration from Noetzlin's outgoing cable of 18 Dec 1903 (CDLIV.2a.1904.13.3 p. 7) and letter of 30 Dec 1903 paraphrasing 'votre dépêche du 19 ct' (CDLIV.2a.1904.13.3 pp. 2-3)"
+    ]
+  },
+  "cipher_system": {
+    "family": "Private one-part French word codebook (Banque de Paris et des Pays-Bas / Banco Nacional de México / Secretaría de Hacienda, attested continuously 1900-1908)",
+    "bespoke_bank_proof": [
+      {"codeword": "pernicieux", "plaintext": "Banque de Paris & P.B."},
+      {"codeword": "peroraison", "plaintext": "Banco Nacional"},
+      {"codeword": "persillade", "plaintext": "Banque de Londres"},
+      {"codeword": "pertinax", "plaintext": "Banco Yucateco"},
+      {"codeword": "petunia", "plaintext": "Banque Centrale"},
+      {"codeword": "phlox", "plaintext": "Comité de Paris"}
+    ],
+    "morphology_rule": "Regular French 1st-conjugation -er codewords carry standard French tense/person/number/participle endings matching the inflected plaintext verb",
+    "percentage_table_rule": "Strictly monotonically increasing noun/adjective table from paturonide (pour cent) and paumier (1/4 %) through peluchage (70 %), combined with big-endian additive compound syntax (larger unit first + smaller unit second)"
+  },
+  "transcription": {
+    "lines_verbatim": [
+      "Agrafez librement jonquille",
+      "ganelon cerveau gerbages",
+      "Stridais chevaliez intention",
+      "donner carapacon pekin"
+    ],
+    "ciphertext_verbatim": "Agrafez librement jonquille ganelon cerveau gerbages Stridais chevaliez intention donner carapacon pekin",
+    "paleographic_notes": [
+      "Line 1 token 1: Agrafez ends in a clear looped cursive z matching chevaliez (line 3), correcting CEHM catalogue's Agrafer.",
+      "Line 1 token 3: jonquille begins with a lowercase dotted j with descender loop directly beneath the C of the Fundacion Carlos Slim watermark (verified at 5x zoom).",
+      "Line 4 token 1: donner is clearly spelled d-o-n-n-e-r, correcting CEHM catalogue's domer.",
+      "Line 4 token 2: carapacon shows unambiguous r before p (c-a-r-a-p-a-c-o-n), a genuine pencil p<->r metathesis slip by Limantour for caparacon = dividende; preserved verbatim in raw transcription and never silently normalized.",
+      "Date footer: Dic 19/903 (standard Mexican shorthand matching Limantour's identical Enero 7/904 on CDLIV.2a.1904.13.2)."
+    ]
+  },
+  "tokens": [
+    {
+      "pos": 1,
+      "line": 1,
+      "raw_token": "Agrafez",
+      "norm_codeword": "agrafez",
+      "plaintext": "Agissez",
+      "token_class": "exact_code",
+      "occurrences_in_10775": 1,
+      "witness_scan": "CDLIV.2a.1908.18.2.0034.jpg (row 40: agissez = agrafez)"
+    },
+    {
+      "pos": 2,
+      "line": 1,
+      "raw_token": "librement",
+      "norm_codeword": "librement",
+      "plaintext": "librement",
+      "token_class": "clear_french",
+      "occurrences_in_10775": 1,
+      "witness_scan": "Clear French adverb"
+    },
+    {
+      "pos": 3,
+      "line": 1,
+      "raw_token": "jonquille",
+      "norm_codeword": "jonquille",
+      "plaintext": "au sujet de",
+      "token_class": "exact_code",
+      "occurrences_in_10775": 1,
+      "witness_scan": "CDLIV.2a.1908.18.2.0026.jpg (row 39: au sujet de = jonquille); also p. 0285"
+    },
+    {
+      "pos": 4,
+      "line": 2,
+      "raw_token": "ganelon",
+      "norm_codeword": "ganelon",
+      "plaintext": "prix",
+      "token_class": "exact_code",
+      "occurrences_in_10775": 1,
+      "witness_scan": "CDLIV.2a.1908.18.2.0027.jpg (row 9: prix = ganelon) and 0082.jpg (row 17: ganelon = prix)"
+    },
+    {
+      "pos": 5,
+      "line": 2,
+      "raw_token": "cerveau",
+      "norm_codeword": "cerveau",
+      "plaintext": "et",
+      "token_class": "exact_code",
+      "occurrences_in_10775": 1,
+      "witness_scan": "CDLIV.2a.1908.18.2.0027, 0028, 0034, 0082, 0101, 0268 (98+ times in 1908)"
+    },
+    {
+      "pos": 6,
+      "line": 2,
+      "raw_token": "gerbages",
+      "norm_codeword": "gerbages",
+      "plaintext": "quantités",
+      "token_class": "exact_code",
+      "occurrences_in_10775": 1,
+      "witness_scan": "CDLIV.2a.1908.18.2.0028.jpg (row 22: quantités = gerbages); also p. 0054"
+    },
+    {
+      "pos": 7,
+      "line": 3,
+      "raw_token": "Stridais",
+      "norm_codeword": "stridais",
+      "plaintext": "Supposais",
+      "token_class": "stem_inflection",
+      "occurrences_in_10775": 1,
+      "witness_scan": "stride=suppose (1901.11.24246; 1908.18.2.0003 row 19); stridant=supposant (1907.18.2.0013 x2; 1908.18.2.0058)"
+    },
+    {
+      "pos": 8,
+      "line": 3,
+      "raw_token": "chevaliez",
+      "norm_codeword": "chevaliez",
+      "plaintext": "connaissiez",
+      "token_class": "stem_inflection",
+      "occurrences_in_10775": 1,
+      "witness_scan": "chevaler=connaître (1903.11.109.0003; 1907.18.2.0004); chevalez=connaissez (1904.13.61; 1907.18.2.0004); chevale=connait (1908.18.2.0101); chevalees=connues (1908.18.2.0118)"
+    },
+    {
+      "pos": 9,
+      "line": 3,
+      "raw_token": "intention",
+      "norm_codeword": "intention",
+      "plaintext": "intention",
+      "token_class": "clear_french",
+      "occurrences_in_10775": 1,
+      "witness_scan": "Clear French noun"
+    },
+    {
+      "pos": 10,
+      "line": 4,
+      "raw_token": "donner",
+      "norm_codeword": "donner",
+      "plaintext": "donner",
+      "token_class": "clear_french_in_1908_plain",
+      "occurrences_in_10775": 1,
+      "witness_scan": "Clear French verb (also plain in 1908.18.2.0106 'titres a donner')"
+    },
+    {
+      "pos": 11,
+      "line": 4,
+      "raw_token": "carapacon",
+      "norm_codeword": "carapacon",
+      "canonical_codeword": "caparacon",
+      "plaintext": "dividende",
+      "token_class": "slip_metathesis",
+      "occurrences_in_10775": 1,
+      "witness_scan": "caparacon=dividende (1903.11.130; 1904.13.2 + 13.3.0005; 1907.18.2.0001, 0009; 1908.18.2.0101 row 9)"
+    },
+    {
+      "pos": 12,
+      "line": 4,
+      "raw_token": "pekin",
+      "norm_codeword": "pekin",
+      "plaintext": "20 %",
+      "token_class": "new_break",
+      "occurrences_in_10775": 1,
+      "witness_scan": "pekin pauvresse = 21 % (1904.13.2 + 13.3.0005); pauvre (3/4 %, 1908.0082) < pauvresse (1 %) < pauvrete (1 1/2 %, 1908.0268); pedicula (12 %, 1907.0001) < pekin (20 %) < pélican (50 %, 1907.0009)"
+    }
+  ],
+  "summary_metrics": {
+    "total_tokens": 12,
+    "resolved_tokens": 12,
+    "resolved_pct": 100.0,
+    "open_tokens": 0,
+    "exact_verified_codewords": 5,
+    "multi_year_stem_inflections": 2,
+    "new_algebraic_break_codewords": 1,
+    "raw_slip_metathesis_codewords": 1,
+    "clear_french_tokens": 3,
+    "strict_exact_spelling_tokens": 11,
+    "strict_exact_spelling_pct": 91.7,
+    "target_key_entries": 12,
+    "unused_target_key_entries": 0,
+    "supporting_proof_witness_entries": 3,
+    "cross_repo_unlock_sweep": {
+      "files_checked_in_noetzlin1907": 52,
+      "other_occurrences_of_pekin_or_pauvresse": [
+        "targets/noetzlin1907/telegrams_1904/cipher_1904.txt (CDLIV.2a.1904.13.2, 7 Jan 1904): Caparacon pekin pauvresse = Dividende 21 % — resolves the unknown split recorded in telegrams_1904/clears_in_letters.tsv line 14 (pekin = 20 %, pauvresse = 1 %)"
+      ],
+      "other_open_codewords_unlocked_in_1900_1908": 0
+    }
+  },
+  "readings": {
+    "raw_token_by_token_decode": "Agissez librement au sujet de prix et quantités Supposais connaissiez intention donner dividende [slip: carapacon->caparacon] 20 %",
+    "cleaned_french_reading": "Agissez librement au sujet de prix et quantités. Supposais connaissiez intention donner dividende 20 %.",
+    "english_translation": "Act freely regarding price and quantities. [I] supposed [you] knew [of the] intention to pay a 20 % dividend."
+  },
+  "pekin_algebraic_proof": {
+    "compound_equation_source": "CDLIV.2a.1904.13.2.0001.jpg (7 Jan 1904, Limantour pencil draft: 'Caparacon pekin pauvresse etant deja connu georgien clouez vous boulevard vaguer') + CDLIV.2a.1904.13.3.0005.jpg (Noetzlin letter, 10 Jan 1904: 'Vous m'avez télégraphié : « Dividende 21 % étant déjà connu, quand croyez vous convenable vendre. »')",
+    "compound_equation": "pekin + pauvresse = 21 %",
+    "big_endian_additive_witnesses": [
+      {"compound": "operette pauvre", "decomposition": "4 + 3/4 % = 4 3/4 %", "scan": "CDLIV.2a.1908.18.2.0082.jpg (rows 19-20: celibat operette pauvre cerveau pecari = entre 4 3/4 % et 5 %)"},
+      {"compound": "orvale pastoureau", "decomposition": "87 + 1/2 = 87 1/2", "scan": "CDLIV.2a.1908.18.2.0268.jpg (rows 14-15)"},
+      {"compound": "osanores pastoureau", "decomposition": "89 + 1/2 = 89 1/2", "scan": "CDLIV.2a.1908.18.2.0268.jpg (rows 19-20)"},
+      {"compound": "PARADE PALAN", "decomposition": "500,000 + 20,000 = 520,000", "scan": "CDLIV.2a.1907.18.2.0001.jpg (rows 19-20, braced with PESOS = 520,000 pesos)"}
+    ],
+    "percentage_table_monotonicity": [
+      {"codeword": "paumier", "canonical_headword": "paumier", "value_pct": "1/4", "status": "attested", "source": "1908.18.2 pp. 0016, 0249"},
+      {"codeword": "pauperisme", "canonical_headword": "pauperisme", "value_pct": "3/8", "status": "attested", "source": "1908.18.2 p. 0016"},
+      {"codeword": "paupiere", "canonical_headword": "paupiere", "value_pct": "1/2", "status": "attested_visual", "source": "1908.18.2 p. 0268 (also 0271, 0278, 0279)"},
+      {"codeword": "pauvre", "canonical_headword": "pauvre", "value_pct": "3/4", "status": "attested_visual", "source": "1908.18.2 p. 0082"},
+      {"codeword": "pauvresse", "canonical_headword": "pauvresse", "value_pct": "1", "status": "derived_unique", "source": "1904.13.2 + 13.3 p. 5; strictly in (3/4 %, 1 1/2 %)"},
+      {"codeword": "pauvrete", "canonical_headword": "pauvrete", "value_pct": "3/2", "status": "attested_visual", "source": "1908.18.2 p. 0268"},
+      {"codeword": "pavanade", "canonical_headword": "pavanade", "value_pct": "2", "status": "attested_visual", "source": "1908.18.2 p. 0268 (also 0074; 1907.18.2)"},
+      {"codeword": "pavot", "canonical_headword": "pavot", "value_pct": "3", "status": "attested", "source": "1908.18.2 pp. 0073, 0228"},
+      {"codeword": "paysan", "canonical_headword": "paysan", "value_pct": "7/2", "status": "attested", "source": "1908.18.2 p. 0041"},
+      {"codeword": "peausserie", "canonical_headword": "peausserie", "value_pct": "4", "status": "attested", "source": "1908.18.2 (7 pages); 1907.18.2"},
+      {"codeword": "peaussier", "canonical_headword": "peaussier", "value_pct": "9/2", "status": "attested", "source": "1908.18.2 pp. 0176, 0183, 0195"},
+      {"codeword": "pecari", "canonical_headword": "pecari", "value_pct": "5", "status": "attested_visual", "source": "1908.18.2 p. 0082; 1907.18.2"},
+      {"codeword": "pectoral", "canonical_headword": "pectoral", "value_pct": "13/2", "status": "attested", "source": "1908.18.2 p. 0074"},
+      {"codeword": "pedicula", "canonical_headword": "pedicula", "value_pct": "12", "status": "attested_visual", "source": "1907.18.2 p. 0001 (18 Apr 1907)"},
+      {"codeword": "pekin", "canonical_headword": "pekin", "value_pct": "20", "status": "derived_unique", "source": "1903.11.131 (#10775) + 1904.13.2 + 13.3 p. 5; strictly in (12 %, 50 %)"},
+      {"codeword": "pelican", "canonical_headword": "pelican", "value_pct": "50", "status": "attested_visual", "source": "1907.18.2 p. 0009 (12 Dec 1907, typed pélican)"},
+      {"codeword": "pelagre", "canonical_headword": "pellagre", "value_pct": "60", "status": "attested_visual", "source": "1907.18.2 p. 0009 (12 Dec 1907; clerk typed pelagre for standard French headword pellagre)"},
+      {"codeword": "peluchage", "canonical_headword": "peluchage", "value_pct": "70", "status": "attested_visual", "source": "1907.18.2 p. 0009 (12 Dec 1907)"}
+    ],
+    "uniqueness_result": "pauvresse = 1 %, pekin = 20 % (unique solution under strict monotonicity, whole-percent steps above 6 1/2 %, and big-endian addition to 21 %)"
+  },
+  "contemporary_corroboration": {
+    "noetzlin_cable_18_dec_1903": {
+      "source": "CDLIV.2a.1904.13.3.0007.jpg (Du 18 Decbre 1903)",
+      "verbatim": "Marge inutile, merci. — Nombreuses demandes émanant Mexico empêchent opérer limite. achetai 175 environ 653. Télégraphiez si dois payer plus cher pour solde : suis étrangement surpris notion augmenter dividende avec capital augmenté. N."
+    },
+    "noetzlin_letter_30_dec_1903_clause_1": {
+      "source": "CDLIV.2a.1904.13.3.0002.jpg - 0003.jpg (Paris, le 30 Décembre 1903, signed Ed. Noetzlin on p. 4)",
+      "verbatim": "Enfin, comme vous me laissiez la fixation et de la limite d'achat et de la quantité — par votre dépêche du 19 ct — j'ai arrêté le total des achats à 1200 titres."
+    },
+    "noetzlin_letter_30_dec_1903_clause_2": {
+      "source": "CDLIV.2a.1904.13.3.0003.jpg",
+      "verbatim": "A l'heure présente, le Conseil n'a pas encore fait connaître officiellement à ses Collègues de Paris ses intentions quant à l'élévation du dividende et à son importance. Nous ne pouvons donc qu'attendre et à la fois manifester notre surprise de l'idée, qui nous vient d'un autre bord — d'accroître le Dividende au moment même où l'augmentation du capital est en cours d'exécution."
+    },
+    "banamex_share_purchase_tally": {
+      "purchases": [275, 100, 175, 650],
+      "dates": ["1903-12-16", "1903-12-17", "1903-12-18", "1903-12-21"],
+      "total_shares": 1200
+    }
+  },
+  "primary_sources_sha256": [
+    {
+      "file": "CDLIV.2a.1903.11.131.0001.jpg",
+      "role": "Target telegram (#10775, 19 Dec 1903)",
+      "dimensions": "1643x1050",
+      "bytes": 582363,
+      "sha256": "6862f638e3e83fdb70056e85c6d6c4517db72a2af91a10f59efc9bbd84ec0397",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1903/11/131/CDLIV.2a.1903.11.131.0001.jpg"
+    },
+    {
+      "file": "CDLIV.2a.1904.13.2.0001.jpg",
+      "role": "Limantour pencil draft (7 Jan 1904: Caparacon pekin pauvresse)",
+      "dimensions": "1651x1056",
+      "bytes": 561899,
+      "sha256": "3e99149bdcb81847db2d9666e00e64bbdc0d75cf8a50400e2ee145d41b864c3f",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1904/13/2/CDLIV.2a.1904.13.2.0001.jpg"
+    },
+    {
+      "file": "CDLIV.2a.1904.13.3.0001.jpg",
+      "role": "Noetzlin letter 30 Dec 1903 p. 1 (date & opening)",
+      "dimensions": "1631x2098",
+      "bytes": 1321464,
+      "sha256": "1ca35e6ad2de4ca1b706c0c1da93323475e3020381e966f7f8a0a518653614b9",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1904/13/3/CDLIV.2a.1904.13.3.0001.jpg"
+    },
+    {
+      "file": "CDLIV.2a.1904.13.3.0002.jpg",
+      "role": "Noetzlin letter 30 Dec 1903 p. 2 (paraphrases 'votre dépêche du 19 ct')",
+      "dimensions": "1630x2107",
+      "bytes": 1342736,
+      "sha256": "f0d36befd6af7bde365d99702c89b509cc83421f91c8f34821b65ca11839fab4",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1904/13/3/CDLIV.2a.1904.13.3.0002.jpg"
+    },
+    {
+      "file": "CDLIV.2a.1904.13.3.0003.jpg",
+      "role": "Noetzlin letter 30 Dec 1903 p. 3 ('1200 titres', 'intentions quant à l'élévation du dividende')",
+      "dimensions": "1631x2099",
+      "bytes": 1328414,
+      "sha256": "867fd27de47c11aaabe2513879af1b3d49ca5a571202a70d4de2177669b50d11",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1904/13/3/CDLIV.2a.1904.13.3.0003.jpg"
+    },
+    {
+      "file": "CDLIV.2a.1904.13.3.0004.jpg",
+      "role": "Noetzlin letter 30 Dec 1903 p. 4 (signature Ed. Noetzlin)",
+      "dimensions": "1628x2105",
+      "bytes": 1207574,
+      "sha256": "c78ad06edad3ab6c179f3f9a809e4c5bfc4436b88b22b407cc0c8b1de355f25f",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1904/13/3/CDLIV.2a.1904.13.3.0004.jpg"
+    },
+    {
+      "file": "CDLIV.2a.1904.13.3.0005.jpg",
+      "role": "Noetzlin letter 10 Jan 1904 p. 5 (quotes 'Dividende 21 % étant déjà connu...')",
+      "dimensions": "1626x2099",
+      "bytes": 1266641,
+      "sha256": "3b31ebafb1addb32d5e4f935b2b9872d4608dcfb192a46cb5c02595e4ef38575",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1904/13/3/CDLIV.2a.1904.13.3.0005.jpg"
+    },
+    {
+      "file": "CDLIV.2a.1904.13.3.0007.jpg",
+      "role": "Noetzlin cable register p. 7 (outgoing 18 Dec 1903 cable)",
+      "dimensions": "1637x2100",
+      "bytes": 1305818,
+      "sha256": "cb0a10c43a3958250b73c07fa2e0591d42d3da46a51df7aed4cf23117cef46eb",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1904/13/3/CDLIV.2a.1904.13.3.0007.jpg"
+    },
+    {
+      "file": "CDLIV.2a.1901.11.24246.0001.jpg",
+      "role": "1901 CLAVE. (29 Nov 1901: Stride = Suppose)",
+      "dimensions": "1881x2502",
+      "bytes": 1283475,
+      "sha256": "19863ff8e5d0b8b31da8886f45b043d783fc36a737a2bd0a8227be41f04f6531",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1901/11/24246/CDLIV.2a.1901.11.24246.0001.jpg"
+    },
+    {
+      "file": "CDLIV.2a.1903.11.109.0003.jpg",
+      "role": "31 Jan 1903 interlinear gloss (chevaler = connaître)",
+      "dimensions": "1755x1611",
+      "bytes": 1192552,
+      "sha256": "317a6a94a3f5aaa433b78d5f08a63769ce2b1037f1bb74d96d96c13df352e8a6",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1903/11/109/CDLIV.2a.1903.11.109.0003.jpg"
+    },
+    {
+      "file": "CDLIV.2a.1907.18.2.0001.jpg",
+      "role": "1907 decode list p. 1 (18 Apr 1907: CAPARACON=dividende, PEDICULA=12%, PARADE PALAN=520,000)",
+      "dimensions": "1573x2053",
+      "bytes": 1061872,
+      "sha256": "1e330dd9763969cff306ad41b2b6f8a465e1de02d1359ce05c9462c5059b1815",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1907/18/2/CDLIV.2a.1907.18.2.0001.jpg"
+    },
+    {
+      "file": "CDLIV.2a.1907.18.2.0004.jpg",
+      "role": "1907 decode list p. 4 (9 Dec 1907: chevalez=connaissez, chevaler=connaitre)",
+      "dimensions": "1581x2094",
+      "bytes": 1256398,
+      "sha256": "e946c1b705b4bdedbd8012e6ef46227b70d80ee862e061e8b384c0d414e011de",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1907/18/2/CDLIV.2a.1907.18.2.0004.jpg"
+    },
+    {
+      "file": "CDLIV.2a.1907.18.2.0009.jpg",
+      "role": "1907 decode list p. 9 (12 Dec 1907: pélican=50 %, pelagre=60 %, peluchage=70 %)",
+      "dimensions": "1587x2098",
+      "bytes": 1250209,
+      "sha256": "5a8323dbb2ebada1a6a2effa339863fa9643ae10288f7607449980440326233f",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1907/18/2/CDLIV.2a.1907.18.2.0009.jpg"
+    },
+    {
+      "file": "CDLIV.2a.1907.18.2.0013.jpg",
+      "role": "1907 decode list p. 13 (17 Dec 1907: Stridant=Supposant x2)",
+      "dimensions": "1588x2103",
+      "bytes": 1243336,
+      "sha256": "b5222c8a7488dc9c5f4a9df4367331aa239f5806ef4b15db46c8d4dfb7fb6ce0",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1907/18/2/CDLIV.2a.1907.18.2.0013.jpg"
+    },
+    {
+      "file": "CDLIV.2a.1908.18.2.0003.jpg",
+      "role": "1908 decode list p. 3 (2 Jan 1908: stride=suppose)",
+      "dimensions": "1760x2350",
+      "bytes": 1538433,
+      "sha256": "1825c3d80e0607627ecaef2eb73ec844cc1edf7f69e389265db6dd5b2d33bbb3",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1908/18/2/CDLIV.2a.1908.18.2.0003.jpg"
+    },
+    {
+      "file": "CDLIV.2a.1908.18.2.0026.jpg",
+      "role": "1908 decode list p. 26 (9 Jan 1908: au sujet de=jonquille)",
+      "dimensions": "1766x2335",
+      "bytes": 1684337,
+      "sha256": "9ac5d24524afa37c75549ab9640125bfaf1c505d2446bcf3fb9521e94b07efd7",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1908/18/2/CDLIV.2a.1908.18.2.0026.jpg"
+    },
+    {
+      "file": "CDLIV.2a.1908.18.2.0027.jpg",
+      "role": "1908 decode list p. 27 (9 Jan 1908: prix=ganelon, et=cerveau)",
+      "dimensions": "1764x2352",
+      "bytes": 1463968,
+      "sha256": "550611895348cdff21ea608adc714bd28e26bdd43e3669988d59bb51cdfd364b",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1908/18/2/CDLIV.2a.1908.18.2.0027.jpg"
+    },
+    {
+      "file": "CDLIV.2a.1908.18.2.0028.jpg",
+      "role": "1908 decode list p. 28 (9 Jan 1908: quantités=gerbages, et=cerveau)",
+      "dimensions": "1765x2348",
+      "bytes": 1431647,
+      "sha256": "a3a7a3cc861d50ae82b56e9e8a392528276caa1098b015e04980b334d5fef0b1",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1908/18/2/CDLIV.2a.1908.18.2.0028.jpg"
+    },
+    {
+      "file": "CDLIV.2a.1908.18.2.0034.jpg",
+      "role": "1908 decode list p. 34 (10 Jan 1908: agissez=agrafez, et=cerveau)",
+      "dimensions": "1790x2351",
+      "bytes": 1525456,
+      "sha256": "9d9517e47ecc13154aed3a1b3d2dcac4cbd4065143eab683c9e58573b0e5d071",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1908/18/2/CDLIV.2a.1908.18.2.0034.jpg"
+    },
+    {
+      "file": "CDLIV.2a.1908.18.2.0058.jpg",
+      "role": "1908 decode list p. 58 (14 Jan 1908: stridant=supposant)",
+      "dimensions": "1760x2330",
+      "bytes": 1435463,
+      "sha256": "9cc4486acdeaacdfd69957cace5b832ab83af136eccff2a14600089164a0ab7a",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1908/18/2/CDLIV.2a.1908.18.2.0058.jpg"
+    },
+    {
+      "file": "CDLIV.2a.1908.18.2.0082.jpg",
+      "role": "1908 decode list p. 82 (ganelon=prix, operette=4, pauvre=3/4 %, cerveau=et, pecari=5 %)",
+      "dimensions": "1766x2331",
+      "bytes": 1361593,
+      "sha256": "0f7f5c6180f2b5289d6f65fce40e77c86b28c83f8bb4b2e30d7ee27cb91b733c",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1908/18/2/CDLIV.2a.1908.18.2.0082.jpg"
+    },
+    {
+      "file": "CDLIV.2a.1908.18.2.0101.jpg",
+      "role": "1908 decode list p. 101 (caparacon=dividende, cerveau=et, chevale=connait)",
+      "dimensions": "1769x2350",
+      "bytes": 1523468,
+      "sha256": "ab0a5665cf77b501061f620f6422693f44ede2809392b888fce567804ef7a8a0",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1908/18/2/CDLIV.2a.1908.18.2.0101.jpg"
+    },
+    {
+      "file": "CDLIV.2a.1908.18.2.0118.jpg",
+      "role": "1908 decode list p. 118 (chevalees=connues)",
+      "dimensions": "1763x2192",
+      "bytes": 1424246,
+      "sha256": "f6bbba0643732350df8bc865380f946e633f5e53895d1cbfa1239be1d5a17759",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1908/18/2/CDLIV.2a.1908.18.2.0118.jpg"
+    },
+    {
+      "file": "CDLIV.2a.1908.18.2.0268.jpg",
+      "role": "1908 decode list p. 268 (10 Jun 1908: orvale pastoureau=87 1/2, osanores pastoureau=89 1/2, pavanade=2%, paupiere=1/2 %, pauvrete=1 1/2 %)",
+      "dimensions": "1754x2317",
+      "bytes": 1562732,
+      "sha256": "057f6c1e4edc44d396d6de8eb3fbbf9acb8818a57ecd64ab2a537ee8916f2b8c",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1908/18/2/CDLIV.2a.1908.18.2.0268.jpg"
+    }
+  ],
+  "attribution": "Google Gemini (via Google Antigravity)",
+  "license": "MIT (scoped to original transcriptions, key table, verification metadata, standalone verifier, and analytical commentary)"
+}

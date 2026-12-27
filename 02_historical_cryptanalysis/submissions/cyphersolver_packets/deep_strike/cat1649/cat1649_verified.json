@@ -1,0 +1,887 @@
+{
+  "catalogue_id": 1649,
+  "shelfmark": "HStA Darmstadt, D 4 Nr. 343/3",
+  "repository": "Hessisches Staatsarchiv Darmstadt (HStA Darmstadt)",
+  "classification": "non_cipher_alchemical_notebook",
+  "verdict": "NOT A CIPHER — standard late-17th-century German alchemical/chymical laboratory notebook (1696-1698)",
+  "cipher_pages_found": 0,
+  "total_scans_inspected": 17,
+  "scan_resolution_px": [
+    3500,
+    2679
+  ],
+  "source_urls": {
+    "archivportal_d": "https://www.archivportal-d.de/item/MIKZ5NRZWLAK4VX7KSRVUPNO3JFUPHCJ",
+    "arcinsys_image_index": "https://digitalisate-he.arcinsys.de/hstad/d_4/343--3/"
+  },
+  "current_catalogue_record_errors": {
+    "counted": {
+      "current": true,
+      "recommended": false,
+      "reason": "All 17 scans are plain early modern German Kurrent alchemical recipes and lab logs using standard chymical/apothecary notation, with an explicit symbol gloss on scan 002; zero enciphered passages."
+    },
+    "year": {
+      "current": 1732,
+      "recommended": 1697,
+      "reason": "Inside front cover (scan 002) is explicitly dated 'den 1 febr: 1697.'; dated experimental entries run continuously from 7 Nov 1696 (scan 006) through 8 Jan 1697 (scan 008), 20 Nov 1697 (scan 013), 24 Feb 1698 (scan 014), to 16 Jul 1698 (scan 016)."
+    },
+    "date": {
+      "current": "1732 (Arcinsys; the 1667-1678 of the old lead was not confirmed, entries carry unchecked year marks)",
+      "recommended": "1696-1698 (opening inscription 1 Feb 1697; dated laboratory entries 7 Nov 1696 - 16 Jul 1698)"
+    },
+    "period": {
+      "current": "1701-1800",
+      "recommended": "1601-1700"
+    },
+    "extent": {
+      "current": "16 images (7 sampled in 3 Nov 2026 vetting)",
+      "recommended": "17 images (000-016, microfilm frames 0544-0560; all 17 inspected at full resolution)"
+    },
+    "gloss": {
+      "current": "no decipherment or gloss on the openings seen",
+      "recommended": "Explicit alchemical symbol key on scan 002 (f. 1r, right page), which was skipped during the 3 Nov 2026 partial sampling."
+    }
+  },
+  "chronological_anchors": [
+    {
+      "iso_date": "1696-11-07",
+      "scan": "006",
+      "page": "f. 5r (right)",
+      "diplomatic": "d 7 Nofbr 696",
+      "note": "Start of dated experimental log entries"
+    },
+    {
+      "iso_date": "1697-01-08",
+      "scan": "008",
+      "page": "f. 6v (left)",
+      "diplomatic": "[Hamlen?] den 8 Jan: 1697",
+      "note": "Final digit corrected 6 -> 7 in ink; strictly between Nov 1696 (006) and Nov 1697 (013)"
+    },
+    {
+      "iso_date": "1697-02-01",
+      "scan": "002",
+      "page": "inside front cover (left)",
+      "diplomatic": "Heut hab an gefangen / den 1 febr: 1697.",
+      "note": "Opening inscription of the notebook"
+    },
+    {
+      "iso_date": "1697-11-20",
+      "scan": "013",
+      "page": "f. 12r (right)",
+      "diplomatic": "den 20 Nofbr 1697",
+      "note": "Explicit 4-digit year mid-log"
+    },
+    {
+      "iso_date": "1698-02-24",
+      "scan": "014",
+      "page": "f. 13r (right)",
+      "diplomatic": "den 24 febr 1698",
+      "note": "Explicit 4-digit year in final year of log"
+    },
+    {
+      "iso_date": "1698-07-16",
+      "scan": "016",
+      "page": "f. 14v (left)",
+      "diplomatic": "d 16 Julij",
+      "note": "Final dated entry of the notebook (July 1698)"
+    }
+  ],
+  "opening_transcription_scan_002": {
+    "left_inside_front_cover": [
+      "Heut hab an gefangen",
+      "den 1 febr: 1697.",
+      "[bottom signature:] Johan [heavily crossed out, illegible]"
+    ],
+    "right_f1r_invocation_and_gloss": [
+      "Gott seig [= sey] Mein anfang",
+      "Und Voll Ende",
+      "[4-line devotional verse]",
+      "☽ — [uncertain Kurrent gloss]",
+      "☉ [uncertain Kurrent gloss]",
+      "+ diß 4 Ellente [= dies 4 Elemente]",
+      "Waßer ▽ auff der 🜁 ist Waßer",
+      "[interlinear: △  🜍]",
+      "dieß 🜁 △ auff der 🜃 ist",
+      "Waßer 🜃",
+      "dieß ist daß Zeigkhen von",
+      "☿ ploßoporūm [= Mercurius philosophorum]"
+    ]
+  },
+  "symbols": [
+    {
+      "symbol_id": "SOL",
+      "glyph": "☉",
+      "category": "planetary_metal",
+      "early_modern_term": "Sol / Gold",
+      "english_meaning": "Gold",
+      "glossed_on_002": true,
+      "attested_scans": [
+        "002"
+      ],
+      "example_context": "Scan 002 (f. 1r, opening symbol key, line 2): circle with central dot beside uncertain Kurrent gloss",
+      "vetting_note": "Standard alchemical planetary symbol for gold; part of opening symbol table on scan 002 (not viewed in Nov 2026 vetting).",
+      "scan_count": 1
+    },
+    {
+      "symbol_id": "LUNA",
+      "glyph": "☽",
+      "category": "planetary_metal",
+      "early_modern_term": "Luna / Silber",
+      "english_meaning": "Silver (upturned crescent variant)",
+      "glossed_on_002": true,
+      "attested_scans": [
+        "002"
+      ],
+      "example_context": "Scan 002 (f. 1r, opening symbol key, line 1): upturned crescent beside uncertain Kurrent gloss",
+      "vetting_note": "Standard alchemical planetary symbol for silver; part of opening symbol table on scan 002.",
+      "scan_count": 1
+    },
+    {
+      "symbol_id": "MERCURIUS",
+      "glyph": "☿",
+      "category": "planetary_metal",
+      "early_modern_term": "Mercurius philosophorum",
+      "english_meaning": "Philosophical mercury",
+      "glossed_on_002": true,
+      "attested_scans": [
+        "002"
+      ],
+      "example_context": "Scan 002 (f. 1r, bottom lines): 'dieß ist daß Zeigkhen von / ☿ ploßoporūm'",
+      "vetting_note": "Explicitly glossed by the scribe on scan 002 as the sign of Mercurius philosophorum.",
+      "scan_count": 1
+    },
+    {
+      "symbol_id": "ELEMENTS_CROSS",
+      "glyph": "+",
+      "category": "element",
+      "early_modern_term": "die 4 Elemente (Crux)",
+      "english_meaning": "Four elements emblem",
+      "glossed_on_002": true,
+      "attested_scans": [
+        "002"
+      ],
+      "example_context": "Scan 002 (f. 1r, gloss line 3): '+ diß 4 Ellente'",
+      "vetting_note": "Explicitly glossed by the scribe on scan 002 as representing the four elements; misconstrued as a cipher 'cross' sign.",
+      "scan_count": 1
+    },
+    {
+      "symbol_id": "FIRE",
+      "glyph": "△",
+      "category": "element",
+      "early_modern_term": "Ignis / Feuer",
+      "english_meaning": "Fire / furnace heat (lind △, stark △, per gradus △)",
+      "glossed_on_002": true,
+      "attested_scans": [
+        "002",
+        "003",
+        "004",
+        "006",
+        "007",
+        "008",
+        "009",
+        "010",
+        "011",
+        "012",
+        "013",
+        "014"
+      ],
+      "example_context": "Scan 003 left: 'auff den △'; scan 012 left: 'per gradus △'; scan 013 right: 'stark △'",
+      "vetting_note": "Standard Aristotelian/alchemical upward triangle for fire; misconstrued as a 'triangle' word-sign in Nov 2026 vetting.",
+      "scan_count": 12
+    },
+    {
+      "symbol_id": "WATER",
+      "glyph": "▽",
+      "category": "element",
+      "early_modern_term": "Aqua / Wasser",
+      "english_meaning": "Water (kalt ▽, fein ▽, ein ▽ von der Lufft)",
+      "glossed_on_002": true,
+      "attested_scans": [
+        "002",
+        "004",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010",
+        "011",
+        "014",
+        "015",
+        "016"
+      ],
+      "example_context": "Scan 002 right: 'Waßer ▽'; scan 005 left: 'kalt ▽'; scan 009 right: 'ein ▽ von der Lufft'",
+      "vetting_note": "Standard downward triangle for water; explicitly paired with 'Waßer' on scan 002.",
+      "scan_count": 11
+    },
+    {
+      "symbol_id": "AIR",
+      "glyph": "🜁",
+      "category": "element",
+      "early_modern_term": "Aer / Luft",
+      "english_meaning": "Air",
+      "glossed_on_002": true,
+      "attested_scans": [
+        "002"
+      ],
+      "example_context": "Scan 002 right: 'Waßer ▽ auff der 🜁 ... dieß 🜁 △ auff der 🜃'",
+      "vetting_note": "Standard barred upward triangle for air in the opening elemental gloss on scan 002.",
+      "scan_count": 1
+    },
+    {
+      "symbol_id": "EARTH",
+      "glyph": "🜃",
+      "category": "element",
+      "early_modern_term": "Terra / Erde",
+      "english_meaning": "Earth (calcined solid matter)",
+      "glossed_on_002": true,
+      "attested_scans": [
+        "002",
+        "003"
+      ],
+      "example_context": "Scan 002 right: 'auff der 🜃'; scan 003 left: 'dan ist die 🜃 recht Calc: gebrgt — No 1'",
+      "vetting_note": "Standard barred downward triangle for earth; used in the opening gloss and in recipe No 1.",
+      "scan_count": 2
+    },
+    {
+      "symbol_id": "SULPHUR",
+      "glyph": "🜍",
+      "category": "substance",
+      "early_modern_term": "Sulphur / Schwefel",
+      "english_meaning": "Sulphur (upward triangle atop cross)",
+      "glossed_on_002": true,
+      "attested_scans": [
+        "002"
+      ],
+      "example_context": "Scan 002 right, interlinear above 'dieß 🜁 △'",
+      "vetting_note": "Standard alchemical symbol for sulphur in the opening elemental gloss on scan 002.",
+      "scan_count": 1
+    },
+    {
+      "symbol_id": "SAL_NITRUM",
+      "glyph": "⦶ / ⊖",
+      "category": "substance",
+      "early_modern_term": "Sal nitri / Sal (Salpeter / Salz)",
+      "english_meaning": "Nitre / common salt (vertical-bar circle ⦶ in SP ⦶ on 003-005; horizontal-bar ⊖ on 007, 010)",
+      "glossed_on_002": false,
+      "attested_scans": [
+        "003",
+        "004",
+        "005",
+        "007",
+        "010"
+      ],
+      "example_context": "Scan 003 left: 'Macht sich einen rechten SP ⦶ ... 3 Theil rechten Letten und von 1 Theil ... ⦶'; scan 010 right: '△ ⊖'",
+      "vetting_note": "Standard alchemical circle-with-bar notation for nitre (⦶) and salt (⊖); recipe No 2 is the textbook 17th-c. clay-ball distillation of Spiritus Nitri/Salis.",
+      "scan_count": 5
+    },
+    {
+      "symbol_id": "SPIRITUS",
+      "glyph": "SP / SPtus",
+      "category": "reagent_abbrev",
+      "early_modern_term": "Spiritus (SP, SPtius, SPtus)",
+      "english_meaning": "Distilled spirit / mineral acid (Spiritus Nitri/Salis, Spiritus Salis Ammoniaci)",
+      "glossed_on_002": false,
+      "attested_scans": [
+        "003",
+        "004",
+        "005",
+        "006",
+        "007",
+        "008",
+        "010",
+        "011",
+        "012",
+        "013",
+        "014",
+        "016"
+      ],
+      "example_context": "Scan 003 right: 'so ist der SP ⦶ flg'; scan 012 right: 'der SPtius wahr 25 1/2 loth ... 8 loth SPtus'",
+      "vetting_note": "Confirmed by the scribe's own fuller Latinate abbreviations 'SPtius' and 'SPtus' on scans 012 and 014.",
+      "scan_count": 12
+    },
+    {
+      "symbol_id": "SAL_AMMONIAC",
+      "glyph": "※ / ×",
+      "category": "substance",
+      "early_modern_term": "Sal ammoniacum (Salmiak)",
+      "english_meaning": "Sal ammoniac / ammonium chloride (saltire with four quadrant dots ※, alternating with rapid ×; SP ※ = Spiritus Salis Ammoniaci)",
+      "glossed_on_002": false,
+      "attested_scans": [
+        "004",
+        "005",
+        "006",
+        "007",
+        "008",
+        "010",
+        "011",
+        "012",
+        "013",
+        "015",
+        "016"
+      ],
+      "example_context": "Scan 005 left: 'der SP ※ ist sehr feuer am geschmak'; scan 006 right: 'SP × 3 loth'; scan 008 left: '15 loth ※'",
+      "vetting_note": "Standard alchemical sal-ammoniac star/saltire (Unicode U+1F739 / ※); misconstrued as a cipher 'star' or 'cross' in Nov 2026 vetting.",
+      "scan_count": 11
+    },
+    {
+      "symbol_id": "CAPUT_MORTUUM",
+      "glyph": "🝎",
+      "category": "substance",
+      "early_modern_term": "Caput mortuum (dotted C/skull with superscript m)",
+      "english_meaning": "Dry earthy distillation residue remaining in the vessel",
+      "glossed_on_002": false,
+      "attested_scans": [
+        "004",
+        "005",
+        "006",
+        "007",
+        "008",
+        "009",
+        "010",
+        "011",
+        "012",
+        "013",
+        "014",
+        "015",
+        "016"
+      ],
+      "example_context": "Scan 004 left: 'daß 🝎 ist als weißer stein und am geschmak bitter — No 3'; scan 015 left: 'daß 🝎 1 ℔ 9 loth'",
+      "vetting_note": "Stylized C/skull with internal dots and superscript 'm' (Unicode U+1F74E); misconstrued as 'a superscripted E' standing for a name/word in Nov 2026 vetting.",
+      "scan_count": 13
+    },
+    {
+      "symbol_id": "SUBLIMATION",
+      "glyph": "♎",
+      "category": "process",
+      "early_modern_term": "Sublimatio / sublimieren",
+      "english_meaning": "Sublimation (zodiacal Libra sign)",
+      "glossed_on_002": false,
+      "attested_scans": [
+        "007",
+        "011",
+        "013",
+        "014",
+        "015"
+      ],
+      "example_context": "Scan 013 right: 'den 20 Nofbr 1697 ... 7 ♎'; scan 014 left: 'mit dem ♎'",
+      "vetting_note": "Standard alchemical process sign (Libra = sublimatio) throughout 17th-century German chymical manuals.",
+      "scan_count": 5
+    },
+    {
+      "symbol_id": "ARENA_SAND",
+      "glyph": "::::",
+      "category": "medium",
+      "early_modern_term": "Arena / Sand (Sandbad)",
+      "english_meaning": "Sand / sand bath for controlled heating",
+      "glossed_on_002": false,
+      "attested_scans": [
+        "005",
+        "006",
+        "011",
+        "012"
+      ],
+      "example_context": "Scan 005 right: 'ich setz daß XX in ein ::::'; scan 011 left: 'auß dem MB in ein :::: Cape[l]'",
+      "vetting_note": "Standard alchemical dotted-grid notation for sand (arena / Sandbad).",
+      "scan_count": 4
+    },
+    {
+      "symbol_id": "HOUR",
+      "glyph": "⌛",
+      "category": "time_unit",
+      "early_modern_term": "Hora / Stunde",
+      "english_meaning": "Hour (hourglass / double-triangle sign)",
+      "glossed_on_002": false,
+      "attested_scans": [
+        "003",
+        "004",
+        "007",
+        "010"
+      ],
+      "example_context": "Scan 003 left: '12 ⌛ zu Calcgir ... wieder 12 ⌛ zu Calcgir'; scan 004 right & 010 left: '8 ⌛'",
+      "vetting_note": "Standard early modern alchemical and astronomical shorthand for hour (Stunde).",
+      "scan_count": 4
+    },
+    {
+      "symbol_id": "BALNEUM_MARIAE",
+      "glyph": "MB",
+      "category": "apparatus",
+      "early_modern_term": "Marienbad (Balneum Mariae)",
+      "english_meaning": "Water bath (gentle indirect heating)",
+      "glossed_on_002": false,
+      "attested_scans": [
+        "010",
+        "011",
+        "012",
+        "013"
+      ],
+      "example_context": "Scan 010 right: 'daß XX auß dem MB'; scan 012 right: 'den 6 ist auß MB abg[ezogen] 15 loth'",
+      "vetting_note": "Standard German/Latin apothecary and alchemical abbreviation for Marienbad / Balneum Mariae.",
+      "scan_count": 4
+    },
+    {
+      "symbol_id": "GLASS_VESSEL",
+      "glyph": "XX",
+      "category": "apparatus",
+      "early_modern_term": "Vitrum / Glas (Kolben)",
+      "english_meaning": "Glass vessel / flask",
+      "glossed_on_002": false,
+      "attested_scans": [
+        "003",
+        "004",
+        "005",
+        "006",
+        "007",
+        "008",
+        "010",
+        "011",
+        "014"
+      ],
+      "example_context": "Scan 004 left: 'in ein kleines XX'; scan 010 right: 'ein halb XX [flask sketch]'; scan 014 right: 'daß XX ist 29 loth am gewicht'",
+      "vetting_note": "Paired crossed strokes for glass vessel/flask; directly glossed by an adjacent flask drawing on scan 010 right.",
+      "scan_count": 9
+    },
+    {
+      "symbol_id": "FLASK_SKETCH",
+      "glyph": "[flask]",
+      "category": "apparatus",
+      "early_modern_term": "Kolben mit Helm (Cucurbita)",
+      "english_meaning": "Pictographic drawing of a distillation cucurbit / flask with alembic head",
+      "glossed_on_002": false,
+      "attested_scans": [
+        "006",
+        "008",
+        "009",
+        "010"
+      ],
+      "example_context": "Scan 006 left bottom; scan 008 left margin; scan 009 right bottom; scan 010 right bottom",
+      "vetting_note": "Literal inline schematic of laboratory glassware.",
+      "scan_count": 4
+    },
+    {
+      "symbol_id": "POUND",
+      "glyph": "℔",
+      "category": "weight_unit",
+      "early_modern_term": "Libra / Pfund",
+      "english_meaning": "Pound (32 Loth)",
+      "glossed_on_002": false,
+      "attested_scans": [
+        "006",
+        "008",
+        "010",
+        "012",
+        "015"
+      ],
+      "example_context": "Scan 006 left: '2 ℔ 14 loth'; scan 008 left: '1 ℔ 19 loth'; scan 012 right: '2 ℔ 21 loth'",
+      "vetting_note": "Standard barred-ll apothecary and commercial pound sign.",
+      "scan_count": 5
+    },
+    {
+      "symbol_id": "LOTH",
+      "glyph": "loth",
+      "category": "weight_unit",
+      "early_modern_term": "Loth (1/32 Pfund)",
+      "english_meaning": "Traditional German apothecary/commercial weight (~14.6 g)",
+      "glossed_on_002": false,
+      "attested_scans": [
+        "006",
+        "007",
+        "008",
+        "009",
+        "010",
+        "011",
+        "012",
+        "013",
+        "014",
+        "015",
+        "016"
+      ],
+      "example_context": "Scan 006 right: '3 loth'; scan 012 right: '25 1/2 loth'; scan 013 right: '28 loth'",
+      "vetting_note": "Plain German weight unit written out in Kurrent throughout the dated lab log.",
+      "scan_count": 11
+    },
+    {
+      "symbol_id": "AUX_VESSEL_METAL",
+      "glyph": "♀ / [crucible-cross]",
+      "category": "apparatus_or_metal",
+      "early_modern_term": "Venus / Tiegel-Capel sign",
+      "english_meaning": "Auxiliary planetary/vessel sign (circle-cross after SP on 011; bowl-on-cross before Cpl/Capel on 012, 015)",
+      "glossed_on_002": false,
+      "attested_scans": [
+        "011",
+        "012",
+        "015"
+      ],
+      "example_context": "Scan 011 left: 'den 29 setz ich von SP ♀ zu 4 loth'; scan 015 right: 'Gestelt ein [crucible-cross] Cpl'",
+      "vetting_note": "Standard chymical apparatus/metallic notation occurring inline before 'Cpl' (Capel/cupel) and after 'SP'.",
+      "scan_count": 3
+    }
+  ],
+  "scan_inventory": [
+    {
+      "scan_id": "000",
+      "filename": "hstad_d_4_nr_343--3_000.jpg",
+      "microfilm_frame": "0544",
+      "opening": "archival_wrapper",
+      "dates_attested": [],
+      "symbols_attested": [],
+      "contains_cipher": false,
+      "summary": "Modern grey archival wrapper folder inscribed 'Landgraf Ernst Ludwig', 'Notizbuch', stamped 'HAUSARCHIV' and 'Abt. 4 / Konv. 343 / Fasc. 3'."
+    },
+    {
+      "scan_id": "001",
+      "filename": "hstad_d_4_nr_343--3_001.jpg",
+      "microfilm_frame": "0545",
+      "opening": "front_cover",
+      "dates_attested": [],
+      "symbols_attested": [],
+      "contains_cipher": false,
+      "summary": "Front parchment/vellum cover of the pocket notebook with leather tie straps, stamped 'HAUSARCHIV / Abt. IV / Konv. 343 / Fasc. 3', top-right accession mark '2 B 1936/54'."
+    },
+    {
+      "scan_id": "002",
+      "filename": "hstad_d_4_nr_343--3_002.jpg",
+      "microfilm_frame": "0546",
+      "opening": "inside_front_cover_and_f1r",
+      "dates_attested": [
+        "1697-02-01 (den 1 febr: 1697.)"
+      ],
+      "symbols_attested": [
+        "SOL",
+        "LUNA",
+        "MERCURIUS",
+        "ELEMENTS_CROSS",
+        "FIRE",
+        "WATER",
+        "AIR",
+        "EARTH",
+        "SULPHUR"
+      ],
+      "contains_cipher": false,
+      "summary": "Left (inside front cover): opening inscription 'Heut hab an gefangen / den 1 febr: 1697.' and crossed-out signature 'Johan [illegible]'. Right (f. 1r): pious invocation 'Gott seig Mein anfang Und Voll Ende', 4-line devotional verse, and explicit alchemical symbol key (☽, ☉, '+ diß 4 Ellente', elemental triangles ▽ 🜁 △ 🜃 🜍, and 'dieß ist daß Zeigkhen von / ☿ ploßoporūm'). Far right: inside back flap with modern shelfmark 'D i 294 / 4', 'P-30-25'."
+    },
+    {
+      "scan_id": "003",
+      "filename": "hstad_d_4_nr_343--3_003.jpg",
+      "microfilm_frame": "0547",
+      "opening": "f1v_and_f2r",
+      "dates_attested": [],
+      "symbols_attested": [
+        "FIRE",
+        "EARTH",
+        "SAL_NITRUM",
+        "SPIRITUS",
+        "HOUR",
+        "GLASS_VESSEL"
+      ],
+      "contains_cipher": false,
+      "summary": "Undated preparatory recipes No 1 (7x 12-hour calcination of 🜃 [Earth] in fire △) and No 2 (distillation of SP ⦶ [Spiritus Nitri/Salis] from 3 parts clay 'Letten' and 1 part salt/nitre formed into musket-ball-sized pellets 'küglen'), followed by opening of No 3 combining No 1 and No 2."
+    },
+    {
+      "scan_id": "004",
+      "filename": "hstad_d_4_nr_343--3_004.jpg",
+      "microfilm_frame": "0548",
+      "opening": "f2v_and_f3r",
+      "dates_attested": [],
+      "symbols_attested": [
+        "FIRE",
+        "WATER",
+        "SAL_NITRUM",
+        "SPIRITUS",
+        "SAL_AMMONIAC",
+        "CAPUT_MORTUUM",
+        "HOUR",
+        "GLASS_VESSEL"
+      ],
+      "contains_cipher": false,
+      "summary": "Continuation of laboratory recipes: No 3 producing bitter white-stone residue 🝎 (Caput mortuum), followed by dissolution of 🝎 in a small glass vessel XX with SP ⦶, yielding a fine green color ('gantz schon grün farben'), heated 8 hours (8 ⌛) in gentle fire △ to produce SP ※."
+    },
+    {
+      "scan_id": "005",
+      "filename": "hstad_d_4_nr_343--3_005.jpg",
+      "microfilm_frame": "0549",
+      "opening": "f3v_and_f4r",
+      "dates_attested": [],
+      "symbols_attested": [
+        "WATER",
+        "SAL_NITRUM",
+        "SPIRITUS",
+        "SAL_AMMONIAC",
+        "CAPUT_MORTUUM",
+        "ARENA_SAND",
+        "GLASS_VESSEL"
+      ],
+      "contains_cipher": false,
+      "summary": "Continuation: No 4 (taste and properties of SP ※ and 🝎), repeated dissolution of 🝎 with SP ⦶ and cold water ▽ yielding green color, No 5, heating XX in sand (::::) to yellow color ('gelben farben'), washing with fresh water ▽ to flesh-colored ('leibfarben') residue 🝎."
+    },
+    {
+      "scan_id": "006",
+      "filename": "hstad_d_4_nr_343--3_006.jpg",
+      "microfilm_frame": "0550",
+      "opening": "f4v_and_f5r",
+      "dates_attested": [
+        "1696-11-07 (d 7 Nofbr 696)",
+        "1696-11-09 (denn 9)",
+        "1696-11-11 (den 11 dieß)"
+      ],
+      "symbols_attested": [
+        "FIRE",
+        "WATER",
+        "SPIRITUS",
+        "SAL_AMMONIAC",
+        "CAPUT_MORTUUM",
+        "ARENA_SAND",
+        "GLASS_VESSEL",
+        "FLASK_SKETCH",
+        "POUND",
+        "LOTH"
+      ],
+      "contains_cipher": false,
+      "summary": "Left: further operations with × / ※ / SP ※, weighing 🝎 2 ℔ 14 loth, bottom inline sketch of a distillation flask/cucurbit. Right: dated experimental log begins on 7 November 1696 ('d 7 Nofbr 696', 'SP × 3 loth'), followed by 9 Nov and 11 Nov 1696 (sand ::::, fire △)."
+    },
+    {
+      "scan_id": "007",
+      "filename": "hstad_d_4_nr_343--3_007.jpg",
+      "microfilm_frame": "0551",
+      "opening": "f5v_and_f6r",
+      "dates_attested": [
+        "1696-11-12 (den 12 dto)",
+        "1696-11-14 (den 14)",
+        "1696-11-15 (den 15 dieß)",
+        "1696-11-26 (den 26 dto)"
+      ],
+      "symbols_attested": [
+        "FIRE",
+        "WATER",
+        "SAL_NITRUM",
+        "SPIRITUS",
+        "SAL_AMMONIAC",
+        "CAPUT_MORTUUM",
+        "SUBLIMATION",
+        "HOUR",
+        "GLASS_VESSEL",
+        "LOTH"
+      ],
+      "contains_cipher": false,
+      "summary": "Dated November 1696 log entries continuing: 12 Nov (SP × 3 loth), 14 Nov (fire △, yellow color), 15 Nov (6 loth, 4 ⌛, XX), right page procedural note ('NB ...', sublimation ♎, salt ⊖, 🝎), and 26 Nov (XX, 🝎, ▽)."
+    },
+    {
+      "scan_id": "008",
+      "filename": "hstad_d_4_nr_343--3_008.jpg",
+      "microfilm_frame": "0552",
+      "opening": "f6v_and_f7r",
+      "dates_attested": [
+        "1697-01-08 ([Hamlen?] den 8 Jan: 1697)",
+        "1697-01-09 (den 9)",
+        "1697-01-24 (den 24)",
+        "1697-01-26 (den 26)",
+        "1697-03-03 (den 3 Mertz)"
+      ],
+      "symbols_attested": [
+        "FIRE",
+        "SPIRITUS",
+        "SAL_AMMONIAC",
+        "CAPUT_MORTUUM",
+        "GLASS_VESSEL",
+        "FLASK_SKETCH",
+        "POUND",
+        "LOTH"
+      ],
+      "contains_cipher": false,
+      "summary": "New-year heading on left top: 8 January 1697 (final digit corrected 6 -> 7 in ink, strictly between Nov 1696 on scan 006 and Nov 1697 on scan 013); margin flask sketch; weights 1 ℔ 19 loth, 15 loth ※; entries for 9 Jan, 24 Jan (8 loth ※), 26 Jan, and 3 March 1697 (12 loth SP ×, fire △, 8 days)."
+    },
+    {
+      "scan_id": "009",
+      "filename": "hstad_d_4_nr_343--3_009.jpg",
+      "microfilm_frame": "0553",
+      "opening": "f7v_and_f8r",
+      "dates_attested": [
+        "1697-04-03 (den 3 Aprill)",
+        "1697-04-04 (den 4 diß)",
+        "1697-04-22 (den 22 diß)",
+        "1697-04-24 (den 24)",
+        "1697-04-26 (den 26 diß)",
+        "1697-05-04 (den 4 Maj)"
+      ],
+      "symbols_attested": [
+        "FIRE",
+        "WATER",
+        "CAPUT_MORTUUM",
+        "FLASK_SKETCH",
+        "LOTH"
+      ],
+      "contains_cipher": false,
+      "summary": "Spring 1697 log entries: 3, 4, 22, 24, 26 April (11 1/2 loth, 1/2 loth, 3 loth, color observations on 🝎) and 4 May 1697 ('ein ▽ von der Lufft' [a water from the air], small flask sketch at bottom right, △)."
+    },
+    {
+      "scan_id": "010",
+      "filename": "hstad_d_4_nr_343--3_010.jpg",
+      "microfilm_frame": "0554",
+      "opening": "f8v_and_f9r",
+      "dates_attested": [
+        "1697-05-12 (den 12 Maj)",
+        "1697-05-14 (den 14 Maj)",
+        "1697-05-15 (den 15 dto)",
+        "1697-05-16 (den 16 dto)"
+      ],
+      "symbols_attested": [
+        "FIRE",
+        "WATER",
+        "SAL_NITRUM",
+        "SPIRITUS",
+        "SAL_AMMONIAC",
+        "CAPUT_MORTUUM",
+        "HOUR",
+        "BALNEUM_MARIAE",
+        "GLASS_VESSEL",
+        "FLASK_SKETCH",
+        "POUND",
+        "LOTH"
+      ],
+      "contains_cipher": false,
+      "summary": "May 1697 entries: weighing 🝎 1 ℔ 8 loth, SP ※, 8 hours (8 ⌛), 'ein Kolben zu Capell'; 12 May, 14 May (gentle fire △), 15 May (vessel XX removed from water bath MB, △ ⊖, SP ※, ▽), and 16 May ('putrefactio', 1 ℔ 8 loth 🝎, 'ein halb XX' with flask sketch, 4 loth ※)."
+    },
+    {
+      "scan_id": "011",
+      "filename": "hstad_d_4_nr_343--3_011.jpg",
+      "microfilm_frame": "0555",
+      "opening": "f9v_and_f10r",
+      "dates_attested": [
+        "1697-05-26 (den 26 dto)",
+        "1697-05-29 (den 29)",
+        "1697-06-05 (den 5 Juni)",
+        "1697-06-28 (den 28 Juni)"
+      ],
+      "symbols_attested": [
+        "FIRE",
+        "WATER",
+        "SPIRITUS",
+        "SAL_AMMONIAC",
+        "CAPUT_MORTUUM",
+        "SUBLIMATION",
+        "ARENA_SAND",
+        "BALNEUM_MARIAE",
+        "GLASS_VESSEL",
+        "LOTH",
+        "AUX_VESSEL_METAL"
+      ],
+      "contains_cipher": false,
+      "summary": "Late May-June 1697 entries: 26 May (4 loth SP ×, sublimation ♎), 29 May (4 loth SP ♀), 5 June (4 loth SP ×), 28 June (transferring XX from MB into sand bath :::: Cape[l] with gentle fire △; bitter taste of 🝎; right page continues 28 June with MB, 6 loth ※, 12 loth SP, and sand bath ::::)."
+    },
+    {
+      "scan_id": "012",
+      "filename": "hstad_d_4_nr_343--3_012.jpg",
+      "microfilm_frame": "0556",
+      "opening": "f10v_and_f11r",
+      "dates_attested": [
+        "1697-08-24 (den 24 Aug [Aub])",
+        "1697-08-27 (den 27)",
+        "1697-08-28 (den 28)",
+        "1697-09-01 (den 1 Seb)",
+        "1697-09-04 (den 4)",
+        "1697-09-06 (den 6)",
+        "1697-09-20 (den 20)"
+      ],
+      "symbols_attested": [
+        "FIRE",
+        "SPIRITUS",
+        "SAL_AMMONIAC",
+        "CAPUT_MORTUUM",
+        "ARENA_SAND",
+        "BALNEUM_MARIAE",
+        "POUND",
+        "LOTH",
+        "AUX_VESSEL_METAL"
+      ],
+      "contains_cipher": false,
+      "summary": "August-September 1697 entries: 24 Aug (sand ::::, 'per gradus △'), 27 Aug (MB, 🝎, 4 loth ※), 28 Aug (10 loth SP, 14 loth ※), 1 Sept (6 loth SP), 4 Sept (MB, total weight 2 ℔ 21 loth, 'der SPtius wahr 25 1/2 loth'), 6 Sept (15 loth drawn off from MB, placed in :::: Capl, 8 loth SPtus), 20 Sept (21 loth)."
+    },
+    {
+      "scan_id": "013",
+      "filename": "hstad_d_4_nr_343--3_013.jpg",
+      "microfilm_frame": "0557",
+      "opening": "f11v_and_f12r",
+      "dates_attested": [
+        "1697-09-28 (den 28)",
+        "1697-10-08 (den 8)",
+        "1697-10-13 (d 13)",
+        "1697-11-20 (den 20 Nofbr 1697)"
+      ],
+      "symbols_attested": [
+        "FIRE",
+        "SPIRITUS",
+        "SAL_AMMONIAC",
+        "CAPUT_MORTUUM",
+        "SUBLIMATION",
+        "BALNEUM_MARIAE",
+        "LOTH"
+      ],
+      "contains_cipher": false,
+      "summary": "Autumn 1697 entries: 28 Sept (green color, 21 loth ×), 8 Oct (△), 13 Oct (MB, 32 loth SP); right page explicitly year-dated 'den 20 Nofbr 1697' (7 sublimations '7 ♎', 28 loth SP, strong fire △, gentle fire △, 🝎, '1 ♎')."
+    },
+    {
+      "scan_id": "014",
+      "filename": "hstad_d_4_nr_343--3_014.jpg",
+      "microfilm_frame": "0558",
+      "opening": "f12v_and_f13r",
+      "dates_attested": [
+        "1697-12-29 (den 29 Decbr)",
+        "1698-02-24 (den 24 febr 1698)"
+      ],
+      "symbols_attested": [
+        "FIRE",
+        "WATER",
+        "SPIRITUS",
+        "CAPUT_MORTUUM",
+        "SUBLIMATION",
+        "GLASS_VESSEL",
+        "LOTH"
+      ],
+      "contains_cipher": false,
+      "summary": "Winter 1697/98 entries: 29 December 1697 (2nd, 3rd, and 4th cycles, 'per gradus mit lindem △', ▽, ♎, 🝎; right top: yellow-brown color 'gelbbraun farb'), followed by explicit year-dated 'den 24 febr 1698' (5th cycle, 'SPtius ist 20 loth', strong fire △, 'daß XX ist 29 loth am gewicht')."
+    },
+    {
+      "scan_id": "015",
+      "filename": "hstad_d_4_nr_343--3_015.jpg",
+      "microfilm_frame": "0559",
+      "opening": "f13v_and_f14r",
+      "dates_attested": [
+        "1698-05-12 (den 12 Maj)",
+        "1698-05-14 (den 14 Maj)",
+        "1698-05-18 (den 18)",
+        "1698-05-22 (den 22 Maj)",
+        "1698-06-08 (den 8 Junij)"
+      ],
+      "symbols_attested": [
+        "WATER",
+        "SAL_AMMONIAC",
+        "CAPUT_MORTUUM",
+        "SUBLIMATION",
+        "POUND",
+        "LOTH",
+        "AUX_VESSEL_METAL"
+      ],
+      "contains_cipher": false,
+      "summary": "Spring 1698 entries: weighing 🝎 1 ℔ 9 loth (6th cycle), 12 May, 14 May (▽), 18 May, 22 May (♎), and 8 June 1698 (2 loth ※ added to 🝎, crucible-cross sign before 'Cpl' [Capel], 8 days)."
+    },
+    {
+      "scan_id": "016",
+      "filename": "hstad_d_4_nr_343--3_016.jpg",
+      "microfilm_frame": "0560",
+      "opening": "f14v_and_blank_endpaper",
+      "dates_attested": [
+        "1698-06-03/07-03 (den 3 Junij/Julij)",
+        "1698-07-16 (d 16 Julij)"
+      ],
+      "symbols_attested": [
+        "WATER",
+        "SPIRITUS",
+        "SAL_AMMONIAC",
+        "CAPUT_MORTUUM",
+        "LOTH"
+      ],
+      "contains_cipher": false,
+      "summary": "Final written page (f. 14v, left): 🝎, 2 loth SP, 3 1/2 loth, ▽, 4th cycle, 'all 8 tag 2 loth von ※', 'Capel', concluding 'd 16 Julij' (16 July 1698). Right page (inside back endpaper) is completely blank; inside back flap visible on far right."
+    }
+  ],
+  "attribution": "Google Gemini (via Google Antigravity)"
+}

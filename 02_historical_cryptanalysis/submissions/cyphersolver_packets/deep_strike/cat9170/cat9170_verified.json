@@ -1,0 +1,390 @@
+{
+  "schema_version": 3,
+  "attribution": "Google Gemini (via Google Antigravity)",
+  "license": "MIT (Scoped; excludes CAW-WBH archival scans)",
+  "scope": "Cat #9170 (SWET Wire Nr. 544, 18 June 1921, Order 076) — Second Witness (I.301.8.660/1 p. 40 upper) Fuller Reading & Date Correction (8 Jun -> 18 Jun 1921). Adjacent Wire 545 on p. 40 lower is cited strictly as corroborating historical/date/signature context (already read on main in research/hunt_2026-12-22/wbh_a/ and covered by live open PR #4560).",
+  "archive_source": {
+    "repository": "Central Military Archive of the Military Historical Bureau (CAW-WBH, Warsaw), NDWP Division II",
+    "unit": "I.301.8.660 part 1",
+    "wayback_url_p40": "https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=40",
+    "wayback_url_p93": "https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=93",
+    "source_pdf_sha256": "87ed29dbf29a091e645394badfb0035d36b8a59b0e70c9891cb725a9b66faa20",
+    "source_pdf_bytes": 138434621,
+    "source_pdf_pages": 140
+  },
+  "prior_art_and_openness": {
+    "checked_date": "2026-12-27",
+    "cat9170_wire544": {
+      "catalogue_id": 9170,
+      "catalogue_status_in_HEAD": "open (counted: true)",
+      "oranchak_6254_status": "not read (checked p. 93 only; uncollated framing scrambled Order 076)",
+      "github_open_pr": {
+        "number": 4531,
+        "author": "joaocpst-code",
+        "created_at": "2026-12-27T22:12:08Z",
+        "title": "Add targets/swet1921no544: First-ever decipherment of SWET Nr. 544 (8 Jun 1921, Order 076, #9170)",
+        "scope": "Single-witness p. 93 only (61/71 = 85.9% words [60/70 = 85.7% on 70-word grid], 10 holes, 273/278 pairs, dated 8 June 1921 from p. 93 typo)."
+      },
+      "contribution_role": "Fuller reading (68/70 = 97.1% verbatim / 70/70 = 100.0% 1-digit-slip) + date correction (8 Jun -> 18 Jun 1921) from newly located 2nd witness I.301.8.660/1 p. 40 upper (L. 313), closing all 5 dropped-group holes (04249 + 69106) and all 4 single-digit reception errors on p. 93.",
+      "first_break": false
+    },
+    "corroborating_adjacent_wire545_prior_art": {
+      "claimed_in_this_packet": false,
+      "first_break": false,
+      "main_repo_prior_read": {
+        "author": "dbourdeau",
+        "date": "2026-12-22",
+        "paths": [
+          "research/hunt_2026-12-22/wbh_a/held.json",
+          "research/hunt_2026-12-22/wbh_a/README.md",
+          "key_tests/swet/test_log.txt"
+        ],
+        "summary": "Already read on main under Order 005 (315/315 pairs, score 1.165), quoting continuation of Nr. 544 and Stomonyakov signature, and noting a second copy on I.301.8.660/1 PDF pp. 137-139."
+      },
+      "github_open_pr": {
+        "number": 4560,
+        "author": "bdudout",
+        "created_at": "2026-12-27T23:07:15Z",
+        "path": "research/swet1921_caw660-1_2712/",
+        "second_witness": "CAW-WBH I.301.8.660/1 PDF pp. 137-139 (frozen/545-second-copy-variants.txt)",
+        "summary": "Live open PR submitting full Wire 545 reading (66/71 = 93.0%) and translation while crediting dbourdeau's 22 Dec 2026 hunt."
+      },
+      "corroborating_role_for_cat9170": "Physically adjacent on I.301.8.660/1 p. 40 lower (same clerk chor. Hessel), carrying header date 18 juni 1921, opening 'прод. нр. пять четыре четыре', and closing 'номер сто пятьдесят два тире а. Стомоняков.' — independently confirming Cat #9170's corrected date (18 June 1921), its 'продслед' continuation link, and Boris Stomonyakov's authorship (Nr. 152-a)."
+    },
+    "upstream_key_credit": {
+      "dinome_table": "targets/swet1921/key.tsv (frozen; SHA-256 7d0a1868a08539f8b746fefc1df974ae98434e368f90f1a91cf604d671d90423)",
+      "decimal_table": "targets/swet1921/decimal.txt (frozen; Craig Vander Galien and contributors in dbourdeau/cyphersolver)",
+      "order_076_source": "Frozen 21-column Order 076 from targets/kopp1921no313/key.json and targets/lutovinov1921no191/key.json (PR #3095, agp1p7 / oranchak; 0 DOF)",
+      "blind_to_historical_context": false,
+      "blindness_note": "Clear-text service headers name Tschitscherin, Moskau, Lutowinoff, funkspruch nr 544, 18 juni 1921, and swet; this decode is a zero-DOF application of frozen upstream keys."
+    }
+  },
+  "wires": {
+    "cat9170_wire544": {
+      "catalogue_id": 9170,
+      "wire_number": "544",
+      "first_break": false,
+      "date_sent": "1921-06-18",
+      "date_received": "1921-06-21 09:00",
+      "date_correction_note": "p. 40 upper reads \"18 juni 1921\" (independently corroborated by adjacent Wire 545 on p. 40 lower), resolving p. 93 typo \"08 juni 1921\" (flagged as doubtful in catalogue.json).",
+      "correspondents": "Boris Stomonyakov (Berlin Trade Mission, Nr. 152-a, transmitted via Yuri Lutovinov / Nauen) -> Georgy Chicherin (Moscow); inner addressee: Andrei Lezhava, copy to Ignaty Yakubovich",
+      "witnesses": {
+        "p93": {
+          "folio": "CAW-WBH I.301.8.660/1, PDF p. 93 (L 328, pencil P2 . II., f. 75)",
+          "raw_group_count": 125,
+          "defects": [
+            "Date typo \"08 juni 1921\" for \"18 juni 1921\"",
+            "L03 g10 (idx 33): 4-digit overstruck \"6106\" (p. 40 confirms \"69106\")",
+            "L04 trailing false-start \"38\" after 72458 (not tokenized)",
+            "L05 g12..L06 g4 (idx 59..63): 5-group radio repeat \"00177 83300 20408 12801 23815\" (with 83300 slip for 87300)",
+            "L07 g12: cancelled leading glyph before \"01001\"",
+            "L09 g2/g3: 1 dropped group between \"76004\" and \"76315\" (restored verbatim by p. 40 as \"04249\")",
+            "4 single-digit reception errors: 19058 (p.40 19068), 57478 (p.40 57476), 28529 (p.40 18529), 62921 (p.40 62821)"
+          ]
+        },
+        "p40_upper": {
+          "folio": "CAW-WBH I.301.8.660/1, PDF p. 40 upper (L. 313, pencil 39 / violet 28; clerk chor. Hessel)",
+          "raw_group_count": 127,
+          "paleographic_notes": [
+            "L01 g4: cancelled \"/\" or \"7\" after \"13178\"",
+            "L02: 5 groups (\"24110 24609 21857 24994 94080\") handwritten in violet ink above line with insertion caret between \"49914\" and \"81253\"",
+            "L03 g5: violet ink \"9\" correcting typed digit 4 in \"54594\"",
+            "L05..L06 (purple ribbon from 00050): 6-group verbatim repeat \"00177 87300 20408 12801 23815 10931\" (plus cancelled \"12\" at L06 margin and cancelled \"6088\" before \"60898\")",
+            "L07: cancelled \"64\" after \"70998\" and cancelled \"05\" after \"01001\"",
+            "L08 g7 (aligned idx 85): crisp single-digit typist slip \"33194\" (p. 93 has \"33184\" -> \"два\" vs \"дть\")",
+            "L09 g3 (aligned idx 93): crisp \"04249\" (restoring the group dropped on p. 93; digit 3 = \"2\" is crisp bare ink, proving \"чродаваться\" for \"продаваться\" is a genuine wire slip)",
+            "L11 g6 (aligned idx 120): typed as 4 zeros \"0000 .-\" (p. 93 has \"00000\"); payload digit #556 (\"0\") is still supplied identically"
+          ]
+        }
+      },
+      "collation_diffs_p40_vs_p93": [
+        {
+          "aligned_idx": 23,
+          "body_idx": 22,
+          "p40": "19068",
+          "p93": "19058",
+          "selected": "19068 (p.40)",
+          "effect": "p255: 68=щ (меховщики) vs 58=ва (меховваики)"
+        },
+        {
+          "aligned_idx": 29,
+          "body_idx": 27,
+          "p40": "57476",
+          "p93": "57478",
+          "selected": "57476 (p.40)",
+          "effect": "p250: 63=че (вчера) vs 83=га (вгара)"
+        },
+        {
+          "aligned_idx": 33,
+          "body_idx": 31,
+          "p40": "69106",
+          "p93": "6106",
+          "selected": "69106 (p.40)",
+          "effect": "Restores overstruck 4-digit group; supplies d1 of p151 (92=ч)"
+        },
+        {
+          "aligned_idx": 43,
+          "body_idx": 41,
+          "p40": "18529",
+          "p93": "28529",
+          "selected": "18529 (p.40)",
+          "effect": "p111: 12=с (переписки) vs 22=во (перепивоки)"
+        },
+        {
+          "aligned_idx": 85,
+          "body_idx": 81,
+          "p40": "33194",
+          "p93": "33184",
+          "selected": "33184 (p.93)",
+          "effect": "p022: 58=ва (наше два) vs 59=ть (наше дть)"
+        },
+        {
+          "aligned_idx": 91,
+          "body_idx": 87,
+          "p40": "62821",
+          "p93": "62921",
+          "selected": "62821 (p.40)",
+          "effect": "p046: 38=ро (шифровка) vs 39=до (шифдовка)"
+        },
+        {
+          "aligned_idx": 93,
+          "body_idx": 89,
+          "p40": "04249",
+          "p93": null,
+          "selected": "04249 (p.40)",
+          "effect": "Restores dropped group: p130 е (поездке), p141 в (указав), p151 ч (чродаваться), p162 е (границей), p172 х (аукционах)"
+        },
+        {
+          "aligned_idx": 120,
+          "body_idx": 115,
+          "p40": "0000",
+          "p93": "00000",
+          "selected": "00000 (p.93)",
+          "effect": "Terminal fill length (both deliver identical payload digit #556 = 0)"
+        }
+      ],
+      "cipher": {
+        "system": "SWET 1921 Russian",
+        "order_code": "076",
+        "width": 21,
+        "order": [
+          0,
+          13,
+          15,
+          6,
+          17,
+          8,
+          11,
+          12,
+          2,
+          10,
+          5,
+          16,
+          4,
+          19,
+          20,
+          3,
+          9,
+          14,
+          1,
+          7,
+          18
+        ],
+        "early_indicator": "15116 00096 -> 076 / 556",
+        "late_indicator": "25316 19176 -> 556 / 076",
+        "payload_digits": 556,
+        "total_pairs": 278,
+        "forward_reencryption_verified": true
+      },
+      "word_counts": {
+        "total_words": 70,
+        "p93_single_strict_verbatim": {
+          "read": 60,
+          "total": 70,
+          "pct": 85.7,
+          "holes": 10
+        },
+        "p40_single_strict_verbatim": {
+          "read": 67,
+          "total": 70,
+          "pct": 95.7,
+          "holes": 3
+        },
+        "collated_strict_verbatim": {
+          "read": 68,
+          "total": 70,
+          "pct": 97.1,
+          "holes": 2,
+          "non_verbatim": [
+            "лежавы (telegraphic genitive or Лежаве)",
+            "чродаваться (1-digit slip 04249[3]=2 vs 3 -> продаваться)"
+          ]
+        },
+        "collated_with_telegraphic_genitive": {
+          "read": 69,
+          "total": 70,
+          "pct": 98.6,
+          "holes": 1
+        },
+        "collated_dan_1digit_slip_rule": {
+          "read": 70,
+          "total": 70,
+          "pct": 100.0,
+          "holes": 0
+        }
+      },
+      "raw_unedited_decodes": {
+        "p93_aligned": "лежавы\"копия\"якубовичу\"нашедвачетыремаяномердевятьнольдевятьишифдовкадвашестьмаянр.стосемнадцатьтиреанаоснованиипереговоровс\"красиным\"в\"берлине\"ипоследующеиперепивокимыотказалимеховщикампоездк?\"москву\"указа?чтомехабудут?родаватьсязаграниц?инааукциона?ичтопредварительныиосмотрвроссииизлишенибопробныепартиинашихмеховужеприбываютгерманию.последолгихпереговороввгарамеховваикисамиотказалисьпоездки.продслед",
+        "p40_single_dedup": "лежавы\"копия\"якубовичу\"нашедтьчетыремаяномердевятьнольдевятьишифровкадвашестьмаянр.стосемнадцатьтиреанаоснованиипереговоровс\"красиным\"в\"берлине\"ипоследующеиперепискимыотказалимеховщикампоездке\"москву\"указавчтомехабудутчродаватьсязаграницеинааукционахичтопредварительныиосмотрвроссииизлишенибопробныепартиинашихмеховужеприбываютгерманию.последолгихпереговороввчерамеховщикисамиотказалисьпоездки.продслед",
+        "collated_p40_p93": "лежавы\"копия\"якубовичу\"нашедвачетыремаяномердевятьнольдевятьишифровкадвашестьмаянр.стосемнадцатьтиреанаоснованиипереговоровс\"красиным\"в\"берлине\"ипоследующеиперепискимыотказалимеховщикампоездке\"москву\"указавчтомехабудутчродаватьсязаграницеинааукционахичтопредварительныиосмотрвроссииизлишенибопробныепартиинашихмеховужеприбываютгерманию.последолгихпереговороввчерамеховщикисамиотказалисьпоездки.продслед"
+      },
+      "normalized_russian": "Лежавы [Лежаве]. \"Копия\" \"Якубовичу\". Наше два четыре мая номер девять ноль девять и шифровка два шесть мая нр. сто семнадцать тире а. На основании переговоров с \"Красиным\" в \"Берлине\" и последующей переписки мы отказали меховщикам [в] поездке [в] \"Москву\", указав, что меха будут [п]родаваться за границей на аукционах и что предварительный осмотр в России излишен, ибо пробные партии наших мехов уже прибывают [в] Германию. После долгих переговоров вчера меховщики сами отказались [от] поездки. Прод[олжение] след[ует].",
+      "english_translation": "For Lezhava. Copy to Yakubovich. Re our [telegram of] 24 May No. 909 and ciphergram of 26 May Nr. 117-a. On the basis of negotiations with Krasin in Berlin and subsequent correspondence, we refused the furriers a trip to Moscow, pointing out that the furs will be sold abroad at auctions and that preliminary inspection in Russia is superfluous, as trial shipments of our furs are already arriving in Germany. After lengthy negotiations yesterday, the furriers themselves abandoned the trip. To be continued.",
+      "controls": {
+        "p93_aligned": {
+          "bank_rank": "1/78 RU orders",
+          "two_opt": "0/210",
+          "swet_dvp_contact_ctrl1a": {
+            "real": 1.022951,
+            "mean": -1.779322,
+            "sd": 0.119537,
+            "z": 23.44,
+            "ge": 0,
+            "n": 5000
+          },
+          "swet_dvp_contact_ctrl1b": {
+            "real": 1.022951,
+            "mean": -1.808453,
+            "sd": 0.166865,
+            "z": 16.97,
+            "ge": 0,
+            "n": 5000
+          },
+          "dvp_4gram_lm_ctrl1a": {
+            "real": -2.29469,
+            "mean": -4.174566,
+            "sd": 0.125292,
+            "z": 15.0,
+            "ge": 0,
+            "n": 5000
+          },
+          "stdlib_pair_contact_ctrl1a": {
+            "real": 0.479111,
+            "mean": -0.626058,
+            "sd": 0.061985,
+            "z": 17.83,
+            "ge": 0,
+            "n": 5000
+          }
+        },
+        "p40_single_dedup": {
+          "bank_rank": "1/78 RU orders",
+          "two_opt": "0/210",
+          "swet_dvp_contact_ctrl1a": {
+            "real": 1.060133,
+            "mean": -1.855505,
+            "sd": 0.121408,
+            "z": 24.02,
+            "ge": 0,
+            "n": 5000
+          },
+          "swet_dvp_contact_ctrl1b": {
+            "real": 1.060133,
+            "mean": -1.880124,
+            "sd": 0.172539,
+            "z": 17.04,
+            "ge": 0,
+            "n": 5000
+          },
+          "dvp_4gram_lm_ctrl1a": {
+            "real": -2.279595,
+            "mean": -4.21174,
+            "sd": 0.124669,
+            "z": 15.5,
+            "ge": 0,
+            "n": 5000
+          },
+          "stdlib_pair_contact_ctrl1a": {
+            "real": 0.496877,
+            "mean": -0.644176,
+            "sd": 0.062103,
+            "z": 18.37,
+            "ge": 0,
+            "n": 5000
+          }
+        },
+        "collated_p40_p93": {
+          "bank_rank": "1/78 RU orders",
+          "two_opt": "0/210",
+          "swet_dvp_contact_ctrl1a": {
+            "real": 1.086011,
+            "mean": -1.857292,
+            "sd": 0.122471,
+            "z": 24.03,
+            "ge": 0,
+            "n": 5000
+          },
+          "swet_dvp_contact_ctrl1b": {
+            "real": 1.086011,
+            "mean": -1.880318,
+            "sd": 0.172946,
+            "z": 17.15,
+            "ge": 0,
+            "n": 5000
+          },
+          "dvp_4gram_lm_ctrl1a": {
+            "real": -2.254783,
+            "mean": -4.212764,
+            "sd": 0.125567,
+            "z": 15.59,
+            "ge": 0,
+            "n": 5000
+          },
+          "stdlib_pair_contact_ctrl1a": {
+            "real": 0.510519,
+            "mean": -0.643805,
+            "sd": 0.062456,
+            "z": 18.48,
+            "ge": 0,
+            "n": 5000
+          }
+        }
+      }
+    }
+  },
+  "key_attestation": {
+    "frozen_upstream_table_sha256": "7d0a1868a08539f8b746fefc1df974ae98434e368f90f1a91cf604d671d90423",
+    "active_dinomes": 81,
+    "attested_ge_2x": 55,
+    "singletons_1x": 26,
+    "unused_in_key_tsv": 0,
+    "observed_pairs": 278,
+    "unused_omitted_from_key_tsv": [
+      "00",
+      "13",
+      "17",
+      "30",
+      "31",
+      "32",
+      "41",
+      "42",
+      "44",
+      "60",
+      "61",
+      "62",
+      "65",
+      "67",
+      "75",
+      "83",
+      "85",
+      "95",
+      "96"
+    ],
+    "order_076_columns": {
+      "width": 21,
+      "attested": 21,
+      "min_height": 26,
+      "max_height": 27
+    }
+  }
+}

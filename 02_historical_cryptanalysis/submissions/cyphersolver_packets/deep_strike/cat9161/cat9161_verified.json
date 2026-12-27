@@ -1,0 +1,497 @@
+{
+  "catalogue_id": 9161,
+  "verdict": "BREAK",
+  "first_break": true,
+  "method": "ciphertext-only novel 29-column SWET transposition order recovery (Order 002) using frozen targets/swet1921/key.tsv",
+  "attribution": "Google Gemini (via Google Antigravity)",
+  "prior_art": {
+    "cyphersolver_status": "open (0 issues, 0 PRs, 0 targets/ as of 2026-12-27)",
+    "key_table_credit": "Craig Vander Galien (targets/swet1921/key.tsv, SHA-256 7d0a1868a08539f8b746fefc1df974ae98434e368f90f1a91cf604d671d90423)",
+    "oranchak_2026_12_21": "explicitly 'not read' (pool 089, DVP 4-gram -3.3131, raw unaligned indicators 090/932 vs 492/002)"
+  },
+  "archival_source": {
+    "repository": "Central Military Archive (CAW-WBH, Warsaw), NDWP Division II",
+    "shelfmark": "I.301.8.660, part 2, PDF pp. 133-134 (archival ff. 272-273)",
+    "pdf_sha256": "ea67be4ff0e7bc1ee313c30bc70e8ea5317f87b468cdd80f525c50d89c54d8c5",
+    "wayback_p133": "https://web.archive.org/web/20200704063402id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_2.pdf#page=133",
+    "wayback_p134": "https://web.archive.org/web/20200704063402id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_2.pdf#page=134",
+    "header": "Berlin nr 73 w 131/130 = Tschitscherin Moskau = Funkspruch nr 612 vom 7 Juli 1921 Swet",
+    "footer": "stop / Przyjal sierzant Wierzcholski",
+    "sender_recovered": "Zarkh (Berlin Trade Delegation, internal serial No. 192a)",
+    "recipient_recovered": "Andrei Lezhava (Deputy People's Commissar for Foreign Trade, Moscow)",
+    "courier_mentioned": "Boris Stomonyakov (departed Berlin 6 July 1921 with itemized ledger)",
+    "routing_note": "No. 613 transmitted to Solomon Mogilevsky"
+  },
+  "framing": {
+    "written_groups_total": 107,
+    "opener": "08204",
+    "counters": [
+      "00025",
+      "00050",
+      "00075",
+      "00100"
+    ],
+    "raw_body_groups": 102,
+    "unique_drop_slot_0based_body": 3,
+    "unique_drop_slot_1based_body": 4,
+    "drop_slot_between": [
+      "68177",
+      "53286"
+    ],
+    "drop_slot_d3_solutions": [
+      "5",
+      "9"
+    ],
+    "drop_slot_placeholder": "??9??",
+    "fixed_body_groups": 103,
+    "indicators_raw": {
+      "early_raw": "1512020322",
+      "late_raw": "2208227372",
+      "early_order": "090",
+      "early_len": "932",
+      "late_left": "492",
+      "late_right": "002"
+    },
+    "indicators_fixed": {
+      "early_raw": "1519202032",
+      "late_raw": "2208227372",
+      "early_order": "002",
+      "early_len": "492",
+      "late_left": "492",
+      "late_right": "002"
+    },
+    "fill": 3,
+    "terminal_group": "94000",
+    "payload_digits": 492,
+    "known_digits": 482,
+    "wildcard_digits": 10,
+    "wildcard_sources": [
+      "INS@b4: ??9?? (4 payload digits; d3 stripped as indicator)",
+      "p133R08C2: 1511? (1 missing trailing dot)",
+      "p133R08C6: ????? (5 explicit fadeout dots)"
+    ]
+  },
+  "transposition": {
+    "code": "002",
+    "width": 29,
+    "order_0based_readout_to_col": [
+      13,
+      24,
+      0,
+      21,
+      5,
+      2,
+      1,
+      7,
+      10,
+      15,
+      25,
+      20,
+      28,
+      18,
+      26,
+      14,
+      6,
+      12,
+      23,
+      16,
+      19,
+      27,
+      8,
+      11,
+      4,
+      9,
+      3,
+      22,
+      17
+    ],
+    "novel_vs_93_merged_orders": true,
+    "forward_reencryption_exact_on_bare_ink": true
+  },
+  "attestation": {
+    "total_dinomes": 246,
+    "known_dinomes": 236,
+    "wildcard_dinomes": 10,
+    "active_dinome_types": 67,
+    "attested_ge_2x": 49,
+    "singletons_1x": 18,
+    "unused_key_entries": 33,
+    "invalid_key_pairs_00_61": {
+      "00": 0,
+      "61": 1
+    }
+  },
+  "word_metrics": {
+    "classification": "decoded / read in part on bare ink (100% sense recovered; single noisy Polish wireless intercept)",
+    "exact_bare_ink_words": 40,
+    "total_words": 69,
+    "exact_word_pct": 58.0,
+    "non_exact_words": 29,
+    "accounting_identity_marks": {
+      "purchased_millions": 380,
+      "paid_millions": 298,
+      "remaining_millions": 82,
+      "check_298_plus_82": 380
+    }
+  },
+  "null_controls_n5000": {
+    "swet_pair_bigram_33k": {
+      "observed": -930.82,
+      "random_perms": {
+        "mean": -1495.31,
+        "std": 30.53,
+        "z": 18.49,
+        "beats": 0,
+        "trials": 5000
+      },
+      "shuffled_ct": {
+        "mean": -1489.51,
+        "std": 30.17,
+        "z": 18.52,
+        "beats": 0,
+        "trials": 5000
+      }
+    },
+    "heldout_swet_4gram_116wires": {
+      "observed": -2.3318,
+      "windows": 288,
+      "random_perms": {
+        "mean": -3.8055,
+        "std": 0.1055,
+        "z": 13.97,
+        "beats": 0,
+        "trials": 5000
+      },
+      "shuffled_ct": {
+        "mean": -3.8174,
+        "std": 0.1031,
+        "z": 14.41,
+        "beats": 0,
+        "trials": 5000
+      }
+    },
+    "stdlib_train_n_dinome_ll": {
+      "observed": -4.31644,
+      "random_perms": {
+        "mean": -5.03122,
+        "std": 0.07076,
+        "z": 10.1,
+        "beats": 0,
+        "trials": 5000
+      },
+      "shuffled_ct": {
+        "mean": -5.00695,
+        "std": 0.06747,
+        "z": 10.23,
+        "beats": 0,
+        "trials": 5000
+      }
+    },
+    "dvp_prose_4gram": {
+      "observed": -3.0016,
+      "windows": 288,
+      "random_perms": {
+        "mean": -4.2884,
+        "std": 0.1514,
+        "z": 8.5,
+        "beats": 0,
+        "trials": 5000
+      },
+      "shuffled_ct": {
+        "mean": -4.298,
+        "std": 0.1528,
+        "z": 8.48,
+        "beats": 0,
+        "trials": 5000
+      },
+      "note": "Lower prose-LM scale reflects ~45% spelled-out Russian numerals (DVP prose uses Arabic digits)."
+    }
+  },
+  "width_sweep_w17_to_w36": [
+    {
+      "width": 17,
+      "best_pair_bi": -1264.14,
+      "strict_dvp_lm4": -3.9204
+    },
+    {
+      "width": 18,
+      "best_pair_bi": -1251.69,
+      "strict_dvp_lm4": -4.0782
+    },
+    {
+      "width": 19,
+      "best_pair_bi": -1237.29,
+      "strict_dvp_lm4": -3.8572
+    },
+    {
+      "width": 20,
+      "best_pair_bi": -1231.93,
+      "strict_dvp_lm4": -3.6434
+    },
+    {
+      "width": 21,
+      "best_pair_bi": -1234.1,
+      "strict_dvp_lm4": -3.8262
+    },
+    {
+      "width": 22,
+      "best_pair_bi": -1222.65,
+      "strict_dvp_lm4": -3.9447
+    },
+    {
+      "width": 23,
+      "best_pair_bi": -1190.38,
+      "strict_dvp_lm4": -3.7795
+    },
+    {
+      "width": 24,
+      "best_pair_bi": -1197.05,
+      "strict_dvp_lm4": -3.9287
+    },
+    {
+      "width": 25,
+      "best_pair_bi": -1189.71,
+      "strict_dvp_lm4": -3.8458
+    },
+    {
+      "width": 26,
+      "best_pair_bi": -1186.03,
+      "strict_dvp_lm4": -4.0169
+    },
+    {
+      "width": 27,
+      "best_pair_bi": -1199.81,
+      "strict_dvp_lm4": -3.8949
+    },
+    {
+      "width": 28,
+      "best_pair_bi": -1181.01,
+      "strict_dvp_lm4": -3.8334
+    },
+    {
+      "width": 29,
+      "best_pair_bi": -930.82,
+      "strict_dvp_lm4": -3.0016
+    },
+    {
+      "width": 30,
+      "best_pair_bi": -1169.31,
+      "strict_dvp_lm4": -3.7445
+    },
+    {
+      "width": 31,
+      "best_pair_bi": -1154.0,
+      "strict_dvp_lm4": -4.1183
+    },
+    {
+      "width": 32,
+      "best_pair_bi": -1165.64,
+      "strict_dvp_lm4": -3.6181
+    },
+    {
+      "width": 33,
+      "best_pair_bi": -1170.46,
+      "strict_dvp_lm4": -3.6881
+    },
+    {
+      "width": 34,
+      "best_pair_bi": -1154.89,
+      "strict_dvp_lm4": -3.9138
+    },
+    {
+      "width": 35,
+      "best_pair_bi": -1149.47,
+      "strict_dvp_lm4": -3.8776
+    },
+    {
+      "width": 36,
+      "best_pair_bi": -1138.52,
+      "strict_dvp_lm4": -3.8831
+    }
+  ],
+  "raw_ciphertext_lines": [
+    "08204 50110 11504 68177 53286 14045",
+    "71287 87072 46391 86281 59205 88904",
+    "77947 73228 27877 82229 41313 19923",
+    "55109 05504 89613 63024 05196 56452",
+    "00025 36132 93904 53715 09058 56217",
+    "06126 47242 79324 70588 22181 15599",
+    "64241 26368 65214 84086 02433 48381",
+    "37870 1511? 48405 98654 59301 ?????",
+    "63372 29794 00050 14531 39054 96975",
+    "20395 77101 08222 63588 06701 12712",
+    "17848 03306 11954 54711 80454 75804",
+    "77897 47201 16429 32574 46566 65606",
+    "08229 30382 51010 75141 00075 25573",
+    "81102 30075 02710 30914 54240 17396",
+    "42244 31347 87821 32239 75118 19393",
+    "01424 36771 27734 47802 08961 20960",
+    "62090 78288 26425 86533 12183 56072",
+    "00100 93759 22082 27372 94000"
+  ],
+  "raw_unedited_decode": "длялеж?вываша?втоинго?шиятогоиюля?р.вачетыретринульд?бьчетыренульодин?мьичетыенульодин?семначинаясавгустсипрошлогогодапопервоеиюпоясегогодазакупленонатривосемьнупимилмоновжрокуплоченодтьдевясивосемьосталосьуплатитьвосемьднаподрофнуюведомостьвзятестомон?коанбуляпередачивамше?отьиюлянродинде?ятьшаваазарся.нршест?одинтрипередаетсямогисявскому.",
+  "cleaned_russian_reading": "Для Леж[а]вы. Ваша [от] вто[ро]го [и] [п]ятого июля [н]р. [д]ва четыре три нуль д[ро]бь четыре нуль один [се]мь и четы[р]е нуль один [во]сем[ь]. Начиная с август[а] прошлого года по первое ию[н]я сего года закуплено на три восемь ну[ль] мил[ли]онов [ма]рок; уплочено д[ва] девя[ть] восемь; осталось уплатить восемь д[в]а. Подро[б]ную ведомость взя[л] Стомон[я]ко[в] [д]ля передачи вам ше[ст]о[го] июля. Нр один де[в]ять [д]ва а. Зар[х]. Нр шест[ь] один три передается Моги[ле]вскому.",
+  "english_translation": "For Lezhava. Your [telegrams] of 2 and 5 July, No. 2430/4017 and 4018. From August of last year through 1 June of this year, purchases totaled 380 million marks; 298 [million] have been paid; 82 [million] remain to be paid. Stomonyakov took the itemized statement for delivery to you on 6 July. No. 192a. Zarkh. No. 613 is being transmitted to Mogilevsky.",
+  "reception_slips": [
+    {
+      "dinome_idx": 5,
+      "raw_pair": "61",
+      "expected_pair": "51",
+      "gloss": "леж?вы -> лежавы",
+      "scan_coord": "p133R06C1:06126[2]",
+      "digit_diff": "6->5"
+    },
+    {
+      "dinome_idx": 12,
+      "raw_pair": "32",
+      "expected_pair": "38",
+      "gloss": "втоинго -> второго",
+      "scan_coord": "p133R07C2:26368[1]",
+      "digit_diff": "2->8"
+    },
+    {
+      "dinome_idx": 15,
+      "raw_pair": "95",
+      "expected_pair": "93",
+      "gloss": "шиятого -> пятого",
+      "scan_coord": "p133R04C2:05504[2]",
+      "digit_diff": "5->3"
+    },
+    {
+      "dinome_idx": 59,
+      "raw_pair": "40",
+      "expected_pair": "50",
+      "gloss": "четые -> четыре",
+      "scan_coord": "p133R04C2:05504[5]",
+      "digit_diff": "4->5"
+    },
+    {
+      "dinome_idx": 81,
+      "raw_pair": "56",
+      "expected_pair": "51",
+      "gloss": "августси -> августа",
+      "scan_coord": "p133R09C1:63372[1]",
+      "digit_diff": "6->1 (post-fadeout burst)"
+    },
+    {
+      "dinome_idx": 96,
+      "raw_pair": "33",
+      "expected_pair": "23",
+      "gloss": "июпоя -> июня",
+      "scan_coord": "p133R09C1:63372[2]",
+      "digit_diff": "3->2 (post-fadeout burst)"
+    },
+    {
+      "dinome_idx": 118,
+      "raw_pair": "79",
+      "expected_pair": "72",
+      "gloss": "нупи -> нуль",
+      "scan_coord": "p133R03C6:19923[2]",
+      "digit_diff": "9->2"
+    },
+    {
+      "dinome_idx": 121,
+      "raw_pair": "24",
+      "expected_pair": "94",
+      "gloss": "милмонов -> миллионов",
+      "scan_coord": "p133R06C2:47242[5]",
+      "digit_diff": "2->9 (ink overwrite 2/9/7)"
+    },
+    {
+      "dinome_idx": 125,
+      "raw_pair": "73",
+      "expected_pair": "53",
+      "gloss": "жрок -> марок",
+      "scan_coord": "p133R09C1:63372[4]",
+      "digit_diff": "7->5 (post-fadeout burst)"
+    },
+    {
+      "dinome_idx": 134,
+      "raw_pair": "59",
+      "expected_pair": "58",
+      "gloss": "дть -> два",
+      "scan_coord": "p133R14C4:30914[3]",
+      "digit_diff": "9->8"
+    },
+    {
+      "dinome_idx": 138,
+      "raw_pair": "56",
+      "expected_pair": "59",
+      "gloss": "девяси -> девять",
+      "scan_coord": "p133R12C5:46566[2]",
+      "digit_diff": "6->9"
+    },
+    {
+      "dinome_idx": 159,
+      "raw_pair": "48",
+      "expected_pair": "58",
+      "gloss": "дна -> два",
+      "scan_coord": "p133R08C4:98654[5]",
+      "digit_diff": "4->5"
+    },
+    {
+      "dinome_idx": 163,
+      "raw_pair": "54",
+      "expected_pair": "34",
+      "gloss": "подрофную -> подробную",
+      "scan_coord": "p133R05C6:56217[1]",
+      "digit_diff": "5->3"
+    },
+    {
+      "dinome_idx": 175,
+      "raw_pair": "06",
+      "expected_pair": "07",
+      "gloss": "взяте -> взял",
+      "scan_coord": "p133R16C6:20960[4]",
+      "digit_diff": "6->7"
+    },
+    {
+      "dinome_idx": 182,
+      "raw_pair": "67",
+      "expected_pair": "47",
+      "gloss": "стомон?коан -> стомоняков",
+      "scan_coord": "p133R12C5:46566[5]",
+      "digit_diff": "6->4"
+    },
+    {
+      "dinome_idx": 183,
+      "raw_pair": "71",
+      "expected_pair": "91",
+      "gloss": "буля -> для",
+      "scan_coord": "p133R09C2:29794[3]",
+      "digit_diff": "7->9 (post-fadeout burst)"
+    },
+    {
+      "dinome_idx": 197,
+      "raw_pair": "59",
+      "expected_pair": "55",
+      "gloss": "ше?оть -> шестого",
+      "scan_coord": "p133R09C2:29794[4]",
+      "digit_diff": "9->5 (post-fadeout burst)"
+    },
+    {
+      "dinome_idx": 212,
+      "raw_pair": "41",
+      "expected_pair": "91",
+      "gloss": "шава -> два",
+      "scan_coord": "p133R09C2:29794[5]",
+      "digit_diff": "4->9 (post-fadeout burst)"
+    },
+    {
+      "dinome_idx": 217,
+      "raw_pair": "04",
+      "expected_pair": "09",
+      "gloss": "зарся -> зарх",
+      "scan_coord": "p133R02C6:88904[5]",
+      "digit_diff": "4->9"
+    },
+    {
+      "dinome_idx": 240,
+      "raw_pair": "04",
+      "expected_pair": "64",
+      "gloss": "могисявскому -> могилевскому",
+      "scan_coord": "p133R12C6:65606[4]",
+      "digit_diff": "0->6"
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "catalogue_id": 6821,
+  "verdict": "BREAK",
+  "first_break": true,
+  "status_classification": "decoded / read in part on bare ink",
+  "attribution": "Google Gemini (via Google Antigravity)",
+  "license": "MIT (scoped; archival scans excluded)",
+  "archival_source": {
+    "repository": "Central Military Archive, Military Historical Bureau (CAW-WBH, Warsaw)",
+    "collection": "NDWP Division II, I.301.8.660, part 7",
+    "pdf_page": 93,
+    "folio": "WBH f. 933 upper (docket P33, station 2907, operator Faustmann)",
+    "wayback_url": "https://web.archive.org/web/20200703130939id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_7.pdf#page=93",
+    "pdf_filename": "I_301_8_660_7.pdf",
+    "bytes": 132352970,
+    "sha256": "7814d78fa77571bf8a5da5087cbd4d895d6efdd0129802901e3d212fae8c5906"
+  },
+  "message_metadata": {
+    "date": "1920-11-25",
+    "received": "1920-11-25 06:13 (relay header 26/11 5h 30, Torun reception)",
+    "dispatch_serial": "140 (office no. 9500)",
+    "relay_header": "nr 1944 w 62 k 26/11 5h 30 - shejnmanū tiflis -",
+    "preamble": "nūmer sto sorok (sleza) odin odin dwa odin sem -",
+    "footer": "11217 25 noäbrä 1920 g. nūmer 9500 - karahan / skoli powtorä eto wse rūsskimi būkwa[mi]",
+    "sender": "Lev Karakhan (NKID, Moscow)",
+    "recipient": "Aron Sheinman (RSFSR plenipotentiary representative, Tiflis)",
+    "system": "SLEZA single ragged columnar transposition over Russian Cyrillic Morse-Latin",
+    "indicator": "11217",
+    "key_id": "11",
+    "declared_cells": 217,
+    "visible_cells": 216,
+    "missing_cells": 1
+  },
+  "key": {
+    "width": 16,
+    "first_long_columns": 9,
+    "long_column_len": 14,
+    "short_column_len": 13,
+    "send_to_plain_zero_based": [
+      0,
+      11,
+      15,
+      6,
+      12,
+      5,
+      8,
+      2,
+      4,
+      7,
+      10,
+      14,
+      3,
+      9,
+      1,
+      13
+    ],
+    "plain_to_send_zero_based": [
+      0,
+      14,
+      7,
+      12,
+      8,
+      5,
+      3,
+      9,
+      6,
+      13,
+      10,
+      1,
+      4,
+      15,
+      11,
+      2
+    ],
+    "held_keybank_matches_out_of_664_files": 0,
+    "improving_2swaps_out_of_120": 0
+  },
+  "morse_inventory": {
+    "active_symbols": 27,
+    "attested_ge_2x": 24,
+    "singletons_1x": 3,
+    "missing_wildcards": 1,
+    "ch_digraph_count": 5
+  },
+  "raw_bare_ink_lines": [
+    "wwnri gnaao mieii kaäiw",
+    "swtis tkelu suchna pxfil linii",
+    "swixe ptase äskmi tcxtt xokse mrsam",
+    "draor wwhya silie wsni? chrmew",
+    "hoynl gneot sväti rargz meszü utiii",
+    "brark trrot xoono aroai dokkr chpmol",
+    "pnaoo orsmp chocoa ngpkm akset chosnp",
+    "ahoxa intvs ongdz pisdz saneo ow"
+  ],
+  "raw_decoded_grid": [
+    "вашотклзвприезде",
+    "вхроссиюхкокяпол",
+    "номоженуымтасику",
+    "рьерямитааьякскс",
+    "иавстриискоимдру",
+    "гихмиссиисовизшш",
+    "нноправиленстспн",
+    "атышамибитовцама",
+    "ажнордьрешатьноп",
+    "ослцгреаворитель",
+    "могозапрссостопф",
+    "иннамоткннатьони",
+    "егенератипиковал",
+    "идогсвср?"
+  ],
+  "raw_decoded_stream": "вашотклзвприездевхроссиюхкокяполноможенуымтасикурьерямитааьяксксиавстриискоимдругихмиссиисовизшшнноправиленстспнатышамибитовцамаажнордьрешатьнопослцгреаворительмогозапрссостопфиннамоткннатьониегенератипиковалидогсвср?",
+  "forward_reencryption_exact": "217/217 (100.0%)",
+  "word_counts": {
+    "exact_bare_ink_words": 16,
+    "total_russian_words": 36,
+    "exact_share_russian_words": 0.4444,
+    "total_tokens_incl_2_x_markers": 38,
+    "exact_share_incl_x_markers": 0.4211
+  },
+  "null_controls": {
+    "llr4_n10_3dvp_1vi_10k": {
+      "observed": 0.8212,
+      "rp_z": 15.05,
+      "rp_max": -0.4637,
+      "rp_beats": "0/10000",
+      "sh_z": 16.35,
+      "sh_max": -0.5399,
+      "sh_beats": "0/10000"
+    },
+    "dvp_lp4_disjoint_10k": {
+      "observed": -3.516,
+      "rp_z": 9.8,
+      "rp_max": -4.6044,
+      "rp_beats": "0/10000",
+      "sh_z": 10.21,
+      "sh_max": -4.7331,
+      "sh_beats": "0/10000"
+    },
+    "stdlib_dvp_llr3_5k": {
+      "observed": 0.4179,
+      "rp_z": 11.56,
+      "rp_max": -0.3119,
+      "rp_beats": "0/5000",
+      "sh_z": 12.62,
+      "sh_max": -0.3782,
+      "sh_beats": "0/5000"
+    },
+    "shuffled_ct_full_sa_refit_50": {
+      "observed": 0.8212,
+      "null_mean": -0.0755,
+      "null_sd": 0.0398,
+      "null_max": 0.0069,
+      "z": 22.54,
+      "beats": "0/50"
+    },
+    "sensitivity_all_9_contested_masked_10k": {
+      "visible_cells": 207,
+      "observed_llr4": 0.6469,
+      "rp_z": 13.06,
+      "sh_z": 14.3,
+      "beats": "0/10000"
+    }
+  },
+  "sister_target_cat12141": {
+    "catalogue_id": 12141,
+    "verdict": "NEGATIVE_STOP",
+    "indicator": "70412",
+    "date": "1920-11-30",
+    "shelfmark": "CAW-WBH I.301.8.660/7 pp. 91-92",
+    "declared_cells": 412,
+    "visible_raw_chars": 366,
+    "widths_swept": "W=2..48 (exhaustive W=2..6, joint-alignment SA W=6..48, Modes 0-7, 6 gap/page-break layouts, mono-sub, rail-fence, route)",
+    "best_w_8_to_34_llr4": 0.3508,
+    "structural_anomalies": [
+      "6 Russian-Morse letters absent (c, h, f, q, ch, ü = 0/366, expected ~12.5, p = 3e-6)",
+      "Significant lag-1 vowel-consonant alternation (VC_same = 0.4231 vs 0.5051 random, z = -3.14, p = 0.0017; uniform in Part 1 0.4177 and Part 2 0.4365)",
+      "Severe transmission corruption: mid-body radio fade-out (----- = 45-55 missing cells) + 10-cell near-duplicate repeat (eolae robot / iolae rorot, p < 1e-9) + 3 non-5 groups (änew, onng, etatts)"
+    ]
+  }
+}
