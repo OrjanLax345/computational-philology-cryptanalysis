@@ -1,0 +1,523 @@
+{
+  "catalogue_id": 11402,
+  "title": "Lu Zhengxiang's coded Hague telegram asking the Qing Foreign Ministry to memorialize a two-month leave, received 4 November 1907",
+  "date_sent": "1907-11-03",
+  "date_received": "1907-11-04 (光緒三十三年九月二十九日)",
+  "cipher_system": "1902 Qing Waiwubu Hong (洪) diplomatic codebook, 4x5=5x4 international cable repacking (20x5 = 100 digits = 25x4-digit codes)",
+  "prior_print_status": "text_printed_key_unpublished",
+  "prior_print_source": {
+    "edition": "First Historical Archives of China, 清代軍機處電報檔匯編 (Compilation of Grand Council Telegraph Archives of the Qing Dynasty), vol. 31, item 360, p. 167",
+    "commons_file": "SSID-13737666_清代軍機處電報檔匯編_第31冊_綜合類·收電檔_光緒三十三年七月至光緒三十四年四月.pdf",
+    "commons_pdf_page": 233,
+    "printed_text_26_chars": "病難速健擬暫赴義南境就醫懇代奏請賞假兩月愈即回國祥儉",
+    "cable_text_25_chars": "病難速健擬暫赴義南境就醫懇代奏賞假兩月愈即回國祥儉",
+    "editorial_difference": "Grand Council clerk inserted polite 請 between 奏 and 賞 (奏請賞假 vs cable's 25-code 奏賞假)."
+  },
+  "raw_ink_groups_20x5": [
+    [
+      "45537",
+      "06366",
+      "73054",
+      "02225"
+    ],
+    [
+      "24126",
+      "13248",
+      "42070",
+      "11829"
+    ],
+    [
+      "14646",
+      "59737",
+      "20038",
+      "81227"
+    ],
+    [
+      "64010",
+      "52300",
+      "94284",
+      "13645"
+    ],
+    [
+      "03471",
+      "69217",
+      "09449",
+      "90584"
+    ]
+  ],
+  "raw_digit_stream_100": "4553706366730540222524126132484207011829146465973720038812276401052300942841364503471692170944990584",
+  "raw_4digit_codes_25": [
+    "4553",
+    "7063",
+    "6673",
+    "0540",
+    "2225",
+    "2412",
+    "6132",
+    "4842",
+    "0701",
+    "1829",
+    "1464",
+    "6597",
+    "3720",
+    "0388",
+    "1227",
+    "6401",
+    "0523",
+    "0094",
+    "2841",
+    "3645",
+    "0347",
+    "1692",
+    "1709",
+    "4499",
+    "0584"
+  ],
+  "raw_held_out_reading": "病難速健擬<2412><6132>義<0701><1829>就醫懇代奏<6401>假兩月愈即回國祥<0584>",
+  "full_reading_25_chars": "病難速健擬暫赴義南境就醫懇代奏賞假兩月愈即回國祥儉",
+  "english_translation": "My illness is hard to cure swiftly; I propose to travel temporarily to southern Italy for medical treatment and earnestly beg you to memorialize on my behalf for two months' leave. As soon as I recover I will return home. [Signed] Xiang [Lu Zhengxiang], 28th day [3 November 1907].",
+  "counts": {
+    "total_codes": 25,
+    "strict_held_out_raw_ink_grade_c": 19,
+    "strict_held_out_raw_ink_grade_c_pct": 76.0,
+    "strict_held_out_raw_ink_plus_7150_print": 20,
+    "strict_held_out_raw_ink_plus_7150_print_pct": 80.0,
+    "held_out_with_slip_6132_to_6133_grade_c": 20,
+    "held_out_with_slip_6132_to_6133_grade_c_pct": 80.0,
+    "held_out_with_slip_and_7150_print": 21,
+    "held_out_with_slip_and_7150_print_pct": 84.0,
+    "strict_grade_c_attested_2plus": 14,
+    "strict_grade_c_singletons_1x": 5,
+    "jjc360_full_alignment_chars": 25
+  },
+  "ink_audit_notes": [
+    {
+      "coord": "R2C1",
+      "raw_ink": "24126",
+      "code": "2412",
+      "note": "Unconfirmed single-witness anomaly: JJC_v31#360 reads 暫 (日+11, expected ~3455 in Hong), while raw ink is clearly 2412 (水+6 zone). Excluded from Grade C."
+    },
+    {
+      "coord": "R2C2",
+      "raw_ink": "13248",
+      "code": "6132",
+      "note": "Single-digit telegraph/clerk slip on digit 3 (single-bowl 2 matching R1C4/R4C2) for Grade-C 6133 赴 (V2-074, V2-182). Kept unnormalized as raw ink 6132."
+    },
+    {
+      "coord": "R3C3",
+      "raw_ink": "20038",
+      "code": "3720/0388",
+      "note": "First digit is open-curved 2 (matching R2C1), beneath the brush dot from R2C3; yields Grade-C 3720 懇 (3x) and 0388 代 (3x)."
+    },
+    {
+      "coord": "R4C2",
+      "raw_ink": "52300",
+      "code": "0523",
+      "note": "Third digit is 3 (closed bottom loop, distinct from 8 in R2C4/R3C3); yields Grade-C 0523 假 (3x)."
+    },
+    {
+      "coord": "R5C2",
+      "raw_ink": "69217",
+      "code": "1692/1709",
+      "note": "Fourth digit is slanted 1 joined to the horizontal tail of 2 (no left V-arm of 4 as in R3C1/R4C1); clerk separation dot sits between 2 and 1, yielding Grade-C 1692 回 and 1709 國."
+    }
+  ],
+  "new_parallel_corpus_summary": {
+    "telegrams_count": 8,
+    "streams_count": 9,
+    "total_positions": 243,
+    "used_positions": 238,
+    "excluded_positions": 5,
+    "distinct_codes_in_new_pairs": 174,
+    "overlap_with_existing_repo_grade_c": 87,
+    "conflicts_with_existing_repo": 0,
+    "internal_conflicts": 0,
+    "brand_new_grade_c_codes": 87,
+    "held_out_grade_c_pool_size": 430
+  },
+  "null_control_proof": {
+    "method": "Strictly held-out Monte Carlo shuffled-key test (seed=19071104, 100,000 trials, sampling 19 distinct entries without replacement from the 430-code held-out Grade-C Hong pool; excluding JJC_v31#360, 7150 after-test, and slip repair 6132->6133)",
+    "trials": 100000,
+    "held_out_pool_size": 430,
+    "observed_exact_positional_matches_vs_JJC360": 19,
+    "out_of_held_out_decoded": 19,
+    "null_max_positional_matches": 3,
+    "null_ge_observed_jjc360": 0,
+    "empirical_p_jjc360": "< 1.0e-05",
+    "analytic_p_jjc360": "9.21e-51",
+    "observed_docket_lcs_matches": 9,
+    "docket_length": 11,
+    "null_max_docket_lcs": 4,
+    "null_ge_observed_docket_lcs": 0,
+    "empirical_p_docket_lcs": "< 1.0e-05",
+    "observed_docket_set_overlap": 9,
+    "null_ge_observed_docket_set": 0
+  },
+  "positions": [
+    {
+      "position": 1,
+      "raw_code": "4553",
+      "effective_code": "4553",
+      "jjc360_char": "病",
+      "held_out_raw_char": "病",
+      "grade": "C",
+      "independent_witness_count": 3,
+      "basis": "held-out Grade C",
+      "provenance": "new(V2-178/JJC339#26,V2-199/JJC584#1,V3-206/JJC639#3)"
+    },
+    {
+      "position": 2,
+      "raw_code": "7063",
+      "effective_code": "7063",
+      "jjc360_char": "難",
+      "held_out_raw_char": "難",
+      "grade": "C",
+      "independent_witness_count": 1,
+      "basis": "held-out Grade C",
+      "provenance": "new(V3-206/JJC639#6)"
+    },
+    {
+      "position": 3,
+      "raw_code": "6673",
+      "effective_code": "6673",
+      "jjc360_char": "速",
+      "held_out_raw_char": "速",
+      "grade": "C",
+      "independent_witness_count": 4,
+      "basis": "held-out Grade C",
+      "provenance": "upstream(lzx:C,lzx_par); new(V3-204/JJC613#16,V3-206/JJC639#8)"
+    },
+    {
+      "position": 4,
+      "raw_code": "0540",
+      "effective_code": "0540",
+      "jjc360_char": "健",
+      "held_out_raw_char": "健",
+      "grade": "C",
+      "independent_witness_count": 2,
+      "basis": "held-out Grade C",
+      "provenance": "new(V2-199/JJC584#4,V3-206/JJC639#9)"
+    },
+    {
+      "position": 5,
+      "raw_code": "2225",
+      "effective_code": "2225",
+      "jjc360_char": "擬",
+      "held_out_raw_char": "擬",
+      "grade": "C",
+      "independent_witness_count": 4,
+      "basis": "held-out Grade C",
+      "provenance": "upstream(7150:H1-B (frozen),lzx:C,lzx_par); new(V9-USRes05-A#45)"
+    },
+    {
+      "position": 6,
+      "raw_code": "2412",
+      "effective_code": "2412",
+      "jjc360_char": "暫",
+      "held_out_raw_char": null,
+      "grade": "ANOM",
+      "independent_witness_count": 0,
+      "basis": "unconfirmed single-witness anomaly: JJC_v31#360 reads 暫 (日+11, expected ~3455), while raw ink R2C1=24126 gives 2412 (水+6 zone)",
+      "provenance": "JJC_v31#360 (p.167) only; excluded from Grade C pending second witness"
+    },
+    {
+      "position": 7,
+      "raw_code": "6132",
+      "effective_code": "6133",
+      "jjc360_char": "赴",
+      "held_out_raw_char": null,
+      "grade": "SLIP->C",
+      "independent_witness_count": 2,
+      "basis": "raw ink 6132 (R2C2=13248): 1-digit telegraph slip for Grade-C 6133 赴",
+      "provenance": "6133=赴: upstream(lzx_par); new(V2-182/JJC367#9); raw ink R2C2=13248 kept unnormalized"
+    },
+    {
+      "position": 8,
+      "raw_code": "4842",
+      "effective_code": "4842",
+      "jjc360_char": "義",
+      "held_out_raw_char": "義",
+      "grade": "C",
+      "independent_witness_count": 1,
+      "basis": "held-out Grade C",
+      "provenance": "new(V2-182/JJC367#10)"
+    },
+    {
+      "position": 9,
+      "raw_code": "0701",
+      "effective_code": "0701",
+      "jjc360_char": "南",
+      "held_out_raw_char": null,
+      "grade": "P_7150",
+      "independent_witness_count": 1,
+      "basis": "7150 printed parallel (Yuzhai cungao 1939: 南洋大臣, 14/14 neighboring codes Grade C) + JJC_v31#360",
+      "provenance": "hong7150 corrections_after_test.tsv (v7p05 p.2 r5c8); JJC_v31#360 (p.167)"
+    },
+    {
+      "position": 10,
+      "raw_code": "1829",
+      "effective_code": "1829",
+      "jjc360_char": "境",
+      "held_out_raw_char": null,
+      "grade": "JJC360",
+      "independent_witness_count": 0,
+      "basis": "contemporary Grand Council clear copy JJC_v31#360 (p.167) + Hong radical-order fit",
+      "provenance": "JJC_v31#360 (p.167); 土+11 after Grade-C 1823 墊 (土+11)"
+    },
+    {
+      "position": 11,
+      "raw_code": "1464",
+      "effective_code": "1464",
+      "jjc360_char": "就",
+      "held_out_raw_char": "就",
+      "grade": "C",
+      "independent_witness_count": 2,
+      "basis": "held-out Grade C",
+      "provenance": "upstream(lzx_par); new(V9-USRes05-B#10)"
+    },
+    {
+      "position": 12,
+      "raw_code": "6597",
+      "effective_code": "6597",
+      "jjc360_char": "醫",
+      "held_out_raw_char": "醫",
+      "grade": "C",
+      "independent_witness_count": 1,
+      "basis": "held-out Grade C",
+      "provenance": "upstream(lzx_par)"
+    },
+    {
+      "position": 13,
+      "raw_code": "3720",
+      "effective_code": "3720",
+      "jjc360_char": "懇",
+      "held_out_raw_char": "懇",
+      "grade": "C",
+      "independent_witness_count": 3,
+      "basis": "held-out Grade C",
+      "provenance": "new(V2-199/JJC584#5,V3-204/JJC613#1,V3-206/JJC639#12)"
+    },
+    {
+      "position": 14,
+      "raw_code": "0388",
+      "effective_code": "0388",
+      "jjc360_char": "代",
+      "held_out_raw_char": "代",
+      "grade": "C",
+      "independent_witness_count": 3,
+      "basis": "held-out Grade C",
+      "provenance": "new(V9-USRes05-B#1,V2-199/JJC584#6,V3-206/JJC639#13)"
+    },
+    {
+      "position": 15,
+      "raw_code": "1227",
+      "effective_code": "1227",
+      "jjc360_char": "奏",
+      "held_out_raw_char": "奏",
+      "grade": "C",
+      "independent_witness_count": 2,
+      "basis": "held-out Grade C",
+      "provenance": "new(V2-199/JJC584#7,V3-206/JJC639#14)"
+    },
+    {
+      "position": 16,
+      "raw_code": "6401",
+      "effective_code": "6401",
+      "jjc360_char": "賞",
+      "held_out_raw_char": null,
+      "grade": "JJC360",
+      "independent_witness_count": 0,
+      "basis": "contemporary Grand Council clear copy JJC_v31#360 (p.167) + Hong radical-order fit",
+      "provenance": "JJC_v31#360 (p.167); 貝+8 after Grade-C 6391 資 (貝+6), CTC 6339 (+62)"
+    },
+    {
+      "position": 17,
+      "raw_code": "0523",
+      "effective_code": "0523",
+      "jjc360_char": "假",
+      "held_out_raw_char": "假",
+      "grade": "C",
+      "independent_witness_count": 3,
+      "basis": "held-out Grade C",
+      "provenance": "new(V2-182/JJC367#2,V2-199/JJC584#9,V3-206/JJC639#10)"
+    },
+    {
+      "position": 18,
+      "raw_code": "0094",
+      "effective_code": "0094",
+      "jjc360_char": "兩",
+      "held_out_raw_char": "兩",
+      "grade": "C",
+      "independent_witness_count": 3,
+      "basis": "held-out Grade C",
+      "provenance": "upstream(lzx_par); new(V3-204/JJC613#4,V3-204/JJC613#11)"
+    },
+    {
+      "position": 19,
+      "raw_code": "2841",
+      "effective_code": "2841",
+      "jjc360_char": "月",
+      "held_out_raw_char": "月",
+      "grade": "C",
+      "independent_witness_count": 5,
+      "basis": "held-out Grade C",
+      "provenance": "upstream(lzx_par,sa2199); new(V9-USRes05-A#11,V2-199/JJC584#11,V3-204/JJC613#5)"
+    },
+    {
+      "position": 20,
+      "raw_code": "3645",
+      "effective_code": "3645",
+      "jjc360_char": "愈",
+      "held_out_raw_char": "愈",
+      "grade": "C",
+      "independent_witness_count": 1,
+      "basis": "held-out Grade C",
+      "provenance": "new(V2-178/JJC339#32)"
+    },
+    {
+      "position": 21,
+      "raw_code": "0347",
+      "effective_code": "0347",
+      "jjc360_char": "即",
+      "held_out_raw_char": "即",
+      "grade": "C",
+      "independent_witness_count": 3,
+      "basis": "held-out Grade C",
+      "provenance": "new(V6-Agri81#7,V2-178/JJC339#33,V2-182/JJC367#5)"
+    },
+    {
+      "position": 22,
+      "raw_code": "1692",
+      "effective_code": "1692",
+      "jjc360_char": "回",
+      "held_out_raw_char": "回",
+      "grade": "C",
+      "independent_witness_count": 1,
+      "basis": "held-out Grade C",
+      "provenance": "upstream(lzx:C)"
+    },
+    {
+      "position": 23,
+      "raw_code": "1709",
+      "effective_code": "1709",
+      "jjc360_char": "國",
+      "held_out_raw_char": "國",
+      "grade": "C",
+      "independent_witness_count": 5,
+      "basis": "held-out Grade C",
+      "provenance": "upstream(7150:H1-A (frozen),lzx:C,lzx_par,t331:C); new(V9-USRes05-A#38)"
+    },
+    {
+      "position": 24,
+      "raw_code": "4499",
+      "effective_code": "4499",
+      "jjc360_char": "祥",
+      "held_out_raw_char": "祥",
+      "grade": "C",
+      "independent_witness_count": 9,
+      "basis": "held-out Grade C",
+      "provenance": "upstream(lzx:C,lzx_par); new(V2-178/JJC339#1,V2-178/JJC339#35,V2-182/JJC367#40,V2-199/JJC584#12,V3-204/JJC613#18,V3-206/JJC639#1,V3-206/JJC639#21)"
+    },
+    {
+      "position": 25,
+      "raw_code": "0584",
+      "effective_code": "0584",
+      "jjc360_char": "儉",
+      "held_out_raw_char": null,
+      "grade": "JJC360",
+      "independent_witness_count": 0,
+      "basis": "contemporary Grand Council clear copy JJC_v31#360 (p.167) + Hong radical-order fit",
+      "provenance": "JJC_v31#360 (p.167); 亻+13 (28th-day rhyme 儉 = 3 Nov 1907) after Grade-C 0540 健 & 0523 假, CTC 0313 (+271)"
+    }
+  ],
+  "new_parallels": [
+    {
+      "id": "V6-Agri81",
+      "sender": "Qian Xun (駐義大臣錢恂) -> Ministry of Agriculture, Industry & Commerce (農工商部)",
+      "date": "1909-08-05 (宣統元年六月二十九日)",
+      "citation": "晚清國際會議檔案 vol. 6, Rome Agriculture item 81, pp. 3007-3008 (Commons SSID-12447210 part 04, PDF pp. 32-33); explicitly marked 洪密 with interlinear clerk glosses",
+      "clear": "本年農會款請即撥恂豔",
+      "groups": "29721 25362 53349 32777 68530 34721 93354 88697",
+      "exclude": {}
+    },
+    {
+      "id": "V5-Agri25",
+      "sender": "Huang Gao (駐義大臣黃誥) -> Qing Foreign Ministry (外務部)",
+      "date": "1907-07-27 (光緒三十三年六月十八日)",
+      "citation": "晚清國際會議檔案 vol. 5, Rome Agriculture item 25, pp. 2855-2857 (Commons SSID-12447209 part 16, PDF pp. 17-19)",
+      "clear": "鈞鑒洽電敬悉農業會願列一等遵向義外部聲明甚為感謝誥巧",
+      "groups": "72357 35024 17698 12894 35876 25331 90349 37488 02840 00158 78671 80760 48421 67265 00549 43397 41022 96536 61690 16845 1202",
+      "exclude": {
+        "16": "R4C1 digit 3 is slightly rounded (48321 vs 48421); 4842=義 is independently confirmed cleanly by V2-182"
+      }
+    },
+    {
+      "id": "V9-USRes05-A",
+      "sender": "Wu Tingfang (駐美大臣伍廷芳) -> Ministry of Agriculture, Industry & Commerce (農工商部)",
+      "date": "1909-05-12 (宣統元年三月二十六日)",
+      "citation": "晚清國際會議檔案 vol. 9, US Natural Resources item 5, pp. 5048-5049 (Commons SSID-12447213 part 11, PDF pp. 6-7); interlinear clerk glosses on every group (part A before clear 'Portland')",
+      "clear": "寢電悉美前總統於西二月在華盛頓招集各省總督倡議開設天然物產會飭由外部知照各國如蒙允許將來擬在海牙會議現未有期前准陽電已派駐",
+      "groups": "13716 98135 87483 30305 52895 19629 42504 20711 28411 72556 62470 37464 20187 04607 57403 35289 40680 51469 31708 66780 12123 81728 16411 33493 76204 40216 72650 04003 38760 75717 09107 45718 01446 78310 20045 62225 17252 44722 71349 36931 41522 97428 42285 20305 06647 19669 81168 22420 78450",
+      "exclude": {}
+    },
+    {
+      "id": "V9-USRes05-B",
+      "sender": "Wu Tingfang (駐美大臣伍廷芳) -> Ministry of Agriculture, Industry & Commerce (農工商部)",
+      "date": "1909-05-12 (宣統元年三月二十六日)",
+      "citation": "晚清國際會議檔案 vol. 9, US Natural Resources item 5, pp. 5048-5050 (Commons SSID-12447213 part 11, PDF pp. 6-8); interlinear clerk glosses (part B after clear 'Portland')",
+      "clear": "代理領事梅伯顯屆期就近與會廷宥",
+      "groups": "03884 15474 66003 33101 04127 49618 77285 21464 66375 07334 93147 21342 0",
+      "exclude": {}
+    },
+    {
+      "id": "V2-178/JJC339",
+      "sender": "Lu Zhengxiang (保和會專使陸徵祥) -> Qing Foreign Ministry (外務部)",
+      "date": "1907-10-28 (光緒三十三年九月二十三日收)",
+      "citation": "Cipher: 晚清國際會議檔案 vol. 2 item 178, pp. 770-771 (Commons SSID-12447206 part 11, PDF pp. 22-23, marked 洪). Clear: 清代軍機處電報檔匯編 vol. 31 item 339, p. 156 (Commons SSID-13737666, PDF p. 222)",
+      "clear": "祥原定廿四離和乘十九日法郵船行惟前日起因感寒觸發胃病勢須改期候愈即行祥漾",
+      "groups": "44990 23813 34186 21693 70620 79400 51069 10062 33812 37965 11508 15511 46250 30533 81613 41695 36611 36763 33401 45322 45530 63374 54287 42852 04813 64503 47551 14499 26200",
+      "exclude": {
+        "16": "R4C1 4625 underlined by clerk on original form; 1-digit telegraph slip for 3625 惟 (心+8)",
+        "22": "R5C1 digit 5 / R5C2 digit 2 faint (1367 寒); excluded",
+        "27": "0633=勢 conflicts with upstream t331:C 0633=事 (while 0033=事 in V2-137 & V9-USRes05); excluded pending t331 audit",
+        "28": "R6C2 digit 4 blotted (7454 須); excluded"
+      }
+    },
+    {
+      "id": "V2-182/JJC367",
+      "sender": "Lu Zhengxiang (保和會專使陸徵祥) -> Qing Foreign Ministry (外務部)",
+      "date": "1907-11-05 (光緒三十三年十月初一日收)",
+      "citation": "Cipher: 晚清國際會議檔案 vol. 2 item 182, pp. 776-777 (Commons SSID-12447206 part 11, PDF pp. 28-29). Clear: 清代軍機處電報檔匯編 vol. 31 item 367, p. 169 (Commons SSID-13737666, PDF p. 235)",
+      "clear": "准假感戴即日離和赴義酌帶王廣圻一員襄理未完事施紹常陳籙先遣歸以後文電請由德館轉祥卅",
+      "groups": "06640 52336 61196 20347 33817 06207 94613 34842 65641 63041 22131 21732 00010 81249 26415 42974 13260 03329 43516 71629 71825 97401 48671 12940 03921 42422 91698 16853 44021 44176 44630 84499 06940",
+      "exclude": {}
+    },
+    {
+      "id": "V2-199/JJC584",
+      "sender": "Lu Zhengxiang (保和會專使陸徵祥, Naples) -> Qing Foreign Ministry (外務部)",
+      "date": "1908-01-03 (光緒三十三年十二月初一日收)",
+      "citation": "Cipher: 晚清國際會議檔案 vol. 2 item 199, pp. 935-936 (Commons SSID-12447206 part 16, PDF pp. 1-2). Clear: 清代軍機處電報檔匯編 vol. 31 item 584, p. 247 (Commons SSID-13737666, PDF p. 313)",
+      "clear": "病仍未健懇代奏續假一月祥卅",
+      "groups": "45530 37829 74054 03720 03881 22753 18052 30001 28414 49906 94000",
+      "exclude": {}
+    },
+    {
+      "id": "V3-204/JJC613",
+      "sender": "Lu Zhengxiang (保和會專使陸徵祥, Cairo) -> Qing Foreign Ministry (外務部)",
+      "date": "1908-01-13 (光緒三十三年十二月十一日/十五日)",
+      "citation": "Cipher: 晚清國際會議檔案 vol. 3 item 204, pp. 1023-1024 (Commons SSID-12447207 part 01, PDF pp. 5-6). Clear: 清代軍機處電報檔匯編 vol. 31 item 613, p. 265 (Commons SSID-13737666, PDF p. 331)",
+      "clear": "懇續撥兩月薪費約五千兩盼電滬道速匯祥蒸",
+      "groups": "37205 31821 93009 42841 57996 38051 34071 40692 00944 03169 81257 36702 66730 16744 99572 40000",
+      "exclude": {}
+    },
+    {
+      "id": "V3-206/JJC639",
+      "sender": "Lu Zhengxiang (保和會專使陸徵祥) -> Qing Foreign Ministry (外務部)",
+      "date": "1908-01-20 (光緒三十三年十二月十八日收)",
+      "citation": "Cipher: 晚清國際會議檔案 vol. 3 item 206, pp. 1026-1027 (Commons SSID-12447207 part 01, PDF pp. 8-9). Clear: 清代軍機處電報檔匯編 vol. 31 item 639, p. 277 (Commons SSID-13737666, PDF p. 343)",
+      "clear": "祥久病積弱難求速健假滿懇代奏開缺以資調養祥洽",
+      "groups": "44990 04545 53467 10965 70632 31566 73054 00523 25853 72003 88122 77086 50530 39263 91685 97627 44992 41700",
+      "exclude": {}
+    }
+  ]
+}

@@ -1,0 +1,427 @@
+{
+  "catalogue_id": 11293,
+  "title": "Ser Agostino Vespucci to Niccolo Michelozzi, Valladolid, 14 October 1514 (BNCF Ginori Conti 29.107, c. 10r-v)",
+  "date": "1514-10-14",
+  "received_date": "1514-11-04",
+  "replied_date": "1514-11-08",
+  "place": "Valladolid (In vagladulyd)",
+  "correspondents": "Ser Agostino Vespucci (chancellor with ambassador Giovanni Corsi) -> Niccolo Michelozzi (Florentine Chancery)",
+  "shelfmark": "Florence, Biblioteca Nazionale Centrale, Ginori Conti 29.107, c. 10r-v (Manus record 610419; BNCF inv. 3422635)",
+  "language": "Latin and Italian (macaronic epistolary register)",
+  "status_classification": "known_key_decipherment_and_vetting_correction_contemporary_gloss_present",
+  "prior_work": {
+    "modern_print_status": "Neither the letter text nor its cipher passage is published in modern print (checked against DECODE, Tomokiyo, Lasry, Canestrini/Desjardins, Lorenzo de' Medici Lettere, Prizmic 14 Nov 2026 Medici preprint, and ICCU Manus 610419).",
+    "contemporary_manuscript_gloss": "Tokens 1-10 ('de qua re coram, melius') are ALREADY contemporaneously deciphered directly above the cipher line on c. 10r in Niccolo Michelozzi's thicker, darker nib (matching his receiving docket on c. 10v), followed by two indistinct words above tokens 11-14.",
+    "key_provenance": "Gabbrielli key no. 120 (Pietro Domenico Gabbrielli, Cifre dei Dieci di Balia, vol. I, no. 120, DECODE R5807 / ASFi_SIVol1_120, Roberto Acciaioli 1512-14), already held in dbourdeau/cyphersolver under targets/acciaiuoli1513, targets/acciaiuoli1513sep (lead 11296, BNCF Ginori Conti 29.79), targets/pandolfini1514, and targets/pandolfini1515.",
+    "vetting_history": "Vetted open on 18 Dec 2026 in catalogue.json (which misread the interlinear line as 'a short Latin insertion in the writer's hand ... no decipherment is on the leaf' and suspected targets/corsi1513); flagged 'unvetted' by Muthana03 in PR #2841 (20 Dec 2026) noting 'BNCF Teca serves 865 px only; interlinear words may be a decipherment'.",
+    "distinction": "Unpublished in modern print, but 10/14 tokens (71.4%) are contemporaneously glossed on the leaf itself and all 14 tokens use an existing repository key (Gabbrielli key no. 120)."
+  },
+  "source_checksums": [
+    {
+      "filename": "bncf_seq19_BNCF0003826499.jpg",
+      "bytes": 201246,
+      "sha256": "9b29865a6d6a23d4d15e6693cb79dfab0828f2308e1d93c4fc6c7f94feb66038",
+      "source_url": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003826480",
+      "note": "c. 10r (seq 19, native 865x1201 px)"
+    },
+    {
+      "filename": "bncf_seq20_BNCF0003826500.jpg",
+      "bytes": 116082,
+      "sha256": "c06e5d6390cb65d829453dba3faad0487de789c2056c8d657246e744ebd7c861",
+      "source_url": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003826480",
+      "note": "c. 10v address and Michelozzi receiving docket (seq 20, native 860x1199 px)"
+    },
+    {
+      "filename": "bncf_book.xml",
+      "bytes": 9332,
+      "sha256": "8ec0e0eee9e888ea13b457cf997883fc0531084e8194eeeafafc331801771f88",
+      "source_url": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003826480",
+      "note": "BNCF Teca readBook manifest (46 leaves)"
+    }
+  ],
+  "corsi1513_rejection": {
+    "result": "rejected_0_of_14",
+    "reason": "targets/corsi1513 uses lowercase-letter consonant bases and odd vowel superscripts (1=a, 3=e, 5=i, 7=o, 9=u), whereas Cat #11293 uses digit consonant bases (2, 3, 5, 7, 8) and 1-5 vowel superscripts including even 2 (o) and 4 (e) on 7 of 11 syllabic tokens."
+  },
+  "cipher_line_verbatim": ": 3^4 S^5 7^4 2^2 7^5 Delta 5^4 x^3 p sigma . 8^5 2^4 S^4 x^2 .",
+  "contemporary_interlinear_gloss": "de qua re coram, melius [2 indistinct words colliding with ascender of 'ch[e]' at 865 px]",
+  "tokens": [
+    {
+      "idx": 1,
+      "sign": "3^4",
+      "kind": "syllable",
+      "base": "3",
+      "vowel": "4",
+      "value": "de",
+      "status": "locked",
+      "ink_note": "Clear 3 with superscript 4 (e); matches gloss 'de'"
+    },
+    {
+      "idx": 2,
+      "sign": "S^5",
+      "kind": "syllable",
+      "base": "S",
+      "vowel": "5",
+      "value": "qua",
+      "status": "locked",
+      "ink_note": "Flat-top 5-like glyph for S (qu-) + tall-S superscript 5 (a); matches gloss 'qua'"
+    },
+    {
+      "idx": 3,
+      "sign": "7^4",
+      "kind": "syllable",
+      "base": "7",
+      "vowel": "4",
+      "value": "re",
+      "status": "locked",
+      "ink_note": "Clear 7 with superscript 4 (e); matches gloss 're'"
+    },
+    {
+      "idx": 4,
+      "sign": "2^2",
+      "kind": "syllable",
+      "base": "2",
+      "vowel": "2",
+      "value": "co",
+      "status": "locked",
+      "ink_note": "Z-shaped 2 (c-) with superscript 2 (o); matches gloss 'coram'"
+    },
+    {
+      "idx": 5,
+      "sign": "7^5",
+      "kind": "syllable",
+      "base": "7",
+      "vowel": "5",
+      "value": "ra",
+      "status": "locked",
+      "ink_note": "Clear 7 with tall-S superscript 5 (a); matches gloss 'coram'"
+    },
+    {
+      "idx": 6,
+      "sign": "Delta",
+      "kind": "bare",
+      "base": "",
+      "vowel": "",
+      "value": "m",
+      "status": "locked",
+      "ink_note": "Bare triangle (Delta = m in G120); matches gloss 'coram'"
+    },
+    {
+      "idx": 7,
+      "sign": "5^4",
+      "kind": "syllable",
+      "base": "5",
+      "vowel": "4",
+      "value": "me",
+      "status": "locked",
+      "ink_note": "Tall S-curve without flat top bar (identical to Vespucci's digit '5' in '1514') + superscript 4 (e); matches gloss 'melius'"
+    },
+    {
+      "idx": 8,
+      "sign": "x^3",
+      "kind": "syllable",
+      "base": "x",
+      "vowel": "3",
+      "value": "li",
+      "status": "locked",
+      "ink_note": "Clear x (l-) with superscript 3 (i); matches gloss 'melius'"
+    },
+    {
+      "idx": 9,
+      "sign": "p",
+      "kind": "bare",
+      "base": "",
+      "vowel": "",
+      "value": "u",
+      "status": "locked",
+      "ink_note": "Bare p (u/v in G120); matches gloss 'melius'"
+    },
+    {
+      "idx": 10,
+      "sign": "sigma",
+      "kind": "bare",
+      "base": "",
+      "vowel": "",
+      "value": "s",
+      "status": "locked",
+      "ink_note": "Bare sigma (s in G120), followed by period '.'; matches gloss 'melius'"
+    },
+    {
+      "idx": 11,
+      "sign": "8^5",
+      "kind": "syllable",
+      "base": "8",
+      "vowel": "5",
+      "value": "ta",
+      "status": "provisional",
+      "ink_note": "Strictly x-height two-loop 8 (distinct from tall-ascender '6' in '.640.' two lines below) + superscript 5 (a); gloss tail indistinct at 865 px"
+    },
+    {
+      "idx": 12,
+      "sign": "2^4",
+      "kind": "syllable",
+      "base": "2",
+      "vowel": "4",
+      "value": "ce",
+      "status": "provisional",
+      "ink_note": "Angular Z-shaped 2 (identical to #4 'co', G120 c-; b- alternative yields non-word) + superscript 4 (e)"
+    },
+    {
+      "idx": 13,
+      "sign": "S^4",
+      "kind": "syllable",
+      "base": "S",
+      "vowel": "4",
+      "value": "que",
+      "status": "provisional",
+      "ink_note": "Flat-top 5-like glyph matching #2 'S^5=qua' (distinct from tall-S '5' in #7 'me' and '1514'); secondary reading 5^4=me gives 'tacemelo'"
+    },
+    {
+      "idx": 14,
+      "sign": "x^2",
+      "kind": "syllable",
+      "base": "x",
+      "vowel": "2",
+      "value": "lo",
+      "status": "provisional",
+      "ink_note": "Clear x (l-, identical to #8 'li') + superscript 2 (o), followed by closing period '.'"
+    }
+  ],
+  "locked_segment": {
+    "token_range": "T01-T10",
+    "token_count": 10,
+    "letter_count": 18,
+    "raw_decode": "de-qua-re-co-ra-m-me-li-u-s",
+    "reading": "de qua re coram melius",
+    "english": "about which matter [it is] better [to speak] in person",
+    "confirmation": "10/10 tokens = 18/18 letters exact Gabbrielli 120 decode AND verbatim contemporary interlinear gloss in Michelozzi's hand"
+  },
+  "provisional_segment": {
+    "token_range": "T11-T14",
+    "token_count": 4,
+    "letter_count": 9,
+    "raw_decode_primary": "ta-ce-que-lo",
+    "reading_primary": "tace quelo",
+    "english_primary": "keep quiet about that",
+    "raw_decode_secondary": "ta-ce-me-lo",
+    "reading_secondary": "tacemelo",
+    "english_secondary": "keep it quiet for me",
+    "all_4_g120_combinations": [
+      "tacequelo",
+      "tacemelo",
+      "tabequelo",
+      "tabemelo"
+    ],
+    "paleographic_evidence": "8x comparison against clear '.640.' two lines below on c. 10r confirms T11 is strictly x-height two-loop '8' (t-), ruling out Vespucci's tall-ascender '6' (p-). 8x comparison against clear '1514' confirms Vespucci writes digit '5' as a tall S-curve with no flat top bar (matching T07 '5^4=me'), whereas T02 ('S^5=qua') and T13 ('S^4=que') both share a distinct flat horizontal top bar.",
+    "caveat": "Marked provisional because the two-word tail of Michelozzi's interlinear gloss collides with the ascender of 'ch[e]' at 865 px native width and shows a descender in word 5 that cannot be reconciled without a higher-resolution BNCF scan."
+  },
+  "counts": {
+    "total_cipher_tokens": 14,
+    "locked_tokens": 10,
+    "provisional_tokens": 4,
+    "locked_share_pct": 71.4,
+    "mechanical_g120_decoded_tokens": 14,
+    "mechanical_g120_pct": 100.0,
+    "active_component_entries": 14,
+    "attested_ge_2x_components": 7,
+    "singleton_1x_components": 7,
+    "zero_occurrence_entries": 0,
+    "distinct_composite_tokens": 14
+  },
+  "active_key_components": [
+    {
+      "kind": "vowel",
+      "sign": "2",
+      "value": "o",
+      "gabbrielli_120_source": "G120 (DECODE R5807)",
+      "occurrences": 2,
+      "tokens": [
+        "T04",
+        "T14"
+      ],
+      "status": "locked",
+      "note": "superscript 2 = o"
+    },
+    {
+      "kind": "vowel",
+      "sign": "3",
+      "value": "i",
+      "gabbrielli_120_source": "G120 (DECODE R5807)",
+      "occurrences": 1,
+      "tokens": [
+        "T08"
+      ],
+      "status": "locked",
+      "note": "superscript 3 = i"
+    },
+    {
+      "kind": "vowel",
+      "sign": "4",
+      "value": "e",
+      "gabbrielli_120_source": "G120 (DECODE R5807)",
+      "occurrences": 5,
+      "tokens": [
+        "T01",
+        "T03",
+        "T07",
+        "T12",
+        "T13"
+      ],
+      "status": "locked",
+      "note": "superscript 4 = e"
+    },
+    {
+      "kind": "vowel",
+      "sign": "5",
+      "value": "a",
+      "gabbrielli_120_source": "G120 (DECODE R5807)",
+      "occurrences": 3,
+      "tokens": [
+        "T02",
+        "T05",
+        "T11"
+      ],
+      "status": "locked",
+      "note": "superscript 5 = a (written as tall S-stroke in this hand)"
+    },
+    {
+      "kind": "base",
+      "sign": "2",
+      "value": "c",
+      "gabbrielli_120_source": "G120 (DECODE R5807)",
+      "occurrences": 2,
+      "tokens": [
+        "T04",
+        "T12"
+      ],
+      "status": "locked",
+      "note": "angular Z-shaped 2 = c (G120 plain 2 = b yields non-words in #12)"
+    },
+    {
+      "kind": "base",
+      "sign": "3",
+      "value": "d",
+      "gabbrielli_120_source": "G120 (DECODE R5807)",
+      "occurrences": 1,
+      "tokens": [
+        "T01"
+      ],
+      "status": "locked",
+      "note": "digit 3 with vowel superscript = d-"
+    },
+    {
+      "kind": "base",
+      "sign": "5",
+      "value": "m",
+      "gabbrielli_120_source": "G120 (DECODE R5807)",
+      "occurrences": 1,
+      "tokens": [
+        "T07"
+      ],
+      "status": "locked",
+      "note": "tall S-curve without flat top bar (matches Vespucci's digit 5 in '1514') = m-"
+    },
+    {
+      "kind": "base",
+      "sign": "7",
+      "value": "r",
+      "gabbrielli_120_source": "G120 (DECODE R5807)",
+      "occurrences": 2,
+      "tokens": [
+        "T03",
+        "T05"
+      ],
+      "status": "locked",
+      "note": "digit 7 with vowel superscript = r-"
+    },
+    {
+      "kind": "base",
+      "sign": "8",
+      "value": "t",
+      "gabbrielli_120_source": "G120 (DECODE R5807)",
+      "occurrences": 1,
+      "tokens": [
+        "T11"
+      ],
+      "status": "provisional_only",
+      "note": "x-height two-loop 8 (contrasted with tall-ascender 6 in '.640.') = t-"
+    },
+    {
+      "kind": "base",
+      "sign": "S",
+      "value": "qu",
+      "gabbrielli_120_source": "G120 (DECODE R5807)",
+      "occurrences": 2,
+      "tokens": [
+        "T02",
+        "T13"
+      ],
+      "status": "locked",
+      "note": "flat-top 5-like glyph in #2 (locked 'qua') and #13 (provisional 'que')"
+    },
+    {
+      "kind": "base",
+      "sign": "x",
+      "value": "l",
+      "gabbrielli_120_source": "G120 (DECODE R5807)",
+      "occurrences": 2,
+      "tokens": [
+        "T08",
+        "T14"
+      ],
+      "status": "locked",
+      "note": "letter x with vowel superscript = l-"
+    },
+    {
+      "kind": "bare",
+      "sign": "Delta",
+      "value": "m",
+      "gabbrielli_120_source": "G120 (DECODE R5807)",
+      "occurrences": 1,
+      "tokens": [
+        "T06"
+      ],
+      "status": "locked",
+      "note": "bare triangle = m"
+    },
+    {
+      "kind": "bare",
+      "sign": "p",
+      "value": "u",
+      "gabbrielli_120_source": "G120 (DECODE R5807)",
+      "occurrences": 1,
+      "tokens": [
+        "T09"
+      ],
+      "status": "locked",
+      "note": "bare p = u/v"
+    },
+    {
+      "kind": "bare",
+      "sign": "sigma",
+      "value": "s",
+      "gabbrielli_120_source": "G120 (DECODE R5807)",
+      "occurrences": 1,
+      "tokens": [
+        "T10"
+      ],
+      "status": "locked",
+      "note": "bare sigma = s"
+    }
+  ],
+  "null_control": {
+    "method": "10,000 seeded random Gabbrielli-style syllabary+bare keys (random permutation of 5 vowel superscripts + random 6-base consonant assignment from 15 G120 consonants + random 3-bare assignment from 21 Italian/Latin letters) scored against the 18-letter glossed target 'dequarecorammelius' (T01-T10)",
+    "seed": 11293,
+    "trials": 10000,
+    "true_letter_matches": 18,
+    "true_max_possible": 18,
+    "exact_hits_in_10000": 0,
+    "null_letter_matches_mean": 1.1237,
+    "null_letter_matches_std": 1.3618,
+    "null_letter_matches_max": 10,
+    "z_score": 12.39,
+    "exact_theoretical_match_prob": "1 / 3,450,807,360,000 (2.90e-13)"
+  },
+  "attribution": "Google Gemini (via Google Antigravity)",
+  "license": "MIT (scoped to original transcriptions, key table, verification script, report, and analytical commentary)"
+}

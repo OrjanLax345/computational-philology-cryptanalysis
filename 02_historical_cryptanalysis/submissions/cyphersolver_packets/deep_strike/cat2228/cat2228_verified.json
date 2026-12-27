@@ -1,0 +1,575 @@
+{
+  "catalogue_id": 2228,
+  "title": "Jonas Mednyanszky to Janos Kemeny, Vienna, 16 July 1655 (Lang C.Medny.01; system T.Med.01)",
+  "date": "1655-07-16",
+  "place": "Vienna (Becs)",
+  "correspondents": "Jonas Mednyanszky -> Janos Kemeny",
+  "language": "Hungarian (with Latin administrative terms)",
+  "status_classification": "independent_verification_and_catalogue_reconciliation_of_prior_published_solution",
+  "prior_work": {
+    "printed_text_without_key": "P. Szathmary Karoly (ed.), 'A gyeromonostori B. Kemeny-csalad idosb, fejedelmi aganak Okmanytara', Magyar Tortenelmi Tar II/6 (= vol. XVIII, 1871), no. XLVIII, pp. 86-89 (cipher passage p. 87; footnote: 'Titkos jegyek, melyeknek kulcsa - fajdalom - nincs meg').",
+    "catalogued_unresolved": "Benedek Lang, Titkosiras a kora ujkori Magyarorszagon (MTA doctoral thesis, 2015), pp. 79 n. 37, 197 (T.Med.01), 270 (C.Medny.01, 'megfejtetlen'); Benedek Lang, Real Life Cryptology (Amsterdam, 2018), p. 199.",
+    "surviving_archival_key": "MNL OL P 497 (Mednyanszky csalad leveltara, 3. csomo, Kulcsok II. Rakoczy Gyorgy es Mednyanszky Jonas levelezesehez, fols. 13, 5, 2, 4 = Lang T.Med.01), photographed in DECODE as R488 (fol. 13), R485 (fol. 5), R487 (fol. 2), R486 (fol. 4).",
+    "catalogue_hypothesis": "Brice Dudout (6 Nov 2026, cyphersolver PR #342 / catalogue.json status note): identified probable key family T.Med.01, verified 35 groups on Google Books PA87, mapped 192=Palatinus and 194=Primas from Lang p. 197, and hypothesized 'uralkodni fog' / 'uralkodik'.",
+    "prior_published_solution": "Mark Vladimir Prizmic, 'Mednyanszky Jonas rejtjeles levelreszlete Kemeny Janosnak (Becs, 1655. julius 16.). A titkos szoveg megfejtese es a level ujrakozlese', Preprint (14 November 2026, Zenodo & GitHub markprizmic1-source/preprints, CC BY 4.0): complete 35/35 decipherment verified directly on DECODE photo R488 (IMG_R488_I3680_P1), correcting two DECODE transcription errors (105-109 ha..hu, 155-159 long-s sa..su) and confirming the 24-letter alphabet without j and w (u and v separate).",
+    "distinction": "Both printed ciphertext (1871) and full decipherment (Prizmic, 14 Nov 2026) are already published; Catalogue #2228 remained open in dbourdeau/cyphersolver catalogue.json as of 27 Dec 2026."
+  },
+  "source_checksums": [
+    {
+      "filename": "MagyarTortenelmiTar_1871_18_2_06.pdf",
+      "bytes": 15423614,
+      "sha256": "26af571fab6ec803180a0f4b261d224b8ec259b9319919dabb030edba09f9f95",
+      "source_url": "https://real-j.mtak.hu/4075/1/MagyarTortenelmiTar_1871_18_2_06.pdf",
+      "note": "Official MTA REAL-J PDF; printed p. 87 = PDF p. 97"
+    },
+    {
+      "filename": "dc_758_13_doktori_mu.pdf",
+      "bytes": 17783895,
+      "sha256": "b36e1e5d2ae14b429e0d678baf66f8406a8a0443f45f94abcd41ef4217c4d094",
+      "source_url": "https://real-d.mtak.hu/922/7/dc_758_13_doktori_mu.pdf",
+      "note": "Benedek Lang 2015 MTA doctoral thesis (repertory pp. 197, 270)"
+    }
+  ],
+  "algebraic_key_spec": {
+    "system_id": "T.Med.01",
+    "alphabet_24": "ABCDEFGHIKLMNOPQRSTUVXYZ",
+    "alphabet_omits": [
+      "J",
+      "W"
+    ],
+    "u_v_separate": true,
+    "single_letters_range": "3..74",
+    "single_letters_formula": "letter(i) = {3 + 3*i, 4 + 3*i, 5 + 3*i} for i = 0..23",
+    "syllables_range": "75..189",
+    "syllables_formula": "syllable(i, v) = 70 + 5*i + v for i = 1..23 (B..Z), v = 0..4 (A,E,I,O,U)",
+    "nomenclator_range": "191+",
+    "nomenclator_attested_in_2228": {
+      "192": "Palatinus",
+      "194": "Primas"
+    },
+    "note_zero_occurrence_dropped": "key.tsv retains only the 29 active codes occurring >=1x in Cat #2228 (0 zero-occurrence entries)."
+  },
+  "verbatim_passage_mtt1871_p87": "Az 194 mindeneken ; 192 csak az 131. 126. 54. 156. 101. 39. 60. 150. 33. 118. 12. 132 fog, mivel ezt az 105. 160. 34. 125. 158. 31. csak 83. 40. 161. 36. 130. 33. 122. 4. 31.*) és csak amahoz ragaszkodnak, látván hogy ezen is amaz 60. 150. 34. 118. 87. 32.",
+  "runs": [
+    {
+      "id": "R1",
+      "codes": [
+        194
+      ],
+      "verbatim": "194",
+      "word_gloss": "Primás",
+      "note": "Archbishop György Lippay, Primate of Hungary (1642–1666)",
+      "raw_parts": [
+        "Primas"
+      ],
+      "raw_joined": "Primas",
+      "raw_concat": "Primas"
+    },
+    {
+      "id": "R2",
+      "codes": [
+        192
+      ],
+      "verbatim": "192",
+      "word_gloss": "Palatinus",
+      "note": "Count Ferenc Wesselényi, elected Palatine of Hungary on 15 March 1655",
+      "raw_parts": [
+        "Palatinus"
+      ],
+      "raw_joined": "Palatinus",
+      "raw_concat": "Palatinus"
+    },
+    {
+      "id": "R3",
+      "codes": [
+        131,
+        126,
+        54,
+        156,
+        101,
+        39,
+        60,
+        150,
+        33,
+        118,
+        12,
+        132
+      ],
+      "verbatim": "131. 126. 54. 156. 101. 39. 60. 150. 33. 118. 12. 132",
+      "word_gloss": "nemességen uralkodni",
+      "note": "No trailing period after 132 before clear 'fog' in 1871 print",
+      "raw_parts": [
+        "ne",
+        "me",
+        "s",
+        "se",
+        "ge",
+        "n",
+        "u",
+        "ra",
+        "l",
+        "ko",
+        "d",
+        "ni"
+      ],
+      "raw_joined": "ne-me-s-se-ge-n-u-ra-l-ko-d-ni",
+      "raw_concat": "nemessegenuralkodni"
+    },
+    {
+      "id": "R4",
+      "codes": [
+        105,
+        160,
+        34,
+        125,
+        158,
+        31
+      ],
+      "verbatim": "105. 160. 34. 125. 158. 31.",
+      "word_gloss": "hatalmasok",
+      "note": "105=ha and 158=so reflect the actual R488 key sheet (correcting two DECODE transcription errors)",
+      "raw_parts": [
+        "ha",
+        "ta",
+        "l",
+        "ma",
+        "so",
+        "k"
+      ],
+      "raw_joined": "ha-ta-l-ma-so-k",
+      "raw_concat": "hatalmasok"
+    },
+    {
+      "id": "R5",
+      "codes": [
+        83,
+        40,
+        161,
+        36,
+        130,
+        33,
+        122,
+        4,
+        31
+      ],
+      "verbatim": "83. 40. 161. 36. 130. 33. 122. 4. 31.",
+      "word_gloss": "contemnálják (contemnalliak)",
+      "note": "Carries footnote callout '*)'; 17th-c. Hungarian-Latin 'despise'",
+      "raw_parts": [
+        "co",
+        "n",
+        "te",
+        "m",
+        "na",
+        "l",
+        "li",
+        "a",
+        "k"
+      ],
+      "raw_joined": "co-n-te-m-na-l-li-a-k",
+      "raw_concat": "contemnalliak"
+    },
+    {
+      "id": "R6",
+      "codes": [
+        60,
+        150,
+        34,
+        118,
+        87,
+        32
+      ],
+      "verbatim": "60. 150. 34. 118. 87. 32.",
+      "word_gloss": "uralkodik",
+      "note": "Shares 60-150-[33/34]-118 stem with R3 'uralkodni'",
+      "raw_parts": [
+        "u",
+        "ra",
+        "l",
+        "ko",
+        "di",
+        "k"
+      ],
+      "raw_joined": "u-ra-l-ko-di-k",
+      "raw_concat": "uralkodik"
+    }
+  ],
+  "raw_unedited_decode_in_context": "Az [Primas] mindeneken ; [Palatinus] csak az ne-me-s-se-ge-n-u-ra-l-ko-d-ni fog, mivel ezt az ha-ta-l-ma-so-k csak co-n-te-m-na-l-li-a-k és csak amahoz ragaszkodnak, látván hogy ezen is amaz u-ra-l-ko-di-k.",
+  "normalized_hungarian_reading": "Az Primás mindeneken; Palatinus csak az nemességen uralkodni fog, mivel ezt az hatalmasok csak contemnálják és csak amahoz ragaszkodnak, látván hogy ezen is amaz uralkodik.",
+  "english_translation": "The Primate [Archbishop György Lippay rules] over everyone; the Palatine [Ferenc Wesselényi] will rule only over the nobility, since the magnates merely despise him and cling only to the former, seeing that the former rules over this one as well.",
+  "counts": {
+    "total_cipher_tokens": 35,
+    "decoded_tokens": 35,
+    "coverage_pct": 100.0,
+    "slips": 0,
+    "holes": 0,
+    "active_key_entries": 29,
+    "attested_ge_2x_entries": 6,
+    "attested_ge_2x_tokens": 12,
+    "singleton_1x_entries": 23,
+    "singleton_1x_tokens": 23,
+    "zero_occurrence_entries": 0,
+    "by_kind": {
+      "letter_entries": 11,
+      "letter_tokens": 15,
+      "syllable_entries": 16,
+      "syllable_tokens": 18,
+      "nomenclator_entries": 2,
+      "nomenclator_tokens": 2
+    }
+  },
+  "active_key": [
+    {
+      "code": 4,
+      "value": "a",
+      "kind": "letter",
+      "formula": "3 + 3*0 + 1 (alpha[0]=A)",
+      "occurrences": 1,
+      "runs": [
+        "R5"
+      ],
+      "note": "closed_form_verified_against_R488_and_context"
+    },
+    {
+      "code": 12,
+      "value": "d",
+      "kind": "letter",
+      "formula": "3 + 3*3 + 0 (alpha[3]=D)",
+      "occurrences": 1,
+      "runs": [
+        "R3"
+      ],
+      "note": "closed_form_verified_against_R488_and_context"
+    },
+    {
+      "code": 31,
+      "value": "k",
+      "kind": "letter",
+      "formula": "3 + 3*9 + 1 (alpha[9]=K)",
+      "occurrences": 2,
+      "runs": [
+        "R4",
+        "R5"
+      ],
+      "note": "closed_form_verified_against_R488_and_context"
+    },
+    {
+      "code": 32,
+      "value": "k",
+      "kind": "letter",
+      "formula": "3 + 3*9 + 2 (alpha[9]=K)",
+      "occurrences": 1,
+      "runs": [
+        "R6"
+      ],
+      "note": "closed_form_verified_against_R488_and_context"
+    },
+    {
+      "code": 33,
+      "value": "l",
+      "kind": "letter",
+      "formula": "3 + 3*10 + 0 (alpha[10]=L)",
+      "occurrences": 2,
+      "runs": [
+        "R3",
+        "R5"
+      ],
+      "note": "closed_form_verified_against_R488_and_context"
+    },
+    {
+      "code": 34,
+      "value": "l",
+      "kind": "letter",
+      "formula": "3 + 3*10 + 1 (alpha[10]=L)",
+      "occurrences": 2,
+      "runs": [
+        "R4",
+        "R6"
+      ],
+      "note": "closed_form_verified_against_R488_and_context"
+    },
+    {
+      "code": 36,
+      "value": "m",
+      "kind": "letter",
+      "formula": "3 + 3*11 + 0 (alpha[11]=M)",
+      "occurrences": 1,
+      "runs": [
+        "R5"
+      ],
+      "note": "closed_form_verified_against_R488_and_context"
+    },
+    {
+      "code": 39,
+      "value": "n",
+      "kind": "letter",
+      "formula": "3 + 3*12 + 0 (alpha[12]=N)",
+      "occurrences": 1,
+      "runs": [
+        "R3"
+      ],
+      "note": "closed_form_verified_against_R488_and_context"
+    },
+    {
+      "code": 40,
+      "value": "n",
+      "kind": "letter",
+      "formula": "3 + 3*12 + 1 (alpha[12]=N)",
+      "occurrences": 1,
+      "runs": [
+        "R5"
+      ],
+      "note": "closed_form_verified_against_R488_and_context"
+    },
+    {
+      "code": 54,
+      "value": "s",
+      "kind": "letter",
+      "formula": "3 + 3*17 + 0 (alpha[17]=S)",
+      "occurrences": 1,
+      "runs": [
+        "R3"
+      ],
+      "note": "closed_form_verified_against_R488_and_context"
+    },
+    {
+      "code": 60,
+      "value": "u",
+      "kind": "letter",
+      "formula": "3 + 3*19 + 0 (alpha[19]=U)",
+      "occurrences": 2,
+      "runs": [
+        "R3",
+        "R6"
+      ],
+      "note": "closed_form_verified_against_R488_and_context"
+    },
+    {
+      "code": 83,
+      "value": "co",
+      "kind": "syllable",
+      "formula": "70 + 5*2 + 3 (alpha[2]=C, vowel[3]=O)",
+      "occurrences": 1,
+      "runs": [
+        "R5"
+      ],
+      "note": "closed_form_verified_against_R488_and_context"
+    },
+    {
+      "code": 87,
+      "value": "di",
+      "kind": "syllable",
+      "formula": "70 + 5*3 + 2 (alpha[3]=D, vowel[2]=I)",
+      "occurrences": 1,
+      "runs": [
+        "R6"
+      ],
+      "note": "closed_form_verified_against_R488_and_context"
+    },
+    {
+      "code": 101,
+      "value": "ge",
+      "kind": "syllable",
+      "formula": "70 + 5*6 + 1 (alpha[6]=G, vowel[1]=E)",
+      "occurrences": 1,
+      "runs": [
+        "R3"
+      ],
+      "note": "closed_form_verified_against_R488_and_context"
+    },
+    {
+      "code": 105,
+      "value": "ha",
+      "kind": "syllable",
+      "formula": "70 + 5*7 + 0 (alpha[7]=H, vowel[0]=A)",
+      "occurrences": 1,
+      "runs": [
+        "R4"
+      ],
+      "note": "R488 photo confirms ha (corrects DECODE transcription ka)"
+    },
+    {
+      "code": 118,
+      "value": "ko",
+      "kind": "syllable",
+      "formula": "70 + 5*9 + 3 (alpha[9]=K, vowel[3]=O)",
+      "occurrences": 2,
+      "runs": [
+        "R3",
+        "R6"
+      ],
+      "note": "closed_form_verified_against_R488_and_context"
+    },
+    {
+      "code": 122,
+      "value": "li",
+      "kind": "syllable",
+      "formula": "70 + 5*10 + 2 (alpha[10]=L, vowel[2]=I)",
+      "occurrences": 1,
+      "runs": [
+        "R5"
+      ],
+      "note": "closed_form_verified_against_R488_and_context"
+    },
+    {
+      "code": 125,
+      "value": "ma",
+      "kind": "syllable",
+      "formula": "70 + 5*11 + 0 (alpha[11]=M, vowel[0]=A)",
+      "occurrences": 1,
+      "runs": [
+        "R4"
+      ],
+      "note": "closed_form_verified_against_R488_and_context"
+    },
+    {
+      "code": 126,
+      "value": "me",
+      "kind": "syllable",
+      "formula": "70 + 5*11 + 1 (alpha[11]=M, vowel[1]=E)",
+      "occurrences": 1,
+      "runs": [
+        "R3"
+      ],
+      "note": "closed_form_verified_against_R488_and_context"
+    },
+    {
+      "code": 130,
+      "value": "na",
+      "kind": "syllable",
+      "formula": "70 + 5*12 + 0 (alpha[12]=N, vowel[0]=A)",
+      "occurrences": 1,
+      "runs": [
+        "R5"
+      ],
+      "note": "closed_form_verified_against_R488_and_context"
+    },
+    {
+      "code": 131,
+      "value": "ne",
+      "kind": "syllable",
+      "formula": "70 + 5*12 + 1 (alpha[12]=N, vowel[1]=E)",
+      "occurrences": 1,
+      "runs": [
+        "R3"
+      ],
+      "note": "closed_form_verified_against_R488_and_context"
+    },
+    {
+      "code": 132,
+      "value": "ni",
+      "kind": "syllable",
+      "formula": "70 + 5*12 + 2 (alpha[12]=N, vowel[2]=I)",
+      "occurrences": 1,
+      "runs": [
+        "R3"
+      ],
+      "note": "closed_form_verified_against_R488_and_context"
+    },
+    {
+      "code": 150,
+      "value": "ra",
+      "kind": "syllable",
+      "formula": "70 + 5*16 + 0 (alpha[16]=R, vowel[0]=A)",
+      "occurrences": 2,
+      "runs": [
+        "R3",
+        "R6"
+      ],
+      "note": "closed_form_verified_against_R488_and_context"
+    },
+    {
+      "code": 156,
+      "value": "se",
+      "kind": "syllable",
+      "formula": "70 + 5*17 + 1 (alpha[17]=S, vowel[1]=E)",
+      "occurrences": 1,
+      "runs": [
+        "R3"
+      ],
+      "note": "R488 photo confirms long-s se (corrects DECODE transcription fe)"
+    },
+    {
+      "code": 158,
+      "value": "so",
+      "kind": "syllable",
+      "formula": "70 + 5*17 + 3 (alpha[17]=S, vowel[3]=O)",
+      "occurrences": 1,
+      "runs": [
+        "R4"
+      ],
+      "note": "R488 photo confirms long-s so (corrects DECODE transcription fo)"
+    },
+    {
+      "code": 160,
+      "value": "ta",
+      "kind": "syllable",
+      "formula": "70 + 5*18 + 0 (alpha[18]=T, vowel[0]=A)",
+      "occurrences": 1,
+      "runs": [
+        "R4"
+      ],
+      "note": "closed_form_verified_against_R488_and_context"
+    },
+    {
+      "code": 161,
+      "value": "te",
+      "kind": "syllable",
+      "formula": "70 + 5*18 + 1 (alpha[18]=T, vowel[1]=E)",
+      "occurrences": 1,
+      "runs": [
+        "R5"
+      ],
+      "note": "closed_form_verified_against_R488_and_context"
+    },
+    {
+      "code": 192,
+      "value": "Palatinus",
+      "kind": "nomenclator",
+      "formula": "nomenclator (Lang 2015 p. 197; DECODE R488)",
+      "occurrences": 1,
+      "runs": [
+        "R2"
+      ],
+      "note": "Lang 2015 p. 197; DECODE R488; Ferenc Wesselenyi (elected 15 Mar 1655)"
+    },
+    {
+      "code": 194,
+      "value": "Primas",
+      "kind": "nomenclator",
+      "formula": "nomenclator (Lang 2015 p. 197; DECODE R488)",
+      "occurrences": 1,
+      "runs": [
+        "R1"
+      ],
+      "note": "Lang 2015 p. 197; DECODE R488; Archbishop Gyorgy Lippay"
+    }
+  ],
+  "null_control": {
+    "method": "10,000 seeded random permutations of the 23 syllabary rows (B..Z), keeping the 3-homophone single-letter alphabet (3..74) fixed, scored on out-of-sample Hungarian boundary character trigrams (^w$) from hu.json.gz (0 of 7 decoded words appear in hu.json.gz)",
+    "seed": 2228,
+    "trials": 10000,
+    "standalone_top900_trigrams": {
+      "table_size": 900,
+      "true_score": -3.682481,
+      "null_mean": -4.872648,
+      "null_std": 0.213148,
+      "null_max": -4.046842,
+      "z_score": 5.5838,
+      "beats": 0,
+      "empirical_p": "< 0.0001"
+    },
+    "full_3337_trigrams_crosscheck": {
+      "table_size": 3337,
+      "true_score": -3.34984,
+      "null_mean": -4.351186,
+      "null_std": 0.225469,
+      "null_max": -3.584164,
+      "z_score": 4.4412,
+      "beats": 0,
+      "empirical_p": "< 0.0001"
+    }
+  },
+  "attribution": "Google Gemini (via Google Antigravity)",
+  "license": "MIT (scoped to original transcriptions, key table, verification script, report, and analytical commentary)"
+}

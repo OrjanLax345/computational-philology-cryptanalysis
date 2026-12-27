@@ -1,0 +1,258 @@
+{
+  "catalogue_id": 10743,
+  "title": "De la Garza to Carranza, number groups in a report from La Purísima",
+  "archive": {
+    "institution": "Centro de Estudios de Historia de México Carso, Fundación Carlos Slim (CEHM-Carso)",
+    "fund": "Fondo XXI (Manuscritos del Primer Jefe del Ejército Constitucionalista, Venustiano Carranza)",
+    "shelfmark": "XXI.1.112.1",
+    "record_id": 5689,
+    "catalogue_url": "https://www.cehm.org.mx/Buscador/FichaBasica/5689?Tipo=A",
+    "page_count": 4,
+    "image_urls": [
+      "https://visor.cehm.org.mx/assets/docx/fondos/jzd/XXI/1/112/1/XXI.1.112.1.0001.jpg",
+      "https://visor.cehm.org.mx/assets/docx/fondos/jzd/XXI/1/112/1/XXI.1.112.1.0002.jpg",
+      "https://visor.cehm.org.mx/assets/docx/fondos/jzd/XXI/1/112/1/XXI.1.112.1.0003.jpg",
+      "https://visor.cehm.org.mx/assets/docx/fondos/jzd/XXI/1/112/1/XXI.1.112.1.0004.jpg"
+    ]
+  },
+  "correspondence": {
+    "sender_signed": "P. A. de la Garza.",
+    "sender_identified": "Pablo A. de la Garza (1876-1932), Constitutionalist commander (later Brigadier General, Provisional Governor of Nuevo León 1915-1917, and Attorney General of Mexico 1917-1918)",
+    "recipient": "Sr. Gobernador Constitucional D. Venustiano Carranza, P. Negras [Piedras Negras, Coahuila]",
+    "place_written": "Rancho La Purísima [northern Nuevo León / Coahuila border corridor]",
+    "date_written": "1913-04-21",
+    "date_crossed_rio_bravo": "1913-04-12",
+    "date_sotero_cruz_joined": "1913-04-16",
+    "date_huizachito_recon": "1913-04-20",
+    "language": "Spanish",
+    "persons_named_in_clear": [
+      "Venustiano Carranza",
+      "Teniente Sotero Cruz",
+      "Juan Manuel Lozano (Ex-Administrador de la Aduana de Guerrero)",
+      "Jesús Ramírez Quintanilla"
+    ],
+    "places_named_in_clear": [
+      "Rancho La Purísima",
+      "P. Negras [Piedras Negras]",
+      "Guerrero [Tamaulipas]",
+      "F.C. Nacional [Ferrocarril Nacional de México]",
+      "Huizachito [Estación Huizachito, Anáhuac, Nuevo León]"
+    ]
+  },
+  "cipher_system": {
+    "family": "Two-digit homophonic alphabetic substitution (April 1913 Carrancista field key)",
+    "method": "ciphertext-only with respect to key material (clear-text Spanish body, sender, recipient, and date visible on scans; no key sheet or contemporary decipherment exists)",
+    "publication_status": "both coded plaintext and key unpublished",
+    "observed_code_range": [51, 99],
+    "unique_codes": 12,
+    "unique_letters": 11,
+    "homophone_pairs": [
+      {"letter": "A", "codes": ["66", "96"], "difference": 30}
+    ],
+    "contradictions": 0
+  },
+  "summary_metrics": {
+    "runs_total": 3,
+    "code_groups_total": 18,
+    "code_groups_decoded_strict_as_sent": 18,
+    "code_groups_pct": 100.0,
+    "slips": 0,
+    "holes": 0,
+    "attestation_split": {
+      "active_entries": 12,
+      "attested_ge_2x": 5,
+      "singletons_1x": 7,
+      "zero_occurrence_entries": 0,
+      "ge_2x_codes": ["53", "66", "91", "96", "99"],
+      "singleton_codes": ["51", "58", "61", "80", "87", "97", "98"],
+      "ge_2x_token_coverage": "11/18 (61.1%)",
+      "singleton_token_coverage": "7/18 (38.9%)"
+    },
+    "repetition_locks_total": 6,
+    "cross_page_palindrome": {
+      "page_1_run_1_tail": ["96", "53", "99"],
+      "page_1_plaintext": "ASE",
+      "page_2_run_3_positions_2_to_4": ["99", "53", "96"],
+      "page_2_plaintext": "ESA"
+    }
+  },
+  "paleographic_audit": {
+    "magnification": "5x-6x native resolution on all 18 groups (36 digits)",
+    "correction_vs_catalogue_67_to_61": {
+      "group_id": "G08",
+      "location": "Page 1, line 8, Run 2 position 4",
+      "catalogue_tentative": "67",
+      "verified_ink": "61",
+      "decoded_letter": "V",
+      "evidence": "Plain uncrossed 1 with upper-left entry hook and open straight diagonal stem, matching unambiguous 1s in 51 (G01), 91 (G05, G14), 12 (p.1 line 7), 18 (p.1 line 18), and 21 (p.1 line 1); whereas unambiguous 7s in the same hand (G09=87 directly adjacent on p.1, G15=97 on p.2) carry both a flat horizontal top bar and a prominent mid-stroke horizontal crossbar."
+    },
+    "verification_80_vs_81": {
+      "group_id": "G16",
+      "location": "Page 2, line 21, Run 3 position 7",
+      "verified_ink": "80",
+      "alternative_rejected": "81",
+      "decoded_letter": "N",
+      "evidence": "Second digit is a completely closed narrow oval 0 with no left entry hook, matching both zeros in 30x30 on the same page (p.2 line 11) and 3,000 (p.4 line 8), and clearly distinct from every hooked open diagonal 1 in the manuscript. Because G16 is a singleton (1x) coding N in DE SABINAS, it affects none of the 6 repetition locks."
+    }
+  },
+  "ciphertext_runs": [
+    {
+      "run_id": "R1",
+      "page": 1,
+      "line": 8,
+      "preceding_clear": "Conforme con su indicación el dia 12 del actual",
+      "following_clear": "el",
+      "raw_groups": ["51", "96", "53", "99"],
+      "raw_decode": "PASE",
+      "spanish_reading": "pasé",
+      "english_gloss": "I crossed"
+    },
+    {
+      "run_id": "R2",
+      "page": 1,
+      "line": 8,
+      "preceding_clear": "el",
+      "following_clear": "con nueve partidarios y dos caballos",
+      "raw_groups": ["91", "58", "66", "61", "87"],
+      "raw_decode": "BRAVO",
+      "spanish_reading": "Bravo",
+      "english_gloss": "[Río] Bravo [Rio Grande]"
+    },
+    {
+      "run_id": "R3",
+      "page": 2,
+      "lines": [21, 22],
+      "preceding_clear": "Sigo mi marcha por el Rio",
+      "following_clear": ". y al estar medio organi-",
+      "raw_groups": ["98", "99", "53", "96", "91", "97", "80", "66", "53"],
+      "raw_decode": "DESABINAS",
+      "spanish_reading": "de Sabinas",
+      "english_gloss": "of Sabinas [Río de Sabinas]"
+    }
+  ],
+  "verified_groups": [
+    {"id": "G01", "run": "R1", "pos": 1, "page": 1, "code": "51", "letter": "P", "occurrences": 1, "tier": "singleton"},
+    {"id": "G02", "run": "R1", "pos": 2, "page": 1, "code": "96", "letter": "A", "occurrences": 2, "tier": ">=2x"},
+    {"id": "G03", "run": "R1", "pos": 3, "page": 1, "code": "53", "letter": "S", "occurrences": 3, "tier": ">=2x"},
+    {"id": "G04", "run": "R1", "pos": 4, "page": 1, "code": "99", "letter": "E", "occurrences": 2, "tier": ">=2x"},
+    {"id": "G05", "run": "R2", "pos": 1, "page": 1, "code": "91", "letter": "B", "occurrences": 2, "tier": ">=2x"},
+    {"id": "G06", "run": "R2", "pos": 2, "page": 1, "code": "58", "letter": "R", "occurrences": 1, "tier": "singleton"},
+    {"id": "G07", "run": "R2", "pos": 3, "page": 1, "code": "66", "letter": "A", "occurrences": 2, "tier": ">=2x"},
+    {"id": "G08", "run": "R2", "pos": 4, "page": 1, "code": "61", "letter": "V", "occurrences": 1, "tier": "singleton"},
+    {"id": "G09", "run": "R2", "pos": 5, "page": 1, "code": "87", "letter": "O", "occurrences": 1, "tier": "singleton"},
+    {"id": "G10", "run": "R3", "pos": 1, "page": 2, "code": "98", "letter": "D", "occurrences": 1, "tier": "singleton"},
+    {"id": "G11", "run": "R3", "pos": 2, "page": 2, "code": "99", "letter": "E", "occurrences": 2, "tier": ">=2x"},
+    {"id": "G12", "run": "R3", "pos": 3, "page": 2, "code": "53", "letter": "S", "occurrences": 3, "tier": ">=2x"},
+    {"id": "G13", "run": "R3", "pos": 4, "page": 2, "code": "96", "letter": "A", "occurrences": 2, "tier": ">=2x"},
+    {"id": "G14", "run": "R3", "pos": 5, "page": 2, "code": "91", "letter": "B", "occurrences": 2, "tier": ">=2x"},
+    {"id": "G15", "run": "R3", "pos": 6, "page": 2, "code": "97", "letter": "I", "occurrences": 1, "tier": "singleton"},
+    {"id": "G16", "run": "R3", "pos": 7, "page": 2, "code": "80", "letter": "N", "occurrences": 1, "tier": "singleton"},
+    {"id": "G17", "run": "R3", "pos": 8, "page": 2, "code": "66", "letter": "A", "occurrences": 2, "tier": ">=2x"},
+    {"id": "G18", "run": "R3", "pos": 9, "page": 2, "code": "53", "letter": "S", "occurrences": 3, "tier": ">=2x"}
+  ],
+  "readings": {
+    "raw_decoded_runs": "R1: PASE | R2: BRAVO | R3: DESABINAS",
+    "decoded_clauses_spanish": "Conforme con su indicación el dia 12 del actual [PASÉ] el [BRAVO] con nueve partidarios y dos caballos ... Ayer me acerqué á la linea del F.C. Nacional y ví Federales en Huizachito á quienes no batí por su superioridad en numero y elementos. Sigo mi marcha por el Rio [DE SABINAS].",
+    "decoded_clauses_english": "In accordance with your instruction, on the 12th of the present month [I CROSSED] the [BRAVO / Rio Grande] with nine partisans and two horses ... Yesterday I approached the line of the National Railway and saw Federal troops at Huizachito, whom I did not engage owing to their superiority in numbers and matériel. I continue my march along the Río [DE SABINAS]."
+  },
+  "sibling_sweep": {
+    "catalogue_entries_swept": 8463,
+    "fondo_xxi_and_carranza_entries_checked": 33,
+    "open_mexican_1913_entries_checked": 19,
+    "existing_repo_mexican_keys_checked": 65,
+    "cehm_cmxv_16_1557_1_key_sheets_inspected": 31,
+    "same_key_siblings_found": 0,
+    "contextual_may_1913_companions_inspected": [
+      {
+        "shelfmark": "CEHM-Carso, XXI.2.146.1",
+        "record_id": 6173,
+        "date": "1913-05-11",
+        "correspondents": "Agustín Garza González -> Venustiano Carranza (Eagle Pass)",
+        "note": "Postscript gives 7 two-digit groups (71.82.92.42.41.91.60) explicitly labeled 'por la número 1, de números' — confirms Carranza's April-May 1913 network used numbered two-digit tables, though its units range {0,1,2} represents a different table."
+      },
+      {
+        "shelfmark": "CEHM-Carso, XXI.2.204.1",
+        "record_id": 6528,
+        "date": "1913-05-18",
+        "correspondents": "J. N. González (Douglas, Ariz.) -> Venustiano Carranza (Piedras Negras)",
+        "note": "Acknowledges receipt of a new cipher and retirement of cipher 'Alfredo' after compromise by U.S. authorities."
+      }
+    ]
+  },
+  "null_control": {
+    "equality_locks": [
+      {"code": "53", "positions": [2, 11], "letter": "S"},
+      {"code": "53", "positions": [2, 17], "letter": "S"},
+      {"code": "96", "positions": [1, 12], "letter": "A"},
+      {"code": "99", "positions": [3, 10], "letter": "E"},
+      {"code": "91", "positions": [4, 13], "letter": "B"},
+      {"code": "66", "positions": [6, 16], "letter": "A"}
+    ],
+    "analytical_spanish_unigram": {
+      "spanish_ic": 0.0748674133642921,
+      "generic_ic_pow_6": 1.7623548891808234e-07,
+      "letter_specific_p": 1.890696199736723e-07
+    },
+    "monte_carlo_spanish_unigram": {
+      "seed": 10743,
+      "trials": 100000,
+      "hits_6_of_6": 0,
+      "max_locks": 5,
+      "histogram": {"0": 62646, "1": 30526, "2": 6156, "3": 638, "4": 33, "5": 1},
+      "empirical_p_bound": "< 1e-5"
+    },
+    "monte_carlo_real_letter_prose_spans": {
+      "seed": 107430,
+      "corpus_letters": 1580,
+      "trials": 100000,
+      "hits_6_of_6": 0,
+      "max_locks": 5,
+      "histogram": {"0": 63122, "1": 30062, "2": 6031, "3": 729, "4": 53, "5": 3},
+      "empirical_p_bound": "< 1e-5"
+    },
+    "exhaustive_verb_x_river_domain_test": {
+      "verbs_4_count": 57,
+      "rivers_5_count": 13,
+      "rivers_9_count": 26,
+      "total_triples": 19266,
+      "hits_6_of_6": 1,
+      "unique_hit": ["PASE", "BRAVO", "DESABINAS"]
+    }
+  },
+  "primary_sources_sha256": [
+    {
+      "file": "XXI.1.112.1.0001.jpg",
+      "page": 1,
+      "dimensions": "1770x2864",
+      "bytes": 2359891,
+      "sha256": "82138d11c0a9d18472b6b69438dceb1b41254518afa68887c24edd3da3d4a9ee",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/XXI/1/112/1/XXI.1.112.1.0001.jpg"
+    },
+    {
+      "file": "XXI.1.112.1.0002.jpg",
+      "page": 2,
+      "dimensions": "1771x2867",
+      "bytes": 2344900,
+      "sha256": "6385903e52ba96db8580ac7e27b7f533b824918d43bbc097e61310411edf00b4",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/XXI/1/112/1/XXI.1.112.1.0002.jpg"
+    },
+    {
+      "file": "XXI.1.112.1.0003.jpg",
+      "page": 3,
+      "dimensions": "1768x2835",
+      "bytes": 2252999,
+      "sha256": "408e59b8cc46946d35e883245b1c404eaca28625b1c458b48b0e0c3a28dcf0e5",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/XXI/1/112/1/XXI.1.112.1.0003.jpg"
+    },
+    {
+      "file": "XXI.1.112.1.0004.jpg",
+      "page": 4,
+      "dimensions": "1767x2828",
+      "bytes": 2232989,
+      "sha256": "0f7756f8d945125f9df9975e02d511a4dedbae7890f552a286b3df0944c9da5b",
+      "url": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/XXI/1/112/1/XXI.1.112.1.0004.jpg"
+    }
+  ],
+  "attribution": "Google Gemini (via Google Antigravity)",
+  "license": "MIT (scoped to original transcriptions, verification scripts, key tables, and analytical commentary)"
+}

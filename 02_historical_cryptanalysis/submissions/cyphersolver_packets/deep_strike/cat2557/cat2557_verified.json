@@ -1,0 +1,2378 @@
+{
+  "catalogue_id": 2557,
+  "title": "Piero Capponi to Lorenzo de' Medici, 25 June 1486 (ASF MAP XLIII doc. 14, cc. 32r-33v) and glossed sister letter, 5 July 1486 (ASF MAP XLIII doc. 4, cc. 12r-12v) \u2014 'La Ciffera di Cappone'",
+  "attribution": "Google Gemini (via Google Antigravity)",
+  "license": "MIT (scoped to original transcriptions, key table, verifier, and commentary; ASFi scans not redistributed; Gabbrielli Key 24 CC0 1.0)",
+  "status_classification": "decoded",
+  "status_note": "High-coverage mechanical sign-by-sign decode (2,445/2,507 = 97.53% on Cat #2557; 621/625 = 99.36% on unglossed Doc. 4) with coherent sentence-level diplomatic readings across all four folios; 62/2,507 (2.47%) unmapped open clerk signs/ambiguous tokens on #2557 and verified clerk slips are preserved verbatim and separated strictly from editorial readings.",
+  "cipher_system": {
+    "name": "La Ciffera di Cappone (direct sister variant of Gabbrielli Vol. 1 Key 24, sheet 58-28)",
+    "structure": "Homophonic syllabary-plus-alphabet cipher inheriting 60 active consonants, doubles, clusters, and CV syllables verbatim from Gabbrielli Key 24 while swapping 26 active Cappone-specific signs: the 5 vowels (7 signs: 4/4c/Sloop=a, o=e, b=i, Qo=o, ff=u), 5 consonants (x=l, ++=c, h=h, q=q [near-homograph with Key 24 9=fa], Odot=z), 2 doubles/clusters (HH=ll, 6=st), and 10 syllable variants (12 signs: z=co, do=do, K=la, capF/capG/q-=le, 5=lu, capB=na, 5^m=sa, 20~=so, n^a=to, x^~=xi; 7+5+2+12=26).",
+    "colophon_cat2557": "Questa Cifera e scripta cho quella di Cappone Mandate p luj et fateuela dare. Ex felicibus Castris Serenissime lige Apud Porchariettium Die xxv Junij 1486. Petrus Capp.ius Comiss.us florentinus etc.",
+    "docket_cat2557": "1486 / Da P. Capponj / A di 28 di giugno / R.a",
+    "colophon_doc4": "Dat. In felicibus castris sereniss. lige in agro Romano militantibus iuxta Castrum Leproni die quinta Julij MCCCCLXXXVI hora prima noctis: questa e scripta con la Ciffera di cappone si che mandate per luj et fatuella dare. Sr Petrus Capponius Comiss. gralis Floren.",
+    "docket_doc4": "1486 / Da Piero Capponi / A di 9 di luglio / R.o"
+  },
+  "sources": [
+    {
+      "file": "doc14_2557_p50.jpg",
+      "bytes": 355446,
+      "sha256": "cac532148740fd974a860963b9f92abcb1332302205e935f7f5c071457f22e6d",
+      "description": "ASF MAP XLIII doc. 14, c. 32r (pos 50) \u2014 Cat #2557",
+      "url": "https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/00100043/A0000050.ptif/full/1272,/0/default.jpg"
+    },
+    {
+      "file": "doc14_2557_p51.jpg",
+      "bytes": 356322,
+      "sha256": "eb2ab7e54451eabd6111738dcd0ad2e3201e20908b6b7a2ecf9708c8e5a96beb",
+      "description": "ASF MAP XLIII doc. 14, c. 32v (pos 51) \u2014 Cat #2557",
+      "url": "https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/00100043/A0000051.ptif/full/1272,/0/default.jpg"
+    },
+    {
+      "file": "doc14_2557_p52.jpg",
+      "bytes": 297208,
+      "sha256": "3f8eb7d753ee4d081c907b75c3d9ca0ae86737c4240909c3a5f93d119c54ab07",
+      "description": "ASF MAP XLIII doc. 14, c. 33r (pos 52) \u2014 Cat #2557",
+      "url": "https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/00100043/A0000052.ptif/full/1272,/0/default.jpg"
+    },
+    {
+      "file": "doc14_2557_p53.jpg",
+      "bytes": 210096,
+      "sha256": "21d76fc77c9c25020c6fcdafe571f7b9a248fae6da0f76beb0860a3a561ee09e",
+      "description": "ASF MAP XLIII doc. 14, c. 33v (pos 53, docket/address) \u2014 Cat #2557",
+      "url": "https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/00100043/A0000053.ptif/full/1272,/0/default.jpg"
+    },
+    {
+      "file": "doc04_p20_1272.jpg",
+      "bytes": 385537,
+      "sha256": "226949e33a327c2c2b5fe58bba7edb4cd304ddcd1e66ea67cdcb7223c4076553",
+      "description": "ASF MAP XLIII doc. 4, c. 12r (pos 20) \u2014 Glossed sister letter",
+      "url": "https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/00100043/A0000020.ptif/full/1272,/0/default.jpg"
+    },
+    {
+      "file": "doc04_p21_1272.jpg",
+      "bytes": 263328,
+      "sha256": "4b4187912937e4964182423055773b9096625eec8be99d6fe8ee5ed127f000fe",
+      "description": "ASF MAP XLIII doc. 4, c. 12v (pos 21, docket/address) \u2014 Glossed sister letter",
+      "url": "https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/00100043/A0000021.ptif/full/1272,/0/default.jpg"
+    },
+    {
+      "file": "key24_58-28.pdf",
+      "bytes": 850644,
+      "sha256": "f48f40a570b17853fccc4677a6650bf4cdac24b9f6c5c9225b8ee311dba922f6",
+      "description": "Gabbrielli Vol. 1 Key 24 (Ilardi reel 58, frame 58-28, CC0)",
+      "url": "https://dataverse.yale.edu/api/access/datafile/7993"
+    }
+  ],
+  "key_tsv_sha256": "c731f7fccfcf4c1bb9c0e36d53c1379813ad43ccea458d380deb2a856f360d52",
+  "attestation": {
+    "combined_active_entries": 86,
+    "combined_attested_ge_2x": 84,
+    "combined_singletons_1x": 2,
+    "combined_singleton_tokens": [
+      "co",
+      "m^e"
+    ],
+    "zero_occurrence_entries_in_key_tsv": 0,
+    "omitted_zero_occurrence_key24_entries": [
+      {
+        "token": "w",
+        "value": "b",
+        "class": "letter",
+        "provenance": "key24_verbatim"
+      },
+      {
+        "token": "7^a",
+        "value": "cc",
+        "class": "double",
+        "provenance": "key24_verbatim"
+      },
+      {
+        "token": "p~",
+        "value": "ga",
+        "class": "syllable",
+        "provenance": "key24_verbatim"
+      },
+      {
+        "token": "y^e",
+        "value": "le",
+        "class": "syllable",
+        "provenance": "key24_verbatim"
+      },
+      {
+        "token": "y^s",
+        "value": "li",
+        "class": "syllable",
+        "provenance": "key24_verbatim"
+      },
+      {
+        "token": "y^o",
+        "value": "lo",
+        "class": "syllable",
+        "provenance": "key24_verbatim"
+      },
+      {
+        "token": "y^n",
+        "value": "lu",
+        "class": "syllable",
+        "provenance": "key24_verbatim"
+      },
+      {
+        "token": "g^e",
+        "value": "que",
+        "class": "syllable",
+        "provenance": "key24_verbatim"
+      },
+      {
+        "token": "g^v",
+        "value": "qui",
+        "class": "syllable",
+        "provenance": "key24_verbatim"
+      },
+      {
+        "token": "5^o",
+        "value": "ra",
+        "class": "syllable",
+        "provenance": "key24_verbatim"
+      },
+      {
+        "token": "12~",
+        "value": "se",
+        "class": "syllable",
+        "provenance": "key24_verbatim"
+      },
+      {
+        "token": "L^o",
+        "value": "su",
+        "class": "syllable",
+        "provenance": "key24_verbatim"
+      },
+      {
+        "token": "x^1",
+        "value": "ve",
+        "class": "syllable",
+        "provenance": "key24_verbatim"
+      },
+      {
+        "token": "x^v",
+        "value": "vo",
+        "class": "syllable",
+        "provenance": "key24_verbatim"
+      }
+    ],
+    "cat2557_active_entries": 85,
+    "cat2557_attested_ge_2x": 79,
+    "cat2557_singletons_1x": 6,
+    "doc4_only_entries": [
+      "u^o"
+    ],
+    "provenance_counts": {
+      "doc4_gloss_fit": 17,
+      "cat2557_cross_folio": 4,
+      "key24_verbatim": 60,
+      "doc4_bare_oos": 5
+    }
+  },
+  "token_summary": {
+    "doc4_gloss_fit": {
+      "lines": 2,
+      "mapped_tokens": 92,
+      "total_tokens": 92
+    },
+    "doc4_bare_oos": {
+      "lines": 13,
+      "mapped_tokens": 621,
+      "total_tokens": 625
+    },
+    "cat2557_c32r": {
+      "lines": 28,
+      "mapped_tokens": 1022,
+      "total_tokens": 1053
+    },
+    "cat2557_c32v": {
+      "lines": 27,
+      "mapped_tokens": 853,
+      "total_tokens": 879
+    },
+    "cat2557_c33r": {
+      "lines": 21,
+      "mapped_tokens": 570,
+      "total_tokens": 575
+    },
+    "cat2557_total": {
+      "lines": 76,
+      "mapped_tokens": 2445,
+      "total_tokens": 2507
+    },
+    "unmapped_doc4": {
+      "3": 2,
+      "Sloop^a": 1,
+      "g": 1
+    },
+    "unmapped_cat2557": {
+      "7": 18,
+      "g": 10,
+      "revC": 7,
+      "3": 7,
+      "6^a": 4,
+      "r^a": 2,
+      "y": 2,
+      "n^m": 1,
+      "1^o": 1,
+      "4c~": 1,
+      "z^a": 1,
+      "5^n": 1,
+      "5^v": 1,
+      "q^o": 1,
+      "d": 1,
+      "z^v": 1,
+      "Qo^v": 1,
+      "4c^m": 1,
+      "g^o": 1
+    }
+  },
+  "clerk_slips_and_anomalies": [
+    {
+      "location": "12r_L01",
+      "raw_tokens": "1 r a Sloop",
+      "raw_decode": "ciferia",
+      "gloss_or_intended": "cifera",
+      "note": "Clerk writes a (ri) for r in cifera; preserved verbatim."
+    },
+    {
+      "location": "12r_L01",
+      "raw_tokens": "9 ++ a^n",
+      "raw_decode": "facte",
+      "gloss_or_intended": "tucte",
+      "note": "Contemporary gloss reads tucte; bare ink shows single-loop 9-shape (fa/q family) rather than hb (tu); preserved verbatim."
+    },
+    {
+      "location": "12r_L02_fit",
+      "raw_tokens": "8 * r a Sloop a^n",
+      "raw_decode": "diceferiate",
+      "gloss_or_intended": "diciferate",
+      "note": "Clerk writes * (ce) for 1 (ci) and a (ri) for r; preserved verbatim."
+    },
+    {
+      "location": "12r_L02_fit",
+      "raw_tokens": "o ff b",
+      "raw_decode": "eui",
+      "gloss_or_intended": "et ui [e]",
+      "note": "Clerk omits 6~ (t) in e ui; preserved verbatim."
+    },
+    {
+      "location": "32v_L10, L13, L21; 33r_L03",
+      "raw_tokens": "q o- / q 8^v a^n",
+      "raw_decode": "qme / qrete",
+      "gloss_or_intended": "fame / farete",
+      "note": "Near-homograph overlap between straight-stem q (q) and curved-foot 9 (fa), mirroring Gabbrielli Key 24 (9/q = i and fa); bare ink preserved verbatim and verified under homograph-collapsed null control."
+    },
+    {
+      "location": "33r_L17",
+      "raw_tokens": "y h o",
+      "raw_decode": "<y>he",
+      "gloss_or_intended": "che",
+      "note": "Clerk draws v-cup + diagonal descender before h o (secretary ch/c variant); left unmapped in raw decode."
+    },
+    {
+      "location": "32v_L02, L05, L07-L10, L12, L15, L17, L25, L27",
+      "raw_tokens": "[ch] o",
+      "raw_decode": "[ch]e",
+      "gloss_or_intended": "che",
+      "note": "Clerk writes inline barred clear-text secretary ch followed by cipher o (e); preserved in brackets."
+    },
+    {
+      "location": "32v_L18",
+      "raw_tokens": "f 8^v uu Odot Qo",
+      "raw_decode": "derenzo",
+      "gloss_or_intended": "Lorenzo",
+      "note": "Clerk writes f (de) instead of lo/l before renzo; preserved verbatim as derenzo in raw decode."
+    }
+  ],
+  "null_controls": {
+    "doc4_bare_oos_zero_dof_k24_gloss": {
+      "mapped_tokens": 594,
+      "total_tokens": 625,
+      "coverage_pct": 95.04,
+      "decoded_chars": 842,
+      "quadgram_count": 803,
+      "quadgram_observed": -6.047,
+      "class_shuffled_trials": 5000,
+      "class_shuffled_seed": 14860705,
+      "class_shuffled_null_mean": -6.9364,
+      "class_shuffled_null_sd": 0.0949,
+      "class_shuffled_null_max": -6.483,
+      "class_shuffled_beats": 0,
+      "class_shuffled_z": 9.37,
+      "full_shuffled_trials": 5000,
+      "full_shuffled_null_mean": -6.8121,
+      "full_shuffled_null_sd": 0.1542,
+      "full_shuffled_null_max": -6.1271,
+      "full_shuffled_beats": 0,
+      "full_shuffled_z": 4.96,
+      "dict5_observed": 0.4323,
+      "dict5_null_trials": 1000,
+      "dict5_null_mean": 0.0895,
+      "dict5_null_sd": 0.0286,
+      "dict5_null_beats": 0,
+      "dict5_z": 11.97
+    },
+    "doc4_bare_oos_full_key": {
+      "mapped_tokens": 621,
+      "total_tokens": 625,
+      "coverage_pct": 99.36,
+      "decoded_chars": 888,
+      "quadgram_count": 849,
+      "quadgram_observed": -6.0049,
+      "class_shuffled_trials": 5000,
+      "class_shuffled_seed": 14860705,
+      "class_shuffled_null_mean": -6.9723,
+      "class_shuffled_null_sd": 0.0903,
+      "class_shuffled_null_max": -6.5882,
+      "class_shuffled_beats": 0,
+      "class_shuffled_z": 10.72,
+      "full_shuffled_trials": 5000,
+      "full_shuffled_null_mean": -6.839,
+      "full_shuffled_null_sd": 0.1391,
+      "full_shuffled_null_max": -6.2649,
+      "full_shuffled_beats": 0,
+      "full_shuffled_z": 6.0,
+      "dict5_observed": 0.4482,
+      "dict5_null_trials": 1000,
+      "dict5_null_mean": 0.0827,
+      "dict5_null_sd": 0.0268,
+      "dict5_null_beats": 0,
+      "dict5_z": 13.62
+    },
+    "cat2557_all_zero_dof_k24_doc4": {
+      "mapped_tokens": 2258,
+      "total_tokens": 2507,
+      "coverage_pct": 90.07,
+      "decoded_chars": 3392,
+      "quadgram_count": 3164,
+      "quadgram_observed": -6.1355,
+      "class_shuffled_trials": 5000,
+      "class_shuffled_seed": 14860625,
+      "class_shuffled_null_mean": -6.9891,
+      "class_shuffled_null_sd": 0.0786,
+      "class_shuffled_null_max": -6.6606,
+      "class_shuffled_beats": 0,
+      "class_shuffled_z": 10.86,
+      "full_shuffled_trials": 5000,
+      "full_shuffled_null_mean": -6.8976,
+      "full_shuffled_null_sd": 0.1132,
+      "full_shuffled_null_max": -6.3734,
+      "full_shuffled_beats": 0,
+      "full_shuffled_z": 6.73,
+      "dict5_observed": 0.3435,
+      "dict5_null_trials": 1000,
+      "dict5_null_mean": 0.0737,
+      "dict5_null_sd": 0.0197,
+      "dict5_null_beats": 0,
+      "dict5_z": 13.7
+    },
+    "cat2557_all_full_key": {
+      "mapped_tokens": 2445,
+      "total_tokens": 2507,
+      "coverage_pct": 97.53,
+      "decoded_chars": 3596,
+      "quadgram_count": 3368,
+      "quadgram_observed": -6.0897,
+      "class_shuffled_trials": 5000,
+      "class_shuffled_seed": 14860625,
+      "class_shuffled_null_mean": -7.0042,
+      "class_shuffled_null_sd": 0.075,
+      "class_shuffled_null_max": -6.6945,
+      "class_shuffled_beats": 0,
+      "class_shuffled_z": 12.19,
+      "full_shuffled_trials": 5000,
+      "full_shuffled_null_mean": -6.8943,
+      "full_shuffled_null_sd": 0.1122,
+      "full_shuffled_null_max": -6.4324,
+      "full_shuffled_beats": 0,
+      "full_shuffled_z": 7.17,
+      "dict5_observed": 0.3815,
+      "dict5_null_trials": 1000,
+      "dict5_null_mean": 0.0723,
+      "dict5_null_sd": 0.0196,
+      "dict5_null_beats": 0,
+      "dict5_z": 15.76
+    },
+    "cat2557_all_homograph_collapsed": {
+      "mapped_tokens": 2445,
+      "total_tokens": 2507,
+      "coverage_pct": 97.53,
+      "decoded_chars": 3542,
+      "quadgram_count": 3314,
+      "quadgram_observed": -6.1254,
+      "class_shuffled_trials": 5000,
+      "class_shuffled_seed": 14860625,
+      "class_shuffled_null_mean": -7.0121,
+      "class_shuffled_null_sd": 0.0743,
+      "class_shuffled_null_max": -6.7106,
+      "class_shuffled_beats": 0,
+      "class_shuffled_z": 11.94,
+      "full_shuffled_trials": 5000,
+      "full_shuffled_null_mean": -6.8925,
+      "full_shuffled_null_sd": 0.1151,
+      "full_shuffled_null_max": -6.4231,
+      "full_shuffled_beats": 0,
+      "full_shuffled_z": 6.67,
+      "dict5_observed": 0.3741,
+      "dict5_null_trials": 1000,
+      "dict5_null_mean": 0.0715,
+      "dict5_null_sd": 0.0192,
+      "dict5_null_beats": 0,
+      "dict5_z": 15.76
+    },
+    "cat2557_c32r_full_key": {
+      "mapped_tokens": 1022,
+      "total_tokens": 1053,
+      "coverage_pct": 97.06,
+      "decoded_chars": 1531,
+      "quadgram_count": 1447,
+      "quadgram_observed": -6.0329,
+      "class_shuffled_trials": 5000,
+      "class_shuffled_seed": 14860626,
+      "class_shuffled_null_mean": -6.9466,
+      "class_shuffled_null_sd": 0.083,
+      "class_shuffled_null_max": -6.6111,
+      "class_shuffled_beats": 0,
+      "class_shuffled_z": 11.01,
+      "full_shuffled_trials": 5000,
+      "full_shuffled_null_mean": -6.8534,
+      "full_shuffled_null_sd": 0.11,
+      "full_shuffled_null_max": -6.3497,
+      "full_shuffled_beats": 0,
+      "full_shuffled_z": 7.46,
+      "dict5_observed": 0.3775,
+      "dict5_null_trials": 1000,
+      "dict5_null_mean": 0.0854,
+      "dict5_null_sd": 0.0234,
+      "dict5_null_beats": 0,
+      "dict5_z": 12.5
+    },
+    "cat2557_c32v_full_key": {
+      "mapped_tokens": 853,
+      "total_tokens": 879,
+      "coverage_pct": 97.04,
+      "decoded_chars": 1227,
+      "quadgram_count": 1146,
+      "quadgram_observed": -6.2161,
+      "class_shuffled_trials": 5000,
+      "class_shuffled_seed": 14860627,
+      "class_shuffled_null_mean": -7.0032,
+      "class_shuffled_null_sd": 0.0844,
+      "class_shuffled_null_max": -6.6173,
+      "class_shuffled_beats": 0,
+      "class_shuffled_z": 9.32,
+      "full_shuffled_trials": 5000,
+      "full_shuffled_null_mean": -6.8765,
+      "full_shuffled_null_sd": 0.1287,
+      "full_shuffled_null_max": -6.3451,
+      "full_shuffled_beats": 0,
+      "full_shuffled_z": 5.13,
+      "dict5_observed": 0.3496,
+      "dict5_null_trials": 1000,
+      "dict5_null_mean": 0.0739,
+      "dict5_null_sd": 0.0245,
+      "dict5_null_beats": 0,
+      "dict5_z": 11.24
+    },
+    "cat2557_c33r_full_key": {
+      "mapped_tokens": 570,
+      "total_tokens": 575,
+      "coverage_pct": 99.13,
+      "decoded_chars": 838,
+      "quadgram_count": 775,
+      "quadgram_observed": -6.0088,
+      "class_shuffled_trials": 5000,
+      "class_shuffled_seed": 14860628,
+      "class_shuffled_null_mean": -6.8804,
+      "class_shuffled_null_sd": 0.0952,
+      "class_shuffled_null_max": -6.5314,
+      "class_shuffled_beats": 0,
+      "class_shuffled_z": 9.15,
+      "full_shuffled_trials": 5000,
+      "full_shuffled_null_mean": -6.7858,
+      "full_shuffled_null_sd": 0.1304,
+      "full_shuffled_null_max": -6.2836,
+      "full_shuffled_beats": 0,
+      "full_shuffled_z": 5.96,
+      "dict5_observed": 0.4356,
+      "dict5_null_trials": 1000,
+      "dict5_null_mean": 0.096,
+      "dict5_null_sd": 0.0292,
+      "dict5_null_beats": 0,
+      "dict5_z": 11.61
+    }
+  },
+  "key": [
+    {
+      "token": "4",
+      "value": "a",
+      "class": "letter",
+      "provenance": "doc4_gloss_fit",
+      "count_doc4_gloss_fit": 4,
+      "count_doc4_bare_oos": 39,
+      "count_cat2557_bare_oos": 18,
+      "count_total": 61,
+      "sign_description": "Angular digit 4",
+      "evidence": "Doc. 4 L01-L02 gloss (haueuo, state x2, alungho) + c. 32r L01-L10"
+    },
+    {
+      "token": "4c",
+      "value": "a",
+      "class": "letter",
+      "provenance": "cat2557_cross_folio",
+      "count_doc4_gloss_fit": 0,
+      "count_doc4_bare_oos": 0,
+      "count_cat2557_bare_oos": 167,
+      "count_total": 167,
+      "sign_description": "Cursive one-stroke 4 (loop bisected vertically; matches 4 in 1486 dockets)",
+      "evidence": "c. 32r L10+, 32v, 33r (quanto, quando, della, allui, per hauere, solleuato)"
+    },
+    {
+      "token": "Sloop",
+      "value": "a",
+      "class": "letter",
+      "provenance": "doc4_gloss_fit",
+      "count_doc4_gloss_fit": 2,
+      "count_doc4_bare_oos": 0,
+      "count_cat2557_bare_oos": 31,
+      "count_total": 33,
+      "sign_description": "Tall looped S-sign homophone of a",
+      "evidence": "Doc. 4 L01-L02 gloss (cifera, diciferate) + #2557 (saria, causa)"
+    },
+    {
+      "token": "o",
+      "value": "e",
+      "class": "letter",
+      "provenance": "doc4_gloss_fit",
+      "count_doc4_gloss_fit": 7,
+      "count_doc4_bare_oos": 66,
+      "count_cat2557_bare_oos": 196,
+      "count_total": 269,
+      "sign_description": "Plain small oval o",
+      "evidence": "Doc. 4 L01-L02 gloss (haueuo, et x2, benche, che, lettere)"
+    },
+    {
+      "token": "b",
+      "value": "i",
+      "class": "letter",
+      "provenance": "doc4_gloss_fit",
+      "count_doc4_gloss_fit": 8,
+      "count_doc4_bare_oos": 40,
+      "count_cat2557_bare_oos": 149,
+      "count_total": 197,
+      "sign_description": "Tall-stem lowercase b",
+      "evidence": "Doc. 4 L01-L02 gloss (io, ui, scripto, intercepte, fussino, in, il)"
+    },
+    {
+      "token": "Qo",
+      "value": "o",
+      "class": "letter",
+      "provenance": "doc4_gloss_fit",
+      "count_doc4_gloss_fit": 2,
+      "count_doc4_bare_oos": 34,
+      "count_cat2557_bare_oos": 105,
+      "count_total": 141,
+      "sign_description": "Loop with sweeping down-right tail",
+      "evidence": "Doc. 4 L01-L02 gloss (io, haueuo) + bare Doc. 4 & #2557 passim"
+    },
+    {
+      "token": "ff",
+      "value": "u",
+      "class": "letter",
+      "provenance": "doc4_gloss_fit",
+      "count_doc4_gloss_fit": 4,
+      "count_doc4_bare_oos": 40,
+      "count_cat2557_bare_oos": 125,
+      "count_total": 169,
+      "sign_description": "Tall double-f WITH horizontal crossbar (distinct from unbarred ss=tr)",
+      "evidence": "Doc. 4 L01 gloss (ui, haueuo x2) + questo/quello/qui/uoglia/piu"
+    },
+    {
+      "token": "++",
+      "value": "c",
+      "class": "letter",
+      "provenance": "doc4_gloss_fit",
+      "count_doc4_gloss_fit": 3,
+      "count_doc4_bare_oos": 22,
+      "count_cat2557_bare_oos": 5,
+      "count_total": 30,
+      "sign_description": "Short double-vertical with crossbar",
+      "evidence": "Doc. 4 L01-L02 gloss (benche, tucte, che)"
+    },
+    {
+      "token": "p",
+      "value": "f",
+      "class": "letter",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 0,
+      "count_doc4_bare_oos": 0,
+      "count_cat2557_bare_oos": 10,
+      "count_total": 10,
+      "sign_description": "Plain p",
+      "evidence": "Gabbrielli Key 24 (p=f)"
+    },
+    {
+      "token": "tri",
+      "value": "g",
+      "class": "letter",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 0,
+      "count_doc4_bare_oos": 0,
+      "count_cat2557_bare_oos": 19,
+      "count_total": 19,
+      "sign_description": "Small triangle",
+      "evidence": "Gabbrielli Key 24 (tri=g); #2557 guarderei (32r_L24), santo agnole (32r_L27), guerra (32v_L09)"
+    },
+    {
+      "token": "h",
+      "value": "h",
+      "class": "letter",
+      "provenance": "doc4_gloss_fit",
+      "count_doc4_gloss_fit": 2,
+      "count_doc4_bare_oos": 29,
+      "count_cat2557_bare_oos": 18,
+      "count_total": 49,
+      "sign_description": "Lowercase h with curved arch",
+      "evidence": "Doc. 4 L01-L02 gloss (benche, che) + haro, huomo, honore, hauere"
+    },
+    {
+      "token": "x",
+      "value": "l",
+      "class": "letter",
+      "provenance": "doc4_gloss_fit",
+      "count_doc4_gloss_fit": 3,
+      "count_doc4_bare_oos": 16,
+      "count_cat2557_bare_oos": 38,
+      "count_total": 57,
+      "sign_description": "Small looped cursive x",
+      "evidence": "Doc. 4 L01-L02 gloss (molto, lettere, il) + al, contrario, laltro"
+    },
+    {
+      "token": "&",
+      "value": "m",
+      "class": "letter",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 1,
+      "count_doc4_bare_oos": 5,
+      "count_cat2557_bare_oos": 7,
+      "count_total": 13,
+      "sign_description": "Looped ampersand / e-",
+      "evidence": "Gabbrielli Key 24 (e-=m); Doc. 4 gloss dimportanza, campo"
+    },
+    {
+      "token": "uu",
+      "value": "n",
+      "class": "letter",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 5,
+      "count_doc4_bare_oos": 29,
+      "count_cat2557_bare_oos": 156,
+      "count_total": 190,
+      "sign_description": "Wide uu",
+      "evidence": "Gabbrielli Key 24 (uu=n); Doc. 4 gloss alungho, intercepte, benche, in, dimportanza"
+    },
+    {
+      "token": "yb",
+      "value": "p",
+      "class": "letter",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 2,
+      "count_doc4_bare_oos": 1,
+      "count_cat2557_bare_oos": 22,
+      "count_total": 25,
+      "sign_description": "y with horizontal crossbar",
+      "evidence": "Gabbrielli Key 24 (yb=p); Doc. 4 gloss scripto, intercepte"
+    },
+    {
+      "token": "q",
+      "value": "q",
+      "class": "letter",
+      "provenance": "doc4_bare_oos",
+      "count_doc4_gloss_fit": 0,
+      "count_doc4_bare_oos": 8,
+      "count_cat2557_bare_oos": 100,
+      "count_total": 108,
+      "sign_description": "Bowl left of straight vertical descender (near-homograph with 9=fa)",
+      "evidence": "Doc. 4 bare & #2557 (questo, questi, quello, quanto, quando, qui; raw queta for questa)"
+    },
+    {
+      "token": "n",
+      "value": "r",
+      "class": "letter",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 2,
+      "count_doc4_bare_oos": 11,
+      "count_cat2557_bare_oos": 66,
+      "count_total": 79,
+      "sign_description": "Single arch n",
+      "evidence": "Gabbrielli Key 24 (n=r); Doc. 4 gloss intercepte, dimportanza; perche, per"
+    },
+    {
+      "token": "s",
+      "value": "s",
+      "class": "letter",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 1,
+      "count_doc4_bare_oos": 3,
+      "count_cat2557_bare_oos": 16,
+      "count_total": 20,
+      "sign_description": "Tall double-looped vertical s",
+      "evidence": "Gabbrielli Key 24 (s=s); Doc. 4 gloss scripto; #2557 scriue"
+    },
+    {
+      "token": "6~",
+      "value": "t",
+      "class": "letter",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 2,
+      "count_doc4_bare_oos": 17,
+      "count_cat2557_bare_oos": 57,
+      "count_total": 76,
+      "sign_description": "Round loop with long rising top-right curl",
+      "evidence": "Gabbrielli Key 24 (6~=t); Doc. 4 gloss et x2; #2557 et passim"
+    },
+    {
+      "token": "Odot",
+      "value": "z",
+      "class": "letter",
+      "provenance": "cat2557_cross_folio",
+      "count_doc4_gloss_fit": 0,
+      "count_doc4_bare_oos": 0,
+      "count_cat2557_bare_oos": 3,
+      "count_total": 3,
+      "sign_description": "Circle with centered dot",
+      "evidence": "#2557 c. 32v L12 uengono innanzi piagnendo; c. 32v L18 derenzo (scribal slip f=de for Lorenzo)"
+    },
+    {
+      "token": "HH",
+      "value": "ll",
+      "class": "double",
+      "provenance": "doc4_bare_oos",
+      "count_doc4_gloss_fit": 0,
+      "count_doc4_bare_oos": 1,
+      "count_cat2557_bare_oos": 32,
+      "count_total": 33,
+      "sign_description": "Tall capital H (two vertical stems + crossbar)",
+      "evidence": "Doc. 4 L11 a quello ui; #2557 quello, della, dello, nelle, allui, solleuato, sollecitano"
+    },
+    {
+      "token": "m^a",
+      "value": "nn",
+      "class": "double",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 0,
+      "count_doc4_bare_oos": 0,
+      "count_cat2557_bare_oos": 6,
+      "count_total": 6,
+      "sign_description": "m with raised a",
+      "evidence": "Gabbrielli Key 24 (m^a=nn)"
+    },
+    {
+      "token": "10~",
+      "value": "ss",
+      "class": "double",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 1,
+      "count_doc4_bare_oos": 1,
+      "count_cat2557_bare_oos": 14,
+      "count_total": 16,
+      "sign_description": "10 with spanning tilde",
+      "evidence": "Gabbrielli Key 24 (10~=ss); Doc. 4 gloss fussino; necessario, posso, promessa"
+    },
+    {
+      "token": "tt",
+      "value": "tt",
+      "class": "double",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 1,
+      "count_doc4_bare_oos": 0,
+      "count_cat2557_bare_oos": 1,
+      "count_total": 2,
+      "sign_description": "6 with bar and tilde above",
+      "evidence": "Gabbrielli Key 24 (tt=tt); Doc. 4 L01 lettere"
+    },
+    {
+      "token": "cr",
+      "value": "cr",
+      "class": "cluster",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 1,
+      "count_doc4_bare_oos": 6,
+      "count_cat2557_bare_oos": 2,
+      "count_total": 9,
+      "sign_description": "Barred diamond",
+      "evidence": "Gabbrielli Key 24 (cr=cr); Doc. 4 gloss scripto; credo, crede, crediate, scriuo"
+    },
+    {
+      "token": "x6",
+      "value": "gl",
+      "class": "cluster",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 0,
+      "count_doc4_bare_oos": 5,
+      "count_cat2557_bare_oos": 11,
+      "count_total": 16,
+      "sign_description": "Large looped x6 flourish",
+      "evidence": "Gabbrielli Key 24 (x6=gl); Doc. 4 uoglia, gli; #2557 egli, pigliono, pitigliano"
+    },
+    {
+      "token": "M",
+      "value": "gr",
+      "class": "cluster",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 0,
+      "count_doc4_bare_oos": 3,
+      "count_cat2557_bare_oos": 8,
+      "count_total": 11,
+      "sign_description": "Capital M",
+      "evidence": "Gabbrielli Key 24 (M=gr); Doc. 4 sigretario x2; #2557 grande, grossi"
+    },
+    {
+      "token": "pp",
+      "value": "pr",
+      "class": "cluster",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 0,
+      "count_doc4_bare_oos": 3,
+      "count_cat2557_bare_oos": 10,
+      "count_total": 13,
+      "sign_description": "Double p underlined",
+      "evidence": "Gabbrielli Key 24 (pp=pr); Doc. 4 prouede; #2557 promessa, procede, principiate"
+    },
+    {
+      "token": "6",
+      "value": "st",
+      "class": "cluster",
+      "provenance": "doc4_gloss_fit",
+      "count_doc4_gloss_fit": 2,
+      "count_doc4_bare_oos": 5,
+      "count_cat2557_bare_oos": 28,
+      "count_total": 35,
+      "sign_description": "Left-stem digit 6 (shorter top hook than 6~=t)",
+      "evidence": "Doc. 4 L01-L02 gloss (state x2) + questo/questa/questi/uostro (replaces Key 24 6=dr)"
+    },
+    {
+      "token": "ss",
+      "value": "tr",
+      "class": "cluster",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 0,
+      "count_doc4_bare_oos": 2,
+      "count_cat2557_bare_oos": 30,
+      "count_total": 32,
+      "sign_description": "Tall double long-s WITHOUT crossbar (distinct from barred ff=u)",
+      "evidence": "Gabbrielli Key 24 (ss=tr); Doc. 4 L03 laltro, L06 altra; #2557 contrario, dentro, trenta, introdoto"
+    },
+    {
+      "token": "u^o",
+      "value": "be",
+      "class": "syllable",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 1,
+      "count_doc4_bare_oos": 2,
+      "count_cat2557_bare_oos": 0,
+      "count_total": 3,
+      "sign_description": "u with raised o",
+      "evidence": "Gabbrielli Key 24 (u^o=be); Doc. 4 L01 gloss benche, L13 bene x2"
+    },
+    {
+      "token": "u^a",
+      "value": "bu",
+      "class": "syllable",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 0,
+      "count_doc4_bare_oos": 0,
+      "count_cat2557_bare_oos": 2,
+      "count_total": 2,
+      "sign_description": "u with raised a",
+      "evidence": "Gabbrielli Key 24 (u^a=bu); #2557 c. 33r L05 buona"
+    },
+    {
+      "token": "+",
+      "value": "ca",
+      "class": "syllable",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 0,
+      "count_doc4_bare_oos": 11,
+      "count_cat2557_bare_oos": 13,
+      "count_total": 24,
+      "sign_description": "Upright cross +",
+      "evidence": "Gabbrielli Key 24 (+=ca); Doc. 4 campo, causa; #2557 causa, cagione"
+    },
+    {
+      "token": "*",
+      "value": "ce",
+      "class": "syllable",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 2,
+      "count_doc4_bare_oos": 4,
+      "count_cat2557_bare_oos": 20,
+      "count_total": 26,
+      "sign_description": "Multi-stroke star",
+      "evidence": "Gabbrielli Key 24 (*=ce); Doc. 4 gloss intercepte; necessario, piacere, pace, cinquecento"
+    },
+    {
+      "token": "1",
+      "value": "ci",
+      "class": "syllable",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 1,
+      "count_doc4_bare_oos": 3,
+      "count_cat2557_bare_oos": 32,
+      "count_total": 36,
+      "sign_description": "Single vertical stroke",
+      "evidence": "Gabbrielli Key 24 (1=ci); Doc. 4 gloss cifera; faciate, cinquecento, dodici, ci sono"
+    },
+    {
+      "token": "co",
+      "value": "co",
+      "class": "syllable",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 0,
+      "count_doc4_bare_oos": 0,
+      "count_cat2557_bare_oos": 1,
+      "count_total": 1,
+      "sign_description": "Small q/c with long top horizontal bar",
+      "evidence": "Gabbrielli Key 24 (co=co)"
+    },
+    {
+      "token": "z",
+      "value": "co",
+      "class": "syllable",
+      "provenance": "doc4_gloss_fit",
+      "count_doc4_gloss_fit": 1,
+      "count_doc4_bare_oos": 8,
+      "count_cat2557_bare_oos": 39,
+      "count_total": 48,
+      "sign_description": "Digit-2 / z with long foot",
+      "evidence": "Cappone variant; Doc. 4 gloss cosa; conte, con, contrario, come, comodo, compassione"
+    },
+    {
+      "token": "3~",
+      "value": "cu",
+      "class": "syllable",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 0,
+      "count_doc4_bare_oos": 1,
+      "count_cat2557_bare_oos": 11,
+      "count_total": 12,
+      "sign_description": "3 with raised hook/tilde",
+      "evidence": "Gabbrielli Key 24 (3~=cu)"
+    },
+    {
+      "token": "m^o",
+      "value": "da",
+      "class": "syllable",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 0,
+      "count_doc4_bare_oos": 0,
+      "count_cat2557_bare_oos": 3,
+      "count_total": 3,
+      "sign_description": "m with raised o",
+      "evidence": "Gabbrielli Key 24 (m^o=da)"
+    },
+    {
+      "token": "f",
+      "value": "de",
+      "class": "syllable",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 0,
+      "count_doc4_bare_oos": 13,
+      "count_cat2557_bare_oos": 48,
+      "count_total": 61,
+      "sign_description": "Tall secretary f / f^o",
+      "evidence": "Gabbrielli Key 24 (f^o=de); Doc. 4 del, intende, crede; #2557 della, dello, dentro"
+    },
+    {
+      "token": "8",
+      "value": "di",
+      "class": "syllable",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 2,
+      "count_doc4_bare_oos": 9,
+      "count_cat2557_bare_oos": 65,
+      "count_total": 76,
+      "sign_description": "Digit 8",
+      "evidence": "Gabbrielli Key 24 (8~=di); Doc. 4 gloss diciferate, dimportanza; dire, di questi, disordini"
+    },
+    {
+      "token": "do",
+      "value": "do",
+      "class": "syllable",
+      "provenance": "doc4_bare_oos",
+      "count_doc4_gloss_fit": 0,
+      "count_doc4_bare_oos": 8,
+      "count_cat2557_bare_oos": 22,
+      "count_total": 30,
+      "sign_description": "Hooked C-loop with sweeping down-left tail, NO raised a",
+      "evidence": "Doc. 4 quando, modo x3, credo x2, potendo, comodo; #2557 quando x2, modo x3, pensando, sicondo"
+    },
+    {
+      "token": "c^o",
+      "value": "du",
+      "class": "syllable",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 0,
+      "count_doc4_bare_oos": 0,
+      "count_cat2557_bare_oos": 6,
+      "count_total": 6,
+      "sign_description": "c with raised o",
+      "evidence": "Gabbrielli Key 24 (c^o=du)"
+    },
+    {
+      "token": "9",
+      "value": "fa",
+      "class": "syllable",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 1,
+      "count_doc4_bare_oos": 13,
+      "count_cat2557_bare_oos": 26,
+      "count_total": 40,
+      "sign_description": "Digit 9 with curved left-hooking foot (near-homograph with q=q)",
+      "evidence": "Gabbrielli Key 24 (9=fa); Doc. 4 fa dire, faciate x2; #2557 fame, faciamo, fato"
+    },
+    {
+      "token": "r",
+      "value": "fe",
+      "class": "syllable",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 2,
+      "count_doc4_bare_oos": 2,
+      "count_cat2557_bare_oos": 12,
+      "count_total": 16,
+      "sign_description": "Plain v/r without tilde",
+      "evidence": "Gabbrielli Key 24 (v=fe); Doc. 4 gloss cifera, diciferate"
+    },
+    {
+      "token": "m^e",
+      "value": "fo",
+      "class": "syllable",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 0,
+      "count_doc4_bare_oos": 0,
+      "count_cat2557_bare_oos": 1,
+      "count_total": 1,
+      "sign_description": "m with raised e",
+      "evidence": "Gabbrielli Key 24 (m^e=fo)"
+    },
+    {
+      "token": "n^o",
+      "value": "fu",
+      "class": "syllable",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 1,
+      "count_doc4_bare_oos": 1,
+      "count_cat2557_bare_oos": 1,
+      "count_total": 3,
+      "sign_description": "n with raised o",
+      "evidence": "Gabbrielli Key 24 (n^o=fu); Doc. 4 gloss fussino"
+    },
+    {
+      "token": "g-",
+      "value": "go",
+      "class": "syllable",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 1,
+      "count_doc4_bare_oos": 1,
+      "count_cat2557_bare_oos": 16,
+      "count_total": 18,
+      "sign_description": "g with rising bar",
+      "evidence": "Gabbrielli Key 24 (g-=go); Doc. 4 gloss alungho; #2557 uengono"
+    },
+    {
+      "token": "K",
+      "value": "la",
+      "class": "syllable",
+      "provenance": "doc4_bare_oos",
+      "count_doc4_gloss_fit": 0,
+      "count_doc4_bare_oos": 3,
+      "count_cat2557_bare_oos": 45,
+      "count_total": 48,
+      "sign_description": "Capital K / curved-leg R without superscript",
+      "evidence": "Doc. 4 L03 laltro; #2557 quatro/trenta/dodici/uenti/tre mila, la pace, la guerra, la promessa, la fame, la quale"
+    },
+    {
+      "token": "y^a",
+      "value": "la",
+      "class": "syllable",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 0,
+      "count_doc4_bare_oos": 1,
+      "count_cat2557_bare_oos": 3,
+      "count_total": 4,
+      "sign_description": "y with raised a",
+      "evidence": "Gabbrielli Key 24 (y^a=la)"
+    },
+    {
+      "token": "capF",
+      "value": "le",
+      "class": "syllable",
+      "provenance": "doc4_bare_oos",
+      "count_doc4_gloss_fit": 0,
+      "count_doc4_bare_oos": 7,
+      "count_cat2557_bare_oos": 9,
+      "count_total": 16,
+      "sign_description": "Tall capital F with crossbar",
+      "evidence": "Cappone variant; Doc. 4 al re le fa dire, non le intende, le faciate x2; #2557 lettere, le sollecitano"
+    },
+    {
+      "token": "capG",
+      "value": "le",
+      "class": "syllable",
+      "provenance": "cat2557_cross_folio",
+      "count_doc4_gloss_fit": 0,
+      "count_doc4_bare_oos": 0,
+      "count_cat2557_bare_oos": 15,
+      "count_total": 15,
+      "sign_description": "Tall curved G/C-hook allograph of le",
+      "evidence": "#2557 c. 33r L19 la quale, L08 el quale; c. 32v L08 per le mani, L05 in tale"
+    },
+    {
+      "token": "q-",
+      "value": "le",
+      "class": "syllable",
+      "provenance": "doc4_gloss_fit",
+      "count_doc4_gloss_fit": 1,
+      "count_doc4_bare_oos": 3,
+      "count_cat2557_bare_oos": 1,
+      "count_total": 5,
+      "sign_description": "q with long top horizontal bar",
+      "evidence": "Doc. 4 L01 et le lettere (unglossed gap immediately adjacent to L01 gloss) + bare Doc. 4"
+    },
+    {
+      "token": "5",
+      "value": "lu",
+      "class": "syllable",
+      "provenance": "doc4_gloss_fit",
+      "count_doc4_gloss_fit": 1,
+      "count_doc4_bare_oos": 3,
+      "count_cat2557_bare_oos": 2,
+      "count_total": 6,
+      "sign_description": "Plain digit 5",
+      "evidence": "Cappone variant; Doc. 4 L01 gloss alungho, L06 a lui, L09 lui"
+    },
+    {
+      "token": "c^e",
+      "value": "ma",
+      "class": "syllable",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 1,
+      "count_doc4_bare_oos": 5,
+      "count_cat2557_bare_oos": 17,
+      "count_total": 23,
+      "sign_description": "c with raised e",
+      "evidence": "Gabbrielli Key 24 (c^e=ma); Doc. 4 gloss maxime; #2557 ma quello, mani"
+    },
+    {
+      "token": "o-",
+      "value": "me",
+      "class": "syllable",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 1,
+      "count_doc4_bare_oos": 4,
+      "count_cat2557_bare_oos": 28,
+      "count_total": 33,
+      "sign_description": "o with long bar rising right",
+      "evidence": "Gabbrielli Key 24 (o-=me); Doc. 4 gloss maxime; #2557 come, promessa, mesi, messere"
+    },
+    {
+      "token": "v~",
+      "value": "mi",
+      "class": "syllable",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 1,
+      "count_doc4_bare_oos": 3,
+      "count_cat2557_bare_oos": 17,
+      "count_total": 21,
+      "sign_description": "v/r with raised tilde",
+      "evidence": "Gabbrielli Key 24 (v~=mi); Doc. 4 gloss mi sono; mio, mila x5"
+    },
+    {
+      "token": "5^1",
+      "value": "mo",
+      "class": "syllable",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 1,
+      "count_doc4_bare_oos": 9,
+      "count_cat2557_bare_oos": 16,
+      "count_total": 26,
+      "sign_description": "5 with raised 1",
+      "evidence": "Gabbrielli Key 24 (5^1=mo); Doc. 4 gloss molto; modo, huomo, amore, comodo"
+    },
+    {
+      "token": "m^1",
+      "value": "na",
+      "class": "syllable",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 0,
+      "count_doc4_bare_oos": 4,
+      "count_cat2557_bare_oos": 25,
+      "count_total": 29,
+      "sign_description": "m with raised 1",
+      "evidence": "Gabbrielli Key 24 (m^1=na); #2557 buona, naue, una"
+    },
+    {
+      "token": "capB",
+      "value": "na",
+      "class": "syllable",
+      "provenance": "cat2557_cross_folio",
+      "count_doc4_gloss_fit": 0,
+      "count_doc4_bare_oos": 0,
+      "count_cat2557_bare_oos": 2,
+      "count_total": 2,
+      "sign_description": "Double-loop capital-B allograph in una ne",
+      "evidence": "#2557 c. 32v L02 si non una ne; c. 33r L01 ne una ne laltra"
+    },
+    {
+      "token": "c^w",
+      "value": "ne",
+      "class": "syllable",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 0,
+      "count_doc4_bare_oos": 10,
+      "count_cat2557_bare_oos": 28,
+      "count_total": 38,
+      "sign_description": "c with raised w/u",
+      "evidence": "Gabbrielli Key 24 (c^w=ne); Doc. 4 necessario, bene x2; #2557 uiene, ne una ne"
+    },
+    {
+      "token": "7^m",
+      "value": "ni",
+      "class": "syllable",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 0,
+      "count_doc4_bare_oos": 0,
+      "count_cat2557_bare_oos": 9,
+      "count_total": 9,
+      "sign_description": "7 with raised m",
+      "evidence": "Gabbrielli Key 24 (7^m=ni); #2557 mani, disordini, pegni"
+    },
+    {
+      "token": "8^o",
+      "value": "no",
+      "class": "syllable",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 3,
+      "count_doc4_bare_oos": 9,
+      "count_cat2557_bare_oos": 59,
+      "count_total": 71,
+      "sign_description": "8 with raised o",
+      "evidence": "Gabbrielli Key 24 (8^o=no); Doc. 4 gloss sono x2, fussino; non, honore, pigliono"
+    },
+    {
+      "token": "5~",
+      "value": "nu",
+      "class": "syllable",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 0,
+      "count_doc4_bare_oos": 0,
+      "count_cat2557_bare_oos": 2,
+      "count_total": 2,
+      "sign_description": "5 with raised hook",
+      "evidence": "Gabbrielli Key 24 (5~=nu); #2557 ognuno"
+    },
+    {
+      "token": "3^a",
+      "value": "pa",
+      "class": "syllable",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 0,
+      "count_doc4_bare_oos": 2,
+      "count_cat2557_bare_oos": 8,
+      "count_total": 10,
+      "sign_description": "3 with raised a",
+      "evidence": "Gabbrielli Key 24 (3^a=pa); Doc. 4 pare x2; #2557 pace x4"
+    },
+    {
+      "token": "z^m",
+      "value": "pe",
+      "class": "syllable",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 0,
+      "count_doc4_bare_oos": 6,
+      "count_cat2557_bare_oos": 34,
+      "count_total": 40,
+      "sign_description": "z with raised m",
+      "evidence": "Gabbrielli Key 24 (z^m=pe); Doc. 4 perche, pero; #2557 per, pensando, pegni"
+    },
+    {
+      "token": "9^n",
+      "value": "pi",
+      "class": "syllable",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 0,
+      "count_doc4_bare_oos": 6,
+      "count_cat2557_bare_oos": 13,
+      "count_total": 19,
+      "sign_description": "9 with raised n",
+      "evidence": "Gabbrielli Key 24 (9^n=pi); Doc. 4 piacere, piu; #2557 pigliono, pitigliano, piagnendo"
+    },
+    {
+      "token": "1^a",
+      "value": "po",
+      "class": "syllable",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 1,
+      "count_doc4_bare_oos": 5,
+      "count_cat2557_bare_oos": 15,
+      "count_total": 21,
+      "sign_description": "1 with raised a/tilde",
+      "evidence": "Gabbrielli Key 24 (i~=po); Doc. 4 gloss dimportanza; poi, potendo, pontano, posso"
+    },
+    {
+      "token": "4~",
+      "value": "pu",
+      "class": "syllable",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 0,
+      "count_doc4_bare_oos": 0,
+      "count_cat2557_bare_oos": 2,
+      "count_total": 2,
+      "sign_description": "4 with raised hook",
+      "evidence": "Gabbrielli Key 24 (4~=pu); #2557 pure"
+    },
+    {
+      "token": "g^a",
+      "value": "qua",
+      "class": "syllable",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 0,
+      "count_doc4_bare_oos": 6,
+      "count_cat2557_bare_oos": 14,
+      "count_total": 20,
+      "sign_description": "g with raised a (distinct from unsuperscripted do)",
+      "evidence": "Gabbrielli Key 24 (g^a=qua); Doc. 4 quasi, qua x3; #2557 in qua"
+    },
+    {
+      "token": "8^v",
+      "value": "re",
+      "class": "syllable",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 1,
+      "count_doc4_bare_oos": 15,
+      "count_cat2557_bare_oos": 56,
+      "count_total": 72,
+      "sign_description": "8 with raised v/r",
+      "evidence": "Gabbrielli Key 24 (8^v=re); Doc. 4 gloss lettere; al re, dire, piacere, amore, hauere"
+    },
+    {
+      "token": "a",
+      "value": "ri",
+      "class": "syllable",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 2,
+      "count_doc4_bare_oos": 5,
+      "count_cat2557_bare_oos": 35,
+      "count_total": 42,
+      "sign_description": "Cursive a",
+      "evidence": "Gabbrielli Key 24 (a=ri); Doc. 4 necessario, sigretario; #2557 contrario, saria (clerk slip r in cifera)"
+    },
+    {
+      "token": "3^m",
+      "value": "ro",
+      "class": "syllable",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 0,
+      "count_doc4_bare_oos": 7,
+      "count_cat2557_bare_oos": 11,
+      "count_total": 18,
+      "sign_description": "3 with raised m",
+      "evidence": "Gabbrielli Key 24 (3^m=ro); Doc. 4 uero, haro, pero, uostro; #2557 quatro"
+    },
+    {
+      "token": "5^m",
+      "value": "sa",
+      "class": "syllable",
+      "provenance": "doc4_gloss_fit",
+      "count_doc4_gloss_fit": 1,
+      "count_doc4_bare_oos": 4,
+      "count_cat2557_bare_oos": 18,
+      "count_total": 23,
+      "sign_description": "5 with raised m",
+      "evidence": "Cappone variant; Doc. 4 L02 gloss cosa; causa, sapi, saria, santo"
+    },
+    {
+      "token": "g^s",
+      "value": "si",
+      "class": "syllable",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 0,
+      "count_doc4_bare_oos": 9,
+      "count_cat2557_bare_oos": 32,
+      "count_total": 41,
+      "sign_description": "g with raised s",
+      "evidence": "Gabbrielli Key 24 (g^s=si); Doc. 4 quasi, sigretario, sia; #2557 cosi, sicondo"
+    },
+    {
+      "token": "20~",
+      "value": "so",
+      "class": "syllable",
+      "provenance": "doc4_gloss_fit",
+      "count_doc4_gloss_fit": 2,
+      "count_doc4_bare_oos": 1,
+      "count_cat2557_bare_oos": 21,
+      "count_total": 24,
+      "sign_description": "20 with spanning tilde",
+      "evidence": "Cappone variant; Doc. 4 L01 gloss sono x2; #2557 sono, solleuato, sollecitano"
+    },
+    {
+      "token": "8^w",
+      "value": "ta",
+      "class": "syllable",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 1,
+      "count_doc4_bare_oos": 5,
+      "count_cat2557_bare_oos": 15,
+      "count_total": 21,
+      "sign_description": "8 with raised w",
+      "evidence": "Gabbrielli Key 24 (8^w=ta); Doc. 4 gloss dimportanza; sigretario, tanto, sollecitano"
+    },
+    {
+      "token": "a^n",
+      "value": "te",
+      "class": "syllable",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 6,
+      "count_doc4_bare_oos": 15,
+      "count_cat2557_bare_oos": 33,
+      "count_total": 54,
+      "sign_description": "a with raised n",
+      "evidence": "Gabbrielli Key 24 (a^n=te); Doc. 4 gloss state x2, intercepte x2, tucte, diciferate; conte, faciate"
+    },
+    {
+      "token": "ob",
+      "value": "ti",
+      "class": "syllable",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 0,
+      "count_doc4_bare_oos": 1,
+      "count_cat2557_bare_oos": 40,
+      "count_total": 41,
+      "sign_description": "ob ligature",
+      "evidence": "Gabbrielli Key 24 (ob=ti); Doc. 4 tiedino; #2557 dimenticato, inportante"
+    },
+    {
+      "token": "n^a",
+      "value": "to",
+      "class": "syllable",
+      "provenance": "doc4_gloss_fit",
+      "count_doc4_gloss_fit": 2,
+      "count_doc4_bare_oos": 10,
+      "count_cat2557_bare_oos": 28,
+      "count_total": 40,
+      "sign_description": "n with raised a/tilde",
+      "evidence": "Cappone variant; Doc. 4 L01 gloss scripto, molto; quanto, tanto, cinquecento, santo"
+    },
+    {
+      "token": "hb",
+      "value": "tu",
+      "class": "syllable",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 0,
+      "count_doc4_bare_oos": 0,
+      "count_cat2557_bare_oos": 2,
+      "count_total": 2,
+      "sign_description": "h with crossbar",
+      "evidence": "Gabbrielli Key 24 (hb=tu)"
+    },
+    {
+      "token": "x^u",
+      "value": "va",
+      "class": "syllable",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 0,
+      "count_doc4_bare_oos": 0,
+      "count_cat2557_bare_oos": 2,
+      "count_total": 2,
+      "sign_description": "x with raised u",
+      "evidence": "Gabbrielli Key 24 (x^u=va)"
+    },
+    {
+      "token": "x^o",
+      "value": "vi",
+      "class": "syllable",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 0,
+      "count_doc4_bare_oos": 0,
+      "count_cat2557_bare_oos": 7,
+      "count_total": 7,
+      "sign_description": "x with raised o",
+      "evidence": "Gabbrielli Key 24 (x^o=vi)"
+    },
+    {
+      "token": "x^~",
+      "value": "xi",
+      "class": "syllable",
+      "provenance": "doc4_gloss_fit",
+      "count_doc4_gloss_fit": 1,
+      "count_doc4_bare_oos": 0,
+      "count_cat2557_bare_oos": 6,
+      "count_total": 7,
+      "sign_description": "x with tilde and sweeping lower hook",
+      "evidence": "Doc. 4 L02 gloss maxime"
+    },
+    {
+      "token": "=",
+      "value": "za",
+      "class": "syllable",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 1,
+      "count_doc4_bare_oos": 1,
+      "count_cat2557_bare_oos": 1,
+      "count_total": 3,
+      "sign_description": "= with or without dot",
+      "evidence": "Gabbrielli Key 24 (=.=za); Doc. 4 L02 gloss dimportanza"
+    },
+    {
+      "token": "zi",
+      "value": "zi",
+      "class": "syllable",
+      "provenance": "key24_verbatim",
+      "count_doc4_gloss_fit": 0,
+      "count_doc4_bare_oos": 0,
+      "count_cat2557_bare_oos": 6,
+      "count_total": 6,
+      "sign_description": "Bar/slash with two dots",
+      "evidence": "Gabbrielli Key 24 (zi)"
+    }
+  ],
+  "lines": {
+    "doc4_gloss_fit": [
+      {
+        "line_id": "12r_L01",
+        "split": "doc4_gloss_fit",
+        "tokens": "b Qo ff b 4 ff o ff Qo s cr b yb n^a 5^1 x n^a 4 5 uu g- o 6~ q- x o tt 8^v v~ 20~ 8^o 6 4 a^n b uu a^n n * yb a^n o 6~ u^o uu ++ h o n^o 10~ b 8^o b uu 1 r a Sloop 9 ++ a^n 20~ 8^o",
+        "mapped_tokens": 63,
+        "total_tokens": 63,
+        "raw_decode": "iouiaueuoscriptomoltoalungoetlelettremisonostateintercepteetbenchefussinoinciferiafactesono",
+        "contemporary_gloss": "Io ui haueuo scripto molto alungho e[t] [unglossed: le lettere] mi sono state intercepte et benche fussino in cifera tucte sono",
+        "paleographic_notes": "Glossed contemporaneously (except 5-token gap 'le lettere' = q- x o tt 8^v). Clerk writes a (ri) for r in cifera (1 r a \u00a7) and 9-shape for tu in tucte (9 ++ a^n)."
+      },
+      {
+        "line_id": "12r_L02_fit",
+        "split": "doc4_gloss_fit",
+        "tokens": "6 4 a^n 8 * r a Sloop a^n o ff b z 5^m 8 & 1^a n 8^w uu = c^e x^~ o- ++ h o b x",
+        "mapped_tokens": 29,
+        "total_tokens": 29,
+        "raw_decode": "statediceferiateeuicosadimportanzamaximecheil",
+        "contemporary_gloss": "state diciferate et ui [e] cosa dimportanza maxime che il",
+        "paleographic_notes": "Glossed left half of L02 (tokens 1-26). Clerk writes * (ce) for ci and a (ri) for r in diciferate; omits 6~ in e ui (o ff b)."
+      }
+    ],
+    "doc4_bare_oos": [
+      {
+        "line_id": "12r_L02_oos",
+        "split": "doc4_bare_oos",
+        "tokens": "6~ + ff Qo 9 ff 4 3 Sloop^a 8^v o + uu g^a ++ h o c^e 9 o b x 3 y^a 4 capF 5^m 9^n",
+        "mapped_tokens": 25,
+        "total_tokens": 28,
+        "raw_decode": "tcauofaua<3><Sloop^a>reecanquachemafaeil<3>laalesapi",
+        "contemporary_gloss": "[partial 1-word gloss 'one d' stops here; remainder bare]",
+        "paleographic_notes": "Unglossed right half of L02 (tokens 27-52). Kept strictly in bare OOS split."
+      },
+      {
+        "line_id": "12r_L03",
+        "split": "doc4_bare_oos",
+        "tokens": "K x ss Qo ++ h o b Qo ff b ++ h b o ff ff Qo & + uu = 5^1 x n^a o- 8^v n^a 8^w uu n^a ++ h o b x o- + b uu a^n g^s r a^n c^w ff Qo c^e 9 z uu a^n",
+        "mapped_tokens": 52,
+        "total_tokens": 52,
+        "raw_decode": "laltrocheiouichieuuomcanzamoltomeretotantocheilmecaintesifeteneuomafaconte",
+        "paleographic_notes": "Fully bare. ss (no crossbar) = tr in K x ss Q ([a]ltro che io ui)."
+      },
+      {
+        "line_id": "12r_L04",
+        "split": "doc4_bare_oos",
+        "tokens": "uu n^a o x ff o 3^m o a f z g^a g^s b f h Qo ++ 4 & 4 s o x o- + c^e 9 b f + o n^a ++ h o g^a o 6~ o c^w c^e 9 z uu a^n n f x K uu",
+        "mapped_tokens": 51,
+        "total_tokens": 51,
+        "raw_decode": "ntoelueroeridecoquasiidehocamaselmecamafaidecaetochequaetenemafaconterdellan",
+        "paleographic_notes": "Fully bare."
+      },
+      {
+        "line_id": "12r_L05",
+        "split": "doc4_bare_oos",
+        "tokens": "ob o 8 8^o z^m n ++ h o + ff 5^m 5 & b o 6~ c^w n^o + g 8^v o 3~ n o 6~ M 4 8 f x g^s M o 8^w a Qo o h 4 v~ pp o q- 4 n^a ff o c^w g- & b ff 4",
+        "mapped_tokens": 54,
+        "total_tokens": 55,
+        "raw_decode": "tiedinoperchecausalumietnefuca<g>reecuretgradidelsigretarioehamipreleatouenegomiua",
+        "paleographic_notes": "Fully bare. Contains 'perche causa' and 'del sigretario'."
+      },
+      {
+        "line_id": "12r_L06",
+        "split": "doc4_bare_oos",
+        "tokens": "z^m n ++ h o q ff 4 uu do ff Qo 9 8^v ff 5^1 z 5^m 4 x 8^v capF 9 8 8^v 4 5 b g^a ++ h o pp Qo ff o 8 o 6~ f b z^m n 4 x ss 4 ff b 4 6~ Qo 8^v 3^m",
+        "mapped_tokens": 54,
+        "total_tokens": 54,
+        "raw_decode": "perchequandouofareumocosaalrelefadirealuiquacheprouedietdeiperaltrauiatorero",
+        "paleographic_notes": "Fully bare. Contains 'perche quando', 'cosa al re le fa dire a lui qua che prouedi', 'per altra uia' (ss=tr)."
+      },
+      {
+        "line_id": "12r_L07",
+        "split": "doc4_bare_oos",
+        "tokens": "[Post_scripta] h Qo 4 f 9 4 x6 b 4 n^a [auentato] 8 q ff 4 uu n^a ff o s cr b yb n^a o 6~ ff Qo 9 ++ h o b Qo 4 3^m q- q ff o 6 Qo ++ h o ff Qo b",
+        "mapped_tokens": 47,
+        "total_tokens": 47,
+        "raw_decode": "[Post_scripta]hoadefaagliato[auentato]diquantouescriptoetuofacheioarolequestocheuoi",
+        "paleographic_notes": "Fully bare. Clear words 'Post scripta' and 'auentato'. Contains 'di quanto ue scripto' and 'questo che uoi'."
+      },
+      {
+        "line_id": "12r_L08",
+        "split": "doc4_bare_oos",
+        "tokens": "a^n cr m^1 a^n 5^1 do ++ h o [procurato] m^1 o 6~ 5^1 do q ff Qo b capF m^1 o 6 4 6~ o o 6~ q ff o 6 Qo v~ 3^a 8^v g^s 4 q ff o Qo capF x6 b 9^n 4 * 8^v b o z^m n",
+        "mapped_tokens": 52,
+        "total_tokens": 52,
+        "raw_decode": "tecrnatemodoche[procurato]naetmodoquoilenaestateetquestomiparesiaqueoleglipiacereieper",
+        "paleographic_notes": "Fully bare. Clear word 'procurato'. Contains 'modo che', 'et questo mi pare sia', 'gli piaceri e per-'."
+      },
+      {
+        "line_id": "12r_L09",
+        "split": "doc4_bare_oos",
+        "tokens": "++ h o 8 * 1^a b capF 9 1 4 a^n b uu 5^1 do ++ h o 8^o uu g^a 5^m 9^n ff o uu q- uu 5 b z^m n ++ h o b x g^s M o 8^w a Qo 8^o uu capF b uu a^n uu f 1 8 o",
+        "mapped_tokens": 55,
+        "total_tokens": 55,
+        "raw_decode": "chedicepoilefaciateinmodochenonquasapiuenlenluipercheilsigretariononleintendecidie",
+        "paleographic_notes": "Fully bare. Contains 'che dice poi le faciate in modo che' and 'perche il sigretario non le intende'."
+      },
+      {
+        "line_id": "12r_L10",
+        "split": "doc4_bare_oos",
+        "tokens": "cr o do g^s 4 c^w * 10~ 4 a Qo capF 9 1 4 a^n a f x 4 x6 b 4 8^v 4 ff n x + o 6~ h 4 9^n ff b ff 5^1 8^v g^s z ++ h o b Qo 8^o uu cr o f o 6~ ++ h o h 4",
+        "mapped_tokens": 58,
+        "total_tokens": 58,
+        "raw_decode": "credosianecessariolefaciateridelagliareaurlcaethapiuiumoresicocheiononcredeetcheha",
+        "paleographic_notes": "Fully bare. Contains 'credo sia necessario le faciate' and 'che io non crede et che ha'."
+      },
+      {
+        "line_id": "12r_L11",
+        "split": "doc4_bare_oos",
+        "tokens": "1^a ff b ff n c^e K b uu 6~ n ff ++ h o b Qo c^w f x 1^a uu 8^w 8^o ff Qo b b uu a^n uu f a^n b x s 20~ 8^o 8 pp Qo ff o f a^n 4 q ff o HH Qo ff b",
+        "mapped_tokens": 53,
+        "total_tokens": 53,
+        "raw_decode": "pouiurmalaintrucheionedelpontanouoiintendeteilssonodiprouedeteaquelloui",
+        "paleographic_notes": "Fully bare. Contains 'uoi intendete il ... di prouedete a quello ui' (H=ll)."
+      },
+      {
+        "line_id": "12r_L12",
+        "split": "doc4_bare_oos",
+        "tokens": "3^a 8^v 6~ 4 o- 1^a a^n uu do z uu v~ Qo h Qo 8^o 8^v o 6~ ff Qo 6 3^m z 5^1 do m^1 a^n g^s + uu g^s Qo ++ h o c^w h 4 3^m 9^n 4 * 8^v o 6~ 8^o uu cr o",
+        "mapped_tokens": 50,
+        "total_tokens": 50,
+        "raw_decode": "paretamepotendoconmiohonoreetuostrocomodonatesicansiocheneharopiacereetnoncre",
+        "paleographic_notes": "Fully bare. Contains 'pare t a me potendo con mio honore et uostro comodo ... che ne haro piacere et non cre-'."
+      },
+      {
+        "line_id": "12r_L13",
+        "split": "doc4_bare_oos",
+        "tokens": "8 4 a^n ++ h o b Qo 8^o uu ff Qo x6 b 4 u^o c^w 4 x [tampator] ++ h o cr o do ff Qo 9 n x6 b u^o c^w 9^n ff ++ h o h ff Qo 5^1 g^a b uu",
+        "mapped_tokens": 45,
+        "total_tokens": 45,
+        "raw_decode": "diatecheiononuogliabeneal[tampator]checredouofarglibenepiuchehuomoquain",
+        "paleographic_notes": "Fully bare. Clear word 'tampator' (or 'S. impator'). Contains '-diate che io non uoglia bene al [tampator], che credo uo[le]rgli bene piu che huomo qua in'."
+      },
+      {
+        "line_id": "12r_L14",
+        "split": "doc4_bare_oos",
+        "tokens": "q ff o 6 Qo + & 1^a o 6~ z^m 3^m 9 o b c^w z uu 4 5^1 8^v r 3^m n^a 8^w [Raccomandomj_alla_M.V._que_bene_ualeat]",
+        "mapped_tokens": 25,
+        "total_tokens": 25,
+        "raw_decode": "questocampoetperofaeineconamoreferotota[Raccomandomj_alla_M.V._que_bene_ualeat]",
+        "paleographic_notes": "Fully bare. Contains 'questo campo et pero ... con amore ... Raccomandomj alla M.V. que bene ualeat'. Colophon: 'Dat. In felicibus castris sereniss. lige in agro Romano militantibus iuxta Castrum Leproni die quinta Julij MCCCCLXXXVI hora prima noctis: questa e scripta con la Ciffera di cappone si che mandate per luj et fatuella dare. Sr Petrus Capponius Comiss. gralis Floren.'"
+      }
+    ],
+    "cat2557_c32r": [
+      {
+        "line_id": "32r_L01",
+        "split": "cat2557_bare_oos",
+        "tokens": "[Piero_Vetorij_mi_scriue] revC uu Qo uu 1^a 10~ Qo g^s 8^o c^w g- 8^w 8^v c^e 9 z uu a^n uu n^a [?blot_or_1] z^m n yb o 9 6^a o",
+        "mapped_tokens": 25,
+        "total_tokens": 27,
+        "raw_decode": "[Piero_Vetorij_mi_scriue]<revC>nonpossosinonegotaremafacontento[?blot_or_1]perpefa<6^a>e",
+        "paleographic_notes": "\u0186 is open-left backwards-C arc; 1^a 10~ has raised a over first 1 and ~ spanning 10; g- has tight top loop + bar + bottom circle; [?blot_or_1] is a dark vertical teardrop ink blot between n^a and z^m; 6^a has a crisp raised a directly above 6."
+      },
+      {
+        "line_id": "32r_L02",
+        "split": "cat2557_bare_oos",
+        "tokens": "q n^a o z 4 v~ 1^a o c^w 9 m^o 4 x z uu ss 4 a Qo 8^o uu [?tall_stroke] pp o * f z^m 3^m uu c^o c^o uu ++ 4 m^1 q a 6",
+        "mapped_tokens": 37,
+        "total_tokens": 37,
+        "raw_decode": "qtoecoamipoenefadaalcontrarionon[?tall_stroke]precedeperonduduncanaqrist",
+        "paleographic_notes": "First 4 sits directly under j-descender of Vetorij (rounded 4/\u03c6); a before Q is wide cursive a; [?tall_stroke] is a tall descending stroke without crossbar immediately before underlined pp (crossed by pp underline); second c^o has a trailing horizontal bar on the raised o."
+      },
+      {
+        "line_id": "32r_L03",
+        "split": "cat2557_bare_oos",
+        "tokens": "8 q ff o ++ b z uu yb b revC 4 q 8^v q z m^a o 10~ revC c^w ff Qo g- ss b 8 n^a K 8^o 20~ 8^o q n f uu o 6~ s q",
+        "mapped_tokens": 38,
+        "total_tokens": 40,
+        "raw_decode": "diqueciconpi<revC>aqreqconness<revC>neuogotriditolanosonoqrdenetsq",
+        "paleographic_notes": "m^a has a curved ~/a superscript above m; two occurrences of open-left backwards-C \u0186; ff (crossbar) clearly distinguished from ss (no crossbar); o 6~ has long horizontal top bar extending right over S."
+      },
+      {
+        "line_id": "32r_L04",
+        "split": "cat2557_bare_oos",
+        "tokens": "7 b ff b ff 4 c^o uu a^n K Qo o q- 4 [bocharo] g- cr b ff o 8^o uu g^a a^n uu q pp Qo o 6~ * 8 3",
+        "mapped_tokens": 30,
+        "total_tokens": 32,
+        "raw_decode": "<7>iuiuaduntelaoelea[bocharo]gocriuenonquatenqproetcedi<3>",
+        "paleographic_notes": "q- has a straight horizontal top bar extending right; clear-text [bocharo] could also read borharo; g- after [bocharo] has tight top loop + bar + bottom circle; g^a has sweeping S-tail and crisp raised a."
+      },
+      {
+        "line_id": "32r_L05",
+        "split": "cat2557_bare_oos",
+        "tokens": "7 8 q uu v~ 9 3^a * K zi 1 4 5^1 q 8^v 4 5 6 o 8 6 4 6^a o uu 8 4 5^1 q HH Qo o 8^v 4 o g^s q 6^a Qo",
+        "mapped_tokens": 36,
+        "total_tokens": 39,
+        "raw_decode": "<7>diqnmifapacelaziciamoqrealustedista<6^a>endiamoqlloereaesiq<6^a>o",
+        "paleographic_notes": "v~ base is a tiny r/1 with tilde above; \u00f7 has horizontal bar with two separate small circles above/below (no vertical stem); both 5^1 have crisp vertical tick 1 above 5, while 5 before 6 is plain; both 6^a have clear raised a directly above 6 (first sits slightly between 4 and 6)."
+      },
+      {
+        "line_id": "32r_L06",
+        "split": "cat2557_bare_oos",
+        "tokens": "b x z uu ss 4 a Qo o g^s z^m m^1 n^a 1 8 8 4 yb o 7^m 8^v uu 5^1 uu n^a n revC 4 q ff b o 1^a n",
+        "mapped_tokens": 33,
+        "total_tokens": 34,
+        "raw_decode": "ilcontrarioesipenatocididiapenirenmontor<revC>aquiepor",
+        "paleographic_notes": "ss has no crossbar; \u0186 is open-left backwards-C; ff has clear crossbar; 1^a near end has crisp raised a directly above 1."
+      },
+      {
+        "line_id": "32r_L07",
+        "split": "cat2557_bare_oos",
+        "tokens": "8^w c^o uu o 6~ 8^o o- a 20~ 8^o o- 4 o 6~ 8 m^1 q Sloop [contadino] * m^1 a uu M 4 x q ob p 6~",
+        "mapped_tokens": 29,
+        "total_tokens": 29,
+        "raw_decode": "tadunetnomerisonomeaetdinaqa[contadino]cenaringralqtift",
+        "paleographic_notes": "Clear period in ink after [contadino]; x between 4 and q is small peaked x/r; ob has sweeping top loop curving back left; p near end has a horizontal tick across descender, followed by 6~ with tall high crossbar."
+      },
+      {
+        "line_id": "32r_L08",
+        "split": "cat2557_bare_oos",
+        "tokens": "[letere_rospighno_della_pugna] o 3^a 8^v pp yb a Qo y^a 4c 5^1 ff o s tt q ff b z^m n [Pechorarij]",
+        "mapped_tokens": 19,
+        "total_tokens": 19,
+        "raw_decode": "[letere_rospighno_della_pugna]epareprpriolaamouesttquiper[Pechorarij]",
+        "paleographic_notes": "Clear-text second word [rospighno] is cursive and could also read cospighno/rospiglino; 3^a and 8^v sit below L07 q \u00a7; Q tail sweeps through y^a descender; first cursive bisected \u03c6 appears here; tt is 6~ loop with dark horizontal wavy tilde above; clear-text proper noun reads [Pechorarij]."
+      },
+      {
+        "line_id": "32r_L09",
+        "split": "cat2557_bare_oos",
+        "tokens": "z^m + 9^n n^a [?crossed_t] 8^v K 3^a * zi 1 20~ 8^o f uu ss Qo b uu ff b K n^m z^m n yb capG 8 p b 5 x^~ 8^w 4c 8^v 1 20~ 8^o z o- ss b o 8 m^1 9",
+        "mapped_tokens": 44,
+        "total_tokens": 45,
+        "raw_decode": "pecapito[?crossed_t]relapacezicisonodentroinuila<n^m>perpledifiluxitaarecisonocometriedinafa",
+        "paleographic_notes": "[?crossed_t] is a tall baseline-sitting vertical stem with horizontal crossbar and hooked/looped right foot (distinct from descending f later in line); n^m has a small m-like mark above n before z^m; curved mark/arch sits above \u03c6 before 8^v; both ss lack crossbar while ff has crossbar."
+      },
+      {
+        "line_id": "32r_L10",
+        "split": "cat2557_bare_oos",
+        "tokens": "Sloop yb o a z n 8 uu x ss b x6 o b 9^n x6 o 4c b uu 3~ 3^m 9 o 6 g^s x b 8^w K Qo 8^o b 7^m Qo c^w 3 4c o 6~ b do zi 8^o uu f a",
+        "mapped_tokens": 46,
+        "total_tokens": 47,
+        "raw_decode": "apericordinltrigleipigleaincurofaestsilitalaonoinione<3>aetidozinonderi",
+        "paleographic_notes": "Dark ink smudge in left margin before \u00a7; ss lacks crossbar; two large x6 glyphs; o 6~ has very long horizontal bar extending right over b y \u00f7; \u00f7 is horizontal bar with two dots."
+      },
+      {
+        "line_id": "32r_L11",
+        "split": "cat2557_bare_oos",
+        "tokens": "5^1 ff o 8^v b o uu q ff o HH Qo x6 b ff 4c z^m n 4c 7^m 5^1 20~ 6 20~ yb o y^a f b 4c 8 8^v 9^n o 3^m 8^o uu q o 8^o uu 8 ++ *",
+        "mapped_tokens": 44,
+        "total_tokens": 44,
+        "raw_decode": "mouereienquellogliuaperanimosostsopeladeiadirepierononqenondicce",
+        "paleographic_notes": "All three ff have clear crossbars; both 5^1 have crisp vertical tick 1 above 5; ++ before * is short slanted double-vertical with crossbar."
+      },
+      {
+        "line_id": "32r_L12",
+        "split": "cat2557_bare_oos",
+        "tokens": "revC Qo q 6^a Qo 9^n ff yb o 8^o uu r x^u z uu ss 1^o c^w c^e o ss Qo 9 Qo 9 3^m 4c a 4c~ tri m^1 8^v 4c HH 4c m^1 [?blot] 9 f ob c^w x",
+        "mapped_tokens": 37,
+        "total_tokens": 41,
+        "raw_decode": "<revC>oq<6^a>opiupenonfevacontr<1^o>nemaetrofaofaroari<4c~>gnareallana[?blot]fadetinel",
+        "paleographic_notes": "\u0186 is open-left backwards-C; 6^a has crisp raised a above 6; x^u superscript looks like a/u; 1^o is slanted 1 with raised o and a dot between 1^o and c^w; both ss lack crossbar; \u03c6~ is cursive \u03c6 with bold raised hook (allograph of 4~); [?blot] is a heavy crossed-out/blotted tall glyph between m^1 and 9."
+      },
+      {
+        "line_id": "32r_L13",
+        "split": "cat2557_bare_oos",
+        "tokens": "a^n & 1^a capF o- a 8^v ff 4c capF g- s 5^m b c^e 8^o uu 4c HH o ff Qo 8^o c^w b uu a^n 20~ K z uu 8 ob c^w 3 4c K q ff q 9",
+        "mapped_tokens": 40,
+        "total_tokens": 41,
+        "raw_decode": "tempolemerireualegossaimanonalleuononeintesolaconditine<3>alaquqfa",
+        "paleographic_notes": "o- before a has a small loop/hook at the tip of its rising bar; 8^o after Q merges slightly with sweeping tail of Q; all three ff have clear crossbars; last glyph 9 has slightly left-curving tail."
+      },
+      {
+        "line_id": "32r_L14",
+        "split": "cat2557_bare_oos",
+        "tokens": "[Cognito_assaj] o b uu o p o b Qo q ff o 6~ 4c yb 9 6~ b o z^m a n K z^m n s b x^~ n^o 6 Sloop m^a o q z g^s [?blot] f 7^m",
+        "mapped_tokens": 37,
+        "total_tokens": 37,
+        "raw_decode": "[Cognito_assaj]einefeioquetapfatieperirlapersixifustanneqcosi[?blot]deni",
+        "paleographic_notes": "Both b in o b uu o p o b are plain straight-stem b (not ob); second 6~ has a wavy top-right flourish; [?blot] is a large dark ink blot completely obscuring one glyph between g^s and f; 7^m has a sweeping lower flourish at line end."
+      },
+      {
+        "line_id": "32r_L15",
+        "split": "cat2557_bare_oos",
+        "tokens": "x^u 1 g^s & pp o c^w HH o 8 g- 4c a^n ob 5^m f m^a Qo q ff x o- uu 8^w a^n b uu 5^1 do yb o ob 4c z^a tri m^1 8 8^v 8 do",
+        "mapped_tokens": 39,
+        "total_tokens": 40,
+        "raw_decode": "vacisimprenelledigoatetisadennoqulmentateinmodopetia<z^a>gnadiredido",
+        "paleographic_notes": "Initial x^u has a small a/u above crossed x; z^a before \u0394 is z with raised a/hook above (slightly smudged on right); final y has small top-left loop and sweeping descender down-left."
+      },
+      {
+        "line_id": "32r_L16",
+        "split": "cat2557_bare_oos",
+        "tokens": "capG 9 o 4c ff b K a^n o 6~ q ff 4c uu do capG a Sloop 6 o 8^o uu b 7 6 Qo 8^o g^a z v~ uu b 9 4c M b uu 8^v ob 4c v~ [?blot] m^1 b 7",
+        "mapped_tokens": 42,
+        "total_tokens": 44,
+        "raw_decode": "lefaeauilateetquandoleriastenoni<7>stonoquacominifaagrinretiami[?blot]nai<7>",
+        "paleographic_notes": "o 6~ has long horizontal top bar extending right over q ff \u03c6; g^a has sweeping bottom loop and crisp raised a; [?blot] is a dark vertical ink smudge/strikeout obscuring one glyph between v~ and m^1."
+      },
+      {
+        "line_id": "32r_L17",
+        "split": "cat2557_bare_oos",
+        "tokens": "8^v & o- 10~ o 8^v 4c = z 1 m^1 q 6 o 3~ 8^v 7 h b o 6~ o- x f h Qo b x y^a v~ capG o 6~ 8^w uu n^a 9^n ff q ff 4c uu n^a",
+        "mapped_tokens": 42,
+        "total_tokens": 43,
+        "raw_decode": "remmessereazacocinaqstecure<7>hietmeldehoillamileettantopiuquanto",
+        "paleographic_notes": "= has a crisp dot beneath it; m^1 has a small curved mark left of 1 above m; both h lack crossbar (not hb); both o 6~ have long horizontal top bars; both ff have clear crossbars; crisp period/dot after final n^a."
+      },
+      {
+        "line_id": "32r_L18",
+        "split": "cat2557_bare_oos",
+        "tokens": "q q ff ss n o- 8^o a g- z^m b Qo z c^w 10~ Qo 8 6 b uu 5^1 x yb b Qo v~ 20~ 8^o a x b Qo 4c 8 8^v do ob",
+        "mapped_tokens": 37,
+        "total_tokens": 37,
+        "raw_decode": "qqutrrmenorigopeioconessodistinmolpiomisonorilioadiredoti",
+        "paleographic_notes": "Second glyph could be q or \u03c6 (stem on right edge of bowl); superscripts on o- (floating ~), 8^o, c^w, 10~, 5^1, v~, 20~, 8^o, 8^v, and wavy ~ above do confirmed from B3_L/B3_R bottom overlap; ff (crossbar) immediately followed by ss (no crossbar)."
+      },
+      {
+        "line_id": "32r_L19",
+        "split": "cat2557_bare_oos",
+        "tokens": "8^o [?blot] o 9 q a^n q ff o 6~ Qo z uu n^a yb q ff b 5^n 4c pp Qo * f 8^v z x a^n & 1^a o 6~ g^s ff Qo b K uu",
+        "mapped_tokens": 36,
+        "total_tokens": 37,
+        "raw_decode": "no[?blot]efaqtequetocontopqui<5^n>aprocederecoltempoetsiuoilan",
+        "paleographic_notes": "[?blot] is a heavy horizontal ink blot with deletion loop obscuring ~2 glyphs after 8^o; wavy ~ spans above 6~ and Q; 5^n has a single-arch n directly above 5 (compare 5^m); second o 6~ has large sweeping arch over g^s; all three ff have crossbars."
+      },
+      {
+        "line_id": "32r_L20",
+        "split": "cat2557_bare_oos",
+        "tokens": "a^n uu f a^n 4c x ss b a uu ob ss ob x^~ 4c a^n b uu o 4c o Qo 8^v o 6~ g^s o uu m^1 a 8^o uu ss b g^s n ss b",
+        "mapped_tokens": 38,
+        "total_tokens": 38,
+        "raw_decode": "tendetealtririntitrtixiateineaeoreetsiennarinontrisirtri",
+        "paleographic_notes": "All four tall doubles (ss) clearly lack horizontal crossbars; o 6~ has large sweeping arch over g^s."
+      },
+      {
+        "line_id": "32r_L21",
+        "split": "cat2557_bare_oos",
+        "tokens": "Sloop m^a Qo g^a 6 b o Sloop c^w HH o s 4c 7 HH f HH Qo [vsurario] z^m uu 5^m uu do 20~ f 8 pp o g^s uu a^n 4c x",
+        "mapped_tokens": 32,
+        "total_tokens": 33,
+        "raw_decode": "annoquastieanellesa<7>lldello[vsurario]pensandosodedipresinteal",
+        "paleographic_notes": "Clear-text [vsurario] spans the L/R crop seam; second \u00a7 is heavily inked; three clear capital H glyphs."
+      },
+      {
+        "line_id": "32r_L22",
+        "split": "cat2557_bare_oos",
+        "tokens": "q b Qo g- ff Qo o 6~ q ff 4c uu do 8^o uu 1^a ss 4c 4c z uu 1 4c 8^v f ff Qo g- ss b o 6~ f x^o 4c x ss b c^w uu",
+        "mapped_tokens": 40,
+        "total_tokens": 40,
+        "raw_decode": "qiogouoetquandononpotraaconciaredeuogotrietdevialtrinen",
+        "paleographic_notes": "Faint a-like mark sits above b near start; first o 6~ has long horizontal top bar over q ff \u03c6, second o 6~ has sweeping arch over f; three ff (crossbars) clearly distinguished from three ss (no crossbars); x^o is large looped x with crisp raised o at top-right."
+      },
+      {
+        "line_id": "32r_L23",
+        "split": "cat2557_bare_oos",
+        "tokens": "Sloop + 9 c^w 4c HH o n g^s yb 20~ 8^o c^e uu + g^s a z [?blot] n f 8^v uu 1 8 q ff o HH Qo ob 8 uu g^s q b Qo",
+        "mapped_tokens": 36,
+        "total_tokens": 36,
+        "raw_decode": "acafaneallersipsonomancasirico[?blot]rderencidiquellotidinsiqio",
+        "paleographic_notes": "[?blot] is a small dark horizontal blot obscuring one short glyph between z and n; ff has clear crossbar."
+      },
+      {
+        "line_id": "32r_L24",
+        "split": "cat2557_bare_oos",
+        "tokens": "9^n ff yb 8 q ff o HH Qo g^s q yb n^a o 6~ z^m 3^m revC 8^o uu K tri ff 4c n f 8^v b z x^~ z^m n f z^m o 6 6 q o 6~ z^m n",
+        "mapped_tokens": 41,
+        "total_tokens": 42,
+        "raw_decode": "piupdiquellosiqptoetpero<revC>nonlaguardereicoxiperdepeeststqetper",
+        "paleographic_notes": "\u0186 is open-left backwards-C with bold bottom curve; both o 6~ have large sweeping arches; all three ff have clear crossbars; 6 6 near right could be 6 b."
+      },
+      {
+        "line_id": "32r_L25",
+        "split": "cat2557_bare_oos",
+        "tokens": "q 5^v 9 Sloop 8^v K M 7 4c 4c Qo tri 5~ uu Qo q 8^v b Qo tri uu z 5^m 1^a 10~ b Sloop capG c^e 10~ b c^o capG 7 z g^s pp b uu 1 9^n 4c a^n",
+        "mapped_tokens": 40,
+        "total_tokens": 43,
+        "raw_decode": "q<5^v>faarelagr<7>aaognunoqreiogncosapossialemassidule<7>cosiprincipiate",
+        "paleographic_notes": "5^v has a crisp raised v/r over 5/S; M has a diagonal stroke across it; uu after second \u0394 has a small 7-like mark/underline underneath; \u00a7 after 10~ b is crossed by descender from L24 x^~."
+      },
+      {
+        "line_id": "32r_L26",
+        "split": "cat2557_bare_oos",
+        "tokens": "o 6~ Sloop b 4c pp Qo o- 10~ o b x [Contadino] 3 * HH 4c b uu 3 q ff o o- 4c 3~ * o 6~ Qo Sloop K ff ff Qo 9 z^m",
+        "mapped_tokens": 34,
+        "total_tokens": 36,
+        "raw_decode": "etaiapromesseil[Contadino]<3>cellain<3>quemeacuceetoalauuofape",
+        "paleographic_notes": "Both o 6~ have large sweeping arches; clear-text [Contadino] starts with capital C; all three ff (including consecutive ff ff near right) have clear crossbars."
+      },
+      {
+        "line_id": "32r_L27",
+        "split": "cat2557_bare_oos",
+        "tokens": "n c^e 8^o 8 s uu x^~ tri 8^o 8^v 4c g- + 7 Qo o 6~ Qo Sloop z^m n f [Villano] 8 5^m uu n^a 4c tri 8^o capF o 6~ Qo Sloop z^m n",
+        "mapped_tokens": 35,
+        "total_tokens": 36,
+        "raw_decode": "rmanodisnxignoreagoca<7>oetoaperde[Villano]disantoagnoleetoaper",
+        "paleographic_notes": "Oval archive stamp in left margin does not touch ink; both o 6~ have large sweeping arches; clear-text [Villano] ends clearly in -o."
+      },
+      {
+        "line_id": "32r_L28",
+        "split": "cat2557_bare_oos",
+        "tokens": "9 b g^a 4c co 4c b uu o p a 6 Qo revC Qo 8^o ob ob 4c yb x^o 4c g- z^m 6 4c a g- 1^a g- 8^w 8 [laghrime] o 6~ q 8^v",
+        "mapped_tokens": 35,
+        "total_tokens": 36,
+        "raw_decode": "faiquaacoainefristo<revC>onotitiapviagopestarigopogotadi[laghrime]etqre",
+        "paleographic_notes": "Small a+n/w mark sits between L27 + and L28 Q; \u0186 is open-left backwards-C; x^o is large looped x with crisp raised o at top-right; 6 after z^m overlaps descending stem of L27 f; clear-text [laghrime] is crisp; final o 6~ has large sweeping arch."
+      }
+    ],
+    "cat2557_c32v": [
+      {
+        "line_id": "32v_L01",
+        "split": "cat2557_bare_oos",
+        "tokens": "g^s z uu do 4c Sloop 8 K o- g^s b x [~~Podesta~~] [Senatore] ff b o c^w z o- o x^o b tri o f 1 ff Qo x 4c",
+        "mapped_tokens": 29,
+        "total_tokens": 29,
+        "raw_decode": "sicondoaadilamesiil[~~Podesta~~][Senatore]uienecomeeviigedeciuola",
+        "paleographic_notes": "o- after K has a small dark ink blot on its loop; [~~Podesta~~] is a clear-text word (Podesta/Podista) struck through horizontally immediately before clear-text [Senatore]; final three tokens ff Q x \u03c6 have Q/o and \u03c6/q borderline with a line-end flourish on \u03c6."
+      },
+      {
+        "line_id": "32v_L02",
+        "split": "cat2557_bare_oos",
+        "tokens": "Sloop b x o s capF g^s 8^o uu ff capB c^w 4c do tri 7 5^1 do b uu ff do 10~ o Sloop 8 4c uu a^n [ch] f 4c g- z^m 6 q",
+        "mapped_tokens": 34,
+        "total_tokens": 35,
+        "raw_decode": "aileslesinonunaneadog<7>modoinudosseadiante[ch]deagopestq",
+        "paleographic_notes": "Both double-tall stems (after 8^o uu and after b uu) clearly have horizontal crossbars (ff); 10~ has spanning tilde centered over 10 followed by separate o; small ink speck/dot above 8 after \u00a7 (8/8^o); [ch] is barred ch ligature identical to clear-text che abbreviation; g- has horizontal crossbar across middle/neck; final token q has bowl left of straight vertical stem (q/\u03c6 borderline)."
+      },
+      {
+        "line_id": "32v_L03",
+        "split": "cat2557_bare_oos",
+        "tokens": "capG r ss o yb h o o 6~ n^a 8^v HH o g yb h o K q ff b K x^o p o Sloop o- v~ K q uu ob o 3^m c^e 7 ss o",
+        "mapped_tokens": 36,
+        "total_tokens": 38,
+        "raw_decode": "lefetrepheettorelle<g>phelaquilavifeamemilaqntieroma<7>tre",
+        "paleographic_notes": "Both ss occurrences (G r ss o and final 7 ss o) clearly lack crossbars; yb after G r ss o has dark ink blot on crossbar; n^a and 8^v sit closely under/after 6~ canopy; g after H o is plain g with horizontal top-right ear; o- before v~ K has a wide crossed-like left loop and terminal top-right loop (same pattern as o- v~ K in L04/L25, could also resemble D)."
+      },
+      {
+        "line_id": "32v_L04",
+        "split": "cat2557_bare_oos",
+        "tokens": "r^a K 4c o 6~ s b 4c uu yb h o c^w q 8^v b o o- v~ K o 6~ z uu o- g o 4c 7 b b uu x ff o g- o 6~",
+        "mapped_tokens": 35,
+        "total_tokens": 38,
+        "raw_decode": "<r^a>laaetsianpheneqreiememilaetconme<g>ea<7>iinluegoet",
+        "paleographic_notes": "Initial r^a has raised cursive a directly above v/r beneath G descender of L03; dark ink blot on loop of first 6~; g after z uu o- is plain two-loop g (g/g-); g- before final o 6~ is written boldly with rising top-right bar."
+      },
+      {
+        "line_id": "32v_L05",
+        "split": "cat2557_bare_oos",
+        "tokens": "b uu 8^w capG 3~ ff Sloop g^s x6 4c 4~ 8^v b x q ff 4c n n^a o- 8^o 9 uu a^n 8 8 b [ch] o x6 b q Sloop K 3^a * 4c g Qo",
+        "mapped_tokens": 37,
+        "total_tokens": 38,
+        "raw_decode": "intalecuuasiglapureilquartomenofantedidii[ch]egliqalapacea<g>o",
+        "paleographic_notes": "4~ is \u03c6-loop with distinct raised hook/tilde above touching descender of q from L04; 9 after 8^o has curved left-hooking descender (9/q); [ch] is barred ch ligature."
+      },
+      {
+        "line_id": "32v_L06",
+        "split": "cat2557_bare_oos",
+        "tokens": "5^1 do o 6~ 8 4c do q^o do K z uu f 5^1 4c do c^w 8 q ff o 6 b o- 4c [Villanj] K ff 4c ob + Sloop p 8^v HH 4c",
+        "mapped_tokens": 34,
+        "total_tokens": 35,
+        "raw_decode": "modoetdiado<q^o>dolacondemoadonediquestimea[Villanj]lauaticaafrella",
+        "paleographic_notes": "q^o between the two C tokens has a q-like stem with a small raised o/e directly above (compare unsuperscripted q in L13 \u03c6 C q C); small punctuation/ink dots flank 5^1 after f; 6 in 8 q ff o 6 b has curved top hook (6/6~ borderline); o- before \u03c6 is a flat wavy bar; [Villanj] clear text (Villani/Villanj)."
+      },
+      {
+        "line_id": "32v_L07",
+        "split": "cat2557_bare_oos",
+        "tokens": "o- 10~ o 8^v q b 4c z 1^a 1 z^m 7 h 4c [ch] 4c 8^w uu a^n K ff Qo x^o 4c uu ff o 8^v q ff o 6 Qo h Qo 8^o 8^v o 6~",
+        "mapped_tokens": 37,
+        "total_tokens": 38,
+        "raw_decode": "messereqiacopocipe<7>ha[ch]atantelauovianuerequestohonoreet",
+        "paleographic_notes": "Tilde of 10~ sits close to/merges with right end of initial o-; [ch] is barred ch ligature; h Q after 6 Q could also resemble b Q; small period dot between 8^v and final o 6~."
+      },
+      {
+        "line_id": "32v_L08",
+        "split": "cat2557_bare_oos",
+        "tokens": "[ch] o x^~ q 7 4c z^m n capG c^e 7^m 8 5^m uu n^a 4c uu tri 8^o capF o 6~ ff o g z ff Qo uu capG 5^m uu b HH o 6~",
+        "mapped_tokens": 33,
+        "total_tokens": 35,
+        "raw_decode": "[ch]exiq<7>aperlemanidisantoangnoleetue<g>couonlesanillet",
+        "paleographic_notes": "Initial [ch] is barred ch ligature; n^a has wavy raised tilde (n~); g after ff o has dark ink blot on bottom loop."
+      },
+      {
+        "line_id": "32v_L09",
+        "split": "cat2557_bare_oos",
+        "tokens": "g 4c [ch] o 5^m 8 o- uu ob + n^a K tri ff o g 4c o n 4c x o ss Qo 8^o uu z^m uu 5^m o x g^a tri 8^o 8^v ff b n",
+        "mapped_tokens": 35,
+        "total_tokens": 37,
+        "raw_decode": "<g>a[ch]esadimenticatolague<g>aeraletrononpensaelquagnoreuir",
+        "paleographic_notes": "[ch] is barred ch ligature; g after \u0394 ff o is a round-looped g/do-like glyph with curved lower loop; ss after \u03c6 x o clearly has NO crossbar; g^a before \u0394 has hooked down-left tail and clear raised a above."
+      },
+      {
+        "line_id": "32v_L10",
+        "split": "cat2557_bare_oos",
+        "tokens": "d uu Qo 1 q 5^1 a 8^v 8 q o- o 6~ 8 g^s a^n K q 1 4c 5^1 4c uu uu 8^v b x ff b 8^o [ch] o * f HH q q q ff q",
+        "mapped_tokens": 38,
+        "total_tokens": 39,
+        "raw_decode": "<d>nociqmorirediqmeetdisitelaqciamoannreiluino[ch]ecedellqqquq",
+        "paleographic_notes": "Line opens with tall left-leaning looped d-shape + uu + Q (Q tail sweeps under 1 q); [ch] is barred ch ligature; end of line has H followed by three q/9-like glyphs (bowls left of descending stems), ff with heavy crossbar extending right, and final q/\u03c6 adjacent to a brown ink/paper stain at right margin."
+      },
+      {
+        "line_id": "32v_L11",
+        "split": "cat2557_bare_oos",
+        "tokens": "c^e q x^o ff m^1 z & 3^a 10~ o c^w 8 q ff o 6 b 1^a ff o a [fideli_et] 4c p o yb n b Qo m^1 ob q uu ob 8 c^e n",
+        "mapped_tokens": 36,
+        "total_tokens": 36,
+        "raw_decode": "maqviunacompassenediquestipoueri[fideli_et]afeprionatiqntidimar",
+        "paleographic_notes": "1^a before ff o a has raised tilde/hook leaning slightly toward ff; [fideli_et] has clear-text fideli followed by et ligature (could resemble small x/r); yb after \u03c6 p o (yb/f) has an upper flourish arching back over following n."
+      },
+      {
+        "line_id": "32v_L12",
+        "split": "cat2557_bare_oos",
+        "tokens": "Odot Qo 7 Qo [ch] r^a ff o uu g- 8^o b uu m^1 uu Odot b 9^n 4c tri c^w uu do [Scusandosi_ch_no_possono]",
+        "mapped_tokens": 20,
+        "total_tokens": 22,
+        "raw_decode": "zo<7>o[ch]<r^a>uengonoinnanzipiagnendo[Scusandosi_ch_no_possono]",
+        "paleographic_notes": "Both \u2299 occurrences are crisp circles with centered dot (second \u2299 sits closely before b, resembling Ob/ob); [ch] is barred ch ligature; r^a has clear raised a above r; 9^n is single-loop 9 with curved left hook and raised n; do before clear text has hooked down-left tail and NO raised a; clear-text [Scusandosi_ch_no_possono] has barred ch and macron over no (n\u014d); right margin blank after possono."
+      },
+      {
+        "line_id": "32v_L13",
+        "split": "cat2557_bare_oos",
+        "tokens": "z^v o p o Qo 8^v K q o- o 6~ 9 8^o uu 20~ f 3^m z uu ss 4c 8 8 o x c^o n yb h o g^s 4c do q do b Qo^v b o n c^e 6~ b m^1",
+        "mapped_tokens": 42,
+        "total_tokens": 44,
+        "raw_decode": "<z^v>efeorelaqmeetfanonsoderocontradidieldurphesiadoqdoi<Qo^v>iermatina",
+        "paleographic_notes": "Initial z^v has raised v/tilde above z (ink blot in left margin); 9 after o 6~ has curved down-left tail (9/3); ss after z uu clearly has NO crossbar; descender of S from L12 approaches top of second 8; Q^v has wide v/w-like superscript mark directly above Q; 6~ near end has spanning a~ flourish above 6 b."
+      },
+      {
+        "line_id": "32v_L14",
+        "split": "cat2557_bare_oos",
+        "tokens": "K * uu o b Qo q b 4~ K z & 3^a 1 tri uu 4c [et_a_conciossj_Col] + 9^n 8^w 8^o 4c [presenti] r 4c uu n^a K m^a Qo",
+        "mapped_tokens": 29,
+        "total_tokens": 29,
+        "raw_decode": "laceneioqipulacompacigna[et_a_conciossj_Col]capitanoa[presenti]feantolanno",
+        "paleographic_notes": "Small ink dot after initial K; 4~ is \u03c6 with raised a~/hook directly above; heavy ink blob at foot of 1 before \u0394; clear-text [presenti] spelled presentti/presntti in ink; \u03c6 after r has a small horizontal stroke across lower loop/stem."
+      },
+      {
+        "line_id": "32v_L15",
+        "split": "cat2557_bare_oos",
+        "tokens": "o 6~ n g^s 8 uu n 10~ b o- 4c n^a z^m [?blotted_glyph] b g z^m 6~ Qo 8 x^o n m^1 n do 4c^m * HH 4c b [ch] o f 8 o 1 [Tempe]",
+        "mapped_tokens": 32,
+        "total_tokens": 34,
+        "raw_decode": "etrsidinrssimeatope[?blotted_glyph]i<g>petodivirnardo<4c^m>cellai[ch]ededieci[Tempe]",
+        "paleographic_notes": "Heavy dark ink blot covers body of initial 6~ (canopy arch intact over n); small mark/1 above m of first z^m; [?blotted_glyph] is a heavy dark ink blot over a looped glyph resembling x/Q/\u03c6 immediately before b; 6~ before Q has raised a~ flourish above 6 Q; do has hooked tail down-left and NO raised a; \u03c6^m is bisected loop \u03c6 with clear raised m directly above; [ch] is barred ch ligature; clear-text [Tempe] wraps onto L16 [rato]."
+      },
+      {
+        "line_id": "32v_L16",
+        "split": "cat2557_bare_oos",
+        "tokens": "[rato] f b uu 9^n + ff 4c 1 [Et_se_bisognera_mandereno_a_quelle_uettouaglie] ff o b ++ 7 g^o tri 4 8 uu",
+        "mapped_tokens": 16,
+        "total_tokens": 18,
+        "raw_decode": "[rato]deinpicauaci[Et_se_bisognera_mandereno_a_quelle_uettouaglie]ueic<7><g^o>gadin",
+        "paleographic_notes": "Clear-text [rato] continues [Tempe] from L15; period dot after uettouaglie; g^o (g^o/9^o) has curved foot and raised o above; 4 before 8 uu is angular digit 4; dark ink dot directly above final 8 (8/8^o)."
+      },
+      {
+        "line_id": "32v_L17",
+        "split": "cat2557_bare_oos",
+        "tokens": "1 c^e uu a^n uu m^1 a capG 4c capG o 20~ 8^o u^a 4c n f 4c HH ss s n ff o f a^n [ch] o p o 6 b q Qo g^s x b 8^v",
+        "mapped_tokens": 37,
+        "total_tokens": 37,
+        "raw_decode": "cimantennarilealeesonobuardealltrsruedete[ch]efestiqosilire",
+        "paleographic_notes": "ss after \u03c6 H clearly has NO crossbar (contrast barred ff three tokens later); floating interlinear ma/m mark sits above ss S; [ch] is barred ch ligature."
+      },
+      {
+        "line_id": "32v_L18",
+        "split": "cat2557_bare_oos",
+        "tokens": "8 q ff o 6 b 8 20~ n 8 7^m b uu o p o b Qo f 8^v uu Odot Qo m^o uu uu a^n ff b ff m^1 8 q ff o 6~ o ss o",
+        "mapped_tokens": 39,
+        "total_tokens": 39,
+        "raw_decode": "diquestidisordiniinefeioderenzodannteuiunadiquetetre",
+        "paleographic_notes": "First 6 in 8 q ff o 6 b has hook extending right toward b (resembling o-/6~); 20~ has filled/blotted 0 at foot of 2 with spanning a~ flourish (could resemble z^a); \u2299 is crisp circle with centered dot; 6~ o near end has tilde sitting directly above the o following 6; final ss clearly has NO crossbar."
+      },
+      {
+        "line_id": "32v_L19",
+        "split": "cat2557_bare_oos",
+        "tokens": "r g^s Qo 3~ * Qo M 4c & ff o uu g Sloop Qo ff Qo * f 8^v z x a^n uu 1^a o 6~ 8^o uu 8^v g^s o uu q",
+        "mapped_tokens": 33,
+        "total_tokens": 34,
+        "raw_decode": "fesiocuceogramuen<g>aouocederecoltenpoetnonresienq",
+        "paleographic_notes": "Dark/smudged ink on v of second 8^v; g^s after second 8^v has small curled superscript (g^s/g^o); final token q has bowl left of straight vertical stem."
+      },
+      {
+        "line_id": "32v_L20",
+        "split": "cat2557_bare_oos",
+        "tokens": "ff o b [?struck_glyph] ff o b 3 b 4c [chome_uolessimo_dire] 4c b uu Sloop tri uu 4c n g^a 8 5^m x ff 4c n g^a 4c Qo r uu",
+        "mapped_tokens": 28,
+        "total_tokens": 29,
+        "raw_decode": "uei[?struck_glyph]uei<3>ia[chome_uolessimo_dire]ainagnarquadisaluarquaaofen",
+        "paleographic_notes": "[?struck_glyph] is a dark struck-through/blotted tall glyph (possibly f or b) between the two ff o b groups; 3 before b \u03c6 has no superscript (3/S); \u00a7 before \u0394 has looped upper/lower shape with diagonal stroke (\u00a7/g); both g^a occurrences have hooked down-left tails with clear raised a (second raised a is slightly open/m-like)."
+      },
+      {
+        "line_id": "32v_L21",
+        "split": "cat2557_bare_oos",
+        "tokens": "5^1 do g^s 3^a * 8^o uu g^s x o [Aghuzzo] a^n uu 4c b x r n 5^1 [uteranno_Coloro] K q o- 1 6~ n b r c^w",
+        "mapped_tokens": 27,
+        "total_tokens": 27,
+        "raw_decode": "modosipacenonsile[Aghuzzo]tenailfermo[uteranno_Coloro]laqmecitrifene",
+        "paleographic_notes": "Clear-text [uteranno_Coloro] reads u-t-e-r-a-n-n-o Coloro cleanly in ink."
+      },
+      {
+        "line_id": "32v_L22",
+        "split": "cat2557_bare_oos",
+        "tokens": "4c [intender_il_bisognio] 4c z o- 4c n [?blotted_K] 1 4c HH ff b [di_ualdelsa] 5~ HH 4c a^n uu a^n 8^v 8^o c^w ff b 1 4c z 6~ o",
+        "mapped_tokens": 27,
+        "total_tokens": 27,
+        "raw_decode": "a[intender_il_bisognio]acomear[?blotted_K]ciallui[di_ualdelsa]nullatenterenoneuiciacote",
+        "paleographic_notes": "z after second \u03c6 could resemble n; [?blotted_K] is a heavy dark ink blot/overwrite over a K- or f-like glyph before 1 \u03c6 H; final 6~ o has tilde sitting directly over o following 6 (identical to L18)."
+      },
+      {
+        "line_id": "32v_L23",
+        "split": "cat2557_bare_oos",
+        "tokens": "8^v 5^1 4c q ff 4c 6~ 3^m Qo 1 uu q ff o v~ x6 4c 4c m^e b pp o 4c n^a [Temperato] zi ff b a 1 o 9 4c 1 c^e uu 8 q",
+        "mapped_tokens": 37,
+        "total_tokens": 37,
+        "raw_decode": "remoaquatroocinquemiglaafoipreato[Temperato]ziuiriciefaacimandiq",
+        "paleographic_notes": "6~ before 3^m has crisp raised a~/hook above 6; pp after m^e b sits at x-height with two p-bowls and underlined/crossed descenders (distinct from tall barred ff after \u00f7); 9 after 1 o has curved hook down-left (9/g)."
+      },
+      {
+        "line_id": "32v_L24",
+        "split": "cat2557_bare_oos",
+        "tokens": "a^n o- 4c M uu 6 q n f M Qo 10~ b o 6~ K 3~ 4c f q uu ob zi f g^s n ff b n ob [pch_a_ogni_modo]",
+        "mapped_tokens": 30,
+        "total_tokens": 30,
+        "raw_decode": "temeagrnstqrdegrossietlacuadeqntizidesiruirti[pch_a_ogni_modo]",
+        "paleographic_notes": "6 after M uu has tall left-curving stem (6/d-like) followed by small q/9; 10~ has raised a/hook over 10 before b; clear-text [pch_a_ogni_modo] uses barred p (per) + barred ch (che)."
+      },
+      {
+        "line_id": "32v_L25",
+        "split": "cat2557_bare_oos",
+        "tokens": "z^m n K 3~ 4c o 8^o g M n 5^m ob 9^n ff ob o- v~ K [perhore] [ch] x6 zi 4c ff o 8^v [et_ogni_modo_me]",
+        "mapped_tokens": 23,
+        "total_tokens": 24,
+        "raw_decode": "perlacuaeno<g>grrsatipiutimemila[perhore][ch]glziauere[et_ogni_modo_me]",
+        "paleographic_notes": "o after 3~ \u03c6 is slightly open on the left (resembles backwards c); 9^n is single-loop 9 with raised n; [ch] is barred ch ligature; clear-text [et_ogni_modo_me] wraps onto L26 [glauete_a_rendere]."
+      },
+      {
+        "line_id": "32v_L26",
+        "split": "cat2557_bare_oos",
+        "tokens": "[glauete_a_rendere] 4c n o uu f 8^v [Sicch] z^m n q ff o 6 b 3^a 4c [tanto_sara] ff m^1 1 6~ 4c 8 [pros-]",
+        "mapped_tokens": 21,
+        "total_tokens": 21,
+        "raw_decode": "[glauete_a_rendere]arendere[Sicch]perquestipaa[tanto_sara]unacitadi[pros-]",
+        "paleographic_notes": "Clear-text [Sicch] has barred h (Sicche); period dot after \u03c6 before [tanto_sara]; ff after [tanto_sara] has slight loop on left stem with clear tall barred double stems; 6~ before \u03c6 8 has clear a-like hook above 6 and arching canopy; clear-text [pros-] has line-end hyphen wrapping onto L27 [cuttj]."
+      },
+      {
+        "line_id": "32v_L27",
+        "split": "cat2557_bare_oos",
+        "tokens": "[cuttj] ss o v~ K [oltre] q q f o HH b [ch] [ogni_modo] c^e ff o a^n 4c uu 8^v [ch] b uu g 6~ Qo 5^m 8^v b Qo 8^o 1 n",
+        "mapped_tokens": 28,
+        "total_tokens": 29,
+        "raw_decode": "[cuttj]tremila[oltre]qqdeelli[ch][ogni_modo]maueteanre[ch]in<g>tosareionocir",
+        "paleographic_notes": "Initial [cuttj] (cuttj/outtj) continues [pros-] from L26; ss clearly has NO crossbar; three descending stems after [oltre] read q q f (second and third stems may represent q ff with looped left stem of ff); both [ch] tokens are barred ch ligatures; 6~ before Q has raised a~ flourish above 6 Q."
+      }
+    ],
+    "cat2557_c33r": [
+      {
+        "line_id": "33r_L01",
+        "split": "cat2557_bare_oos",
+        "tokens": "yb h 4c q ff 4c 6~ 3^m v~ K 1 uu q ff o * uu n^a [Et_aogni_modo_amano_amano] c^w ff capB c^w K x ss 4c",
+        "mapped_tokens": 26,
+        "total_tokens": 26,
+        "raw_decode": "phaquatromilacinquecento[Et_aogni_modo_amano_amano]neunanelaltra",
+        "paleographic_notes": "Starts with clear barred y (yb). Token between c^w ff and c^w K is an uncatalogued B-shaped glyph (two right-facing loops on a vertical stem). Final double-stem ss has NO crossbar (contrast ff earlier in the same line)."
+      },
+      {
+        "line_id": "33r_L02",
+        "split": "cat2557_bare_oos",
+        "tokens": "c^e f HH o M uu b q n f 20~ r 8^v 8^v a^n q o b + z 6 6 [et_diquelle_uacche_sene_piglera_partito]",
+        "mapped_tokens": 22,
+        "total_tokens": 22,
+        "raw_decode": "madellegrniqrdesoferereteqeicacostst[et_diquelle_uacche_sene_piglera_partito]",
+        "paleographic_notes": "M has diagonal underline flourish. After 20~, open r-stem with long rising bar ending in a dot (r, no closed o loop). Both 6s after z have short top hooks (6, not 6~)."
+      },
+      {
+        "line_id": "33r_L03",
+        "split": "cat2557_bare_oos",
+        "tokens": "c^e q ff o HH Qo 8^o uu q 8^v a^n 5^m a Sloop + g- Qo c^w 8 uu 8^v f s 5^m 4c 4c x ss b 8 8^o uu q 8^v ob z^m n f n ff b q ff o",
+        "mapped_tokens": 44,
+        "total_tokens": 44,
+        "raw_decode": "maquellononqretesariacagoonedinredessaaaltridinonqretiperderuique",
+        "paleographic_notes": "Clean g- (g with long rising bar) after +. After 8^v f, plain S/5 shape with no superscript transcribed S before 5^m. Double-stem after \u03c6 \u03c6 x has NO crossbar (ss); later n ff b and q ff o both have clear crossbars (ff)."
+      },
+      {
+        "line_id": "33r_L04",
+        "split": "cat2557_bare_oos",
+        "tokens": "HH Qo 4c ff o a^n q 6~ Qo b uu g^a 8 4c Qo a Sloop Qo ff ff b ff Qo * f n^a uu 8^v 4c ff b 20~ 8 9 6~ Qo [accio]",
+        "mapped_tokens": 36,
+        "total_tokens": 36,
+        "raw_decode": "lloaueteqtoinquadiaoriaouuiuocedetonreauisodifato[accio]",
+        "paleographic_notes": "g^a after b uu has hooked loop/tail body with raised wavy ~/a superscript; tiny loop above following 8 is the descender of L03 g-. Glyph between ff Q and f n^a is a cramped star * (possibly \u00f7 or smudged x). Glyph between 8 and 6~ has bowl + curved left-hooking descender (9); following 6~ has tall angular top hook."
+      },
+      {
+        "line_id": "33r_L05",
+        "split": "cat2557_bare_oos",
+        "tokens": "[habbiate] u^a Qo m^1 b uu m^o n c^e ob Qo c^w 8 9 6 o capG z o- 8^o o n^a o b x [Buono] h 4c 4c z n uu n^a h 4c ff o",
+        "mapped_tokens": 35,
+        "total_tokens": 35,
+        "raw_decode": "[habbiate]buonaindarmationedifastelecomenoetoeil[Buono]haacorntohaue",
+        "paleographic_notes": "ob after c^e is compact/heavy-inked beneath L04 g^a tail. Glyph between 8 and 6 has closed lower g-like loop with no superscript (transcribed 9 per guide); mark above following o is descender of L04 \u00a7. Clear middle dot punctuation between n^a o and b x. Clear o- (closed o with rising wavy bar) after G z."
+      },
+      {
+        "line_id": "33r_L06",
+        "split": "cat2557_bare_oos",
+        "tokens": "8^v o ss o uu 8^w v~ K [Prosentij] 20~ 8^o b uu f HH 4c m^1 ff o [et_partimo_diquidj] o * uu 9 Qo 7^m q m^a Qo",
+        "mapped_tokens": 27,
+        "total_tokens": 27,
+        "raw_decode": "reetrentamila[Prosentij]sonoindellanaue[et_partimo_diquidj]ecenfaoniqnno",
+        "paleographic_notes": "First double-stem (8^v o ss o) has NO crossbar (ss); later m^1 ff o has clear crossbar (ff). Clear word [Prosentij] could be [Presentij]. f before H \u03c6 is a tall secretary f with crossbar and lower return loop. 9 after * uu has curved left-hooking descender, no superscript."
+      },
+      {
+        "line_id": "33r_L07",
+        "split": "cat2557_bare_oos",
+        "tokens": "K pp Qo o- 10~ 4c [et_rifare_atutte_ledette] 4c [?cancelled_q] 8^o ff 4c ob 9^n x6 Qo uu Qo o z^m tri 7^m [Aroci?]",
+        "mapped_tokens": 20,
+        "total_tokens": 20,
+        "raw_decode": "lapromessa[et_rifare_atutte_ledette]a[?cancelled_q]nouatipiglonoepegni[Aroci?]",
+        "paleographic_notes": "Clear underlined pp after K and closed-loop o- before 10~. Final word of first clear phrase is heavily inked/corrected (ledette / ledecte / ledeste). Glyph between \u03c6 and 8^o is a q/\u03c6 struck through with two dark horizontal/diagonal cancellation lines. Middle dot punctuation between \u03c6 and ob. \u0394 before 7^m is a downward-pointing triangle. Final clear word at right margin is smudged/clipped after Aroci- (Arocio / Arocij?)."
+      },
+      {
+        "line_id": "33r_L08",
+        "split": "cat2557_bare_oos",
+        "tokens": "[glone] 8 do 8 1 v~ K capF g^s n ff Qo 8^o [Iuillanj_de] [?loop_j_or_sect] 4c q ff 4c K c^w q b n s 4c r v~ K o x q ff 4c capG b n",
+        "mapped_tokens": 34,
+        "total_tokens": 34,
+        "raw_decode": "[glone]didodicimilalesiruono[Iuillanj_de][?loop_j_or_sect]aqualaneqirsafemilaelqualeir",
+        "paleographic_notes": "do after 8 has NO superscript. After [Iuillanj_de], there is a large looped descender glyph (possibly clear-text flourished j/l for dej/del, or cipher \u00a7). Open r with long rising bar + dot before v~ K. Tight b n at right margin."
+      },
+      {
+        "line_id": "33r_L09",
+        "split": "cat2557_bare_oos",
+        "tokens": "s 4c x6 b 4c q ff 4c g^a ff Qo a^n 6~ 4c n^a hb g^s q 3~ * z^m n f a Sloop q ff 4c g^a 9 6~ 4c s ob 8 o uu ob 4c",
+        "mapped_tokens": 39,
+        "total_tokens": 39,
+        "raw_decode": "sagliaquaquauotetatotusiqcuceperderiaquaquafatastidientia",
+        "paleographic_notes": "Both g^a tokens have clear raised a/~ superscripts. Clear hb (h with crossbar) after n^a. 9 after second g^a has curved left-hooking descender with no superscript; following 6~ has raised wavy ~ above."
+      },
+      {
+        "line_id": "33r_L10",
+        "split": "cat2557_bare_oos",
+        "tokens": "[di_martino] z^m n h 4c ff o 8^v ff 7 o HH 4c n^a ob 20~ HH o ff 4c n^a [Il_Cancelliere] ff o uu ob v~ K c^w",
+        "mapped_tokens": 26,
+        "total_tokens": 27,
+        "raw_decode": "[di_martino]perhauereu<7>ellatotisolleuato[Il_Cancelliere]uentimilane",
+        "paleographic_notes": "7 after 8^v ff is angular 7 / T-like with no superscript. Second n^a before [Il_Cancelliere] has a small a/~ superscript just below L09 \u00a7/q descenders. All four double-stems have crossbars (ff)."
+      },
+      {
+        "line_id": "33r_L11",
+        "split": "cat2557_bare_oos",
+        "tokens": "+ ff 4c f x6 ff 3 1 [Gloratorj_dello_delre_dispagnia_hanno_chome_Eurgonj_delui_Careio]",
+        "mapped_tokens": 7,
+        "total_tokens": 8,
+        "raw_decode": "cauadeglu<3>ci[Gloratorj_dello_delre_dispagnia_hanno_chome_Eurgonj_delui_Careio]",
+        "paleographic_notes": "Plain 3 (no superscript) followed by 1 before clear text. In clear text, dello has a squiggle/cancellation mark above before delre; Eurgonj (or Eucsonj/Eutgonj) and Careio (or Carcio/Carico) have slightly ambiguous cursive letters."
+      },
+      {
+        "line_id": "33r_L12",
+        "split": "cat2557_bare_oos",
+        "tokens": "capF 20~ HH o 1 8^w 8^o f HH 4c b uu ff o 6~ 6 20~ a Sloop ob s b 20~ HH o 1 8^w capF 3^m f HH 4c 3~ 10~ 4c 8^w ob x ff m^1 z",
+        "mapped_tokens": 41,
+        "total_tokens": 41,
+        "raw_decode": "lesollecitanodellainuetstsoriatisisollecitalerodellacussatatilunaco",
+        "paleographic_notes": "Two bold F glyphs. After ff o, first 6 has rising curl (6~) and second has short hook (6; possibly 6 6). Both ob ligatures have wide overarching hoods."
+      },
+      {
+        "line_id": "33r_L13",
+        "split": "cat2557_bare_oos",
+        "tokens": "5^m ob x 4c x ss 4c h 4c tri ff 6~ b ob 4c b uu g^s ff o r ob b 8^o HH b ss 4c 6~ ++ 8^o b h 4c ob 4c s z^m n",
+        "mapped_tokens": 39,
+        "total_tokens": 39,
+        "raw_decode": "satilaltrahagutitiainsiuefetiinollitratcnoihatiasper",
+        "paleographic_notes": "Both x ss \u03c6 and H b ss \u03c6 have NO crossbars (ss); \u0394 ff and g^s ff have clear crossbars (ff). Upward triangle \u0394 before ff. Open r with rising bar + dot after g^s ff o. Three compact ob ligatures after b, r, and h \u03c6. Glyph after ss \u03c6 6~ is a double-vertical with crossbar (++, possibly hb/tt), intersected by the descender of L12 \u03c6. S before z^m n has a small upper-right tick."
+      },
+      {
+        "line_id": "33r_L14",
+        "split": "cat2557_bare_oos",
+        "tokens": "r ob h Qo 3~ ff a Sloop 6 1 uu Qo uu Qo uu g^a q 1^a uu 4c [Questa_lra_Scripta_isino_addi_xxiiii]",
+        "mapped_tokens": 20,
+        "total_tokens": 20,
+        "raw_decode": "fetihocuuriastcinononquaqpona[Questa_lra_Scripta_isino_addi_xxiiii]",
+        "paleographic_notes": "Starts with open r with long horizontal bar. Between a \u00a7 and uu Q is a 6 (or d/o-like loop) + tall vertical stroke 1 (possibly ob). 1^a after q is a curved 1/j vertical with raised ~ above. Vertical/curved separator bar precedes clear postscript [Questa_lra_Scripta_isino_addi_xxiiii] (lra and isino carry abbreviation bars)."
+      },
+      {
+        "line_id": "33r_L15",
+        "split": "cat2557_bare_oos",
+        "tokens": "[questa_mattina_siamo_axxvj_et_quello] z 7 Qo g^a o 1^a b f cr b ff Qo 4c 8 o 1 h Qo + 3^m o n m^1 a",
+        "mapped_tokens": 23,
+        "total_tokens": 24,
+        "raw_decode": "[questa_mattina_siamo_axxvj_et_quello]co<7>oquaepoidecriuoadiecihocaroernari",
+        "paleographic_notes": "Plain 7 (no superscript) after z. g^a o has o slightly raised/mid-line after g^a (possibly c^o). Clear 1^a (vertical stroke with raised ~) before b f. Clear barred diamond D (<>) between f and b ff Q. Tightly ligated n m^1 (3 arches between o and a) at right margin."
+      },
+      {
+        "line_id": "33r_L16",
+        "split": "cat2557_bare_oos",
+        "tokens": "g^a b 4c 8^o 4c 9^n ob x6 4c 8^o [pquanto_Sitenda_pche_sidimostrera_Aghuto_et_acompagnato] 8^o a n g^a",
+        "mapped_tokens": 14,
+        "total_tokens": 14,
+        "raw_decode": "quaianoapitiglano[pquanto_Sitenda_pche_sidimostrera_Aghuto_et_acompagnato]norirqua",
+        "paleographic_notes": "Both g^a tokens (start and end of line) have raised wavy ~/a superscripts. Heavy ink on initial b and on 8^o after acompagnato. Clear pquanto and pche use barred p (per); Sitenda has nasal/abbreviation bar (s'intenda)."
+      },
+      {
+        "line_id": "33r_L17",
+        "split": "cat2557_bare_oos",
+        "tokens": "4c 8^o + ff 5^m f 8 20~ n 8 7^m [Eglie_stato_ame_uno] y h o ff b o c^w 4c ff Qo b ob n^a y h o a Sloop",
+        "mapped_tokens": 27,
+        "total_tokens": 29,
+        "raw_decode": "anocausadedisordini[Eglie_stato_ame_uno]<y>heuieneauoitito<y>heria",
+        "paleographic_notes": "5^m has a small horizontal tick underneath. Both y tokens before h o have a v-cup + long diagonal descender (same base shape as L01 yb, but no clear crossbar on the 1st occurrence and only a faint tick on the 2nd; transcribed verbatim as y)."
+      },
+      {
+        "line_id": "33r_L18",
+        "split": "cat2557_bare_oos",
+        "tokens": "ff [chome_anoj_et_alloro] ff b b x o 8 n^a v~ tri 8^o capF ob 3~ n q a Sloop ff ff b r m^1 z 5^m b a uu 1^a n 8^w uu",
+        "mapped_tokens": 32,
+        "total_tokens": 32,
+        "raw_decode": "u[chome_anoj_et_alloro]uiileditomignoleticurqriauuifenacosairinportan",
+        "paleographic_notes": "All four double-stems (initial ff, after alloro, and double ff ff after a \u00a7) have crossbars. \u0394 before 8^o is a downward-pointing triangle. Open r with rising bar + dot after b. Raised ~ over 1^a near right edge extends slightly toward following n."
+      },
+      {
+        "line_id": "33r_L19",
+        "split": "cat2557_bare_oos",
+        "tokens": "a^n K q ff 4c capG [laquale_conducendo_glio_promesso] q ff 4c uu n^a z^m n ff m^1 f ob 6~ 4c 5^m a Sloop b uu",
+        "mapped_tokens": 24,
+        "total_tokens": 24,
+        "raw_decode": "telaquale[laquale_conducendo_glio_promesso]quantoperunadetitasariain",
+        "paleographic_notes": "Clear tall G before clear phrase. f between m^1 and ob has curved top hook + tiny lower return loop (identical to L03 8^v f). Raised wavy ~ sits above 6~ before \u03c6."
+      },
+      {
+        "line_id": "33r_L20",
+        "split": "cat2557_bare_oos",
+        "tokens": "q ff o 6~ 4c hb [mi_parerebbe_buona_spesa] ob 9 6~ Qo o z^m n b uu ss Qo do 6~ Qo 8 g^s a Sloop 6~ Qo",
+        "mapped_tokens": 26,
+        "total_tokens": 26,
+        "raw_decode": "quetatu[mi_parerebbe_buona_spesa]tifatoeperintrodotodisiriato",
+        "paleographic_notes": "First 6~ after q ff o has a slightly closed upper loop (almost 8-like) with wide wavy ~ above. Clear hb before clear phrase. 9 after ob has curved left-hooking descender, no superscript. Double-stem after b uu has NO crossbar (ss). Clean do (NO superscript) before 6~ Q."
+      },
+      {
+        "line_id": "33r_L21",
+        "split": "cat2557_bare_oos",
+        "tokens": "uu 1^a uu ss b o s K",
+        "mapped_tokens": 8,
+        "total_tokens": 8,
+        "raw_decode": "npontriesla",
+        "paleographic_notes": "Short closing cipher line. 1^a is a single curved vertical stroke with raised wavy ~ (same as L14, L15, L18). Double-stem ss has NO crossbar. S has a small upper-right tick (same as L13)."
+      }
+    ]
+  }
+}

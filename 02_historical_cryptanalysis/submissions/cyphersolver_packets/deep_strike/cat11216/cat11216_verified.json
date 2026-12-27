@@ -1,0 +1,268 @@
+{
+  "catalogue_id": 11216,
+  "verdict": "DECODED_FROZEN_KEY_VERIFIED",
+  "classification": "Decoded (read with unchanged frozen upstream key targets/solnze1921c3/key.json; zero degrees of freedom; 12 single-group transmission slips + 1 dittography + 2 telegraphic abbreviations logged separately from bare-ink decode)",
+  "first_break": false,
+  "method": "read with known key",
+  "attribution": "Google Gemini (via Google Antigravity)",
+  "document": {
+    "title": "Moscow to Brodowski in Berlin, wire 323, registry 4191/spe (10 July 1921)",
+    "correspondents": "Jan Berzin (Moscow, Razvedupr) -> Stefan Brodowski (Berlin)",
+    "internal_date": "1921-07-08",
+    "transmission_date": "1921-07-10",
+    "reception_date": "1921-07-11",
+    "internal_serial": "515",
+    "archive_shelfmark": "CAW-WBH I.301.8.660 part 1, PDF p. 107 upper (pencil f. 106, purple stamp L.283)",
+    "source_url": "https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=107",
+    "source_pdf_sha256": "87ed29dbf29a091e645394badfb0035d36b8a59b0e70c9891cb725a9b66faa20",
+    "source_pdf_bytes": 138434621,
+    "clear_header_bare_ink": [
+      "Poz do Msp dnia 11/7 godzima 1010",
+      "radio moskau nr 149 w 137 moskau 10/7 = Berlin Polpred Brodowski= nr 328 ="
+    ],
+    "clear_footer_bare_ink": "nr 4191/spe",
+    "paleographic_notes": [
+      "Header reception line reads \"dnia 11/7 godzima 1010\" (overstruck 1/2 in 11/7, typist typo \"godzima\" for \"godzina\", and \"1010\" rather than \"10:19\").",
+      "Header wire number prints \"nr 328 =\" in bare ink (closed loops on final digit; catalogue #11216 titles this \"wire 323\").",
+      "Header \"Polpred\" has a handwritten ink capital P written over the initial letter.",
+      "R3C04 (7691) has an overstruck initial 7; R3C15 (2309) has a heavily overstruck 0; R4C07 (1021) has an overstruck final 1 over 2 (darker stroke = 1, giving suffix 21 = о in получаемые).",
+      "R8C11-C12 (9394 9683) shows a single typed erroneous digit (6/8) struck through with a slash \"/\" immediately after 9394 before 9683.",
+      "Word count check (\"w 137\"): 129 four-digit body groups + 2 trailer groups (3399, 33) + 6 clear routing/address tokens = 137."
+    ]
+  },
+  "cipher_system": {
+    "family": "SOLNZE C3",
+    "upstream_key_path": "targets/solnze1921c3/key.json",
+    "keyword": "зорингалец",
+    "alphabet": "абвгдежзиклмнопрстуфхцчшщьыюя",
+    "rows": [
+      "бцчшщьыюяа",
+      "сзиклмнопр",
+      "чопрстуфхц",
+      "щрстуфхцчш",
+      "тиклмнопрс",
+      "цнопрстуфх",
+      "нгдежзиклм",
+      "кабвгдежзи",
+      "флмнопрсту",
+      "пежзиклмно"
+    ],
+    "lookup_rule": "Each 4-digit body group g[0:4] decodes via suffix g[2:4] in the 10x10 frozen SOLNZE C3 table; prefix g[0:2] is unrecovered/null as in upstream targets/solnze1921c3.",
+    "trailer": [
+      "3399",
+      "33"
+    ],
+    "cover_head_5char": "зосри",
+    "cover_tail_5char": "ьфшсч",
+    "berzin_serial_chain": [
+      {
+        "target": "targets/solnze1921c3/texts/6920",
+        "date": "1921-02-11",
+        "recipient": "Brodowski (Berlin)",
+        "berzin_serial": 118
+      },
+      {
+        "target": "targets/solnze1921c3/texts/W3",
+        "date": "1921-05-08",
+        "recipient": "Lutovinov (Berlin)",
+        "berzin_serial": 379
+      },
+      {
+        "target": "cat11216",
+        "date": "1921-07-08",
+        "recipient": "Brodowski (Berlin)",
+        "berzin_serial": 515
+      }
+    ]
+  },
+  "counts": {
+    "total_numeric_groups": 131,
+    "body_groups": 129,
+    "trailer_groups": 2,
+    "active_suffix_cells": 63,
+    "attested_ge2x": 36,
+    "singletons_1x": 27,
+    "zero_occurrence_entries_in_key_tsv": 0,
+    "transmission_char_slips": 12,
+    "hamming_dist_1_slips": 11,
+    "hamming_dist_2_slips": 1
+  },
+  "verbatim_raw_lines": [
+    "3578 8952 7632 2886 8012 7822 6031 1976 7842 9013 1309 2188 2279 1340 3862 1973",
+    "3506 6049 8206 2081 4013 3789 2862 7947 7513 1857 7948 0405 6376 8631 1371 3244",
+    "3712 8679 1202 7691 1586 2163 1018 9419 1376 8873 0591 8668 7805 8874 2309 3178",
+    "6791 1825 9165 6837 0525 8008 1021 2181 2554 8420 1971 6063 1215 1406 1391 6716",
+    "5109 1097 6879 0562 1654 2528 4674 1966 0115 1990 8690 8689 5220 1876 1416 2561",
+    "6352 7921 6509 4878 2562 2217 2087 8970 9021 0954 7991 0563 4588 3238 0513 7073",
+    "1384 4149 8891 6782 4894 5207 1896 3408 4583 1923 5418 9708 0740 5616 1984 1975",
+    "3212 8160 3290 1208 3308 7805 2372 2563 4554 8378 9394 9683 8705 3480 1903 4587",
+    "4938 3399 33"
+  ],
+  "raw_unedited_decode": "зосрипреккатитдвысылкудпкурьерамиичерепревельгазетзцтяолрчаемыенамидрхгимппученгооаздоскореетчквосемиюлянрпятнодинпяяьберзиньфшсч",
+  "raw_body_without_5char_covers": "преккатитдвысылкудпкурьерамиичерепревельгазетзцтяолрчаемыенамидрхгимппученгооаздоскореетчквосемиюлянрпятнодинпяяьберзин",
+  "normalized_russian_reading": "[…] Прекратите высылку д[и]пкурьерами и через Ревель газет, [зпт] получаемые нами другим путем гораздо скорее. [тчк] Восем[ь] июля № пять один пять Берзин […]",
+  "english_translation": "[...] Cease sending newspapers by diplomatic couriers and via Reval, [comma] [as they are] received by us by another route much faster. [period] 8 July, No. 515, Berzin [...]",
+  "transmission_slips": [
+    {
+      "group_index_1based": 10,
+      "coord": "R1C10",
+      "raw_group": "9013",
+      "suffix": "13",
+      "raw_char": "к",
+      "expected_char": "р",
+      "min_suffix_hamming": 1,
+      "nearest_valid_suffixes": [
+        "19",
+        "23"
+      ]
+    },
+    {
+      "group_index_1based": 15,
+      "coord": "R1C15",
+      "raw_group": "3862",
+      "suffix": "62",
+      "raw_char": "д",
+      "expected_char": "е",
+      "min_suffix_hamming": 1,
+      "nearest_valid_suffixes": [
+        "63"
+      ]
+    },
+    {
+      "group_index_1based": 39,
+      "coord": "R3C07",
+      "raw_group": "1018",
+      "suffix": "18",
+      "raw_char": "п",
+      "expected_char": "з",
+      "min_suffix_hamming": 1,
+      "nearest_valid_suffixes": [
+        "11",
+        "78"
+      ]
+    },
+    {
+      "group_index_1based": 52,
+      "coord": "R4C04",
+      "raw_group": "6837",
+      "suffix": "37",
+      "raw_char": "ц",
+      "expected_char": "п",
+      "min_suffix_hamming": 1,
+      "nearest_valid_suffixes": [
+        "47"
+      ]
+    },
+    {
+      "group_index_1based": 54,
+      "coord": "R4C06",
+      "raw_group": "8008",
+      "suffix": "08",
+      "raw_char": "я",
+      "expected_char": "п",
+      "min_suffix_hamming": 1,
+      "nearest_valid_suffixes": [
+        "18"
+      ]
+    },
+    {
+      "group_index_1based": 57,
+      "coord": "R4C09",
+      "raw_group": "2554",
+      "suffix": "54",
+      "raw_char": "р",
+      "expected_char": "у",
+      "min_suffix_hamming": 1,
+      "nearest_valid_suffixes": [
+        "34",
+        "57"
+      ]
+    },
+    {
+      "group_index_1based": 70,
+      "coord": "R5C06",
+      "raw_group": "2528",
+      "suffix": "28",
+      "raw_char": "х",
+      "expected_char": "у",
+      "min_suffix_hamming": 1,
+      "nearest_valid_suffixes": [
+        "26"
+      ]
+    },
+    {
+      "group_index_1based": 77,
+      "coord": "R5C13",
+      "raw_group": "5220",
+      "suffix": "20",
+      "raw_char": "ч",
+      "expected_char": "т",
+      "min_suffix_hamming": 1,
+      "nearest_valid_suffixes": [
+        "25",
+        "40"
+      ]
+    },
+    {
+      "group_index_1based": 79,
+      "coord": "R5C15",
+      "raw_group": "1416",
+      "suffix": "16",
+      "raw_char": "н",
+      "expected_char": "м",
+      "min_suffix_hamming": 1,
+      "nearest_valid_suffixes": [
+        "15"
+      ]
+    },
+    {
+      "group_index_1based": 82,
+      "coord": "R6C02",
+      "raw_group": "7921",
+      "suffix": "21",
+      "raw_char": "о",
+      "expected_char": "р",
+      "min_suffix_hamming": 1,
+      "nearest_valid_suffixes": [
+        "23",
+        "31"
+      ]
+    },
+    {
+      "group_index_1based": 110,
+      "coord": "R7C14",
+      "raw_group": "5616",
+      "suffix": "16",
+      "raw_char": "н",
+      "expected_char": "ь",
+      "min_suffix_hamming": 2,
+      "nearest_valid_suffixes": [
+        "05"
+      ]
+    },
+    {
+      "group_index_1based": 117,
+      "coord": "R8C05",
+      "raw_group": "3308",
+      "suffix": "08",
+      "raw_char": "я",
+      "expected_char": "т",
+      "min_suffix_hamming": 1,
+      "nearest_valid_suffixes": [
+        "88"
+      ]
+    }
+  ],
+  "null_control": {
+    "description": "5,000 random 10-row SOLNZE tables (10 cyclic 10-char shifts of the 29-letter Russian alphabet, zero free parameters) scored by character trigram log-likelihood on strictly disjoint Russian corpus (solnze1921c1/c2/c4 + swet1921, 53,912 chars)",
+    "seed": 42,
+    "trials": 5000,
+    "disjoint_corpus_chars": 53912,
+    "real_ll_per_char": -3.2645,
+    "null_mean": -4.46,
+    "null_sd": 0.1185,
+    "z_score": 10.09,
+    "exceedances": 0,
+    "empirical_p": 0.0002
+  }
+}

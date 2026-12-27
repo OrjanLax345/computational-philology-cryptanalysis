@@ -1,0 +1,1033 @@
+{
+  "catalogue_id": 1423,
+  "catalogue_part": "b (Machain 8 Aug 1878; part a Decoud 1883 / Perousha 1884 previously solved via Harris G. Warren 1980 key sheet)",
+  "title": "Raymundo Machain to Juan Silvano Godoi, Montevideo, 8 August 1878",
+  "repository": "UC Riverside, Special Collections and University Archives, Juan Silvano Godoi papers (MS 003)",
+  "source_pdf": "curivsc_003_005_046.pdf",
+  "source_ark": "https://calisphere.org/item/ark:/86086/n2794480/",
+  "attribution": "Google Gemini (via Google Antigravity)",
+  "key_acquisition": "ciphertext-only with respect to key material (clear Spanish surrounding prose on the same pages provides historical context)",
+  "cipher_system": {
+    "family": "Per-word period-5 Vigenère (polyalphabetic shift reset at every word boundary)",
+    "modulus": 29,
+    "alphabet": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h",
+      "i",
+      "j",
+      "k",
+      "l",
+      "ll",
+      "m",
+      "n",
+      "ñ",
+      "o",
+      "p",
+      "q",
+      "r",
+      "rr",
+      "s",
+      "t",
+      "u",
+      "v",
+      "x",
+      "w",
+      "y",
+      "z"
+    ],
+    "alphabet_notes": "29-letter 19th-century Spanish alphabet with 'll', 'rr', 'ñ', 'k', 'w', without 'ch' (proven by 'derecho' encrypting c+h separately as y+n), and with 'x' preceding 'w' (... u, v, x, w, y, z; proven in ciphertext by q+7=x, r+7=w, n+11=x, e+21=x, a+25=x and in plaintext by 'brown' w+21=q).",
+    "shifts_mod_29": [
+      7,
+      11,
+      16,
+      21,
+      25
+    ],
+    "key_letters_zero_indexed": [
+      "h",
+      "l",
+      "o",
+      "s",
+      "x"
+    ],
+    "encryption_formula": "C[i] = ALPH[(IDX[P[i]] + SHIFTS[i % 5]) % 29], where i resets to 0 at every word boundary.",
+    "decryption_formula": "P[i] = ALPH[(IDX[C[i]] - SHIFTS[i % 5]) % 29], where i resets to 0 at every word boundary."
+  },
+  "statistics": {
+    "enciphered_runs": 14,
+    "enciphered_words": 69,
+    "exact_zero_slip_words": 67,
+    "exact_zero_slip_word_rate": 0.971014,
+    "enciphered_tokens": 323,
+    "exact_bare_ink_tokens": 321,
+    "exact_bare_ink_token_rate": 0.993808,
+    "verified_clerk_slips": 2,
+    "bare_ink_ic": 0.04709,
+    "distinct_ct_symbols": 28,
+    "absent_ct_symbols": [
+      "u"
+    ],
+    "distinct_pt_symbols": 24,
+    "absent_pt_symbols": [
+      "k",
+      "rr",
+      "x",
+      "z",
+      "ñ"
+    ],
+    "active_key_cells": 70,
+    "attested_ge2_cells": 56,
+    "singleton_1x_cells": 14,
+    "ct_frequency_table": {
+      "l": 29,
+      "x": 28,
+      "ñ": 28,
+      "i": 18,
+      "s": 18,
+      "y": 17,
+      "q": 16,
+      "b": 12,
+      "v": 12,
+      "o": 11,
+      "ll": 11,
+      "g": 11,
+      "a": 11,
+      "f": 11,
+      "rr": 11,
+      "n": 10,
+      "r": 10,
+      "k": 10,
+      "t": 10,
+      "d": 7,
+      "z": 7,
+      "j": 6,
+      "w": 5,
+      "e": 4,
+      "h": 4,
+      "c": 3,
+      "p": 2,
+      "m": 1
+    },
+    "pt_frequency_table": {
+      "a": 54,
+      "e": 36,
+      "r": 32,
+      "o": 28,
+      "n": 17,
+      "i": 16,
+      "s": 16,
+      "l": 15,
+      "u": 14,
+      "d": 14,
+      "c": 13,
+      "t": 11,
+      "q": 8,
+      "m": 8,
+      "b": 7,
+      "p": 7,
+      "g": 7,
+      "v": 6,
+      "h": 4,
+      "f": 3,
+      "w": 3,
+      "y": 2,
+      "ll": 1,
+      "j": 1
+    }
+  },
+  "crossed_out_false_start_proof": {
+    "location": "p.2l, l.24 (R10, immediately after 'w ñ q d x rr l g')",
+    "bare_ink_sequence": "w ñ q d x rr l g [del: d x .]",
+    "decoded_continuation": "reclamarla",
+    "note": "Positions 8-9 (col 3 shift +21, col 4 shift +25) decode 'd x' to 'l a', proving Machain began writing 'reclamarla', crossed out 'd x .', and continued 'si quieren quitarla'."
+  },
+  "cleartext_separators_note": "In R04 (p.1, l.6), '- y -' between 'c l e o ñ' ('vapor') and 'v l t s ñ' ('pagar') is cleartext Spanish 'y' ('and') flanked by hyphens, not a cipher token.",
+  "verified_clerk_slips": [
+    {
+      "run_id": "R04a",
+      "location": "p.1, l.6",
+      "word_index": 1,
+      "char_index": 3,
+      "col_mod_5": 3,
+      "shift": 21,
+      "expected_pt": "o",
+      "expected_ct": "i",
+      "bare_ink_ct": "o",
+      "raw_decoded_pt": "v",
+      "raw_decoded_word": "vapvr",
+      "editorial_word": "vapor",
+      "note": "Bare-ink clerk slip at word pos 3 (col 3, shift +21): ink shows 'o' (decodes 'v', yielding raw 'vapvr') instead of expected 'i' ('o' + 21 mod 29 = 'i'); Machain left plaintext 'o' unshifted or misread the table row."
+    },
+    {
+      "run_id": "R04b",
+      "location": "p.1, l.6-7",
+      "word_index": 2,
+      "char_index": 10,
+      "col_mod_5": 0,
+      "shift": 7,
+      "expected_pt": "n",
+      "expected_ct": "s",
+      "bare_ink_ct": "t",
+      "raw_decoded_pt": "ñ",
+      "raw_decoded_word": "tripulacioñ",
+      "editorial_word": "tripulacion",
+      "note": "Bare-ink clerk slip at word pos 10 (col 0, shift +7): ink shows 't' (decodes 'ñ', yielding raw 'tripulacioñ') instead of expected 's' ('n' + 7 mod 29 = 's'); off by +1 on the 11th letter."
+    }
+  ],
+  "null_control_es50k": {
+    "trials": 10000,
+    "seed": 20260808,
+    "lexicon": "es_50k.txt (unbiased modern Spanish frequency list, accents stripped, ñ preserved)",
+    "all_words_total": 69,
+    "all_words_observed_hits": 66,
+    "all_words_null_mean": 6.516,
+    "all_words_null_sd": 2.641,
+    "all_words_null_max": 24,
+    "all_words_z_score": 22.52,
+    "unique_words_total": 51,
+    "unique_words_observed_hits": 48,
+    "unique_words_null_mean": 4.016,
+    "unique_words_null_sd": 1.776,
+    "unique_words_null_max": 15,
+    "unique_words_z_score": 24.77,
+    "p_value_upper_bound": "< 0.0001"
+  },
+  "archival_sibling_sweep": {
+    "collection": "Calisphere Collection 8590 (UC Riverside MS 003, Juan Silvano Godoi papers)",
+    "machain_arks_discovered": [
+      "https://calisphere.org/item/ark:/86086/n2794480/ (Cat #1423 target, 8 Aug 1878, curivsc_003_005_046.pdf)",
+      "https://calisphere.org/item/ark:/86086/n20v8c96/ (1878 Machain sibling — HTTP 202 WAF on urllib, logged for optional browser check)",
+      "https://calisphere.org/item/ark:/86086/n20r9nzc/ (Machain sibling — HTTP 202 WAF on urllib)",
+      "https://calisphere.org/item/ark:/86086/n27h1j5j/ (Machain sibling — HTTP 202 WAF on urllib)",
+      "https://calisphere.org/item/ark:/86086/n2d799xb/ (Machain sibling — HTTP 202 WAF on urllib)",
+      "https://calisphere.org/item/ark:/86086/n2sj1kdd/ (Machain sibling — HTTP 202 WAF on urllib)",
+      "https://calisphere.org/item/ark:/86086/n2xg9qp7/ (Machain sibling — HTTP 202 WAF on urllib)"
+    ],
+    "nicanor_godoi_checked": "https://calisphere.org/item/ark:/86086/n2kh0mwh/ (Nicanor Godoi to Juan Silvano Godoi, 20 Dec 1885, curivsc_003_004_100.pdf — unrelated later date)"
+  },
+  "runs": [
+    {
+      "run_id": "R01",
+      "location": "p.1, l.1",
+      "clear_before": "Ayer llegó -",
+      "clear_after": "- fui á verlo",
+      "raw_punctuation_note": "Flanked by explicit hyphens.",
+      "raw_ct_words": [
+        "i b o o ll"
+      ],
+      "raw_pt_unedited": "bravo",
+      "editorial_pt": "bravo",
+      "modern_spanish_gloss": "Bravo",
+      "words": [
+        {
+          "raw_ct": "i b o o ll",
+          "raw_pt_unedited": "bravo",
+          "editorial_pt": "bravo",
+          "gloss": "Bravo",
+          "exact_bare_ink": true,
+          "slip_note": null
+        }
+      ]
+    },
+    {
+      "run_id": "R02",
+      "location": "p.1, l.2-3",
+      "clear_before": "me pidió una nota detallada de la -",
+      "clear_after": "- yo le dije todo lo que había y salí bien gracias",
+      "raw_punctuation_note": "Line wraps between r and w; flanked by hyphens.",
+      "raw_ct_words": [
+        "ll l q n r w l"
+      ],
+      "raw_pt_unedited": "factura",
+      "editorial_pt": "factura",
+      "modern_spanish_gloss": "factura",
+      "words": [
+        {
+          "raw_ct": "ll l q n r w l",
+          "raw_pt_unedited": "factura",
+          "editorial_pt": "factura",
+          "gloss": "factura",
+          "exact_bare_ink": true,
+          "slip_note": null
+        }
+      ]
+    },
+    {
+      "run_id": "R03",
+      "location": "p.1, l.4-5",
+      "clear_before": "á que me mostró una -",
+      "clear_after": ".",
+      "raw_punctuation_note": "Words hyphen-separated; 'k ñ - a y r i' ('de todo') underlined in ink.",
+      "raw_ct_words": [
+        "q r i n x",
+        "c ñ g v x k ñ g s",
+        "k ñ",
+        "a y r i"
+      ],
+      "raw_pt_unedited": "lista verdadera de todo",
+      "editorial_pt": "lista verdadera de todo",
+      "modern_spanish_gloss": "lista verdadera de todo",
+      "words": [
+        {
+          "raw_ct": "q r i n x",
+          "raw_pt_unedited": "lista",
+          "editorial_pt": "lista",
+          "gloss": "lista",
+          "exact_bare_ink": true,
+          "slip_note": null
+        },
+        {
+          "raw_ct": "c ñ g v x k ñ g s",
+          "raw_pt_unedited": "verdadera",
+          "editorial_pt": "verdadera",
+          "gloss": "verdadera",
+          "exact_bare_ink": true,
+          "slip_note": null
+        },
+        {
+          "raw_ct": "k ñ",
+          "raw_pt_unedited": "de",
+          "editorial_pt": "de",
+          "gloss": "de",
+          "exact_bare_ink": true,
+          "slip_note": null
+        },
+        {
+          "raw_ct": "a y r i",
+          "raw_pt_unedited": "todo",
+          "editorial_pt": "todo",
+          "gloss": "todo",
+          "exact_bare_ink": true,
+          "slip_note": null
+        }
+      ]
+    },
+    {
+      "run_id": "R04a",
+      "location": "p.1, l.6",
+      "clear_before": "Me ofreció fondos para despachar",
+      "clear_after": "- y -",
+      "raw_punctuation_note": "Cleartext Spanish 'y' ('and') between hyphens separates R04a and R04b.",
+      "raw_ct_words": [
+        "l t",
+        "c l e o ñ"
+      ],
+      "raw_pt_unedited": "el vapvr",
+      "editorial_pt": "el vapor",
+      "modern_spanish_gloss": "el vapor",
+      "words": [
+        {
+          "raw_ct": "l t",
+          "raw_pt_unedited": "el",
+          "editorial_pt": "el",
+          "gloss": "el",
+          "exact_bare_ink": true,
+          "slip_note": null
+        },
+        {
+          "raw_ct": "c l e o ñ",
+          "raw_pt_unedited": "vapvr",
+          "editorial_pt": "vapor",
+          "gloss": "vapor",
+          "exact_bare_ink": false,
+          "slip_note": "Bare-ink clerk slip at word pos 3 (col 3, shift +21): ink shows 'o' (decodes 'v', yielding raw 'vapvr') instead of expected 'i' ('o' + 21 mod 29 = 'i'); Machain left plaintext 'o' unshifted or misread the table row."
+        }
+      ]
+    },
+    {
+      "run_id": "R04b",
+      "location": "p.1, l.6-7",
+      "clear_before": "- y -",
+      "clear_after": "-",
+      "raw_punctuation_note": "Words hyphen-separated; 'tripulacion' wraps across l.6-7.",
+      "raw_ct_words": [
+        "v l t s ñ",
+        "q l",
+        "a b v j r q l q a ll t"
+      ],
+      "raw_pt_unedited": "pagar la tripulacioñ",
+      "editorial_pt": "pagar la tripulacion",
+      "modern_spanish_gloss": "pagar la tripulación",
+      "words": [
+        {
+          "raw_ct": "v l t s ñ",
+          "raw_pt_unedited": "pagar",
+          "editorial_pt": "pagar",
+          "gloss": "pagar",
+          "exact_bare_ink": true,
+          "slip_note": null
+        },
+        {
+          "raw_ct": "q l",
+          "raw_pt_unedited": "la",
+          "editorial_pt": "la",
+          "gloss": "la",
+          "exact_bare_ink": true,
+          "slip_note": null
+        },
+        {
+          "raw_ct": "a b v j r q l q a ll t",
+          "raw_pt_unedited": "tripulacioñ",
+          "editorial_pt": "tripulacion",
+          "gloss": "tripulación",
+          "exact_bare_ink": false,
+          "slip_note": "Bare-ink clerk slip at word pos 10 (col 0, shift +7): ink shows 't' (decodes 'ñ', yielding raw 'tripulacioñ') instead of expected 's' ('n' + 7 mod 29 = 's'); off by +1 on the 11th letter."
+        }
+      ]
+    },
+    {
+      "run_id": "R05",
+      "location": "p.1, l.9",
+      "clear_before": "Como era natural creí que tenía conocimiento de todo y vi á -",
+      "clear_after": "para que se entendiera con él.",
+      "raw_punctuation_note": "Preceded by hyphen.",
+      "raw_ct_words": [
+        "i b d q k"
+      ],
+      "raw_pt_unedited": "brown",
+      "editorial_pt": "brown",
+      "modern_spanish_gloss": "Brown",
+      "words": [
+        {
+          "raw_ct": "i b d q k",
+          "raw_pt_unedited": "brown",
+          "editorial_pt": "brown",
+          "gloss": "Brown",
+          "exact_bare_ink": true,
+          "slip_note": null
+        }
+      ]
+    },
+    {
+      "run_id": "R06",
+      "location": "p.1, l.12-13",
+      "clear_before": "Efectivamente hablaron y convinieron resolver todo hoy. Hoy fuimos á verlo y nos dijo que",
+      "clear_after": "sin antes",
+      "raw_punctuation_note": "Hyphens after 'q l', 'j l i s', 'll y z x'; small ink dot after 'l e h' ('queria'); 'll' in 'Folle' encrypted as single plaintext letter 'll' (index 12); 'hacerce' reflects 19th-c. Río de la Plata seseo.",
+      "raw_ct_words": [
+        "q l",
+        "j l i s",
+        "ll y z x",
+        "s y",
+        "x f rr l e h",
+        "n l q x ñ j ñ",
+        "j l g y ll"
+      ],
+      "raw_pt_unedited": "la casa folle no queria hacerce cargo",
+      "editorial_pt": "la casa folle no queria hacerce cargo",
+      "modern_spanish_gloss": "la casa Folle no quería hacerse cargo",
+      "words": [
+        {
+          "raw_ct": "q l",
+          "raw_pt_unedited": "la",
+          "editorial_pt": "la",
+          "gloss": "la",
+          "exact_bare_ink": true,
+          "slip_note": null
+        },
+        {
+          "raw_ct": "j l i s",
+          "raw_pt_unedited": "casa",
+          "editorial_pt": "casa",
+          "gloss": "casa",
+          "exact_bare_ink": true,
+          "slip_note": null
+        },
+        {
+          "raw_ct": "ll y z x",
+          "raw_pt_unedited": "folle",
+          "editorial_pt": "folle",
+          "gloss": "Folle",
+          "exact_bare_ink": true,
+          "slip_note": null
+        },
+        {
+          "raw_ct": "s y",
+          "raw_pt_unedited": "no",
+          "editorial_pt": "no",
+          "gloss": "no",
+          "exact_bare_ink": true,
+          "slip_note": null
+        },
+        {
+          "raw_ct": "x f rr l e h",
+          "raw_pt_unedited": "queria",
+          "editorial_pt": "queria",
+          "gloss": "quería",
+          "exact_bare_ink": true,
+          "slip_note": null
+        },
+        {
+          "raw_ct": "n l q x ñ j ñ",
+          "raw_pt_unedited": "hacerce",
+          "editorial_pt": "hacerce",
+          "gloss": "hacerse",
+          "exact_bare_ink": true,
+          "slip_note": null
+        },
+        {
+          "raw_ct": "j l g y ll",
+          "raw_pt_unedited": "cargo",
+          "editorial_pt": "cargo",
+          "gloss": "cargo",
+          "exact_bare_ink": true,
+          "slip_note": null
+        }
+      ]
+    },
+    {
+      "run_id": "R07a",
+      "location": "p.1, l.14",
+      "clear_before": "sin antes recibir",
+      "clear_after": ".",
+      "raw_punctuation_note": "Followed by a period in ink before R07b.",
+      "raw_ct_words": [
+        "ñ x i n ñ b m q a ll s ñ i"
+      ],
+      "raw_pt_unedited": "instrucciones",
+      "editorial_pt": "instrucciones",
+      "modern_spanish_gloss": "instrucciones",
+      "words": [
+        {
+          "raw_ct": "ñ x i n ñ b m q a ll s ñ i",
+          "raw_pt_unedited": "instrucciones",
+          "editorial_pt": "instrucciones",
+          "gloss": "instrucciones",
+          "exact_bare_ink": true,
+          "slip_note": null
+        }
+      ]
+    },
+    {
+      "run_id": "R07b",
+      "location": "p.1, l.14-15",
+      "clear_before": ".",
+      "clear_after": "- y que él se iva hoy para arreglar todo en esa.",
+      "raw_punctuation_note": "Wraps across l.14-15 ('ll y' / 'g f x q ñ i'); followed by hyphen.",
+      "raw_ct_words": [
+        "ll y g f x q ñ i"
+      ],
+      "raw_pt_unedited": "formales",
+      "editorial_pt": "formales",
+      "modern_spanish_gloss": "formales",
+      "words": [
+        {
+          "raw_ct": "ll y g f x q ñ i",
+          "raw_pt_unedited": "formales",
+          "editorial_pt": "formales",
+          "gloss": "formales",
+          "exact_bare_ink": true,
+          "slip_note": null
+        }
+      ]
+    },
+    {
+      "run_id": "R08",
+      "location": "p.2l, l.12-14",
+      "clear_before": "[new paragraph]",
+      "clear_after": "por eso no quiso que se hiciera cargo de todo.",
+      "raw_punctuation_note": "Hyphens after 'i b d q k' and 'a r rr g a'; remaining words spaced.",
+      "raw_ct_words": [
+        "i b d q k",
+        "a r rr g a",
+        "rr r rr v ll",
+        "x f rr",
+        "i b o o ll",
+        "s y i",
+        "n l t s",
+        "b x o",
+        "rr l y s",
+        "o f t s z h"
+      ],
+      "raw_pt_unedited": "brown tiene miedo que bravo nos haga una mala jugada",
+      "editorial_pt": "brown tiene miedo que bravo nos haga una mala jugada",
+      "modern_spanish_gloss": "Brown tiene miedo que Bravo nos haga una mala jugada",
+      "words": [
+        {
+          "raw_ct": "i b d q k",
+          "raw_pt_unedited": "brown",
+          "editorial_pt": "brown",
+          "gloss": "Brown",
+          "exact_bare_ink": true,
+          "slip_note": null
+        },
+        {
+          "raw_ct": "a r rr g a",
+          "raw_pt_unedited": "tiene",
+          "editorial_pt": "tiene",
+          "gloss": "tiene",
+          "exact_bare_ink": true,
+          "slip_note": null
+        },
+        {
+          "raw_ct": "rr r rr v ll",
+          "raw_pt_unedited": "miedo",
+          "editorial_pt": "miedo",
+          "gloss": "miedo",
+          "exact_bare_ink": true,
+          "slip_note": null
+        },
+        {
+          "raw_ct": "x f rr",
+          "raw_pt_unedited": "que",
+          "editorial_pt": "que",
+          "gloss": "que",
+          "exact_bare_ink": true,
+          "slip_note": null
+        },
+        {
+          "raw_ct": "i b o o ll",
+          "raw_pt_unedited": "bravo",
+          "editorial_pt": "bravo",
+          "gloss": "Bravo",
+          "exact_bare_ink": true,
+          "slip_note": null
+        },
+        {
+          "raw_ct": "s y i",
+          "raw_pt_unedited": "nos",
+          "editorial_pt": "nos",
+          "gloss": "nos",
+          "exact_bare_ink": true,
+          "slip_note": null
+        },
+        {
+          "raw_ct": "n l t s",
+          "raw_pt_unedited": "haga",
+          "editorial_pt": "haga",
+          "gloss": "haga",
+          "exact_bare_ink": true,
+          "slip_note": null
+        },
+        {
+          "raw_ct": "b x o",
+          "raw_pt_unedited": "una",
+          "editorial_pt": "una",
+          "gloss": "una",
+          "exact_bare_ink": true,
+          "slip_note": null
+        },
+        {
+          "raw_ct": "rr l y s",
+          "raw_pt_unedited": "mala",
+          "editorial_pt": "mala",
+          "gloss": "mala",
+          "exact_bare_ink": true,
+          "slip_note": null
+        },
+        {
+          "raw_ct": "o f t s z h",
+          "raw_pt_unedited": "jugada",
+          "editorial_pt": "jugada",
+          "gloss": "jugada",
+          "exact_bare_ink": true,
+          "slip_note": null
+        }
+      ]
+    },
+    {
+      "run_id": "R09",
+      "location": "p.2l, l.17",
+      "clear_before": "No quiere partir con otro la pera que él ha hecho madurar. Él se encargará de hacer lo que",
+      "clear_after": "no se anima.",
+      "raw_punctuation_note": "Inline spaced single cipher word.",
+      "raw_ct_words": [
+        "i b o o ll"
+      ],
+      "raw_pt_unedited": "bravo",
+      "editorial_pt": "bravo",
+      "modern_spanish_gloss": "Bravo",
+      "words": [
+        {
+          "raw_ct": "i b o o ll",
+          "raw_pt_unedited": "bravo",
+          "editorial_pt": "bravo",
+          "gloss": "Bravo",
+          "exact_bare_ink": true,
+          "slip_note": null
+        }
+      ]
+    },
+    {
+      "run_id": "R10",
+      "location": "p.2l, l.21-25",
+      "clear_before": "[new paragraph after 'en cuanto á él vapor lo mandaré tan pronto como pueda.']",
+      "clear_after": "[followed by paragraph starting 'Aramburu recien acaba de venir á verme']",
+      "raw_punctuation_note": "After 'w ñ q d x rr l g' ('reclamar'), Machain crossed out 'd x .' (which decodes at word positions 8-9 to 'la', i.e. false start 'reclamarla'); on l.25 an ink blot precedes final 'x' completing 'x f v x ñ l x' ('quieren').",
+      "raw_ct_words": [
+        "i b d q k",
+        "x f v x ñ l",
+        "x f rr",
+        "a y r i",
+        "c l n s",
+        "h",
+        "s y a t ñ l",
+        "k ñ",
+        "l t",
+        "v l g s",
+        "a ñ b x ñ",
+        "k ñ g x y n y",
+        "h",
+        "w ñ q d x rr l g",
+        "z r",
+        "x f v x ñ l x",
+        "x f v n x w t o"
+      ],
+      "raw_pt_unedited": "brown quiere que todo vaya a nombre de el para tener derecho a reclamar si quieren quitarla",
+      "editorial_pt": "brown quiere que todo vaya a nombre de el para tener derecho a reclamar si quieren quitarla",
+      "modern_spanish_gloss": "Brown quiere que todo vaya á nombre de él para tener derecho á reclamar si quieren quitarla",
+      "words": [
+        {
+          "raw_ct": "i b d q k",
+          "raw_pt_unedited": "brown",
+          "editorial_pt": "brown",
+          "gloss": "Brown",
+          "exact_bare_ink": true,
+          "slip_note": null
+        },
+        {
+          "raw_ct": "x f v x ñ l",
+          "raw_pt_unedited": "quiere",
+          "editorial_pt": "quiere",
+          "gloss": "quiere",
+          "exact_bare_ink": true,
+          "slip_note": null
+        },
+        {
+          "raw_ct": "x f rr",
+          "raw_pt_unedited": "que",
+          "editorial_pt": "que",
+          "gloss": "que",
+          "exact_bare_ink": true,
+          "slip_note": null
+        },
+        {
+          "raw_ct": "a y r i",
+          "raw_pt_unedited": "todo",
+          "editorial_pt": "todo",
+          "gloss": "todo",
+          "exact_bare_ink": true,
+          "slip_note": null
+        },
+        {
+          "raw_ct": "c l n s",
+          "raw_pt_unedited": "vaya",
+          "editorial_pt": "vaya",
+          "gloss": "vaya",
+          "exact_bare_ink": true,
+          "slip_note": null
+        },
+        {
+          "raw_ct": "h",
+          "raw_pt_unedited": "a",
+          "editorial_pt": "a",
+          "gloss": "á",
+          "exact_bare_ink": true,
+          "slip_note": null
+        },
+        {
+          "raw_ct": "s y a t ñ l",
+          "raw_pt_unedited": "nombre",
+          "editorial_pt": "nombre",
+          "gloss": "nombre",
+          "exact_bare_ink": true,
+          "slip_note": null
+        },
+        {
+          "raw_ct": "k ñ",
+          "raw_pt_unedited": "de",
+          "editorial_pt": "de",
+          "gloss": "de",
+          "exact_bare_ink": true,
+          "slip_note": null
+        },
+        {
+          "raw_ct": "l t",
+          "raw_pt_unedited": "el",
+          "editorial_pt": "el",
+          "gloss": "él",
+          "exact_bare_ink": true,
+          "slip_note": null
+        },
+        {
+          "raw_ct": "v l g s",
+          "raw_pt_unedited": "para",
+          "editorial_pt": "para",
+          "gloss": "para",
+          "exact_bare_ink": true,
+          "slip_note": null
+        },
+        {
+          "raw_ct": "a ñ b x ñ",
+          "raw_pt_unedited": "tener",
+          "editorial_pt": "tener",
+          "gloss": "tener",
+          "exact_bare_ink": true,
+          "slip_note": null
+        },
+        {
+          "raw_ct": "k ñ g x y n y",
+          "raw_pt_unedited": "derecho",
+          "editorial_pt": "derecho",
+          "gloss": "derecho",
+          "exact_bare_ink": true,
+          "slip_note": null
+        },
+        {
+          "raw_ct": "h",
+          "raw_pt_unedited": "a",
+          "editorial_pt": "a",
+          "gloss": "á",
+          "exact_bare_ink": true,
+          "slip_note": null
+        },
+        {
+          "raw_ct": "w ñ q d x rr l g",
+          "raw_pt_unedited": "reclamar",
+          "editorial_pt": "reclamar",
+          "gloss": "reclamar",
+          "exact_bare_ink": true,
+          "slip_note": null
+        },
+        {
+          "raw_ct": "z r",
+          "raw_pt_unedited": "si",
+          "editorial_pt": "si",
+          "gloss": "si",
+          "exact_bare_ink": true,
+          "slip_note": null
+        },
+        {
+          "raw_ct": "x f v x ñ l x",
+          "raw_pt_unedited": "quieren",
+          "editorial_pt": "quieren",
+          "gloss": "quieren",
+          "exact_bare_ink": true,
+          "slip_note": null
+        },
+        {
+          "raw_ct": "x f v n x w t o",
+          "raw_pt_unedited": "quitarla",
+          "editorial_pt": "quitarla",
+          "gloss": "quitarla",
+          "exact_bare_ink": true,
+          "slip_note": null
+        }
+      ]
+    },
+    {
+      "run_id": "R11",
+      "location": "p.2r, l.6-10",
+      "clear_before": "El ingles dice: lo que hay que hacer es que",
+      "clear_after": "[followed by 'Nicanor entiende esto. escribo asi por que no tengo confianza...']",
+      "raw_punctuation_note": "In 'z ñ' ('se'), 'ñ' is written over a false-start 'S'; hyphen after 'reclamar'; period before capitalized 'X f rr' ('Que').",
+      "raw_ct_words": [
+        "b x o",
+        "j l i s",
+        "ñ x t d a z l",
+        "z ñ",
+        "n l t s",
+        "j l g y ll",
+        "k ñ y",
+        "k ñ e i p ñ e d",
+        "v l g s",
+        "v y r x ñ",
+        "w ñ q d x rr l g",
+        "z r",
+        "q l i",
+        "x f v n x s",
+        "X f rr",
+        "f y",
+        "rr l b v x w ñ",
+        "q y",
+        "k ñ a s p"
+      ],
+      "raw_pt_unedited": "una casa inglesa se haga cargo del deposito para poder reclamar si las quitan Que yo mandare lo demas",
+      "editorial_pt": "una casa inglesa se haga cargo del deposito para poder reclamar si las quitan Que yo mandare lo demas",
+      "modern_spanish_gloss": "una casa inglesa se haga cargo del depósito para poder reclamar si las quitan Que yo mandaré lo demás",
+      "words": [
+        {
+          "raw_ct": "b x o",
+          "raw_pt_unedited": "una",
+          "editorial_pt": "una",
+          "gloss": "una",
+          "exact_bare_ink": true,
+          "slip_note": null
+        },
+        {
+          "raw_ct": "j l i s",
+          "raw_pt_unedited": "casa",
+          "editorial_pt": "casa",
+          "gloss": "casa",
+          "exact_bare_ink": true,
+          "slip_note": null
+        },
+        {
+          "raw_ct": "ñ x t d a z l",
+          "raw_pt_unedited": "inglesa",
+          "editorial_pt": "inglesa",
+          "gloss": "inglesa",
+          "exact_bare_ink": true,
+          "slip_note": null
+        },
+        {
+          "raw_ct": "z ñ",
+          "raw_pt_unedited": "se",
+          "editorial_pt": "se",
+          "gloss": "se",
+          "exact_bare_ink": true,
+          "slip_note": null
+        },
+        {
+          "raw_ct": "n l t s",
+          "raw_pt_unedited": "haga",
+          "editorial_pt": "haga",
+          "gloss": "haga",
+          "exact_bare_ink": true,
+          "slip_note": null
+        },
+        {
+          "raw_ct": "j l g y ll",
+          "raw_pt_unedited": "cargo",
+          "editorial_pt": "cargo",
+          "gloss": "cargo",
+          "exact_bare_ink": true,
+          "slip_note": null
+        },
+        {
+          "raw_ct": "k ñ y",
+          "raw_pt_unedited": "del",
+          "editorial_pt": "del",
+          "gloss": "del",
+          "exact_bare_ink": true,
+          "slip_note": null
+        },
+        {
+          "raw_ct": "k ñ e i p ñ e d",
+          "raw_pt_unedited": "deposito",
+          "editorial_pt": "deposito",
+          "gloss": "depósito",
+          "exact_bare_ink": true,
+          "slip_note": null
+        },
+        {
+          "raw_ct": "v l g s",
+          "raw_pt_unedited": "para",
+          "editorial_pt": "para",
+          "gloss": "para",
+          "exact_bare_ink": true,
+          "slip_note": null
+        },
+        {
+          "raw_ct": "v y r x ñ",
+          "raw_pt_unedited": "poder",
+          "editorial_pt": "poder",
+          "gloss": "poder",
+          "exact_bare_ink": true,
+          "slip_note": null
+        },
+        {
+          "raw_ct": "w ñ q d x rr l g",
+          "raw_pt_unedited": "reclamar",
+          "editorial_pt": "reclamar",
+          "gloss": "reclamar",
+          "exact_bare_ink": true,
+          "slip_note": null
+        },
+        {
+          "raw_ct": "z r",
+          "raw_pt_unedited": "si",
+          "editorial_pt": "si",
+          "gloss": "si",
+          "exact_bare_ink": true,
+          "slip_note": null
+        },
+        {
+          "raw_ct": "q l i",
+          "raw_pt_unedited": "las",
+          "editorial_pt": "las",
+          "gloss": "las",
+          "exact_bare_ink": true,
+          "slip_note": null
+        },
+        {
+          "raw_ct": "x f v n x s",
+          "raw_pt_unedited": "quitan",
+          "editorial_pt": "quitan",
+          "gloss": "quitan",
+          "exact_bare_ink": true,
+          "slip_note": null
+        },
+        {
+          "raw_ct": "X f rr",
+          "raw_pt_unedited": "Que",
+          "editorial_pt": "Que",
+          "gloss": "Que",
+          "exact_bare_ink": true,
+          "slip_note": null
+        },
+        {
+          "raw_ct": "f y",
+          "raw_pt_unedited": "yo",
+          "editorial_pt": "yo",
+          "gloss": "yo",
+          "exact_bare_ink": true,
+          "slip_note": null
+        },
+        {
+          "raw_ct": "rr l b v x w ñ",
+          "raw_pt_unedited": "mandare",
+          "editorial_pt": "mandare",
+          "gloss": "mandaré",
+          "exact_bare_ink": true,
+          "slip_note": null
+        },
+        {
+          "raw_ct": "q y",
+          "raw_pt_unedited": "lo",
+          "editorial_pt": "lo",
+          "gloss": "lo",
+          "exact_bare_ink": true,
+          "slip_note": null
+        },
+        {
+          "raw_ct": "k ñ a s p",
+          "raw_pt_unedited": "demas",
+          "editorial_pt": "demas",
+          "gloss": "demás",
+          "exact_bare_ink": true,
+          "slip_note": null
+        }
+      ]
+    },
+    {
+      "run_id": "R12",
+      "location": "p.2r, l.22",
+      "clear_before": "Vi la carta que Vd escribio á Nicanor - Acuerdese lo que le dije el mismo dia que vi á ·",
+      "clear_after": "en esa.",
+      "raw_punctuation_note": "Postscript; capitalized 'Z' preceded by middot.",
+      "raw_ct_words": [
+        "Z y i s"
+      ],
+      "raw_pt_unedited": "Sosa",
+      "editorial_pt": "Sosa",
+      "modern_spanish_gloss": "Sosa",
+      "words": [
+        {
+          "raw_ct": "Z y i s",
+          "raw_pt_unedited": "Sosa",
+          "editorial_pt": "Sosa",
+          "gloss": "Sosa",
+          "exact_bare_ink": true,
+          "slip_note": null
+        }
+      ]
+    }
+  ]
+}

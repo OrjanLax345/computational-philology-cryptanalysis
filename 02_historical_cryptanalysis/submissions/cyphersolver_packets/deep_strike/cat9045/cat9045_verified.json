@@ -1,0 +1,219 @@
+{
+  "catalogue_id": 9045,
+  "verdict": "DECODED_FROZEN_KEY_VERIFIED",
+  "classification": "Decoded (read with unchanged frozen upstream targets/swet1921/key.tsv + frozen 22-column Order 089; zero degrees of freedom; 1 dropped group at body idx 2 strictly masked as ????? in all primary controls; editorial restoration 04336 and 2 single-digit wire reception slips documented separately)",
+  "first_break": false,
+  "method": "read with known key",
+  "attribution": "Google Gemini (via Google Antigravity)",
+  "document": {
+    "title": "Soviet diplomatic cipher radiogram 338, Georgy Chicherin to Viktor Kopp, 17 July 1921 (ref. 4298 s)",
+    "correspondents": "Georgy Chicherin (Moscow; relaying Pyotr Voikov Nr 2562) -> Viktor Kopp (Berlin)",
+    "date": "1921-07-17",
+    "archive_shelfmark": "CAW-WBH I.301.8.660 part 3, PDF p. 55 upper (pencil f. 334, Funkspruch 338)",
+    "source_url": "https://web.archive.org/web/20200703190748id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_3.pdf#page=55",
+    "source_pdf_sha256": "95591b1be6758f736ebe1835c55e6c913affd4855083a6fc350f77f9152ed579",
+    "source_pdf_bytes": 151765294,
+    "witness_search": "All 140 pages of I.301.8.660 part 3 inspected via contact sheets; no duplicate or handwritten witness of wire 338 (4298 s) exists in part 3. PDF p. 55 upper is the sole witness.",
+    "clear_header_bare_ink": [
+      "msp de poz dnia 17/7 godz ?",
+      "radio polpred kopp berlin nr 338 swet"
+    ],
+    "clear_footer_bare_ink": [
+      "nr. 4298 s july",
+      "1921 tchitscherin"
+    ],
+    "paleographic_notes": [
+      "raw idx 26 (R3g04): bare ink shows overstruck 4 and 6 in digit 2 (7[4/6]436); darker top stroke is 6 (76436), restoring 36=ко in воикова (vs 34=б -> воибва).",
+      "raw idx 32 (R3g10): bare ink shows a very faint ribbon-starved 2 in digit 4 (062[2?]1), matching adjacent 2 in local-contrast 4x zoom (06221 -> 20=ми in миллион).",
+      "raw idx 37 (R4g02): bare ink shows overstruck 3 and 8 in digit 1 ([3/8]0121); 30121 restores 23=н in инструменты (vs 28=бо -> инструмеботы).",
+      "raw idx 45 (R4g10): bare ink shows a lightly inked but structurally clear 3 in digit 4 (93733 -> 33=по in положение).",
+      "raw idx 55 (R5g07): literally 4 printed digits \"1945\" followed cleanly by a space before \"07008\" (no 5th digit was typed).",
+      "raw idx 15 (81019) and raw idx 39 (11129): razor-sharp unambiguous bare ink on 4x zoom, proving that pair 60 (13=об in хиру[об->р]гические, 1 for 0 in 11129) and pair 109 (96=ве in зака[ве->за], 9 for 2 in 81019) are genuine single-digit wire reception slips rather than scan misreadings."
+    ]
+  },
+  "cipher_system": {
+    "family": "SWET 1921 Russian",
+    "upstream_key_table": "targets/swet1921/key.tsv",
+    "upstream_decimal_table": "targets/swet1921/decimal.txt",
+    "upstream_order_pool": "targets/swet1921/pool.tsv (Order 089, P6485~1, previously attested on wires #199, #352, #354)",
+    "order_code": "089",
+    "width": 22,
+    "order_089": [
+      4,
+      15,
+      1,
+      5,
+      7,
+      20,
+      21,
+      16,
+      17,
+      11,
+      9,
+      12,
+      2,
+      19,
+      3,
+      10,
+      14,
+      13,
+      8,
+      18,
+      0,
+      6
+    ]
+  },
+  "framing_and_dropped_group": {
+    "opener": "68224",
+    "counter_00025_raw_idx": 24,
+    "counter_00050_raw_idx": 50,
+    "raw_body_groups_excl_opener_and_counters": 55,
+    "raw_unadjusted_digit_length": 253,
+    "late_indicators_bare_ink": [
+      "1945",
+      "07008"
+    ],
+    "late_order_decode": "19->0, 45->8, missing 5th digit -> 08?",
+    "late_length_decode": "07->2, 00->5, 8->8 -> 258 digits (129 dinomes)",
+    "terminal_group": "40900 (2-zero fill)",
+    "dropped_group_count": 1,
+    "dropped_group_body_index": 2,
+    "early_without_insertion": "1539182599",
+    "early_with_b2_masked": "15?39|18259 (a=089 uniquely requires ?=3 via 33->8; c=259 = 1-digit slip for 258 in raw9=22918)",
+    "dropped_position_rank_among_b00_to_b23": "1 / 24 on SWET pair+contact scorer AND unique valid early->089 lock",
+    "editorial_reconstructed_b2_group": "04336",
+    "editorial_reconstructed_b2_derivation": {
+      "d1": "0 -> pair 07 = л (ми[л]лион, R08C04-05)",
+      "d2": "4 -> pair 44 = ча (слу[ча]е, R09C04-05)",
+      "d3": "3 -> early[2:4] = 33 -> 8 in decimal.txt (restores Order 089)",
+      "d4": "3 -> pair 36 = ко (ус[ко]рьте, R10C04-05)",
+      "d5": "6 -> pair 66 = от ([от]правку, R11C04-05)"
+    },
+    "why_pr3143_skipped": "Without restoring the 1 dropped group at body index 2, the raw stream is 5 digits short (253 vs 258), early indicator is shifted left by 1 group (15391 instead of 15339 -> 089), and late indicator 1945 is truncated to 4 digits."
+  },
+  "counts": {
+    "raw_printed_groups": 58,
+    "order_089_columns": 22,
+    "order_089_columns_attested_ge2x": 22,
+    "order_089_zero_occurrence_entries": 0,
+    "total_dinome_pairs": 129,
+    "observed_pairs_b2_masked": 125,
+    "masked_pairs_from_dropped_b2": 4,
+    "active_swet_dinomes_observed": 57,
+    "active_swet_dinomes_ge2x": 27,
+    "active_swet_dinomes_1x": 30,
+    "wire_reception_slips": 2
+  },
+  "verbatim_bare_ink_lines": [
+    "68224 28104 50561 31381 91922 81131 68836 34200 37519 22918 01947",
+    "46619 63137 64033 93984 81019 21184 00112 64254 11684 62048 06135 69618",
+    "00463 00025 11396 7[4/6]436 51526 58688 31843 25996 89681 062[2?]1 11306 85231 08043",
+    "84295 [3/8]0121 54629 11129 04290 99036 30014 57545 44323 937[3?]3 81114 07109 25410",
+    "99946 00050 51238 41201 60500 90389 1945 07008 40900"
+  ],
+  "scan_verified_lines": [
+    "68224 28104 50561 31381 91922 81131 68836 34200 37519 22918 01947",
+    "46619 63137 64033 93984 81019 21184 00112 64254 11684 62048 06135 69618",
+    "00463 00025 11396 76436 51526 58688 31843 25996 89681 06221 11306 85231 08043",
+    "84295 30121 54629 11129 04290 99036 30014 57545 44323 93733 81114 07109 25410",
+    "99946 00050 51238 41201 60500 90389 1945 07008 40900"
+  ],
+  "raw_unedited_decodes": {
+    "pre_scan_fix_b2_masked": "от\"воибва\"нмрдвапятьшестдва.сообщите?ложениезаказа\"наркомздрава\"посредстве\"дауге\"хируобгическиетакжезубинструмеботысуммуодин??лионмарок.слу?евыдачизакавеус?рьтеприемку?правку",
+    "all_4_contested_masked_b2_masked": "от\"вои?ва\"нмрдвапятьшестдва.сообщите?ложениезаказа\"наркомздрава\"посредстве\"дауге\"хируобгическиетакжезубинструме?тысуммуодин??лионмарок.слу?евыдачизакавеус?рьтеприемку?правку",
+    "scan_verified_b2_masked": "от\"воикова\"нмрдвапятьшестдва.сообщитеположениезаказа\"наркомздрава\"посредстве\"дауге\"хируобгическиетакжезубинструментысуммуодинми?лионмарок.слу?евыдачизакавеус?рьтеприемку?правку",
+    "editorial_b2_04336_restored": "от\"воикова\"нмрдвапятьшестдва.сообщитеположениезаказа\"наркомздрава\"посредстве\"дауге\"хируобгическиетакжезубинструментысуммуодинмиллионмарок.случаевыдачизакавеускорьтеприемкуотправку"
+  },
+  "wire_reception_slips": [
+    {
+      "pair_index_0based": 60,
+      "grid_coord": "R05C10-11",
+      "raw_pair": "13",
+      "raw_value": "об",
+      "expected_pair": "03",
+      "expected_value": "р",
+      "source_digits": [
+        "raw39.d1=1 (11129)",
+        "raw23.d5=3 (00463)"
+      ],
+      "context": "хиру[об->р]гические"
+    },
+    {
+      "pair_index_0based": 109,
+      "grid_coord": "R09C20-21",
+      "raw_pair": "96",
+      "raw_value": "ве",
+      "expected_pair": "26",
+      "expected_value": "за",
+      "source_digits": [
+        "raw15.d5=9 (81019)",
+        "raw18.d1=6 (64254)"
+      ],
+      "context": "зака[ве->за]"
+    }
+  ],
+  "normalized_russian_reading": "От \"Войкова\" нмр два пять шест[ь] два. Сообщите положение заказа \"Наркомздрава\" посредстве \"Дауге\" хиру[р]гические также зуб[ные] инструменты сумму один ми[л]лион марок. Слу[ча]е выдачи зака[за] ус[ко]рьте приемку [от]правку",
+  "english_translation": "From \"Voikov\" Nr 2562. Report status of the \"Narkomzdrav\" [People's Commissariat of Health] order through \"Dauge\" [Pavel Dauge, Head of Narkomzdrav Dental Section] for surgical and also dental instruments for the sum of one million marks. In case of placement of the order, expedite acceptance [and] dispatch.",
+  "null_controls": {
+    "exact_repo_swet1921_dvp_contact_scorer": {
+      "description": "5,000 random width-22 column permutations (seed=9045) using unchanged targets/swet1921 dvp.u32.gz + contacts.tsv + key.tsv scorer; dropped group b2 strictly masked as ????? in all three runs",
+      "pre_scan_fix_b2_masked": {
+        "real": 0.4342,
+        "null_mean": -1.6367,
+        "null_sd": 0.1679,
+        "z_score": 12.34,
+        "exceedances": 0,
+        "trials": 5000,
+        "empirical_p": 0.0002
+      },
+      "all_4_contested_masked_b2_masked": {
+        "real": 0.5084,
+        "null_mean": -1.5799,
+        "null_sd": 0.1652,
+        "z_score": 12.64,
+        "exceedances": 0,
+        "trials": 5000,
+        "empirical_p": 0.0002
+      },
+      "scan_verified_b2_masked": {
+        "real": 0.5596,
+        "null_mean": -1.6959,
+        "null_sd": 0.1713,
+        "z_score": 13.17,
+        "exceedances": 0,
+        "trials": 5000,
+        "empirical_p": 0.0002
+      }
+    },
+    "standalone_stdlib_swet1921_pair_contact_scorer": {
+      "description": "5,000 random width-22 column permutations (seed=9045) using pure-stdlib unchanged targets/swet1921 key.tsv (train_N) + contacts.tsv pair-contact scorer embedded in verify_cat9045.py; dropped group b2 strictly masked as ?????",
+      "pre_scan_fix_b2_masked": {
+        "real": 0.2967,
+        "null_mean": -0.6052,
+        "null_sd": 0.0938,
+        "z_score": 9.61,
+        "exceedances": 0,
+        "trials": 5000,
+        "empirical_p": 0.0002
+      },
+      "all_4_contested_masked_b2_masked": {
+        "real": 0.3361,
+        "null_mean": -0.5906,
+        "null_sd": 0.093,
+        "z_score": 9.97,
+        "exceedances": 0,
+        "trials": 5000,
+        "empirical_p": 0.0002
+      },
+      "scan_verified_b2_masked": {
+        "real": 0.3524,
+        "null_mean": -0.6168,
+        "null_sd": 0.0949,
+        "z_score": 10.21,
+        "exceedances": 0,
+        "trials": 5000,
+        "empirical_p": 0.0002
+      }
+    }
+  }
+}

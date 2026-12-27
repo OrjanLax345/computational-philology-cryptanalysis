@@ -1,0 +1,19 @@
+# Active Gabbrielli Key 120 component entries occurring in Catalogue #11293 (Ser Agostino Vespucci -> Niccolo Michelozzi, Valladolid, 14 Oct 1514; BNCF Ginori Conti 29.107, c. 10r).
+# Key family: Gabbrielli key no. 120 (DECODE R5807, ASFi_SIVol1_120; existing repo targets acciaiuoli1513, acciaiuoli1513sep, pandolfini1514, pandolfini1515).
+# Attestation split (active key components): 14 active entries = 7 attested >=2x + 7 singletons (1x); 0 zero-occurrence entries.
+# Composite cipher tokens: 14 tokens (10 locked by G120 + contemporary interlinear gloss 'de qua re coram melius'; 4 provisional G120 decode 'tace quelo' / 'tacemelo').
+kind	sign	value	gabbrielli_120_source	occurrences	tokens	status	note
+vowel	2	o	G120 (DECODE R5807)	2	T04,T14	locked	superscript 2 = o
+vowel	3	i	G120 (DECODE R5807)	1	T08	locked	superscript 3 = i
+vowel	4	e	G120 (DECODE R5807)	5	T01,T03,T07,T12,T13	locked	superscript 4 = e
+vowel	5	a	G120 (DECODE R5807)	3	T02,T05,T11	locked	superscript 5 = a (written as tall S-stroke in this hand)
+base	2	c	G120 (DECODE R5807)	2	T04,T12	locked	angular Z-shaped 2 = c (G120 plain 2 = b yields non-words in #12)
+base	3	d	G120 (DECODE R5807)	1	T01	locked	digit 3 with vowel superscript = d-
+base	5	m	G120 (DECODE R5807)	1	T07	locked	tall S-curve without flat top bar (matches Vespucci's digit 5 in '1514') = m-
+base	7	r	G120 (DECODE R5807)	2	T03,T05	locked	digit 7 with vowel superscript = r-
+base	8	t	G120 (DECODE R5807)	1	T11	provisional_only	x-height two-loop 8 (contrasted with tall-ascender 6 in '.640.') = t-
+base	S	qu	G120 (DECODE R5807)	2	T02,T13	locked	flat-top 5-like glyph in #2 (locked 'qua') and #13 (provisional 'que')
+base	x	l	G120 (DECODE R5807)	2	T08,T14	locked	letter x with vowel superscript = l-
+bare	Delta	m	G120 (DECODE R5807)	1	T06	locked	bare triangle = m
+bare	p	u	G120 (DECODE R5807)	1	T09	locked	bare p = u/v
+bare	sigma	s	G120 (DECODE R5807)	1	T10	locked	bare sigma = s
