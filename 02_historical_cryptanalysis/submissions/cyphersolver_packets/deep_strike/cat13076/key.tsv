@@ -1,0 +1,48 @@
+entry_id	cipher_sign	plaintext_value	category	total_count	dutch_count	french_count	attestation_tier	polyphone_split	example_words	paleographic_note
+SIGN_3	3	a	letter	15	10	5	>=2x	unambiguous	gedaen, contrarie, aengenaem	Numeral 3; homophone of 6 and f.
+SIGN_6	6	a	letter	13	5	8	>=2x	unambiguous	-tatien, staen, verstande	Numeral 6; homophone of 3 and f.
+SIGN_f	f	a	letter	16	10	6	>=2x	unambiguous	saec, -laten, -blant	Tall cursive f with crossbar; distinct from crossbar-less long-s (o).
+SIGN_4	4	b	letter	6	3	3	>=2x	unambiguous	-blant, hebben, blyc-	Numeral 4; homophone of italic d.
+SIGN_d	d	b	letter	4	2	2	>=2x	unambiguous	blyven, hebben, liberalite	Lowercase italic d with slanted top-left ascender; distinct from open-top numeral 8 (d).
+SIGN_2	2	c	letter	28	19	9	>=2x	unambiguous	geschreven, cyffer, cesseren	Numeral 2; primary unambiguous sign for c (also shares bare-ink 9/g).
+SIGN_8	8	d	letter	26	18	8	>=2x	unambiguous	de presen-, die, den	Open-top cursive numeral 8; identical to final digit 8 in the clear date '1618' on f. 171v.
+SIGN_h	h	d	letter	4	2	2	>=2x	unambiguous	ende, misleyden, dict	Dutch Secretary lowercase h (looped stem curving into lower right hook); homophone of 8.
+SIGN_9	9	e/c	letter_polyphone	76	63	13	>=2x	e:65 (NL 56, FR 9); c:11 (NL 7, FR 4)	geschreven, de presen-, -tatien	Bare-ink polyphone: numeral 9 (e, 65x) merged visually with clerk's open-tail lowercase g (c, 11x); both values occur identically inside accepteert, instructie, inclineert, and encores.
+SIGN_12	12	e	letter	72	46	26	>=2x	unambiguous	cyffer, de presen-, soude	Numeral 12; high-frequency homophone of 9 and m.
+SIGN_m	m	e	letter	86	59	27	>=2x	unambiguous	geschreven, de presen-, worden	Lowercase m; highest-frequency sign in the document (86x).
+SIGN_13	13	f	letter	4	2	2	>=2x	unambiguous	cyffer, getwyffelt, gratifie	Numeral 13; homophone of l.
+SIGN_l	l	f	letter	6	5	1	>=2x	unambiguous	cyffer, getwyffelt, fideliteyt	Looped lowercase l; homophone of 13.
+SIGN_ll	ll	ff	digraph	1	1	0	singleton_1x	unambiguous	offren	Ligatured double-l without intervening dot for doubled f; attested once in offren (f. 171r L8).
+SIGN_15	15	g	letter	12	10	2	>=2x	unambiguous	getwyffelt, groote, gepresenteert	Numeral 15; homophone of q.
+SIGN_q	q	g	letter	16	12	4	>=2x	unambiguous	geschreven, gedaen, getemteert	Lowercase q with straight vertical descender; distinct from left-curving 9/g.
+SIGN_16	16	h	letter	14	12	2	>=2x	unambiguous	geschreven, hy, humeuren	Numeral 16; homophone of t.
+SIGN_t	t	h	letter	7	6	1	>=2x	unambiguous	hem, -wicheyt, hy	Lowercase t; homophone of 16.
+SIGN_18	18	i	letter	19	11	8	>=2x	unambiguous	intentie, contrarie, inclineert	Numeral 18 using same open-top 8 as date '1618'; homophone of n (and polyphone p).
+SIGN_n	n	i	letter	28	13	15	>=2x	unambiguous	int, -tatien, -wicheyt	Lowercase n; represents i/j (including French elision n'f.a. = i'ay on f. 172r L25).
+SIGN_o	o	l	letter	16	8	8	>=2x	unambiguous	geloven, fideliteyt, -laten	Lowercase o; homophone of x.
+SIGN_x	x	l	letter	25	17	8	>=2x	unambiguous	getwyffelt, misleyden, -blant	Looped cursive x; homophone of o.
+SIGN_17	17	m	letter	25	14	11	>=2x	unambiguous	getemteert, om, misleyden	Numeral 17; homophone of 19.
+SIGN_19	19	m	letter	10	5	5	>=2x	unambiguous	hem, missive, sem-	Numeral 19; homophone of 17.
+SIGN_20	20	n	letter	53	35	18	>=2x	unambiguous	geschreven, int, worden	Numeral 20; homophone of 23.
+SIGN_23	23	n	letter	33	27	6	>=2x	unambiguous	de presen-, -tatien, den	Numeral 23; homophone of 20.
+SIGN_5	5	o	letter	24	11	13	>=2x	unambiguous	worden, soude, groote	Numeral 5; homophone of long-s and ff.
+SIGN_long_s	ſ	o	letter	21	14	7	>=2x	unambiguous	groote, wo{+r}den, om	Long-s without crossbar; distinct from barred f (a).
+SIGN_ff	ff	o	letter	8	3	5	>=2x	unambiguous	offren, voor-, oordeelen	Ligatured double-f with crossbar; homophone of 5 and long-s.
+SIGN_tt	tt	p	letter	9	5	4	>=2x	unambiguous	de presen-, gepresenteert, op	Ligatured double-t with single crossbar; homophone of double long-s.
+SIGN_double_long_s	ſſ	p	letter	8	4	4	>=2x	unambiguous	punctuelyc, recompense, accepteert	Ligatured double long-s without crossbar; homophone of tt.
+SIGN_c	c	q	letter	1	0	1	singleton_1x	unambiguous	-quel	Lowercase c; singleton attested in lequel (f. 172r L27).
+SIGN_29	29	r	letter	58	35	23	>=2x	unambiguous	geschreven, worden, getemteert	Numeral 29; homophone of 30.
+SIGN_30	30	r	letter	30	23	7	>=2x	unambiguous	cyffer, de presen-, seer	Numeral 30; homophone of 29.
+SIGN_14	14	s	letter	41	27	14	>=2x	unambiguous	geschreven, de presen-, soude	Numeral 14; homophone of 36.
+SIGN_36	36	s	letter	23	15	8	>=2x	unambiguous	cesseren, ons, missive	Numeral 36; homophone of 14.
+SIGN_38	38	t	letter	43	25	18	>=2x	unambiguous	-tatien, getwyffelt, getemteert	Numeral 38 using same open-top 8 as date '1618'; unambiguous sign for t.
+SIGN_p	p	t/i	letter_polyphone	56	51	5	>=2x	t:45 (NL 42, FR 3); i:11 (NL 9, FR 2)	int, -tatien, die	Bare-ink polyphone: crossed-p (per-glyph shape) used identically for t (45x) and i (11x), including both values inside the same word in niet (20.p.9.p.), inclineert (p.20.2.x.18.20.m.12.30.p), and instructie (18.23.14.p.29.22.9.38.p.12).
+SIGN_22	22	u/v	letter	40	24	16	>=2x	unambiguous	geschreven, worden, getwyffelt	Numeral 22; u/v (doubled with 39 as 22.39 for Dutch w = vv).
+SIGN_39	39	u/v	letter	25	15	10	>=2x	unambiguous	worden, getwyffelt, wo{+r}den	Numeral 39; u/v (doubled with 22 as 22.39 for Dutch w = vv).
+SIGN_40	40	x	letter	2	1	1	>=2x	unambiguous	extract	Numeral 40; attested in both Dutch and French extract (f. 172r L1 and L8).
+SIGN_42	42	y	letter	11	9	2	>=2x	unambiguous	hy, -wicheyt, zyn	Numeral 42; homophone of a.
+SIGN_a	a	y	letter	20	18	2	>=2x	unambiguous	cyffer, getwyffelt, syn	Lowercase a; homophone of 42.
+SIGN_51	51	z	letter	2	2	0	>=2x	unambiguous	zyn	Numeral 51; attested twice in Dutch zyn (f. 171r L17 and f. 171v L17).
+CODE_H	H	[H: Hugues de Croeser]	nomenclator	3	3	0	>=2x	unambiguous	[H]	Roman capital H (3x); identified internally as Hugues de Croeser, Governor of Orange (named in cipher as Croeser on f. 171r L21; enclosure asks for seigneurie de Hollede).
+CODE_G	G	[G: open]	nomenclator	1	1	0	singleton_1x	unambiguous	[G]	Script capital G (1x, f. 171r L13 'ons G.'); neuter noun, contextually the Gouvernement or Principality of Orange; exact lexical expansion unattested without key sheet.
+CODE_Q	Q	[Q: open]	nomenclator	1	1	0	singleton_1x	unambiguous	[Q]	Script capital Q (1x, f. 171r L16 'het Q.'); neuter noun, contextually the Castle/Citadel or Gouvernement of Orange; exact lexical expansion unattested without key sheet.

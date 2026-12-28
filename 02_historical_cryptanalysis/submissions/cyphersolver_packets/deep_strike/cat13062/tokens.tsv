@@ -1,0 +1,83 @@
+seq	page	line	token_type	raw_ink	cipher_start_idx	key_offset	key_slice	raw_decoded	intended_reading	status	notes
+1	1	1	clear	Have				Have	Have	clear	Page 1 line 1 clear
+2	1	1	clear	mailed				mailed	mailed	clear	Page 1 line 1 clear
+3	1	1	cipher	u	0	0	T	B	B	cipher_exact	Isolated letter (followed by dot in ink); BY = Elder Brigham Young Jr.
+4	1	1	cipher	F	1	1	H	Y	Y	cipher_exact	Isolated letter (followed by dot in ink); BY = Elder Brigham Young Jr.
+5	1	1	cipher	n	2	2	I	F	F	cipher_exact	Isolated letter
+6	1	1	cipher	Z	3	3	R	I	I	cipher_exact	Isolated letter (followed by dot in ink)
+7	1	2	cipher	y	4	4	T	F	F	cipher_exact	Isolated letter
+8	1	2	cipher	X	5	5	E	T	T	cipher_exact	Isolated letter
+9	1	2	cipher	I	6	6	E	E	E	cipher_exact	Isolated letter (Spencerian capital I)
+10	1	2	cipher	R	7	7	N	E	E	cipher_exact	Isolated letter
+11	1	2	cipher	G	8	0	T	N	N	cipher_exact	Isolated letter
+12	1	3	cipher	a	9	1	H	T	T	cipher_exact	Isolated letter
+13	1	3	cipher	P	10	2	I	H	H	cipher_exact	Isolated letter
+14	1	3	cipher	F	11	3	R	O	O	cipher_exact	Isolated letter
+15	1	3	cipher	n	12	4	T	U	U	cipher_exact	Isolated letter
+16	1	3	cipher	W	13	5	E	S	S	cipher_exact	Isolated letter (followed by dot in ink)
+17	1	4	cipher	E	14	6	E	A	A	cipher_exact	Isolated letter
+18	1	4	cipher	a	15	7	N	N	N	cipher_exact	Isolated letter
+19	1	4	cipher	W	16	0	T	D	D	cipher_exact	Isolated letter
+20	1	4	clear	am				am	am	clear	Clear English word 'am' (joined cursive, billed as 1 word in '82 paid'; key pauses cleanly)
+21	1	4	cipher	y	17	1	H	R	R	cipher_exact	Isolated letter; resumes continuous key at off=1
+22	1	5	cipher	I	18	2	I	A	A	cipher_exact	Isolated letter (Spencerian capital I)
+23	1	5	cipher	z	19	3	R	I	I	cipher_exact	Isolated letter
+24	1	5	cipher	L	20	4	T	S	S	cipher_exact	Isolated letter
+25	1	5	cipher	m	21	5	E	I	I	cipher_exact	Isolated letter
+26	1	5	cipher	R	22	6	E	N	N	cipher_exact	4x zoom confirms capital R (matching R on p.1 l.2 and p.2 l.5, l.9)
+27	1	6	cipher	E	23	7	N	R	G	cipher_slip	Bare ink clearly Spencerian E (raw R); American Morse dash-shortening slip T(-)->E(.) for G in RAISING
+28	1	6	cipher	y	24	0	T	F	F	cipher_exact	Isolated letter
+29	1	6	cipher	P	25	1	H	I	I	cipher_exact	Isolated letter
+30	1	6	cipher	D	26	2	I	V	V	cipher_exact	Isolated letter
+31	1	6	cipher	V	27	3	R	E	E	cipher_exact	Isolated letter (followed by dot in ink)
+32	2	1	cipher	m	28	4	T	T	T	cipher_exact	Isolated letter
+33	2	1	cipher	L	29	5	E	H	H	cipher_exact	Isolated letter
+34	2	1	cipher	S	30	6	E	O	O	cipher_exact	Isolated letter
+35	2	1	cipher	H	31	7	N	U	U	cipher_exact	Isolated letter
+36	2	1	cipher	L	32	0	T	S	S	cipher_exact	Isolated letter
+37	2	2	cipher	H	33	1	H	A	A	cipher_exact	Isolated letter
+38	2	2	cipher	v	34	2	I	N	N	cipher_exact	Isolated letter
+39	2	2	cipher	u	35	3	R	D	D	cipher_exact	Isolated letter
+40	2	2	clear	from				from	from	clear	Page 2 line 2 clear
+41	2	2	clear	friends				friends	friends	clear	Page 2 line 2 clear
+42	2	3	clear	shall				shall	shall	clear	Page 2 line 3 clear
+43	2	3	clear	I				I	I	clear	Page 2 line 3 clear
+44	2	3	clear	remit				remit	remit	clear	Page 2 line 3 clear
+45	2	3	clear	it				it	it	clear	Page 2 line 3 clear
+46	2	3	clear	to				to	to	clear	Page 2 line 3 clear
+47	2	4	clear	him				him	him	clear	Page 2 line 4 clear
+48	2	4	cipher	E	36	4	T	L	L	cipher_exact	Isolated letter; begins LAYTON (Christopher Layton)
+49	2	4	cipher	E	37	5	E	A	A	cipher_exact	Isolated letter (followed by dot in ink)
+50	2	4	cipher	C	38	6	E	Y	Y	cipher_exact	Isolated letter; exact C->Y in LAYTON (not a slip for LAST)
+51	2	4	cipher	G	39	7	N	T	T	cipher_exact	Isolated letter
+52	2	5	cipher	H	40	0	T	O	O	cipher_exact	Isolated letter (followed by dot in ink)
+53	2	5	cipher	u	41	1	H	N	N	cipher_exact	Isolated letter; completes LAYTON 6/6 exact
+54	2	5	clear	and				and	and	clear	Page 2 line 5 clear
+55	2	5	cipher	u	42	2	I	M	M	cipher_exact	Isolated letter; begins MACDONALD (Alexander F. Macdonald)
+56	2	5	cipher	R	43	3	R	A	A	cipher_exact	Isolated letter
+57	2	6	cipher	V	44	4	T	C	C	cipher_exact	Isolated letter (followed by dot in ink)
+58	2	6	cipher	H	45	5	E	D	D	cipher_exact	Isolated letter
+59	2	6	cipher	S	46	6	E	O	O	cipher_exact	Isolated letter
+60	2	6	cipher	a	47	7	N	N	N	cipher_exact	Isolated letter
+61	2	6	cipher	L	48	0	T	S	A	cipher_slip	Bare ink clearly cursive L (raw S); American Morse dash-lengthening slip T(-)->L(--) for A in MACDONALD
+62	2	7	cipher	S	49	1	H	L	L	cipher_exact	Isolated letter
+63	2	7	cipher	L	50	2	I	D	D	cipher_exact	Isolated letter; completes MACDONALD
+64	2	7	clear	Carrying				Carrying	Carrying	clear	Page 2 line 7 clear
+65	2	7	clear	out				out	out	clear	Page 2 line 7 clear
+66	2	7	clear	instruction				instruction	instruction	clear	Page 2 line 7 clear
+67	2	8	clear	gena				gena	gone	clear_slip	4x zoom confirms bare ink 'gena' (clear-text telegraph/clerk garble, contextually probable for 'gone')
+68	2	8	cipher	T	51	3	R	C	C	cipher_exact	Isolated letter (followed by dot in ink); begins CHIHUAHUA
+69	2	8	cipher	a	52	4	T	H	H	cipher_exact	Isolated letter
+70	2	8	cipher	m	53	5	E	I	I	cipher_exact	Isolated letter
+71	2	8	cipher	L	54	6	E	H	H	cipher_exact	Isolated letter
+72	2	9	cipher	H	55	7	N	U	U	cipher_exact	Isolated letter (followed by dot in ink)
+73	2	9	cipher	T	56	0	T	A	A	cipher_exact	Isolated letter
+74	2	9	cipher	o	57	1	H	H	H	cipher_exact	Isolated letter
+75	2	9	cipher	C	58	2	I	U	U	cipher_exact	Isolated letter
+76	2	9	cipher	R	59	3	R	A	A	cipher_exact	Isolated letter; completes CHIHUAHUA 9/9 exact
+77	2	10	clear	expect				expect	expect	clear	Page 2 line 10 clear
+78	2	10	clear	return				return	return	clear	Page 2 line 10 clear
+79	2	10	clear	twenty				twenty	twenty	clear	Page 2 line 10 clear
+80	2	10	clear	fifth				fifth	fifth	clear	Page 2 line 10 clear
+81	2	10	clear	all				all	all	clear	Page 2 line 10 clear
+82	2	10	clear	well				well	well	clear	Page 2 line 10 clear (followed by period before Geo Q Cannon)

@@ -1,0 +1,29 @@
+group_id	insertion	page	line	raw_cipher	additive_id	additive	raw_diff_mod1e6	raw_pairs	raw_plaintext	in_range_all	filler_rule	editorial_note
+B1.1	1	p65	L04	238860	A	128732	110128	11 01 28	все	Y	none	
+B1.2	1	p65	L04	347925	B	237821	110104	11 01 04	вст	Y	none	Encipherer omitted 'а' in 'в Сев[а]ст[опо]ле'
+B1.3	1	p65	L04	299679	A	128732	170947	17 09 47	од[47]	N	none	Out-of-range pair 47; bare ink crisp 299679; expected 'опо' = 170717+A = 299449 (same-col 09:д vs 07:п and 7 for 4)
+B1.4	1	p65	L04	460633	B	237821	222812	22 28 [33:filler]	ле	Y	literal_33_end_filler	End-of-insertion literal '33' two-digit filler (4606-2378=2228='ле' + '33'; naive 6d subtraction gives spurious 'к' from 33-21=12)
+B2.1	2	p65	L05	201569	A	128732	072837	07 28 37	пе[37]	N	none	Out-of-range pair 37; bare ink crisp 201569; 1-digit slip for 201561 -> 072829 ('пер')
+B2.2	2	p65	L05	519022	B	237821	281201	28 12 01	екс	Y	none	Phonetic 'екс' in 'пе[р]ексилина' (matches B4.3 independently)
+B2.3	2	p65	L05	160935	A	128732	032203	03 22 03	или	Y	none	
+B2.4	2	p65	L05	339833	B	237821	102012	10 20 [33:filler]	на	Y	literal_33_end_filler	End-of-insertion literal '33' two-digit filler (3398-2378=1020='на' + '33'; naive 6d subtraction gives spurious 'к' from 33-21=12)
+B3.1	3	p65	L08	299452	A	128732	170720	17 07 20	опа	Y	none	Clerk-corrected bare ink '9' overwritten over '4' (299452 -> 'опа'; underlying 249452 -> 120720 'кпа')
+B3.2	3	p65	L08	248838	B	237821	011017	01 10 17	сно	Y	none	
+B3.3	3	p65	L08	939135	A	128732	810403	81 04 03	[81]ти	N	none	Out-of-range pair 81; bare ink crisp 939135; 1-digit slip (9 for 1) for 139135 -> 010403 ('сти')
+B3.4	3	p65	L08	310724	B	237821	072903	07 29 03	при	Y	none	Exact unmodified whole cipher word 'при'
+B3.5	3	p65	L08	210561	A	128732	081829	08 18 29	зжр	Y	none	In-range bare-ink adjacent-digit transposition (10 for 01) of 201561 -> 072829 ('пер')
+B3.6	3	p65	L08	518938	B	237821	281117	28 11 17	ево	Y	none	
+B4.1	3	p65	L09	209960	A	128732	081228	08 12 28	зке	Y	none	
+B4.2	3	p65	L09	308150	B	237821	070329	07 03 29	пир	Y	none	
+B4.3	3	p65	L09	409933	A	128732	281201	28 12 01	екс	Y	none	Internal group (not end filler): 33-32=01='с'; phonetic 'екс' in 'пирекселина'
+B4.4	3	p65	L09	520024	B	237821	282203	28 22 03	ели	Y	none	
+B4.5	3	p65	L09	23073	A	128732	N/A (5-digit)	10 20 [3:trunc_filler]	на	5d	truncated_33_end_filler	5-digit truncated end group (followed by period): 2307-1287=1020='на' + truncated literal '3[3]' filler (23073[3])
+B5.1	4	p65	L12	329936	A	128732	201204	20 12 04	акт	Y	none	Resets to A after odd-length Insertion 3 (11 groups ending on A)
+B5.2	4	p65	L12	268931	B	237821	031110	03 11 10	ивн	Y	none	
+B5.3	4	p65	L12	381341	A	128732	252609	25 26 09	ыхд	Y	none	
+B6.1	4	p66	L01	518122	B	237821	280301	28 03 01	еис	Y	none	
+B6.2	4	p66	L01	169835	A	128732	041103	04 11 03	тви	Y	none	
+B6.3	4	p66	L01	268550	B	237821	030729	03 07 29	ипр	Y	none	
+B6.4	4	p66	L01	299135	A	128732	170403	17 04 03	оти	Y	none	
+B6.5	4	p66	L01	348824	B	237821	111003	11 10 03	вни	Y	none	
+B6.6	4	p66	L01	350783	A	128732	222051	22 20 51	ла[51]	N	none	Out-of-range pair 51; bare ink crisp 350783; expected 'ка'+filler '33' = 1220+1287+'33' = 250733 (adjacent table cell 22:л for 12:к + 8 for 3)

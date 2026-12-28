@@ -1,0 +1,35 @@
+key_id	type	code	value	target_count	glossed_sibling_count	provenance_class	provenance_detail
+SW:20	switch	20	A20 (B1,B2,B3,B4 forward)	3	5	glossed_sibling	glossed siblings: 355_0006L_c,355_0025L_b,355_0034L_a,355_0098L,355_0103R
+SW:21	switch	21	A21 (rev B4..B1)	2	2	glossed_sibling	glossed siblings: 355_0034L_a,355_0098L
+SW:23	switch	23	A23 (B3,B4,B1,B2 half-swap)	1	0	deduced_4block	deduced from 4-block alphabet algebra + 358_0064L 'geweten' (not in 1681-82 glossed corpus)
+SW:25	switch	25	A25 (B4,B3,B2,B1 block-reverse)	1	6	glossed_sibling	glossed siblings: 355_0034L_b,356_0102L,356_0120L,356_0126L
+A20:9	letter_A20	9	a	1	2	glossed_sibling	glossed siblings: 355_0006L_c,355_0103R
+A20:13	letter_A20	13	e	3	4	glossed_sibling	glossed siblings: 355_0025L_b,355_0034L_a,355_0103R
+A20:14	letter_A20	14	f	1	2	glossed_sibling	glossed siblings: 355_0025L_b
+A20:19	letter_A20	19	l	1	1	glossed_sibling	glossed siblings: 355_0098L
+A20:27	letter_A20	27	n	1	2	glossed_sibling	glossed siblings: 355_0006L_c,355_0034L_a
+A20:33	letter_A20	33	t	1	2	glossed_sibling	glossed siblings: 355_0006L_c,355_0098L
+A20:35	letter_A20	35	w	1	0	structural_glossed_alphabet	fixed by 6-letter block order of sibling-glossed alphabet A20 (5 glossed sibling runs)
+A21:14	letter_A21	14	t	1	1	glossed_sibling	glossed siblings: 355_0034L_b
+A21:26	letter_A21	26	n	1	2	glossed_sibling	glossed siblings: 355_0034L_b,355_0098L
+A21:28	letter_A21	28	l	1	1	glossed_sibling	glossed siblings: 355_0098L
+A21:34	letter_A21	34	e	2	5	glossed_sibling	glossed siblings: 355_0034L_a,355_0034L_b,355_0098L
+A23:9	letter_A23	9	n	1	0	deduced_4block	fixed by 4-block half-swap alphabet A23 + 358_0064L 'geweten'
+A23:31	letter_A23	31	e	1	0	deduced_4block	fixed by 4-block half-swap alphabet A23 + 358_0064L 'geweten'
+A25:11	letter_A25	11	w	1	0	structural_glossed_alphabet	fixed by 6-letter block order of sibling-glossed alphabet A25 (4 glossed sibling runs)
+A25:27	letter_A25	27	g	1	2	glossed_sibling	glossed siblings: 355_0034L_b
+A25:37	letter_A25	37	e	1	9	glossed_sibling	glossed siblings: 355_0034L_b,356_0102L,356_0120L,356_0126L
+W:39	word	39	aen	1	2	glossed_sibling	356_0022L ('aen den Heer Envoye van Sueden'); 356_0024R ('aen den voors. Heer Envoye van Lunenb.'); 355_0101R
+W:62	word	62	dat	1	2	glossed_sibling	355_0025L ('dat den Resident van Brandenb.'); 355_0034L ('dat')
+W:64	word	64	den	2	6	glossed_sibling	355_0006L; 355_0025L; 355_0028R; 355_0101R; 356_0022L; 356_0022R; 356_0024R
+W:82	word	82	geen	1	0	deduced_context	358_0064L unglossed ('dat den Coninck geen geweten heeft'); alphabetical slot between 80=en and 83=gene; ink open-8 verified against '1684' on same page
+W:85	word	85	gemelte	1	1	glossed_target_and_sibling	355_0101R margin gloss ('aen ... welgem. Hr.'); 355_0019L ('85.210', margin 'de Graeff'); alphabetical slot after 83=gene
+W:91	word	91	heeft	1	0	deduced_cross_doc	358_0064L unglossed ('... geweten heeft') + independent unglossed sibling 355_0072L ('die Heer heeft'); alphabetical slot between 85=gemelte and 94=het
+W:103	word	103	in	1	1	glossed_sibling	355_0025L ('in t cyffer'); 355_0101R ('in Hollant.')
+W:142	word	142	selven	1	0	glossed_target	355_0101R interlinear gloss ('den selven'); alphabetical slot directly after 141=selfs (356_0120L)
+W:149	word	149	tot	1	0	glossed_target	355_0101R margin gloss ('tot Weenen.'); alphabetical slot between 145=te and 151=van
+W:165	word	165	wel	1	1	glossed_sibling	355_0034L ('niet te min wel'); 355_0101R ('welgem.')
+W:210	word	210	Graeff	1	2	glossed_sibling	355_0019L ('de Graeff'); 355_0103R ('Heer Graeff van Berca')
+W:215	word	215	Heer	2	7	glossed_sibling	355_0006L (2x); 355_0006R; 355_0028R; 355_0101R; 355_0103R; 356_0022L; 356_0024R
+W:302	word	302	Hollant	1	0	glossed_target	355_0101R inline gloss ('in Hollant.')
+W:373	word	373	Coninck	1	1	glossed_sibling	356_0022R ('den Co: [van Denem.]')

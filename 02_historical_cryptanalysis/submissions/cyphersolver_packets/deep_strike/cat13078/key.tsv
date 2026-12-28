@@ -1,0 +1,101 @@
+symbol	value	series	block	confidence	raw_count	repaired_count	notes
+0	a	letter_plain	homophone	probable	1	1	1x in venir a Newcastell (f. 72r L5); homophone of 11=a
+1	m	letter_plain	m-q (1-5)	confirmed	4	4	4x: femme, comite, committe, Edimbourg
+2	n	letter_plain	m-q (1-5)	confirmed	14	14	14x: presentement, Londres x2, attendu, Lodian, plaindre, vendredi, gens, Montrose, quon, don[ne]roit, president, ecriront, auront
+3	o	letter_plain	m-q (1-5)	confirmed	1	1	1x in offroit (f. 73r L5); locked by 1=m, 2=n, 3=o, 4=p
+4	p	letter_plain	m-q (1-5)	confirmed	2	2	2x: plaindre, president
+6	y	letter_plain	s-y desc (10-6)	confirmed	4	4	4x: s'y, Moray x2, l'ay
+8	u	letter_plain	s-y desc (10-6)	confirmed	5	5	5x: sauuer, pauure, sieur, Bellieure, une
+9	t	letter_plain	s-y desc (10-6)	confirmed	15	14	15x raw (14x clean + 1x perseveration slip for q/8 in Edimbourg f. 73r L9); curved-tail 9 contrasts with straight-stemmed q
+10	s	letter_plain	s-y desc (10-6)	confirmed	13	13	13x: passer, Londres x2, s'y, fils, quelques, jours, gens x2, des, permission, arrester, estre
+11	a	letter_plain	a-l (11-20)	confirmed	13	13	13x: a (preposition/verb) x8, attendu, Lodian, accorderoit, accorder, arrester
+13	c	letter_plain	a-l (11-20)	confirmed	4	4	4x: accorderoit, accorder, ecriront, ecrit
+14	d	letter_plain	a-l (11-20)	confirmed	5	5	5x: Londres x2, Hudson, plaindre, vendredi
+15	e	letter_plain	a-l (11-20)	confirmed	8	8	8x: sieur, Bellieure, evite, toute, ecriront, Edimbourg, ecrit, estre
+16	f	letter_plain	a-l (11-20)	confirmed	1	1	1x in offroit (f. 73r L5); locked by 15=e, 16=f, 17=g
+17	g	letter_plain	a-l (11-20)	confirmed	1	1	1x in Edimbourg (f. 73r L9); locked by 15=e, 16=f, 17=g
+19	i	letter_plain	a-l (11-20)	confirmed	8	8	8x: contraire, doit, guide, plaindre, accorderoit, donneroit, offroit, Edimbourg
+20	l	letter_plain	a-l (11-20)	confirmed	6	5	6x raw (5x clean: quil, mal, Bellieure, fils, l'Ecosse + 1x omitted-dot slip for 20¨=du on f. 73r L15)
+22	r	letter_plain	r (22)	confirmed	15	15	15x: venir, passer x2, sauuer, sieur, jours, parler, accorderoit, leuer, accorder x2, permission, Edimbourg, arrester x2
+q	u	letter_alphabetic	homophone	confirmed	2	3	2x raw (pauure f. 72v L5, jours f. 72v L23; +1x repaired in Edimbourg f. 73r L9); straight vertical stem matching clear-text q, homophone of 8=u
+d	f	special_alphabetic	doubler	probable	1	1	1x in 3.16.d.70¨.19.9 (f. 73r L5): calligraphic lowercase d, likely consonant-doubling sign (double) yielding offroit
+uy	en	special_digraph	homophone	probable	2	2	2x: 5¯.uy.ecriront (f. 73r L8: il[s] en ecriront) and 27¨.uy.10 (f. 73r L4: ge[en]s = gens with overlapping vowel); homophone of 88=en
+24	la Reyne	nomenclator_royalty	royalty (24-32)	probable	1	1	1x in a [24] sa femme (f. 72v L17; Henrietta Maria); parallels 30=le Roy and 32=le Prince
+30	le Roy	nomenclator_royalty	royalty (24-32)	confirmed	4	4	4x: le Roy et les Ecossois, guide le Roy dans, que le Roy recoiue, le Roy ne me l'a point
+32	le Prince	nomenclator_royalty	royalty (24-32)	probable	1	1	1x in en France [32] son fils (f. 72v L18; Charles, Prince of Wales); parallels 24=la Reyne and 30=le Roy
+53	auant	nomenclator_plain	A-block	probable	1	1	1x before 63¨=que in auprés du Parlement [0/] [53] que les affaires de deça ne soient reglees (f. 72r L7); A-block before 55=au; alternative a ce if 0/=jusques
+55	au	nomenclator_plain	A-block	confirmed	1	1	1x in au-ro-n-t (f. 73r L14); A-block
+69	con	nomenclator_plain	C-block	confirmed	1	1	1x in de con-t-ra-i-re sentiment (f. 72r L3); C-block
+71	Comte	nomenclator_plain	C-block	confirmed	1	1	1x in le Comte de Lodian (f. 72v L25; William Kerr, 3rd Earl of Lothian); C-block
+72	Chevalier	nomenclator_plain	C-block	probable	2	2	2x: le [72] Moray (f. 73r L9) and du dit [72] Moray (f. 73r L15); C-block after 71=Comte; Sir Robert Moray was both Chevalier and Colonel (either C-block title fits)
+76	dans	nomenclator_plain	D-block	confirmed	1	1	1x in guide le Roy dans son voyage (f. 72v L5); D-block before 77-78
+77	deputez	nomenclator_plain	D-block	probable	1	1	1x in les [77] d'ici auront ecrit (f. 73r L14); D-block strictly between 76=dans and 78=dit
+78	dit	nomenclator_plain	D-block	confirmed	2	2	2x: le dit sieur de Bellieure (f. 72v L9) and du dit Chevalier Moray (f. 73r L15); D-block
+81	Eminence	nomenclator_plain	E-block	probable	1	1	1x in obligations a Vostre Eminence (f. 72v L17); E-block before 82=Ecosse, paired with 93¯=Vostre for addressee Cardinal Mazarin
+82	Ecosse	nomenclator_plain	E-block	confirmed	1	1	1x in par toute l'Ecosse (f. 73r L4); E-block right before 83=Ecossois
+83	Ecossois	nomenclator_plain	E-block	confirmed	1	1	1x in le Roy et les Ecossois (f. 72r L3); E-block right after 82=Ecosse
+88	en	nomenclator_plain	E-block	confirmed	2	2	2x: passer en France (f. 72v L18) and ecrit en faueur (f. 73r L14); E-block before 89=et
+89	et	nomenclator_plain	E-block	confirmed	1	1	1x in le Roy et les Ecossois (f. 72r L3); E-block right after 88=en
+91	fait	nomenclator_plain	F-block	confirmed	1	1	1x in je l'ay fait arrester (f. 73r L13); F-block right before 92=faire
+92	faire	nomenclator_plain	F-block	confirmed	1	1	1x in de faire passer en France (f. 72v L18); F-block right after 91=fait
+94	France	nomenclator_plain	F-block	confirmed	1	1	1x in passer en France (f. 72v L18); F-block after 92=faire
+4¯	icy	nomenclator_barred	I-block	probable	1	1	1x in que le Roy recoiue icy presentement (f. 72v L14); I-block immediately before 5¯=il
+5¯	il	nomenclator_barred	I-block	confirmed	2	2	2x: il demande la mesme chose (f. 73r L15) and il[s] en ecriront (f. 73r L8; single code serving singular/plural or omitted s); I-block
+11¯	les	nomenclator_barred	L-block	confirmed	3	3	3x: les Ecossois (f. 72r L3), les gens de Montrose (f. 72v L30), les deputez d'ici (f. 73r L14)
+16¯	luy	nomenclator_barred	L-block	confirmed	1	1	1x in ce-luy duquel (f. 72v L26); L-block after 11¯=les
+31¯	on	nomenclator_barred	O-block	confirmed	2	2	2x: on accorderoit (f. 72v L30), permissi-on (f. 73r L8)
+34¯	Parlement	nomenclator_barred	P-block	confirmed	2	2	2x: auprés du Parlement (f. 72r L7), depuis que le Parlement (f. 72v L3)
+35¯	par	nomenclator_barred	P-block	confirmed	5	5	5x: par Londres, par-te, par-ti, par-ler, par toute l'Ecosse
+36¯	peu	nomenclator_barred	P-block	confirmed	2	2	2x: quelque peu de satisfaction (f. 72v L13), quelque peu quil en espere (f. 72v L14)
+39¯	pas	nomenclator_barred	P-block	confirmed	3	3	3x: ne parte pas (f. 72v L10), qu'il pas-se (f. 72v L11), faire pas-[se]-r (f. 72v L18)
+40¯	pour	nomenclator_barred	P-block	confirmed	1	1	1x in les gens de Montrose pour les recreües (f. 73r L1); P-block right after 39¯=pas
+48¯	quel	nomenclator_barred	Q-block	confirmed	1	1	1x in quel-que-s jours (f. 72v L23); Q-block right before 49¯=quil
+49¯	quil	nomenclator_barred	Q-block	confirmed	1	1	1x in s'il est parti qu'il passe (f. 72v L11); Q-block right after 48¯=quel
+57¯	sans	nomenclator_barred	S-block	confirmed	1	1	1x in a Londres sans s'y arrester (f. 72v L12); S-block before 70¯=son
+70¯	son	nomenclator_barred	S-block	confirmed	2	2	2x: Hu-d-son (f. 72v L5), son fils (f. 72v L18); S-block
+72¯	tout	nomenclator_barred	T-block	confirmed	1	1	1x in par tout-e l'Ecosse (f. 73r L4); T-block after 70¯=son
+93¯	Vostre	nomenclator_barred	V-block	probable	0	1	1x in obligations a Vostre Eminence (f. 72v L17; written [3]93¯ with blotted false-start 3); V-block paired with 81=Eminence
+97¯	be	syllable_barred	b-row (96-99)	confirmed	1	1	1x in Be-l-li-e-u-re (f. 72v L9; clear text Bellieure on f. 72r L1); +2 step to 99¯=bo
+99¯	bo	syllable_barred	b-row (96-99)	confirmed	1	1	1x in E-di-m-bo-[u]-r-g (f. 73r L9); +2 step from 97¯=be
+11¨	ca	syllable_dotted	c-row (11-15)	confirmed	1	1	1x in de de-ca (f. 72r L7); c-row pos 1
+12¨	ce	syllable_dotted	c-row (11-15)	confirmed	3	3	3x: ce-luy (f. 72v L26), ce committé (f. 73r L6), ce qui luy pourra (f. 73r L16); c-row pos 2
+13¨	ci	syllable_dotted	c-row (11-15)	confirmed	3	2	3x raw (2x clean: committé ci f. 73r L7, di-ci f. 73r L14 + 1x digit slip for 14¨=co in accorderoit f. 72v L30); c-row pos 3
+14¨	co	syllable_dotted	c-row (11-15)	confirmed	3	4	3x raw (comite f. 73r L5, committé f. 73r L7, accorder f. 73r L7; +1x repaired in accorderoit f. 72v L30); c-row pos 4
+17¨	de	syllable_dotted	d-row (16-20)	confirmed	18	18	18x: de, deça, guide, accorderoit, president, accorder, Edimbourg (e-de-i-m-); d-row pos 2
+18¨	di	syllable_dotted	d-row (16-20)	confirmed	2	3	2x raw (Lo-di-an f. 72v L26, di-ci f. 73r L14; +1x repaired from bare 18 in vendredi f. 72v L29); d-row pos 3
+19¨	do	syllable_dotted	d-row (16-20)	confirmed	2	2	2x: do-i-t (f. 72r L5), do-n-[ne]-ro-i-t (f. 73r L3); d-row pos 4
+20¨	du	syllable_dotted	d-row (16-20)	confirmed	3	4	3x raw (du Parlement f. 72r L7, atten-du f. 72v L23, du comite f. 73r L5; +1x repaired from bare 20 on f. 73r L15); d-row pos 5
+22¨	fe	syllable_dotted	f-row (21-25)	confirmed	1	1	1x in fe-m-me (f. 72v L17); f-row pos 2
+23¨	fi	syllable_dotted	f-row (21-25)	confirmed	1	1	1x in fi-l-s (f. 72v L18); f-row pos 3
+25¨	fu	syllable_dotted	f-row (21-25)	confirmed	1	1	1x in re-fu-se (f. 73r L17); f-row pos 5
+27¨	ge	syllable_dotted	g-row (26-30)	confirmed	2	2	2x: ge-n-s (f. 72v L30), ge-[en]-s (f. 73r L4); g-row pos 2
+30¨	gu	syllable_dotted	g-row (26-30)	confirmed	1	1	1x in gu-i-de (f. 72v L5); g-row pos 5; distinct from bare 30=le Roy
+36¨	hu	syllable_dotted	h-row (32-36)	confirmed	1	1	1x in Hu-d-son (f. 72v L5); h-row pos 5
+38¨	je	syllable_dotted	j-row (37-41)	confirmed	1	1	1x in je l'ay fait arrester (f. 73r L13); j-row pos 2
+40¨	jo	syllable_dotted	j-row (37-41)	confirmed	1	1	1x in jo-u-r-s (f. 72v L23); j-row pos 4
+42¨	la	syllable_dotted	l-row (42-46)	confirmed	3	3	3x: p-la-i-n-d-re (f. 72v L27), la permission (f. 73r L7), je la-y (f. 73r L13); l-row pos 1
+43¨	le	syllable_dotted	l-row (42-46)	confirmed	7	7	7x: le Parlement, le pauure, le dit, le Comte, par-le-r, le-ve-r, le Chevalier; l-row pos 2
+44¨	li	syllable_dotted	l-row (42-46)	confirmed	1	1	1x in Bel-li-e-u-re (f. 72v L10); l-row pos 3
+45¨	lo	syllable_dotted	l-row (42-46)	confirmed	3	3	3x: Lo-n-d-re-s x2 (f. 72v L2, L12), Lo-di-a-n (f. 72v L25); l-row pos 4
+47¨	ma	syllable_dotted	m-row (47-51)	confirmed	1	1	1x in ma-l (f. 72v L4); m-row pos 1
+48¨	me	syllable_dotted	m-row (47-51)	confirmed	4	4	4x: presente-me-n-t (f. 72r L6), fem-me (f. 72v L17), ne me l'a (f. 72v L25), de me plaindre (f. 72v L26); m-row pos 2
+49¨	mi	syllable_dotted	m-row (47-51)	confirmed	3	3	3x: co-m-mi-te (f. 73r L5), co-m-mi-t-te (f. 73r L7), per-mi-s-si-on (f. 73r L8); m-row pos 3
+50¨	mo	syllable_dotted	m-row (47-51)	confirmed	3	3	3x: Mo-n-t-ro-se (f. 73r L1), Mo-ra-y x2 (f. 73r L9, L15); m-row pos 4
+53¨	ne	syllable_dotted	n-row (52-56)	confirmed	3	4	3x raw (ne soient f. 72r L7, ne parte f. 72v L10, u-ne f. 73r L3; +1x repaired from 57¨ in donneroit f. 73r L3); n-row pos 2
+54¨	ni	syllable_dotted	n-row (52-56)	confirmed	1	1	1x in ve-ni-r (f. 72r L5); n-row pos 3
+57¨	pa	syllable_dotted	p-row (57-61)	confirmed	3	2	3x raw (2x clean: pa-s-se-r f. 72v L2, pa-u-u-re f. 72v L4 + 1x digit slip for 53¨=ne in donneroit f. 73r L3); p-row pos 1
+58¨	pe	syllable_dotted	p-row (57-61)	confirmed	1	1	1x in pe-r-mi-s-si-on (f. 73r L7); p-row pos 2
+63¨	que	syllable_dotted	qu-row (62-66)	confirmed	2	2	2x: auant que (f. 72r L7), quel-que-s (f. 72v L23); qu-row pos 2
+64¨	qui	syllable_dotted	qu-row (62-66)	confirmed	1	1	1x in qui-l doit (f. 72r L5); qu-row pos 3
+65¨	quo	syllable_dotted	qu-row (62-66)	confirmed	1	1	1x in quo-n (f. 73r L3); qu-row pos 4
+67¨	ra	syllable_dotted	r-row (67-71)	confirmed	3	3	3x: cont-ra-i-re (f. 72r L3), Mo-ra-y x2 (f. 73r L9, L15); r-row pos 1
+68¨	re	syllable_dotted	r-row (67-71)	confirmed	10	11	10x raw (+1x repaired from bare 68 in estre f. 73r L16): contraire, Londres x2, pauure, Bellieure, plaindre, vendredi, president, arrester, refuse; r-row pos 2
+69¨	ri	syllable_dotted	r-row (67-71)	confirmed	2	2	2x: ec-ri-ront (f. 73r L8), ec-ri-t (f. 73r L14); r-row pos 3
+70¨	ro	syllable_dotted	r-row (67-71)	confirmed	6	6	6x: accorderoit, Montrose, donneroit, offroit, ecriront, auront; r-row pos 4
+72¨	sa	syllable_dotted	s-row (72-76)	confirmed	2	2	2x: sa-u-ve-r (f. 72v L4), sa femme (f. 72v L17); s-row pos 1
+73¨	se	syllable_dotted	s-row (72-76)	confirmed	4	5	4x raw (+1x repaired from bare 73 in passer f. 72v L18): passer, passe, Montrose, refuse; s-row pos 2
+74¨	si	syllable_dotted	s-row (72-76)	confirmed	3	3	3x: si-eur (f. 72v L9), pre-si-dent (f. 73r L5), permis-si-on (f. 73r L8); s-row pos 3
+90¨	te	syllable_dotted	t-row (89-93)	confirmed	6	6	6x: par-te, at-te-ndu, evi-te, comi-te, commit-te, arres-te-r; t-row pos 2
+91¨	ti	syllable_dotted	t-row (89-93)	confirmed	1	1	1x in par-ti (f. 72v L11); t-row pos 3
+95¨	ve	syllable_dotted	v-row (94-98)	confirmed	4	4	4x: ve-nir (f. 72r L5), sau-ve-r (f. 72v L4), ve-ndredi (f. 72v L29), le-ve-r (f. 73r L3); v-row pos 2
+96¨	vi	syllable_dotted	v-row (94-98)	confirmed	1	1	1x in e-vi-te (f. 72v L27); v-row pos 3

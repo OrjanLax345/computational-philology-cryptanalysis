@@ -1,0 +1,653 @@
+{
+  "catalogue_id": 1637,
+  "shelfmark": "Hessisches Staatsarchiv Darmstadt, D 4 Nr. 376/4",
+  "archive_url": "https://www.archivportal-d.de/item/2I3LIWQ7W7F4EXHIEHZ4ZIL6SFUKHWBR",
+  "arcinsys_record": "https://arcinsys.hessen.de/arcinsys/detailAction.action?detailid=v2627846",
+  "image_base_url": "https://digitalisate-he.arcinsys.de/hstad/d_4/376--4/hstad_d_4_nr_376--4_{000..101}.jpg",
+  "total_scans": 102,
+  "microfilm_frames": {
+    "start": "0151",
+    "end": "0252",
+    "stalls": 0,
+    "duplicates": 0
+  },
+  "bundle_dates": {
+    "wrapper_label": "1685/99",
+    "verified_extent": "1685-1704",
+    "latest_dated_letter": {
+      "scan": "011",
+      "side": "right",
+      "date": "1704-05-05",
+      "place": "Lisbonna",
+      "sender": "Landgrave Heinrich of Hesse-Darmstadt (HL)"
+    }
+  },
+  "key_sheet_dating": {
+    "terminus_post_quem": "1697-05-16",
+    "terminus_post_quem_basis": "Marriage of Duke Eberhard Ludwig of Wuerttemberg to Johanna Elisabeth of Baden-Durlach (6/16 May 1697), creating both 'Regirende Herzogin' and 'Verwittibte Herzogin' alongside 'Durlach'.",
+    "terminus_ante_quem": "1698-12-20",
+    "terminus_ante_quem_basis": "Death of Duke Friedrich Carl of Wuerttemberg-Winnental ('Herzog F. Carl', resident at 'Winnethal') on 20 Dec 1698; corroborated by unmarried 'Fraeulein v. Mentzingen' (married J. F. von Staffhorst in 1700) and absence of Hereditary Prince Friedrich Ludwig (born 14 Dec 1698).",
+    "date_range_summary": "May 1697 - December 1698"
+  },
+  "verdict": {
+    "classification": "key_sheet_only_no_standalone_ciphertext_in_bundle",
+    "recommended_counted": false,
+    "vetting_reconciliation": "The ~25 leaves described in the 2 Nov 2026 vetting as 'continuous symbol script' (specifically scan 040) are 32 scans (010, 011 left, 039-059 left, 067-069, 080-081, 085-088 left) of plain German Kurrent letters written by Landgravine Elisabeth Dorothea of Hesse-Darmstadt, photographed 180 degrees inverted on ~20 scans so the bottom address panel reads upright. Zero standalone ciphertext occurs anywhere in scans 000-099.",
+    "prior_work_credit": "Confirms and completes deansyme's 14-15 Dec 2026 finding (GitHub issue #2329, active reservation through 29 Dec 2026) that scans 100-101 are a key sheet and scans 000-099 contain no ciphertext, while resolving the open contradiction with the 2 Nov 2026 vetting, reading the previously unread last word of Worked Example 2 ('fqxpqzbqo' = 'wegreisen'), verifying all 107 key entries at 4x-6x zoom, and establishing the exact May 1697 - December 1698 genealogical date window."
+  },
+  "amore_alphabet": {
+    "top_row": [
+      "a",
+      "m",
+      "o",
+      "r",
+      "e",
+      "b",
+      "c",
+      "d",
+      "f",
+      "g",
+      "h",
+      "i"
+    ],
+    "bottom_row": [
+      "k",
+      "l",
+      "n",
+      "p",
+      "q",
+      "s",
+      "t",
+      "u",
+      "w",
+      "x",
+      "y",
+      "z"
+    ],
+    "pair_count": 12,
+    "letter_count": 24,
+    "involutory_bijection": true,
+    "mapping": {
+      "a": "k",
+      "k": "a",
+      "m": "l",
+      "l": "m",
+      "o": "n",
+      "n": "o",
+      "r": "p",
+      "p": "r",
+      "e": "q",
+      "q": "e",
+      "b": "s",
+      "s": "b",
+      "c": "t",
+      "t": "c",
+      "d": "u",
+      "u": "d",
+      "f": "w",
+      "w": "f",
+      "g": "x",
+      "x": "g",
+      "h": "y",
+      "y": "h",
+      "i": "z",
+      "z": "i"
+    }
+  },
+  "numeral_cipher": [
+    {
+      "cipher": "f.",
+      "plaintext": "1.",
+      "value": 1,
+      "scan_ref": "img_100_L25"
+    },
+    {
+      "cipher": "b.",
+      "plaintext": "2.",
+      "value": 2,
+      "scan_ref": "img_100_L25"
+    },
+    {
+      "cipher": "p.",
+      "plaintext": "3.",
+      "value": 3,
+      "scan_ref": "img_100_L25"
+    },
+    {
+      "cipher": "l.",
+      "plaintext": "4.",
+      "value": 4,
+      "scan_ref": "img_100_L25"
+    },
+    {
+      "cipher": "n.",
+      "plaintext": "5.",
+      "value": 5,
+      "scan_ref": "img_100_L25"
+    },
+    {
+      "cipher": "o",
+      "plaintext": "6.",
+      "value": 6,
+      "scan_ref": "img_100_L25"
+    },
+    {
+      "cipher": "s.",
+      "plaintext": "7.",
+      "value": 7,
+      "scan_ref": "img_100_L25"
+    },
+    {
+      "cipher": "q.",
+      "plaintext": "8.",
+      "value": 8,
+      "scan_ref": "img_100_L25"
+    },
+    {
+      "cipher": "m.",
+      "plaintext": "9.",
+      "value": 9,
+      "scan_ref": "img_100_L25"
+    },
+    {
+      "cipher": "fx.",
+      "plaintext": "10.",
+      "value": 10,
+      "scan_ref": "img_100_L25"
+    },
+    {
+      "cipher": "bx.",
+      "plaintext": "20.",
+      "value": 20,
+      "scan_ref": "img_100_L25"
+    }
+  ],
+  "persons": [
+    {
+      "row": 1,
+      "raw_ink_label": "Regirende Herzog",
+      "identification": "Duke Eberhard Ludwig of Wuerttemberg (1676-1733; ruled in person 1693-1733)",
+      "letter_code": "L.",
+      "number_code": "24.",
+      "pseudonyms": [
+        "Lisander",
+        "Lycaon",
+        "Leontes"
+      ],
+      "scan_ref": "img_101_R01",
+      "ink_note": ""
+    },
+    {
+      "row": 2,
+      "raw_ink_label": "Herzog F. Carl.",
+      "identification": "Duke Friedrich Carl of Wuerttemberg-Winnental (1652-1698; died 20 Dec 1698)",
+      "letter_code": "A.",
+      "number_code": "12.",
+      "pseudonyms": [
+        "Apollo",
+        "Arideno",
+        "Atreus"
+      ],
+      "scan_ref": "img_101_R02",
+      "ink_note": ""
+    },
+    {
+      "row": 3,
+      "raw_ink_label": "Verwittibte Herzogin",
+      "identification": "Dowager Duchess Magdalena Sibylla of Wuerttemberg, nee Hesse-Darmstadt (1652-1712; sister-in-law of Dorothea Charlotte)",
+      "letter_code": "D.",
+      "number_code": "10.",
+      "pseudonyms": [
+        "Diana",
+        "Denira"
+      ],
+      "scan_ref": "img_101_R03",
+      "ink_note": "Bare ink clearly reads 'Denira' with i-dot (correcting prior 'Derrira' reading)."
+    },
+    {
+      "row": 4,
+      "raw_ink_label": "Regirende Herzogin",
+      "identification": "Duchess Johanna Elisabeth of Baden-Durlach (1680-1757; married Eberhard Ludwig 6/16 May 1697)",
+      "letter_code": "M.",
+      "number_code": "13.",
+      "pseudonyms": [
+        "Medea",
+        "Melinda"
+      ],
+      "scan_ref": "img_101_R04",
+      "ink_note": ""
+    },
+    {
+      "row": 5,
+      "raw_ink_label": "Prinzessin",
+      "identification": "Princess of Wuerttemberg (Eberhardine Luise, 1675-1707, or Magdalena Wilhelmine, 1677-1742)",
+      "letter_code": "I.",
+      "number_code": "9.",
+      "pseudonyms": [
+        "Irene",
+        "Juno"
+      ],
+      "scan_ref": "img_101_R05",
+      "ink_note": ""
+    },
+    {
+      "row": 6,
+      "raw_ink_label": "Prinz v. Anhalt.",
+      "identification": "Prince of Anhalt (visiting/connected to the Stuttgart court)",
+      "letter_code": "C.",
+      "number_code": "15.",
+      "pseudonyms": [
+        "Cadmus",
+        "Carion"
+      ],
+      "scan_ref": "img_101_R06",
+      "ink_note": ""
+    },
+    {
+      "row": 7,
+      "raw_ink_label": "dess Prinz Hoffmeister",
+      "identification": "Hofmeister (tutor/steward) of the Prince of Anhalt",
+      "letter_code": "F.",
+      "number_code": "18.",
+      "pseudonyms": [
+        "Foca",
+        "Florindo"
+      ],
+      "scan_ref": "img_101_R07",
+      "ink_note": "Bare ink: 'deß Prinz Hoffmeister'."
+    },
+    {
+      "row": 8,
+      "raw_ink_label": "Fraeulein v. Mentzingen",
+      "identification": "Friederike Auguste Freiin von Mentzingen (1677-1754; unmarried court lady until her 1700 marriage to J. F. von Staffhorst)",
+      "letter_code": "P.",
+      "number_code": "20.",
+      "pseudonyms": [
+        "Philis",
+        "Pelimene"
+      ],
+      "scan_ref": "img_101_R08",
+      "ink_note": "Bare ink clearly shows 'Pelimene' with looped 'e' (editorial variant: Polimene)."
+    },
+    {
+      "row": 9,
+      "raw_ink_label": "H. Andrein",
+      "identification": "Court lady / Hofmeisterin(?) Andreae ('Andrein', feminine German surname suffix -in)",
+      "letter_code": "E.",
+      "number_code": "16.",
+      "pseudonyms": [
+        "Eris",
+        "Eromena"
+      ],
+      "scan_ref": "img_101_R09",
+      "ink_note": "Initial capital matches 'H.' in 'Herzog' and 'H. 30.' at 6x zoom (not 'F.')."
+    },
+    {
+      "row": 10,
+      "raw_ink_label": "Oberjaegermeisterin",
+      "identification": "Wife of the Wuerttemberg Oberjaegermeister (Master of the Hunt)",
+      "letter_code": "B.",
+      "number_code": "7.",
+      "pseudonyms": [
+        "Bellona",
+        "Belinda"
+      ],
+      "scan_ref": "img_101_R10",
+      "ink_note": "Bare ink: 'Oberjägermeisterin'."
+    },
+    {
+      "row": 11,
+      "raw_ink_label": "Geismarin",
+      "identification": "Frau/Fraeulein von Geismar at the Wuerttemberg court",
+      "letter_code": "O.",
+      "number_code": "3.",
+      "pseudonyms": [
+        "Orelia",
+        "Ortensia"
+      ],
+      "scan_ref": "img_101_R11",
+      "ink_note": ""
+    },
+    {
+      "row": 12,
+      "raw_ink_label": "General Lieutenant",
+      "identification": "Wuerttemberg / Swabian Circle Generalleutnant",
+      "letter_code": "N.",
+      "number_code": "40.",
+      "pseudonyms": [
+        "Ninus",
+        "Nero"
+      ],
+      "scan_ref": "img_101_R12",
+      "ink_note": "Bare ink: 'General Lieütenant'."
+    },
+    {
+      "row": 13,
+      "raw_ink_label": "Fuerst v. Zollern",
+      "identification": "Prince of Hohenzollern (Friedrich Wilhelm I of Hohenzollern-Hechingen, 1663-1735, or Meinrad II of Sigmaringen)",
+      "letter_code": "H.",
+      "number_code": "30.",
+      "pseudonyms": [
+        "Hector",
+        "Heron"
+      ],
+      "scan_ref": "img_101_R13",
+      "ink_note": "Bare ink: 'Furst v. Zollern'."
+    },
+    {
+      "row": 14,
+      "raw_ink_label": "Fuerstin v. Zollern",
+      "identification": "Princess of Hohenzollern (consort of the Prince of Hohenzollern)",
+      "letter_code": "S.",
+      "number_code": "19.",
+      "pseudonyms": [
+        "Silmene",
+        "Selinda"
+      ],
+      "scan_ref": "img_101_R14",
+      "ink_note": "Bare ink shows dotted 'i' in 'Silmene' vs 'e' in 'Selinda' at 4x zoom."
+    },
+    {
+      "row": 15,
+      "raw_ink_label": "Staffort.",
+      "identification": "Johann Friedrich von Staffhorst (1653-1730; Wuerttemberg tutor, Hofmarschall and Geheimrat)",
+      "letter_code": "V.",
+      "number_code": "2.",
+      "pseudonyms": [
+        "Ulysses",
+        "Ursino"
+      ],
+      "scan_ref": "img_101_R15",
+      "ink_note": "Bare ink letter code is pointed 'V.' (early modern U/V) paired with Ulysses/Ursino."
+    }
+  ],
+  "places": [
+    {
+      "row": 1,
+      "raw_ink_label": "Stoutgard",
+      "identification": "Stuttgart (Wuerttemberg ducal capital)",
+      "pseudonyms": [
+        "Tunis",
+        "Tripoli"
+      ],
+      "scan_ref": "img_101_P01",
+      "ink_note": "Bare ink: 'Vor Stoutgard'."
+    },
+    {
+      "row": 2,
+      "raw_ink_label": "Waldebuch",
+      "identification": "Waldenbuch (Wuerttemberg ducal hunting palace)",
+      "pseudonyms": [
+        "Memphis",
+        "Siam"
+      ],
+      "scan_ref": "img_101_P02",
+      "ink_note": "Bare ink: 'Vor Waldebuch' (Kurrent -ch)."
+    },
+    {
+      "row": 3,
+      "raw_ink_label": "Stetten",
+      "identification": "Stetten im Remstal (dower castle / Witwensitz of Dowager Duchess Magdalena Sibylla)",
+      "pseudonyms": [
+        "Mecca",
+        "Agra"
+      ],
+      "scan_ref": "img_101_P03",
+      "ink_note": "Bare ink: 'Vor Stetten'."
+    },
+    {
+      "row": 4,
+      "raw_ink_label": "Winnethal",
+      "identification": "Schloss Winnental (residence of Duke Friedrich Carl of Wuerttemberg-Winnental)",
+      "pseudonyms": [
+        "Goa",
+        "Canada"
+      ],
+      "scan_ref": "img_101_P04",
+      "ink_note": "Bare ink: 'Vor Winnethal' | 'Goa' 'Canada.' (n crossed by descender of 'Agra' above)."
+    },
+    {
+      "row": 5,
+      "raw_ink_label": "Durlach",
+      "identification": "Durlach (capital of Baden-Durlach, home of Duchess Johanna Elisabeth)",
+      "pseudonyms": [
+        "Roma",
+        "Athen"
+      ],
+      "scan_ref": "img_101_P05",
+      "ink_note": "Bare ink: 'Vor Durlach'."
+    }
+  ],
+  "worked_examples": [
+    {
+      "example_id": "example_1",
+      "scan": "100",
+      "lines": "13-21",
+      "plaintext_stated": "Gnad",
+      "ciphertext_raw": "xoku",
+      "mechanical_decode": "gnad",
+      "exact_letter_match": "4/4"
+    },
+    {
+      "example_id": "example_2",
+      "scan": "100",
+      "lines": "26-31",
+      "plaintext_stated": "der Fuerst v. Zollern wird in 3. Tagen von Stoutgard weg gehen.",
+      "ciphertext_raw": "der Hector wird in p. ckxqo von Tripoli fqxpqzbqo.",
+      "mechanical_decode": "der Fuerst v. Zollern wird in 3. tagen von Stoutgard wegreisen.",
+      "enciphered_tokens": [
+        {
+          "cipher": "Hector",
+          "type": "person_pseudonym",
+          "decode": "Fuerst v. Zollern"
+        },
+        {
+          "cipher": "p.",
+          "type": "numeral_code",
+          "decode": "3."
+        },
+        {
+          "cipher": "ckxqo",
+          "type": "amore_word",
+          "decode": "tagen",
+          "exact_letter_match": "5/5"
+        },
+        {
+          "cipher": "Tripoli",
+          "type": "place_pseudonym",
+          "decode": "Stoutgard"
+        },
+        {
+          "cipher": "fqxpqzbqo",
+          "type": "amore_word",
+          "decode": "wegreisen",
+          "exact_letter_match": "9/9",
+          "note": "Previously unread in #2329; scribe enciphered synonym 'wegreisen' for plaintext line's 'weg gehen'."
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "full_key_table_atomic_entries": 107,
+    "amore_directed_mappings": 24,
+    "amore_reciprocal_pairs": 12,
+    "numeral_mappings": 11,
+    "person_entries": 15,
+    "person_code_tokens": 62,
+    "place_entries": 5,
+    "place_code_tokens": 10,
+    "active_entries_worked_examples": 13,
+    "active_entries_ge_2x": 4,
+    "active_entries_singletons_1x": 9,
+    "key_sheet_only_entries_0x": 94,
+    "active_entries_standalone_letters_000_099": 0,
+    "worked_example_enciphered_tokens": 6,
+    "worked_example_amore_words": 3,
+    "worked_example_amore_letters": 18,
+    "worked_example_nomenclator_numeral_tokens": 3,
+    "elisabeth_dorothea_kurrent_scans": 32
+  },
+  "scan_inventory": [
+    {
+      "scan_start": "000",
+      "scan_end": "000",
+      "correspondent_or_unit": "Wrapper",
+      "summary": "Modern grey archival wrapper: 'Landgraefin Dorothea Charlotte / Briefe von versch. Personen, insbes. Verwandten (zumeist von der Schwiegermutter Elis. Dorothea, einige von Superintendent Bielefeld) / 1685/99 / HAUSARCHIV Abt. 4 Konv. 376 Fasc. 4'",
+      "cipher_status": "none"
+    },
+    {
+      "scan_start": "001",
+      "scan_end": "004",
+      "correspondent_or_unit": "Eleonore Erdmuthe Luise of Saxony (with archival slip Conv. 97 Fasc. 5)",
+      "summary": "Plain German Kurrent letter dated 10 Aug 1689 (widow of Margrave Johann Friedrich of Brandenburg-Ansbach)",
+      "cipher_status": "none"
+    },
+    {
+      "scan_start": "005",
+      "scan_end": "005",
+      "correspondent_or_unit": "Archival contents slip",
+      "summary": "Modern archival slip ('Conv. 263, 4') listing correspondents: Margraves Johann Friedrich & Friedrich of Brandenburg-Ansbach, Landgravine Elisabeth Dorothea, Landgraves Georg & Heinrich, Hofmeister v. Voss, Geh. Rat v. Schroedern, Hofprediger/Sup. Bielefeld",
+      "cipher_status": "none"
+    },
+    {
+      "scan_start": "006",
+      "scan_end": "009",
+      "correspondent_or_unit": "Brandenburg-Ansbach family letters",
+      "summary": "Plain German Kurrent letters: 'Anspac d. 14. Feb. 1686' (006-007) and 1687 (008-009)",
+      "cipher_status": "none"
+    },
+    {
+      "scan_start": "010",
+      "scan_end": "011",
+      "correspondent_or_unit": "Elisabeth Dorothea (010, 011 left) & Landgrave Heinrich (011 right)",
+      "summary": "010 & 011 left: Elisabeth Dorothea, 'Butzbach den 26. Xbr. Ao. 698' (plain German Kurrent, photographed upright/sideways). 011 right: Landgrave Heinrich of Hesse-Darmstadt, 'Lisbonna d. 5 May 1704' (signed 'HL', plain German with French salutation; sets the 1704 upper date bound of the bundle)",
+      "cipher_status": "none"
+    },
+    {
+      "scan_start": "012",
+      "scan_end": "014",
+      "correspondent_or_unit": "Landgrave Georg of Hesse-Darmstadt (012-014 left)",
+      "summary": "Plain German Kurrent letter 'Venedig d. 20/30 Jul 1688' ('Ma tres chere Soeur ...')",
+      "cipher_status": "none"
+    },
+    {
+      "scan_start": "014",
+      "scan_end": "021",
+      "correspondent_or_unit": "Hofmeister de Voss (014 right-021 left)",
+      "summary": "Plain German Kurrent letters (with French court phrases) from Ernst Ludwig's Hofmeister de Voss on the Paris Grand Tour: 'Paris 12/22 9vembr 1685', 'Paris d. 6 febr. St. n. 1686', etc.",
+      "cipher_status": "none"
+    },
+    {
+      "scan_start": "021",
+      "scan_end": "027",
+      "correspondent_or_unit": "Geheimrat J. Schroeder (021 right-027)",
+      "summary": "Plain German Kurrent letters dated 'Heilbr. d. 22 Oct 1698' etc. reporting on Stuttgart, Winnethal, Prince Carl Alexander, and Duke Friedrich Carl of Wuerttemberg-Winnental",
+      "cipher_status": "none"
+    },
+    {
+      "scan_start": "028",
+      "scan_end": "038",
+      "correspondent_or_unit": "Brandenburg-Ansbach & Electress Dorothea of Brandenburg",
+      "summary": "Plain German Kurrent family letters (with brief French PS): Margrave Johann Friedrich ('Amsterdam d. 19. & 23. Juny 1685', 'Anspach d. 7. Marty 1686') and Electress Dorothea ('Coelln an der Spree d. 24 July 1687', 038)",
+      "cipher_status": "none"
+    },
+    {
+      "scan_start": "039",
+      "scan_end": "059",
+      "correspondent_or_unit": "Landgravine Elisabeth Dorothea of Hesse-Darmstadt (039-059 left)",
+      "summary": "21 scans of plain German Kurrent letters (1687-1688) written in her distinctive angular, tall-looped hand; mostly photographed 180-deg inverted so the bottom French address ('A Son Altesse Madame la Princesse Dorothe Carlotte Margrave de Brandenburg A Onoltzbach') reads upright. Source of the 2 Nov 2026 vetting's 'continuous symbol script' misidentification (verified on 180-deg rotation of scan 040: 'Darmstatt den 21. Aprill. 1687' & 'Darmstatt den 3. Januario 1687')",
+      "cipher_status": "none"
+    },
+    {
+      "scan_start": "059",
+      "scan_end": "066",
+      "correspondent_or_unit": "Mixed German/French family & court letters (059 right-066)",
+      "summary": "Plain German/French letters: 1695 letter mentioning Resident Aaron Beer (059 right-061 left); French letter 'Oppenheim 5 Novembre 1691?' signed Anne Marie (061 right-062); black-bordered mourning German letter (063-065 left); German letter 'Weinheim d. 23 Octobris 1690' signed Johann Wilhelm (065 right-066)",
+      "cipher_status": "none"
+    },
+    {
+      "scan_start": "067",
+      "scan_end": "069",
+      "correspondent_or_unit": "Landgravine Elisabeth Dorothea of Hesse-Darmstadt",
+      "summary": "3 scans of plain German Kurrent letters ('22 Aug. Ao. 693'), same angular hand photographed partly 180-deg inverted",
+      "cipher_status": "none"
+    },
+    {
+      "scan_start": "070",
+      "scan_end": "079",
+      "correspondent_or_unit": "Superintendent J. Chr. Bielefeld",
+      "summary": "10 scans of plain German Kurrent pastoral/theological letters ('18 Nov. 1696', 'Giessen d. 26 July 1696', Pietist Q&A on forgiveness/repentance)",
+      "cipher_status": "none"
+    },
+    {
+      "scan_start": "080",
+      "scan_end": "081",
+      "correspondent_or_unit": "Landgravine Elisabeth Dorothea of Hesse-Darmstadt",
+      "summary": "2 scans of plain German Kurrent letter ('Butzbach den 18ten 9bris Ao. 696'), upright",
+      "cipher_status": "none"
+    },
+    {
+      "scan_start": "082",
+      "scan_end": "082",
+      "correspondent_or_unit": "Financial receipt (M. Ambrosi)",
+      "summary": "Plain French receipt dated 'Le premier de May 1696' for 1,479 florins 15 sols signed 'M. Ambrosi'",
+      "cipher_status": "none"
+    },
+    {
+      "scan_start": "083",
+      "scan_end": "084",
+      "correspondent_or_unit": "Plain German court letter (1696)",
+      "summary": "Plain German Kurrent letter dated 1696",
+      "cipher_status": "none"
+    },
+    {
+      "scan_start": "085",
+      "scan_end": "088",
+      "correspondent_or_unit": "Landgravine Elisabeth Dorothea (085-088 left)",
+      "summary": "4 scans of plain German Kurrent letters ('Butzbach den 2. Xbr. Ao. 698'), partly 180-deg inverted",
+      "cipher_status": "none"
+    },
+    {
+      "scan_start": "088",
+      "scan_end": "089",
+      "correspondent_or_unit": "Elisabeth Amalia Magdalena, Electress Palatine (088 right-089)",
+      "summary": "Plain German Kurrent letter 'Neuburg den 22 Jan. 1699'",
+      "cipher_status": "none"
+    },
+    {
+      "scan_start": "090",
+      "scan_end": "093",
+      "correspondent_or_unit": "Electress Eleonore (Dresden) & related letter",
+      "summary": "Plain German/French letters: 'Dresden 4 July' signed 'Eleonore' (090-091, mentioning 'die v. Zolern', 'Ansbach', 'Carolin') and 092-093",
+      "cipher_status": "none"
+    },
+    {
+      "scan_start": "094",
+      "scan_end": "095",
+      "correspondent_or_unit": "Postscript in de Voss's hand (094 right-095 left)",
+      "summary": "Plain German Kurrent P.S. advising 'Geduld', discussing Ernst Ludwig's trip from Darmstadt to Stuttgart and marriage prospects (mentions real person 'Fabritius')",
+      "cipher_status": "none"
+    },
+    {
+      "scan_start": "095",
+      "scan_end": "098",
+      "correspondent_or_unit": "Huguenot French tutor Vernezobre & Dorothea Charlotte (095 right-098)",
+      "summary": "Plain French language-exercise letters signed 'Vernezobre'",
+      "cipher_status": "none"
+    },
+    {
+      "scan_start": "099",
+      "scan_end": "099",
+      "correspondent_or_unit": "German chancery etiquette note",
+      "summary": "Plain German memo on addressing Counts in chancery letters ('Hierbevor hat man denen grafen gar keine courtoisie gegeben in Cantzley schreiben ...')",
+      "cipher_status": "none"
+    },
+    {
+      "scan_start": "100",
+      "scan_end": "101",
+      "correspondent_or_unit": "Contemporary Wuerttemberg court cipher key sheet (recto 100 right, verso 101 left)",
+      "summary": "ONLY cryptographic material in D 4 Nr. 376/4: German instructions, 24-letter reciprocal AMORE alphabet, 11-entry numeral cipher, 2 worked examples ('xoku' = 'gnad'; 'der Hector wird in p. ckxqo von Tripoli fqxpqzbqo.' = 'der Fuerst v. Zollern wird in 3. Tagen von Stoutgard wegreisen.'), 15-person nomenclator (letters, numbers, 32 pseudonyms), and 5-place nomenclator (10 pseudonyms). Genealogically dated May 1697 - December 1698",
+      "cipher_status": "key_sheet_and_worked_examples"
+    }
+  ]
+}

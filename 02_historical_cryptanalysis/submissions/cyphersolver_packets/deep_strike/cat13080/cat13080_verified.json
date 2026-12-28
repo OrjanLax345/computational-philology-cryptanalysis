@@ -1,0 +1,1018 @@
+{
+  "catalogue_id": 13080,
+  "title": "Cornelis Moeringh (Copenhagen) to Grand Pensionary Gaspar Fagel: cipher passages in three letters, 1680/1681-1684",
+  "archive": "Nationaal Archief (The Hague), 3.01.18 (Archief van Gaspar Fagel), inv. 355 (scans 2, 101-102) and inv. 358 (scan 64)",
+  "correspondents": "Cornelis Moeringh -> Gaspar Fagel",
+  "language": "Dutch",
+  "attribution": "Vincent Johansson, assisted by Google Gemini (via Google Antigravity)",
+  "prior_work_credit": {
+    "screening_draft": "dbourdeau with Claude (Opus 5.6), 23/27 Dec 2026 (catalogue.json id 13080): first identified Fagel's 1681-82 clerk-glossed sibling runs as the key source and drafted 'dat den Coninck [geen] geweten [heeft]' for 358_0064L (partly by inference, noting numbers 267 and 392 as open and flagging the draft for a second reader).",
+    "verification_outcome": "Independently verified all 3 target letters and 22 clerk-glossed sibling runs at native IIIF resolution; worked out the exact 4-block multi-alphabet algebra (including SW:23 for geweten); confirmed 358_0064L tokens 82 (geen, open-top cursive 8 verified against same-page 1684) and 91 (heeft, cross-confirmed in unglossed 355_0072L); resolved 392=Vranckrijck from clerk-glossed sibling 355_0006L; confirmed 267 does not occur in the 3 target letters or 22 glossed sibling runs; decoded unglossed 355_0002L (Heer Graeff Alefelt); and logged genuinely open 139 and 108 on unglossed 355_0102L."
+  },
+  "cipher_structure": {
+    "alphabet_24": "abcdefghiklmnopqrstuwxyz",
+    "blocks": {
+      "B1": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "B2": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        26
+      ],
+      "B3": [
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "B4": [
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ]
+    },
+    "switch_signs": {
+      "20": "B1,B2,B3,B4 (identity forward; glossed in 1681 siblings)",
+      "21": "rev(B4),rev(B3),rev(B2),rev(B1) (full reversal; glossed in 1681 siblings)",
+      "23": "B3,B4,B1,B2 (half-swap; deduced from 4-block structure + 358_0064L 'geweten')",
+      "24": "B2,B1,B4,B3 (adjacent block pair-swap; glossed in 1682 siblings 356_0102L, 356_0120L, 356_0126L)",
+      "25": "B4,B3,B2,B1 (block-order reversal; glossed in 1681-82 siblings 355_0034L, 356_0102L, 356_0120L, 356_0126L)"
+    },
+    "word_code_ranges": {
+      "39-165": "alphabetical common Dutch words and grammatical particles (aen..wel)",
+      "205-244": "alphabetical titles and offices (Envoye..Stat)",
+      "265-392": "polities, sovereigns, rivers, and institutions (Keijser..Vranckrijck)"
+    }
+  },
+  "target_runs": [
+    {
+      "run_id": "L1_355_0002L",
+      "letter": "Letter 1 (1680-12-25 OS / 1681-01-04 NS)",
+      "scan": "NL-HaNA_3.01.18_355_0002",
+      "page_line": "355_0002L line 25",
+      "gloss_status": "unglossed",
+      "raw_string": "215 . 210 . 20 . 9 . 19 . 13 . 14 . 21 . 34 . 28 . 14 .",
+      "tokens": [
+        215,
+        210,
+        20,
+        9,
+        19,
+        13,
+        14,
+        21,
+        34,
+        28,
+        14
+      ],
+      "expected_raw": "Heer Graeff alefelt",
+      "editorial_reading": "Heer Graeff Alefelt",
+      "english": "Lord Count Ahlefeldt",
+      "word_count": 3,
+      "exact_strict_glossed": 3,
+      "exact_full_key": 3
+    },
+    {
+      "run_id": "L2a_355_0101R",
+      "letter": "Letter 2 (1681-11-12 OS / 1681-11-22 NS)",
+      "scan": "NL-HaNA_3.01.18_355_0101",
+      "page_line": "355_0101R line 2",
+      "gloss_status": "glossed_margin",
+      "raw_string": "39 . 165 . 85 . 215",
+      "tokens": [
+        39,
+        165,
+        85,
+        215
+      ],
+      "expected_raw": "aen wel gemelte Heer",
+      "editorial_reading": "aen wel gemelte Heer",
+      "english": "to the aforementioned Lord",
+      "word_count": 4,
+      "exact_strict_glossed": 4,
+      "exact_full_key": 4
+    },
+    {
+      "run_id": "L2b_355_0101R",
+      "letter": "Letter 2 (1681-11-12 OS / 1681-11-22 NS)",
+      "scan": "NL-HaNA_3.01.18_355_0101",
+      "page_line": "355_0101R line 5",
+      "gloss_status": "glossed_interlinear",
+      "raw_string": "64 . 142",
+      "tokens": [
+        64,
+        142
+      ],
+      "expected_raw": "den selven",
+      "editorial_reading": "den selven",
+      "english": "the same [minister]",
+      "word_count": 2,
+      "exact_strict_glossed": 2,
+      "exact_full_key": 2
+    },
+    {
+      "run_id": "L2c_355_0101R",
+      "letter": "Letter 2 (1681-11-12 OS / 1681-11-22 NS)",
+      "scan": "NL-HaNA_3.01.18_355_0101",
+      "page_line": "355_0101R lines 7-8",
+      "gloss_status": "glossed_margin",
+      "raw_string": "149 . 20 . 35 . 13 . 27 . 21 . 34 . 26",
+      "tokens": [
+        149,
+        20,
+        35,
+        13,
+        27,
+        21,
+        34,
+        26
+      ],
+      "expected_raw": "tot wenen",
+      "editorial_reading": "tot Wenen",
+      "english": "at Vienna",
+      "word_count": 2,
+      "exact_strict_glossed": 2,
+      "exact_full_key": 2
+    },
+    {
+      "run_id": "L2d_355_0101R",
+      "letter": "Letter 2 (1681-11-12 OS / 1681-11-22 NS)",
+      "scan": "NL-HaNA_3.01.18_355_0101",
+      "page_line": "355_0101R line 10",
+      "gloss_status": "glossed_inline",
+      "raw_string": "103 . 302 .",
+      "tokens": [
+        103,
+        302
+      ],
+      "expected_raw": "in Hollant",
+      "editorial_reading": "in Hollant",
+      "english": "in Holland",
+      "word_count": 2,
+      "exact_strict_glossed": 2,
+      "exact_full_key": 2
+    },
+    {
+      "run_id": "L2e_355_0102L",
+      "letter": "Letter 2 (1681-11-12 OS / 1681-11-22 NS, concluding page)",
+      "scan": "NL-HaNA_3.01.18_355_0102",
+      "page_line": "355_0102L line 10",
+      "gloss_status": "unglossed",
+      "raw_string": "139 . 108",
+      "tokens": [
+        139,
+        108
+      ],
+      "expected_raw": "[139] [108]",
+      "editorial_reading": "[?sijne] [?Majesteit]",
+      "english": "[?His] [?Majesty]",
+      "word_count": 2,
+      "exact_strict_glossed": 0,
+      "exact_full_key": 0
+    },
+    {
+      "run_id": "L3_358_0064L",
+      "letter": "Letter 3 (1684-09-13 OS / 1684-09-23 NS)",
+      "scan": "NL-HaNA_3.01.18_358_0064",
+      "page_line": "358_0064L line 2",
+      "gloss_status": "unglossed",
+      "raw_string": "62 . 64 . 373 . 82 . 25 . 27 - 37 . 11 - 20 . 13 , 33 . 23 - 31 . 9 . 91 .",
+      "tokens": [
+        62,
+        64,
+        373,
+        82,
+        25,
+        27,
+        37,
+        11,
+        20,
+        13,
+        33,
+        23,
+        31,
+        9,
+        91
+      ],
+      "expected_raw": "dat den Coninck geen geweten heeft",
+      "editorial_reading": "dat den Coninck geen geweten heeft",
+      "english": "that the King has no conscience",
+      "word_count": 6,
+      "exact_strict_glossed": 3,
+      "exact_full_key": 6
+    }
+  ],
+  "counts": {
+    "total_target_tokens": 44,
+    "unglossed_target_tokens": 28,
+    "all_target_whole_words": 21,
+    "all_target_exact_strict_glossed": 16,
+    "all_target_exact_full_key": 19,
+    "unglossed_whole_words": 11,
+    "unglossed_exact_strict_glossed": 6,
+    "unglossed_exact_full_key": 9,
+    "open_tokens_in_targets": [
+      "139 (355_0102L)",
+      "108 (355_0102L)"
+    ],
+    "active_key_entries": 34,
+    "active_key_zero_occurrence": 0,
+    "active_key_target_attestation_split": {
+      "ge_2x": 6,
+      "singletons_1x": 28
+    },
+    "active_key_full_corpus_attestation_split": {
+      "ge_2x": 24,
+      "singletons_1x": 10
+    },
+    "active_key_provenance_split": {
+      "independently_glossed_in_siblings": 24,
+      "glossed_on_target_355_0101R": 3,
+      "structural_within_glossed_alphabet": 2,
+      "deduced_context_or_4block": 5
+    },
+    "sibling_glossed_runs_verified": 22,
+    "sibling_conflicts": 0,
+    "full_word_table_entries": 49,
+    "word_table_provenance_split": {
+      "clerk_glossed_in_22_sibling_runs": 43,
+      "clerk_glossed_on_target_355_0101R_only": 3,
+      "deduced_from_unglossed_letters": 3
+    }
+  },
+  "sibling_glossed_runs": [
+    {
+      "run_id": "355_0006L_a",
+      "date": "1681-01-11",
+      "tokens": [
+        97,
+        215,
+        275
+      ],
+      "clerk_gloss": "hoogsten Heer Ceurft v. Brandenb."
+    },
+    {
+      "run_id": "355_0006L_b",
+      "date": "1681-01-11",
+      "tokens": [
+        113,
+        392
+      ],
+      "clerk_gloss": "met Vrc:"
+    },
+    {
+      "run_id": "355_0006L_c",
+      "date": "1681-01-11",
+      "tokens": [
+        64,
+        215,
+        235,
+        20,
+        10,
+        31,
+        9,
+        27,
+        33
+      ],
+      "clerk_gloss": "den Heer Resident Brant"
+    },
+    {
+      "run_id": "355_0006R_a",
+      "date": "1681-01-11",
+      "tokens": [
+        138,
+        275
+      ],
+      "clerk_gloss": "sijn C.F."
+    },
+    {
+      "run_id": "355_0006R_b",
+      "date": "1681-01-11",
+      "tokens": [
+        207
+      ],
+      "clerk_gloss": "furst"
+    },
+    {
+      "run_id": "355_0006R_c",
+      "date": "1681-01-11",
+      "tokens": [
+        152,
+        215,
+        235,
+        157
+      ],
+      "clerk_gloss": "van den Heer Resident voors."
+    },
+    {
+      "run_id": "355_0019L",
+      "date": "1681-02-01",
+      "tokens": [
+        85,
+        210
+      ],
+      "clerk_gloss": "de [gemelte] Graeff"
+    },
+    {
+      "run_id": "355_0025L_a",
+      "date": "1681-02-15",
+      "tokens": [
+        62,
+        64,
+        235,
+        151,
+        275
+      ],
+      "clerk_gloss": "dat den Resident van Brandenb."
+    },
+    {
+      "run_id": "355_0025L_b",
+      "date": "1681-02-15",
+      "tokens": [
+        103,
+        20,
+        11,
+        37,
+        14,
+        14,
+        13,
+        31
+      ],
+      "clerk_gloss": "in t cyffer"
+    },
+    {
+      "run_id": "355_0026R",
+      "date": "1681-02-15",
+      "tokens": [
+        372
+      ],
+      "clerk_gloss": "Denemarcken"
+    },
+    {
+      "run_id": "355_0028R",
+      "date": "1681-02-22",
+      "tokens": [
+        94,
+        83,
+        64,
+        215,
+        205,
+        157
+      ],
+      "clerk_gloss": "het gene den Hr. Envoye voors."
+    },
+    {
+      "run_id": "355_0034L_a",
+      "date": "1681-03-29",
+      "tokens": [
+        20,
+        34,
+        28,
+        13,
+        15,
+        13,
+        27,
+        12,
+        21,
+        34,
+        138,
+        74,
+        61,
+        37,
+        10
+      ],
+      "clerk_gloss": "voegende sijn Edt daer bij"
+    },
+    {
+      "run_id": "355_0034L_b",
+      "date": "1681-03-29",
+      "tokens": [
+        62,
+        27,
+        34,
+        26,
+        37,
+        10,
+        15,
+        34,
+        18,
+        38,
+        16,
+        38,
+        14,
+        34,
+        25,
+        33,
+        19,
+        9,
+        13,
+        30,
+        37,
+        31,
+        37,
+        15,
+        156,
+        63,
+        19,
+        37,
+        26,
+        9,
+        123,
+        145,
+        114,
+        165,
+        14,
+        16,
+        19,
+        27,
+        37,
+        14,
+        16,
+        10,
+        36,
+        37,
+        59,
+        36,
+        19,
+        33,
+        27,
+        37,
+        15
+      ],
+      "clerk_gloss": "dat men bij separate articulen voor de rest niet te min wel sorge soude connen draegen"
+    },
+    {
+      "run_id": "355_0098L",
+      "date": "1681-11-15",
+      "tokens": [
+        132,
+        63,
+        20,
+        33,
+        28,
+        19,
+        21,
+        28,
+        34,
+        26,
+        151,
+        295,
+        296
+      ],
+      "clerk_gloss": "ontrent de tollen van de Revieren de Weser en Elve"
+    },
+    {
+      "run_id": "355_0103R",
+      "date": "1681-11-29",
+      "tokens": [
+        215,
+        210,
+        151,
+        20,
+        10,
+        13,
+        31,
+        11,
+        9
+      ],
+      "clerk_gloss": "Heer Graeff van Berka"
+    },
+    {
+      "run_id": "356_0022L",
+      "date": "1682-04-04",
+      "tokens": [
+        39,
+        64,
+        215,
+        205,
+        151,
+        350
+      ],
+      "clerk_gloss": "aen den Heer Envoye van Sueden"
+    },
+    {
+      "run_id": "356_0022R_a",
+      "date": "1682-04-04",
+      "tokens": [
+        64,
+        373,
+        151,
+        372,
+        80,
+        76,
+        346
+      ],
+      "clerk_gloss": "den Coninck van Denem. en eenige Hoge Raden"
+    },
+    {
+      "run_id": "356_0022R_b",
+      "date": "1682-04-04",
+      "tokens": [
+        265,
+        80,
+        138,
+        205
+      ],
+      "clerk_gloss": "den Keijser en sijn Envoye"
+    },
+    {
+      "run_id": "356_0024R",
+      "date": "1682-04-11",
+      "tokens": [
+        39,
+        64,
+        157,
+        215,
+        205,
+        151,
+        277
+      ],
+      "clerk_gloss": "aen den voors. Heer Envoye van Lunenb."
+    },
+    {
+      "run_id": "356_0102L",
+      "date": "1682-09-19",
+      "tokens": [
+        25,
+        35,
+        33,
+        19,
+        37,
+        31,
+        26,
+        30,
+        24,
+        37,
+        34,
+        25,
+        16,
+        15
+      ],
+      "clerk_gloss": "Carelskroon"
+    },
+    {
+      "run_id": "356_0120L",
+      "date": "1682-11-07",
+      "tokens": [
+        63,
+        244,
+        151,
+        25,
+        37,
+        32,
+        36,
+        24,
+        19,
+        33,
+        141
+      ],
+      "clerk_gloss": "de Stat van Embden selfs"
+    },
+    {
+      "run_id": "356_0126L",
+      "date": "1682-11-17",
+      "tokens": [
+        299,
+        350,
+        25,
+        26,
+        33,
+        30,
+        37,
+        15,
+        151,
+        25,
+        28,
+        16,
+        31,
+        24,
+        38,
+        27,
+        19,
+        31,
+        33
+      ],
+      "clerk_gloss": "haer ho mo ... Sweden ... saeken van Holsteyn"
+    }
+  ],
+  "bonus_unglossed_runs_in_same_bundles": [
+    {
+      "run_id": "355_0036R",
+      "date": "1681-03",
+      "tokens": [
+        64,
+        235,
+        152,
+        275
+      ],
+      "decoded": "den Resident van den Brandenburgh"
+    },
+    {
+      "run_id": "355_0040L",
+      "date": "1681-04",
+      "tokens": [
+        277
+      ],
+      "decoded": "Lunenburgh"
+    },
+    {
+      "run_id": "355_0072L_a",
+      "date": "1681-10-08",
+      "tokens": [
+        67,
+        215,
+        91
+      ],
+      "decoded": "die Heer heeft"
+    },
+    {
+      "run_id": "355_0072L_b",
+      "date": "1681-10-08",
+      "tokens": [
+        129,
+        195,
+        20,
+        27,
+        28,
+        31,
+        35,
+        13,
+        15,
+        21,
+        34,
+        26
+      ],
+      "decoded": "[129] [195] Norwegen"
+    },
+    {
+      "run_id": "356_0163L",
+      "date": "1682-12-19",
+      "tokens": [
+        372,
+        80,
+        275,
+        350
+      ],
+      "decoded": "Denemarcken en Brandenburgh ... Sweden"
+    }
+  ],
+  "full_word_table": [
+    {
+      "code": 39,
+      "value": "aen",
+      "provenance_class": "glossed_sibling",
+      "provenance_detail": "356_0022L ('aen den Heer Envoye van Sueden'); 356_0024R ('aen den voors. Heer Envoye van Lunenb.'); 355_0101R",
+      "in_active_target_key": true
+    },
+    {
+      "code": 59,
+      "value": "connen",
+      "provenance_class": "glossed_sibling",
+      "provenance_detail": "355_0034L ('connen')",
+      "in_active_target_key": false
+    },
+    {
+      "code": 61,
+      "value": "daer",
+      "provenance_class": "glossed_sibling",
+      "provenance_detail": "355_0034L ('daer')",
+      "in_active_target_key": false
+    },
+    {
+      "code": 62,
+      "value": "dat",
+      "provenance_class": "glossed_sibling",
+      "provenance_detail": "355_0025L ('dat den Resident van Brandenb.'); 355_0034L ('dat')",
+      "in_active_target_key": true
+    },
+    {
+      "code": 63,
+      "value": "de",
+      "provenance_class": "glossed_sibling",
+      "provenance_detail": "355_0034L ('de'); 355_0098L ('de tollen'); 356_0120L ('de Stat van Embden selfs')",
+      "in_active_target_key": false
+    },
+    {
+      "code": 64,
+      "value": "den",
+      "provenance_class": "glossed_sibling",
+      "provenance_detail": "355_0006L; 355_0025L; 355_0028R; 355_0101R; 356_0022L; 356_0022R; 356_0024R",
+      "in_active_target_key": true
+    },
+    {
+      "code": 67,
+      "value": "die",
+      "provenance_class": "deduced_context",
+      "provenance_detail": "355_0072L unglossed ('die Heer heeft'); alphabetical slot after 64=den",
+      "in_active_target_key": false
+    },
+    {
+      "code": 74,
+      "value": "Edt",
+      "provenance_class": "glossed_sibling",
+      "provenance_detail": "355_0034L ('sijn Edt daer')",
+      "in_active_target_key": false
+    },
+    {
+      "code": 76,
+      "value": "eenige",
+      "provenance_class": "glossed_sibling",
+      "provenance_detail": "356_0022R ('en eenige [Hoge] Raden')",
+      "in_active_target_key": false
+    },
+    {
+      "code": 80,
+      "value": "en",
+      "provenance_class": "glossed_sibling",
+      "provenance_detail": "356_0022R (2x); also unglossed 356_0163L",
+      "in_active_target_key": false
+    },
+    {
+      "code": 82,
+      "value": "geen",
+      "provenance_class": "deduced_context",
+      "provenance_detail": "358_0064L unglossed ('dat den Coninck geen geweten heeft'); alphabetical slot between 80=en and 83=gene; ink open-8 verified against '1684' on same page",
+      "in_active_target_key": true
+    },
+    {
+      "code": 83,
+      "value": "gene",
+      "provenance_class": "glossed_sibling",
+      "provenance_detail": "355_0028R ('het gene den Hr. Envoye voors.')",
+      "in_active_target_key": false
+    },
+    {
+      "code": 85,
+      "value": "gemelte",
+      "provenance_class": "glossed_target_and_sibling",
+      "provenance_detail": "355_0101R margin gloss ('aen ... welgem. Hr.'); 355_0019L ('85.210', margin 'de Graeff'); alphabetical slot after 83=gene",
+      "in_active_target_key": true
+    },
+    {
+      "code": 91,
+      "value": "heeft",
+      "provenance_class": "deduced_cross_doc",
+      "provenance_detail": "358_0064L unglossed ('... geweten heeft') + independent unglossed sibling 355_0072L ('die Heer heeft'); alphabetical slot between 85=gemelte and 94=het",
+      "in_active_target_key": true
+    },
+    {
+      "code": 94,
+      "value": "het",
+      "provenance_class": "glossed_sibling",
+      "provenance_detail": "355_0028R ('het gene')",
+      "in_active_target_key": false
+    },
+    {
+      "code": 97,
+      "value": "hoogsten",
+      "provenance_class": "glossed_sibling",
+      "provenance_detail": "355_0006L ('hoogsten Heer Ceurft v. Brandenb.')",
+      "in_active_target_key": false
+    },
+    {
+      "code": 103,
+      "value": "in",
+      "provenance_class": "glossed_sibling",
+      "provenance_detail": "355_0025L ('in t cyffer'); 355_0101R ('in Hollant.')",
+      "in_active_target_key": true
+    },
+    {
+      "code": 113,
+      "value": "met",
+      "provenance_class": "glossed_sibling",
+      "provenance_detail": "355_0006L ('met Vrc:')",
+      "in_active_target_key": false
+    },
+    {
+      "code": 114,
+      "value": "min",
+      "provenance_class": "glossed_sibling",
+      "provenance_detail": "355_0034L ('niet te min')",
+      "in_active_target_key": false
+    },
+    {
+      "code": 123,
+      "value": "niet",
+      "provenance_class": "glossed_sibling",
+      "provenance_detail": "355_0034L ('niet te min')",
+      "in_active_target_key": false
+    },
+    {
+      "code": 132,
+      "value": "ontrent",
+      "provenance_class": "glossed_sibling",
+      "provenance_detail": "355_0098L ('ontrent de tollen')",
+      "in_active_target_key": false
+    },
+    {
+      "code": 138,
+      "value": "sijn",
+      "provenance_class": "glossed_sibling",
+      "provenance_detail": "355_0006R ('sijn C.F.'); 355_0034L ('sijn Edt'); 356_0022R ('sijn Envoye')",
+      "in_active_target_key": false
+    },
+    {
+      "code": 141,
+      "value": "selfs",
+      "provenance_class": "glossed_sibling",
+      "provenance_detail": "356_0120L ('de Stat van Embden selfs')",
+      "in_active_target_key": false
+    },
+    {
+      "code": 142,
+      "value": "selven",
+      "provenance_class": "glossed_target",
+      "provenance_detail": "355_0101R interlinear gloss ('den selven'); alphabetical slot directly after 141=selfs (356_0120L)",
+      "in_active_target_key": true
+    },
+    {
+      "code": 145,
+      "value": "te",
+      "provenance_class": "glossed_sibling",
+      "provenance_detail": "355_0034L ('niet te min')",
+      "in_active_target_key": false
+    },
+    {
+      "code": 149,
+      "value": "tot",
+      "provenance_class": "glossed_target",
+      "provenance_detail": "355_0101R margin gloss ('tot Weenen.'); alphabetical slot between 145=te and 151=van",
+      "in_active_target_key": true
+    },
+    {
+      "code": 151,
+      "value": "van",
+      "provenance_class": "glossed_sibling",
+      "provenance_detail": "355_0025L; 355_0098L; 355_0103R; 356_0022L; 356_0022R; 356_0024R; 356_0120L; 356_0126L",
+      "in_active_target_key": false
+    },
+    {
+      "code": 152,
+      "value": "van den",
+      "provenance_class": "glossed_sibling",
+      "provenance_detail": "355_0006R ('van den Heer Resident voors.'); also unglossed 355_0036R",
+      "in_active_target_key": false
+    },
+    {
+      "code": 156,
+      "value": "voor",
+      "provenance_class": "glossed_sibling",
+      "provenance_detail": "355_0034L ('voor de rest')",
+      "in_active_target_key": false
+    },
+    {
+      "code": 157,
+      "value": "voors.",
+      "provenance_class": "glossed_sibling",
+      "provenance_detail": "355_0006R; 355_0028R; 356_0024R ('aen den voors. Heer Envoye van Lunenb.')",
+      "in_active_target_key": false
+    },
+    {
+      "code": 165,
+      "value": "wel",
+      "provenance_class": "glossed_sibling",
+      "provenance_detail": "355_0034L ('niet te min wel'); 355_0101R ('welgem.')",
+      "in_active_target_key": true
+    },
+    {
+      "code": 205,
+      "value": "Envoye",
+      "provenance_class": "glossed_sibling",
+      "provenance_detail": "355_0028R; 356_0022L; 356_0022R; 356_0024R",
+      "in_active_target_key": false
+    },
+    {
+      "code": 207,
+      "value": "Furst",
+      "provenance_class": "glossed_sibling",
+      "provenance_detail": "355_0006R ('furst')",
+      "in_active_target_key": false
+    },
+    {
+      "code": 210,
+      "value": "Graeff",
+      "provenance_class": "glossed_sibling",
+      "provenance_detail": "355_0019L ('de Graeff'); 355_0103R ('Heer Graeff van Berca')",
+      "in_active_target_key": true
+    },
+    {
+      "code": 215,
+      "value": "Heer",
+      "provenance_class": "glossed_sibling",
+      "provenance_detail": "355_0006L (2x); 355_0006R; 355_0028R; 355_0101R; 355_0103R; 356_0022L; 356_0024R",
+      "in_active_target_key": true
+    },
+    {
+      "code": 235,
+      "value": "Resident",
+      "provenance_class": "glossed_sibling",
+      "provenance_detail": "355_0006L; 355_0006R; 355_0025L; also unglossed 355_0036R",
+      "in_active_target_key": false
+    },
+    {
+      "code": 244,
+      "value": "Stat",
+      "provenance_class": "glossed_sibling",
+      "provenance_detail": "356_0120L ('de Stat van Embden selfs')",
+      "in_active_target_key": false
+    },
+    {
+      "code": 265,
+      "value": "Keijser",
+      "provenance_class": "glossed_sibling",
+      "provenance_detail": "355_0019R ('265.169'); 356_0022R ('den Keijser en sijn Envoye')",
+      "in_active_target_key": false
+    },
+    {
+      "code": 275,
+      "value": "Brandenburgh",
+      "provenance_class": "glossed_sibling",
+      "provenance_detail": "355_0006L; 355_0006R; 355_0025L; also unglossed 355_0036R, 356_0163L",
+      "in_active_target_key": false
+    },
+    {
+      "code": 277,
+      "value": "Lunenburgh",
+      "provenance_class": "glossed_sibling",
+      "provenance_detail": "356_0024R ('van Lunenb.'); also unglossed 355_0040L",
+      "in_active_target_key": false
+    },
+    {
+      "code": 295,
+      "value": "Weser",
+      "provenance_class": "glossed_sibling",
+      "provenance_detail": "355_0098L ('de Revieren de Weser en Elve')",
+      "in_active_target_key": false
+    },
+    {
+      "code": 296,
+      "value": "Elve",
+      "provenance_class": "glossed_sibling",
+      "provenance_detail": "355_0098L ('de Revieren de Weser en Elve')",
+      "in_active_target_key": false
+    },
+    {
+      "code": 299,
+      "value": "Haer Ho: Mo:",
+      "provenance_class": "glossed_sibling",
+      "provenance_detail": "356_0126L ('haer ho mo')",
+      "in_active_target_key": false
+    },
+    {
+      "code": 302,
+      "value": "Hollant",
+      "provenance_class": "glossed_target",
+      "provenance_detail": "355_0101R inline gloss ('in Hollant.')",
+      "in_active_target_key": true
+    },
+    {
+      "code": 346,
+      "value": "Raden",
+      "provenance_class": "glossed_sibling",
+      "provenance_detail": "356_0022R ('en eenige [Hoge] Raden')",
+      "in_active_target_key": false
+    },
+    {
+      "code": 350,
+      "value": "Sweden",
+      "provenance_class": "glossed_sibling",
+      "provenance_detail": "356_0022L ('Sueden'); 356_0126L ('Sweden'); also unglossed 356_0163L",
+      "in_active_target_key": false
+    },
+    {
+      "code": 372,
+      "value": "Denemarcken",
+      "provenance_class": "glossed_sibling",
+      "provenance_detail": "355_0026R ('Denemarcken'); 356_0022R ('Denem.'); also unglossed 356_0163L",
+      "in_active_target_key": false
+    },
+    {
+      "code": 373,
+      "value": "Coninck",
+      "provenance_class": "glossed_sibling",
+      "provenance_detail": "356_0022R ('den Co: [van Denem.]')",
+      "in_active_target_key": true
+    },
+    {
+      "code": 392,
+      "value": "Vranckrijck",
+      "provenance_class": "glossed_sibling",
+      "provenance_detail": "355_0006L ('met Vrc:')",
+      "in_active_target_key": false
+    }
+  ]
+}

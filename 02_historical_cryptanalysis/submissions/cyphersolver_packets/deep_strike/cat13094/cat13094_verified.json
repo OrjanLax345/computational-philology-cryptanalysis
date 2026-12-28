@@ -1,0 +1,623 @@
+{
+  "catalogue_id": 13094,
+  "title": "Chernyavsky (agent 137) and Sapozhnikov to the Central Committee of the Ukrainian Bolsheviks, two cipher telegrams, autumn 1919",
+  "dates": {
+    "f12_target": "1919-09-29 (filed 13:20; received Moscow 29/IX 1919 14:20)",
+    "f14_crib": "1919-10-13",
+    "f26_target": "1919-11-05 (filed 11:15; incoming Moscow CC RCP(b) 6/XI 1919 No. 3739/s)"
+  },
+  "correspondents": {
+    "f12_target": "Sapozhnikov (plenipotentiary for agent affairs, CC CP(b)U, 13th Army area) -> CC CP(b)U, Moscow",
+    "f14_crib": "Sapozhnikov (13th Army area) -> CC CP(b)U",
+    "f26_target": "V. Chernyavsky (agent 137, Zernovo / Seredyna-Buda) -> Organizational Bureau, CC CP(b)U (Tsekanazhu), Mokhovaya 7, Moscow"
+  },
+  "language": "Russian",
+  "cipher_type": "Shared two-figure homophonic substitution cipher (00-99, with 07=comma, 08=word space, 92=period, plus crib-only codeword 06=предлагаем)",
+  "classification": "Decoded",
+  "attribution": "Vincent Johansson, assisted by Google Gemini (via Google Antigravity)",
+  "prior_work": {
+    "catalogue_screening_credit": "Seen by hunt lane 21/velikie (21 Dec 2026) and vetted 27 Dec 2026 by dbourdeau with Claude (Opus 5.6) in catalogue.json, which first noted that the pencilled decipherment on spr. 37, f. 14v opens the cipher and recorded a preliminary unwritten draft gist while noting that division numbers and some groups remained open."
+  },
+  "volume_sweep": {
+    "spr_37_viewer_id": 23786,
+    "spr_37_total_images_inspected": 49,
+    "spr_37_cipher_pages": [
+      "f. 12 (image 18)",
+      "f. 14 + f. 14v (images 21-22)"
+    ],
+    "spr_38_viewer_id": 23787,
+    "spr_38_total_images_inspected": 87,
+    "spr_38_cipher_pages": [
+      "f. 26 (image 49)"
+    ],
+    "key_sheets_found": 0
+  },
+  "archival_scans": [
+    {
+      "role": "target_1",
+      "shelfmark": "TsDAHOU f. 1, op. 18, spr. 37, f. 12",
+      "viewer_url": "https://e.tsdahou.archives.gov.ua/file-viewer/23786",
+      "viewer_image_index": 18,
+      "image_url": "https://e.tsdahou.archives.gov.ua/static/files/106/1064231.jpg",
+      "bytes": 856252,
+      "sha256": "94a1766e6feb3aff5713e72c78ce087c41aae6221fa2df39e72c85631b253799",
+      "description": "Sapozhnikov cipher telegram to CC CP(b)U, 29 Sep 1919 (13:20; received Moscow 29/IX 1919 14:20)"
+    },
+    {
+      "role": "crib_cipher",
+      "shelfmark": "TsDAHOU f. 1, op. 18, spr. 37, f. 14",
+      "viewer_url": "https://e.tsdahou.archives.gov.ua/file-viewer/23786",
+      "viewer_image_index": 21,
+      "image_url": "https://e.tsdahou.archives.gov.ua/static/files/106/1064234.jpg",
+      "bytes": 821191,
+      "sha256": "a505447cf96d1cf30ebdf720e0fd6ab6829b8ba23c6003a082a2bf0f03e0a31a",
+      "description": "Sapozhnikov handwritten letter with 3 cipher blocks (104 groups), 13 Oct 1919"
+    },
+    {
+      "role": "crib_plaintext",
+      "shelfmark": "TsDAHOU f. 1, op. 18, spr. 37, f. 14v",
+      "viewer_url": "https://e.tsdahou.archives.gov.ua/file-viewer/23786",
+      "viewer_image_index": 22,
+      "image_url": "https://e.tsdahou.archives.gov.ua/static/files/106/1064235.jpg",
+      "bytes": 384313,
+      "sha256": "7a3e12109bbc7d901066b749e1abb3fabc4be3c84d08b6c94f8d1ca5a7c1e063",
+      "description": "Contemporary pencilled decipherment on verso of f. 14"
+    },
+    {
+      "role": "corroboration_polot",
+      "shelfmark": "TsDAHOU f. 1, op. 18, spr. 37, f. 17",
+      "viewer_url": "https://e.tsdahou.archives.gov.ua/file-viewer/23786",
+      "viewer_image_index": 26,
+      "image_url": "https://e.tsdahou.archives.gov.ua/static/files/106/1064239.jpg",
+      "bytes": 990780,
+      "sha256": "7b7cd4968546f7e55d26459a62abfb2b1a2cccbf825682702b09aae907e6ec2b",
+      "description": "Sapozhnikov report (23 Oct 1919) attesting abbreviation \"полот.\" (= полотняный мандат, linen mandate)"
+    },
+    {
+      "role": "corroboration_lvov_list",
+      "shelfmark": "TsDAHOU f. 1, op. 18, spr. 37, f. 24",
+      "viewer_url": "https://e.tsdahou.archives.gov.ua/file-viewer/23786",
+      "viewer_image_index": 37,
+      "image_url": "https://e.tsdahou.archives.gov.ua/static/files/106/1064250.jpg",
+      "bytes": 307862,
+      "sha256": "6190dee8ed9937673d44d8bf058ffa2392ed5631dbcccefc3c06b6553f5ec915",
+      "description": "Sapozhnikov agent roster listing item 7: courier Lvov"
+    },
+    {
+      "role": "corroboration_lvov_report",
+      "shelfmark": "TsDAHOU f. 1, op. 18, spr. 37, f. 29",
+      "viewer_url": "https://e.tsdahou.archives.gov.ua/file-viewer/23786",
+      "viewer_image_index": 44,
+      "image_url": "https://e.tsdahou.archives.gov.ua/static/files/106/1064257.jpg",
+      "bytes": 788166,
+      "sha256": "697b23ba98c495dbc8c1ad9338fd96c64bb1e95b0243a67762df57656567ce7a",
+      "description": "Sapozhnikov activity report (25 Nov-19 Dec 1919) listing courier Lvov and \"№ манд.\""
+    },
+    {
+      "role": "corroboration_divisions_nov1",
+      "shelfmark": "TsDAHOU f. 1, op. 18, spr. 38, f. 23-24",
+      "viewer_url": "https://e.tsdahou.archives.gov.ua/file-viewer/23787",
+      "viewer_image_index": 43,
+      "image_url": "https://e.tsdahou.archives.gov.ua/static/files/106/1064305.jpg",
+      "bytes": 819230,
+      "sha256": "b16b754c300cdc84d67871a25676a578c7c9a136112adbcaa89006b4f4062747",
+      "description": "Chernyavsky red-ink report (1 Nov 1919, Zernovo): 57th Division staff departing, 46th Division staff arriving"
+    },
+    {
+      "role": "corroboration_divisions_nov3",
+      "shelfmark": "TsDAHOU f. 1, op. 18, spr. 38, f. 25",
+      "viewer_url": "https://e.tsdahou.archives.gov.ua/file-viewer/23787",
+      "viewer_image_index": 47,
+      "image_url": "https://e.tsdahou.archives.gov.ua/static/files/106/1064309.jpg",
+      "bytes": 778689,
+      "sha256": "22ab662ec4baac6c28e4613272dbccd2356e6fe297aa73574d54e3d87ae82987",
+      "description": "Chernyavsky report (3 Nov 1919): 57th Division staff left for Komarichi; 46th Division staff moved in; staying with 46th"
+    },
+    {
+      "role": "target_2",
+      "shelfmark": "TsDAHOU f. 1, op. 18, spr. 38, f. 26",
+      "viewer_url": "https://e.tsdahou.archives.gov.ua/file-viewer/23787",
+      "viewer_image_index": 49,
+      "image_url": "https://e.tsdahou.archives.gov.ua/static/files/106/1064311.jpg",
+      "bytes": 829083,
+      "sha256": "b670b25c88e4be10b7720a20cf6024419e9c76b9878b5fda0beb51fa39d0fd23",
+      "description": "Chernyavsky (agent 137) cipher telegram to Org. Bureau TsK KP(b)U, 5 Nov 1919 (11:15; incoming 6/XI 1919 No. 3739/s)"
+    },
+    {
+      "role": "corroboration_reply_nov8",
+      "shelfmark": "TsDAHOU f. 1, op. 18, spr. 38, f. 27",
+      "viewer_url": "https://e.tsdahou.archives.gov.ua/file-viewer/23787",
+      "viewer_image_index": 50,
+      "image_url": "https://e.tsdahou.archives.gov.ua/static/files/106/1064312.jpg",
+      "bytes": 679639,
+      "sha256": "60dc3e75ab66da945343257144b319e3e6d599e417f7229ee14a7ad8faec9891",
+      "description": "Stanislav Kosior reply to Chernyavsky (8 Nov 1919) noting earlier report of attachment to 57th Division"
+    },
+    {
+      "role": "corroboration_reply_nov10",
+      "shelfmark": "TsDAHOU f. 1, op. 18, spr. 38, f. 28",
+      "viewer_url": "https://e.tsdahou.archives.gov.ua/file-viewer/23787",
+      "viewer_image_index": 51,
+      "image_url": "https://e.tsdahou.archives.gov.ua/static/files/106/1064313.jpg",
+      "bytes": 459033,
+      "sha256": "9043f14708126d01ddd531189e1b7268d8c480c35aeaddde49e73e41845f25d5",
+      "description": "Rafail (Org. Bureau CC CP(b)U) reply (10 Nov 1919) instructing Chernyavsky to remain in Zernovo with 46th Division staff"
+    }
+  ],
+  "artifact_sha256": {
+    "key.tsv": "db3b4ab93459698e42457d314e919609a22dd4e1249d4f90239c666796b55e12",
+    "tokens.tsv": "ef91a1fa0c594676f5445a5cf7e49161d43bd9255d08c487efe6e22c938adba6"
+  },
+  "token_counts": {
+    "f14_crib_cipher_tokens": 104,
+    "f12_target_cipher_tokens": 44,
+    "f12_target_clear_inline": 1,
+    "f26_target_raw_tokens": 144,
+    "f26_target_mapped_tokens": 136,
+    "f26_target_unmapped_garbles": 8,
+    "target_total_tokens": 188,
+    "target_mapped_tokens": 180,
+    "grand_total_cipher_tokens": 292
+  },
+  "key_attestation": {
+    "total_entries_3doc": 75,
+    "total_split_3doc": {
+      "ge2x": 57,
+      "singletons_1x": 18
+    },
+    "active_target_entries": 62,
+    "active_target_zero_occurrence": 0,
+    "active_target_split_raw_ink": {
+      "ge2x": 40,
+      "singletons_1x": 22
+    },
+    "active_target_split_non_slip_semantic": {
+      "ge2x": 39,
+      "singletons_1x": 23
+    },
+    "crib_only_entries": 13,
+    "provenance_active_target": {
+      "f14_crib_confirmed_in_target": 35,
+      "f12_deduced_confirmed_in_f26": 5,
+      "f12_only": 2,
+      "f26_only": 20
+    }
+  },
+  "word_audit": {
+    "f12_target": {
+      "total_enciphered_words": 8,
+      "exact_unmodified_words": 7,
+      "exact_share_pct": 87.5,
+      "strict_space_delimited_exact": 5,
+      "strict_space_delimited_total": 7,
+      "inline_clear_excluded": [
+        "ПО"
+      ],
+      "words": [
+        {
+          "idx": 1,
+          "raw": "БЫЛ(ЛИ)",
+          "normalized": "Был",
+          "exact": true,
+          "note": "Exact letters; unspaced with enclitic ЛИ (БЫЛЛИ)"
+        },
+        {
+          "idx": 2,
+          "raw": "(БЫЛ)ЛИ",
+          "normalized": "ли",
+          "exact": true,
+          "note": "Exact letters; unspaced enclitic particle"
+        },
+        {
+          "idx": 3,
+          "raw": "ПОСЛАН",
+          "normalized": "послан",
+          "exact": true,
+          "note": "Exact unmodified whole word"
+        },
+        {
+          "idx": 4,
+          "raw": "ТОВ.",
+          "normalized": "тов.",
+          "exact": true,
+          "note": "Exact unmodified Russian abbreviation"
+        },
+        {
+          "idx": 5,
+          "raw": "СОТВОРЕННЫ",
+          "normalized": "Сотворенны[й]",
+          "exact": false,
+          "note": "Hole: final Й omitted if 03=Ы (or surname variant)"
+        },
+        {
+          "idx": 6,
+          "raw": "ПОЛОТ.",
+          "normalized": "полот.",
+          "exact": true,
+          "note": "Exact abbreviation (= полотняный, linen mandate; attested in Sapozhnikov spr.37 f.17)"
+        },
+        {
+          "idx": 7,
+          "raw": "МАНД.",
+          "normalized": "манд.",
+          "exact": true,
+          "note": "Exact abbreviation (= мандат; attested in Sapozhnikov spr.37 f.29)"
+        },
+        {
+          "idx": 8,
+          "raw": "ЛЬВОВ",
+          "normalized": "Львов",
+          "exact": true,
+          "note": "Exact surname (courier Lvov attested in spr.37 f.24 and f.29)"
+        }
+      ]
+    },
+    "f26_target": {
+      "total_enciphered_words": 23,
+      "exact_unmodified_words": 14,
+      "exact_share_pct": 60.9,
+      "words": [
+        {
+          "idx": 1,
+          "raw": "АЕИЧАС",
+          "normalized": "Сейчас",
+          "exact": false,
+          "note": "Hole: L1 pos 1 bare ink 13 (=А) slip for 16/53 (=С)"
+        },
+        {
+          "idx": 2,
+          "raw": "ПРОИСХОДИТ",
+          "normalized": "происходит",
+          "exact": true,
+          "note": "Exact unmodified whole word"
+        },
+        {
+          "idx": 3,
+          "raw": "ПЕР[637,01]УППРОВКА",
+          "normalized": "перегруппировка",
+          "exact": false,
+          "note": "Hole: L2 pos 1 garbled Hughes cluster 637,01 + omitted И"
+        },
+        {
+          "idx": 4,
+          "raw": "ДИВИ[100]Й",
+          "normalized": "дивизий",
+          "exact": false,
+          "note": "Hole: L2 pos 15 raw 100 for З(00) + omitted И"
+        },
+        {
+          "idx": 5,
+          "raw": "НА",
+          "normalized": "на",
+          "exact": true,
+          "note": "Exact unmodified whole word"
+        },
+        {
+          "idx": 6,
+          "raw": "БОЕВЫХ",
+          "normalized": "боевых",
+          "exact": true,
+          "note": "Exact unmodified whole word"
+        },
+        {
+          "idx": 7,
+          "raw": "УЧАСТКАА.",
+          "normalized": "участках.",
+          "exact": false,
+          "note": "Hole: L3 pos 15 bare ink 59 (=А) 6->9 slip for 56 (=Х)"
+        },
+        {
+          "idx": 8,
+          "raw": "В",
+          "normalized": "В",
+          "exact": true,
+          "note": "Exact unmodified whole word"
+        },
+        {
+          "idx": 9,
+          "raw": "ЗЕРНОШО",
+          "normalized": "Зерново",
+          "exact": false,
+          "note": "Hole: L4 pos 2 bare ink 93 (=Ш) 8->9 slip for 83 (=В)"
+        },
+        {
+          "idx": 10,
+          "raw": "ПЕРЕХОДИТ",
+          "normalized": "переходит",
+          "exact": true,
+          "note": "Exact unmodified whole word"
+        },
+        {
+          "idx": 11,
+          "raw": "ШТАБ",
+          "normalized": "штаб",
+          "exact": true,
+          "note": "Exact unmodified whole word (50 80 13 15)"
+        },
+        {
+          "idx": 12,
+          "raw": "[A5][55]",
+          "normalized": "[46-й]",
+          "exact": false,
+          "note": "Hole: unmapped garbled division number (46th Division per spr.38 f.23, f.25, f.28)"
+        },
+        {
+          "idx": 13,
+          "raw": "ДИВИЗИИ,",
+          "normalized": "дивизии,",
+          "exact": true,
+          "note": "Exact unmodified whole word"
+        },
+        {
+          "idx": 14,
+          "raw": "А",
+          "normalized": "а",
+          "exact": true,
+          "note": "Exact unmodified whole word"
+        },
+        {
+          "idx": 15,
+          "raw": "ШТАБ",
+          "normalized": "штаб",
+          "exact": true,
+          "note": "Exact unmodified whole word (93 80 41 96, bounded by clerk pen slash)"
+        },
+        {
+          "idx": 16,
+          "raw": "[3][0-65]",
+          "normalized": "[57-й]",
+          "exact": false,
+          "note": "Hole: unmapped garbled division number (57th Division per spr.38 f.23, f.25)"
+        },
+        {
+          "idx": 17,
+          "raw": "ОТСЮДА",
+          "normalized": "отсюда",
+          "exact": true,
+          "note": "Exact unmodified whole word"
+        },
+        {
+          "idx": 18,
+          "raw": "УХОДИТ.",
+          "normalized": "уходит.",
+          "exact": true,
+          "note": "Exact unmodified whole word"
+        },
+        {
+          "idx": 19,
+          "raw": "Я",
+          "normalized": "Я",
+          "exact": true,
+          "note": "Exact unmodified whole word"
+        },
+        {
+          "idx": 20,
+          "raw": "ОСТАЮСЬ",
+          "normalized": "остаюсь",
+          "exact": true,
+          "note": "Exact unmodified whole word"
+        },
+        {
+          "idx": 21,
+          "raw": "ЗДЕСЬ",
+          "normalized": "здесь",
+          "exact": true,
+          "note": "Exact unmodified whole word"
+        },
+        {
+          "idx": 22,
+          "raw": "ПРИ[701,20,]",
+          "normalized": "при",
+          "exact": false,
+          "note": "Hole (conservative): 76 01 20 = ПРИ followed without 08 by garbled Hughes repeat 701,20,"
+        },
+        {
+          "idx": 23,
+          "raw": "ДЛ[8]ИЗИИ.",
+          "normalized": "дивизии.",
+          "exact": false,
+          "note": "Hole: L7 pos 12 bare ink 38 (=Л) 9->8 slip for 39 (=И) + pos 13 truncated 8 for 83 (=В)"
+        }
+      ]
+    },
+    "combined_target": {
+      "total_enciphered_words": 31,
+      "exact_unmodified_words": 21,
+      "exact_share_pct": 67.7
+    },
+    "f14_crib": {
+      "total_enciphered_words": 15,
+      "exact_unmodified_words": 12,
+      "exact_share_pct": 80.0,
+      "holes": [
+        "КУРС (omitted К)",
+        "НЕПРОДЕРЖИТ (omitted -СЯ before 92)",
+        "АРАБОТУ (omitted Н of НА)"
+      ]
+    }
+  },
+  "validation": {
+    "out_of_sample_crib_transfer": {
+      "crib_key_entries": 48,
+      "f12_coverage_tokens": "33/44",
+      "f12_coverage_pct": 75.0,
+      "f26_coverage_tokens": "88/144",
+      "f26_coverage_pct": 61.1,
+      "combined_target_coverage_tokens": "121/188",
+      "combined_target_coverage_pct": 64.4,
+      "f12_crib_only_decode": "БЫ[38]ЛИ ПОС[54]АН Т[22]В.[47]ОТВОРЕНН[03] [ПО] П[22][38]ОТ.МАНД.[54][44]В[22][83] ",
+      "f26_crib_only_decode": "АЕИЧА[47] [76]РО[63][90][21][22][94][79]Т [97]Е[82][637,01]УП[65][82]ОВК[89] Д[79][83]И[100][67] НА БОЕ[83]Ы[21] УЧА[90]ТК[89]А.В [00]ЕРНО[93][22] [97]ЕРЕХОДИТ [50]ТАБ [A5][55] ДИВ[63][00]И[79],А [93]ТА[96][3][0-65]ОТС[24]Д[89] У[21]О[94][79]Т.[12] [22][90]ТА[24]С[44] [11]ДЕ[47][75] [76]РИ[701,20,] Д[38][8][79][70][63]И.",
+      "monte_carlo_bigram_test": {
+        "n_trials": 10000,
+        "seed": 13094,
+        "obs_hits": 39,
+        "obs_total": 50,
+        "obs_rate": 0.78,
+        "null_mean": 0.357294,
+        "null_sd": 0.084862,
+        "z_score": 4.98,
+        "ge_count": 0
+      }
+    },
+    "active_key_monte_carlo_bigram_test": {
+      "n_trials": 10000,
+      "seed": 13094,
+      "obs_hits": 94,
+      "obs_total": 122,
+      "obs_rate": 0.770492,
+      "null_mean": 0.322708,
+      "null_sd": 0.056415,
+      "z_score": 7.94,
+      "ge_count": 0
+    }
+  },
+  "raw_unedited_decodes": {
+    "f14_crib_block1": "ОСТАВЛЕНИЕ СПЕЦИАЛЬНЫХ ГАЗЕТЧИКОВ.предлагаемЧЕМ СКОРЕЕ,ИБОКУРСДОЛГО НЕПРОДЕРЖИТ.",
+    "f14_crib_block2": "НИЧЕГО НЕОСТАВИЛ.",
+    "f14_crib_block3": "ВХАРКОВЕ АРАБОТУ",
+    "f12_target": "БЫЛЛИ ПОСЛАН ТОВ.СОТВОРЕННЫ [ПО] ПОЛОТ.МАНД.ЛЬВОВ ",
+    "f26_target": "АЕИЧАС ПРОИСХОДИТ ПЕР[637,01]УППРОВКА ДИВИ[100]Й НА БОЕВЫХ УЧАСТКАА.В ЗЕРНОШО ПЕРЕХОДИТ ШТАБ [A5][55] ДИВИЗИИ,А ШТАБ[3][0-65]ОТСЮДА УХОДИТ.Я ОСТАЮСЬ ЗДЕСЬ ПРИ[701,20,] ДЛ[8]ИЗИИ."
+  },
+  "normalized_russian": {
+    "f12_target": "НЕМЕДЛЕННО СООБЩИТЕ: Был ли послан тов. Сотворенны[й] по полот[няному] манд[ату] Львов за № А-10-Ф еще с 21 августа. По дороге заболел, находился в месте[чке] Забелишен Мог[илевской] губ., сейчас находится у меня. Уполн[омоченный] по агентделам ЦК КПУ в районе 13 [армии] Сапожников.",
+    "f26_target": "[С]ейчас происходит пер[ег]рупп[и]ровка диви[зи]й на боевых участка[х]. В Зерно[в]о переходит штаб [46-й] дивизии, а штаб [57-й] отсюда уходит. Я остаюсь здесь при д[ив]изии.",
+    "f14_crib": "Block 1: оставление специальных газетчиков. [предлагаем] чем скорее, ибо Курс[к] долго не продержит[ся]. | Block 2: ничего не оставил. | Block 3: в Хар[ь]кове [н]а работу."
+  },
+  "english_translations": {
+    "f12_target": "IMMEDIATELY REPORT: Was Comrade Sotvorenny sent on the linen mandate [in the name of] Lvov, No. A-10-F, back on 21 August? He fell ill on the road, stayed in the town of Zabelishen, Mogilev Governorate, and is now with me. — Plenipotentiary for Agent Affairs of the CC CP(b)U in the 13th [Army] area, Sapozhnikov.",
+    "f26_target": "At present a regrouping of divisions is taking place on the combat sectors. The staff of the [46th] Division is moving to Zernovo, while the staff of the [57th] is leaving here. I am remaining here with the division. — Plenipotentiary of Tsekanazhu [CC CP(b)U] 137 Chernyavsky.",
+    "f14_crib": "Block 1: leaving behind special newspaper-couriers. [We propose] as soon as possible, for Kursk will not hold out long. | Block 2: left nothing. | Block 3: in Kharkov for work."
+  },
+  "anomalies": [
+    {
+      "doc": "f14_crib",
+      "folio": "spr.37 f.14",
+      "block": "B1",
+      "line": 3,
+      "pos": 53,
+      "raw_ink": "53 -> 29",
+      "kind": "encipherer_omission",
+      "detail": "КУРС[К] ДОЛГО: omitted final К (18/43) and word space 08"
+    },
+    {
+      "doc": "f14_crib",
+      "folio": "spr.37 f.14",
+      "block": "B1",
+      "line": 4,
+      "pos": 71,
+      "raw_ink": "64, 92",
+      "kind": "encipherer_omission",
+      "detail": "НЕПРОДЕРЖИТ[СЯ].: omitted -СЯ before period 92 (f.14v supplies \"не продержится\")"
+    },
+    {
+      "doc": "f14_crib",
+      "folio": "spr.37 f.14",
+      "block": "B3",
+      "line": 1,
+      "pos": 98,
+      "raw_ink": "08, 59",
+      "kind": "encipherer_omission",
+      "detail": "[Н]А РАБОТУ: omitted Н (17/68) after 08 (f.14v supplies \"на работу\")"
+    },
+    {
+      "doc": "f12_target",
+      "folio": "spr.37 f.12",
+      "block": "B1",
+      "line": 2,
+      "pos": 27,
+      "raw_ink": "03",
+      "kind": "encipherer_truncation",
+      "detail": "СОТВОРЕННЫ[Й]: final Й omitted (or surname variant) before clear \", ПО \""
+    },
+    {
+      "doc": "f26_target",
+      "folio": "spr.38 f.26",
+      "block": "B1",
+      "line": 1,
+      "pos": 1,
+      "raw_ink": "13",
+      "kind": "cipher_slip",
+      "detail": "Bare ink crisp 13 (=А) for 16 or 53 (=С) in СЕЙЧАС"
+    },
+    {
+      "doc": "f26_target",
+      "folio": "spr.38 f.26",
+      "block": "B1",
+      "line": 2,
+      "pos": 22,
+      "raw_ink": "637,01",
+      "kind": "hughes_garble",
+      "detail": "Merged/garbled Hughes cluster for Е/И + Г(27) + Р(01) in ПЕРЕГРУППИРОВКА; И also omitted between 65(П) and 82(Р)"
+    },
+    {
+      "doc": "f26_target",
+      "folio": "spr.38 f.26",
+      "block": "B1",
+      "line": 2,
+      "pos": 36,
+      "raw_ink": "100",
+      "kind": "hughes_garble",
+      "detail": "3-digit token 100 for З(00) + omitted И in ДИВИЗИЙ"
+    },
+    {
+      "doc": "f26_target",
+      "folio": "spr.38 f.26",
+      "block": "B1",
+      "line": 3,
+      "pos": 56,
+      "raw_ink": "59",
+      "kind": "cipher_slip",
+      "detail": "Bare ink crisp 59 (=А); single-digit 6->9 slip for 56 (=Х) in УЧАСТКАХ"
+    },
+    {
+      "doc": "f26_target",
+      "folio": "spr.38 f.26",
+      "block": "B1",
+      "line": 4,
+      "pos": 65,
+      "raw_ink": "93",
+      "kind": "cipher_slip",
+      "detail": "Bare ink crisp 93 (=Ш); adjacent-digit 8->9 Hughes slip for 83 (=В) in ЗЕРНОВО"
+    },
+    {
+      "doc": "f26_target",
+      "folio": "spr.38 f.26",
+      "block": "B1",
+      "line": 4,
+      "pos": 83,
+      "raw_ink": "A5 55",
+      "kind": "hughes_garble_division",
+      "detail": "Hughes letter-shift A5 + unused code 55 (underlined by clerk); historically 46th Rifle Division (spr.38 f.23, f.25, f.28)"
+    },
+    {
+      "doc": "f26_target",
+      "folio": "spr.38 f.26",
+      "block": "B1",
+      "line": 5,
+      "pos": 100,
+      "raw_ink": "3 0-65",
+      "kind": "hughes_garble_division",
+      "detail": "Truncated/garbled 3 + 0-65 after clerk pen slash following 93 80 41 96 (ШТАБ); historically 57th Rifle Division (spr.38 f.23, f.25)"
+    },
+    {
+      "doc": "f26_target",
+      "folio": "spr.38 f.26",
+      "block": "B1",
+      "line": 7,
+      "pos": 135,
+      "raw_ink": "701,20,",
+      "kind": "hughes_garble_repeat",
+      "detail": "Garbled Hughes transmission repeat of immediately preceding 76 01,20, (ПРИ), missing 6 and space"
+    },
+    {
+      "doc": "f26_target",
+      "folio": "spr.38 f.26",
+      "block": "B1",
+      "line": 7,
+      "pos": 138,
+      "raw_ink": "38 8",
+      "kind": "cipher_slip_and_truncation",
+      "detail": "Adjacent-digit 9->8 slip 38 (=Л) for 39 (=И) + truncated 8 for 83 (=В) in ДИВИЗИИ."
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+group_id	block	idx_in_block	pdf_page	folio	line	raw_ink	literal_additive	literal_remainder	literal_decode	aligned_additive	aligned_remainder	aligned_decode	status	repaired_group	repaired_decode	bare_ink_note
+B1.01	B1	1	104	103	L06	170351	A:128732	041619	кол	A:128732	041619	кол	clean			exact
+B1.02	B1	2	104	103	L06	398323	B:237821	160502	оса	B:237821	160502	оса	clean			encipherer spelling колосальное (single с)
+B1.03	B1	3	104	103	L06	320958	A:128732	192226	льн	A:128732	192226	льн	clean			exact
+B1.04	B1	4	104	103	L06	399325	B:237821	161504	оек	B:237821	161504	оек	clean			exact
+B1.05	B1	5	104	103	L06	290645	A:128732	161913	оли	A:128732	161913	оли	clean			exact
+B1.06	B1	6	104	103	L06	479326	B:237821	241505	чес	B:237821	241505	чес	clean			exact
+B1.07	B1	7	104	103	L07	331548	A:128732	202816	тво	A:128732	202816	тво	clean_self_corrected			clerk overwrote heavy 4 over 6 in d5
+B1.08	B1	8	104	103	L07	399247	B:237821	161426	огн	B:237821	161426	огн	clean			exact
+B1.09	B1	9	104	103	L07	279961	A:128732	151229	епр	A:128732	151229	епр	clean			exact
+B1.10	B1	10	104	103	L07	369023	B:237821	131202	ипа	B:237821	131202	ипа	clean			exact
+B1.11	B1	11	104	103	L07	180360	A:128732	051628	сов	A:128732	051628	сов	clean			exact
+B1.12	B1	12	104	103	L07	370648	B:237821	132827	ивз	B:237821	132827	ивз	clean			exact
+B1.13	B1	13	104	103	L08	421060	A:128732	292328	рыв	A:128732	292328	рыв	clean			exact
+B1.14	B1	14	104	103	L08	479341	B:237821	241520	чет	B:237821	241520	чет	clean			encipherer spelling взрывчетых (е for а)
+B1.15	B1	15	104	103	L08	359360	A:128732	230628	ыхв	A:128732	230628	ыхв	clean			exact
+B1.16	B1	16	104	103	L08	388536	B:237821	150715	еще	B:237821	150715	еще	clean			exact
+B1.17	B1	17	104	103	L08	180750	A:128732	052018	стж	A:128732	052018	стж	slip_valid_pair	180760	ств	bare ink crisp 5 in d5; 1-digit slip 6->5 (стж for ств in веществ)
+B2.01	B2	1	104	103	L11	411461	A:128732	282729	взр	A:128732	282729	взр	clean			exact
+B2.02	B2	2	104	103	L11	470645	B:237821	232824	ывч	B:237821	232824	ывч	clean			exact
+B2.03	B2	3	104	103	L11	150755	A:128732	022023	аты	A:128732	022023	аты	clean			exact
+B2.04	B2	4	104	103	L11	320636	B:237821	082815	яве	B:237821	082815	яве	clean			pre-1918 fem. pl. взрывчатыя
+B2.05	B2	5	104	103	L11	200237	A:128732	071505	щес	A:128732	071505	щес	clean			exact
+B2.06	B2	6	104	103	L11	440623	B:237821	202802	тва	B:237821	202802	тва	clean			exact
+B2.07	B2	7	105	104	L01	418959	A:128732	290227	раз	A:128732	290227	раз	clean			continuous across page break p.104->p.105
+B2.08	B2	8	105	104	L01	428035	B:237821	190214	лаг	B:237821	190214	лаг	clean			exact
+B2.09	B2	9	105	104	L01	149652	A:128732	020920	ают	A:128732	020920	ают	clean			exact
+B2.10	B2	10	105	104	L01	988684	B:237821	750863	[75]я[63]	B:237821	750863	[75]я[63]	slip_oob_pair	288634	сяи	bare ink 988684; 2-digit slip d1 2->9, d5 3->8 ([75]я[63] for сяи in разлагаются и)
+B2.11	B2	11	105	104	L01	380161	A:128732	251429	угр	A:128732	251429	угр	clean			exact
+B2.12	B2	12	105	104	L01	259623	B:237821	021802	ажа	B:237821	021802	ажа	clean			encipherer spelling угражают (а for о)
+B2.13	B2	13	105	104	L01	220737	A:128732	092005	ютс	A:128732	092005	ютс	clean_self_corrected			bold 3 in d5 at right border
+B2.14	B2	14	105	104	L02	257937	B:237821	020116	амо	B:237821	020116	амо	clean			exact
+B2.15	B2	15	105	104	L02	410359	A:128732	281627	воз	A:128732	281627	воз	clean			exact
+B2.16	B2	16	105	104	L02	379450	B:237821	141629	гор	B:237821	141629	гор	clean			exact
+B2.17	B2	17	105	104	L02	151345	A:128732	022613	ани	A:128732	022613	ани	clean			exact
+B2.18	B2	18	105	104	L02	387954	B:237821	150133	ем[33]	B:237821	150133	ем[33]	clean_pad33			terminal 33 padding (ем[33])
+B3.01	B3	1	105	104	L04	250061	A:128732	121329	пир	A:128732	121329	пир	clean			exact
+B3.02	B3	2	105	104	L04	399836	B:237821	162015	оте	B:237821	162015	оте	clean			exact
+B3.03	B3	3	105	104	L04	191355	A:128732	062623	хны	A:128732	062623	хны	slip_valid_pair	191345	хни	bare ink 191355 at right margin; 1-digit slip d5 4->5 (хны for хни); small marginal 45 above L05 left
+B3.04	B3	4	105	104	L05	279449	B:237821	041628	ков	B:237821	041628	ков	clean_self_corrected			clerk overwrote heavy 4 in d5
+B3.05	B3	5	105	104	L05	259345	A:128732	130613	ихи	A:128732	130613	ихи	clean			exact
+B3.06	B3	6	105	104	L05	299125	B:237821	061304	хик	B:237821	061304	хик	slip_valid_pair	249125	мик	bare ink closed-loop 9 in d2; 1-digit slip d2 4->9 (хик for мик in химиков)
+B3.07	B3	7	105	104	L05	291565	A:128732	162833	ов[33]	A:128732	162833	ов[33]	clean_pad33			terminal 33 padding (ов[33])
+B4.01	B4	1	105	104	L06	411461	A:128732	282729	взр	A:128732	282729	взр	clean			exact
+B4.02	B4	2	105	104	L06	470649	B:237821	232828	ывв	B:237821	232828	ывв	clean			exact
+B4.03	B4	3	105	104	L06	279447	A:128732	150715	еще	A:128732	150715	еще	clean			exact
+B4.04	B4	4	105	104	L06	289849	B:237821	052028	ств	B:237821	052028	ств	clean			exact
+B5.01	B5	1	106	105	L02	290760	A:128732	162028	отв	A:128732	162028	отв	clean			exact
+B5.02	B5	2	106	105	L02	400534	B:237821	162713	ози	B:237821	162713	ози	clean			exact
+B5.03	B5	3	106	105	L02	138946	A:128732	010214	маг	A:128732	010214	маг	clean			pre-1918 gen. sg. отвозимаго
+B5.04	B5	4	106	105	L02	399435	B:237821	161614	оог	B:237821	161614	оог	clean			exact
+B5.05	B5	5	106	105	L03	390245	A:128732	261513	неи	A:128732	261513	неи	clean_self_corrected			clerk overwrote heavy 4 over 6 in d5
+B5.06	B5	6	106	105	L03	250328	B:237821	012507	мущ	B:237821	012507	мущ	clean			exact
+B5.07	B5	7	106	105	L03	279252	A:128732	150520	ест	A:128732	150520	ест	clean			exact
+B5.08	B5	8	106	105	L03	579252	B:237821	341431	[34]г[31]	SKIP	SKIP	[DUP]	spurious_duplicate			stuttered duplicate of B5.07 (79252 repeated with retouched leading 5); shifts literal parity
+B5.09	B5	9	106	105	L03	518054	A:128732	389322	[38][93]ь	B:237821	280233	ва[33]	clean_pad33_after_dup_skip			bare ink 518054; under restored additive B gives 280233 = ва[33] (огнеимущества)
+B6.01	B6	1	106	105	L04	310251	A:128732	181519	жел	A:128732	181519	жел	clean			exact
+B6.02	B6	2	106	105	L05	390547	B:237821	152726	езн	B:237821	152726	езн	clean			exact
+B6.03	B6	3	106	105	L05	289048	A:128732	160316	одо	A:128732	160316	одо	clean			exact
+B6.04	B6	4	106	105	L05	529439	B:237821	291618	рож	B:237821	291618	рож	clean			exact
+B6.05	B6	5	106	105	L05	391038	A:128732	262306	ных	A:128732	262306	ных	clean			exact
+B6.06	B6	6	106	105	L05	289426	B:237821	051605	сос	B:237821	051605	сос	clean			exact
+B6.07	B6	7	106	105	L05	328970	A:128732	200238	та[38]	A:128732	200238	та[38]	slip_oob_pair	328960	тав	bare ink crossed European 7 in d5; 1-digit slip d5 6->7 (та[38] for тав in составов)
+B6.08	B6	8	106	105	L06	400634	B:237821	162813	ови	B:237821	162813	ови	clean			exact
+B6.09	B6	9	106	105	L06	248961	A:128732	120229	пар	A:128732	120229	пар	clean_self_corrected			clerk overwrote heavy 4 over 1 in d2
+B6.10	B6	10	106	105	L06	400637	B:237821	162816	ово	B:237821	162816	ово	clean			exact
+B6.11	B6	11	106	105	L06	400360	A:128732	271628	зов	A:128732	271628	зов	clean			exact
+B7.01	B7	1	106	105	L07	371647	A:128732	242915	чре	A:128732	242915	чре	clean			exact
+B7.02	B7	2	106	105	L07	510644	B:237821	272823	звы	B:237821	272823	звы	clean			unbarred 1 in d2 (confirmed vs barred 7 in B7.01)
+B7.03	B7	3	106	105	L07	268945	A:128732	140213	гаи	A:128732	140213	гаи	slip_valid_pair	368945	чаи	bare ink baseline-tailed 2 in d1; 1-digit slip d1 3->2 (гаи for чаи in чрезвычайные)
+B7.04	B7	4	106	105	L07	500136	B:237821	262315	ные	B:237821	262315	ные	clean			exact
+B7.05	B7	5	106	105	L08	250351	A:128732	121619	пол	A:128732	121619	пол	clean			exact
+B7.06	B7	6	106	105	L08	499422	B:237821	261601	ном	B:237821	261601	ном	clean			exact
+B7.07	B7	7	106	105	L08	291145	A:128732	162413	очи	A:128732	162413	очи	clean			exact
+B7.08	B7	8	106	105	L08	3911254	B:237821	NON6	<3911254>	B:237821	NON6	<3911254>	slip_7digit	391154	е[33][33]	bare ink 7 digits 3911254; dropping extra d5 2 gives 391154 - B = 153333 = е[33][33] (expected plural я[33][33] would be 321154)
+B8.01	B8	1	107	106	L02	290158	A:128732	161426	огн	A:128732	161426	огн	clean			exact
+B8.02	B8	2	107	106	L03	388325	B:237821	150504	еск	B:237821	150504	еск	clean			exact
+B8.03	B8	3	107	106	L03	318935	A:128732	190203	лад	A:128732	190203	лад	clean			exact
+B8.04	B8	4	107	106	L03	400654	B:237821	162833	ов[33]	B:237821	162833	ов[33]	clean_pad33			terminal 33 padding (ов[33])
+B9.01	B9	1	107	106	L08	140396	A:128732	011664	мо[64]	A:128732	011664	мо[64]	slip_oob_pair	140346	мог	bare ink closed-loop 9 in d5 (distinct from open-top 4 in d2); 1-digit slip d5 4->9 (мо[64] for мог)
+B9.02	B9	2	107	106	L08	489833	B:237821	252012	утп	B:237821	252012	утп	clean			exact
+B9.03	B9	3	107	106	L08	420325	A:128732	291593	ре[93]	A:128732	291593	ре[93]	slip_oob_pair	420345	рои	bare ink cursive 2 in d5 (twin of d2); 1-digit slip d5 4->2 (ре[93] for рои in произойти)
+B9.04	B9	4	107	106	L08	509434	B:237821	271613	зои	B:237821	271613	зои	clean			exact
+B9.05	B9	5	107	106	L08	330037	A:128732	201305	тис	A:128732	201305	тис	clean			exact
+B9.06	B9	6	107	106	L09	440723	B:237821	202902	тра	B:237821	202902	тра	clean			exact
+B9.07	B9	7	107	106	L09	231355	A:128732	102623	шны	A:128732	102623	шны	clean_self_corrected			clerk overwrote heavy 3 over 8 in d4
+B9.08	B9	8	107	106	L09	389536	B:237821	151715	ебе	B:237821	151715	ебе	clean			exact
+B9.09	B9	9	107	106	L09	159352	A:128732	030620	дхт	A:128732	030620	дхт	slip_valid_pair	159252	дст	bare ink crisp 3 in d4; 1-digit slip d4 2->3 (дхт for дст in бедствия)
+B9.10	B9	10	107	106	L09	519129	B:237821	281308	вия	B:237821	281308	вия	clean_self_corrected			clerk overwrote heavy tall 1 over 6/0 in d4
+B9.11	B9	11	107	106	L09	181252	A:128732	052520	сут	A:128732	052520	сут	clean			exact
+B9.12	B9	12	107	106	L10	528041	B:237821	290220	рат	B:237821	290220	рат	clean			exact
+B9.13	B9	13	107	106	L10	290058	A:128732	161326	оин	A:128732	161326	оин	clean			exact
+B9.14	B9	14	107	106	L10	389126	B:237821	151305	еис	B:237821	151305	еис	clean			exact
+B9.15	B9	15	107	106	L10	369038	A:128732	240306	чдх	A:128732	240306	чдх	terminal_truncated_garble			bare ink 369038 -> 240306 = чдх; intercept breaks off at stop stacja nr 11 without tčk or signature

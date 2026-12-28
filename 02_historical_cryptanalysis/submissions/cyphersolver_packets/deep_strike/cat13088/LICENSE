@@ -1,0 +1,37 @@
+MIT License (Scoped to Original Analysis, Transcriptions, Metadata, and Code)
+
+Copyright (c) 2026 Vincent Johansson, assisted by Google Gemini (via Google Antigravity)
+
+SCOPE AND EXCLUSION NOTICE:
+This MIT License applies ONLY to the original scholarly analysis, diplomatic
+transcriptions, cipher key reconstruction, structured metadata
+(`cat13088_verified.json`, `key.tsv`, `tokens.tsv`), markdown reports
+(`ISSUE_DRAFT_cat13088.md`, `REPORT_cat13088.md`), and verification script
+(`verify_cat13088.py`) created for Catalogue #13088.
+
+This license EXPRESSLY EXCLUDES all digitized archival and printed edition scans
+and cataloguing metadata consulted for verification — specifically Edward
+Raczynski (ed.), Listy Jana III krola polskiego (1823), Antoni Zygmunt Helcel
+(ed.), Listy Jana Sobieskiego (1860), and Franciszek Kluczycki (ed.), Acta
+historica res gestas Poloniae illustrantia, vol. VI (1883), hosted by the
+Internet Archive and partner libraries — which remain subject to their original
+rights, public-domain status, and institutional reuse policies. No digitized
+scan image files are redistributed in this packet.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

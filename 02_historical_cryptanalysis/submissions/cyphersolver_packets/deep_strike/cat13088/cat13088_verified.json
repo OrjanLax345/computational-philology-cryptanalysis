@@ -1,0 +1,309 @@
+{
+  "catalogue_id": 13088,
+  "title": "King Jan III Sobieski to Queen Marie-Casimire, letters with French number phrases (1683-1684)",
+  "correspondents": "Jan III Sobieski -> Marie-Casimire",
+  "classification": {
+    "1684-09-04": "read (100% of tokens decoded; 3/3 enciphered whole words read: 'le marechal' [alt 'le mareschal'] and 'starostine')",
+    "1683-11-19": "decoded in part, not read (9/22 tokens = 40.9% decoded via the 1684 key; 0 complete enciphered whole words read; 7 alphabet-range tokens across 11 positions and 2 nomenclator codes left unread)",
+    "1683-10-15": "newly linked external sibling (3 nomenclator codes 134, 138, 139 unread; establishes cipher transmission via d'Alerac and personal-code status of 134 and 139)"
+  },
+  "prior_work_credit": {
+    "screening_draft": "dbourdeau with Claude (Opus 5.6), 23 Dec 2026 (catalogue.json id 13088): recovered 1684 readings ('le mareschal', 'starostine') and proposed a tentative 1683 guess ('... honnestement s'en eloin[gner] du monde') with two unread numbers.",
+    "audit_outcome": "Independently confirmed 1684 'starostine' and 'le marechal' (resolving the 12-token vs 10/11-letter count via the 91-100 null band: 97, 100); linked the 15 Oct 1683 sibling letter documenting the d'Alerac cipher and codes 134, 138, 139; and worked out that the tentative 1683 draft guess ('honnestement s'en eloin[gner]') fails deterministic key consistency on codes 39, 85, and 30 as well as letter counts."
+  },
+  "printed_witnesses_visually_verified": [
+    {
+      "edition": "Edward Raczynski (ed.), Listy Jana III krola polskiego, pisane do krolowy Maryi Kazimiry w ciagu wyprawy pod Wieden w roku 1683 (Warsaw, 1823)",
+      "pages": "p. 128 (15 Oct 1683), pp. 179-180 (19 Nov 1683)",
+      "archive_org_id": "bc.wbp.lodz.pl.Listy_Jana_III_Krola_Polskiego_a_96549",
+      "result": "Digit-for-digit identical to Helcel (1860) on all 3 tokens of 15 Oct 1683 and all 22 tokens of 19 Nov 1683."
+    },
+    {
+      "edition": "Antoni Zygmunt Helcel (ed.), Listy Jana Sobieskiego do zony Maryi Kazimiry (Krakow, 1860)",
+      "pages": "Part III, no. 159, pp. 407-409 (15 Oct 1683); no. 166, p. 422 (19 Nov 1683); no. 172*, pp. 428-429 (4 Sep 1684)",
+      "archive_org_id": "listyjanasobiesk00johnuoft",
+      "result": "Primary print witness for all three letters; notes all cipher passages as undeciphered in the original / Bandtkie copy."
+    },
+    {
+      "edition": "Franciszek Kluczycki (ed.), Acta historica res gestas Poloniae illustrantia, vol. VI (Krakow, 1883)",
+      "pages": "no. 276, p. 479 (15 Oct 1683); no. 318, pp. 549-551 (19 Nov 1683)",
+      "archive_org_id": "actahistoricare11ulangoog",
+      "result": "Reprints Helcel (1860) digit-for-digit in both Polish text and French translation; visual inspection corrects an OCR misread of token 15 ('16' read as '10' in OCR)."
+    }
+  ],
+  "key_hygiene": {
+    "active_entries": 18,
+    "zero_occurrence_entries": 0,
+    "attested_ge_2x": 9,
+    "singletons_1x": 9,
+    "deterministic_single_value_per_code": true,
+    "conflicting_assignments": 0,
+    "homophone_groups": {
+      "e": [
+        14,
+        34
+      ],
+      "l": [
+        43,
+        85
+      ],
+      "s": [
+        16,
+        72
+      ],
+      "t": [
+        38,
+        69
+      ],
+      "NULL": [
+        97,
+        100
+      ]
+    }
+  },
+  "token_totals": {
+    "cat13088_total_tokens": 44,
+    "cat13088_decoded_or_null_tokens": 31,
+    "cat13088_unread_tokens": 13,
+    "all_three_letters_total_tokens": 47,
+    "all_three_letters_decoded_or_null_tokens": 31,
+    "all_three_letters_unread_tokens": 16
+  },
+  "unmodified_received_whole_words": {
+    "1684-09-04_A": {
+      "read": 2,
+      "total": 2,
+      "words": [
+        "le",
+        "marechal"
+      ],
+      "orthographic_alt": [
+        "le",
+        "mareschal"
+      ]
+    },
+    "1684-09-04_B": {
+      "read": 1,
+      "total": 1,
+      "words": [
+        "starostine"
+      ]
+    },
+    "1683-11-19": {
+      "read": 0,
+      "total_estimated": "unknown (4-6 words)",
+      "note": "9/22 tokens decoded; 0 complete enciphered whole words"
+    },
+    "1683-10-15": {
+      "read": 0,
+      "total": 3,
+      "note": "3 personal nomenclator codes (134, 138, 139) unread"
+    }
+  },
+  "statistics": {
+    "overlap_1683_vs_1684_distinct_alphabet_tokens": 7,
+    "overlap_tokens": [
+      14,
+      16,
+      21,
+      38,
+      43,
+      82,
+      85
+    ],
+    "hypergeometric_p_on_1_to_100": 0.001299,
+    "hypergeometric_p_on_11_to_90": 0.005413,
+    "prob_23_letter_tokens_in_11_to_90_of_100": 0.002747,
+    "prob_23_letter_tokens_in_12_to_86_of_100": 0.000478,
+    "prob_23_letter_tokens_in_12_to_86_note": "Post-hoc observed min..max span (illustrative only, not an a priori significance test; see prior 11..90 block bound 0.002747)."
+  },
+  "unread_codes": {
+    "nomenclator_unread": [
+      {
+        "code": 134,
+        "count_all": 2,
+        "count_cat13088": 1,
+        "passages": [
+          "1683-10-15",
+          "1683-11-19"
+        ]
+      },
+      {
+        "code": 138,
+        "count_all": 1,
+        "count_cat13088": 0,
+        "passages": [
+          "1683-10-15"
+        ]
+      },
+      {
+        "code": 139,
+        "count_all": 2,
+        "count_cat13088": 1,
+        "passages": [
+          "1683-10-15",
+          "1683-11-19"
+        ]
+      }
+    ],
+    "alphabet_unread_1683_only": [
+      {
+        "code": 30,
+        "count_all": 2,
+        "count_cat13088": 2,
+        "passages": [
+          "1683-11-19"
+        ]
+      },
+      {
+        "code": 32,
+        "count_all": 1,
+        "count_cat13088": 1,
+        "passages": [
+          "1683-11-19"
+        ]
+      },
+      {
+        "code": 37,
+        "count_all": 2,
+        "count_cat13088": 2,
+        "passages": [
+          "1683-11-19"
+        ]
+      },
+      {
+        "code": 39,
+        "count_all": 2,
+        "count_cat13088": 2,
+        "passages": [
+          "1683-11-19"
+        ]
+      },
+      {
+        "code": 50,
+        "count_all": 2,
+        "count_cat13088": 2,
+        "passages": [
+          "1683-11-19"
+        ]
+      },
+      {
+        "code": 57,
+        "count_all": 1,
+        "count_cat13088": 1,
+        "passages": [
+          "1683-11-19"
+        ]
+      },
+      {
+        "code": 60,
+        "count_all": 1,
+        "count_cat13088": 1,
+        "passages": [
+          "1683-11-19"
+        ]
+      }
+    ]
+  },
+  "passages": {
+    "1683-10-15": {
+      "date": "1683-10-15",
+      "in_catalogue_13088": false,
+      "role": "external_sibling",
+      "source": "Helcel (1860) III.159, pp. 408-409; Raczynski (1823), p. 128; Acta Historica VI (1883) no. 276, p. 479",
+      "place": "Nad Dunajem, przeciwko Strygonium (near Esztergom)",
+      "token_count": 3,
+      "decoded_or_null_token_count": 0,
+      "unread_token_count": 3,
+      "tokens": [
+        134,
+        138,
+        139
+      ],
+      "raw_unedited_decode": "[134][138][139]"
+    },
+    "1683-11-19": {
+      "date": "1683-11-19",
+      "in_catalogue_13088": true,
+      "role": "target",
+      "source": "Helcel (1860) III.166, p. 422; Raczynski (1823), pp. 179-180; Acta Historica VI (1883) no. 318, pp. 549-551",
+      "place": "Ryma Sombat (Rimavská Sobota)",
+      "token_count": 22,
+      "decoded_or_null_token_count": 9,
+      "unread_token_count": 13,
+      "tokens": [
+        134,
+        139,
+        50,
+        39,
+        85,
+        30,
+        60,
+        32,
+        16,
+        38,
+        14,
+        82,
+        57,
+        37,
+        16,
+        39,
+        21,
+        14,
+        43,
+        30,
+        50,
+        37
+      ],
+      "raw_unedited_decode": "[134][139][50][39]l[30][60][32]stem[57][37]s[39]nel[30][50][37]"
+    },
+    "1684-09-04_A": {
+      "date": "1684-09-04",
+      "in_catalogue_13088": true,
+      "role": "target",
+      "source": "Helcel (1860) III.172*, p. 428",
+      "place": "pod Żwańcem, nad przeprawą Dniestrową (near Zhvanyets on the Dniester)",
+      "token_count": 12,
+      "decoded_or_null_token_count": 12,
+      "unread_token_count": 0,
+      "tokens": [
+        85,
+        14,
+        82,
+        44,
+        86,
+        14,
+        29,
+        74,
+        97,
+        100,
+        44,
+        43
+      ],
+      "raw_unedited_decode": "lemarechal"
+    },
+    "1684-09-04_B": {
+      "date": "1684-09-04",
+      "in_catalogue_13088": true,
+      "role": "target",
+      "source": "Helcel (1860) III.172*, pp. 428-429",
+      "place": "pod Żwańcem, nad przeprawą Dniestrową (near Zhvanyets on the Dniester)",
+      "token_count": 10,
+      "decoded_or_null_token_count": 10,
+      "unread_token_count": 0,
+      "tokens": [
+        16,
+        38,
+        44,
+        86,
+        12,
+        72,
+        69,
+        19,
+        21,
+        34
+      ],
+      "raw_unedited_decode": "starostine"
+    }
+  }
+}

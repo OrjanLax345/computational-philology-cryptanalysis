@@ -1,0 +1,108 @@
+entry_id	layer	cipher_token	plaintext_value	reciprocal_pair	scan_ref	attestation_examples	attestation_letters_000_099	status	notes
+AMORE_T01	amore_alphabet	a	k	a<->k	img_100_L04-L05	0	0	key_sheet_only	Top row (A m o r e b c d f g h i) -> bottom row
+AMORE_T02	amore_alphabet	m	l	m<->l	img_100_L04-L05	0	0	key_sheet_only	Top row (A m o r e b c d f g h i) -> bottom row
+AMORE_T03	amore_alphabet	o	n	o<->n	img_100_L04-L05	3	0	active_worked_example	Top row (A m o r e b c d f g h i) -> bottom row
+AMORE_T04	amore_alphabet	r	p	r<->p	img_100_L04-L05	0	0	key_sheet_only	Top row (A m o r e b c d f g h i) -> bottom row
+AMORE_T05	amore_alphabet	e	q	e<->q	img_100_L04-L05	0	0	key_sheet_only	Top row (A m o r e b c d f g h i) -> bottom row
+AMORE_T06	amore_alphabet	b	s	b<->s	img_100_L04-L05	1	0	active_worked_example	Top row (A m o r e b c d f g h i) -> bottom row (b in German Kurrent)
+AMORE_T07	amore_alphabet	c	t	c<->t	img_100_L04-L05	1	0	active_worked_example	Top row (A m o r e b c d f g h i) -> bottom row
+AMORE_T08	amore_alphabet	d	u	d<->u	img_100_L04-L05	0	0	key_sheet_only	Top row (A m o r e b c d f g h i) -> bottom row
+AMORE_T09	amore_alphabet	f	w	f<->w	img_100_L04-L05	1	0	active_worked_example	Top row (A m o r e b c d f g h i) -> bottom row
+AMORE_T10	amore_alphabet	g	x	g<->x	img_100_L04-L05	0	0	key_sheet_only	Top row (A m o r e b c d f g h i) -> bottom row
+AMORE_T11	amore_alphabet	h	y	h<->y	img_100_L04-L05	0	0	key_sheet_only	Top row (A m o r e b c d f g h i) -> bottom row (h in German Kurrent)
+AMORE_T12	amore_alphabet	i	z	i<->z	img_100_L04-L05	0	0	key_sheet_only	Top row (A m o r e b c d f g h i) -> bottom row
+AMORE_B01	amore_alphabet	k	a	a<->k	img_100_L04-L05	2	0	active_worked_example	Bottom row (k l n p q s t u w x y z) -> top row
+AMORE_B02	amore_alphabet	l	m	m<->l	img_100_L04-L05	0	0	key_sheet_only	Bottom row (k l n p q s t u w x y z) -> top row
+AMORE_B03	amore_alphabet	n	o	o<->n	img_100_L04-L05	0	0	key_sheet_only	Bottom row (k l n p q s t u w x y z) -> top row
+AMORE_B04	amore_alphabet	p	r	r<->p	img_100_L04-L05	1	0	active_worked_example	Bottom row (k l n p q s t u w x y z) -> top row
+AMORE_B05	amore_alphabet	q	e	e<->q	img_100_L04-L05	4	0	active_worked_example	Bottom row (k l n p q s t u w x y z) -> top row
+AMORE_B06	amore_alphabet	s	b	b<->s	img_100_L04-L05	0	0	key_sheet_only	Bottom row (k l n p q s t u w x y z) -> top row
+AMORE_B07	amore_alphabet	t	c	c<->t	img_100_L04-L05	0	0	key_sheet_only	Bottom row (k l n p q s t u w x y z) -> top row
+AMORE_B08	amore_alphabet	u	d	d<->u	img_100_L04-L05	1	0	active_worked_example	Bottom row (k l n p q s t u w x y z) -> top row
+AMORE_B09	amore_alphabet	w	f	f<->w	img_100_L04-L05	0	0	key_sheet_only	Bottom row (k l n p q s t u w x y z) -> top row
+AMORE_B10	amore_alphabet	x	g	g<->x	img_100_L04-L05	3	0	active_worked_example	Bottom row (k l n p q s t u w x y z) -> top row
+AMORE_B11	amore_alphabet	y	h	h<->y	img_100_L04-L05	0	0	key_sheet_only	Bottom row (k l n p q s t u w x y z) -> top row
+AMORE_B12	amore_alphabet	z	i	i<->z	img_100_L04-L05	1	0	active_worked_example	Bottom row (k l n p q s t u w x y z) -> top row
+NUM_01	numeral_cipher	f.	1.		img_100_L25	0	0	key_sheet_only	Digit/number code for 1
+NUM_02	numeral_cipher	b.	2.		img_100_L25	0	0	key_sheet_only	Digit/number code for 2
+NUM_03	numeral_cipher	p.	3.		img_100_L25	1	0	active_worked_example	Digit/number code for 3
+NUM_04	numeral_cipher	l.	4.		img_100_L25	0	0	key_sheet_only	Digit/number code for 4
+NUM_05	numeral_cipher	n.	5.		img_100_L25	0	0	key_sheet_only	Digit/number code for 5
+NUM_06	numeral_cipher	o	6.		img_100_L25	0	0	key_sheet_only	Digit/number code for 6
+NUM_07	numeral_cipher	s.	7.		img_100_L25	0	0	key_sheet_only	Digit/number code for 7
+NUM_08	numeral_cipher	q.	8.		img_100_L25	0	0	key_sheet_only	Digit/number code for 8
+NUM_09	numeral_cipher	m.	9.		img_100_L25	0	0	key_sheet_only	Digit/number code for 9
+NUM_10	numeral_cipher	fx.	10.		img_100_L25	0	0	key_sheet_only	Digit/number code for 10 ('x' encodes zero digit)
+NUM_11	numeral_cipher	bx.	20.		img_100_L25	0	0	key_sheet_only	Digit/number code for 20 ('x' encodes zero digit)
+PER_01_L	person_letter	L.	Regirende Herzog		img_101_R01	0	0	key_sheet_only	Duke Eberhard Ludwig of Wuerttemberg (1676-1733; ruled in person 1693-1733)
+PER_01_N	person_number	24.	Regirende Herzog		img_101_R01	0	0	key_sheet_only	Duke Eberhard Ludwig of Wuerttemberg (1676-1733; ruled in person 1693-1733)
+PER_01_P1	person_pseudonym	Lisander	Regirende Herzog		img_101_R01	0	0	key_sheet_only	Duke Eberhard Ludwig of Wuerttemberg (1676-1733; ruled in person 1693-1733)
+PER_01_P2	person_pseudonym	Lycaon	Regirende Herzog		img_101_R01	0	0	key_sheet_only	Duke Eberhard Ludwig of Wuerttemberg (1676-1733; ruled in person 1693-1733)
+PER_01_P3	person_pseudonym	Leontes	Regirende Herzog		img_101_R01	0	0	key_sheet_only	Duke Eberhard Ludwig of Wuerttemberg (1676-1733; ruled in person 1693-1733)
+PER_02_L	person_letter	A.	Herzog F. Carl.		img_101_R02	0	0	key_sheet_only	Duke Friedrich Carl of Wuerttemberg-Winnental (1652-1698; died 20 Dec 1698)
+PER_02_N	person_number	12.	Herzog F. Carl.		img_101_R02	0	0	key_sheet_only	Duke Friedrich Carl of Wuerttemberg-Winnental (1652-1698; died 20 Dec 1698)
+PER_02_P1	person_pseudonym	Apollo	Herzog F. Carl.		img_101_R02	0	0	key_sheet_only	Duke Friedrich Carl of Wuerttemberg-Winnental (1652-1698; died 20 Dec 1698)
+PER_02_P2	person_pseudonym	Arideno	Herzog F. Carl.		img_101_R02	0	0	key_sheet_only	Duke Friedrich Carl of Wuerttemberg-Winnental (1652-1698; died 20 Dec 1698)
+PER_02_P3	person_pseudonym	Atreus	Herzog F. Carl.		img_101_R02	0	0	key_sheet_only	Duke Friedrich Carl of Wuerttemberg-Winnental (1652-1698; died 20 Dec 1698)
+PER_03_L	person_letter	D.	Verwittibte Herzogin		img_101_R03	0	0	key_sheet_only	Dowager Duchess Magdalena Sibylla of Wuerttemberg, nee Hesse-Darmstadt (1652-1712; sister-in-law of Dorothea Charlotte) | Bare ink clearly reads 'Denira' with i-dot (correcting prior 'Derrira' reading).
+PER_03_N	person_number	10.	Verwittibte Herzogin		img_101_R03	0	0	key_sheet_only	Dowager Duchess Magdalena Sibylla of Wuerttemberg, nee Hesse-Darmstadt (1652-1712; sister-in-law of Dorothea Charlotte)
+PER_03_P1	person_pseudonym	Diana	Verwittibte Herzogin		img_101_R03	0	0	key_sheet_only	Dowager Duchess Magdalena Sibylla of Wuerttemberg, nee Hesse-Darmstadt (1652-1712; sister-in-law of Dorothea Charlotte) | Bare ink clearly reads 'Denira' with i-dot (correcting prior 'Derrira' reading).
+PER_03_P2	person_pseudonym	Denira	Verwittibte Herzogin		img_101_R03	0	0	key_sheet_only	Dowager Duchess Magdalena Sibylla of Wuerttemberg, nee Hesse-Darmstadt (1652-1712; sister-in-law of Dorothea Charlotte) | Bare ink clearly reads 'Denira' with i-dot (correcting prior 'Derrira' reading).
+PER_04_L	person_letter	M.	Regirende Herzogin		img_101_R04	0	0	key_sheet_only	Duchess Johanna Elisabeth of Baden-Durlach (1680-1757; married Eberhard Ludwig 6/16 May 1697)
+PER_04_N	person_number	13.	Regirende Herzogin		img_101_R04	0	0	key_sheet_only	Duchess Johanna Elisabeth of Baden-Durlach (1680-1757; married Eberhard Ludwig 6/16 May 1697)
+PER_04_P1	person_pseudonym	Medea	Regirende Herzogin		img_101_R04	0	0	key_sheet_only	Duchess Johanna Elisabeth of Baden-Durlach (1680-1757; married Eberhard Ludwig 6/16 May 1697)
+PER_04_P2	person_pseudonym	Melinda	Regirende Herzogin		img_101_R04	0	0	key_sheet_only	Duchess Johanna Elisabeth of Baden-Durlach (1680-1757; married Eberhard Ludwig 6/16 May 1697)
+PER_05_L	person_letter	I.	Prinzessin		img_101_R05	0	0	key_sheet_only	Princess of Wuerttemberg (Eberhardine Luise, 1675-1707, or Magdalena Wilhelmine, 1677-1742)
+PER_05_N	person_number	9.	Prinzessin		img_101_R05	0	0	key_sheet_only	Princess of Wuerttemberg (Eberhardine Luise, 1675-1707, or Magdalena Wilhelmine, 1677-1742)
+PER_05_P1	person_pseudonym	Irene	Prinzessin		img_101_R05	0	0	key_sheet_only	Princess of Wuerttemberg (Eberhardine Luise, 1675-1707, or Magdalena Wilhelmine, 1677-1742)
+PER_05_P2	person_pseudonym	Juno	Prinzessin		img_101_R05	0	0	key_sheet_only	Princess of Wuerttemberg (Eberhardine Luise, 1675-1707, or Magdalena Wilhelmine, 1677-1742)
+PER_06_L	person_letter	C.	Prinz v. Anhalt.		img_101_R06	0	0	key_sheet_only	Prince of Anhalt (visiting/connected to the Stuttgart court)
+PER_06_N	person_number	15.	Prinz v. Anhalt.		img_101_R06	0	0	key_sheet_only	Prince of Anhalt (visiting/connected to the Stuttgart court)
+PER_06_P1	person_pseudonym	Cadmus	Prinz v. Anhalt.		img_101_R06	0	0	key_sheet_only	Prince of Anhalt (visiting/connected to the Stuttgart court)
+PER_06_P2	person_pseudonym	Carion	Prinz v. Anhalt.		img_101_R06	0	0	key_sheet_only	Prince of Anhalt (visiting/connected to the Stuttgart court)
+PER_07_L	person_letter	F.	dess Prinz Hoffmeister		img_101_R07	0	0	key_sheet_only	Hofmeister (tutor/steward) of the Prince of Anhalt | Bare ink: 'deß Prinz Hoffmeister'.
+PER_07_N	person_number	18.	dess Prinz Hoffmeister		img_101_R07	0	0	key_sheet_only	Hofmeister (tutor/steward) of the Prince of Anhalt
+PER_07_P1	person_pseudonym	Foca	dess Prinz Hoffmeister		img_101_R07	0	0	key_sheet_only	Hofmeister (tutor/steward) of the Prince of Anhalt | Bare ink: 'deß Prinz Hoffmeister'.
+PER_07_P2	person_pseudonym	Florindo	dess Prinz Hoffmeister		img_101_R07	0	0	key_sheet_only	Hofmeister (tutor/steward) of the Prince of Anhalt | Bare ink: 'deß Prinz Hoffmeister'.
+PER_08_L	person_letter	P.	Fraeulein v. Mentzingen		img_101_R08	0	0	key_sheet_only	Friederike Auguste Freiin von Mentzingen (1677-1754; unmarried court lady until her 1700 marriage to J. F. von Staffhorst) | Bare ink clearly shows 'Pelimene' with looped 'e' (editorial variant: Polimene).
+PER_08_N	person_number	20.	Fraeulein v. Mentzingen		img_101_R08	0	0	key_sheet_only	Friederike Auguste Freiin von Mentzingen (1677-1754; unmarried court lady until her 1700 marriage to J. F. von Staffhorst)
+PER_08_P1	person_pseudonym	Philis	Fraeulein v. Mentzingen		img_101_R08	0	0	key_sheet_only	Friederike Auguste Freiin von Mentzingen (1677-1754; unmarried court lady until her 1700 marriage to J. F. von Staffhorst) | Bare ink clearly shows 'Pelimene' with looped 'e' (editorial variant: Polimene).
+PER_08_P2	person_pseudonym	Pelimene	Fraeulein v. Mentzingen		img_101_R08	0	0	key_sheet_only	Friederike Auguste Freiin von Mentzingen (1677-1754; unmarried court lady until her 1700 marriage to J. F. von Staffhorst) | Bare ink clearly shows 'Pelimene' with looped 'e' (editorial variant: Polimene).
+PER_09_L	person_letter	E.	H. Andrein		img_101_R09	0	0	key_sheet_only	Court lady / Hofmeisterin(?) Andreae ('Andrein', feminine German surname suffix -in) | Initial capital matches 'H.' in 'Herzog' and 'H. 30.' at 6x zoom (not 'F.').
+PER_09_N	person_number	16.	H. Andrein		img_101_R09	0	0	key_sheet_only	Court lady / Hofmeisterin(?) Andreae ('Andrein', feminine German surname suffix -in)
+PER_09_P1	person_pseudonym	Eris	H. Andrein		img_101_R09	0	0	key_sheet_only	Court lady / Hofmeisterin(?) Andreae ('Andrein', feminine German surname suffix -in) | Initial capital matches 'H.' in 'Herzog' and 'H. 30.' at 6x zoom (not 'F.').
+PER_09_P2	person_pseudonym	Eromena	H. Andrein		img_101_R09	0	0	key_sheet_only	Court lady / Hofmeisterin(?) Andreae ('Andrein', feminine German surname suffix -in) | Initial capital matches 'H.' in 'Herzog' and 'H. 30.' at 6x zoom (not 'F.').
+PER_10_L	person_letter	B.	Oberjaegermeisterin		img_101_R10	0	0	key_sheet_only	Wife of the Wuerttemberg Oberjaegermeister (Master of the Hunt) | Bare ink: 'Oberjägermeisterin'.
+PER_10_N	person_number	7.	Oberjaegermeisterin		img_101_R10	0	0	key_sheet_only	Wife of the Wuerttemberg Oberjaegermeister (Master of the Hunt)
+PER_10_P1	person_pseudonym	Bellona	Oberjaegermeisterin		img_101_R10	0	0	key_sheet_only	Wife of the Wuerttemberg Oberjaegermeister (Master of the Hunt) | Bare ink: 'Oberjägermeisterin'.
+PER_10_P2	person_pseudonym	Belinda	Oberjaegermeisterin		img_101_R10	0	0	key_sheet_only	Wife of the Wuerttemberg Oberjaegermeister (Master of the Hunt) | Bare ink: 'Oberjägermeisterin'.
+PER_11_L	person_letter	O.	Geismarin		img_101_R11	0	0	key_sheet_only	Frau/Fraeulein von Geismar at the Wuerttemberg court
+PER_11_N	person_number	3.	Geismarin		img_101_R11	0	0	key_sheet_only	Frau/Fraeulein von Geismar at the Wuerttemberg court
+PER_11_P1	person_pseudonym	Orelia	Geismarin		img_101_R11	0	0	key_sheet_only	Frau/Fraeulein von Geismar at the Wuerttemberg court
+PER_11_P2	person_pseudonym	Ortensia	Geismarin		img_101_R11	0	0	key_sheet_only	Frau/Fraeulein von Geismar at the Wuerttemberg court
+PER_12_L	person_letter	N.	General Lieutenant		img_101_R12	0	0	key_sheet_only	Wuerttemberg / Swabian Circle Generalleutnant | Bare ink: 'General Lieütenant'.
+PER_12_N	person_number	40.	General Lieutenant		img_101_R12	0	0	key_sheet_only	Wuerttemberg / Swabian Circle Generalleutnant
+PER_12_P1	person_pseudonym	Ninus	General Lieutenant		img_101_R12	0	0	key_sheet_only	Wuerttemberg / Swabian Circle Generalleutnant | Bare ink: 'General Lieütenant'.
+PER_12_P2	person_pseudonym	Nero	General Lieutenant		img_101_R12	0	0	key_sheet_only	Wuerttemberg / Swabian Circle Generalleutnant | Bare ink: 'General Lieütenant'.
+PER_13_L	person_letter	H.	Fuerst v. Zollern		img_101_R13	0	0	key_sheet_only	Prince of Hohenzollern (Friedrich Wilhelm I of Hohenzollern-Hechingen, 1663-1735, or Meinrad II of Sigmaringen) | Bare ink: 'Furst v. Zollern'.
+PER_13_N	person_number	30.	Fuerst v. Zollern		img_101_R13	0	0	key_sheet_only	Prince of Hohenzollern (Friedrich Wilhelm I of Hohenzollern-Hechingen, 1663-1735, or Meinrad II of Sigmaringen)
+PER_13_P1	person_pseudonym	Hector	Fuerst v. Zollern		img_101_R13	1	0	active_worked_example	Prince of Hohenzollern (Friedrich Wilhelm I of Hohenzollern-Hechingen, 1663-1735, or Meinrad II of Sigmaringen) | Bare ink: 'Furst v. Zollern'.
+PER_13_P2	person_pseudonym	Heron	Fuerst v. Zollern		img_101_R13	0	0	key_sheet_only	Prince of Hohenzollern (Friedrich Wilhelm I of Hohenzollern-Hechingen, 1663-1735, or Meinrad II of Sigmaringen) | Bare ink: 'Furst v. Zollern'.
+PER_14_L	person_letter	S.	Fuerstin v. Zollern		img_101_R14	0	0	key_sheet_only	Princess of Hohenzollern (consort of the Prince of Hohenzollern) | Bare ink shows dotted 'i' in 'Silmene' vs 'e' in 'Selinda' at 4x zoom.
+PER_14_N	person_number	19.	Fuerstin v. Zollern		img_101_R14	0	0	key_sheet_only	Princess of Hohenzollern (consort of the Prince of Hohenzollern)
+PER_14_P1	person_pseudonym	Silmene	Fuerstin v. Zollern		img_101_R14	0	0	key_sheet_only	Princess of Hohenzollern (consort of the Prince of Hohenzollern) | Bare ink shows dotted 'i' in 'Silmene' vs 'e' in 'Selinda' at 4x zoom.
+PER_14_P2	person_pseudonym	Selinda	Fuerstin v. Zollern		img_101_R14	0	0	key_sheet_only	Princess of Hohenzollern (consort of the Prince of Hohenzollern) | Bare ink shows dotted 'i' in 'Silmene' vs 'e' in 'Selinda' at 4x zoom.
+PER_15_L	person_letter	V.	Staffort.		img_101_R15	0	0	key_sheet_only	Johann Friedrich von Staffhorst (1653-1730; Wuerttemberg tutor, Hofmarschall and Geheimrat) | Bare ink letter code is pointed 'V.' (early modern U/V) paired with Ulysses/Ursino.
+PER_15_N	person_number	2.	Staffort.		img_101_R15	0	0	key_sheet_only	Johann Friedrich von Staffhorst (1653-1730; Wuerttemberg tutor, Hofmarschall and Geheimrat)
+PER_15_P1	person_pseudonym	Ulysses	Staffort.		img_101_R15	0	0	key_sheet_only	Johann Friedrich von Staffhorst (1653-1730; Wuerttemberg tutor, Hofmarschall and Geheimrat) | Bare ink letter code is pointed 'V.' (early modern U/V) paired with Ulysses/Ursino.
+PER_15_P2	person_pseudonym	Ursino	Staffort.		img_101_R15	0	0	key_sheet_only	Johann Friedrich von Staffhorst (1653-1730; Wuerttemberg tutor, Hofmarschall and Geheimrat) | Bare ink letter code is pointed 'V.' (early modern U/V) paired with Ulysses/Ursino.
+PLC_01_P1	place_pseudonym	Tunis	Stoutgard		img_101_P01	0	0	key_sheet_only	Stuttgart (Wuerttemberg ducal capital) | Bare ink: 'Vor Stoutgard'.
+PLC_01_P2	place_pseudonym	Tripoli	Stoutgard		img_101_P01	1	0	active_worked_example	Stuttgart (Wuerttemberg ducal capital) | Bare ink: 'Vor Stoutgard'.
+PLC_02_P1	place_pseudonym	Memphis	Waldebuch		img_101_P02	0	0	key_sheet_only	Waldenbuch (Wuerttemberg ducal hunting palace) | Bare ink: 'Vor Waldebuch' (Kurrent -ch).
+PLC_02_P2	place_pseudonym	Siam	Waldebuch		img_101_P02	0	0	key_sheet_only	Waldenbuch (Wuerttemberg ducal hunting palace) | Bare ink: 'Vor Waldebuch' (Kurrent -ch).
+PLC_03_P1	place_pseudonym	Mecca	Stetten		img_101_P03	0	0	key_sheet_only	Stetten im Remstal (dower castle / Witwensitz of Dowager Duchess Magdalena Sibylla) | Bare ink: 'Vor Stetten'.
+PLC_03_P2	place_pseudonym	Agra	Stetten		img_101_P03	0	0	key_sheet_only	Stetten im Remstal (dower castle / Witwensitz of Dowager Duchess Magdalena Sibylla) | Bare ink: 'Vor Stetten'.
+PLC_04_P1	place_pseudonym	Goa	Winnethal		img_101_P04	0	0	key_sheet_only	Schloss Winnental (residence of Duke Friedrich Carl of Wuerttemberg-Winnental) | Bare ink: 'Vor Winnethal' | 'Goa' 'Canada.' (n crossed by descender of 'Agra' above).
+PLC_04_P2	place_pseudonym	Canada	Winnethal		img_101_P04	0	0	key_sheet_only	Schloss Winnental (residence of Duke Friedrich Carl of Wuerttemberg-Winnental) | Bare ink: 'Vor Winnethal' | 'Goa' 'Canada.' (n crossed by descender of 'Agra' above).
+PLC_05_P1	place_pseudonym	Roma	Durlach		img_101_P05	0	0	key_sheet_only	Durlach (capital of Baden-Durlach, home of Duchess Johanna Elisabeth) | Bare ink: 'Vor Durlach'.
+PLC_05_P2	place_pseudonym	Athen	Durlach		img_101_P05	0	0	key_sheet_only	Durlach (capital of Baden-Durlach, home of Duchess Johanna Elisabeth) | Bare ink: 'Vor Durlach'.

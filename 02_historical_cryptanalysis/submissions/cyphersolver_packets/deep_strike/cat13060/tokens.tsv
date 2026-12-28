@@ -1,0 +1,20 @@
+seq	page	line	token_type	raw_ink	cipher_start_idx	key_offset	key_slice	raw_decoded	intended_reading	status	notes
+1	1	1	cipher	ZemwuEiKvKpvxvhrjbjiBsaxg	0	0	SEVENTEENSEVENTEENSEVENTE	HARSHLEGISLATIONFOREGONEC	HARSHLEGISLATIONFOREGONEC	cipher_exact	Line 1 cipher run (25 letters, key off=0->7); bare ink verified at 4x
+2	1	2	cipher	sauppwvhrmshsnwvupiu	25	7	ENSEVENTEENSEVENTEEN	ONCLUSIONIFPOSSIBLEH	ONCLUSIONIFPOSSIBLEH	cipher_exact	Line 2 cipher run (20 letters, key off=7->0); bare ink verified at 4x
+3	1	3	cipher	szzEsxaqrfpdor	45	0	SEVENTEENSEVEN	AVEAFEWMENLIKE	AVEAFEWMENLIKE	cipher_exact	Line 3 cipher run (14 letters, key off=0->5); bare ink verified at 4x
+4	1	3	clear	Rawlins				Rawlins	Rawlins	clear	Clear surname (Joseph L. Rawlins)
+5	1	4	clear	Jim				Jim	Jim	clear	Clear given name (James Sharp)
+6	1	4	clear	Sharp				Sharp	Sharp	clear	Clear surname (James Sharp)
+7	1	4	clear	Groo				Groo	Groo	clear	Clear surname (Byron Groo)
+8	1	4	clear	Grande				Grande	Grande	clear	Clear name in ink with final -e (Le Grand Young)
+9	1	4	clear	Young				Young	Young	clear	Clear surname (Le Grand Young)
+10	1	4	clear	Riter				Riter	Riter	clear	Clear surname (William W. Riter)
+11	1	5	clear	James				James	James	clear	Clear given name (James A. Little)
+12	1	5	clear	Little				Little	Little	clear	Clear surname (James A. Little)
+13	1	5	clear_deleted	Dusenberry				Dusenberry	[deleted: Dusenberry]	clear_deleted	Inked/blotted out in manuscript; legible at 4x (Warren N. Dusenberry)
+14	1	5	clear	Crismon				Crismon	Crismon	clear	Clear surname (Charles Crismon)
+15	1	6	clear	Shearman				Shearman	Shearman	clear	Clear surname (William H. Shearman)
+16	1	6	cipher	vs	59	5	TE	CO	CO	cipher_exact	2 cipher letters (not plaintext 'versus'); continues key at off=5 (TE->CO)
+17	1	6	cipher	QrvsrrFxIq	61	7	ENSEVENTEE	MEDOWNSEEM	MEDOWNSEEM	cipher_exact	Line 6 cipher run (10 letters, key off=7->8); Spencerian capital I before q
+18	1	7	cipher	HLYvpsKmIaV	71	8	NSEVENTEENS	UTUALFRIEND	UTUALFRIEND	cipher_exact	Line 7 cipher run (11 letters, key off=8->1); bare ink verified at 4x
+19	1	7	clear	answer				answer	answer	clear	Clear closing word before signature W H Hooper

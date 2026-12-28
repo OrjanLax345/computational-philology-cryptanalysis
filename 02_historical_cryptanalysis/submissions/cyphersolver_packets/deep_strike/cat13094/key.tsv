@@ -1,0 +1,76 @@
+code	value	scope	provenance	f14_count	f12_count	f26_count	target_count	total_count	target_tier	notes
+00	З	active_target	f26_only	0	0	2	2	2	>=2x	Confirmed 2x in f.26 (ЗЕРНОВО, ДИВИЗИИ)
+01	Р	active_target	f14_crib_confirmed	3	1	3	4	7	>=2x	Attested by f.14/14v (СКОРЕЕ, КУРС, ПРОДЕРЖИТ); confirmed in f.12 and f.26
+03	Ы	active_target	f12_only	0	1	0	1	1	1x	Deduced in f.12 (СОТВОРЕННЫ[Й]); singleton
+05	Л	active_target	f14_crib_confirmed	3	1	0	1	4	1x	Attested by f.14/14v (ОСТАВЛЕНИЕ, СПЕЦИАЛЬНЫХ, ОСТАВИЛ); confirmed in f.12 (БЫЛЛИ)
+07	,	active_target	f14_crib_confirmed	1	0	1	1	2	1x	Attested by f.14/14v (скорее, ибо); confirmed in f.26 (дивизии, а)
+08	<SPACE>	active_target	f14_crib_confirmed	6	3	17	20	26	>=2x	Word space across all 3 documents (26x total: 6x f.14, 3x f.12, 17x f.26)
+09	О	active_target	f14_crib_confirmed	6	2	5	7	13	>=2x	Attested by f.14/14v (ОСТАВЛЕНИЕ, ГАЗЕТЧИКОВ, СКОРЕЕ, ИБО, ОСТАВИЛ, РАБОТУ); confirmed in f.12 and f.26
+10	Е	active_target	f14_crib_confirmed	7	1	4	5	12	>=2x	Attested by f.14/14v (ОСТАВЛЕНИЕ, СПЕЦИАЛЬНЫХ, ЧЕМ, СКОРЕЕ, НЕПРОДЕРЖИТ, НЕОСТАВИЛ, ВХАРКОВЕ); confirmed in f.12 and f.26
+11	З	active_target	f26_only	0	0	1	1	1	1x	Deduced in f.26 (ЗДЕСЬ); singleton
+12	Я	active_target	f26_only	0	0	1	1	1	1x	Deduced in f.26 (Я ОСТАЮСЬ); singleton
+13	А	active_target	f14_crib_confirmed	1	1	4	5	6	>=2x	Attested by f.14/14v (СПЕЦИАЛЬНЫХ); confirmed in f.12 (МАНД.) and f.26 (НА, ШТАБ, А; plus 1 slip in L1 СЕЙЧАС)
+15	Б	active_target	f14_crib_confirmed	1	1	2	3	4	>=2x	Attested by f.14/14v (ИБО); confirmed in f.12 (БЫЛЛИ) and f.26 (БОЕВЫХ, ШТАБ)
+16	С	active_target	f14_crib_confirmed	4	1	2	3	7	>=2x	Attested by f.14/14v (ОСТАВЛЕНИЕ, СПЕЦИАЛЬНЫХ, СКОРЕЕ, ОСТАВИЛ); confirmed in f.12 (ПОСЛАН) and f.26 (ОТСЮДА, ОСТАЮСЬ)
+17	Н	active_target	f14_crib_confirmed	3	2	2	4	7	>=2x	Attested by f.14/14v (ОСТАВЛЕНИЕ, СПЕЦИАЛЬНЫХ, НЕПРОДЕРЖИТ); confirmed in f.12 and f.26
+18	К	active_target	f14_crib_confirmed	3	0	1	1	4	1x	Attested by f.14/14v (ГАЗЕТЧИКОВ, СКОРЕЕ, КУРС); confirmed in f.26 (ПЕРЕГРУППИРОВКА)
+19	В	active_target	f14_crib_confirmed	3	3	3	6	9	>=2x	Attested by f.14/14v (ОСТАВЛЕНИЕ, ВХАРКОВЕ x2); confirmed in f.12 and f.26
+20	И	active_target	f14_crib_confirmed	5	1	3	4	9	>=2x	Attested by f.14/14v (ОСТАВЛЕНИЕ, СПЕЦИАЛЬНЫХ, ГАЗЕТЧИКОВ, ИБО, ОСТАВИЛ); confirmed in f.12 and f.26
+21	Х	active_target	f26_only	0	0	3	3	3	>=2x	Confirmed 3x in f.26 (ПРОИСХОДИТ, БОЕВЫХ, УХОДИТ)
+22	О	active_target	f12_confirmed_f26	0	3	3	6	6	>=2x	Deduced in f.12 (ТОВ., ПОЛОТ., ЛЬВОВ); confirmed 3x in f.26 (ПРОИСХОДИТ, ЗЕРНОВО, ОСТАЮСЬ)
+23	Ч	active_target	f14_crib_confirmed	2	0	1	1	3	1x	Attested by f.14/14v (ГАЗЕТЧИКОВ, ЧЕМ); confirmed in f.26 (УЧАСТКАХ)
+24	Ю	active_target	f26_only	0	0	2	2	2	>=2x	Confirmed 2x in f.26 (ОТСЮДА, ОСТАЮСЬ)
+25	Т	active_target	f14_crib_confirmed	1	2	4	6	7	>=2x	Attested by f.14/14v (ОСТАВИЛ); confirmed in f.12 (ТОВ., ПОЛОТ.) and f.26 (ПРОИСХОДИТ, УЧАСТКАХ, ПЕРЕХОДИТ, УХОДИТ)
+29	Д	active_target	f14_crib_confirmed	1	1	5	6	7	>=2x	Attested by f.14/14v (ДОЛГО); confirmed in f.12 (МАНД.) and 5x in f.26
+30	М	active_target	f14_crib_confirmed	1	1	0	1	2	1x	Attested by f.14/14v (ЧЕМ); confirmed in f.12 (МАНД.)
+31	У	active_target	f14_crib_confirmed	1	0	1	1	2	1x	Attested by f.14/14v (КУРС); confirmed in f.26 (УЧАСТКАХ)
+34	П	active_target	f14_crib_confirmed	2	2	1	3	5	>=2x	Attested by f.14/14v (СПЕЦИАЛЬНЫХ, ПРОДЕРЖИТ); confirmed in f.12 (ПОСЛАН, ПОЛОТ.) and f.26 (ПЕРЕГРУППИРОВКА)
+38	Л	active_target	f12_confirmed_f26	0	2	1	3	3	>=2x	Deduced 2x in f.12 (БЫЛЛИ, ПОЛОТ.); occurs in f.26 L7 as 9->8 slip for 39=И in ДИВИЗИИ
+39	И	active_target	f14_crib_confirmed	2	0	4	4	6	>=2x	Attested by f.14/14v (ПРОДЕРЖИТ, НИЧЕГО); confirmed 4x in f.26
+41	А	active_target	f14_crib_confirmed	1	0	1	1	2	1x	Attested by f.14/14v (ОСТАВЛЕНИЕ); confirmed in f.26 L5 (ШТАБ)
+43	К	active_target	f14_crib_confirmed	1	0	1	1	2	1x	Attested by f.14/14v (ВХАРКОВЕ); confirmed in f.26 (УЧАСТКАХ)
+44	Ь	active_target	f12_confirmed_f26	0	1	1	2	2	>=2x	Deduced in f.12 (ЛЬВОВ); confirmed in f.26 (ОСТАЮСЬ)
+47	С	active_target	f12_confirmed_f26	0	1	2	3	3	>=2x	Deduced in f.12 (СОТВОРЕННЫ); confirmed 2x in f.26 (СЕЙЧАС, ЗДЕСЬ)
+49	Р	active_target	f14_crib_confirmed	3	0	1	1	4	1x	Attested by f.14/14v (ПРОДЕРЖИТ, ВХАРКОВЕ, РАБОТУ); confirmed in f.26 (ПЕРЕХОДИТ)
+50	Ш	active_target	f26_only	0	0	1	1	1	1x	Deduced in f.26 L4 (ШТАБ); singleton
+51	Е	active_target	f14_crib_confirmed	4	0	1	1	5	1x	Attested 4x by f.14/14v (ОСТАВЛЕНИЕ, ГАЗЕТЧИКОВ, ПРОДЕРЖИТ, НИЧЕГО — bare ink 51, no crossbar); confirmed in f.26 (СЕЙЧАС)
+52	Ы	active_target	f14_crib_confirmed	1	1	1	2	3	>=2x	Attested by f.14/14v (СПЕЦИАЛЬНЫХ); confirmed in f.12 (БЫЛЛИ) and f.26 (БОЕВЫХ)
+54	Л	active_target	f12_only	0	2	0	2	2	>=2x	Deduced 2x in f.12 (ПОСЛАН, ЛЬВОВ)
+56	Х	active_target	f14_crib_confirmed	2	0	1	1	3	1x	Attested 2x by f.14/14v (СПЕЦИАЛЬНЫХ, ВХАРКОВЕ); confirmed in f.26 (ПЕРЕХОДИТ)
+58	Ч	active_target	f14_crib_confirmed	1	0	1	1	2	1x	Attested by f.14/14v (НИЧЕГО); confirmed in f.26 (СЕЙЧАС)
+59	А	active_target	f14_crib_confirmed	3	1	4	5	8	>=2x	Attested 3x by f.14/14v (ГАЗЕТЧИКОВ, ВХАРКОВЕ, АРАБОТУ); confirmed in f.12 (ПОСЛАН) and f.26 (СЕЙЧАС, УЧАСТКАХ, ОСТАЮСЬ; plus 1 slip in L3 УЧАСТКАА)
+61	Д	active_target	f14_crib_confirmed	1	0	1	1	2	1x	Attested by f.14/14v (ПРОДЕРЖИТ); confirmed in f.26 L7 (ДИВИЗИИ)
+63	И	active_target	f26_only	0	0	3	3	3	>=2x	Confirmed 3x in f.26 (ПРОИСХОДИТ, ДИВИЗИИ x2)
+65	П	active_target	f26_only	0	0	1	1	1	1x	Deduced in f.26 L2 (ПЕРЕГРУППИРОВКА); singleton
+66	Е	active_target	f14_crib_confirmed	1	0	2	2	3	>=2x	Attested by f.14/14v (СКОРЕЕ); confirmed 2x in f.26 (ПЕРЕХОДИТ, ЗДЕСЬ)
+67	Й	active_target	f26_only	0	0	1	1	1	1x	Deduced in f.26 L2 (ДИВИЗИЙ); singleton
+68	Н	active_target	f14_crib_confirmed	2	2	0	2	4	>=2x	Attested 2x by f.14/14v (НИЧЕГО, НЕОСТАВИЛ); confirmed 2x in f.12 (СОТВОРЕННЫ, МАНД.)
+70	З	active_target	f26_only	0	0	1	1	1	1x	Deduced in f.26 L7 (ДИВИЗИИ); singleton
+72	О	active_target	f14_crib_confirmed	5	2	2	4	9	>=2x	Attested 5x by f.14/14v (ДОЛГО x2, ПРОДЕРЖИТ, НИЧЕГО, ВХАРКОВЕ); confirmed in f.12 and f.26
+75	Ь	active_target	f26_only	0	0	1	1	1	1x	Deduced in f.26 L7 (ЗДЕСЬ); singleton
+76	П	active_target	f26_only	0	0	2	2	2	>=2x	Confirmed 2x in f.26 (ПРОИСХОДИТ, ПРИ)
+79	И	active_target	f26_only	0	0	5	5	5	>=2x	Confirmed 5x in f.26 (ПРОИСХОДИТ, ДИВИЗИЙ, ДИВИЗИИ x2, УХОДИТ)
+80	Т	active_target	f14_crib_confirmed	1	1	4	5	6	>=2x	Attested by f.14/14v (РАБОТУ); confirmed in f.12 (СОТВОРЕННЫ) and 4x in f.26
+82	Р	active_target	f26_only	0	0	2	2	2	>=2x	Confirmed 2x in f.26 (ПЕРЕГРУППИРОВКА x2)
+83	В	active_target	f12_confirmed_f26	0	1	2	3	3	>=2x	Deduced in f.12 (ЛЬВОВ); confirmed 2x in f.26 (ДИВИЗИЙ, БОЕВЫХ)
+85	У	active_target	f14_crib_confirmed	1	0	2	2	3	>=2x	Attested by f.14/14v (РАБОТУ); confirmed 2x in f.26 (ПЕРЕГРУППИРОВКА, УХОДИТ)
+89	А	active_target	f26_only	0	0	3	3	3	>=2x	Confirmed 3x in f.26 (ПЕРЕГРУППИРОВКА, УЧАСТКАХ, ОТСЮДА)
+90	С	active_target	f26_only	0	0	3	3	3	>=2x	Confirmed 3x in f.26 (ПРОИСХОДИТ, УЧАСТКАХ, ОСТАЮСЬ)
+92	.	active_target	f14_crib_confirmed	3	3	3	6	9	>=2x	Period/abbreviation stop across all 3 documents (9x total: 3x f.14, 3x f.12, 3x f.26)
+93	Ш	active_target	f26_only	0	0	2	2	2	>=2x	Deduced in f.26 L5 (ШТАБ, bounded by clerk slash); also occurs in f.26 L4 as 8->9 slip for 83=В in ЗЕРНОВО (1 semantic + 1 slip)
+94	Д	active_target	f26_only	0	0	2	2	2	>=2x	Confirmed 2x in f.26 (ПРОИСХОДИТ, УХОДИТ)
+96	Б	active_target	f26_only	0	0	1	1	1	1x	Deduced in f.26 L5 (ШТАБ, bounded by clerk slash); singleton
+97	П	active_target	f26_only	0	0	2	2	2	>=2x	Confirmed 2x in f.26 (ПЕРЕГРУППИРОВКА, ПЕРЕХОДИТ)
+06	предлагаем	crib_only_f14	f14_crib_only	1	0	0	0	1	crib_only	Crib-only single-group codeword matching f.14v pencil "предлагаем" between 92 and 23,10,30 (ЧЕМ)
+26	З	crib_only_f14	f14_crib_only	1	0	0	0	1	crib_only	Crib-only: attested by f.14/14v (ГАЗЕТЧИКОВ)
+27	Г	crib_only_f14	f14_crib_only	3	0	0	0	3	crib_only	Crib-only: attested 3x by f.14/14v (ГАЗЕТЧИКОВ, ДОЛГО, НИЧЕГО); garbled as 7, inside f.26 L2 637,01
+36	Ц	crib_only_f14	f14_crib_only	1	0	0	0	1	crib_only	Crib-only: attested by f.14/14v (СПЕЦИАЛЬНЫХ)
+40	Л	crib_only_f14	f14_crib_only	1	0	0	0	1	crib_only	Crib-only: attested by f.14/14v (ДОЛГО)
+42	Т	crib_only_f14	f14_crib_only	2	0	0	0	2	crib_only	Crib-only: attested 2x by f.14/14v (ОСТАВЛЕНИЕ, ГАЗЕТЧИКОВ)
+45	В	crib_only_f14	f14_crib_only	2	0	0	0	2	crib_only	Crib-only: attested 2x by f.14/14v (ГАЗЕТЧИКОВ, ОСТАВИЛ)
+46	Ь	crib_only_f14	f14_crib_only	1	0	0	0	1	crib_only	Crib-only: attested by f.14/14v (СПЕЦИАЛЬНЫХ)
+53	С	crib_only_f14	f14_crib_only	1	0	0	0	1	crib_only	Crib-only: attested by f.14/14v (КУРС)
+57	А	crib_only_f14	f14_crib_only	2	0	0	0	2	crib_only	Crib-only: attested 2x by f.14/14v (ОСТАВИЛ, РАБОТУ — bare ink 57 with bold crossbar on 7)
+60	Ж	crib_only_f14	f14_crib_only	1	0	0	0	1	crib_only	Crib-only: attested by f.14/14v (ПРОДЕРЖИТ)
+64	Т	crib_only_f14	f14_crib_only	1	0	0	0	1	crib_only	Crib-only: attested by f.14/14v (ПРОДЕРЖИТ)
+69	Б	crib_only_f14	f14_crib_only	1	0	0	0	1	crib_only	Crib-only: attested by f.14/14v (РАБОТУ)

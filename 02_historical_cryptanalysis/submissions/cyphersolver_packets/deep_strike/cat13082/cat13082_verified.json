@@ -1,0 +1,529 @@
+{
+  "catalogue_id": 13082,
+  "title": "Kessler and Damm of the Orgesch to Heidelberg, four typed cryptograms, May-June 1921",
+  "archive": {
+    "institution": "Landesarchiv Baden-Württemberg, Generallandesarchiv Karlsruhe",
+    "shelfmark": "309 Nr. 6146",
+    "subfonds": "Staatsanwaltschaft Mosbach (Vorsignatur D1 1738/21, 1921)",
+    "permalink": "http://www.landesarchiv-bw.de/plink/?f=4-1105361",
+    "total_digital_scans": 230,
+    "full_file_sweep": {
+      "scans_checked": "001-230 (all 230 scans reviewed via contact sheets; full-resolution audit of #002-#006, #008-#011, #013, #016-#017, #070-#074, #147-#155, #185-#187, #197-#198, #200-#217)",
+      "contemporary_decipherment_of_targets_008_011_found": false,
+      "prose_paraphrase_of_targets_008_011_in_file": false,
+      "contemporary_control_witness_found": "Scans #070 (Chi. 278, 7 June 1921) and #071 (Abschrift!, 17-column transposition grid decipherment under DERMAIISTGEKOMMEN); explicitly segregated and excluded from new reading counts."
+    }
+  },
+  "prior_vetting_credited": {
+    "catalogue_vetting": "catalogue.json (27 Dec 2026, dbourdeau with Claude Opus 5.6) noted the key sentence DER MAI IST GEKOMMEN in the file and that it opens the messages, while no text was kept and 96 of 230 images remained to be checked for a contemporary decipherment."
+  },
+  "cipher": {
+    "type": "standard ascending alphabetical columnar transposition (ties broken left-to-right)",
+    "key_phrase": "DER MAI IST GEKOMMEN",
+    "key_letters": "DERMAIISTGEKOMMEN",
+    "width": 17,
+    "column_ranks_1based": [
+      2,
+      3,
+      15,
+      10,
+      1,
+      7,
+      8,
+      16,
+      17,
+      6,
+      4,
+      9,
+      14,
+      11,
+      12,
+      5,
+      13
+    ],
+    "readout_column_order_0based": [
+      4,
+      0,
+      1,
+      10,
+      15,
+      9,
+      5,
+      6,
+      11,
+      3,
+      13,
+      14,
+      16,
+      12,
+      2,
+      7,
+      8
+    ],
+    "key_rotation_note_on_scan_010": {
+      "since_1921_03_01": [
+        "Ich hab mich ergeben",
+        "der Mai ist gekommen"
+      ],
+      "earlier": [
+        "Deutschland über alles",
+        "Freiheit die ich meine (nur Anfang)"
+      ]
+    }
+  },
+  "summary_metrics": {
+    "complete_targets_count": 3,
+    "complete_targets_ids": [
+      "scan_008",
+      "scan_009",
+      "scan_011"
+    ],
+    "complete_targets_typed_chars": 568,
+    "complete_targets_exact_chars": 561,
+    "complete_targets_exact_char_pct": 98.8,
+    "complete_targets_exact_unmodified_whole_words": 69,
+    "complete_targets_total_words": 76,
+    "complete_targets_exact_whole_word_pct": 90.8,
+    "complete_targets_slip_words": 7,
+    "defective_target_id": "scan_010",
+    "defective_target_header_chars": 105,
+    "defective_target_typed_chars": 95,
+    "defective_target_missing_chars": 10,
+    "defective_target_gap_index": 50,
+    "defective_target_dropped_groups": [
+      "mreno",
+      "opnii"
+    ],
+    "defective_target_exact_typed_chars_under_gap50": 94,
+    "defective_target_exact_unmodified_intact_words_under_gap50": 7,
+    "defective_target_gap_only_words_under_gap50": 9,
+    "defective_target_gap_plus_slip_words_under_gap50": 1,
+    "defective_target_total_words_under_gap50": 17,
+    "all_four_targets_typed_chars": 663,
+    "all_four_targets_exact_typed_chars": 655,
+    "all_four_targets_exact_typed_char_pct": 98.8,
+    "all_four_targets_exact_unmodified_intact_words": 76,
+    "all_four_targets_total_words": 93,
+    "all_four_targets_exact_intact_word_pct": 81.7,
+    "control_witness_excluded_from_counts": "scan_070_071 (278 chars, already deciphered in 1921 on scan #071)"
+  },
+  "messages": [
+    {
+      "scan_id": "scan_008",
+      "scope": "target_13082",
+      "header": "Chi. 196",
+      "date": "1921-06-01",
+      "postmark": "Mannheim 2. 6. 21 4-5 N",
+      "cover_address": "Herrn Phil. Klar, Heidelberg, Hauptstr. 31",
+      "header_len": 196,
+      "typed_len": 196,
+      "lines_verbatim": [
+        "uslsd, ngrfü, ncchr, idgen, evceh, tscse",
+        "rüieh, rfhbg, asege, tzibr, ighni, unhtc",
+        "nüneg, iistn, eevue, szfge, hdrse, nafäe",
+        "untüf, ibnsz, euath, ehtne, eeafi, ifrhr",
+        "unios, dunoe, sfucl, zecce, nnete, zrsvn",
+        "üssae, epnna, ilche, bwbwr, eneli, rgdrh",
+        "nnjer, iefer, aldge, t."
+      ],
+      "ciphertext_compact": "uslsdngrfüncchridgenevcehtscserüiehrfhbgasegetzibrighniunhtcnünegiistneevueszfgehdrsenafäeuntüfibnszeuathehtneeeafiifrhruniosdunoesfuclzeccennetezrsvnüssaeepnnailchebwbwrenelirgdrhnnjerieferaldget",
+      "raw_unedited_decrypt": "chihundertfünfnichtleserlichfüroberschlesienbishernichtsverfügbsrsindsendungenanaufgegebeneadressenuhterwegsfragezeicnenüberzähligepolizeiwaffendieunszurverfügungstandenscheinenjetztauchvernichtet",
+      "raw_words": [
+        "chi",
+        "hundertfünf",
+        "nicht",
+        "leserlich",
+        "für",
+        "oberschlesien",
+        "bisher",
+        "nichts",
+        "verfügbsr",
+        "sind",
+        "sendungen",
+        "an",
+        "aufgegebene",
+        "adressen",
+        "uhterwegs",
+        "fragezeicnen",
+        "überzählige",
+        "polizeiwaffen",
+        "die",
+        "uns",
+        "zur",
+        "verfügung",
+        "standen",
+        "scheinen",
+        "jetzt",
+        "auch",
+        "vernichtet"
+      ],
+      "exact_unmodified_whole_words": 24,
+      "total_words": 27,
+      "cleaned_german": "Chi hundertfünf nicht leserlich. Für Oberschlesien bisher nichts verfügbar. Sind Sendungen an aufgegebene Adressen unterwegs? Überzählige Polizeiwaffen, die uns zur Verfügung standen, scheinen jetzt auch vernichtet.",
+      "english_translation": "Cipher [message] 105 illegible. Nothing available for Upper Silesia so far. Are shipments to the given addresses on the way? Surplus police weapons that were at our disposal now also appear destroyed.",
+      "slips": [
+        {
+          "type": "qwertz_adjacent_key",
+          "ct_index_0based": 152,
+          "group_1based": 31,
+          "group_text": "üssae",
+          "char_in_group_1based": 3,
+          "raw_char": "s",
+          "expected_char": "a",
+          "pt_index_0based": 63,
+          "raw_word": "verfügbsr",
+          "expected_word": "verfügbar"
+        },
+        {
+          "type": "column_adjacent_swap",
+          "ct_indices_0based": [
+            52,
+            53
+          ],
+          "group_1based": 11,
+          "group_text": "ighni",
+          "chars_in_group_1based": [
+            3,
+            4
+          ],
+          "raw_chars": "hn",
+          "expected_chars": "nh",
+          "pt_indices_0based": [
+            100,
+            117
+          ],
+          "raw_words": [
+            "uhterwegs",
+            "fragezeicnen"
+          ],
+          "expected_words": [
+            "unterwegs",
+            "fragezeichen"
+          ]
+        }
+      ],
+      "self_correction_in_ink": "Group 36 (rgdrh, line 6 group 6) char 3 shows d overstruck on a, yielding exact d in adressen."
+    },
+    {
+      "scan_id": "scan_009",
+      "scope": "target_13082",
+      "header": "Chi: 258",
+      "date": "1921-05-25",
+      "postmark": "none on sheet (annotated V.Z. / 25.V.21.)",
+      "cover_address": "Herrn Philipp Klar, Heidelberg, Hauptstr. 31",
+      "header_len": 258,
+      "typed_len": 258,
+      "lines_verbatim": [
+        "lsrht, tsieu, iibeh, mtses, ndlnr, ldikt,",
+        "loetr, tdoid, teego, eewgn, ngaml, bemri,",
+        "crieo, ihlpg, veirg, lerne, eihmf, gflek,",
+        "seiek, lwmbv, hleee, micnu, eease, nivrz,",
+        "ueevn, bdnue, isiin, hmgte, corte, oawhn,",
+        "mssnc, leggu, tsgdr, etevh, diesn, etloa,",
+        "ltsrb, gudou, elete, siioa, ardng, tttmf,",
+        "niena, snerz, lrnre, mnnhd, nsnrt, rucif,",
+        "inreu, gidki, pnheu, rdh."
+      ],
+      "ciphertext_compact": "lsrhttsieuiibehmtsesndlnrldiktloetrtdoidteegoeewgnngamlbemricrieoihlpgveirglerneeihmfgflekseieklwmbvhleeemicnueeasenivrzueevnbdnueisiinhmgtecorteoawhnmssncleggutsgdretevhdiesnetloaltsrbgudoueletesiioaardngtttmfnienasnerzlrnremnnhdnsnrtrucifinreugidkipnheurdh",
+      "raw_unedited_decrypt": "moeglicherweiseistentsendungvonverstaerkungennachoberschlesienbaldigstnotwendigdreihundertmarkhandgelddortsbstimmungspolizeiverpflegungundloehnungbittevertraulichfeststellenwievielmitgliederhierfuerimdortigenbezirkinfragekommemundschnellstenshierhermitteilen",
+      "raw_words": [
+        "moeglicherweise",
+        "ist",
+        "entsendung",
+        "von",
+        "verstaerkungen",
+        "nach",
+        "oberschlesien",
+        "baldigst",
+        "notwendig",
+        "dreihundert",
+        "mark",
+        "handgeld",
+        "dort",
+        "sbstimmungspolizei",
+        "verpflegung",
+        "und",
+        "loehnung",
+        "bitte",
+        "vertraulich",
+        "feststellen",
+        "wieviel",
+        "mitglieder",
+        "hierfuer",
+        "im",
+        "dortigen",
+        "bezirk",
+        "in",
+        "frage",
+        "kommem",
+        "und",
+        "schnellstens",
+        "hierher",
+        "mitteilen"
+      ],
+      "exact_unmodified_whole_words": 31,
+      "total_words": 33,
+      "cleaned_german": "Möglicherweise ist Entsendung von Verstärkungen nach Oberschlesien baldigst notwendig. Dreihundert Mark Handgeld, dort Abstimmungspolizei, Verpflegung und Löhnung. Bitte vertraulich feststellen, wieviel Mitglieder hierfür im dortigen Bezirk in Frage kommen, und schnellstens hierher mitteilen.",
+      "english_translation": "Dispatch of reinforcements to Upper Silesia is possibly necessary very soon. Three hundred Marks bounty, plebiscite police there, rations and pay. Please ascertain confidentially how many members in your district come into consideration for this, and report here as quickly as possible.",
+      "slips": [
+        {
+          "type": "qwertz_adjacent_key",
+          "ct_index_0based": 6,
+          "group_1based": 2,
+          "group_text": "tsieu",
+          "char_in_group_1based": 2,
+          "raw_char": "s",
+          "expected_char": "a",
+          "pt_index_0based": 106,
+          "raw_word": "sbstimmungspolizei",
+          "expected_word": "abstimmungspolizei"
+        },
+        {
+          "type": "qwertz_adjacent_key",
+          "ct_index_0based": 105,
+          "group_1based": 22,
+          "group_text": "micnu",
+          "char_in_group_1based": 1,
+          "raw_char": "m",
+          "expected_char": "n",
+          "pt_index_0based": 226,
+          "raw_word": "kommem",
+          "expected_word": "kommen"
+        }
+      ],
+      "self_correction_in_ink": "Line 5 shows struck-out duplicate 'corte,' and partial 'oawl', replaced by interlinear 'oawhn,' whose 2nd letter is hand-corrected in dark ink to 'a' (yielding a in vertraulich)."
+    },
+    {
+      "scan_id": "scan_010",
+      "scope": "target_13082_defective_witness",
+      "header": "Chi: 105.",
+      "date": "1921-05-31",
+      "postmark": "Postst. Oberschefflenz 2. 6. 21 8-9 V (Abs. G. Philipp Pfr. Mittelschefflenz, Baden)",
+      "cover_address": "Herrn Ph. Klar, Heidelberg, Hauptstr. 31",
+      "header_len": 105,
+      "typed_len": 95,
+      "lines_verbatim": [
+        "Taned, thsta, gllao, sbrie, aerrs,",
+        "vitge, isdvt, eetmb, ehzna, evuui,",
+        "ngsau, mgkef, nmnet, ehnss, mhtor,",
+        "runee, uernn, eercn, drbbh,"
+      ],
+      "ciphertext_compact_raw95": "tanedthstagllaosbrieaerrsvitgeisdvteetmbehznaevuuingsaumgkefnmnetehnssmhtorruneeuernneercndrbbh",
+      "raw95_unedited_decrypt": "hlngttenngivtknrnsaesaehndeeuoeesstoeanezeriaurftvsasuuetnebseirneimgbemdmarbdrnumhthlrrgtbechv",
+      "separate_gap_analysis": {
+        "gap_insert_index_0based": 50,
+        "gap_length": 10,
+        "gap_position_note": "Exact line break between line 2 group 10 (evuui,) and line 3 group 11 (ngsau,); drops all 6 chars of rank-9 column K and first 4 chars of rank-10 column M.",
+        "placeholder_decrypt": "hau.tmannda.mseitson.abendve.haftetse.nevertr.tunghabe.ehueber.ommengrundzurbes.rgnisliegtnichtv.rkessler",
+        "placeholder_words": [
+          "hau.tmann",
+          "da.m",
+          "seit",
+          "son.abend",
+          "ve.haftet",
+          "se.ne",
+          "vertr.tung",
+          "habe",
+          ".eh",
+          "ueber.ommen",
+          "grund",
+          "zur",
+          "bes.rgnis",
+          "liegt",
+          "nicht",
+          "v.r",
+          "kessler"
+        ],
+        "exact_unmodified_intact_words": 7,
+        "gap_only_words": 9,
+        "gap_plus_slip_words": 1,
+        "total_words": 17,
+        "reconstructed_dropped_groups": [
+          "mreno",
+          "opnii"
+        ],
+        "reconstructed_105char_plaintext": "hauptmanndammseitsonnabendverhaftetseinevertretunghabeichuebernommengrundzurbesorgnisliegtnichtvorkessler",
+        "typed_chars_matching_reconstructed": 94,
+        "typed_chars_total": 95,
+        "bare_ink_slip_in_raw95": {
+          "ct_index_0based": 3,
+          "group_1based": 1,
+          "group_text": "Taned",
+          "char_in_group_1based": 4,
+          "raw_char": "e",
+          "expected_char": "c",
+          "pt_index_0based": 56,
+          "raw_word_under_gap50": ".eh",
+          "expected_word": "ich"
+        },
+        "corroboration_in_scan_008": "Scan #008 (dated 1 June 1921, one day after #010's 31 May date) opens 'chi hundertfünf nicht leserlich', directly confirming the 1921 recipient could not read the 95-character text."
+      },
+      "cleaned_german": "Hauptmann Damm seit Sonnabend verhaftet. Seine Vertretung habe ich übernommen. Grund zur Besorgnis liegt nicht vor. Kessler.",
+      "english_translation": "Captain Damm arrested since Saturday. I have taken over his duties. There is no cause for concern. Kessler."
+    },
+    {
+      "scan_id": "scan_011",
+      "scope": "target_13082",
+      "header": "Chi 114.",
+      "date": "1921-06-02",
+      "postmark": "Postst. Adelsheim 2. 6. 21 4-5 N (Postkarte)",
+      "cover_address": "Herrn Philipp Klar, Heidelberg, Hauptstr. 31",
+      "header_len": 114,
+      "typed_len": 114,
+      "lines_verbatim": [
+        "ifsrn rhlaa rcrme lhthd",
+        "mssiz janng srwnr eetst",
+        "atfol enete ltnir ectde",
+        "unwat kieng lnmzg eaget",
+        "etnas uolhu etfiw mieee",
+        "mnlrb crebz oihm."
+      ],
+      "ciphertext_compact": "ifsrnrhlaarcrmelhthdmssizjanngsrwnreetstatfoleneteltnirectdeunwatkienglnmzgeagetetnasuolhuetfiwmieeemnlrbcrebzoihm",
+      "raw_unedited_decrypt": "leiwittmerselgentalwaffenbeschlagnahmtsollzeitungsartikrltrotzdemerscheinenbisjetztwurdeernichtaufgenommenherrmann",
+      "raw_words": [
+        "lei",
+        "wittmer",
+        "selgental",
+        "waffen",
+        "beschlagnahmt",
+        "soll",
+        "zeitungsartikrl",
+        "trotzdem",
+        "erscheinen",
+        "bis",
+        "jetzt",
+        "wurde",
+        "er",
+        "nicht",
+        "aufgenommen",
+        "herrmann"
+      ],
+      "exact_unmodified_whole_words": 14,
+      "total_words": 16,
+      "cleaned_german": "Bei Wittmer Selgental Waffen beschlagnahmt. Soll Zeitungsartikel trotzdem erscheinen? Bis jetzt wurde er nicht aufgenommen. Herrmann.",
+      "english_translation": "Weapons seized at Wittmer's [estate] Seligenthal. Should the newspaper article appear anyway? Up to now it has not been accepted [for publication]. Herrmann.",
+      "slips": [
+        {
+          "type": "letter_slip",
+          "ct_index_0based": 7,
+          "group_1based": 2,
+          "group_text": "rhlaa",
+          "char_in_group_1based": 3,
+          "raw_char": "l",
+          "expected_char": "b",
+          "pt_index_0based": 0,
+          "raw_word": "lei",
+          "expected_word": "bei"
+        },
+        {
+          "type": "qwertz_adjacent_key",
+          "ct_index_0based": 3,
+          "group_1based": 1,
+          "group_text": "ifsrn",
+          "char_in_group_1based": 4,
+          "raw_char": "r",
+          "expected_char": "e",
+          "pt_index_0based": 55,
+          "raw_word": "zeitungsartikrl",
+          "expected_word": "zeitungsartikel"
+        }
+      ]
+    },
+    {
+      "scan_id": "scan_070_071",
+      "scope": "control_already_deciphered_in_file",
+      "header": "Chi. 278 / Abschrift!",
+      "date": "1921-06-07",
+      "header_len": 278,
+      "typed_len": 278,
+      "scan_071_grid_rows": [
+        "robertamsonnabend",
+        "verhaftetbeimirha",
+        "ussuchunghaftbefe",
+        "hlgegenmicherlass",
+        "enerichsitztjetzt",
+        "auchinheidelberga",
+        "nklagewegenhochve",
+        "rratgelddringendn",
+        "otwendigmindesten",
+        "szweitausendmarki",
+        "chwerdegesuchtund",
+        "kanumitmannheimni",
+        "chtdafürsorgendam",
+        "orgensteckbriefni",
+        "chtsschickendaall",
+        "epostueberwachtal",
+        "brecht"
+      ],
+      "scan_071_reencrypted_278": "racgiiggnirmansthrvuheanrosckcoceboeslnukrtzhahrhprneahzeninnunrbewnhfszgvdeknnanlaobhctderiesnokkrtfhecneedtdifscutatunhhwliaetüthenifetlhnddchgrnaehuerhateeeudesscbibleecesatineahereatrhntrumdfatdaestaennidimillamtrjbogemheeidcbrsgeclawwwntgtoemenmseedgugmreibstgiiigdmseascce",
+      "scan_070_observed_lines": [
+        "raegi, iggni, rmans,",
+        "thrvu, heanr, oseke,",
+        "oeebo, eslnu, krtzh,",
+        "ahrhp, rneah, zenin,",
+        "nunrb, ewnhf, szgvd,",
+        "eknna, nlaob, hetde,",
+        "riesn, okkrt, fheen,",
+        "eedtd, ifseu, tatun,",
+        "hhwli, aetüt, henif,",
+        "etlhnd, dehgr, naehu,",
+        "lrhat, eeeud, esseb,",
+        "iblee, eesat, ineah,",
+        "ereat, ahutr, umefa,",
+        "tdaes, ttenn, idimi,",
+        "llamt, rjbog, emhee,",
+        "idebr, sgeel, awwwn,",
+        "tgtoe, menms, eedgu,",
+        "gmrei, bstgi, iigdm,",
+        "sease, ee"
+      ],
+      "scan_070_observed_compact": "raegiiggnirmansthrvuheanrosekeoeeboeslnukrtzhahrhprneahzeninnunrbewnhfszgvdeknnanlaobhetderiesnokkrtfheeneedtdifseutatunhhwliaetüthenifetlhnddehgrnaehulrhateeeudessebibleeeesatineahereatahutrumefatdaesttennidimillamtrjbogemheeidebrsgeelawwwntgtoemenmseedgugmreibstgiiigdmseaseee",
+      "scan_070_observed_raw_decrypt": "robertamsonnabendverhaftetbeimirhaussuehunghaftbefehlglgenmieherlasseneriehsitztjetztauehinheidelbeagtnklagewegenhoehverratgelddringeudnotwendigmindestenszweitausendmarkiehwerdegesuehtundkanumitmannheimniehtdafürsorgeneamorgensteekbriefniehtssehiekendaallepostueberwaehtalbreeht",
+      "note": "Already deciphered contemporarily in 1921 on scan #071; included strictly as mechanical control confirming the exact 17-column key and readout order, and excluded from all new reading totals."
+    }
+  ],
+  "primary_scans_audited": [
+    {
+      "archive_filename": "04_0001105361_0008_4-1105361-8.jpg",
+      "role": "Target cryptogram 1 (Chi. 196, 1 June 1921)",
+      "dimensions": "2664x2203",
+      "bytes": 728125,
+      "sha256": "0ff7f65557974c245cd9a3ef72af7ff54d886bb874e38f787d652b5266074527"
+    },
+    {
+      "archive_filename": "04_0001105361_0009_4-1105361-9.jpg",
+      "role": "Target cryptogram 2 (Chi: 258, 25 May 1921)",
+      "dimensions": "2664x2203",
+      "bytes": 726507,
+      "sha256": "f3b93087cc4e5857a8b391ad0a703a989530ce5851ea1ae5ae6b48b17bc974f2"
+    },
+    {
+      "archive_filename": "04_0001105361_0010_4-1105361-10.jpg",
+      "role": "Target cryptogram 3 (Chi: 105., 31 May 1921; 95 typed chars + bottom pencil key-rotation note)",
+      "dimensions": "2664x2203",
+      "bytes": 692352,
+      "sha256": "044aeae1d13c6e353c5e5bd704723f4e30e4f013503b902354547333f25f018d"
+    },
+    {
+      "archive_filename": "04_0001105361_0011_4-1105361-11.jpg",
+      "role": "Target cryptogram 4 (Chi 114., 2 June 1921)",
+      "dimensions": "2664x2203",
+      "bytes": 722618,
+      "sha256": "0132e0682c751121cc9d969b2623d1155b3a7f956523c1ae57d4b48899c53950"
+    },
+    {
+      "archive_filename": "04_0001105361_0070_4-1105361-70.jpg",
+      "role": "Control cryptogram (Chi. 278, 7 June 1921; already deciphered on #071)",
+      "dimensions": "2628x2203",
+      "bytes": 743360,
+      "sha256": "3a695b16c04835adb045ee8bf59ac4ea3f49b6e76fd9cc3d1bb0dbab1d480974"
+    },
+    {
+      "archive_filename": "04_0001105361_0071_4-1105361-71.jpg",
+      "role": "Contemporary 1921 grid decipherment (Abschrift!) of #070 showing DERMAIISTGEKOMMEN and ranks 2 3 15 10 1 7 8 16 17 6 4 9 14 11 12 5 13",
+      "dimensions": "2628x2203",
+      "bytes": 779897,
+      "sha256": "905c8a1e67c3989169f569a7c89281b9f163cae0c3a0f45cd63d1da06cf5dcf2"
+    }
+  ]
+}

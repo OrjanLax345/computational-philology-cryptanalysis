@@ -1,0 +1,895 @@
+{
+  "catalogue_id": 13096,
+  "title": "Sevastopol to Moscow, radiogram no. 118/12/ch on moving guncotton, 3 January 1921",
+  "date": "1921-01-03",
+  "language": "Russian",
+  "shelfmark": "Central Military Archive (CAW-WBH), Warsaw, NDWP Division II, I.301.8.665, part 2, PDF pp. 65-66 (stamped ff. 204-205, pencil 176-177)",
+  "archive_url": "https://web.archive.org/web/20200704052004id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_2.pdf#page=65",
+  "source_pdf": {
+    "filename": "I_301_8_665_2.pdf",
+    "size_bytes": 133459708,
+    "sha256": "cf2d7ac543882ab85e16f0b039cf23ac707806258f6d71da48d5b456e72e0e1c",
+    "pages": [
+      65,
+      66
+    ]
+  },
+  "attribution": "Vincent Johansson, assisted by Google Gemini (via Google Antigravity)",
+  "classification": "decoded",
+  "prior_work": {
+    "catalogue_screening_credit": "Credit to dbourdeau (23 Dec 2026 screening note in catalogue.json, vetted 27 Dec 2026 with Claude), who first identified the keyword СНАРЯД from the clear text, applied the shared additives 128732 and 237821, and recorded an unwritten draft reading of Insertions 3 and 4.",
+    "shared_reference_keys": [
+      "targets/dubinushka1920 (additives 128732 and 237821; Polish cipher bureau table-construction rule from CAW-WBH I.301.8.631 pt. 1, PDF p. 80; literal 3333 end-filler convention)",
+      "targets/moskva1920 (additives 128732 and 237821; identical 29-letter table-construction rule)"
+    ],
+    "published_editions_checked": "No prior printed edition or DECODE/Cryptiana entry found."
+  },
+  "cipher_system": {
+    "keyword": "СНАРЯД",
+    "keyword_indicator_in_header": "snarkasnaräd (p. 65 L03, boxed in blue pencil by Polish cipher bureau)",
+    "alphabet_size": 29,
+    "folding": "Russian а-я excluding ё, й, ъ, э (й folded to и), in the authentic Polish cipher bureau traditional order (ь before ы: абвгдежзиклмнопрстуфхцчшщьыюя, matching targets/dubinushka1920 and targets/moskva1920 29/29)",
+    "table_rule": "6-column grid filled row-wise with СНАРЯД followed by remaining unused letters in alphabetical order; columns numbered alternately from left downward and from right upward (col 1 down, col 6 up, col 2 down, col 5 up, col 3 down, col 4 up).",
+    "full_29_letter_table": {
+      "01": "с",
+      "02": "б",
+      "03": "и",
+      "04": "т",
+      "05": "ш",
+      "06": "ч",
+      "07": "п",
+      "08": "з",
+      "09": "д",
+      "10": "н",
+      "11": "в",
+      "12": "к",
+      "13": "у",
+      "14": "щ",
+      "15": "ю",
+      "16": "ц",
+      "17": "о",
+      "18": "ж",
+      "19": "я",
+      "20": "а",
+      "21": "г",
+      "22": "л",
+      "23": "ф",
+      "24": "ь",
+      "25": "ы",
+      "26": "х",
+      "27": "м",
+      "28": "е",
+      "29": "р"
+    },
+    "additives": {
+      "A": 128732,
+      "B": 237821
+    },
+    "modulus": 1000000,
+    "phase_rule": "Alternates A, B, A, B, ... within each cipher insertion, resetting to A at the start of each of the 4 insertions (continuing uninterrupted across line/page wraps inside Insertions 3 and 4). Directly confirmed by the Insertion 3 -> 4 transition after odd-length Insertion 3 (11 groups ending on A).",
+    "end_filler_rule": "Two-letter final groups at the end of an insertion add only the first 4 digits of the additive to the two 2-digit letter codes and append literal '33' unadded (generalizing targets/dubinushka1920's '3333' one-letter filler). Observed verbatim on B1.4 (460633 -> 'ле'+'33'), B2.4 (339833 -> 'на'+'33'), truncated on B4.5 (23073 -> 'на'+'3[3]'), and corrupted on B6.6 (350783 vs expected 250733 -> 'ка'+'33')."
+  },
+  "group_summary": {
+    "total_groups": 28,
+    "six_figure_groups": 27,
+    "five_figure_groups": 1,
+    "insertions": [
+      {
+        "insertion": 1,
+        "location": "p65 L04",
+        "group_count": 4,
+        "raw_decode": "всевстод[47]ле"
+      },
+      {
+        "insertion": 2,
+        "location": "p65 L05",
+        "group_count": 4,
+        "raw_decode": "пе[37]ексилина"
+      },
+      {
+        "insertion": 3,
+        "location": "p65 L08-L09",
+        "group_count": 11,
+        "raw_decode": "опасно[81]типризжревозкепирекселина"
+      },
+      {
+        "insertion": 4,
+        "location": "p65 L12 + p66 L01",
+        "group_count": 9,
+        "raw_decode": "активныхдеиствиипротивнила[51]"
+      }
+    ],
+    "valid_six_figure_groups_all_01_29": 23,
+    "valid_six_figure_groups_pct": 85.2,
+    "in_range_pairs_six_figure": 77,
+    "total_pairs_six_figure": 81,
+    "in_range_pairs_filler_aware_all_28": 77,
+    "b3_1_sensitivity_note": "If overwritten B3.1 is read as underlying 249452 ('кпа') instead of clerk-corrected 299452 ('опа'), valid 6-figure groups remain 23/27 (85.2%) and in-range pairs remain 77/81 (95.1%)."
+  },
+  "key_attestation": {
+    "active_entries": 17,
+    "attested_ge_2x": 14,
+    "singletons_1x": 3,
+    "unused_in_key_tsv": 0,
+    "unattested_from_29_letter_rule": [
+      "02:б",
+      "05:ш",
+      "06:ч",
+      "13:у",
+      "14:щ",
+      "15:ю",
+      "16:ц",
+      "19:я",
+      "21:г",
+      "23:ф",
+      "24:ь",
+      "27:м"
+    ],
+    "counts_filler_aware": {
+      "01": 6,
+      "03": 12,
+      "04": 5,
+      "07": 5,
+      "08": 2,
+      "09": 2,
+      "10": 5,
+      "11": 6,
+      "12": 4,
+      "17": 5,
+      "18": 1,
+      "20": 5,
+      "22": 4,
+      "25": 1,
+      "26": 1,
+      "28": 9,
+      "29": 4
+    },
+    "counts_naive_27_six_figure": {
+      "01": 6,
+      "03": 12,
+      "04": 5,
+      "07": 5,
+      "08": 2,
+      "09": 2,
+      "10": 4,
+      "11": 6,
+      "12": 6,
+      "17": 5,
+      "18": 1,
+      "20": 4,
+      "22": 4,
+      "25": 1,
+      "26": 1,
+      "28": 9,
+      "29": 4
+    },
+    "key_tsv_sha256": "a1725086b45b28e57c9faeb889d77c7ab4c2afa84deb616d75642cdf03224fa9",
+    "groups_tsv_sha256": "ec6de9634ba9bc20e23741382a99064d8123f7cff00e56881071d09b0164d8ed"
+  },
+  "word_counts": {
+    "total_cipher_words": 10,
+    "exact_unmodified_letter_stream_count": 4,
+    "exact_unmodified_letter_stream_words": [
+      "в",
+      "при",
+      "активных",
+      "деиствии"
+    ],
+    "exact_unmodified_clean_group_count": 4,
+    "exact_unmodified_clean_group_words": [
+      "в",
+      "при",
+      "активных",
+      "деиствии"
+    ],
+    "note": "Counted strictly on exact unmodified received whole cipher words: 4/10 whole words decode letter-exact AND from clean unmodified groups under the 29-letter й->и alphabet ('в', 'при', 'активных', 'деиствии').",
+    "words": [
+      {
+        "index": 1,
+        "insertion": 1,
+        "groups": [
+          "B1.1"
+        ],
+        "raw_decoded": "в",
+        "standard_russian": "в",
+        "exact_unmodified_letter_stream": true,
+        "all_containing_groups_clean": true,
+        "notes": "1-letter preposition 'в' (pair 11 in unmodified B1.1)"
+      },
+      {
+        "index": 2,
+        "insertion": 1,
+        "groups": [
+          "B1.1",
+          "B1.2",
+          "B1.3",
+          "B1.4"
+        ],
+        "raw_decoded": "севстод[47]ле",
+        "standard_russian": "Севастополе",
+        "exact_unmodified_letter_stream": false,
+        "all_containing_groups_clean": false,
+        "notes": "Encipherer dropped 'а'; B1.3 has out-of-range 47 and 09:д for 07:п; B1.4 ends in literal '33' filler"
+      },
+      {
+        "index": 3,
+        "insertion": 2,
+        "groups": [
+          "B2.1",
+          "B2.2",
+          "B2.3",
+          "B2.4"
+        ],
+        "raw_decoded": "пе[37]ексилина",
+        "standard_russian": "пироксилина",
+        "exact_unmodified_letter_stream": false,
+        "all_containing_groups_clean": false,
+        "notes": "B2.1 has 1-digit slip 201569 (out-of-range 37) for 201561 ('пер'); phonetic spelling 'перексилина'; B2.4 ends in literal '33' filler"
+      },
+      {
+        "index": 4,
+        "insertion": 3,
+        "groups": [
+          "B3.1",
+          "B3.2",
+          "B3.3"
+        ],
+        "raw_decoded": "опасно[81]ти",
+        "standard_russian": "опасности",
+        "exact_unmodified_letter_stream": false,
+        "all_containing_groups_clean": false,
+        "notes": "B3.1 clerk-corrected 299452 ('опа'); B3.3 has 1-digit slip 939135 (out-of-range 81) for 139135 ('сти')"
+      },
+      {
+        "index": 5,
+        "insertion": 3,
+        "groups": [
+          "B3.4"
+        ],
+        "raw_decoded": "при",
+        "standard_russian": "при",
+        "exact_unmodified_letter_stream": true,
+        "all_containing_groups_clean": true,
+        "notes": "Exact unmodified 3-letter word from unmodified group B3.4 (310724)"
+      },
+      {
+        "index": 6,
+        "insertion": 3,
+        "groups": [
+          "B3.5",
+          "B3.6",
+          "B4.1"
+        ],
+        "raw_decoded": "зжревозке",
+        "standard_russian": "перевозке",
+        "exact_unmodified_letter_stream": false,
+        "all_containing_groups_clean": false,
+        "notes": "B3.5 has adjacent-digit transposition 210561 ('зжр') for 201561 ('пер')"
+      },
+      {
+        "index": 7,
+        "insertion": 3,
+        "groups": [
+          "B4.2",
+          "B4.3",
+          "B4.4",
+          "B4.5"
+        ],
+        "raw_decoded": "пирекселина",
+        "standard_russian": "пироксилина",
+        "exact_unmodified_letter_stream": false,
+        "all_containing_groups_clean": false,
+        "notes": "B4.5 is truncated 5-digit group 23073 (missing final '3' of literal '33' filler); phonetic spelling 'пирекселина'"
+      },
+      {
+        "index": 8,
+        "insertion": 4,
+        "groups": [
+          "B5.1",
+          "B5.2",
+          "B5.3"
+        ],
+        "raw_decoded": "активных",
+        "standard_russian": "активных",
+        "exact_unmodified_letter_stream": true,
+        "all_containing_groups_clean": true,
+        "notes": "Exact unmodified 8-letter word from clean unmodified groups B5.1-B5.3 (under authentic ь-before-ы СНАРЯД table, 25=ы in B5.3 381341 -> 25 26 09 = 'ыхд')"
+      },
+      {
+        "index": 9,
+        "insertion": 4,
+        "groups": [
+          "B5.3",
+          "B6.1",
+          "B6.2",
+          "B6.3"
+        ],
+        "raw_decoded": "деиствии",
+        "standard_russian": "действий",
+        "exact_unmodified_letter_stream": true,
+        "all_containing_groups_clean": true,
+        "notes": "Exact unmodified 8-letter word across clean unmodified groups B5.3-B6.3 under 29-letter й->и folding (09 28 03 01 04 11 03 03)"
+      },
+      {
+        "index": 10,
+        "insertion": 4,
+        "groups": [
+          "B6.3",
+          "B6.4",
+          "B6.5",
+          "B6.6"
+        ],
+        "raw_decoded": "противнила[51]",
+        "standard_russian": "противника",
+        "exact_unmodified_letter_stream": false,
+        "all_containing_groups_clean": false,
+        "notes": "B6.6 has 350783 ('ла[51]') where expected 'ка'+filler '33' is 250733 (adjacent table cell 22:л for 12:к + 8 for 3)"
+      }
+    ]
+  },
+  "statistical_checks": {
+    "binomial_valid_groups_23_of_27_p": 1.2843e-33,
+    "binomial_inrange_pairs_77_of_81_p": 1.7374e-36,
+    "mc_random_additives_n": 10000,
+    "mc_random_additives_seed": 13096,
+    "mc_random_additives_max_valid_groups": 12,
+    "mc_random_additives_ge_23": 0,
+    "mc_random_additives_max_inrange_pairs": 62,
+    "mc_random_additives_ge_77": 0,
+    "mc_random_table_unigram_ll_n": 10000,
+    "mc_random_table_unigram_ll_seed": 13097,
+    "mc_random_table_real_ll": -2.8956,
+    "mc_random_table_null_mean": -3.7698,
+    "mc_random_table_null_sd": 0.2151,
+    "mc_random_table_z": 4.06,
+    "mc_random_table_ge": 0,
+    "phase_reset_ablation": {
+      "with_insertion_reset_valid_6d": 23,
+      "with_insertion_reset_ins4_valid_6d": 8,
+      "continuous_no_reset_all28_valid_6d": 17,
+      "continuous_no_reset_all28_inrange_pairs": 68,
+      "continuous_no_reset_ins4_valid_6d": 2
+    }
+  },
+  "groups": [
+    {
+      "group_id": "B1.1",
+      "insertion": 1,
+      "page": "p65",
+      "line": "L04",
+      "raw_cipher": "238860",
+      "additive_id": "A",
+      "additive": 128732,
+      "raw_diff_mod1e6": "110128",
+      "raw_pairs": "11 01 28",
+      "raw_plaintext": "все",
+      "in_range_all": "Y",
+      "filler_rule": "none",
+      "editorial_note": ""
+    },
+    {
+      "group_id": "B1.2",
+      "insertion": 1,
+      "page": "p65",
+      "line": "L04",
+      "raw_cipher": "347925",
+      "additive_id": "B",
+      "additive": 237821,
+      "raw_diff_mod1e6": "110104",
+      "raw_pairs": "11 01 04",
+      "raw_plaintext": "вст",
+      "in_range_all": "Y",
+      "filler_rule": "none",
+      "editorial_note": "Encipherer omitted 'а' in 'в Сев[а]ст[опо]ле'"
+    },
+    {
+      "group_id": "B1.3",
+      "insertion": 1,
+      "page": "p65",
+      "line": "L04",
+      "raw_cipher": "299679",
+      "additive_id": "A",
+      "additive": 128732,
+      "raw_diff_mod1e6": "170947",
+      "raw_pairs": "17 09 47",
+      "raw_plaintext": "од[47]",
+      "in_range_all": "N",
+      "filler_rule": "none",
+      "editorial_note": "Out-of-range pair 47; bare ink crisp 299679; expected 'опо' = 170717+A = 299449 (same-col 09:д vs 07:п and 7 for 4)"
+    },
+    {
+      "group_id": "B1.4",
+      "insertion": 1,
+      "page": "p65",
+      "line": "L04",
+      "raw_cipher": "460633",
+      "additive_id": "B",
+      "additive": 237821,
+      "raw_diff_mod1e6": "222812",
+      "raw_pairs": "22 28 [33:filler]",
+      "raw_plaintext": "ле",
+      "in_range_all": "Y",
+      "filler_rule": "literal_33_end_filler",
+      "editorial_note": "End-of-insertion literal '33' two-digit filler (4606-2378=2228='ле' + '33'; naive 6d subtraction gives spurious 'к' from 33-21=12)"
+    },
+    {
+      "group_id": "B2.1",
+      "insertion": 2,
+      "page": "p65",
+      "line": "L05",
+      "raw_cipher": "201569",
+      "additive_id": "A",
+      "additive": 128732,
+      "raw_diff_mod1e6": "072837",
+      "raw_pairs": "07 28 37",
+      "raw_plaintext": "пе[37]",
+      "in_range_all": "N",
+      "filler_rule": "none",
+      "editorial_note": "Out-of-range pair 37; bare ink crisp 201569; 1-digit slip for 201561 -> 072829 ('пер')"
+    },
+    {
+      "group_id": "B2.2",
+      "insertion": 2,
+      "page": "p65",
+      "line": "L05",
+      "raw_cipher": "519022",
+      "additive_id": "B",
+      "additive": 237821,
+      "raw_diff_mod1e6": "281201",
+      "raw_pairs": "28 12 01",
+      "raw_plaintext": "екс",
+      "in_range_all": "Y",
+      "filler_rule": "none",
+      "editorial_note": "Phonetic 'екс' in 'пе[р]ексилина' (matches B4.3 independently)"
+    },
+    {
+      "group_id": "B2.3",
+      "insertion": 2,
+      "page": "p65",
+      "line": "L05",
+      "raw_cipher": "160935",
+      "additive_id": "A",
+      "additive": 128732,
+      "raw_diff_mod1e6": "032203",
+      "raw_pairs": "03 22 03",
+      "raw_plaintext": "или",
+      "in_range_all": "Y",
+      "filler_rule": "none",
+      "editorial_note": ""
+    },
+    {
+      "group_id": "B2.4",
+      "insertion": 2,
+      "page": "p65",
+      "line": "L05",
+      "raw_cipher": "339833",
+      "additive_id": "B",
+      "additive": 237821,
+      "raw_diff_mod1e6": "102012",
+      "raw_pairs": "10 20 [33:filler]",
+      "raw_plaintext": "на",
+      "in_range_all": "Y",
+      "filler_rule": "literal_33_end_filler",
+      "editorial_note": "End-of-insertion literal '33' two-digit filler (3398-2378=1020='на' + '33'; naive 6d subtraction gives spurious 'к' from 33-21=12)"
+    },
+    {
+      "group_id": "B3.1",
+      "insertion": 3,
+      "page": "p65",
+      "line": "L08",
+      "raw_cipher": "299452",
+      "additive_id": "A",
+      "additive": 128732,
+      "raw_diff_mod1e6": "170720",
+      "raw_pairs": "17 07 20",
+      "raw_plaintext": "опа",
+      "in_range_all": "Y",
+      "filler_rule": "none",
+      "editorial_note": "Clerk-corrected bare ink '9' overwritten over '4' (299452 -> 'опа'; underlying 249452 -> 120720 'кпа')"
+    },
+    {
+      "group_id": "B3.2",
+      "insertion": 3,
+      "page": "p65",
+      "line": "L08",
+      "raw_cipher": "248838",
+      "additive_id": "B",
+      "additive": 237821,
+      "raw_diff_mod1e6": "011017",
+      "raw_pairs": "01 10 17",
+      "raw_plaintext": "сно",
+      "in_range_all": "Y",
+      "filler_rule": "none",
+      "editorial_note": ""
+    },
+    {
+      "group_id": "B3.3",
+      "insertion": 3,
+      "page": "p65",
+      "line": "L08",
+      "raw_cipher": "939135",
+      "additive_id": "A",
+      "additive": 128732,
+      "raw_diff_mod1e6": "810403",
+      "raw_pairs": "81 04 03",
+      "raw_plaintext": "[81]ти",
+      "in_range_all": "N",
+      "filler_rule": "none",
+      "editorial_note": "Out-of-range pair 81; bare ink crisp 939135; 1-digit slip (9 for 1) for 139135 -> 010403 ('сти')"
+    },
+    {
+      "group_id": "B3.4",
+      "insertion": 3,
+      "page": "p65",
+      "line": "L08",
+      "raw_cipher": "310724",
+      "additive_id": "B",
+      "additive": 237821,
+      "raw_diff_mod1e6": "072903",
+      "raw_pairs": "07 29 03",
+      "raw_plaintext": "при",
+      "in_range_all": "Y",
+      "filler_rule": "none",
+      "editorial_note": "Exact unmodified whole cipher word 'при'"
+    },
+    {
+      "group_id": "B3.5",
+      "insertion": 3,
+      "page": "p65",
+      "line": "L08",
+      "raw_cipher": "210561",
+      "additive_id": "A",
+      "additive": 128732,
+      "raw_diff_mod1e6": "081829",
+      "raw_pairs": "08 18 29",
+      "raw_plaintext": "зжр",
+      "in_range_all": "Y",
+      "filler_rule": "none",
+      "editorial_note": "In-range bare-ink adjacent-digit transposition (10 for 01) of 201561 -> 072829 ('пер')"
+    },
+    {
+      "group_id": "B3.6",
+      "insertion": 3,
+      "page": "p65",
+      "line": "L08",
+      "raw_cipher": "518938",
+      "additive_id": "B",
+      "additive": 237821,
+      "raw_diff_mod1e6": "281117",
+      "raw_pairs": "28 11 17",
+      "raw_plaintext": "ево",
+      "in_range_all": "Y",
+      "filler_rule": "none",
+      "editorial_note": ""
+    },
+    {
+      "group_id": "B4.1",
+      "insertion": 3,
+      "page": "p65",
+      "line": "L09",
+      "raw_cipher": "209960",
+      "additive_id": "A",
+      "additive": 128732,
+      "raw_diff_mod1e6": "081228",
+      "raw_pairs": "08 12 28",
+      "raw_plaintext": "зке",
+      "in_range_all": "Y",
+      "filler_rule": "none",
+      "editorial_note": ""
+    },
+    {
+      "group_id": "B4.2",
+      "insertion": 3,
+      "page": "p65",
+      "line": "L09",
+      "raw_cipher": "308150",
+      "additive_id": "B",
+      "additive": 237821,
+      "raw_diff_mod1e6": "070329",
+      "raw_pairs": "07 03 29",
+      "raw_plaintext": "пир",
+      "in_range_all": "Y",
+      "filler_rule": "none",
+      "editorial_note": ""
+    },
+    {
+      "group_id": "B4.3",
+      "insertion": 3,
+      "page": "p65",
+      "line": "L09",
+      "raw_cipher": "409933",
+      "additive_id": "A",
+      "additive": 128732,
+      "raw_diff_mod1e6": "281201",
+      "raw_pairs": "28 12 01",
+      "raw_plaintext": "екс",
+      "in_range_all": "Y",
+      "filler_rule": "none",
+      "editorial_note": "Internal group (not end filler): 33-32=01='с'; phonetic 'екс' in 'пирекселина'"
+    },
+    {
+      "group_id": "B4.4",
+      "insertion": 3,
+      "page": "p65",
+      "line": "L09",
+      "raw_cipher": "520024",
+      "additive_id": "B",
+      "additive": 237821,
+      "raw_diff_mod1e6": "282203",
+      "raw_pairs": "28 22 03",
+      "raw_plaintext": "ели",
+      "in_range_all": "Y",
+      "filler_rule": "none",
+      "editorial_note": ""
+    },
+    {
+      "group_id": "B4.5",
+      "insertion": 3,
+      "page": "p65",
+      "line": "L09",
+      "raw_cipher": "23073",
+      "additive_id": "A",
+      "additive": 128732,
+      "raw_diff_mod1e6": "N/A (5-digit)",
+      "raw_pairs": "10 20 [3:trunc_filler]",
+      "raw_plaintext": "на",
+      "in_range_all": "5d",
+      "filler_rule": "truncated_33_end_filler",
+      "editorial_note": "5-digit truncated end group (followed by period): 2307-1287=1020='на' + truncated literal '3[3]' filler (23073[3])"
+    },
+    {
+      "group_id": "B5.1",
+      "insertion": 4,
+      "page": "p65",
+      "line": "L12",
+      "raw_cipher": "329936",
+      "additive_id": "A",
+      "additive": 128732,
+      "raw_diff_mod1e6": "201204",
+      "raw_pairs": "20 12 04",
+      "raw_plaintext": "акт",
+      "in_range_all": "Y",
+      "filler_rule": "none",
+      "editorial_note": "Resets to A after odd-length Insertion 3 (11 groups ending on A)"
+    },
+    {
+      "group_id": "B5.2",
+      "insertion": 4,
+      "page": "p65",
+      "line": "L12",
+      "raw_cipher": "268931",
+      "additive_id": "B",
+      "additive": 237821,
+      "raw_diff_mod1e6": "031110",
+      "raw_pairs": "03 11 10",
+      "raw_plaintext": "ивн",
+      "in_range_all": "Y",
+      "filler_rule": "none",
+      "editorial_note": ""
+    },
+    {
+      "group_id": "B5.3",
+      "insertion": 4,
+      "page": "p65",
+      "line": "L12",
+      "raw_cipher": "381341",
+      "additive_id": "A",
+      "additive": 128732,
+      "raw_diff_mod1e6": "252609",
+      "raw_pairs": "25 26 09",
+      "raw_plaintext": "ыхд",
+      "in_range_all": "Y",
+      "filler_rule": "none",
+      "editorial_note": ""
+    },
+    {
+      "group_id": "B6.1",
+      "insertion": 4,
+      "page": "p66",
+      "line": "L01",
+      "raw_cipher": "518122",
+      "additive_id": "B",
+      "additive": 237821,
+      "raw_diff_mod1e6": "280301",
+      "raw_pairs": "28 03 01",
+      "raw_plaintext": "еис",
+      "in_range_all": "Y",
+      "filler_rule": "none",
+      "editorial_note": ""
+    },
+    {
+      "group_id": "B6.2",
+      "insertion": 4,
+      "page": "p66",
+      "line": "L01",
+      "raw_cipher": "169835",
+      "additive_id": "A",
+      "additive": 128732,
+      "raw_diff_mod1e6": "041103",
+      "raw_pairs": "04 11 03",
+      "raw_plaintext": "тви",
+      "in_range_all": "Y",
+      "filler_rule": "none",
+      "editorial_note": ""
+    },
+    {
+      "group_id": "B6.3",
+      "insertion": 4,
+      "page": "p66",
+      "line": "L01",
+      "raw_cipher": "268550",
+      "additive_id": "B",
+      "additive": 237821,
+      "raw_diff_mod1e6": "030729",
+      "raw_pairs": "03 07 29",
+      "raw_plaintext": "ипр",
+      "in_range_all": "Y",
+      "filler_rule": "none",
+      "editorial_note": ""
+    },
+    {
+      "group_id": "B6.4",
+      "insertion": 4,
+      "page": "p66",
+      "line": "L01",
+      "raw_cipher": "299135",
+      "additive_id": "A",
+      "additive": 128732,
+      "raw_diff_mod1e6": "170403",
+      "raw_pairs": "17 04 03",
+      "raw_plaintext": "оти",
+      "in_range_all": "Y",
+      "filler_rule": "none",
+      "editorial_note": ""
+    },
+    {
+      "group_id": "B6.5",
+      "insertion": 4,
+      "page": "p66",
+      "line": "L01",
+      "raw_cipher": "348824",
+      "additive_id": "B",
+      "additive": 237821,
+      "raw_diff_mod1e6": "111003",
+      "raw_pairs": "11 10 03",
+      "raw_plaintext": "вни",
+      "in_range_all": "Y",
+      "filler_rule": "none",
+      "editorial_note": ""
+    },
+    {
+      "group_id": "B6.6",
+      "insertion": 4,
+      "page": "p66",
+      "line": "L01",
+      "raw_cipher": "350783",
+      "additive_id": "A",
+      "additive": 128732,
+      "raw_diff_mod1e6": "222051",
+      "raw_pairs": "22 20 51",
+      "raw_plaintext": "ла[51]",
+      "in_range_all": "N",
+      "filler_rule": "none",
+      "editorial_note": "Out-of-range pair 51; bare ink crisp 350783; expected 'ка'+filler '33' = 1220+1287+'33' = 250733 (adjacent table cell 22:л for 12:к + 8 for 3)"
+    }
+  ],
+  "clear_text_transcript": {
+    "page_65_stamps_and_routing": {
+      "top_margin_pencil": "101   4/I   1020",
+      "left_red_stamp": "2. Sekcja 1. Pluton / Kompanji Radjotelegraficznej Nr 1 / (Stacja Nr 11)",
+      "center_black_ink_routing": "Nacz. Dow. W. P. sekcja szyfr. oddz. II / Dow. 6 armji oddz. II Oficer szyfr.",
+      "dienstliche_zusaetze_red_ink": "B. Pilny. S. Tajne",
+      "right_column_befoerdert": "204 / 26/I",
+      "bottom_right_pencil": "176"
+    },
+    "page_66_stamps_and_routing": {
+      "right_column_befoerdert": "205 / 26/II [or 26/I]",
+      "red_stamp_center": "WYDANO",
+      "pencil_near_stamp": "4/I 1250",
+      "red_stamp_signature": "Porucznik i D-ca [signed]",
+      "bottom_right_pencil": "177"
+    },
+    "lines": [
+      {
+        "page": "p65",
+        "line": "L01",
+        "bare_ink": "sew de reg = plohita nr 13, 51 sł 60 gr 3/1, 18 ="
+      },
+      {
+        "page": "p65",
+        "line": "L02",
+        "bare_ink": "sroćno sekretno = moskwa ćusgreskom ="
+      },
+      {
+        "page": "p65",
+        "line": "L03",
+        "bare_ink": "= wzrywni snarkasnaräd tćk ="
+      },
+      {
+        "page": "p65",
+        "line": "L04",
+        "bare_ink": "238860, 347925, 299679, 460633, iaetsä borxchot ="
+      },
+      {
+        "page": "p65",
+        "line": "L05",
+        "bare_ink": "kalićestwo 201569, 519022, 160935, 339833, ot"
+      },
+      {
+        "page": "p65",
+        "line": "L06",
+        "bare_ink": "ispolyzowaniä kotorago marzdot kazyw..."
+      },
+      {
+        "page": "p65",
+        "line": "L07",
+        "bare_ink": "sä kategorićeski tćk w widu dorxohoj"
+      },
+      {
+        "page": "p65",
+        "line": "L08",
+        "bare_ink": "299452, 248838, 939135, 310724, 210561, 518938,"
+      },
+      {
+        "page": "p65",
+        "line": "L09",
+        "bare_ink": "209960, 308150, 409933, 520024, 23073. blagoda-"
+      },
+      {
+        "page": "p65",
+        "line": "L10",
+        "bare_ink": "rä do dga pre[crossed-out]waniä obznabliwc iä"
+      },
+      {
+        "page": "p65",
+        "line": "L11",
+        "bare_ink": "tćk morwed redpol - przeszkoda -"
+      },
+      {
+        "page": "p65",
+        "line": "L12",
+        "bare_ink": "sodeuno wslüćae 329936, 268931, 381341,"
+      },
+      {
+        "page": "p66",
+        "line": "L01",
+        "bare_ink": "518122, 169835, 268550, 299135, 348824, 350783,"
+      },
+      {
+        "page": "p66",
+        "line": "L02",
+        "bare_ink": "tćk sewastopolx 3 änwarä 1921 goda nr"
+      },
+      {
+        "page": "p66",
+        "line": "L03",
+        "bare_ink": "118/12/ch prodkrym ćerez kamok"
+      },
+      {
+        "page": "p66",
+        "line": "L04",
+        "bare_ink": "da wolodin zachifrował niküden."
+      },
+      {
+        "page": "p66",
+        "line": "L05",
+        "bare_ink": "stop stacja nr 11 stop 3/I stop 2300"
+      },
+      {
+        "page": "p66",
+        "line": "L06",
+        "bare_ink": "stop st. szer Tokarski."
+      }
+    ],
+    "transliteration_notes": [
+      "ä = Russian я (snaräd, iaetsä, ispolyzowaniä, sä, blagodarä, pre...waniä, iä, änwarä)",
+      "ü = Russian ю (wslüćae, niküden)",
+      "ć = Russian ч (sroćno, ćusgreskom, tćk, kalićestwo, kategorićeski, wslüćae, ćerez)",
+      "ch = Russian ш in French-influenced Polish radio convention (zachifrował = зашифровал, borxchot = большое; also in 118/12/ch)",
+      "x = Russian soft sign ь via identical Morse code -..- (sewastopolx = Севастополь; borxchot = большое; dorxohoj = большой)",
+      "- przeszkoda - = Polish intercept clerk annotation marking radio interference/jamming"
+    ]
+  },
+  "cleaned_reading_russian": "Срочно секретно. Москва Чус[ч?]реском. Взрывн[ых] снар[ядов] (снаряд) тчк. «В Сев[а]ст[опо]ле» и[ме]ется бол[ь]шо[е] количество «пе[р]ексилина» [пироксилина], от использования которого Мор[ве]д от-казыв[ает]ся категорически тчк. В виду б[о]л[ь]шой «опасно[с]ти при [пер]евозке пирекселина» [пироксилина], благодаря до[л]го[го?] пре[бы]вания [обзнаблив...ия?] тчк. Морвед [п]редпол[агает] [— помеха / przeszkoda —] [содеуно?] в случае «активных деиствии противни[ка]» тчк. Севастополь, 3 января 1921 года № 118/12/х. Предкрымчрезком[...] Володин. Зашифровал Никюден.",
+  "english_translation": "Urgent, secret. Moscow, [Chus-chrezkom / Cheka supply authority]. Explosives / shells (keyword: SNARYAD [shell]). Period. In Sevastopol there is a large quantity of guncotton (pyroxylin), which the Naval Department [Morved] categorically refuses to use. Period. In view of the great danger in transporting the guncotton, owing to prolonged storage [Morse-garbled clear text]. Period. The Naval Department proposes [— radio interference —] [garbled word] in the event of active operations by the enemy. Period. Sevastopol, 3 January 1921, no. 118/12/kh. Chairman of the Crimean Cheka [...] Volodin. Enciphered by Nikyuden. [Polish intercept service footer: Station No. 11, 3 January, 23:00, Senior Private Tokarski.]"
+}
