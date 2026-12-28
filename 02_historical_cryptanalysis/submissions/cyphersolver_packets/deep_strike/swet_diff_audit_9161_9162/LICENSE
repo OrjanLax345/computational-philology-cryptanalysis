@@ -1,0 +1,33 @@
+MIT License
+
+Copyright (c) 2026 Vincent Johansson (OrjanLax345) with Google Gemini (via Google Antigravity)
+
+Scope: This MIT licence applies strictly to the original bare-ink scan-diff
+audit materials in this packet (REPORT_swet_diff_audit.md,
+ISSUE_DRAFT_swet_diff_audit.md, swet_diff_audit_9161.tsv,
+swet_diff_audit_9162.tsv, swet_diff_audit_verified.json, and
+verify_swet_diff_audit.py) and the single-digit paleographic correction
+(L07 g2: 26368 -> 86368) to targets/swet1921no612.
+
+Prior works referenced and credited without claiming rights over them:
+- Frozen SWET dinome substitution table (targets/swet1921/key.tsv): Craig Vander Galien.
+- Prior transcriptions of Catalogue #9161 and #9162 and partial reading of #9162: David Oranchak (21 December 2026).
+- Archival intercept scans (I.301.8.660, part 2, pp. 133-135): Central Military Archive, Warsaw (CAW-WBH), public archival holdings.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

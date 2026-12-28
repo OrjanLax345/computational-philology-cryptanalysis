@@ -1,0 +1,635 @@
+{
+  "schema_version": 1,
+  "audit_title": "High-Resolution Bare-Ink Scan-Diff Audit of targets/swet1921no612 (Cat #9161) and targets/swet1921no616 (Cat #9162)",
+  "attribution": "Vincent Johansson (OrjanLax345) with Google Gemini (via Google Antigravity)",
+  "license": "MIT",
+  "source_archive": "CAW-WBH, NDWP Division II, I.301.8.660, part 2, PDF pp. 133-135 (native archival JPEG layers: 2472x4249, 2485x4243, 2483x4240)",
+  "prior_merged_issues": [
+    4564,
+    4572
+  ],
+  "prior_merge_pr": 4592,
+  "prior_merge_commit": "ea5a2ea2ef",
+  "frozen_key_tsv_sha256": "7d0a1868a08539f8b746fefc1df974ae98434e368f90f1a91cf604d671d90423",
+  "targets": {
+    "swet1921no612": {
+      "catalogue_id": 9161,
+      "dispatch": "612",
+      "pages": [
+        133,
+        134
+      ],
+      "order_name": "002",
+      "order": [
+        13,
+        24,
+        0,
+        21,
+        5,
+        2,
+        1,
+        7,
+        10,
+        15,
+        25,
+        20,
+        28,
+        18,
+        26,
+        14,
+        6,
+        12,
+        23,
+        16,
+        19,
+        27,
+        8,
+        11,
+        4,
+        9,
+        3,
+        22,
+        17
+      ],
+      "frame": {
+        "counters": [
+          "00025",
+          "00050",
+          "00075",
+          "00100"
+        ],
+        "spurious": [],
+        "replace": {
+          "1511?": "1511?"
+        },
+        "groups_for_dots": 1,
+        "inserted": [
+          [
+            3,
+            "??9??"
+          ]
+        ],
+        "fill": 3,
+        "digits": 492
+      },
+      "total_groups": 107,
+      "differing_groups_vs_oranchak": 16,
+      "formatting_only_diffs_excluded": [
+        [
+          "L08",
+          2,
+          "1511?",
+          "1511"
+        ],
+        [
+          "L08",
+          6,
+          "?????",
+          "....."
+        ]
+      ],
+      "tally": {
+        "confirmed_ours": 10,
+        "adopted_oranchak": 1,
+        "third_reading": 0,
+        "genuinely_ambiguous": 5
+      },
+      "adopted_fixes": [
+        {
+          "page": "p133",
+          "line": "L07",
+          "col": 2,
+          "before": "26368",
+          "after": "86368",
+          "digit_pos_0based": 0,
+          "dinome_index": 12,
+          "dinome_before": "32",
+          "syllable_before": "ин",
+          "dinome_after": "38",
+          "syllable_after": "ро",
+          "word_before": "втоинго",
+          "word_after": "второго"
+        }
+      ],
+      "words_before": {
+        "exact": 40,
+        "total": 69,
+        "damaged": 29,
+        "pct": 58.0
+      },
+      "words_after": {
+        "exact": 41,
+        "total": 69,
+        "damaged": 28,
+        "pct": 59.4
+      },
+      "decryption_before": "длялеж?вываша?втоинго?шиятогоиюля?р.вачетыретринульд?бьчетыренульодин?мьичетыенульодин?семначинаясавгустсипрошлогогодапопервоеиюпоясегогодазакупленонатривосемьнупимилмоновжрокуплоченодтьдевясивосемьосталосьуплатитьвосемьднаподрофнуюведомостьвзятестомон?коанбуляпередачивамше?отьиюлянродинде?ятьшаваазарся.нршест?одинтрипередаетсямогисявскому.",
+      "decryption_after": "длялеж?вываша?второго?шиятогоиюля?р.вачетыретринульд?бьчетыренульодин?мьичетыенульодин?семначинаясавгустсипрошлогогодапопервоеиюпоясегогодазакупленонатривосемьнупимилмоновжрокуплоченодтьдевясивосемьосталосьуплатитьвосемьднаподрофнуюведомостьвзятестомон?коанбуляпередачивамше?отьиюлянродинде?ятьшаваазарся.нршест?одинтрипередаетсямогисявскому.",
+      "transcription_before_sha256": "ca9f009e60168fa9692c6a75086d3c29cf1231a02e7a5200bb84d6084186d3a5",
+      "transcription_after_sha256": "960b10f5dab5a6888f1820812bff9faf8620cf8ba5f989b2a2e17e2c2ca6d872",
+      "tsv_sha256": "f72feb63134db351e09590150160c608117397b306a9927ea2e71bf51c396cac",
+      "audit_rows": [
+        {
+          "idx": 1,
+          "page": "p133",
+          "line": "L02",
+          "col": 6,
+          "merged_ours": "88904",
+          "oranchak": "88907",
+          "verdict": "confirmed_ours",
+          "audited_group": "88904",
+          "bare_ink_evidence": "d5 is textbook open-cup 4 (identical to L01g1 08204 and L08g4 98654); lacks horizontal crossbar and bottom bar of Wierzcholski barred-Z 7",
+          "plaintext_effect": "pair 217: 04(ся)->07(л); зарся vs зарл (both garbled; target зарх)"
+        },
+        {
+          "idx": 2,
+          "page": "p133",
+          "line": "L03",
+          "col": 6,
+          "merged_ours": "19923",
+          "oranchak": "19?23",
+          "verdict": "genuinely_ambiguous",
+          "audited_group": "19923",
+          "bare_ink_evidence": "d3 is heavily overwritten in dark ink (overlapping 2 and 9 strokes); bare ink cannot isolate a single final layer; left unchanged",
+          "plaintext_effect": "pair 133: 91(д)->?1(?); preserves д in дть (target два)"
+        },
+        {
+          "idx": 3,
+          "page": "p133",
+          "line": "L04",
+          "col": 6,
+          "merged_ours": "56452",
+          "oranchak": "56462",
+          "verdict": "confirmed_ours",
+          "audited_group": "56452",
+          "bare_ink_evidence": "d4 is crisp open-left 5 with right-sweeping roof (matches d1 5 in same group, distinct from closed lower loop of d2 6)",
+          "plaintext_effect": "pair 87: 55(го)->56(си); preserves exact года vs broken сида"
+        },
+        {
+          "idx": 4,
+          "page": "p133",
+          "line": "L06",
+          "col": 2,
+          "merged_ours": "47242",
+          "oranchak": "4724?",
+          "verdict": "genuinely_ambiguous",
+          "audited_group": "47242",
+          "bare_ink_evidence": "d5 is heavily overwritten dark (looped top plus thick dark horizontal baseline bar typical of 2 over 9 or 9 over 2); bare ink cannot override 2; left unchanged",
+          "plaintext_effect": "pair 121: 24(м)->?4(?); note 94 would yield ли (миллионов), but ink overwrite does not cleanly resolve to 9"
+        },
+        {
+          "idx": 5,
+          "page": "p133",
+          "line": "L06",
+          "col": 5,
+          "merged_ours": "22181",
+          "oranchak": "22187",
+          "verdict": "confirmed_ours",
+          "audited_group": "22181",
+          "bare_ink_evidence": "d5 is textbook group-final top-flagged 1 (matches 12 agreed final 1s across pp. 133-135, e.g. 46391, 86281, 59301); lacks crossbar/base of barred-Z 7",
+          "plaintext_effect": "pair 94: 01(и)->07(л); preserves и in июпоя vs broken люпоя"
+        },
+        {
+          "idx": 6,
+          "page": "p133",
+          "line": "L07",
+          "col": 1,
+          "merged_ours": "64241",
+          "oranchak": "64247",
+          "verdict": "confirmed_ours",
+          "audited_group": "64241",
+          "bare_ink_evidence": "d5 is textbook group-final top-flagged 1 (same-page final-1 ductus); lacks crossbar and wavy base of barred-Z 7",
+          "plaintext_effect": "pair 239: 01(и)->07(л); preserves и in могисявскому vs broken моглсявскому"
+        },
+        {
+          "idx": 7,
+          "page": "p133",
+          "line": "L07",
+          "col": 2,
+          "merged_ours": "26368",
+          "oranchak": "86368",
+          "verdict": "adopted_oranchak",
+          "audited_group": "86368",
+          "bare_ink_evidence": "d1 at 15x unclipped is a slanted closed figure-8: closed tilted upper oval, closed bottom-left teardrop loop, continuous up-right closing stroke into waist (matches agreed 8s in L02g2, L03g4, L07g2 d5), and zero downward-right exit tail (present on all 7 agreed p.133 2s)",
+          "plaintext_effect": "pair 12: 32(ин)->38(ро); repairs втоинго -> второго (+1 exact whole word: 40/69 -> 41/69)"
+        },
+        {
+          "idx": 8,
+          "page": "p133",
+          "line": "L07",
+          "col": 6,
+          "merged_ours": "48381",
+          "oranchak": "48?87",
+          "verdict": "confirmed_ours",
+          "audited_group": "48381",
+          "bare_ink_evidence": "d3 is crisp open-left 3 (no vertical left spine of 5); d5 is textbook group-final top-flagged 1 (not barred-Z 7)",
+          "plaintext_effect": "pair 82: 93(п)->9?(?) and pair 111: 01(и)->07(л); preserves прошлого and три"
+        },
+        {
+          "idx": 9,
+          "page": "p133",
+          "line": "L08",
+          "col": 1,
+          "merged_ours": "37870",
+          "oranchak": "87870",
+          "verdict": "confirmed_ours",
+          "audited_group": "37870",
+          "bare_ink_evidence": "d1 is open-top 3 whose lower curl terminates at the waist (lacks closed upper loop and bottom-to-top-right upstroke of same-group d3 8)",
+          "plaintext_effect": "pair 126: 38(ро)->88(бы); preserves ро in жрок (target марок) vs broken жбык"
+        },
+        {
+          "idx": 10,
+          "page": "p133",
+          "line": "L08",
+          "col": 5,
+          "merged_ours": "59301",
+          "oranchak": "52301",
+          "verdict": "genuinely_ambiguous",
+          "audited_group": "59301",
+          "bare_ink_evidence": "d2 has a closed oval with rightward bottom hook entering d3 (parallels rightward-hooking 9 in immediately preceding L08g4 98654, yet sits at baseline height resembling looped-top 2); visually borderline, left unchanged",
+          "plaintext_effect": "pair 188: 99(да)->29(ти); keeping 59301 preserves exact передачи vs broken перетичи"
+        },
+        {
+          "idx": 11,
+          "page": "p133",
+          "line": "L09",
+          "col": 1,
+          "merged_ours": "63372",
+          "oranchak": "63872",
+          "verdict": "confirmed_ours",
+          "audited_group": "63372",
+          "bare_ink_evidence": "d3 is crisp open-left 3, twin of immediately adjacent d2 3; zero closing left stroke of 8",
+          "plaintext_effect": "pair 110: 03(р)->08(ни); preserves exact три vs broken тнии"
+        },
+        {
+          "idx": 12,
+          "page": "p133",
+          "line": "L09",
+          "col": 5,
+          "merged_ours": "39054",
+          "oranchak": "59054",
+          "verdict": "confirmed_ours",
+          "audited_group": "39054",
+          "bare_ink_evidence": "d1 is curved open-left 3; lacks vertical left spine and horizontal top roof bar of same-group d4 5",
+          "plaintext_effect": "pair 56: 63(че)->65(та); preserves че in четые vs broken татые"
+        },
+        {
+          "idx": 13,
+          "page": "p133",
+          "line": "L09",
+          "col": 6,
+          "merged_ours": "96975",
+          "oranchak": "96?75",
+          "verdict": "confirmed_ours",
+          "audited_group": "96975",
+          "bare_ink_evidence": "d3 has closed oval and sub-baseline descender curling slightly right, matching same-group d1 9 (distinct from baseline-footed 2 and barred-Z 7)",
+          "plaintext_effect": "pair 158: 91(д)->?1(?); preserves д in дна (target два)"
+        },
+        {
+          "idx": 14,
+          "page": "p133",
+          "line": "L12",
+          "col": 6,
+          "merged_ours": "65606",
+          "oranchak": "05606",
+          "verdict": "genuinely_ambiguous",
+          "audited_group": "65606",
+          "bare_ink_evidence": "d1 is heavily double-retraced in dark ink with both a full outer oval (0) and dark inner lower loop (6); bare ink cannot decide layer order; left unchanged",
+          "plaintext_effect": "pair 196: 46(о)->40(е); keeping 65606 preserves о in ше?оть (target шестого)"
+        },
+        {
+          "idx": 15,
+          "page": "p133",
+          "line": "L13",
+          "col": 2,
+          "merged_ours": "30382",
+          "oranchak": "30?82",
+          "verdict": "genuinely_ambiguous",
+          "audited_group": "30382",
+          "bare_ink_evidence": "d3 lower two-thirds are obliterated by a solid black ink blot; bare ink cannot resolve; left unchanged",
+          "plaintext_effect": "pair 125: 73(ж)->7?(?); preserves second digit 3 of жрок"
+        },
+        {
+          "idx": 16,
+          "page": "p133",
+          "line": "L15",
+          "col": 6,
+          "merged_ours": "19393",
+          "oranchak": "19593",
+          "verdict": "confirmed_ours",
+          "audited_group": "19393",
+          "bare_ink_evidence": "d3 is crisp open-left 3, exact twin of same-group d5 3; lacks left spine and top roof of 5",
+          "plaintext_effect": "pair 219: 23(н)->25(но); preserves exact нр vs broken нор"
+        }
+      ]
+    },
+    "swet1921no616": {
+      "catalogue_id": 9162,
+      "dispatch": "616",
+      "pages": [
+        134,
+        135
+      ],
+      "order_name": "028",
+      "order": [
+        12,
+        17,
+        22,
+        7,
+        18,
+        20,
+        26,
+        15,
+        0,
+        4,
+        9,
+        1,
+        23,
+        6,
+        13,
+        16,
+        21,
+        24,
+        27,
+        10,
+        14,
+        28,
+        8,
+        3,
+        19,
+        25,
+        11,
+        5,
+        2
+      ],
+      "frame": {
+        "counters": [
+          "00025",
+          "00050",
+          "0007",
+          "00110",
+          "00125"
+        ],
+        "spurious": [],
+        "replace": {},
+        "groups_for_dots": 1,
+        "inserted": [],
+        "fill": 0,
+        "digits": 690
+      },
+      "total_groups": 148,
+      "differing_groups_vs_oranchak": 18,
+      "formatting_only_diffs_excluded": [
+        [
+          "L14",
+          1,
+          "0007",
+          "0007?"
+        ]
+      ],
+      "tally": {
+        "confirmed_ours": 12,
+        "adopted_oranchak": 0,
+        "third_reading": 0,
+        "genuinely_ambiguous": 6
+      },
+      "adopted_fixes": [],
+      "words_before": {
+        "exact": 40,
+        "total": 61,
+        "damaged": 21,
+        "pct": 65.6
+      },
+      "words_after": {
+        "exact": 40,
+        "total": 61,
+        "damaged": 21,
+        "pct": 65.6
+      },
+      "word_count_note": "Affirms maintainer review count of 40/61 (65.6%): миноносцемло carries two trailing letters and is counted as damaged.",
+      "decryption_before": "для\"литвинова\"копия\"курскому\"зптцентроеваку\"уношлихту\"зпт\"наркомвнудел\".сегодняв\"реихстегегаратифицирумесяпараграфвлроидопоинительногодогововеопленныпи.выдальуамнистированныхпредполоненоначатьнемедленно.спискизаключающиеоколоодноиобысячичеловеку\"гермпра\"готовы.необходитьускоритьсоставлениенашихсписковивыяснитьусетвияпригодности\"трамсбалта\"дляперевозкиамнивотированныхворедикоторыхимеютсятяжелыеуголовные.реступники.выяснитетаксосрочновоггожностьсопромыждения\"трансбалта\"нашинминоносцемло\"копп\".",
+      "decryption_after": "для\"литвинова\"копия\"курскому\"зптцентроеваку\"уношлихту\"зпт\"наркомвнудел\".сегодняв\"реихстегегаратифицирумесяпараграфвлроидопоинительногодогововеопленныпи.выдальуамнистированныхпредполоненоначатьнемедленно.спискизаключающиеоколоодноиобысячичеловеку\"гермпра\"готовы.необходитьускоритьсоставлениенашихсписковивыяснитьусетвияпригодности\"трамсбалта\"дляперевозкиамнивотированныхворедикоторыхимеютсятяжелыеуголовные.реступники.выяснитетаксосрочновоггожностьсопромыждения\"трансбалта\"нашинминоносцемло\"копп\".",
+      "transcription_before_sha256": "13c6486499d065e92dd3e0fe83810cd8eb4b19b01f8bc3dd3d3dad60feb19967",
+      "transcription_after_sha256": "13c6486499d065e92dd3e0fe83810cd8eb4b19b01f8bc3dd3d3dad60feb19967",
+      "tsv_sha256": "1bf57994d04a20eff13a13f8045e49fb2cf1f38316ea4b239b9a907b035b5013",
+      "audit_rows": [
+        {
+          "idx": 1,
+          "page": "p134",
+          "line": "L02",
+          "col": 5,
+          "merged_ours": "73875",
+          "oranchak": "73?75",
+          "verdict": "genuinely_ambiguous",
+          "audited_group": "73875",
+          "bare_ink_evidence": "d3 is heavily overwritten (overlapping 8 and 0 strokes); left unchanged",
+          "plaintext_effect": "unused early indicator digit (d3 of body group 10); zero effect on 690-digit payload"
+        },
+        {
+          "idx": 2,
+          "page": "p134",
+          "line": "L03",
+          "col": 6,
+          "merged_ours": "20439",
+          "oranchak": "20489",
+          "verdict": "confirmed_ours",
+          "audited_group": "20439",
+          "bare_ink_evidence": "d4 is open-top looped-bottom 3 (matches agreed 3 in L18g5 d2); lacks closed upper loop present on all agreed p.134 8s",
+          "plaintext_effect": "pair 18: 36(ко)->86(ы); preserves exact курскому vs broken курсыму"
+        },
+        {
+          "idx": 3,
+          "page": "p134",
+          "line": "L05",
+          "col": 5,
+          "merged_ours": "31011",
+          "oranchak": "31017",
+          "verdict": "confirmed_ours",
+          "audited_group": "31011",
+          "bare_ink_evidence": "d5 is textbook group-final top-flagged 1 (identical to agreed L05g3 05031 two columns left on same line); lacks crossbar/base of barred-Z 7",
+          "plaintext_effect": "pair 68: 12(с)->72(ль); preserves с in реихстегега vs broken реихльтегега"
+        },
+        {
+          "idx": 4,
+          "page": "p134",
+          "line": "L06",
+          "col": 2,
+          "merged_ours": "18200",
+          "oranchak": "18100",
+          "verdict": "genuinely_ambiguous",
+          "audited_group": "18200",
+          "bare_ink_evidence": "d3 has a thick closed dark upper loop (unlike plain diagonal interior 1 in same-group d1) but terminates sharply downward without the rightward baseline tail of typical 2s; visually ambiguous, left unchanged",
+          "plaintext_effect": "pair 256: 02(ны)->01(и); keeping 18200 preserves ных in амнивотированных vs broken амнивотированих"
+        },
+        {
+          "idx": 5,
+          "page": "p134",
+          "line": "L06",
+          "col": 6,
+          "merged_ours": "18401",
+          "oranchak": "18407",
+          "verdict": "confirmed_ours",
+          "audited_group": "18401",
+          "bare_ink_evidence": "d5 is textbook group-final top-flagged 1 (matches L05g3 05031 and L05g5 31011); lacks crossbar/base of barred-Z 7",
+          "plaintext_effect": "pair 230: 01(и)->07(л); preserves exact пригодности vs broken пригодностл"
+        },
+        {
+          "idx": 6,
+          "page": "p134",
+          "line": "L07",
+          "col": 5,
+          "merged_ours": "56045",
+          "oranchak": "5604?",
+          "verdict": "genuinely_ambiguous",
+          "audited_group": "56045",
+          "bare_ink_evidence": "d5 is obliterated by a heavy multi-stroke dark overwrite (5/6/7/8 tangle); left unchanged",
+          "plaintext_effect": "pair 254: 58(ва)->?8(?); preserves ва in амнивотированных"
+        },
+        {
+          "idx": 7,
+          "page": "p134",
+          "line": "L11",
+          "col": 5,
+          "merged_ours": "09665",
+          "oranchak": "09605",
+          "verdict": "confirmed_ours",
+          "audited_group": "09665",
+          "bare_ink_evidence": "d4 has an open upper-right curved hood rising clearly above its lower loop (matches agreed 6 in L11g4 06529 immediately to its left, distinct from closed-apex 0 in d1 and L12g6)",
+          "plaintext_effect": "pair 171: 69(к)->09(х); preserves exact человеку vs broken человеху"
+        },
+        {
+          "idx": 8,
+          "page": "p134",
+          "line": "L12",
+          "col": 5,
+          "merged_ours": "61210",
+          "oranchak": "0?210",
+          "verdict": "genuinely_ambiguous",
+          "audited_group": "61210",
+          "bare_ink_evidence": "both d1 and d2 are heavily overwritten in dark ink (d1 combines a wide overhanging 6-arch over a closed 0-oval; d2 is a thick retraced stem/loop); left unchanged",
+          "plaintext_effect": "pair 148: 69(к)->09(х) and pair 162: 01(и)->0?(?); keeping 61210 preserves exact заключающие and однои"
+        },
+        {
+          "idx": 9,
+          "page": "p134",
+          "line": "L12",
+          "col": 6,
+          "merged_ours": "01401",
+          "oranchak": "0401",
+          "verdict": "confirmed_ours",
+          "audited_group": "01401",
+          "bare_ink_evidence": "five cleanly separated digits 0-1-4-0-1 at 8x with blank paper separating d2 (1) from the left cup of d3 (4)",
+          "plaintext_effect": "4-digit reading 0401 breaks 690-digit alignment; 01401 preserves exact alignment"
+        },
+        {
+          "idx": 10,
+          "page": "p134",
+          "line": "L13",
+          "col": 6,
+          "merged_ours": "37353",
+          "oranchak": "32853",
+          "verdict": "confirmed_ours",
+          "audited_group": "37353",
+          "bare_ink_evidence": "d2 carries an explicit horizontal crossbar and wavy bottom bar (unmistakable barred-Z 7); d3 is open-left 3 matching d1 and d5 (the crossbar of d2 merely touches the left waist of d3)",
+          "plaintext_effect": "pair 325: 07(л)->02(ны) and pair 340: 36(ко)->86(ы); preserves exact трансбалта and копп"
+        },
+        {
+          "idx": 11,
+          "page": "p134",
+          "line": "L14",
+          "col": 3,
+          "merged_ours": "20161",
+          "oranchak": "20167",
+          "verdict": "confirmed_ours",
+          "audited_group": "20161",
+          "bare_ink_evidence": "d5 is textbook group-final top-flagged 1 (matches L05g3 05031); lacks crossbar/base of barred-Z 7",
+          "plaintext_effect": "pair 167: 01(и)->07(л); preserves и in обысячи vs broken обысячл"
+        },
+        {
+          "idx": 12,
+          "page": "p134",
+          "line": "L15",
+          "col": 3,
+          "merged_ours": "55220",
+          "oranchak": "5?220",
+          "verdict": "genuinely_ambiguous",
+          "audited_group": "55220",
+          "bare_ink_evidence": "d2 is obliterated by a heavy dark multi-stroke overwrite tangle; left unchanged",
+          "plaintext_effect": "pair 213: 05(вы)->0?(?); preserves exact выяснить"
+        },
+        {
+          "idx": 13,
+          "page": "p134",
+          "line": "L15",
+          "col": 4,
+          "merged_ours": "48275",
+          "oranchak": "48277",
+          "verdict": "confirmed_ours",
+          "audited_group": "48275",
+          "bare_ink_evidence": "d5 is Wierzcholski group-final 5 (pixel twin of agreed L02g5 d5 5 with wavy roof and narrow curved stem, completely distinct from barred-Z 7 in immediately adjacent d4)",
+          "plaintext_effect": "pair 329: 95(ши)->97(то); preserves ши in нашин vs broken натон"
+        },
+        {
+          "idx": 14,
+          "page": "p134",
+          "line": "L17",
+          "col": 2,
+          "merged_ours": "85128",
+          "oranchak": "87128",
+          "verdict": "genuinely_ambiguous",
+          "audited_group": "85128",
+          "bare_ink_evidence": "d2 is a heavy two-digit overwrite combining 5 and barred-7 strokes with an ink dot above; bare ink cannot decide layer order; left unchanged",
+          "plaintext_effect": "pair 332: 25(но)->27(ос); keeping 85128 preserves но in миноносцемло vs broken миосносцемло"
+        },
+        {
+          "idx": 15,
+          "page": "p135",
+          "line": "L18",
+          "col": 4,
+          "merged_ours": "07251",
+          "oranchak": "02251",
+          "verdict": "confirmed_ours",
+          "audited_group": "07251",
+          "bare_ink_evidence": "d2 at 8x displays an explicit horizontal crossbar extending right across the stem plus wavy top/bottom bars of barred-Z 7 (matching L21g1, L22g4, L23g2; clearly distinct from unbarred d3 2 next to it)",
+          "plaintext_effect": "pair 152: 76(ю)->26(за); preserves exact заключающие vs broken заключазащие"
+        },
+        {
+          "idx": 16,
+          "page": "p135",
+          "line": "L18",
+          "col": 5,
+          "merged_ours": "33881",
+          "oranchak": "?3887",
+          "verdict": "confirmed_ours",
+          "audited_group": "33881",
+          "bare_ink_evidence": "d1 is open-top 3 matching immediately adjacent d2 3 (not 0 or 6); d5 is group-final top-flagged 1 matching L18g4 final 1 on same line (not barred-Z 7)",
+          "plaintext_effect": "pair 210: 36(ко)->?6(?) and pair 268: 10(ме)->70(пе); preserves exact списков and имеются"
+        },
+        {
+          "idx": 17,
+          "page": "p135",
+          "line": "L22",
+          "col": 1,
+          "merged_ours": "24241",
+          "oranchak": "74241",
+          "verdict": "confirmed_ours",
+          "audited_group": "24241",
+          "bare_ink_evidence": "d1 is crisp unbarred 2, exact twin of d3 2 in the same group; lacks crossbar of all p.135 barred-Z 7s",
+          "plaintext_effect": "pair 335: 21(ц)->71(бу); preserves ц in миноносцемло vs broken миноносбуемло"
+        },
+        {
+          "idx": 18,
+          "page": "p135",
+          "line": "L22",
+          "col": 5,
+          "merged_ours": "51588",
+          "oranchak": "57588",
+          "verdict": "confirmed_ours",
+          "audited_group": "51588",
+          "bare_ink_evidence": "d2 at 12x is a razor-sharp unadorned straight diagonal 1 (matches L21g4 d3 and L23g2 d1 1s; lacks crossbar, wavy top, and wavy bottom bar of all p.135 barred-Z 7s; horizontal bar above is the roof of d1 5, matching d3 5)",
+          "plaintext_effect": "pair 299: 31(со)->37(же); таксо->также is the only #9162 diff improving Russian, but bare ink proves 51588 is a genuine 1921 clerk/telegraph slip (7->1), not a misreading"
+        }
+      ]
+    }
+  }
+}
