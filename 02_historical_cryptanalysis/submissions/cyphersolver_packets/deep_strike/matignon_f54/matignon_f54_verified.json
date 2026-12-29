@@ -22,22 +22,23 @@
     "Satoshi Tomokiyo (Cryptiana, henryiii_Matignon1.png): first reconstructed Matignon's Cipher-1 from BnF fr. 15567 ff. 24 and 54 and noted the all-null final line of f. 54r",
     "Brice Dudout (targets/matignon1584c1/siblings/): pre-registered partial test E1 on f. 54r ll. 3-12 (432 signs, strict reading 44/83 = 53.0%)",
     "Viktor Kvant (targets/matignon1584c1/contributor_tydverk/): key comparison and f. 24r / ff. 151r-152r transcriptions",
-    "targets/matignon1584c1/johansson/key.tsv (29 Dec 2026 review refinements from #4911/#4912: 4d=pour, par2=par, QUI2=qui)"
+    "targets/matignon1584c1/johansson/key.tsv (29 Dec 2026 review refinements from #4911/#4912: 4d=pour, par2=par, QUI2=qui)",
+    "Maintainer review on #5191 (29 Dec 2026): crossed double-foot 4 (4z=z on 54r L12:30 & L13:10), omega w=l in mal (54v L02:5), missed f=r in monferrant (54v L03:23), and clerk cancellation slash on dc_del (54v L03:35)"
   ],
   "key_hygiene": {
-    "active_key_entries": 82,
-    "attested_ge_2x": 67,
+    "active_key_entries": 83,
+    "attested_ge_2x": 68,
     "attested_1x_singletons": 15,
     "zero_occurrence_entries": 0,
     "provenance_counts": {
-      "anomalous_clerk_slip_f54r": 1,
       "cat2840_confirmed_f54r": 4,
+      "clerk_cancellation_f54v": 1,
       "confirmed_3mss": 1,
       "confirmed_johansson_key": 3,
       "confirmed_null_f54r": 18,
       "f24r_cat2840_confirmed_f54r": 3,
       "f24r_confirmed_f54r": 1,
-      "newly_resolved_f54r": 1,
+      "newly_resolved_f54r": 2,
       "tomokiyo_confirmed": 43,
       "tomokiyo_reclassified": 2,
       "tomokiyo_refined_ff": 1,
@@ -50,42 +51,31 @@
     "total_lines": 27,
     "body_cipher_lines": 24,
     "null_boundary_lines": 3,
-    "total_positions": 1063,
+    "total_positions": 1064,
     "cipher_and_code_tokens": 1025,
+    "cancelled_tokens": 1,
     "null_tokens": 38,
     "damaged_tokens": 0,
-    "raw_chars_nospace": 1139
+    "raw_chars_nospace": 1137
   },
   "word_counts": {
-    "exact_unmodified_whole_words": 240,
-    "total_words_raw": 256,
-    "exact_share_pct": 93.8,
-    "excluded_total": 16,
+    "exact_unmodified_whole_words": 244,
+    "total_words_raw": 255,
+    "exact_share_pct": 95.7,
+    "excluded_total": 11,
     "unresolved_code_words": 1,
-    "anomalous_slip_words": 1,
-    "clerk_slip_words": 12,
+    "anomalous_slip_words": 0,
+    "clerk_slip_words": 8,
     "abbreviation_words": 1,
     "article_overlap_words": 1,
     "non_exact_words": {
-      "4": [
-        "lequil",
-        "clerk_slip"
-      ],
       "95": [
         "tes",
-        "clerk_slip"
-      ],
-      "126": [
-        "quilg",
         "clerk_slip"
       ],
       "129": [
         "descuuers",
         "clerk_slip"
-      ],
-      "131": [
-        "quil[?]",
-        "anomalous_slip"
       ],
       "140": [
         "lre",
@@ -111,58 +101,32 @@
         "posse",
         "clerk_slip"
       ],
-      "217": [
-        "may",
-        "clerk_slip"
-      ],
       "228": [
         "soydat",
         "clerk_slip"
       ],
-      "232": [
-        "a",
-        "clerk_slip"
-      ],
-      "234": [
+      "233": [
         "le",
         "article_overlap"
       ],
-      "250": [
+      "249": [
         "etre",
         "clerk_slip"
       ]
     }
   },
   "single_position_slips": {
-    "54r:1:27": {
-      "raw_ink": "QUI",
-      "repaired_symbol": "QUE",
-      "editorial_decode": "que",
-      "note": "clerk_slip: bare-ink QUI for QUE in lequil (lequel); 1584 gloss reads leql"
-    },
     "54r:9:37": {
       "raw_ink": "N",
       "repaired_symbol": "hh",
       "editorial_decode": "l",
       "note": "clerk_slip: bare-ink N (t) for hh (l) in tes (les)"
     },
-    "54r:12:30": {
-      "raw_ink": "4",
-      "repaired_symbol": "g3",
-      "editorial_decode": "z",
-      "note": "clerk_slip: bare-ink plain 4 (g) for g3 (z) in quilg (quilz)"
-    },
     "54r:13:1": {
       "raw_ink": "w2",
       "repaired_symbol": "sat",
       "editorial_decode": "o",
       "note": "clerk_slip: bare-ink w2 (u) for sat (o) in descuuers (descouers; same uu-for-ou clerk slip as L17 uu)"
-    },
-    "54r:13:10": {
-      "raw_ink": "iT_x",
-      "repaired_symbol": "g3",
-      "editorial_decode": "z",
-      "note": "anomalous_slip: bare-ink crossed inverted-T iT_x where g3 (z) is expected in quil[?] (quilz)"
     },
     "54r:15:10": {
       "raw_ink": "A",
@@ -176,23 +140,17 @@
       "editorial_decode": "o",
       "note": "clerk_slip: bare-ink 3 (u) for sat (o) in uu (ou); 1584 gloss confirms bare-ink u u"
     },
-    "54v:2:5": {
-      "raw_ink": "a",
-      "repaired_symbol": "w",
-      "editorial_decode": "l",
-      "note": "clerk_slip: bare-ink cursive a (y) for w (l) in may (au mal)"
-    },
     "54v:3:12": {
       "raw_ink": "a",
       "repaired_symbol": "w",
       "editorial_decode": "l",
       "note": "clerk_slip: bare-ink cursive a (y) for w (l) in soydat (soldat)"
-    },
-    "54v:3:34": {
-      "raw_ink": "dc",
-      "repaired_symbol": "[DEL]",
-      "editorial_decode": "",
-      "note": "clerk_slip: doubled preposition dc (a) before 4h X (au) in a au le roy de nauarre"
+    }
+  },
+  "clerk_cancellations": {
+    "54v:3:35": {
+      "raw_ink": "dc_del",
+      "note": "clerk_cancellation: bare-ink dc (a) explicitly struck through by clerk with bold diagonal slash before 4h X ROY NAV (au le roy de nauarre)"
     }
   },
   "clear_text": {
@@ -279,18 +237,17 @@
     "54r_L17": "q a u p a r a | u u a u p a r t | d e l a | i n f a i l",
     "54r_L18": "a n (over buzanual) + vertical word bars around est | retourne | uers | segur",
     "54r_bottom_margin": "mar mar sa [or mur mar sa]",
-    "54v": "none (100% unglossed)"
+    "54v": "none (entirely unglossed)"
   },
-  "raw_unedited_segmented": "aprins par ung gentilhome lequil a de largent que ie luy baille mauertit il est enuoye par le roy de nauarre auecq letres de creance que iai ueues au conte de la rochefoucault pour sasseurer de luy et uers les sieurs de branthome la morye et preaulx et du bourdet la entreprinse de perigueulx laquele branthome a mise en auant et mande estre facille a executer mesmes que sil est besoing de trente compagnies de pied il les fera incontinent leuer par la morie et preaulx auquelz est mande de se tenir prestz quand lon tes aduertira que si lentreprise se troue difficille que lung des troys aille trouer le roy de nauarre mais au contraire que si elle est facille quilz ne bousgent de peur quilg ne soient descuuers et quil[?] lauertisent seulement il a escrit aussi a monferant lre prendre le gouernement de bragerac sante foy et cestillon a la cousture pour faire trouer que les eglises le xue mars a montauban ou il se doibt trouer et que auparauant uu au partir de la infailiblement il ira ueoir Mr de [?] buzanual est retourne uers segur qui est fort empesche de ce quil a en main qui ne se peult monter en tout que cent mil escus la contesse de guiche le posse au may tant quele peult ledit gentilhome ma dit auoir rencontre ung soydat que monferant enuoyoit a au le roy de nauarre par qui il luy mandoit auoir une entreprinse en main quil esperoit etre facille a executer iauertiz partout",
-  "cleaned_french": "[Ouverture en clair, f. 54r :] Sire, Vostre Majeste est si amplement informee des affaires de deca, tant par ce que Monsieur de Bellieure luy en a mande estant pres du Roy de Navarre que ce que luy ay escript maintenant de ce qu'il y a recongneu, que je n'y pourrois rien adjouster, fors la peyne et continuel travail en quoy les habitans de Bordeulx sont pour la grande garde qu'ilz sont contraintz de faire pour se garentir des surprinses que l'on brasse contre eulx. Ne voulant faillir a advertir Vostre Majeste de ce qui se faict presentement,\n\n[Chiffre, f. 54r L01–L19 et f. 54v L01–L05 :] [j'ay] aprins par ung gentilhome — lequel a de l'argent que je luy baille — [qui] m'avertit [qu']il est envoye par le Roy de Navarre avecq letres de creance, que j'ai veues, au conte de La Rochefoucault pour s'asseurer de luy, et vers les sieurs de Branthome, La Morye et Preaulx et du Bourdet [pour] la entreprinse de Perigueulx, laquele Branthome a mise en avant et mande estre facille a executer, mesmes que s'il est besoing de trente compagnies de pied, il les fera incontinent lever par La Morie et Preaulx, auquelz est mande de se tenir prestz quand l'on [les] advertira : que si l'entreprise se trouve difficille, que l'ung des troys aille trouver le Roy de Navarre ; mais au contraire que si elle est facille, qu'ilz ne bousgent de peur qu'il[z] ne soient desc[o]uvers, et qu'il[z] l'avertisent seulement. Il a escrit aussi a Monferant l[ett]re [de] prendre le gouernement de Bragerac, Sa[i]nte-Foy et C[a]stillon a La Cousture [? ou : a la coustume], pour faire trouver que les eglises [se trouvent] le XVe mars a Montauban, ou il se doibt trouver, et que auparavant [ou] au partir de la infailiblement il ira veoir Mr de [CODE]. Buzanval est retourne vers Segur, qui est fort empesche de ce qu'il a en main qui ne se peult monter en tout que cent mil escus. La contesse de Guiche le pousse au ma[l] tant qu'elle peult. Ledit gentilhome m'a dit avoir rencontre ung so[l]dat que Monferant envoyoit au Roy de Navarre, par qui il luy mandoit avoir une entreprinse en main qu'il esperoit e[s]tre facille a executer. J'avertiz partout.\n\n[Suite et cloture en clair, f. 54v :] Je viens de recevoir la lettre qu'il a pleu a Vostre Majeste me faire du XXIe du present, que aussy celle du XXe concernant le mandement de quelques compagnies de Vostre gendarmerie ; et suivant ce qu'il plaist a Vostre Majeste me commander par icelles, je n'obmetray rien de ce qui sera pour Vostre service. Sire, je supplie le Createur vous donner en tres parfaicte sante, tres bonne, tres longue et tres heureuse vie. A Bourdeaux ce XXIXe janvier 1584. Vostre treshumble et tresobeissant subiect et serviteur, Matignon.",
+  "raw_unedited_segmented": "aprins par ung gentilhome lequel a de largent que ie luy baille mauertit il est enuoye par le roy de nauarre auecq letres de creance que iai ueues au conte de la rochefoucault pour sasseurer de luy et uers les sieurs de branthome la morye et preaulx et du bourdet la entreprinse de perigueulx laquele branthome a mise en auant et mande estre facille a executer mesmes que sil est besoing de trente compagnies de pied il les fera incontinent leuer par la morie et preaulx auquelz est mande de se tenir prestz quand lon tes aduertira que si lentreprise se troue difficille que lung des troys aille trouer le roy de nauarre mais au contraire que si elle est facille quilz ne bousgent de peur quilz ne soient descuuers et quilz lauertisent seulement il a escrit aussi a monferant lre prendre le gouernement de bragerac sante foy et cestillon a la cousture pour faire trouer que les eglises le xue mars a montauban ou il se doibt trouer et que auparauant uu au partir de la infailiblement il ira ueoir Mr de [?] buzanual est retourne uers segur qui est fort empesche de ce quil a en main qui ne se peult monter en tout que cent mil escus la contesse de guiche le posse au mal tant quele peult ledit gentilhome ma dit auoir rencontre ung soydat que monferrant enuoyoit au le roy de nauarre par qui il luy mandoit auoir une entreprinse en main quil esperoit etre facille a executer iauertiz partout",
+  "cleaned_french": "[Ouverture en clair, f. 54r :] Sire, Vostre Majeste est si amplement informee des affaires de deca, tant par ce que Monsieur de Bellieure luy en a mande estant pres du Roy de Navarre que ce que luy ay escript maintenant de ce qu'il y a recongneu, que je n'y pourrois rien adjouster, fors la peyne et continuel travail en quoy les habitans de Bordeulx sont pour la grande garde qu'ilz sont contraintz de faire pour se garentir des surprinses que l'on brasse contre eulx. Ne voulant faillir a advertir Vostre Majeste de ce qui se faict presentement,\n\n[Chiffre, f. 54r L01–L19 et f. 54v L01–L05 :] [j'ay] aprins par ung gentilhome — lequel a de l'argent que je luy baille — [qui] m'avertit [qu']il est envoye par le Roy de Navarre avecq letres de creance, que j'ai veues, au conte de La Rochefoucault pour s'asseurer de luy, et vers les sieurs de Branthome, La Morye et Preaulx et du Bourdet [pour] la entreprinse de Perigueulx, laquele Branthome a mise en avant et mande estre facille a executer, mesmes que s'il est besoing de trente compagnies de pied, il les fera incontinent lever par La Morie et Preaulx, auquelz est mande de se tenir prestz quand l'on [les] advertira : que si l'entreprise se trouve difficille, que l'ung des troys aille trouver le Roy de Navarre ; mais au contraire que si elle est facille, qu'ilz ne bousgent de peur qu'ilz ne soient desc[o]uvers, et qu'ilz l'avertisent seulement. Il a escrit aussi a Monferant l[ett]re [de] prendre le gouernement de Bragerac, Sa[i]nte-Foy et C[a]stillon a La Cousture [? ou : a la coustume], pour faire trouver que les eglises [se trouvent] le XVe mars a Montauban, ou il se doibt trouver, et que auparavant [ou] au partir de la infailiblement il ira veoir Mr de [CODE]. Buzanval est retourne vers Segur, qui est fort empesche de ce qu'il a en main qui ne se peult monter en tout que cent mil escus. La contesse de Guiche le po[u]sse au mal tant qu'elle peult. Ledit gentilhome m'a dit avoir rencontre ung so[l]dat que Monferrant envoyoit au Roy de Navarre, par qui il luy mandoit avoir une entreprinse en main qu'il esperoit e[s]tre facille a executer. J'avertiz partout.\n\n[Suite et cloture en clair, f. 54v :] Je viens de recevoir la lettre qu'il a pleu a Vostre Majeste me faire du XXIe du present, que aussy celle du XXe concernant le mandement de quelques compagnies de Vostre gendarmerie ; et suivant ce qu'il plaist a Vostre Majeste me commander par icelles, je n'obmetray rien de ce qui sera pour Vostre service. Sire, je supplie le Createur vous donner en tres parfaicte sante, tres bonne, tres longue et tres heureuse vie. A Bourdeaux ce XXIXe janvier 1584. Vostre treshumble et tresobeissant subiect et serviteur, Matignon.",
   "english_translation": "[Clear opening, f. 54r:] Sire, Your Majesty is so fully informed of affairs down here — both by what Monsieur de Bellièvre has written to you while staying with the King of Navarre and by what I have now written to you of what he observed there — that I could add nothing to it, save the hardship and ceaseless labor endured by the inhabitants of Bordeaux because of the heavy guard they are obliged to keep in order to protect themselves against the surprise attacks being plotted against them. Wishing not to fail to inform Your Majesty of what is presently taking place,\n\n[Cipher, f. 54r L01–L19 and f. 54v L01–L05:] I have learned through a gentleman — who receives money that I give him — who warns me that he is being sent by the King of Navarre with letters of credence, which I have seen, to the Count of La Rochefoucauld to secure his allegiance, and to the Sieurs de Brantôme, La Morye, Préaulx, and du Bourdet concerning the enterprise against Périgueux, which Brantôme has proposed and reports to be easy to carry out; even declaring that if thirty foot companies are needed, he will raise them immediately through La Morye and Préaulx, who are instructed to hold themselves ready for when they are notified: that if the enterprise turns out to be difficult, one of the three should go find the King of Navarre; whereas on the contrary, if it is easy, they are not to stir for fear of being discovered, and should merely notify him. He has also written a letter to Montferrand [ordering him] to take over the government of Bergerac, Sainte-Foy, and Castillon at La Cousture [or: as usual, if a slip for coustume], in order to arrange for the [Reformed] churches [to assemble] on 15 March at Montauban, where he is to be present, and that beforehand or upon leaving there he will infallibly go to see Monsieur de [unresolved code]. Buzanval has returned to Ségur, who is greatly troubled because what he has in hand cannot amount in all to more than one hundred thousand écus. The Comtesse de Guiche [Diane d'Andoins, 'la belle Corisande'] pushes him toward mischief as much as she can. The said gentleman told me he met a soldier whom Montferrand was sending to the King of Navarre, by whom he was sending word that he had an enterprise in hand which he hoped would be easy to carry out. I am sending warnings everywhere.\n\n[Clear continuation and closing, f. 54v:] I have just received the letter Your Majesty was pleased to send me dated the 21st of this month, as well as that of the 20th concerning the summons of several companies of your gendarmerie; and in accordance with what Your Majesty is pleased to command me therein, I shall omit nothing that may serve Your Majesty's service. Sire, I beseech the Creator to grant you, in most perfect health, a very good, very long, and very happy life. At Bordeaux, this 29th of January 1584. Your most humble and most obedient subject and servant, Matignon.",
   "attribution": "Vincent Johansson, assisted by Google Gemini (via Google Antigravity)",
   "license": "MIT (Scoped)",
   "file_sha256": {
-    "key.tsv": "17048a7a140c1ca73f54a38d5b2687dc170ffda8991637ef1c2d652d533a9c83",
-    "tokens.tsv": "43dad30b77017d7ac9c6ecf9399778e6da7de7c7029b8fecd133659ff0f6f049",
-    "REPORT_matignon_f54.md": "3a539532d7d7a83d1ad0b4945652267e49c251c873104a46025d925fcab6aef2",
-    "ISSUE_DRAFT_matignon_f54.md": "6954637118a7210734efba13a67672ca1d182f80963d219ed7181163c27f241f",
+    "key.tsv": "ece2942dc8beed955e75aa2e04ae0f83a3cc76ee695d9dc76ac918bdaed09f89",
+    "tokens.tsv": "152ad1d1ef07e84eb7aac9719d5528913518f94c5f884a955fb7077a4a602433",
+    "REPORT_matignon_f54.md": "83055f639aad4fca93b0ebc814f13adbdf2df9369ea5e63b83d3c6f390e27beb",
     "LICENSE": "222afbea7f0db480932f78c4b33143076818f67146a691da4974256a645f7417"
   }
 }

@@ -1,7 +1,7 @@
 symbol	value	category	tomokiyo_ref	provenance	confidence	raw_count	repaired_count	shape_notes
 4h	a	letter	a-r1 (hooked 4 / Jupiter)	tomokiyo_confirmed	confirmed	55	56	Hooked-top 4 (Jupiter-like)
 car	a	letter	a-r2 (^)	tomokiyo_confirmed	confirmed	4	4	Caret / inverted V (aprins, la entreprinse, a montauban, auparauant)
-dc	a	letter	a-r3 (double-barred cross)	tomokiyo_confirmed	confirmed	22	21	Double-barred vertical cross (a de largent, auecq, iai, branthome, a mise, auant, a executer, au, facille, aussi a, a la cousture, auparauant, buzanual, la contesse, mal, tant, ma dit, monferant, a au)
+dc	a	letter	a-r3 (double-barred cross)	tomokiyo_confirmed	confirmed	21	21	Double-barred vertical cross (a de largent, auecq, iai, branthome, a mise, auant, a executer, au, facille, aussi a, a la cousture, auparauant, buzanual, la contesse, mal, tant, ma dit, monferrant)
 4d	pour	nomenclator	a-r5 (double-barred 4h, reclassified)	confirmed_johansson_key	confirmed	2	2	Double-barred Jupiter 4: 2/2 = pour on f.54r (L03 pour sasseurer, L15 pour faire), independently confirming targets/matignon1584c1/johansson/key.tsv (#4911/#4912)
 9	b	letter	b-r1 (9)	tomokiyo_confirmed	confirmed	6	6	Tall descender 9 (6/6 = b: baille, bourdet, besoing, bousgent, montauban, infailiblement)
 tri	b	letter	b-r2 (triangle)	tomokiyo_confirmed	confirmed	5	5	Triangle / Delta (branthome x2, bragerac, doibt, buzanual)
@@ -13,30 +13,30 @@ E	e	letter	e-r1 (epsilon)	tomokiyo_confirmed	confirmed	148	148	Greek epsilon (in
 5	e	letter	e-r2 (small 5/s)	tomokiyo_confirmed	confirmed	25	25	Small curved 5/s squiggle
 A	e	letter	a-r4 (capital A, reclassified)	tomokiyo_reclassified	confirmed	13	12	Capital A: reads e 12/13 on f.54r-v (creance, ueues, se x3, gouernement, bragerac, et, trouer, infailiblement, contesse, executer; bare-ink slip in cestillon), confirming #2840 (8/8) and BnF fr. 3255 f.85r (1/1)
 e2	e	letter	unlisted (cursive 2-shaped e)	f24r_confirmed_f54r	confirmed	1	1	Cursive 2/Z-shaped e (1x: f.54r L16 que les eglises), confirming #2838 f.24r L06
-Y	f	letter	f-r1 (forked Y)	tomokiyo_confirmed	confirmed	8	8	Forked Y with cup-shaped top (rochefoucault, facille x3, fera, monferant x2, foy)
+Y	f	letter	f-r1 (forked Y)	tomokiyo_confirmed	confirmed	8	8	Forked Y with cup-shaped top (rochefoucault, facille x3, fera, monferant, foy, monferrant)
 ft	f	letter	f-r2 (crossed curve / t-like f)	newly_resolved_f54r	confirmed	3	3	Compact crossed t-like f allograph (cursive variant of el in johansson/key.tsv): 3/3 = f on f.54r (L15 pour faire, L17 infailiblement [glossed infail], L19 fort empesche)
 4o	ff	digraph	f-r4 (4o, listed under f)	tomokiyo_refined_ff	confirmed	1	1	Digraph 4o (Tomokiyo col f row 4): 1x on f.54r L10 difficille = double-f, jointly attested with BnF fr. 3255 f.85r L03 affin (2/2 = ff across 2 manuscripts; parallel to ll digraphs rho/lp and ss digraph sh)
-4	g	letter	g-r1 (plain 4)	tomokiyo_confirmed	confirmed	16	15	Plain angular 4 without top hook (ung x2, gentilhome x2, largent, perigueulx, besoing, compagnies, lung, bousgent, gouernement, bragerac, eglises, segur, guiche; plus bare-ink slip in L12 quilg)
+4	g	letter	g-r1 (plain 4)	tomokiyo_confirmed	confirmed	15	15	Plain angular 4 with unfooted pointed bottom stem and no top hook: 15/15 = g on f.54r-v (ung x2, gentilhome x2, largent, perigueulx, besoing, compagnies, lung, bousgent, gouernement, bragerac, eglises, segur, guiche); distinct from crossed double-foot 4z = z
 pl	h	letter	h-r1 (+)	tomokiyo_confirmed	confirmed	6	6	Cross / plus sign (gentilhome x2, rochefoucault, branthome L04, empesche, guiche)
 o_h	h	letter	unlisted (small plain closed oval o)	confirmed_3mss	confirmed	1	1	Small plain unstroked closed oval o without sat ascender or QUI2 diagonal slash (recorded as unresolved o_slip in johansson/key.tsv on #2840 f.151v L09 cheual): 1x on f.54r L06 branthome, unified with 6/6 glossed attestations on BnF fr. 3255 f.85r (8/8 = h across 3 independent manuscripts, 0 counterexamples)
 y	i	letter	i-r1 (cursive y)	tomokiyo_confirmed	confirmed	5	5	Cursive y (i/y: gentilhome, iai, incontinent, morie, difficille)
 7	i	letter	i-r2 (7)	tomokiyo_confirmed	confirmed	53	53	Digit 7 (i/j)
 iT	i	letter	i-r3 (inverted T)	tomokiyo_confirmed	confirmed	9	9	Inverted T (tenir, difficille, lauertisent, cestillon, doibt, infailiblement, enuoyoit, facille, iauertiz)
-w	l	letter	l-r1 (omega)	tomokiyo_confirmed	confirmed	26	28	Omega / rounded w
+w	l	letter	l-r1 (omega)	tomokiyo_confirmed	confirmed	27	28	Omega / rounded double-arch w (including f.54v L02 pos 5 mal, matching peult/quele/ledit/gentilhome on the same line)
 hh	l	letter	l-r2 (# / tt)	tomokiyo_confirmed	confirmed	31	32	Compact double-cross / tt
 rho	ll	digraph	l-r4 (rho-loop, listed as l)	tomokiyo_refined_ll	confirmed	1	1	Tall looped rho-like sign (1x: f.54r L06 facille), confirming #2838 and #2840
 lp	ll	digraph	l-r5 (int+, listed as l)	tomokiyo_refined_ll	confirmed	7	7	Crossed integral sign (double-l: baille, difficille, aille, elle, facille x2, cestillon)
-6	m	letter	p-r1 (plain 6, m in #2840 and f.54r-v)	cat2840_confirmed_f54r	confirmed	6	6	Smooth unhooked digit 6: 6/6 = m on f.54r-v (L06 mande, L07 mesmes, L16 montauban, L19 main, f.54v L01 mil, L03 monferant), confirming #2840
+6	m	letter	p-r1 (plain 6, m in #2840 and f.54r-v)	cat2840_confirmed_f54r	confirmed	6	6	Smooth unhooked digit 6: 6/6 = m on f.54r-v (L06 mande, L07 mesmes, L16 montauban, L19 main, f.54v L01 mil, L03 monferrant), confirming #2840
 8	m	letter	m-r2 (8)	tomokiyo_confirmed	confirmed	19	19	Digit 8
 lam	m	letter	m-r3 (lambda)	tomokiyo_confirmed	confirmed	4	4	Greek lambda (gentilhome x2, branthome x2)
 3d	n	letter	n-r1 (three dots)	tomokiyo_confirmed	confirmed	54	54	Three-dot triangle
 sl	n	letter	n-r2 (slashed H / //)	tomokiyo_confirmed	confirmed	15	15	Slanted double-bar / slashed H
 sat	o	letter	o-r1 (Saturn/h3)	tomokiyo_confirmed	confirmed	40	42	Hooked Saturn-like o
-sp	o	letter	o-r2 (spiral G)	tomokiyo_confirmed	confirmed	8	8	Spiral G-like o (rochefoucault, trouer, fort, tout, contesse, monferant, enuoyoit, partout)
+sp	o	letter	o-r2 (spiral G)	tomokiyo_confirmed	confirmed	8	8	Spiral G-like o (rochefoucault, trouer, fort, tout, contesse, monferrant, enuoyoit, partout)
 6b	p	letter	p-r2 (hooked 6)	tomokiyo_confirmed	confirmed	14	14	Digit 6 with distinct top-right hook/flag (aprins, preaulx x2, entreprinse x2, compagnies, prestz, peur, prendre, auparauant, empesche, posse, peult, esperoit)
 ls	p	letter	p-r3 (tall integral)	tomokiyo_confirmed	confirmed	4	4	Tall integral stroke (perigueulx, pied, lentreprise, peult)
 gam	q	letter	q-r1 (gamma/q loop)	tomokiyo_confirmed	confirmed	3	3	Looped gamma/q (auecq, auquelz, quand)
-f	r	letter	r-r1 (f)	tomokiyo_confirmed	confirmed	57	57	Crossed cursive f
+f	r	letter	r-r1 (f)	tomokiyo_confirmed	confirmed	58	58	Crossed cursive f (including f.54v L03 pos 23 in monferrant, immediately after inf)
 inf	r	letter	r-r2 (infinity loop)	tomokiyo_confirmed	confirmed	19	19	Sideways figure-8 / double-loop with sweeping upper curl
 oo	s	letter	s-r1 (o-o)	tomokiyo_confirmed	confirmed	43	43	Two linked small circles
 Om	s	letter	s-r2 (capital Omega)	tomokiyo_confirmed	confirmed	14	14	Capital Greek Omega
@@ -50,19 +50,20 @@ gu	u	letter	u-r4 (circled g, uncertain)	tomokiyo_confirmed	confirmed	3	3	Hooked-
 ff	u	letter	u-r5 (double-f / H)	tomokiyo_confirmed	confirmed	2	2	Double vertical crossed stroke (L10 troue, L17 trouer), confirming #2838 and #2840
 xk	x	letter	x (blank in Tomokiyo)	cat2840_confirmed_f54r	confirmed	4	4	Straight-stemmed flat-capped b-like x: 4/4 on f.54r (L05 preaulx, L05 perigueulx, L08 preaulx, L16 Roman numeral X in xue [15e mars]), confirming #2840
 xl	x	letter	x (blank in Tomokiyo)	cat2840_confirmed_f54r	confirmed	2	2	Stacked-loop B-like / ribbon-loop x: 2/2 on f.54r-v (L06 executer, f.54v L05 executer), confirming #2840 f.151r L29 executer
-a	y	letter	y-r1 (lowercase a)	tomokiyo_confirmed	confirmed	10	8	Lowercase a (luy x3, enuoye, morye, troys, foy, enuoyoit; plus 2 bare-ink a-for-w slips in f.54v L02 may and L03 soydat)
-g3	z	letter	z (blank in Tomokiyo)	f24r_cat2840_confirmed_f54r	confirmed	5	7	g with attached 3-tail (auquelz, prestz, quilz, buzanual, iauertiz)
+a	y	letter	y-r1 (lowercase a)	tomokiyo_confirmed	confirmed	9	8	Single-loop lowercase a (luy x3, enuoye, morye, troys, foy, enuoyoit; plus 1 bare-ink a-for-w slip in f.54v L03 pos 12 soydat)
+g3	z	letter	z (blank in Tomokiyo)	f24r_cat2840_confirmed_f54r	confirmed	5	5	g with attached 3-tail (5/5 = z on f.54r-v: auquelz, prestz, quilz, buzanual, iauertiz)
+4z	z	letter	unlisted (crossed double-foot 4)	newly_resolved_f54r	confirmed	2	2	4-shaped vertical stem with distinct horizontal base foot and cupped/hooked crossbar with slight downward right tick: 2/2 = z on f.54r (L12 pos 30 quilz, L13 pos 10 quilz); distinct from all 15 unfooted plain 4 = g on f.54r-v; absent from f.24r, ff.151r-152r, and f.85r
 w3	par	nomenclator	nulls-r1 (triple wave, reclassified)	tomokiyo_reclassified	confirmed	5	5	Triple wavy line: 5/5 = par on f.54r-v (L01 par ung, L08 par la morie, L17 partir, f.54v L04 par qui, L05 partout), absent from L20 null line
 par2	par	nomenclator	unlisted (tall int + o loop)	confirmed_johansson_key	confirmed	1	1	Tall integral stroke with attached small loop: 1x on f.54r L02 par le roy de nauarre, independently confirming targets/matignon1584c1/johansson/key.tsv (#4911/#4912)
 ROY	le roy	nomenclator	nomenclator (barred oval)	tomokiyo_confirmed	confirmed	3	3	Horizontally barred oval (3x on f.54r-v, all followed by NAV = de nauarre)
 NAV	de nauarre	nomenclator	unlisted (+4 / +2+ suffix)	cat2840_confirmed_f54r	confirmed	3	3	Compound +4 / +2+ suffix immediately following ROY (3x: f.54r L02, L11, f.54v L03 = le roy de nauarre), confirming #2840
-QUE	que	nomenclator	nomenclator (curly g)	tomokiyo_confirmed	confirmed	10	11	Curly g with horizontal bar
+QUE	que	nomenclator	nomenclator (curly g)	tomokiyo_confirmed	confirmed	11	11	Twin-looped curly g with horizontal bar (11/11 = que on f.54r-v, including f.54r L01 pos 27 lequel [glossed leql])
 QU2	que	nomenclator	nomenclator (cup-Y / X)	tomokiyo_confirmed	confirmed	2	2	Horned/curled Y-like que variant (2x: f.54r L01 que ie [glossed q ie], L10 que lung)
-QUI	qui	nomenclator	unlisted (curled B/3-loop)	f24r_cat2840_confirmed_f54r	confirmed	4	3	Curled B/3-loop sign (4x: L01 lequil [slip for que], L12 quilg, L19 quil, f.54v L04 quil)
-QUI2	qui	nomenclator	unlisted (long diagonal slash + loop)	confirmed_johansson_key	confirmed	5	5	Small loop with long diagonal upper-left stroke: 5/5 = qui on f.54r-v (L12 quilz, L13 quil[?], L18 segur qui est, L19 main qui ne se peult, f.54v L04 par qui il), independently confirming targets/matignon1584c1/johansson/key.tsv (#4911/#4912)
+QUI	qui	nomenclator	unlisted (curled B/3-loop)	f24r_cat2840_confirmed_f54r	confirmed	3	3	Vertical curled B/3-loop sign (3/3 = qui on f.54r-v: L12 quilz, L19 quil, f.54v L04 quil)
+QUI2	qui	nomenclator	unlisted (long diagonal slash + loop)	confirmed_johansson_key	confirmed	5	5	Small loop with long diagonal upper-left stroke: 5/5 = qui on f.54r-v (L12 quilz, L13 quilz, L18 segur qui est, L19 main qui ne se peult, f.54v L04 par qui il), independently confirming targets/matignon1584c1/johansson/key.tsv (#4911/#4912)
 MR	Mr	nomenclator	unlisted (open square box)	f24r_cat2840_confirmed_f54r	confirmed	1	1	Open square box (1x: f.54r L18 Mr de [?])
 OV2	[?]	unresolved_code	unlisted (double-barred oval)	unresolved_singleton_f54r	unresolved	1	1	Oval with two parallel horizontal bars (1x: f.54r L18 after Mr de before Buzanval); unresolved singleton nomenclator code for a senior nobleman
-iT_x	[?]	anomalous_slip	unlisted (crossed inverted T)	anomalous_clerk_slip_f54r	unresolved	1	0	Inverted T with middle crossbar (1x: f.54r L13 pos 10 in et quil[?] lauertisent where g3=z is expected); kept unresolved in raw decode
+dc_del	[CANCELLED]	cancelled	unlisted (struck-through dc)	clerk_cancellation_f54v	confirmed	1	1	Double-barred cross dc (a) explicitly struck through by the clerk with a bold diagonal slash on f.54v L03 pos 35 immediately before 4h X ROY NAV (au le roy de nauarre); cancelled sign emitting zero characters
 hh_null	[NULL]	null	f.54r L20 null #1 (wide bold #)	confirmed_null_f54r	confirmed	3	3	Large wide bold # null (L00 opener, L20 #1, f.54v L06 closer; also f.151r L01, f.24r L10, BnF fr. 3255 f.85r L02)
 arr	[NULL]	null	f.54r L20 null #2 (feathered arrow)	confirmed_null_f54r	confirmed	2	2	Feathered right-pointing arrow null (L20 #2, f.54v L05 closer; also f.24r L01)
 s_null	[NULL]	null	f.54r L20 null #3, #23 (s-null)	confirmed_null_f54r	confirmed	3	3	Tall s-like null paired before ox_null (L01 opener, L20 #3, L20 #23)

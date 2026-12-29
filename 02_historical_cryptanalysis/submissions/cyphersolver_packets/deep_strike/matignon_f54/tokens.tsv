@@ -28,7 +28,7 @@ folio	line	pos	raw_ink	repaired_symbol	raw_decode	editorial_decode	slip_note
 54r	1	24	E	E	e	e	
 54r	1	25	hh	hh	l	l	
 54r	1	26	5	5	e	e	
-54r	1	27	QUI	QUE	qui	que	clerk_slip: bare-ink QUI for QUE in lequil (lequel); 1584 gloss reads leql
+54r	1	27	QUE	QUE	que	que	
 54r	1	28	w	w	l	l	
 54r	1	29	dc	dc	a	a	
 54r	1	30	dia	dia	d	d	
@@ -512,7 +512,7 @@ folio	line	pos	raw_ink	repaired_symbol	raw_decode	editorial_decode	slip_note
 54r	12	27	f	f	r	r	
 54r	12	28	QUI	QUI	qui	qui	
 54r	12	29	w	w	l	l	
-54r	12	30	4	g3	g	z	clerk_slip: bare-ink plain 4 (g) for g3 (z) in quilg (quilz)
+54r	12	30	4z	4z	z	z	
 54r	12	31	sl	sl	n	n	
 54r	12	32	E	E	e	e	
 54r	12	33	Om	Om	s	s	
@@ -534,7 +534,7 @@ folio	line	pos	raw_ink	repaired_symbol	raw_decode	editorial_decode	slip_note
 54r	13	7	N	N	t	t	
 54r	13	8	QUI2	QUI2	qui	qui	
 54r	13	9	w	w	l	l	
-54r	13	10	iT_x	g3	[?]	z	anomalous_slip: bare-ink crossed inverted-T iT_x where g3 (z) is expected in quil[?] (quilz)
+54r	13	10	4z	4z	z	z	
 54r	13	11	hh	hh	l	l	
 54r	13	12	4h	4h	a	a	
 54r	13	13	X	X	u	u	
@@ -897,7 +897,7 @@ folio	line	pos	raw_ink	repaired_symbol	raw_decode	editorial_decode	slip_note
 54v	2	2	X	X	u	u	
 54v	2	3	8	8	m	m	
 54v	2	4	dc	dc	a	a	
-54v	2	5	a	w	y	l	clerk_slip: bare-ink cursive a (y) for w (l) in may (au mal)
+54v	2	5	w	w	l	l	
 54v	2	6	N	N	t	t	
 54v	2	7	dc	dc	a	a	
 54v	2	8	3d	3d	n	n	
@@ -960,22 +960,23 @@ folio	line	pos	raw_ink	repaired_symbol	raw_decode	editorial_decode	slip_note
 54v	3	20	Y	Y	f	f	
 54v	3	21	E	E	e	e	
 54v	3	22	inf	inf	r	r	
-54v	3	23	dc	dc	a	a	
-54v	3	24	3d	3d	n	n	
-54v	3	25	W	W	t	t	
-54v	3	26	E	E	e	e	
-54v	3	27	sl	sl	n	n	
-54v	3	28	X	X	u	u	
-54v	3	29	sat	sat	o	o	
-54v	3	30	a	a	y	y	
-54v	3	31	sp	sp	o	o	
-54v	3	32	iT	iT	i	i	
-54v	3	33	W	W	t	t	
-54v	3	34	dc	[DEL]	a	[DEL]	clerk_slip: doubled preposition dc (a) before 4h X (au) in a au le roy de nauarre
-54v	3	35	4h	4h	a	a	
-54v	3	36	X	X	u	u	
-54v	3	37	ROY	ROY	le roy	le roy	
-54v	3	38	NAV	NAV	de nauarre	de nauarre	
+54v	3	23	f	f	r	r	
+54v	3	24	dc	dc	a	a	
+54v	3	25	3d	3d	n	n	
+54v	3	26	W	W	t	t	
+54v	3	27	E	E	e	e	
+54v	3	28	sl	sl	n	n	
+54v	3	29	X	X	u	u	
+54v	3	30	sat	sat	o	o	
+54v	3	31	a	a	y	y	
+54v	3	32	sp	sp	o	o	
+54v	3	33	iT	iT	i	i	
+54v	3	34	W	W	t	t	
+54v	3	35	dc_del	dc_del	[CANCELLED]	[CANCELLED]	clerk_cancellation: bare-ink dc (a) explicitly struck through by clerk with bold diagonal slash before 4h X ROY NAV (au le roy de nauarre)
+54v	3	36	4h	4h	a	a	
+54v	3	37	X	X	u	u	
+54v	3	38	ROY	ROY	le roy	le roy	
+54v	3	39	NAV	NAV	de nauarre	de nauarre	
 54v	4	1	w3	w3	par	par	
 54v	4	2	QUI2	QUI2	qui	qui	
 54v	4	3	7	7	i	i	
