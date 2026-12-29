@@ -1,0 +1,355 @@
+{
+  "target_folder": "targets/ewsum1593/",
+  "related_merged_key_target": "targets/nassaugrol1606/",
+  "one_key_one_entry_note": "KHA A23-311 key 26 (Eusum/Ewsum) matches targets/nassaugrol1606/lower-grid.tsv (C 667 frame 55) cell for cell; write-up remains subject to maintainer merge.",
+  "archive": {
+    "letters_repository": "Groninger Archieven, 696 Familie van Ewsum, inv. 201 (formerly 224)",
+    "key_repository": "Koninklijk Huisarchief (The Hague), KHA A23-311, key 26 (scans 012, 074-075, 086-092)",
+    "sender": "Willem Lodewijk of Nassau, Stadtholder of Friesland",
+    "recipient": "Caspar van Ewsum, Superintendent of Coevorden",
+    "date_range": "1593-06-26 to 1593-08-28 (audited 4 letters)"
+  },
+  "prior_work_credited": [
+    "Daniel Bourdeau (PR #2206; PR #2229 review, 18 Dec 2026): located the seven cipher leaves, pointed to KHA A23-311 key 26, identified identity with targets/nassaugrol1606/",
+    "Craig Vander Galien (PR #2229, merged 18 Dec 2026): first full transcription, application of key 26, bilingual edition, replay.py / words.tsv / control.tsv",
+    "Andrew Aymeloglu (targets/ewsum1593/aaymeloglu/, 23 Dec 2026): independent blind second transcription from 4x enlargements, comparison.tsv, recovered A.L05 u, clear-text notes",
+    "Arnout Zeller: earlier historical research on the Van Ewsum archive and decipherment of Johan van Ewsum's register (inv. 595)"
+  ],
+  "key_hygiene": {
+    "active_key_entries": 42,
+    "attested_ge_2x": 38,
+    "attested_1x_singletons": 4,
+    "singleton_tokens": [
+      "NULL_LBAR",
+      "NOM_GRONINGEN",
+      "NULL_D",
+      "[STRUCK]"
+    ],
+    "zero_occurrence_entries": 0,
+    "active_letters": 22,
+    "active_nulls": 18,
+    "active_nomenclators": 1,
+    "active_cancelled": 1
+  },
+  "four_letter_summary": {
+    "baseline_firm": 272,
+    "baseline_total": 303,
+    "baseline_pct": 89.8,
+    "audited_firm": 291,
+    "audited_total": 302,
+    "audited_strict_pct": 96.4,
+    "delta_pp": 6.6,
+    "letters_at_or_above_95pct": 4,
+    "total_tokens": 1830,
+    "audit_rows": 54
+  },
+  "full_seven_letter_context": {
+    "baseline_firm": 403,
+    "baseline_total": 481,
+    "baseline_pct": 83.8,
+    "updated_firm": 422,
+    "updated_total": 480,
+    "updated_pct": 87.9,
+    "held_read_in_part": {
+      "8929": "49/77 (63.6%) - tears, smears, and 5-6 whole signs confirmed on scan 12",
+      "8930": "54/72 (75.0%) - abraded postscript edge and whole signs confirmed on scan 16"
+    },
+    "already_read_upstream": {
+      "8927": "28/29 (96.6%) - unchanged"
+    }
+  },
+  "letters": {
+    "8924": {
+      "baseline_firm": 92,
+      "baseline_total": 104,
+      "baseline_pct": 88.5,
+      "audited_firm": 98,
+      "audited_total": 102,
+      "audited_strict_pct": 96.1,
+      "delta_pp": 7.6,
+      "total_tokens": 754,
+      "letter_tokens": 495,
+      "null_tokens": 258,
+      "nomenclator_tokens": 0,
+      "cancelled_tokens": 1,
+      "non_firm_words": [
+        {
+          "run": "B",
+          "raw_word": "alse",
+          "category": "clerk_slip"
+        },
+        {
+          "run": "B",
+          "raw_word": "em",
+          "category": "clerk_slip"
+        },
+        {
+          "run": "B",
+          "raw_word": "enicr",
+          "category": "clerk_slip"
+        },
+        {
+          "run": "B",
+          "raw_word": "gesc[STRUCK]hieden",
+          "category": "struck_slip"
+        }
+      ],
+      "raw_runs_continuous": {
+        "A": "wyhebbensecoursuansynexcellentiebecomenendestellendentuedeniulytomeppeltosynmetachtcompaignienperdenendeuyftynuendelstouoetomhethuismetgnogsamenoetdruftteuersiennemenoeckmedetwehaluecorteuwenomdenuiantuanrunenendeterklenketedoenrumen",
+        "B": "ofdieuiantdenwechbyschonebeckalsegemaecktheftemdaerouertekonnenmarcherenendedaerdeuronsenicrbeletsoldeconnengesc[STRUCK]hieden",
+        "C": "oftehysichoeckbyschonebecuerstercktheftschickendeonstegendietytenigecondigenluidentegemoetdieonsmethetconuoyuerbysteinwycksmodershuisdeurbrengen"
+      },
+      "raw_runs_spaced": {
+        "A": "wy hebben secours uan syn excellentie becomen ende stellen den tueden iuly to meppel to syn met acht compaignien perden ende uyftyn uendels to uoet om het huis met gnogsame noetdruft te uersien nemen oeck mede twe halue corteuwen om den uiant uan runen ende ter klenke te doen rumen",
+        "B": "of die uiant den wech by schonebeck alse gemaeckt heft em daer ouer te konnen marcheren ende daerdeur ons enicr belet solde connen gesc[STRUCK]hieden",
+        "C": "ofte hy sich oeck by schonebec uersterckt heft schickende ons tegen die tyt enige condigen luiden te gemoet die ons met het conuoy uerby steinwycks moders huis deurbrengen"
+      }
+    },
+    "8925": {
+      "baseline_firm": 76,
+      "baseline_total": 81,
+      "baseline_pct": 93.8,
+      "audited_firm": 78,
+      "audited_total": 81,
+      "audited_strict_pct": 96.3,
+      "delta_pp": 2.5,
+      "total_tokens": 394,
+      "letter_tokens": 363,
+      "null_tokens": 31,
+      "nomenclator_tokens": 0,
+      "cancelled_tokens": 0,
+      "non_firm_words": [
+        {
+          "run": "A",
+          "raw_word": "edige",
+          "category": "clerk_slip"
+        },
+        {
+          "run": "A",
+          "raw_word": "seloe",
+          "category": "clerk_slip"
+        },
+        {
+          "run": "C",
+          "raw_word": "kngaende",
+          "category": "clerk_slip"
+        }
+      ],
+      "raw_runs_continuous": {
+        "A": "alsowyuanmeningesynsohaestdieuiantouerryncomtenichuolckderwersteschickentotuollencomenedefenciedeshuisessosultgyedigeuandegetrousteendebekanstesoldatendendiewegenouerdiemorassenkondichsynsoopdietwentealsdiedrenteharwartstotonsdatelickschickendiehetseloeuolckoptsekerstemogengeleiden",
+        "B": "omsulxanbestentebeleiden",
+        "C": "kngaendeeenputbydepoertetemaken",
+        "D": "sohaestdieuiantouerryncomt"
+      },
+      "raw_runs_spaced": {
+        "A": "also wy uan meninge syn so haest die uiant ouer ryn comt enich uolck derwers te schicken tot uollencomene defencie des huises so sult gy edige uan de getrouste ende bekanste soldaten den die wegen ouer die morassen kondich syn so op die twente als die drente harwarts tot ons datelick schicken die het seloe uolck opt sekerste mogen geleiden",
+        "B": "om sulx an besten te beleiden",
+        "C": "kngaende een put by de poerte te maken",
+        "D": "so haest die uiant ouer ryn comt"
+      }
+    },
+    "8926": {
+      "baseline_firm": 84,
+      "baseline_total": 94,
+      "baseline_pct": 89.4,
+      "audited_firm": 92,
+      "audited_total": 95,
+      "audited_strict_pct": 96.8,
+      "delta_pp": 7.4,
+      "total_tokens": 553,
+      "letter_tokens": 414,
+      "null_tokens": 139,
+      "nomenclator_tokens": 0,
+      "cancelled_tokens": 0,
+      "non_firm_words": [
+        {
+          "run": "A",
+          "raw_word": "iden",
+          "category": "clerk_slip"
+        },
+        {
+          "run": "C",
+          "raw_word": "beslelt",
+          "category": "clerk_slip"
+        },
+        {
+          "run": "E",
+          "raw_word": "an",
+          "category": "clerk_slip"
+        }
+      ],
+      "raw_runs_continuous": {
+        "A": "wysynuanmeningedenuierdenhieroptesynomdennegendendesestotswolantecomenwaertegengynietsultlatendieidenwtdiegraefschapbentembyutebescheidendieonsdieanwysingeuandewechoplingendoenmogen",
+        "B": "opswollatenweten",
+        "C": "oickbesleltdiuersepersonendieonsallecontschapwthetoldamtnacouoordenendeanusullenbrengen",
+        "D": "datelichopswoltegemoteschicken",
+        "E": "sodieuiantmetenigeruterieouerhetmoerpasseerdeholttweandiebestestuckengeschutstegenonseancomstegereet"
+      },
+      "raw_runs_spaced": {
+        "A": "wy syn uan meninge den uierden hier op te syn om den negenden deses tot swol an te comen waer tegen gy niet sult laten die iden wt die graefschap bentem by u te bescheiden die ons die anwysinge uan de wech op lingen doen mogen",
+        "B": "op swol laten weten",
+        "C": "oick beslelt diuerse personen die ons alle contschap wt het oldamt na couoorden ende an u sullen brengen",
+        "D": "datelich op swol te gemote schicken",
+        "E": "so die uiant met enige ruterie ouer het moer passeerde holt twe an die beste stucken geschuts tegen onse ancomste gereet"
+      }
+    },
+    "8928": {
+      "baseline_firm": 20,
+      "baseline_total": 24,
+      "baseline_pct": 83.3,
+      "audited_firm": 23,
+      "audited_total": 24,
+      "audited_strict_pct": 95.8,
+      "delta_pp": 12.5,
+      "total_tokens": 129,
+      "letter_tokens": 104,
+      "null_tokens": 24,
+      "nomenclator_tokens": 1,
+      "cancelled_tokens": 0,
+      "non_firm_words": [
+        {
+          "run": "B",
+          "raw_word": "{Groningen}",
+          "category": "nomenclator"
+        }
+      ],
+      "raw_runs_continuous": {
+        "A": "dewylwygedenkenmethetlegerderwertstecomen",
+        "B": "ofwydaermetdenlegerdesuiantsdeurtochtna{Groningen}oecksullenbelettenconnen"
+      },
+      "raw_runs_spaced": {
+        "A": "dewyl wy gedenken met het leger derwerts te comen",
+        "B": "of wy daer met den leger des uiants deurtocht na {Groningen} oeck sullen beletten connen"
+      }
+    }
+  },
+  "clear_text_audit": {
+    "8924": {
+      "opening": "Wilhelm Ludewich Graue to Nassouw, Catzenelbogen etc. Stadthouder in Vrieslandt etc.",
+      "date": "Datum Leuwarden den 26 Junij 1593.",
+      "verified_corrections": [
+        "verloepen (confirmed on bare ink, replacing voorloopen)",
+        "to rugge comende"
+      ]
+    },
+    "8925": {
+      "opening": "Wilhelm Ludewich Graeff to Nassouw, Catzenelbogen etc. Stadthouder in Vrieslandt etc.",
+      "date": "Datum Leuwarden den 12 Julij. 1593.",
+      "verified_corrections": [
+        "van Vlcke verstaen (intact, removing [?])",
+        "Twelck nadin wij nodich vinden"
+      ]
+    },
+    "8926": {
+      "opening": "Wilhelm Ludewich Graue to Nassou, Catzenelbogen etc. Stadtholder in Vrieslandt etc.",
+      "date": "Datum Leuwarden, den 3 Augusti 1593",
+      "verified_corrections": [
+        "all clear interludes and autograph signature verified on scan 3"
+      ]
+    },
+    "8928": {
+      "opening": "Edele, Erentveste, lieue besunder.",
+      "date": "Datum Wedde den 28 Augusti. 1593",
+      "verified_corrections": [
+        "Ende schryff ons noch desen dach (double-f crossbarred imperative)"
+      ]
+    }
+  },
+  "scans": [
+    {
+      "file": "8924_s18_full.jpg",
+      "catalogue": "8924",
+      "scan": "18",
+      "dimensions": "2503x3823",
+      "bytes": 1682480,
+      "url": "https://proxy.archieven.nl/iiif-image/5/4D49FC55631B4CB7E0630132A8C0DAB3/full/full/0/default.jpg",
+      "sha256": "9fe97f522c75dd672bcc3f3a655800c112ff539ba2a933534fd92a876dd24460"
+    },
+    {
+      "file": "8925_s01_full.jpg",
+      "catalogue": "8925",
+      "scan": "1",
+      "dimensions": "2469x3789",
+      "bytes": 1557336,
+      "url": "https://proxy.archieven.nl/iiif-image/5/4D49FC55630A4CB7E0630132A8C0DAB3/full/full/0/default.jpg",
+      "sha256": "ca534fae50aadd4d6b4ec27f1c83f91bc7c7ca0d5a654d62575f8252268d13a5"
+    },
+    {
+      "file": "8926_s03_full.jpg",
+      "catalogue": "8926",
+      "scan": "3",
+      "dimensions": "2552x3845",
+      "bytes": 1704714,
+      "url": "https://proxy.archieven.nl/iiif-image/5/4D49FC55630C4CB7E0630132A8C0DAB3/full/full/0/default.jpg",
+      "sha256": "024447b49e1d9ff1fde1e4cf0fe307a77771fcdf8e157214d7ee3d9295f091c6"
+    },
+    {
+      "file": "8928_s07_full.jpg",
+      "catalogue": "8928",
+      "scan": "7",
+      "dimensions": "2670x3884",
+      "bytes": 1725869,
+      "url": "https://proxy.archieven.nl/iiif-image/5/4D49FC5563104CB7E0630132A8C0DAB3/full/full/0/default.jpg",
+      "sha256": "7e1446844a9c256c6eedeea919907a1219f287bf4c28f437cad33cde0d79352f"
+    },
+    {
+      "file": "kha_074_eusum.jpg",
+      "catalogue": "KHA074",
+      "scan": "074",
+      "dimensions": "1313x2017",
+      "bytes": 366254,
+      "url": "https://cms.koninklijkeverzamelingen.nl/api/images/rendition/168687/original/",
+      "sha256": "242168825b3abe247c2a80abbd5f5ebf431e0c59f1e55882c58004a89f9748f9"
+    },
+    {
+      "file": "kha_075_eusum.jpg",
+      "catalogue": "KHA075",
+      "scan": "075",
+      "dimensions": "2497x2009",
+      "bytes": 674224,
+      "url": "https://cms.koninklijkeverzamelingen.nl/api/images/rendition/168688/original/",
+      "sha256": "5858df66c24487086b30dff517cee2d314013273801547291e2049980e82adfb"
+    },
+    {
+      "file": "kha_086_ewsum.jpg",
+      "catalogue": "KHA086",
+      "scan": "086",
+      "dimensions": "1781x1221",
+      "bytes": 251273,
+      "url": "https://cms.koninklijkeverzamelingen.nl/api/images/rendition/168699/original/",
+      "sha256": "09b509015ece8996653f0d3161278f630ab176a8fc14e8f80ccf933a7886020e"
+    }
+  ],
+  "packet_files": [
+    {
+      "file": "key.tsv",
+      "bytes": 2621,
+      "sha256": "a46330fb1be9bddcace60c0710dc2532706bb557e40f0dfb69da048b46539daf"
+    },
+    {
+      "file": "tokens.tsv",
+      "bytes": 15159,
+      "sha256": "d75e5d5e825b9d2f68496ad9f3b7333111b2274279567e0de409ddb8b93a5fcd"
+    },
+    {
+      "file": "diff_audit.tsv",
+      "bytes": 11198,
+      "sha256": "2b69037275421d0ce7903e7d4a04939c02dfbe857990a3a43793840127f813c9"
+    },
+    {
+      "file": "REPORT_ewsum1593.md",
+      "bytes": 26140,
+      "sha256": "6f22135c99591b68d778ed39ebe3afdac8d840d6ec68bb33ca6aacd5790d9f7b"
+    },
+    {
+      "file": "verify_ewsum1593.py",
+      "bytes": 56593,
+      "sha256": "c86c839ed56dcc932692d33d81ac87467dab20e88047c7c917fbcf126fe45814"
+    },
+    {
+      "file": "LICENSE",
+      "bytes": 1968,
+      "sha256": "8f530c02b72133b26de83fbd51b9af0367143f0d22c966dc15f0ec413f0d8e8a"
+    }
+  ]
+}

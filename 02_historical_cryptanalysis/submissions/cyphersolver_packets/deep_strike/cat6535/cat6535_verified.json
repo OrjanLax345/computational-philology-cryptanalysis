@@ -1,0 +1,162 @@
+{
+  "catalogue_id": 6535,
+  "serial": "Nr 406",
+  "date": "1921-05-20",
+  "route": "Berlin -> Moscow",
+  "correspondents": "Yuri Lutovinov (relaying Boris Stomonyakov) -> Georgy Chicherin",
+  "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.660, part 5, PDF pp. 4-5 (folios 563-564), relay 275, Torun file 3501, sheets IV b / V b",
+  "status": "decoded (read in part - continuous Russian with local wireless reception noise)",
+  "cipher_system": "Soviet NKID SWET (frozen 96-cell Russian substitution + 20-column transposition)",
+  "upstream_references": {
+    "substitution_table": {
+      "path": "targets/swet1921/key.tsv",
+      "sha256": "7d0a1868a08539f8b746fefc1df974ae98434e368f90f1a91cf604d671d90423",
+      "contributor": "Craig Vander Galien (PR #2420)"
+    },
+    "decimal_indicators": {
+      "path": "targets/swet1921/decimal.txt",
+      "sha256": "b52254cb0447f19233f049bc83ffc84275ba79b9aaed012b03eee4dad61fd434",
+      "contributor": "Craig Vander Galien (PR #2420)"
+    },
+    "order_table": {
+      "path": "targets/kametsky1921no506/key.json",
+      "sha256": "0f387841c8337061870c7ab1059dde1ed7ec596f420b56bf53ed7075a759385d",
+      "contributor": "agp1p7 (PR #3146; matching David Oranchak 21 Dec 2026 #3005)"
+    }
+  },
+  "order_code": "073a",
+  "width": 20,
+  "wire_block_to_grid_col_zero_based": [
+    0,
+    10,
+    4,
+    6,
+    14,
+    2,
+    12,
+    9,
+    8,
+    3,
+    13,
+    15,
+    1,
+    11,
+    16,
+    5,
+    17,
+    18,
+    19,
+    7
+  ],
+  "column_lengths": [
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19
+  ],
+  "framing": {
+    "raw_groups": 86,
+    "body_groups": 82,
+    "opener_group_index": 0,
+    "opener_bare_ink": "80626",
+    "counter_group_indices": [
+      25,
+      51,
+      77
+    ],
+    "short_or_dotted_raw_groups": {
+      "21": "275.0",
+      "36": "2.280",
+      "42": "475",
+      "44": "7549",
+      "76": "1899"
+    },
+    "masked_short_groups": {
+      "21": "275?0",
+      "36": "2?280",
+      "42": "475??",
+      "44": "7549?",
+      "76": "1899?"
+    },
+    "missing_digits": 6,
+    "missing_full_groups": 0,
+    "duplicate_groups_dropped": 0,
+    "early_indicator_digits": "1911210507",
+    "late_indicator_digits": "4090692963",
+    "indicators_unpacked": {
+      "a": "072",
+      "c": "387",
+      "e": "386",
+      "b": "073"
+    },
+    "terminal_zero_fill": 4,
+    "payload_digits": 386,
+    "decoded_pairs": 193
+  },
+  "accuracy": {
+    "strict_exact_words": 32,
+    "total_words": 47,
+    "strict_word_pct": 68.1,
+    "exact_intact_pairs": 174,
+    "intact_pairs": 187,
+    "missing_digit_pairs": 6,
+    "total_pairs": 193,
+    "intact_pair_pct": 93.0,
+    "exact_intact_chars": 246,
+    "intact_chars": 266,
+    "intact_char_pct": 92.5
+  },
+  "monte_carlo_controls": {
+    "trials": 5000,
+    "seed": 20261229,
+    "corpus_docs": 124,
+    "corpus_chars": 52334,
+    "real_score": -9.004478,
+    "order_perm": {
+      "null_mean": -10.243049,
+      "null_sd": 0.194855,
+      "z": 6.36,
+      "exceedances": 0,
+      "p_upper": 0.0002
+    },
+    "sub_perm": {
+      "null_mean": -10.117553,
+      "null_sd": 0.346539,
+      "z": 3.21,
+      "exceedances": 0,
+      "p_upper": 0.0002
+    },
+    "stream_perm": {
+      "null_mean": -10.243101,
+      "null_sd": 0.195693,
+      "z": 6.33,
+      "exceedances": 0,
+      "p_upper": 0.0002
+    }
+  },
+  "raw_unedited_segmented": "просит пр[0?]нять на службу внешкарг берлин инженер гинис лев петрович оспвеявляя что сел заведующим тор[?5]тделом совнаипиза в баку и что его хорошв знает бывшии птьдседатель совнар[8?]за баку соловьев. в[4?]ду большви нуждсе в персонаш прошу проверить и срочно сообщи[?9] могу ли взять гиниса инженером во внешторг берлин ствмоня[3?]в",
+  "packet_sha256": {
+    "transcription.txt": "2952815662feadb7b76ffa5e2803f97433379b20bdacffa13244d07e7a12ef0a",
+    "orders_used.tsv": "8b337338596b86884f0a23d26b5492630bc45beb59202fedc82fbb7932ca9f55",
+    "decode_positions.tsv": "3fffbb741315f1d79ab5126fee8e21686a611c030f7166f3eea05b21942700b8",
+    "REPORT_cat6535.md": "7a32e06c97152b9f872fdecac86f34bd9aab151be57e3d41e1aecdca8429ddc8",
+    "ISSUE_DRAFT_cat6535.md": "55e18dc714b8e54396b149344c095339dec4f45851bb64dc1ca2fe49d3a854d5",
+    "LICENSE": "dee446e04a4e82fadcd773d4bf1d1731d70858fc5cbce1af6739f2bff77e80cd"
+  }
+}

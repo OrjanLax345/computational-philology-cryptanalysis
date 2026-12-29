@@ -1,0 +1,212 @@
+{
+  "catalogue_id": 6539,
+  "serial": "Nr 370",
+  "date": "1921-05-13",
+  "route": "Berlin -> Moscow",
+  "correspondents": "Yuri Lutovinov -> Georgy Chicherin",
+  "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.660, part 5, PDF pp. 12-13 (folios 571-572), relay 195, Torun file 3444, sheets (1)-(2)",
+  "reception_stamp": "Dowodztwo stalej stacji radiotelegraficznej Torun.; 16. V. 1921 09:14, przez Wybiera st. szer., przep. Zymanski kapr.",
+  "status": "decoded (read in part - continuous Russian with 3 omitted Block-3 groups, 1 missing digit, local Morse slips, copyist dittography on raw[169], and single-digit Berlin encipherer phase slip at grid index 802)",
+  "cipher_system": "Soviet NKID SWET (frozen 96-cell Russian substitution + 23-column transposition from swet1921_latin)",
+  "upstream_references": {
+    "substitution_table": {
+      "path": "targets/swet1921/key.tsv",
+      "sha256": "7d0a1868a08539f8b746fefc1df974ae98434e368f90f1a91cf604d671d90423",
+      "contributor": "Craig Vander Galien (PR #2420)"
+    },
+    "decimal_indicators": {
+      "path": "targets/swet1921/decimal.txt",
+      "sha256": "b52254cb0447f19233f049bc83ffc84275ba79b9aaed012b03eee4dad61fd434",
+      "contributor": "Craig Vander Galien (PR #2420)"
+    },
+    "order_table": {
+      "path": "targets/swet1921_latin/orders.tsv",
+      "sha256": "fe3e5bbd43626a9aedb0177c76e56c355ce4fe02315d41f464f6bcd57b5ccbc6",
+      "contributor": "Craig Vander Galien (commit 6334f93f98, 28 Dec 2026, Latin/German dispatch No. 742 / #11239)"
+    },
+    "sequel_dispatch": {
+      "path": "targets/lutovinov1921no371/",
+      "catalogue_id": 6541,
+      "contributor": "agp1p7 (PR #3095)"
+    }
+  },
+  "order_code": "015",
+  "width": 23,
+  "wire_block_to_grid_col_zero_based": [
+    4,
+    20,
+    22,
+    13,
+    16,
+    18,
+    10,
+    8,
+    15,
+    12,
+    14,
+    17,
+    11,
+    21,
+    9,
+    2,
+    7,
+    19,
+    5,
+    1,
+    6,
+    0,
+    3
+  ],
+  "column_lengths": [
+    40,
+    40,
+    40,
+    40,
+    39,
+    39,
+    39,
+    39,
+    39,
+    39,
+    39,
+    39,
+    39,
+    39,
+    39,
+    39,
+    39,
+    39,
+    39,
+    39,
+    39,
+    39,
+    39
+  ],
+  "framing": {
+    "raw_groups": 190,
+    "received_body_groups": 182,
+    "aligned_body_groups": 185,
+    "opener_group_index": 0,
+    "opener_bare_ink": "24068",
+    "counter_group_indices": [
+      25,
+      51,
+      77,
+      100,
+      126,
+      152,
+      178
+    ],
+    "insert_masked_group_before_raw_indices": [
+      90,
+      90,
+      91
+    ],
+    "dotted_raw_groups": {
+      "114": "1992."
+    },
+    "missing_digits_total": 16,
+    "duplicate_groups_dropped": 0,
+    "copyist_dittography_raw_indices": [
+      168,
+      169
+    ],
+    "early_indicator_digits": "2748512371",
+    "late_indicator_digits": "4778178635",
+    "indicators_unpacked": {
+      "a": "015",
+      "c": "901",
+      "e": "901",
+      "b": "015"
+    },
+    "terminal_zero_fill": 4,
+    "payload_digits": 901,
+    "phase_slip_grid_index": 802,
+    "phase_slip_digit": "4",
+    "phase_slip_source": "raw[17][3] in 71449",
+    "decoded_pairs": 450
+  },
+  "accuracy": {
+    "strict_exact_words": 65,
+    "total_words": 103,
+    "strict_word_pct": 63.1,
+    "part1_exact_words": 62,
+    "part1_total_words": 93,
+    "part1_word_pct": 66.7,
+    "exact_intact_pairs": 406,
+    "intact_pairs": 434,
+    "missing_digit_pairs": 16,
+    "total_pairs": 450,
+    "intact_pair_pct": 93.5,
+    "exact_intact_chars": 580,
+    "intact_chars": 625,
+    "intact_char_pct": 92.8
+  },
+  "monte_carlo_controls": {
+    "unadjusted_0_900": {
+      "trials": 5000,
+      "seed": 20261229,
+      "corpus_docs": 124,
+      "corpus_chars": 52334,
+      "real_score": -8.648306,
+      "order_perm": {
+        "null_mean": -10.209221,
+        "null_sd": 0.124962,
+        "z": 12.49,
+        "exceedances": 0,
+        "p_upper": 0.0002
+      },
+      "sub_perm": {
+        "null_mean": -10.130027,
+        "null_sd": 0.237818,
+        "z": 6.23,
+        "exceedances": 0,
+        "p_upper": 0.0002
+      },
+      "stream_perm": {
+        "null_mean": -10.209708,
+        "null_sd": 0.124519,
+        "z": 12.54,
+        "exceedances": 0,
+        "p_upper": 0.0002
+      }
+    },
+    "phase_aware_skip_802": {
+      "trials": 5000,
+      "seed": 20261229,
+      "corpus_docs": 124,
+      "corpus_chars": 52334,
+      "real_score": -8.494132,
+      "order_perm": {
+        "null_mean": -10.209573,
+        "null_sd": 0.125524,
+        "z": 13.67,
+        "exceedances": 0,
+        "p_upper": 0.0002
+      },
+      "sub_perm": {
+        "null_mean": -10.130794,
+        "null_sd": 0.26101,
+        "z": 6.27,
+        "exceedances": 0,
+        "p_upper": 0.0002
+      },
+      "stream_perm": {
+        "null_mean": -10.210395,
+        "null_sd": 0.125024,
+        "z": 13.73,
+        "exceedances": 0,
+        "p_upper": 0.0002
+      }
+    }
+  },
+  "raw_unedited_segmented": "прод нр три [7?]есть девять. отношение англии определенно отрицательноед варшавскии щгл нсол максмилеп заявил тов минодел пильцу[6?] \"наше правми осуж[?9]ет азиат[1?]кие ф[4?]рмы польскои политики [?1] сожалеет что имен[2?] такои нации суждено было вновь воити в семью свободных и нерависимых народовми наше прав. полагает одвико что в польше наидутся болеша благоразумные факторы которые полмут вооремя всю отвратительность примегония такои аз?атскои дипломатил в центре европы\". лондонское прав енергично воздеиствет на францию с целью слолонить ее к отказу от поддершки притязании польши. также и вся [?3]чти моглииская п[5?]сса осуждает вовоста[?8]е и считасо его на[9?]равленным не иятолько [?3]роти[STRAY:4]в герконии с[?6]лько псотив музнт[8?] и подрывающеи ма[?7]торитела верхльми[1?] прслед.",
+  "packet_sha256": {
+    "transcription.txt": "0e6f5422412335c055692ba06ada661a2ebecdc0d88b38f08990ed79e6049653",
+    "orders_used.tsv": "30536c1cd719c5f1ac38601f964f70b7c1e3ef192e157305735c2bb4dbe429da",
+    "decode_positions.tsv": "1ed625cbfa119bdbbbb4b1b9cc1f0dcc4ee570cb7899e08a682cbf482bd990b0",
+    "REPORT_cat6539.md": "3f516bac9cdd9689c04627b8ba7eb3a0c71d5a164f28de2654edf86e174569ca",
+    "ISSUE_DRAFT_cat6539.md": "03c0351f19cea1f570ac7f45ad0b2eab0339e42725b15195bd77eb56becf0ae2",
+    "LICENSE": "dfceb3072091d48df3e45c09f59258cea8d9e4a7b8edd0fced28cabe7ae88d21"
+  }
+}

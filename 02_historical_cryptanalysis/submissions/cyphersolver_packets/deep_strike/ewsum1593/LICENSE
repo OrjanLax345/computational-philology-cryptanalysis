@@ -1,0 +1,34 @@
+MIT License (Scoped)
+
+Copyright (c) 2026 Vincent Johansson, assisted by Google Gemini (via Google Antigravity)
+
+Scope: This license applies solely to the original paleographic audit, revised
+transcriptions (tokens.tsv), active key inventory (key.tsv), bare-ink diff
+ledger (diff_audit.tsv), structured verification metadata
+(ewsum1593_verified.json), standalone verification software
+(verify_ewsum1593.py), reports, and analytical commentary in this directory.
+Underlying archival manuscript scans remain subject to the rights and terms of
+the Groninger Archieven (696 Familie van Ewsum, inv. 201, formerly 224) and the
+Koninklijk Huisarchief (The Hague, KHA A23-311, key 26, scans 012, 074-075,
+086-092). Prior upstream transcriptions, editions, and notes in
+dbourdeau/cyphersolver (targets/ewsum1593/ and targets/nassaugrol1606/) and
+aaymeloglu/unsolved-ciphers remain the work of their respective contributors
+under their original licenses.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
