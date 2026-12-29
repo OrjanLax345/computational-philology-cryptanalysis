@@ -1,0 +1,69 @@
+symbol	value	category	tomokiyo_ref	provenance	confidence	raw_count	repaired_count	shape_notes
+4h	a	letter	a-r1 (hooked 4 / Jupiter)	tomokiyo_confirmed	confirmed	25	25	Hooked-top 4 (Jupiter-like)
+car	a	letter	a-r2 (^)	tomokiyo_confirmed	confirmed	8	8	Caret / inverted V
+4d	a	letter	a-r5 (double-barred 4h)	tomokiyo_confirmed	confirmed	1	1	Double-barred Jupiter 4 (L6 a le)
+9	b	letter	b-r1 (9)	tomokiyo_confirmed	confirmed	5	5	Tall descender 9
+tri	b	letter	b-r2 (triangle)	tomokiyo_confirmed	confirmed	4	4	Triangle (Delta)
+c	c	letter	c-r1 (angular c)	tomokiyo_confirmed	confirmed	17	17	Angular lowercase c
+dia	d	letter	d-r1 (diamond)	tomokiyo_confirmed	confirmed	14	14	Diamond / lozenge
+T	d	letter	d-r2 (T)	tomokiyo_confirmed	confirmed	3	3	Capital T
+E	e	letter	e-r1 (epsilon)	tomokiyo_confirmed	confirmed	66	67	Greek epsilon
+5	e	letter	e-r2 (small 5/s)	tomokiyo_confirmed	confirmed	15	14	Small curved 5/s squiggle
+e2	e	letter	unlisted (2-shaped e)	newly_resolved_f24r	confirmed	2	2	Cursive 2-shaped e (L6 a le, ne)
+e9	e	letter	unlisted (looped-top e)	newly_resolved_f24r	probable	1	1	Closed-top curved e (L11 este)
+Y	f	letter	f-r1 (forked Y)	tomokiyo_confirmed	confirmed	5	5	Forked Y with curled left arm (incl. L11 feust)
+el	f	letter	f-r2 (lunate E)	tomokiyo_confirmed	confirmed	1	1	Rounded lunate E (L6 fault)
+4	g	letter	g-r1 (plain 4)	tomokiyo_confirmed	confirmed	4	4	Plain angular 4
+pl	h	letter	h-r1 (+)	tomokiyo_confirmed	confirmed	4	4	Cross / plus sign
+y	i	letter	i-r1 (cursive y)	tomokiyo_confirmed	confirmed	2	2	Cursive y (i/y: L1 il, L7 emploier)
+7	i	letter	i-r2 (7)	tomokiyo_confirmed	confirmed	30	30	Digit 7 (i/j)
+iT	i	letter	i-r3 (inverted T)	tomokiyo_confirmed	confirmed	3	3	Inverted T (i/j: L1 ici, L4 uolleries, L8 iollet)
+Z	i	letter	i-r4 (Z)	tomokiyo_confirmed	confirmed	1	1	Z-shaped i (L2 qui)
+w	l	letter	l-r1 (omega)	tomokiyo_confirmed	confirmed	7	7	Omega / rounded w
+hh	l	letter	l-r2 (# / tt)	tomokiyo_confirmed	confirmed	11	11	Compact double-cross / tt
+rho	ll	digraph	l-r4 (rho-loop, listed as l)	tomokiyo_refined_ll	confirmed	5	5	Tall looped rho-like sign (double-l: uolleries, uoullu x2, iollet, uille)
+lp	ll	digraph	l-r5 (int+, listed as l)	tomokiyo_refined_ll	confirmed	2	2	Crossed integral sign (double-l: bailler, bellieure)
+I	m	letter	m-r1 (serif I)	tomokiyo_confirmed	confirmed	2	1	Serif capital I (L3 marque; +1x slip for c in L7 prouinces)
+8	m	letter	m-r2 (8)	tomokiyo_confirmed	confirmed	10	10	Digit 8
+3d	n	letter	n-r1 (three dots)	tomokiyo_confirmed	confirmed	27	27	Three-dot triangle
+sl	n	letter	n-r2 (slashed H / //)	tomokiyo_confirmed	confirmed	5	5	Slanted slashed oval / double-bar (gens, bien, dan[e]s, bon, lhonneur)
+sat	o	letter	o-r1 (Saturn/h3)	tomokiyo_confirmed	confirmed	25	25	Hooked Saturn-like o
+sp	o	letter	o-r2 (spiral G)	tomokiyo_confirmed	confirmed	2	2	Spiral G-like o (L3 doraison, L8 nom)
+6	p	letter	p-r1/r2 (6 / hooked 6)	tomokiyo_confirmed	confirmed	11	11	Digit 6 with curved/hooked top (all 11x on f. 24r read p)
+f	r	letter	r-r1 (f)	tomokiyo_confirmed	confirmed	26	26	Crossed cursive f
+inf	r	letter	r-r2 (infinity loop)	tomokiyo_confirmed	confirmed	8	8	Sideways infinity/figure-8 loop with upper curl
+oo	s	letter	s-r1 (o-o)	tomokiyo_confirmed	confirmed	26	26	Two linked small circles
+Om	s	letter	s-r2 (capital Omega)	tomokiyo_confirmed	confirmed	6	6	Capital Greek Omega
+sh	ss	digraph	s-r5 (capped cross, listed as s)	tomokiyo_refined_ss	confirmed	2	2	Capped cross/ankh sign (double-s: L11 eusse, L12 leusse)
+W	t	letter	t-r1 (box W)	tomokiyo_confirmed	confirmed	22	22	Three-pronged boxed W / Sha
+N	t	letter	t-r2 (arched N / ||)	tomokiyo_confirmed	confirmed	9	9	Double-stemmed arched N
+mu	t	letter	t-r3 (underlined m)	tomokiyo_confirmed	confirmed	1	1	Underlined cursive m (L1 court)
+X	u	letter	u-r1 (hourglass X)	tomokiyo_confirmed	confirmed	17	17	Hourglass / crossed X (u/v)
+w2	u	letter	u-r2 (double wave)	tomokiyo_confirmed	confirmed	21	21	Double horizontal wave (u/v)
+3	u	letter	u-r3 (3)	tomokiyo_confirmed	confirmed	1	1	Digit 3 (L1 bruit)
+ff	u	letter	u-r5 (double-f / H)	tomokiyo_confirmed	confirmed	1	1	Double vertical crossed stroke (u/v: L7 prouinces)
+a	y	letter	y-r1 (lowercase a)	tomokiyo_confirmed	confirmed	2	2	Lowercase a (L11 moy, L12 party)
+g	z	letter	c-r2/u-r4 (circled g, uncertain)	newly_resolved_f24r	confirmed	1	1	Curved-tail lowercase g without trailing 3 (L2 scandalisez)
+g3	z	letter	unlisted (g+3 ligature)	newly_resolved_f24r	confirmed	4	4	g with attached 3-tail (quilz, userez, bruictz, raportez)
+w3	par	nomenclator	nulls-r1 (triple wave, mislisted)	tomokiyo_reclassified	confirmed	3	3	Triple wavy line: 3/3 = par (L6 par ce, L9 par ceste, L12 party); not a null
+ROY	le roy	nomenclator	le roy (barred oval)	tomokiyo_confirmed	confirmed	3	3	Horizontally barred oval (L2 que le roy; L6 & L10 du [le] roy)
+QUE	que	nomenclator	que-r1 (crossed curly g)	tomokiyo_confirmed	confirmed	4	4	Curly g with horizontal bar (L2/L7/L10 que, L3 marque)
+QUI	qui	nomenclator	unlisted (B/3-curl)	newly_resolved_f24r	confirmed	4	4	Curled B/3-loop sign (4x: L3 quilz, L4/L6/L11 quil)
+o_q	qui	nomenclator	unlisted (abbreviated/faded o)	newly_resolved_f24r	probable	1	1	Small faded oval before hh in L6 par ce [qui]l importe (abbreviated QUI)
+qu_arc	qu	nomenclator	unlisted (tall sweeping C-hook)	newly_resolved_f24r	probable	1	1	Tall sweeping left-curving hook before Z in L2 qui
+gam	qui	nomenclator	q-r1 (gamma/q loop)	tomokiyo_refined_qui	confirmed	1	1	Looped q with vertical descender standing alone for qui (L7 gens | qui | aient)
+VOUS	uous	nomenclator	unlisted (tall curvy g/f-loop)	newly_resolved_f24r	confirmed	2	2	Tall sinuous g/f-loop (2x: L5 ie uous en ai, L8 nom uous en userez)
+NOUS	nous	nomenclator	unlisted (triple linked circle)	newly_resolved_f24r	confirmed	1	1	Three linked small circles between bars (L10 que lon | nous | a)
+MR	Mr	nomenclator	unlisted (square box)	newly_resolved_f24r	confirmed	1	1	Open square box (L10 a Mr de bellieure)
+AVEC	auec	nomenclator	unlisted (tall integral + o loop)	newly_resolved_f24r	confirmed	1	1	Tall integral stroke with right o-loop (L8 userez | auec uostre prudence)
+VOSTRE	uostre	nomenclator	unlisted (digits 12)	newly_resolved_f24r	confirmed	1	1	Two-digit code 12 (L8 auec uostre prudence)
+C	[NULL]	null	unlisted (bold capital C)	confirmed_null_f54r	confirmed	2	2	Large capital C opener/filler (L1 start, L6 end; on f. 54r null line)
+pl_o_pl	[NULL]	null	unlisted (+o+)	confirmed_null_f54r	confirmed	1	1	Compound +o+ null (L1 start; verbatim on f. 54r null line)
+arr	[NULL]	null	unlisted (feathered arrow >>)	confirmed_null_f54r	confirmed	1	1	Feathered right-pointing arrow (L1 start; on f. 54r null line)
+dc	[NULL]	null	a-r3? (large diagonal double-cross)	confirmed_null_f54r	confirmed	2	2	Large bold double-barred cross (L1 after il, L7 start; on f. 54r null line)
+q_null	[NULL]	null	unlisted (q-null before ls)	confirmed_null_f54r	confirmed	1	1	Looped q-null paired with ls (L1 after il; paired on f. 54r null line)
+ls	[NULL]	null	p-r3 (tall hooked integral)	confirmed_null_f54r	confirmed	1	1	Tall hooked integral paired with q_null (L1 after il; on f. 54r null line)
+ex	[NULL]	null	nulls-r2 (!)	tomokiyo_confirmed	confirmed	1	1	Exclamation-mark null (L5 end)
+hh_null	[NULL]	null	unlisted (large bold #)	confirmed_null_f54r	confirmed	1	1	Large wide bold # (L10 before du roy; 1st sign of f. 54r null line)
+Ao	[NULL]	null	unlisted (Ao)	confirmed_null_f54r	confirmed	1	1	Digraph Ao (L12 end; twice on f. 54r null line)
+M	[NULL]	null	unlisted (capital M)	confirmed_null_f54r	confirmed	1	1	Capital M (L12 end; twice on f. 54r null line)

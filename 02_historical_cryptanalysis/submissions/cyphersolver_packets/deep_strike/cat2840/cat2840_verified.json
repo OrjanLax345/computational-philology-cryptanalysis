@@ -1,0 +1,411 @@
+{
+  "catalogue_id": 2840,
+  "status": "decoded",
+  "classification_note": "Decoded in full across all 70 lines (3 cipher faces, 2,934 bare-ink positions); raw unedited key output strictly separated from cleaned 16th-century French reading and English translation.",
+  "shelfmark": "BnF, Manuscrits, Francais 15568, ff. 151r-152v",
+  "gallica_ark": "ark:/12148/btv1b9063927n",
+  "iiif_views": [
+    "f159",
+    "f160",
+    "f161"
+  ],
+  "sender": "Marshal Jacques II de Goyon de Matignon (Lieutenant-General in Guyenne)",
+  "recipient": "French Royal Court (Henry III / Nicolas de Neufville de Villeroy; Pomponne de Bellievre is named in the third person on f.151r L17 and f.151v L2)",
+  "receipt_date_endorsement": "June 1584 ('Mr le maral de / Matignon Re / en Juing 1584', f.152v, view f161; internally dated to the final illness of Francois, Duke of Anjou, d. 10 June 1584)",
+  "cipher_system": "Matignon's Cipher-1 (16th-century French homophonic sign cipher with digraphs, nomenclator codes, and nulls)",
+  "prior_art_credit": {
+    "author": "Satoshi Tomokiyo",
+    "title": "French Ciphers during the Reigns of Charles IX and Henry III",
+    "url": "https://cryptiana.web.fc2.com/code/henryiii.htm#Matignon1",
+    "note": "Tomokiyo first reconstructed Matignon's Cipher-1 from BnF fr. 15567 ff. 24, 54 and listed fr. 15568 f. 151 under it, printing no transcription or reading of Cat #2840."
+  },
+  "companion_sibling": "Cat #2838 (BnF fr. 15567, f. 24r-v, received 15 January 1584; shared shape-based ASCII notation)",
+  "extent": {
+    "cipher_faces": 3,
+    "lines_by_face": {
+      "151r": 33,
+      "151v": 30,
+      "152r": 7
+    },
+    "total_lines": 70,
+    "total_positions": 2934,
+    "cipher_tokens": 2933,
+    "null_tokens": 4,
+    "damaged_tokens": 1
+  },
+  "key_hygiene": {
+    "active_key_entries": 69,
+    "attested_ge_2x": 58,
+    "attested_1x_singletons": 11,
+    "zero_occurrence_entries": 0,
+    "singleton_symbols": [
+      "Z",
+      "I",
+      "xl",
+      "QUI3",
+      "VOUS",
+      "NOUS",
+      "hh_null",
+      "M",
+      "Ao",
+      "q_null",
+      "o_slip"
+    ],
+    "provenance_split": {
+      "anomalous_clerk_slip_cat2840": 1,
+      "confirmed_null_f54r": 4,
+      "newly_resolved_cat2840": 7,
+      "newly_resolved_f24r_confirmed_cat2840": 5,
+      "tomokiyo_confirmed": 47,
+      "tomokiyo_reclassified": 2,
+      "tomokiyo_refined_ll": 2,
+      "tomokiyo_refined_ss": 1
+    }
+  },
+  "word_counts": {
+    "exact_unmodified_whole_words": 739,
+    "total_words_raw": 775,
+    "exact_word_pct": 95.4,
+    "unresolved_words": 0,
+    "raw_chars_nospace": 3257,
+    "non_exact_breakdown": {
+      "abbreviation": 1,
+      "article_overlap": 9,
+      "clerk_slip": 24,
+      "ink_blot": 1,
+      "nomenclator_spell": 1
+    },
+    "non_exact_words": [
+      {
+        "word_index_0based": 0,
+        "raw_word": "uqui",
+        "category": "clerk_slip",
+        "note": "f.151r L1: opening X QUI3 ('uqui') before 'il est'"
+      },
+      {
+        "word_index_0based": 4,
+        "raw_word": "fesoin",
+        "category": "clerk_slip",
+        "note": "f.151r L1: Y-for-b slip for 'besoin' (glossed 'fesoi' in 1584)"
+      },
+      {
+        "word_index_0based": 5,
+        "raw_word": "a",
+        "category": "clerk_slip",
+        "note": "f.151r L1: superfluous/slip 'a' (4h) between 'fesoin' and 'quil plaise'"
+      },
+      {
+        "word_index_0based": 9,
+        "raw_word": "le",
+        "category": "article_overlap",
+        "note": "f.151r L1: 'au [le] roy' from au + ROY='le roy'"
+      },
+      {
+        "word_index_0based": 15,
+        "raw_word": "lonlueurs",
+        "category": "clerk_slip",
+        "note": "f.151r L1-L2: hh-for-4 slip for 'longueurs'"
+      },
+      {
+        "word_index_0based": 89,
+        "raw_word": "aueoir",
+        "category": "clerk_slip",
+        "note": "f.151r L7: extra E in 'aueoir' for 'auoir'"
+      },
+      {
+        "word_index_0based": 116,
+        "raw_word": "oiet",
+        "category": "clerk_slip",
+        "note": "f.151r L9: omitted s-/est- in 'oiet' for 'soiet'/'estoiet'"
+      },
+      {
+        "word_index_0based": 177,
+        "raw_word": "asey",
+        "category": "clerk_slip",
+        "note": "f.151r L15: bare-ink 'asey' before 'uolleurs la' (for 'a ces'/'assez')"
+      },
+      {
+        "word_index_0based": 199,
+        "raw_word": "le",
+        "category": "article_overlap",
+        "note": "f.151r L17: 'au [le] roy de nauarre' from au + ROY"
+      },
+      {
+        "word_index_0based": 266,
+        "raw_word": "le",
+        "category": "article_overlap",
+        "note": "f.151r L23: 'du [le] roy' from du + ROY"
+      },
+      {
+        "word_index_0based": 283,
+        "raw_word": "respponce",
+        "category": "clerk_slip",
+        "note": "f.151r L24-L25: line-break dittography of 6b (p) in 'responce'"
+      },
+      {
+        "word_index_0based": 301,
+        "raw_word": "le",
+        "category": "article_overlap",
+        "note": "f.151r L26: 'au [le] roy' from au + ROY"
+      },
+      {
+        "word_index_0based": 313,
+        "raw_word": "defuroiet",
+        "category": "clerk_slip",
+        "note": "f.151r L27: Y-for-b + omitted n for 'deburoient'"
+      },
+      {
+        "word_index_0based": 331,
+        "raw_word": "olant",
+        "category": "clerk_slip",
+        "note": "f.151r L29: omitted u/uo for 'uoulant'"
+      },
+      {
+        "word_index_0based": 358,
+        "raw_word": "fien",
+        "category": "clerk_slip",
+        "note": "f.151r L32: Y-for-b slip for 'bien'"
+      },
+      {
+        "word_index_0based": 359,
+        "raw_word": "guader",
+        "category": "clerk_slip",
+        "note": "f.151r L32: omitted r for 'guarder'/'garder'"
+      },
+      {
+        "word_index_0based": 370,
+        "raw_word": "pon",
+        "category": "clerk_slip",
+        "note": "f.151r L33: sat-for-7 slip for 'Pin' (or surname 'Pon')"
+      },
+      {
+        "word_index_0based": 372,
+        "raw_word": "quelquis",
+        "category": "clerk_slip",
+        "note": "f.151r L33: QUI-for-QUE slip for 'quelques'"
+      },
+      {
+        "word_index_0based": 378,
+        "raw_word": "fatailles",
+        "category": "clerk_slip",
+        "note": "f.151v L1: Y-for-b slip for 'batailles'"
+      },
+      {
+        "word_index_0based": 391,
+        "raw_word": "le",
+        "category": "article_overlap",
+        "note": "f.151v L2: 'au [le] roy de nauarre' from au + ROY"
+      },
+      {
+        "word_index_0based": 406,
+        "raw_word": "guanison",
+        "category": "clerk_slip",
+        "note": "f.151v L3: omitted r for 'guarnison'"
+      },
+      {
+        "word_index_0based": 411,
+        "raw_word": "le",
+        "category": "article_overlap",
+        "note": "f.151v L4: 'le [le] roy' from le + ROY"
+      },
+      {
+        "word_index_0based": 413,
+        "raw_word": "uouloiet",
+        "category": "clerk_slip",
+        "note": "f.151v L4: extra e for 'uouloit' (or 16th-c. imperfect variant)"
+      },
+      {
+        "word_index_0based": 466,
+        "raw_word": "c[?]eual",
+        "category": "clerk_slip",
+        "note": "f.151v L9: anomalous plain closed oval o_slip (not sat) for pl (h) in 'cheual'"
+      },
+      {
+        "word_index_0based": 488,
+        "raw_word": "caire",
+        "category": "clerk_slip",
+        "note": "f.151v L12: c-for-Y slip for 'faire'"
+      },
+      {
+        "word_index_0based": 510,
+        "raw_word": "[BLOT]ault",
+        "category": "ink_blot",
+        "note": "f.151v L13: physical ink blot obscuring h in 'hault'"
+      },
+      {
+        "word_index_0based": 514,
+        "raw_word": "ces",
+        "category": "clerk_slip",
+        "note": "f.151v L14: omitted t in 'ces chose' for 'cest chose'"
+      },
+      {
+        "word_index_0based": 591,
+        "raw_word": "le",
+        "category": "article_overlap",
+        "note": "f.151v L20: 'du [le] roy' from du + ROY"
+      },
+      {
+        "word_index_0based": 596,
+        "raw_word": "sest",
+        "category": "clerk_slip",
+        "note": "f.151v L21: Om-for-c phonetic/slip 'sest' for 'cest'"
+      },
+      {
+        "word_index_0based": 625,
+        "raw_word": "insance",
+        "category": "clerk_slip",
+        "note": "f.151v L23: omitted t for 'instance'"
+      },
+      {
+        "word_index_0based": 627,
+        "raw_word": "le",
+        "category": "article_overlap",
+        "note": "f.151v L24: 'au [le] roy de nauarre' from au + ROY"
+      },
+      {
+        "word_index_0based": 653,
+        "raw_word": "lres",
+        "category": "abbreviation",
+        "note": "f.151v L26: standard 16th-c. scribal abbreviation for 'lettres'"
+      },
+      {
+        "word_index_0based": 664,
+        "raw_word": "lien",
+        "category": "clerk_slip",
+        "note": "f.151v L27: 3d-for-w2 slip for 'lieu'"
+      },
+      {
+        "word_index_0based": 690,
+        "raw_word": "le",
+        "category": "article_overlap",
+        "note": "f.151v L30: 'du [le] roy de nauarre' from du + ROY"
+      },
+      {
+        "word_index_0based": 712,
+        "raw_word": "parmis",
+        "category": "nomenclator_spell",
+        "note": "f.152r L1: w3 ('par') used for 'per-' in 'permis'"
+      },
+      {
+        "word_index_0based": 716,
+        "raw_word": "foucault",
+        "category": "clerk_slip",
+        "note": "f.152r L1: Y-for-b slip for 'Boucault' (le Boucau de Bayonne)"
+      }
+    ]
+  },
+  "clear_text_and_glosses": {
+    "f151r_folio_numbers": "Upper right: '151' (later foliation) beside struck-through '195.' (earlier foliation).",
+    "f151r_left_spread_note": "View f159 left page is f. 150v — a DIFFERENT letter closing verbatim 'De Rome le 27e juin 1584' and signed 'De Viuonne' (Jean de Vivonne, sr de Saint-Goard, marquis de Pisani; BnF catalogue spells him 'Vyvonne', confirmed in BnF IIIF manifest description). The catalogue's 'plain opening lines' note misattributed f. 150v to f. 151r; f. 151r-152r is 100% cipher.",
+    "f151r_interlinear_glosses": [
+      {
+        "folio": "151r",
+        "line": 1,
+        "gloss": "fesoi",
+        "above_tokens": "Y 5 Om sat 7",
+        "note": "Contemporary 1584 decipherer decoded clerk's Y-for-b slip verbatim as 'fesoi' [besoin], confirming Y=f in the official key."
+      },
+      {
+        "folio": "151r",
+        "line": 2,
+        "gloss": "d",
+        "above_tokens": "T",
+        "note": "Contemporary decipherer glossed T = 'd' in 'du Casse'."
+      },
+      {
+        "folio": "151r",
+        "line": 3,
+        "gloss": "offiacon [?] | quercy qui app[artient] | a mr",
+        "above_tokens": "c sat 8 7 4h c E 3d QUE f c a QUI 4h w3 | 4h MR",
+        "note": "Sparse partial contemporary glossing (dark ink, with diagonal word-divider slashes on lines 1-4)."
+      },
+      {
+        "folio": "151r",
+        "line": 4,
+        "gloss": "a rouer[gue]",
+        "above_tokens": "f sat X E inf 4 X E",
+        "note": "Partial contemporary gloss above 'rouergue'."
+      },
+      {
+        "folio": "151r",
+        "line": 19,
+        "gloss": "baubre | po",
+        "above_tokens": "9 4h inf tri f E | 6b sat",
+        "note": "Partial contemporary glossing above 'barbre' and 'po[uoict]' (confirming 6b=p, sat=o)."
+      },
+      {
+        "folio": "151r",
+        "line": 21,
+        "gloss": "a t o [?]",
+        "above_tokens": "6 E dia 7 oo",
+        "note": "Faint small marginal/interlinear pen note below L21 right edge (above L22)."
+      }
+    ],
+    "f152r_folio_numbers": "Upper right: struck-through '196.' above '152'. Light round BnF 'BIBLIOTHEQUE NATIONALE / R.F. / MSS' stamp at left margin of f. 151r L21-L23 and f. 152r L5-L6 (does not obscure any cipher sign).",
+    "f152r_line6_strikeout": "Three short strokes struck through horizontally at end of f. 152r L6 immediately after 'doulx' (self-corrected by clerk before continuing 'empeschement' on L7).",
+    "f152v_endorsement": "Faint top line: 'Mre' [Memoire]; main 3-line chancery endorsement (same royal filing hand as fr. 15567 f. 24v): 'Mr le maral de / Matignon Re / en Juing 1584' (underlined flourish beneath '84')."
+  },
+  "raw_unedited_segmented": "uqui il est de fesoin a quil plaise au le roy de considerer que les lonlueurs et remises que lon faict a la ruyne du casse et autres uolleurs qui tiennent le chasteau de comiac en quercy qui apartient a Mr de saint suplice et autres lieulx et forts de rouergue ne tendent que a mal et a leur laisser prendre pied en ceste prouince de sorte que ie say de certain que si lon continue a les prendre en payement et que le roy ne se resolue di aueoir promptement il ny aura senechaucee ou ilz ne surpreignent des places car ilz ne taschent que a nous metre ceste prouince aussi mal ou pis quele oiet toute en praguerie et se sentent tant suportez que enfin ilz ozeront entreprendre toutes choses ie recongnoy que la pluspart des gens sont tres mariz dont aucuns mont parle et dict que silz uoyoient quil pleust a sa maieste y faire metre la main a bon essient ilz si employeroient ensemble a les ruyner et quil fault ne craindre que asey uolleurs la ilz ueullent reprendre les armes et rentrer a la guerre lors que Mr de bellieure et moy parlions au le roy de nauarre sur le faict du cale le pin print la parolle et dist que cestoict peu de chose de ce barbre qui ne pouoict ruyner que quatre ou cinq paisans quil ny failloict auoir tant desguart au pris du generall de ce royaume et sur ce le roy de nauarre me dist quil me prioit quencores que ieusse plus particulier et expres comandement du le roy ie nentreprince rien contre le cale ou aultrement ie mataquerois a luy ie luy feis respponce que ie seroys tres mary quil eust ceste opinion mais que ie ne debuoys seruice que au le roy seul et que quand le ciel et la terre se defuroiet renuerser sur mes espaulles ie ne faillirois iamais dentreprendre et executer les comandemens de sa maieste ne olant faillir a uous dire que iay recongneu aussi que ilz nulle uoulonte de rendre les uilles de seurete ains au contraire ilz ont resolu de les fien guader tant quilz pouront et a ce que a dict le pon a quelquis ungs il faudra donner quatre fatailles auant la rediction dicelles sur linstance que Mr de bellieure feict au le roy de nauarre a les meurtres et brulementz qui ont este faictz par la guanison de puymirol dont le le roy uouloiet que iustice feust faicte laquele luy mesmes deuoict desirer estant ung tres mauais acte et quil ne deuoict demeurer impuny il saltera fort et dist que si lon en faisoit prendre ou mourir ung il auroict reuenche de deux ce prince a tousiours a ceste heure a la bouche quil montera a c[?]eual si lon entreprent chose qui luy desplaise toutesfoys ie ne luy en uoy grand moyen et masseure ores quil le puist caire a le suport de telz uolleurs il seroict mal suyuy depuys la maladye de Mr le roy de nauarre parle plus [BLOT]ault que de coustume ces chose a quoy il me semble que le roy doibt bien prendre garde et quele auctorite il plaira a sa maieste luy laisser prendre estant ce prince tant poulce au mal par ceulx qui sont pres de luy et mesmes par ce miserable pin qui le possede du tout que sil nest desuelope et hors des mains de telles gens il ne fault pas esperer quil face bien ny rien de bon a le seruice du le roy et repos de sest estat le sieur de saint suplice ma mande les courses et exces dont usent ceulx qui se sont saisiz de sa maison de comiac en quercy ien feiz insance au le roy de nauarre qui masseura auoir escript a les faire cesser toutefoys de cella il na rien este faict car presentement ie uiens de receuoir lres de saint suplice par ou il me mande que au lien de trente quilz i estoient ilz sont a present plus de six uingtz dans sa maison le sieur de la rochefoucault est arriue pres du le roy de nauarre delibere de suire du tout son parti le roy de nauarre ma dict que le roy luy a parmis de bastir au foucault quil pretend sestre ouert dans ses terres iay parle a des habitans de bayonne que iay trouez en uollonte de soposer si ie uoy que ce soict a bon essient qui y ueuille faire trauailler ie ne faudray soubz main a les en faire soliciter me semblant que cest le plus doulx empeschement que lon y puisse metre",
+  "cleaned_french_reading": "[Ou qu']il est de besoin [et] qu'il plaise au Roy de considerer que les longueurs et remises que l'on faict a la ruyne du Casse et autres volleurs qui tiennent le chasteau de Comiac en Quercy, qui apartient a Monsieur de Saint-Suplice, et autres lieulx et forts de Rouergue, ne tendent que a mal et a leur laisser prendre pied en ceste province, de sorte que je say de certain que si l'on continue a les prendre en payement et que le Roy ne se resolve d'y avoir [? pourvoir] promptement, il n'y aura senechaucee ou ilz ne surpreignent des places, car ilz ne taschent que a nous metre ceste province aussi mal ou pis qu'elle [s]oiet toute en praguerie, et se sentent tant suportez que enfin ilz ozeront entreprendre toutes choses. Je recongnoy que la pluspart des gens sont tres mariz, dont aucuns m'ont parle et dict que s'ilz voyoient qu'il pleust a Sa Majeste y faire metre la main a bon essient, ilz s'i employeroient ensemble a les ruyner, et qu'il fault ne craindre que a ces volleurs la ilz veullent reprendre les armes et rentrer a la guerre.\n\nLors que Monsieur de Bellieure et moy parlions au Roy de Navarre sur le faict du Cale, le Pin print la parolle et dist que c'estoict peu de chose de ce Barbre, qui ne pouvoict ruyner que quatre ou cinq paisans, qu'il n'y failloict avoir tant d'esguart au pris du generall de ce royaume. Et sur ce le Roy de Navarre me dist qu'il me prioit qu'encores que j'eusse plus particulier et expres comandement du Roy, je n'entreprince rien contre le Cale, ou aultrement je m'ataquerois a luy. Je luy feis responce que je seroys tres mary qu'il eust ceste opinion, mais que je ne debvoys service que au Roy seul, et que quand le ciel et la terre se debvroient renverser sur mes espaulles, je ne faillirois jamais d'entreprendre et executer les comandemens de Sa Majeste; ne voulant faillir a vous dire que j'ay recongneu aussi qu'ilz [n'ont] nulle voulonte de rendre les villes de seurete, ains au contraire ilz ont resolu de les bien garder tant qu'ilz pourront, et a ce qu'a dict le Pon [? = le Pin] a quelques ungs, il faudra donner quatre batailles avant la rediction d'icelles.\n\nSur l'instance que Monsieur de Bellieure feict au Roy de Navarre [sur] les meurtres et brulementz qui ont este faictz par la guarnison de Puymirol, dont le Roy vouloit que justice feust faicte — laquele luy mesmes devoict desirer, estant ung tres mauvais acte et qu'il ne devoict demeurer impuny — il s'altera fort et dist que si l'on en faisoit prendre ou mourir ung, il auroict revenche de deux. Ce prince a tousiours a ceste heure a la bouche qu'il montera a cheval si l'on entreprent chose qui luy desplaise; toutesfoys je ne luy en voy grand moyen, et m'asseure, ores qu'il le puist faire a le suport de telz volleurs, il seroict mal suyvy.\n\nDepuys la maladye de Monsieur [François, duc d'Anjou], le Roy de Navarre parle plus hault que de coustume. C'est chose a quoy il me semble que le Roy doibt bien prendre garde, et quele auctorite il plaira a Sa Majeste luy laisser prendre, estant ce prince tant poulce au mal par ceulx qui sont pres de luy, et mesmes par ce miserable Pin qui le possede du tout, que s'il n'est desvelope et hors des mains de telles gens, il ne fault pas esperer qu'il face bien ny rien de bon a le service du Roy et repos de cest estat.\n\nLe sieur de Saint-Suplice m'a mande les courses et exces dont usent ceulx qui se sont saisiz de sa maison de Comiac en Quercy. J'en feiz instance au Roy de Navarre, qui m'asseura avoir escript a les faire cesser; toutefoys de cella il n'a rien este faict, car presentement je viens de recevoir lettres de Saint-Suplice par ou il me mande que au lieu de trente qu'ilz y [i] estoient, ilz sont a present plus de six vingtz [120] dans sa maison. Le sieur de La Rochefoucault est arrive pres du Roy de Navarre, delibere de suivre du tout son parti.\n\nLe Roy de Navarre m'a dict que le Roy luy a permis de bastir au Boucault [Boucau de Bayonne], qu'il pretend s'estre ouvert dans ses terres. J'ay parle a des habitans de Bayonne, que j'ay trouvez en vollonte de s'oposer; si je voy que ce soict a bon essient qu'il y veuille faire travailler, je ne faudray soubz main a les en faire soliciter, me semblant que c'est le plus doulx empeschement que l'on y puisse metre.",
+  "english_translation": "It is necessary and may it please the King to consider that the delays and postponements made in destroying Du Casse and other brigands who hold the castle of Comiac in Quercy — which belongs to Monsieur de Saint-Sulpice — as well as other places and strongholds in Rouergue, tend only to mischief and to letting them gain a foothold in this province, so that I know for certain that if one continues to accept their pretexts [lit. 'take them in payment'] and if the King does not resolve to see to it promptly, there will be no sénéchaussée where they do not seize strongholds by surprise; for they seek only to reduce this province for us to as bad a state — or worse — as if it were wholly in rebellion [praguerie], and they feel so strongly backed that in the end they will dare to undertake anything. I recognize that most people are greatly grieved, several of whom have spoken to me and said that if they saw that it pleased His Majesty to put his hand to it in earnest, they would join together to destroy them, and that there is no need to fear that because of those brigands they would take up arms again and return to war.\n\nWhen Monsieur de Bellièvre and I were speaking to the King of Navarre concerning the affair of Le Cale, Le Pin [Jacques Lallier, sieur du Pin] spoke up and said that this Barbre was a trivial matter that could ruin only four or five peasants, and that one should not pay so much regard to it compared with the general state of this kingdom. Thereupon the King of Navarre told me that he begged me that even if I had a more specific and express command from the King, I should undertake nothing against Le Cale, or else I would be attacking him personally. I answered him that I would be very sorry for him to hold that opinion, but that I owed service to the King alone, and that even if heaven and earth were to collapse upon my shoulders, I would never fail to undertake and execute His Majesty's commands. I do not wish to omit telling you that I have also observed that they have no intention whatsoever of surrendering the surety towns [villes de sûreté]; on the contrary, they have resolved to hold them well for as long as they can, and according to what Le Pon [? = Le Pin] has said to several people, four battles will have to be fought before they are surrendered.\n\nUpon the representations that Monsieur de Bellièvre made to the King of Navarre concerning the murders and burnings committed by the garrison of Puymirol, for which the King wished justice to be done — which Navarre himself ought to desire, it being a very wicked deed that should not go unpunished — he grew very agitated and said that if one of them were seized or put to death, he would take vengeance on two. This prince nowadays constantly has on his lips that he will mount on horseback if anything is undertaken that displeases him; yet I see no great means for him to do so, and I am confident that even if he could do so in support of such brigands, he would be poorly followed.\n\nSince the illness of Monsieur [François, Duke of Anjou, who died 10 June 1584], the King of Navarre speaks more boldly than usual. This is something to which it seems to me the King should pay close heed, and consider what authority it will please His Majesty to let him assume, seeing that this prince is so strongly pushed toward mischief by those around him — and especially by that wretched Pin who completely possesses him — that unless he is disentangled and freed from the hands of such people, one cannot hope that he will do well or anything good for the King's service and the peace of this state.\n\nThe Sieur de Saint-Sulpice has written to inform me of the raids and outrages committed by those who have seized his house of Comiac in Quercy. I made representations about it to the King of Navarre, who assured me he had written to have them stopped; however, nothing has been done about it, for I have just now received letters from Saint-Sulpice informing me that instead of the thirty who were there, they are now more than six score [120] inside his house. The Sieur de La Rochefoucauld has arrived near the King of Navarre, determined to follow his party completely.\n\nThe King of Navarre has told me that the King has permitted him to build at Le Boucau [Boucau de Bayonne], which he claims has opened onto his lands. I have spoken to some inhabitants of Bayonne, whom I found willing to oppose it; if I see that he truly intends to have work carried out there, I will not fail to urge them underhandedly to press their opposition, as it seems to me the mildest obstacle that can be put in its way.",
+  "primary_scan_anchors": [
+    {
+      "filename": "fr15568_v159.jpg",
+      "role": "BnF IIIF view f159 (spread: f.150v Pisani 27 June 1584 + f.151r target face 1)",
+      "dimensions": "1500x1058",
+      "bytes": 159494,
+      "sha256": "e3a72b611411ff3288a70ed8e5a0878ab39d03a2063d2fb3980f8756dc59a747"
+    },
+    {
+      "filename": "fr15568_v160.jpg",
+      "role": "BnF IIIF view f160 (spread: f.151v target face 2 + f.152r target face 3)",
+      "dimensions": "1500x1058",
+      "bytes": 140642,
+      "sha256": "3282875707083c5798d5970babf090c6b505d835ccb5de246d0291256bcd214d"
+    },
+    {
+      "filename": "fr15568_v161.jpg",
+      "role": "BnF IIIF view f161 (f.152v endorsement + f.153v blank/wax seal)",
+      "dimensions": "1200x1588",
+      "bytes": 110671,
+      "sha256": "147fd2375804a0611ca233e5c1698e9bed10a1950ef6e47da9a5d4b4ab2c1a50"
+    },
+    {
+      "filename": "native_f151r.jpg",
+      "role": "Native-resolution IIIF crop of f.151r (33 cipher lines + partial 1584 glosses)",
+      "dimensions": "2125x3025",
+      "bytes": 728322,
+      "sha256": "9773b9cede2513e7cf7f552bf3805187955c5590ceda760da1fc5c1f945a4d89"
+    },
+    {
+      "filename": "native_f151v.jpg",
+      "role": "Native-resolution IIIF crop of f.151v (30 cipher lines)",
+      "dimensions": "2125x3025",
+      "bytes": 709219,
+      "sha256": "ad5907cd7ffdb53eff40fe6d3cd2a07b1b3ac409d6ed94effdc59e368b3b0515"
+    },
+    {
+      "filename": "native_f152r.jpg",
+      "role": "Native-resolution IIIF crop of f.152r (7 cipher lines + folio numbers 196./152)",
+      "dimensions": "2050x1100",
+      "bytes": 220975,
+      "sha256": "0c136bb111c4b560b6759ad7a47015fb65d28426972cf5ff658005f5569a6fe8"
+    },
+    {
+      "filename": "native_f152v_endorse.jpg",
+      "role": "Native-resolution IIIF crop of f.152v endorsement ('Mre / Mr le maral de / Matignon Re / en Juing 1584')",
+      "dimensions": "1250x1150",
+      "bytes": 138285,
+      "sha256": "701218934ca58ec5d67e43f9d217532c84c5412ce1e71fe4cd2c0e0684322ab4"
+    },
+    {
+      "filename": "tomokiyo_henryiii_Matignon1.png",
+      "role": "Satoshi Tomokiyo Cryptiana Matignon's Cipher-1 reference key table",
+      "dimensions": "757x130",
+      "bytes": 48106,
+      "sha256": "59411471957819b7f66934b1123ff93613451a2507059ed23f553b49b622dbda"
+    }
+  ],
+  "attribution": "Vincent Johansson, assisted by Google Gemini (via Google Antigravity)",
+  "license": "MIT License (Scoped); BnF scans and Tomokiyo table image excluded"
+}

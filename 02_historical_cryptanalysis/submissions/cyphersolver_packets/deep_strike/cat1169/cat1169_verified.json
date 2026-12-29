@@ -1,0 +1,308 @@
+{
+  "schema_version": 1,
+  "catalogue_id": 1169,
+  "target_slug": "hacki1668",
+  "submission_kind": "fuller_reading_and_independent_manuscript_verification",
+  "title": "Père Michel Antoine Hacki (Poland) -> Queen Christina of Sweden (Rome), Oct 1668 - Apr 1669 (Montpellier H 258 t. 4, bis 1, t. 9)",
+  "archive": {
+    "repository": "Bibliothèque universitaire historique de médecine, Université de Montpellier",
+    "shelfmarks": [
+      "H 258 t. 4, ff. 312-354 (and index leaf f. 319v at canvas 410), Foli@ 3642",
+      "H 258 bis vol. 1, ff. 55-60 (old folio nos. 314-315, 319-322), Foli@ 3648",
+      "H 258 t. 9, ff. 56v-99r (Lettres 63-79 to/from/for Hacki), Foli@ 3647"
+    ],
+    "public_urls": {
+      "folia_t4": "https://folia.scdi-montpellier.fr/recherche-folia/3642",
+      "folia_bis1": "https://folia.scdi-montpellier.fr/recherche-folia/3648",
+      "folia_t9": "https://folia.scdi-montpellier.fr/recherche-folia/3647",
+      "iiif_t4": "https://ged.scdi-montpellier.fr/florabium45/rest/bium/iiif/presentation/3642/manifest.json",
+      "iiif_bis1": "https://ged.scdi-montpellier.fr/florabium45/rest/bium/iiif/presentation/3648/manifest.json",
+      "iiif_t9": "https://ged.scdi-montpellier.fr/florabium45/rest/bium/iiif/presentation/3647/manifest.json",
+      "calames_no234_16nov1668": "https://calames.abes.fr/pub/ms/Calames-201911891124348",
+      "calames_no251_20feb1669": "https://calames.abes.fr/pub/ms/Calames-2019118911243425",
+      "calames_t9": "https://calames.abes.fr/pub/ms/D01041352"
+    },
+    "calames_typo_note": "Calames no. 251 (20 Feb 1669, Breslau) prints 'F. 251', a cataloguing typo for H 258 t. 4 ff. 351r-351v (the following leaf, ff. 352r-352v, is the 19 Apr 1669 Warsaw despatch).",
+    "image_redistribution": "None (Calames requires authorisation for reproduction; IIIF manifests declare Domaine public; public Foli@/IIIF/Calames URLs cited only)."
+  },
+  "prior_work_credits": [
+    {
+      "contributor": "Brice Dudout (bdudout)",
+      "reference": "dbourdeau/cyphersolver#1135 (1 Dec 2026)",
+      "contribution": "Located Montpellier H 258 t. 4, bis 1, and t. 9 online on Foli@; described the 2-digit homophonic + 3-digit nomenclator + null (3, 80-88) system; tested an 88-code rebuild (0.709 / 0.764 held-out vs 0.85 bar); verified the five t. 10 ff. 257-261 tables do not match #1169."
+    },
+    {
+      "contributor": "Viktor Kvant (Precatio, ORCID 0009-0005-3886-6007 / Tydverk)",
+      "reference": "dbourdeau/cyphersolver PR #1645, issue #1646, PR #1673 (9-10 Dec 2026); claim expired 2026-12-23",
+      "contribution": "Filed targets/hacki1668/ with 145-code key, 177 training runs, 537 unglossed runs / 870 cipher words (753/870 = 86.6% pure W), LOLO 0.8448, and verify_and_validate.py; discovered contemporary Mise en clair pairings on t. 4 ff. 329r-v (16 Nov 1668) and ff. 345r-v (18 Jan 1669)."
+    },
+    {
+      "contributor": "Daniel Bourdeau (dbourdeau)",
+      "reference": "Round 32-33 reviews (#1646, #1673, targets/hacki1668/NOTES.md updated 17 Dec 2026)",
+      "contribution": "Verified deterministic replay of all 537 runs and 870 words; flagged proxy-blocked Foli@ manuscript check, #1135 vs #1646 folio/gloss conflicts, unsearched H 258 t. 9 for the 32 AC codes, and gutter-cut confirmations."
+    }
+  ],
+  "manuscript_audit_findings": {
+    "folia_spreads_inspected": {
+      "h258_t4": 38,
+      "h258_bis1": 7,
+      "h258_t9_hacki_section": 44,
+      "h258_t9_front_sommaire": 8
+    },
+    "t9_witness_sweep_verdict": "Exhaustive inspection of all 44 Foli@ spreads covering H 258 t. 9 Lettres 63-79 (ff. 56v-99r: Lettere al P. Hacki, Lettere del P. Hacki [summer 1668], Instructions pour le P. Hacki) plus front matter confirms 0 cipher digits and 0 cipher tables in t. 9. Thus no period witness for the 32 AC codes survives in t. 9.",
+    "conflicts_1135_vs_1646_resolved_on_bare_ink": {
+      "t4_ff313rv_28feb1669": "Confirmed Kvant: only 1 of 16 runs carries an interlinear gloss (313r L07 14641992919519 = 'c o m i t e m'); all other 15 runs on 313r-v are bare. Preceding leaf f. 312r is clear French prose (start of same letter).",
+      "t4_ff316rv_23mar1669": "All 4 cipher runs on 316r-v carry period interlinear glosses (Kvant included 3 and omitted 316r L07 49146419546195 glossed 'le compte', where Hacki's sickbed secretary wrote slip 61 for 91).",
+      "t4_ff317r_318r_27mar1669": "Confirmed Kvant: 317r and 318r are 100% unglossed; 317v carries only 2 tiny partial interlinear fragments ('pro' over 546 in L01, 'le t' over 4991 in L04); 33/35 runs bare. Bare-ink fix on 317v L01: 7th pair is 15=e, not 95=e.",
+      "bis1_ff55r_58r": "Confirmed Kvant: bis 1 ff. 55r-56r (old ff. 314-315, 13 Mar 1669) is heavily glossed (11/12 runs glossed; Kvant omitted 55r L11 402395125014084 glossed 'Pretendentes la Courone' from training TSV). bis 1 ff. 57r-58r (old ff. 319-320, 3 Apr 1669) has 0 text glosses (only baseline parsing commas on 57v L08-09).",
+      "t4_ff328rv_vs_329rv_16nov1668": "Confirmed Kvant: 328r-v has 0 interlinear glosses, and 329r-v ('a Varsavie 16. nov. 1668') is its contemporary Mise en clair running verbatim from 328r L01 through 328v L09 ('conclurra &c'), omitting only 328r L02 (615040080) and the closing/4-line PS (328v L10-PS4). Restored 3 omitted Mise-en-clair runs (328r L13 exclurre; 328v L08 cor + ions).",
+      "t4_ff344rv_vs_345rv_18jan1669": "Confirmed Kvant: 344r-v has both interlinear glosses and a Mise en clair on 345r-v. 345r explicitly skips the sentence containing 344r L09 (29482), explaining why 294 remains unglossed. Fixed 2 bare-ink digit errors in Kvant's training TSV (344v L05 1998492073 -> 19981492073; 344r L10 47501693172315 -> 475016984172315) and restored 2 omitted glossed runs (344r L19 mon; 344v L04 V.M.).",
+      "standalone_mise_en_clair_sheets": "Verified all 7 standalone Mise en clair sheets in t. 4 without surviving cipher originals: 332r-v (23 Nov 1668), 333r-v (28 Nov 1668), 335r-v (5 Dec 1668), 340r-v (4 Jan 1669), 343r-v (13 Jan 1669), 348r-v (9 Feb 1669), 353r-v (12 Mar 1669) — reconciled 1-to-1 against Hacki's own 15-letter journal list on bis 1 f. 59r (9 Apr 1669). Also confirmed t. 4 f. 341r-v is the Latin Prophecy of King Ericus, f. 331r is the Latin Confederation oath, and canvas 410 (f. 319v) is a volume index leaf."
+    },
+    "target_bare_ink_corrections": [
+      "349v L06 r3: upstream '90207' (unresolved, parsed 'du?2?par') -> bare-ink 6x confirmed gutter-clipped '90207[...]' (90=du + 207[...]=Nonce in 'tant de la part de V.M., comme de la part du Nonce'); reclassifies 1 unresolved hole to gutter_clipped.",
+      "327v L05 r3: upstream '77423' (77=en 42=ce 3=NULL) -> bare-ink 8x confirmed '7742' (no trailing null 3; entry flourish of 'pour' misread as 3).",
+      "317v L01 r2: upstream '4554656454759591929512' -> bare-ink 6x confirmed '4554656454751591929512' (7th pair is 15=e, not 95=e)."
+    ],
+    "gutter_clips_confirmed_6x": [
+      "327v L05 r4: 5016[...] (likely 50 169[null] = la faction)",
+      "327v L08 r5: 50206[...] (likely 50 206[null] = la noblesse; preceded by confirmed struck-through deleted ink 96264812)",
+      "330v L08 r2: 61272[...] (likely 61 272[null] = de V.M.)",
+      "349v L06 r3: 90207[...] (90=du + 207=Nonce, null clipped in binding fold; newly reclassified from unresolved)",
+      "349v L08 r3: 272[...] (V.M., null clipped)",
+      "349v L11 r2: 199349207[...] (Mr le Nonce, null clipped)",
+      "351v L03 r1: 299[...] (Loraine, null clipped)"
+    ],
+    "zero_occurrence_entries_dropped_from_active_key": [
+      {
+        "code": "83",
+        "value": "NULL",
+        "reason": "0 occurrences across all 197 training and 537 target runs (generalized in upstream from 80-88 range; 80,81,82,84,85,86,87,88 are all attested >=1x)."
+      },
+      {
+        "code": "294",
+        "value": "[294:office?]",
+        "reason": "0 occurrences across all 197 training and 537 target runs (occurs once on t. 4 f. 344r L09, skipped by Mise en clair 345r; logged transparently in report)."
+      }
+    ]
+  },
+  "key_hygiene": {
+    "active_entries": 143,
+    "zero_occurrence_entries": 0,
+    "attested_ge_2x": 121,
+    "singletons_1x": 22,
+    "provenance_counts": {
+      "W": 104,
+      "AC": 32,
+      "P": 4,
+      "U": 3
+    },
+    "provenance_breakdown": {
+      "glossed_sibling_W": 104,
+      "deduced_target_AC": 32,
+      "probable_target_P": 4,
+      "unresolved_target_U": 3
+    }
+  },
+  "validation": {
+    "lolo_seed": 20261209,
+    "lolo_controls": 200,
+    "lolo_training_runs": 197,
+    "lolo_training_letters": 7,
+    "lolo_pooled_char_acc": 0.8564,
+    "lolo_pooled_correct_chars": 1270,
+    "lolo_pooled_total_chars": 1483,
+    "lolo_pooled_errors": 213,
+    "lolo_clears_0_85_bar": true,
+    "lolo_upstream_baseline_char_acc": 0.8448,
+    "lolo_per_letter": {
+      "L1_t4_323r_324r": {
+        "n_runs": 66,
+        "chars": 491,
+        "errors": 62,
+        "char_acc": 0.8737,
+        "ctrl_mean": 0.0002,
+        "ctrl_max": 0.0163,
+        "z_score": 596.07,
+        "train_k2": 56,
+        "train_k3": 32
+      },
+      "L2_t4_325r_326r": {
+        "n_runs": 33,
+        "chars": 260,
+        "errors": 41,
+        "char_acc": 0.8423,
+        "ctrl_mean": 0.0006,
+        "ctrl_max": 0.0423,
+        "z_score": 226.03,
+        "train_k2": 58,
+        "train_k3": 32
+      },
+      "L3_t4_328rv_329rv": {
+        "n_runs": 40,
+        "chars": 307,
+        "errors": 43,
+        "char_acc": 0.8599,
+        "ctrl_mean": 0.0119,
+        "ctrl_max": 0.0977,
+        "z_score": 40.63,
+        "train_k2": 56,
+        "train_k3": 33
+      },
+      "L4_t4_338r_339r": {
+        "n_runs": 20,
+        "chars": 126,
+        "errors": 21,
+        "char_acc": 0.8333,
+        "ctrl_mean": 0.006,
+        "ctrl_max": 0.1746,
+        "z_score": 35.35,
+        "train_k2": 58,
+        "train_k3": 34
+      },
+      "L5_t4_344rv_345rv": {
+        "n_runs": 23,
+        "chars": 174,
+        "errors": 15,
+        "char_acc": 0.9138,
+        "ctrl_mean": 0.0146,
+        "ctrl_max": 0.2874,
+        "z_score": 24.94,
+        "train_k2": 56,
+        "train_k3": 36
+      },
+      "L6_t4_316rv": {
+        "n_runs": 4,
+        "chars": 25,
+        "errors": 2,
+        "char_acc": 0.92,
+        "ctrl_mean": 0.002,
+        "ctrl_max": 0.12,
+        "z_score": 73.5,
+        "train_k2": 58,
+        "train_k3": 37
+      },
+      "L7_bis1_55r_56r": {
+        "n_runs": 11,
+        "chars": 100,
+        "errors": 29,
+        "char_acc": 0.71,
+        "ctrl_mean": 0.0236,
+        "ctrl_max": 0.28,
+        "z_score": 12.85,
+        "train_k2": 58,
+        "train_k3": 33
+      }
+    },
+    "french_lexicon_coverage": {
+      "n_pure2_runs": 163,
+      "covered_chars": 881,
+      "total_chars": 1081,
+      "coverage": 0.815,
+      "ctrl_mean": 0.2621,
+      "ctrl_max": 0.4327,
+      "z_score": 9.96
+    }
+  },
+  "target_corpus_counts": {
+    "total_runs": 537,
+    "gutter_clipped_runs": 7,
+    "total_cipher_words": 868,
+    "upstream_baseline_cipher_words": 870,
+    "word_count_delta_note": "870 upstream words -> 868 bare-ink audited words because 349v L06 r3 (90207[...]) was misparsed upstream into 3 bogus word rows (90=du, 2=?2?, 07=par) and is collapsed into 1 gutter_clipped row consistent with the other 6 gutter-clipped runs.",
+    "word_read_bar_all_868": {
+      "sure_witnessed": 751,
+      "hole_ac": 102,
+      "hole_u": 4,
+      "hole_p": 4,
+      "hole_gutter": 7
+    },
+    "word_read_bar_strict_unglossed_867": {
+      "note": "Excludes 1 period-glossed word on t. 4 f. 313r L07 ('comitem')",
+      "total": 867,
+      "sure_witnessed": 750,
+      "sure_witnessed_pct": 86.5,
+      "hole_ac": 102,
+      "hole_p": 4,
+      "hole_u": 4,
+      "hole_gutter": 7
+    },
+    "per_letter_word_counts": {
+      "APP1_1668-10-xx_t4_323v_324r_unglossed_tail": {
+        "sure_witnessed": 61,
+        "hole_ac": 4,
+        "hole_u": 1
+      },
+      "APP2_1668-11-16_t4_328rv_omitted_from_329rv": {
+        "sure_witnessed": 13,
+        "hole_p": 1,
+        "hole_ac": 2,
+        "hole_u": 1
+      },
+      "L01_1668-10-31_t4_324v": {
+        "sure_witnessed": 42,
+        "hole_ac": 5,
+        "hole_u": 1
+      },
+      "L02_1668-11-14_t4_327rv": {
+        "sure_witnessed": 98,
+        "hole_p": 1,
+        "hole_ac": 15,
+        "hole_gutter": 2,
+        "hole_u": 1
+      },
+      "L03_1668-11-21_t4_330rv": {
+        "sure_witnessed": 45,
+        "hole_ac": 5,
+        "hole_gutter": 1
+      },
+      "L04_1668-12-07_t4_336r_337r": {
+        "sure_witnessed": 38,
+        "hole_ac": 6,
+        "hole_p": 1
+      },
+      "L05_1669-01-08_t4_342rv": {
+        "sure_witnessed": 9
+      },
+      "L06_1669-01-31_t4_346r_347r": {
+        "sure_witnessed": 74,
+        "hole_ac": 20
+      },
+      "L07_1669-02-13_t4_349r_350r": {
+        "sure_witnessed": 115,
+        "hole_ac": 14,
+        "hole_gutter": 3
+      },
+      "L08_1669-02-20_t4_351rv": {
+        "hole_ac": 7,
+        "sure_witnessed": 36,
+        "hole_gutter": 1
+      },
+      "L09_1669-02-28_t4_313rv": {
+        "sure_witnessed": 26,
+        "hole_ac": 2
+      },
+      "L10_1669-03-27_t4_317r_318r": {
+        "sure_witnessed": 53,
+        "hole_ac": 6
+      },
+      "L11_1669-04-03_bis1_57r_58r": {
+        "sure_witnessed": 25,
+        "hole_ac": 2
+      },
+      "L12_1669-04-09_bis1_59r_60r": {
+        "sure_witnessed": 23,
+        "hole_ac": 4
+      },
+      "L13_1669-04-19_t4_352rv": {
+        "sure_witnessed": 93,
+        "hole_ac": 10,
+        "hole_p": 1
+      }
+    }
+  },
+  "file_hashes_sha256": {
+    "key.tsv": "2d8e2771bec19e8895b2bf929d0b3366a60759740507c3398eea0e94883f2a4a",
+    "tokens.tsv": "b3a09b4bb4fd9485d8f79a4d9157ad7aa6e29584297bd4e23abc32403945ebe7"
+  }
+}

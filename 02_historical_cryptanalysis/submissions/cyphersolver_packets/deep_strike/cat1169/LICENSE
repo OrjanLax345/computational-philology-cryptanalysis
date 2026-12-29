@@ -1,0 +1,47 @@
+MIT License (Scoped)
+
+Copyright (c) 2026 Vincent Johansson, assisted by Google Gemini (via Google Antigravity)
+
+Scope: This license applies solely to the original bare-ink verification notes,
+key table (key.tsv), audited run/token table (tokens.tsv), structured
+verification metadata (cat1169_verified.json), standalone verification software
+(verify_cat1169.py), issue draft (ISSUE_DRAFT_cat1169.md), report
+(REPORT_cat1169.md), and analytical commentary in this directory.
+
+Underlying archival manuscript microfilm scans of Bibliothèque universitaire
+historique de médecine, Université de Montpellier, H 258 t. 4 (Foli@ 3642),
+H 258 bis vol. 1 (Foli@ 3648), and H 258 t. 9 (Foli@ 3647) are NOT redistributed,
+embedded, or relicensed here. While the Foli@ IIIF v3 manifests declare
+"Domaine public", Calames notices state that reproduction requires authorisation
+from the Bibliothèque universitaire historique de médecine, Université de
+Montpellier; all manuscript evidence is referenced exclusively via public Foli@,
+IIIF, and Calames URLs.
+
+Prior work credited with attribution:
+- Brice Dudout (GitHub bdudout), dbourdeau/cyphersolver issue #1135 (1 Dec 2026):
+  identified Montpellier H 258 online on Foli@, described the cipher architecture,
+  and tested an 88-code rebuild (0.709 / 0.764 held-out).
+- Viktor Kvant (GitHub Precatio, ORCID 0009-0005-3886-6007 / Tydverk),
+  dbourdeau/cyphersolver PR #1645, issue #1646, and PR #1673 (9-10 Dec 2026):
+  filed targets/hacki1668/ with the initial 145-code key, 177 training runs,
+  537 unglossed runs / 870 cipher words, Mise en clair identifications
+  (t. 4 ff. 329r-v and 345r-v), and verify_and_validate.py.
+- Daniel Bourdeau (GitHub dbourdeau), Round 32-33 reviews (Dec 2026).
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

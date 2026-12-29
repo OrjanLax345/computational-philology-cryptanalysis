@@ -1,0 +1,144 @@
+code	length	value	provenance	provenance_class	train_occurrences	target_occurrences	total_occurrences	evidence
+00	2	son	W	glossed_sibling	3	8	11	t4_328r L10 maisons, L11 son election; t4_323v L11 personne
+01	2	si	W	glossed_sibling	6	13	19	t4_316r L4 pensions; t4_323r L7 resident, L17 diuersion
+02	2	se	W	glossed_sibling	5	22	27	t4_328v L6 serment; t4_324r L11 ses; t4_323v L2 opposer
+04	2	sa	W	glossed_sibling	3	3	6	t4_325r L6 sa faction; t4_328r L7 contre sa faction
+05	2	qui	AC	deduced_target_ac	0	5	5	t4_323v L10 'qui est ce qui est ce luy'; t4_352r L10,12 'qui est que celuy'
+06	2	pas	W	glossed_sibling	2	3	5	t4_338r L11 je ne parle pas; t4_328v L8 pas les
+07	2	par	W	glossed_sibling	11	24	35	t4_323r L5 parler; t4_328r L8 par la France; t4_344r L4 partout
+09	2	ou	W	glossed_sibling	1	4	5	t4_344r L4 partout (07-91-09-91); t4_317v L4 trouble; t4_351r L8 pour
+10	2	on	W	glossed_sibling	16	41	57	t4_323r L12 ferons; t4_328r L2 milions, L7 contre
+12	2	s	W	glossed_sibling	24	44	68	t4_323r L12 ferons, L14 discordes, L15 nous; t4_328r L10 maisons
+14	2	c	W	glossed_sibling	20	38	58	t4_323r L12 faict; t4_328r L7 contre, L9 exclurre; t4_313r L7 comitem
+15	2	e	W	glossed_sibling	17	32	49	t4_323r L6 practique, L12 ferons, L13 affaire; t4_328r L7 contre
+16	2	y	W	glossed_sibling	7	9	16	t4_328r L6 icy; t4_344r L11 amy, 344v L6 moy; t4_324r L11 ay
+17	2	s	W	glossed_sibling	15	34	49	t4_316r L5 escus; t4_323r L14 establir; t4_328r L8 ligues; t4_325v L1 millions
+19	2	m	W	glossed_sibling	12	20	32	t4_325v L1 millions; t4_328v L3 temps; t4_344r L11 amy; t4_313r L7 comitem
+21	2	z	AC	deduced_target_ac	0	3	3	t4_327v L3 & bis1_58r L3 Radzivils (65-67-94-21-92-27-60); t4_352v L7 Zani
+22	2	ne	W	glossed_sibling	6	10	16	t4_338r L11 je ne; t4_328v L3 de ne; t4_323r L7 Loraine; t4_325v L4 Gnesne
+24	2	b	W	glossed_sibling	2	9	11	t4_323r L14 trouble; t4_325r L15 doibts; t4_323v L12 basse; t4_350r L2 beneficence
+25	2	ce	P	probable_target	0	1	1	t4_327r L9 '25-91-95 54-77-02-15' = 'cette pensee' (single occurrence)
+26	2	n	W	glossed_sibling	9	23	32	t4_323r L15 nous; t4_324r L3 en Latin, L7 honores; t4_328r L3 bonne
+27	2	u	W	glossed_sibling	17	29	46	t4_323r L10 voix, L11 trouue, L14 trouble; t4_328r L10 deux
+29	2	n	W	glossed_sibling	8	37	45	t4_323r L7 resident; t4_325r L5 contredire; t4_325v L4 Gnesne; t4_326r L3 change
+40	2	me	W	glossed_sibling	2	16	18	t4_328v L6 serment; t4_326r L5 former; t4_346v L2 secretement
+41	2	k	AC	deduced_target_ac	0	1	1	t4_327r L18 Prince Rakocy (65-47-41-64-71-16)
+42	2	ce	W	glossed_sibling	7	20	27	t4_323r L12 ce que; t4_338r L11 cela; t4_324r L8 plenipotence, L11 milice
+44	2	ma	W	glossed_sibling	1	7	8	t4_328r L10 maisons; t4_318r L4 marier; bis1_56r L10 Madame
+45	2	les	W	glossed_sibling	7	17	24	t4_328v L1 par les, L8 pas les; t4_324r L4 les Polonois
+46	2	x	W	glossed_sibling	10	4	14	t4_323r L10 voix; t4_328r L9 exclurre, L10 deux; t4_338r L6 eux
+47	2	a	W	glossed_sibling	34	68	102	t4_323r L10 argent, L12 faict, L13 affaire; t4_328r L1 a V.M.
+49	2	le	W	glossed_sibling	23	33	56	t4_323r L2 le Nonce, L5 parler; t4_326r L2 lettre; t4_338r L2 le Royaume
+50	2	la	W	glossed_sibling	21	52	73	t4_328r L2 la Pologne, L7 la France; t4_338r L11 cela, L12 la fortune
+51	2	o	W	glossed_sibling	10	13	23	t4_323r L11 trouue, L15 nous; t4_328r L3 bonne; t4_324r L7 honores
+52	2	u	W	glossed_sibling	8	13	21	t4_323r L11 trouue, L15 nous; t4_325v L1 deux; t4_338r L6 eux
+54	2	p	W	glossed_sibling	17	30	47	t4_316r L4 pensions; t4_323r L6 practique; t4_339r L5 prophetie; t4_344r L6 plus
+55	2	mon	W	glossed_sibling	2	2	4	t4_344r L11 mon grand amy, L19 mon voyage; t4_351r L12 Gramonvile
+56	2	f	W	glossed_sibling	3	3	6	t4_323r L13 offrir, affaire; t4_326r L6 affaire; bis1_60r L3 formidable
+57	2	qu	W	glossed_sibling	3	3	6	t4_323r L6 practique, L12 ce que; t4_328r L4 quatre
+59	2	g	W	glossed_sibling	6	9	15	t4_323r L10 argent; t4_325v L4 Gnesne; t4_326r L3 change; t4_328v L7 obligera
+60	2	ils	W	glossed_sibling	1	3	4	t4_324r L9 qu'ils voudront; t4_327v L3 & bis1_58r L3 Radzivils; t4_352r L12 qu'ils
+61	2	de	W	glossed_sibling	26	80	106	t4_323r L19 de Neuburg; t4_328r L3 de la bonne, L10 deux; t4_338r L11 de cela
+62	2	l	W	glossed_sibling	5	12	17	t4_328r L2 milions, L5 exclu; t4_325v L1 millions; t4_328v L7 l'elections
+64	2	o	W	glossed_sibling	22	32	54	t4_323r L7 Loraine, L13 offrir, L14 trouble; t4_325r L5 contredire
+65	2	r	W	glossed_sibling	59	92	151	t4_323r L5 parler, L6 practique, L7 resident; t4_328r L4 quatre
+66	2	i	W	glossed_sibling	4	7	11	t4_328r L2 milions; t4_324r L6 titres; t4_325v L1 millions; t4_349v L3 il
+67	2	a	W	glossed_sibling	11	23	34	t4_323r L6 practique, L13 affaire; t4_324r L14 guarantie; t4_328v date a Varsauie
+69	2	f	W	glossed_sibling	8	10	18	t4_323r L12 faict, ferons, L13 offrir, affaire; t4_339r L1 feray; t4_344r L6 fort
+70	2	je	W	glossed_sibling	6	6	12	t4_338r L11 je ne parle pas, L11 je; t4_339r L1 je feray; t4_324r L11-13 je
+71	2	c	W	glossed_sibling	3	10	13	t4_328v L4 accord; t4_324r L10 accorder; t4_323v L2 concourrents; t4_349r L10 commence
+72	2	a	W	glossed_sibling	1	3	4	t4_324r L4 a tous; t4_337r L7 a contraires; t4_352v L6 a lettres de V.M.
+74	2	et	W	glossed_sibling	1	12	13	t4_328r L8 par la France Suede et Brandembourg; t4_352r L6,12,16 et
+75	2	h	W	glossed_sibling	4	11	15	t4_324r L5 haissee, L7 honores; t4_326r L3 change; t4_339r L5 prophetie
+76	2	l	W	glossed_sibling	15	32	47	t4_323r L7 Loraine, L14 establir; t4_328r L9 exclurre; t4_328v L1 l'election
+77	2	en	W	glossed_sibling	15	25	40	t4_316r L4 pensions; t4_323r L10 argent, L13 rien; t4_324r L3 en Latin
+79	2	au	W	glossed_sibling	2	7	9	t4_323r L2 au Mr le Nonce; t4_344r L7 des autres; t4_324v L1 d'Austriche
+90	2	du	W	glossed_sibling	5	11	16	t4_323v L4 du temps; t4_338r L7 du Mr le Nonce; bis1_55v L11 Du Pape
+91	2	t	W	glossed_sibling	44	76	120	t4_323r L6 practique, L10 argent, L11 trouue; t4_328r L4 quatre
+92	2	i	W	glossed_sibling	29	44	73	t4_323r L6 practique, L10 voix, L12 faict, L13 rien; t4_328r L2 milions
+94	2	d	W	glossed_sibling	10	21	31	t4_316v L7 de V.M.; t4_323r L17 diuersion, L19 resident; t4_325r L15 doibts
+95	2	e	W	glossed_sibling	36	74	110	t4_323r L7 resident, L11 trouue, L12 ce que; t4_328r L4 quatre
+96	2	des	W	glossed_sibling	2	13	15	t4_323v L3 des raisons; t4_344r L7 des autres; t4_327v L3 des Radzivils
+97	2	i	W	glossed_sibling	11	8	19	t4_323r L7 Loraine, L13 affaire, L14 establir; t4_328r L6 icy
+99	2	b	W	glossed_sibling	3	2	5	t4_323r L14 establir; t4_328r L3 bonne; t4_328v L7 obligera; bis1_57v L8 Abbe
+3	1	NULL	W	glossed_sibling	32	96	128	Single-digit null terminator following 3-digit nomenclator codes
+80	2	NULL	W	glossed_sibling	14	45	59	Two-digit null terminator following 3-digit nomenclator codes
+81	2	NULL	W	glossed_sibling	8	21	29	Two-digit null terminator following 3-digit nomenclator codes
+82	2	NULL	W	glossed_sibling	8	30	38	Two-digit null terminator following 3-digit nomenclator codes
+84	2	NULL	W	glossed_sibling	9	32	41	Two-digit null terminator following 3-digit nomenclator codes
+85	2	NULL	W	glossed_sibling	6	28	34	Two-digit null terminator following 3-digit nomenclator codes
+86	2	NULL	W	glossed_sibling	12	23	35	Two-digit null terminator following 3-digit nomenclator codes
+87	2	NULL	W	glossed_sibling	12	23	35	Two-digit null terminator following 3-digit nomenclator codes
+88	2	NULL	W	glossed_sibling	3	12	15	Two-digit null terminator following 3-digit nomenclator codes
+102	3	Ambassadeur	AC	deduced_target_ac	0	1	1	A (<107 Archevesque); t4_352v L17 'l'102+3 de France est trois lieus d'icy'
+107	3	Archevesque	W	glossed_sibling	1	1	2	t4_325v L3 glossed 'Archeuesq' de Gnesne
+115	3	Brandembourg	W	glossed_sibling	1	3	4	t4_328r L9 clear copy 'Brandemboury'
+119	3	Cardinal	W	glossed_sibling	2	0	2	t4_325v L6 glossed 'Cardinal'; bis1_55v L9 'Cardinaux' (119+3+52+46)
+121	3	Chancelier	AC	deduced_target_ac	0	4	4	C (119..126); t4_324v L3, 327v L2, 347r L5, 318r L7 'le 121 du Royaume / de Pologne'
+125	3	Comte	P	probable_target	0	1	1	C (121..126); t4_352v L7 'Mr le 125+3 Zani'
+126	3	confidence	W	glossed_sibling	1	0	1	t4_323r L8 glossed 'confidence'
+140	3	Couronne	W	glossed_sibling	2	4	6	t4_344r L10 glossed 'de la Couronne'; bis1_55r L11 glossed 'Pretendentes la Courone' (restored 6x)
+142	3	Cracovie	AC	deduced_target_ac	0	3	3	C/D (140..149); t4_327v L2 'l'Evesque de 142' (Trzebicki), 328v PS4 & 336r L2 post route vs Hambourg
+146	3	[146:D-noun?]	U	unresolved_target	0	1	1	D (142..149); t4_324v L5 'une grande honte aux eux et une grande [146] pour Neubourg' (cand: defaveur/desavantage)
+149	3	diete	AC	deduced_target_ac	0	7	7	D (142..150); t4_324r L20, 324v L2,L5, 327v L16, 346v L10, 347r L6, 351r L4 'la petite 149 / 149 de l'election'
+150	3	discorde	W	glossed_sibling	1	3	4	t4_323r L14 glossed 'dicordes' (150+80+12)
+152	3	Duc	AC	deduced_target_ac	0	1	1	D (150..155); bis1_57v L9 'Un Abbe de la part du 152+82 de Florence'
+155	3	election	W	glossed_sibling	6	28	34	t4_325v L6, 326r L9, 328r L11, 328v L1,7, bis1_56r L8 glossed/clear 'election'
+156	3	Empereur	AC	deduced_target_ac	0	4	4	E (155..159); t4_351r L4,8,12, bis1_60r L2 'l'156 est tout a fait pour Neubourg'
+159	3	ennemi	AC	deduced_target_ac	0	1	1	E (156..164); t4_327v L11 'tenir un 159+3 de la patrie'
+162	3	[162:E-noun?]	U	unresolved_target	0	1	1	E (159..164); t4_324r L18 'Pour l'[162] des choses' (cand: estat/effet/esgard)
+164	3	estat	W	glossed_sibling	1	1	2	t4_323r L18 glossed 'estat'; t4_352r L11 'les estats'
+165	3	Evesque	AC	deduced_target_ac	0	1	1	E (164..169); t4_327v L2 'l'165+3 de Cracovie'
+169	3	faction	W	glossed_sibling	6	3	9	t4_325r L6, 328r L7,12, 344r L7,8,10 glossed/clear 'faction'
+171	3	France	W	glossed_sibling	2	8	10	t4_328r L7,8 clear copy 'France'
+172	3	françois	W	glossed_sibling	2	2	4	t4_324r L2 & 344r L10 glossed 'francoise' (172+12+15 / 172+3+15)
+174	3	guerre	AC	deduced_target_ac	0	2	2	G (172..175); t4_324v L9 '200000 hommes de la 174', 351v L4 'ny des gens de 174'
+175	3	Hambourg	AC	deduced_target_ac	0	3	3	H (174..191); t4_328v PS2, 330v L8, 336r L2 'Poste d'175; par Cracovie et par 175'
+191	3	Italie	AC	deduced_target_ac	0	1	1	I (175..194); t4_317v L1 'l'honneur fait a V.M. en Svede et en 191'
+194	3	lettres	W	glossed_sibling	2	5	7	t4_323r L2, 344r L2 glossed 'lettres'
+195	3	liberté	AC	deduced_target_ac	0	1	1	L (194..196); t4_327r L15 'une election dans laquelle reluse la 195 de la choix'
+196	3	ligue	W	glossed_sibling	1	0	1	t4_328r L8 clear copy 'ligues' (196+86+17)
+199	3	Mr	W	glossed_sibling	10	9	19	t4_323r L2,16,17, 324r L9,13, 325v L3,8, 326r L2, 338r L7, 344v L5 glossed 'Mr'
+200	3	Moscovie	AC	deduced_target_ac	0	10	10	M (199..204); 9 unglossed letters 'la 200' / 'contre 200' alongside Neubourg/Lorraine/Condé
+204	3	Neubourg	W	glossed_sibling	4	19	23	t4_323r L19, 328r L8, 344r L8,12 glossed/clear 'Neubourg'
+206	3	noblesse	W	glossed_sibling	1	5	6	t4_326r L5 glossed 'de la noblesse' (blotted 3rd digit), confirmed 206 in 327r/330v/337r/352r/bis1_60r
+207	3	Nonce	W	glossed_sibling	11	10	21	t4_323r L2,8,17, 324r L2,9,13, 325v L3,8, 338r L7, 344v L5 glossed 'Nonce'
+209	3	nonces	W	glossed_sibling	1	2	3	t4_325r L7 glossed 'nonces'; t4_346v L3 & 349v L4 'des nonces'
+214	3	ordre	AC	deduced_target_ac	0	4	4	O (209..215); t4_317v L7, 346v L5, 349v L6 'un 214 contraire', 352v L8 '2me 214 des Cents Escus'
+215	3	Pape	W	glossed_sibling	1	0	1	bis1_55v L11 glossed 'Du Pape' (90-215-85)
+217	3	Pologne	W	glossed_sibling	3	8	11	t4_326r L3, 328r L2,11 glossed/clear 'Pologne'
+219	3	Polonois	W	glossed_sibling	3	6	9	t4_324r L4,7,15 glossed 'les Polonois'
+225	3	Prince	AC	deduced_target_ac	0	2	2	P (219..240); t4_327r L16 'le 225 de Loraine', L18 '225 Rakocy'
+226	3	Prince de Condé	AC	deduced_target_ac	0	2	2	P (225..240); t4_330r L4, 337r L3 '226, Neubourg, Lorraine, Moscovie'
+240	3	proposition	W	glossed_sibling	1	1	2	t4_325r L2 glossed 'la proposition'
+246	3	Republique	W	glossed_sibling	1	1	2	t4_324r L2 glossed 'Republique'
+249	3	Reine	W	glossed_sibling	1	0	1	bis1_55v L10 glossed 'la Reine'
+250	3	Rome	W	glossed_sibling	1	1	2	t4_325v L5 glossed 'à Rome'
+251	3	Roy	AC	deduced_target_ac	0	5	5	R (250..259); t4_318r L4 'le 251 precedent', 349v L3 'sang 251-ale', 352v L18 'du 251 Casimir'
+252	3	Roy(2)	AC	deduced_target_ac	0	3	3	R (251..259); t4_336r L9 'heretique pour 252', 346v L5 & 349v L5 'sang du dernier 252'
+259	3	Royaume	W	glossed_sibling	1	4	5	t4_338r L2 glossed 'le Royaume'
+260	3	Sa Majesté	W	glossed_sibling	1	0	1	bis1_55v L10 glossed 'Sa Maieste'
+261	3	Sa Sainteté	W	glossed_sibling	4	3	7	t4_324r L15, 325v L5, 338r L8, bis1_55v L11 glossed 'Sa Sté'
+264	3	Senateur	AC	deduced_target_ac	0	2	2	S (261..265); t4_327r L12 'aux 264+s', 327v L8 'des 264+s'
+265	3	Senateurs	AC	deduced_target_ac	0	3	3	S (264..266); t4_323v L7 'aux 265', 352r L15 'quelques 265', bis1_60r L7 'beaucoup des 265 et de la noblesse'
+266	3	Suede	W	glossed_sibling	2	1	3	t4_328r L8 clear copy 'Suede'; bis1_55v L10 'de Suede'
+270	3	Varsovie	W	glossed_sibling	5	13	18	t4_326r L10, 328v date, 344r L13,14, 344v L2 glossed/clear 'Varsavie'
+271	3	Vienne	AC	deduced_target_ac	0	2	2	V (270..272); t4_351r L6 'Nouvelle de 271', 327r L17 'quatre millions d'escu a 271'
+272	3	V.M.	W	glossed_sibling	22	51	73	t4_316v, 324r, 325r, 325v, 326r, 328r, 338r, 339r, 344r, 344v, bis1_55r-v glossed/clear 'V.M.'
+274	3	affaire	W	glossed_sibling	1	8	9	t4_338r L10 glossed 'l'affaire' (76-274-87)
+275	3	change	AC	deduced_target_ac	0	1	1	Supp A..C (274..277); t4_350r L8 'receuoir les lettres de 275' (cf. 326r/328v/342r)
+277	3	Convocation	AC	deduced_target_ac	0	2	2	Supp C (275..279); t4_330r L9 'que la 277 se rompra', 349r L9 'auparavant a la 277'
+279	3	Dantzigk	P	probable_target	0	1	1	Supp D (277..290); t4_337r L10 'j'attenderay les Commendements de V.M. a 279 au Commencement du Fevrier'
+290	3	Discours	AC	deduced_target_ac	0	7	7	Supp D (279..296); t4_346v L13 'le 290 promis de Neubourg', 347r L4 'a la fin de 290 envojé le 8 du Janvier'
+296	3	Lettre	AC	deduced_target_ac	0	2	2	Supp L (294..297); t4_347r L8 'une 296 secrete', 352r L19 'la 296 de V.M. a la Republique'
+297	3	Lithuanie	W	glossed_sibling	1	0	1	t4_328r L3 clear copy 'la Lithuanie'
+299	3	Loraine	W	glossed_sibling	2	12	14	t4_344r L5 glossed/clear 'la Loraine'; bis1_55v L5 'de Lorene'
+400	3	[400:milice?]	P	probable_target	0	1	1	t4_328r L2 'les doibts de la [400], qui sont environ pour la Pologne deux milions...' (cf. 325r L15 'debtes de la milice')
+402	3	Prétendant	W	glossed_sibling	1	2	3	bis1_55r L11 glossed 'Pretendentes'; t4_349r L10 'tous les 402+s'; t4_352r L10 'ceux qui 402'
+404	3	volonté	W	glossed_sibling	1	1	2	t4_338r L9 glossed 'volonte'
+406	3	Prusse	AC	deduced_target_ac	0	4	4	t4_313r L4 'diete de la 406' (Thorn), 346v L3 & 349v L4 'nonces de la 406', 349r L13 'un Mr dans la 406' (Mr Los)
+409	3	[409:dest?]	U	unresolved_target	0	1	1	t4_328v PS3 'combien des jours elle fera jusques a [409]' (destination of Hamburg post, likely Rome/Italie/V.M.)
+410	3	Chiffre	W	glossed_sibling	1	0	1	t4_344r L3 glossed/clear 'la Chiffre'
+411	3	personne	AC	deduced_target_ac	0	7	7	t4_346r L11 'fier a 411', 346v L6,8 'cette 411 / une autre 411', 349r L11,12 'les 411s fideles', 352r L9 'sans decouvrir la 411'
+412	3	instruction	AC	deduced_target_ac	0	3	3	t4_346v L3,9 & 349v L4 'dans l'412 des nonces de la Prusse', 'dans les 412s'
+415	3	Grande	AC	deduced_target_ac	0	6	6	t4_346v L8,9,11, 347r L6, 349r L14 'la 415 Pologne / 415-Polonoises'; bis1_60r L4 'sa faction est foible et n'est pas 415 dans Pologne'

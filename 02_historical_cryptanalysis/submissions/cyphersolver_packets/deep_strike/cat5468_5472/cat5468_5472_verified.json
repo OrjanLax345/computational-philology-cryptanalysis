@@ -1,0 +1,526 @@
+{
+  "schema_version": 1,
+  "catalogue_ids": [
+    5468,
+    5469,
+    5470,
+    5471,
+    5472
+  ],
+  "target_slug": "bunkerhill1899",
+  "title": "Bunker Hill & Sullivan Mining & Concentrating Co., five coded telegrams of May-August 1899 (Univ. of Idaho MG 367, Cat #5468-#5472)",
+  "classification": "Independent Audit & Bi-Alphabetical Addenda Follow-Up (Prior Work Already Merged Upstream; No Solve Credit Requested)",
+  "verdict": "UPSTREAM_ALREADY_MERGED_IN_PROGRESS",
+  "attribution": "Vincent Johansson, assisted by Google Gemini (via Google Antigravity)",
+  "prior_work": {
+    "upstream_repo": "dbourdeau/cyphersolver",
+    "existing_target_dir": "targets/bunkerhill1899/",
+    "prior_contributors": [
+      "Viktor Kvant (Precatio, ORCID 0009-0005-3886-6007, Tydverk): PR #1695 / Issue #1696 (Round 33), PR #1733 (Round 34), PR #1841 (Round 36)",
+      "minimumnz (with OpenAI Codex): Issue #1775 / PR #1777 (Round 36; bunkerhill93 period decoding, bunkerhill284 'remaining interests', and august_witnesses.md citing bunkerhill106.pdf for 'Shoshone and Summit')",
+      "CraigVG: Issue #2435 / #2497 (catalogue links)"
+    ],
+    "upstream_status": "in progress — 48/59 code words read (81.4%): #5468 read (6/8), #5469 read (8/8), #5470 read in part (10/18), #5471 read (16/17), #5472 read (8/8)",
+    "solve_credit_requested": false,
+    "new_contributions": [
+      "Zero-OCR visual verification of all 43 active Bedford McNeill (NY: American Code Co., 1895) entries directly on the scanned book pages of mcneillscodearra00mcnerich.pdf (addressing the Round 33/36 network proxy note that page images had not been opened by the maintainer), confirming 100% agreement with targets/bunkerhill1899/key.tsv.",
+      "Discovery and structural verification of the strictly bi-alphabetical ordering of the May 18, 1899 Bunker Hill private addenda table across all 13 contemporaneously glossed MG 367 anchors (p = 1/13! = 1.61e-10). Merged targets/bunkerhill1899/august_witnesses.md (PR #1777) already cited bunkerhill106.pdf for 'Shoshone and Summit' while explicitly noting 'They do not assign the private words individually'; our bi-alphabetical structure uniquely and monotonically separates Hannibal = Shoshone from Judah = Summit via glossed anchors Hodius = M. Sinclair and Hubert = Spokane (both on bunkerhill14, 27 Jun 1899) and Justin = Chas. Sweeny (bunkerhill122, 3 Sep 1899), supplying the individual assignment Judah = Summit missing from upstream alignment_5470.tsv."
+    ]
+  },
+  "codebook": {
+    "title": "McNeill's Code",
+    "author": "Bedford McNeill",
+    "edition_imprint": "New York: American Code Company, 1895",
+    "archive_org_id": "mcneillscodearra00mcnerich",
+    "archive_pdf_sha256": "61fafad959758f010b401912fe4d5f0834ccad450d0c8936b0c6359de4915a1e",
+    "archival_name_attestation": "Explicitly named 'Bedford McNeil Code' in J. R. Stephens to F. Burbidge, 29 July 1899 (bunkerhill81, MG367_85_068).",
+    "private_addenda_attestation": "Announced in F. Burbidge to A. Granger, 18 May 1899 (bunkerhill255: 'Enclosed find new code additions to replace the list you now have') and F. W. Bradley to A. Granger, 23 May 1899 (bunkerhill267: 'New cipher addenda')."
+  },
+  "key_summary": {
+    "active_entries_total": 52,
+    "zero_occurrence_entries": 0,
+    "mcneill1895_entries": 43,
+    "bhs_private_period_witnessed": 3,
+    "bhs_private_bi_alphabetical_contextual": 6,
+    "attested_ge_2x": 6,
+    "singletons_1x": 46
+  },
+  "aggregate_metrics": {
+    "total_body_words": 134,
+    "clear_words": 75,
+    "codeword_tokens": 59,
+    "mcneill1895_unmodified_exact_tokens": 38,
+    "mcneill1895_slip_repaired_tokens": 7,
+    "bhs_private_glossed_unmodified_tokens": 5,
+    "bhs_private_glossed_pencil_repair_tokens": 1,
+    "bhs_private_bi_alphabetical_contextual_tokens": 8,
+    "strict_period_read_bar_tokens": 48,
+    "strict_period_read_bar_holes": 11,
+    "strict_period_read_bar_pct": 81.4,
+    "full_semantic_resolved_tokens": 59,
+    "open_unresolved_tokens": 0
+  },
+  "per_cat_metrics": {
+    "5468": {
+      "total_body_words": 15,
+      "paid_word_check": 15,
+      "clear_words": 7,
+      "codeword_tokens": 8,
+      "mcneill1895_unmodified_exact": 5,
+      "mcneill1895_slip_repaired": 1,
+      "bhs_private_glossed_unmodified": 0,
+      "bhs_private_glossed_pencil_repair": 1,
+      "bhs_private_bi_alphabetical_contextual": 1,
+      "strict_period_read_bar": 6,
+      "strict_period_holes": 2,
+      "strict_period_pct": 75.0,
+      "full_semantic_resolved": 8,
+      "open_unresolved": 0
+    },
+    "5469": {
+      "total_body_words": 14,
+      "paid_word_check": 14,
+      "clear_words": 6,
+      "codeword_tokens": 8,
+      "mcneill1895_unmodified_exact": 5,
+      "mcneill1895_slip_repaired": 1,
+      "bhs_private_glossed_unmodified": 2,
+      "bhs_private_glossed_pencil_repair": 0,
+      "bhs_private_bi_alphabetical_contextual": 0,
+      "strict_period_read_bar": 8,
+      "strict_period_holes": 0,
+      "strict_period_pct": 100.0,
+      "full_semantic_resolved": 8,
+      "open_unresolved": 0
+    },
+    "5470": {
+      "total_body_words": 42,
+      "paid_word_check": 42,
+      "clear_words": 24,
+      "codeword_tokens": 18,
+      "mcneill1895_unmodified_exact": 9,
+      "mcneill1895_slip_repaired": 1,
+      "bhs_private_glossed_unmodified": 1,
+      "bhs_private_glossed_pencil_repair": 0,
+      "bhs_private_bi_alphabetical_contextual": 7,
+      "strict_period_read_bar": 10,
+      "strict_period_holes": 8,
+      "strict_period_pct": 55.6,
+      "full_semantic_resolved": 18,
+      "open_unresolved": 0
+    },
+    "5471": {
+      "total_body_words": 35,
+      "paid_word_check": 35,
+      "clear_words": 18,
+      "codeword_tokens": 17,
+      "mcneill1895_unmodified_exact": 12,
+      "mcneill1895_slip_repaired": 3,
+      "bhs_private_glossed_unmodified": 2,
+      "bhs_private_glossed_pencil_repair": 0,
+      "bhs_private_bi_alphabetical_contextual": 0,
+      "strict_period_read_bar": 16,
+      "strict_period_holes": 1,
+      "strict_period_pct": 94.1,
+      "full_semantic_resolved": 17,
+      "open_unresolved": 0
+    },
+    "5472": {
+      "total_body_words": 28,
+      "paid_word_check": 28,
+      "clear_words": 20,
+      "codeword_tokens": 8,
+      "mcneill1895_unmodified_exact": 7,
+      "mcneill1895_slip_repaired": 1,
+      "bhs_private_glossed_unmodified": 0,
+      "bhs_private_glossed_pencil_repair": 0,
+      "bhs_private_bi_alphabetical_contextual": 0,
+      "strict_period_read_bar": 8,
+      "strict_period_holes": 0,
+      "strict_period_pct": 100.0,
+      "full_semantic_resolved": 8,
+      "open_unresolved": 0
+    }
+  },
+  "bi_alphabetical_addenda_structure": {
+    "glossed_anchor_count": 13,
+    "combined_entries_count": 19,
+    "anchor_monotonic_chance_probability": "1/13! = 1/6,227,020,800 (1.61e-10)",
+    "entries": [
+      {
+        "codeword": "Abash",
+        "referent": "Beale",
+        "sort_key": "beale",
+        "status": "period_glossed",
+        "witness": "bunkerhill92 (#5469 pencil) & bunkerhill93 (decoding)"
+      },
+      {
+        "codeword": "Albert",
+        "referent": "Boise City",
+        "sort_key": "boise city",
+        "status": "period_glossed",
+        "witness": "bunkerhill267 (23 May 1899 pencil gloss)"
+      },
+      {
+        "codeword": "Alexander",
+        "referent": "Bradley, F. W.",
+        "sort_key": "bradley",
+        "status": "period_glossed",
+        "witness": "bunkerhill282 (4 Jun 1899 pencil gloss 'F. W. Bradley')"
+      },
+      {
+        "codeword": "Annatestic",
+        "referent": "Carlin, Mike",
+        "sort_key": "carlin",
+        "status": "bi_alphabetical_contextual",
+        "witness": "bunkerhill72 (#5468) + bunkerhill80/81/88"
+      },
+      {
+        "codeword": "Balac",
+        "referent": "Empire State-Idaho M. & D. Co.",
+        "sort_key": "empire state",
+        "status": "period_glossed",
+        "witness": "bunkerhill13 (26 Jun 1899 handwritten key)"
+      },
+      {
+        "codeword": "Borith",
+        "referent": "Frisco Mine",
+        "sort_key": "frisco mine",
+        "status": "period_glossed",
+        "witness": "bunkerhill270 (24 May 1899 pencil gloss)"
+      },
+      {
+        "codeword": "Caleb",
+        "referent": "Governor of Idaho",
+        "sort_key": "governor of idaho",
+        "status": "period_glossed",
+        "witness": "bunkerhill267 (23 May 1899 pencil gloss)"
+      },
+      {
+        "codeword": "Consolations",
+        "referent": "Heyburn, W. B.",
+        "sort_key": "heyburn",
+        "status": "bi_alphabetical_contextual",
+        "witness": "bunkerhill97 (#5470) + bunkerhill94/106 + bh97 marginalia"
+      },
+      {
+        "codeword": "Debir",
+        "referent": "Last Chance Mining Co.",
+        "sort_key": "last chance",
+        "status": "period_glossed",
+        "witness": "bunkerhill122 (3 Sep 1899 decoding); pencil repair on bh72 (#5468)"
+      },
+      {
+        "codeword": "Dimon",
+        "referent": "Lindley, Curtis H.",
+        "sort_key": "lindley",
+        "status": "period_glossed",
+        "witness": "bunkerhill79 (27 Jul 1899 pencil) & bunkerhill62 (28 Jul witness)"
+      },
+      {
+        "codeword": "Dumah",
+        "referent": "McBride, John R. (MacBride)",
+        "sort_key": "macbride",
+        "status": "bi_alphabetical_contextual",
+        "witness": "bunkerhill97 (#5470) + bunkerhill94/106 + bh97 marginalia"
+      },
+      {
+        "codeword": "Edna",
+        "referent": "MacDonald, Jos.",
+        "sort_key": "macdonald",
+        "status": "period_glossed",
+        "witness": "bunkerhill270 (24 May 1899 pencil gloss 'Jos MacDonald')"
+      },
+      {
+        "codeword": "Edward",
+        "referent": "Miles (mining claim)",
+        "sort_key": "miles",
+        "status": "bi_alphabetical_contextual",
+        "witness": "bunkerhill97 (#5470) + bunkerhill58/94/106"
+      },
+      {
+        "codeword": "Frank",
+        "referent": "P.D. (Pinkerton Detective)",
+        "sort_key": "pinkerton",
+        "status": "period_glossed",
+        "witness": "bunkerhill267 (23 May) & bunkerhill270 (24 May pencil 'P.D.')"
+      },
+      {
+        "codeword": "Hannibal",
+        "referent": "Shoshone (mining claim)",
+        "sort_key": "shoshone",
+        "status": "bi_alphabetical_contextual",
+        "witness": "bunkerhill97 (#5470) + bunkerhill94/106; bracketed before Hodius"
+      },
+      {
+        "codeword": "Hodius",
+        "referent": "Sinclair, M.",
+        "sort_key": "sinclair",
+        "status": "period_glossed",
+        "witness": "bunkerhill14 (27 Jun 1899 pencil gloss 'M. Sinclair')"
+      },
+      {
+        "codeword": "Hubert",
+        "referent": "Spokane",
+        "sort_key": "spokane",
+        "status": "period_glossed",
+        "witness": "bunkerhill14 (27 Jun 1899 pencil gloss 'Spokane'; listed in upstream KEY.md; visually absent from McNeill p. 410 / PDF p. 432 between 24565 Hubbub and 24566 Huchear)"
+      },
+      {
+        "codeword": "Judah",
+        "referent": "Summit (mining claim)",
+        "sort_key": "summit",
+        "status": "bi_alphabetical_contextual",
+        "witness": "bunkerhill97 (#5470) + bunkerhill106 ('Shoshone and Summit', cited in august_witnesses.md); bracketed Hodius<Hubert<Judah<Justin"
+      },
+      {
+        "codeword": "Justin",
+        "referent": "Sweeny, Chas.",
+        "sort_key": "sweeny",
+        "status": "period_glossed",
+        "witness": "bunkerhill122 (3 Sep 1899 decoding 'Chas Sweeny')"
+      }
+    ]
+  },
+  "readings": {
+    "5468": {
+      "item_id": "bunkerhill72",
+      "date": "1899-08-01",
+      "strict_read_bar": "`[Annatestic]` kicking over **Trace(s)** believe **Last Chance Mining Co.** **Have communicated with** him **Do you still think it is worth while** **To keep** him away **It is very probable** `[supiness]` expensive.",
+      "full_with_bi_alphabetical_addenda": "**Carlin** kicking over **Trace(s)** believe **Last Chance Mining Co.** **Have communicated with** him **Do you still think it is worth while** **To keep** him away **It is very probable** **Will be** expensive."
+    },
+    "5469": {
+      "item_id": "bunkerhill92",
+      "date": "1899-08-05",
+      "strict_read_bar": "**Beale** Filed **Protest(s)** **Last November** **Has not been heard of since** **Beale** **Went to** CoeurD'Alene today **To investigate** **Will telegraph again as soon as possible as to** hear from him.",
+      "full_with_bi_alphabetical_addenda": "**Beale** Filed **Protest(s)** **Last November** **Has not been heard of since** **Beale** **Went to** CoeurD'Alene today **To investigate** **Will telegraph again as soon as possible as to** hear from him."
+    },
+    "5470": {
+      "item_id": "bunkerhill97",
+      "date": "1899-08-07",
+      "strict_read_bar": "No hearing **Is set in** `[Hannibal]` `[Judah]` protest land office **Omitted** `[hauteuer]` of filing `[consolations]` motion to disallow our **Application** `[Edward]` copy of `[consolations]` **Appeal to** commissioner was first information received **Beale** `[dumah]` **Preparing for (to)** make **Showing** `[dumah]` **Write fully to — and inform him of all particulars** commissioner Herman **In order to prevent** until **Showing** reaches Washington.",
+      "full_with_bi_alphabetical_addenda": "No hearing **Is set in** **Shoshone** **Summit** protest land office **Omitted** **To notify** of filing **Heyburn** motion to disallow our **Application** **Miles** copy of **Heyburn** **Appeal to** commissioner was first information received **Beale** **McBride** **Preparing for (to)** make **Showing** **McBride** **Write fully to — and inform him of all particulars** commissioner Herman **In order to prevent** until **Showing** reaches Washington."
+    },
+    "5471": {
+      "item_id": "bunkerhill262",
+      "date": "1899-07-03",
+      "strict_read_bar": "Jacquot **Want(s)** **$10,000** all remaining **Interest(s)** including **Water rights** and **Wood** **Estimated at about** **6,000** cords by Jacquot **Will not sell** part he believes can **Sell** **Empire State-Idaho M. & D. Co.** **I have reason to believe** our `[despasajas]` will not **Touch** jacquots **Land** and **May be able to** Miss **Empire State-Idaho M. & D. Co.** **Land**",
+      "full_with_bi_alphabetical_addenda": "Jacquot **Want(s)** **$10,000** all remaining **Interest(s)** including **Water rights** and **Wood** **Estimated at about** **6,000** cords by Jacquot **Will not sell** part he believes can **Sell** **Empire State-Idaho M. & D. Co.** **I have reason to believe** our **Flume(s)** will not **Touch** jacquots **Land** and **May be able to** Miss **Empire State-Idaho M. & D. Co.** **Land**"
+    },
+    "5472": {
+      "item_id": "bunkerhill280",
+      "date": "1899-05-21",
+      "strict_read_bar": "Want all our **Property(ies)** not destroyed by **Dynamite explosion** **Covered by insurance** with additions **To be made** as reconstruction progresses. Wire exact status **At present** send copy **Insurance policy** and **I (we) will** advise what portions **Have been destroyed by**",
+      "full_with_bi_alphabetical_addenda": "Want all our **Property(ies)** not destroyed by **Dynamite explosion** **Covered by insurance** with additions **To be made** as reconstruction progresses. Wire exact status **At present** send copy **Insurance policy** and **I (we) will** advise what portions **Have been destroyed by**"
+    }
+  },
+  "archival_scans": [
+    {
+      "role": "target_5468",
+      "file": "bunkerhill72.pdf",
+      "shelfmark": "Univ. of Idaho MG 367, MG367_85_059",
+      "url": "https://objects.lib.uidaho.edu/bunkerhill/bunkerhill72.pdf",
+      "bytes": 251233,
+      "sha256": "421aa079523a4dbb4f80a7a6884819296631215389d14b612a901f4b204e5098",
+      "description": "Cat #5468: Burbidge to Bradley, 1 Aug 1899 (15 PAID; purple-pencil 'debir' over 'billor')"
+    },
+    {
+      "role": "target_5469",
+      "file": "bunkerhill92.pdf",
+      "shelfmark": "Univ. of Idaho MG 367, MG367_85_077",
+      "url": "https://objects.lib.uidaho.edu/bunkerhill/bunkerhill92.pdf",
+      "bytes": 252196,
+      "sha256": "6fb723619a6a08390a729cda0d306cbb0ba9328062935fda749fa082986a8525",
+      "description": "Cat #5469: Burbidge to Bradley, 5 Aug 1899 (14 Paid; pencil 'Beale' over 1st 'Abash')"
+    },
+    {
+      "role": "target_5470",
+      "file": "bunkerhill97.pdf",
+      "shelfmark": "Univ. of Idaho MG 367, MG367_85_081",
+      "url": "https://objects.lib.uidaho.edu/bunkerhill/bunkerhill97.pdf",
+      "bytes": 294782,
+      "sha256": "51bee5068a676d0320928e23734a1155a618416886f5938f5afb7318201f7356",
+      "description": "Cat #5470: Burbidge to Bradley, 7 Aug 1899 (42 PAID; GLO protest & Heyburn appeal)"
+    },
+    {
+      "role": "target_5471",
+      "file": "bunkerhill262.pdf",
+      "shelfmark": "Univ. of Idaho MG 367, MG367_85_006",
+      "url": "https://objects.lib.uidaho.edu/bunkerhill/bunkerhill262.pdf",
+      "bytes": 362905,
+      "sha256": "d1c9bca3740563ee1166582067ec93766c4a5dc863bed4559c5fe6734d2dcb8d",
+      "description": "Cat #5471: Burbidge to Bradley, 3 Jul 1899 (35 paid; Jacquot land & timber)"
+    },
+    {
+      "role": "target_5472_wire",
+      "file": "bunkerhill280.pdf",
+      "shelfmark": "Univ. of Idaho MG 367, MG367_84_052",
+      "url": "https://objects.lib.uidaho.edu/bunkerhill/bunkerhill280.pdf",
+      "bytes": 258085,
+      "sha256": "1a367e5f51f5928f1dd8e76a6e39cc4cf6842240c4bb9b32a8e7eeb46cca6f5b",
+      "description": "Cat #5472: Bradley [Burbidge] to Granger, 21 May 1899 (28 Paid; insurance & reconstruction)"
+    },
+    {
+      "role": "target_5472_witness",
+      "file": "bunkerhill268.pdf",
+      "shelfmark": "Univ. of Idaho MG 367, MG367_84_051",
+      "url": "https://objects.lib.uidaho.edu/bunkerhill/bunkerhill268.pdf",
+      "bytes": 257987,
+      "sha256": "3a0e738c55fc4294481418e4e7fcb5068d2da1e062338d6f81bf90b20fc95597",
+      "description": "Same-day confirmation copy of #5472 (confirms 'Decolleter') & sister wire bh285"
+    },
+    {
+      "role": "codebook_primary",
+      "file": "mcneillscodearra00mcnerich.pdf",
+      "shelfmark": "Internet Archive mcneillscodearra00mcnerich (UC Library copy)",
+      "url": "https://archive.org/download/mcneillscodearra00mcnerich/mcneillscodearra00mcnerich.pdf",
+      "bytes": 59826738,
+      "sha256": "61fafad959758f010b401912fe4d5f0834ccad450d0c8936b0c6359de4915a1e",
+      "description": "Bedford McNeill, McNeill's Code (New York: American Code Company, 1895), 834 PDF pages"
+    },
+    {
+      "role": "decoding_5469",
+      "file": "bunkerhill93.pdf",
+      "shelfmark": "Univ. of Idaho MG 367, MG367_85_078",
+      "url": "https://objects.lib.uidaho.edu/bunkerhill/bunkerhill93.pdf",
+      "bytes": 308758,
+      "sha256": "44e14c7054f3a54539e560db869aa16c96e1f4f5cbe2a181a67058866e242734",
+      "description": "Contemporary handwritten decoding of #5469 (confirms Beale, Protest, reviewed)"
+    },
+    {
+      "role": "key_anchor_balac",
+      "file": "bunkerhill13.pdf",
+      "shelfmark": "Univ. of Idaho MG 367, MG367_84_102",
+      "url": "https://objects.lib.uidaho.edu/bunkerhill/bunkerhill13.pdf",
+      "bytes": 862605,
+      "sha256": "ea9cc3ebfa6eb15f643c6ef7407b82dd16e60bf0233af4066b6a222002f58426",
+      "description": "Contemporary handwritten key list (glossed Balac=Empire State-Idaho M.&D. Co., desposajai=flumes?)"
+    },
+    {
+      "role": "key_anchor_debir_justin",
+      "file": "bunkerhill122.pdf",
+      "shelfmark": "Univ. of Idaho MG 367, MG367_86-004",
+      "url": "https://objects.lib.uidaho.edu/bunkerhill/bunkerhill122.pdf",
+      "bytes": 276104,
+      "sha256": "5f40a6f8a3af3858a64eccd736d5b901121da6148775d979cdc85413211239e5",
+      "description": "3 Sep 1899 wire + decoding (glossed debir=Last Chance Mining Co., justin=Chas Sweeny)"
+    },
+    {
+      "role": "key_anchor_hodius_hubert",
+      "file": "bunkerhill14.pdf",
+      "shelfmark": "Univ. of Idaho MG 367, MG367_84_103",
+      "url": "https://objects.lib.uidaho.edu/bunkerhill/bunkerhill14.pdf",
+      "bytes": 321366,
+      "sha256": "5963520e48b32ce6749ab27a6c8b39e1b1200d5d7696786347be9801106fc049",
+      "description": "27 Jun 1899 wire (glossed Hodius=M. Sinclair and Hubert=Spokane, key anchors separating Hannibal=Shoshone vs Judah=Summit)"
+    },
+    {
+      "role": "key_anchor_albert_caleb_frank",
+      "file": "bunkerhill267.pdf",
+      "shelfmark": "Univ. of Idaho MG 367, MG367_84_057",
+      "url": "https://objects.lib.uidaho.edu/bunkerhill/bunkerhill267.pdf",
+      "bytes": 263468,
+      "sha256": "fda3a53592e93aabd5691b4b8ef8cc78ec8fc546172002ab0484553b62b3fe5d",
+      "description": "23 May 1899 wire ('New cipher addenda'; glossed Albert=Boise City, Caleb=Governor of Idaho, Frank=P.D.)"
+    },
+    {
+      "role": "key_anchor_borith_edna",
+      "file": "bunkerhill270.pdf",
+      "shelfmark": "Univ. of Idaho MG 367, MG367_84_059",
+      "url": "https://objects.lib.uidaho.edu/bunkerhill/bunkerhill270.pdf",
+      "bytes": 305824,
+      "sha256": "7593c67f9b74b8153a33b1fdd705470f8a19f4258bff3b277d85298a4447ad32",
+      "description": "24 May 1899 wire (glossed Borith=Frisco Mine, Edna=Jos MacDonald, frank=P.D.)"
+    },
+    {
+      "role": "key_anchor_alexander",
+      "file": "bunkerhill282.pdf",
+      "shelfmark": "Univ. of Idaho MG 367, MG367_84_069",
+      "url": "https://objects.lib.uidaho.edu/bunkerhill/bunkerhill282.pdf",
+      "bytes": 267082,
+      "sha256": "daf2de666606cf0bb5754446216719d1eafd02d9d8145a5e47d31b09528cc859",
+      "description": "4 Jun 1899 wire (glossed Alexander=F. W. Bradley)"
+    },
+    {
+      "role": "key_anchor_dimon",
+      "file": "bunkerhill79.pdf",
+      "shelfmark": "Univ. of Idaho MG 367, MG367_85_046",
+      "url": "https://objects.lib.uidaho.edu/bunkerhill/bunkerhill79.pdf",
+      "bytes": 257182,
+      "sha256": "ed001617fd6be5312f5e45cc338cefd74ff62c0f88778b9b4338ab5469dce25c",
+      "description": "27 Jul 1899 wire (glossed Dimond/Dimon=Curtis H. Lindley; confirmed 'Dimon' in bh62)"
+    },
+    {
+      "role": "corroboration_addenda_date",
+      "file": "bunkerhill255.pdf",
+      "shelfmark": "Univ. of Idaho MG 367, MG367_84_045",
+      "url": "https://objects.lib.uidaho.edu/bunkerhill/bunkerhill255.pdf",
+      "bytes": 331903,
+      "sha256": "be929fde6c39ef4c1a38c25e42162324b1a3518b6dd6043e32550aa1055258cb",
+      "description": "18 May 1899 letter ('Enclosed find new code additions to replace the list you now have'; fire insurance)"
+    },
+    {
+      "role": "corroboration_5468_cover",
+      "file": "bunkerhill80.pdf",
+      "shelfmark": "Univ. of Idaho MG 367, MG367_85_067",
+      "url": "https://objects.lib.uidaho.edu/bunkerhill/bunkerhill80.pdf",
+      "bytes": 205867,
+      "sha256": "67c308f492306208fc2e0b08f627cf213ca18aa7e781d407d4051ce2819d7572",
+      "description": "2 Aug 1899 cover letter restating #5468 ('worth while to go to further expense')"
+    },
+    {
+      "role": "corroboration_5468_mcneill_named",
+      "file": "bunkerhill81.pdf",
+      "shelfmark": "Univ. of Idaho MG 367, MG367_85_068",
+      "url": "https://objects.lib.uidaho.edu/bunkerhill/bunkerhill81.pdf",
+      "bytes": 299156,
+      "sha256": "e62998bff57097c8bb2bdda8c35ab3e9f26974e9c105ebacae51e8982e3a395d",
+      "description": "29 Jul 1899 Stephens enclosure naming Mike Carlin and explicitly naming 'Bedford McNeil Code'"
+    },
+    {
+      "role": "corroboration_5468_carlin",
+      "file": "bunkerhill88.pdf",
+      "shelfmark": "Univ. of Idaho MG 367, MG367_85_074",
+      "url": "https://objects.lib.uidaho.edu/bunkerhill/bunkerhill88.pdf",
+      "bytes": 353424,
+      "sha256": "ca9d7c391e919a562f6d84ad8f4b9fcddc4ec939b835813e1b087fa8efb11645",
+      "description": "4 Aug 1899 Stemwinder Case letter detailing Carlin arrangements"
+    },
+    {
+      "role": "corroboration_5469_5470",
+      "file": "bunkerhill94.pdf",
+      "shelfmark": "Univ. of Idaho MG 367, MG367_85_079",
+      "url": "https://objects.lib.uidaho.edu/bunkerhill/bunkerhill94.pdf",
+      "bytes": 1971566,
+      "sha256": "398fecb40ea12e67f332b2c4862ea2ad164c960049ad0177efe8fa86bf875e44",
+      "description": "7 Aug 1899 8-page letter detailing Shoshone protest (Nov. 21/98), Heyburn appeal, Miles patent, McBride & Beale"
+    },
+    {
+      "role": "corroboration_5470_summit",
+      "file": "bunkerhill106.pdf",
+      "shelfmark": "Univ. of Idaho MG 367, MG367_85_084",
+      "url": "https://objects.lib.uidaho.edu/bunkerhill/bunkerhill106.pdf",
+      "bytes": 1080254,
+      "sha256": "6e103b4851b06d7561047128538bd2df623e1e3b707e30a302b0e06f60bd81c8",
+      "description": "11 Aug 1899 letter naming 'our protest against the Shoshone and Summit' (already cited in upstream august_witnesses.md, PR #1777; combined with bi-alphabetical ordering to assign Judah=Summit individually)"
+    },
+    {
+      "role": "corroboration_5471",
+      "file": "bunkerhill284.pdf",
+      "shelfmark": "Univ. of Idaho MG 367, MG367_85_008",
+      "url": "https://objects.lib.uidaho.edu/bunkerhill/bunkerhill284.pdf",
+      "bytes": 862433,
+      "sha256": "8b63163f41a5769b4c694059d7d938c1d927b50e584d965aa6f5dbbc3e335c15",
+      "description": "9 Jul 1899 letter recapping #5471 ('Jacquot demanded $10,000 for his remaining interests')"
+    },
+    {
+      "role": "corroboration_5472",
+      "file": "bunkerhill266.pdf",
+      "shelfmark": "Univ. of Idaho MG 367, MG367_84_056",
+      "url": "https://objects.lib.uidaho.edu/bunkerhill/bunkerhill266.pdf",
+      "bytes": 270707,
+      "sha256": "ccfb7f06041f0cba54df1a19be22a5dddb9c6bcf7624b74c4e46e28482936921",
+      "description": "22 May 1899 letter recapping #5472 fire insurance policy request"
+    }
+  ]
+}

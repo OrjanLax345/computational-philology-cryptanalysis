@@ -1,0 +1,735 @@
+seq	scope	letter_id	folio	line	run_idx	raw_ink_digits	parsed_tokens	raw_decoded	period_gloss_or_clear	status	audit_note
+1	training_glossed	L1_t4_323r_324r	t4_323r_324r	T001	1	1943	1943=lettres	lettres	lettres	training_witness	upstream_verified
+2	training_glossed	L1_t4_323r_324r	t4_323r_324r	T002	1	79199804920787	79=au 19980=Mr 49=le 20787=Nonce	auMrleNonce	au mr le nonce	training_witness	upstream_verified
+3	training_glossed	L1_t4_323r_324r	t4_323r_324r	T003	1	074965	07=par 49=le 65=r	parler	parler	training_witness	upstream_verified
+4	training_glossed	L1_t4_323r_324r	t4_323r_324r	T004	1	5465671491925715	54=p 65=r 67=a 14=c 91=t 92=i 57=qu 15=e	practique	practique	training_witness	upstream_verified
+5	training_glossed	L1_t4_323r_324r	t4_323r_324r	T005	1	659501612991	65=r 95=e 01=si 61=de 29=n 91=t	resident	resident	training_witness	upstream_verified
+6	training_glossed	L1_t4_323r_324r	t4_323r_324r	T006	1	76646565479722	76=l 64=o 65=r 65=r 47=a 97=i 22=ne	lorraine	lorraine	training_witness	upstream_verified
+7	training_glossed	L1_t4_323r_324r	t4_323r_324r	T007	1	12686	12686=confidence	confidence	confidence	training_witness	upstream_verified
+8	training_glossed	L1_t4_323r_324r	t4_323r_324r	T008	1	4920788	49=le 20788=Nonce	leNonce	le nonce	training_witness	upstream_verified
+9	training_glossed	L1_t4_323r_324r	t4_323r_324r	T009	1	4765597791	47=a 65=r 59=g 77=en 91=t	argent	argent	training_witness	upstream_verified
+10	training_glossed	L1_t4_323r_324r	t4_323r_324r	T010	1	27649246	27=u 64=o 92=i 46=x	uoix	voix	training_witness	upstream_verified
+11	training_glossed	L1_t4_323r_324r	t4_323r_324r	T011	1	916551275295	91=t 65=r 51=o 27=u 52=u 95=e	trouue	trouue	training_witness	upstream_verified
+12	training_glossed	L1_t4_323r_324r	t4_323r_324r	T012	1	6947921491	69=f 47=a 92=i 14=c 91=t	faict	faict	training_witness	upstream_verified
+13	training_glossed	L1_t4_323r_324r	t4_323r_324r	T013	1	4257956915651012	42=ce 57=qu 95=e 69=f 15=e 65=r 10=on 12=s	cequeferons	ce que ferons	training_witness	upstream_verified
+14	training_glossed	L1_t4_323r_324r	t4_323r_324r	T014	1	659277645669659265	65=r 92=i 77=en 64=o 56=f 69=f 65=r 92=i 65=r	rienoffrir	rien offrir	training_witness	upstream_verified
+15	training_glossed	L1_t4_323r_324r	t4_323r_324r	T015	1	47566967976515	47=a 56=f 69=f 67=a 97=i 65=r 15=e	affaire	affaire	training_witness	upstream_verified
+16	training_glossed	L1_t4_323r_324r	t4_323r_324r	T016	1	9517914799769765	95=e 17=s 91=t 47=a 99=b 76=l 97=i 65=r	establir	establir	training_witness	upstream_verified
+17	training_glossed	L1_t4_323r_324r	t4_323r_324r	T017	1	916564272449	91=t 65=r 64=o 27=u 24=b 49=le	trouble	trouble	training_witness	upstream_verified
+18	training_glossed	L1_t4_323r_324r	t4_323r_324r	T018	1	1508012	15080=discorde 12=s	discordes	discordes	training_witness	upstream_verified
+19	training_glossed	L1_t4_323r_324r	t4_323r_324r	T019	1	0791929512	07=par 91=t 92=i 95=e 12=s	parties	parties	training_witness	upstream_verified
+20	training_glossed	L1_t4_323r_324r	t4_323r_324r	T020	1	26515212	26=n 51=o 52=u 12=s	nous	nous	training_witness	upstream_verified
+21	training_glossed	L1_t4_323r_324r	t4_323r_324r	T021	1	19982492073	19982=Mr 49=le 2073=Nonce	MrleNonce	mr le nonce	training_witness	upstream_verified
+22	training_glossed	L1_t4_323r_324r	t4_323r_324r	T022	1	94922795650110	94=d 92=i 27=u 95=e 65=r 01=si 10=on	diuersion	diuersion	training_witness	upstream_verified
+23	training_glossed	L1_t4_323r_324r	t4_323r_324r	T023	1	16484	16484=estat	estat	estat	training_witness	upstream_verified
+24	training_glossed	L1_t4_323r_324r	t4_323r_324r	T024	1	6595019477916120484	65=r 95=e 01=si 94=d 77=en 91=t 61=de 20484=Neubourg	residentdeNeubourg	resident de neubourg	training_witness	upstream_verified
+25	training_glossed	L1_t4_323r_324r	t4_323r_324r	T025	1	47074965	47=a 07=par 49=le 65=r	aparler	a parler	training_witness	upstream_verified
+26	training_glossed	L1_t4_323r_324r	t4_323r_324r	T026	1	515454640265	51=o 54=p 54=p 64=o 02=se 65=r	opposer	opposer	training_witness	upstream_verified
+27	training_glossed	L1_t4_323r_324r	t4_323r_324r	T027	1	966547970012	96=des 65=r 47=a 97=i 00=son 12=s	desraisons	des raisons	training_witness	upstream_verified
+28	training_glossed	L1_t4_323r_324r	t4_323r_324r	T028	1	4791917794	47=a 91=t 91=t 77=en 94=d	attend	attend	training_witness	upstream_verified
+29	training_glossed	L1_t4_323r_324r	t4_323r_324r	T029	1	909195195417	90=du 91=t 95=e 19=m 54=p 17=s	dutemps	du temps	training_witness	upstream_verified
+30	training_glossed	L1_t4_323r_324r	t4_323r_324r	T030	1	546515179112	54=p 65=r 15=e 17=s 91=t 12=s	prests	prests	training_witness	upstream_verified
+31	training_glossed	L1_t4_323r_324r	t4_323r_324r	T031	1	4794926515	47=a 94=d 92=i 65=r 15=e	adire	a dire	training_witness	upstream_verified
+32	training_glossed	L1_t4_323r_324r	t4_323r_324r	T032	1	24686	24686=Republique	Republique	republique	training_witness	upstream_verified
+33	training_glossed	L1_t4_323r_324r	t4_323r_324r	T033	1	1721215	172=françois 12=s 15=e	françoisse	francoise	training_witness	upstream_verified
+34	training_glossed	L1_t4_323r_324r	t4_323r_324r	T034	1	492073	49=le 2073=Nonce	leNonce	le nonce	training_witness	upstream_verified
+35	training_glossed	L1_t4_323r_324r	t4_323r_324r	T035	1	777647919726	77=en 76=l 47=a 91=t 97=i 26=n	enlatin	en latin	training_witness	upstream_verified
+36	training_glossed	L1_t4_323r_324r	t4_323r_324r	T036	1	7291642712	72=a 91=t 64=o 27=u 12=s	atous	a tous	training_witness	upstream_verified
+37	training_glossed	L1_t4_323r_324r	t4_323r_324r	T037	1	452193	45=les 2193=Polonois	lesPolonois	les polonois	training_witness	upstream_verified
+38	training_glossed	L1_t4_323r_324r	t4_323r_324r	T038	1	75679212171595	75=h 67=a 92=i 12=s 17=s 15=e 95=e	haissee	haissee	training_witness	upstream_verified
+39	training_glossed	L1_t4_323r_324r	t4_323r_324r	T039	1	272	272=V.M.	V.M.	vm	training_witness	upstream_verified
+40	training_glossed	L1_t4_323r_324r	t4_323r_324r	T040	1	916691659512	91=t 66=i 91=t 65=r 95=e 12=s	titres	titres	training_witness	upstream_verified
+41	training_glossed	L1_t4_323r_324r	t4_323r_324r	T041	1	4521988	45=les 21988=Polonois	lesPolonois	les polonois	training_witness	upstream_verified
+42	training_glossed	L1_t4_323r_324r	t4_323r_324r	T042	1	75642651659517	75=h 64=o 26=n 51=o 65=r 95=e 17=s	honores	honores	training_witness	upstream_verified
+43	training_glossed	L1_t4_323r_324r	t4_323r_324r	T043	1	27282	27282=V.M.	V.M.	vm	training_witness	upstream_verified
+44	training_glossed	L1_t4_323r_324r	t4_323r_324r	T044	1	5054769529925464917742	50=la 54=p 76=l 95=e 29=n 92=i 54=p 64=o 91=t 77=en 42=ce	laplenipotence	la plenipotence	training_witness	upstream_verified
+45	training_glossed	L1_t4_323r_324r	t4_323r_324r	T045	1	199814920787	19981=Mr 49=le 20787=Nonce	MrleNonce	mr le nonce	training_witness	upstream_verified
+46	training_glossed	L1_t4_323r_324r	t4_323r_324r	T046	1	6027645294651091	60=ils 27=u 64=o 52=u 94=d 65=r 10=on 91=t	ilsuoudront	ils voudront	training_witness	upstream_verified
+47	training_glossed	L1_t4_323r_324r	t4_323r_324r	T047	1	27280	27280=V.M.	V.M.	vm	training_witness	upstream_verified
+48	training_glossed	L1_t4_323r_324r	t4_323r_324r	T048	1	47711464656165	47=a 71=c 14=c 64=o 65=r 61=de 65=r	accorder	accorder	training_witness	upstream_verified
+49	training_glossed	L1_t4_323r_324r	t4_323r_324r	T049	1	4954471615197791	49=le 54=p 47=a 16=y 15=e 19=m 77=en 91=t	lepayement	le payement	training_witness	upstream_verified
+50	training_glossed	L1_t4_323r_324r	t4_323r_324r	T050	1	61501997769242	61=de 50=la 19=m 97=i 76=l 92=i 42=ce	delamilice	de la milice	training_witness	upstream_verified
+51	training_glossed	L1_t4_323r_324r	t4_323r_324r	T051	1	0212	02=se 12=s	ses	ses	training_witness	upstream_verified
+52	training_glossed	L1_t4_323r_324r	t4_323r_324r	T052	1	70	70=je	je	je	training_witness	upstream_verified
+53	training_glossed	L1_t4_323r_324r	t4_323r_324r	T053	1	4716	47=a 16=y	ay	ay	training_witness	upstream_verified
+54	training_glossed	L1_t4_323r_324r	t4_323r_324r	T054	1	7045	70=je 45=les	jeles	je les	training_witness	upstream_verified
+55	training_glossed	L1_t4_323r_324r	t4_323r_324r	T055	1	592747656729919295	59=g 27=u 47=a 65=r 67=a 29=n 91=t 92=i 95=e	guarantie	guarantie	training_witness	upstream_verified
+56	training_glossed	L1_t4_323r_324r	t4_323r_324r	T056	1	6126181	61=de 26181=Sa Sainteté	deSa Sainteté	de sa saintete	training_witness	upstream_verified
+57	training_glossed	L1_t4_323r_324r	t4_323r_324r	T057	1	4521980	45=les 21980=Polonois	lesPolonois	les polonois	training_witness	upstream_verified
+58	training_glossed	L2_t4_325r_326r	t4_325r_326r	T058	1	2723	2723=V.M.	V.M.	vm	training_witness	upstream_verified
+59	training_glossed	L2_t4_325r_326r	t4_325r_326r	T059	1	5024080	50=la 24080=proposition	laproposition	la proposition	training_witness	upstream_verified
+60	training_glossed	L2_t4_325r_326r	t4_325r_326r	T060	1	2651521214642991654794926595	26=n 51=o 52=u 12=s 14=c 64=o 29=n 91=t 65=r 47=a 94=d 92=i 65=r 95=e	nouscontradire	nous contradire	training_witness	upstream_verified
+61	training_glossed	L2_t4_325r_326r	t4_325r_326r	T061	1	515454	51=o 54=p 54=p	opp	opp	training_witness	upstream_verified
+62	training_glossed	L2_t4_325r_326r	t4_325r_326r	T062	1	0416982	04=sa 16982=faction	safaction	sa faction	training_witness	upstream_verified
+63	training_glossed	L2_t4_325r_326r	t4_325r_326r	T063	1	20985	20985=nonces	nonces	nonces	training_witness	upstream_verified
+64	training_glossed	L2_t4_325r_326r	t4_325r_326r	T064	1	4914109115	49=le 14=c 10=on 91=t 15=e	leconte	le conte	training_witness	upstream_verified
+65	training_glossed	L2_t4_325r_326r	t4_325r_326r	T065	1	946492249117	94=d 64=o 92=i 24=b 91=t 17=s	doibts	doibts	training_witness	upstream_verified
+66	training_glossed	L2_t4_325r_326r	t4_325r_326r	T066	1	1992769242	19=m 92=i 76=l 92=i 42=ce	milice	milice	training_witness	upstream_verified
+67	training_glossed	L2_t4_325r_326r	t4_325r_326r	T067	1	615246	61=de 52=u 46=x	deux	deux	training_witness	upstream_verified
+68	training_glossed	L2_t4_325r_326r	t4_325r_326r	T068	1	196662921017	19=m 66=i 62=l 92=i 10=on 17=s	milions	milions	training_witness	upstream_verified
+69	training_glossed	L2_t4_325r_326r	t4_325r_326r	T069	1	1994920787	199=Mr 49=le 20787=Nonce	MrleNonce	mr le nonce	training_witness	upstream_verified
+70	training_glossed	L2_t4_325r_326r	t4_325r_326r	T070	1	10781	10781=Archevesque	Archevesque	archevesque	training_witness	upstream_verified
+71	training_glossed	L2_t4_325r_326r	t4_325r_326r	T071	1	5929951222	59=g 29=n 95=e 12=s 22=ne	gnesne	gnesne	training_witness	upstream_verified
+72	training_glossed	L2_t4_325r_326r	t4_325r_326r	T072	1	4725080	47=a 25080=Rome	aRome	a rome	training_witness	upstream_verified
+73	training_glossed	L2_t4_325r_326r	t4_325r_326r	T073	1	26181	26181=Sa Sainteté	Sa Sainteté	sa saintete	training_witness	upstream_verified
+74	training_glossed	L2_t4_325r_326r	t4_325r_326r	T074	1	1193	1193=Cardinal	Cardinal	cardinal	training_witness	upstream_verified
+75	training_glossed	L2_t4_325r_326r	t4_325r_326r	T075	1	15585	15585=election	election	election	training_witness	upstream_verified
+76	training_glossed	L2_t4_325r_326r	t4_325r_326r	T076	1	27280	27280=V.M.	V.M.	vm	training_witness	upstream_verified
+77	training_glossed	L2_t4_325r_326r	t4_325r_326r	T077	1	1994920786	199=Mr 49=le 20786=Nonce	MrleNonce	mr le nonce	training_witness	upstream_verified
+78	training_glossed	L2_t4_325r_326r	t4_325r_326r	T078	1	4727287	47=a 27287=V.M.	aV.M.	a vm	training_witness	upstream_verified
+79	training_glossed	L2_t4_325r_326r	t4_325r_326r	T079	1	47199391154695926567	47=a 1993=Mr 91=t 15=e 46=x 95=e 92=i 65=r 67=a	aMrtexeira	a mr texeira	training_witness	upstream_verified
+80	training_glossed	L2_t4_325r_326r	t4_325r_326r	T080	1	4991916595	49=le 91=t 91=t 65=r 95=e	lettre	lettre	training_witness	upstream_verified
+81	training_glossed	L2_t4_325r_326r	t4_325r_326r	T081	1	61147547295995	61=de 14=c 75=h 47=a 29=n 59=g 95=e	dechange	de change	training_witness	upstream_verified
+82	training_glossed	L2_t4_325r_326r	t4_325r_326r	T082	1	075021787	07=par 50=la 21787=Pologne	parlaPologne	par la pologne	training_witness	upstream_verified
+83	training_glossed	L2_t4_325r_326r	t4_325r_326r	T083	1	6964654065615020686	69=f 64=o 65=r 40=me 65=r 61=de 50=la 20686=noblesse	formerdelanoblesse	former de la noblesse	training_witness	upstream_verified
+84	training_glossed	L2_t4_325r_326r	t4_325r_326r	T084	1	26511291659547695667976515	26=n 51=o 12=s 91=t 65=r 95=e 47=a 69=f 56=f 67=a 97=i 65=r 15=e	nostreaffaire	nostre affaire	training_witness	upstream_verified
+85	training_glossed	L2_t4_325r_326r	t4_325r_326r	T085	1	5054770110	50=la 54=p 77=en 01=si 10=on	lapension	la pension	training_witness	upstream_verified
+86	training_glossed	L2_t4_325r_326r	t4_325r_326r	T086	1	19649217	19=m 64=o 92=i 17=s	mois	mois	training_witness	upstream_verified
+87	training_glossed	L2_t4_325r_326r	t4_325r_326r	T087	1	15580	15580=election	election	election	training_witness	upstream_verified
+88	training_glossed	L2_t4_325r_326r	t4_325r_326r	T088	1	4727080	47=a 27080=Varsovie	aVarsovie	a varsovie	training_witness	upstream_verified
+89	training_glossed	L2_t4_325r_326r	t4_325r_326r	T089	1	4765597791	47=a 65=r 59=g 77=en 91=t	argent	argent	training_witness	upstream_verified
+90	training_mise_en_clair	L3_t4_328rv_329rv	t4_328rv_329rv	T090	1	472723	47=a 2723=V.M.	aV.M.	a vm	training_witness	upstream_verified
+91	training_mise_en_clair	L3_t4_328rv_329rv	t4_328rv_329rv	T091	1	5021787	50=la 21787=Pologne	laPologne	la pologne	training_witness	upstream_verified
+92	training_mise_en_clair	L3_t4_328rv_329rv	t4_328rv_329rv	T092	1	615246196662921012	61=de 52=u 46=x 19=m 66=i 62=l 92=i 10=on 12=s	deuxmilions	deux milions	training_witness	upstream_verified
+93	training_mise_en_clair	L3_t4_328rv_329rv	t4_328rv_329rv	T093	1	502973	50=la 2973=Lithuanie	laLithuanie	la lithuanie	training_witness	upstream_verified
+94	training_mise_en_clair	L3_t4_328rv_329rv	t4_328rv_329rv	T094	1	615099512622	61=de 50=la 99=b 51=o 26=n 22=ne	delabonne	de la bonne	training_witness	upstream_verified
+95	training_mise_en_clair	L3_t4_328rv_329rv	t4_328rv_329rv	T095	1	5747916595	57=qu 47=a 91=t 65=r 95=e	quatre	quatre	training_witness	upstream_verified
+96	training_mise_en_clair	L3_t4_328rv_329rv	t4_328rv_329rv	T096	1	196662921012	19=m 66=i 62=l 92=i 10=on 12=s	milions	milions	training_witness	upstream_verified
+97	training_mise_en_clair	L3_t4_328rv_329rv	t4_328rv_329rv	T097	1	27282	27282=V.M.	V.M.	vm	training_witness	upstream_verified
+98	training_mise_en_clair	L3_t4_328rv_329rv	t4_328rv_329rv	T098	1	971416	97=i 14=c 16=y	icy	icy	training_witness	upstream_verified
+99	training_mise_en_clair	L3_t4_328rv_329rv	t4_328rv_329rv	T099	1	1410916515	14=c 10=on 91=t 65=r 15=e	contre	contre	training_witness	upstream_verified
+100	training_mise_en_clair	L3_t4_328rv_329rv	t4_328rv_329rv	T100	1	5017181	50=la 17181=France	laFrance	la france	training_witness	upstream_verified
+101	training_mise_en_clair	L3_t4_328rv_329rv	t4_328rv_329rv	T101	1	1410916595041693	14=c 10=on 91=t 65=r 95=e 04=sa 1693=faction	contresafaction	contre sa faction	training_witness	upstream_verified
+102	training_mise_en_clair	L3_t4_328rv_329rv	t4_328rv_329rv	T102	1	20484	20484=Neubourg	Neubourg	neubourg	training_witness	upstream_verified
+103	training_mise_en_clair	L3_t4_328rv_329rv	t4_328rv_329rv	T103	1	1968617	19686=ligue 17=s	ligues	ligues	training_witness	upstream_verified
+104	training_mise_en_clair	L3_t4_328rv_329rv	t4_328rv_329rv	T104	1	0750171326637411585	07=par 50=la 1713=France 2663=Suede 74=et 11585=Brandembourg	parlaFranceSuedeetBrandembourg	par la france suede et brandembourg	training_witness	upstream_verified
+105	training_mise_en_clair	L3_t4_328rv_329rv	t4_328rv_329rv	T105	1	9546147627926595	95=e 46=x 14=c 76=l 27=u 92=i 65=r 95=e	excluire	excluire	training_witness	upstream_verified
+106	training_mise_en_clair	L3_t4_328rv_329rv	t4_328rv_329rv	T106	1	612746	61=de 27=u 46=x	deux	deux	training_witness	upstream_verified
+107	training_mise_en_clair	L3_t4_328rv_329rv	t4_328rv_329rv	T107	1	44920012	44=ma 92=i 00=son 12=s	maisons	maisons	training_witness	upstream_verified
+108	training_mise_en_clair	L3_t4_328rv_329rv	t4_328rv_329rv	T108	1	7721787	77=en 21787=Pologne	enPologne	en pologne	training_witness	upstream_verified
+109	training_mise_en_clair	L3_t4_328rv_329rv	t4_328rv_329rv	T109	1	0015585	00=son 15585=election	sonelection	son election	training_witness	upstream_verified
+110	training_mise_en_clair	L3_t4_328rv_329rv	t4_328rv_329rv	T110	1	169312	1693=faction 12=s	factions	factions	training_witness	upstream_verified
+111	training_mise_en_clair	L3_t4_328rv_329rv	t4_328rv_329rv	T111	1	761553	76=l 1553=election	lelection	lelection	training_witness	upstream_verified
+112	training_mise_en_clair	L3_t4_328rv_329rv	t4_328rv_329rv	T112	1	0745	07=par 45=les	parles	par les	training_witness	upstream_verified
+113	training_mise_en_clair	L3_t4_328rv_329rv	t4_328rv_329rv	T113	1	26642712	26=n 64=o 27=u 12=s	nous	nous	training_witness	upstream_verified
+114	training_mise_en_clair	L3_t4_328rv_329rv	t4_328rv_329rv	T114	1	1017	10=on 17=s	ons	ons	training_witness	upstream_verified
+115	training_mise_en_clair	L3_t4_328rv_329rv	t4_328rv_329rv	T115	1	6122659277074965	61=de 22=ne 65=r 92=i 77=en 07=par 49=le 65=r	denerienparler	de ne rien parler	training_witness	upstream_verified
+116	training_mise_en_clair	L3_t4_328rv_329rv	t4_328rv_329rv	T116	1	499195195417	49=le 91=t 95=e 19=m 54=p 17=s	letemps	le temps	training_witness	upstream_verified
+117	training_mise_en_clair	L3_t4_328rv_329rv	t4_328rv_329rv	T117	1	477114646594	47=a 71=c 14=c 64=o 65=r 94=d	accord	accord	training_witness	upstream_verified
+118	training_mise_en_clair	L3_t4_328rv_329rv	t4_328rv_329rv	T118	1	141061	14=c 10=on 61=de	conde	conde	training_witness	upstream_verified
+119	training_mise_en_clair	L3_t4_328rv_329rv	t4_328rv_329rv	T119	1	9546146227	95=e 46=x 14=c 62=l 27=u	exclu	exclu	training_witness	upstream_verified
+120	training_mise_en_clair	L3_t4_328rv_329rv	t4_328rv_329rv	T120	1	0265402991	02=se 65=r 40=me 29=n 91=t	serment	serment	training_witness	upstream_verified
+121	training_mise_en_clair	L3_t4_328rv_329rv	t4_328rv_329rv	T121	1	6215580	62=l 15580=election	lelection	lelection	training_witness	upstream_verified
+122	training_mise_en_clair	L3_t4_328rv_329rv	t4_328rv_329rv	T122	1	6499769259156547	64=o 99=b 76=l 92=i 59=g 15=e 65=r 47=a	obligera	obligera	training_witness	upstream_verified
+123	training_mise_en_clair	L3_t4_328rv_329rv	t4_328rv_329rv	T123	1	6122	61=de 22=ne	dene	de ne	training_witness	upstream_verified
+124	training_mise_en_clair	L3_t4_328rv_329rv	t4_328rv_329rv	T124	1	0645	06=pas 45=les	pasles	pas les	training_witness	upstream_verified
+125	training_mise_en_clair	L3_t4_328rv_329rv	t4_328rv_329rv	T125	1	1410147627926567	14=c 10=on 14=c 76=l 27=u 92=i 65=r 67=a	concluira	concluira	training_witness	upstream_verified
+126	training_mise_en_clair	L3_t4_328rv_329rv	t4_328rv_329rv	T126	1	6727086	67=a 27086=Varsovie	aVarsovie	a varsovie	training_witness	upstream_verified
+127	training_glossed	L4_t4_338r_339r	t4_338r_339r	T127	1	4925984	49=le 25984=Royaume	leRoyaume	le royaume	training_witness	upstream_verified
+128	training_glossed	L4_t4_338r_339r	t4_338r_339r	T128	1	2723	2723=V.M.	V.M.	vm	training_witness	upstream_verified
+129	training_glossed	L4_t4_338r_339r	t4_338r_339r	T129	1	074965	07=par 49=le 65=r	parler	parler	training_witness	upstream_verified
+130	training_glossed	L4_t4_338r_339r	t4_338r_339r	T130	1	155246	15=e 52=u 46=x	eux	eux	training_witness	upstream_verified
+131	training_glossed	L4_t4_338r_339r	t4_338r_339r	T131	1	6127286	61=de 27286=V.M.	deV.M.	de vm	training_witness	upstream_verified
+132	training_glossed	L4_t4_338r_339r	t4_338r_339r	T132	1	9019934920787	90=du 1993=Mr 49=le 20787=Nonce	duMrleNonce	du mr le nonce	training_witness	upstream_verified
+133	training_glossed	L4_t4_338r_339r	t4_338r_339r	T133	1	26182	26182=Sa Sainteté	Sa Sainteté	sa saintete	training_witness	upstream_verified
+134	training_glossed	L4_t4_338r_339r	t4_338r_339r	T134	1	0440484	04=sa 40484=volonté	savolonté	sa volonte	training_witness	upstream_verified
+135	training_glossed	L4_t4_338r_339r	t4_338r_339r	T135	1	7627487	76=l 27487=affaire	laffaire	laffaire	training_witness	upstream_verified
+136	training_glossed	L4_t4_338r_339r	t4_338r_339r	T136	1	7022074906614250	70=je 22=ne 07=par 49=le 06=pas 61=de 42=ce 50=la	jeneparlepasdecela	je ne parle pas de cela	training_witness	upstream_verified
+137	training_glossed	L4_t4_338r_339r	t4_338r_339r	T137	1	70	70=je	je	je	training_witness	upstream_verified
+138	training_glossed	L4_t4_338r_339r	t4_338r_339r	T138	1	9177919565	91=t 77=en 91=t 95=e 65=r	tenter	tenter	training_witness	upstream_verified
+139	training_glossed	L4_t4_338r_339r	t4_338r_339r	T139	1	50	50=la	la	la	training_witness	upstream_verified
+140	training_glossed	L4_t4_338r_339r	t4_338r_339r	T140	1	4250	42=ce 50=la	cela	cela	training_witness	upstream_verified
+141	training_glossed	L4_t4_338r_339r	t4_338r_339r	T141	1	706995654716	70=je 69=f 95=e 65=r 47=a 16=y	jeferay	je feray	training_witness	upstream_verified
+142	training_glossed	L4_t4_338r_339r	t4_338r_339r	T142	1	941527280	94=d 15=e 27280=V.M.	deV.M.	de vm	training_witness	upstream_verified
+143	training_glossed	L4_t4_338r_339r	t4_338r_339r	T143	1	546564547595919295	54=p 65=r 64=o 54=p 75=h 95=e 91=t 92=i 95=e	prophetie	prophetie	training_witness	upstream_verified
+144	training_mise_en_clair	L5_t4_344rv_345rv	t4_344rv_345rv	T144	1	19481	19481=lettres	lettres	lettres	training_witness	upstream_verified
+145	training_mise_en_clair	L5_t4_344rv_345rv	t4_344rv_345rv	T145	1	5041085	50=la 41085=Chiffre	laChiffre	la chiffre	training_witness	upstream_verified
+146	training_mise_en_clair	L5_t4_344rv_345rv	t4_344rv_345rv	T146	1	07910991	07=par 91=t 09=ou 91=t	partout	partout	training_witness	upstream_verified
+147	training_mise_en_clair	L5_t4_344rv_345rv	t4_344rv_345rv	T147	1	502993	50=la 2993=Loraine	laLoraine	la loraine	training_witness	upstream_verified
+148	training_mise_en_clair	L5_t4_344rv_345rv	t4_344rv_345rv	T148	1	5476271269646591	54=p 76=l 27=u 12=s 69=f 64=o 65=r 91=t	plusfort	plus fort	training_witness	upstream_verified
+149	training_mise_en_clair	L5_t4_344rv_345rv	t4_344rv_345rv	T149	1	9679	96=des 79=au	desau	des au	training_witness	upstream_verified
+150	training_mise_en_clair	L5_t4_344rv_345rv	t4_344rv_345rv	T150	1	169317	1693=faction 17=s	factions	factions	training_witness	upstream_verified
+151	training_mise_en_clair	L5_t4_344rv_345rv	t4_344rv_345rv	T151	1	615016936120484	61=de 50=la 1693=faction 61=de 20484=Neubourg	delafactiondeNeubourg	de la faction de neubourg	training_witness	upstream_verified
+152	training_mise_en_clair	L5_t4_344rv_345rv	t4_344rv_345rv	T152	1	615014080	61=de 50=la 14080=Couronne	delaCouronne	de la couronne	training_witness	upstream_verified
+153	training_mise_en_clair	L5_t4_344rv_345rv	t4_344rv_345rv	T153	1	475016984172315	47=a 50=la 16984=faction 1723=françois 15=e	alafactionfrançoise	a la faction francoise	training_witness	bare_ink_fix_6x: upstream wrote null 3 for 84 (47501693172315 -> 475016984172315 on t4 f.344r L10)
+154	training_mise_en_clair	L5_t4_344rv_345rv	t4_344rv_345rv	T154	1	55	55=mon	mon	mon	training_witness	upstream_verified
+155	training_mise_en_clair	L5_t4_344rv_345rv	t4_344rv_345rv	T155	1	471916	47=a 19=m 16=y	amy	amy	training_witness	upstream_verified
+156	training_mise_en_clair	L5_t4_344rv_345rv	t4_344rv_345rv	T156	1	6120486	61=de 20486=Neubourg	deNeubourg	de neubourg	training_witness	upstream_verified
+157	training_mise_en_clair	L5_t4_344rv_345rv	t4_344rv_345rv	T157	1	6127080	61=de 27080=Varsovie	deVarsovie	de varsovie	training_witness	upstream_verified
+158	training_mise_en_clair	L5_t4_344rv_345rv	t4_344rv_345rv	T158	1	2723	2723=V.M.	V.M.	vm	training_witness	upstream_verified
+159	training_mise_en_clair	L5_t4_344rv_345rv	t4_344rv_345rv	T159	1	6127086	61=de 27086=Varsovie	deVarsovie	de varsovie	training_witness	upstream_verified
+160	training_mise_en_clair	L5_t4_344rv_345rv	t4_344rv_345rv	T160	1	472703	47=a 2703=Varsovie	aVarsovie	a varsovie	training_witness	upstream_verified
+161	training_mise_en_clair	L5_t4_344rv_345rv	t4_344rv_345rv	T161	1	6727286	67=a 27286=V.M.	aV.M.	a vm	training_witness	upstream_verified
+162	training_mise_en_clair	L5_t4_344rv_345rv	t4_344rv_345rv	T162	1	19981492073	19981=Mr 49=le 2073=Nonce	MrleNonce	mr le nonce	training_witness	bare_ink_fix_6x: upstream dropped digit 1 (1998492073 -> 19981492073 on t4 f.344v L5)
+163	training_mise_en_clair	L5_t4_344rv_345rv	t4_344rv_345rv	T163	1	27282	27282=V.M.	V.M.	vm	training_witness	upstream_verified
+164	training_mise_en_clair	L5_t4_344rv_345rv	t4_344rv_345rv	T164	1	195116	19=m 51=o 16=y	moy	moy	training_witness	upstream_verified
+165	training_glossed	L6_t4_316rv	t4_316rv	T165	1	5477011012	54=p 77=en 01=si 10=on 12=s	pensions	pensions	training_witness	upstream_verified
+166	training_glossed	L6_t4_316rv	t4_316rv	T166	1	9512142717	95=e 12=s 14=c 27=u 17=s	escus	escus	training_witness	upstream_verified
+167	training_glossed	L6_t4_316rv	t4_316rv	T167	1	949527288	94=d 95=e 27288=V.M.	deV.M.	de vm	training_witness	upstream_verified
+168	training_glossed	L7_bis1_55r_56r	bis1_55r_56r	T168	1	4727284	47=a 27284=V.M.	aV.M.	a vm	training_witness	upstream_verified
+169	training_glossed	L7_bis1_55r_56r	bis1_55r_56r	T169	1	6727286	67=a 27286=V.M.	aV.M.	a vm	training_witness	upstream_verified
+170	training_glossed	L7_bis1_55r_56r	bis1_55r_56r	T170	1	9029982	90=du 29982=Loraine	duLoraine	du loraine	training_witness	upstream_verified
+171	training_glossed	L7_bis1_55r_56r	bis1_55r_56r	T171	1	6127286	61=de 27286=V.M.	deV.M.	de vm	training_witness	upstream_verified
+172	training_glossed	L7_bis1_55r_56r	bis1_55r_56r	T172	1	2723	2723=V.M.	V.M.	vm	training_witness	upstream_verified
+173	training_glossed	L7_bis1_55r_56r	bis1_55r_56r	T173	1	11935246	1193=Cardinal 52=u 46=x	Cardinalux	cardinalux	training_witness	upstream_verified
+174	training_glossed	L7_bis1_55r_56r	bis1_55r_56r	T174	1	26080502493612663	26080=Sa Majesté 50=la 2493=Reine 61=de 2663=Suede	Sa MajestélaReinedeSuede	sa majeste la reine de suede	training_witness	upstream_verified
+175	training_glossed	L7_bis1_55r_56r	bis1_55r_56r	T175	1	9021585	90=du 21585=Pape	duPape	du pape	training_witness	upstream_verified
+176	training_glossed	L7_bis1_55r_56r	bis1_55r_56r	T176	1	26181	26181=Sa Sainteté	Sa Sainteté	sa saintete	training_witness	upstream_verified
+177	training_glossed	L7_bis1_55r_56r	bis1_55r_56r	T177	1	7615587	76=l 15587=election	lelection	lelection	training_witness	upstream_verified
+178	training_glossed	L1_t4_323r_324r	323r	L16	A01	659501612991	65=r 95=e 01=si 61=de 29=n 91=t	resident	resident	training_witness	restored_6x: omitted gloss 'resident' on t4 f.323r L16
+179	training_glossed	L1_t4_323r_324r	323r	L16	A02	19934920787	1993=Mr 49=le 20787=Nonce	MrleNonce	mr le nonce	training_witness	restored_6x: omitted gloss 'Mr le Nonce' on t4 f.323r L16
+180	training_glossed	L1_t4_323r_324r	323v	L02	A03	141071276565779112	14=c 10=on 71=c 27=u 65=r 65=r 77=en 91=t 12=s	concurrents	concurrents	training_witness	restored_6x: omitted gloss 'Concurrents' on t4 f.323v L02
+181	training_glossed	L1_t4_323r_324r	323v	L04	A04	6402	64=o 02=se	ose	ose	training_witness	restored_6x: omitted gloss 'ose' on t4 f.323v L04 (prop6402)
+182	training_glossed	L1_t4_323r_324r	324r	L01	A05	265117	26=n 51=o 17=s	nos	nos	training_witness	restored_6x: omitted gloss 'nos' on t4 f.324r L01
+183	training_glossed	L1_t4_323r_324r	324r	L06	A06	91654790976595	91=t 65=r 47=a 90=du 97=i 65=r 95=e	traduire	traduire	training_witness	restored_6x: omitted gloss 'traduire' (90=du syllable) on t4 f.324r L06
+184	training_glossed	L1_t4_323r_324r	324r	L06	A07	777647919726	77=en 76=l 47=a 91=t 97=i 26=n	enlatin	en latin	training_witness	restored_6x: omitted gloss 'en latin' on t4 f.324r L06
+185	training_glossed	L1_t4_323r_324r	324r	L12	A08	19934920787	1993=Mr 49=le 20787=Nonce	MrleNonce	mr le nonce	training_witness	restored_6x: omitted gloss 'Mr le Nonce' on t4 f.324r L12
+186	training_glossed	L1_t4_323r_324r	324r	L13	A09	27282	27282=V.M.	V.M.	vm	training_witness	restored_6x: omitted gloss 'V.M.' on t4 f.324r L13
+187	training_glossed	L2_t4_325r_326r	325v	L14	A10	47279702656716	47=a 27=u 97=i 02=se 65=r 67=a 16=y	auiseray	aduiseray	training_witness	restored_6x: omitted gloss 'aduiseray' (bare ink auiseray) on t4 f.325v L14
+188	training_mise_en_clair	L3_t4_328rv_329rv	328r	L13	A11	9546147627926515	95=e 46=x 14=c 76=l 27=u 92=i 65=r 15=e	excluire	exclurre	training_witness	restored_6x: omitted Mise-en-clair match 'exclurre' on t4 f.329v L03
+189	training_mise_en_clair	L3_t4_328rv_329rv	328v	L08	A12	146465	14=c 64=o 65=r	cor	cor	training_witness	restored_6x: omitted Mise-en-clair match 'cor[rupt]ions' on t4 f.329v L18
+190	training_mise_en_clair	L3_t4_328rv_329rv	328v	L08	A13	921017	92=i 10=on 17=s	ions	ions	training_witness	restored_6x: omitted Mise-en-clair match '[corrupt]ions' on t4 f.329v L18
+191	training_glossed	L4_t4_338r_339r	338r	L12	A14	420745	42=ce 07=par 45=les	ceparles	ce par les	training_witness	restored_6x: omitted gloss 'ce par les' on t4 f.338r L12
+192	training_glossed	L4_t4_338r_339r	339r	L01	A15	70	70=je	je	je	training_witness	restored_6x: omitted gloss 'je' on t4 f.339r L01
+193	training_glossed	L4_t4_338r_339r	339r	L03	A16	2723	2723=V.M.	V.M.	vm	training_witness	restored_6x: omitted gloss 'V.M.' on t4 f.339r L03
+194	training_mise_en_clair	L5_t4_344rv_345rv	344r	L19	A17	55	55=mon	mon	mon	training_witness	restored_6x: omitted gloss 'mon' (and Mise-en-clair 345v L03) on t4 f.344r L19
+195	training_mise_en_clair	L5_t4_344rv_345rv	344v	L04	A18	2723	2723=V.M.	V.M.	vm	training_witness	restored_6x: omitted gloss 'V.M.' on t4 f.344v L04
+196	training_glossed	L6_t4_316rv	316r	L07	A19	49146419546195	49=le 14=c 64=o 19=m 54=p 61=de 95=e	lecompdee	le compte	training_witness	restored_6x: omitted gloss 'le compte' (secretary slip 61 for 91) on t4 f.316r L07
+197	training_glossed	L7_bis1_55r_56r	55r	L11	A20	402395125014084	4023=Prétendant 95=e 12=s 50=la 14084=Couronne	PrétendanteslaCouronne	pretendentes la courone	training_witness	restored_6x: omitted gloss 'Pretendentes la Courone' on bis1 f.55r L11 (2nd letter witness for 140)
+198	target_unglossed	L01_1668-10-31_t4_324v	324v	L01	1	6117181	61=de 17181=France	de France		sure_witnessed	upstream_verified
+199	target_unglossed	L01_1668-10-31_t4_324v	324v	L01	2	95461476271550449200	95=e 46=x 14=c 76=l 27=u 15=e 50=la 44=ma 92=i 00=son	excluelamaison		sure_witnessed	upstream_verified
+200	target_unglossed	L01_1668-10-31_t4_324v	324v	L01	3	79	79=au	au		sure_witnessed	upstream_verified
+201	target_unglossed	L01_1668-10-31_t4_324v	324v	L02	1	17916592147595	17=s 91=t 65=r 92=i 14=c 75=h 95=e	striche		sure_witnessed	upstream_verified
+202	target_unglossed	L01_1668-10-31_t4_324v	324v	L02	2	15585	15585=election	election		sure_witnessed	upstream_verified
+203	target_unglossed	L01_1668-10-31_t4_324v	324v	L02	3	1493	1493=diete	diete		sure_ac	upstream_verified
+204	target_unglossed	L01_1668-10-31_t4_324v	324v	L02	4	21787	21787=Pologne	Pologne		sure_witnessed	upstream_verified
+205	target_unglossed	L01_1668-10-31_t4_324v	324v	L03	1	656419542795	65=r 64=o 19=m 54=p 27=u 95=e	rompue		sure_witnessed	upstream_verified
+206	target_unglossed	L01_1668-10-31_t4_324v	324v	L03	2	121879025985	12187=Chancelier 90=du 25985=Royaume	Chancelier du Royaume		sure_ac	upstream_verified
+207	target_unglossed	L01_1668-10-31_t4_324v	324v	L04	1	4227	42=ce 27=u	ceu		sure_witnessed	upstream_verified
+208	target_unglossed	L01_1668-10-31_t4_324v	324v	L04	2	47655977916120484	47=a 65=r 59=g 77=en 91=t 61=de 20484=Neubourg	argentde Neubourg		sure_witnessed	upstream_verified
+209	target_unglossed	L01_1668-10-31_t4_324v	324v	L04	3	6647	66=i 47=a	ia		sure_witnessed	upstream_verified
+210	target_unglossed	L01_1668-10-31_t4_324v	324v	L04	4	75109115	75=h 10=on 91=t 15=e	honte		sure_witnessed	upstream_verified
+211	target_unglossed	L01_1668-10-31_t4_324v	324v	L05	1	14686	14686=[146:D-noun?]	[146:D-noun?]		unresolved	upstream_verified
+212	target_unglossed	L01_1668-10-31_t4_324v	324v	L05	2	20480	20480=Neubourg	Neubourg		sure_witnessed	upstream_verified
+213	target_unglossed	L01_1668-10-31_t4_324v	324v	L05	3	1498161	14981=diete 61=de	diete de		sure_ac	upstream_verified
+214	target_unglossed	L01_1668-10-31_t4_324v	324v	L06	1	656419542795	65=r 64=o 19=m 54=p 27=u 95=e	rompue		sure_witnessed	upstream_verified
+215	target_unglossed	L01_1668-10-31_t4_324v	324v	L06	2	14642927511447919210	14=c 64=o 29=n 27=u 51=o 14=c 47=a 91=t 92=i 10=on	conuocation		sure_witnessed	upstream_verified
+216	target_unglossed	L01_1668-10-31_t4_324v	324v	L07	1	4250	42=ce 50=la	cela		sure_witnessed	upstream_verified
+217	target_unglossed	L01_1668-10-31_t4_324v	324v	L07	2	1465479759291012	14=c 65=r 47=a 97=i 59=g 29=n 10=on 12=s	craignons		sure_witnessed	upstream_verified
+218	target_unglossed	L01_1668-10-31_t4_324v	324v	L08	1	5427921217472942	54=p 27=u 92=i 12=s 17=s 47=a 29=n 42=ce	puissance		sure_witnessed	upstream_verified
+219	target_unglossed	L01_1668-10-31_t4_324v	324v	L08	2	6150	61=de 50=la	dela		sure_witnessed	upstream_verified
+220	target_unglossed	L01_1668-10-31_t4_324v	324v	L08	3	20080	20080=Moscovie	Moscovie		sure_ac	upstream_verified
+221	target_unglossed	L01_1668-10-31_t4_324v	324v	L09	1	756419199517615017484	75=h 64=o 19=m 19=m 95=e 17=s 61=de 50=la 17484=guerre	hommesdela guerre		sure_ac	upstream_verified
+222	target_unglossed	L01_1668-10-31_t4_324v	324v	L09	2	696510919295651517	69=f 65=r 10=on 91=t 92=i 95=e 65=r 15=e 17=s	frontieres		sure_witnessed	upstream_verified
+223	target_unglossed	L01_1668-10-31_t4_324v	324v	L10	1	19102651169512	19=m 10=on 26=n 51=o 16=y 95=e 12=s	monnoyes		sure_witnessed	upstream_verified
+224	target_unglossed	L01_1668-10-31_t4_324v	324v	L12	1	5021787	50=la 21787=Pologne	la Pologne		sure_witnessed	upstream_verified
+225	target_unglossed	L01_1668-10-31_t4_324v	324v	L13	1	4727282	47=a 27282=V.M.	a V.M.		sure_witnessed	upstream_verified
+226	target_unglossed	L01_1668-10-31_t4_324v	324v	L14	1	4725080	47=a 25080=Rome	a Rome		sure_witnessed	upstream_verified
+227	target_unglossed	L01_1668-10-31_t4_324v	324v	L14	2	6127288	61=de 27288=V.M.	de V.M.		sure_witnessed	upstream_verified
+228	target_unglossed	L01_1668-10-31_t4_324v	324v	date	1	4727080	47=a 27080=Varsovie	a Varsovie		sure_witnessed	upstream_verified
+229	target_unglossed	L02_1668-11-14_t4_327rv	327r	L01	1	02146574	02=se 14=c 65=r 74=et	secret		sure_witnessed	upstream_verified
+230	target_unglossed	L02_1668-11-14_t4_327rv	327r	L01	2	2651	26=n 51=o	no		sure_witnessed	upstream_verified
+231	target_unglossed	L02_1668-11-14_t4_327rv	327r	L03	1	074965	07=par 49=le 65=r	parler		sure_witnessed	upstream_verified
+232	target_unglossed	L02_1668-11-14_t4_327rv	327r	L03	2	546595917794779112	54=p 65=r 95=e 91=t 77=en 94=d 77=en 91=t 12=s	pretendents		sure_witnessed	upstream_verified
+233	target_unglossed	L02_1668-11-14_t4_327rv	327r	L04	1	617615585	61=de 76=l 15585=election	del election		sure_witnessed	upstream_verified
+234	target_unglossed	L02_1668-11-14_t4_327rv	327r	L05	1	452193	45=les 2193=Polonois	les Polonois		sure_witnessed	upstream_verified
+235	target_unglossed	L02_1668-11-14_t4_327rv	327r	L06	1	045465641951919210	04=sa 54=p 65=r 64=o 19=m 51=o 91=t 92=i 10=on	sapromotion		sure_witnessed	upstream_verified
+236	target_unglossed	L02_1668-11-14_t4_327rv	327r	L07	1	9654654714919212	96=des 54=p 65=r 47=a 14=c 91=t 92=i 12=s	despractis		sure_witnessed	upstream_verified
+237	target_unglossed	L02_1668-11-14_t4_327rv	327r	L07	2	26642712	26=n 64=o 27=u 12=s	nous		sure_witnessed	upstream_verified
+238	target_unglossed	L02_1668-11-14_t4_327rv	327r	L08	1	296412916595	29=n 64=o 12=s 91=t 65=r 95=e	nostre		sure_witnessed	upstream_verified
+239	target_unglossed	L02_1668-11-14_t4_327rv	327r	L09	1	259195	25=ce 91=t 95=e	cete		probable	upstream_verified
+240	target_unglossed	L02_1668-11-14_t4_327rv	327r	L09	2	54770215	54=p 77=en 02=se 15=e	pensee		sure_witnessed	upstream_verified
+241	target_unglossed	L02_1668-11-14_t4_327rv	327r	L09	3	1410712765657791	14=c 10=on 71=c 27=u 65=r 65=r 77=en 91=t	concurrent		sure_witnessed	upstream_verified
+242	target_unglossed	L02_1668-11-14_t4_327rv	327r	L10	1	5017181	50=la 17181=France	la France		sure_witnessed	upstream_verified
+243	target_unglossed	L02_1668-11-14_t4_327rv	327r	L10	2	20080	20080=Moscovie	Moscovie		sure_ac	upstream_verified
+244	target_unglossed	L02_1668-11-14_t4_327rv	327r	L10	3	204847476646565479229	20484=Neubourg 74=et 76=l 64=o 65=r 65=r 47=a 92=i 29=n	Neubourg etlorrain		sure_witnessed	upstream_verified
+245	target_unglossed	L02_1668-11-14_t4_327rv	327r	L11	1	1447717595	14=c 47=a 71=c 75=h 95=e	cache		sure_witnessed	upstream_verified
+246	target_unglossed	L02_1668-11-14_t4_327rv	327r	L11	2	799195195417	79=au 91=t 95=e 19=m 54=p 17=s	autemps		sure_witnessed	upstream_verified
+247	target_unglossed	L02_1668-11-14_t4_327rv	327r	L11	3	6176155	61=de 76=l 155=election	del election		sure_witnessed	upstream_verified
+248	target_unglossed	L02_1668-11-14_t4_327rv	327r	L12	1	5020686	50=la 20686=noblesse	la noblesse		sure_witnessed	upstream_verified
+249	target_unglossed	L02_1668-11-14_t4_327rv	327r	L12	2	7110	71=c 10=on	con		sure_witnessed	upstream_verified
+250	target_unglossed	L02_1668-11-14_t4_327rv	327r	L12	3	95	95=e	e		sure_witnessed	upstream_verified
+251	target_unglossed	L02_1668-11-14_t4_327rv	327r	L12	4	2648412	26484=Senateur 12=s	Senateur s		sure_ac	upstream_verified
+252	target_unglossed	L02_1668-11-14_t4_327rv	327r	L13	1	764765597791	76=l 47=a 65=r 59=g 77=en 91=t	largent		sure_witnessed	upstream_verified
+253	target_unglossed	L02_1668-11-14_t4_327rv	327r	L14	1	15585	15585=election	election		sure_witnessed	upstream_verified
+254	target_unglossed	L02_1668-11-14_t4_327rv	327r	L14	2	1410	14=c 10=on	con		sure_witnessed	upstream_verified
+255	target_unglossed	L02_1668-11-14_t4_327rv	327r	L14	3	6515	65=r 15=e	re		sure_witnessed	upstream_verified
+256	target_unglossed	L02_1668-11-14_t4_327rv	327r	L15	1	1553	1553=election	election		sure_witnessed	upstream_verified
+257	target_unglossed	L02_1668-11-14_t4_327rv	327r	L15	2	50195856150	50=la 19585=liberté 61=de 50=la	la liberté dela		sure_ac	upstream_verified
+258	target_unglossed	L02_1668-11-14_t4_327rv	327r	L15	3	9227	92=i 27=u	iu		sure_witnessed	upstream_verified
+259	target_unglossed	L02_1668-11-14_t4_327rv	327r	L16	1	225856176646565479229	22585=Prince 61=de 76=l 64=o 65=r 65=r 47=a 92=i 29=n	Prince delorrain		sure_ac	upstream_verified
+260	target_unglossed	L02_1668-11-14_t4_327rv	327r	L16	2	1017	10=on 17=s	ons		sure_witnessed	upstream_verified
+261	target_unglossed	L02_1668-11-14_t4_327rv	327r	L17	1	951714276727181	95=e 17=s 14=c 27=u 67=a 27181=Vienne	escua Vienne		sure_ac	upstream_verified
+262	target_unglossed	L02_1668-11-14_t4_327rv	327r	L17	2	176662950115	17=s 66=i 62=l 95=e 01=si 15=e	silesie		sure_witnessed	upstream_verified
+263	target_unglossed	L02_1668-11-14_t4_327rv	327r	L17	3	14476564	14=c 47=a 65=r 64=o	caro		sure_witnessed	upstream_verified
+264	target_unglossed	L02_1668-11-14_t4_327rv	327r	L18	1	2253654741647116	2253=Prince 65=r 47=a 41=k 64=o 71=c 16=y	Prince rakocy		sure_ac	upstream_verified
+265	target_unglossed	L02_1668-11-14_t4_327rv	327v	L01	1	141071276565956567	14=c 10=on 71=c 27=u 65=r 65=r 95=e 65=r 67=a	concurrera		sure_witnessed	upstream_verified
+266	target_unglossed	L02_1668-11-14_t4_327rv	327v	L01	2	6120484	61=de 20484=Neubourg	de Neubourg		sure_witnessed	upstream_verified
+267	target_unglossed	L02_1668-11-14_t4_327rv	327v	L02	1	49121816121787	49=le 12181=Chancelier 61=de 21787=Pologne	le Chancelier de Pologne		sure_ac	upstream_verified
+268	target_unglossed	L02_1668-11-14_t4_327rv	327v	L02	2	7616536114282	76=l 1653=Evesque 61=de 14282=Cracovie	l Evesque de Cracovie		sure_ac	upstream_verified
+269	target_unglossed	L02_1668-11-14_t4_327rv	327v	L03	1	9665679421922760	96=des 65=r 67=a 94=d 21=z 92=i 27=u 60=ils	desradziuils		sure_ac	upstream_verified
+270	target_unglossed	L02_1668-11-14_t4_327rv	327v	L04	1	615017181266867411585	61=de 50=la 17181=France 26686=Suede 74=et 11585=Brandembourg	dela France Suede et Brandembourg		sure_witnessed	upstream_verified
+271	target_unglossed	L02_1668-11-14_t4_327rv	327v	L05	1	5020080	50=la 20080=Moscovie	la Moscovie		sure_ac	upstream_verified
+272	target_unglossed	L02_1668-11-14_t4_327rv	327v	L05	2	501403	50=la 1403=Couronne	la Couronne		sure_witnessed	upstream_verified
+273	target_unglossed	L02_1668-11-14_t4_327rv	327v	L05	3	7742	77=en 42=ce	ence		sure_witnessed	bare_ink_fix_8x: no trailing null 3 (entry flourish of 'pour' misread as 3; bare ink Viol7742)
+274	target_unglossed	L02_1668-11-14_t4_327rv	327v	L05	4	5016[...]	GUTTER_CLIPPED	5016[...]		gutter_clipped	bare_ink_confirmed_6x: physical binding-gutter clip on Folia microfilm
+275	target_unglossed	L02_1668-11-14_t4_327rv	327v	L06	1	4765950117919565	47=a 65=r 95=e 01=si 17=s 91=t 95=e 65=r	aresister		sure_witnessed	upstream_verified
+276	target_unglossed	L02_1668-11-14_t4_327rv	327v	L06	2	546577	54=p 65=r 77=en	pren		sure_witnessed	upstream_verified
+277	target_unglossed	L02_1668-11-14_t4_327rv	327v	L07	1	20484	20484=Neubourg	Neubourg		sure_witnessed	upstream_verified
+278	target_unglossed	L02_1668-11-14_t4_327rv	327v	L07	2	01502003	01=si 50=la 2003=Moscovie	sila Moscovie		sure_ac	upstream_verified
+279	target_unglossed	L02_1668-11-14_t4_327rv	327v	L07	3	06	06=pas	pas		sure_witnessed	upstream_verified
+280	target_unglossed	L02_1668-11-14_t4_327rv	327v	L07	4	6595594765	65=r 95=e 59=g 47=a 65=r	regar		sure_witnessed	upstream_verified
+281	target_unglossed	L02_1668-11-14_t4_327rv	327v	L08	1	062043	06=pas 2043=Neubourg	pas Neubourg		sure_witnessed	upstream_verified
+282	target_unglossed	L02_1668-11-14_t4_327rv	327v	L08	2	45	45=les	les		sure_witnessed	upstream_verified
+283	target_unglossed	L02_1668-11-14_t4_327rv	327v	L08	3	949217	94=d 92=i 17=s	dis		sure_witnessed	upstream_verified
+284	target_unglossed	L02_1668-11-14_t4_327rv	327v	L08	4	96264812	96=des 26481=Senateur 2=?2?	des Senateur ?2?		unresolved	bare_ink_confirmed_6x: struck-through deleted ink 96264812 (horizontal deletion stroke)
+285	target_unglossed	L02_1668-11-14_t4_327rv	327v	L08	5	50206[...]	GUTTER_CLIPPED	50206[...]		gutter_clipped	bare_ink_confirmed_6x: physical binding-gutter clip on Folia microfilm
+286	target_unglossed	L02_1668-11-14_t4_327rv	327v	L09	1	1553	1553=election	election		sure_witnessed	upstream_verified
+287	target_unglossed	L02_1668-11-14_t4_327rv	327v	L11	1	15936150544791659295	1593=ennemi 61=de 50=la 54=p 47=a 91=t 65=r 92=i 95=e	ennemi delapatrie		sure_ac	upstream_verified
+288	target_unglossed	L02_1668-11-14_t4_327rv	327v	L12	1	1410	14=c 10=on	con		sure_witnessed	upstream_verified
+289	target_unglossed	L02_1668-11-14_t4_327rv	327v	L12	2	9210	92=i 10=on	ion		sure_witnessed	upstream_verified
+290	target_unglossed	L02_1668-11-14_t4_327rv	327v	L13	1	7615580	76=l 15580=election	l election		sure_witnessed	upstream_verified
+291	target_unglossed	L02_1668-11-14_t4_327rv	327v	L14	1	27282	27282=V.M.	V.M.		sure_witnessed	upstream_verified
+292	target_unglossed	L02_1668-11-14_t4_327rv	327v	L15	1	19484	19484=lettres	lettres		sure_witnessed	upstream_verified
+293	target_unglossed	L02_1668-11-14_t4_327rv	327v	L15	2	147547295995	14=c 75=h 47=a 29=n 59=g 95=e	change		sure_witnessed	upstream_verified
+294	target_unglossed	L02_1668-11-14_t4_327rv	327v	L16	1	501493	50=la 1493=diete	la diete		sure_ac	upstream_verified
+295	target_unglossed	L02_1668-11-14_t4_327rv	327v	L18	1	612723	61=de 2723=V.M.	de V.M.		sure_witnessed	upstream_verified
+296	target_unglossed	L02_1668-11-14_t4_327rv	327v	PS1	1	49	49=le	le		sure_witnessed	upstream_verified
+297	target_unglossed	L02_1668-11-14_t4_327rv	327v	PS1	2	65641995	65=r 64=o 19=m 95=e	rome		sure_witnessed	upstream_verified
+298	target_unglossed	L02_1668-11-14_t4_327rv	327v	PS2	1	079116	07=par 91=t 16=y	party		sure_witnessed	upstream_verified
+299	target_unglossed	L02_1668-11-14_t4_327rv	327v	PS2	2	19934920787	1993=Mr 49=le 20787=Nonce	Mr le Nonce		sure_witnessed	upstream_verified
+300	target_unglossed	L02_1668-11-14_t4_327rv	327v	date	1	4727080	47=a 27080=Varsovie	a Varsovie		sure_witnessed	upstream_verified
+301	target_unglossed	L03_1668-11-21_t4_330rv	330r	L02	1	6122	61=de 22=ne	dene		sure_witnessed	upstream_verified
+302	target_unglossed	L03_1668-11-21_t4_330rv	330r	L02	2	074965	07=par 49=le 65=r	parler		sure_witnessed	upstream_verified
+303	target_unglossed	L03_1668-11-21_t4_330rv	330r	L02	3	61	61=de	de		sure_witnessed	upstream_verified
+304	target_unglossed	L03_1668-11-21_t4_330rv	330r	L02	4	2743	2743=affaire	affaire		sure_witnessed	upstream_verified
+305	target_unglossed	L03_1668-11-21_t4_330rv	330r	L03	1	0749	07=par 49=le	parle		sure_witnessed	upstream_verified
+306	target_unglossed	L03_1668-11-21_t4_330rv	330r	L03	2	5014080	50=la 14080=Couronne	la Couronne		sure_witnessed	upstream_verified
+307	target_unglossed	L03_1668-11-21_t4_330rv	330r	L04	1	499195195412	49=le 91=t 95=e 19=m 54=p 12=s	letemps		sure_witnessed	upstream_verified
+308	target_unglossed	L03_1668-11-21_t4_330rv	330r	L04	2	2263	2263=Prince de Condé	Prince de Condé		sure_ac	upstream_verified
+309	target_unglossed	L03_1668-11-21_t4_330rv	330r	L05	1	20484	20484=Neubourg	Neubourg		sure_witnessed	upstream_verified
+310	target_unglossed	L03_1668-11-21_t4_330rv	330r	L05	2	11585	11585=Brandembourg	Brandembourg		sure_witnessed	upstream_verified
+311	target_unglossed	L03_1668-11-21_t4_330rv	330r	L05	3	20080	20080=Moscovie	Moscovie		sure_ac	upstream_verified
+312	target_unglossed	L03_1668-11-21_t4_330rv	330r	L06	1	5029985	50=la 29985=Loraine	la Loraine		sure_witnessed	upstream_verified
+313	target_unglossed	L03_1668-11-21_t4_330rv	330r	L07	1	0749	07=par 49=le	parle		sure_witnessed	upstream_verified
+314	target_unglossed	L03_1668-11-21_t4_330rv	330r	L07	2	5452247670	54=p 52=u 24=b 76=l 70=je	publje		sure_witnessed	upstream_verified
+315	target_unglossed	L03_1668-11-21_t4_330rv	330r	L08	1	501410916547	50=la 14=c 10=on 91=t 65=r 47=a	lacontra		sure_witnessed	upstream_verified
+316	target_unglossed	L03_1668-11-21_t4_330rv	330r	L08	2	9210	92=i 10=on	ion		sure_witnessed	upstream_verified
+317	target_unglossed	L03_1668-11-21_t4_330rv	330r	L09	1	47919177946595	47=a 91=t 91=t 77=en 94=d 65=r 95=e	attendre		sure_witnessed	upstream_verified
+318	target_unglossed	L03_1668-11-21_t4_330rv	330r	L09	2	502773	50=la 2773=Convocation	la Convocation		sure_ac	upstream_verified
+319	target_unglossed	L03_1668-11-21_t4_330rv	330r	L10	1	02	02=se	se		sure_witnessed	upstream_verified
+320	target_unglossed	L03_1668-11-21_t4_330rv	330r	L10	2	54956547	54=p 95=e 65=r 47=a	pera		sure_witnessed	upstream_verified
+321	target_unglossed	L03_1668-11-21_t4_330rv	330r	L11	1	409191651550546564	40=me 91=t 91=t 65=r 15=e 50=la 54=p 65=r 64=o	mettrelapro		sure_witnessed	upstream_verified
+322	target_unglossed	L03_1668-11-21_t4_330rv	330r	L11	2	67919210	67=a 91=t 92=i 10=on	ation		sure_witnessed	upstream_verified
+323	target_unglossed	L03_1668-11-21_t4_330rv	330r	L12	1	0244922912	02=se 44=ma 92=i 29=n 12=s	semains		sure_witnessed	upstream_verified
+324	target_unglossed	L03_1668-11-21_t4_330rv	330v	L01	1	499195295417	49=le 91=t 95=e 29=n 54=p 17=s	letenps		sure_witnessed	upstream_verified
+325	target_unglossed	L03_1668-11-21_t4_330rv	330v	L01	2	2903	2903=Discours	Discours		sure_ac	upstream_verified
+326	target_unglossed	L03_1668-11-21_t4_330rv	330v	L02	1	7615582	76=l 15582=election	l election		sure_witnessed	upstream_verified
+327	target_unglossed	L03_1668-11-21_t4_330rv	330v	L03	1	5020686	50=la 20686=noblesse	la noblesse		sure_witnessed	upstream_verified
+328	target_unglossed	L03_1668-11-21_t4_330rv	330v	L04	1	0776954654	07=par 76=l 95=e 46=x 54=p	parlexp		sure_witnessed	upstream_verified
+329	target_unglossed	L03_1668-11-21_t4_330rv	330v	L06	1	621553	62=l 1553=election	l election		sure_witnessed	upstream_verified
+330	target_unglossed	L03_1668-11-21_t4_330rv	330v	L07	1	9277	92=i 77=en	ien		sure_witnessed	upstream_verified
+331	target_unglossed	L03_1668-11-21_t4_330rv	330v	L07	2	47160750	47=a 16=y 07=par 50=la	ayparla		sure_witnessed	upstream_verified
+332	target_unglossed	L03_1668-11-21_t4_330rv	330v	L08	1	9417588	94=d 17588=Hambourg	d Hambourg		sure_ac	upstream_verified
+333	target_unglossed	L03_1668-11-21_t4_330rv	330v	L08	2	61272[...]	GUTTER_CLIPPED	61272[...]		gutter_clipped	bare_ink_confirmed_6x: physical binding-gutter clip on Folia microfilm
+334	target_unglossed	L03_1668-11-21_t4_330rv	330v	PS1	1	0265402991	02=se 65=r 40=me 29=n 91=t	serment		sure_witnessed	upstream_verified
+335	target_unglossed	L03_1668-11-21_t4_330rv	330v	PS2	1	6115580	61=de 15580=election	de election		sure_witnessed	upstream_verified
+336	target_unglossed	L03_1668-11-21_t4_330rv	330v	date	1	6727081	67=a 27081=Varsovie	a Varsovie		sure_witnessed	upstream_verified
+337	target_unglossed	L04_1668-12-07_t4_336r_337r	336r	L02	1	0714280740717585	07=par 14280=Cracovie 74=et 07=par 17585=Hambourg	par Cracovie etpar Hambourg		sure_ac	upstream_verified
+338	target_unglossed	L04_1668-12-07_t4_336r_337r	336r	L06	1	49	49=le	le		sure_witnessed	upstream_verified
+339	target_unglossed	L04_1668-12-07_t4_336r_337r	336r	L06	2	2073	2073=Nonce	Nonce		sure_witnessed	upstream_verified
+340	target_unglossed	L04_1668-12-07_t4_336r_337r	336r	L08	1	0265402991	02=se 65=r 40=me 29=n 91=t	serment		sure_witnessed	upstream_verified
+341	target_unglossed	L04_1668-12-07_t4_336r_337r	336r	L08	2	5020080	50=la 20080=Moscovie	la Moscovie		sure_ac	upstream_verified
+342	target_unglossed	L04_1668-12-07_t4_336r_337r	336r	L09	1	7515659591925715	75=h 15=e 65=r 95=e 91=t 92=i 57=qu 15=e	heretique		sure_witnessed	upstream_verified
+343	target_unglossed	L04_1668-12-07_t4_336r_337r	336r	L09	2	25282	25282=Roy(2)	Roy(2)		sure_ac	upstream_verified
+344	target_unglossed	L04_1668-12-07_t4_336r_337r	336r	L10	1	96	96=des	des		sure_witnessed	upstream_verified
+345	target_unglossed	L04_1668-12-07_t4_336r_337r	336r	L11	1	169317	1693=faction 17=s	faction s		sure_witnessed	upstream_verified
+346	target_unglossed	L04_1668-12-07_t4_336r_337r	336r	L11	2	4521984	45=les 21984=Polonois	les Polonois		sure_witnessed	upstream_verified
+347	target_unglossed	L04_1668-12-07_t4_336r_337r	336r	L12	1	021224080475014080	02=se 12=s 24080=proposition 47=a 50=la 14080=Couronne	ses proposition ala Couronne		sure_witnessed	upstream_verified
+348	target_unglossed	L04_1668-12-07_t4_336r_337r	337r	L01	1	26515212791017	26=n 51=o 52=u 12=s 79=au 10=on 17=s	nousauons		sure_witnessed	upstream_verified
+349	target_unglossed	L04_1668-12-07_t4_336r_337r	337r	L02	1	612609129147926595	61=de 26=n 09=ou 12=s 91=t 47=a 92=i 65=r 95=e	denoustaire		sure_witnessed	upstream_verified
+350	target_unglossed	L04_1668-12-07_t4_336r_337r	337r	L02	2	26515217	26=n 51=o 52=u 17=s	nous		sure_witnessed	upstream_verified
+351	target_unglossed	L04_1668-12-07_t4_336r_337r	337r	L03	1	2268620484299320080	22686=Prince de Condé 20484=Neubourg 2993=Loraine 20080=Moscovie	Prince de Condé Neubourg Loraine Moscovie		sure_ac	upstream_verified
+352	target_unglossed	L04_1668-12-07_t4_336r_337r	337r	L05	1	477615585	47=a 76=l 15585=election	al election		sure_witnessed	upstream_verified
+353	target_unglossed	L04_1668-12-07_t4_336r_337r	337r	L05	2	5020685	50=la 20685=noblesse	la noblesse		sure_witnessed	upstream_verified
+354	target_unglossed	L04_1668-12-07_t4_336r_337r	337r	L07	1	727110	72=a 71=c 10=on	acon		sure_witnessed	upstream_verified
+355	target_unglossed	L04_1668-12-07_t4_336r_337r	337r	L07	2	1707	17=s 07=par	spar		sure_witnessed	upstream_verified
+356	target_unglossed	L04_1668-12-07_t4_336r_337r	337r	L10	1	6127286	61=de 27286=V.M.	de V.M.		sure_witnessed	upstream_verified
+357	target_unglossed	L04_1668-12-07_t4_336r_337r	337r	L10	2	472793	47=a 2793=Dantzigk	a Dantzigk		probable	upstream_verified
+358	target_unglossed	L04_1668-12-07_t4_336r_337r	337r	date	1	4727084	47=a 27084=Varsovie	a Varsovie		sure_witnessed	upstream_verified
+359	target_unglossed	L05_1669-01-08_t4_342rv	342r	L04	1	2043	2043=Neubourg	Neubourg		sure_witnessed	upstream_verified
+360	target_unglossed	L05_1669-01-08_t4_342rv	342r	L09	1	21787	21787=Pologne	Pologne		sure_witnessed	upstream_verified
+361	target_unglossed	L05_1669-01-08_t4_342rv	342r	L13	1	27082	27082=Varsovie	Varsovie		sure_witnessed	upstream_verified
+362	target_unglossed	L05_1669-01-08_t4_342rv	342r	L14	1	617615586	61=de 76=l 15586=election	del election		sure_witnessed	upstream_verified
+363	target_unglossed	L05_1669-01-08_t4_342rv	342v	L02	1	61621553	61=de 62=l 1553=election	del election		sure_witnessed	upstream_verified
+364	target_unglossed	L05_1669-01-08_t4_342rv	342v	L04	1	612723	61=de 2723=V.M.	de V.M.		sure_witnessed	upstream_verified
+365	target_unglossed	L06_1669-01-31_t4_346r_347r	346r	L05	1	199492073	199=Mr 49=le 2073=Nonce	Mr le Nonce		sure_witnessed	upstream_verified
+366	target_unglossed	L06_1669-01-31_t4_346r_347r	346r	L06	1	6122	61=de 22=ne	dene		sure_witnessed	upstream_verified
+367	target_unglossed	L06_1669-01-31_t4_346r_347r	346r	L06	2	07	07=par	par		sure_witnessed	upstream_verified
+368	target_unglossed	L06_1669-01-31_t4_346r_347r	346r	L07	1	2664	26=n 64=o	no		sure_witnessed	upstream_verified
+369	target_unglossed	L06_1669-01-31_t4_346r_347r	346r	L07	2	27482	27482=affaire	affaire		sure_witnessed	upstream_verified
+370	target_unglossed	L06_1669-01-31_t4_346r_347r	346r	L08	1	545224	54=p 52=u 24=b	pub		sure_witnessed	upstream_verified
+371	target_unglossed	L06_1669-01-31_t4_346r_347r	346r	L10	1	9497566915651565	94=d 97=i 56=f 69=f 15=e 65=r 15=e 65=r	differer		sure_witnessed	upstream_verified
+372	target_unglossed	L06_1669-01-31_t4_346r_347r	346r	L10	2	477615580	47=a 76=l 15580=election	al election		sure_witnessed	upstream_verified
+373	target_unglossed	L06_1669-01-31_t4_346r_347r	346r	L11	1	70224006	70=je 22=ne 40=me 06=pas	jenemepas		sure_witnessed	upstream_verified
+374	target_unglossed	L06_1669-01-31_t4_346r_347r	346r	L11	2	4741184	47=a 41184=personne	a personne		sure_ac	upstream_verified
+375	target_unglossed	L06_1669-01-31_t4_346r_347r	346r	L11	3	55	55=mon	mon		sure_witnessed	upstream_verified
+376	target_unglossed	L06_1669-01-31_t4_346r_347r	346r	L12	1	671916	67=a 19=m 16=y	amy		sure_witnessed	upstream_verified
+377	target_unglossed	L06_1669-01-31_t4_346r_347r	346v	L01	1	619115	61=de 91=t 15=e	dete		sure_witnessed	upstream_verified
+378	target_unglossed	L06_1669-01-31_t4_346r_347r	346v	L02	1	4250	42=ce 50=la	cela		sure_witnessed	upstream_verified
+379	target_unglossed	L06_1669-01-31_t4_346r_347r	346v	L02	2	02	02=se	se		sure_witnessed	upstream_verified
+380	target_unglossed	L06_1669-01-31_t4_346r_347r	346v	L02	3	402991	40=me 29=n 91=t	ment		sure_witnessed	upstream_verified
+381	target_unglossed	L06_1669-01-31_t4_346r_347r	346v	L03	1	4091916595	40=me 91=t 91=t 65=r 95=e	mettre		sure_witnessed	upstream_verified
+382	target_unglossed	L06_1669-01-31_t4_346r_347r	346v	L03	2	7641287	76=l 41287=instruction	l instruction		sure_ac	upstream_verified
+383	target_unglossed	L06_1669-01-31_t4_346r_347r	346v	L03	3	96209361504063	96=des 2093=nonces 61=de 50=la 4063=Prusse	des nonces dela Prusse		sure_ac	upstream_verified
+384	target_unglossed	L06_1669-01-31_t4_346r_347r	346v	L04	1	6215586	62=l 15586=election	l election		sure_witnessed	upstream_verified
+385	target_unglossed	L06_1669-01-31_t4_346r_347r	346v	L04	2	10	10=on	on		sure_witnessed	upstream_verified
+386	target_unglossed	L06_1669-01-31_t4_346r_347r	346v	L04	3	6149	61=de 49=le	dele		sure_witnessed	upstream_verified
+387	target_unglossed	L06_1669-01-31_t4_346r_347r	346v	L04	4	04295990	04=sa 29=n 59=g 90=du	sangdu		sure_witnessed	upstream_verified
+388	target_unglossed	L06_1669-01-31_t4_346r_347r	346v	L05	1	25282	25282=Roy(2)	Roy(2)		sure_ac	upstream_verified
+389	target_unglossed	L06_1669-01-31_t4_346r_347r	346v	L05	2	2143	2143=ordre	ordre		sure_ac	upstream_verified
+390	target_unglossed	L06_1669-01-31_t4_346r_347r	346v	L06	1	41184	41184=personne	personne		sure_ac	upstream_verified
+391	target_unglossed	L06_1669-01-31_t4_346r_347r	346v	L06	2	770214	77=en 02=se 14=c	ensec		sure_witnessed	upstream_verified
+392	target_unglossed	L06_1669-01-31_t4_346r_347r	346v	L07	1	651591	65=r 15=e 91=t	ret		sure_witnessed	upstream_verified
+393	target_unglossed	L06_1669-01-31_t4_346r_347r	346v	L08	1	4113	4113=personne	personne		sure_ac	upstream_verified
+394	target_unglossed	L06_1669-01-31_t4_346r_347r	346v	L08	2	5041532173	50=la 4153=Grande 2173=Pologne	la Grande Pologne		sure_ac	upstream_verified
+395	target_unglossed	L06_1669-01-31_t4_346r_347r	346v	L09	1	454128212	45=les 41282=instruction 12=s	les instruction s		sure_ac	upstream_verified
+396	target_unglossed	L06_1669-01-31_t4_346r_347r	346v	L09	2	41585219820212	41585=Grande 21982=Polonois 02=se 12=s	Grande Polonois ses		sure_ac	upstream_verified
+397	target_unglossed	L06_1669-01-31_t4_346r_347r	346v	L10	1	475014984	47=a 50=la 14984=diete	ala diete		sure_ac	upstream_verified
+398	target_unglossed	L06_1669-01-31_t4_346r_347r	346v	L11	1	41580219395	41580=Grande 2193=Polonois 95=e	Grande Polonois e		sure_ac	upstream_verified
+399	target_unglossed	L06_1669-01-31_t4_346r_347r	346v	L11	2	672703	67=a 2703=Varsovie	a Varsovie		sure_witnessed	upstream_verified
+400	target_unglossed	L06_1669-01-31_t4_346r_347r	346v	L12	1	27484	27484=affaire	affaire		sure_witnessed	upstream_verified
+401	target_unglossed	L06_1669-01-31_t4_346r_347r	346v	L13	1	4727287	47=a 27287=V.M.	a V.M.		sure_witnessed	upstream_verified
+402	target_unglossed	L06_1669-01-31_t4_346r_347r	346v	L13	2	4929080	49=le 29080=Discours	le Discours		sure_ac	upstream_verified
+403	target_unglossed	L06_1669-01-31_t4_346r_347r	346v	L13	3	612043	61=de 2043=Neubourg	de Neubourg		sure_witnessed	upstream_verified
+404	target_unglossed	L06_1669-01-31_t4_346r_347r	346v	L14	1	6129986	61=de 29986=Loraine	de Loraine		sure_witnessed	upstream_verified
+405	target_unglossed	L06_1669-01-31_t4_346r_347r	346v	L14	2	2723	2723=V.M.	V.M.		sure_witnessed	upstream_verified
+406	target_unglossed	L06_1669-01-31_t4_346r_347r	346v	L15	1	29082	29082=Discours	Discours		sure_ac	upstream_verified
+407	target_unglossed	L06_1669-01-31_t4_346r_347r	346v	L15	2	612003	61=de 2003=Moscovie	de Moscovie		sure_ac	upstream_verified
+408	target_unglossed	L06_1669-01-31_t4_346r_347r	346v	L15	3	2043742993	2043=Neubourg 74=et 2993=Loraine	Neubourg et Loraine		sure_witnessed	upstream_verified
+409	target_unglossed	L06_1669-01-31_t4_346r_347r	347r	L04	1	612903	61=de 2903=Discours	de Discours		sure_ac	upstream_verified
+410	target_unglossed	L06_1669-01-31_t4_346r_347r	347r	L04	2	49	49=le	le		sure_witnessed	upstream_verified
+411	target_unglossed	L06_1669-01-31_t4_346r_347r	347r	L05	1	12139025981	1213=Chancelier 90=du 25981=Royaume	Chancelier du Royaume		sure_ac	upstream_verified
+412	target_unglossed	L06_1669-01-31_t4_346r_347r	347r	L05	2	20482	20482=Neubourg	Neubourg		sure_witnessed	upstream_verified
+413	target_unglossed	L06_1669-01-31_t4_346r_347r	347r	L06	1	501498541532198115	50=la 14985=diete 4153=Grande 21981=Polonois 15=e	la diete Grande Polonois e		sure_ac	upstream_verified
+414	target_unglossed	L06_1669-01-31_t4_346r_347r	347r	L06	2	4727080	47=a 27080=Varsovie	a Varsovie		sure_witnessed	upstream_verified
+415	target_unglossed	L06_1669-01-31_t4_346r_347r	347r	L07	1	69922961621553	69=f 92=i 29=n 61=de 62=l 1553=election	findel election		sure_witnessed	upstream_verified
+416	target_unglossed	L06_1669-01-31_t4_346r_347r	347r	L08	1	29630214	2963=Lettre 02=se 14=c	Lettre sec		sure_ac	upstream_verified
+417	target_unglossed	L06_1669-01-31_t4_346r_347r	347r	L10	1	6127286	61=de 27286=V.M.	de V.M.		sure_witnessed	upstream_verified
+418	target_unglossed	L07_1669-02-13_t4_349r_350r	349r	L02	1	6127286	61=de 27286=V.M.	de V.M.		sure_witnessed	upstream_verified
+419	target_unglossed	L07_1669-02-13_t4_349r_350r	349r	L03	1	616215585	61=de 62=l 15585=election	del election		sure_witnessed	upstream_verified
+420	target_unglossed	L07_1669-02-13_t4_349r_350r	349r	L03	2	26515212	26=n 51=o 52=u 12=s	nous		sure_witnessed	upstream_verified
+421	target_unglossed	L07_1669-02-13_t4_349r_350r	349r	L04	1	074965	07=par 49=le 65=r	parler		sure_witnessed	upstream_verified
+422	target_unglossed	L07_1669-02-13_t4_349r_350r	349r	L05	1	272617	27=u 26=n 17=s	uns		sure_witnessed	upstream_verified
+423	target_unglossed	L07_1669-02-13_t4_349r_350r	349r	L05	2	9229	92=i 29=n	in		sure_witnessed	upstream_verified
+424	target_unglossed	L07_1669-02-13_t4_349r_350r	349r	L05	3	269112	26=n 91=t 12=s	nts		sure_witnessed	upstream_verified
+425	target_unglossed	L07_1669-02-13_t4_349r_350r	349r	L05	4	2964	29=n 64=o	no		sure_witnessed	upstream_verified
+426	target_unglossed	L07_1669-02-13_t4_349r_350r	349r	L05	5	07919295	07=par 91=t 92=i 95=e	partie		sure_witnessed	upstream_verified
+427	target_unglossed	L07_1669-02-13_t4_349r_350r	349r	L06	1	0129	01=si 29=n	sin		sure_witnessed	upstream_verified
+428	target_unglossed	L07_1669-02-13_t4_349r_350r	349r	L06	2	1017	10=on 17=s	ons		sure_witnessed	upstream_verified
+429	target_unglossed	L07_1669-02-13_t4_349r_350r	349r	L06	3	0742	07=par 42=ce	parce		sure_witnessed	upstream_verified
+430	target_unglossed	L07_1669-02-13_t4_349r_350r	349r	L06	4	70	70=je	je		sure_witnessed	upstream_verified
+431	target_unglossed	L07_1669-02-13_t4_349r_350r	349r	L07	1	0791971512	07=par 91=t 97=i 15=e 12=s	parties		sure_witnessed	upstream_verified
+432	target_unglossed	L07_1669-02-13_t4_349r_350r	349r	L07	2	27927794	27=u 92=i 77=en 94=d	uiend		sure_witnessed	upstream_verified
+433	target_unglossed	L07_1669-02-13_t4_349r_350r	349r	L07	3	47761553	47=a 76=l 1553=election	al election		sure_witnessed	upstream_verified
+434	target_unglossed	L07_1669-02-13_t4_349r_350r	349r	L08	1	0025180	00=son 25180=Roy	son Roy		sure_ac	upstream_verified
+435	target_unglossed	L07_1669-02-13_t4_349r_350r	349r	L09	1	675027787	67=a 50=la 27787=Convocation	ala Convocation		sure_ac	upstream_verified
+436	target_unglossed	L07_1669-02-13_t4_349r_350r	349r	L09	2	02914792	02=se 91=t 47=a 92=i	setai		sure_witnessed	upstream_verified
+437	target_unglossed	L07_1669-02-13_t4_349r_350r	349r	L10	1	47	47=a	a		sure_witnessed	upstream_verified
+438	target_unglossed	L07_1669-02-13_t4_349r_350r	349r	L10	2	45402312	45=les 4023=Prétendant 12=s	les Prétendant s		sure_witnessed	upstream_verified
+439	target_unglossed	L07_1669-02-13_t4_349r_350r	349r	L10	3	715119402642	71=c 51=o 19=m 40=me 26=n 42=ce	commence		sure_witnessed	upstream_verified
+440	target_unglossed	L07_1669-02-13_t4_349r_350r	349r	L11	1	4791919565	47=a 91=t 91=t 95=e 65=r	atter		sure_witnessed	upstream_verified
+441	target_unglossed	L07_1669-02-13_t4_349r_350r	349r	L11	2	45411312	45=les 4113=personne 12=s	les personne s		sure_ac	upstream_verified
+442	target_unglossed	L07_1669-02-13_t4_349r_350r	349r	L11	3	14641940294265	14=c 64=o 19=m 40=me 29=n 42=ce 65=r	commencer		sure_witnessed	upstream_verified
+443	target_unglossed	L07_1669-02-13_t4_349r_350r	349r	L12	1	02	02=se	se		sure_witnessed	upstream_verified
+444	target_unglossed	L07_1669-02-13_t4_349r_350r	349r	L12	2	91402991	91=t 40=me 29=n 91=t	tment		sure_witnessed	upstream_verified
+445	target_unglossed	L07_1669-02-13_t4_349r_350r	349r	L12	3	4118417	41184=personne 17=s	personne s		sure_ac	upstream_verified
+446	target_unglossed	L07_1669-02-13_t4_349r_350r	349r	L12	4	4574	45=les 74=et	leset		sure_witnessed	upstream_verified
+447	target_unglossed	L07_1669-02-13_t4_349r_350r	349r	L12	5	9229	92=i 29=n	in		sure_witnessed	upstream_verified
+448	target_unglossed	L07_1669-02-13_t4_349r_350r	349r	L13	1	779112	77=en 91=t 12=s	ents		sure_witnessed	upstream_verified
+449	target_unglossed	L07_1669-02-13_t4_349r_350r	349r	L13	2	70	70=je	je		sure_witnessed	upstream_verified
+450	target_unglossed	L07_1669-02-13_t4_349r_350r	349r	L13	3	274716	27=u 47=a 16=y	uay		sure_witnessed	upstream_verified
+451	target_unglossed	L07_1669-02-13_t4_349r_350r	349r	L13	4	272619982	27=u 26=n 19982=Mr	un Mr		sure_witnessed	upstream_verified
+452	target_unglossed	L07_1669-02-13_t4_349r_350r	349r	L13	5	504063	50=la 4063=Prusse	la Prusse		sure_ac	upstream_verified
+453	target_unglossed	L07_1669-02-13_t4_349r_350r	349r	L14	1	272679	27=u 26=n 79=au	unau		sure_witnessed	upstream_verified
+454	target_unglossed	L07_1669-02-13_t4_349r_350r	349r	L14	2	41532173	4153=Grande 2173=Pologne	Grande Pologne		sure_ac	upstream_verified
+455	target_unglossed	L07_1669-02-13_t4_349r_350r	349r	L15	1	61440791	61=de 44=ma 07=par 91=t	demapart		sure_witnessed	upstream_verified
+456	target_unglossed	L07_1669-02-13_t4_349r_350r	349r	L15	2	0127280	01=si 27280=V.M.	si V.M.		sure_witnessed	upstream_verified
+457	target_unglossed	L07_1669-02-13_t4_349r_350r	349v	L01	1	1410	14=c 10=on	con		sure_witnessed	upstream_verified
+458	target_unglossed	L07_1669-02-13_t4_349r_350r	349v	L01	2	9265	92=i 65=r	ir		sure_witnessed	upstream_verified
+459	target_unglossed	L07_1669-02-13_t4_349r_350r	349v	L01	3	475014080	47=a 50=la 14080=Couronne	ala Couronne		sure_witnessed	upstream_verified
+460	target_unglossed	L07_1669-02-13_t4_349r_350r	349v	L02	1	27282	27282=V.M.	V.M.		sure_witnessed	upstream_verified
+461	target_unglossed	L07_1669-02-13_t4_349r_350r	349v	L02	2	61	61=de	de		sure_witnessed	upstream_verified
+462	target_unglossed	L07_1669-02-13_t4_349r_350r	349v	L02	3	77946595	77=en 94=d 65=r 95=e	endre		sure_witnessed	upstream_verified
+463	target_unglossed	L07_1669-02-13_t4_349r_350r	349v	L02	4	174726	17=s 47=a 26=n	san		sure_witnessed	upstream_verified
+464	target_unglossed	L07_1669-02-13_t4_349r_350r	349v	L03	1	2513	2513=Roy	Roy		sure_ac	upstream_verified
+465	target_unglossed	L07_1669-02-13_t4_349r_350r	349v	L03	2	66	66=i	i		sure_witnessed	upstream_verified
+466	target_unglossed	L07_1669-02-13_t4_349r_350r	349v	L03	3	47	47=a	a		sure_witnessed	upstream_verified
+467	target_unglossed	L07_1669-02-13_t4_349r_350r	349v	L04	1	7641287	76=l 41287=instruction	l instruction		sure_ac	upstream_verified
+468	target_unglossed	L07_1669-02-13_t4_349r_350r	349v	L04	2	962098061504063	96=des 20980=nonces 61=de 50=la 4063=Prusse	des nonces dela Prusse		sure_ac	upstream_verified
+469	target_unglossed	L07_1669-02-13_t4_349r_350r	349v	L04	3	7615585	76=l 15585=election	l election		sure_witnessed	upstream_verified
+470	target_unglossed	L07_1669-02-13_t4_349r_350r	349v	L05	1	1267265990	12=s 67=a 26=n 59=g 90=du	sangdu		sure_witnessed	upstream_verified
+471	target_unglossed	L07_1669-02-13_t4_349r_350r	349v	L05	2	25285	25285=Roy(2)	Roy(2)		sure_ac	upstream_verified
+472	target_unglossed	L07_1669-02-13_t4_349r_350r	349v	L06	1	214841410	21484=ordre 14=c 10=on	ordre con		sure_ac	upstream_verified
+473	target_unglossed	L07_1669-02-13_t4_349r_350r	349v	L06	2	6127288	61=de 27288=V.M.	de V.M.		sure_witnessed	upstream_verified
+474	target_unglossed	L07_1669-02-13_t4_349r_350r	349v	L06	3	90207[...]	GUTTER_CLIPPED	90207[...]		gutter_clipped	bare_ink_fix_6x: reclass from unresolved (?2?) to gutter_clipped (90=du + 207[...]=Nonce in binding fold)
+475	target_unglossed	L07_1669-02-13_t4_349r_350r	349v	L07	1	0522	05=qui 22=ne	quine		sure_ac	upstream_verified
+476	target_unglossed	L07_1669-02-13_t4_349r_350r	349v	L08	1	66	66=i	i		sure_witnessed	upstream_verified
+477	target_unglossed	L07_1669-02-13_t4_349r_350r	349v	L08	2	2743	2743=affaire	affaire		sure_witnessed	upstream_verified
+478	target_unglossed	L07_1669-02-13_t4_349r_350r	349v	L08	3	272[...]	GUTTER_CLIPPED	272[...]		gutter_clipped	bare_ink_confirmed_6x: physical binding-gutter clip on Folia microfilm
+479	target_unglossed	L07_1669-02-13_t4_349r_350r	349v	L09	1	41184	41184=personne	personne		sure_ac	upstream_verified
+480	target_unglossed	L07_1669-02-13_t4_349r_350r	349v	L09	2	0102	01=si 02=se	sise		sure_witnessed	upstream_verified
+481	target_unglossed	L07_1669-02-13_t4_349r_350r	349v	L09	3	91957401	91=t 95=e 74=et 01=si	teetsi		sure_witnessed	upstream_verified
+482	target_unglossed	L07_1669-02-13_t4_349r_350r	349v	L09	4	49	49=le	le		sure_witnessed	upstream_verified
+483	target_unglossed	L07_1669-02-13_t4_349r_350r	349v	L10	1	94976567	94=d 97=i 65=r 67=a	dira		sure_witnessed	upstream_verified
+484	target_unglossed	L07_1669-02-13_t4_349r_350r	349v	L11	1	47196416	47=a 19=m 64=o 16=y	amoy		sure_witnessed	upstream_verified
+485	target_unglossed	L07_1669-02-13_t4_349r_350r	349v	L11	2	199349207[...]	GUTTER_CLIPPED	199349207[...]		gutter_clipped	bare_ink_confirmed_6x: physical binding-gutter clip on Folia microfilm
+486	target_unglossed	L07_1669-02-13_t4_349r_350r	349v	L12	1	9177919565	91=t 77=en 91=t 95=e 65=r	tenter		sure_witnessed	upstream_verified
+487	target_unglossed	L07_1669-02-13_t4_349r_350r	349v	L12	2	29946515	29=n 94=d 65=r 15=e	ndre		sure_witnessed	upstream_verified
+488	target_unglossed	L07_1669-02-13_t4_349r_350r	349v	L13	1	95275215	95=e 27=u 52=u 15=e	euue		sure_witnessed	upstream_verified
+489	target_unglossed	L07_1669-02-13_t4_349r_350r	349v	L13	2	10471442	10=on 47=a 14=c 42=ce	onacce		sure_witnessed	upstream_verified
+490	target_unglossed	L07_1669-02-13_t4_349r_350r	349v	L13	3	674250	67=a 42=ce 50=la	acela		sure_witnessed	upstream_verified
+491	target_unglossed	L07_1669-02-13_t4_349r_350r	349v	L14	1	42299112	42=ce 29=n 91=t 12=s	cents		sure_witnessed	upstream_verified
+492	target_unglossed	L07_1669-02-13_t4_349r_350r	349v	L14	2	944749	94=d 47=a 49=le	dale		sure_witnessed	upstream_verified
+493	target_unglossed	L07_1669-02-13_t4_349r_350r	349v	L14	3	6517	65=r 17=s	rs		sure_witnessed	upstream_verified
+494	target_unglossed	L07_1669-02-13_t4_349r_350r	350r	L01	1	27282	27282=V.M.	V.M.		sure_witnessed	upstream_verified
+495	target_unglossed	L07_1669-02-13_t4_349r_350r	350r	L01	2	4295269117	42=ce 95=e 26=n 91=t 17=s	ceents		sure_witnessed	upstream_verified
+496	target_unglossed	L07_1669-02-13_t4_349r_350r	350r	L01	3	659246	65=r 92=i 46=x	rix		sure_witnessed	upstream_verified
+497	target_unglossed	L07_1669-02-13_t4_349r_350r	350r	L01	4	956512	95=e 65=r 12=s	ers		sure_witnessed	upstream_verified
+498	target_unglossed	L07_1669-02-13_t4_349r_350r	350r	L02	1	2495	24=b 95=e	be		sure_witnessed	upstream_verified
+499	target_unglossed	L07_1669-02-13_t4_349r_350r	350r	L03	1	226992147742	22=ne 69=f 92=i 14=c 77=en 42=ce	neficence		sure_witnessed	upstream_verified
+500	target_unglossed	L07_1669-02-13_t4_349r_350r	350r	L04	1	40129654774217	40=me 12=s 96=des 54=p 77=en 42=ce 17=s	mesdespences		sure_witnessed	upstream_verified
+501	target_unglossed	L07_1669-02-13_t4_349r_350r	350r	L04	2	4914109195	49=le 14=c 10=on 91=t 95=e	leconte		sure_witnessed	upstream_verified
+502	target_unglossed	L07_1669-02-13_t4_349r_350r	350r	L06	1	901998049	90=du 19980=Mr 49=le	du Mr le		sure_witnessed	upstream_verified
+503	target_unglossed	L07_1669-02-13_t4_349r_350r	350r	L06	2	20787	20787=Nonce	Nonce		sure_witnessed	upstream_verified
+504	target_unglossed	L07_1669-02-13_t4_349r_350r	350r	L08	1	1946127585	194=lettres 61=de 27585=change	lettres de change		sure_ac	upstream_verified
+505	target_unglossed	L07_1669-02-13_t4_349r_350r	350r	L08	2	4727080	47=a 27080=Varsovie	a Varsovie		sure_witnessed	upstream_verified
+506	target_unglossed	L07_1669-02-13_t4_349r_350r	350r	L11	1	50659526641940956127288	50=la 65=r 95=e 26=n 64=o 19=m 40=me 95=e 61=de 27288=V.M.	larenommeede V.M.		sure_witnessed	upstream_verified
+507	target_unglossed	L08_1669-02-20_t4_351rv	351r	L04	1	1493617615580	1493=diete 61=de 76=l 15580=election	diete del election		sure_ac	upstream_verified
+508	target_unglossed	L08_1669-02-20_t4_351rv	351r	L04	2	6215686	62=l 15686=Empereur	l Empereur		sure_ac	upstream_verified
+509	target_unglossed	L08_1669-02-20_t4_351rv	351r	L05	1	5447916510	54=p 47=a 91=t 65=r 10=on	patron		sure_witnessed	upstream_verified
+510	target_unglossed	L08_1669-02-20_t4_351rv	351r	L06	1	6127181	61=de 27181=Vienne	de Vienne		sure_ac	upstream_verified
+511	target_unglossed	L08_1669-02-20_t4_351rv	351r	L06	2	10	10=on	on		sure_witnessed	upstream_verified
+512	target_unglossed	L08_1669-02-20_t4_351rv	351r	L06	3	676215580	67=a 62=l 15580=election	al election		sure_witnessed	upstream_verified
+513	target_unglossed	L08_1669-02-20_t4_351rv	351r	L07	1	02	02=se	se		sure_witnessed	upstream_verified
+514	target_unglossed	L08_1669-02-20_t4_351rv	351r	L07	2	15402991	15=e 40=me 29=n 91=t	ement		sure_witnessed	upstream_verified
+515	target_unglossed	L08_1669-02-20_t4_351rv	351r	L08	1	761563	76=l 1563=Empereur	l Empereur		sure_ac	upstream_verified
+516	target_unglossed	L08_1669-02-20_t4_351rv	351r	L08	2	54096520485	54=p 09=ou 65=r 20485=Neubourg	pour Neubourg		sure_witnessed	upstream_verified
+517	target_unglossed	L08_1669-02-20_t4_351rv	351r	L09	1	5017180	50=la 17180=France	la France		sure_witnessed	upstream_verified
+518	target_unglossed	L08_1669-02-20_t4_351rv	351r	L09	2	012942	01=si 29=n 42=ce	since		sure_witnessed	upstream_verified
+519	target_unglossed	L08_1669-02-20_t4_351rv	351r	L09	3	2043	2043=Neubourg	Neubourg		sure_witnessed	upstream_verified
+520	target_unglossed	L08_1669-02-20_t4_351rv	351r	L10	1	61501713	61=de 50=la 1713=France	dela France		sure_witnessed	upstream_verified
+521	target_unglossed	L08_1669-02-20_t4_351rv	351r	L10	2	15588	15588=election	election		sure_witnessed	upstream_verified
+522	target_unglossed	L08_1669-02-20_t4_351rv	351r	L10	3	50	50=la	la		sure_witnessed	upstream_verified
+523	target_unglossed	L08_1669-02-20_t4_351rv	351r	L11	1	17180	17180=France	France		sure_witnessed	upstream_verified
+524	target_unglossed	L08_1669-02-20_t4_351rv	351r	L11	2	40484	40484=volonté	volonté		sure_witnessed	upstream_verified
+525	target_unglossed	L08_1669-02-20_t4_351rv	351r	L12	1	17282	17282=françois	françois		sure_witnessed	upstream_verified
+526	target_unglossed	L08_1669-02-20_t4_351rv	351r	L12	2	59654755526649	59=g 65=r 47=a 55=mon 52=u 66=i 49=le	gramonuile		sure_witnessed	upstream_verified
+527	target_unglossed	L08_1669-02-20_t4_351rv	351r	L12	3	761563	76=l 1563=Empereur	l Empereur		sure_ac	upstream_verified
+528	target_unglossed	L08_1669-02-20_t4_351rv	351v	L01	1	900025186	90=du 00=son 25186=Roy	duson Roy		sure_ac	upstream_verified
+529	target_unglossed	L08_1669-02-20_t4_351rv	351v	L01	2	2043	2043=Neubourg	Neubourg		sure_witnessed	upstream_verified
+530	target_unglossed	L08_1669-02-20_t4_351rv	351v	L01	3	29984	29984=Loraine	Loraine		sure_witnessed	upstream_verified
+531	target_unglossed	L08_1669-02-20_t4_351rv	351v	L02	1	76155876120487	76=l 15587=election 61=de 20487=Neubourg	l election de Neubourg		sure_witnessed	upstream_verified
+532	target_unglossed	L08_1669-02-20_t4_351rv	351v	L03	1	299[...]	GUTTER_CLIPPED	299[...]		gutter_clipped	bare_ink_confirmed_6x: physical binding-gutter clip on Folia microfilm
+533	target_unglossed	L08_1669-02-20_t4_351rv	351v	L04	1	6117486	61=de 17486=guerre	de guerre		sure_ac	upstream_verified
+534	target_unglossed	L08_1669-02-20_t4_351rv	351v	L07	1	4727084	47=a 27084=Varsovie	a Varsovie		sure_witnessed	upstream_verified
+535	target_unglossed	L08_1669-02-20_t4_351rv	351v	L08	1	612723	61=de 2723=V.M.	de V.M.		sure_witnessed	upstream_verified
+536	target_unglossed	L09_1669-02-28_t4_313rv	313r	L01	1	92951227979195	92=i 95=e 12=s 27=u 97=i 91=t 95=e	iesuite		sure_witnessed	upstream_verified
+537	target_unglossed	L09_1669-02-28_t4_313rv	313r	L03	1	615016936129986	61=de 50=la 1693=faction 61=de 29986=Loraine	dela faction de Loraine		sure_witnessed	upstream_verified
+538	target_unglossed	L09_1669-02-28_t4_313rv	313r	L04	1	40684	40684=Prusse	Prusse		sure_ac	upstream_verified
+539	target_unglossed	L09_1669-02-28_t4_313rv	313r	L04	2	19481	19481=lettres	lettres		sure_witnessed	upstream_verified
+540	target_unglossed	L09_1669-02-28_t4_313rv	313r	L04	3	900044	90=du 00=son 44=ma	dusonma		sure_witnessed	upstream_verified
+541	target_unglossed	L09_1669-02-28_t4_313rv	313r	L07	1	14641992919519	14=c 64=o 19=m 92=i 91=t 95=e 19=m	comitem	comitem	sure_witnessed	bare_ink_confirmed_6x: sole period-glossed run on f.313r-v ('c o m i t e m'); other 15 runs unglossed
+542	target_unglossed	L09_1669-02-28_t4_313rv	313r	L09	1	6127282	61=de 27282=V.M.	de V.M.		sure_witnessed	upstream_verified
+543	target_unglossed	L09_1669-02-28_t4_313rv	313r	L10	1	29080	29080=Discours	Discours		sure_ac	upstream_verified
+544	target_unglossed	L09_1669-02-28_t4_313rv	313r	L10	2	2993	2993=Loraine	Loraine		sure_witnessed	upstream_verified
+545	target_unglossed	L09_1669-02-28_t4_313rv	313v	L01	1	27288	27288=V.M.	V.M.		sure_witnessed	upstream_verified
+546	target_unglossed	L09_1669-02-28_t4_313rv	313v	L01	2	61219395	61=de 2193=Polonois 95=e	de Polonois e		sure_witnessed	upstream_verified
+547	target_unglossed	L09_1669-02-28_t4_313rv	313v	L02	1	77	77=en	en		sure_witnessed	upstream_verified
+548	target_unglossed	L09_1669-02-28_t4_313rv	313v	L05	1	4727080	47=a 27080=Varsovie	a Varsovie		sure_witnessed	upstream_verified
+549	target_unglossed	L09_1669-02-28_t4_313rv	313v	L05	2	676215584	67=a 62=l 15584=election	al election		sure_witnessed	upstream_verified
+550	target_unglossed	L09_1669-02-28_t4_313rv	313v	L06	1	4727287	47=a 27287=V.M.	a V.M.		sure_witnessed	upstream_verified
+551	target_unglossed	L09_1669-02-28_t4_313rv	313v	L08	1	612723	61=de 2723=V.M.	de V.M.		sure_witnessed	upstream_verified
+552	target_unglossed	L10_1669-03-27_t4_317r_318r	317r	L03	1	612723	61=de 2723=V.M.	de V.M.		sure_witnessed	upstream_verified
+553	target_unglossed	L10_1669-03-27_t4_317r_318r	317r	L03	2	45	45=les	les		sure_witnessed	upstream_verified
+554	target_unglossed	L10_1669-03-27_t4_317r_318r	317r	L03	3	5477011012	54=p 77=en 01=si 10=on 12=s	pensions		sure_witnessed	upstream_verified
+555	target_unglossed	L10_1669-03-27_t4_317r_318r	317r	L05	1	27282	27282=V.M.	V.M.		sure_witnessed	upstream_verified
+556	target_unglossed	L10_1669-03-27_t4_317r_318r	317r	L05	2	957649	95=e 76=l 49=le	elle		sure_witnessed	upstream_verified
+557	target_unglossed	L10_1669-03-27_t4_317r_318r	317r	L08	1	949527288	94=d 95=e 27288=V.M.	de V.M.		sure_witnessed	upstream_verified
+558	target_unglossed	L10_1669-03-27_t4_317r_318r	317r	L09	1	4727280	47=a 27280=V.M.	a V.M.		sure_witnessed	upstream_verified
+559	target_unglossed	L10_1669-03-27_t4_317r_318r	317v	L01	1	19181	19181=Italie	Italie		sure_ac	upstream_verified
+560	target_unglossed	L10_1669-03-27_t4_317r_318r	317v	L01	2	4554656454751591929512	45=les 54=p 65=r 64=o 54=p 75=h 15=e 91=t 92=i 95=e 12=s	lespropheties		sure_witnessed	bare_ink_fix_6x: 7th pair is 15=e (not 95=e); partial period fragment gloss 'pro' over 546
+561	target_unglossed	L10_1669-03-27_t4_317r_318r	317v	L02	1	1410916595	14=c 10=on 91=t 65=r 95=e	contre		sure_witnessed	upstream_verified
+562	target_unglossed	L10_1669-03-27_t4_317r_318r	317v	L02	2	4529084	45=les 29084=Discours	les Discours		sure_ac	upstream_verified
+563	target_unglossed	L10_1669-03-27_t4_317r_318r	317v	L03	1	1410	14=c 10=on	con		sure_witnessed	upstream_verified
+564	target_unglossed	L10_1669-03-27_t4_317r_318r	317v	L03	2	7279	72=a 79=au	aau		sure_witnessed	upstream_verified
+565	target_unglossed	L10_1669-03-27_t4_317r_318r	317v	L03	3	450791929512	45=les 07=par 91=t 92=i 95=e 12=s	lesparties		sure_witnessed	upstream_verified
+566	target_unglossed	L10_1669-03-27_t4_317r_318r	317v	L04	1	4991650924761561761553	49=le 91=t 65=r 09=ou 24=b 76=l 15=e 61=de 76=l 1553=election	letroubledel election		sure_witnessed	bare_ink_confirmed_6x: tiny partial fragment gloss 'le t' over 4991; 33/35 runs on 317r-318r bare
+567	target_unglossed	L10_1669-03-27_t4_317r_318r	317v	L05	1	6727286	67=a 27286=V.M.	a V.M.		sure_witnessed	upstream_verified
+568	target_unglossed	L10_1669-03-27_t4_317r_318r	317v	L07	1	21482	21482=ordre	ordre		sure_ac	upstream_verified
+569	target_unglossed	L10_1669-03-27_t4_317r_318r	317v	L07	2	6122659577074965	61=de 22=ne 65=r 95=e 77=en 07=par 49=le 65=r	denereenparler		sure_witnessed	upstream_verified
+570	target_unglossed	L10_1669-03-27_t4_317r_318r	317v	L09	1	027165959115402991	02=se 71=c 65=r 95=e 91=t 15=e 40=me 29=n 91=t	secretement		sure_witnessed	upstream_verified
+571	target_unglossed	L10_1669-03-27_t4_317r_318r	318r	L02	1	612723	61=de 2723=V.M.	de V.M.		sure_witnessed	upstream_verified
+572	target_unglossed	L10_1669-03-27_t4_317r_318r	318r	L02	2	7721787	77=en 21787=Pologne	en Pologne		sure_witnessed	upstream_verified
+573	target_unglossed	L10_1669-03-27_t4_317r_318r	318r	L03	1	9175656422	91=t 75=h 65=r 64=o 22=ne	throne		sure_witnessed	upstream_verified
+574	target_unglossed	L10_1669-03-27_t4_317r_318r	318r	L03	2	949527280	94=d 95=e 27280=V.M.	de V.M.		sure_witnessed	upstream_verified
+575	target_unglossed	L10_1669-03-27_t4_317r_318r	318r	L04	1	0110	01=si 10=on	sion		sure_witnessed	upstream_verified
+576	target_unglossed	L10_1669-03-27_t4_317r_318r	318r	L04	2	44	44=ma	ma		sure_witnessed	upstream_verified
+577	target_unglossed	L10_1669-03-27_t4_317r_318r	318r	L04	3	2723	2723=V.M.	V.M.		sure_witnessed	upstream_verified
+578	target_unglossed	L10_1669-03-27_t4_317r_318r	318r	L04	4	47271514	47=a 27=u 15=e 14=c	auec		sure_witnessed	upstream_verified
+579	target_unglossed	L10_1669-03-27_t4_317r_318r	318r	L04	5	492513	49=le 2513=Roy	le Roy		sure_ac	upstream_verified
+580	target_unglossed	L10_1669-03-27_t4_317r_318r	318r	L05	1	0110	01=si 10=on	sion		sure_witnessed	upstream_verified
+581	target_unglossed	L10_1669-03-27_t4_317r_318r	318r	L05	2	4925984	49=le 25984=Royaume	le Royaume		sure_witnessed	upstream_verified
+582	target_unglossed	L10_1669-03-27_t4_317r_318r	318r	L06	1	27282	27282=V.M.	V.M.		sure_witnessed	upstream_verified
+583	target_unglossed	L10_1669-03-27_t4_317r_318r	318r	L07	1	12139025981	1213=Chancelier 90=du 25981=Royaume	Chancelier du Royaume		sure_ac	upstream_verified
+584	target_unglossed	L10_1669-03-27_t4_317r_318r	318r	L07	2	5020080	50=la 20080=Moscovie	la Moscovie		sure_ac	upstream_verified
+585	target_unglossed	L10_1669-03-27_t4_317r_318r	318r	L09	1	4727084	47=a 27084=Varsovie	a Varsovie		sure_witnessed	upstream_verified
+586	target_unglossed	L10_1669-03-27_t4_317r_318r	318r	L09	2	6127286	61=de 27286=V.M.	de V.M.		sure_witnessed	upstream_verified
+587	target_unglossed	L11_1669-04-03_bis1_57r_58r	57r	L01	1	4727080	47=a 27080=Varsovie	a Varsovie		sure_witnessed	upstream_verified
+588	target_unglossed	L11_1669-04-03_bis1_57r_58r	57r	L03	1	6727282	67=a 27282=V.M.	a V.M.		sure_witnessed	upstream_verified
+589	target_unglossed	L11_1669-04-03_bis1_57r_58r	57r	L04	1	61621073	61=de 62=l 1073=Archevesque	del Archevesque		sure_witnessed	upstream_verified
+590	target_unglossed	L11_1669-04-03_bis1_57r_58r	57v	L08	1	472703	47=a 2703=Varsovie	a Varsovie		sure_witnessed	upstream_verified
+591	target_unglossed	L11_1669-04-03_bis1_57r_58r	57v	L08	2	67992415615007	67=a 99=b 24=b 15=e 61=de 50=la 07=par	abbedelapar		sure_witnessed	upstream_verified
+592	target_unglossed	L11_1669-04-03_bis1_57r_58r	57v	L09	1	901528261697664657742	90=du 15282=Duc 61=de 69=f 76=l 64=o 65=r 77=en 42=ce	du Duc deflorence		sure_ac	upstream_verified
+593	target_unglossed	L11_1669-04-03_bis1_57r_58r	57v	L10	1	7615585	76=l 15585=election	l election		sure_witnessed	upstream_verified
+594	target_unglossed	L11_1669-04-03_bis1_57r_58r	58r	L03	1	65679421922760	65=r 67=a 94=d 21=z 92=i 27=u 60=ils	radziuils		sure_ac	upstream_verified
+595	target_unglossed	L11_1669-04-03_bis1_57r_58r	58r	L04	1	546714	54=p 67=a 14=c	pac		sure_witnessed	upstream_verified
+596	target_unglossed	L11_1669-04-03_bis1_57r_58r	58r	L04	2	150312	1503=discorde 12=s	discorde s		sure_witnessed	upstream_verified
+597	target_unglossed	L11_1669-04-03_bis1_57r_58r	58r	L07	1	5017185	50=la 17185=France	la France		sure_witnessed	upstream_verified
+598	target_unglossed	L11_1669-04-03_bis1_57r_58r	58r	L07	2	2993	2993=Loraine	Loraine		sure_witnessed	upstream_verified
+599	target_unglossed	L11_1669-04-03_bis1_57r_58r	58r	L08	1	141091659529981	14=c 10=on 91=t 65=r 95=e 29981=Loraine	contre Loraine		sure_witnessed	upstream_verified
+600	target_unglossed	L11_1669-04-03_bis1_57r_58r	58r	L11	1	949527288	94=d 95=e 27288=V.M.	de V.M.		sure_witnessed	upstream_verified
+601	target_unglossed	L12_1669-04-09_bis1_59r_60r	59r	L02	1	2723	2723=V.M.	V.M.		sure_witnessed	upstream_verified
+602	target_unglossed	L12_1669-04-09_bis1_59r_60r	59r	L05	1	4727284	47=a 27284=V.M.	a V.M.		sure_witnessed	upstream_verified
+603	target_unglossed	L12_1669-04-09_bis1_59r_60r	59r	L10	1	612993	61=de 2993=Loraine	de Loraine		sure_witnessed	upstream_verified
+604	target_unglossed	L12_1669-04-09_bis1_59r_60r	59r	L11	1	2043	2043=Neubourg	Neubourg		sure_witnessed	upstream_verified
+605	target_unglossed	L12_1669-04-09_bis1_59r_60r	60r	L01	1	7411587	74=et 11587=Brandembourg	et Brandembourg		sure_witnessed	upstream_verified
+606	target_unglossed	L12_1669-04-09_bis1_59r_60r	60r	L02	1	20482	20482=Neubourg	Neubourg		sure_witnessed	upstream_verified
+607	target_unglossed	L12_1669-04-09_bis1_59r_60r	60r	L02	2	15681	15681=Empereur	Empereur		sure_ac	upstream_verified
+608	target_unglossed	L12_1669-04-09_bis1_59r_60r	60r	L02	3	29988	29988=Loraine	Loraine		sure_witnessed	upstream_verified
+609	target_unglossed	L12_1669-04-09_bis1_59r_60r	60r	L03	1	56646519979467996215	56=f 64=o 65=r 19=m 97=i 94=d 67=a 99=b 62=l 15=e	formidable		sure_witnessed	upstream_verified
+610	target_unglossed	L12_1669-04-09_bis1_59r_60r	60r	L04	1	041693	04=sa 1693=faction	sa faction		sure_witnessed	upstream_verified
+611	target_unglossed	L12_1669-04-09_bis1_59r_60r	60r	L04	2	4153	4153=Grande	Grande		sure_ac	upstream_verified
+612	target_unglossed	L12_1669-04-09_bis1_59r_60r	60r	L04	3	21787	21787=Pologne	Pologne		sure_witnessed	upstream_verified
+613	target_unglossed	L12_1669-04-09_bis1_59r_60r	60r	L05	1	5020080	50=la 20080=Moscovie	la Moscovie		sure_ac	upstream_verified
+614	target_unglossed	L12_1669-04-09_bis1_59r_60r	60r	L07	1	9626588	96=des 26588=Senateurs	des Senateurs		sure_ac	upstream_verified
+615	target_unglossed	L12_1669-04-09_bis1_59r_60r	60r	L07	2	615020686	61=de 50=la 20686=noblesse	dela noblesse		sure_witnessed	upstream_verified
+616	target_unglossed	L12_1669-04-09_bis1_59r_60r	60r	L09	1	902993	90=du 2993=Loraine	du Loraine		sure_witnessed	upstream_verified
+617	target_unglossed	L12_1669-04-09_bis1_59r_60r	60r	L10	1	612723	61=de 2723=V.M.	de V.M.		sure_witnessed	upstream_verified
+618	target_unglossed	L13_1669-04-19_t4_352rv	352r	L04	1	199814920787	19981=Mr 49=le 20787=Nonce	Mr le Nonce		sure_witnessed	upstream_verified
+619	target_unglossed	L13_1669-04-19_t4_352rv	352r	L04	2	612723	61=de 2723=V.M.	de V.M.		sure_witnessed	upstream_verified
+620	target_unglossed	L13_1669-04-19_t4_352rv	352r	L06	1	6126181746127288	61=de 26181=Sa Sainteté 74=et 61=de 27288=V.M.	de Sa Sainteté etde V.M.		sure_witnessed	upstream_verified
+621	target_unglossed	L13_1669-04-19_t4_352rv	352r	L06	2	265112	26=n 51=o 12=s	nos		sure_witnessed	upstream_verified
+622	target_unglossed	L13_1669-04-19_t4_352rv	352r	L06	3	2743	2743=affaire	affaire		sure_witnessed	upstream_verified
+623	target_unglossed	L13_1669-04-19_t4_352rv	352r	L07	1	617615586	61=de 76=l 15586=election	del election		sure_witnessed	upstream_verified
+624	target_unglossed	L13_1669-04-19_t4_352rv	352r	L07	2	47910917	47=a 91=t 09=ou 17=s	atous		sure_witnessed	upstream_verified
+625	target_unglossed	L13_1669-04-19_t4_352rv	352r	L07	3	42	42=ce	ce		sure_witnessed	upstream_verified
+626	target_unglossed	L13_1669-04-19_t4_352rv	352r	L07	4	2613	2613=Sa Sainteté	Sa Sainteté		sure_witnessed	upstream_verified
+627	target_unglossed	L13_1669-04-19_t4_352rv	352r	L08	1	96	96=des	des		sure_witnessed	upstream_verified
+628	target_unglossed	L13_1669-04-19_t4_352rv	352r	L08	2	0212	02=se 12=s	ses		sure_witnessed	upstream_verified
+629	target_unglossed	L13_1669-04-19_t4_352rv	352r	L09	1	40299117	40=me 29=n 91=t 17=s	ments		sure_witnessed	upstream_verified
+630	target_unglossed	L13_1669-04-19_t4_352rv	352r	L09	2	5041185	50=la 41185=personne	la personne		sure_ac	upstream_verified
+631	target_unglossed	L13_1669-04-19_t4_352rv	352r	L10	1	576602	57=qu 66=i 02=se	quise		sure_witnessed	upstream_verified
+632	target_unglossed	L13_1669-04-19_t4_352rv	352r	L10	2	0540280	05=qui 40280=Prétendant	qui Prétendant		sure_ac	upstream_verified
+633	target_unglossed	L13_1669-04-19_t4_352rv	352r	L11	1	5015080	50=la 15080=discorde	la discorde		sure_witnessed	upstream_verified
+634	target_unglossed	L13_1669-04-19_t4_352rv	352r	L11	2	4516484	45=les 16484=estat	les estat		sure_witnessed	upstream_verified
+635	target_unglossed	L13_1669-04-19_t4_352rv	352r	L12	1	60	60=ils	ils		sure_witnessed	upstream_verified
+636	target_unglossed	L13_1669-04-19_t4_352rv	352r	L12	2	299174	29=n 91=t 74=et	ntet		sure_witnessed	upstream_verified
+637	target_unglossed	L13_1669-04-19_t4_352rv	352r	L12	3	2691	26=n 91=t	nt		sure_witnessed	upstream_verified
+638	target_unglossed	L13_1669-04-19_t4_352rv	352r	L12	4	05	05=qui	qui		sure_ac	upstream_verified
+639	target_unglossed	L13_1669-04-19_t4_352rv	352r	L12	5	42	42=ce	ce		sure_witnessed	upstream_verified
+640	target_unglossed	L13_1669-04-19_t4_352rv	352r	L12	6	70	70=je	je		sure_witnessed	upstream_verified
+641	target_unglossed	L13_1669-04-19_t4_352rv	352r	L13	1	471661440791	47=a 16=y 61=de 44=ma 07=par 91=t	aydemapart		sure_witnessed	upstream_verified
+642	target_unglossed	L13_1669-04-19_t4_352rv	352r	L13	2	5020685	50=la 20685=noblesse	la noblesse		sure_witnessed	upstream_verified
+643	target_unglossed	L13_1669-04-19_t4_352rv	352r	L13	3	45	45=les	les		sure_witnessed	upstream_verified
+644	target_unglossed	L13_1669-04-19_t4_352rv	352r	L13	4	27282	27282=V.M.	V.M.		sure_witnessed	upstream_verified
+645	target_unglossed	L13_1669-04-19_t4_352rv	352r	L14	1	4920784	49=le 20784=Nonce	le Nonce		sure_witnessed	upstream_verified
+646	target_unglossed	L13_1669-04-19_t4_352rv	352r	L14	2	27482	27482=affaire	affaire		sure_witnessed	upstream_verified
+647	target_unglossed	L13_1669-04-19_t4_352rv	352r	L15	1	0214657415402991	02=se 14=c 65=r 74=et 15=e 40=me 29=n 91=t	secretement		sure_witnessed	upstream_verified
+648	target_unglossed	L13_1669-04-19_t4_352rv	352r	L15	2	26586	26586=Senateurs	Senateurs		sure_ac	upstream_verified
+649	target_unglossed	L13_1669-04-19_t4_352rv	352r	L16	1	7479	74=et 79=au	etau		sure_witnessed	upstream_verified
+650	target_unglossed	L13_1669-04-19_t4_352rv	352r	L16	2	29641791659507	29=n 64=o 17=s 91=t 65=r 95=e 07=par	nostrepar		sure_witnessed	upstream_verified
+651	target_unglossed	L13_1669-04-19_t4_352rv	352r	L17	1	9629088	96=des 29088=Discours	des Discours		sure_ac	upstream_verified
+652	target_unglossed	L13_1669-04-19_t4_352rv	352r	L17	2	2723	2723=V.M.	V.M.		sure_witnessed	upstream_verified
+653	target_unglossed	L13_1669-04-19_t4_352rv	352r	L18	1	6162	61=de 62=l	del		sure_witnessed	upstream_verified
+654	target_unglossed	L13_1669-04-19_t4_352rv	352r	L18	2	27486	27486=affaire	affaire		sure_witnessed	upstream_verified
+655	target_unglossed	L13_1669-04-19_t4_352rv	352r	L19	1	199814920787	19981=Mr 49=le 20787=Nonce	Mr le Nonce		sure_witnessed	upstream_verified
+656	target_unglossed	L13_1669-04-19_t4_352rv	352r	L19	2	50296612728547502463	50=la 296=Lettre 61=de 27285=V.M. 47=a 50=la 2463=Republique	la Lettre de V.M. ala Republique		sure_ac	upstream_verified
+657	target_unglossed	L13_1669-04-19_t4_352rv	352v	L01	1	27287	27287=V.M.	V.M.		sure_witnessed	upstream_verified
+658	target_unglossed	L13_1669-04-19_t4_352rv	352v	L02	1	7717287	77=en 17287=françois	en françois		sure_witnessed	upstream_verified
+659	target_unglossed	L13_1669-04-19_t4_352rv	352v	L04	1	2728267	27282=V.M. 67=a	V.M. a		sure_witnessed	upstream_verified
+660	target_unglossed	L13_1669-04-19_t4_352rv	352v	L04	2	7050	70=je 50=la	jela		sure_witnessed	upstream_verified
+661	target_unglossed	L13_1669-04-19_t4_352rv	352v	L06	1	72194806127282	72=a 19480=lettres 61=de 27282=V.M.	a lettres de V.M.		sure_witnessed	upstream_verified
+662	target_unglossed	L13_1669-04-19_t4_352rv	352v	L06	2	2723	2723=V.M.	V.M.		sure_witnessed	upstream_verified
+663	target_unglossed	L13_1669-04-19_t4_352rv	352v	L07	1	27431410916595199349125321472992	2743=affaire 14=c 10=on 91=t 65=r 95=e 1993=Mr 49=le 1253=Comte 21=z 47=a 29=n 92=i	affaire contre Mr le Comte zani		probable	upstream_verified
+664	target_unglossed	L13_1669-04-19_t4_352rv	352v	L08	1	6127280	61=de 27280=V.M.	de V.M.		sure_witnessed	upstream_verified
+665	target_unglossed	L13_1669-04-19_t4_352rv	352v	L08	2	214396	2143=ordre 96=des	ordre des		sure_ac	upstream_verified
+666	target_unglossed	L13_1669-04-19_t4_352rv	352v	L10	1	6640	66=i 40=me	ime		sure_witnessed	upstream_verified
+667	target_unglossed	L13_1669-04-19_t4_352rv	352v	L12	1	27285	27285=V.M.	V.M.		sure_witnessed	upstream_verified
+668	target_unglossed	L13_1669-04-19_t4_352rv	352v	L14	1	27284	27284=V.M.	V.M.		sure_witnessed	upstream_verified
+669	target_unglossed	L13_1669-04-19_t4_352rv	352v	L15	1	6727286	67=a 27286=V.M.	a V.M.		sure_witnessed	upstream_verified
+670	target_unglossed	L13_1669-04-19_t4_352rv	352v	PS1	1	10236117181	1023=Ambassadeur 61=de 17181=France	Ambassadeur de France		sure_ac	upstream_verified
+671	target_unglossed	L13_1669-04-19_t4_352rv	352v	PS2	1	902513144701	90=du 2513=Roy 14=c 47=a 01=si	du Roy casi		sure_ac	upstream_verified
+672	target_unglossed	APP1_1668-10-xx_t4_323v_324r_unglossed_tail	323v	L06	1	15080	15080=discorde	discorde		sure_witnessed	upstream_verified
+673	target_unglossed	APP1_1668-10-xx_t4_323v_324r_unglossed_tail	323v	L06	2	15585	15585=election	election		sure_witnessed	upstream_verified
+674	target_unglossed	APP1_1668-10-xx_t4_323v_324r_unglossed_tail	323v	L06	3	265112	26=n 51=o 12=s	nos		sure_witnessed	upstream_verified
+675	target_unglossed	APP1_1668-10-xx_t4_323v_324r_unglossed_tail	323v	L07	1	4769	47=a 69=f	af		sure_witnessed	upstream_verified
+676	target_unglossed	APP1_1668-10-xx_t4_323v_324r_unglossed_tail	323v	L07	2	199874920785	19987=Mr 49=le 20785=Nonce	Mr le Nonce		sure_witnessed	upstream_verified
+677	target_unglossed	APP1_1668-10-xx_t4_323v_324r_unglossed_tail	323v	L07	3	26585	26585=Senateurs	Senateurs		sure_ac	upstream_verified
+678	target_unglossed	APP1_1668-10-xx_t4_323v_324r_unglossed_tail	323v	L08	1	2729546595917794	27=u 29=n 54=p 65=r 95=e 91=t 77=en 94=d	unpretend		sure_witnessed	upstream_verified
+679	target_unglossed	APP1_1668-10-xx_t4_323v_324r_unglossed_tail	323v	L09	1	141071276565152691	14=c 10=on 71=c 27=u 65=r 65=r 15=e 26=n 91=t	concurrent		sure_witnessed	upstream_verified
+680	target_unglossed	APP1_1668-10-xx_t4_323v_324r_unglossed_tail	323v	L10	1	05	05=qui	qui		sure_ac	upstream_verified
+681	target_unglossed	APP1_1668-10-xx_t4_323v_324r_unglossed_tail	323v	L10	2	42	42=ce	ce		sure_witnessed	upstream_verified
+682	target_unglossed	APP1_1668-10-xx_t4_323v_324r_unglossed_tail	323v	L10	3	05	05=qui	qui		sure_ac	upstream_verified
+683	target_unglossed	APP1_1668-10-xx_t4_323v_324r_unglossed_tail	323v	L10	4	42	42=ce	ce		sure_witnessed	upstream_verified
+684	target_unglossed	APP1_1668-10-xx_t4_323v_324r_unglossed_tail	323v	L11	1	5495650022	54=p 95=e 65=r 00=son 22=ne	personne		sure_witnessed	upstream_verified
+685	target_unglossed	APP1_1668-10-xx_t4_323v_324r_unglossed_tail	323v	L11	2	5965472961	59=g 65=r 47=a 29=n 61=de	grande		sure_witnessed	upstream_verified
+686	target_unglossed	APP1_1668-10-xx_t4_323v_324r_unglossed_tail	323v	L12	1	24471702	24=b 47=a 17=s 02=se	basse		sure_witnessed	upstream_verified
+687	target_unglossed	APP1_1668-10-xx_t4_323v_324r_unglossed_tail	323v	L12	2	492073	49=le 2073=Nonce	le Nonce		sure_witnessed	upstream_verified
+688	target_unglossed	APP1_1668-10-xx_t4_323v_324r_unglossed_tail	323v	L12	3	957649	95=e 76=l 49=le	elle		sure_witnessed	upstream_verified
+689	target_unglossed	APP1_1668-10-xx_t4_323v_324r_unglossed_tail	323v	L12	4	5495650022	54=p 95=e 65=r 00=son 22=ne	personne		sure_witnessed	upstream_verified
+690	target_unglossed	APP1_1668-10-xx_t4_323v_324r_unglossed_tail	323v	L13	1	26181	26181=Sa Sainteté	Sa Sainteté		sure_witnessed	upstream_verified
+691	target_unglossed	APP1_1668-10-xx_t4_323v_324r_unglossed_tail	323v	L13	2	57957654	57=qu 95=e 76=l 54=p	quelp		sure_witnessed	upstream_verified
+692	target_unglossed	APP1_1668-10-xx_t4_323v_324r_unglossed_tail	323v	L14	1	457552199527	45=les 75=h 52=u 19=m 95=e 27=u	leshumeu		sure_witnessed	upstream_verified
+693	target_unglossed	APP1_1668-10-xx_t4_323v_324r_unglossed_tail	323v	L14	2	546515071517	54=p 65=r 15=e 07=par 15=e 17=s	prepares		sure_witnessed	upstream_verified
+694	target_unglossed	APP1_1668-10-xx_t4_323v_324r_unglossed_tail	323v	L14	3	27282	27282=V.M.	V.M.		sure_witnessed	upstream_verified
+695	target_unglossed	APP1_1668-10-xx_t4_323v_324r_unglossed_tail	323v	L16	1	174727649765	17=s 47=a 27=u 64=o 97=i 65=r	sauoir		sure_witnessed	upstream_verified
+696	target_unglossed	APP1_1668-10-xx_t4_323v_324r_unglossed_tail	323v	L16	2	69956567249277	69=f 95=e 65=r 67=a 24=b 92=i 77=en	ferabien		sure_witnessed	upstream_verified
+697	target_unglossed	APP1_1668-10-xx_t4_323v_324r_unglossed_tail	323v	L17	1	1017	10=on 17=s	ons		sure_witnessed	upstream_verified
+698	target_unglossed	APP1_1668-10-xx_t4_323v_324r_unglossed_tail	323v	L17	2	29642712	29=n 64=o 27=u 12=s	nous		sure_witnessed	upstream_verified
+699	target_unglossed	APP1_1668-10-xx_t4_323v_324r_unglossed_tail	323v	L17	3	1012	10=on 12=s	ons		sure_witnessed	upstream_verified
+700	target_unglossed	APP1_1668-10-xx_t4_323v_324r_unglossed_tail	323v	L17	4	0791921512	07=par 91=t 92=i 15=e 12=s	parties		sure_witnessed	upstream_verified
+701	target_unglossed	APP1_1668-10-xx_t4_323v_324r_unglossed_tail	323v	L18	1	29645212	29=n 64=o 52=u 12=s	nous		sure_witnessed	upstream_verified
+702	target_unglossed	APP1_1668-10-xx_t4_323v_324r_unglossed_tail	323v	L18	2	1017	10=on 17=s	ons		sure_witnessed	upstream_verified
+703	target_unglossed	APP1_1668-10-xx_t4_323v_324r_unglossed_tail	323v	L18	3	969492279565011012	96=des 94=d 92=i 27=u 95=e 65=r 01=si 10=on 12=s	desdiuersions		sure_witnessed	upstream_verified
+704	target_unglossed	APP1_1668-10-xx_t4_323v_324r_unglossed_tail	323v	L18	4	29645217	29=n 64=o 52=u 17=s	nous		sure_witnessed	upstream_verified
+705	target_unglossed	APP1_1668-10-xx_t4_323v_324r_unglossed_tail	323v	L18	5	1017	10=on 17=s	ons		sure_witnessed	upstream_verified
+706	target_unglossed	APP1_1668-10-xx_t4_323v_324r_unglossed_tail	323v	L19	1	1410916595	14=c 10=on 91=t 65=r 95=e	contre		sure_witnessed	upstream_verified
+707	target_unglossed	APP1_1668-10-xx_t4_323v_324r_unglossed_tail	323v	L19	2	26515217	26=n 51=o 52=u 17=s	nous		sure_witnessed	upstream_verified
+708	target_unglossed	APP1_1668-10-xx_t4_323v_324r_unglossed_tail	323v	L19	3	642912	64=o 29=n 12=s	ons		sure_witnessed	upstream_verified
+709	target_unglossed	APP1_1668-10-xx_t4_323v_324r_unglossed_tail	323v	L20	1	5495650022	54=p 95=e 65=r 00=son 22=ne	personne		sure_witnessed	upstream_verified
+710	target_unglossed	APP1_1668-10-xx_t4_323v_324r_unglossed_tail	323v	L20	2	144771751595	14=c 47=a 71=c 75=h 15=e 95=e	cachee		sure_witnessed	upstream_verified
+711	target_unglossed	APP1_1668-10-xx_t4_323v_324r_unglossed_tail	323v	L20	3	26515212	26=n 51=o 52=u 12=s	nous		sure_witnessed	upstream_verified
+712	target_unglossed	APP1_1668-10-xx_t4_323v_324r_unglossed_tail	323v	L20	4	79651012	79=au 65=r 10=on 12=s	aurons		sure_witnessed	upstream_verified
+713	target_unglossed	APP1_1668-10-xx_t4_323v_324r_unglossed_tail	324r	L15	1	969492695697142776911512	96=des 94=d 92=i 69=f 56=f 97=i 14=c 27=u 76=l 91=t 15=e 12=s	desdifficultes		sure_witnessed	upstream_verified
+714	target_unglossed	APP1_1668-10-xx_t4_323v_324r_unglossed_tail	324r	L15	2	451475640212	45=les 14=c 75=h 64=o 02=se 12=s	leschoses		sure_witnessed	upstream_verified
+715	target_unglossed	APP1_1668-10-xx_t4_323v_324r_unglossed_tail	324r	L16	1	24651569279517	24=b 65=r 15=e 69=f 27=u 95=e 17=s	brefues		sure_witnessed	upstream_verified
+716	target_unglossed	APP1_1668-10-xx_t4_323v_324r_unglossed_tail	324r	L16	2	1994920787	199=Mr 49=le 20787=Nonce	Mr le Nonce		sure_witnessed	upstream_verified
+717	target_unglossed	APP1_1668-10-xx_t4_323v_324r_unglossed_tail	324r	L16	3	615246	61=de 52=u 46=x	deux		sure_witnessed	upstream_verified
+718	target_unglossed	APP1_1668-10-xx_t4_323v_324r_unglossed_tail	324r	L16	4	45	45=les	les		sure_witnessed	upstream_verified
+719	target_unglossed	APP1_1668-10-xx_t4_323v_324r_unglossed_tail	324r	L18	1	16282	16282=[162:E-noun?]	[162:E-noun?]		unresolved	upstream_verified
+720	target_unglossed	APP1_1668-10-xx_t4_323v_324r_unglossed_tail	324r	L18	2	07919295	07=par 91=t 92=i 95=e	partie		sure_witnessed	upstream_verified
+721	target_unglossed	APP1_1668-10-xx_t4_323v_324r_unglossed_tail	324r	L19	1	20484	20484=Neubourg	Neubourg		sure_witnessed	upstream_verified
+722	target_unglossed	APP1_1668-10-xx_t4_323v_324r_unglossed_tail	324r	L19	2	696492247695	69=f 64=o 92=i 24=b 76=l 95=e	foible		sure_witnessed	upstream_verified
+723	target_unglossed	APP1_1668-10-xx_t4_323v_324r_unglossed_tail	324r	L20	1	14980	14980=diete	diete		sure_ac	upstream_verified
+724	target_unglossed	APP1_1668-10-xx_t4_323v_324r_unglossed_tail	324r	L20	2	022994641992659295	02=se 29=n 94=d 64=o 19=m 92=i 65=r 92=i 95=e	sendomirie		sure_witnessed	upstream_verified
+725	target_unglossed	APP1_1668-10-xx_t4_323v_324r_unglossed_tail	324r	L20	3	449200	44=ma 92=i 00=son	maison		sure_witnessed	upstream_verified
+726	target_unglossed	APP2_1668-11-16_t4_328rv_omitted_from_329rv	328r	L02	1	615040080	61=de 50=la 40080=[400:milice?]	dela [400:milice?]		probable	upstream_verified
+727	target_unglossed	APP2_1668-11-16_t4_328rv_omitted_from_329rv	328v	L11	1	6127286	61=de 27286=V.M.	de V.M.		sure_witnessed	upstream_verified
+728	target_unglossed	APP2_1668-11-16_t4_328rv_omitted_from_329rv	328v	L11	2	451948461	45=les 19484=lettres 61=de	les lettres de		sure_witnessed	upstream_verified
+729	target_unglossed	APP2_1668-11-16_t4_328rv_omitted_from_329rv	328v	L11	3	12	12=s	s		sure_witnessed	upstream_verified
+730	target_unglossed	APP2_1668-11-16_t4_328rv_omitted_from_329rv	328v	L11	4	195116	19=m 51=o 16=y	moy		sure_witnessed	upstream_verified
+731	target_unglossed	APP2_1668-11-16_t4_328rv_omitted_from_329rv	328v	L13	1	6727280	67=a 27280=V.M.	a V.M.		sure_witnessed	upstream_verified
+732	target_unglossed	APP2_1668-11-16_t4_328rv_omitted_from_329rv	328v	PS2	1	941753	94=d 1753=Hambourg	d Hambourg		sure_ac	upstream_verified
+733	target_unglossed	APP2_1668-11-16_t4_328rv_omitted_from_329rv	328v	PS3	1	474093	47=a 4093=[409:dest?]	a [409:dest?]		unresolved	upstream_verified
+734	target_unglossed	APP2_1668-11-16_t4_328rv_omitted_from_329rv	328v	PS4	1	6114282	61=de 14282=Cracovie	de Cracovie		sure_ac	upstream_verified

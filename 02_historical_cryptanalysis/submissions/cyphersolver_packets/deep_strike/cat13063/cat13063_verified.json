@@ -1,0 +1,443 @@
+{
+  "catalogue_id": 13063,
+  "title": "Joseph F. Smith (\"Mack\") and the First Presidency — Oregon $5,500 Political Cash Telegram Cluster (12, 28, and 29 May 1888)",
+  "status_classification": "decoded_with_contemporaneous_archival_translations_reconciled_across_folders",
+  "archival_disclosure": {
+    "summary": "All three coded May 1888 Oregon telegrams have contemporaneous handwritten archival translations in MS 1325, but two of them were separated across different boxes/folders so catalogue.json #13063 missed the true coded 29 May reply (b0016/f0012/_57+_59), its translation (b0015/f0009/_85), the referenced 12 May telegram (b0015/f0009/_71), and its translation (b0016/f0012/_41), while also overlooking the same-folder translation of 28 May (b0016/f0003/_30).",
+    "dbourdeau_credit": "dbourdeau (21 December 2026, catalogue.json vetting.key_held) produced the initial screening draft of 28 May from glossed sibling telegrams ('75 wrote 54 all about sending five thousand dollars to Oregon by hand of eleven ... I do not understand your message of May twelfth. Please explain immediately. We leave here Saturday.').",
+    "prior_print_check": {
+      "decode_cryptiana_lasry": "Zero matching records (verified in catalogue.json 27 Dec 2026 and local tree sweep).",
+      "church_historians_press_cannon_journal": "Audited February, April, May, and June 1888 at churchhistorianspress.org/george-q-cannon/1880s/1888/. Neither the telegram texts nor the dictionary-shift cipher are printed. February 1888 independently corroborates the political context ('$15,000 to carry Oregon' and Council endorsement to influence Oregon/Nevada elections); May 1888 contains zero mention of Curtis, Oregon, Kountze Bros., or the $5,500/$10,000 telegrams."
+    }
+  },
+  "catalogue_metadata_corrections": [
+    "MS_1325_16_3_27.jpg is page 2 of the 28 May 1888 outgoing draft (not the 29 May reply); top-right docket reads '[P. 2, JFS \"MACK\" TO JAS. JACK, 28 MAY 1888]'.",
+    "MS_1325_16_3_30.jpg in the same folder is JFS's contemporaneous draft translation of 28 May, reading '5500 dogmas to Odessa' ($5,000+$500=$5,500, leaving 'dogmas' and 'Odessa' unexpanded), whereas the coded draft _25 accidentally omitted 'five hundred' ('fishing humid') and transmitted only 'fishing thole dogmas' ('five thousand dollars').",
+    "The 'missing 29 May reply' (no shelfmark in catalogue.json) is located in sibling folder MS 1325/b0016/f0012: unglossed 2-page Night Message MS1325_16_12_57.jpg + _59.jpg (41 pd nm / 2 Ex words in signature / Sub Corn 39 words), whose contemporaneous translation is filed in MS 1325/b0015/f0009 as MS1325_15_9_85.jpg.",
+    "'Your message of May 12th' cited in 28 May is unglossed 40-word Night Message MS1325_15_9_71.jpg in MS 1325/b0015/f0009 (verso _72: 'Rec'd 11 a.m. May 13th'), whose contemporaneous translation is filed in MS 1325/b0016/f0012 as MS1325_16_12_41.jpg.",
+    "The recipient of the $5,500 is identified on MS1325_16_12_41.jpg as 'E. Curtis' (alias '11'), paid by John R. Winder as Chairman of the Territorial Committee from funds contributed by Wilford Woodruff ('69') and George Q. Cannon ('15')."
+  ],
+  "cipher_system_separation": {
+    "codebook_a_active": {
+      "name": "Codebook A — Fixed-Offset Alphabetical Webster Dictionary Shift (-K entries, K ~= 15) + Numeric/Cover Aliases",
+      "rules": [
+        "Standard direction (Mar 14, Mar 19-20, May 12, May 14, May 28, May 29): ciphertext headword precedes plaintext headword (100% ct < pt, 100% same initial letter across all 59 active dictionary pairs and 100+ corroborating pairs).",
+        "Adjacent-entry evidence of headword-count shift (not column/line shift) from JFS's 19 Mar 1888 worksheet (MS1325_16_11_63/_65): gingerbread->give & gingerly->given (+1/+1), octogenarian->of & ocular->off (+1/+1), olympic->on & omelet->one (+2/+2), plus self-chaining tutor->twenty->two and tiresomeness->to / title->today / tobacco->told.",
+        "Orthographic fingerprint points to an abridged 19th-century Noah Webster dictionary (~18,000-25,000 entries, comparable to William G. Webster & William A. Wheeler's 32mo Pocket Dictionary): pure Webster spellings 'battle-ax' (without -e), 'taffety', 'cesural', plus rare entries 'seroon', 'waveless', 'tiresomeness', 'octogenarian'. Tested Archive.org editions (Webster Primary 1876, Common-School 1880, High-School 1868, Academic 1881, Practical 1884, Condensed 1884; Worcester Academic 1888 & Pocket 1911; Routledge/Nuttall 1887; Slater's Telegraphic Code 1888) do not simultaneously match all rare headwords and a single constant K, so exact printing remains honestly identified to edition-family level.",
+        "Live forensic smoking gun: on 12/13 May (_71), Western Union dropped 'e' from 'Height' -> 'Hight'. JFS looked up 'Hight' + K and initially wrote 'hinder' on _41 ('five thousand dollars to ~~hinder~~ ^help Democrats in Oregon'), then caught the slip and interlined '^help'.",
+        "Sign-reversal confirmation: on 8 Apr 1888 (MS1325_16_12_3), six glossed words (plus unglossed 'painless', likely 'Paddock') were shifted forward (+K) by the same ~13-15 entry stride (propose->prosecute, arrangement->arsenic, reach->reality, quite->quoth, agreeable->aide-de-camp [transmitted 'aide DE Camp'], better->beyond) while three high-frequency words retained -K (to->tiresomeness, make->maim, it->irrate).",
+        "Inflectional suffix preservation: base lemma shifted and English suffix appended (semicircle+ing->sending, freshman+s->friends, dogma+s->dollars, dastard+s->days, demagogue+s->Democrats).",
+        "Manual counting jitter (+/-1): wave (_27) vs. waveless (_63,_65) -> we; hat -> have & had (_65)."
+      ]
+    },
+    "codebook_b_excluded_from_active_key": {
+      "name": "Codebook B — 'Old Code' (Non-Alphabetical Commercial/Emigration Codebook)",
+      "attestation": "Explicitly captioned 'Old Code' on MS1325_16_11_3.jpg (16 Feb 1888) and used on 9-10 Mar 1888 (MS1325_15_9_15, _19, _21).",
+      "sample_pairs": {
+        "Embargo": "J. W. Young",
+        "Boundlessed": "asked",
+        "Banks": "twenty",
+        "bacon": "five",
+        "bastile": "thousand",
+        "Elliptical": "High",
+        "luminous": "rate",
+        "Comstock": "Chicago",
+        "Naugle": "N. York",
+        "Sedgwick": "St. Louis",
+        "alligator": "Please answer quickly"
+      },
+      "note": "Strictly separated from Codebook A and excluded from active key.tsv."
+    },
+    "hawaiian_ad_hoc_masking": {
+      "attestation": "MS1325_16_12_43 ('alopeke' = Hawaiian for 'fox' -> 'Fox') and MS1325_16_12_49 (22 May 1888 letter: 'umi tausani' = 10,000, 'elima tausani' = 5,000, 'elima haneri' = 500)."
+    }
+  },
+  "active_key_summary": {
+    "total_active_entries": 69,
+    "attested_ge_2": 22,
+    "singletons_1x": 47,
+    "zero_occurrence_entries": 0,
+    "codebook_a_entries": 59,
+    "codebook_a_ge_2": 16,
+    "codebook_a_singletons": 43,
+    "numeric_aliases": 7,
+    "proper_covers": 2,
+    "routing_aliases": 1,
+    "codebook_a_ct_lt_pt_exact": "59/59 (100.0%)"
+  },
+  "messages": {
+    "msg1_may12": {
+      "message_id": "msg1_may12",
+      "semantic_units": 37,
+      "wu_words": 40,
+      "coded_units": 33,
+      "coded_exact_unmodified": 28,
+      "coded_exact_pct": 84.8,
+      "codebook_a_units": 27,
+      "codebook_a_exact_unmodified": 22,
+      "codebook_a_exact_pct": 81.5,
+      "clear_units": 4,
+      "clear_exact_unmodified": 3,
+      "all_exact_unmodified": 31,
+      "all_exact_pct": 83.8,
+      "slips_count": 6,
+      "slips": [
+        {
+          "page": 1,
+          "line": 1,
+          "raw_ink": "aggrive",
+          "canonical_ct": "aggrieve",
+          "raw_decoded": "aggrive[?]",
+          "intended": "ago",
+          "status": "slip_spelling",
+          "notes": "Bare ink 'aggrive' (dropped 'e' from 'aggrieve' -> ago)"
+        },
+        {
+          "page": 1,
+          "line": 1,
+          "raw_ink": "Waive",
+          "canonical_ct": "wave",
+          "raw_decoded": "Waive[!=wave]",
+          "intended": "we",
+          "status": "slip_word",
+          "notes": "Telegraph homophone slip 'Waive' for 'Wave' (-> we)"
+        },
+        {
+          "page": 1,
+          "line": 2,
+          "raw_ink": "Tiresomness",
+          "canonical_ct": "tiresomeness",
+          "raw_decoded": "Tiresomness[?]",
+          "intended": "to",
+          "status": "slip_spelling",
+          "notes": "Bare ink 'Tiresomness' (dropped second 'e'; contrast L4 'tiresomeness')"
+        },
+        {
+          "page": 1,
+          "line": 2,
+          "raw_ink": "Hight",
+          "canonical_ct": "height",
+          "raw_decoded": "hinder",
+          "intended": "help",
+          "status": "slip_word",
+          "notes": "Telegraph slip 'Hight' for 'Height'; JFS initially decoded 'hinder' then struck it out for '^help' on _41!"
+        },
+        {
+          "page": 1,
+          "line": 2,
+          "raw_ink": "Demagogus",
+          "canonical_ct": "demagogues",
+          "raw_decoded": "Demagogus[?]",
+          "intended": "Democrats",
+          "status": "slip_spelling",
+          "notes": "Bare ink 'Demagogus' (dropped 'e' from 'Demagogues' -> Democrats)"
+        },
+        {
+          "page": 1,
+          "line": 5,
+          "raw_ink": "threw",
+          "canonical_ct": "",
+          "raw_decoded": "threw",
+          "intended": "through",
+          "status": "clear_slip",
+          "notes": "Telegraph homophone slip 'threw' for clear 'through'"
+        }
+      ],
+      "verbatim_raw_ink": "Sayer temperature Dastards aggrive Waive Gasp Eleven fishing Thole Dogmas Tiresomness Hight Demagogus Imprudence Oregon Anatomy fishing humid foolishness perplex Expectant Senna yes butter technology tiresomeness Eighty seven temperature Thole dogmas title threw Kountze brothers forty eight sixty nine fifteen",
+      "raw_unedited_decode": "[Sayer=JFS] ten days aggrive[?] Waive[!=wave] gave 11 five thousand dollars Tiresomness[?] hinder Demagogus[?] in Oregon and five hundred for personal expenses sent you by telegraph to 87 ten thousand dollars today threw Kountze brothers 48 69 15",
+      "cleaned_reading": "[To Joseph F. Smith] Ten days ago we gave E. Curtis five thousand dollars to help Democrats in Oregon and five hundred for personal expenses Sent you by telegraph to John T. Caine ten thousand dollars today through Kountze Bros. New York W. Woodruff Geo. Q. Cannon"
+    },
+    "msg2_may28": {
+      "message_id": "msg2_may28",
+      "semantic_units": 44,
+      "wu_words": 46,
+      "coded_units": 37,
+      "coded_exact_unmodified": 35,
+      "coded_exact_pct": 94.6,
+      "codebook_a_units": 32,
+      "codebook_a_exact_unmodified": 30,
+      "codebook_a_exact_pct": 93.8,
+      "clear_units": 7,
+      "clear_exact_unmodified": 7,
+      "all_exact_unmodified": 42,
+      "all_exact_pct": 95.5,
+      "slips_count": 2,
+      "slips": [
+        {
+          "page": 1,
+          "line": 2,
+          "raw_ink": "semicircleing",
+          "canonical_ct": "semicircling",
+          "raw_decoded": "semicircleing[?]",
+          "intended": "sending",
+          "status": "slip_spelling",
+          "notes": "Bare ink 'semicircleing' (lemma semicircle + -ing retaining 'e')"
+        },
+        {
+          "page": 1,
+          "line": 3,
+          "raw_ink": "tiresomness",
+          "canonical_ct": "tiresomeness",
+          "raw_decoded": "tiresomness[?]",
+          "intended": "to",
+          "status": "slip_spelling",
+          "notes": "Bare ink 'tiresomness' (dropped second 'e')"
+        }
+      ],
+      "verbatim_raw_ink": "Seventy-five wretch fifty-four alike abnormal semicircleing fishing thole dogmas tiresomness Odessa butter hallow of eleven. haw aloe tobacco williams anatomy maw Saltpetre. irreverence thigh all right. idiomatic so I divider nor underhanded yielding merino octogenarian maturate twelfth. plausible expenditure imitate. Wave leakage here Satin.",
+      "raw_unedited_decode": "75 written 54 all about semicircleing[?] five thousand dollars tiresomness[?] Oregon by hand of 11 he also told Charles W. Penrose and me same is this all right. if so I do not understand your message of may twelfth. please explain immediately we leave here saturday",
+      "cleaned_reading": "75 (John W. Young) written 54 [unidentified] all about sending five [draft _30: 5500] thousand [draft _30: 5500] dollars to Oregon by hand of 11 (E. Curtis). He also told Williams (Charles W. Penrose) and me same. Is this all right? If so I do not understand your message of May 12th. Please explain immediately. We leave here Saturday."
+    },
+    "msg3_may29": {
+      "message_id": "msg3_may29",
+      "semantic_units": 39,
+      "wu_words": 41,
+      "coded_units": 36,
+      "coded_exact_unmodified": 32,
+      "coded_exact_pct": 88.9,
+      "codebook_a_units": 29,
+      "codebook_a_exact_unmodified": 26,
+      "codebook_a_exact_pct": 89.7,
+      "clear_units": 3,
+      "clear_exact_unmodified": 2,
+      "all_exact_unmodified": 34,
+      "all_exact_pct": 87.2,
+      "slips_count": 5,
+      "slips": [
+        {
+          "page": 1,
+          "line": 1,
+          "raw_ink": "diarohea",
+          "canonical_ct": "diarrhea",
+          "raw_decoded": "diarohea[?]",
+          "intended": "did",
+          "status": "slip_spelling",
+          "notes": "Bare ink 'diarohea' (spelling slip for 'diarrhea' -> did)"
+        },
+        {
+          "page": 1,
+          "line": 1,
+          "raw_ink": "worm[->warm]",
+          "canonical_ct": "warm",
+          "raw_decoded": "warm",
+          "intended": "was",
+          "status": "slip_ink_corr",
+          "notes": "Clerk wrote 'worm' then corrected 'o' with superscript 'a' -> 'warm' (= was; compare clean 'warm' on p. 2 L3)"
+        },
+        {
+          "page": 1,
+          "line": 2,
+          "raw_ink": "elven",
+          "canonical_ct": "eleven",
+          "raw_decoded": "elven[?]",
+          "intended": "Curtis",
+          "status": "slip_spelling",
+          "notes": "Bare ink 'elven' (dropped 'e' from 'eleven' = 11 = E. Curtis)"
+        },
+        {
+          "page": 1,
+          "line": 3,
+          "raw_ink": "wilder",
+          "canonical_ct": "",
+          "raw_decoded": "wilder",
+          "intended": "Winder",
+          "status": "clear_slip",
+          "notes": "Telegraph slip 'wilder' for clear surname 'Winder'"
+        },
+        {
+          "page": 2,
+          "line": 4,
+          "raw_ink": "butler",
+          "canonical_ct": "butter",
+          "raw_decoded": "butler[!=butter]",
+          "intended": "by",
+          "status": "slip_word",
+          "notes": "Telegraph slip 'butler' (t->l) for 'butter' (-> by)"
+        }
+      ],
+      "verbatim_raw_ink": "Sayer alike seventy five diarohea worm[->warm] intoxication winder tiresomeness elven anatomy wilder artichoke Cesural terminology Commentary gasp Eleven fishing thole dogmas foolishness demagogue imprudence odessa anatomy fishing humid foolishness perplex expectant momently warm contradiction frippery fuller, butler Sixty nine, and fifteen",
+      "raw_unedited_decode": "[Sayer=JFS] all 75 diarohea[?] warm introduce winder to elven[?] and wilder as chairman territorial committee gave 11 five thousand dollars for democrat in Oregon and five hundred for personal expenses money was contributed from fund butler[!=butter] 69 and 15",
+      "cleaned_reading": "[To Joseph F. Smith] All John W. Young did was introduce Winder to Curtis and Winder as chairman Territorial Committee gave Curtis 5,000 [five] [thousand] [$] for Democrats in Oregon and 500 [five] [hundred] for personal expenses. Money was contributed from fund. by W. [Woodruff] & C. [Cannon]"
+    }
+  },
+  "primary_scans": [
+    {
+      "role": "msg1_ciphertext",
+      "message_id": "msg1_may12",
+      "folder": "MS 1325/b0015/f0009",
+      "folder_title": "Jack, James, 1888",
+      "folder_uuid": "e700628b-a949-4469-8d34-81c3e0e6b53b",
+      "filename": "MS1325_15_9_71.jpg",
+      "dimensions": "1329x898",
+      "bytes": 268513,
+      "sha256": "b6a27f9982d89a6f43979c7a4acfff964b6aa5f9cea7a926f38fda33cc8a09b4",
+      "notes": "Western Union Form No. 44 Night Message (40 pd nt), dated Salt Lake Utah 12, rec'd 12:42a May 13 1888, Jas. Jack -> Hon Jno T Caine H of R WDC (routed to JFS via 'Sayer'). Unglossed on blank."
+    },
+    {
+      "role": "msg1_verso",
+      "message_id": "msg1_may12",
+      "folder": "MS 1325/b0015/f0009",
+      "folder_title": "Jack, James, 1888",
+      "folder_uuid": "e700628b-a949-4469-8d34-81c3e0e6b53b",
+      "filename": "MS1325_15_9_72.jpg",
+      "dimensions": "898x1329",
+      "bytes": 154663,
+      "sha256": "b01d69e2cd05631590421e866f8201e0f27a34f2ddff2cd0cb316a03bfd8632a",
+      "notes": "Verso docket in Joseph F. Smith's hand: 'Rec'd 11 a.m. May 13th'."
+    },
+    {
+      "role": "msg1_archival_translation",
+      "message_id": "msg1_may12",
+      "folder": "MS 1325/b0016/f0012",
+      "folder_title": "Woodruff, Wilford and Cannon, George Q, 1888 April-November",
+      "folder_uuid": "a1ce2a07-0206-472f-94cb-69aaa7a6e03b",
+      "filename": "MS1325_16_12_41.jpg",
+      "dimensions": "951x866",
+      "bytes": 143933,
+      "sha256": "ff2269524781aafe83e3a0b73efa10c7c6a5f6f855e588d8e34756b8716cceb3",
+      "notes": "Contemporaneous translation in JFS's hand ('May 12. 1888... Recd May 13th 11 a.m.'), filed in sibling folder b0016/f0012. Contains forensic smoking gun '~~hinder~~ ^help' for Western Union slip 'Hight' (for 'Height')."
+    },
+    {
+      "role": "msg2_ciphertext_p1",
+      "message_id": "msg2_may28",
+      "folder": "MS 1325/b0016/f0003",
+      "folder_title": "Smith, Joseph F, 1888",
+      "folder_uuid": "19333053-009a-40f9-b322-5a0000bd330c",
+      "filename": "MS_1325_16_3_25.jpg",
+      "dimensions": "853x1308",
+      "bytes": 245029,
+      "sha256": "8cccdee9b1a6ac22821d0cab5d330f53549534e072fd76fbedfca99fcb552bb8",
+      "notes": "Western Union Form No. 2 outgoing draft, page 1, dated May 28th 1888, To James Jack, Salt Lake City (primary Cat #13063 shelfmark)."
+    },
+    {
+      "role": "msg2_ciphertext_p2",
+      "message_id": "msg2_may28",
+      "folder": "MS 1325/b0016/f0003",
+      "folder_title": "Smith, Joseph F, 1888",
+      "folder_uuid": "19333053-009a-40f9-b322-5a0000bd330c",
+      "filename": "MS_1325_16_3_27.jpg",
+      "dimensions": "853x1308",
+      "bytes": 219561,
+      "sha256": "3fed7122cad18a182a003f5f1c1e37f93cdbdac0b1dbcf85278ac3a99f02b0d2",
+      "notes": "Page 2 of 28 May 1888 outgoing draft ('[P. 2, JFS \"MACK\" TO JAS. JACK, 28 MAY 1888]'). Contains struck-out plaintext slip 'immediately' before 'imitate.'."
+    },
+    {
+      "role": "msg2_archival_translation",
+      "message_id": "msg2_may28",
+      "folder": "MS 1325/b0016/f0003",
+      "folder_title": "Smith, Joseph F, 1888",
+      "folder_uuid": "19333053-009a-40f9-b322-5a0000bd330c",
+      "filename": "MS_1325_16_3_30.jpg",
+      "dimensions": "957x1123",
+      "bytes": 229918,
+      "sha256": "abff9a10dbca24ea7341fc3e066cb6598ca481510b2ad2b46f8d1bca1a62ae06",
+      "notes": "Contemporaneous draft translation ('[TRANSLATION OF TELEGRAM TO JAMES JACK OF SAME DATE] May 28 - 1888', signed 'Mack.'). Leaves 'dogmas' and 'Odessa' unexpanded; writes '5500 dogmas' (whereas _25 omitted 'five hundred'); crosses out middle paragraph about 75."
+    },
+    {
+      "role": "msg3_ciphertext_p1",
+      "message_id": "msg3_may29",
+      "folder": "MS 1325/b0016/f0012",
+      "folder_title": "Woodruff, Wilford and Cannon, George Q, 1888 April-November",
+      "folder_uuid": "a1ce2a07-0206-472f-94cb-69aaa7a6e03b",
+      "filename": "MS1325_16_12_57.jpg",
+      "dimensions": "1217x879",
+      "bytes": 274352,
+      "sha256": "be3052b9c6dacd5e26c366406af506ced07f310e625515617d5b0527363ad7aa",
+      "notes": "TRUE coded 29 May reply (previously missing shelfmark in Cat #13063!). Western Union Form No. 44 Night Message, p. 1, '41 pd nm 2 Ex words in signature / Sub Corn 39 words', dated Salt Lake Utah 29, rec'd 6:30a May 30 1888, To J. Mack Care Hon Jno T Caine MC Washn. Unglossed on blank."
+    },
+    {
+      "role": "msg3_ciphertext_p2",
+      "message_id": "msg3_may29",
+      "folder": "MS 1325/b0016/f0012",
+      "folder_title": "Woodruff, Wilford and Cannon, George Q, 1888 April-November",
+      "folder_uuid": "a1ce2a07-0206-472f-94cb-69aaa7a6e03b",
+      "filename": "MS1325_16_12_59.jpg",
+      "dimensions": "1217x879",
+      "bytes": 247381,
+      "sha256": "a8fadd605ad52f9080c82844da514ed519ef300ff46a89771b557266acdf34dd",
+      "notes": "Page 2 of coded 29 May reply (signed 'Sixty nine, and fifteen'). Rotated duplicate scan is MS1325_16_12_60.jpg (SHA-256 a3ec8e3db0029a921565cb6cd39513b3cc3a501668312618c9fd063a1a70620b); verso docket MS1325_16_12_61.jpg ('Rec'd May 30 - 1888 at 11.30 a.m.', SHA-256 0427c52d4f5497b47593bc005d715858c0608864aab90e4fb8d682b462793741)."
+    },
+    {
+      "role": "msg3_archival_translation",
+      "message_id": "msg3_may29",
+      "folder": "MS 1325/b0015/f0009",
+      "folder_title": "Jack, James, 1888",
+      "folder_uuid": "e700628b-a949-4469-8d34-81c3e0e6b53b",
+      "filename": "MS1325_15_9_85.jpg",
+      "dimensions": "756x582",
+      "bytes": 97426,
+      "sha256": "ee87c8d3734d1ae40adb8389683f6290a1b7b46b6c10e465a1ef7c1418b107ba",
+      "notes": "Contemporaneous translation in JFS's hand ('S.L. City May 29, 1888 / To J. Mack... James Jack.'), filed in sibling folder b0015/f0009."
+    }
+  ],
+  "corroborating_scans": [
+    {
+      "folder": "MS 1325/b0016/f0003",
+      "filename": "MS_1325_16_3_3.jpg",
+      "sha256": "3824e1bbc989e504f15e1c9572cec5c181e94eb7391795e3c2f1749c70ecd7c6",
+      "description": "14 Mar 1888 Codebook A telegram (Mack -> James Jack)"
+    },
+    {
+      "folder": "MS 1325/b0016/f0003",
+      "filename": "MS_1325_16_3_5.jpg",
+      "sha256": "de68d0a78d56b83e6ec4cd382280b21ea91e1c52196a6c53165bf48e645e0630",
+      "description": "14 Mar 1888 interlinear Codebook A gloss sheet"
+    },
+    {
+      "folder": "MS 1325/b0016/f0011",
+      "filename": "MS1325_16_11_3.jpg",
+      "sha256": "cd4282551718b8a98773e90498b02523eb12bcf1de23137b3805fe624cc85c52",
+      "description": "16 Feb 1888 telegram explicitly labeled 'Old Code' (Codebook B)"
+    },
+    {
+      "folder": "MS 1325/b0016/f0011",
+      "filename": "MS1325_16_11_63.jpg",
+      "sha256": "b956f5df780a1bf480ef5e95c498fefdba5131d4ff408bc59e1359f3beb21297",
+      "description": "19 Mar 1888 JFS Codebook A worksheet p. 1 (confirms adjacent-entry shift: gingerbread->give / gingerly->given, olympic->on / omelet->one, battle-ax->be, tutor->twenty->two)"
+    },
+    {
+      "folder": "MS 1325/b0016/f0011",
+      "filename": "MS1325_16_11_65.jpg",
+      "sha256": "4ec82aecbb9480fcb678de047a6185e9ba0c1e2159ba0e4bec796769b900a776",
+      "description": "19 Mar 1888 JFS Codebook A worksheet p. 2 (taffety->talk, waveless->we, freshmans->friends)"
+    },
+    {
+      "folder": "MS 1325/b0016/f0011",
+      "filename": "MS1325_16_11_67.jpg",
+      "sha256": "e2fdd3471cedcc237cc7cd5e6a713adf689a6cf4f103ecb06d920b8a15553bd5",
+      "description": "20 Mar 1888 unglossed Codebook A telegram (translation misfiled at b0016/f0012/_75)"
+    },
+    {
+      "folder": "MS 1325/b0015/f0009",
+      "filename": "MS1325_15_9_23.jpg",
+      "sha256": "486301f8882657e814bf8af29ac905b4f443598c564d2ac6f90c96594c459f08",
+      "description": "11/12 Mar 1888 Jack -> Caine ('Sayer do not understand ... Odessa')"
+    },
+    {
+      "folder": "MS 1325/b0016/f0012",
+      "filename": "MS1325_16_12_3.jpg",
+      "sha256": "63788b81babdbce3a8d55471c3819a7cb99f7dd3298a695ec99e833a69fe5bd8",
+      "description": "8 Apr 1888 Codebook A telegram with six glossed sign-reversed +K words (e.g., prosecute->propose, aide DE Camp->agreeable) plus unglossed 'painless' (likely 'Paddock')"
+    },
+    {
+      "folder": "MS 1325/b0016/f0012",
+      "filename": "MS1325_16_12_43.jpg",
+      "sha256": "300088ea1109d5a41b37a236899be56fd44a32a0686ff0ace8c8bdbea945c8ca",
+      "description": "13/14 May 1888 Codebook A Night Message p. 1 (Hawaiian alopeke -> Fox)"
+    },
+    {
+      "folder": "MS 1325/b0016/f0012",
+      "filename": "MS1325_16_12_45.jpg",
+      "sha256": "c7a2d208609a33d6223401fcd5c847795aebaec62d4006e7397647567f3b42d0",
+      "description": "13/14 May 1888 Codebook A Night Message p. 2 (confirms freshmans->friends)"
+    },
+    {
+      "folder": "MS 1325/b0016/f0012",
+      "filename": "MS1325_16_12_49.jpg",
+      "sha256": "15ef6574fa2d5dda69a14b019d4eb6c3bc0b0be6dca419958e058553109f5d31",
+      "description": "22 May 1888 Woodruff & Cannon letter confirming Oregon $5,000+$500 to C. and $10,000 using Hawaiian numerals (umi tausani, elima tausani, elima haneri)"
+    }
+  ],
+  "attribution": "Vincent Johansson, assisted by Google Gemini (via Google Antigravity)",
+  "license": "MIT (Scoped; CHL archival scans excluded)"
+}

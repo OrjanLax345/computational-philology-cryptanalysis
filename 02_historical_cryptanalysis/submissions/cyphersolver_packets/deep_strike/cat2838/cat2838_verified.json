@@ -1,0 +1,338 @@
+{
+  "catalogue_id": 2838,
+  "status_classification": "catalogue_correction_and_full_edition_with_boxed_lacuna_recovery",
+  "archival_status_note": "The 10-line clear French paragraph on the lower half of BnF fr. 15567 f. 24r is a contemporary (1584) mise-en-clair decipherment of the 12-line cipher block above it, NOT a separate clear closing paragraph as catalogue.json #2838 stated. However, the 1584 decipherer left a drawn blank rectangle on clear line 6 (\"qui ayent bonne [    ]\") where the cipher reads \"bon nom\", and this packet corrects major catalogue metadata errors (sender, recipient, exact date, proper names) while reconstructing the full Matignon Cipher-1 nomenclator/null table used on undeciphered Cat #2840.",
+  "archival_source": {
+    "repository": "Bibliotheque nationale de France (BnF), Departement des manuscrits",
+    "shelfmark": "Francais 15567, f. 24r-v (old folio 30; Ancien Saint-Germain, Harlay 329^7)",
+    "gallica_ark": "ark:/12148/btv1b90639282",
+    "iiif_manifest": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b90639282/manifest.json",
+    "views": {
+      "f24r": "f29 (8773x6602)",
+      "f24v": "f30 (8764x6595)"
+    }
+  },
+  "provenance_corrections": {
+    "sender": "Jacques II de Goyon, seigneur de Matignon, marechal de France, Lieutenant-General in Guyenne",
+    "recipient": "French Royal Court (King Henry III / Secretary of State Nicolas de Neufville, seigneur de Villeroy) — NOT Pomponne de Bellievre, who is named in the third person as Matignon's colleague in Bordeaux (\"a Mr de Bellieure et moy\")",
+    "place_of_origin": "Bordeaux (\"le chasteau du Ha\", \"pasant par ceste ville\")",
+    "endorsement_f24v": "Memoire en / Chiffre de Mr / de Matignon / R[ecu]e le xve Janvier / 1584",
+    "receipt_date_iso": "1584-01-15",
+    "receipt_date_control": "Same chancery receiving clerk's \"xve Janvier 1584\" on f. 28v (view f34, conjugate address leaf of f. 25r; f. 25v on view f31 is blank) matching f. 25r internal date \"le xve de Janvier 1584\", additionally corroborated by f. 29v (view f36, Joyeuse endorsement \"du xve Janvier / Re le xxiie 1584\") and chronological binding between 14 Jan (f. 23) and 15 Jan 1584 (f. 25).",
+    "proper_name_corrections": [
+      "la Marque (not Mayenne as in catalogue.json, nor la Margue; cipher L3 literally spells I car f QUE = mar-que)",
+      "regiment d'Oraison (cipher L2-L3 regiment doraison; clear L2 regiment dorayson)",
+      "Jollet = Pierre de Malras, baron d'Yolet, envoy of Henry of Navarre (cipher L8 iollet; clear L7 Jollet; spelled Iollet in Catherine de Medicis's letter of 26 Dec 1583, Lettres t. VIII pp. 164-165)",
+      "chasteau du Ha (royal citadel in Bordeaux)",
+      "a seme (clear L8 \"ville a semé\", not \"ville a faim\"; cipher L9 \"uille a seme\")"
+    ]
+  },
+  "prior_work_credited": {
+    "author": "Satoshi Tomokiyo",
+    "title": "French Ciphers during the Reigns of Charles IX and Henry III (Cryptiana)",
+    "url": "https://cryptiana.web.fc2.com/code/henryiii.htm#Matignon1",
+    "note": "Reconstructed Matignon's Cipher-1 from BnF fr. 15567 ff. 24 and 54 without publishing a transcription or reading of f. 24r. Our audit confirms Tomokiyo's core homophones, refines rho/lp=ll and sh=ss, reclassifies w3 (triple wave) from null to par (3/3 confirmed), resolves 9 additional nomenclator/letter signs (VOUS, NOUS, MR, AVEC, VOSTRE, QUI, g/g3=z, e2/e9=e), and verifies 9 nulls on the all-null last line of f. 54r."
+  },
+  "cipher_metrics": {
+    "cipher_lines": 12,
+    "total_tokens": 500,
+    "non_null_tokens": 488,
+    "null_tokens": 12,
+    "active_key_entries": 68,
+    "attested_ge_2x": 45,
+    "attested_1x_singletons": 23,
+    "zero_occurrence_entries": 0,
+    "raw_decoded_chars_excl_spaces": 554,
+    "exact_chars_excl_clerk_slips_only": 551,
+    "exact_chars_excl_clerk_slips_only_pct": 99.5,
+    "nomenclator_du_le_roy_overlap_chars": 4,
+    "strict_unmodified_received_chars": 547,
+    "strict_unmodified_received_char_pct": 98.7,
+    "char_denominator_note": "554 raw decoded chars (excl. spaces; 557 incl. 3 internal spaces inside ROY='le roy'): 547/554 (98.7%) strictly unmodified received chars excluding both the 3 bare-ink clerk-slip chars (danes, prouinmes, bellieurc) and the 4 intrusive 'le'+'le' article-overlap chars from 2x 'du [le] roy' (L6, L10); 551/554 (99.5%) excluding only the 3 bare-ink clerk-slip chars (547/550 = 99.5% on the 550-char target excluding the 4 overlap chars).",
+    "strict_unmodified_whole_words": 121,
+    "total_words": 126,
+    "raw_space_split_tokens": 128,
+    "strict_unmodified_whole_word_pct": 96.0,
+    "bare_ink_clerk_slip_words": 3,
+    "nomenclator_du_le_roy_overlap_words": 2,
+    "unresolved_words": 0,
+    "boxed_lacuna_recovered": "bon nom (cipher L7-L8 tri sat sl / 3d sp 8; left as drawn blank rectangle after \"bonne\" on contemporary decipherment line 6)"
+  },
+  "bare_ink_slips": [
+    {
+      "line": 7,
+      "line_pos": 13,
+      "raw_ink": "5",
+      "repaired_symbol": "",
+      "slip_type": "intrusive_letter",
+      "note": "Extra 5=e after blotted sl=n in dan[e]s (= dans); contemporary decipherer first misread dassez then crossed out for en ces"
+    },
+    {
+      "line": 7,
+      "line_pos": 24,
+      "raw_ink": "I",
+      "repaired_symbol": "c",
+      "slip_type": "glyph_substitution",
+      "note": "Bare ink shows upright serif I=m for c in prouin[m]es (= prouinces); interlinear gloss reads prouinces"
+    },
+    {
+      "line": 11,
+      "line_pos": 2,
+      "raw_ink": "c",
+      "repaired_symbol": "E",
+      "slip_type": "glyph_substitution",
+      "note": "Bare ink shows angular c for E=e at final letter of bellieur[c] (= bellieure)"
+    }
+  ],
+  "lines": [
+    {
+      "line": 1,
+      "token_count": 46,
+      "null_count": 6,
+      "ciphertext_tokens": "C pl_o_pl | arr | y w dc q_null ls c sat X f mu 7 c iT w2 3d 4 | 9 inf 3 7 N | dia sat 3d W | tri E 4h w2 c sat X 6 T E 4 5 sl oo | T E tri 7",
+      "raw_decode": "ilcourticiungbruitdontbeaucoupdegensdebi",
+      "editorial_decode": "ilcourticiungbruitdontbeaucoupdegensdebi"
+    },
+    {
+      "line": 2,
+      "token_count": 47,
+      "null_count": 0,
+      "ciphertext_tokens": "E sl oo 5 | Om sat 3d W | oo c 4h 3d dia 4h hh 7 oo 5 g qu_arc Z E oo N QUE ROY w2 E X w W | Y 4h 7 f E | 9 car 7 lp E f | w E | f E 4",
+      "raw_decode": "ensesontscandalisezquiestquele royueultfairebaillerlereg",
+      "editorial_decode": "ensesontscandalisezquiestquele royueultfairebaillerlereg"
+    },
+    {
+      "line": 3,
+      "token_count": 44,
+      "null_count": 0,
+      "ciphertext_tokens": "7 8 E 3d N | dia sp inf car 7 oo sat 3d | 4h | w 4h I car f QUE | w E oo sat c 4h oo 7 sat 3d oo | QUI hh g3 | 8 E 3d sat 3d W | dia 7 c W",
+      "raw_decode": "imentdoraisonalamarquelesocasionsquilzmenontdict",
+      "editorial_decode": "imentdoraisonalamarquelesocasionsquilzmenontdict"
+    },
+    {
+      "line": 4,
+      "token_count": 43,
+      "null_count": 0,
+      "ciphertext_tokens": "oo sat 3d N QUI hh | E Om W | 6 f E w2 E 3d X | dia E Y 4h 7 f E | X sat rho E f iT 5 Om | E W | T 4h w2 sat 7 f | X sat w2 rho",
+      "raw_decode": "sontquilestpreuenudefaireuolleriesetdauoiruoull",
+      "editorial_decode": "sontquilestpreuenudefaireuolleriesetdauoiruoull"
+    },
+    {
+      "line": 5,
+      "token_count": 47,
+      "null_count": 1,
+      "ciphertext_tokens": "X | Y 4h 7 inf E | oo X f 6 f E 3d dia inf E | hh 5 | c pl car oo N 5 4h w2 | dia w2 | pl car 7 E VOUS E 3d 4h 7 9 7 E 3d | X sat w2 rho X ex",
+      "raw_decode": "ufairesurprendrelechasteauduhaieuousenaibienuoullu",
+      "editorial_decode": "ufairesurprendrelechasteauduhaieuousenaibienuoullu"
+    },
+    {
+      "line": 6,
+      "token_count": 44,
+      "null_count": 1,
+      "ciphertext_tokens": "car w2 E inf W 7 f | w3 c E | o_q hh | 7 8 6 sat f N 5 | 4d w e2 Om 5 inf w2 7 c E dia w2 ROY | E W QUI hh 3d e2 | el 4h X w N C",
+      "raw_decode": "auertirparcequilimportealeseruicedule royetquilnefault",
+      "editorial_decode": "auertirparcequilimportealeseruicedule royetquilnefault"
+    },
+    {
+      "line": 7,
+      "token_count": 40,
+      "null_count": 1,
+      "ciphertext_tokens": "dc E 8 6 hh sat y E f dia 4h sl 5 Om oo 5 Om | 6 f sat ff 7 3d I E oo QUE | 4 E 3d oo | gam | 4h 7 E 3d W | tri sat sl",
+      "raw_decode": "emploierdanessesprouinmesquegensquiaientbon",
+      "editorial_decode": "emploierdanssesprouincesquegensquiaientbon"
+    },
+    {
+      "line": 8,
+      "token_count": 43,
+      "null_count": 0,
+      "ciphertext_tokens": "3d sp 8 VOUS E 3d X oo 5 f E g3 | AVEC VOSTRE 6 f X dia E 3d c E | 4h c sat w2 oo W X 8 E 5 | iT sat rho E W | 6 4h oo car 3d W",
+      "raw_decode": "nomuousenuserezauecuostreprudenceacoustumeeiolletpasant",
+      "editorial_decode": "nomuousenuserezauecuostreprudenceacoustumeeiolletpasant"
+    },
+    {
+      "line": 9,
+      "token_count": 40,
+      "null_count": 0,
+      "ciphertext_tokens": "w3 c E oo W E | X 7 rho E 4h oo 5 8 E tri E 4h w2 c sat X 6 dia E 8 E oo c pl 4h 3d oo 9 f X 7 c N g3",
+      "raw_decode": "parcesteuilleasemebeaucoupdemeschansbruictz",
+      "editorial_decode": "parcesteuilleasemebeaucoupdemeschansbruictz"
+    },
+    {
+      "line": 10,
+      "token_count": 42,
+      "null_count": 1,
+      "ciphertext_tokens": "c sat 3d W f E | hh pl sat sl 3d E w2 f | hh_null dia w2 ROY | QUE hh sat 3d | NOUS | car | f 4h 6 sat f W E g3 | 4h MR | dia E 9 E lp 7 E w2",
+      "raw_decode": "contrelhonneurdule royquelonnousaraportezaMrdebellieu",
+      "editorial_decode": "contrelhonneurdule royquelonnousaraportezaMrdebellieu"
+    },
+    {
+      "line": 11,
+      "token_count": 41,
+      "null_count": 0,
+      "ciphertext_tokens": "inf c | E W | 8 sat a | oo 7 7 E 3d | E w2 sh E | e9 oo W 5 | 4h dia w2 E f W 7 | 6 f E 8 7 E f QUI hh | Y E w2 oo N",
+      "raw_decode": "rcetmoysiieneusseesteaduertipremierquilfeust",
+      "editorial_decode": "reetmoysiieneusseesteaduertipremierquilfeust"
+    },
+    {
+      "line": 12,
+      "token_count": 23,
+      "null_count": 2,
+      "ciphertext_tokens": "w3 W a 7 E hh 5 w2 sh E | Y 4h 7 W 4h f E oo W E inf Ao M",
+      "raw_decode": "partyieleussefaitarester",
+      "editorial_decode": "partyieleussefaitarester"
+    }
+  ],
+  "raw_unedited_segmented": "il court ici ung bruit dont beaucoup de gens de bien se sont scandalisez qui est que le roy ueult faire bailler le regiment doraison a la marque les ocasions quilz men ont dict sont quil est preuenu de faire uolleries et dauoir uoullu faire surprendre le chasteau du ha ie uous en ai bien uoullu auertir par ce quil importe a le seruice du le roy et quil ne fault emploier danes ses prouinmes que gens qui aient bon nom uous en userez auec uostre prudence acoustumee iollet pasant par ceste uille a seme beaucoup de meschans bruictz contre lhonneur du le roy que lon nous a raportez a Mr de bellieurc et moy si ien eusse este aduerti premier quil feust party ie leusse fait arester",
+  "cleaned_french_reading": "Il court ici ung bruit dont beaucoup de gens de bien se sont scandalisez, qui est que le Roy veult faire bailler le regiment d'Oraison a la Marque. Les occasions qu'ilz m'en ont dict sont qu'il est prevenu de faire volleries et d'avoir voullu faire surprendre le chasteau du Ha. Je vous en ai bien voullu avertir, par ce qu'il importe a le service du Roy et qu'il ne fault emploier dans ces provinces que gens qui aient bon nom. Vous en userez avec vostre prudence acoustumee. Jollet, pasant par ceste ville, a seme beaucoup de meschans bruictz contre l'honneur du Roy, que l'on nous a raportez a Mr de Bellieure et moy; si j'en eusse este adverti premier qu'il feust party, je l'eusse fait arester.",
+  "english_translation": "A rumor is circulating here at which many honest people are scandalized, namely that the King wishes to have the regiment of Oraison given to La Marque. The reasons they have given me for this [scandal] are that he is accused of committing robberies and of having tried to have the Château du Hâ taken by surprise. I have wished to warn you of this, because it matters to the King's service and because in these provinces one must employ only men who have a good name [reputation]. You will act upon this with your customary prudence. Jollet [Pierre de Malras, baron d'Yolet], passing through this city [Bordeaux], has spread many wicked rumors against the King's honor, which have been reported to M. de Bellièvre and myself; had I been informed of it before he departed, I would have had him arrested.",
+  "contemporary_1584_decipherment_convention": "Diplomatic bare-ink transcription: manuscript abbreviations expanded in [brackets], Tironian 9 expanded as [con], original absence of apostrophes preserved verbatim (dorayson, davoir, dassez, lhonneur, jen, leusse, q[ui]l); editorial apostrophes and modern punctuation appear only in cleaned_french_reading.",
+  "contemporary_1584_decipherment_lines": [
+    {
+      "line": 1,
+      "text": "Il c[ou]rt icy ung bruit don beaucoup de gens de bien se sont"
+    },
+    {
+      "line": 2,
+      "text": "scandalisez. qui est q[ue] le Roy veult f[air]e bailler le regiment dorayson"
+    },
+    {
+      "line": 3,
+      "text": "a la Marque  Les occasions q[ui]lz men ont dit sont q[ui]l est prevenu, de"
+    },
+    {
+      "line": 4,
+      "text": "f[air]e les volleries et davoir voullu f[air]e surprendre le chasteau du Ha, Je"
+    },
+    {
+      "line": 5,
+      "text": "vo[u]s en ay bien voulu advertir, p[ar] ce q[ui]l importe a le service du Roy et q[ui]l"
+    },
+    {
+      "line": 6,
+      "text": "ne fault employer [dassez -> interlinear: en ces] provinces q[ue] gens qui ayent bonne [        ]"
+    },
+    {
+      "line": 7,
+      "text": "vo[u]s en userez avecq v[ost]re prudence accoustumee, Jollet passant p[ar] ceste"
+    },
+    {
+      "line": 8,
+      "text": "ville a semé, beaucoup de meschans bruitz [con]tre lhonneur du Roy q[ue] lon no[us]"
+    },
+    {
+      "line": 9,
+      "text": "a raporté a Mr de bellieure et moy Si jen eusse esté adverti premier"
+    },
+    {
+      "line": 10,
+      "text": "q[ui]l feust p[ar]ti je leusse fait arrester"
+    }
+  ],
+  "endorsement_f24v_lines": [
+    {
+      "line": 1,
+      "text": "Memoire en"
+    },
+    {
+      "line": 2,
+      "text": "Chiffre de Mr"
+    },
+    {
+      "line": 3,
+      "text": "de Matignon"
+    },
+    {
+      "line": 4,
+      "text": "R[ecu]e le xve Janvier"
+    },
+    {
+      "line": 5,
+      "text": "1584"
+    }
+  ],
+  "artifact_sha256": {
+    "key.tsv": "bfa1515787b241a88856093b7b0f2488ee7aa2172aae98dc9ff2a67e446289ac",
+    "tokens.tsv": "cb3fc02acce892ea4eda1d3425ff644f27518537f5268b982c1de75a1873a364"
+  },
+  "primary_scan_anchors": [
+    {
+      "file": "f24r_full_2400.jpg",
+      "role": "BnF fr. 15567 f. 24r (full recto leaf, 2400px IIIF region)",
+      "url": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f29/4700,300,3750,4900/2400,/0/default.jpg",
+      "bytes": 376727,
+      "sha256": "03907d3fffb70bd8e29885fbeafa751df604bb7ebe620185471ed834e82e704a"
+    },
+    {
+      "file": "t_cip_L01_04_L.jpg",
+      "role": "BnF fr. 15567 f. 24r cipher lines 1-4 left (native IIIF tile)",
+      "url": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f29/5100,760,1680,680/1500,/0/default.jpg",
+      "bytes": 130716,
+      "sha256": "6601066bfe4bb76cbcff3d2556457107cedd2b32586a0ef2fc55f3b5229bce4b"
+    },
+    {
+      "file": "t_cip_L01_04_R.jpg",
+      "role": "BnF fr. 15567 f. 24r cipher lines 1-4 right (native IIIF tile)",
+      "url": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f29/6630,760,1680,680/1500,/0/default.jpg",
+      "bytes": 133336,
+      "sha256": "c233a81a95e246a3d4925cebd8d6a9e1380119a5594d01327ebd566f510bf745"
+    },
+    {
+      "file": "t_cip_L05_08_L.jpg",
+      "role": "BnF fr. 15567 f. 24r cipher lines 5-8 left (native IIIF tile)",
+      "url": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f29/5100,1320,1680,680/1500,/0/default.jpg",
+      "bytes": 125544,
+      "sha256": "9a69faf17a2d7d864709c7a5a03482e6ef84677df8e99af421d2655ca3209727"
+    },
+    {
+      "file": "t_cip_L05_08_R.jpg",
+      "role": "BnF fr. 15567 f. 24r cipher lines 5-8 right (native IIIF tile)",
+      "url": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f29/6630,1320,1680,680/1500,/0/default.jpg",
+      "bytes": 127980,
+      "sha256": "5f44b272edc39cfc8af3763a5f3c2b8d48aa0fba733bb96c071bd079401eb433"
+    },
+    {
+      "file": "t_cip_L09_12_L.jpg",
+      "role": "BnF fr. 15567 f. 24r cipher lines 9-12 left (native IIIF tile)",
+      "url": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f29/5100,1880,1680,680/1500,/0/default.jpg",
+      "bytes": 112138,
+      "sha256": "005bc66a0513fc0400c310695e45241fb2fbfac2665b5b951e73cf74a747f30c"
+    },
+    {
+      "file": "t_cip_L09_12_R.jpg",
+      "role": "BnF fr. 15567 f. 24r cipher lines 9-12 right (native IIIF tile)",
+      "url": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f29/6630,1880,1680,680/1500,/0/default.jpg",
+      "bytes": 108444,
+      "sha256": "4117fd82ae9b2544b258611c0deb22c94979babcf316d6c6e8ada8751bacdaea"
+    },
+    {
+      "file": "t_f24v_endorse_horiz_1x.jpg",
+      "role": "BnF fr. 15567 f. 24v endorsement rotated 270 deg (native IIIF tile)",
+      "url": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f30/2950,2850,1200,1350/1200,/270/default.jpg",
+      "bytes": 166264,
+      "sha256": "618de9596fa2668cb2bd0bed03e9c129248f82b828940d6245ddfe2e5700e4ff"
+    },
+    {
+      "file": "ref_f54r_nulls_zoom.jpg",
+      "role": "BnF fr. 15567 f. 54r all-null closing line (native IIIF tile)",
+      "url": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f60/5400,4500,2950,950/1500,/0/default.jpg",
+      "bytes": 90505,
+      "sha256": "c0de3b675943928ca5949a2aa0c73ae2803deae88dfcdbe7276153fd1ba50166"
+    },
+    {
+      "file": "ref_f34_end.jpg",
+      "role": "BnF fr. 15567 f. 28v same-clerk xve=15 Jan 1584 control (native IIIF tile)",
+      "url": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f34/3600,3400,650,1400/650,/270/default.jpg",
+      "bytes": 97026,
+      "sha256": "b47552c2634b6528c49155eb77c18373a239b58aa396034e7bb516676d24eff2"
+    },
+    {
+      "file": "tomokiyo_henryiii_Matignon1.png",
+      "role": "Satoshi Tomokiyo Cryptiana Matignon Cipher-1 table",
+      "url": "https://cryptiana.web.fc2.com/code/henryiii_Matignon1.png",
+      "bytes": 48106,
+      "sha256": "59411471957819b7f66934b1123ff93613451a2507059ed23f553b49b622dbda"
+    }
+  ],
+  "attribution": "Vincent Johansson, assisted by Google Gemini (via Google Antigravity)",
+  "license": "MIT (scoped to original transcriptions, tables, verification software, and commentary; BnF scans excluded)"
+}
