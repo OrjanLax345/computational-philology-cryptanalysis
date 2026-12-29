@@ -1,0 +1,315 @@
+{
+  "target": "matignon1584c1",
+  "document_id": "fr3255_f85",
+  "status_classification": "full_bare_ink_edition_and_key_extension_with_contemporary_interlinear_gloss",
+  "archival_status_note": "UPFRONT DISCLOSURE: BnF fr. 3255, f. 85r carries a contemporary 1584 interlinear decipherment above almost every lexical word (noted in targets/matignon1584c1/NOTES.md and siblings/PREREG-E.md, not previously transcribed). This packet does NOT claim an unglossed first reading; it supplies the first complete bare-ink transcription of both the 16-line cipher stream (457 tokens) and the 1584 interlinear gloss, evaluates the unified targets/matignon1584c1/johansson/key.tsv strictly on bare ink, identifies two new Matignon Cipher-1 homophones independently confirmed by the 1584 glosses (o_h=h 6x retroactively resolving o_slip on fr. 15568 f. 151v L9 cheual and unifying with fr. 15567 f. 54r L06 branthome for 8x across three manuscripts, and pi_g=g 1x in personages), refines Tomokiyo's f-r4 (4o) as double-f (ff in affin, jointly attested with fr. 15567 f. 54r L10 difficille), and documents seven specific discrepancies (misreadings, paraphrases, and echoed slips) plus six unglossed null clusters in the 1584 interlinear hand.",
+  "archival_source": {
+    "repository": "Bibliotheque nationale de France (BnF), Departement des manuscrits",
+    "shelfmark": "Francais 3255, f. 85r-v",
+    "gallica_ark": "ark:/12148/btv1b9059888k",
+    "iiif_manifest": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b9059888k/manifest.json",
+    "views": {
+      "f85r": "f88 right leaf (2863x1950 grayscale microfilm spread; ink folio number '85' at top right; BIBLIOTHEQUE ROYALE stamp at bottom right)",
+      "f85v": "f89 left leaf (2880x1950 grayscale spread; completely blank verso showing only faint bleed-through from f. 85r and stamp)"
+    },
+    "facing_leaves_checked": {
+      "f84v": "f88 left leaf carries upside-down address 'Au Roy de Nauarre.'; checking f. 83r (view f86 right leaf, opening 'Au Roy de Nauarre.') and blank f. 84r (view f87 right leaf) confirms f. 84v is the conjugate outer address leaf of ff. 83-84, unrelated to f. 85r.",
+      "f86r": "f89 right leaf is an unrelated document ('Rolle de la plus grand partie de la Noblesse du pays de Quercy...')."
+    },
+    "internal_metadata": "No salutation, date, signature, or endorsement appears on f. 85r-v. The BnF catalogue description ('relative a la renprynse de Perigueux et au Sr d'Aubeterre') derives its spelling 'renprynse' from the 1584 interlinear gloss on L01 ('de la [crossed-out] renprinse') rather than the underlying cipher ('de l'entre[n]prinse')."
+  },
+  "prior_work_credited": [
+    {
+      "author": "Satoshi Tomokiyo",
+      "work": "French Ciphers during the Reigns of Charles IX and Henry III (Cryptiana, Matignon's Cipher-1)",
+      "url": "https://cryptiana.web.fc2.com/code/henryiii.htm#Matignon1",
+      "note": "Identified BnF fr. 3255 f. 85 as belonging to Matignon's Cipher-1 alongside fr. 15568 ff. 151-152 and fr. 15567 ff. 24, 54; published the core sign chart including 4o (f-r4) without printing a transcription or reading of f. 85r."
+    },
+    {
+      "author": "Brice Dudout (with Claude Opus 5.5)",
+      "work": "targets/matignon1584c1/ (PR #709, siblings/PREREG-E.md, siblings/transcription/E2_portion_final.txt, 17 Nov 2026)",
+      "note": "Ran pre-registered blind test E2 on f. 85r ll. 1-16 using the early key.tsv (456 labels; measure.py 205/456 = 45.0% vs max shuffled 42.5%). Recorded the presence of the 1584 interlinear gloss in profile.json without transcribing it."
+    },
+    {
+      "author": "Viktor Kvant",
+      "work": "targets/matignon1584c1/contributor_tydverk/ (PR #1720, issue #1721, 10 Dec 2026)",
+      "note": "Split crossed 4 (a) vs plain 4 (g), aligned f. 24r with its contemporary decipherment, and contributed full readings of ff. 151r-152r and f. 24r."
+    },
+    {
+      "author": "Vincent Johansson (assisted by Google Gemini) & cyphersolver review",
+      "work": "targets/matignon1584c1/johansson/ (issues #4911, #4912, review of 29 Dec 2026)",
+      "note": "Unified ASCII shape-based token set (key.tsv, replay.py, including review refinements 4d=pour, par2=par, QUI2=qui) against which f. 85r is strictly evaluated here."
+    }
+  ],
+  "key_discoveries_and_cross_confirmations": {
+    "new_homophones": [
+      "o_h = h (6/6 on f. 85r: chose L08, lasche L09, chose L12, atouche L12, recherche x2 L14; all 6 confirmed by 1584 glosses; retroactively resolves o_slip in cheual on BnF fr. 15568 f. 151v L9 pos 32 and unifies with BnF fr. 15567 f. 54r L06 branthome -> 8x across three independent manuscripts)",
+      "pi_g = g (1/1 on f. 85r: Greek pi in L03 personages, confirmed by 1584 gloss personages)"
+    ],
+    "tomokiyo_refinement": "4o (Tomokiyo f-r4) = ff (1/1 on f. 85r: L03 affin, confirmed by 1584 gloss affyn; jointly attested alongside BnF fr. 15567 f. 54r L10 difficille -> 2/2 across two manuscripts, completing the bottom-row doubled-consonant triad with rho/lp=ll and sh=ss)",
+    "johansson_key_cross_confirmations": [
+      "NAV = de nauarre (L10 . NAV . after spelled-out le roi; first glossed confirmation: 1584 gloss 'de na[uar]re')",
+      "A = e (L08 preste; 21/22 = e across three manuscripts alongside 8/8 on ff. 151r-152r and 12/13 on fr. 15567 f. 54r-v, confirmed by 1584 gloss 'preste')",
+      "VOUS = uous (L12 ie uous; 3rd manuscript alongside f. 151r and f. 24r, confirmed by 1584 gloss 'Je uous')",
+      "dc = a (17/17), ls = p (4/4), gam = q (5/5), lam = m (1/1 L03 nomer), lp = ll (2/2 L10/L11 parolle), xk = x (1/1 L02 perigueux), Z = i (2/2 L13 dici, L14 ledict), iT = i (2/2 L07 iestime, L13 aduis)",
+      "Note on 4d=pour, par2=par, QUI2=qui from johansson/key.tsv: absent on f. 85r because this scribe spells out pour (ls sp 3 f, L15) and quil (gam 3 7 hh, L06) alphabetically."
+    ],
+    "shared_f54r_nulls": [
+      "co_null (2x: L01, L11; matches co_null on f. 54r L20 #13)",
+      "hh_null (1x: L02; 1st sign on f. 54r null line and f. 151r L1)",
+      "ox_null (1x: L13; matches ox_null 4x on f. 54r L20 + 1x L01)",
+      "ss_null (1x: L01; single s_null appears 2x on f. 54r L20)",
+      "f8_null (1x: L05; open-top ribbon-8 sec_null appears 2x on f. 54r L20; probable null with explicit ellipticity caveat)",
+      "qls_null (2x: L01, L13; two-stroke q + hooked-integral ligature/digraph, related to standalone looped q_null on f. 54r L20 #8 / f. 151r L16 / f. 24r L01 paired with an integral stroke)"
+    ]
+  },
+  "gloss_1584_discrepancies": [
+    {
+      "line": 1,
+      "cipher_raw": "de lentrenprinse",
+      "gloss_1584": "de la [crossed-out] renprinse",
+      "type": "catalogue_source_and_slip",
+      "note": "Cipher encodes l'entre[n]prinse (with intrusive sl=n after entre); 1584 gloss wrote 'de la renprinse', which passed into the BnF catalogue summary."
+    },
+    {
+      "line": 3,
+      "cipher_raw": "de (T E)",
+      "gloss_1584": "me",
+      "type": "serif_T_misread_as_I_m",
+      "note": "Scribe's serif-footed T (=d) visually merges with I (=m); French syntax ('prie de ne nomer') requires de, not me."
+    },
+    {
+      "line": 5,
+      "cipher_raw": "deu (T E 3)",
+      "gloss_1584": "meu",
+      "type": "serif_T_misread_as_I_m",
+      "note": "Same serif-footed T (=d) read as m by the 1584 decipherer (followed by unglossed f8_null)."
+    },
+    {
+      "line": 6,
+      "cipher_raw": "conduire (c sp sl T 3 y f E)",
+      "gloss_1584": "conmuyre",
+      "type": "serif_T_misread_as_I_m",
+      "note": "Unambiguous diagnostic error: the 1584 decipherer mechanically read serif-footed T (=d) as m, producing non-word 'conmuyre' for 'conduire'."
+    },
+    {
+      "line": 9,
+      "cipher_raw": "monmieur (I sp sl 8 7 E 3 inf)",
+      "gloss_1584": "monmyeur",
+      "type": "echoed_clerk_slip",
+      "note": "Cipher clerk wrote 8=m for s in monsieur; 1584 decipherer faithfully decoded the slip as 'monmyeur'."
+    },
+    {
+      "line": 9,
+      "cipher_raw": "quelque (gam 3 E hh gam X 5)",
+      "gloss_1584": "quil que",
+      "type": "vowel_misread",
+      "note": "Bare ink clearly shows E=e (not 7=i) in quelque."
+    },
+    {
+      "line": 14,
+      "cipher_raw": "ledict (hh E T Z c mu)",
+      "gloss_1584": "le sr.",
+      "type": "paraphrase",
+      "note": "1584 decipherer paraphrased 'ledict [d'Aubeterre]' as 'le sr.' (le sieur)."
+    }
+  ],
+  "cipher_metrics": {
+    "cipher_lines": 16,
+    "total_tokens": 457,
+    "non_null_tokens": 445,
+    "null_tokens": 12,
+    "active_key_entries": 54,
+    "attested_ge_2x": 35,
+    "attested_1x_singletons": 19,
+    "zero_occurrence_entries": 0,
+    "raw_decoded_chars_excl_spaces": 463,
+    "exact_raw_chars_excl_slips": 461,
+    "exact_raw_char_pct": 99.6,
+    "editorial_target_chars_excl_spaces": 463,
+    "strict_unmodified_whole_words": 99,
+    "total_words": 102,
+    "raw_space_split_tokens": 102,
+    "strict_unmodified_whole_word_pct": 97.1,
+    "bare_ink_clerk_slip_words": 3,
+    "unresolved_words": 0
+  },
+  "bare_ink_slips": [
+    {
+      "line": 1,
+      "line_pos": 27,
+      "raw_ink": "sl",
+      "repaired_symbol": "",
+      "editorial_decode": "[DEL]",
+      "slip_type": "intrusive_letter",
+      "note": "Extra sl=n inserted after entre in lentrenprinse (= lentreprinse); 1584 gloss reads la [crossed-out] renprinse"
+    },
+    {
+      "line": 9,
+      "line_pos": 4,
+      "raw_ink": "8",
+      "repaired_symbol": "oo",
+      "editorial_decode": "s",
+      "slip_type": "glyph_substitution",
+      "note": "Bare ink shows 8=m where s is expected in monmieur (= monsieur); 1584 gloss faithfully echoed the bare-ink slip as monmyeur"
+    },
+    {
+      "line": 12,
+      "line_pos": 24,
+      "raw_ink": "E",
+      "repaired_symbol": "E+f",
+      "editorial_decode": "er",
+      "slip_type": "omitted_final_letter",
+      "note": "Infinitive final r (f) omitted in bare ink in a touche (= a toucher); 1584 gloss also writes atouche"
+    }
+  ],
+  "raw_segmented_decode": "ie uous ai escrict de lentrenprinse de perigueux iay depuis este prie de ne nomer les personages affin de ne rien gaster ie uous auois desia escrict et nai deu aultrement iecriuois quil estoit requis de conduire le faict secretement iestime que ce nest pas chose preste on ma dict que monmieur daubeterre a lasche quelque parolle de seruir le roi de nauarre et que on le ueult sommer de sa parolle cest chose bien delicate a touche mais ie uous donne aduis de tout car dici a peu de iours ledict daubeterre sera recherche pour scauoir sil continue en ceste uolunte",
+  "cleaned_french": "Je vous ai escrict de l'entreprinse de Perigueux. J'ay depuis este prie de ne nomer les personages affin de ne rien gaster. Je vous avois desia escrict et n'ai deu aultrement; j'ecrivois qu'il estoit requis de conduire le faict secretement. J'estime que ce n'est pas chose preste. On m'a dict que mon[s]ieur d'Aubeterre a lasche quelque parolle de servir le roi de Navarre et que on le veult sommer de sa parolle. C'est chose bien delicate a touche[r], mais je vous donne advis de tout, car d'ici a peu de iours ledict d'Aubeterre sera recherche pour scavoir s'il continue en ceste volunte.",
+  "english_translation": "I have written to you concerning the enterprise on Perigueux. I have since been asked not to name the persons involved so as not to spoil anything. I had already written to you and ought not [to do/say] otherwise; I was writing that it was necessary to conduct the affair secretly. I judge that it is not a matter ready [for execution]. I have been told that Monsieur d'Aubeterre has let slip some word of serving the King of Navarre and that they wish to call him to account on his word. It is a very delicate matter to touch upon, but I am giving you notice of everything, for within a few days the said d'Aubeterre will be sounded out to find out whether he persists in this intention.",
+  "lines": [
+    {
+      "line": 1,
+      "token_count": 33,
+      "null_count": 3,
+      "ciphertext_tokens": "co_null ss_null qls_null 7 E 3 sp X oo dc y E Om c f 7 c mu T E hh E 3d mu f E sl 6b f 7 sl oo E",
+      "raw_decode": "ieuousaiescrictdelentrenprinse",
+      "editorial_decode": "ieuousaiescrictdelentreprinse",
+      "gloss_1584_diplomatic": "Je  Vous  ay  escrict  de  la  [crossed-out] renprinse"
+    },
+    {
+      "line": 2,
+      "token_count": 30,
+      "null_count": 2,
+      "ciphertext_tokens": "dia E ls E inf 7 4 3 E X xk hh_null 67_null 7 dc a T E 6b 3 7 oo 5 Om mu E ls f y E",
+      "raw_decode": "deperigueuxiaydepuisesteprie",
+      "editorial_decode": "deperigueuxiaydepuisesteprie",
+      "gloss_1584_diplomatic": "de  perigueux  [blank over hh_null 67_null]  Jay  depuis  este  prye"
+    },
+    {
+      "line": 3,
+      "token_count": 26,
+      "null_count": 0,
+      "ciphertext_tokens": "T E sl E 3d sp lam E f hh E Om 6b E f oo sp sl 4h pi_g 5 Om dc 4o 7 sl",
+      "raw_decode": "denenomerlespersonagesaffin",
+      "editorial_decode": "denenomerlespersonagesaffin",
+      "gloss_1584_diplomatic": "me  ne  nommer  les  personages  affyn"
+    },
+    {
+      "line": 4,
+      "token_count": 30,
+      "null_count": 0,
+      "ciphertext_tokens": "dia 5 sl 5 f 7 E 3d 4 dc Om mu E f | 7 E X sp 3 oo 4h 3 sp 7 oo dia E Om 7 dc",
+      "raw_decode": "deneriengasterieuousauoisdesia",
+      "editorial_decode": "deneriengasterieuousauoisdesia",
+      "gloss_1584_diplomatic": "de  ne  rien  gaster  Je  uous  auois  desia"
+    },
+    {
+      "line": 5,
+      "token_count": 35,
+      "null_count": 1,
+      "ciphertext_tokens": "E Om c f 7 c mu E mu sl dc y T E 3 f8_null dc 3 hh mu f E 8 E 3d mu 7 E c f 7 3 sp 7 oo",
+      "raw_decode": "escrictetnaideuaultrementiecriuois",
+      "editorial_decode": "escrictetnaideuaultrementiecriuois",
+      "gloss_1584_diplomatic": "escrict  et  nay  meu  [blank over f8_null]  aultrement  /  Je cryuois"
+    },
+    {
+      "line": 6,
+      "token_count": 28,
+      "null_count": 0,
+      "ciphertext_tokens": "gam 3 7 hh E oo mu sp 7 N f E gam 3 7 oo dia 5 c sp sl T 3 y f E hh E",
+      "raw_decode": "quilestoitrequisdeconduirele",
+      "editorial_decode": "quilestoitrequisdeconduirele",
+      "gloss_1584_diplomatic": "quil  estoit  requis  de  conmuyre  le"
+    },
+    {
+      "line": 7,
+      "token_count": 30,
+      "null_count": 0,
+      "ciphertext_tokens": "Y dc 7 c N Om E c f E mu E 8 5 sl N iT E oo N 7 8 E QUE c E sl 5 oo N",
+      "raw_decode": "faictsecretementiestimequecenest",
+      "editorial_decode": "faictsecretementiestimequecenest",
+      "gloss_1584_diplomatic": "faict  secretement  Jestime  q[ue]  ce nest"
+    },
+    {
+      "line": 8,
+      "token_count": 25,
+      "null_count": 2,
+      "ciphertext_tokens": "6b dc oo c o_h sp Om E ls f 5 oo N A sp sl 8 4h T 7 c mu QUE U_null t_null",
+      "raw_decode": "paschosepresteonmadictque",
+      "editorial_decode": "paschosepresteonmadictque",
+      "gloss_1584_diplomatic": "pas  chose  preste  on  ma  dict  q[ue]  [blank over U_null t_null]"
+    },
+    {
+      "line": 9,
+      "token_count": 32,
+      "null_count": 0,
+      "ciphertext_tokens": "I sp sl 8 7 E 3 inf T 4h 3 9 E mu 5 f inf E dc hh 4h oo c o_h E gam 3 E hh gam X 5",
+      "raw_decode": "monmieurdaubeterrealaschequelque",
+      "editorial_decode": "monsieurdaubeterrealaschequelque",
+      "gloss_1584_diplomatic": "monmyeur  daubeterre  a  la  sche  quil que"
+    },
+    {
+      "line": 10,
+      "token_count": 27,
+      "null_count": 0,
+      "ciphertext_tokens": "6b dc inf sp lp E dia E Om E f 3 7 inf hh E f sp y NAV E mu gam 3 E sp sl",
+      "raw_decode": "parolledeseruirleroide nauarreetqueon",
+      "editorial_decode": "parolledeseruirleroide nauarreetqueon",
+      "gloss_1584_diplomatic": "parolle  de  seruir  le  roi  de na[uar]re  /  et  que  on."
+    },
+    {
+      "line": 11,
+      "token_count": 29,
+      "null_count": 2,
+      "ciphertext_tokens": "w E 3 E X hh mu Om sp 8 8 E f dia 5 oo dc 6b 4h f sp lp E 67_null co_null c E oo N",
+      "raw_decode": "leueultsommerdesaparollecest",
+      "editorial_decode": "leueultsommerdesaparollecest",
+      "gloss_1584_diplomatic": "le  ueult  sommer  de  sa  parolle  [aborted stroke over 67_null; blank over co_null]  cest"
+    },
+    {
+      "line": 12,
+      "token_count": 31,
+      "null_count": 0,
+      "ciphertext_tokens": "c o_h sat oo E 9 7 E sl T E hh 7 c dc N E car N sp 3 c o_h E 8 dc 7 oo 7 E VOUS",
+      "raw_decode": "chosebiendelicateatouchemaisieuous",
+      "editorial_decode": "chosebiendelicateatouchermaisieuous",
+      "gloss_1584_diplomatic": "chose  [q?] bien.  delicate  atouche  mais  Je uous"
+    },
+    {
+      "line": 13,
+      "token_count": 29,
+      "null_count": 2,
+      "ciphertext_tokens": "T sp sl 3d E 4h dia 3 iT oo dia E mu sp 3 N ox_null qls_null c dc f T y c Z dc 6b E 3",
+      "raw_decode": "donneaduisdetoutcardiciapeu",
+      "editorial_decode": "donneaduisdetoutcardiciapeu",
+      "gloss_1584_diplomatic": "donne  aduis  de  tout  [blank over ox_null qls_null]  car  dyci  a  peu"
+    },
+    {
+      "line": 14,
+      "token_count": 36,
+      "null_count": 0,
+      "ciphertext_tokens": "T E 7 sp 3 f Om hh E T Z c mu dia 4h 3 9 E mu 5 f inf E Om E f 4h f E c o_h E f c o_h E",
+      "raw_decode": "deioursledictdaubeterreserarecherche",
+      "editorial_decode": "deioursledictdaubeterreserarecherche",
+      "gloss_1584_diplomatic": "de  iours  le sr.  daubeterre  sera  recherche"
+    },
+    {
+      "line": 15,
+      "token_count": 29,
+      "null_count": 0,
+      "ciphertext_tokens": "ls sp 3 f oo c dc 3 sp 7 f Om 7 hh c sp sl N 7 sl 3 E 5 sl c E oo N E",
+      "raw_decode": "pourscauoirsilcontinueenceste",
+      "editorial_decode": "pourscauoirsilcontinueenceste",
+      "gloss_1584_diplomatic": "pour  scauoir  sil  continue[crossed-out]  en  ceste  [crossed-out word]"
+    },
+    {
+      "line": 16,
+      "token_count": 7,
+      "null_count": 0,
+      "ciphertext_tokens": "3 sp hh X sl N E",
+      "raw_decode": "uolunte",
+      "editorial_decode": "uolunte",
+      "gloss_1584_diplomatic": "volunte"
+    }
+  ]
+}

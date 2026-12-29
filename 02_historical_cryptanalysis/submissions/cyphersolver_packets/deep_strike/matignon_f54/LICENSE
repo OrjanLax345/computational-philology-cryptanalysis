@@ -1,0 +1,30 @@
+MIT License (Scoped)
+
+Copyright (c) 2026 Vincent Johansson, assisted by Google Gemini (via Google Antigravity)
+
+Scope: This license applies solely to the original transcriptions, key table
+(key.tsv), token stream (tokens.tsv), structured verification metadata
+(matignon_f54_verified.json), standalone verification software
+(verify_matignon_f54.py), reports, and analytical commentary in this directory.
+Underlying archival manuscript scans remain subject to the rights and terms of
+the Bibliothèque nationale de France (BnF, Département des Manuscrits, Français
+15567, f. 54r-v, Gallica ark:/12148/btv1b90639282), and Satoshi Tomokiyo's
+reconstructed table image remains the intellectual property of its author.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

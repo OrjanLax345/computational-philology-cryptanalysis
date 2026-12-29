@@ -1,0 +1,296 @@
+{
+  "document_id": "matignon_f54",
+  "target_folder": "targets/matignon1584c1/",
+  "manuscript": {
+    "repository": "Bibliotheque nationale de France (BnF), Departement des Manuscrits",
+    "shelfmark": "Francais 15567, f. 54r-v",
+    "old_foliation": "64 (struck through)",
+    "gallica_ark": "ark:/12148/btv1b90639282",
+    "iiif_views": [
+      "f60 (right leaf = f. 54r)",
+      "f61 (left leaf = f. 54v)"
+    ],
+    "sender": "Marshal Jacques II de Goyon, seigneur de Matignon",
+    "recipient": "King Henry III of France",
+    "place": "Bordeaux",
+    "date_iso": "1584-01-29",
+    "date_verbatim": "A Bourdeaux ce xxixe Januier 1584",
+    "companion_leaf_date_control": "f. 55r (view f61 right, old folio 68, Matignon to Catherine de' Medici): A Bourx ce xxixe Januier 1584",
+    "endorsement": "None on f. 54v (single leaf; any original conjugate address leaf is not bound adjacent)"
+  },
+  "prior_work_credited": [
+    "Satoshi Tomokiyo (Cryptiana, henryiii_Matignon1.png): first reconstructed Matignon's Cipher-1 from BnF fr. 15567 ff. 24 and 54 and noted the all-null final line of f. 54r",
+    "Brice Dudout (targets/matignon1584c1/siblings/): pre-registered partial test E1 on f. 54r ll. 3-12 (432 signs, strict reading 44/83 = 53.0%)",
+    "Viktor Kvant (targets/matignon1584c1/contributor_tydverk/): key comparison and f. 24r / ff. 151r-152r transcriptions",
+    "targets/matignon1584c1/johansson/key.tsv (29 Dec 2026 review refinements from #4911/#4912: 4d=pour, par2=par, QUI2=qui)"
+  ],
+  "key_hygiene": {
+    "active_key_entries": 82,
+    "attested_ge_2x": 67,
+    "attested_1x_singletons": 15,
+    "zero_occurrence_entries": 0,
+    "provenance_counts": {
+      "anomalous_clerk_slip_f54r": 1,
+      "cat2840_confirmed_f54r": 4,
+      "confirmed_3mss": 1,
+      "confirmed_johansson_key": 3,
+      "confirmed_null_f54r": 18,
+      "f24r_cat2840_confirmed_f54r": 3,
+      "f24r_confirmed_f54r": 1,
+      "newly_resolved_f54r": 1,
+      "tomokiyo_confirmed": 43,
+      "tomokiyo_reclassified": 2,
+      "tomokiyo_refined_ff": 1,
+      "tomokiyo_refined_ll": 2,
+      "tomokiyo_refined_ss": 1,
+      "unresolved_singleton_f54r": 1
+    }
+  },
+  "stream_stats": {
+    "total_lines": 27,
+    "body_cipher_lines": 24,
+    "null_boundary_lines": 3,
+    "total_positions": 1063,
+    "cipher_and_code_tokens": 1025,
+    "null_tokens": 38,
+    "damaged_tokens": 0,
+    "raw_chars_nospace": 1139
+  },
+  "word_counts": {
+    "exact_unmodified_whole_words": 240,
+    "total_words_raw": 256,
+    "exact_share_pct": 93.8,
+    "excluded_total": 16,
+    "unresolved_code_words": 1,
+    "anomalous_slip_words": 1,
+    "clerk_slip_words": 12,
+    "abbreviation_words": 1,
+    "article_overlap_words": 1,
+    "non_exact_words": {
+      "4": [
+        "lequil",
+        "clerk_slip"
+      ],
+      "95": [
+        "tes",
+        "clerk_slip"
+      ],
+      "126": [
+        "quilg",
+        "clerk_slip"
+      ],
+      "129": [
+        "descuuers",
+        "clerk_slip"
+      ],
+      "131": [
+        "quil[?]",
+        "anomalous_slip"
+      ],
+      "140": [
+        "lre",
+        "abbreviation"
+      ],
+      "146": [
+        "sante",
+        "clerk_slip"
+      ],
+      "149": [
+        "cestillon",
+        "clerk_slip"
+      ],
+      "172": [
+        "uu",
+        "clerk_slip"
+      ],
+      "183": [
+        "[?]",
+        "unresolved_code"
+      ],
+      "215": [
+        "posse",
+        "clerk_slip"
+      ],
+      "217": [
+        "may",
+        "clerk_slip"
+      ],
+      "228": [
+        "soydat",
+        "clerk_slip"
+      ],
+      "232": [
+        "a",
+        "clerk_slip"
+      ],
+      "234": [
+        "le",
+        "article_overlap"
+      ],
+      "250": [
+        "etre",
+        "clerk_slip"
+      ]
+    }
+  },
+  "single_position_slips": {
+    "54r:1:27": {
+      "raw_ink": "QUI",
+      "repaired_symbol": "QUE",
+      "editorial_decode": "que",
+      "note": "clerk_slip: bare-ink QUI for QUE in lequil (lequel); 1584 gloss reads leql"
+    },
+    "54r:9:37": {
+      "raw_ink": "N",
+      "repaired_symbol": "hh",
+      "editorial_decode": "l",
+      "note": "clerk_slip: bare-ink N (t) for hh (l) in tes (les)"
+    },
+    "54r:12:30": {
+      "raw_ink": "4",
+      "repaired_symbol": "g3",
+      "editorial_decode": "z",
+      "note": "clerk_slip: bare-ink plain 4 (g) for g3 (z) in quilg (quilz)"
+    },
+    "54r:13:1": {
+      "raw_ink": "w2",
+      "repaired_symbol": "sat",
+      "editorial_decode": "o",
+      "note": "clerk_slip: bare-ink w2 (u) for sat (o) in descuuers (descouers; same uu-for-ou clerk slip as L17 uu)"
+    },
+    "54r:13:10": {
+      "raw_ink": "iT_x",
+      "repaired_symbol": "g3",
+      "editorial_decode": "z",
+      "note": "anomalous_slip: bare-ink crossed inverted-T iT_x where g3 (z) is expected in quil[?] (quilz)"
+    },
+    "54r:15:10": {
+      "raw_ink": "A",
+      "repaired_symbol": "4h",
+      "editorial_decode": "a",
+      "note": "clerk_slip: bare-ink A (e) for a in cestillon (Castillon)"
+    },
+    "54r:17:17": {
+      "raw_ink": "3",
+      "repaired_symbol": "sat",
+      "editorial_decode": "o",
+      "note": "clerk_slip: bare-ink 3 (u) for sat (o) in uu (ou); 1584 gloss confirms bare-ink u u"
+    },
+    "54v:2:5": {
+      "raw_ink": "a",
+      "repaired_symbol": "w",
+      "editorial_decode": "l",
+      "note": "clerk_slip: bare-ink cursive a (y) for w (l) in may (au mal)"
+    },
+    "54v:3:12": {
+      "raw_ink": "a",
+      "repaired_symbol": "w",
+      "editorial_decode": "l",
+      "note": "clerk_slip: bare-ink cursive a (y) for w (l) in soydat (soldat)"
+    },
+    "54v:3:34": {
+      "raw_ink": "dc",
+      "repaired_symbol": "[DEL]",
+      "editorial_decode": "",
+      "note": "clerk_slip: doubled preposition dc (a) before 4h X (au) in a au le roy de nauarre"
+    }
+  },
+  "clear_text": {
+    "f54r_opening": [
+      {
+        "line": "C01",
+        "text": "Sire / v[ost]re ma[jes]te est si amplement Informee des aff[air]es de deca, Tant par ce q[ue]"
+      },
+      {
+        "line": "C02",
+        "text": "monsieur de Bellieure luy en a mande estant pres du roy de na[uar]re / que ce"
+      },
+      {
+        "line": "C03",
+        "text": "que luy ay escript maintenant de ce quil y a recongneu, que Je ny"
+      },
+      {
+        "line": "C04",
+        "text": "pourrois rien adiouster fors la peyne & continuel trauail enquoy les"
+      },
+      {
+        "line": "C05",
+        "text": "habitans de Bordeulx sont po[ur] la grande garde quilz sont contraintz de"
+      },
+      {
+        "line": "C06",
+        "text": "faire pour se garentir des surprinses que lon brasse contre eulx"
+      },
+      {
+        "line": "C07",
+        "text": "Ne voulant faillir a aduertir v[ost]re ma[jes]te de ce [qui] sfaict p[rese]ntement [3 opening nulls]"
+      }
+    ],
+    "f54v_continuation": [
+      {
+        "line": "C08",
+        "text": "[3 closing nulls] Je viens de receuoir la l[ett]re q[u']il a pleu a v[ost]re ma[jes]te me faire du"
+      },
+      {
+        "line": "C09",
+        "text": "xxje du p[rese]nt / que aussy celle du xxe [con]cernant le mandem[en]t de quelques"
+      },
+      {
+        "line": "C10",
+        "text": "[con]pagnies de v[ost]re gendarmerie / Et suiuant ce q[u']il plaist a v[ost]re ma[jes]te"
+      },
+      {
+        "line": "C11",
+        "text": "me [con]mander par Icelles Je nobmetray rien de ce qui sera po[ur] v[ost]re"
+      },
+      {
+        "line": "C12",
+        "text": "seruice /"
+      }
+    ],
+    "f54v_closing": [
+      {
+        "line": "C13",
+        "text": "Sire Je supplie le Createur vous donner en tres p[ar]faicte sante"
+      },
+      {
+        "line": "C14",
+        "text": "tres bonne tres longue & tres heureuse vie A Bourdeaux ce xxixe"
+      },
+      {
+        "line": "C15",
+        "text": "Januier 1584"
+      },
+      {
+        "line": "C16",
+        "text": "Vostre treshumble et tresobeissant [autograph]"
+      },
+      {
+        "line": "C17",
+        "text": "subiect et seruiteur / Matignon [autograph]"
+      }
+    ]
+  },
+  "interlinear_glosses_1584": {
+    "54r_L01": "a p r i n s | p[ar] u g e n t i l h o m m e | l e q l | a d e l a r g e n t | q[ue] i e",
+    "54r_L02": "l u y | b a i l l | m a u e r t i t i l | e s t e n u o y e",
+    "54r_L09": "q u a n d | l o n",
+    "54r_L16": "p u n t a u b a n [m o n t a u b a n] | o u i l",
+    "54r_L17": "q a u p a r a | u u a u p a r t | d e l a | i n f a i l",
+    "54r_L18": "a n (over buzanual) + vertical word bars around est | retourne | uers | segur",
+    "54r_bottom_margin": "mar mar sa [or mur mar sa]",
+    "54v": "none (100% unglossed)"
+  },
+  "raw_unedited_segmented": "aprins par ung gentilhome lequil a de largent que ie luy baille mauertit il est enuoye par le roy de nauarre auecq letres de creance que iai ueues au conte de la rochefoucault pour sasseurer de luy et uers les sieurs de branthome la morye et preaulx et du bourdet la entreprinse de perigueulx laquele branthome a mise en auant et mande estre facille a executer mesmes que sil est besoing de trente compagnies de pied il les fera incontinent leuer par la morie et preaulx auquelz est mande de se tenir prestz quand lon tes aduertira que si lentreprise se troue difficille que lung des troys aille trouer le roy de nauarre mais au contraire que si elle est facille quilz ne bousgent de peur quilg ne soient descuuers et quil[?] lauertisent seulement il a escrit aussi a monferant lre prendre le gouernement de bragerac sante foy et cestillon a la cousture pour faire trouer que les eglises le xue mars a montauban ou il se doibt trouer et que auparauant uu au partir de la infailiblement il ira ueoir Mr de [?] buzanual est retourne uers segur qui est fort empesche de ce quil a en main qui ne se peult monter en tout que cent mil escus la contesse de guiche le posse au may tant quele peult ledit gentilhome ma dit auoir rencontre ung soydat que monferant enuoyoit a au le roy de nauarre par qui il luy mandoit auoir une entreprinse en main quil esperoit etre facille a executer iauertiz partout",
+  "cleaned_french": "[Ouverture en clair, f. 54r :] Sire, Vostre Majeste est si amplement informee des affaires de deca, tant par ce que Monsieur de Bellieure luy en a mande estant pres du Roy de Navarre que ce que luy ay escript maintenant de ce qu'il y a recongneu, que je n'y pourrois rien adjouster, fors la peyne et continuel travail en quoy les habitans de Bordeulx sont pour la grande garde qu'ilz sont contraintz de faire pour se garentir des surprinses que l'on brasse contre eulx. Ne voulant faillir a advertir Vostre Majeste de ce qui se faict presentement,\n\n[Chiffre, f. 54r L01–L19 et f. 54v L01–L05 :] [j'ay] aprins par ung gentilhome — lequel a de l'argent que je luy baille — [qui] m'avertit [qu']il est envoye par le Roy de Navarre avecq letres de creance, que j'ai veues, au conte de La Rochefoucault pour s'asseurer de luy, et vers les sieurs de Branthome, La Morye et Preaulx et du Bourdet [pour] la entreprinse de Perigueulx, laquele Branthome a mise en avant et mande estre facille a executer, mesmes que s'il est besoing de trente compagnies de pied, il les fera incontinent lever par La Morie et Preaulx, auquelz est mande de se tenir prestz quand l'on [les] advertira : que si l'entreprise se trouve difficille, que l'ung des troys aille trouver le Roy de Navarre ; mais au contraire que si elle est facille, qu'ilz ne bousgent de peur qu'il[z] ne soient desc[o]uvers, et qu'il[z] l'avertisent seulement. Il a escrit aussi a Monferant l[ett]re [de] prendre le gouernement de Bragerac, Sa[i]nte-Foy et C[a]stillon a La Cousture [? ou : a la coustume], pour faire trouver que les eglises [se trouvent] le XVe mars a Montauban, ou il se doibt trouver, et que auparavant [ou] au partir de la infailiblement il ira veoir Mr de [CODE]. Buzanval est retourne vers Segur, qui est fort empesche de ce qu'il a en main qui ne se peult monter en tout que cent mil escus. La contesse de Guiche le pousse au ma[l] tant qu'elle peult. Ledit gentilhome m'a dit avoir rencontre ung so[l]dat que Monferant envoyoit au Roy de Navarre, par qui il luy mandoit avoir une entreprinse en main qu'il esperoit e[s]tre facille a executer. J'avertiz partout.\n\n[Suite et cloture en clair, f. 54v :] Je viens de recevoir la lettre qu'il a pleu a Vostre Majeste me faire du XXIe du present, que aussy celle du XXe concernant le mandement de quelques compagnies de Vostre gendarmerie ; et suivant ce qu'il plaist a Vostre Majeste me commander par icelles, je n'obmetray rien de ce qui sera pour Vostre service. Sire, je supplie le Createur vous donner en tres parfaicte sante, tres bonne, tres longue et tres heureuse vie. A Bourdeaux ce XXIXe janvier 1584. Vostre treshumble et tresobeissant subiect et serviteur, Matignon.",
+  "english_translation": "[Clear opening, f. 54r:] Sire, Your Majesty is so fully informed of affairs down here — both by what Monsieur de Bellièvre has written to you while staying with the King of Navarre and by what I have now written to you of what he observed there — that I could add nothing to it, save the hardship and ceaseless labor endured by the inhabitants of Bordeaux because of the heavy guard they are obliged to keep in order to protect themselves against the surprise attacks being plotted against them. Wishing not to fail to inform Your Majesty of what is presently taking place,\n\n[Cipher, f. 54r L01–L19 and f. 54v L01–L05:] I have learned through a gentleman — who receives money that I give him — who warns me that he is being sent by the King of Navarre with letters of credence, which I have seen, to the Count of La Rochefoucauld to secure his allegiance, and to the Sieurs de Brantôme, La Morye, Préaulx, and du Bourdet concerning the enterprise against Périgueux, which Brantôme has proposed and reports to be easy to carry out; even declaring that if thirty foot companies are needed, he will raise them immediately through La Morye and Préaulx, who are instructed to hold themselves ready for when they are notified: that if the enterprise turns out to be difficult, one of the three should go find the King of Navarre; whereas on the contrary, if it is easy, they are not to stir for fear of being discovered, and should merely notify him. He has also written a letter to Montferrand [ordering him] to take over the government of Bergerac, Sainte-Foy, and Castillon at La Cousture [or: as usual, if a slip for coustume], in order to arrange for the [Reformed] churches [to assemble] on 15 March at Montauban, where he is to be present, and that beforehand or upon leaving there he will infallibly go to see Monsieur de [unresolved code]. Buzanval has returned to Ségur, who is greatly troubled because what he has in hand cannot amount in all to more than one hundred thousand écus. The Comtesse de Guiche [Diane d'Andoins, 'la belle Corisande'] pushes him toward mischief as much as she can. The said gentleman told me he met a soldier whom Montferrand was sending to the King of Navarre, by whom he was sending word that he had an enterprise in hand which he hoped would be easy to carry out. I am sending warnings everywhere.\n\n[Clear continuation and closing, f. 54v:] I have just received the letter Your Majesty was pleased to send me dated the 21st of this month, as well as that of the 20th concerning the summons of several companies of your gendarmerie; and in accordance with what Your Majesty is pleased to command me therein, I shall omit nothing that may serve Your Majesty's service. Sire, I beseech the Creator to grant you, in most perfect health, a very good, very long, and very happy life. At Bordeaux, this 29th of January 1584. Your most humble and most obedient subject and servant, Matignon.",
+  "attribution": "Vincent Johansson, assisted by Google Gemini (via Google Antigravity)",
+  "license": "MIT (Scoped)",
+  "file_sha256": {
+    "key.tsv": "17048a7a140c1ca73f54a38d5b2687dc170ffda8991637ef1c2d652d533a9c83",
+    "tokens.tsv": "43dad30b77017d7ac9c6ecf9399778e6da7de7c7029b8fecd133659ff0f6f049",
+    "REPORT_matignon_f54.md": "3a539532d7d7a83d1ad0b4945652267e49c251c873104a46025d925fcab6aef2",
+    "ISSUE_DRAFT_matignon_f54.md": "6954637118a7210734efba13a67672ca1d182f80963d219ed7181163c27f241f",
+    "LICENSE": "222afbea7f0db480932f78c4b33143076818f67146a691da4974256a645f7417"
+  }
+}

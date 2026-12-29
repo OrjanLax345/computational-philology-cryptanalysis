@@ -1,0 +1,55 @@
+symbol	value	category	tomokiyo_ref	provenance	confidence	raw_count	repaired_count	shape_notes
+4h	a	letter	a-r1 (hooked 4 / Jupiter)	tomokiyo_confirmed	confirmed	9	9	Hooked-top 4 (Jupiter-like); matches johansson/key.tsv
+dc	a	letter	a-r3 (double-barred cross)	johansson_f151_confirmed_gloss	confirmed	17	17	Double-barred vertical cross; confirms value_f151=a in johansson/key.tsv (17/17 on f. 85r)
+car	a	letter	a-r2 (^)	tomokiyo_confirmed	confirmed	1	1	Tall curved caret / inverted V (L12 atouche)
+9	b	letter	b-r1 (9)	tomokiyo_confirmed	confirmed	3	3	Tall descender 9 (daubeterre x2, bien)
+c	c	letter	c-r1 (angular c / ticked stem)	tomokiyo_confirmed	confirmed	24	24	Short vertical stem with top/bottom ticks; matches johansson/key.tsv
+dia	d	letter	d-r1 (diamond)	tomokiyo_confirmed	confirmed	9	9	Diamond / lozenge
+T	d	letter	d-r2 (capital T)	tomokiyo_confirmed	confirmed	12	12	Capital T; this scribe adds a bottom foot/serif on L01-L09 and L14 (visually converging with serif capital I=m, causing 3x d->m misreadings by the 1584 decipherer: me L03, meu L05, conmuyre L06) while dropping the foot on L12-L14 (delicate, donne, dici, de)
+E	e	letter	e-r1 (epsilon)	tomokiyo_confirmed	confirmed	75	75	Greek epsilon
+5	e	letter	e-r2 (small 5/s)	tomokiyo_confirmed	confirmed	13	13	Small curved 5/s squiggle
+A	e	letter	a-r4 (capital A, mislisted as a)	johansson_f151_confirmed_gloss	confirmed	1	1	Capital A: L08 preste (glossed preste in 1584); 21/22 = e across three manuscripts alongside 8/8 on fr. 15568 ff. 151r-152r and 12/13 on fr. 15567 f. 54r-v
+Y	f	letter	f-r1 (forked Y)	tomokiyo_confirmed	confirmed	1	1	Forked Y with cup-shaped top (L07 faict)
+4o	ff	digraph	f-r4 (4o, listed under f)	tomokiyo_refined_ff	confirmed	1	1	Triangular 4/Delta with small right circle (Tomokiyo f-r4); reads double-f in L03 affin (glossed affyn in 1584), jointly attested with BnF fr. 15567 f. 54r L10 difficille (2/2 = ff across two manuscripts, completing the bottom-row doubled-consonant triad with rho/lp=ll and sh=ss)
+4	g	letter	g-r1 (plain 4)	tomokiyo_confirmed	confirmed	2	2	Plain angular 4 without crossbar (L02 perigueux, L04 gaster)
+pi_g	g	letter	unlisted (Greek pi)	newly_resolved_f85r	confirmed	1	1	Greek pi-shaped sign in L03 personages (6b E f oo sp sl 4h pi_g 5 Om); independently confirmed by 1584 gloss personages
+o_h	h	letter	unlisted (plain small oval o)	confirmed_3mss	confirmed	6	6	Small plain closed oval o: 6/6=h on f. 85r (chose L08, lasche L09, chose L12, atouche L12, recherche x2 L14), all 6 confirmed by 1584 glosses; retroactively resolves o_slip in cheual on fr. 15568 f. 151v L9 pos 32 and unifies with fr. 15567 f. 54r L06 branthome (8/8 = h across three manuscripts)
+7	i	letter	i-r2 (7)	tomokiyo_confirmed	confirmed	31	31	Digit 7 (i/j)
+y	i	letter	i-r1 (cursive y)	tomokiyo_confirmed	confirmed	6	6	Cursive y with curled descender tail (i/y: ai L01, prie L02, nai L05, conduire L06, roi L10, dici L13)
+iT	i	letter	i-r3 (inverted T)	tomokiyo_confirmed	confirmed	2	2	Inverted T (L07 iestime, L13 aduis)
+Z	i	letter	i-r4 (Z/L-shape)	tomokiyo_confirmed	confirmed	2	2	L/Z-shaped i (L13 dici, L14 ledict)
+hh	l	letter	l-r2 (# / tt)	tomokiyo_confirmed	confirmed	13	13	Compact double-cross / tt
+w	l	letter	l-r1 (omega / rounded w)	tomokiyo_confirmed	confirmed	1	1	Rounded omega / w (L11 le)
+lp	ll	digraph	l-r5 (crossed integral, listed as l)	tomokiyo_refined_ll	confirmed	2	2	Crossed integral / p-loop sign (double-l: L10 parolle, L11 parolle)
+8	m	letter	m-r2 (8)	tomokiyo_confirmed	confirmed	8	7	Digit 8 (incl. 1x bare-ink clerk slip m-for-s in L09 monmieur)
+I	m	letter	m-r1 (serif capital I)	tomokiyo_confirmed	confirmed	1	1	Tall serif capital I (L09 monmieur); visually converges with this scribe's serif-footed T=d on L01-L09
+lam	m	letter	m-r3 (Greek lambda/arch)	johansson_f151_confirmed_gloss	confirmed	1	1	Tall arched Greek lambda/pi-like m in L03 nomer (distinct from low flat-footed Om=s in adjacent L03 les); confirms value_f151=m
+3d	n	letter	n-r1 (three dots)	tomokiyo_confirmed	confirmed	5	5	Three-dot triangle
+sl	n	letter	n-r2 (slashed H / //)	tomokiyo_confirmed	confirmed	19	18	Slanted double-bar // (14x, incl. 1x intrusive nasal slip in L01 lentrenprinse) and slashed-oval variant (5x: L04 ne, L07 secretement, L09 monmieur, L12 bien, L13 donne)
+sat	o	letter	o-r1 (tall-stemmed h3 / Saturn o)	tomokiyo_confirmed	confirmed	1	1	Tall-stemmed h3 / hooked Saturn-like o (1x: L12 pos 3 chose); matches johansson/key.tsv o-r1
+sp	o	letter	o-r2 (spiral G)	tomokiyo_confirmed	confirmed	24	24	Spiral G-like o with sweeping upper overhang (24x); matches johansson/key.tsv o-r2
+6b	p	letter	p-r2 (hooked 6)	johansson_f151_confirmed_gloss	confirmed	7	7	Digit 6 with pronounced right 3-curl/hook (7/7=p: lentrenprinse, depuis, personages, pas, parolle x2, peu); distinct from smooth unhooked 6 in null digraphs co_null and 67_null
+ls	p	letter	p-r3 (tall integral stroke)	johansson_f151_confirmed_gloss	confirmed	4	4	Tall integral stroke (4/4=p: L02 perigueux, L02 prie, L08 preste, L15 pour); confirms value_f151=p
+gam	q	letter	q-r1 (looped gamma/q)	johansson_f151_confirmed_gloss	confirmed	5	5	Looped q/gamma with horizontal crossbar on descender (5/5=q: L06 quil, L06 requis, L09 quelque x2, L10 que); confirms value_f151=q
+f	r	letter	r-r1 (crossed cursive f)	tomokiyo_confirmed	confirmed	28	29	Crossed cursive f
+inf	r	letter	r-r2 (infinity loop)	tomokiyo_confirmed	confirmed	6	6	Sideways figure-8 / double-loop with sweeping upper curl (L02 perigueux, L09 monmieur, L09 daubeterre, L10 parolle, L10 seruir, L14 daubeterre)
+oo	s	letter	s-r1 (o-o)	tomokiyo_confirmed	confirmed	21	22	Two linked small circles
+Om	s	letter	s-r2 (capital Omega)	tomokiyo_confirmed	confirmed	14	14	Low wide capital Greek Omega with flat horizontal feet
+mu	t	letter	t-r3 (underlined cursive m)	tomokiyo_confirmed	confirmed	17	17	Underlined cursive m
+N	t	letter	t-r2 (arched double-stem N)	tomokiyo_confirmed	confirmed	13	13	Double-stemmed arched N / tall double-integral
+3	u	letter	u-r3 (3)	tomokiyo_confirmed	confirmed	27	27	Digit 3 (u/v)
+X	u	letter	u-r1 (hourglass X)	tomokiyo_confirmed	confirmed	6	6	Hourglass / crossed X (u/v)
+xk	x	letter	unlisted (beta/b-like x)	johansson_f151_confirmed_gloss	confirmed	1	1	Straight-stemmed beta/capped-b-like x in L02 perigueux; confirms value_f151=x
+a	y	letter	y-r1 (lowercase a)	tomokiyo_confirmed	confirmed	1	1	Lowercase a (L02 iay)
+QUE	que	nomenclator	que-r1 (curly g with 3-tail)	tomokiyo_confirmed	confirmed	2	2	Looped d/g with attached 3-tail (L07, L08); confirmed by 1584 gloss abbreviation q[ue]
+VOUS	uous	nomenclator	unlisted (tall sinuous g/f-loop)	johansson_f151_confirmed_gloss	confirmed	1	1	Tall sinuous g/f-loop (L12 ie uous); independently confirmed by 1584 gloss Je uous (3rd manuscript with f. 151r and f. 24r)
+NAV	de nauarre	nomenclator	unlisted (compound +4h+)	johansson_f151_confirmed_gloss	confirmed	1	1	Compound +4h+ sign framed by baseline dots immediately after spelled-out le roi on L10; independently confirmed by 1584 gloss de na[uar]re
+co_null	[NULL]	null	unlisted (smooth 6/c + o digraph)	confirmed_null_f54r	confirmed	2	2	Two-stroke null digraph (smooth unhooked 6/c + o) on L01 opening and L11 before cest; unglossed in 1584 and matches co_null on fr. 15567 f. 54r L20 #13
+ss_null	[NULL]	null	unlisted (paired small ss)	confirmed_null_f54r	confirmed	1	1	Two-stroke null digraph (paired small s s) on L01 opening; unglossed in 1584 (single s_null appears 2x on f. 54r L20)
+qls_null	[NULL]	null	unlisted (q + hooked-integral null digraph)	confirmed_null_f85r	confirmed	2	2	Two-stroke null ligature/digraph (looped q + tall hooked integral ls-like stroke, joined in one stroke on L01, adjacent on L13) on L01 opening and L13 between tout and car; unglossed in 1584 (distinct from standalone looped q_null on f. 54r L20 #8, f. 151r L16, and f. 24r L01, which lacks the separate integral stroke)
+hh_null	[NULL]	null	unlisted (large wide bold #)	confirmed_null_f54r	confirmed	1	1	Large wide bold # between perigueux and iay on L02; unglossed in 1584 and 1st sign on f. 54r null line and f. 151r L1
+67_null	[NULL]	null	unlisted (smooth 6 + 7 digraph)	confirmed_null_f85r	confirmed	2	2	Two-stroke null digraph (smooth unhooked 6 + 7) at two sentence boundaries: L02 (perigueux | iay, unglossed) and L11 (parolle | cest, lone aborted pen stroke above 6 before skipping)
+f8_null	[NULL]	null	unlisted (f + ribbon-8 digraph)	probable_null_f54r	probable	1	1	Two-stroke sequence (crossed f + open-top ribbon-8) on L05 between deu and aultrement; left blank by the 1584 decipherer and ribbon-8 (sec_null) appears 2x on f. 54r null line (caveat: clause et nai deu aultrement is slightly elliptical, so an obscure 2-sign clerk garble skipped by the 1584 decipherer cannot be completely ruled out)
+U_null	[NULL]	null	unlisted (knobbed open-U loop)	probable_null_f85r	probable	1	1	Sweeping open-U loop with thick horizontal entry and knobbed top-right at L08 end after que; unglossed in 1584, zero missing French words between que and L09 mon[s]ieur
+t_null	[NULL]	null	unlisted (wide crossed double-stroke)	probable_null_f85r	probable	1	1	Wide crossed double-stroke with top bar at L08 end after U_null; unglossed in 1584, zero missing French words between que and L09 mon[s]ieur
+ox_null	[NULL]	null	unlisted (crossed alpha-loop)	confirmed_null_f54r	confirmed	1	1	Crossed fish/alpha loop null on L13 immediately after period following tout, before qls_null; unglossed in 1584 and matches ox_null (4x on f. 54r L20 + 1x L01)
