@@ -8,4 +8,4 @@ EX2_05	example_2	img_100_L30	p.	numeral_code	3.	3.	3.	exact	Numeral table on img
 EX2_06	example_2	img_100_L30	ckxqo	amore_word	tagen	Tagen	Tagen	exact	AMORE reciprocal substitution: c->t, k->a, x->g, q->e, o->n (5/5 exact).
 EX2_07	example_2	img_100_L30	von	cleartext	von	von	von	clear	Unenciphered German preposition.
 EX2_08	example_2	img_100_L30	Tripoli	place_code	Stoutgard	Stoutgard	Stuttgart	exact	Place row 1 on img_101 (Vor Stoutgard | Tunis. Tripoli.).
-EX2_09	example_2	img_100_L31	fqxpqzbqo	amore_word	wegreisen	weg gehen	wegreisen	exact_synonym	Previously unread in #2329 at reduced res. 9/9 exact AMORE decode: f->w, q->e, x->g, p->r, q->e, z->i, b->s (Kurrent b), q->e, o->n = 'wegreisen' (synonym of plaintext line's 'weg gehen').
+EX2_09	example_2	img_100_L31	fqxpqzbqo	amore_word	wegreisen	weg gehen	wegreisen	exact_synonym	Unread in #737 and #2329; first solved by minimumnz in #1838 and confirmed on bare ink here. 9/9 exact AMORE decode: f->w, q->e, x->g, p->r, q->e, z->i, b->s (Kurrent b), q->e, o->n = 'wegreisen' (synonym of plaintext line's 'weg gehen').

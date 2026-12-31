@@ -26,14 +26,14 @@
     "terminus_post_quem": "1697-05-16",
     "terminus_post_quem_basis": "Marriage of Duke Eberhard Ludwig of Wuerttemberg to Johanna Elisabeth of Baden-Durlach (6/16 May 1697), creating both 'Regirende Herzogin' and 'Verwittibte Herzogin' alongside 'Durlach'.",
     "terminus_ante_quem": "1698-12-20",
-    "terminus_ante_quem_basis": "Death of Duke Friedrich Carl of Wuerttemberg-Winnental ('Herzog F. Carl', resident at 'Winnethal') on 20 Dec 1698; corroborated by unmarried 'Fraeulein v. Mentzingen' (married J. F. von Staffhorst in 1700) and absence of Hereditary Prince Friedrich Ludwig (born 14 Dec 1698).",
+    "terminus_ante_quem_basis": "Death of Duke Friedrich Carl of Wuerttemberg-Winnental ('Herzog F. Carl', resident at 'Winnethal') on 20 Dec 1698; corroborated by unmarried 'Fraeulein v. Menzingen' (married J. F. von Staffhorst in 1700) and absence of Hereditary Prince Friedrich Ludwig (born 14 Dec 1698).",
     "date_range_summary": "May 1697 - December 1698"
   },
   "verdict": {
     "classification": "key_sheet_only_no_standalone_ciphertext_in_bundle",
     "recommended_counted": false,
     "vetting_reconciliation": "The ~25 leaves described in the 2 Nov 2026 vetting as 'continuous symbol script' (specifically scan 040) are 32 scans (010, 011 left, 039-059 left, 067-069, 080-081, 085-088 left) of plain German Kurrent letters written by Landgravine Elisabeth Dorothea of Hesse-Darmstadt, photographed 180 degrees inverted on ~20 scans so the bottom address panel reads upright. Zero standalone ciphertext occurs anywhere in scans 000-099.",
-    "prior_work_credit": "Confirms and completes deansyme's 14-15 Dec 2026 finding (GitHub issue #2329, active reservation through 29 Dec 2026) that scans 100-101 are a key sheet and scans 000-099 contain no ciphertext, while resolving the open contradiction with the 2 Nov 2026 vetting, reading the previously unread last word of Worked Example 2 ('fqxpqzbqo' = 'wegreisen'), verifying all 107 key entries at 4x-6x zoom, and establishing the exact May 1697 - December 1698 genealogical date window."
+    "prior_work_credit": "Builds on WAINUT (research/wainut_leads_2026-11-03/README.md, 3 Nov 2026), Andrew Beling (ajbeling, issues #737 and #892, 16-23 Nov 2026, research/vetting_2026-11-16_ajbeling/1637/), minimumnz (issue #1838, 11 Dec 2026: 1685-1704 date, first reading of fqxpqzbqo = weg reisen, 2=b./8=q./20=bx., Hector = Friedrich Wilhelm of Hohenzollern-Hechingen, Staffort = J. F. von Staffhorst, Waldebug = Waldenbuch, 16 May 1697 - 20 Dec 1698 bounds, Verwittibte Herzogin caveat), deansyme (issue #2329, 14-15 Dec 2026; reservation expired 29 Dec 2026), and Luca43 (#2329 comment, 17 Dec 2026). Adds bare-ink verification plate resolving remaining #737 open cells (Denira, Menzingen, H. Andrein, Canada), corroboration via Mentzingen 1700 marriage and absence of Erbprinz Friedrich Ludwig (born 14 Dec 1698), full 102-scan microfilm-frame census (0151-0252), and standalone verifier."
   },
   "amore_alphabet": {
     "top_row": [
@@ -258,7 +258,7 @@
     },
     {
       "row": 8,
-      "raw_ink_label": "Fraeulein v. Mentzingen",
+      "raw_ink_label": "Fraeulein v. Menzingen",
       "identification": "Friederike Auguste Freiin von Mentzingen (1677-1754; unmarried court lady until her 1700 marriage to J. F. von Staffhorst)",
       "letter_code": "P.",
       "number_code": "20.",
@@ -375,14 +375,14 @@
     },
     {
       "row": 2,
-      "raw_ink_label": "Waldebuch",
+      "raw_ink_label": "Waldebug",
       "identification": "Waldenbuch (Wuerttemberg ducal hunting palace)",
       "pseudonyms": [
         "Memphis",
         "Siam"
       ],
       "scan_ref": "img_101_P02",
-      "ink_note": "Bare ink: 'Vor Waldebuch' (Kurrent -ch)."
+      "ink_note": "Bare ink: 'Vor Waldebug' (final -g matching Stoutgard/Agra; identified as Waldenbuch in #1838)."
     },
     {
       "row": 3,
@@ -462,7 +462,7 @@
           "type": "amore_word",
           "decode": "wegreisen",
           "exact_letter_match": "9/9",
-          "note": "Previously unread in #2329; scribe enciphered synonym 'wegreisen' for plaintext line's 'weg gehen'."
+          "note": "Unread in #737 and #2329; first solved by minimumnz in #1838 and confirmed on bare ink here. Scribe enciphered synonym 'wegreisen' for plaintext line's 'weg gehen'."
         }
       ]
     }
